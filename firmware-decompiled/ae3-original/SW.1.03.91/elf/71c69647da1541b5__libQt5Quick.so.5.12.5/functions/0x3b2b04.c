@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：添加 Dirty。
 // rea decompile_all
 // name: QQuickDesignerSupport::addDirty
 // address: 0x3b2b04

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 paletteChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::paletteChanged
 // address: 0x190ed8

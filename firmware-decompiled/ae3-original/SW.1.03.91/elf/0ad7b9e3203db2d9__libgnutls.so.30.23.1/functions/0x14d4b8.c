@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0xcbc) & 0x3e 的值。
 // rea decompile_all
 // name: gnutls_ext_get_current_msg
 // address: 0x14d4b8

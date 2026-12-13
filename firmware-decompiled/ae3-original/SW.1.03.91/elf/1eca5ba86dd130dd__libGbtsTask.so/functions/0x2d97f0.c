@@ -1,3 +1,4 @@
+// 功能：处理 AvStartInd。
 // rea decompile_all
 // name: handleAvStartInd
 // address: 0x2d97f0

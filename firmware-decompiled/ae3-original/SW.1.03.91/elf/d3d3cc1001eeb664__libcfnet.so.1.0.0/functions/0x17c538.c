@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_a<true,std::weak_ptr<mmi::net::INetObserver>*,std::weak_ptr<mmi::net::INetObserver>*>
 // address: 0x17c538

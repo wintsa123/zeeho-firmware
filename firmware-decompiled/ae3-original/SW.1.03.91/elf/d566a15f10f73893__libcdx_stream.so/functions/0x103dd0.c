@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UdpTransferMeasurement。
 // rea decompile_all
 // name: UdpTransferMeasurement
 // address: 0x103dd0

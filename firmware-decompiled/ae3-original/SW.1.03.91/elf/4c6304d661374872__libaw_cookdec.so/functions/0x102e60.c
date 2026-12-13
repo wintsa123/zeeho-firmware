@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Gecko2FreeDecoder，不传入参数。
 // rea decompile_all
 // name: Gecko2FreeDecoder
 // address: 0x102e60

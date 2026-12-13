@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 readproctab。
 // rea decompile_all
 // name: <EXTERNAL>::readproctab
 // address: 0x401110

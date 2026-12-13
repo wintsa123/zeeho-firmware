@@ -1,3 +1,4 @@
+// 功能：调用 bn_expand2 并返回其结果。
 // rea decompile_all
 // name: bn_expand2
 // address: 0x194930

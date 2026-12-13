@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegrationPlugin::create。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegrationPlugin::create
 // address: 0x1167f0

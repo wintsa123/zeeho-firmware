@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSystemError::stdString、QAbstractFileEngine::setError 的调用。
 // rea decompile_all
 // name: FUN_00277238
 // address: 0x277238

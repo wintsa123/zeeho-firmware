@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、detail::thread_context::top_of_thread_call_stack 的调用。
 // rea decompile_all
 // name: asio::cancellation_slot::prepare_memory
 // address: 0x2065d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaTypeToJS。
 // rea decompile_all
 // name: QV4::ExecutionEngine::metaTypeToJS
 // address: 0x1b3ff0

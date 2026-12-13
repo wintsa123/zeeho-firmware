@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_mpz_sizeinbase_256_u、nettle_mpz_sizeinbase_256_s 的调用。
 // rea decompile_all
 // name: FUN_001f615c
 // address: 0x1f615c

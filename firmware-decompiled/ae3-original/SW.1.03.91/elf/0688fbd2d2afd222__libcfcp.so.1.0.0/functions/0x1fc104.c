@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>::erase
 // address: 0x1fc104

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIMEI。
 // rea decompile_all
 // name: mmi::log::LogService::getIMEI
 // address: 0x1692c0

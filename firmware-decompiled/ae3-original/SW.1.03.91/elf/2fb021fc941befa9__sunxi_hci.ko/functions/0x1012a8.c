@@ -1,3 +1,4 @@
+// 功能：初始化 sunxi_hci。
 // rea decompile_all
 // name: init_sunxi_hci
 // address: 0x1012a8

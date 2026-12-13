@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)(long)*(char *)(param_1 + 0xb) >> 0x1f & 1 的值。
 // rea decompile_all
 // name: FUN_001b370c
 // address: 0x1b370c

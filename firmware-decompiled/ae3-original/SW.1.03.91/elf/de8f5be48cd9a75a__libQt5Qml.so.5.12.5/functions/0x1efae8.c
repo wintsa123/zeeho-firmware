@@ -1,3 +1,4 @@
+// 功能：Object：追加 Signal。
 // rea decompile_all
 // name: QmlIR::Object::appendSignal
 // address: 0x1efae8

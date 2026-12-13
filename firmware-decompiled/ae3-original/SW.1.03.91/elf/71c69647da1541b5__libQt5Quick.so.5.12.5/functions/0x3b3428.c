@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：判断是否为 ValidWidth。
 // rea decompile_all
 // name: QQuickDesignerSupport::isValidWidth
 // address: 0x3b3428

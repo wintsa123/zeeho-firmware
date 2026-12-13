@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 accCrsCtrlStsChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::accCrsCtrlStsChanged
 // address: 0x6c76f8

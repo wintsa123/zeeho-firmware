@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::optional<mmi::power::vehicle_power_state_t>::operator*
 // address: 0x150460

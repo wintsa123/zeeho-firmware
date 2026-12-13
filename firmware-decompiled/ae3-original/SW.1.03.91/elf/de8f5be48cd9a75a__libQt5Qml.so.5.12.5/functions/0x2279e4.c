@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QJSValue::toDateTime。
 // rea decompile_all
 // name: FUN_002279e4
 // address: 0x2279e4

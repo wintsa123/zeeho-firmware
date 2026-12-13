@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalFileCloseReq 消息。
 // rea decompile_all
 // name: CsrFsalFileCloseReqSer
 // address: 0x522d38

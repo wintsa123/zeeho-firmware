@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_set_flags。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_set_flags
 // address: 0x11dbe0

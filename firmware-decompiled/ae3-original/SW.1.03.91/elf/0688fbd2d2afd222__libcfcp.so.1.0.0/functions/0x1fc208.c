@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<std::__cxx11::string&,unsigned_int&>
 // address: 0x1fc208

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::four_g::FourGHandler,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::four_g::FourGHandler,mmi::four_g::FourGHandler>
 // address: 0x1bceec

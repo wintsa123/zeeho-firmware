@@ -1,3 +1,4 @@
+// 功能：析构 queue 对象。
 // rea decompile_all
 // name: std::queue<std::__cxx11::string,std::deque<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::~queue
 // address: 0x306350

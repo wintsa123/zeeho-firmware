@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_length_der，不传入参数。
 // rea decompile_all
 // name: asn1_length_der
 // address: 0x102b50

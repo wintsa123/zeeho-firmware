@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 objQueryInterface 的调用。
 // rea decompile_all
 // name: objGetObjInterface
 // address: 0x424e40

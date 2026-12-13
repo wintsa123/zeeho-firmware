@@ -1,3 +1,4 @@
+// 功能：发出 QQuickView 的 statusChanged 信号。
 // rea decompile_all
 // name: QQuickView::statusChanged
 // address: 0x32d268

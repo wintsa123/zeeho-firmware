@@ -1,3 +1,4 @@
+// 功能：BaseService：设置 名称。
 // rea decompile_all
 // name: mmi::utils::BaseService::setName
 // address: 0x13c1ac

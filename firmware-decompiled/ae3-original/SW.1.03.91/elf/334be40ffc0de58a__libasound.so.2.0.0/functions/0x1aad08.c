@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_add_bytes。
 // rea decompile_all
 // name: tplg_add_bytes_object
 // address: 0x1aad08

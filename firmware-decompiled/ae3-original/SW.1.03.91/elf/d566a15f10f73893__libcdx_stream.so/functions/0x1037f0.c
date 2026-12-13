@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwPfree。
 // rea decompile_all
 // name: <EXTERNAL>::AwPfree
 // address: 0x1037f0

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_BLUESTACK_STATE_TRANSITION_ENTRY_IND_T 消息。
 // rea decompile_all
 // name: DM_BLUESTACK_STATE_TRANSITION_ENTRY_IND_TDes
 // address: 0x4552dc

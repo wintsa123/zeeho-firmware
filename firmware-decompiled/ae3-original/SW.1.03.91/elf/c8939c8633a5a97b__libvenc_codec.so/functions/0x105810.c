@@ -1,3 +1,4 @@
+// 功能：检查 chip。
 // rea decompile_all
 // name: check_chip
 // address: 0x105810

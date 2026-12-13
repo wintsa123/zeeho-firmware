@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvAbortReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvAbortReqHandler
 // address: 0x243e20

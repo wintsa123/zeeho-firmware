@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 ReadyUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isReadyUpgrade
 // address: 0x28e84c

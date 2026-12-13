@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 PictureSize。
 // rea decompile_all
 // name: android::CallbackNotifier::setPictureSize
 // address: 0x141cb0

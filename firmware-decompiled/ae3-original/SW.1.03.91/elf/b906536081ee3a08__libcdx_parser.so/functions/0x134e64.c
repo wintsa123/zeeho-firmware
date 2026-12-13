@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 movTimeToSample、movFindKeyframe 的调用。
 // rea decompile_all
 // name: MovSeekSample
 // address: 0x134e64

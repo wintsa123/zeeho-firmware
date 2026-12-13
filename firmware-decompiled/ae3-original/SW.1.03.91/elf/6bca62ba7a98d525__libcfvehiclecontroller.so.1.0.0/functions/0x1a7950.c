@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getAccStsInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getAccStsInfo
 // address: 0x1a7950

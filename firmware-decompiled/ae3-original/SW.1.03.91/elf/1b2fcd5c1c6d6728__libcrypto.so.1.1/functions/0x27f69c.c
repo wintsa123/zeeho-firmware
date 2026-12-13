@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_free、OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: FUN_0027f69c
 // address: 0x27f69c

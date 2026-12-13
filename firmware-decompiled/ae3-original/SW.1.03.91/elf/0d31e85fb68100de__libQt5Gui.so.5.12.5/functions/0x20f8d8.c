@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 windowStateChanged 信号。
 // rea decompile_all
 // name: QWindow::windowStateChanged
 // address: 0x20f8d8

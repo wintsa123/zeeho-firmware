@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineHeightMode。
 // rea decompile_all
 // name: QQuickText::lineHeightMode
 // address: 0x209db0

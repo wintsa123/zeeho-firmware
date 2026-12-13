@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd1_dlobj_cache_put 的调用。
 // rea decompile_all
 // name: snd1_pcm_free
 // address: 0x15a454

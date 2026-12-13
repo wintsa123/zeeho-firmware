@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ETF_TxVector1TxModeGet 的调用。
 // rea decompile_all
 // name: atbm_ETF_PHY_Cont_Tx_Param_Parse
 // address: 0x16a0d0

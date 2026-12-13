@@ -1,3 +1,4 @@
+// 功能：Json：解析 FromStream。
 // rea decompile_all
 // name: Json::parseFromStream
 // address: 0x10f560

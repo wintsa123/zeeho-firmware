@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabStopDistanceChanged。
 // rea decompile_all
 // name: QQuickTextEdit::tabStopDistanceChanged
 // address: 0x2055c0

@@ -1,3 +1,4 @@
+// 功能：构造 write_link_superv_timeout 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_write_link_superv_timeout
 // address: 0x500918

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 focusReasonChanged 信号。
 // rea decompile_all
 // name: QQuickControl::focusReasonChanged
 // address: 0x1dbb48

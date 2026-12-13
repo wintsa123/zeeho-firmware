@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 columnsAboutToBeInserted、QAbstractItemModelPrivate::columnsAboutToBeInserted 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::beginInsertColumns
 // address: 0x29e270

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00101cf8。
 // rea decompile_all
 // name: ffi_prep_cif
 // address: 0x101dd8

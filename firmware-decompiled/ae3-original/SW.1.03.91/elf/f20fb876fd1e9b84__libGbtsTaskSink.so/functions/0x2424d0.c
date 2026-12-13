@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSmLockQueue，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSmLockQueue
 // address: 0x2424d0

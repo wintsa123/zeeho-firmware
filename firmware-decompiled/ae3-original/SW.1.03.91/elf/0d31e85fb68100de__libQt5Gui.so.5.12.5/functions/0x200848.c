@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：创建 PlatformMenuItem。
 // rea decompile_all
 // name: QPlatformTheme::createPlatformMenuItem
 // address: 0x200848

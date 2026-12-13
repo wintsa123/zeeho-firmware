@@ -1,3 +1,4 @@
+// 功能：_Select1st：执行函数调用运算。
 // rea decompile_all
 // name: std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>::operator()
 // address: 0x2b8004

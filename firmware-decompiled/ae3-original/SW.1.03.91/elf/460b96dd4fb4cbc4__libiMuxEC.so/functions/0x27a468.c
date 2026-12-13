@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2obj、sk_num 的调用。
 // rea decompile_all
 // name: PKCS7_get_attribute
 // address: 0x27a468

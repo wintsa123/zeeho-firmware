@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsResetDecodeParams。
 // rea decompile_all
 // name: AvsResetDecodeParams
 // address: 0x1025f0

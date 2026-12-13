@@ -1,3 +1,4 @@
+// 功能：__allocated_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>,std::allocator<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>>,(__gnu_cxx::_Lock_policy)2>>>::operator=
 // address: 0x1c20c4

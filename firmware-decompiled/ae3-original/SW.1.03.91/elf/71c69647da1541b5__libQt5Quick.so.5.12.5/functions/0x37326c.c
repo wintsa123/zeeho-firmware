@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：重置 LeftPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::resetLeftPadding
 // address: 0x37326c

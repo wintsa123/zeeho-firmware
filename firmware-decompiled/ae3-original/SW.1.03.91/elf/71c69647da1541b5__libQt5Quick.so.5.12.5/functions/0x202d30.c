@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBackingStore::endPaint。
 // rea decompile_all
 // name: <EXTERNAL>::QBackingStore::endPaint
 // address: 0x202d30

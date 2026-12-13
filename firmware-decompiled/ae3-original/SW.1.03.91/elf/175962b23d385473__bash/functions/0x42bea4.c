@@ -1,3 +1,4 @@
+// 功能：将调用转交给 coproc_close。
 // rea decompile_all
 // name: coproc_closeall
 // address: 0x42bea4

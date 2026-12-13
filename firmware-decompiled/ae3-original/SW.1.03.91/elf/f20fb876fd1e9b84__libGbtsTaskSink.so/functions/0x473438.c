@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmBnepConnectAcceptReq 消息。
 // rea decompile_all
 // name: CsrBtCmBnepConnectAcceptReqSer
 // address: 0x473438

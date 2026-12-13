@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtUdpShutdownInd 消息。
 // rea decompile_all
 // name: CsrBtUdpShutdownIndSer
 // address: 0x4b2cf8

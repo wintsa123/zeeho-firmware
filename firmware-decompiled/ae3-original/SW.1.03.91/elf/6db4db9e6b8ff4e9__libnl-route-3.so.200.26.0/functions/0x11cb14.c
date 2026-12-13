@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x41 处的字段。
 // rea decompile_all
 // name: flnl_result_get_prefixlen
 // address: 0x11cb14

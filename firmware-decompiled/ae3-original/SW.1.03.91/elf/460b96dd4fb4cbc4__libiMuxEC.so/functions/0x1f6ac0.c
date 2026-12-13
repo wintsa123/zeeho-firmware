@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: SSL_CTX_get_ssl_method
 // address: 0x1f6ac0

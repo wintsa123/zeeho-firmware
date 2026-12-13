@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 1。
 // rea decompile_all
 // name: std::wstringbuf::seekoff
 // address: 0x103304c

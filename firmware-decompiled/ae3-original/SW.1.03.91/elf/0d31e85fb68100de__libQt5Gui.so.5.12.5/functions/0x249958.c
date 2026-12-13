@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 文本。
 // rea decompile_all
 // name: QImageWriter::setText
 // address: 0x249958

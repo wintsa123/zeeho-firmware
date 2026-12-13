@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ecc_scalar_clear。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ecc_scalar_clear
 // address: 0x130750

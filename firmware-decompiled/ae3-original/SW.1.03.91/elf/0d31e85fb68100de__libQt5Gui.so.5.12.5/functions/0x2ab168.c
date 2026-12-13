@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize、memcpy 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::plainText
 // address: 0x2ab168

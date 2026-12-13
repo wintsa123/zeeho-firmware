@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationDirPath。
 // rea decompile_all
 // name: QCoreApplication::applicationDirPath
 // address: 0x18f040

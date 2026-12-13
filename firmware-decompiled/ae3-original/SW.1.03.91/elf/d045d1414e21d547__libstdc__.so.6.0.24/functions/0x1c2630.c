@@ -1,3 +1,4 @@
+// 功能：计算两个迭代器之间的距离。
 // rea decompile_all
 // name: std::distance<wchar_t*>
 // address: 0x1c2630

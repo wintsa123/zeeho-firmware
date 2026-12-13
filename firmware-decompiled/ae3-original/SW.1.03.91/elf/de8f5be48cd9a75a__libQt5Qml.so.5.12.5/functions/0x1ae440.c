@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intervalChanged。
 // rea decompile_all
 // name: QQmlTimer::intervalChanged
 // address: 0x1ae440

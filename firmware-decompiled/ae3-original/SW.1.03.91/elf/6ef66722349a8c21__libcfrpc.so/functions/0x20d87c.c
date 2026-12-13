@@ -1,3 +1,4 @@
+// 功能：构造 bad_executor 对象。
 // rea decompile_all
 // name: asio::execution::bad_executor::bad_executor
 // address: 0x20d87c

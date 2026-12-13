@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Mp4H263DecoderGetFbmNum
 // address: 0x105f5c

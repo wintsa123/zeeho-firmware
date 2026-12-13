@@ -1,3 +1,4 @@
+// 功能：检查 smtp。
 // rea decompile_all
 // name: check_smtp
 // address: 0x43e348

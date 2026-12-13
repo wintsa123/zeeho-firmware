@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsGetConversationListingHeaderInd 消息。
 // rea decompile_all
 // name: CsrBtMapsGetConversationListingHeaderIndDes
 // address: 0x49c4ac

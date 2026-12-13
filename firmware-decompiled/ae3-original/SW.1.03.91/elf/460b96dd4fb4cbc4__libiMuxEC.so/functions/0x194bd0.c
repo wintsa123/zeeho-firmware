@@ -1,3 +1,4 @@
+// 功能：调用 CMS_dataInit 并返回其结果。
 // rea decompile_all
 // name: CMS_dataInit
 // address: 0x194bd0

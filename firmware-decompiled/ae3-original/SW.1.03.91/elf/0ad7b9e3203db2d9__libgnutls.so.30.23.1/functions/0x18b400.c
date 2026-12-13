@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_write_value、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crq_set_challenge_password
 // address: 0x18b400

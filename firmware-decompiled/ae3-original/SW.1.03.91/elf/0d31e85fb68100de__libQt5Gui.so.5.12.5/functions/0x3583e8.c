@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 标题。
 // rea decompile_all
 // name: QPdfWriter::setTitle
 // address: 0x3583e8

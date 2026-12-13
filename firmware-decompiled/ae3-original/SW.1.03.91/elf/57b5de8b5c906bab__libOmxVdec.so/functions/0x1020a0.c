@@ -1,3 +1,4 @@
+// 功能：调用 OmxCreateSem 并返回其结果。
 // rea decompile_all
 // name: OmxCreateSem
 // address: 0x1020a0

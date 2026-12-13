@@ -1,3 +1,4 @@
+// 功能：判断是否为 carplay_uuid。
 // rea decompile_all
 // name: is_carplay_uuid
 // address: 0x356108

@@ -1,3 +1,4 @@
+// 功能：S19Format：解析 S3Data。
 // rea decompile_all
 // name: S19Format::parseS3Data
 // address: 0x22bca0

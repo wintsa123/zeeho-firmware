@@ -1,3 +1,4 @@
+// 功能：调用 ProcessStartCode 并返回其结果。
 // rea decompile_all
 // name: ProcessStartCode
 // address: 0x10e8b0

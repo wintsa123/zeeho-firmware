@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::ICpChannelMessageHandler>::shared_ptr<mmi::cp::CpChannelMessageHandler,void>
 // address: 0x1e1700

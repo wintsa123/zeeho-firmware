@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DataLinkHttp 日志“http server start timeout”。
 // rea decompile_all
 // name: FUN_00445b10
 // address: 0x445b10

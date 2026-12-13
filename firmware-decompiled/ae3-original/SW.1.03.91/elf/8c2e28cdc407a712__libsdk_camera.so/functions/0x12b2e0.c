@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 ImageEffect。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setImageEffect
 // address: 0x12b2e0

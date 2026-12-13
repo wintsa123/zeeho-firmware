@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::bt::MusicInfo>::setValue
 // address: 0x22bdb0

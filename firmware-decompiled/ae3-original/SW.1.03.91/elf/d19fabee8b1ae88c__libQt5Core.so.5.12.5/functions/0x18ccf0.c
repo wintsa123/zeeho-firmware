@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapSelectionToSource。
 // rea decompile_all
 // name: QAbstractProxyModel::mapSelectionToSource
 // address: 0x18ccf0

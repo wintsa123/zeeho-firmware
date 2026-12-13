@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLTexture 对象。
 // rea decompile_all
 // name: QOpenGLTexture::~QOpenGLTexture
 // address: 0x3b8094

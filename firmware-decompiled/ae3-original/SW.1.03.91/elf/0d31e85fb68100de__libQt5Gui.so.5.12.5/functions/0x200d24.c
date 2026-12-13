@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：移除 Mnemonics。
 // rea decompile_all
 // name: QPlatformTheme::removeMnemonics
 // address: 0x200d24

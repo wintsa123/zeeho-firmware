@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_write_ex。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_write_ex
 // address: 0x41e5b0

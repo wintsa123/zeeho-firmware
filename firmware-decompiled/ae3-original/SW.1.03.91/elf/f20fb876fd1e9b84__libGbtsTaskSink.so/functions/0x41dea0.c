@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingServerGetHeaderInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerGetHeaderIndSer
 // address: 0x41dea0

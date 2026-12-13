@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SameNameRecordAnswersQuestion，不传入参数。
 // rea decompile_all
 // name: SameNameRecordAnswersQuestion
 // address: 0x1e7090

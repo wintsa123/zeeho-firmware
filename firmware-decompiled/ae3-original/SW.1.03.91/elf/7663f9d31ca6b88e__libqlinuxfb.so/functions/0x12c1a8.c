@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Get_Orientation、FT_MulFix 的调用。
 // rea decompile_all
 // name: FT_Outline_EmboldenXY
 // address: 0x12c1a8

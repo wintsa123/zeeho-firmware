@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleRulesForNode，不传入参数。
 // rea decompile_all
 // name: QCss::StyleSelector::styleRulesForNode
 // address: 0x1e1c90

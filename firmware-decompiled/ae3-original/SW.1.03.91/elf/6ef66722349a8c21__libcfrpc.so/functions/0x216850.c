@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: asio::execution::detail::prefer_only_property<asio::execution::detail::outstanding_work::tracked_t<0>,void>::prefer_only_property
 // address: 0x216850

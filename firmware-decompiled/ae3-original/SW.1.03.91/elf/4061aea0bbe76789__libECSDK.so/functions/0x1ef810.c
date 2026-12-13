@@ -1,3 +1,4 @@
+// 功能：将调用转交给 host_service_to_socket。
 // rea decompile_all
 // name: host_service_to_socket
 // address: 0x1ef810

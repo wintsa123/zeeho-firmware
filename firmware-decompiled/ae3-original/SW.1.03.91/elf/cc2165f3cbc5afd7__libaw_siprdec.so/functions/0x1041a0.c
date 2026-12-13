@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L_sub_c，不传入参数。
 // rea decompile_all
 // name: L_sub_c
 // address: 0x1041a0

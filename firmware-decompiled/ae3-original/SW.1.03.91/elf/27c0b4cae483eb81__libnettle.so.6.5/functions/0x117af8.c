@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、fputs 的调用。
 // rea decompile_all
 // name: nettle_xrealloc
 // address: 0x117af8

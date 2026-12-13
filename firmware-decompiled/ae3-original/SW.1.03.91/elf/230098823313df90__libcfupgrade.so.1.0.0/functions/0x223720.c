@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<cfcp_adv_channel_t_const*,cfcp_adv_channel_t*>
 // address: 0x223720

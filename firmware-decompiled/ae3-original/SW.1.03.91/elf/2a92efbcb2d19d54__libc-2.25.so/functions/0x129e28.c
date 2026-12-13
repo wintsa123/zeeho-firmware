@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __ctype_get_mb_cur_max
 // address: 0x129e28

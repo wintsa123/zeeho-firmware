@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoder::destroy
 // address: 0x102d54

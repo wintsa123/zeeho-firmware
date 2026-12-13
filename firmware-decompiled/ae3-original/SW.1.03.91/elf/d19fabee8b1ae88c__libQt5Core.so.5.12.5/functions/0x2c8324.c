@@ -1,3 +1,4 @@
+// 功能：发出 QCoreApplication 的 organizationNameChanged 信号。
 // rea decompile_all
 // name: QCoreApplication::organizationNameChanged
 // address: 0x2c8324

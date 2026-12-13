@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::positionChanged
 // address: 0x1e2780

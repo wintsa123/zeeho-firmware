@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：创建 TextNode。
 // rea decompile_all
 // name: QQuickTextEditPrivate::createTextNode
 // address: 0x313988

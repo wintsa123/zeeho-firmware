@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_fn<void,asio::execution::detail::blocking::never_t<0>>
 // address: 0x216a20

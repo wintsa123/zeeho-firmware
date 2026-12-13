@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAnimationDriver::isRunning、QElapsedTimer::isValid 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::elapsed
 // address: 0x191e00

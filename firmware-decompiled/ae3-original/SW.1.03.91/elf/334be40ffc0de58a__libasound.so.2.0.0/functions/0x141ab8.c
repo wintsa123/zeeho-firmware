@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_dlopen、snd_dlsym 的调用。
 // rea decompile_all
 // name: snd1_dlobj_cache_get
 // address: 0x141ab8

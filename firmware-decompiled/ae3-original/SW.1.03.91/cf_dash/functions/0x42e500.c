@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::installTranslator。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::installTranslator
 // address: 0x42e500

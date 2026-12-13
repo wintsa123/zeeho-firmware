@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toJsonDocument，不传入参数。
 // rea decompile_all
 // name: QVariant::toJsonDocument
 // address: 0x18f690

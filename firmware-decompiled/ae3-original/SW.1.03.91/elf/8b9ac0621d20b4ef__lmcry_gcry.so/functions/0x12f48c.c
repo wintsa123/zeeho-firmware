@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hashtable_count、hashtable_iterator 的调用。
 // rea decompile_all
 // name: FUN_0012f48c
 // address: 0x12f48c

@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x1e0 处的字段。
 // rea decompile_all
 // name: SSL_CTX_set_default_read_buffer_len
 // address: 0x12249c

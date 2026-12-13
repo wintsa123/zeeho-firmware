@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exp。
 // rea decompile_all
 // name: FUN_001067f0
 // address: 0x1067f0

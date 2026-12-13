@@ -1,3 +1,4 @@
+// 功能：构造 QContextMenuEvent 对象。
 // rea decompile_all
 // name: QContextMenuEvent::QContextMenuEvent
 // address: 0x1e8050

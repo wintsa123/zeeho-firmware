@@ -1,3 +1,4 @@
+// 功能：CpRpcClientEventListener：处理 ServiceUpdate 事件。
 // rea decompile_all
 // name: mmi::cp::CpRpcClientEventListener::onServiceUpdate
 // address: 0x21a65c

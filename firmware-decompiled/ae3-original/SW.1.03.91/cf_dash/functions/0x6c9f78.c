@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 signalLowPowerWarnValueUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::signalLowPowerWarnValueUpdated
 // address: 0x6c9f78

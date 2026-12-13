@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_QMetaEnum_debugOperator。
 // rea decompile_all
 // name: qt_QMetaEnum_debugOperator
 // address: 0x18a7c0

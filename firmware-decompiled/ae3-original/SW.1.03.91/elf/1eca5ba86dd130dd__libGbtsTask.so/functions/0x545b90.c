@@ -1,3 +1,4 @@
+// 功能：设置 btDiscoverableEnable。
 // rea decompile_all
 // name: set_btDiscoverableEnable
 // address: 0x545b90

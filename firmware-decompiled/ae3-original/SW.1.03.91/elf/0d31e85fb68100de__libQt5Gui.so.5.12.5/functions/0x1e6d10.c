@@ -1,3 +1,4 @@
+// 功能：构造 QTextOption 对象。
 // rea decompile_all
 // name: QTextOption::QTextOption
 // address: 0x1e6d10

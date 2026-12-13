@@ -1,3 +1,4 @@
+// 功能：调用 QInputMethod::cursorRectangleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0021d26c
 // address: 0x21d26c

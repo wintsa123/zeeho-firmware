@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putDomainNameAsLabels，不传入参数。
 // rea decompile_all
 // name: putDomainNameAsLabels
 // address: 0x1edf60

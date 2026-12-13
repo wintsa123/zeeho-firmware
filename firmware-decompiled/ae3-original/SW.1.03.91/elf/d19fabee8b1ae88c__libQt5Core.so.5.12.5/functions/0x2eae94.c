@@ -1,3 +1,4 @@
+// 功能：析构 QObjectCleanupHandler 对象。
 // rea decompile_all
 // name: QObjectCleanupHandler::~QObjectCleanupHandler
 // address: 0x2eae94

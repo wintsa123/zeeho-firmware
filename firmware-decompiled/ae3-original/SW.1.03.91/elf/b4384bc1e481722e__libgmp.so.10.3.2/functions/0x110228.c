@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)*param_1 * 0x40 + -0x40 的值。
 // rea decompile_all
 // name: __gmpf_get_prec
 // address: 0x110228

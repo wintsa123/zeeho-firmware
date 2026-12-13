@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::maxXExtent、QQuickItemView::maxXExtent 的调用。
 // rea decompile_all
 // name: QQuickListView::maxXExtent
 // address: 0x361608

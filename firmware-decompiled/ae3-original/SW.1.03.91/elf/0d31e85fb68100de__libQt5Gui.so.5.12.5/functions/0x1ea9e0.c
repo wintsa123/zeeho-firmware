@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QChar::isPrint。
 // rea decompile_all
 // name: <EXTERNAL>::QChar::isPrint
 // address: 0x1ea9e0

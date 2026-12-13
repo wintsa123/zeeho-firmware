@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_init、xtables_set_nfproto 的调用。
 // rea decompile_all
 // name: xtables_init_all
 // address: 0x103e38

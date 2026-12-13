@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_tlstream_msgbuf_acquire 的调用。
 // rea decompile_all
 // name: FUN_001280c4
 // address: 0x1280c4

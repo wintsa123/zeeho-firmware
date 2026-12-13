@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、isConnected 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::connectDevice
 // address: 0x1253f4

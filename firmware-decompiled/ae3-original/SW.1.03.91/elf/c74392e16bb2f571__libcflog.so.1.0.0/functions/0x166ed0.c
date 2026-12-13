@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::unique_ptr<std::__future_base::_Result<bool>,std::__future_base::_Result_base::_Deleter>>
 // address: 0x166ed0

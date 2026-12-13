@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::throwError、QObject::deleteLater 的调用。
 // rea decompile_all
 // name: QV4::QObjectMethod::method_destroy
 // address: 0x253468

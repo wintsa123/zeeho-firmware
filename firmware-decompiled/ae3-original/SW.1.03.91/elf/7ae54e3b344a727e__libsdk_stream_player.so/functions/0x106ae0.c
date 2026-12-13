@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 allocFree。
 // rea decompile_all
 // name: <EXTERNAL>::allocFree
 // address: 0x106ae0

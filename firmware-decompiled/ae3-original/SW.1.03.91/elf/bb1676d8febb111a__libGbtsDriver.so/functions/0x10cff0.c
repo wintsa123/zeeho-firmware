@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pwd_513b_pwd5_get_addr，不传入参数。
 // rea decompile_all
 // name: pwd_513b_pwd5_get_addr
 // address: 0x10cff0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::TimeObserver,std::allocator<mmi::upgrade::TimeObserver>,mmi::upgrade::UpgradeService*>
 // address: 0x253388

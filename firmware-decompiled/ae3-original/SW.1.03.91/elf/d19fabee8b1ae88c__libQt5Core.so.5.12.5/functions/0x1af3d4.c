@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qChecksum。
 // rea decompile_all
 // name: qChecksum
 // address: 0x1af3d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGNode::markDirty 的调用。
 // rea decompile_all
 // name: FUN_002978e8
 // address: 0x2978e8

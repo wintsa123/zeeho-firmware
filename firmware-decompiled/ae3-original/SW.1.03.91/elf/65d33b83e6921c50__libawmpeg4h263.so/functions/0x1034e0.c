@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263SetBuffer。
 // rea decompile_all
 // name: Mp4H263SetBuffer
 // address: 0x1034e0

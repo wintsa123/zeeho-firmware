@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborStreamReader::~QCborStreamReader。
 // rea decompile_all
 // name: FUN_00306d08
 // address: 0x306d08

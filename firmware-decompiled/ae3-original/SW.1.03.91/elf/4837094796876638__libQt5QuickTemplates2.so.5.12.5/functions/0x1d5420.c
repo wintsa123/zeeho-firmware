@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：设置 Background。
 // rea decompile_all
 // name: QQuickTextField::setBackground
 // address: 0x1d5420

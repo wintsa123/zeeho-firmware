@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 ForceKeyFrame。
 // rea decompile_all
 // name: RecordCamera::setForceKeyFrame
 // address: 0x1438d4

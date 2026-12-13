@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuaternion::slerp、QQuaternion::operator_cast_to_QVariant 的调用。
 // rea decompile_all
 // name: FUN_003c07a4
 // address: 0x3c07a4

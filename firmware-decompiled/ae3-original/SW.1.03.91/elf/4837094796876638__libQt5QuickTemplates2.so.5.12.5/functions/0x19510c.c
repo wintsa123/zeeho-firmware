@@ -1,3 +1,4 @@
+// 功能：构造 QQuickButtonGroupAttached 对象。
 // rea decompile_all
 // name: QQuickButtonGroupAttached::QQuickButtonGroupAttached
 // address: 0x19510c

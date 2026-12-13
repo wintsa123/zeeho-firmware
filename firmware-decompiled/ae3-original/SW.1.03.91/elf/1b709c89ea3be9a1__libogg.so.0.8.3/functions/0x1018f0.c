@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ogg_stream_iovecin，不传入参数。
 // rea decompile_all
 // name: ogg_stream_iovecin
 // address: 0x1018f0

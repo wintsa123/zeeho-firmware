@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtRtlV2 事件。
 // rea decompile_all
 // name: onHciEvtRtlV2
 // address: 0x1c2f44

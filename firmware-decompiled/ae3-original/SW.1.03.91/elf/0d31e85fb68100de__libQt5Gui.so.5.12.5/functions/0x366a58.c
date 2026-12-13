@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStroker::processCurrentSubpath。
 // rea decompile_all
 // name: FUN_00366a58
 // address: 0x366a58

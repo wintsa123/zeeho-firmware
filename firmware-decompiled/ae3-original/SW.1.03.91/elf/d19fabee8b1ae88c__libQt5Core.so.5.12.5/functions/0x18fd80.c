@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_adler32_z，不传入参数。
 // rea decompile_all
 // name: z_adler32_z
 // address: 0x18fd80

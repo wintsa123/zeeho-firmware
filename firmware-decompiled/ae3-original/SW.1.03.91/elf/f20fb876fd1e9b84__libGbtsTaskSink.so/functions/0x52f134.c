@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmStatusSubscribeCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusSubscribeCfmSer
 // address: 0x52f134

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 ignoredChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::ignoredChanged
 // address: 0x3363a0

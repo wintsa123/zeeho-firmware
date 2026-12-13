@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_nettle_ecc_mod_random 的调用。
 // rea decompile_all
 // name: nettle_ecdsa_generate_keypair
 // address: 0x114eec

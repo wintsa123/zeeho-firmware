@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_compile。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_compile
 // address: 0x401ab0

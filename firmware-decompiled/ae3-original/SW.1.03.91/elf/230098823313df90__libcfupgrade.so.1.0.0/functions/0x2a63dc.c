@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<S19Segment,std::allocator<S19Segment>>::_M_allocate
 // address: 0x2a63dc

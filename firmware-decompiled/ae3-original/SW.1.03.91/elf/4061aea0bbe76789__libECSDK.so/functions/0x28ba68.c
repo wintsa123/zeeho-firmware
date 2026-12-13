@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ConvertDomainLabelToCString_withescape 的调用。
 // rea decompile_all
 // name: ConvertDomainNameToCString_withescape
 // address: 0x28ba68

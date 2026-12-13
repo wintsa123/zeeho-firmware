@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sds_cid_match、L2CA_AutoConnectRsp 的调用。
 // rea decompile_all
 // name: SDS_Auto_Connect_Indication
 // address: 0x4bd670

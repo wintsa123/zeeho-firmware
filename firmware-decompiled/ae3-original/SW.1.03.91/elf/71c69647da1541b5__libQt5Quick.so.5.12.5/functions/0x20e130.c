@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clip。
 // rea decompile_all
 // name: QQuickItem::clip
 // address: 0x20e130

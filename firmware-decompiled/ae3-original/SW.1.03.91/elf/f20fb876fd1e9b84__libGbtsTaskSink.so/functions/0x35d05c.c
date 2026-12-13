@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: addr_to_hex
 // address: 0x35d05c

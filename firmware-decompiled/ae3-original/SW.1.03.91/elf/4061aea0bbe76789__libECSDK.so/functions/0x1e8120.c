@@ -1,3 +1,4 @@
+// 功能：将调用转交给 encodeUrl。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::encodeUrl
 // address: 0x1e8120

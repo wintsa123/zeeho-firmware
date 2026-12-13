@@ -1,3 +1,4 @@
+// 功能：析构 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<2ul,std::__cxx11::string,false>::~_Head_base
 // address: 0x123914

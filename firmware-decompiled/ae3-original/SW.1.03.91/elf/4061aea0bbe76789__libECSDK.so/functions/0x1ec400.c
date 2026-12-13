@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StartGetZoneData，不传入参数。
 // rea decompile_all
 // name: StartGetZoneData
 // address: 0x1ec400

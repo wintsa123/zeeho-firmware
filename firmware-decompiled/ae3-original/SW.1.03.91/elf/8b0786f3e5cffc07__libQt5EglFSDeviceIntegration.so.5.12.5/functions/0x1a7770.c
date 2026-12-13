@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSIntegration::switchLangStatic。
 // rea decompile_all
 // name: FUN_001a7770
 // address: 0x1a7770

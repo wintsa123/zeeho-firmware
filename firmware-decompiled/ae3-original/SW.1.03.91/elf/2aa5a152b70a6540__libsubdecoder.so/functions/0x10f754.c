@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_read_line、sscanf 的调用。
 // rea decompile_all
 // name: sub_read_line_sofni
 // address: 0x10f754

@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：重置 RightPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::resetRightPadding
 // address: 0x209f30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_error_is_fatal、gnutls_error_to_alert 的调用。
 // rea decompile_all
 // name: gnutls_alert_send_appropriate
 // address: 0x15b708

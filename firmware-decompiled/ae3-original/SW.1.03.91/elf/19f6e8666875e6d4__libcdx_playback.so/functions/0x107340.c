@@ -1,3 +1,4 @@
+// 功能：调用 PlayerHasAudio 并返回其结果。
 // rea decompile_all
 // name: PlayerHasAudio
 // address: 0x107340

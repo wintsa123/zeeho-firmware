@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 SwitchAppToMainPage。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendSwitchAppToMainPage
 // address: 0x1e5200

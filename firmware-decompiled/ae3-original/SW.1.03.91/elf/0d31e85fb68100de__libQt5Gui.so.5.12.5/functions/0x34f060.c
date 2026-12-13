@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x18) + 0x2d4) 的值。
 // rea decompile_all
 // name: QPdfEngine::resolution
 // address: 0x34f060

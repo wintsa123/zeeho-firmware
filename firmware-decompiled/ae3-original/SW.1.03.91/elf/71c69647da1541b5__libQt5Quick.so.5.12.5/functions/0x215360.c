@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalCenterOffsetChanged。
 // rea decompile_all
 // name: QQuickAnchors::horizontalCenterOffsetChanged
 // address: 0x215360

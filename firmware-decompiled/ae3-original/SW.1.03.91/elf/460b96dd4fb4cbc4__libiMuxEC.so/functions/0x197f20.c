@@ -1,3 +1,4 @@
+// 功能：调用 BIO_new_fp 并返回其结果。
 // rea decompile_all
 // name: BIO_new_fp
 // address: 0x197f20

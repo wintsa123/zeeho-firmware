@@ -1,3 +1,4 @@
+// 功能：QShaderGraph：添加 Edge。
 // rea decompile_all
 // name: QShaderGraph::addEdge
 // address: 0x38b324

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve、QVariant 的调用。
 // rea decompile_all
 // name: FUN_0022a278
 // address: 0x22a278

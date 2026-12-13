@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtScLeKeyDistributionReqHandler
 // address: 0x3d1c68

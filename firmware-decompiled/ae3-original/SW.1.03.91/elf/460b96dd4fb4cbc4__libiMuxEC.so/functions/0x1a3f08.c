@@ -1,3 +1,4 @@
+// 功能：构造 imuxDevice 对象。
 // rea decompile_all
 // name: CarbitECSDK::imuxDevice::imuxDevice
 // address: 0x1a3f08

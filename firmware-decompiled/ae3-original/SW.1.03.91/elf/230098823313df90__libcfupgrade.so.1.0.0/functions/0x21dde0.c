@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_deleter<mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>>::construct<std::_Sp_counted_deleter<mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>,mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>&>
 // address: 0x21dde0

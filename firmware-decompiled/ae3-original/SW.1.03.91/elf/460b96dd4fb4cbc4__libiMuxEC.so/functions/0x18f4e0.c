@@ -1,3 +1,4 @@
+// 功能：调用 i2s_ASN1_ENUMERATED 并返回其结果。
 // rea decompile_all
 // name: i2s_ASN1_ENUMERATED
 // address: 0x18f4e0

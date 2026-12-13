@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 free_field。
 // rea decompile_all
 // name: <EXTERNAL>::free_field
 // address: 0x4040c0

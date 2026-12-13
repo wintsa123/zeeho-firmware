@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Response too short for 2-byte length format”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::negotiateEncryption
 // address: 0x2c8270

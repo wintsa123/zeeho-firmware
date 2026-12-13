@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_type 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_base_id
 // address: 0x22527c

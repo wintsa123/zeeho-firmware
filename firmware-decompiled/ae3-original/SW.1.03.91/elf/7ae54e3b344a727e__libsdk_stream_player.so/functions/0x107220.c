@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_buffer_size，不传入参数。
 // rea decompile_all
 // name: std::_Deque_iterator<awstreamplayer::AWStreamPlayerImpl::videoData_,awstreamplayer::AWStreamPlayerImpl::videoData_&,awstreamplayer::AWStreamPlayerImpl::videoData_*>::_S_buffer_size
 // address: 0x107220

@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator_base 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>,false>::_Node_iterator_base
 // address: 0x1dfb00

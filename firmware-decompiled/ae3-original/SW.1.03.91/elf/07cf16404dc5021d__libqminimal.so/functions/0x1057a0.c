@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::fontDatabase。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::fontDatabase
 // address: 0x1057a0

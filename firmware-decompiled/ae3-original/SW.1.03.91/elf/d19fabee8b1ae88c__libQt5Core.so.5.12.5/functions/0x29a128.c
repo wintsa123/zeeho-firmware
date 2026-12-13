@@ -1,3 +1,4 @@
+// 功能：QPersistentModelIndex：判断是否为 Valid。
 // rea decompile_all
 // name: QPersistentModelIndex::isValid
 // address: 0x29a128

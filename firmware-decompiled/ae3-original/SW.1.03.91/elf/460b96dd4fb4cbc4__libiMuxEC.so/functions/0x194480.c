@@ -1,3 +1,4 @@
+// 功能：调用 X509_EXTENSION_set_critical 并返回其结果。
 // rea decompile_all
 // name: X509_EXTENSION_set_critical
 // address: 0x194480

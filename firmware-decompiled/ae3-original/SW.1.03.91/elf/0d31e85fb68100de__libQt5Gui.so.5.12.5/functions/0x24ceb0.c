@@ -1,3 +1,4 @@
+// 功能：直接返回常量 5。
 // rea decompile_all
 // name: QPicture::devType
 // address: 0x24ceb0

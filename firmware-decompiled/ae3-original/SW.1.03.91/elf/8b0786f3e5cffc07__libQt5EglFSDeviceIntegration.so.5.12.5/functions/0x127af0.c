@@ -1,3 +1,4 @@
+// 功能：QEglFSScreen：设置 PrimarySurface。
 // rea decompile_all
 // name: QEglFSScreen::setPrimarySurface
 // address: 0x127af0

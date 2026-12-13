@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanDirectives。
 // rea decompile_all
 // name: QQmlJS::Lexer::scanDirectives
 // address: 0x1ae500

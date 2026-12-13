@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getcontext、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_0018d0f4
 // address: 0x18d0f4

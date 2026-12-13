@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<asio::io_context,std::allocator<asio::io_context>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x22f32c

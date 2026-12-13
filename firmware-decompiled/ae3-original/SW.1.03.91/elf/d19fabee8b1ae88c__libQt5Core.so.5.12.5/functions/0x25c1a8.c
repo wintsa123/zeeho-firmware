@@ -1,3 +1,4 @@
+// 功能：构造 QFileInfo 对象。
 // rea decompile_all
 // name: QFileInfo::QFileInfo
 // address: 0x25c1a8

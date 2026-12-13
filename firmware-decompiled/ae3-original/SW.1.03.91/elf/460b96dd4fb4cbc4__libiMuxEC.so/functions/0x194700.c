@@ -1,3 +1,4 @@
+// 功能：调用 DSA_OpenSSL 并返回其结果。
 // rea decompile_all
 // name: DSA_OpenSSL
 // address: 0x194700

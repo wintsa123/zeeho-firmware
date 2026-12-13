@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 legal_number、get_dollar_var_value 的调用。
 // rea decompile_all
 // name: FUN_004496d8
 // address: 0x4496d8

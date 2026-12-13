@@ -1,3 +1,4 @@
+// 功能：DoPreviewThread：停止 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoPreviewThread::stopThread
 // address: 0x11f100

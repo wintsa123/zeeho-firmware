@@ -1,3 +1,4 @@
+// 功能：将调用转交给 native_handle。
 // rea decompile_all
 // name: std::mutex::native_handle
 // address: 0x1b41c0

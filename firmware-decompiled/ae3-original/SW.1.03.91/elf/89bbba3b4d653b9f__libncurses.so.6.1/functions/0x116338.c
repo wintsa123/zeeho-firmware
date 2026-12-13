@@ -1,3 +1,4 @@
+// 功能：初始化 color。
 // rea decompile_all
 // name: init_color
 // address: 0x116338

@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 AutoBrightnessEnabled。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setAutoBrightnessEnabled
 // address: 0x19acf8

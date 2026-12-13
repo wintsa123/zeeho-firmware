@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stack_list_del、__lll_lock_wait_private 的调用。
 // rea decompile_all
 // name: __deallocate_stack
 // address: 0x106098

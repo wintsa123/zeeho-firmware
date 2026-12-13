@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_TS_RESP_bio。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_TS_RESP_bio
 // address: 0x419c70

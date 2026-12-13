@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHfgSubscriberNumberRes 消息。
 // rea decompile_all
 // name: CsrBtHfgSubscriberNumberResDes
 // address: 0x477f60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::audio::defaultAudioManager、QObject::connectImpl 的调用。
 // rea decompile_all
 // name: FUN_00657d28
 // address: 0x657d28

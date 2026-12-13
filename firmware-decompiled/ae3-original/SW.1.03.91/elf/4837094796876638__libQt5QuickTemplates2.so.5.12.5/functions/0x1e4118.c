@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 stepSizeChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::stepSizeChanged
 // address: 0x1e4118

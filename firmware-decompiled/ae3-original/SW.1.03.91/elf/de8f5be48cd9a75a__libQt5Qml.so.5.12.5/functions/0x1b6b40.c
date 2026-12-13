@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 QmlContextPropertyGetterLookup。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerQmlContextPropertyGetterLookup
 // address: 0x1b6b40

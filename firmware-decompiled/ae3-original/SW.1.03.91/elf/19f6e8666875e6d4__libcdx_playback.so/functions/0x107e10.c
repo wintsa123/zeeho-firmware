@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FlushSubtitleItem。
 // rea decompile_all
 // name: <EXTERNAL>::FlushSubtitleItem
 // address: 0x107e10

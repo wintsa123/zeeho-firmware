@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ec_GFp_simple_set_compressed_coordinates 的调用。
 // rea decompile_all
 // name: FUN_00231dbc
 // address: 0x231dbc

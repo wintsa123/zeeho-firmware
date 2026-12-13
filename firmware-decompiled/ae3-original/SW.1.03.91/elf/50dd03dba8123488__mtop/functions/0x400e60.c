@@ -1,3 +1,4 @@
+// 功能：读取 hardware_name。
 // rea decompile_all
 // name: get_hardware_name
 // address: 0x400e60

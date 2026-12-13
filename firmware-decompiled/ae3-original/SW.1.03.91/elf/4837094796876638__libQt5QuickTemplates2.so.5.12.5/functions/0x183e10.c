@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNextItem。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isNextItem
 // address: 0x183e10

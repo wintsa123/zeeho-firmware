@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmIncomingScoReq 消息。
 // rea decompile_all
 // name: CsrBtCmIncomingScoReqSer
 // address: 0x43f814

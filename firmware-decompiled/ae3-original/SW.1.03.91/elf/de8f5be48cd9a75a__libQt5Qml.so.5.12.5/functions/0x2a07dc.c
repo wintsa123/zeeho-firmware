@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar1 偏移 0x24 处的操作。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newArrayIteratorObject
 // address: 0x2a07dc

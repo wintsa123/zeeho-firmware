@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glyphMetrics。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::glyphMetrics
 // address: 0x208e80

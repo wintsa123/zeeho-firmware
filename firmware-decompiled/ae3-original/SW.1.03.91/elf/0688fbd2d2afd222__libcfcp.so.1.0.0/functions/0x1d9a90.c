@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,false>>::new_allocator
 // address: 0x1d9a90

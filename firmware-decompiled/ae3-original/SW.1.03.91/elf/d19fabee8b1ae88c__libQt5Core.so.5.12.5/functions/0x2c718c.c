@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：设置 PreciseRemainingTime。
 // rea decompile_all
 // name: QDeadlineTimer::setPreciseRemainingTime
 // address: 0x2c718c

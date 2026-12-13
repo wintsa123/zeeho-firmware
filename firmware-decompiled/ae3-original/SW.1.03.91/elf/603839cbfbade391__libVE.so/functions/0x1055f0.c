@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lockDecoder、lockEncoder 的调用。
 // rea decompile_all
 // name: VeSetSpeed
 // address: 0x1055f0

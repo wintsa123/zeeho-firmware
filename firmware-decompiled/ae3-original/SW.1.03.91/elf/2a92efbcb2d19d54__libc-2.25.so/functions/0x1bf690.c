@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001bf258 并返回其结果。
 // rea decompile_all
 // name: ftw
 // address: 0x1bf690

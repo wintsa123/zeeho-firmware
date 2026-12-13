@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_read_key、__ctype_get_mb_cur_max 的调用。
 // rea decompile_all
 // name: FUN_00118e74
 // address: 0x118e74

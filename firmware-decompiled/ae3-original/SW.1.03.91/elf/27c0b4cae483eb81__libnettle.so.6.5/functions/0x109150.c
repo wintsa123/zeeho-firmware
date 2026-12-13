@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_sha3_pad，不传入参数。
 // rea decompile_all
 // name: _nettle_sha3_pad
 // address: 0x109150

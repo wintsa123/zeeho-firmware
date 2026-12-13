@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_DM_Mode_Change_Event、Send_DM_Switch_Role_Complete 的调用。
 // rea decompile_all
 // name: dm_unhandled_command
 // address: 0x4cc364

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtBslDisconnectReq 消息。
 // rea decompile_all
 // name: CsrBtBslDisconnectReqDes
 // address: 0x42f6e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_access_name、__assert_fail 的调用。
 // rea decompile_all
 // name: snd_pcm_writei
 // address: 0x159308

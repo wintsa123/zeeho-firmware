@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setTransformOrigin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setTransformOrigin
 // address: 0x181540

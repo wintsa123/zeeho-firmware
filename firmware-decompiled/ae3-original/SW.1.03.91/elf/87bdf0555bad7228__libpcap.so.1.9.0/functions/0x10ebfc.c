@@ -1,3 +1,4 @@
+// 功能：向文件流写入格式化内容 并返回调用结果。
 // rea decompile_all
 // name: pcap_perror
 // address: 0x10ebfc

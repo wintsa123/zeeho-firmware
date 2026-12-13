@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tigetstr，不传入参数。
 // rea decompile_all
 // name: tigetstr
 // address: 0x1140c0

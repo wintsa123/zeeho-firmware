@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemImplicitWidthChanged。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::itemImplicitWidthChanged
 // address: 0x18c47c

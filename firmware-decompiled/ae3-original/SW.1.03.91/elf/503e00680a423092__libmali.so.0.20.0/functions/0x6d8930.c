@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_01263200 + (ulong)*param_1 * 4 的值。
 // rea decompile_all
 // name: FUN_006d8930
 // address: 0x6d8930

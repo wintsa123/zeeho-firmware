@@ -1,3 +1,4 @@
+// 功能：调用 DashboardPage::isFourGConnectedChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a8bc0
 // address: 0x6a8bc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_init_string、mpg123_grow_string 的调用。
 // rea decompile_all
 // name: FUN_00408fbc
 // address: 0x408fbc

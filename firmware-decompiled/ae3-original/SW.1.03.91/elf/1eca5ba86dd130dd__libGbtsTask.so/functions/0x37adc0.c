@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存；调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: FUN_0037adc0
 // address: 0x37adc0

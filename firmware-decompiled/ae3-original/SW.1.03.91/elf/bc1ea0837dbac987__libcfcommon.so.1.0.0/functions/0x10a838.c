@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<_IO_FILE*,int(*)(_IO_FILE*)>::tuple<_IO_FILE*&,int(*)(_IO_FILE*),true>
 // address: 0x10a838

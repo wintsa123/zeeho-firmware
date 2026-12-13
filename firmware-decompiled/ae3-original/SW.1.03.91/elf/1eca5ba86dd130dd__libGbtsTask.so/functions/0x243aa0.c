@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap__gocmain_init，不传入参数。
 // rea decompile_all
 // name: ap__gocmain_init
 // address: 0x243aa0

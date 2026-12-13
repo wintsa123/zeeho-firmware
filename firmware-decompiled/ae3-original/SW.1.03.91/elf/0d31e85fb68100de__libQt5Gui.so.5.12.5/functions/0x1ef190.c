@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineNumberForTextPosition。
 // rea decompile_all
 // name: QTextEngine::lineNumberForTextPosition
 // address: 0x1ef190

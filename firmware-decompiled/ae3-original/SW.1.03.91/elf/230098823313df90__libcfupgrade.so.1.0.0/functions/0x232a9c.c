@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_add_ref_copy。
 // rea decompile_all
 // name: FUN_00232a9c
 // address: 0x232a9c

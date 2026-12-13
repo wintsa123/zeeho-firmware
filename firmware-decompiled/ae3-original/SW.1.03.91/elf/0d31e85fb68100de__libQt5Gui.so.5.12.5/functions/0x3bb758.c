@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MipLevelRange。
 // rea decompile_all
 // name: QOpenGLTexture::setMipLevelRange
 // address: 0x3bb758

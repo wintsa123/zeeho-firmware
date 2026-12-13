@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0047eac8。
 // rea decompile_all
 // name: freq_get_serial_fd
 // address: 0x1805b4

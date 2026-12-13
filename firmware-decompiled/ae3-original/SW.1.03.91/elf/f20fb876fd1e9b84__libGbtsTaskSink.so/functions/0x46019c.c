@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_SM_WRITE_AUTHENTICATED_PAYLOAD_TIMEOUT_REQ_T 消息。
 // rea decompile_all
 // name: DM_SM_WRITE_AUTHENTICATED_PAYLOAD_TIMEOUT_REQ_TSer
 // address: 0x46019c

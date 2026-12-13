@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetLocalServerChannel，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetLocalServerChannel
 // address: 0x2436f0

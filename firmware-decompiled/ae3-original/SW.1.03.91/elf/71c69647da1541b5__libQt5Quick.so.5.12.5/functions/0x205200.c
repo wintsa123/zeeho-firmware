@@ -1,3 +1,4 @@
+// 功能：将调用转交给 anchors。
 // rea decompile_all
 // name: QQuickItemPrivate::anchors
 // address: 0x205200

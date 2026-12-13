@@ -1,3 +1,4 @@
+// 功能：构造 QVariantAnimation 对象。
 // rea decompile_all
 // name: QVariantAnimation::QVariantAnimation
 // address: 0x18cba0

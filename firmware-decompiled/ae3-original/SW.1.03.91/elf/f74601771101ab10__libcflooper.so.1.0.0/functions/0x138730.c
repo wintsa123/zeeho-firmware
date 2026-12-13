@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_List_node<mmi::utils::Looper::Event>>::~new_allocator
 // address: 0x138730

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 machineUniqueId。
 // rea decompile_all
 // name: QSysInfo::machineUniqueId
 // address: 0x186740

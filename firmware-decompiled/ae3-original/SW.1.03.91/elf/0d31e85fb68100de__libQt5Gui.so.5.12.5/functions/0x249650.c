@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Gamma。
 // rea decompile_all
 // name: QImageWriter::setGamma
 // address: 0x249650

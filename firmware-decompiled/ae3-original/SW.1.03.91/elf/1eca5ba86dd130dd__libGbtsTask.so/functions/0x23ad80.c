@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_calc_crbit，不传入参数。
 // rea decompile_all
 // name: rfc_calc_crbit
 // address: 0x23ad80

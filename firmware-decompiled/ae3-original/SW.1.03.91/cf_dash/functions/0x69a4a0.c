@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 IsPlaying。
 // rea decompile_all
 // name: BTMusicPage::setIsPlaying
 // address: 0x69a4a0

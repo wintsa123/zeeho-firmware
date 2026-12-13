@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_get_new_session、DTLSv1_2_client_method 的调用。
 // rea decompile_all
 // name: ssl3_client_hello
 // address: 0x207eb0

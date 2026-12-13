@@ -1,3 +1,4 @@
+// 功能：imuxTcp：更新 SendWinSize。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::updateSendWinSize
 // address: 0x1a4668

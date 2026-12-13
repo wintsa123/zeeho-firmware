@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001316b8、FUN_001d58d0。
 // rea decompile_all
 // name: __sigpause
 // address: 0x131730

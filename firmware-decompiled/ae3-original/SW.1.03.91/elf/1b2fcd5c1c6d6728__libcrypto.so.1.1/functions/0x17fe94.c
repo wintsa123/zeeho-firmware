@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_UTCTIME_set_string、ASN1_GENERALIZEDTIME_set_string 的调用。
 // rea decompile_all
 // name: ASN1_TIME_set_string
 // address: 0x17fe94

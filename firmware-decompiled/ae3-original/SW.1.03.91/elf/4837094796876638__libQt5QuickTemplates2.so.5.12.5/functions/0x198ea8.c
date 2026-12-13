@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00198df0。
 // rea decompile_all
 // name: QQuickComboBox::incrementCurrentIndex
 // address: 0x198ea8

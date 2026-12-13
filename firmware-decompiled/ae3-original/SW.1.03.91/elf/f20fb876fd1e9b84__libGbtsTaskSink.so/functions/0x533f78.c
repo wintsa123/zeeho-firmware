@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hex_to_addr、gap_set_local_address 的调用。
 // rea decompile_all
 // name: profile_addrUpdateCallback
 // address: 0x533f78

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：判断是否为 Dirty。
 // rea decompile_all
 // name: QQuickDesignerSupport::isDirty
 // address: 0x3b2ae4

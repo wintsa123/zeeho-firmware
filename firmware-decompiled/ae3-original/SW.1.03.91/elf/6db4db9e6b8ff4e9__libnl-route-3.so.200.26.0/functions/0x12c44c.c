@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump、rtnl_link_get_name 的调用。
 // rea decompile_all
 // name: FUN_0012c44c
 // address: 0x12c44c

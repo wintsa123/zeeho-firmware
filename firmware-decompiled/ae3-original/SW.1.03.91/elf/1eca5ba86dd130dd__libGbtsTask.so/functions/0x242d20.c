@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_lock_acl，不传入参数。
 // rea decompile_all
 // name: sm_lock_acl
 // address: 0x242d20

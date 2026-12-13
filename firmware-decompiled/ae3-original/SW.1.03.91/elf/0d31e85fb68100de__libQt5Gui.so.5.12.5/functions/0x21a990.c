@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Flags。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setFlags
 // address: 0x21a990

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 abbreviation。
 // rea decompile_all
 // name: QTimeZone::abbreviation
 // address: 0x18b1c0

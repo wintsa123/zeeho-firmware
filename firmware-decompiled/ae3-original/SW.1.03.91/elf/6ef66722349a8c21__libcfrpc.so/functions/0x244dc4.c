@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::make_move_iterator<unsigned_char*>
 // address: 0x244dc4

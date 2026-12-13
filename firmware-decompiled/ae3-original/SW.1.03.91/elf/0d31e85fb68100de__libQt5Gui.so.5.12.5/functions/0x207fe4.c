@@ -1,3 +1,4 @@
+// 功能：析构 QGuiApplication 对象。
 // rea decompile_all
 // name: QGuiApplication::~QGuiApplication
 // address: 0x207fe4

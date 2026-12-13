@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：添加 ToUpdateList。
 // rea decompile_all
 // name: QQuickStochasticEngine::addToUpdateList
 // address: 0x38724c

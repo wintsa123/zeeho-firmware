@@ -1,3 +1,4 @@
+// 功能：将调用转交给 increment。
 // rea decompile_all
 // name: asio::detail::increment
 // address: 0x1e3bb0

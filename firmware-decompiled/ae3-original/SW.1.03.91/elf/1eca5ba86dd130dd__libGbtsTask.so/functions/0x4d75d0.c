@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sm_handle_generate_nonresolvable_private_address_req
 // address: 0x4d75d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::system::ISystemListener>*,std::vector<std::weak_ptr<mmi::system::ISystemListener>,std::allocator<std::weak_ptr<mmi::system::ISystemListener>>>>>
 // address: 0x185880

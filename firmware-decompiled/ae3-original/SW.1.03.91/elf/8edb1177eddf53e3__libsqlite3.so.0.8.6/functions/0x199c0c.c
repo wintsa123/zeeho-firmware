@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_last_insert_rowid、sqlite3_set_last_insert_rowid 的调用。
 // rea decompile_all
 // name: FUN_00199c0c
 // address: 0x199c0c

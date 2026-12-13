@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcCacheNumFont。
 // rea decompile_all
 // name: <EXTERNAL>::FcCacheNumFont
 // address: 0x4014f0

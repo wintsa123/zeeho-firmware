@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentHeight。
 // rea decompile_all
 // name: QQuickText::contentHeight
 // address: 0x203410

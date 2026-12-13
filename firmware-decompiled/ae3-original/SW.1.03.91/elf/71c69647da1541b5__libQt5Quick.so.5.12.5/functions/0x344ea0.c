@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::visibility 的调用。
 // rea decompile_all
 // name: QQuickWindowAttached::visibility
 // address: 0x344ea0

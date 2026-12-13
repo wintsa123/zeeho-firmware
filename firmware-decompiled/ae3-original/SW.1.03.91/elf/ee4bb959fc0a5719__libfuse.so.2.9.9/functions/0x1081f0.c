@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_opt_match，不传入参数。
 // rea decompile_all
 // name: fuse_opt_match
 // address: 0x1081f0

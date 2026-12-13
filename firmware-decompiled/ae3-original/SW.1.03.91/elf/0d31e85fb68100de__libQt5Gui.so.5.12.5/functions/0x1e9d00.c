@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftCursorPosition。
 // rea decompile_all
 // name: QTextDocumentPrivate::leftCursorPosition
 // address: 0x1e9d00

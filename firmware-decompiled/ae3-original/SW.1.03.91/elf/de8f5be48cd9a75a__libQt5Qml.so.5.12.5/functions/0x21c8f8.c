@@ -1,3 +1,4 @@
+// 功能：SimpleArrayData：设置 Attribute。
 // rea decompile_all
 // name: QV4::SimpleArrayData::setAttribute
 // address: 0x21c8f8

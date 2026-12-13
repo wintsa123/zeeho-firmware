@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextImageFormat::QTextImageFormat 的调用。
 // rea decompile_all
 // name: QTextFormat::toImageFormat
 // address: 0x299418

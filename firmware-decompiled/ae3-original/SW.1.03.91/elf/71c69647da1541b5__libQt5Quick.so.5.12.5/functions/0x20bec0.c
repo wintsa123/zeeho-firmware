@@ -1,3 +1,4 @@
+// 功能：将调用转交给 separateIndexBuffer，不传入参数。
 // rea decompile_all
 // name: QSGDefaultRenderContext::separateIndexBuffer
 // address: 0x20bec0

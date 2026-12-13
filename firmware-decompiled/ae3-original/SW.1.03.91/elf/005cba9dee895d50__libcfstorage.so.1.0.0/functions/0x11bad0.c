@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：加载 FromFile。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::loadFromFile
 // address: 0x11bad0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Object::defineReadonlyProperty、QV4::Object::defineReadonlyConfigurableProperty 的调用。
 // rea decompile_all
 // name: FUN_0023a714
 // address: 0x23a714

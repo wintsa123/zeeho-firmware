@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::streambuf::sputbackc
 // address: 0x21e7a0

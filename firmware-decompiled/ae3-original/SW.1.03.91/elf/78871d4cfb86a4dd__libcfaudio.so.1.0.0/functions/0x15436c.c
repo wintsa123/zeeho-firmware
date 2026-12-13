@@ -1,3 +1,4 @@
+// 功能：AudioManager：添加 Listener。
 // rea decompile_all
 // name: mmi::audio::AudioManager::addListener
 // address: 0x15436c

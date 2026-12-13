@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_7。
 // rea decompile_all
 // name: FUN_00f01c30
 // address: 0xf01c30

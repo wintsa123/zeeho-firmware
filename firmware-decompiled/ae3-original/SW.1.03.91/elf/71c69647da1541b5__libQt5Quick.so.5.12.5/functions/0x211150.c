@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmap::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmap::operator=
 // address: 0x211150

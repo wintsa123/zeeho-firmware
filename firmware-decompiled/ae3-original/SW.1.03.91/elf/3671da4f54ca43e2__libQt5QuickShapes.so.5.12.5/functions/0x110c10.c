@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x1Changed。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::x1Changed
 // address: 0x110c10

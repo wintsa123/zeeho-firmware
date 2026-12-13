@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readdir、fnmatch 的调用。
 // rea decompile_all
 // name: FUN_00505410
 // address: 0x505410

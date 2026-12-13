@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBizAppKey。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getBizAppKey
 // address: 0x1e9640

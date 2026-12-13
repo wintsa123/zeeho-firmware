@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x17fU < 8 的值。
 // rea decompile_all
 // name: FUN_005be2f0
 // address: 0x5be2f0

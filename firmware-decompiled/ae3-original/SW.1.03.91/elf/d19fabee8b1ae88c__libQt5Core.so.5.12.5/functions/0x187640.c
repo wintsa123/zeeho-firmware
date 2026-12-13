@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodCount。
 // rea decompile_all
 // name: QMetaObject::methodCount
 // address: 0x187640

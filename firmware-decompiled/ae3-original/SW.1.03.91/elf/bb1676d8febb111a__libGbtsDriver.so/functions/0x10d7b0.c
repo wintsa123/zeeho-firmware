@@ -1,3 +1,4 @@
+// 功能：读取 handle。
 // rea decompile_all
 // name: read_handle
 // address: 0x10d7b0

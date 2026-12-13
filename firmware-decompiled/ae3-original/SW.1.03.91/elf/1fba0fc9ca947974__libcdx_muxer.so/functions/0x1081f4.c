@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4WriteTrailer 的调用。
 // rea decompile_all
 // name: __Mp4MuxerWriteTrailer
 // address: 0x1081f4

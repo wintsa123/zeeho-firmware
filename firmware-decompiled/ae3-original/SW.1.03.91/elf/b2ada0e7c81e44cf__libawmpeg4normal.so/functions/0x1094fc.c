@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Log2ceil、div_twoslash 的调用。
 // rea decompile_all
 // name: calc_affine_transforms_3point
 // address: 0x1094fc

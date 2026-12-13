@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_REQUEST_print。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_REQUEST_print
 // address: 0x41e3a0

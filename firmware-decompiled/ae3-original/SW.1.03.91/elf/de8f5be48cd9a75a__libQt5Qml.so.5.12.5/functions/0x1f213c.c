@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::toString、QV4::Compiler::StringTableGenerator::registerString 的调用。
 // rea decompile_all
 // name: QmlIR::IRBuilder::visit
 // address: 0x1f213c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isTextureProvider、QQuickItem::textureProvider 的调用。
 // rea decompile_all
 // name: QQuickFramebufferObject::textureProvider
 // address: 0x38ebe4

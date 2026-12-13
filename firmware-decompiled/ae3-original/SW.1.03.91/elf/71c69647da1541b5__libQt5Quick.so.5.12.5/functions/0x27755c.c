@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldGlyphCache：设置 GlyphsPosition。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::setGlyphsPosition
 // address: 0x27755c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_asn1_find_str。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_asn1_find_str
 // address: 0x11df70

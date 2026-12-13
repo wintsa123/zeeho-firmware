@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,0ul>::execute<asio::detail::executor_function>
 // address: 0x1e5db0

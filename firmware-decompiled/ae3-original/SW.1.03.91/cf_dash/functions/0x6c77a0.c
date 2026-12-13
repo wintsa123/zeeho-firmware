@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 lastValidGearChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::lastValidGearChanged
 // address: 0x6c77a0

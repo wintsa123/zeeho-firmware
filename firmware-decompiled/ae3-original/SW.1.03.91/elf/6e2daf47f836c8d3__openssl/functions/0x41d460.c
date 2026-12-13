@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_DHparams。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_DHparams
 // address: 0x41d460

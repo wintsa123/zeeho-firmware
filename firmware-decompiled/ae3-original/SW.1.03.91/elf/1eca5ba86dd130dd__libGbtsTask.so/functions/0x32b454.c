@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 settingOn、sprintf 的调用。
 // rea decompile_all
 // name: displayFeatures
 // address: 0x32b454

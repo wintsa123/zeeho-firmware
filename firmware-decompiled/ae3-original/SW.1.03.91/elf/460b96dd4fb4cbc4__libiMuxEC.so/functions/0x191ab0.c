@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_consttime_swap，不传入参数。
 // rea decompile_all
 // name: BN_consttime_swap
 // address: 0x191ab0

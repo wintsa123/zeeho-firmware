@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kfree 的调用。
 // rea decompile_all
 // name: kbase_hwcnt_dump_buffer_array_free
 // address: 0x114368

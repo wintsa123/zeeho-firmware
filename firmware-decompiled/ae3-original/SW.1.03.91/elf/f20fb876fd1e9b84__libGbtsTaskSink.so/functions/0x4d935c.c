@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、DM_SendMessage 的调用。
 // rea decompile_all
 // name: dm_sm_handle_unregister_outgoing_req
 // address: 0x4d935c

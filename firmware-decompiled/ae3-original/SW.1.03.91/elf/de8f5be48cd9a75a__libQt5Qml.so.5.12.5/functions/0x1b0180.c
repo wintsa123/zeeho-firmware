@@ -1,3 +1,4 @@
+// 功能：ExecutionContext：设置 Property。
 // rea decompile_all
 // name: QV4::ExecutionContext::setProperty
 // address: 0x1b0180

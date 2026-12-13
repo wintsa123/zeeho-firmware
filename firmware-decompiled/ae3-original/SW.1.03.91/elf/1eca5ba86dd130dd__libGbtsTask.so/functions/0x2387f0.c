@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_Dataread_Indication，不传入参数。
 // rea decompile_all
 // name: SDS_Dataread_Indication
 // address: 0x2387f0

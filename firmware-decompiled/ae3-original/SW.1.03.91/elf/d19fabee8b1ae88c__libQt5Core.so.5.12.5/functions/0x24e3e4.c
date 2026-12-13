@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractFileEngineHandler 对象。
 // rea decompile_all
 // name: QAbstractFileEngineHandler::QAbstractFileEngineHandler
 // address: 0x24e3e4

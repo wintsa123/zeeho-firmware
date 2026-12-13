@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::textLength。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::textLength
 // address: 0x209e80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ffi_call，不传入参数。
 // rea decompile_all
 // name: ffi_call
 // address: 0x101a70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 apply。
 // rea decompile_all
 // name: QQuickState::apply
 // address: 0x2156e0

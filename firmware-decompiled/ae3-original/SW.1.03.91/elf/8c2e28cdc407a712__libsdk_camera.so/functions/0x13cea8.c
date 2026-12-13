@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、Autolock 的调用。
 // rea decompile_all
 // name: android::CameraHardware::connectCamera
 // address: 0x13cea8

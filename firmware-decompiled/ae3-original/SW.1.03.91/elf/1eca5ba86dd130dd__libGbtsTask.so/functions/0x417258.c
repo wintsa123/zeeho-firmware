@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpImagingServerMpHandleUpdateReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerMpHandleUpdateReqDes
 // address: 0x417258

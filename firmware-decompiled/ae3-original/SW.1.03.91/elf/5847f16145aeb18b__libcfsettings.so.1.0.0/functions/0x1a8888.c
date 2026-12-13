@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::settings::ISettingsObserver>::weak_ptr<mmi::settings::ISettingsObserver,void>
 // address: 0x1a8888

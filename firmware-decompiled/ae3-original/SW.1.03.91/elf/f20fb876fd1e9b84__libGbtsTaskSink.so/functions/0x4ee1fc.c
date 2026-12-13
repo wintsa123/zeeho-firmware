@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_pkt_create、write_uint8 的调用。
 // rea decompile_all
 // name: FUN_004ee1fc
 // address: 0x4ee1fc

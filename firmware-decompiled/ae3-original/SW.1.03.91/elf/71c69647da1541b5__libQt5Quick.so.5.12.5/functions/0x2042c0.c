@@ -1,3 +1,4 @@
+// 功能：QSGShaderSourceBuilder：初始化 ProgramFromFiles。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::initializeProgramFromFiles
 // address: 0x2042c0

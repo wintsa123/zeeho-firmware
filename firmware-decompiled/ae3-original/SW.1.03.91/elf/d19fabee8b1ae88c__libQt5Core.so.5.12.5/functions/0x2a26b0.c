@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractItemModel::beginInsertRows。
 // rea decompile_all
 // name: FUN_002a26b0
 // address: 0x2a26b0

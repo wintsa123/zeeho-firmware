@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::paletteChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::paletteChange
 // address: 0x131c00

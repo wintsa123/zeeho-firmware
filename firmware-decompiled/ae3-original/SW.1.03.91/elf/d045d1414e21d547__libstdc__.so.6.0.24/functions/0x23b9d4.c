@@ -1,3 +1,4 @@
+// 功能：wstringstream：交换对象内容。
 // rea decompile_all
 // name: std::__cxx11::wstringstream::swap
 // address: 0x23b9d4

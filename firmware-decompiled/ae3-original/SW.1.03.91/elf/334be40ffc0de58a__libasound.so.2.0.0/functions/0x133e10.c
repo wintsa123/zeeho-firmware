@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_write_areas，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_write_areas
 // address: 0x133e10

@@ -1,3 +1,4 @@
+// 功能：调用 QMetaObject::activate 分发 Qt 信号。
 // rea decompile_all
 // name: QFutureWatcherBase::resultsReadyAt
 // address: 0x1ac6a0

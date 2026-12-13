@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFDefaultTaskRunner>::allocator
 // address: 0x1b33c8

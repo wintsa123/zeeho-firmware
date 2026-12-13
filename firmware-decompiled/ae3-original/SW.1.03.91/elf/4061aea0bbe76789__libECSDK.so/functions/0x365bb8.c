@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_logic_error、std::wstring::wstring 的调用。
 // rea decompile_all
 // name: std::__facet_shims::__money_put<wchar_t>
 // address: 0x365bb8

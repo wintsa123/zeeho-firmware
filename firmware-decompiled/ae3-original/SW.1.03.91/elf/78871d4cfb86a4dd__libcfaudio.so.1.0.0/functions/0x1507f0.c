@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<int_const,std::pair<bool,int>>>>::destroy<std::pair<int_const,std::pair<bool,int>>>
 // address: 0x1507f0

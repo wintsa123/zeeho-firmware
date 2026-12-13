@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * param_2 + 0x8000 + (param_1 * param_2 >> 0x3f) >> 0x10 的值。
 // rea decompile_all
 // name: FT_MulFix
 // address: 0x121ee8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canRedo，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::canRedo
 // address: 0x20e7d0

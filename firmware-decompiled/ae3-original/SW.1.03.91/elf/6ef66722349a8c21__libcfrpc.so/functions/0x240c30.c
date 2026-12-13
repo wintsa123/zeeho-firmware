@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>const&>
 // address: 0x240c30

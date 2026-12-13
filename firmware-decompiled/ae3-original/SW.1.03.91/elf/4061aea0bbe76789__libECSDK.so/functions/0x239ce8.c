@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 FtpPort。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getFtpPort
 // address: 0x239ce8

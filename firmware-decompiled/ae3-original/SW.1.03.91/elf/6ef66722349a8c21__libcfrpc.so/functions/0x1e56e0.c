@@ -1,3 +1,4 @@
+// 功能：构造 error_code 对象。
 // rea decompile_all
 // name: std::error_code::error_code<asio::error::basic_errors,void>
 // address: 0x1e56e0

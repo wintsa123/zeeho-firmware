@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 ExposureCompensation。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setExposureCompensation
 // address: 0x12b628

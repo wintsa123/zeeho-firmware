@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilDLGetCountFromSize，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilDLGetCountFromSize
 // address: 0x245430

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AvsRevertSomeData
 // address: 0x1098a8

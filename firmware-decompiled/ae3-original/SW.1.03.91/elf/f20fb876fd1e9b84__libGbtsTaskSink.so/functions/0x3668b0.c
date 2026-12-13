@@ -1,3 +1,4 @@
+// 功能：处理 SppGetInstancesQidCfm。
 // rea decompile_all
 // name: handleSppGetInstancesQidCfm
 // address: 0x3668b0

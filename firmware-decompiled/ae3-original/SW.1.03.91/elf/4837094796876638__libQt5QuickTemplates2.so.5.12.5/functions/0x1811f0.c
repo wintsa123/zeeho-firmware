@@ -1,3 +1,4 @@
+// 功能：将调用转交给 behind。
 // rea decompile_all
 // name: QQuickSwipe::behind
 // address: 0x1811f0

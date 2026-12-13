@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomMarginChanged。
 // rea decompile_all
 // name: QQuickAnchors::bottomMarginChanged
 // address: 0x203860

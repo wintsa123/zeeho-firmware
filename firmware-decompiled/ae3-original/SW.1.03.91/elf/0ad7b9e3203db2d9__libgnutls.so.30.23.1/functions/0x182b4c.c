@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_expiration_time、gnutls_x509_crt_get_activation_time 的调用。
 // rea decompile_all
 // name: FUN_00182b4c
 // address: 0x182b4c

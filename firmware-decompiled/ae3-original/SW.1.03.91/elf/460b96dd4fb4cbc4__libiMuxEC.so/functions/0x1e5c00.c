@@ -1,3 +1,4 @@
+// 功能：StreamWriterBuilder：按下标访问元素。
 // rea decompile_all
 // name: Json::StreamWriterBuilder::operator[]
 // address: 0x1e5c00

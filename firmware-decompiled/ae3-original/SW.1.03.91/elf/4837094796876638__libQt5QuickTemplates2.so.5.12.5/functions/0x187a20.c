@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttonLayoutChanged。
 // rea decompile_all
 // name: QQuickDialogButtonBox::buttonLayoutChanged
 // address: 0x187a20

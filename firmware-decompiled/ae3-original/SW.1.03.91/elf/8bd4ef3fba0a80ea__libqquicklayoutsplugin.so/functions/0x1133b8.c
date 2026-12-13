@@ -1,3 +1,4 @@
+// 功能：用一组固定常量初始化第一个参数指向的数组。
 // rea decompile_all
 // name: FUN_001133b8
 // address: 0x1133b8

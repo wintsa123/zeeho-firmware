@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_New_Library。
 // rea decompile_all
 // name: FUN_0012d5f8
 // address: 0x12d5f8

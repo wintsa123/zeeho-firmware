@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::parentItem、sendFilteredPointerEvent 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverUpdatedTouchPoints
 // address: 0x2cc1b0

@@ -1,3 +1,4 @@
+// 功能：QTextBlock：设置 可见性。
 // rea decompile_all
 // name: QTextBlock::setVisible
 // address: 0x29eaa8

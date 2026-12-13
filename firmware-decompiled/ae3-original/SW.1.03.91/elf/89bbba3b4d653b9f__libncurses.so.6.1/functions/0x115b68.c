@@ -1,3 +1,4 @@
+// 功能：启动 color_sp。
 // rea decompile_all
 // name: start_color_sp
 // address: 0x115b68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_BIT_STRING_get_bit、X509V3_add_value 的调用。
 // rea decompile_all
 // name: i2v_ASN1_BIT_STRING
 // address: 0x2c8e38

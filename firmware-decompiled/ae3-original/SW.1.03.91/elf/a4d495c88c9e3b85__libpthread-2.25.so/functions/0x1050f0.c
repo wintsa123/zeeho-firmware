@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __getpid。
 // rea decompile_all
 // name: <EXTERNAL>::__getpid
 // address: 0x1050f0

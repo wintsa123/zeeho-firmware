@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffffd。
 // rea decompile_all
 // name: ping2
 // address: 0x31a458

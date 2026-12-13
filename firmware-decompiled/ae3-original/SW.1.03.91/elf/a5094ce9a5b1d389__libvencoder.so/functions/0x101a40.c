@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncAdpaterRelease。
 // rea decompile_all
 // name: <EXTERNAL>::EncAdpaterRelease
 // address: 0x101a40

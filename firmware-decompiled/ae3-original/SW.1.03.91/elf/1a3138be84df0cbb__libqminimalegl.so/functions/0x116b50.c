@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pow。
 // rea decompile_all
 // name: <EXTERNAL>::pow
 // address: 0x116b50

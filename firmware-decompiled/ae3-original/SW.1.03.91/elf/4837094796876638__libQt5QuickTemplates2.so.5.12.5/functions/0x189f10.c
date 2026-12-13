@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::incubationStatus。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::incubationStatus
 // address: 0x189f10

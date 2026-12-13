@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wtouchln 的调用。
 // rea decompile_all
 // name: copywin
 // address: 0x11c018

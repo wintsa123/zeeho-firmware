@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHoghSecurityCfm 消息。
 // rea decompile_all
 // name: CsrBtHoghSecurityCfmDes
 // address: 0x483e34

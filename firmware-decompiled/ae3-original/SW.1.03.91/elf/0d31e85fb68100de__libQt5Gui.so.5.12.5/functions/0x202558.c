@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QPlatformWindow::propagateSizeHints
 // address: 0x202558

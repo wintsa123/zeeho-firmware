@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSearchValidateImmResult，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSearchValidateImmResult
 // address: 0x23c8b0

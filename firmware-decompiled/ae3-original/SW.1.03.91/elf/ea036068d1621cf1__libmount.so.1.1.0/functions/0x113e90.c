@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_is_kernel、mnt_fs_get_root 的调用。
 // rea decompile_all
 // name: FUN_00113e90
 // address: 0x113e90

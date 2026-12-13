@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_d2i_bio。
 // rea decompile_all
 // name: d2i_TS_REQ_bio
 // address: 0x26a748

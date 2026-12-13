@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SSL_get_sigalgs。
 // rea decompile_all
 // name: FUN_00152ebc
 // address: 0x152ebc

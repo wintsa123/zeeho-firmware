@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hcicmd_array_serialise_no_header，不传入参数。
 // rea decompile_all
 // name: hcicmd_array_serialise_no_header
 // address: 0x238bc0

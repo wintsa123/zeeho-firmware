@@ -1,3 +1,4 @@
+// 功能：将调用转交给 auth_key_required，不传入参数。
 // rea decompile_all
 // name: auth_key_required
 // address: 0x235ab0

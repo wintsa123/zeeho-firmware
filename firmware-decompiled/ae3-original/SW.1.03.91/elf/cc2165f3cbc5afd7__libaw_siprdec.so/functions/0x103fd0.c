@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isp2aw，不传入参数。
 // rea decompile_all
 // name: isp2aw
 // address: 0x103fd0

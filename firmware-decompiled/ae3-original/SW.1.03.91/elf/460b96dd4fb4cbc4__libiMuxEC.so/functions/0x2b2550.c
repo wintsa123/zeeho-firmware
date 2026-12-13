@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecdh_check、ENGINE_finish 的调用。
 // rea decompile_all
 // name: ECDH_set_method
 // address: 0x2b2550

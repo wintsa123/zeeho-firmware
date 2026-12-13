@@ -1,3 +1,4 @@
+// 功能：将调用转交给 animation。
 // rea decompile_all
 // name: QQuickBehavior::animation
 // address: 0x20b630

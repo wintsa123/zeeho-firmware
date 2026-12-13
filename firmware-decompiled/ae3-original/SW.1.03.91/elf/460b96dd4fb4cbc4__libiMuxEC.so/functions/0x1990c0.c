@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_node_match，不传入参数。
 // rea decompile_all
 // name: policy_node_match
 // address: 0x1990c0

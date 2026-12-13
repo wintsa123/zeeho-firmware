@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_construct_pattern。
 // rea decompile_all
 // name: std::money_base::_S_construct_pattern
 // address: 0x189710

@@ -1,3 +1,4 @@
+// 功能：QQmlComponentPrivate：设置 InitialProperties。
 // rea decompile_all
 // name: QQmlComponentPrivate::setInitialProperties
 // address: 0x1b6f60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)lVar5 & 0xff 分派处理分支。
 // rea decompile_all
 // name: FUN_0046c11c
 // address: 0x46c11c

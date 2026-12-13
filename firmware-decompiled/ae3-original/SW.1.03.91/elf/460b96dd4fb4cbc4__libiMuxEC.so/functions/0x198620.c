@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_get_default_digest_nid 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_get_default_digest_nid
 // address: 0x198620

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::canonicalFilePath。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::canonicalFilePath
 // address: 0x1b3f50

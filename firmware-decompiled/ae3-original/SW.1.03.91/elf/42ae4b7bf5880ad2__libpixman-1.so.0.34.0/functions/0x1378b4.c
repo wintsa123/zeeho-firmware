@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_glyph_cache_thaw。
 // rea decompile_all
 // name: FUN_001378b4
 // address: 0x1378b4

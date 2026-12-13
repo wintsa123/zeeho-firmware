@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 TotalLines。
 // rea decompile_all
 // name: QQuickTextEdit::updateTotalLines
 // address: 0x313714

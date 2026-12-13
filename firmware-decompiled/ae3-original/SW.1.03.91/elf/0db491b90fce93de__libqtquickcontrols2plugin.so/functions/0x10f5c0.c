@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::arcTo。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::arcTo
 // address: 0x10f5c0

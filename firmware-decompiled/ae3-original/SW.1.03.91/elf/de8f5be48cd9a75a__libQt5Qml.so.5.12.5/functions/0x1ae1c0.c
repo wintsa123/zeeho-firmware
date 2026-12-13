@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateJSCodeForFunctionsAndBindings。
 // rea decompile_all
 // name: QmlIR::JSCodeGen::generateJSCodeForFunctionsAndBindings
 // address: 0x1ae1c0

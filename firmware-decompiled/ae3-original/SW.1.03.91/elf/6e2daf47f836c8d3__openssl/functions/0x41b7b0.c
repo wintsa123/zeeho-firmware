@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_PURPOSE_get_by_sname。
 // rea decompile_all
 // name: <EXTERNAL>::X509_PURPOSE_get_by_sname
 // address: 0x41b7b0

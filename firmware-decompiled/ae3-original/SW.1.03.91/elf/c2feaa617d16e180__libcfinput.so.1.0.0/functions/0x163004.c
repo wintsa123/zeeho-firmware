@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_deleter 的调用。
 // rea decompile_all
 // name: std::unique_ptr<std::thread::_State,std::default_delete<std::thread::_State>>::get_deleter
 // address: 0x163004

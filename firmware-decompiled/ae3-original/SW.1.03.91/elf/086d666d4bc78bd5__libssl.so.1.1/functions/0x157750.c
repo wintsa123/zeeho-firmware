@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00157750
 // address: 0x157750

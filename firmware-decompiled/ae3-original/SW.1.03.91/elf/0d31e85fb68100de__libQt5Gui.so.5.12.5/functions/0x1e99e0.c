@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processScreenLogicalDotsPerInchChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenLogicalDotsPerInchChange
 // address: 0x1e99e0

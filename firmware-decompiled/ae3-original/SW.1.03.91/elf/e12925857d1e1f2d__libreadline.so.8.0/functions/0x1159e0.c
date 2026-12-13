@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_free_history_entry，不传入参数。
 // rea decompile_all
 // name: _rl_free_history_entry
 // address: 0x1159e0

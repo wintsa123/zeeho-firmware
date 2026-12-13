@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreateEchoReq，不传入参数。
 // rea decompile_all
 // name: SIG_SignalCreateEchoReq
 // address: 0x241bd0

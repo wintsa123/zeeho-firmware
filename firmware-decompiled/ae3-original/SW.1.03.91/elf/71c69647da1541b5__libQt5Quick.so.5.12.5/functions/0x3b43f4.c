@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：禁用 NativeTextRendering。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::disableNativeTextRendering
 // address: 0x3b43f4

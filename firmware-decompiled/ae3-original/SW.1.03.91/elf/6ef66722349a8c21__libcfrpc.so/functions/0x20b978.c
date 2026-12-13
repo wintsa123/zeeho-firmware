@@ -1,3 +1,4 @@
+// 功能：reactor_op_cancellation：执行函数调用运算。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::reactor_op_cancellation::operator()
 // address: 0x20b978

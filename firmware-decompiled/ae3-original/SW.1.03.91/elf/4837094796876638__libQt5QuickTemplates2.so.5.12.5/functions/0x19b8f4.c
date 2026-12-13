@@ -1,3 +1,4 @@
+// 功能：QQuickContainerPrivate：更新 ContentHeight。
 // rea decompile_all
 // name: QQuickContainerPrivate::updateContentHeight
 // address: 0x19b8f4

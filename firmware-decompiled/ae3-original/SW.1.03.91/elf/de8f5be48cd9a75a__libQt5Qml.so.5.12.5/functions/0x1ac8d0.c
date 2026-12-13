@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_callQmlContextPropertyLookup。
 // rea decompile_all
 // name: QV4::Runtime::method_callQmlContextPropertyLookup
 // address: 0x1ac8d0

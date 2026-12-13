@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmBnepExtendedDataInd 消息。
 // rea decompile_all
 // name: CsrBtCmBnepExtendedDataIndDes
 // address: 0x448ef0

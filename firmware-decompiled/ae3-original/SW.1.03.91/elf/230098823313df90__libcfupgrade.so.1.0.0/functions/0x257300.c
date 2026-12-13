@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::vector<unsigned_char,std::allocator<unsigned_char>>*,std::vector<unsigned_char,std::allocator<unsigned_char>>*,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x257300

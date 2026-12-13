@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maybeQuitOnLastWindowClosed。
 // rea decompile_all
 // name: QWindowPrivate::maybeQuitOnLastWindowClosed
 // address: 0x1ef150

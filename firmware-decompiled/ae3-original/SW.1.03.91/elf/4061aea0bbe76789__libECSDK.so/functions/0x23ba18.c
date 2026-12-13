@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、Json::Reader::Reader 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::configSEParam
 // address: 0x23ba18

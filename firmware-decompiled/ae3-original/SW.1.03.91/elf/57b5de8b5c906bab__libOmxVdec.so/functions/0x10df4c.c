@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxCreateMutex、OmxCreateSem 的调用。
 // rea decompile_all
 // name: OmxDecoderCreate
 // address: 0x10df4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 create_server_socket_tcp 的调用。
 // rea decompile_all
 // name: FUN_004335c0
 // address: 0x4335c0

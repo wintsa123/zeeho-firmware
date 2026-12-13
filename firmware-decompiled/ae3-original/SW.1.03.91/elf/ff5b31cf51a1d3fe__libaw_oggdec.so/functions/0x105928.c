@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_stream_reset_serialno、AudioOGGaw_v_synthesis_restart 的调用。
 // rea decompile_all
 // name: AudioOGGov_raw_seek
 // address: 0x105928

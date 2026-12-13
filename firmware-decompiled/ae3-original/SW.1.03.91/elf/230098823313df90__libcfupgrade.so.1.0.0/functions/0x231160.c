@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ___ 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::UDSDeviceCanUpgrade::*&std::__get_helper<0ul,void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>(std::_Tuple_impl<0ul,void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>&))
 // address: 0x231160

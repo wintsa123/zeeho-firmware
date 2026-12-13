@@ -1,3 +1,4 @@
+// 功能：将 3 写入 DAT_00283038。
 // rea decompile_all
 // name: _gnutls_lib_force_operational
 // address: 0x16d858

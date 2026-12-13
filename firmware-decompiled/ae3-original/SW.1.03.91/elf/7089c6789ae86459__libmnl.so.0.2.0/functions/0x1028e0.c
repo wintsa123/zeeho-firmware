@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnl_attr_get_payload、mnl_attr_get_payload_len 的调用。
 // rea decompile_all
 // name: mnl_attr_parse_nested
 // address: 0x1028e0

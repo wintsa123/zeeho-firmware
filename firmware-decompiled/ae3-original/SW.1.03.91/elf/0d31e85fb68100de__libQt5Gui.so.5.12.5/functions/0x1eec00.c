@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Child。
 // rea decompile_all
 // name: QStandardItem::setChild
 // address: 0x1eec00

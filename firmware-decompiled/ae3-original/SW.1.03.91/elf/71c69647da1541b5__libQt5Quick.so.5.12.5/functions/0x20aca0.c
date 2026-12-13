@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::ArrayData::realloc。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::ArrayData::realloc
 // address: 0x20aca0

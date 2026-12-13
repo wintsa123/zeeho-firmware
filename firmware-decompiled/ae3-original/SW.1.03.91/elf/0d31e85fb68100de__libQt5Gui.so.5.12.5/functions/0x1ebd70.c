@@ -1,3 +1,4 @@
+// 功能：QOffscreenSurface：设置 Screen。
 // rea decompile_all
 // name: QOffscreenSurface::setScreen
 // address: 0x1ebd70

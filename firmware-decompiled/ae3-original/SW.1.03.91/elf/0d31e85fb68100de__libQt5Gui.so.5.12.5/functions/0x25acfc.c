@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::isNull、QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: QPixmapIconEngine::virtual_hook
 // address: 0x25acfc

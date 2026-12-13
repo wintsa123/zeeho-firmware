@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>>::construct<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>
 // address: 0x2123d0

@@ -1,3 +1,4 @@
+// 功能：FrameParser：解析 NextFrame。
 // rea decompile_all
 // name: mmi::utils::FrameParser::parseNextFrame
 // address: 0x2434dc

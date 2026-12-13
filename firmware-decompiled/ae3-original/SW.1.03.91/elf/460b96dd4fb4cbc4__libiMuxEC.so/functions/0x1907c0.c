@@ -1,3 +1,4 @@
+// 功能：调用 sk_set_cmp_func 并返回其结果。
 // rea decompile_all
 // name: sk_set_cmp_func
 // address: 0x1907c0

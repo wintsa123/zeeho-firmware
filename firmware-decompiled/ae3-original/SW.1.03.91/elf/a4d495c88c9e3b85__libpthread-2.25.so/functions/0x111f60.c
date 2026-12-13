@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pthread_mutexattr_setrobust
 // address: 0x111f60

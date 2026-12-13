@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wsyncup。
 // rea decompile_all
 // name: <EXTERNAL>::wsyncup
 // address: 0x1032a0

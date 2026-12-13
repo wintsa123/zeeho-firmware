@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glVertexAttrib4fv。
 // rea decompile_all
 // name: QOpenGLFunctions::glVertexAttrib4fv
 // address: 0x1eccc0

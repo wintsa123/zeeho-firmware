@@ -1,3 +1,4 @@
+// 功能：调用 vp8_ac_yquant 并返回其结果。
 // rea decompile_all
 // name: vp8_ac_yquant
 // address: 0x102660

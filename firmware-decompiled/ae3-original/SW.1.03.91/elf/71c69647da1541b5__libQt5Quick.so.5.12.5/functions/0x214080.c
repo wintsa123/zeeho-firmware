@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：更新 Baseline。
 // rea decompile_all
 // name: QQuickTextPrivate::updateBaseline
 // address: 0x214080

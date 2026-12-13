@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asn1_get_field_ptr
 // address: 0x256e88

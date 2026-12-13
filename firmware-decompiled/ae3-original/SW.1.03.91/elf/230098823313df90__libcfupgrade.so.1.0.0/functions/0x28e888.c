@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 HaveLocalConfigUpgradeFileMsg。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getHaveLocalConfigUpgradeFileMsg
 // address: 0x28e888

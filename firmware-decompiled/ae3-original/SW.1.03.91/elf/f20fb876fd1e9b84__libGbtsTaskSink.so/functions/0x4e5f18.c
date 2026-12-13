@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MCB_CidIsAvailable、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CIDME_NewCidcb
 // address: 0x4e5f18

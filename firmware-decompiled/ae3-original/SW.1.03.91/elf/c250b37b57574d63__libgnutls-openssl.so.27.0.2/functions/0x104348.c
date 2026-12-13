@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x41。
 // rea decompile_all
 // name: c_ispunct
 // address: 0x104348

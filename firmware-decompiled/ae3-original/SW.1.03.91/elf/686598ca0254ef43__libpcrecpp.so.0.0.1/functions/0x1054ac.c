@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ulonglong_hex。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ulonglong_hex
 // address: 0x1054ac

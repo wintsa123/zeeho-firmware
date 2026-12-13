@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformDrag::cancelDrag。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformDrag::cancelDrag
 // address: 0x1168f0

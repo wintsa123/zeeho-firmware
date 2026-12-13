@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceChanged，不传入参数。
 // rea decompile_all
 // name: QQuickSprite::sourceChanged
 // address: 0x209ec0

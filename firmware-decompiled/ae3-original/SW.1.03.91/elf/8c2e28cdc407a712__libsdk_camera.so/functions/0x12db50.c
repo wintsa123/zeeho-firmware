@@ -1,3 +1,4 @@
+// 功能：sp：提供指针式成员访问。
 // rea decompile_all
 // name: android::sp<android::V4L2CameraDevice::DoCaptureThread>::operator->
 // address: 0x12db50

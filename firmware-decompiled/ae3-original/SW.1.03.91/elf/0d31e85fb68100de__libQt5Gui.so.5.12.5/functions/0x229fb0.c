@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 InitialDirectory。
 // rea decompile_all
 // name: QFileDialogOptions::setInitialDirectory
 // address: 0x229fb0

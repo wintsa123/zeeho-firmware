@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rect。
 // rea decompile_all
 // name: QImage::rect
 // address: 0x1e6a30

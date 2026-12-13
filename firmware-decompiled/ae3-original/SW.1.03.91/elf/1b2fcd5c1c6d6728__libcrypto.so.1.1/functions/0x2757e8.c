@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_id、EVP_PKEY_get0_EC_KEY 的调用。
 // rea decompile_all
 // name: FUN_002757e8
 // address: 0x2757e8

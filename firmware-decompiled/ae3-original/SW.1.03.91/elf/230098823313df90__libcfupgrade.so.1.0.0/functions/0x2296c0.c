@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isResponseSequenceMatched。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::isResponseSequenceMatched
 // address: 0x2296c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_base64_decode_single，不传入参数。
 // rea decompile_all
 // name: nettle_base64_decode_single
 // address: 0x1093a0

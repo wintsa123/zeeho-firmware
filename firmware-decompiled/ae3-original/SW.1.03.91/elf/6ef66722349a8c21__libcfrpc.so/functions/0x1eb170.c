@@ -1,3 +1,4 @@
+// 功能：eventfd_select_interrupter：读取 descriptor。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::read_descriptor
 // address: 0x1eb170

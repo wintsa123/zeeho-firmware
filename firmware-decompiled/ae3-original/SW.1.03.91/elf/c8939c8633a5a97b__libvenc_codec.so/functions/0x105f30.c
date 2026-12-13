@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _InitPrefixNAL，不传入参数。
 // rea decompile_all
 // name: _InitPrefixNAL
 // address: 0x105f30

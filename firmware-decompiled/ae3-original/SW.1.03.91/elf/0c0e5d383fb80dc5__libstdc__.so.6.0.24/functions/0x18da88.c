@@ -1,3 +1,4 @@
+// 功能：atomic_flag：清除内容。
 // rea decompile_all
 // name: std::__atomic0::atomic_flag::clear
 // address: 0x18da88

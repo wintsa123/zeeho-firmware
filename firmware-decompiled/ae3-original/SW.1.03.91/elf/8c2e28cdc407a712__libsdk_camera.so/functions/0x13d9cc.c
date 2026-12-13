@@ -1,3 +1,4 @@
+// 功能：CameraHardware：检查 FocusArea。
 // rea decompile_all
 // name: android::CameraHardware::checkFocusArea
 // address: 0x13d9cc

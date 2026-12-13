@@ -1,3 +1,4 @@
+// 功能：调用 FbmTotalBufferNum 并返回其结果。
 // rea decompile_all
 // name: FbmTotalBufferNum
 // address: 0x1037b0

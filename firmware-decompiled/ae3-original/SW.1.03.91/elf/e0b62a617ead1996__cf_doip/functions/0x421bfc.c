@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::thread::_State*,std::default_delete<std::thread::_State>>::tuple<std::thread::_State*,std::default_delete<std::thread::_State>,true>
 // address: 0x421bfc

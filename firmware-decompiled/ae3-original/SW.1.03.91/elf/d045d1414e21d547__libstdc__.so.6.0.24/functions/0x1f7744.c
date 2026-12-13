@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x18 的值。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_refdata
 // address: 0x1f7744

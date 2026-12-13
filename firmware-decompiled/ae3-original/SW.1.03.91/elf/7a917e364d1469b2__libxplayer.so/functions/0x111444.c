@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StreamCacheIsKeyFrame、adjustList 的调用。
 // rea decompile_all
 // name: StreamCacheSeekByPts
 // address: 0x111444

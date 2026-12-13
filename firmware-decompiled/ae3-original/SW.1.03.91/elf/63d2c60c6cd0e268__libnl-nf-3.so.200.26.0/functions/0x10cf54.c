@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_queue_msg_get_family、nfnl_queue_msg_get_group 的调用。
 // rea decompile_all
 // name: FUN_0010cf54
 // address: 0x10cf54

@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 Footer。
 // rea decompile_all
 // name: QQuickItemView::setFooter
 // address: 0x353f68

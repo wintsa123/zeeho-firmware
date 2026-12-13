@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_free。
 // rea decompile_all
 // name: SSL_free
 // address: 0x191df0

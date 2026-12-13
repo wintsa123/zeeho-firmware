@@ -1,3 +1,4 @@
+// 功能：析构 wp 对象。
 // rea decompile_all
 // name: android::wp<android::Thread>::~wp
 // address: 0x10a2b0

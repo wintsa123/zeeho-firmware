@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: MD5::reset
 // address: 0x1e83e0

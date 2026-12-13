@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、CRYPTO_zalloc 的调用。
 // rea decompile_all
 // name: FUN_001bba90
 // address: 0x1bba90

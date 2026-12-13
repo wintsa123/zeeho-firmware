@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 inputMethodHintsChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::inputMethodHintsChanged
 // address: 0x312068

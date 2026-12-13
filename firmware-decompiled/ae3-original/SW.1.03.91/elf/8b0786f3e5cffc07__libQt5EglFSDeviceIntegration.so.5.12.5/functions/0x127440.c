@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFactoryLoader::keyMap。
 // rea decompile_all
 // name: <EXTERNAL>::QFactoryLoader::keyMap
 // address: 0x127440

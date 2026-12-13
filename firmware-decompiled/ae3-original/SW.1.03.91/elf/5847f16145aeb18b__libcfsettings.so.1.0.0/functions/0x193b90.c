@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>&>
 // address: 0x193b90

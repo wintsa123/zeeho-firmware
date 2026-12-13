@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AwPfree。
 // rea decompile_all
 // name: AwPfree
 // address: 0x1046f0

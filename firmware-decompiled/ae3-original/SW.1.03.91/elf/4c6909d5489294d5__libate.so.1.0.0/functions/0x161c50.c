@@ -1,3 +1,4 @@
+// 功能：构造 AteHandler 对象。
 // rea decompile_all
 // name: mmi::ate::AteHandler::AteHandler
 // address: 0x161c50

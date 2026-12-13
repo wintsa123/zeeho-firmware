@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：读取 AmPmText。
 // rea decompile_all
 // name: QDateTimeParser::getAmPmText
 // address: 0x2226d0

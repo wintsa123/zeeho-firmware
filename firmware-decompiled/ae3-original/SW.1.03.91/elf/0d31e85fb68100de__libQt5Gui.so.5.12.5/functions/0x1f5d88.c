@@ -1,3 +1,4 @@
+// 功能：QPlatformAccessibility：设置 Active。
 // rea decompile_all
 // name: QPlatformAccessibility::setActive
 // address: 0x1f5d88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001159a4。
 // rea decompile_all
 // name: FcInitLoadConfig
 // address: 0x115b7c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_tl_new_atom 的调用。
 // rea decompile_all
 // name: jd_submit_atom
 // address: 0x109b30

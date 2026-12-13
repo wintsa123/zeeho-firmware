@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 VehicleExitOtaToMcu。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyVehicleExitOtaToMcu
 // address: 0x23b584

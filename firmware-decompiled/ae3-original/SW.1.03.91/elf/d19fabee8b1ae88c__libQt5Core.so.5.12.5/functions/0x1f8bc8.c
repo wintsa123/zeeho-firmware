@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::toLower_helper。
 // rea decompile_all
 // name: FUN_001f8bc8
 // address: 0x1f8bc8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlock::next。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlock::next
 // address: 0x210160

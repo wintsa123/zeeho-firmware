@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_set_filler。
 // rea decompile_all
 // name: <EXTERNAL>::png_set_filler
 // address: 0x10c300

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::toFloat。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::toFloat
 // address: 0x2161a0

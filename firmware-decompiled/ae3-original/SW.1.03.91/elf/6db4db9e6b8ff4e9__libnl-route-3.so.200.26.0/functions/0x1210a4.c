@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcasecmp 的调用。
 // rea decompile_all
 // name: rtnl_ematch_lookup_ops_by_name
 // address: 0x1210a4

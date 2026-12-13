@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：设置 文本。
 // rea decompile_all
 // name: QQuickToolTip::setText
 // address: 0x1d6c58

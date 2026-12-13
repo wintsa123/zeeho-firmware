@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFutureWatcherBase::isRunning。
 // rea decompile_all
 // name: <EXTERNAL>::QFutureWatcherBase::isRunning
 // address: 0x42f710

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、CdxParseSyncsafeInteger 的调用。
 // rea decompile_all
 // name: __id3RemoveUnsynchronizationV2_4
 // address: 0x11700c

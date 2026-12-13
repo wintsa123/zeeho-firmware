@@ -1,3 +1,4 @@
+// 功能：将调用转交给 function。
 // rea decompile_all
 // name: QV4::Script::function
 // address: 0x1b5430

@@ -1,3 +1,4 @@
+// 功能：析构 CpLooperHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpLooperHandler::~CpLooperHandler
 // address: 0x22b4f0

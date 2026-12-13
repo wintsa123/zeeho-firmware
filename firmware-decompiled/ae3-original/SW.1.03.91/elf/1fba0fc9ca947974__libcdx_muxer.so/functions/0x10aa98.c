@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x1c。
 // rea decompile_all
 // name: dinfGetDrefTagSize
 // address: 0x10aa98

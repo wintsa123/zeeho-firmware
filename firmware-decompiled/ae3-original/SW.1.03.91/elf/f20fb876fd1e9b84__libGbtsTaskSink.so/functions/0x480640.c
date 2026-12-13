@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfServiceConnectReq 消息。
 // rea decompile_all
 // name: CsrBtHfServiceConnectReqSer
 // address: 0x480640

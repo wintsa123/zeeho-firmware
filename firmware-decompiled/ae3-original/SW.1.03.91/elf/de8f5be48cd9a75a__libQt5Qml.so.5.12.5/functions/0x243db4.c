@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::pattern、QRegExp::patternSyntax 的调用。
 // rea decompile_all
 // name: FUN_00243db4
 // address: 0x243db4

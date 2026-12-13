@@ -1,3 +1,4 @@
+// 功能：初始化 caps。
 // rea decompile_all
 // name: init_caps
 // address: 0x10a4f8

@@ -1,3 +1,4 @@
+// 功能：查找 component_dev。
 // rea decompile_all
 // name: find_component_dev
 // address: 0x137170

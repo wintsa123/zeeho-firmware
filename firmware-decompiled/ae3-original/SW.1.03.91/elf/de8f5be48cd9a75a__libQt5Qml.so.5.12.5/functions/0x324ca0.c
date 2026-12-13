@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV8Engine::registrationMutex、QMutex::lock 的调用。
 // rea decompile_all
 // name: QQmlLocale::wrap
 // address: 0x324ca0

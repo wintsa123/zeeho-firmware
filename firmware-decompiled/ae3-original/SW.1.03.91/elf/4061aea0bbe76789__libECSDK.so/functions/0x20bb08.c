@@ -1,3 +1,4 @@
+// 功能：PXC：发送 LightPhoneScreen。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendLightPhoneScreen
 // address: 0x20bb08

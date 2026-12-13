@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACfuntion，不传入参数。
 // rea decompile_all
 // name: AudioAACfuntion
 // address: 0x102ee0

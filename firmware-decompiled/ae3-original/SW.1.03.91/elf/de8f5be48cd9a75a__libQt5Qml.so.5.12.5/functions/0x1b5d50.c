@@ -1,3 +1,4 @@
+// 功能：QQmlBoundSignal：添加 ToObject。
 // rea decompile_all
 // name: QQmlBoundSignal::addToObject
 // address: 0x1b5d50

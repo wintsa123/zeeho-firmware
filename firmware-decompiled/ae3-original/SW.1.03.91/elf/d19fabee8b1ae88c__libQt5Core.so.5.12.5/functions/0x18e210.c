@@ -1,3 +1,4 @@
+// 功能：将调用转交给 numberOptions。
 // rea decompile_all
 // name: QLocale::numberOptions
 // address: 0x18e210

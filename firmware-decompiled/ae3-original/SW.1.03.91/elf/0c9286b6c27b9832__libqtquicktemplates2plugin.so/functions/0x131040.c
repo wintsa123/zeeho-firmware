@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolSeparator::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolSeparator::metaObject
 // address: 0x131040

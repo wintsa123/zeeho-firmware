@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backwardsPointAt。
 // rea decompile_all
 // name: QQuickPath::backwardsPointAt
 // address: 0x203fb0

@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 timeSocChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::timeSocChanged
 // address: 0x6cb518

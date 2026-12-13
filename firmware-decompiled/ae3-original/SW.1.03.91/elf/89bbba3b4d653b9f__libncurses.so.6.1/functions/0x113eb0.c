@@ -1,3 +1,4 @@
+// 功能：将调用转交给 napms，不传入参数。
 // rea decompile_all
 // name: napms
 // address: 0x113eb0

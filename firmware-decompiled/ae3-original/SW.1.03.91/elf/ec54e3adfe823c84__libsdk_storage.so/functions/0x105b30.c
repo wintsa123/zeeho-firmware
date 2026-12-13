@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 DataLocked。
 // rea decompile_all
 // name: SocketClient::sendDataLocked
 // address: 0x105b30

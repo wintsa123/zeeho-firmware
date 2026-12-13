@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_copy 的调用。
 // rea decompile_all
 // name: ec_GFp_mont_field_set_to_one
 // address: 0x2d78b0

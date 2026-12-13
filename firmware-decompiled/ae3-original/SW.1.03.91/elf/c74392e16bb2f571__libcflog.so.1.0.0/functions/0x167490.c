@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,int(*)(_IO_FILE*)>::_Tuple_impl<int(*)(_IO_FILE*)>
 // address: 0x167490

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemsUpdated。
 // rea decompile_all
 // name: QPlatformSharedGraphicsCache::itemsUpdated
 // address: 0x1ef460

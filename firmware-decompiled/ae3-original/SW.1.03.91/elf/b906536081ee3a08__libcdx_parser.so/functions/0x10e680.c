@@ -1,3 +1,4 @@
+// 功能：调用 LoadIndxChunk 并返回其结果。
 // rea decompile_all
 // name: LoadIndxChunk
 // address: 0x10e680

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rtnl_link_set_link。
 // rea decompile_all
 // name: <EXTERNAL>::rtnl_link_set_link
 // address: 0x404cc0

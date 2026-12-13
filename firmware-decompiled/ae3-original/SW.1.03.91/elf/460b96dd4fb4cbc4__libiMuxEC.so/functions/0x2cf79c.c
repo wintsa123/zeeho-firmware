@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、sk_num 的调用。
 // rea decompile_all
 // name: FUN_002cf79c
 // address: 0x2cf79c

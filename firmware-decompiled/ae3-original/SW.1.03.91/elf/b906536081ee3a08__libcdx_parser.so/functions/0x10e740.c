@@ -1,3 +1,4 @@
+// 功能：调用 avpriv_toupper4 并返回其结果。
 // rea decompile_all
 // name: avpriv_toupper4
 // address: 0x10e740

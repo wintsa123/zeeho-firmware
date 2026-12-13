@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nameFiltersFromString。
 // rea decompile_all
 // name: QDir::nameFiltersFromString
 // address: 0x185520

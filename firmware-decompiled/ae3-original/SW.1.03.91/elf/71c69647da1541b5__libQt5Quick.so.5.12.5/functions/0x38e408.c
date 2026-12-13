@@ -1,3 +1,4 @@
+// 功能：构造 QQuickFramebufferObject 对象。
 // rea decompile_all
 // name: QQuickFramebufferObject::QQuickFramebufferObject
 // address: 0x38e408

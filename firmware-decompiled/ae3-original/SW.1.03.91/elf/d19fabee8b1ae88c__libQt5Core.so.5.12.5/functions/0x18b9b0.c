@@ -1,3 +1,4 @@
+// 功能：将调用转交给 trimmed_helper。
 // rea decompile_all
 // name: QByteArray::trimmed_helper
 // address: 0x18b9b0

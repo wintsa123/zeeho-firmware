@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、syscall 的调用。
 // rea decompile_all
 // name: download_patch_freq
 // address: 0x180f14

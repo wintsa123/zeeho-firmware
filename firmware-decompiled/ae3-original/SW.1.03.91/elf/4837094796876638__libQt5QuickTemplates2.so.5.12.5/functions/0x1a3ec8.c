@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x230) 的值。
 // rea decompile_all
 // name: QQuickDial::wrap
 // address: 0x1a3ec8

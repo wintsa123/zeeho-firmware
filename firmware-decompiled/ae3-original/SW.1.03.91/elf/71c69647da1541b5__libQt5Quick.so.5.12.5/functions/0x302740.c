@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 passwordMaskDelayChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::passwordMaskDelayChanged
 // address: 0x302740

@@ -1,3 +1,4 @@
+// 功能：Muxer：删除 device。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::delete_device
 // address: 0x1af6a0

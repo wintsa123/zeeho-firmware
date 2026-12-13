@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __list_str2type。
 // rea decompile_all
 // name: <EXTERNAL>::__list_str2type
 // address: 0x11a410

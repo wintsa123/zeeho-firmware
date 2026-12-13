@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getNextChar。
 // rea decompile_all
 // name: Json::Reader::getNextChar
 // address: 0x137770

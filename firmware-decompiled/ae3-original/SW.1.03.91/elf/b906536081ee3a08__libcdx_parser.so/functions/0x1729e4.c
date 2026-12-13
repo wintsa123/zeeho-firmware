@@ -1,3 +1,4 @@
+// 功能：通知 TimeShiftInfo。
 // rea decompile_all
 // name: notifyTimeShiftInfo
 // address: 0x1729e4

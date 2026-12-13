@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见按指定时间暂停执行的操作。
 // rea decompile_all
 // name: fw_upload_DelayInMs_Linux
 // address: 0x1ef004

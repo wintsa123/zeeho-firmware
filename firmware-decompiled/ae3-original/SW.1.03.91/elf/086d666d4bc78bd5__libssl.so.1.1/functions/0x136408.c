@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x17fc 处的字段。
 // rea decompile_all
 // name: SSL_get_recv_max_early_data
 // address: 0x136408

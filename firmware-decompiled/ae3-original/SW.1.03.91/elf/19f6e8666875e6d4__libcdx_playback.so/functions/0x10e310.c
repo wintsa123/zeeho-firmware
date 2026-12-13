@@ -1,3 +1,4 @@
+// 功能：写入 ToSoundDevice。
 // rea decompile_all
 // name: writeToSoundDevice
 // address: 0x10e310

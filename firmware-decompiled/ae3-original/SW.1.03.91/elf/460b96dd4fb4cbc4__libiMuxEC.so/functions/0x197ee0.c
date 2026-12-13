@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_GF2m_mod_mul_arr，不传入参数。
 // rea decompile_all
 // name: BN_GF2m_mod_mul_arr
 // address: 0x197ee0

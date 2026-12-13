@@ -1,3 +1,4 @@
+// 功能：调用 SSL_state 并返回其结果。
 // rea decompile_all
 // name: SSL_state
 // address: 0x191050

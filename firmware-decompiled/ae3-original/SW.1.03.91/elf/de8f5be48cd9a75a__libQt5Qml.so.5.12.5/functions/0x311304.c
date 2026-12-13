@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：设置 NotifyOnValueChanged。
 // rea decompile_all
 // name: QQmlBinding::setNotifyOnValueChanged
 // address: 0x311304

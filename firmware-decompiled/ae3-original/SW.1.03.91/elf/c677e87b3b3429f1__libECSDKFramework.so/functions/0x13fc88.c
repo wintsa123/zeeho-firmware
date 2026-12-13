@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 MirrorDisconnected 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onMirrorDisconnected
 // address: 0x13fc88

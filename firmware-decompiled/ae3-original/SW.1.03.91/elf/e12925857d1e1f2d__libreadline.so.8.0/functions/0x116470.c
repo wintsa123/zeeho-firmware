@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_unbind_function_in_map，不传入参数。
 // rea decompile_all
 // name: rl_unbind_function_in_map
 // address: 0x116470

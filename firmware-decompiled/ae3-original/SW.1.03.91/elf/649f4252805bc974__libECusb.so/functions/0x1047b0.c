@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_free_config_descriptor，不传入参数。
 // rea decompile_all
 // name: libusb_free_config_descriptor
 // address: 0x1047b0

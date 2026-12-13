@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEnginePrivate::activateDesignerMode。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEnginePrivate::activateDesignerMode
 // address: 0x20ac00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: list_iterator_next
 // address: 0x2b4f20

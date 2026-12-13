@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Match，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::TokenPos::Match
 // address: 0x1e7220

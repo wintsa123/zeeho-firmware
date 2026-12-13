@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::ValueIteratorBase::deref。
 // rea decompile_all
 // name: <EXTERNAL>::Json::ValueIteratorBase::deref
 // address: 0x14c380

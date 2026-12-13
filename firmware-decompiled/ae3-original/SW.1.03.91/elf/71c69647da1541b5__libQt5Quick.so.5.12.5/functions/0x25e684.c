@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 ProjectionMatrix。
 // rea decompile_all
 // name: QSGAbstractRenderer::setProjectionMatrix
 // address: 0x25e684

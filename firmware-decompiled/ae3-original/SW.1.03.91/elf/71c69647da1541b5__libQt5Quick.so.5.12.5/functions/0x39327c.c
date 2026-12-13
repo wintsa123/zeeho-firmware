@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDebug::putByteArray 的调用。
 // rea decompile_all
 // name: FUN_0039327c
 // address: 0x39327c

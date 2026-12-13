@@ -1,3 +1,4 @@
+// 功能：ValueIteratorBase：判断是否为 Equal。
 // rea decompile_all
 // name: Json::ValueIteratorBase::isEqual
 // address: 0x2f2bf8

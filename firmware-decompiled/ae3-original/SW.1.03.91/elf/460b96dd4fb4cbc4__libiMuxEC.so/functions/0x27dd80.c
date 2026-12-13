@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cms_get0_enveloped、ASN1_item_new 的调用。
 // rea decompile_all
 // name: CMS_add1_recipient_cert
 // address: 0x27dd80

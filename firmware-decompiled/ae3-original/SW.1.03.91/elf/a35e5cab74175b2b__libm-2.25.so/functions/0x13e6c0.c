@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN 的调用。
 // rea decompile_all
 // name: frexp
 // address: 0x13e6c0

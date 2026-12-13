@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decod_wb，不传入参数。
 // rea decompile_all
 // name: decod_wb
 // address: 0x104050

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hcd_unlink_urb_from_ep 的调用。
 // rea decompile_all
 // name: FUN_00100c50
 // address: 0x100c50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_match，不传入参数。
 // rea decompile_all
 // name: xtables_register_match
 // address: 0x1032b0

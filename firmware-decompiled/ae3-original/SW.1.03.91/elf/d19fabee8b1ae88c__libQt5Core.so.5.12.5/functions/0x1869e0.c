@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offsetFromUtc。
 // rea decompile_all
 // name: QDateTime::offsetFromUtc
 // address: 0x1869e0

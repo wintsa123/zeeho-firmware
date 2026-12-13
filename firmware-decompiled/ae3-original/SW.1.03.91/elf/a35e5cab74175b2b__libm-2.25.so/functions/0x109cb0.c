@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __log10l_finite、feraiseexcept 的调用。
 // rea decompile_all
 // name: log10l
 // address: 0x109cb0

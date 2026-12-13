@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::capacity、streambuf::epptr 的调用。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::overflow
 // address: 0x235e88

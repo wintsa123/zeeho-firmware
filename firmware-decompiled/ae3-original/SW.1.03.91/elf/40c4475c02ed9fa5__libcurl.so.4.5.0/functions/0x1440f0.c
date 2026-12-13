@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_load_builtin_modules、ENGINE_load_builtin_engines 的调用。
 // rea decompile_all
 // name: FUN_001440f0
 // address: 0x1440f0

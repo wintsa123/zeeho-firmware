@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItem::componentComplete。
 // rea decompile_all
 // name: FUN_002ae4d8
 // address: 0x2ae4d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_ext_pos、_M_seek 的调用。
 // rea decompile_all
 // name: std::filebuf::overflow
 // address: 0x1ee2e8

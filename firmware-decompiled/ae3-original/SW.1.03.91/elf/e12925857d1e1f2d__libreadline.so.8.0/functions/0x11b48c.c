@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: rl_vi_unix_word_rubout
 // address: 0x11b48c

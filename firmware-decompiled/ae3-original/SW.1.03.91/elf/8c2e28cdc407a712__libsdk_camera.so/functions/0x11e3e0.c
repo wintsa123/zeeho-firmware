@@ -1,3 +1,4 @@
+// 功能：调用 AutAudioMuxInit 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::AutAudioMuxInit
 // address: 0x11e3e0

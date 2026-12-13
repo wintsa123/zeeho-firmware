@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::fill、QByteArray::append 的调用。
 // rea decompile_all
 // name: FUN_002e37ac
 // address: 0x2e37ac

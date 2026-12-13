@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 runtime_error、_ITM_memcpyRnWt 的调用。
 // rea decompile_all
 // name: std::runtime_error::runtime_error(std::__cxx11::string_const&)
 // address: 0x1d441c

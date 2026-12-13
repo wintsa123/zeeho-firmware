@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moduleRequests，不传入参数。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::moduleRequests
 // address: 0x1b1ce0

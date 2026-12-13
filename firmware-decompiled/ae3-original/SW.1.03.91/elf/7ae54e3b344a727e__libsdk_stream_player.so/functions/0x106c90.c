@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：显示 Picture_DE。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::showPicture_DE
 // address: 0x106c90

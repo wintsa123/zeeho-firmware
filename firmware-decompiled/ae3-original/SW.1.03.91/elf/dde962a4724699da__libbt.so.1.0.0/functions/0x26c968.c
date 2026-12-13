@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>const&)>::~function
 // address: 0x26c968

@@ -1,3 +1,4 @@
+// 功能：QTextCursor：判断是否为 CopyOf。
 // rea decompile_all
 // name: QTextCursor::isCopyOf
 // address: 0x2bdd58

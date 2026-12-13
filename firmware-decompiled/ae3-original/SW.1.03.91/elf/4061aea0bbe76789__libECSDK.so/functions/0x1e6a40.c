@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DNSTypeName，不传入参数。
 // rea decompile_all
 // name: DNSTypeName
 // address: 0x1e6a40

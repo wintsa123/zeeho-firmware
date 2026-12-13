@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_trace_init，不传入参数。
 // rea decompile_all
 // name: adb_trace_init
 // address: 0x1edfa0

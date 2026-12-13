@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 startActivate 的调用。
 // rea decompile_all
 // name: avAppActivateReqHandler
 // address: 0x2e6da0

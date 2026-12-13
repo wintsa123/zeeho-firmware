@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 10。
 // rea decompile_all
 // name: char_for_nibble
 // address: 0x33dd4c

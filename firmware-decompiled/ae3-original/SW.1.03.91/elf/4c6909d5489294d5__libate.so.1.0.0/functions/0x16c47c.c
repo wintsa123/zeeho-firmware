@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、size 的调用。
 // rea decompile_all
 // name: mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}::operator()
 // address: 0x16c47c

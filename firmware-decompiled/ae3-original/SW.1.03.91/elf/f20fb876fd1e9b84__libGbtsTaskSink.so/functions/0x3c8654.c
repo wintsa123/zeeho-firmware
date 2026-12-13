@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmScoCancelReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtSppConnectedStateSppAudioReqHandler
 // address: 0x3c8654

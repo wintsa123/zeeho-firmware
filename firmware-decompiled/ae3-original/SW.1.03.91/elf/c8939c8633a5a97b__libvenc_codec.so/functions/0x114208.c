@@ -1,3 +1,4 @@
+// 功能：写入 APP1_marker_and_TIFF_header。
 // rea decompile_all
 // name: write_APP1_marker_and_TIFF_header
 // address: 0x114208

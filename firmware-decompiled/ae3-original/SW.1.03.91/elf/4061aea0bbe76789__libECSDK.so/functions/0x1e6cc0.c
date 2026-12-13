@@ -1,3 +1,4 @@
+// 功能：处理 online。
 // rea decompile_all
 // name: handle_online
 // address: 0x1e6cc0

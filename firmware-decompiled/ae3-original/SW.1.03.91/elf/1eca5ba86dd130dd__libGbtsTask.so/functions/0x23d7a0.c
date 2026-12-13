@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CAUTO_HandleL2ca，不传入参数。
 // rea decompile_all
 // name: L2CAUTO_HandleL2ca
 // address: 0x23d7a0

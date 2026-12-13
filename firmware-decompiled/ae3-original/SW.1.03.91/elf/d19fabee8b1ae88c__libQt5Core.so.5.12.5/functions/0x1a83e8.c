@@ -1,3 +1,4 @@
+// 功能：QThreadPool：设置 MaxThreadCount。
 // rea decompile_all
 // name: QThreadPool::setMaxThreadCount
 // address: 0x1a83e8

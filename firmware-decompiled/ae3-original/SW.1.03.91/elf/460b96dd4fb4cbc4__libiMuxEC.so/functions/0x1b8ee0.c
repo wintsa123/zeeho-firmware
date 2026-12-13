@@ -1,3 +1,4 @@
+// 功能：读取 SwitchIphone。
 // rea decompile_all
 // name: getSwitchIphone
 // address: 0x1b8ee0

@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：更新 Polish。
 // rea decompile_all
 // name: QQuickTumbler::updatePolish
 // address: 0x1d8dc0

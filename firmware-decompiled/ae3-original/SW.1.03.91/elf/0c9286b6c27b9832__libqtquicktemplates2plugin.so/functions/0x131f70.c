@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollIndicator::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollIndicator::accessibleRole
 // address: 0x131f70

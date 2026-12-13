@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rewindForwards。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::rewindForwards
 // address: 0x1ae890

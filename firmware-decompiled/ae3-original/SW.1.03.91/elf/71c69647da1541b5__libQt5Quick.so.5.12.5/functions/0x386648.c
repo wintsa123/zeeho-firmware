@@ -1,3 +1,4 @@
+// 功能：析构 QQuickStochasticEngine 对象。
 // rea decompile_all
 // name: QQuickStochasticEngine::~QQuickStochasticEngine
 // address: 0x386648

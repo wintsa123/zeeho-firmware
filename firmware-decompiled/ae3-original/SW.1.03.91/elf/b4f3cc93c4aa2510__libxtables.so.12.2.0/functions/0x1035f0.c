@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_load_ko，不传入参数。
 // rea decompile_all
 // name: xtables_load_ko
 // address: 0x1035f0

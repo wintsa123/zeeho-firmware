@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioALACset_ag_params
 // address: 0x1022a8

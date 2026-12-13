@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AddInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::AddInputBuffer
 // address: 0x1019b0

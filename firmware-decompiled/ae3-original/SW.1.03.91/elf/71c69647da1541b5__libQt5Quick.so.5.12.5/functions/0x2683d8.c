@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 visualizeChangesPrepare 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeChangesPrepare
 // address: 0x2683d8

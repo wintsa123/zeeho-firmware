@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XYtransformToPhone，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::XYtransformToPhone
 // address: 0x1efb30

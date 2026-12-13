@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::detail::thread_context::top_of_thread_call_stack 的调用。
 // rea decompile_all
 // name: FUN_00235258
 // address: 0x235258

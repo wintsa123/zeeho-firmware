@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::cp::ChannelReadHandler,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::cp::ChannelReadHandler,mmi::cp::ChannelReadHandler>
 // address: 0x1e5af0

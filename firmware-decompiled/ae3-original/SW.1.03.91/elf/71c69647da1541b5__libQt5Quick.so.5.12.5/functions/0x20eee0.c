@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endpoint。
 // rea decompile_all
 // name: QQuickPath::endpoint
 // address: 0x20eee0

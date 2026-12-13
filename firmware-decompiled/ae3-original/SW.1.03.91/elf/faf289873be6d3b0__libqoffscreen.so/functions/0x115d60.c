@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::physicalSize。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::physicalSize
 // address: 0x115d60

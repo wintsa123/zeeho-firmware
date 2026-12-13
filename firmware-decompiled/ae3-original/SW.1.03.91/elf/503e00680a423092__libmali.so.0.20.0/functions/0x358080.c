@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(uint *)(*param_1 + (ulong)uVar2 * 4) >> 0x1d 分派处理分支。
 // rea decompile_all
 // name: FUN_00358080
 // address: 0x358080

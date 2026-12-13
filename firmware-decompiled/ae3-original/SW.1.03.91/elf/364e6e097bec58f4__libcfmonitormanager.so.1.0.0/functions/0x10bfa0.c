@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reportException。
 // rea decompile_all
 // name: mmi::cfmonitor::MonitorManagerImpl::reportException
 // address: 0x10bfa0

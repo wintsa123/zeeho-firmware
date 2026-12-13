@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 zip_file_extra_field_delete。
 // rea decompile_all
 // name: FUN_00106ef0
 // address: 0x106ef0

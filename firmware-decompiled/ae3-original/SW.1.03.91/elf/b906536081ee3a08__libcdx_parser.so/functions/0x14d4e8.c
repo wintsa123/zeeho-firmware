@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamSeek 的调用。
 // rea decompile_all
 // name: e843419@001a_0000012d_79e0
 // address: 0x14d4e8

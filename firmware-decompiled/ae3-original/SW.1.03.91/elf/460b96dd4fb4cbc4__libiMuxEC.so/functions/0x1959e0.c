@@ -1,3 +1,4 @@
+// 功能：调用 SSL_library_init 并返回其结果。
 // rea decompile_all
 // name: SSL_library_init
 // address: 0x1959e0

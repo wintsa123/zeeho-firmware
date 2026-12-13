@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getopt_long、nettle_buffer_init_realloc 的调用。
 // rea decompile_all
 // name: FUN_004016c0
 // address: 0x4016c0

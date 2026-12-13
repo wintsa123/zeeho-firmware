@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfFlowControlResumeReq 消息。
 // rea decompile_all
 // name: CsrIpEtherIfFlowControlResumeReqSer
 // address: 0x526c54

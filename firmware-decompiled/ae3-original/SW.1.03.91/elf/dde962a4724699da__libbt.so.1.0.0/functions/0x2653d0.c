@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::bt::ClassicBtPhoneManagerClient>::shared_ptr<std::allocator<mmi::bt::ClassicBtPhoneManagerClient>>
 // address: 0x2653d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls13_psk_ext_iter_next_binder，不传入参数。
 // rea decompile_all
 // name: _gnutls13_psk_ext_iter_next_binder
 // address: 0x12e990

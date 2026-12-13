@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveToStartChanged。
 // rea decompile_all
 // name: QQuickPathAngleArc::moveToStartChanged
 // address: 0x214aa0

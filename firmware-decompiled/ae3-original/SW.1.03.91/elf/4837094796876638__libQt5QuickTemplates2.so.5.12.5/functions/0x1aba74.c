@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：读取 Positioner。
 // rea decompile_all
 // name: QQuickMenuPrivate::getPositioner
 // address: 0x1aba74

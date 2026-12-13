@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prefresh，不传入参数。
 // rea decompile_all
 // name: prefresh
 // address: 0x113710

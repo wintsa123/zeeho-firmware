@@ -1,3 +1,4 @@
+// 功能：构造 QHideEvent 对象。
 // rea decompile_all
 // name: QHideEvent::QHideEvent
 // address: 0x1e8220

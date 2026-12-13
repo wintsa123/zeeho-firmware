@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MD5_Update。
 // rea decompile_all
 // name: <EXTERNAL>::MD5_Update
 // address: 0x10e2c0

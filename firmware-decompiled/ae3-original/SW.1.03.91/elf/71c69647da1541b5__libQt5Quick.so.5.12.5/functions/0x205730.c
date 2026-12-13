@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionString。
 // rea decompile_all
 // name: QQuickViewSection::sectionString
 // address: 0x205730

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnIntersectsSelection。
 // rea decompile_all
 // name: QItemSelectionModel::columnIntersectsSelection
 // address: 0x187220

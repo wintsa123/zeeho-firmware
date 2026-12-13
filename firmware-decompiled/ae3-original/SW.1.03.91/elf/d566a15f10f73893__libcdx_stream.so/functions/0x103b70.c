@@ -1,3 +1,4 @@
+// 功能：调用 CdxStreamOpen 并返回其结果。
 // rea decompile_all
 // name: CdxStreamOpen
 // address: 0x103b70

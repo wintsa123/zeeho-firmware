@@ -1,3 +1,4 @@
+// 功能：__use_cache：执行函数调用运算。
 // rea decompile_all
 // name: std::__use_cache<std::__moneypunct_cache<wchar_t,false>>::operator()
 // address: 0x3c5250

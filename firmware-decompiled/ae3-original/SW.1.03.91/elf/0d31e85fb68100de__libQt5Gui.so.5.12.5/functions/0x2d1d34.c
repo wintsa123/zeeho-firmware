@@ -1,3 +1,4 @@
+// 功能：QInputControl：判断是否为 CommonTextEditShortcut。
 // rea decompile_all
 // name: QInputControl::isCommonTextEditShortcut
 // address: 0x2d1d34

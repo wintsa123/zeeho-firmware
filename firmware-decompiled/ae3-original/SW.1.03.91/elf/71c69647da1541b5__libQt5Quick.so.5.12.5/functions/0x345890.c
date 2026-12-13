@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRenderControl 的 renderRequested 信号。
 // rea decompile_all
 // name: QQuickRenderControl::renderRequested
 // address: 0x345890

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_read_mib 的调用。
 // rea decompile_all
 // name: FUN_0012c3d0
 // address: 0x12c3d0

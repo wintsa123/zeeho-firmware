@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_2c - iVar3。
 // rea decompile_all
 // name: FUN_00300524
 // address: 0x300524

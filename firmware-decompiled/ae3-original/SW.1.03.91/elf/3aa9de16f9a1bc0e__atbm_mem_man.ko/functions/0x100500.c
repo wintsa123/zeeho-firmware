@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、seq_printf 的调用。
 // rea decompile_all
 // name: FUN_00100500
 // address: 0x100500

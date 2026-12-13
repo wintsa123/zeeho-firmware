@@ -1,3 +1,4 @@
+// 功能：将调用转交给 link。
 // rea decompile_all
 // name: QFile::link
 // address: 0x187420

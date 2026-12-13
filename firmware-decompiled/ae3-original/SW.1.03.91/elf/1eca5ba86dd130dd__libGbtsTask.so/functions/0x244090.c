@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_CreateArray，不传入参数。
 // rea decompile_all
 // name: cJSON_CreateArray
 // address: 0x244090

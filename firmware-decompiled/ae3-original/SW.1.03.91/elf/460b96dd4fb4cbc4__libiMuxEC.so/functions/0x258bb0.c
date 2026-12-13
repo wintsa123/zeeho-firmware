@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PBKDF2PARAM_new、ASN1_STRING_type_new 的调用。
 // rea decompile_all
 // name: PKCS5_pbkdf2_set
 // address: 0x258bb0

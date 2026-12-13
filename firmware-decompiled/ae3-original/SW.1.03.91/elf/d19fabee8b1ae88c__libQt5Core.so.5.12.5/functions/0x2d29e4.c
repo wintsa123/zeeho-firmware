@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 indexOfMethod、normalizedSignature 的调用。
 // rea decompile_all
 // name: QMetaObject::invokeMethod
 // address: 0x2d29e4

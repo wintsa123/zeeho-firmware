@@ -1,3 +1,4 @@
+// 功能：QSGContext：创建 WindowManager。
 // rea decompile_all
 // name: QSGContext::createWindowManager
 // address: 0x213470

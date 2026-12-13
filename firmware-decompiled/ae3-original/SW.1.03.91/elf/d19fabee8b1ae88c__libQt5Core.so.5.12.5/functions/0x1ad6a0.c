@@ -1,3 +1,4 @@
+// 功能：ResultIteratorBase：执行递增操作。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::operator++
 // address: 0x1ad6a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00393f94
 // address: 0x393f94

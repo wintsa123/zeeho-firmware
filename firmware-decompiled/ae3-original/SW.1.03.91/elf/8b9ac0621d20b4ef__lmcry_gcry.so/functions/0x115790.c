@@ -1,3 +1,4 @@
+// 功能：添加 ModToCnfList。
 // rea decompile_all
 // name: addModToCnfList
 // address: 0x115790

@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：添加 TextDocument。
 // rea decompile_all
 // name: QQuickTextNode::addTextDocument
 // address: 0x20b830

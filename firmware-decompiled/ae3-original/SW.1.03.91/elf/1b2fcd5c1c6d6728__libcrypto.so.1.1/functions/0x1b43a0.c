@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b5494、FUN_001b54fc。
 // rea decompile_all
 // name: CMS_RecipientEncryptedKey_cert_cmp
 // address: 0x1b43a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _U_dyn_info_list_addr，不传入参数。
 // rea decompile_all
 // name: _U_dyn_info_list_addr
 // address: 0x1021a0

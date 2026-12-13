@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 RFC_FC_CFM_T 消息。
 // rea decompile_all
 // name: RFC_FC_CFM_TDes
 // address: 0x4a5ff0

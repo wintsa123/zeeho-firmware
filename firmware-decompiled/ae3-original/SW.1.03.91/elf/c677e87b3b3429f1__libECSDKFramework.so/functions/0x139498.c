@@ -1,3 +1,4 @@
+// 功能：析构 Item 对象。
 // rea decompile_all
 // name: AEvent::Item::~Item
 // address: 0x139498

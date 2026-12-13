@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfXStateDTMFReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfXStateDTMFReqHandler
 // address: 0x23ee30

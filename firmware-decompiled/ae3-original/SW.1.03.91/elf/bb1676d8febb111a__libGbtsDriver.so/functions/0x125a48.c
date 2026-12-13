@@ -1,3 +1,4 @@
+// 功能：设置 cusetom_id。
 // rea decompile_all
 // name: set_cusetom_id
 // address: 0x125a48

@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 H264Func。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initH264Func
 // address: 0x1043b0

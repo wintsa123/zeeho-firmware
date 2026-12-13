@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumEmittedChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::maximumEmittedChanged
 // address: 0x11d840

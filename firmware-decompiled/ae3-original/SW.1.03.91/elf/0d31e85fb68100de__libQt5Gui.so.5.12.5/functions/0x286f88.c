@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QTextBlock::charFormat 的调用。
 // rea decompile_all
 // name: FUN_00286f88
 // address: 0x286f88

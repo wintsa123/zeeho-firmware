@@ -1,3 +1,4 @@
+// 功能：将调用转交给 next。
 // rea decompile_all
 // name: QCborStreamReader::next
 // address: 0x18d510

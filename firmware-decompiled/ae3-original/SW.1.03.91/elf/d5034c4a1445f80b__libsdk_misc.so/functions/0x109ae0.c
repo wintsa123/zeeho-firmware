@@ -1,3 +1,4 @@
+// 功能：调用 bytes 并返回其结果。
 // rea decompile_all
 // name: android::String8::bytes
 // address: 0x109ae0

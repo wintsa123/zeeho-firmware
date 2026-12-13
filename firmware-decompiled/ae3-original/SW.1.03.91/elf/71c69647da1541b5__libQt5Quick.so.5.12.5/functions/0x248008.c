@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAsyncImageProvider 对象。
 // rea decompile_all
 // name: QQuickAsyncImageProvider::~QQuickAsyncImageProvider
 // address: 0x248008

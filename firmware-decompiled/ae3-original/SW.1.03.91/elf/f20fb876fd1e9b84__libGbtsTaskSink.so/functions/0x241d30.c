@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtRxControlHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtRxControlHandler
 // address: 0x241d30

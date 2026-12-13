@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::find 的调用。
 // rea decompile_all
 // name: FUN_002413d0
 // address: 0x2413d0

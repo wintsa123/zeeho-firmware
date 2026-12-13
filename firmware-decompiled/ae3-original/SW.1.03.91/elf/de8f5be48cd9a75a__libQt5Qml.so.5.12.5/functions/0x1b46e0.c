@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaEnumBuilder::addKey。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaEnumBuilder::addKey
 // address: 0x1b46e0

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlImageProviderBase 对象。
 // rea decompile_all
 // name: QQmlImageProviderBase::~QQmlImageProviderBase
 // address: 0x1b2c30

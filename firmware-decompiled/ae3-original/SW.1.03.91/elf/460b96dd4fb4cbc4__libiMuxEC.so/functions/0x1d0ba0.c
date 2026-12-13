@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_receive_with_timeout，不传入参数。
 // rea decompile_all
 // name: service_receive
 // address: 0x1d0ba0

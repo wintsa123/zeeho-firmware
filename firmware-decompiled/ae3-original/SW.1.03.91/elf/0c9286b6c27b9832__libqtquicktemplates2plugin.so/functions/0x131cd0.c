@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickWindow::~QQuickWindow。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::~QQuickWindow
 // address: 0x131cd0

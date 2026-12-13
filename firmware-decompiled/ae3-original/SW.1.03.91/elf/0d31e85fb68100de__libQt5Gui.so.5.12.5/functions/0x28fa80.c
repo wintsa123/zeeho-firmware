@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 insertionPointsForLine 的调用。
 // rea decompile_all
 // name: QTextEngine::endOfLine
 // address: 0x28fa80

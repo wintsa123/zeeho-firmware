@@ -1,3 +1,4 @@
+// 功能：Message：设置 Object。
 // rea decompile_all
 // name: mmi::utils::Message::setObject<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x162718

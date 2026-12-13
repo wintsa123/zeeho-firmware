@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomChanged。
 // rea decompile_all
 // name: QQuickAnchors::bottomChanged
 // address: 0x2146b0

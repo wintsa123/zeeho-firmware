@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00229c8c。
 // rea decompile_all
 // name: QQuickState::operationCount
 // address: 0x2309a0

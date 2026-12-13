@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaTypeFromJS。
 // rea decompile_all
 // name: QV4::ExecutionEngine::metaTypeFromJS
 // address: 0x1ac860

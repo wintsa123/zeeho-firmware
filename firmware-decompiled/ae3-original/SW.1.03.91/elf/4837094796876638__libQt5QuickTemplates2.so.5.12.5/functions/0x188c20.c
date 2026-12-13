@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 不透明度。
 // rea decompile_all
 // name: QQuickPopup::setOpacity
 // address: 0x188c20

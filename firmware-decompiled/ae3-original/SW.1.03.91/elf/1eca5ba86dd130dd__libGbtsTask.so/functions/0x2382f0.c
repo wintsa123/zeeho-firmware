@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSmPinRequestIndBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSmPinRequestIndBondingS
 // address: 0x2382f0

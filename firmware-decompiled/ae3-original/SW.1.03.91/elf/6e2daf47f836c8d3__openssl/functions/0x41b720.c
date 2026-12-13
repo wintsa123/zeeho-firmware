@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_add_certificate。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_add_certificate
 // address: 0x41b720

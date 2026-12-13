@@ -1,3 +1,4 @@
+// 功能：析构 QQmlContextData 对象。
 // rea decompile_all
 // name: QQmlContextData::~QQmlContextData
 // address: 0x1b4fe0

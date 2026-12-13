@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy、BN_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_0020ad4c
 // address: 0x20ad4c

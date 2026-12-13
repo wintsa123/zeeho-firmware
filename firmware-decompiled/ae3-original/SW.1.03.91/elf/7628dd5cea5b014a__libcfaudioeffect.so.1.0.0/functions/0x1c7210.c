@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“service start.”。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::start
 // address: 0x1c7210

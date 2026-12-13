@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bind。
 // rea decompile_all
 // name: asio::basic_socket_acceptor<asio::local::stream_protocol,asio::any_io_executor>::bind
 // address: 0x1edf60

@@ -1,3 +1,4 @@
+// 功能：QQmlIncubator：判断是否为 Ready。
 // rea decompile_all
 // name: QQmlIncubator::isReady
 // address: 0x2d1e78

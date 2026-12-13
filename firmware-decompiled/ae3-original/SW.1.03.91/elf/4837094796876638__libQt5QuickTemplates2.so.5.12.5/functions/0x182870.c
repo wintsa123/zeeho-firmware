@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTransitionManager::transition。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTransitionManager::transition
 // address: 0x182870

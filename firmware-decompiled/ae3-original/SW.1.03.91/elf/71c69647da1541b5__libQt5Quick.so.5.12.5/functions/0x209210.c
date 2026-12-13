@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isActive。
 // rea decompile_all
 // name: QQuickWindowAttached::isActive
 // address: 0x209210

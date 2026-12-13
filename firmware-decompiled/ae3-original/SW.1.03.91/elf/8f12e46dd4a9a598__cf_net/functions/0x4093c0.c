@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::rpcFinish。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::rpcFinish
 // address: 0x4093c0

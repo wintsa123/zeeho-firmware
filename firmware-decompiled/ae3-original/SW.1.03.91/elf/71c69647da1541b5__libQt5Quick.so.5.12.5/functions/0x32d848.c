@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::width、QQuickItem::height 的调用。
 // rea decompile_all
 // name: QQuickViewPrivate::rootObjectSize
 // address: 0x32d848

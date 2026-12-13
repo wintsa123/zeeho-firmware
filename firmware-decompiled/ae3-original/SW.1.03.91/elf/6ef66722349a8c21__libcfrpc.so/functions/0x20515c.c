@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::align。
 // rea decompile_all
 // name: asio::detail::align
 // address: 0x20515c

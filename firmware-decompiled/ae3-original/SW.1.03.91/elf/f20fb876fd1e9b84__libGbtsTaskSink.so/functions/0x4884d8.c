@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghRegisterCfm 消息。
 // rea decompile_all
 // name: CsrBtHoghRegisterCfmSer
 // address: 0x4884d8

@@ -1,3 +1,4 @@
+// 功能：从文件流读取一行或指定长度的文本。
 // rea decompile_all
 // name: fgets
 // address: 0x15fb88

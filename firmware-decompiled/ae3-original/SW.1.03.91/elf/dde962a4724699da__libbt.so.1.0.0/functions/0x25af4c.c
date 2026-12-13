@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“rejectCall”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::rejectCall
 // address: 0x25af4c

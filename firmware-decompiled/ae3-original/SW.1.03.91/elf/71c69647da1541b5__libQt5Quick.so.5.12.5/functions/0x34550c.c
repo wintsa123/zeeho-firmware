@@ -1,3 +1,4 @@
+// 功能：QQuickWindowAttached：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickWindowAttached::qt_metacast
 // address: 0x34550c

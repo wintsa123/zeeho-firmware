@@ -1,3 +1,4 @@
+// 功能：调用 alsa_recovery 并返回其结果。
 // rea decompile_all
 // name: AudioCapThread::alsa_recovery
 // address: 0x104270

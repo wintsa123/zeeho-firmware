@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecInitProcessSpecificData 并返回其结果。
 // rea decompile_all
 // name: HevcDecInitProcessSpecificData
 // address: 0x103250

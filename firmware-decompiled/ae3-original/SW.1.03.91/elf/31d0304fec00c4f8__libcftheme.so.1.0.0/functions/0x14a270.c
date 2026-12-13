@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>::destroy<std::weak_ptr<mmi::theme::IThemeObserver>>
 // address: 0x14a270

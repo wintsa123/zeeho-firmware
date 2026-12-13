@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：更新 Cursor。
 // rea decompile_all
 // name: QQuickWindowPrivate::updateCursor
 // address: 0x20b270

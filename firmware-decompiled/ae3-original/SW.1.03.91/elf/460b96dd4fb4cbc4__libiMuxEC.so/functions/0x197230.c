@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_const_check_infinite_end 并返回其结果。
 // rea decompile_all
 // name: ASN1_const_check_infinite_end
 // address: 0x197230

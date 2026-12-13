@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、strlen 的调用。
 // rea decompile_all
 // name: FUN_001b21ac
 // address: 0x1b21ac

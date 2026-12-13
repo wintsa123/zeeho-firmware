@@ -1,3 +1,4 @@
+// 功能：启用 SecurityControl。
 // rea decompile_all
 // name: enableSecurityControl
 // address: 0x2e6a48

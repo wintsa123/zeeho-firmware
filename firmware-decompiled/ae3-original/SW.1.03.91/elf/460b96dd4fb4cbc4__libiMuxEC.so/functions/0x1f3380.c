@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x74。
 // rea decompile_all
 // name: tls1_alert_code
 // address: 0x1f3380

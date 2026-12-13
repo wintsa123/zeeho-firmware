@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TryMatch、Rewrite 的调用。
 // rea decompile_all
 // name: pcrecpp::RE::Replace
 // address: 0x104158

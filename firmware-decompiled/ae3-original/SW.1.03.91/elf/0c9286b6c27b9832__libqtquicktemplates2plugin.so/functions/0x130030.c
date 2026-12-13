@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPane::contentSizeChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPane::contentSizeChange
 // address: 0x130030

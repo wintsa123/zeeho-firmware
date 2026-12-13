@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 isLoadingChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::isLoadingChanged
 // address: 0x6c1a48

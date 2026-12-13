@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::StreamWriterBuilder::StreamWriterBuilder、Json::Value::hasComment 的调用。
 // rea decompile_all
 // name: FUN_0018e94c
 // address: 0x18e94c

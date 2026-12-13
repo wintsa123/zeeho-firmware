@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::addCacheableShaderFromSourceCode、QOpenGLShaderProgram::isLinked 的调用。
 // rea decompile_all
 // name: QSGDefaultRenderContext::compileShader
 // address: 0x289990

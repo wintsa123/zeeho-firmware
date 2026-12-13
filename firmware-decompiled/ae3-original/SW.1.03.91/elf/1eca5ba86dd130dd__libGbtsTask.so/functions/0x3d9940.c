@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUuid16ToUuid、CsrBtSdGattDbCompareDescUuid 的调用。
 // rea decompile_all
 // name: CsrBtSdGattDbCompareDescUuid16
 // address: 0x3d9940

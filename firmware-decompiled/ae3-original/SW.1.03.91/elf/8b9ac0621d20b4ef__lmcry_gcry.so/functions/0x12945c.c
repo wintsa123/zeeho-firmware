@@ -1,3 +1,4 @@
+// 功能：读取 NumberDigits。
 // rea decompile_all
 // name: getNumberDigits
 // address: 0x12945c

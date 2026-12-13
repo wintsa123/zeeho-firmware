@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLSharedResource::free、QObjectPrivate 的调用。
 // rea decompile_all
 // name: FUN_003a397c
 // address: 0x3a397c

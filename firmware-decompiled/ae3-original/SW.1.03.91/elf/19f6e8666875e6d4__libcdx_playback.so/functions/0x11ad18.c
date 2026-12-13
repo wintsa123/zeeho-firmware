@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoDecComptStreamIndexValid、AudioDecComptStreamIndexValid 的调用。
 // rea decompile_all
 // name: PlayerStreamIndexValid
 // address: 0x11ad18

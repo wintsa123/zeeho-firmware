@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QMetaEnum::fromType<QQuickMaterialStyle::Color>
 // address: 0x1093c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Avs2ReadBits 的调用。
 // rea decompile_all
 // name: Avs2GetUv
 // address: 0x105670

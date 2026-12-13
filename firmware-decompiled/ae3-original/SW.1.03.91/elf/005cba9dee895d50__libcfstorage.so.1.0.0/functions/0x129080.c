@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CfSqliteStorage>::shared_ptr<std::allocator<mmi::utils::CfSqliteStorage>,std::__cxx11::string&,bool&>
 // address: 0x129080

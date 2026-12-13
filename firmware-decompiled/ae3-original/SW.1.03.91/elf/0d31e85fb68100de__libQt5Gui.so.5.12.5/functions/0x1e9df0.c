@@ -1,3 +1,4 @@
+// 功能：将调用转交给 samples。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::samples
 // address: 0x1e9df0

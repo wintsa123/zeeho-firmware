@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sentry::sentry、sentry::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: std::istream::operator>>
 // address: 0x217b4c

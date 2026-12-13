@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 TopInset。
 // rea decompile_all
 // name: QQuickControl::resetTopInset
 // address: 0x188fa0

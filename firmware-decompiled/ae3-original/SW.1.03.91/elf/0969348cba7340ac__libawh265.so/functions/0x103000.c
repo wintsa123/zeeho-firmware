@@ -1,3 +1,4 @@
+// 功能：调用 HevcAdapterPallocNormal 并返回其结果。
 // rea decompile_all
 // name: HevcAdapterPallocNormal
 // address: 0x103000

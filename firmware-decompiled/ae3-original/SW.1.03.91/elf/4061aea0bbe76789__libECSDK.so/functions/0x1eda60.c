@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_initialize_once，不传入参数。
 // rea decompile_all
 // name: std::locale::_S_initialize_once
 // address: 0x1eda60

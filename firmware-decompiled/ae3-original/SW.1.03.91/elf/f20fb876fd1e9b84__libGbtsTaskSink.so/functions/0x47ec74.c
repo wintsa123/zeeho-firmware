@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHfSetExtendedAgErrorResultCodeReq 消息。
 // rea decompile_all
 // name: CsrBtHfSetExtendedAgErrorResultCodeReqDes
 // address: 0x47ec74

@@ -1,3 +1,4 @@
+// 功能：调用 QTextDocument::modificationChanged 处理状态变化。
 // rea decompile_all
 // name: QTextDocumentPrivate::contentsChanged
 // address: 0x2aa9e8

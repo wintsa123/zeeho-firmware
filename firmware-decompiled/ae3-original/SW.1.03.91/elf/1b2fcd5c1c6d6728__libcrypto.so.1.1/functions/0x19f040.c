@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREAD_unlock。
 // rea decompile_all
 // name: BN_BLINDING_unlock
 // address: 0x19f040

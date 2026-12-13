@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：添加 Component。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::addComponent
 // address: 0x225900

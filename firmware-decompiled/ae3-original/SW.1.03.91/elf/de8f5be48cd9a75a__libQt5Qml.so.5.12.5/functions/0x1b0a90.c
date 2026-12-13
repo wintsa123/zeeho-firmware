@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemReused。
 // rea decompile_all
 // name: QQmlTableInstanceModel::itemReused
 // address: 0x1b0a90

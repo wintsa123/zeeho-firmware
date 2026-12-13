@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_OCSP_RESPONSE、OCSP_response_get1_basic 的调用。
 // rea decompile_all
 // name: SSL_get0_peer_scts
 // address: 0x134f74

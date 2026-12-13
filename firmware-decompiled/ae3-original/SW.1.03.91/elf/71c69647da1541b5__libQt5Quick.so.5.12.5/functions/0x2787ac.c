@@ -1,3 +1,4 @@
+// 功能：QSGContext：创建 GuiThreadShaderEffectManager。
 // rea decompile_all
 // name: QSGContext::createGuiThreadShaderEffectManager
 // address: 0x2787ac

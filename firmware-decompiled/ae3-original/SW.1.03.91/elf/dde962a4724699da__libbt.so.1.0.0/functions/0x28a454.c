@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>,false,false>::_M_construct<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&>
 // address: 0x28a454

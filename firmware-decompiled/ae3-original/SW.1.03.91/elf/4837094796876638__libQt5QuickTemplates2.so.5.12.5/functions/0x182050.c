@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEditPrivate::setImplicitResizeEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEditPrivate::setImplicitResizeEnabled
 // address: 0x182050

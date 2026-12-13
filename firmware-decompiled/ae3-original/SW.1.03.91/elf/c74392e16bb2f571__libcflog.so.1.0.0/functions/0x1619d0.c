@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_tail。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>::_M_tail
 // address: 0x1619d0

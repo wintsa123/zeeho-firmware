@@ -1,3 +1,4 @@
+// 功能：构造 QIconEngine 对象。
 // rea decompile_all
 // name: QIconEngine::QIconEngine
 // address: 0x260c40

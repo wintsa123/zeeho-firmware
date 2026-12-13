@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paused。
 // rea decompile_all
 // name: QFutureWatcherBase::paused
 // address: 0x18bdd0

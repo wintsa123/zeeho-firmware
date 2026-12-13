@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxMetaDestroy。
 // rea decompile_all
 // name: CdxMetaDestroy
 // address: 0x104b60

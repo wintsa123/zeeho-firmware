@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 spacingChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::spacingChanged
 // address: 0x370b84

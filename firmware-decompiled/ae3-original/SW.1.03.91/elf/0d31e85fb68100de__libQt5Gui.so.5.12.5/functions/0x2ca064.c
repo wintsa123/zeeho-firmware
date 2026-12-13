@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0xe0) >> 2 & 3 的值。
 // rea decompile_all
 // name: QStaticText::textFormat
 // address: 0x2ca064

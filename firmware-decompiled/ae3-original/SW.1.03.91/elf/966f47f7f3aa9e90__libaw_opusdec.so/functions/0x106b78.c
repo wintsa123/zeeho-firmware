@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_multistream_decode、opus_multistream_decode_float 的调用。
 // rea decompile_all
 // name: FUN_00106b78
 // address: 0x106b78

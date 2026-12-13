@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::tabFocusBehavior。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::tabFocusBehavior
 // address: 0x212cc0

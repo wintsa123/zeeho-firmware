@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_update_disconnectind_except，不传入参数。
 // rea decompile_all
 // name: spp_update_disconnectind_except
 // address: 0x23dc50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__cxx11::wstring::_M_construct。
 // rea decompile_all
 // name: FUN_00258b8c
 // address: 0x258b8c

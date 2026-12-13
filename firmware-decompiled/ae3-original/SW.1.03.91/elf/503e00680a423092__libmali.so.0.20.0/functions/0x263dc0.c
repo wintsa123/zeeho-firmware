@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xa5 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glDrawTexxvOES
 // address: 0x263dc0

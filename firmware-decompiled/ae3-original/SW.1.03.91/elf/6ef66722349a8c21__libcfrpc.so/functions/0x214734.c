@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>>::_M_allocate_and_copy<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>const*,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>>>>
 // address: 0x214734

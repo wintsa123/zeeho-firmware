@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_is_ready、__errno_location 的调用。
 // rea decompile_all
 // name: pcm_mmap_get_hw_ptr
 // address: 0x1568c0

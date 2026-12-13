@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_hmac_sha384_set_key。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_hmac_sha384_set_key
 // address: 0x12f800

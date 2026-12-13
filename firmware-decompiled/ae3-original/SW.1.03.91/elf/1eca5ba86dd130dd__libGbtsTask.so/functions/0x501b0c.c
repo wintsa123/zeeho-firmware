@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdcGetTextStringDirect，不传入参数。
 // rea decompile_all
 // name: CsrBtSdcGetServiceName
 // address: 0x501b0c

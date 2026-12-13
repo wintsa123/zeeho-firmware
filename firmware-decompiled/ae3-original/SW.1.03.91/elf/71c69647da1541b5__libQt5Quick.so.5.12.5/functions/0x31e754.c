@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::positionChanged
 // address: 0x31e754

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_signal_block、Engine_start 的调用。
 // rea decompile_all
 // name: FUN_0041b94c
 // address: 0x41b94c

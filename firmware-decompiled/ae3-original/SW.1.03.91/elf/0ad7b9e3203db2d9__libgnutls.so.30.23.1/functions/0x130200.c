@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_dsa_generate_params。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_dsa_generate_params
 // address: 0x130200

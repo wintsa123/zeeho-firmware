@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 param_2 偏移 8 处的字段。
 // rea decompile_all
 // name: libconfig_yyset_in
 // address: 0x10b9ac

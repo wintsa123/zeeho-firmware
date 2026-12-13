@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 put_one_word、put_one_byte 的调用。
 // rea decompile_all
 // name: put_last_chunk_plus_outstanding_final
 // address: 0x1367d8

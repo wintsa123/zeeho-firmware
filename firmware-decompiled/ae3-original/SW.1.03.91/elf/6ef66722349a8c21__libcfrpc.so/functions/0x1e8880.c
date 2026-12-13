@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_context_ 并返回其结果。
 // rea decompile_all
 // name: asio::detail::posix_tss_ptr::operator.cast.to.context*
 // address: 0x1e8880

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eback。
 // rea decompile_all
 // name: std::streambuf::eback
 // address: 0x199740

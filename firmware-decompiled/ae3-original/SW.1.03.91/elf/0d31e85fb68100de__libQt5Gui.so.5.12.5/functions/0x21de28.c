@@ -1,3 +1,4 @@
+// 功能：QInternalMimeData：检查是否具有 FormatHelper。
 // rea decompile_all
 // name: QInternalMimeData::hasFormatHelper
 // address: 0x21de28

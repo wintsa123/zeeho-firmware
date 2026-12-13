@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpCancelAll，不传入参数。
 // rea decompile_all
 // name: wtpCancelAll
 // address: 0x1146d0

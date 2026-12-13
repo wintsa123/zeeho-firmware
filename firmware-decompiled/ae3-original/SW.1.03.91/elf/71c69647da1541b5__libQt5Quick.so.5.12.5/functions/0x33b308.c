@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDropEvent::setDropAction 的调用。
 // rea decompile_all
 // name: FUN_0033b308
 // address: 0x33b308

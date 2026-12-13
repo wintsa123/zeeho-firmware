@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 baselineChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::baselineChanged
 // address: 0x2ab59c

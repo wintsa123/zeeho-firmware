@@ -1,3 +1,4 @@
+// 功能：CpManager：设置 PowerState。
 // rea decompile_all
 // name: mmi::cp::CpManager::setPowerState
 // address: 0x218b90

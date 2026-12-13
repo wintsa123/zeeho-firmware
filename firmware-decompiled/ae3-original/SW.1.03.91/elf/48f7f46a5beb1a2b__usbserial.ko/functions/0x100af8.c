@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、tty_port_hangup 的调用。
 // rea decompile_all
 // name: FUN_00100af8
 // address: 0x100af8

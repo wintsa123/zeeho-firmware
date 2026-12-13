@@ -1,3 +1,4 @@
+// 功能：QQmlApplicationEnginePrivate：启动 Load。
 // rea decompile_all
 // name: QQmlApplicationEnginePrivate::startLoad
 // address: 0x1b4810

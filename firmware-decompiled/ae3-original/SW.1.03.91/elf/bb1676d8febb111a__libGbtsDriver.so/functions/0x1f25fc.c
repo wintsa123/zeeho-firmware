@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fw_loader_nxp9098。
 // rea decompile_all
 // name: FUN_001f25fc
 // address: 0x1f25fc

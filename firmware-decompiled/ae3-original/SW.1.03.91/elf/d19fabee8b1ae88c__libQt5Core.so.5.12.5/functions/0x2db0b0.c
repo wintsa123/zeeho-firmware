@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 NotifySignal。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setNotifySignal
 // address: 0x2db0b0

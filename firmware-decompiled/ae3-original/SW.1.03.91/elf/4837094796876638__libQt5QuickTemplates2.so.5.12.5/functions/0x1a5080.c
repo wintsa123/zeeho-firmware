@@ -1,3 +1,4 @@
+// 功能：QQuickDialog：设置 Footer。
 // rea decompile_all
 // name: QQuickDialog::setFooter
 // address: 0x1a5080

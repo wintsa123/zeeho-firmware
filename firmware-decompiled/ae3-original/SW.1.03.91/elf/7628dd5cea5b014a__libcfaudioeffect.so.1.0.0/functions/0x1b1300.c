@@ -1,3 +1,4 @@
+// 功能：AudioEffectPool：查找 Cfg。
 // rea decompile_all
 // name: mmi::audio::AudioEffectPool::findCfg
 // address: 0x1b1300

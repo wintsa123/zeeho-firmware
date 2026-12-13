@@ -1,3 +1,4 @@
+// 功能：构造 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<unsigned_int>::CFSharedState
 // address: 0x195d20

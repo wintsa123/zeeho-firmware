@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_add_recipient_info 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add_recipient_info
 // address: 0x18f9d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgDialInd。
 // rea decompile_all
 // name: CsrBtHfgAtBldnExec
 // address: 0x3bebe0

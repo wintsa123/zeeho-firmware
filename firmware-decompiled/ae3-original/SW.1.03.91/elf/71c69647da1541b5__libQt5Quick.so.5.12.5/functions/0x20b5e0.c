@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTransparentForPositioner。
 // rea decompile_all
 // name: QQuickItemPrivate::isTransparentForPositioner
 // address: 0x20b5e0

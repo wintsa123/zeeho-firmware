@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScRemotePairingFailed，不传入参数。
 // rea decompile_all
 // name: CsrBtScRemotePairingFailed
 // address: 0x23d3a0

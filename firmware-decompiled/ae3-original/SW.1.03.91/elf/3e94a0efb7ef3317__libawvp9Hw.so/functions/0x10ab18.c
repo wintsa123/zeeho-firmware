@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SetDecRegister、CdcMemFlushCache 的调用。
 // rea decompile_all
 // name: Vp9AsicSetTileInfo
 // address: 0x10ab18

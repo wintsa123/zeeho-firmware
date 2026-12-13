@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_cxx::__ops::__val_comp_iter 的调用。
 // rea decompile_all
 // name: std::__unguarded_insertion_sort<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_less_iter>
 // address: 0x18009c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutEngine::insertOrRemoveRows。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutEngine::insertOrRemoveRows
 // address: 0x10bec0

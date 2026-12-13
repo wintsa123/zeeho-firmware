@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_MONT_CTX_free、BN_free 的调用。
 // rea decompile_all
 // name: ec_GFp_mont_group_set_curve
 // address: 0x2d74c8

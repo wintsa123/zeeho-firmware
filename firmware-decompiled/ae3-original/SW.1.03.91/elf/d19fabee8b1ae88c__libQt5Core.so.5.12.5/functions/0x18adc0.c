@@ -1,3 +1,4 @@
+// 功能：将调用转交给 section，不传入参数。
 // rea decompile_all
 // name: QString::section
 // address: 0x18adc0

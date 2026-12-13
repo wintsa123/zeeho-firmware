@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：处理 ItemChange。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::handleItemChange
 // address: 0x37f504

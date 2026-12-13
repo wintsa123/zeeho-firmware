@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x854 处的字段。
 // rea decompile_all
 // name: gnutls_session_get_verify_cert_status
 // address: 0x16e364

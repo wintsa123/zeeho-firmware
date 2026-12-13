@@ -1,3 +1,4 @@
+// 功能：AudioCapThread：停止 Capture。
 // rea decompile_all
 // name: AudioCapThread::stopCapture
 // address: 0x10a36c

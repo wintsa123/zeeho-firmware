@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSetEventFilterBdaddrReq 消息。
 // rea decompile_all
 // name: CsrBtCmSetEventFilterBdaddrReqSer
 // address: 0x43a398

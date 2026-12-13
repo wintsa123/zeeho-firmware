@@ -1,3 +1,4 @@
+// 功能：析构 QMutex 对象。
 // rea decompile_all
 // name: QMutex::~QMutex
 // address: 0x18b700

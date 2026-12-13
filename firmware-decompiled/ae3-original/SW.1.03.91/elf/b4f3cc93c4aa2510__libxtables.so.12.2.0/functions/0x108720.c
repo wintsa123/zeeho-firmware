@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、fgets 的调用。
 // rea decompile_all
 // name: xtables_lmap_init
 // address: 0x108720

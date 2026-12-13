@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::arg、QString::append 的调用。
 // rea decompile_all
 // name: QUrl::errorString
 // address: 0x26c644

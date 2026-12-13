@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_ex_data_X509_STORE_CTX_idx 并返回其结果。
 // rea decompile_all
 // name: SSL_get_ex_data_X509_STORE_CTX_idx
 // address: 0x196ea0

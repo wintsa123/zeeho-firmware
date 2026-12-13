@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_replace_aux。
 // rea decompile_all
 // name: std::string::_M_replace_aux
 // address: 0x195450

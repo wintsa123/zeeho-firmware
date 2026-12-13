@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ConvertDomainLabelToCString_withescape，不传入参数。
 // rea decompile_all
 // name: ConvertDomainLabelToCString_withescape
 // address: 0x1ea710

@@ -1,3 +1,4 @@
+// 功能：QDir：判断是否为 Readable。
 // rea decompile_all
 // name: QDir::isReadable
 // address: 0x250c08

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdp_free_upstream_primitive，不传入参数。
 // rea decompile_all
 // name: sdp_free_upstream_primitive
 // address: 0x236930

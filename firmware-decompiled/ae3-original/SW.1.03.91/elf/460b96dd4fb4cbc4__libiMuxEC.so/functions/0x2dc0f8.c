@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UTF8_getc
 // address: 0x2dc0f8

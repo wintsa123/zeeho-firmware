@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::config_from_concurrency_hint_service>>::deallocate
 // address: 0x1ea870

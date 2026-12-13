@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 TopInset。
 // rea decompile_all
 // name: QQuickLabel::setTopInset
 // address: 0x1ab054

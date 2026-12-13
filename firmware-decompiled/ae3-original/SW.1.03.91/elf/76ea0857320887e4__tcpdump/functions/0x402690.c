@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_open_offline_with_tstamp_precision。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_open_offline_with_tstamp_precision
 // address: 0x402690

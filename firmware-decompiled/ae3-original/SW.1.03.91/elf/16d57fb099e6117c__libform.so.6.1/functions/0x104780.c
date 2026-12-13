@@ -1,3 +1,4 @@
+// 功能：设置 field_pad。
 // rea decompile_all
 // name: set_field_pad
 // address: 0x104780

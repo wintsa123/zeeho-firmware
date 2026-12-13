@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 flickingChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::flickingChanged
 // address: 0x36a07c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_region32_not_empty，不传入参数。
 // rea decompile_all
 // name: pixman_region32_not_empty
 // address: 0x107e70

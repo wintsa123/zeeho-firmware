@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)param_1 的值。
 // rea decompile_all
 // name: (*&&std::forward<int(*)(_IO_FILE*)>(std::remove_reference<int(*)(_IO_FILE*)>::type&))
 // address: 0x1047e8

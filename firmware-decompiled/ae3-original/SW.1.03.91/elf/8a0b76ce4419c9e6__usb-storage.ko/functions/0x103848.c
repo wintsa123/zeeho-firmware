@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wait_for_completion_interruptible 的调用。
 // rea decompile_all
 // name: FUN_00103848
 // address: 0x103848

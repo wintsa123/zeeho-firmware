@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isModal。
 // rea decompile_all
 // name: QQuickPopup::isModal
 // address: 0x181ab0

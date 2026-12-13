@@ -1,3 +1,4 @@
+// 功能：启用 aoa_mode。
 // rea decompile_all
 // name: enable_aoa_mode
 // address: 0x2e2b30

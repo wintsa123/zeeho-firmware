@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callECSDKEvent。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::callECSDKEvent
 // address: 0x172368

@@ -1,3 +1,4 @@
+// 功能：读取 QAccessibleApplication 的文本。
 // rea decompile_all
 // name: QAccessibleApplication::text
 // address: 0x1f53c4

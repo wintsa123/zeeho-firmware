@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 - param_1 的值。
 // rea decompile_all
 // name: std::__distance<char*>
 // address: 0x41c68c

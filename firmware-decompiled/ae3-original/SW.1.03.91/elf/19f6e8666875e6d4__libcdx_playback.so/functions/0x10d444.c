@@ -1,3 +1,4 @@
+// 功能：处理 SetAudioSink。
 // rea decompile_all
 // name: handleSetAudioSink
 // address: 0x10d444

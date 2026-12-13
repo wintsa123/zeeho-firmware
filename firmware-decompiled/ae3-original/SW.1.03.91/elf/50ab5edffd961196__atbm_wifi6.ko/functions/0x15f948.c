@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_alloc_hw 的调用。
 // rea decompile_all
 // name: atbm_init_common
 // address: 0x15f948

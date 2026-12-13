@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264InitPoc。
 // rea decompile_all
 // name: H264InitPoc
 // address: 0x103fe0

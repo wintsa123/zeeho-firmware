@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_mutexattr_init。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_mutexattr_init
 // address: 0x209bf0

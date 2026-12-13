@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_connect。
 // rea decompile_all
 // name: nfnl_connect
 // address: 0x10c9fc

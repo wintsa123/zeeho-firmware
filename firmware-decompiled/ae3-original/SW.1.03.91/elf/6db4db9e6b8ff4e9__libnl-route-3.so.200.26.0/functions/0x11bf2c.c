@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_unregister 的调用。
 // rea decompile_all
 // name: _FINI_41
 // address: 0x11bf2c

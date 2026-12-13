@@ -1,3 +1,4 @@
+// 功能：vector：在末尾添加元素。
 // rea decompile_all
 // name: std::vector<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::push_back
 // address: 0x295604

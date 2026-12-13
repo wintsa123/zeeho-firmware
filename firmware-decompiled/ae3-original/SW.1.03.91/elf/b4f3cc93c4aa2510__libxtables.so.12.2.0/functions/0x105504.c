@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_register_target 的调用。
 // rea decompile_all
 // name: xtables_register_targets
 // address: 0x105504

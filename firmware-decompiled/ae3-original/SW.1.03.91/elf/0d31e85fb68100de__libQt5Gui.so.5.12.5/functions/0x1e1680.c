@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textLength。
 // rea decompile_all
 // name: QTextLine::textLength
 // address: 0x1e1680

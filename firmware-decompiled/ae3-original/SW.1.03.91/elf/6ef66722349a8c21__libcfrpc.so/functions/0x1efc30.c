@@ -1,3 +1,4 @@
+// 功能：service_registry：初始化 key_from_id。
 // rea decompile_all
 // name: asio::detail::service_registry::init_key_from_id<asio::detail::scheduler>
 // address: 0x1efc30

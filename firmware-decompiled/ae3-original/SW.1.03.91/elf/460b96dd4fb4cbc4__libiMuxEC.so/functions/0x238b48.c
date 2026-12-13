@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_clear_flags、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00238b48
 // address: 0x238b48

@@ -1,3 +1,4 @@
+// 功能：istringstream：交换对象内容。
 // rea decompile_all
 // name: std::__cxx11::istringstream::swap
 // address: 0x215b60

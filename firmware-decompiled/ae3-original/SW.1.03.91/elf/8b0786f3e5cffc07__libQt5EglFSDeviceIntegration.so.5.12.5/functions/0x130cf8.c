@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSCursor::setPos。
 // rea decompile_all
 // name: FUN_00130cf8
 // address: 0x130cf8

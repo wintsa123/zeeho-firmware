@@ -1,3 +1,4 @@
+// 功能：发出 QObject 的 objectNameChanged 信号。
 // rea decompile_all
 // name: QObject::objectNameChanged
 // address: 0x2e5368

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeFileMd5。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::computeFileMd5
 // address: 0x1e8610

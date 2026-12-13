@@ -1,3 +1,4 @@
+// 功能：QPicture：设置 数据。
 // rea decompile_all
 // name: QPicture::setData
 // address: 0x250228

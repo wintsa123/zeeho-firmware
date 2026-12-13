@@ -1,3 +1,4 @@
+// 功能：检查 dwp。
 // rea decompile_all
 // name: check_dwp
 // address: 0x43a18c

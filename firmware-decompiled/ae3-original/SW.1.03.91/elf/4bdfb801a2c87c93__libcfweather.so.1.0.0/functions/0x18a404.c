@@ -1,3 +1,4 @@
+// 功能：string：清除内容。
 // rea decompile_all
 // name: std::__cxx11::string::clear
 // address: 0x18a404

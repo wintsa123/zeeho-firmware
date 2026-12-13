@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioAMRSpeech_Decode_Frame。
 // rea decompile_all
 // name: FUN_001050c0
 // address: 0x1050c0

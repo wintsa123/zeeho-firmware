@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_get_server_cert_serverinfo，不传入参数。
 // rea decompile_all
 // name: ssl_get_server_cert_serverinfo
 // address: 0x197110

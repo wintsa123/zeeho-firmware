@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00444d84
 // address: 0x444d84

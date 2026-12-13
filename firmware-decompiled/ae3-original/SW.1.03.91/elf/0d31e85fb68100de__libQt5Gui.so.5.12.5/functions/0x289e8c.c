@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::itemize。
 // rea decompile_all
 // name: FUN_00289e8c
 // address: 0x289e8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toULongLong。
 // rea decompile_all
 // name: QByteArray::toULongLong
 // address: 0x18db10

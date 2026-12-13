@@ -1,3 +1,4 @@
+// 功能：调用 __lxstat64 并返回其结果。
 // rea decompile_all
 // name: FUN_004077d0
 // address: 0x4077d0

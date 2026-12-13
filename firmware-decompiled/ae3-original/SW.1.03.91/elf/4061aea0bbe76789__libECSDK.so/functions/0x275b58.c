@@ -1,3 +1,4 @@
+// 功能：UsbTransport：写入 Device。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::writeDevice
 // address: 0x275b58

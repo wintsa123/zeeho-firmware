@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_pending
 // address: 0x1f48d0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 * 3.1415927) / 180.0 的值。
 // rea decompile_all
 // name: FUN_001a2b50
 // address: 0x1a2b50

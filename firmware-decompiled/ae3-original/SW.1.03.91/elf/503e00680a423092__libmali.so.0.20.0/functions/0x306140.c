@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(param_1 + (long)param_2 * 0x18 + 0x88) 的值。
 // rea decompile_all
 // name: egl_color_buffer_get_line_stride
 // address: 0x306140

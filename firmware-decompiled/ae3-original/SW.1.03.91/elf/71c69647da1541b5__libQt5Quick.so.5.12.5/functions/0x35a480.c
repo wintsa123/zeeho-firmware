@@ -1,3 +1,4 @@
+// 功能：QQuickViewSection：设置 Criteria。
 // rea decompile_all
 // name: QQuickViewSection::setCriteria
 // address: 0x35a480

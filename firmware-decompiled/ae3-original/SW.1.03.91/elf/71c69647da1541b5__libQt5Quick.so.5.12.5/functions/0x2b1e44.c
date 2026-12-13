@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0xa0) >> 5 & 1 的值。
 // rea decompile_all
 // name: QQuickItem::widthValid
 // address: 0x2b1e44

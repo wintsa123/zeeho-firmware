@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAccessibleActionInterface::pressAction、QAccessibleActionInterface::toggleAction 的调用。
 // rea decompile_all
 // name: QQuickAccessibleAttached::doAction
 // address: 0x3378f8

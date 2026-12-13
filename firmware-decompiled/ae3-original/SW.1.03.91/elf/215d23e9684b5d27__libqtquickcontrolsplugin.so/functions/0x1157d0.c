@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDoubleValidator::setDecimals。
 // rea decompile_all
 // name: <EXTERNAL>::QDoubleValidator::setDecimals
 // address: 0x1157d0

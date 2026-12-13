@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count_bit_ESC，不传入参数。
 // rea decompile_all
 // name: count_bit_ESC
 // address: 0x104af0

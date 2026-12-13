@@ -1,3 +1,4 @@
+// 功能：QTextEngine：添加 Overline。
 // rea decompile_all
 // name: QTextEngine::addOverline
 // address: 0x28b3c8

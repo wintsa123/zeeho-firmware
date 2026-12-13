@@ -1,3 +1,4 @@
+// 功能：直接返回常量 7。
 // rea decompile_all
 // name: FT_Library_SetLcdFilter
 // address: 0x122b3c

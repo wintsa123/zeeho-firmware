@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::bottomPadding
 // address: 0x118a30

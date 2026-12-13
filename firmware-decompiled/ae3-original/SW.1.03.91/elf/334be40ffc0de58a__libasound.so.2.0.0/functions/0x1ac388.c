@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_copy_data 的调用。
 // rea decompile_all
 // name: tplg_build_dais
 // address: 0x1ac388

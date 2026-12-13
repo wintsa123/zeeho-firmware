@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callOverloadedConstructor。
 // rea decompile_all
 // name: QV4::QMetaObjectWrapper::callOverloadedConstructor
 // address: 0x1b5910

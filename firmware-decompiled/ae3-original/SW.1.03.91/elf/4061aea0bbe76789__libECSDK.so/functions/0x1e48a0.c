@@ -1,3 +1,4 @@
+// 功能：wstring：在末尾追加内容。
 // rea decompile_all
 // name: std::wstring::append
 // address: 0x1e48a0

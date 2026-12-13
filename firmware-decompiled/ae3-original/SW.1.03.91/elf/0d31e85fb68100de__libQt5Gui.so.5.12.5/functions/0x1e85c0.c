@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glRenderbufferStorageMultisample。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glRenderbufferStorageMultisample
 // address: 0x1e85c0

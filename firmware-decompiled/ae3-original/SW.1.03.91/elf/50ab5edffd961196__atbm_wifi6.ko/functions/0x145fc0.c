@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ieee80211_rate_control_unregister 的调用。
 // rea decompile_all
 // name: atbm_rc80211_hmac_exit
 // address: 0x145fc0

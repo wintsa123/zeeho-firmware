@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)(*(char *)(*(long *)*param_1 + 8) - 1U) < 6 的值。
 // rea decompile_all
 // name: FUN_00d1e270
 // address: 0xd1e270

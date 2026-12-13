@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbmuxd_read_buid、debug_info_real 的调用。
 // rea decompile_all
 // name: userpref_read_system_buid
 // address: 0x1d10c0

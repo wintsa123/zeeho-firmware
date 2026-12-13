@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toUShort。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toUShort
 // address: 0x1e5ff0

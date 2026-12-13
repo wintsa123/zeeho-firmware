@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reset_mail_timer、free_mail_files 的调用。
 // rea decompile_all
 // name: sv_mail
 // address: 0x430638

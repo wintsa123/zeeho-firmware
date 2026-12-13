@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bits、blocking_t 的调用。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,4ul>::query
 // address: 0x226a38

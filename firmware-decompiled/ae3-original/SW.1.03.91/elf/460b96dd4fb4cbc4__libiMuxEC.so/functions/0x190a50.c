@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_detach，不传入参数。
 // rea decompile_all
 // name: node_detach
 // address: 0x190a50

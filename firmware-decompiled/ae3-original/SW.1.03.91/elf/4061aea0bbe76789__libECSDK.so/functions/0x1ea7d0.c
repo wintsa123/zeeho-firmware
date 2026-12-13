@@ -1,3 +1,4 @@
+// 功能：CZString：比较两个值的先后次序。
 // rea decompile_all
 // name: Json::Value::CZString::operator<
 // address: 0x1ea7d0

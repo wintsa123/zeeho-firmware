@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::bt::IBtStatetObserver>,std::allocator<std::weak_ptr<mmi::bt::IBtStatetObserver>>>::max_size
 // address: 0x28d53c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vasprintf、nl_langinfo 的调用。
 // rea decompile_all
 // name: FUN_00107914
 // address: 0x107914

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_equal。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_equal
 // address: 0x1769b0

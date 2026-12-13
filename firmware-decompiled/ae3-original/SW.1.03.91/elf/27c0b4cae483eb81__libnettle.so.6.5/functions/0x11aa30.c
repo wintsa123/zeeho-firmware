@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_sha256_compress、_nettle_write_be32 的调用。
 // rea decompile_all
 // name: FUN_0011aa30
 // address: 0x11aa30

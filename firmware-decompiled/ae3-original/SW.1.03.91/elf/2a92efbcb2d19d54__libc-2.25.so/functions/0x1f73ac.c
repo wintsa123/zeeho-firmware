@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_u_int 的调用。
 // rea decompile_all
 // name: FUN_001f73ac
 // address: 0x1f73ac

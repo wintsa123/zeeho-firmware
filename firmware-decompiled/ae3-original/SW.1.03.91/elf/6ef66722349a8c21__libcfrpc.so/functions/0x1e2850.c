@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_empty。
 // rea decompile_all
 // name: std::_Function_base::_M_empty
 // address: 0x1e2850

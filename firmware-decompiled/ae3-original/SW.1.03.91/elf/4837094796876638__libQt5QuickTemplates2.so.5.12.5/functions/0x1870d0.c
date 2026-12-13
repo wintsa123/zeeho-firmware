@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMouseEvent::source。
 // rea decompile_all
 // name: <EXTERNAL>::QMouseEvent::source
 // address: 0x1870d0

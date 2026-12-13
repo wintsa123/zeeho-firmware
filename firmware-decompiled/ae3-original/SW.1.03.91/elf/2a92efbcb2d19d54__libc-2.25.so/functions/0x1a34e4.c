@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、__libc_alloca_cutoff 的调用。
 // rea decompile_all
 // name: FUN_001a34e4
 // address: 0x1a34e4

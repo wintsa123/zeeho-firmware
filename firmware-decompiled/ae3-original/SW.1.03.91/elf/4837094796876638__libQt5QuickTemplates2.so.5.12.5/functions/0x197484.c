@@ -1,3 +1,4 @@
+// 功能：调用 QQuickComboBox::highlightedIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00197484
 // address: 0x197484

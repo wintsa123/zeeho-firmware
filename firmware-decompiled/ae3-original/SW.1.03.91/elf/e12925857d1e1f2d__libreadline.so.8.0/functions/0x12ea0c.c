@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_00152e50 的操作。
 // rea decompile_all
 // name: rl_set_keyboard_input_timeout
 // address: 0x12ea0c

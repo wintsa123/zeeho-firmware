@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgLibGfiFolderAdd，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibGfiFolderAdd
 // address: 0x237060

@@ -1,3 +1,4 @@
+// 功能：析构 unordered_set 对象。
 // rea decompile_all
 // name: std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::~unordered_set
 // address: 0x1f98dc

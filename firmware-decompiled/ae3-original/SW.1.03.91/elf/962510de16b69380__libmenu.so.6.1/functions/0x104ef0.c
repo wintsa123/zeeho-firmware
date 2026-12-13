@@ -1,3 +1,4 @@
+// 功能：设置 menu_userptr。
 // rea decompile_all
 // name: set_menu_userptr
 // address: 0x104ef0

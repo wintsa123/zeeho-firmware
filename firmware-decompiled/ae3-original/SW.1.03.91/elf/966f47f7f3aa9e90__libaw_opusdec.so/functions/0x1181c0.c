@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_repacketizer_init、opus_packet_parse_impl 的调用。
 // rea decompile_all
 // name: opus_multistream_packet_unpad
 // address: 0x1181c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::QLocale、QLocale 的调用。
 // rea decompile_all
 // name: QQmlLocale::locale
 // address: 0x324e44

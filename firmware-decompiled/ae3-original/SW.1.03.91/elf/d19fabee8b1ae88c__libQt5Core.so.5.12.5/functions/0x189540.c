@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asin。
 // rea decompile_all
 // name: <EXTERNAL>::asin
 // address: 0x189540

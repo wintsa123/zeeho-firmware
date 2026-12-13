@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator 的调用。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<char>>::select_on_container_copy_construction
 // address: 0x1ba4f8

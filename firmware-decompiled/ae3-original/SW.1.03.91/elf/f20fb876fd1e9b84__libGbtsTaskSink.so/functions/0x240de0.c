@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_timer_start，不传入参数。
 // rea decompile_all
 // name: att_timer_start
 // address: 0x240de0

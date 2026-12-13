@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRoleSwitchAllowedByUpperLayer，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRoleSwitchAllowedByUpperLayer
 // address: 0x23a790

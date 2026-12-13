@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 seatSensorSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::seatSensorSettingChanged
 // address: 0x6c9eb8

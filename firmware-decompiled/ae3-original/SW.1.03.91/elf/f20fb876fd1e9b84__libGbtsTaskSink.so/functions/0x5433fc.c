@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00542938。
 // rea decompile_all
 // name: cJSON_Print
 // address: 0x5433fc

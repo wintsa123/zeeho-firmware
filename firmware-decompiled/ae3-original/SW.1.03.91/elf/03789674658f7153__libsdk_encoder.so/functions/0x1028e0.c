@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：写入 OutputBuf。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::writeOutputBuf
 // address: 0x1028e0

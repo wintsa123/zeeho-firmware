@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformClipboard 对象。
 // rea decompile_all
 // name: QPlatformClipboard::~QPlatformClipboard
 // address: 0x1e5c50

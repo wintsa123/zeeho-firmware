@@ -1,3 +1,4 @@
+// 功能：处理 packet。
 // rea decompile_all
 // name: handle_packet
 // address: 0x2c1140

@@ -1,3 +1,4 @@
+// 功能：构造 QSGAreaAllocator 对象。
 // rea decompile_all
 // name: QSGAreaAllocator::QSGAreaAllocator
 // address: 0x207ab0

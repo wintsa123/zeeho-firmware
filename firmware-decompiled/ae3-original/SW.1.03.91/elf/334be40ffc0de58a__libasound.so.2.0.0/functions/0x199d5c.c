@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x38。
 // rea decompile_all
 // name: snd_rawmidi_status_sizeof
 // address: 0x199d5c

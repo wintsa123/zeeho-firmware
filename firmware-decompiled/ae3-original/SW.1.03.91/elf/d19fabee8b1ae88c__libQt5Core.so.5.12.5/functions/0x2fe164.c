@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 updateCurrentTime、repairTimersIfNeeded 的调用。
 // rea decompile_all
 // name: QTimerInfoList::timerRemainingTime
 // address: 0x2fe164

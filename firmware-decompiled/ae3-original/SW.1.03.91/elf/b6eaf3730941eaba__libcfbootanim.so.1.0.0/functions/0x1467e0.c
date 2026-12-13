@@ -1,3 +1,4 @@
+// 功能：BootAnimationClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationClient::onRpcNotify
 // address: 0x1467e0

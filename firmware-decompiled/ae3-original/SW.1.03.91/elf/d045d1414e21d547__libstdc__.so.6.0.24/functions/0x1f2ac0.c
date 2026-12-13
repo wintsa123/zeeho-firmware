@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、_S_empty_rep 的调用。
 // rea decompile_all
 // name: std::string::_S_construct<char_const*>
 // address: 0x1f2ac0

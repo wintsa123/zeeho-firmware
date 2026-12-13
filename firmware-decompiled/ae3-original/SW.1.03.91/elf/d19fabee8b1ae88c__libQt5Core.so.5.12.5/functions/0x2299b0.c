@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_002299b0
 // address: 0x2299b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 atomic_flag_test_and_set_explicit 的调用。
 // rea decompile_all
 // name: __atomic_flag_wait_explicit
 // address: 0x19e618

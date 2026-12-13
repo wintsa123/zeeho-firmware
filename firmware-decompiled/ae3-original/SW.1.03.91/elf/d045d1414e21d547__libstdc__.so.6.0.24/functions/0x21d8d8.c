@@ -1,3 +1,4 @@
+// 功能：wistream：交换对象内容。
 // rea decompile_all
 // name: std::wistream::swap
 // address: 0x21d8d8

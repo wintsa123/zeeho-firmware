@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlEngine::pluginPathList。
 // rea decompile_all
 // name: FUN_00301ad0
 // address: 0x301ad0

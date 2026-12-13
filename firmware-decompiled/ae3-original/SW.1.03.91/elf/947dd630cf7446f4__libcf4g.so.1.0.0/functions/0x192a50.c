@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::MaintainInfo>>::construct<mmi::four_g::MaintainInfo,mmi::four_g::MaintainInfo_const&>
 // address: 0x192a50

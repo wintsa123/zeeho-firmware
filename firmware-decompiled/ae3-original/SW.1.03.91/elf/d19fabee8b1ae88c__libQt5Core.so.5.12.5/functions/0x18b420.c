@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dayOfWeek。
 // rea decompile_all
 // name: QDate::dayOfWeek
 // address: 0x18b420

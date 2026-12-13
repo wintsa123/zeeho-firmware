@@ -1,3 +1,4 @@
+// 功能：检查 bash_input。
 // rea decompile_all
 // name: check_bash_input
 // address: 0x44d7ec

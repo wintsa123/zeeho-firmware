@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::isPlayingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00610050
 // address: 0x610050

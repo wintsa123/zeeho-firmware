@@ -1,3 +1,4 @@
+// 功能：构造 map 对象。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,mmi::input::KeyState,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::map
 // address: 0x16b260

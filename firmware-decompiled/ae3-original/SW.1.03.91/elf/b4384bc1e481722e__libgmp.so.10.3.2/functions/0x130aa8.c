@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sub_n、__gmpn_mul_basecase 的调用。
 // rea decompile_all
 // name: __gmpn_toom22_mul
 // address: 0x130aa8

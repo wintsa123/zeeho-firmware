@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalOvershoot。
 // rea decompile_all
 // name: QQuickFlickable::horizontalOvershoot
 // address: 0x2103f0

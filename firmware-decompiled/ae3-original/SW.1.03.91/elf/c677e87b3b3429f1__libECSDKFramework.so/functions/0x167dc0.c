@@ -1,3 +1,4 @@
+// 功能：ECSDKConfig：设置 LinkPhoneApp。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::setLinkPhoneApp
 // address: 0x167dc0

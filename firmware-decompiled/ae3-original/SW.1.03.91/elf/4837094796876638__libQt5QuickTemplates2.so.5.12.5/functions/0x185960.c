@@ -1,3 +1,4 @@
+// 功能：将调用转交给 menuBar。
 // rea decompile_all
 // name: QQuickApplicationWindow::menuBar
 // address: 0x185960

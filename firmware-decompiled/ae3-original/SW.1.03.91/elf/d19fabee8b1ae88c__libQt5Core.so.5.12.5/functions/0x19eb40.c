@@ -1,3 +1,4 @@
+// 功能：返回表达式 NAN(param_1) 的值。
 // rea decompile_all
 // name: qIsNaN
 // address: 0x19eb40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_disable_interrupts 的调用。
 // rea decompile_all
 // name: FUN_001388c4
 // address: 0x1388c4

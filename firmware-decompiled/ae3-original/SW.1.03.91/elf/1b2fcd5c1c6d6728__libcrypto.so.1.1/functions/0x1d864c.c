@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d 并返回其结果。
 // rea decompile_all
 // name: FUN_001d864c
 // address: 0x1d864c

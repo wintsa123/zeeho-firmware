@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newEvalErrorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newEvalErrorObject
 // address: 0x1b4120

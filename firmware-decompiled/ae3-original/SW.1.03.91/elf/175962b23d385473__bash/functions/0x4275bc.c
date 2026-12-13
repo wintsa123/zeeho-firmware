@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、get_string_value 的调用。
 // rea decompile_all
 // name: trim_pathname
 // address: 0x4275bc

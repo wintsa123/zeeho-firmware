@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：判断是否为 Created。
 // rea decompile_all
 // name: QOpenGLTexture::isCreated
 // address: 0x3b80e0

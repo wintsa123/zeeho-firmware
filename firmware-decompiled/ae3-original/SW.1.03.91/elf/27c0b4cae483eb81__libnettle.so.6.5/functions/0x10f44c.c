@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_aes128_set_encrypt_key。
 // rea decompile_all
 // name: nettle_ccm_aes128_set_key
 // address: 0x10f44c

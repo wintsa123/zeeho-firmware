@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9HwResetDecodeParams。
 // rea decompile_all
 // name: Vp9HwResetDecodeParams
 // address: 0x104c20

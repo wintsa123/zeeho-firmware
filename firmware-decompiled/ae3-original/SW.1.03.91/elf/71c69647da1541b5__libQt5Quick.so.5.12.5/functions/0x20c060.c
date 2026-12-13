@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 PressDelay。
 // rea decompile_all
 // name: QQuickFlickable::setPressDelay
 // address: 0x20c060

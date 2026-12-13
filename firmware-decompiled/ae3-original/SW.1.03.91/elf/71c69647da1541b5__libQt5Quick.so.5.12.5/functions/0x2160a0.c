@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitions。
 // rea decompile_all
 // name: QQuickItemPrivate::transitions
 // address: 0x2160a0

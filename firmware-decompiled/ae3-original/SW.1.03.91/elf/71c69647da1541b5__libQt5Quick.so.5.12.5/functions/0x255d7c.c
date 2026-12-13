@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDoubleValidator 的调用。
 // rea decompile_all
 // name: FUN_00255d7c
 // address: 0x255d7c

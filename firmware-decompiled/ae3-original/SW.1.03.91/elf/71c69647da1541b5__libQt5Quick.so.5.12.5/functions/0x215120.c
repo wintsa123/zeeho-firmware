@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hovered。
 // rea decompile_all
 // name: QQuickMouseArea::hovered
 // address: 0x215120

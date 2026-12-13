@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2ReconstructCoefficients。
 // rea decompile_all
 // name: Avs2ReconstructCoefficients
 // address: 0x101ed0

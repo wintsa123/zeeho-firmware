@@ -1,3 +1,4 @@
+// 功能：读取 OtherIdConnectionByScoHandle。
 // rea decompile_all
 // name: getOtherIdConnectionByScoHandle
 // address: 0x324274

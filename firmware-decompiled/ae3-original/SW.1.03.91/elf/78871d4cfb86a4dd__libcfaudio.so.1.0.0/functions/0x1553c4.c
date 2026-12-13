@@ -1,3 +1,4 @@
+// 功能：构造 shared_mutex 对象。
 // rea decompile_all
 // name: std::shared_mutex::shared_mutex
 // address: 0x1553c4

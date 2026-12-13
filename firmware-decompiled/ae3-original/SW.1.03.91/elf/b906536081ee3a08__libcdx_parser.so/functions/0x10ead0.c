@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_rwlock_destroy。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_rwlock_destroy
 // address: 0x10ead0

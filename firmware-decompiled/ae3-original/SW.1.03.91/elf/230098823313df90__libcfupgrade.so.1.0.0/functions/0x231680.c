@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>::max_size
 // address: 0x231680

@@ -1,3 +1,4 @@
+// 功能：android：读取 LogLines。
 // rea decompile_all
 // name: android::readLogLines
 // address: 0x402460

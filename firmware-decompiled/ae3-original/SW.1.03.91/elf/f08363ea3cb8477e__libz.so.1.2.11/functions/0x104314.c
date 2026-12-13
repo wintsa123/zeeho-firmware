@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00103ebc。
 // rea decompile_all
 // name: deflatePending
 // address: 0x104314

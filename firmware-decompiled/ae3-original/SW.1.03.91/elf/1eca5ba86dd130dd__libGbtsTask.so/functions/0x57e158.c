@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattStdBtConnIdCfmSend、CsrBtCml2caConnectAcceptReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmBredrAcceptReq
 // address: 0x57e158

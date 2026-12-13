@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_hash 并返回其结果。
 // rea decompile_all
 // name: X509_subject_name_hash
 // address: 0x25cc38

@@ -1,3 +1,4 @@
+// 功能：wstring：查找 first_of。
 // rea decompile_all
 // name: std::__cxx11::wstring::find_first_of
 // address: 0x1ea690

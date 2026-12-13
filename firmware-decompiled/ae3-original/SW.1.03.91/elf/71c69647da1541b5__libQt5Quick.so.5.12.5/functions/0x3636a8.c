@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x580) 的值。
 // rea decompile_all
 // name: QQuickTableView::delegate
 // address: 0x3636a8

@@ -1,3 +1,4 @@
+// 功能：构造 OTAManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::OTAManager
 // address: 0x263c30

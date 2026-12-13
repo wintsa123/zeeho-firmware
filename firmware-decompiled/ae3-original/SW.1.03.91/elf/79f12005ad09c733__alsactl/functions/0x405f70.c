@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_tlv_convert_to_dB。
 // rea decompile_all
 // name: <EXTERNAL>::snd_tlv_convert_to_dB
 // address: 0x405f70

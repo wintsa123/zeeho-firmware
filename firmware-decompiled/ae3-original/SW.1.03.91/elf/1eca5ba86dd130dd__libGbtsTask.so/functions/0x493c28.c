@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSelectMasInstanceRes 消息。
 // rea decompile_all
 // name: CsrBtMapcSelectMasInstanceResSer
 // address: 0x493c28

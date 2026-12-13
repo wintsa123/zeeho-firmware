@@ -1,3 +1,4 @@
+// 功能：调用 UI_OpenSSL 并返回其结果。
 // rea decompile_all
 // name: UI_OpenSSL
 // address: 0x190220

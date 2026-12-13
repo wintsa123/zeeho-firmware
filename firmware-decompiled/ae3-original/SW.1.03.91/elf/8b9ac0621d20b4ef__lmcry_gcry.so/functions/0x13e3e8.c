@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llDestroy。
 // rea decompile_all
 // name: unregCfSysLineHdlrs
 // address: 0x13e3e8

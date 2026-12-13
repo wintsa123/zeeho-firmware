@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchEvent。
 // rea decompile_all
 // name: QQuickItem::touchEvent
 // address: 0x202d90

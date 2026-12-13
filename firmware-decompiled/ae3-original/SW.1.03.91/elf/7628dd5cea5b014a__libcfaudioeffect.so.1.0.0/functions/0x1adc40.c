@@ -1,3 +1,4 @@
+// 功能：构造 ImaAdpcmEncoder 对象。
 // rea decompile_all
 // name: ImaAdpcmEncoder::ImaAdpcmEncoder
 // address: 0x1adc40

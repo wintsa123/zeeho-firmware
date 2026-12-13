@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 Writable。
 // rea decompile_all
 // name: QFileInfo::isWritable
 // address: 0x25b90c

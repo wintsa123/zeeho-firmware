@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 Codec。
 // rea decompile_all
 // name: QTextStream::setCodec
 // address: 0x31cdb8

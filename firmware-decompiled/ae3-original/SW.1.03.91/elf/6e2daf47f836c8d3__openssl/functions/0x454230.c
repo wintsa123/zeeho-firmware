@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、ERR_print_errors 的调用。
 // rea decompile_all
 // name: FUN_00454230
 // address: 0x454230

@@ -1,3 +1,4 @@
+// 功能：构造 OtaObserver 对象。
 // rea decompile_all
 // name: mmi::theme::OtaObserver::OtaObserver
 // address: 0x16022c

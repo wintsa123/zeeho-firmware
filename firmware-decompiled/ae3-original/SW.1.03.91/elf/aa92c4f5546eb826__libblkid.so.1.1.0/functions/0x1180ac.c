@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: blkid_partition_get_uuid
 // address: 0x1180ac

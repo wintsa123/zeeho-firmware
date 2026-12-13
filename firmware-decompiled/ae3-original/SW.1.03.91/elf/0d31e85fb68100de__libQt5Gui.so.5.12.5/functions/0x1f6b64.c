@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：设置 SynchronousWindowSystemEvents。
 // rea decompile_all
 // name: QWindowSystemInterface::setSynchronousWindowSystemEvents
 // address: 0x1f6b64

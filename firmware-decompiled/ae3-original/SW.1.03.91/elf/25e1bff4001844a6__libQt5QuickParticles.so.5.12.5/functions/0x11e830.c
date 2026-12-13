@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shouldAffect。
 // rea decompile_all
 // name: QQuickParticleAffector::shouldAffect
 // address: 0x11e830

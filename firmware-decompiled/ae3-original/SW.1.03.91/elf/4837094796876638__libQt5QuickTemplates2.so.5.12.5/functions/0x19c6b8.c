@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemParentChanged。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemParentChanged
 // address: 0x19c6b8

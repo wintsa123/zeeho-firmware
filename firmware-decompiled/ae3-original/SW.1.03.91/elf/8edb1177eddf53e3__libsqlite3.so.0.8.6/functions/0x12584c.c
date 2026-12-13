@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_set_auxdata。
 // rea decompile_all
 // name: FUN_0012584c
 // address: 0x12584c

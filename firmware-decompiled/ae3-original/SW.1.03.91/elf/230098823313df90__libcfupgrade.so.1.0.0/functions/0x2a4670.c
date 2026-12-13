@@ -1,3 +1,4 @@
+// 功能：S19Format：读取 S3Data。
 // rea decompile_all
 // name: S19Format::getS3Data
 // address: 0x2a4670

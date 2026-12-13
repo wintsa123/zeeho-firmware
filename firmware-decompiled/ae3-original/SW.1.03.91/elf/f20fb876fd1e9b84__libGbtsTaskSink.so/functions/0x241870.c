@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfGetNumberOfRecordsInUse，不传入参数。
 // rea decompile_all
 // name: CsrBtHfGetNumberOfRecordsInUse
 // address: 0x241870

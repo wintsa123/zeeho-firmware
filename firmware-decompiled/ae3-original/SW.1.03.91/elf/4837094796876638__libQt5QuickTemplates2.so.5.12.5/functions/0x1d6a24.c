@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1d8) 的值。
 // rea decompile_all
 // name: QQuickToolSeparator::orientation
 // address: 0x1d6a24

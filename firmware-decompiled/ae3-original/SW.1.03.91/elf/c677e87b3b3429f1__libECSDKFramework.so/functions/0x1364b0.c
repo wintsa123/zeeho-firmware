@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 StartMUService。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleStartMUService
 // address: 0x1364b0

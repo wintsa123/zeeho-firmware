@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_value_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<mmi::notification::NotificationID2>::_Hash_node_value_base
 // address: 0x180680

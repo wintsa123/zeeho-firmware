@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c29e4。
 // rea decompile_all
 // name: dm_sm_unregister_device_record
 // address: 0x4c36f8

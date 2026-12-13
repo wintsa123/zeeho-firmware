@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Json::ValueIteratorBase::deref，不传入参数。
 // rea decompile_all
 // name: Json::ValueConstIterator::operator*
 // address: 0x15fae8

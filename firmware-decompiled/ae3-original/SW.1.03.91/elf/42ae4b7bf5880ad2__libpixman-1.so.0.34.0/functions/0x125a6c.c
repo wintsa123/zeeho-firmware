@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_filter_create_separable_convolution。
 // rea decompile_all
 // name: FUN_00125a6c
 // address: 0x125a6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmGetAclRoleVars，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmGetAclRoleVars
 // address: 0x244b40

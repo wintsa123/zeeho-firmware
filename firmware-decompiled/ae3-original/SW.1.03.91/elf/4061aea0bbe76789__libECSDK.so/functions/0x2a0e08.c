@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_Deregister、debugf_ 的调用。
 // rea decompile_all
 // name: mDNS_DeregisterService_drt
 // address: 0x2a0e08

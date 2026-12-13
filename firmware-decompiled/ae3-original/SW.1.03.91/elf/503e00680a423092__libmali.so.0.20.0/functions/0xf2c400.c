@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_00f2c400
 // address: 0xf2c400

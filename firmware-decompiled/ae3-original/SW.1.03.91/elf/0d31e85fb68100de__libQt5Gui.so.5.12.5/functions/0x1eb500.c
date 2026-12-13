@@ -1,3 +1,4 @@
+// 功能：析构 QGenericPlugin 对象。
 // rea decompile_all
 // name: QGenericPlugin::~QGenericPlugin
 // address: 0x1eb500

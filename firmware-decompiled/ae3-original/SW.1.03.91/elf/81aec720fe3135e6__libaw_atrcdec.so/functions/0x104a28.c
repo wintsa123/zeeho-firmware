@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_mallocz、AudioATRCav_free 的调用。
 // rea decompile_all
 // name: AudioATRCAVCodecContextInit
 // address: 0x104a28

@@ -1,3 +1,4 @@
+// 功能：QWindow：显示 Event。
 // rea decompile_all
 // name: QWindow::showEvent
 // address: 0x20f77c

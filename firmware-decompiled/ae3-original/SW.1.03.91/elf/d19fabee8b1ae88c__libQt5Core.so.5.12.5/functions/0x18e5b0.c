@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exists。
 // rea decompile_all
 // name: QDir::exists
 // address: 0x18e5b0

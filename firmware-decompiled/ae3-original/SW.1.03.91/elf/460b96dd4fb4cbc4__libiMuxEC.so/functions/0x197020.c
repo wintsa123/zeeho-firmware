@@ -1,3 +1,4 @@
+// 功能：调用 lh_insert 并返回其结果。
 // rea decompile_all
 // name: lh_insert
 // address: 0x197020

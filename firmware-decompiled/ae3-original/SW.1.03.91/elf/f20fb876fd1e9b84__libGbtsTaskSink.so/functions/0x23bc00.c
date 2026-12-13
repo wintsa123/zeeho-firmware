@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpADIFHeader，不传入参数。
 // rea decompile_all
 // name: dumpADIFHeader
 // address: 0x23bc00

@@ -1,3 +1,4 @@
+// 功能：构造 QImageIOHandler 对象。
 // rea decompile_all
 // name: QImageIOHandler::QImageIOHandler
 // address: 0x244f94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、open 的调用。
 // rea decompile_all
 // name: pcm_params_get
 // address: 0x106f54

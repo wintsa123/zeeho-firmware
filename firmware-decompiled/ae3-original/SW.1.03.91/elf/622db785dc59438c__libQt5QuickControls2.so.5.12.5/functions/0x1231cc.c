@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickClippedText::qt_metacall
 // address: 0x1231cc

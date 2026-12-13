@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_002a1958
 // address: 0x2a1958

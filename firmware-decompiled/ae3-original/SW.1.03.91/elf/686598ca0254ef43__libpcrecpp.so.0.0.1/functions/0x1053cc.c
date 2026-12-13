@@ -1,3 +1,4 @@
+// 功能：Arg：解析 short_hex。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_short_hex
 // address: 0x1053cc

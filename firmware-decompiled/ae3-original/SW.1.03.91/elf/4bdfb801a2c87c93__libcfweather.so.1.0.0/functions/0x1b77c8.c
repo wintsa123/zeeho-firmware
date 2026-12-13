@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(mmi::weather::LocationInfo_const&)>*,std::function<void(mmi::weather::LocationInfo_const&)>>
 // address: 0x1b77c8

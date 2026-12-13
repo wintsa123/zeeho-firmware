@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OGGframeDec2、AudioOGGov_open 的调用。
 // rea decompile_all
 // name: OGGframeDec
 // address: 0x104308

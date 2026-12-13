@@ -1,3 +1,4 @@
+// 功能：_Base_manager：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}>::_M_destroy
 // address: 0x17185c

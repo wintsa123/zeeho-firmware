@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 alertDacColorChanged 信号。
 // rea decompile_all
 // name: NotifyData::alertDacColorChanged
 // address: 0x6c3618

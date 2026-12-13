@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 lVar3 偏移 0x48 处的操作。
 // rea decompile_all
 // name: QCborStreamReader::_currentStringChunkSize
 // address: 0x3057ac

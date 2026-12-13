@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::function<void(mmi::wifi::P2pGoProfile_const&)>*,std::function<void(mmi::wifi::P2pGoProfile_const&)>*,std::allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>>
 // address: 0x15f0c0

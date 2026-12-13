@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 Background。
 // rea decompile_all
 // name: QQuickApplicationWindow::setBackground
 // address: 0x191abc

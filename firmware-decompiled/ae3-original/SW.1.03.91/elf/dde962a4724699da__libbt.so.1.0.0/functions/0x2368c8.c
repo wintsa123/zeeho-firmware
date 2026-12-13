@@ -1,3 +1,4 @@
+// 功能：ClassicBtMusicRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicRpcClientListener::onNotify
 // address: 0x2368c8

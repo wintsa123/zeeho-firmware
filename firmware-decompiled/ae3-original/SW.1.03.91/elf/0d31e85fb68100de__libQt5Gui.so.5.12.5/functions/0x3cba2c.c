@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x248) 的值。
 // rea decompile_all
 // name: QVulkanWindow::concurrentFrameCount
 // address: 0x3cba2c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 widthF。
 // rea decompile_all
 // name: QPen::widthF
 // address: 0x1edc80

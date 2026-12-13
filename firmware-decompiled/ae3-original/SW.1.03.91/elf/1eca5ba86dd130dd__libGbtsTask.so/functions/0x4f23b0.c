@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 plVar1[0xf] + 8 处的函数指针间接调用。
 // rea decompile_all
 // name: rfc_data_kick_all
 // address: 0x4f23b0

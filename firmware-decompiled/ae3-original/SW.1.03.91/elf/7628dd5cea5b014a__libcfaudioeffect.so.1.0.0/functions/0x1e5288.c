@@ -1,3 +1,4 @@
+// 功能：AutoPlayStatus：重置 CurSt。
 // rea decompile_all
 // name: mmi::audio::AutoPlayStatus::resetCurSt
 // address: 0x1e5288

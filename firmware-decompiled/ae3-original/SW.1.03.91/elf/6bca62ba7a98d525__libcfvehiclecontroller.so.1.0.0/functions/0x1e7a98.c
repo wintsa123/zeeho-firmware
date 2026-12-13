@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::getSideStandSetting
 // address: 0x1e7a98

@@ -1,3 +1,4 @@
+// 功能：QIODevice：设置 ErrorString。
 // rea decompile_all
 // name: QIODevice::setErrorString
 // address: 0x2601dc

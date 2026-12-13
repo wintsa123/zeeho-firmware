@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 const、char_const 的调用。
 // rea decompile_all
 // name: std::allocate_shared<mmi::audio::AudioPieceManager,std::allocator<mmi::audio::AudioPieceManager>,char_const(&)[18]>
 // address: 0x1d37d4

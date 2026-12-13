@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_chain_up_ref，不传入参数。
 // rea decompile_all
 // name: X509_chain_up_ref
 // address: 0x1925c0

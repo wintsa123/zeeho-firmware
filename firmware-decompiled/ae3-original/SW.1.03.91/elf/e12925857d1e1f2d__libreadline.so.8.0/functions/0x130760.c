@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_find_prev_mbchar 的调用。
 // rea decompile_all
 // name: _rl_backward_char_internal
 // address: 0x130760

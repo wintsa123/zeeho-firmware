@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorChanged。
 // rea decompile_all
 // name: QQuickColorImage::colorChanged
 // address: 0x1190f0

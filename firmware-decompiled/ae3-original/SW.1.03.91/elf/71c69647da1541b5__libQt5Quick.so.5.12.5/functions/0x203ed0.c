@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAtXEnd。
 // rea decompile_all
 // name: QQuickFlickable::isAtXEnd
 // address: 0x203ed0

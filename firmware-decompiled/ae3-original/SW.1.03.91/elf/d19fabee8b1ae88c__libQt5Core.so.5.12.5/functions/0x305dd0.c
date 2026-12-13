@@ -1,3 +1,4 @@
+// 功能：析构 QCborStreamReader 对象。
 // rea decompile_all
 // name: QCborStreamReader::~QCborStreamReader
 // address: 0x305dd0

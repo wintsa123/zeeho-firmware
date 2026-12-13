@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inet_ntoa_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::inet_ntoa[abi:cxx11]
 // address: 0x1eaf50

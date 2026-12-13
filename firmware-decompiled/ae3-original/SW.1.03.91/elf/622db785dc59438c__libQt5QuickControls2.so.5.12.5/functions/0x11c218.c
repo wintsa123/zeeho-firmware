@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImage::pixmapChange、QQuickIconImagePrivate::updateFillMode 的调用。
 // rea decompile_all
 // name: QQuickIconImage::pixmapChange
 // address: 0x11c218

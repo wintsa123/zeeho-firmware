@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_rule_build_add_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: rtnl_rule_add
 // address: 0x146c9c

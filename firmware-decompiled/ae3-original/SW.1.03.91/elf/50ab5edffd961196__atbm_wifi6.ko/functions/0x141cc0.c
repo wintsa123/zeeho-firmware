@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_rate_control_send_low 的调用。
 // rea decompile_all
 // name: rate_control_get_rate
 // address: 0x141cc0

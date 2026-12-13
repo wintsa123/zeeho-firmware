@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::createTextureFromImage。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::createTextureFromImage
 // address: 0x1097c0

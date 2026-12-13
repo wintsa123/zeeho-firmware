@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>,std::allocator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>>::max_size
 // address: 0x22b500

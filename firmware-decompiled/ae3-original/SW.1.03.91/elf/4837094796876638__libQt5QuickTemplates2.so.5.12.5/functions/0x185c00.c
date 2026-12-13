@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::mouseUngrabEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::mouseUngrabEvent
 // address: 0x185c00

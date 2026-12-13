@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdpExtractString，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdpExtractString
 // address: 0x2456b0

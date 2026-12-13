@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageDialogOptions::setIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageDialogOptions::setIcon
 // address: 0x10a600

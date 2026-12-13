@@ -1,3 +1,4 @@
+// 功能：QStringMatcher：设置 CaseSensitivity。
 // rea decompile_all
 // name: QStringMatcher::setCaseSensitivity
 // address: 0x1f9928

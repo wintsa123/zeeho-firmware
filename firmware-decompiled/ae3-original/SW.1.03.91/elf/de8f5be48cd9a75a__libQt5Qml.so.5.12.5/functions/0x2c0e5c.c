@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：注册 BaseTypes。
 // rea decompile_all
 // name: QQmlEnginePrivate::registerBaseTypes
 // address: 0x2c0e5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeTree。
 // rea decompile_all
 // name: QV4::SparseArray::freeTree
 // address: 0x1b6bf0

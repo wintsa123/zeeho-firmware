@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rawMetaObjectForType。
 // rea decompile_all
 // name: QQmlEnginePrivate::rawMetaObjectForType
 // address: 0x1b1910

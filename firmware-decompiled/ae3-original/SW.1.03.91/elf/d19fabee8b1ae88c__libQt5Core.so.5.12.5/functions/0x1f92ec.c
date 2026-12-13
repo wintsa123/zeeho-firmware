@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 LetterOrNumber_helper。
 // rea decompile_all
 // name: QChar::isLetterOrNumber_helper
 // address: 0x1f92ec

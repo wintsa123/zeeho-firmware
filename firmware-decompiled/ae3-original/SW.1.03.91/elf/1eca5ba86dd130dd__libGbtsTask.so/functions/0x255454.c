@@ -1,3 +1,4 @@
+// 功能：判断是否为 NeedConfigSwitchRole。
 // rea decompile_all
 // name: isNeedConfigSwitchRole
 // address: 0x255454

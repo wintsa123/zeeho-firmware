@@ -1,3 +1,4 @@
+// 功能：QQuickButton：设置 Highlighted。
 // rea decompile_all
 // name: QQuickButton::setHighlighted
 // address: 0x1851e0

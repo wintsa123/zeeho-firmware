@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 resolveExport、Object::virtualDeleteProperty 的调用。
 // rea decompile_all
 // name: QV4::Module::virtualDeleteProperty
 // address: 0x269f90

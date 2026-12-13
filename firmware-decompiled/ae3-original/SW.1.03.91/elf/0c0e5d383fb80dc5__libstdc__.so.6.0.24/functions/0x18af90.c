@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fseeko64。
 // rea decompile_all
 // name: <EXTERNAL>::fseeko64
 // address: 0x18af90

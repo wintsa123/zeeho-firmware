@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Readable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setReadable
 // address: 0x18f180

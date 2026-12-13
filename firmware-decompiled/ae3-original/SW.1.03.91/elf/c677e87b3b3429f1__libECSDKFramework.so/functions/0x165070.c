@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：初始化 Options。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::initOptions
 // address: 0x165070

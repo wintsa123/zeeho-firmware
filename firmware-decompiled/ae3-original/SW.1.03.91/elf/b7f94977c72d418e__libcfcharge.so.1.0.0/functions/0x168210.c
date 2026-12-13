@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<unsigned_char,std::allocator<unsigned_char>>,false,false>::_M_construct<std::vector<unsigned_char,std::allocator<unsigned_char>>const&>
 // address: 0x168210

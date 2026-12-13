@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：读取 NextStartElement。
 // rea decompile_all
 // name: QXmlStreamReader::readNextStartElement
 // address: 0x3270fc

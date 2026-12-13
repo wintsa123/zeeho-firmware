@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrAmAudioPathAddSinkCfm 消息。
 // rea decompile_all
 // name: CsrAmAudioPathAddSinkCfmDes
 // address: 0x513b58

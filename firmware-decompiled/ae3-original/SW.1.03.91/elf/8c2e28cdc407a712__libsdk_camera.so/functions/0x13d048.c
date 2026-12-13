@@ -1,3 +1,4 @@
+// 功能：CameraHardware：启用 MsgType。
 // rea decompile_all
 // name: android::CameraHardware::enableMsgType
 // address: 0x13d048

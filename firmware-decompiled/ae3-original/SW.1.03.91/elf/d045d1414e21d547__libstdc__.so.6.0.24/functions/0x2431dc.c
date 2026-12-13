@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::widen 的调用。
 // rea decompile_all
 // name: std::getline<char,std::char_traits<char>,std::allocator<char>>
 // address: 0x2431dc

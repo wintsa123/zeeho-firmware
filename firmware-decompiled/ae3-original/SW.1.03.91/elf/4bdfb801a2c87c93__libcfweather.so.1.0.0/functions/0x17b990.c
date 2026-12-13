@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::weather::WeatherInfo>::shared_ptr<std::allocator<mmi::weather::WeatherInfo>,mmi::weather::WeatherInfo_const&>
 // address: 0x17b990

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_ctl_get_value、int_to_percent 的调用。
 // rea decompile_all
 // name: mixer_ctl_get_percent
 // address: 0x4025fc

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001f39e8 并返回其结果。
 // rea decompile_all
 // name: SSL_set_tlsext_use_srtp
 // address: 0x1f3b80

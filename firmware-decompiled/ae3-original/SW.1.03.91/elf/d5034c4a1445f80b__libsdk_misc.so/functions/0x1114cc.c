@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SharedBuffer::sizeFromData 的调用。
 // rea decompile_all
 // name: android::String16::size
 // address: 0x1114cc

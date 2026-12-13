@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _IO_getline_info，不传入参数。
 // rea decompile_all
 // name: _IO_getline
 // address: 0x160fd0

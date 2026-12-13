@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickDial::positionChanged
 // address: 0x1dcbac

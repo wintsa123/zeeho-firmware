@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_set_flags。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_set_flags
 // address: 0x11d9c0

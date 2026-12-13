@@ -1,3 +1,4 @@
+// 功能：读取 priv_data。
 // rea decompile_all
 // name: get_priv_data
 // address: 0x1ae6bc

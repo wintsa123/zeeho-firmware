@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：处理定时器事件。
 // rea decompile_all
 // name: QQuickTextInput::timerEvent
 // address: 0x306920

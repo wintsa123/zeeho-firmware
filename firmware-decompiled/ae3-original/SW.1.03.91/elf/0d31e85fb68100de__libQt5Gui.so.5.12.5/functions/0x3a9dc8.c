@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：读取 UniformLocation。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::getUniformLocation
 // address: 0x3a9dc8

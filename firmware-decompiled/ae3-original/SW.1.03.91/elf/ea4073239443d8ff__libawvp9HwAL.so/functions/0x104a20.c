@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetupTileInfo。
 // rea decompile_all
 // name: SetupTileInfo
 // address: 0x104a20

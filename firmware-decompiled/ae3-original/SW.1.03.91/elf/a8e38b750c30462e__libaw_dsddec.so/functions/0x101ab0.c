@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PreAMP，不传入参数。
 // rea decompile_all
 // name: PreAMP
 // address: 0x101ab0

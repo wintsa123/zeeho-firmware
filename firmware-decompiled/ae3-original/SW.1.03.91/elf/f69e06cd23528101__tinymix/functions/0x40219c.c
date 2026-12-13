@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mixer_get_num_ctls
 // address: 0x40219c

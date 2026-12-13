@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：更新 Geometry。
 // rea decompile_all
 // name: QSGDefaultPainterNode::updateGeometry
 // address: 0x211a30

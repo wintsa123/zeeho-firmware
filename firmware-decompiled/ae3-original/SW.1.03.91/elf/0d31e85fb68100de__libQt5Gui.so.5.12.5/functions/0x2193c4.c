@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(undefined8 *)(*(long *)this + 0xf8) 的值。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::velocity
 // address: 0x2193c4

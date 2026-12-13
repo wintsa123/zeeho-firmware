@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_string_in_alist、netopen 的调用。
 // rea decompile_all
 // name: FUN_0045e68c
 // address: 0x45e68c

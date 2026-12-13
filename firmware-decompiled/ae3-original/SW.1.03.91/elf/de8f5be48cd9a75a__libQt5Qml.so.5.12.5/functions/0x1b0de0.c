@@ -1,3 +1,4 @@
+// 功能：将调用转交给 directoryExists。
 // rea decompile_all
 // name: QQmlTypeLoader::directoryExists
 // address: 0x1b0de0

@@ -1,3 +1,4 @@
+// 功能：调用 socket_shutdown 并返回其结果。
 // rea decompile_all
 // name: socket_shutdown
 // address: 0x192ee0

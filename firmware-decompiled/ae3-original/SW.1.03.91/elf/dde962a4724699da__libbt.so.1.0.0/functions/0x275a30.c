@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerRpcClientListener::onNotify
 // address: 0x275a30

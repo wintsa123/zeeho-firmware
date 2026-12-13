@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::clear
 // address: 0x214fa4

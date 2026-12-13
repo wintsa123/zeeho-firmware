@@ -1,3 +1,4 @@
+// 功能：uniform_int_distribution：执行函数调用运算。
 // rea decompile_all
 // name: std::uniform_int_distribution<int>::operator()
 // address: 0x17bd30

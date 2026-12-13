@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qIsEffectiveTLD。
 // rea decompile_all
 // name: qIsEffectiveTLD
 // address: 0x1890b0

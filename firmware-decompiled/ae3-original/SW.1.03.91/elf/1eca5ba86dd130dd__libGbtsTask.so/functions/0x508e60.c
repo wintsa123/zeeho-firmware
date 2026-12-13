@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00508b04。
 // rea decompile_all
 // name: __kfifo_in
 // address: 0x508e60

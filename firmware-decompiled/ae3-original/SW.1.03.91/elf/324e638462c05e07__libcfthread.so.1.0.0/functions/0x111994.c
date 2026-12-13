@@ -1,3 +1,4 @@
+// 功能：std：复制 backward。
 // rea decompile_all
 // name: std::copy_backward<std::function<void()>**,std::function<void()>**>
 // address: 0x111994

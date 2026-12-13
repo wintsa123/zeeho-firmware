@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_gcd 的调用。
 // rea decompile_all
 // name: av_gcd
 // address: 0x1950a8

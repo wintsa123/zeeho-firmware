@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FbmFlush。
 // rea decompile_all
 // name: FbmFlush
 // address: 0x1011f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_dump_line。
 // rea decompile_all
 // name: <EXTERNAL>::nl_dump_line
 // address: 0x11a530

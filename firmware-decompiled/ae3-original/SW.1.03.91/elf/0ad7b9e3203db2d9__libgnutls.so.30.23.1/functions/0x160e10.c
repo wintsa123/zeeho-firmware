@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_subject_alt_name、gnutls_x509_crt_get_dn_by_oid 的调用。
 // rea decompile_all
 // name: FUN_00160e10
 // address: 0x160e10

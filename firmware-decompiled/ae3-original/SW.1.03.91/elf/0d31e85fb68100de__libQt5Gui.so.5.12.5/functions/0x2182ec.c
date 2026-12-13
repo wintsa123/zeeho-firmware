@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QGuiApplicationPrivate::mouseEventSource。
 // rea decompile_all
 // name: QMouseEvent::source
 // address: 0x2182ec

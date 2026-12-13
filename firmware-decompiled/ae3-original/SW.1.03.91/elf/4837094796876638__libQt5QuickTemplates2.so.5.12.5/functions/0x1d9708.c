@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControlPrivate::itemGeometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTumblerPrivate::itemGeometryChanged
 // address: 0x1d9708

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentsBoundingRect。
 // rea decompile_all
 // name: QQuickPaintedItem::contentsBoundingRect
 // address: 0x20b7d0

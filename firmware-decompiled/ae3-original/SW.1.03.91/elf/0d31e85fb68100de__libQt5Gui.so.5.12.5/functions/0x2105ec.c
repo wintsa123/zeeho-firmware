@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MinimumWidth。
 // rea decompile_all
 // name: QWindow::setMinimumWidth
 // address: 0x2105ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00313860，不传入参数。
 // rea decompile_all
 // name: eglCreateWindowSurface
 // address: 0x3183c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::style。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::style
 // address: 0x2158b0

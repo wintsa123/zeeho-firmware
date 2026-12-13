@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、clk_get 的调用。
 // rea decompile_all
 // name: FUN_00107d40
 // address: 0x107d40

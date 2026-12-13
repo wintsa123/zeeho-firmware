@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_register_req、dm_hci_read_local_version 的调用。
 // rea decompile_all
 // name: CsrBtCmDmArrivalHandler
 // address: 0x3e6800

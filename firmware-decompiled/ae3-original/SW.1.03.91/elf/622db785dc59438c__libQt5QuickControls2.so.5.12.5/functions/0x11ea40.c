@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：重置 RightPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::resetRightPadding
 // address: 0x11ea40

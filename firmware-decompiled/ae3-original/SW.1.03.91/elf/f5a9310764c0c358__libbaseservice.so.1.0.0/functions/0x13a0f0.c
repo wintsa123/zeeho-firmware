@@ -1,3 +1,4 @@
+// 功能：构造 BaseServiceInputEventListener 对象。
 // rea decompile_all
 // name: mmi::utils::BaseServiceInputEventListener::BaseServiceInputEventListener
 // address: 0x13a0f0

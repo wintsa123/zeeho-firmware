@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemInitialized。
 // rea decompile_all
 // name: QQuickParticleSystem::systemInitialized
 // address: 0x11e0a0

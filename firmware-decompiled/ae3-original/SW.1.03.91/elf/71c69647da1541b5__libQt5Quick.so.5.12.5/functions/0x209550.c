@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::fontTable。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::fontTable
 // address: 0x209550

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DomainNameLengthLimit 的调用。
 // rea decompile_all
 // name: AppendLiteralLabelString
 // address: 0x28b5c8

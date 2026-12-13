@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：设置 Goal。
 // rea decompile_all
 // name: QQuickStochasticEngine::setGoal
 // address: 0x20ffe0

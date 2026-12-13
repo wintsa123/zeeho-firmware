@@ -1,3 +1,4 @@
+// 功能：OTAManager：启动 OTAThreads。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::startOTAThreads
 // address: 0x1e74f0

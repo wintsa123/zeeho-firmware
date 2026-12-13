@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x18 处的操作。
 // rea decompile_all
 // name: gnutls_x509_crt_set_pin_function
 // address: 0x1b6a7c

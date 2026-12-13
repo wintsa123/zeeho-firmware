@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrCreateAndInsertAttribute 的调用。
 // rea decompile_all
 // name: CsrBtOpcConnectReqHandler
 // address: 0x37b1b8

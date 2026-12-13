@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Nvs_GetHidInfo，不传入参数。
 // rea decompile_all
 // name: Nvs_GetHidInfo
 // address: 0x236a60

@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<cfcp_adv_channel_t_const,unsigned_long>,false,false>::_Node_iterator
 // address: 0x204ad0

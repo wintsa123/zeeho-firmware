@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLVertexArrayObject::isCreated、QOpenGLVertexArrayObject::bind 的调用。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::bind
 // address: 0x3b5dc4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getComponentIndex、loadComponentLib 的调用。
 // rea decompile_all
 // name: OMX_GetHandle
 // address: 0x102f44

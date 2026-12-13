@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4Nextbits。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4Nextbits
 // address: 0x103740

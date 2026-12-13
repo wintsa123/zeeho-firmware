@@ -1,3 +1,4 @@
+// 功能：读取 slabinfo。
 // rea decompile_all
 // name: get_slabinfo
 // address: 0x1096b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_ok、__errno_location 的调用。
 // rea decompile_all
 // name: nla_parse
 // address: 0x109c2c

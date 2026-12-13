@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012bc2c。
 // rea decompile_all
 // name: SSL_CTX_set_cert_cb
 // address: 0x1334f4

@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<int_const,mmi::upgrade::PackageFileInfo>::~pair
 // address: 0x21cf40

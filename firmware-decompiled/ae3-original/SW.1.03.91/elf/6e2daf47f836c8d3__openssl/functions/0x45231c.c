@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_REQ_get_extensions、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_0045231c
 // address: 0x45231c

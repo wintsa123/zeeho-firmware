@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_pair_content 的调用。
 // rea decompile_all
 // name: pair_content_sp
 // address: 0x1165e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_x509_crt_get_serial 的调用。
 // rea decompile_all
 // name: FUN_001b4b7c
 // address: 0x1b4b7c

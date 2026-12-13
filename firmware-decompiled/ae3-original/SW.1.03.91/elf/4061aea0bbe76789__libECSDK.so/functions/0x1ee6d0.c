@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipQuestion，不传入参数。
 // rea decompile_all
 // name: skipQuestion
 // address: 0x1ee6d0

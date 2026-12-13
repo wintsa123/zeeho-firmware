@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、memcpy 的调用。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::printRemainLog
 // address: 0x1886dc

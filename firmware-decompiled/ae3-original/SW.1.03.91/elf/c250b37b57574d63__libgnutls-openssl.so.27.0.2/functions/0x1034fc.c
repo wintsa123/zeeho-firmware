@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_CTX_set_verify
 // address: 0x1034fc

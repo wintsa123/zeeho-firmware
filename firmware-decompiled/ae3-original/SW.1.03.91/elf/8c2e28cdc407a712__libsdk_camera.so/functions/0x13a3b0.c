@@ -1,3 +1,4 @@
+// 功能：android：解析 pair。
 // rea decompile_all
 // name: android::parse_pair
 // address: 0x13a3b0

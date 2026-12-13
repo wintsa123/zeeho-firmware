@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::defaultFont
 // address: 0x11c420

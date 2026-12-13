@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfpHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfActivatedStateChldReqHandler
 // address: 0x3b24a4

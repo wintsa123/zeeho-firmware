@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 recursiveChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::recursiveChanged
 // address: 0x37876c

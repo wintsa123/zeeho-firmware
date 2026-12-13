@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItemView::createdItem。
 // rea decompile_all
 // name: FUN_00357144
 // address: 0x357144

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_CTX_new、EVP_CIPHER_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_00154880
 // address: 0x154880

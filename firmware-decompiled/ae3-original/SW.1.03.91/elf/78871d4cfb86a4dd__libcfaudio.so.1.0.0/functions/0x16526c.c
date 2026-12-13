@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: std::__detail::_Insert_base<mmi::audio::AudioStreamType,std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>,std::allocator<std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>>,std::__detail::_Select1st,std::equal_to<mmi::audio::AudioStreamType>,std::hash<mmi::audio::AudioStreamType>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::_M_conjure_hashtable
 // address: 0x16526c

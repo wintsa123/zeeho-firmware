@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<mmi::cp::CpWaitItem*>,mmi::cp::CpWaitItem*>
 // address: 0x1d92c0

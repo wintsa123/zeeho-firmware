@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_send_cert_status，不传入参数。
 // rea decompile_all
 // name: ssl3_send_cert_status
 // address: 0x196db0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::ostream::_M_insert。
 // rea decompile_all
 // name: <EXTERNAL>::std::ostream::_M_insert<long>
 // address: 0x405d50

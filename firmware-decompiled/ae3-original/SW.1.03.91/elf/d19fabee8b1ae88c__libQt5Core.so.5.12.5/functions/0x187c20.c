@@ -1,3 +1,4 @@
+// 功能：QAbstractProxyModel：重置 InternalData。
 // rea decompile_all
 // name: QAbstractProxyModel::resetInternalData
 // address: 0x187c20

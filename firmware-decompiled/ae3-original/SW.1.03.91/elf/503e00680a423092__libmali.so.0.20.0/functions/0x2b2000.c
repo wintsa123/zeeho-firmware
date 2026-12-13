@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glColorMaski。
 // rea decompile_all
 // name: FUN_002b2000
 // address: 0x2b2000

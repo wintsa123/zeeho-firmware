@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_un_link、_IO_file_close_it 的调用。
 // rea decompile_all
 // name: pclose
 // address: 0x1685e8

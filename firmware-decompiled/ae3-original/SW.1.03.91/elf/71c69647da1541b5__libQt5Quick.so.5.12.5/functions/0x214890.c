@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBoundaryFinder::toPreviousBoundary。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBoundaryFinder::toPreviousBoundary
 // address: 0x214890

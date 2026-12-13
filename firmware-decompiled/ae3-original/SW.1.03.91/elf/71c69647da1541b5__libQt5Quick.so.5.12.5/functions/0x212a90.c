@@ -1,3 +1,4 @@
+// 功能：将调用转交给 duration。
 // rea decompile_all
 // name: QQuickAnimator::duration
 // address: 0x212a90

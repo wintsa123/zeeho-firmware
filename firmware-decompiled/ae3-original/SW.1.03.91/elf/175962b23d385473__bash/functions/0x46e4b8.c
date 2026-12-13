@@ -1,3 +1,4 @@
+// 功能：显示 func_attributes。
 // rea decompile_all
 // name: show_func_attributes
 // address: 0x46e4b8

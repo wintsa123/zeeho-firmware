@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_signal_error、_dl_close_worker 的调用。
 // rea decompile_all
 // name: _dl_close
 // address: 0x112ed8

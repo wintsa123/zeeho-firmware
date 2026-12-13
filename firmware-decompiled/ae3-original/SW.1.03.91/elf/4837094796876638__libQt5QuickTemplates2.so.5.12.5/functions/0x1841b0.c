@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：重置 Palette。
 // rea decompile_all
 // name: QQuickTextField::resetPalette
 // address: 0x1841b0

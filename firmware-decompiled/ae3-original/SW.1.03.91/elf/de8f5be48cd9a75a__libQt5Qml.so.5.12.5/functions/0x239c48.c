@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toNumberImpl、ABS 的调用。
 // rea decompile_all
 // name: QV4::Value::toLength
 // address: 0x239c48

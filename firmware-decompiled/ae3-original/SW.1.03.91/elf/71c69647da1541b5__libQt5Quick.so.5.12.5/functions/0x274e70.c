@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qEnvironmentVariableIsEmpty、qgetenv 的调用。
 // rea decompile_all
 // name: FUN_00274e70
 // address: 0x274e70

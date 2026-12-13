@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::CompiledData::CompilationUnit::destroy。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::CompiledData::CompilationUnit::destroy
 // address: 0x203f70

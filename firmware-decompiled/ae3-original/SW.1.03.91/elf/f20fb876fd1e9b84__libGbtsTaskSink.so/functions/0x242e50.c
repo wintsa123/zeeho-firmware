@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDC_Attribute_Request，不传入参数。
 // rea decompile_all
 // name: SDC_Attribute_Request
 // address: 0x242e50

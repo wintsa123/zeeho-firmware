@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::size
 // address: 0x1d9370

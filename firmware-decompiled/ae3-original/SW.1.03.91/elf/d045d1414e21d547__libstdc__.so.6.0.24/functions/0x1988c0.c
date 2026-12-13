@@ -1,3 +1,4 @@
+// 功能：wstringbuf：执行赋值操作。
 // rea decompile_all
 // name: std::wstringbuf::operator=
 // address: 0x1988c0

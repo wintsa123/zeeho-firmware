@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hci_vendor_response_register。
 // rea decompile_all
 // name: <EXTERNAL>::hci_vendor_response_register
 // address: 0x11af30

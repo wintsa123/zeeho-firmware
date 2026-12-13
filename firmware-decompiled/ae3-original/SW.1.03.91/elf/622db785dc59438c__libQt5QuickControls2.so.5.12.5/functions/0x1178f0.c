@@ -1,3 +1,4 @@
+// 功能：将调用转交给 display。
 // rea decompile_all
 // name: QQuickIconLabel::display
 // address: 0x1178f0

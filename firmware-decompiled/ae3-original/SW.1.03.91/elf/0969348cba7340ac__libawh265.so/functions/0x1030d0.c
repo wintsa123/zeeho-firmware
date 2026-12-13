@@ -1,3 +1,4 @@
+// 功能：调用 HevcVeStatusInfo 并返回其结果。
 // rea decompile_all
 // name: HevcVeStatusInfo
 // address: 0x1030d0

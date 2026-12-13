@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpression::QRegularExpression、QMetaType::convert 的调用。
 // rea decompile_all
 // name: QVariant::toRegularExpression
 // address: 0x2f16b8

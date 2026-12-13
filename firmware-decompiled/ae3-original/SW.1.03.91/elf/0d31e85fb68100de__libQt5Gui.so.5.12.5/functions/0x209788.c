@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：更新 BlockedStatus。
 // rea decompile_all
 // name: QGuiApplicationPrivate::updateBlockedStatus
 // address: 0x209788

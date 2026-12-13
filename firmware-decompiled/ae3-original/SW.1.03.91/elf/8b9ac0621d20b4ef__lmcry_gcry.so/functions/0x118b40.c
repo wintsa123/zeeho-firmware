@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hashtable_destroy、pthread_rwlock_destroy 的调用。
 // rea decompile_all
 // name: dnscacheDeinit
 // address: 0x118b40

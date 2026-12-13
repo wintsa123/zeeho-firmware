@@ -1,3 +1,4 @@
+// 功能：构造 _Node_const_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>,false,true>::_Node_const_iterator
 // address: 0x1f5034

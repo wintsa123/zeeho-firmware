@@ -1,3 +1,4 @@
+// 功能：写入 com_port_name。
 // rea decompile_all
 // name: write_com_port_name
 // address: 0x249dbc

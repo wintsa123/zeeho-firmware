@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_get_state 的调用。
 // rea decompile_all
 // name: ERR_clear_last_mark
 // address: 0x2140fc

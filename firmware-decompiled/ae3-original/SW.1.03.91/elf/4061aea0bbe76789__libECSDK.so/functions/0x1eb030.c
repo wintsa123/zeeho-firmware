@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asInt。
 // rea decompile_all
 // name: Json::Value::asInt
 // address: 0x1eb030

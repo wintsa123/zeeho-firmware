@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: kbase_add_va_region_rbtree
 // address: 0x1017f0

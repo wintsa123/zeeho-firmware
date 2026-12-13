@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 Column。
 // rea decompile_all
 // name: QQmlError::setColumn
 // address: 0x2f4bf0

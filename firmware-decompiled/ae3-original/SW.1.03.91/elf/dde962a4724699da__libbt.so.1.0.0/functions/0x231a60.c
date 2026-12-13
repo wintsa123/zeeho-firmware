@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::BluetoothDevice_const*,std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>::base
 // address: 0x231a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_poll、fuse_reply_poll 的调用。
 // rea decompile_all
 // name: FUN_0010f8e8
 // address: 0x10f8e8

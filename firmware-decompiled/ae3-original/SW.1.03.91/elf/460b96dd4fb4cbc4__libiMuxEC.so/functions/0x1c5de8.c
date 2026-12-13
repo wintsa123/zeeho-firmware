@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_function_call、basic_json 的调用。
 // rea decompile_all
 // name: nlohmann::detail::json_sax_dom_callback_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::end_array
 // address: 0x1c5de8

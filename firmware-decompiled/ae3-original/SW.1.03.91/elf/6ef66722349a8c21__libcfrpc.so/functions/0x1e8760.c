@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>,true>::~_Sp_ebo_helper
 // address: 0x1e8760

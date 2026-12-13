@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_sync_reset、AudioOGG_get_next_page 的调用。
 // rea decompile_all
 // name: AudioOGG_get_prev_page
 // address: 0x1050c0

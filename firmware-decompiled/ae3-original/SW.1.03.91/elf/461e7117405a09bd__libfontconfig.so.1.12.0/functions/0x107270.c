@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 initstate_r。
 // rea decompile_all
 // name: <EXTERNAL>::initstate_r
 // address: 0x107270

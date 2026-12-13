@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x24f 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glUniform2uiv
 // address: 0x2710c0

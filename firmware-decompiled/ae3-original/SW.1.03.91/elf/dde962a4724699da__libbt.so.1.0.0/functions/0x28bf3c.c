@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::bt::IBtStatetObserver>*,std::weak_ptr<mmi::bt::IBtStatetObserver>*,std::allocator<std::weak_ptr<mmi::bt::IBtStatetObserver>>>
 // address: 0x28bf3c

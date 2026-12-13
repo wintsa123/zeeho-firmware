@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_intersect 的调用。
 // rea decompile_all
 // name: pixman_region32_intersect_rect
 // address: 0x1416d8

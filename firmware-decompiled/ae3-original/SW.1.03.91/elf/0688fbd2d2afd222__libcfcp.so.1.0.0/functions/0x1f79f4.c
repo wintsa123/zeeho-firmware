@@ -1,3 +1,4 @@
+// 功能：CpChannelMessageHandler：处理 ChannelStatusChanged 事件。
 // rea decompile_all
 // name: mmi::cp::CpChannelMessageHandler::onChannelStatusChanged
 // address: 0x1f79f4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __rawmemchr。
 // rea decompile_all
 // name: <EXTERNAL>::__rawmemchr
 // address: 0x1ec7a0

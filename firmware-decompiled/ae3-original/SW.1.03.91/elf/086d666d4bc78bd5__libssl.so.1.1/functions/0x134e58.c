@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 200 处的字段。
 // rea decompile_all
 // name: SSL_session_reused
 // address: 0x134e58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_logic_error、__cxx11::string::_M_create 的调用。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::failure
 // address: 0x3af040

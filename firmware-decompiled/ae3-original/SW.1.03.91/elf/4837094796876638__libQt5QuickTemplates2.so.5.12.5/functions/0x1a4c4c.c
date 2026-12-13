@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPopup::close、setResult 的调用。
 // rea decompile_all
 // name: QQuickDialog::done
 // address: 0x1a4c4c

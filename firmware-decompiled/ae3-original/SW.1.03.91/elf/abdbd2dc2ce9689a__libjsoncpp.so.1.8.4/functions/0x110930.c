@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 Array。
 // rea decompile_all
 // name: Json::OurReader::readArray
 // address: 0x110930

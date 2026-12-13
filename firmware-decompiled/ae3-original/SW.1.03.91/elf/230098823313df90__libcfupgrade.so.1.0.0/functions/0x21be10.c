@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::good。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::good
 // address: 0x21be10

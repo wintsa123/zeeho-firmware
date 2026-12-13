@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding、_rl_add_macro_char 的调用。
 // rea decompile_all
 // name: _rl_dispatch_subseq
 // address: 0x117440

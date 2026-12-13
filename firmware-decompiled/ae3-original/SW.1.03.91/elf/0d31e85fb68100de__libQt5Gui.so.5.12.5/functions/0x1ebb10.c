@@ -1,3 +1,4 @@
+// 功能：将调用转交给 testTerm。
 // rea decompile_all
 // name: QCss::Parser::testTerm
 // address: 0x1ebb10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __list_type2str，不传入参数。
 // rea decompile_all
 // name: rtnl_route_table2str
 // address: 0x145f68

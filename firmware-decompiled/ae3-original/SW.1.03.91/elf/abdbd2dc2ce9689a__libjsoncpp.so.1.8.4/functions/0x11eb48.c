@@ -1,3 +1,4 @@
+// 功能：析构 Factory 对象。
 // rea decompile_all
 // name: Json::StreamWriter::Factory::~Factory
 // address: 0x11eb48

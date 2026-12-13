@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mlock。
 // rea decompile_all
 // name: <EXTERNAL>::mlock
 // address: 0x176930

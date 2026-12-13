@@ -1,3 +1,4 @@
+// 功能：调用 Vp9ProcessAsicStatus 并返回其结果。
 // rea decompile_all
 // name: Vp9ProcessAsicStatus
 // address: 0x1040e0

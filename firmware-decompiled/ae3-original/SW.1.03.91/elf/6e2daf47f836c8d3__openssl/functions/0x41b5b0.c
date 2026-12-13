@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get_servername_type。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get_servername_type
 // address: 0x41b5b0

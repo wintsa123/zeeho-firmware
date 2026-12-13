@@ -1,3 +1,4 @@
+// 功能：查找 CodecTag。
 // rea decompile_all
 // name: findCodecTag
 // address: 0x10be5c

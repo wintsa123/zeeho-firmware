@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 OtaData 日志“switchUpgradeCompleteStepUpPage”。
 // rea decompile_all
 // name: FUN_005bbbf8
 // address: 0x5bbbf8

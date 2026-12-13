@@ -1,3 +1,4 @@
+// 功能：ADDMUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::onError
 // address: 0x2aa960

@@ -1,3 +1,4 @@
+// 功能：QAccessible：设置 Active。
 // rea decompile_all
 // name: QAccessible::setActive
 // address: 0x1f218c

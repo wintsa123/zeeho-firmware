@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrorVerticallyChanged。
 // rea decompile_all
 // name: QQuickFramebufferObject::mirrorVerticallyChanged
 // address: 0x2071e0

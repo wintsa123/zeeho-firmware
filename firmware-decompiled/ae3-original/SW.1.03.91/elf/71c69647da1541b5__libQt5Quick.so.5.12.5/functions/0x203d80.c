@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：更新 RenderTarget。
 // rea decompile_all
 // name: QSGDefaultPainterNode::updateRenderTarget
 // address: 0x203d80

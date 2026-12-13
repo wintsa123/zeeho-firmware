@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWindowSystemEvent，不传入参数。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::getWindowSystemEvent
 // address: 0x1ef700

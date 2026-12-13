@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_get_u32、nl_data_alloc_attr 的调用。
 // rea decompile_all
 // name: FUN_001230e4
 // address: 0x1230e4

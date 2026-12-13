@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：判断是否为 Loading。
 // rea decompile_all
 // name: QQuickPixmap::isLoading
 // address: 0x23d8f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop。
 // rea decompile_all
 // name: std::queue<awstreamplayer::AWStreamPlayerImpl::videoData_,std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>>::pop
 // address: 0x106b20

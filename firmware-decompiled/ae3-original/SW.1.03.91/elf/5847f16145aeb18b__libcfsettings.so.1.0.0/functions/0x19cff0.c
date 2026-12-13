@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::onRpcNotify
 // address: 0x19cff0

@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 SortRole。
 // rea decompile_all
 // name: QSortFilterProxyModel::setSortRole
 // address: 0x18c5f0

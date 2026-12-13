@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromNativeTouchPoints。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::fromNativeTouchPoints
 // address: 0x1e02c0

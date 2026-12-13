@@ -1,3 +1,4 @@
+// 功能：Object：读取 ValueAccessor。
 // rea decompile_all
 // name: QV4::Object::getValueAccessor
 // address: 0x236fe8

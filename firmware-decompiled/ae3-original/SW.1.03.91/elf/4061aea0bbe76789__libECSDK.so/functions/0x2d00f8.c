@@ -1,3 +1,4 @@
+// 功能：关闭 usb_devices。
 // rea decompile_all
 // name: close_usb_devices
 // address: 0x2d00f8

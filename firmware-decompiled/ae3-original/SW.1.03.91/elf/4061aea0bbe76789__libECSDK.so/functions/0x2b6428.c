@@ -1,3 +1,4 @@
+// 功能：初始化 Timer。
 // rea decompile_all
 // name: initializeTimer
 // address: 0x2b6428

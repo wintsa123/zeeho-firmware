@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTimerInfoList::registerTimer。
 // rea decompile_all
 // name: FUN_002fea30
 // address: 0x2fea30

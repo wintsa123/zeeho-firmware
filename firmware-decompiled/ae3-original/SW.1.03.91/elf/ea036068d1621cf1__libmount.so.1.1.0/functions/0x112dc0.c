@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00112778、FUN_00112a70。
 // rea decompile_all
 // name: mnt_optstr_remove_option
 // address: 0x112dc0

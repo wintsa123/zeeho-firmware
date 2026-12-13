@@ -1,3 +1,4 @@
+// 功能：QFontCache：更新 HitCountAndTimeStamp。
 // rea decompile_all
 // name: QFontCache::updateHitCountAndTimeStamp
 // address: 0x1e4da0

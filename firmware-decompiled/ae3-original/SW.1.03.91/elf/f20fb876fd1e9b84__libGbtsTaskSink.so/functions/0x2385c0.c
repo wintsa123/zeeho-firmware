@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedTimerSet，不传入参数。
 // rea decompile_all
 // name: CsrSchedTimerSet
 // address: 0x2385c0

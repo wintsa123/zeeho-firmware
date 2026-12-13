@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rect。
 // rea decompile_all
 // name: QPixmap::rect
 // address: 0x1ed020

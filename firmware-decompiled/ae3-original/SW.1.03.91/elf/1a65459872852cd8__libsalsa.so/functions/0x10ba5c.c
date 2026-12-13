@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_handle_events 的调用。
 // rea decompile_all
 // name: snd_mixer_handle_events
 // address: 0x10ba5c

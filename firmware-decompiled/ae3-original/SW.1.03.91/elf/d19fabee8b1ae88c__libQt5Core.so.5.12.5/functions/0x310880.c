@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0031015c。
 // rea decompile_all
 // name: QCborMap::toJsonObject
 // address: 0x310880

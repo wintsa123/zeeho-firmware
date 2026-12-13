@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::aboutToBeDestroyed、QOpenGLContextPrivate::_q_screenDestroyed 的调用。
 // rea decompile_all
 // name: FUN_00231c60
 // address: 0x231c60

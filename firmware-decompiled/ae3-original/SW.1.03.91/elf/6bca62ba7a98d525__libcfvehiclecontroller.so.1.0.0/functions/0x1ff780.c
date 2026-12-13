@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DrivingPatternSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDrivingPatternSettingChanged
 // address: 0x1ff780

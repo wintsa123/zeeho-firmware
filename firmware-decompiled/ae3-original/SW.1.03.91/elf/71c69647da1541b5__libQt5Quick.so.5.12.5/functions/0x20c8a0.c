@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenChanged。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::screenChanged
 // address: 0x20c8a0

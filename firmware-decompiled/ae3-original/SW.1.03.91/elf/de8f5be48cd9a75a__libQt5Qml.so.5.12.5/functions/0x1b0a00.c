@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_compareGreaterThan。
 // rea decompile_all
 // name: QV4::Runtime::method_compareGreaterThan
 // address: 0x1b0a00

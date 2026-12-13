@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qHBLoadFace。
 // rea decompile_all
 // name: FUN_00233a08
 // address: 0x233a08

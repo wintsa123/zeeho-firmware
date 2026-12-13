@@ -1,3 +1,4 @@
+// 功能：判断是否为 goodocom_dev。
 // rea decompile_all
 // name: is_goodocom_dev
 // address: 0x111290

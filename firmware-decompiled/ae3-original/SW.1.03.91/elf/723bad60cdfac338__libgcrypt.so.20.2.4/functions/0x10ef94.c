@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_sexp_find_token。
 // rea decompile_all
 // name: FUN_0010ef94
 // address: 0x10ef94

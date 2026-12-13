@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0020dc78，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::screens
 // address: 0x206e88

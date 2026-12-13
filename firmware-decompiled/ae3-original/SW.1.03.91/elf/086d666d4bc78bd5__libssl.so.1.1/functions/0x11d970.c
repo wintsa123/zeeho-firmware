@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_up_ref。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_up_ref
 // address: 0x11d970

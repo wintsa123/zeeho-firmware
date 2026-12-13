@@ -1,3 +1,4 @@
+// 功能：检查 process。
 // rea decompile_all
 // name: check_process
 // address: 0x427e44

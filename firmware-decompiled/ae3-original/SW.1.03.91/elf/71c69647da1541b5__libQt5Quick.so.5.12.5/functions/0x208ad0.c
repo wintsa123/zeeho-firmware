@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::setSpeed。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::setSpeed
 // address: 0x208ad0

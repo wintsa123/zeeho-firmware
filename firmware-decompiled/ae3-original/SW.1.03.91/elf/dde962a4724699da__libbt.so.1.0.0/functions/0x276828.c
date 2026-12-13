@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“get stopState error”。
 // rea decompile_all
 // name: FUN_00276828
 // address: 0x276828

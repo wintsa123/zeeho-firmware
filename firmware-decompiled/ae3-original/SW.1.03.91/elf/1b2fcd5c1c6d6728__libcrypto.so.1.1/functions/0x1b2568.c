@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b2454。
 // rea decompile_all
 // name: CMS_get0_RecipientInfos
 // address: 0x1b2568

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorDelegate。
 // rea decompile_all
 // name: QQuickTextInput::cursorDelegate
 // address: 0x216540

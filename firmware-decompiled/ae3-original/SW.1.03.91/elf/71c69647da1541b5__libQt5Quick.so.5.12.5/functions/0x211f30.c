@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::ExecutionEngine::throwTypeError。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::ExecutionEngine::throwTypeError
 // address: 0x211f30

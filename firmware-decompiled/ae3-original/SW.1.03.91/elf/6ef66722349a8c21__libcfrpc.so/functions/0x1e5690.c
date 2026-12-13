@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<std::array<unsigned_char,4096ul>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<std::array<unsigned_char,4096ul>,std::array<unsigned_char,4096ul>>
 // address: 0x1e5690

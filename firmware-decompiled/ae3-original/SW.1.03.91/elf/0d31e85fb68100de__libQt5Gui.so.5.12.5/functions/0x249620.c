@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Quality。
 // rea decompile_all
 // name: QImageWriter::setQuality
 // address: 0x249620

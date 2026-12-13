@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cancel_work_sync 的调用。
 // rea decompile_all
 // name: kbase_hwaccess_pm_term
 // address: 0x1366a0

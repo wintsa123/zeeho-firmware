@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsPutPictureOut。
 // rea decompile_all
 // name: AvsPutPictureOut
 // address: 0x102500

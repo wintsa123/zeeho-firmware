@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detach2。
 // rea decompile_all
 // name: QJsonArray::detach
 // address: 0x315bb4

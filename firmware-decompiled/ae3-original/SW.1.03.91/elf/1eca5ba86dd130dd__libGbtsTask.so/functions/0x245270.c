@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmStartInquiry，不传入参数。
 // rea decompile_all
 // name: CsrBtCmStartInquiry
 // address: 0x245270

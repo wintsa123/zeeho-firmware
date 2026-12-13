@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quoteString，不传入参数。
 // rea decompile_all
 // name: QLocale::quoteString
 // address: 0x18b550

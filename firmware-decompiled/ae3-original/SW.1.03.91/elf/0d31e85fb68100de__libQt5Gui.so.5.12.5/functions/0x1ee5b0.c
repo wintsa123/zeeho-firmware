@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidate。
 // rea decompile_all
 // name: QTextEngine::invalidate
 // address: 0x1ee5b0

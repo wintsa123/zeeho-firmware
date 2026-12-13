@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[0x1a] != 0。
 // rea decompile_all
 // name: z_gzungetc
 // address: 0x211b98

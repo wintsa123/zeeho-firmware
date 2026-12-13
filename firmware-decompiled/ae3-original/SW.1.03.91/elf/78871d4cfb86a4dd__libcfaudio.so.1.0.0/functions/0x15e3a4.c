@@ -1,3 +1,4 @@
+// 功能：AudioManagerService：读取 CtrlVolume。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::getCtrlVolume
 // address: 0x15e3a4

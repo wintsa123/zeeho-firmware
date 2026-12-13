@@ -1,3 +1,4 @@
+// 功能：调用 OPENSSL_sk_num 并返回其结果。
 // rea decompile_all
 // name: OCSP_request_onereq_count
 // address: 0x23925c

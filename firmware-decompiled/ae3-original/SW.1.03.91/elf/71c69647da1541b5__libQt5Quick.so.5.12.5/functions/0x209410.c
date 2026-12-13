@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCharFormat::font。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCharFormat::font
 // address: 0x209410

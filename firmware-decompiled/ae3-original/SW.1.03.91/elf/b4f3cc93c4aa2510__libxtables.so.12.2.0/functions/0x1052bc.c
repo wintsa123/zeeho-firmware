@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_register_match 的调用。
 // rea decompile_all
 // name: xtables_register_matches
 // address: 0x1052bc

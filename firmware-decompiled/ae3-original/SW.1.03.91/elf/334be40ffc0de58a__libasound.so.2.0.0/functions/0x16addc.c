@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd1_pcm_plugin_undo_write_generic
 // address: 0x16addc

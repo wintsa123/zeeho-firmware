@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPalloc、cdc_malloc 的调用。
 // rea decompile_all
 // name: ProcessSkiaConfig
 // address: 0x1024b8

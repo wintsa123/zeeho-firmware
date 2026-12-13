@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_backward_char 的调用。
 // rea decompile_all
 // name: rl_previous_screen_line
 // address: 0x1312e0

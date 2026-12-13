@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPalette::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QPalette::operator=
 // address: 0x106c10

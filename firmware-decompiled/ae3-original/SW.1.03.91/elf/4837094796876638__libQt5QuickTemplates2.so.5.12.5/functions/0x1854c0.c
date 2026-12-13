@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getContentWidth。
 // rea decompile_all
 // name: QQuickPanePrivate::getContentWidth
 // address: 0x1854c0

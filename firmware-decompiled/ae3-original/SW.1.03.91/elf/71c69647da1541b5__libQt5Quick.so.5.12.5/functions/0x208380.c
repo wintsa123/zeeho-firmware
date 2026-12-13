@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabChanged，不传入参数。
 // rea decompile_all
 // name: QQuickPointerHandler::grabChanged
 // address: 0x208380

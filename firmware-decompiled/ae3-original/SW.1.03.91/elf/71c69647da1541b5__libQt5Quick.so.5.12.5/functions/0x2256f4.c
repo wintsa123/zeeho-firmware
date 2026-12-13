@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QVariant::toReal。
 // rea decompile_all
 // name: QQuickNumberAnimation::from
 // address: 0x2256f4

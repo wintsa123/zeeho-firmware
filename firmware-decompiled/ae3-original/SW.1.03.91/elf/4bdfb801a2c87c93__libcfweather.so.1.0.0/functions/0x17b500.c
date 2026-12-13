@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::weather::LocationInfo_const&)>,std::allocator<std::function<void(mmi::weather::LocationInfo_const&)>>>::back
 // address: 0x17b500

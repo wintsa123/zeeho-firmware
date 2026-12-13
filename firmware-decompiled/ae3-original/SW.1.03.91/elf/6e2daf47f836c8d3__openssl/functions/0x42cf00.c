@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 syslog 的调用。
 // rea decompile_all
 // name: FUN_0042cf00
 // address: 0x42cf00

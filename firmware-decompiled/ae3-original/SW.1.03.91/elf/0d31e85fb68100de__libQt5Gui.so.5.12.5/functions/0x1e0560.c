@@ -1,3 +1,4 @@
+// 功能：将调用转交给 advancesForGlyphIndexes，不传入参数。
 // rea decompile_all
 // name: QRawFont::advancesForGlyphIndexes
 // address: 0x1e0560

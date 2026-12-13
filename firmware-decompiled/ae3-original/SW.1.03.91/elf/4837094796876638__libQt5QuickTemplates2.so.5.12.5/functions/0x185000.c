@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 RightInset。
 // rea decompile_all
 // name: QQuickControl::setRightInset
 // address: 0x185000

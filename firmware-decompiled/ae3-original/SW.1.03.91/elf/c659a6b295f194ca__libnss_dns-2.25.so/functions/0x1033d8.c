@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_res_nquery、__dn_skipname 的调用。
 // rea decompile_all
 // name: _nss_dns_getcanonname_r
 // address: 0x1033d8

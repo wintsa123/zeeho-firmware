@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteVoiceSettingsReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteVoiceSettingsReqSer
 // address: 0x430ff8

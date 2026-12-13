@@ -1,3 +1,4 @@
+// 功能：调用 QQuickGroupBox::titleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001de984
 // address: 0x1de984

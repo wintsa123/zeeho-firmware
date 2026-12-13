@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_function_dumper，不传入参数。
 // rea decompile_all
 // name: rl_function_dumper
 // address: 0x1164c0

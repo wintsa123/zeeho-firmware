@@ -1,3 +1,4 @@
+// 功能：调用 VeGetDramType 并返回其结果。
 // rea decompile_all
 // name: VeGetDramType
 // address: 0x101e10

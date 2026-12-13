@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + -0x18 的值。
 // rea decompile_all
 // name: std::wstring::_M_rep
 // address: 0x1d6038

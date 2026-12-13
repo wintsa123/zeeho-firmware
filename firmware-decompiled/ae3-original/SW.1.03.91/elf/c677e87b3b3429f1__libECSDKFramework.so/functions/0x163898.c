@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: ecVarCast<ECSDKFrameWork::ECDoorStatus>
 // address: 0x163898

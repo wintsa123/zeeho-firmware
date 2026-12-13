@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00212538、FUN_002127a0。
 // rea decompile_all
 // name: QV8Engine::freezeObject
 // address: 0x326398

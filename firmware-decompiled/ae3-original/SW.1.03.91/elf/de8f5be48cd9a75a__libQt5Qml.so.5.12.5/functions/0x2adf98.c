@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、fmod 的调用。
 // rea decompile_all
 // name: QV4::Value::toUInt16
 // address: 0x2adf98

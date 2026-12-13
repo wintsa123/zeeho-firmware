@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticState 的 toChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticState::toChanged
 // address: 0x385360

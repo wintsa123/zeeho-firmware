@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::mirrored_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::mirrored_helper
 // address: 0x209700

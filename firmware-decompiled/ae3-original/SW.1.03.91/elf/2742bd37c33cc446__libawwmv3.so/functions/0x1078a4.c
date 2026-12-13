@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1DecPicLayerAdvancedProfilePB、Vc1DecPicLayerFieldAdvancedProfile 的调用。
 // rea decompile_all
 // name: Vc1DecPicLayerReadAdvancedPicture
 // address: 0x1078a4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x10) + 8) 的值。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::simpleProgram
 // address: 0x3a8f00

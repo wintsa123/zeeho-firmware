@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 Dirty。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setDirty
 // address: 0x3a8c98

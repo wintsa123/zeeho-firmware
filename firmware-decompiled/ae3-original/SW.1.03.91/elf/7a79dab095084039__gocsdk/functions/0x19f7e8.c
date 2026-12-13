@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_profile::__get___state、__gnu_profile::__get__S_vector_size 的调用。
 // rea decompile_all
 // name: FUN_0019f7e8
 // address: 0x19f7e8

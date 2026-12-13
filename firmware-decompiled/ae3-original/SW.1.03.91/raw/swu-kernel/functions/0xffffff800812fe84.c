@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar2 与掩码 0x400000000000001 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_ffffff800812fe84
 // address: 0xffffff800812fe84

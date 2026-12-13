@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00234c60。
 // rea decompile_all
 // name: OPENSSL_gmtime_adj
 // address: 0x234d84

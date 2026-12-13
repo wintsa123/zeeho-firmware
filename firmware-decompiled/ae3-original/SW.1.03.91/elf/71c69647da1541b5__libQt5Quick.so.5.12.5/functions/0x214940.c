@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasX。
 // rea decompile_all
 // name: QQuickCurve::hasX
 // address: 0x214940

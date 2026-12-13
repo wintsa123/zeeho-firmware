@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::isNull、QPaintEngine::paintDevice 的调用。
 // rea decompile_all
 // name: QRasterPlatformPixmap::toImage
 // address: 0x256064

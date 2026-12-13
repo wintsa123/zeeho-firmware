@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_scaler。
 // rea decompile_all
 // name: do_scaler
 // address: 0x11fa90

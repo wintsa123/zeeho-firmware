@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markDirty，不传入参数。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::markDirty
 // address: 0x207fe0

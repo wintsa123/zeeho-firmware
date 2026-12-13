@@ -1,3 +1,4 @@
+// 功能：调用 kill 并返回其结果。
 // rea decompile_all
 // name: FUN_004671f4
 // address: 0x4671f4

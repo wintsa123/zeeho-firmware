@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_query_egd_bytes、RAND_status 的调用。
 // rea decompile_all
 // name: FUN_002db92c
 // address: 0x2db92c

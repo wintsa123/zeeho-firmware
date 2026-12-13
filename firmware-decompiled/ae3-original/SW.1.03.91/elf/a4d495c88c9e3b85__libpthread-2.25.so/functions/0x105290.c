@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __sched_get_priority_min。
 // rea decompile_all
 // name: <EXTERNAL>::__sched_get_priority_min
 // address: 0x105290

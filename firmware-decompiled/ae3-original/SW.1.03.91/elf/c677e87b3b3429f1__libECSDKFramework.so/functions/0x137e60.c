@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 StartMirror。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleStartMirror
 // address: 0x137e60

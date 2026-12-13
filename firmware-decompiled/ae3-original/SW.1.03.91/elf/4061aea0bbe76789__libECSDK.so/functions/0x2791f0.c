@@ -1,3 +1,4 @@
+// 功能：析构 WifiManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::~WifiManager
 // address: 0x2791f0

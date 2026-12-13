@@ -1,3 +1,4 @@
+// 功能：发出 QFileSystemWatcher 的 fileChanged 信号。
 // rea decompile_all
 // name: QFileSystemWatcher::fileChanged
 // address: 0x27c624

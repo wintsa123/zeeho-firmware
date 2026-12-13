@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 parserClassExit。
 // rea decompile_all
 // name: FUN_004152b8
 // address: 0x4152b8

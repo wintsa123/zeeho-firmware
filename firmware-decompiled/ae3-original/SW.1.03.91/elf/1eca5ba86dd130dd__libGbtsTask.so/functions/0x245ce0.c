@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslFindEmptyIndex，不传入参数。
 // rea decompile_all
 // name: CsrBtBslFindEmptyIndex
 // address: 0x245ce0

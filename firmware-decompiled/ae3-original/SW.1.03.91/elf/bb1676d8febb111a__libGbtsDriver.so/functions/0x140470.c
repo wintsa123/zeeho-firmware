@@ -1,3 +1,4 @@
+// 功能：查找 auth_database_local。
 // rea decompile_all
 // name: find_auth_database_local
 // address: 0x140470

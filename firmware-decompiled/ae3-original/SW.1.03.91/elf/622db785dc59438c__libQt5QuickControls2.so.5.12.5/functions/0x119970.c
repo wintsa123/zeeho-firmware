@@ -1,3 +1,4 @@
+// 功能：QQuickStyleSelector：设置 Paths。
 // rea decompile_all
 // name: QQuickStyleSelector::setPaths
 // address: 0x119970

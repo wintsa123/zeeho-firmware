@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: thunk_FUN_00120ebc
 // address: 0x120f3c

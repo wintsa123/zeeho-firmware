@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_test_req，不传入参数。
 // rea decompile_all
 // name: rfc_test_req
 // address: 0x23d820

@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：处理 StopOTAUpdate。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::handleStopOTAUpdate
 // address: 0x1356f0

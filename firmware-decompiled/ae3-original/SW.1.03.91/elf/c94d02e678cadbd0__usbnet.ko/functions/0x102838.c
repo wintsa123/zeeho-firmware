@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、pm_runtime_enable 的调用。
 // rea decompile_all
 // name: usbnet_probe
 // address: 0x102838

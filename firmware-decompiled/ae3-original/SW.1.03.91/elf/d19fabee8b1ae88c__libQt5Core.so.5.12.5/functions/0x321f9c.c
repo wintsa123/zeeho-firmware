@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 EntityReference。
 // rea decompile_all
 // name: QXmlStreamWriter::writeEntityReference
 // address: 0x321f9c

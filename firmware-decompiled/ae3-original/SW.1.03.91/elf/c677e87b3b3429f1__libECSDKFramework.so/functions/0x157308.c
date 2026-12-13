@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：重置 状态。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::resetStatus
 // address: 0x157308

@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 BlockCharFormat。
 // rea decompile_all
 // name: QTextCursor::setBlockCharFormat
 // address: 0x1e57e0

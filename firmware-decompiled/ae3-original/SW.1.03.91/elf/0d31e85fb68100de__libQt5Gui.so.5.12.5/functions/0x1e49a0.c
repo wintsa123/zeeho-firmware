@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumHeightChanged。
 // rea decompile_all
 // name: QWindow::minimumHeightChanged
 // address: 0x1e49a0

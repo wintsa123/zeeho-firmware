@@ -1,3 +1,4 @@
+// 功能：QQuickTabBar：更新 Polish。
 // rea decompile_all
 // name: QQuickTabBar::updatePolish
 // address: 0x1d0bb4

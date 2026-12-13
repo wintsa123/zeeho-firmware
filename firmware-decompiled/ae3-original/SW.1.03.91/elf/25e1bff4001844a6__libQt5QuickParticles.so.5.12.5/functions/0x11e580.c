@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glActiveTexture。
 // rea decompile_all
 // name: QOpenGLFunctions::glActiveTexture
 // address: 0x11e580

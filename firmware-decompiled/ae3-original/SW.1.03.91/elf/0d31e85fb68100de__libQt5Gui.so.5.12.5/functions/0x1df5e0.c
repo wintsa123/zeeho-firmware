@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isContextCompatible。
 // rea decompile_all
 // name: QOpenGLFunctions_ES2::isContextCompatible
 // address: 0x1df5e0

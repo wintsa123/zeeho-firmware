@@ -1,3 +1,4 @@
+// 功能：ECHandler：清除 AllEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::clearAllEvent
 // address: 0x302910

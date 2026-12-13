@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_blob_reopen，不传入参数。
 // rea decompile_all
 // name: sqlite3_blob_reopen
 // address: 0x10e4f0

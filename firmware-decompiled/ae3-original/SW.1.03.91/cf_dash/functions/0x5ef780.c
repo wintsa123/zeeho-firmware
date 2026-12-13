@@ -1,3 +1,4 @@
+// 功能：BasePage：判断是否为 TagDestroyToDestroy。
 // rea decompile_all
 // name: BasePage::isTagDestroyToDestroy
 // address: 0x5ef780

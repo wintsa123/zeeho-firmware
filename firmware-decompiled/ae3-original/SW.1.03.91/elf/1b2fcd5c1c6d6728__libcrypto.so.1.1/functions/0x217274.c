@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_meth_new、memcpy 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_meth_dup
 // address: 0x217274

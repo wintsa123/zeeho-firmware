@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_der_decoding2，不传入参数。
 // rea decompile_all
 // name: asn1_der_decoding2
 // address: 0x102b20

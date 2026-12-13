@@ -1,3 +1,4 @@
+// 功能：将调用转交给 digest。
 // rea decompile_all
 // name: MD5::digest
 // address: 0x1e6b90

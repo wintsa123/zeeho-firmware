@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipPath，不传入参数。
 // rea decompile_all
 // name: QPaintEngineState::clipPath
 // address: 0x1ed1b0

@@ -1,3 +1,4 @@
+// 功能：读取 Week。
 // rea decompile_all
 // name: getWeek
 // address: 0x128e68

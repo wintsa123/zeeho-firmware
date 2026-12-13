@@ -1,3 +1,4 @@
+// 功能：QQuickPathAttribute：设置 名称。
 // rea decompile_all
 // name: QQuickPathAttribute::setName
 // address: 0x20eb40

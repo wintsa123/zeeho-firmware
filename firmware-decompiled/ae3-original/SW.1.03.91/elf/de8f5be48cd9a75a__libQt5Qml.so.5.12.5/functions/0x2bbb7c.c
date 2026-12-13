@@ -1,3 +1,4 @@
+// 功能：析构 QQmlVMEMetaObject 对象。
 // rea decompile_all
 // name: QQmlVMEMetaObject::~QQmlVMEMetaObject
 // address: 0x2bbb7c

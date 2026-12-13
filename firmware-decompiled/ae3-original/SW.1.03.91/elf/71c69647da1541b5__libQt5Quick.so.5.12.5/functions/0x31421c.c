@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 尺寸。
 // rea decompile_all
 // name: QQuickTextEdit::updateSize
 // address: 0x31421c

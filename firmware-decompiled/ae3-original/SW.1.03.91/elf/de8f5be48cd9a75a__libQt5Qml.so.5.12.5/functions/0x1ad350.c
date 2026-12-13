@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destructurePropertyList。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::destructurePropertyList
 // address: 0x1ad350

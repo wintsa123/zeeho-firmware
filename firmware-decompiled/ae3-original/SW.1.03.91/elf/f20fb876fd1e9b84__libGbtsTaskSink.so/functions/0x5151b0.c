@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、CsrAmFindEndPointBySinkType 的调用。
 // rea decompile_all
 // name: CsrAmFindAndRemoveSinkFromSinkList
 // address: 0x5151b0

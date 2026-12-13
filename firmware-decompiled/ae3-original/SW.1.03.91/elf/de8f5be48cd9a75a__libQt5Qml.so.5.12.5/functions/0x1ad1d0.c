@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：注册 InternalCompositeType。
 // rea decompile_all
 // name: QQmlMetaType::registerInternalCompositeType
 // address: 0x1ad1d0

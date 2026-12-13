@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_SESSION_new、SSL_get_default_timeout 的调用。
 // rea decompile_all
 // name: FUN_001fa36c
 // address: 0x1fa36c

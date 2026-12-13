@@ -1,3 +1,4 @@
+// 功能：调用 QQuickWindow::colorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002c6ad8
 // address: 0x2c6ad8

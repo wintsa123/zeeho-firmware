@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getMSG。
 // rea decompile_all
 // name: <EXTERNAL>::getMSG
 // address: 0x100ba0

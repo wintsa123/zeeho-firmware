@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: PKCS7_RECIP_INFO_get0_alg
 // address: 0x245ff8

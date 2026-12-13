@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_log_enable，不传入参数。
 // rea decompile_all
 // name: ap_is_log_enable
 // address: 0x245780

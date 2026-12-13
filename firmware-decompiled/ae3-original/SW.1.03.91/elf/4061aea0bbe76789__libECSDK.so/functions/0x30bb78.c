@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)param_1 >> 7 & 1 的值。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_EndianSwapRequired
 // address: 0x30bb78

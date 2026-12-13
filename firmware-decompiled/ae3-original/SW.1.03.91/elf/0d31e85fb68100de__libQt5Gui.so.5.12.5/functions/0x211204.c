@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 screen、QScreen::devicePixelRatio 的调用。
 // rea decompile_all
 // name: QWindow::devicePixelRatio
 // address: 0x211204

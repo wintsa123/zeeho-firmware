@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Socket_getRemotePort、Socket_getRemoteHost 的调用。
 // rea decompile_all
 // name: Util_getHTTPHostHeader
 // address: 0x424030

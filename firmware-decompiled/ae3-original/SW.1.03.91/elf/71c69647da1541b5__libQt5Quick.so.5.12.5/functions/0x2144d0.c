@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xChanged。
 // rea decompile_all
 // name: QQuickCurve::xChanged
 // address: 0x2144d0

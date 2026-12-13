@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_allocate_exception。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_allocate_exception
 // address: 0x1380b0

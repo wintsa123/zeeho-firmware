@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgGetPlayStatusIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgGetPlayStatusIndSend
 // address: 0x244c70

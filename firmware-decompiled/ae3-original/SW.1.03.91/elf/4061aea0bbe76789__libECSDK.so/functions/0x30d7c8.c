@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::EncodeCharUTF8
 // address: 0x30d7c8

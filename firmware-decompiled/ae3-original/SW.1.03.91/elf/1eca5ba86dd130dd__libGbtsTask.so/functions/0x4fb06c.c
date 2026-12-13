@@ -1,3 +1,4 @@
+// 功能：构造 remote_name_request 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_remote_name_request
 // address: 0x4fb06c

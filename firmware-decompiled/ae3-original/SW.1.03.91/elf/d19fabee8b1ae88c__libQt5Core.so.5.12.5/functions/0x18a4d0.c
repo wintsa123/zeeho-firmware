@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finished。
 // rea decompile_all
 // name: QProcess::finished
 // address: 0x18a4d0

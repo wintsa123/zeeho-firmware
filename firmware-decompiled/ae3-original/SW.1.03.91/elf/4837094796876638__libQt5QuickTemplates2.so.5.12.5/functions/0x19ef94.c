@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：处理 Move。
 // rea decompile_all
 // name: QQuickControlPrivate::handleMove
 // address: 0x19ef94

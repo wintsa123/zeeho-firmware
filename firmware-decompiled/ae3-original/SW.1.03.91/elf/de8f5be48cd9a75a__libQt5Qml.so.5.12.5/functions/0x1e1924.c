@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001eca54，不传入参数。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::errors
 // address: 0x1e1924

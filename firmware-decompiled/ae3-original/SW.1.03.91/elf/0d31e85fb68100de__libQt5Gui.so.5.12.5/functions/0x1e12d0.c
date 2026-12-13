@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertBlock。
 // rea decompile_all
 // name: QTextCursorPrivate::insertBlock
 // address: 0x1e12d0

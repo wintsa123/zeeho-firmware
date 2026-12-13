@@ -1,3 +1,4 @@
+// 功能：调用 attemptEdit 并返回其结果。
 // rea decompile_all
 // name: android::SharedBuffer::attemptEdit
 // address: 0x109a40

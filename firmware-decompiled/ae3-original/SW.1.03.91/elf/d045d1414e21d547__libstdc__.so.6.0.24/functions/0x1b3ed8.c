@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Init::Init、stdio_sync_filebuf 的调用。
 // rea decompile_all
 // name: std::ios_base::sync_with_stdio
 // address: 0x1b3ed8

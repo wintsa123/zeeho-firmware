@@ -1,3 +1,4 @@
+// 功能：复制字符串（strcpy）。
 // rea decompile_all
 // name: driver_set_firmware_path
 // address: 0x17609c

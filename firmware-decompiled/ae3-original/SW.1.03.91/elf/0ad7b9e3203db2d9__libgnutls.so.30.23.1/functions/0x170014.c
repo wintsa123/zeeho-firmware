@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_pcert_import_openpgp_raw
 // address: 0x170014

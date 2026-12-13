@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleSystem 的 pausedChanged 信号。
 // rea decompile_all
 // name: QQuickParticleSystem::pausedChanged
 // address: 0x13a870

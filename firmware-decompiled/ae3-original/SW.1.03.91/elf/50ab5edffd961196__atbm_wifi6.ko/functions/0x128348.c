@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_queue_work 的调用。
 // rea decompile_all
 // name: ieee80211_chan_start_pending_csa
 // address: 0x128348

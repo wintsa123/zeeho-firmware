@@ -1,3 +1,4 @@
+// 功能：调用 AvsGetEmptyFrameBuf 并返回其结果。
 // rea decompile_all
 // name: AvsGetEmptyFrameBuf
 // address: 0x102620

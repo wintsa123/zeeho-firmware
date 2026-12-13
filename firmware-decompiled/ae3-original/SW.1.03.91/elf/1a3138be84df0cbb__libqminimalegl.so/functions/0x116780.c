@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::hasCapability。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::hasCapability
 // address: 0x116780

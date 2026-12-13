@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLReadAsicConfig。
 // rea decompile_all
 // name: DWLReadAsicConfig
 // address: 0x103fb0

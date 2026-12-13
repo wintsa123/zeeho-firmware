@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、BN_mod_mul 的调用。
 // rea decompile_all
 // name: FUN_0045b72c
 // address: 0x45b72c

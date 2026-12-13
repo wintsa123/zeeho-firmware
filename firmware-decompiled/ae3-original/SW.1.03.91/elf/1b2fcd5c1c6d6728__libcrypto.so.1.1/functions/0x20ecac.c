@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_init、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: FUN_0020ecac
 // address: 0x20ecac

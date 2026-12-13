@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screens。
 // rea decompile_all
 // name: QGuiApplication::screens
 // address: 0x1dfa80

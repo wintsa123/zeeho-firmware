@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、strlen 的调用。
 // rea decompile_all
 // name: mmi::net::NetManagerService::socket_conn
 // address: 0x164148

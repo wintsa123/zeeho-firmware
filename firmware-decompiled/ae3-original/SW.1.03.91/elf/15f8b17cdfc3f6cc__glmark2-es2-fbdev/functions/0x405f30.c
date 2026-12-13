@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glUniform1i。
 // rea decompile_all
 // name: <EXTERNAL>::glUniform1i
 // address: 0x405f30

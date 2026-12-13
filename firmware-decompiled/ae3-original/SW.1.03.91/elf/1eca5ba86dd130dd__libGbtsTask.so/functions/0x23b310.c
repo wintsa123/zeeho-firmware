@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_create_uih_header，不传入参数。
 // rea decompile_all
 // name: rfc_create_uih_header
 // address: 0x23b310

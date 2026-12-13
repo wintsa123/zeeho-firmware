@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_local_data、std::__cxx11::string::_Alloc_hider::_Alloc_hider 的调用。
 // rea decompile_all
 // name: FUN_0040a848
 // address: 0x40a848

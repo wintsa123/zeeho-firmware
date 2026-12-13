@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 PhoneConnected。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handlePhoneConnected
 // address: 0x136ce0

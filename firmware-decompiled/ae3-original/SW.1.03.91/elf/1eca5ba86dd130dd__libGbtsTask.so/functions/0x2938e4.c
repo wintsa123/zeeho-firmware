@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0028f14c。
 // rea decompile_all
 // name: hidd_disconnect
 // address: 0x2938e4

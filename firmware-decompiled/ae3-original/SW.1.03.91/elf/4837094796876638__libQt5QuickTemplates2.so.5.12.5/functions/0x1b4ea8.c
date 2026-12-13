@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：设置 Delegate。
 // rea decompile_all
 // name: QQuickPageIndicator::setDelegate
 // address: 0x1b4ea8

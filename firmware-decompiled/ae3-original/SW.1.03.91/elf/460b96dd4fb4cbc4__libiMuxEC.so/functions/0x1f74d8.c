@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_callback_ctrl。
 // rea decompile_all
 // name: SSL_set_tmp_rsa_callback
 // address: 0x1f74d8

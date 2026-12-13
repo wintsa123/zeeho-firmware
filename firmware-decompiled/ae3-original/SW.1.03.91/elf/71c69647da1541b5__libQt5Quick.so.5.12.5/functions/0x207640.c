@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 Target。
 // rea decompile_all
 // name: QQuickPointerHandler::setTarget
 // address: 0x207640

@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 RegisterSimilarSoundingWords。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleRegisterSimilarSoundingWords
 // address: 0x14f478

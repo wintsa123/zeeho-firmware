@@ -1,3 +1,4 @@
+// 功能：QImageIOPlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QImageIOPlugin::metaObject
 // address: 0x3d87cc

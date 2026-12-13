@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: CsrBtAvGetConfigurationResFree
 // address: 0x3969ec

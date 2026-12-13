@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::Looper>::shared_ptr<std::allocator<mmi::utils::Looper>,int_const&>
 // address: 0x1aa0f0

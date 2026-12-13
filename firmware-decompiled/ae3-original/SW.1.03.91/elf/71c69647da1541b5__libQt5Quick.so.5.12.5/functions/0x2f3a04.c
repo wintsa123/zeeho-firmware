@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaintedItem 的 renderTargetChanged 信号。
 // rea decompile_all
 // name: QQuickPaintedItem::renderTargetChanged
 // address: 0x2f3a04

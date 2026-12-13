@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 启用状态。
 // rea decompile_all
 // name: QQuickAction::setEnabled
 // address: 0x18d9c8

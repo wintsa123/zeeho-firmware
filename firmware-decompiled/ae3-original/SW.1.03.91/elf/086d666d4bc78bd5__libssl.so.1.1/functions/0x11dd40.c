@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_resp_count。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_resp_count
 // address: 0x11dd40

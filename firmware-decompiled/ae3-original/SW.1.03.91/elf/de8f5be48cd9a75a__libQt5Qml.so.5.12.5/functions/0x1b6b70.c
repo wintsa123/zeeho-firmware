@@ -1,3 +1,4 @@
+// 功能：QQmlData：创建 QQmlData。
 // rea decompile_all
 // name: QQmlData::createQQmlData
 // address: 0x1b6b70

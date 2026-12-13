@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：设置 Mesh。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::setMesh
 // address: 0x37f51c

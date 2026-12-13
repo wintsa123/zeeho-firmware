@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genl_ctrl_search_by_name、genl_family_get_id 的调用。
 // rea decompile_all
 // name: FUN_001038c8
 // address: 0x1038c8

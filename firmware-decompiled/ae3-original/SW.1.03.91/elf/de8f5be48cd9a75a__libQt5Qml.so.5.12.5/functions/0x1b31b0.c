@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundNames。
 // rea decompile_all
 // name: QQmlJS::AST::PatternElementList::boundNames
 // address: 0x1b31b0

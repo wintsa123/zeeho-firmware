@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_known_fstype。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_known_fstype
 // address: 0x10bd90

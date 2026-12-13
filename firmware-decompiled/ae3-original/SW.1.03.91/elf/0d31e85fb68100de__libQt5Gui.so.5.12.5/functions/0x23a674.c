@@ -1,3 +1,4 @@
+// 功能：QImage：设置 DotsPerMeterX。
 // rea decompile_all
 // name: QImage::setDotsPerMeterX
 // address: 0x23a674

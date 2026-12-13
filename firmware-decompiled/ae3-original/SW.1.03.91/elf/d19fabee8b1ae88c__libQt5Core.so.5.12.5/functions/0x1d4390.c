@@ -1,3 +1,4 @@
+// 功能：QDate：设置 日期。
 // rea decompile_all
 // name: QDate::setDate
 // address: 0x1d4390

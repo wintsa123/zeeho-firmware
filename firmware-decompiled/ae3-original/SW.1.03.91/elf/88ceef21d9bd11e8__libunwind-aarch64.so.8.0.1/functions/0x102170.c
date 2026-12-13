@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Uaarch64_is_signal_frame，不传入参数。
 // rea decompile_all
 // name: _Uaarch64_is_signal_frame
 // address: 0x102170

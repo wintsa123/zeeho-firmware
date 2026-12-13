@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x4c) 的值。
 // rea decompile_all
 // name: QImageWriter::transformation
 // address: 0x2496e0

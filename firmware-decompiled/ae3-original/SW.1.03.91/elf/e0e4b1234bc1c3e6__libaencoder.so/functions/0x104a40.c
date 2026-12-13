@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCBitSearch，不传入参数。
 // rea decompile_all
 // name: AudioAACENCBitSearch
 // address: 0x104a40

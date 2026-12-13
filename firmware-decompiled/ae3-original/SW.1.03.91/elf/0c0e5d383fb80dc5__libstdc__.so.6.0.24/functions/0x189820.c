@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract_num，不传入参数。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_num
 // address: 0x189820

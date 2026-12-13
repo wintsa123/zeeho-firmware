@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00706f7a。
 // rea decompile_all
 // name: default_setting_get_pagescanInterval
 // address: 0x546470

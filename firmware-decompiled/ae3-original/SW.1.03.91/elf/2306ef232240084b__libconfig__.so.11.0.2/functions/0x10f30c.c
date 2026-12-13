@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(this + 0xc) - *(int *)(param_1 + 0xc) 的值。
 // rea decompile_all
 // name: libconfig::SettingIterator::operator-
 // address: 0x10f30c

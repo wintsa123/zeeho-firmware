@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 ContentItem_helper。
 // rea decompile_all
 // name: QQuickControlPrivate::setContentItem_helper
 // address: 0x1a0bf8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_scan1、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: __gmpn_perfect_power_p
 // address: 0x129cb0

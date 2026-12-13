@@ -1,3 +1,4 @@
+// 功能：tihmstar：读取 TimeMs64。
 // rea decompile_all
 // name: tihmstar::getTimeMs64
 // address: 0x19b0f8

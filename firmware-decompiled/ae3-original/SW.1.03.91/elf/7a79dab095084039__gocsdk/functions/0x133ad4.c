@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 str_to_addr、get_remote_device_cod_fromfile 的调用。
 // rea decompile_all
 // name: FUN_00133ad4
 // address: 0x133ad4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::weekNumber。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::weekNumber
 // address: 0x10d360

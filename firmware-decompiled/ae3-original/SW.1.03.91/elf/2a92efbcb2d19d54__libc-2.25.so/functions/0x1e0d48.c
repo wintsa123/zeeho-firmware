@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __internal_getnetgrent_r、CallSupervisor 的调用。
 // rea decompile_all
 // name: getnetgrent_r
 // address: 0x1e0d48

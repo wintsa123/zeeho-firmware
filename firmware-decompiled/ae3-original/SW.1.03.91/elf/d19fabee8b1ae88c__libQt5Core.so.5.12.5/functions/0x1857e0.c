@@ -1,3 +1,4 @@
+// 功能：将调用转交给 begin。
 // rea decompile_all
 // name: QSequentialIterable::const_iterator::begin
 // address: 0x1857e0

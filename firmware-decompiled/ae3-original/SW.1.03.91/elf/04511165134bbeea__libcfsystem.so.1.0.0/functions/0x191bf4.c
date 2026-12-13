@@ -1,3 +1,4 @@
+// 功能：unordered_map：移除指定元素。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion,std::hash<mmi::system::VcdmInternalModuleEnum>,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>>>::erase
 // address: 0x191bf4

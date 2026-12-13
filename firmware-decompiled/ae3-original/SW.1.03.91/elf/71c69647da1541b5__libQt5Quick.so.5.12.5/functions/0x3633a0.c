@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x5fc) 的值。
 // rea decompile_all
 // name: QQuickTableView::rows
 // address: 0x3633a0

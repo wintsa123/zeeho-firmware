@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettext、out_of_range::out_of_range 的调用。
 // rea decompile_all
 // name: std::__throw_out_of_range
 // address: 0x3d2fc8

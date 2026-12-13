@@ -1,3 +1,4 @@
+// 功能：QQuickPage：设置 Footer。
 // rea decompile_all
 // name: QQuickPage::setFooter
 // address: 0x1824d0

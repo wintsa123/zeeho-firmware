@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::absoluteFilePath。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::absoluteFilePath
 // address: 0x1161b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionText。
 // rea decompile_all
 // name: QDateTimeParser::sectionText
 // address: 0x18f600

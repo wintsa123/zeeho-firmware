@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_open、snd_mixer_attach_hctl 的调用。
 // rea decompile_all
 // name: snd_mixer_attach
 // address: 0x14e3f8

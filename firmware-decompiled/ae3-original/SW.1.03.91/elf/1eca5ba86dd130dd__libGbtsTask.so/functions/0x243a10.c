@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gatt_send_mtu_to_ap，不传入参数。
 // rea decompile_all
 // name: gatt_send_mtu_to_ap
 // address: 0x243a10

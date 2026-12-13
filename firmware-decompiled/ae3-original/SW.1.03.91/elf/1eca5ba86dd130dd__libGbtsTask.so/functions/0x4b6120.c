@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_00710be8 == param_1 的值。
 // rea decompile_all
 // name: sdc_cid_match
 // address: 0x4b6120

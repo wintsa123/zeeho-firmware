@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::iostream_category。
 // rea decompile_all
 // name: FUN_001e1c8c
 // address: 0x1e1c8c

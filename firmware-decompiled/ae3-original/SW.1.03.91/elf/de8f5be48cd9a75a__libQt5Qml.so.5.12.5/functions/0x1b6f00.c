@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAnyModule。
 // rea decompile_all
 // name: QQmlMetaType::isAnyModule
 // address: 0x1b6f00

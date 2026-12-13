@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeDelegate：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickSwipeDelegate::mouseReleaseEvent
 // address: 0x1ce0d0

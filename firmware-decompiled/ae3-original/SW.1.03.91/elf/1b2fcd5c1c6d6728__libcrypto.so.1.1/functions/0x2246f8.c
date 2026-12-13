@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_id、EVP_PKEY_get0_RSA 的调用。
 // rea decompile_all
 // name: EVP_PKEY_encrypt_old
 // address: 0x2246f8

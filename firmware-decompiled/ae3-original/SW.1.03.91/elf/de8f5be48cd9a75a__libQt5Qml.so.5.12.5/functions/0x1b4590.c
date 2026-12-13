@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QItemSelectionModel::clearCurrentIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QItemSelectionModel::clearCurrentIndex
 // address: 0x1b4590

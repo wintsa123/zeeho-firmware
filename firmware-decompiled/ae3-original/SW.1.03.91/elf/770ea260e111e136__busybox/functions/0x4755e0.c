@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、strchrnul 的调用。
 // rea decompile_all
 // name: FUN_004755e0
 // address: 0x4755e0

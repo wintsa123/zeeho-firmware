@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attachmentValue。
 // rea decompile_all
 // name: QCss::Declaration::attachmentValue
 // address: 0x1e6020

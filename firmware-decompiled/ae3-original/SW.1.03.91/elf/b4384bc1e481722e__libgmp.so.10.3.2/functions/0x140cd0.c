@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_dcpi1_bdiv_qr_n、__gmpn_mullo_n 的调用。
 // rea decompile_all
 // name: __gmpn_dcpi1_bdiv_q_n
 // address: 0x140cd0

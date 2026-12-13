@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 & 0xffffffffffff0000 的值。
 // rea decompile_all
 // name: FT_FloorFix
 // address: 0x10e2f4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_memdup。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_memdup
 // address: 0x419e30

@@ -1,3 +1,4 @@
+// 功能：wstring：取得内容长度。
 // rea decompile_all
 // name: std::wstring::length
 // address: 0x380f00

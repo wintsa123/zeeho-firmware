@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Scale_sig，不传入参数。
 // rea decompile_all
 // name: Scale_sig
 // address: 0x104550

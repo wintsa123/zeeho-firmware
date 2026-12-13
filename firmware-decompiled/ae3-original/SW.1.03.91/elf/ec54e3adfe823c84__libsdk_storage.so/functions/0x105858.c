@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 BinaryMsg。
 // rea decompile_all
 // name: SocketClient::sendBinaryMsg
 // address: 0x105858

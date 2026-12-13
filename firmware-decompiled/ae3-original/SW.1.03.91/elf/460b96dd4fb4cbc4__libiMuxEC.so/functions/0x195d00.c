@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_EXT_print 并返回其结果。
 // rea decompile_all
 // name: X509V3_EXT_print
 // address: 0x195d00

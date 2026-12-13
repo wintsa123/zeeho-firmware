@@ -1,3 +1,4 @@
+// 功能：设置 AoaMode。
 // rea decompile_all
 // name: setAoaMode
 // address: 0x1ef0d0

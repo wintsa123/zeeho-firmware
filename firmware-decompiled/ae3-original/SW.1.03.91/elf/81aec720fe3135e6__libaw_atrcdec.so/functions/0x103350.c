@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCput_bits_count，不传入参数。
 // rea decompile_all
 // name: AudioATRCput_bits_count
 // address: 0x103350

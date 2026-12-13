@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存；调用 strdup 复制字符串并分配存储空间。
 // rea decompile_all
 // name: config_set_include_dir
 // address: 0x10a6a0

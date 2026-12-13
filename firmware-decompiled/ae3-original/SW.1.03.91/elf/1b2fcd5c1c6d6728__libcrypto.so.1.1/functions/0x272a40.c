@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 WHIRLPOOL_BitUpdate 的调用。
 // rea decompile_all
 // name: WHIRLPOOL_Update
 // address: 0x272a40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_fcntl，不传入参数。
 // rea decompile_all
 // name: FUN_00110694
 // address: 0x110694

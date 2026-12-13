@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: NCONF_free
 // address: 0x1bb2b8

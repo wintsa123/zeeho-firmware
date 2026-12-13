@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_get_cert_verify，不传入参数。
 // rea decompile_all
 // name: ssl3_get_cert_verify
 // address: 0x18ead0

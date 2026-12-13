@@ -1,3 +1,4 @@
+// 功能：shared_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::shared_ptr<std::vector<unsigned_int,std::allocator<unsigned_int>>>::operator=
 // address: 0x1f9efc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtConvBdAddr2EtherBig，不传入参数。
 // rea decompile_all
 // name: CsrBtConvBdAddr2EtherBig
 // address: 0x23bab0

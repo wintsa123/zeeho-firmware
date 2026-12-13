@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_clock_on 的调用。
 // rea decompile_all
 // name: kbase_pm_do_poweron
 // address: 0x1363a0

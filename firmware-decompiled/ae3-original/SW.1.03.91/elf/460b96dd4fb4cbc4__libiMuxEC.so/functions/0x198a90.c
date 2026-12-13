@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_print_public 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_print_public
 // address: 0x198a90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamSeek、cdx_uint8 的调用。
 // rea decompile_all
 // name: ParserReadXL
 // address: 0x141b60

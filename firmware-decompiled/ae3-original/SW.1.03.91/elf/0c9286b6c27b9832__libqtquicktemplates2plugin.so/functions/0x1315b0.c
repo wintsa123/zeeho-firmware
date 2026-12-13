@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::defaultPalette
 // address: 0x1315b0

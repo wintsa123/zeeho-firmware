@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toBase64，不传入参数。
 // rea decompile_all
 // name: QByteArray::toBase64
 // address: 0x1882e0

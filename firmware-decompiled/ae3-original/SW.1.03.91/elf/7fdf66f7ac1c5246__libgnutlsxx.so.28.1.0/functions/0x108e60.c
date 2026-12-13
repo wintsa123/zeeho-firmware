@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ptr。
 // rea decompile_all
 // name: gnutls::credentials::ptr
 // address: 0x108e60

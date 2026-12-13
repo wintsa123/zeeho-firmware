@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_NAME_do_all。
 // rea decompile_all
 // name: OBJ_NAME_do_all
 // address: 0x196450

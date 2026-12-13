@@ -1,3 +1,4 @@
+// 功能：将调用转交给 funtion，不传入参数。
 // rea decompile_all
 // name: funtion
 // address: 0x104010

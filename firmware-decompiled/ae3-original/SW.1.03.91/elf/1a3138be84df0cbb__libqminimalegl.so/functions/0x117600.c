@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUuid::toByteArray。
 // rea decompile_all
 // name: <EXTERNAL>::QUuid::toByteArray
 // address: 0x117600

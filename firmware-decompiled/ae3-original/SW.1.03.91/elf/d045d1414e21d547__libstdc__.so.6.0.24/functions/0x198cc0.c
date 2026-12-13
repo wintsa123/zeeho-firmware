@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__iterator_category<wchar_t*>
 // address: 0x198cc0

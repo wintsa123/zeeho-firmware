@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_MD *)&DAT_00349460 的值。
 // rea decompile_all
 // name: EVP_dss1
 // address: 0x2468d0

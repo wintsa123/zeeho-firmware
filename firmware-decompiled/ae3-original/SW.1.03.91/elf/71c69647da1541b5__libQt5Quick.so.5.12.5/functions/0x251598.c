@@ -1,3 +1,4 @@
+// 功能：QQuickYAnimatorJob：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickYAnimatorJob::updateCurrentTime
 // address: 0x251598

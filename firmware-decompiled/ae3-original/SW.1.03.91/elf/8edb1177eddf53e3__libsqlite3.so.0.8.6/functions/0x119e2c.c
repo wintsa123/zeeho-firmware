@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *local_18 与掩码 0xfe 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00119e2c
 // address: 0x119e2c

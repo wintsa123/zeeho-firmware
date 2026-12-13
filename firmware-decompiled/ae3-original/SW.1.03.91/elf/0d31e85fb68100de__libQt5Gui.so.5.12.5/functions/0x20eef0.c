@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplication::modalWindow。
 // rea decompile_all
 // name: FUN_0020eef0
 // address: 0x20eef0

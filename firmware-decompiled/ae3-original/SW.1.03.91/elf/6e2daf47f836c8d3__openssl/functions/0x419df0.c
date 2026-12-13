@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TXT_DB_get_by_index。
 // rea decompile_all
 // name: <EXTERNAL>::TXT_DB_get_by_index
 // address: 0x419df0

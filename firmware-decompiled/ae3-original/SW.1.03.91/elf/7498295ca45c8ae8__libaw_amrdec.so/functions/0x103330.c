@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRAMRDec_main，不传入参数。
 // rea decompile_all
 // name: AudioAMRAMRDec_main
 // address: 0x103330

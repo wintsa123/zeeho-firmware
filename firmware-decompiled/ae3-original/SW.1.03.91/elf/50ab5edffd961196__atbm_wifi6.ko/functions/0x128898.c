@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_ap_flush_csa 的调用。
 // rea decompile_all
 // name: ieee880211_chan_csa_ap_requst
 // address: 0x128898

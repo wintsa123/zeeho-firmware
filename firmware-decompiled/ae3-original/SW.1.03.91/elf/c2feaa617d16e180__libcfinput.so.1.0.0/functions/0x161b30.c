@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::utils::CFThreadPool,std::default_delete<mmi::utils::CFThreadPool>>::__uniq_ptr_impl
 // address: 0x161b30

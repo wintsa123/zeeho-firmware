@@ -1,3 +1,4 @@
+// 功能：设置 top_row。
 // rea decompile_all
 // name: set_top_row
 // address: 0x103bb4

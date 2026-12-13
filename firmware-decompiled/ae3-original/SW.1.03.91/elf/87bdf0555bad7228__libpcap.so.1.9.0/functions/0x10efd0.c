@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串的操作。
 // rea decompile_all
 // name: pcap_setdirection
 // address: 0x10efd0

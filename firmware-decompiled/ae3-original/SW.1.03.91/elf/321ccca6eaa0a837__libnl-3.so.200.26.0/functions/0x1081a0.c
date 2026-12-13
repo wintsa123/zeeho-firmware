@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_mngr_data_ready，不传入参数。
 // rea decompile_all
 // name: nl_cache_mngr_data_ready
 // address: 0x1081a0

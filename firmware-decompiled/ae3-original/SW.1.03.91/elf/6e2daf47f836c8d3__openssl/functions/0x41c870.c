@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_ContentInfo_print_ctx。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_ContentInfo_print_ctx
 // address: 0x41c870

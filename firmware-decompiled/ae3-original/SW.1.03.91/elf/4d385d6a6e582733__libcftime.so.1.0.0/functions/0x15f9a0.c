@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>::get
 // address: 0x15f9a0

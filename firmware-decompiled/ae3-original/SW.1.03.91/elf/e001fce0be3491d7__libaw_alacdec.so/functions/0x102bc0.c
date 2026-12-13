@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioALACBitBufferRead
 // address: 0x102bc0

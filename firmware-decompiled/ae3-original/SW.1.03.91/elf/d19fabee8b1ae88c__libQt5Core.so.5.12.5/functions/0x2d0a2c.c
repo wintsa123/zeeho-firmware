@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：通知 Signal。
 // rea decompile_all
 // name: QMetaProperty::notifySignal
 // address: 0x2d0a2c

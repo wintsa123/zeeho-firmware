@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“PowerController::screenOn”。
 // rea decompile_all
 // name: FUN_005f9c78
 // address: 0x5f9c78

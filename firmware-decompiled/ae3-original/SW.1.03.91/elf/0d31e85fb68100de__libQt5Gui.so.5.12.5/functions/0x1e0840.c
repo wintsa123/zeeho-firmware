@@ -1,3 +1,4 @@
+// 功能：析构 QBrush 对象。
 // rea decompile_all
 // name: QBrush::~QBrush
 // address: 0x1e0840

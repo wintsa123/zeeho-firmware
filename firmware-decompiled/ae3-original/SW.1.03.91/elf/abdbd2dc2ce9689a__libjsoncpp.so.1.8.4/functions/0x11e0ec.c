@@ -1,3 +1,4 @@
+// 功能：构造 FastWriter 对象。
 // rea decompile_all
 // name: Json::FastWriter::FastWriter
 // address: 0x11e0ec

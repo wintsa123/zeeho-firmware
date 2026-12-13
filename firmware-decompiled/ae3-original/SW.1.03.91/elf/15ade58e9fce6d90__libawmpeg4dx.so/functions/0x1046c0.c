@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4InitMSMPEGV1V2Table。
 // rea decompile_all
 // name: Mp4InitMSMPEGV1V2Table
 // address: 0x1046c0

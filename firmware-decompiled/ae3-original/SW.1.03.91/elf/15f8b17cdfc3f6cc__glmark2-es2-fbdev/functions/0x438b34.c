@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、stringstream 的调用。
 // rea decompile_all
 // name: FUN_00438b34
 // address: 0x438b34

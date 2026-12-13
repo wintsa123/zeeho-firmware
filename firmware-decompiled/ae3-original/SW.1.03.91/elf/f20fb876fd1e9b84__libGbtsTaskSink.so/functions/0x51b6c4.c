@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrDataStoreCloseCfm 消息。
 // rea decompile_all
 // name: CsrDataStoreCloseCfmDes
 // address: 0x51b6c4

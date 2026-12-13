@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_camellia192_set_encrypt_key，不传入参数。
 // rea decompile_all
 // name: nettle_camellia192_set_encrypt_key
 // address: 0x1091d0

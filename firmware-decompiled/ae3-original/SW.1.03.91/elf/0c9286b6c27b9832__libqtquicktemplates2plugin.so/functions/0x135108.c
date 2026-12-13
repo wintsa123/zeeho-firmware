@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickCheckDelegate::QQuickCheckDelegate 的调用。
 // rea decompile_all
 // name: FUN_00135108
 // address: 0x135108

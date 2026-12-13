@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlMetaType::qmlType、QQmlType::isSingleton 的调用。
 // rea decompile_all
 // name: QQmlEngine::singletonInstance<QJSValue>
 // address: 0x2bf36c

@@ -1,3 +1,4 @@
+// 功能：更新 QPRC2。
 // rea decompile_all
 // name: updateQPRC2
 // address: 0x1059a0

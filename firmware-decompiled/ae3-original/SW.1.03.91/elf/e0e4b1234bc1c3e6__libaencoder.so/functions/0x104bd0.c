@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioMP3ENCmuls3，不传入参数。
 // rea decompile_all
 // name: AudioMP3ENCmuls3
 // address: 0x104bd0

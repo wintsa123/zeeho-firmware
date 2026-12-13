@@ -1,3 +1,4 @@
+// 功能：将 0xffff 写入 *param_1。
 // rea decompile_all
 // name: FUN_0022f480
 // address: 0x22f480

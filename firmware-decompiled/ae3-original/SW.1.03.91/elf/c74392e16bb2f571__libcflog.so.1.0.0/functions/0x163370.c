@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::log::LogRpcClientListener,std::allocator<mmi::log::LogRpcClientListener>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::log::LogRpcClientListener>
 // address: 0x163370

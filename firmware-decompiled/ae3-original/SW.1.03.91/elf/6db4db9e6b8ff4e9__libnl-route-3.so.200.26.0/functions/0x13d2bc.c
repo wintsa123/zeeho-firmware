@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 2 处的字段。
 // rea decompile_all
 // name: rtnl_route_nh_get_weight
 // address: 0x13d2bc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCfft_initialize，不传入参数。
 // rea decompile_all
 // name: AudioAACENCfft_initialize
 // address: 0x104cb0

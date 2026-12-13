@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：设置 ShaderType。
 // rea decompile_all
 // name: QShaderFormat::setShaderType
 // address: 0x386e60

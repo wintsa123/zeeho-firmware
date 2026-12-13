@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001398a4。
 // rea decompile_all
 // name: curl_mime_subparts
 // address: 0x1399b0

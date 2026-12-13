@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wsyncup 的调用。
 // rea decompile_all
 // name: mvderwin
 // address: 0x120a84

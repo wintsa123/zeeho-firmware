@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：销毁 Object。
 // rea decompile_all
 // name: QV4::QObjectWrapper::destroyObject
 // address: 0x2531c0

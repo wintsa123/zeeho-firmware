@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 可见性。
 // rea decompile_all
 // name: QWindow::isVisible
 // address: 0x20fd04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_ring_set_path，不传入参数。
 // rea decompile_all
 // name: gbts_ring_set_path
 // address: 0x242fc0

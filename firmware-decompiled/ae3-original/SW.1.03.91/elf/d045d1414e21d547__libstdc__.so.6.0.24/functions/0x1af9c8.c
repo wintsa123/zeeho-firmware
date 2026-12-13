@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__pool<false>::_M_initialize
 // address: 0x1af9c8

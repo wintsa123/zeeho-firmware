@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_send_sync。
 // rea decompile_all
 // name: <EXTERNAL>::nl_send_sync
 // address: 0x11b860

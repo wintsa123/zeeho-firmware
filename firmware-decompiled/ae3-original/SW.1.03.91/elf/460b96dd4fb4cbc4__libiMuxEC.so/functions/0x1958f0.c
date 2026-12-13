@@ -1,3 +1,4 @@
+// 功能：调用 usbmuxd_disconnect 并返回其结果。
 // rea decompile_all
 // name: usbmuxd_disconnect
 // address: 0x1958f0

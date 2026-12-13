@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 PluginPathList。
 // rea decompile_all
 // name: QQmlEngine::setPluginPathList
 // address: 0x2bff78

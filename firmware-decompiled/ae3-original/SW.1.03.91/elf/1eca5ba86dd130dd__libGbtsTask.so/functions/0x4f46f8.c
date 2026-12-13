@@ -1,3 +1,4 @@
+// 功能：读取 uint16。
 // rea decompile_all
 // name: read_uint16
 // address: 0x4f46f8

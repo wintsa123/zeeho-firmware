@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_statustostr。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_statustostr
 // address: 0x402bf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_InsertNew。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_InsertNew
 // address: 0x1ee940

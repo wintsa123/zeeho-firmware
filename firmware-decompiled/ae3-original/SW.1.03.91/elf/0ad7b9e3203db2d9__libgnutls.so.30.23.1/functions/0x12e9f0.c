@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ocsp_resp_verify_direct，不传入参数。
 // rea decompile_all
 // name: gnutls_ocsp_resp_verify_direct
 // address: 0x12e9f0

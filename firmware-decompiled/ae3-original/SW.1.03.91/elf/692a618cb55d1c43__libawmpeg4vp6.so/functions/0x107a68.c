@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Initbits、vp6_parse_check_header_for_img_resizing 的调用。
 // rea decompile_all
 // name: mp4_set_stream_vp6
 // address: 0x107a68

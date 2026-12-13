@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 activeFocusOnPressChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::activeFocusOnPressChanged
 // address: 0x311dcc

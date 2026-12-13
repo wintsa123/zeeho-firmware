@@ -1,3 +1,4 @@
+// 功能：QQuickMenuItem：设置 Highlighted。
 // rea decompile_all
 // name: QQuickMenuItem::setHighlighted
 // address: 0x188c40

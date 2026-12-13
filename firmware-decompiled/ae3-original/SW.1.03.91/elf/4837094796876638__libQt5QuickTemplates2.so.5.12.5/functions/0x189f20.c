@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 SnapMode。
 // rea decompile_all
 // name: QQuickDial::setSnapMode
 // address: 0x189f20

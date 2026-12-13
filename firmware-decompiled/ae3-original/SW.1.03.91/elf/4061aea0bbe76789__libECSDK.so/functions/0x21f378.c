@@ -1,3 +1,4 @@
+// 功能：C2PSocket：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::C2PSocket::getName
 // address: 0x21f378

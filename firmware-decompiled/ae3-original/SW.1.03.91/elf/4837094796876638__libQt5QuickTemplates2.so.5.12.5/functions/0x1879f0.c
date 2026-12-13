@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::filterKeyEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::filterKeyEvent
 // address: 0x1879f0

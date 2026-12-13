@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsdiff_set_start，不传入参数。
 // rea decompile_all
 // name: dsdiff_set_start
 // address: 0x101c00

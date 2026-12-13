@@ -1,3 +1,4 @@
+// 功能：析构 bad_weak_ptr 对象。
 // rea decompile_all
 // name: std::bad_weak_ptr::~bad_weak_ptr
 // address: 0x1db098

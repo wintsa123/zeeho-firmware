@@ -1,3 +1,4 @@
+// 功能：CpManagerService：发送 BootDone。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::sendBootDone
 // address: 0x1f2f14

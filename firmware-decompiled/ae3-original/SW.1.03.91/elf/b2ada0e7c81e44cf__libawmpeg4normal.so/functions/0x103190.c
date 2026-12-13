@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetVolHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4GetVolHdr
 // address: 0x103190

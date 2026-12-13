@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 UploadBTCallData。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadBTCallData
 // address: 0x136620

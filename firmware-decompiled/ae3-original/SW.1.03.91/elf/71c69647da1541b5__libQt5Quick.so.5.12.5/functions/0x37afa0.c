@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 statusChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::statusChanged
 // address: 0x37afa0

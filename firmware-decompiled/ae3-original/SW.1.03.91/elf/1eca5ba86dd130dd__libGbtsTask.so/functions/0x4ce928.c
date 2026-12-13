@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、connection_setup_match 的调用。
 // rea decompile_all
 // name: dm_sm_handle_authorise_rsp
 // address: 0x4ce928

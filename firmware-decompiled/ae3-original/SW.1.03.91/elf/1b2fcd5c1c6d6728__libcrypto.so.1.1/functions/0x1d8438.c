@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001d79c8 并返回其结果。
 // rea decompile_all
 // name: ECParameters_print
 // address: 0x1d8438

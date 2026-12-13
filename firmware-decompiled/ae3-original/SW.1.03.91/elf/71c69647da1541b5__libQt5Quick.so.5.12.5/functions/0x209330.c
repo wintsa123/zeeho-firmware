@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::msleep。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::msleep
 // address: 0x209330

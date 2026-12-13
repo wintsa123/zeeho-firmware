@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 const_buffer::data、const_buffer::size 的调用。
 // rea decompile_all
 // name: asio::buffer
 // address: 0x20aa2c

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickImageBase 对象。
 // rea decompile_all
 // name: QQuickImageBase::~QQuickImageBase
 // address: 0x20d940

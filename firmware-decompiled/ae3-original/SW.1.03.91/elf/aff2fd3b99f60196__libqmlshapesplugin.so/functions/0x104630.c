@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShapeConicalGradient::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShapeConicalGradient::qt_metacall
 // address: 0x104630

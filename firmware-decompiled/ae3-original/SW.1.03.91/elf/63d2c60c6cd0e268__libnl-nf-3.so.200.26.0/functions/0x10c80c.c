@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)*(undefined8 *)(param_1 + 0x30) >> 3 & 1 的值。
 // rea decompile_all
 // name: nfnl_log_test_copy_range
 // address: 0x10c80c

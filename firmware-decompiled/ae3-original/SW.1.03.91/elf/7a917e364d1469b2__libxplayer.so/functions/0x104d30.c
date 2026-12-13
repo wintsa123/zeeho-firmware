@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetFloatSpeed。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetFloatSpeed
 // address: 0x104d30

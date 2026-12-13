@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_pkcs12_bag_init
 // address: 0x19b108

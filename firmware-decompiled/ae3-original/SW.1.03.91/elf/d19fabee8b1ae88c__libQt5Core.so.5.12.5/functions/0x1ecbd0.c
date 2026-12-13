@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRect::contains。
 // rea decompile_all
 // name: FUN_001ecbd0
 // address: 0x1ecbd0

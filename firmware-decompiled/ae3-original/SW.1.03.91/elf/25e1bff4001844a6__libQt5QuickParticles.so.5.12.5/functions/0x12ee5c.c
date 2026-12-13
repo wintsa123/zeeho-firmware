@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 systemChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::systemChanged
 // address: 0x12ee5c

@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Clip。
 // rea decompile_all
 // name: QQuickItem::setClip
 // address: 0x2082d0

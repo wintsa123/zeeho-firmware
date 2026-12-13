@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSupportedWritingSystems::setSupported。
 // rea decompile_all
 // name: <EXTERNAL>::QSupportedWritingSystems::setSupported
 // address: 0x126b00

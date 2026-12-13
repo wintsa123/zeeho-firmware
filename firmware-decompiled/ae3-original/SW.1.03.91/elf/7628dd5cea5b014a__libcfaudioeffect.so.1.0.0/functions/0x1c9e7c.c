@@ -1,3 +1,4 @@
+// 功能：audio：读取 McuAudioIndex。
 // rea decompile_all
 // name: mmi::audio::getMcuAudioIndex
 // address: 0x1c9e7c

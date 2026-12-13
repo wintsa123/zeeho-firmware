@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars、std::__cxx11::string::_M_dispose 的调用。
 // rea decompile_all
 // name: FUN_00414010
 // address: 0x414010

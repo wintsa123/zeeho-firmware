@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBslSendBslServiceSearchCfm、Go2Idle 的调用。
 // rea decompile_all
 // name: CsrBtBslBusyStateCmSdcCloseIndHandler
 // address: 0x40d4f8

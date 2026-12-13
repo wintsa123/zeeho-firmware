@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_auth_init，不传入参数。
 // rea decompile_all
 // name: adb_auth_init
 // address: 0x1ee160

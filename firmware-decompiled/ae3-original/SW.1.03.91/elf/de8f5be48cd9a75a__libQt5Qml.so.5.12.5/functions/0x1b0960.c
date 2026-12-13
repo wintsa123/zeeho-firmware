@@ -1,3 +1,4 @@
+// 功能：QV8Engine：注册 Extension。
 // rea decompile_all
 // name: QV8Engine::registerExtension
 // address: 0x1b0960

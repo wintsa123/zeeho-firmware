@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729FfshowByte、AudioG729Ffread 的调用。
 // rea decompile_all
 // name: G729ADec_main
 // address: 0x102ad0

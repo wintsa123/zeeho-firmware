@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>,false,false>::_M_construct<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&>
 // address: 0x1a62c0

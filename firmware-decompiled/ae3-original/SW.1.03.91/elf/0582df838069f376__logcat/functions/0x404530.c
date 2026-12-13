@@ -1,3 +1,4 @@
+// 功能：释放互斥锁（pthread_mutex_unlock）。
 // rea decompile_all
 // name: unlock
 // address: 0x404530

@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::utils::ICFRpcClientListener>const*,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>,__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::utils::ICFRpcClientListener>*,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>>
 // address: 0x215144

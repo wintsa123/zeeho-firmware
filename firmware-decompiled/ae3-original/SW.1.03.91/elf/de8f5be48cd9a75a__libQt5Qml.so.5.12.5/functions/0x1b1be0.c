@@ -1,3 +1,4 @@
+// 功能：析构 QQmlColorProvider 对象。
 // rea decompile_all
 // name: QQmlColorProvider::~QQmlColorProvider
 // address: 0x1b1be0

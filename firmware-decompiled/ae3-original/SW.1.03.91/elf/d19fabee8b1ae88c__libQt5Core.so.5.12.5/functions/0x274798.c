@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：移除 QueryItem。
 // rea decompile_all
 // name: QUrlQuery::removeQueryItem
 // address: 0x274798

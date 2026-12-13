@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9BoolStart。
 // rea decompile_all
 // name: Vp9BoolStart
 // address: 0x104e80

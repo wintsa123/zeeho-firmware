@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 VerticalLayoutDirection。
 // rea decompile_all
 // name: QQuickItemView::setVerticalLayoutDirection
 // address: 0x3550f0

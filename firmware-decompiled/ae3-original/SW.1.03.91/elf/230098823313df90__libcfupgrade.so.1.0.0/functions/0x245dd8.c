@@ -1,3 +1,4 @@
+// 功能：AfterSaleFileHandler：处理 File 事件。
 // rea decompile_all
 // name: mmi::upgrade::AfterSaleFileHandler::onFile
 // address: 0x245dd8

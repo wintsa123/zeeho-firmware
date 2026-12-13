@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAnchors 对象。
 // rea decompile_all
 // name: QQuickAnchors::~QQuickAnchors
 // address: 0x2abbf0

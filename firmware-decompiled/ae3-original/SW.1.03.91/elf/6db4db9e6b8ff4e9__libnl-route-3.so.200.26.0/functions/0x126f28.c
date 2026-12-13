@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nl_cache_mngt_require、rtnl_link_get 的调用。
 // rea decompile_all
 // name: FUN_00126f28
 // address: 0x126f28

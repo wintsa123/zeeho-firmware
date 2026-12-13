@@ -1,3 +1,4 @@
+// 功能：析构 QSGTransformNode 对象。
 // rea decompile_all
 // name: QSGTransformNode::~QSGTransformNode
 // address: 0x2051e0

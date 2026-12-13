@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcsetpgrp。
 // rea decompile_all
 // name: <EXTERNAL>::tcsetpgrp
 // address: 0x406130

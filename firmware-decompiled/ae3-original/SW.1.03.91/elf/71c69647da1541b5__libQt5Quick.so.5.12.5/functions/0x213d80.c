@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::frameCount。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::frameCount
 // address: 0x213d80

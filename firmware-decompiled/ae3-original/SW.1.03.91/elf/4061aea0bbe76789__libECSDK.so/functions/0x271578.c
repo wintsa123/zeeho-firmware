@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_open、libusb_control_transfer 的调用。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::switchIphoneDevice
 // address: 0x271578

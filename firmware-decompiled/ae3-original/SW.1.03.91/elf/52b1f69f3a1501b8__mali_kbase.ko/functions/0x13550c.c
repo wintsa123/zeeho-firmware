@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_backend_ctx_count_changed 的调用。
 // rea decompile_all
 // name: FUN_0013550c
 // address: 0x13550c

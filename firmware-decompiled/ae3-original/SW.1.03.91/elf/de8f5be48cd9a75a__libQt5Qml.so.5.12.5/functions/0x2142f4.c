@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Callable。
 // rea decompile_all
 // name: QJSValue::isCallable
 // address: 0x2142f4

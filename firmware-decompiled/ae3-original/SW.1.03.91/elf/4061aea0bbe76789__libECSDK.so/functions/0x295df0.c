@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
 // rea decompile_all
 // name: FUN_00295df0
 // address: 0x295df0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_memrotate90。
 // rea decompile_all
 // name: qt_memrotate90
 // address: 0x1ef560

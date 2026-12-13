@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShape 的 rendererChanged 信号。
 // rea decompile_all
 // name: QQuickShape::rendererChanged
 // address: 0x1127f0

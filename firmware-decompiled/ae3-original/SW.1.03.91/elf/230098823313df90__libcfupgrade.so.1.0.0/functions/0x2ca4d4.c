@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: (mmi::upgrade::UDSDeviceCanUpgrade::*&&std::forward<void(mmi::upgrade::UDSDeviceCanUpgrade::*)()>(std::remove_reference<void(mmi::upgrade::UDSDeviceCanUpgrade::*)()>::type&))
 // address: 0x2ca4d4

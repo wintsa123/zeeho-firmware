@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newWithContext。
 // rea decompile_all
 // name: QV4::ExecutionContext::newWithContext
 // address: 0x1ad6f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPathView::itemAt。
 // rea decompile_all
 // name: FUN_003707d8
 // address: 0x3707d8

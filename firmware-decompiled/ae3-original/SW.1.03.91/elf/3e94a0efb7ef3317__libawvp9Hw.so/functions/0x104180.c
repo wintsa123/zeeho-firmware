@@ -1,3 +1,4 @@
+// 功能：调用 Vp9AsicAllocatePictures 并返回其结果。
 // rea decompile_all
 // name: Vp9AsicAllocatePictures
 // address: 0x104180

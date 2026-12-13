@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<mmi::wifi::WiFiNetwork,std::move_iterator<mmi::wifi::WiFiNetwork*>>
 // address: 0x1aa480

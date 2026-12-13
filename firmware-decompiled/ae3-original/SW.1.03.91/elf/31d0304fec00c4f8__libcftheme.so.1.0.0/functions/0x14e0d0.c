@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_const_cast。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::_M_const_cast
 // address: 0x14e0d0

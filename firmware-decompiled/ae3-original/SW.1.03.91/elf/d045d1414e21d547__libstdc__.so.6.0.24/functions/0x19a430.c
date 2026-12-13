@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_init。
 // rea decompile_all
 // name: std::ios_base::_M_init
 // address: 0x19a430

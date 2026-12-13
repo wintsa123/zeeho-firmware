@@ -1,3 +1,4 @@
+// 功能：调用 QQuickListView::spacingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035cb38
 // address: 0x35cb38

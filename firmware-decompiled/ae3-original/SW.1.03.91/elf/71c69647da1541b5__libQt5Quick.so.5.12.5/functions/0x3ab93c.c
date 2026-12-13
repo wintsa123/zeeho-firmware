@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickEventPoint::pointerEvent 的调用。
 // rea decompile_all
 // name: QQuickHandlerPoint::reset
 // address: 0x3ab93c

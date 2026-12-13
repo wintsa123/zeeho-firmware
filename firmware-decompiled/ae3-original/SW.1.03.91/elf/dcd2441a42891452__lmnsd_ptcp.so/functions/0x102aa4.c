@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 8。
 // rea decompile_all
 // name: nsdsel_ptcpQueryInterface
 // address: 0x102aa4

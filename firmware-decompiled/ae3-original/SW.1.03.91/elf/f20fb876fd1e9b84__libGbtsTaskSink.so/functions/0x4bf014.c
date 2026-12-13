@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: tbdaddr_copy_from_bd_addr
 // address: 0x4bf014

@@ -1,3 +1,4 @@
+// 功能：posix_thread：启动 thread。
 // rea decompile_all
 // name: asio::detail::posix_thread::start_thread
 // address: 0x1ebb20

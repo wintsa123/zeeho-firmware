@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 InputEventDispatchEnable。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setInputEventDispatchEnable
 // address: 0x290234

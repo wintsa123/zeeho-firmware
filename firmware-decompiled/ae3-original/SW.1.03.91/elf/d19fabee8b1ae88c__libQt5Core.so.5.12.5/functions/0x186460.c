@@ -1,3 +1,4 @@
+// 功能：QDataStream：重置 状态。
 // rea decompile_all
 // name: QDataStream::resetStatus
 // address: 0x186460

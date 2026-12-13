@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::nextItemInFocusChain。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::nextItemInFocusChain
 // address: 0x182e00

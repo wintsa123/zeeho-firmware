@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::istream::ignore。
 // rea decompile_all
 // name: FUN_0019c280
 // address: 0x19c280

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_GENCB_set_old、BN_is_prime_fasttest_ex 的调用。
 // rea decompile_all
 // name: BN_is_prime_fasttest
 // address: 0x19fa04

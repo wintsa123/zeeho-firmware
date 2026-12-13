@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、ObexUtilInitEx 的调用。
 // rea decompile_all
 // name: CsrBtOpsInit
 // address: 0x3806e0

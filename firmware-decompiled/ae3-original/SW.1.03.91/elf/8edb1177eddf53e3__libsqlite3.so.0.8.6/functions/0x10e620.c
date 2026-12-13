@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 posix_fallocate64。
 // rea decompile_all
 // name: <EXTERNAL>::posix_fallocate64
 // address: 0x10e620

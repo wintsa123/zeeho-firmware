@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0x2b] == 2。
 // rea decompile_all
 // name: out123_continue
 // address: 0x1029b8

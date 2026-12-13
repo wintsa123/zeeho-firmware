@@ -1,3 +1,4 @@
+// 功能：处理 A2dpGetCapabilitiesInd。
 // rea decompile_all
 // name: handleA2dpGetCapabilitiesInd
 // address: 0x2f5e44

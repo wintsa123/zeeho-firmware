@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dgettext。
 // rea decompile_all
 // name: <EXTERNAL>::dgettext
 // address: 0x19ba70

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 AccStsInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleAccStsInfoNotification
 // address: 0x19dd40

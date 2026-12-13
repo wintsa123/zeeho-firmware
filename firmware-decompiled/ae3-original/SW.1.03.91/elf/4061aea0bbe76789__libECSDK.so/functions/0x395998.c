@@ -1,3 +1,4 @@
+// 功能：析构 istream 对象。
 // rea decompile_all
 // name: std::istream::~istream
 // address: 0x395998

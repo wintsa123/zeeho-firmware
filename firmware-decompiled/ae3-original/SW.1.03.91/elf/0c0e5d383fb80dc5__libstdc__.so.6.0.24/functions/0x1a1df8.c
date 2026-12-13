@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx1998::_List_node_base::_M_hook
 // address: 0x1a1df8

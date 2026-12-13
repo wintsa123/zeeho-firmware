@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_up_ref、ERR_put_error 的调用。
 // rea decompile_all
 // name: OSSL_STORE_INFO_get1_PKEY
 // address: 0x2696f8

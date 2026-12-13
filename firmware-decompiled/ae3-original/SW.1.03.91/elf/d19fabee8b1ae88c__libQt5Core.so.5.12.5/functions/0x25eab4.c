@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 Open。
 // rea decompile_all
 // name: QIODevice::isOpen
 // address: 0x25eab4

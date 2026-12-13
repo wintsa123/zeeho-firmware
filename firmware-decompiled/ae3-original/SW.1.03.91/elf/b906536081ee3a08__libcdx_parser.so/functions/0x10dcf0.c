@@ -1,3 +1,4 @@
+// 功能：调用 GetIdx1Info 并返回其结果。
 // rea decompile_all
 // name: GetIdx1Info
 // address: 0x10dcf0

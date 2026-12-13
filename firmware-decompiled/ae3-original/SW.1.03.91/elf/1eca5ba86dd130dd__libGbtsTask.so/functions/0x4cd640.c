@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_acl_has_connected_device
 // address: 0x4cd640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionToRectangle。
 // rea decompile_all
 // name: QQuickTextInput::positionToRectangle
 // address: 0x20ce60

@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：隐藏 Display。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::hideDisplay
 // address: 0x109790

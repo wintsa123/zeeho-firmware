@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sf_error_number，不传入参数。
 // rea decompile_all
 // name: sf_error_number
 // address: 0x104a50

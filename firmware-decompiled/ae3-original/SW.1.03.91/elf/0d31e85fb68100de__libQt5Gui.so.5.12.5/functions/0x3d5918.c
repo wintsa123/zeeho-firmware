@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 virtualGeometryChanged 信号。
 // rea decompile_all
 // name: QScreen::virtualGeometryChanged
 // address: 0x3d5918

@@ -1,3 +1,4 @@
+// 功能：调用 setupTexture 并返回其结果。
 // rea decompile_all
 // name: setupTexture
 // address: 0x101d10

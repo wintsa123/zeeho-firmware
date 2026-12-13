@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 AutoScroll。
 // rea decompile_all
 // name: QQuickTextInput::setAutoScroll
 // address: 0x212b20

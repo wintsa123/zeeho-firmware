@@ -1,3 +1,4 @@
+// 功能：注册 printf_function。
 // rea decompile_all
 // name: register_printf_function
 // address: 0x1497d8

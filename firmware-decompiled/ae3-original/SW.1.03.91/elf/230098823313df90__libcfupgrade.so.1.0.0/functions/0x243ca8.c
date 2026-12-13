@@ -1,3 +1,4 @@
+// 功能：返回表达式 0x3f - (long)(int)LZCOUNT(param_1) 的值。
 // rea decompile_all
 // name: std::__lg
 // address: 0x243ca8

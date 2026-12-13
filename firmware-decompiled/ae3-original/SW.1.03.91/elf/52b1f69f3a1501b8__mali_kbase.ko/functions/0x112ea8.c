@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_hwcnt_metadata_destroy 的调用。
 // rea decompile_all
 // name: kbase_hwcnt_gpu_metadata_destroy
 // address: 0x112ea8

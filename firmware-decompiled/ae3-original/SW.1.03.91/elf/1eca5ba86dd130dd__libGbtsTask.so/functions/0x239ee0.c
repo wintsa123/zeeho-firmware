@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validate_charact，不传入参数。
 // rea decompile_all
 // name: validate_charact
 // address: 0x239ee0

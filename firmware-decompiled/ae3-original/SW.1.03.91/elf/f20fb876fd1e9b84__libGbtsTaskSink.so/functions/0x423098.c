@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgNotiReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiReqSer
 // address: 0x423098

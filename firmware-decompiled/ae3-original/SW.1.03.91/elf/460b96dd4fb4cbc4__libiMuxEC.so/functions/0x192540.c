@@ -1,3 +1,4 @@
+// 功能：调用 BN_MONT_CTX_copy 并返回其结果。
 // rea decompile_all
 // name: BN_MONT_CTX_copy
 // address: 0x192540

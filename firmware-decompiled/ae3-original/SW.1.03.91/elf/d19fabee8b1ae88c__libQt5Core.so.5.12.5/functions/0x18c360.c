@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timerWait。
 // rea decompile_all
 // name: QTimerInfoList::timerWait
 // address: 0x18c360

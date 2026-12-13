@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrH4Event、driver_get_module 的调用。
 // rea decompile_all
 // name: CsrH4RxMsgPut
 // address: 0x1ceaa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::endRemoveColumns 的调用。
 // rea decompile_all
 // name: FUN_003c2454
 // address: 0x3c2454

@@ -1,3 +1,4 @@
+// 功能：QSGBasicGlyphNode：设置 颜色。
 // rea decompile_all
 // name: QSGBasicGlyphNode::setColor
 // address: 0x20cbd0

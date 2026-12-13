@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Library_SetLcdFilter，不传入参数。
 // rea decompile_all
 // name: FT_Library_SetLcdFilter
 // address: 0x115e10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cancel_work_sync 的调用。
 // rea decompile_all
 // name: FUN_001098b4
 // address: 0x1098b4

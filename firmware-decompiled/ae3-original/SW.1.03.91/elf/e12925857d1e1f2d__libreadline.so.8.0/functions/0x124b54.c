@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_get_env_value 的调用。
 // rea decompile_all
 // name: rl_read_init_file
 // address: 0x124b54

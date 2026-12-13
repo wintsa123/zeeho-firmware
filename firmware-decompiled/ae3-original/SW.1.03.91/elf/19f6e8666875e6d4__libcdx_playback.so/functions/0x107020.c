@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSubmitStreamData 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSubmitStreamData
 // address: 0x107020

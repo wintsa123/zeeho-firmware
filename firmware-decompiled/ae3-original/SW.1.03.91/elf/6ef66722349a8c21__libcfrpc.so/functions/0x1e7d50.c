@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_use_service。
 // rea decompile_all
 // name: asio::detail::service_registry::do_use_service
 // address: 0x1e7d50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottom。
 // rea decompile_all
 // name: QQuickItemPrivate::bottom
 // address: 0x2106d0

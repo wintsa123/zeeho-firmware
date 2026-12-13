@@ -1,3 +1,4 @@
+// 功能：QOffscreenSurface：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QOffscreenSurface::metaObject
 // address: 0x3d5298

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathView::model。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathView::model
 // address: 0x1182e0

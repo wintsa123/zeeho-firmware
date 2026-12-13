@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_DigestAlgorithm_set，不传入参数。
 // rea decompile_all
 // name: cms_DigestAlgorithm_set
 // address: 0x1946e0

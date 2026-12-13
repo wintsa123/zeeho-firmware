@@ -1,3 +1,4 @@
+// 功能：移除 alias。
 // rea decompile_all
 // name: remove_alias
 // address: 0x4514e8

@@ -1,3 +1,4 @@
+// 功能：C2PService：注册 SimilarSoundingWords。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::registerSimilarSoundingWords
 // address: 0x219850

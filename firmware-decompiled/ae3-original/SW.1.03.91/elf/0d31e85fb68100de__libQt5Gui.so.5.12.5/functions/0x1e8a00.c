@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontMetrics，不传入参数。
 // rea decompile_all
 // name: QPainter::fontMetrics
 // address: 0x1e8a00

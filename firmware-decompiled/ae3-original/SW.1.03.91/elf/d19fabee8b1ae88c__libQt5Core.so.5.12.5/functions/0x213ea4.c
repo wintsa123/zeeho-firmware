@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_inflateResetKeep 的调用。
 // rea decompile_all
 // name: z_inflateReset
 // address: 0x213ea4

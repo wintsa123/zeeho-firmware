@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_gztell64，不传入参数。
 // rea decompile_all
 // name: z_gztell64
 // address: 0x1899c0

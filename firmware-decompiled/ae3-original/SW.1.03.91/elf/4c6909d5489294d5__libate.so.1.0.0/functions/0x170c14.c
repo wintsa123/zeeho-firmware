@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::wifi::P2pGoProfile_const&)>::function
 // address: 0x170c14

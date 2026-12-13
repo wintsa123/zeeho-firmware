@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001805f4 并返回其结果。
 // rea decompile_all
 // name: ASN1_UTCTIME_check
 // address: 0x18060c

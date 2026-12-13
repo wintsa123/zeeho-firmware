@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 rpmEngTypChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::rpmEngTypChanged
 // address: 0x6c75d8

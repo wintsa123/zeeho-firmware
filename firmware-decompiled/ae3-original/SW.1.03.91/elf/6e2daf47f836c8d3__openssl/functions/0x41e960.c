@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_get_obj_by_subject。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_get_obj_by_subject
 // address: 0x41e960

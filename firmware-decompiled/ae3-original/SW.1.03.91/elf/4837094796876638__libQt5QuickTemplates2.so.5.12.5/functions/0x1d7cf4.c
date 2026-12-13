@@ -1,3 +1,4 @@
+// 功能：读取 QQuickTumbler 的当前索引。
 // rea decompile_all
 // name: QQuickTumbler::currentIndex
 // address: 0x1d7cf4

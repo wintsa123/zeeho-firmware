@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait_duration_usec。
 // rea decompile_all
 // name: asio::detail::timer_queue_set::wait_duration_usec
 // address: 0x1ec910

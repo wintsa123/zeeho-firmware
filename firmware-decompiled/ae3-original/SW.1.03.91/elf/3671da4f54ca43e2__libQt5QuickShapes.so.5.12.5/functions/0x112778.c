@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 joinStyleChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::joinStyleChanged
 // address: 0x112778

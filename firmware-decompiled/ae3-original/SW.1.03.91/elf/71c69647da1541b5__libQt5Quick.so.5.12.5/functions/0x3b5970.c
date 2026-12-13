@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：创建 NewDynamicProperty。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::createNewDynamicProperty
 // address: 0x3b5970

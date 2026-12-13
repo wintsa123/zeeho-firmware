@@ -1,3 +1,4 @@
+// 功能：调整已分配内存的大小 并返回调用结果。
 // rea decompile_all
 // name: yyrealloc
 // address: 0x44ce0c

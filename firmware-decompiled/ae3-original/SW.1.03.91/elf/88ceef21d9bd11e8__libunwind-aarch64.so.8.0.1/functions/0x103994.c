@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00104ca0，不传入参数。
 // rea decompile_all
 // name: _Uaarch64_get_fpreg
 // address: 0x103994

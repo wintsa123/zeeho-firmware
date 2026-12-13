@@ -1,3 +1,4 @@
+// 功能：处理 GapSdImmediateSearchResultInd。
 // rea decompile_all
 // name: handleGapSdImmediateSearchResultInd
 // address: 0x341894

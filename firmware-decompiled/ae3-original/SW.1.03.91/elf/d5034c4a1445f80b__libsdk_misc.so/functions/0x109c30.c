@@ -1,3 +1,4 @@
+// 功能：String8：查找 extension。
 // rea decompile_all
 // name: android::String8::find_extension
 // address: 0x109c30

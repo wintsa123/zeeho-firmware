@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::UpgradeRpcRequestHandler,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>>::release
 // address: 0x22b390

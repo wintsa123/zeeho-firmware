@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_get_server_send_pkey、CRYPTO_free 的调用。
 // rea decompile_all
 // name: ssl_check_clienthello_tlsext_late
 // address: 0x1edc58

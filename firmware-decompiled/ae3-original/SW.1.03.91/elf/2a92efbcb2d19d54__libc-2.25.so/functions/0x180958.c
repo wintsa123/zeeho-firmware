@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 __s + 1。
 // rea decompile_all
 // name: wmemchr
 // address: 0x180958

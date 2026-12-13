@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、device_init_wakeup 的调用。
 // rea decompile_all
 // name: usb_new_device
 // address: 0x1057e0

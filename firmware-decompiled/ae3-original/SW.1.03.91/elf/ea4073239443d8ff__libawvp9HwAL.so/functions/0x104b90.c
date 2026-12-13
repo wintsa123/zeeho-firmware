@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9ResetProbs。
 // rea decompile_all
 // name: Vp9ResetProbs
 // address: 0x104b90

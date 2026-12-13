@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVadpcm_decoder，不传入参数。
 // rea decompile_all
 // name: AudioWAVadpcm_decoder
 // address: 0x1029b0

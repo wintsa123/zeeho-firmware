@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyName，不传入参数。
 // rea decompile_all
 // name: QPropertyAnimation::propertyName
 // address: 0x18edb0

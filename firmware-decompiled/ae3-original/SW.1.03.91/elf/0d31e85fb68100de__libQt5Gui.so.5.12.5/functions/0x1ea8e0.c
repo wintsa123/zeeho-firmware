@@ -1,3 +1,4 @@
+// 功能：QKeySequence：按下标访问元素。
 // rea decompile_all
 // name: QKeySequence::operator[]
 // address: 0x1ea8e0

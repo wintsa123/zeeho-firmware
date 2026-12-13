@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigemptyset、sigaction 的调用。
 // rea decompile_all
 // name: sigsegvHdlr
 // address: 0x422cd8

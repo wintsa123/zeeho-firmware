@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtnl_link_get_carrier_changes
 // address: 0x127e14

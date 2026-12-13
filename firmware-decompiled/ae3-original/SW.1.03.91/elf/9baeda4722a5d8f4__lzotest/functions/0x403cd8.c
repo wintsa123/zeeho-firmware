@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock 的调用。
 // rea decompile_all
 // name: FUN_00403cd8
 // address: 0x403cd8

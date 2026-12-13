@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 Waiting。
 // rea decompile_all
 // name: QQmlDataBlob::isWaiting
 // address: 0x2e5700

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_CIPHER *)&DAT_002ed660 的值。
 // rea decompile_all
 // name: EVP_aes_256_gcm
 // address: 0x219d8c

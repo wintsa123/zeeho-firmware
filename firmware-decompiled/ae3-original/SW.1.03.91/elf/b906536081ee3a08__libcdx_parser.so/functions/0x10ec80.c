@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DvdInfoExit。
 // rea decompile_all
 // name: DvdInfoExit
 // address: 0x10ec80

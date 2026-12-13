@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QParallelAnimationGroupJob::uncontrolledAnimationFinished。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::uncontrolledAnimationFinished
 // address: 0x208a40

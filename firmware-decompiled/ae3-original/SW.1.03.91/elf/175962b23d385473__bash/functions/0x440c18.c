@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、mbrlen 的调用。
 // rea decompile_all
 // name: char_is_quoted
 // address: 0x440c18

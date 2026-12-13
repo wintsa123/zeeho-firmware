@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmSdcCloseIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: CsrBtCmSdcCloseSearchIndHandler
 // address: 0x409550

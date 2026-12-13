@@ -1,3 +1,4 @@
+// 功能：将调用转交给 init。
 // rea decompile_all
 // name: QQuickViewPrivate::init
 // address: 0x2042d0

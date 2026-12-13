@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncodeCompStop 并返回其结果。
 // rea decompile_all
 // name: VideoEncodeCompStop
 // address: 0x1021e0

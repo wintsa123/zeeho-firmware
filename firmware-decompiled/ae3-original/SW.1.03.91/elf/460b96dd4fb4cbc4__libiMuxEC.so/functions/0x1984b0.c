@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idea_ecb_encrypt。
 // rea decompile_all
 // name: idea_ecb_encrypt
 // address: 0x1984b0

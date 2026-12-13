@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKMirrorManager 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManager::ECSDKMirrorManager
 // address: 0x16f9c0

@@ -1,3 +1,4 @@
+// 功能：析构 INotificationManager2 对象。
 // rea decompile_all
 // name: mmi::notification::INotificationManager2::~INotificationManager2
 // address: 0x17e350

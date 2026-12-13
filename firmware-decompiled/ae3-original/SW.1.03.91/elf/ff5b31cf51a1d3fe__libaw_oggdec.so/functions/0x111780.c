@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vb_alloca_Free。
 // rea decompile_all
 // name: AudioOGGalloca_Free
 // address: 0x111780

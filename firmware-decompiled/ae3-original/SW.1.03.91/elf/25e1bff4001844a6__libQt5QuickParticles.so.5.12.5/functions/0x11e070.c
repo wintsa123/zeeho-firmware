@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::ExecutionEngine::newObject。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::ExecutionEngine::newObject
 // address: 0x11e070

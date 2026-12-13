@@ -1,3 +1,4 @@
+// 功能：QSGRendererInterface：读取 Resource。
 // rea decompile_all
 // name: QSGRendererInterface::getResource
 // address: 0x262774

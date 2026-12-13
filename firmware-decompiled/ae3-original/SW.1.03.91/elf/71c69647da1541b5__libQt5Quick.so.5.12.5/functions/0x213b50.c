@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContextData::clearContextRecursively。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContextData::clearContextRecursively
 // address: 0x213b50

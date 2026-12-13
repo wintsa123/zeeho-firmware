@@ -1,3 +1,4 @@
+// 功能：将调用转交给 find。
 // rea decompile_all
 // name: QAssociativeIterable::find
 // address: 0x1859e0

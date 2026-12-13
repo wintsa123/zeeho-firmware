@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataSynchronizationBarrier、WaitForEvent 的调用。
 // rea decompile_all
 // name: FUN_ffffff800801bcfc
 // address: 0xffffff800801bcfc

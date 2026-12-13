@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_READ_LOCAL_VER_INFO_CFM_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_LOCAL_VER_INFO_CFM_TSer
 // address: 0x4562b0

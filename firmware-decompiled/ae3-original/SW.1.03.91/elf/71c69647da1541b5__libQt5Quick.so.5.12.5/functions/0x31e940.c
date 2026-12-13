@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 exited 信号。
 // rea decompile_all
 // name: QQuickMouseArea::exited
 // address: 0x31e940

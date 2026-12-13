@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsch。
 // rea decompile_all
 // name: insch
 // address: 0x116f08

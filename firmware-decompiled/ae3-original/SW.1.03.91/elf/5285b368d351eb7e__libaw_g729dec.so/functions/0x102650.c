@@ -1,3 +1,4 @@
+// 功能：将调用转交给 D_lsp，不传入参数。
 // rea decompile_all
 // name: D_lsp
 // address: 0x102650

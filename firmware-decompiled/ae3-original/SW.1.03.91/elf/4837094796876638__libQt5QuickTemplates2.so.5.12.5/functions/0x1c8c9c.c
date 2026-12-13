@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：判断是否为 Empty。
 // rea decompile_all
 // name: QQuickStackView::isEmpty
 // address: 0x1c8c9c

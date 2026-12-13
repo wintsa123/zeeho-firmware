@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 PhoneInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneInfo
 // address: 0x23add0

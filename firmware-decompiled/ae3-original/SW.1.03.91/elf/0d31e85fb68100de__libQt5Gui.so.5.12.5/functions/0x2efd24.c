@@ -1,3 +1,4 @@
+// 功能：构造 QBlittable 对象。
 // rea decompile_all
 // name: QBlittable::QBlittable
 // address: 0x2efd24

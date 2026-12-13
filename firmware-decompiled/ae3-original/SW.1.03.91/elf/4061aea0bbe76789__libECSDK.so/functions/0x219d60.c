@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 RequestInstallPage。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendRequestInstallPage
 // address: 0x219d60

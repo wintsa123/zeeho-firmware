@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::coverPathChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069c388
 // address: 0x69c388

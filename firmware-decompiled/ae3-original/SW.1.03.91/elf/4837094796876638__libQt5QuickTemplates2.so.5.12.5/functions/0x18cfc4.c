@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAction 的 iconChanged 信号。
 // rea decompile_all
 // name: QQuickAction::iconChanged
 // address: 0x18cfc4

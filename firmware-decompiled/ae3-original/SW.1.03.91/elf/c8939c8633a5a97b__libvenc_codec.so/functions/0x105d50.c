@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ue_linfo，不传入参数。
 // rea decompile_all
 // name: ue_linfo
 // address: 0x105d50

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AudioStart。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAudioStart
 // address: 0x1e7a00

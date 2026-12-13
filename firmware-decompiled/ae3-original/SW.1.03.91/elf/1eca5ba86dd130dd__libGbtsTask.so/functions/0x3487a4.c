@@ -1,3 +1,4 @@
+// 功能：处理 PacSetFolderRootCfm。
 // rea decompile_all
 // name: handlePacSetFolderRootCfm
 // address: 0x3487a4

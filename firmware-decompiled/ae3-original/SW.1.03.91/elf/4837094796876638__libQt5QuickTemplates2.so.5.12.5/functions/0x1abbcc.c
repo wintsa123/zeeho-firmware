@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 currentIndexChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::currentIndexChanged
 // address: 0x1abbcc

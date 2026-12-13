@@ -1,3 +1,4 @@
+// 功能：读取 QImage 的宽度。
 // rea decompile_all
 // name: QImage::width
 // address: 0x236c4c

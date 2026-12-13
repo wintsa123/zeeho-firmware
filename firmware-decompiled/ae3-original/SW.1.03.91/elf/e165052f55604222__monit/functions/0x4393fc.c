@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 file_readProc、sscanf 的调用。
 // rea decompile_all
 // name: used_system_cpu_sysdep
 // address: 0x4393fc

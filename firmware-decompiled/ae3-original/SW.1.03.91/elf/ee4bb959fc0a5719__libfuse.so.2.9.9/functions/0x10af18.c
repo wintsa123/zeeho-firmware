@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_session_exited。
 // rea decompile_all
 // name: fuse_exited
 // address: 0x10af18

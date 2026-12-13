@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgSetBrowsedPlayerRspSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetBrowsedPlayerRspSend
 // address: 0x239bc0

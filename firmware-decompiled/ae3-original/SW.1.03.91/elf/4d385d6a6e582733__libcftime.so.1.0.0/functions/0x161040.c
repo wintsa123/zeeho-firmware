@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 settimeofday。
 // rea decompile_all
 // name: <EXTERNAL>::settimeofday
 // address: 0x161040

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 highlightFollowsCurrentItemChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::highlightFollowsCurrentItemChanged
 // address: 0x34f41c

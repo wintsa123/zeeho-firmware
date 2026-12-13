@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_FlushToH2L，不传入参数。
 // rea decompile_all
 // name: SIG_FlushToH2L
 // address: 0x244fe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x220 写入 param_8 偏移 1 处的操作。
 // rea decompile_all
 // name: AudioWAVupdate
 // address: 0x105890

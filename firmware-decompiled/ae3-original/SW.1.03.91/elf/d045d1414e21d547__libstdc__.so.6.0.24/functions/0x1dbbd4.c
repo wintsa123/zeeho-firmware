@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019db70、FUN_0019db58。
 // rea decompile_all
 // name: std::_V2::error_category::equivalent
 // address: 0x1dbbd4

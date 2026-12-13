@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_gl_set_global_share_context。
 // rea decompile_all
 // name: qt_gl_set_global_share_context
 // address: 0x1e57b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_value_sizeof。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_value_sizeof
 // address: 0x403fc0

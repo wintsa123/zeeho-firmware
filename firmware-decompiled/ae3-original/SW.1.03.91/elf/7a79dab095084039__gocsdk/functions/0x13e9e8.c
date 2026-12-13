@@ -1,3 +1,4 @@
+// 功能：发送 ancs_uninit。
 // rea decompile_all
 // name: send_ancs_uninit
 // address: 0x13e9e8

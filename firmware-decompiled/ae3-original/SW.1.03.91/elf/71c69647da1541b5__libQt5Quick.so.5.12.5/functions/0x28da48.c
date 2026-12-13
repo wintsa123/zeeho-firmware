@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 MirrorVertical。
 // rea decompile_all
 // name: QSGDefaultLayer::setMirrorVertical
 // address: 0x28da48

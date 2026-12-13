@@ -1,3 +1,4 @@
+// 功能：将调用转交给 locked。
 // rea decompile_all
 // name: QPlatformTextureList::locked
 // address: 0x1ea3a0

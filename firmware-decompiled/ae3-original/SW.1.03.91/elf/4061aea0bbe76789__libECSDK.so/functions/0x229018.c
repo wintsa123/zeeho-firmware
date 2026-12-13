@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 postTalkieAudio、postTTSVRAudio 的调用。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::postAudioByType
 // address: 0x229018

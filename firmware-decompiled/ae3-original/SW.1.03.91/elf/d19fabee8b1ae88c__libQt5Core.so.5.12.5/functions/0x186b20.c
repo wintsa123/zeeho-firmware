@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertAnimation。
 // rea decompile_all
 // name: QAnimationGroup::insertAnimation
 // address: 0x186b20

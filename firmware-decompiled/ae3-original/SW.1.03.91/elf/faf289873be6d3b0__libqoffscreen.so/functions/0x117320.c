@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::setParent。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::setParent
 // address: 0x117320

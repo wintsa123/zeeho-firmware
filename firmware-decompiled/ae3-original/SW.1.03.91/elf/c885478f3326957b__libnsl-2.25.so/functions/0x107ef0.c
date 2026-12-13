@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 syslog 的调用。
 // rea decompile_all
 // name: nis_lerror
 // address: 0x107ef0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::String8::setTo。
 // rea decompile_all
 // name: <EXTERNAL>::android::String8::setTo
 // address: 0x11e140

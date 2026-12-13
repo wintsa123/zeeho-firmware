@@ -1,3 +1,4 @@
+// 功能：构造 sp 对象。
 // rea decompile_all
 // name: android::sp<android::V4L2CameraDevice::DoSmartPictureThread>::sp
 // address: 0x12da54

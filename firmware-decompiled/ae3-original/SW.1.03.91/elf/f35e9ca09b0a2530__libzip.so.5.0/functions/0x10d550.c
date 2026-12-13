@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x34) == 3 的值。
 // rea decompile_all
 // name: zip_source_is_deleted
 // address: 0x10d550

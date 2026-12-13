@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitWidthChanged3。
 // rea decompile_all
 // name: QQuickTextField::implicitWidthChanged3
 // address: 0x1847a0

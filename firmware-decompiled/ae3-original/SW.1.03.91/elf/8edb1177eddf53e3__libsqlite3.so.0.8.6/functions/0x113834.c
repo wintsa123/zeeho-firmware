@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_mutex_enter。
 // rea decompile_all
 // name: FUN_00113834
 // address: 0x113834

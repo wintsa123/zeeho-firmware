@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_CONF_get_tsa_section。
 // rea decompile_all
 // name: <EXTERNAL>::TS_CONF_get_tsa_section
 // address: 0x41e060

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDraggingHorizontally。
 // rea decompile_all
 // name: QQuickFlickable::isDraggingHorizontally
 // address: 0x202fc0

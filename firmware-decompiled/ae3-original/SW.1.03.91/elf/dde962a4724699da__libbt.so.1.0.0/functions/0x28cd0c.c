@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(std::__cxx11::string_const&)>*>
 // address: 0x28cd0c

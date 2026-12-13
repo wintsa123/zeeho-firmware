@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：启动 Receive。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::startReceive
 // address: 0x1fc41c

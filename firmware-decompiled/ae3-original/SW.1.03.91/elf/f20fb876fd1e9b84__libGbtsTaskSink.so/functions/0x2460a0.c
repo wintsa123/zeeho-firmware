@@ -1,3 +1,4 @@
+// 功能：处理 HiddPrim。
 // rea decompile_all
 // name: handleHiddPrim
 // address: 0x2460a0

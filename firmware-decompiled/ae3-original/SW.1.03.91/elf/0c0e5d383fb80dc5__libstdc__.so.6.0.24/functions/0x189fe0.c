@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_convert_to_wmask。
 // rea decompile_all
 // name: std::ctype<wchar_t>::_M_convert_to_wmask
 // address: 0x189fe0

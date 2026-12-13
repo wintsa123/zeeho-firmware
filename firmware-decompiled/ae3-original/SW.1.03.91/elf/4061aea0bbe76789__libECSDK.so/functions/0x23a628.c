@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneUuid。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneUuid
 // address: 0x23a628

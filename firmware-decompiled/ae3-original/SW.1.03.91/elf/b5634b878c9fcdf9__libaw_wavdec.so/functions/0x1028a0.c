@@ -1,3 +1,4 @@
+// 功能：将调用转交给 g726_decode，不传入参数。
 // rea decompile_all
 // name: g726_decode
 // address: 0x1028a0

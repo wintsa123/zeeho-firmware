@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_interval_muldivk，不传入参数。
 // rea decompile_all
 // name: snd1_interval_muldivk
 // address: 0x135e50

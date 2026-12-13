@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xf0) 的值。
 // rea decompile_all
 // name: QProcess::pid
 // address: 0x280380

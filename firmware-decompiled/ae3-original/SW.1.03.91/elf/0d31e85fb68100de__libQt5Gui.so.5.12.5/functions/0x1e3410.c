@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionAfterVisualMovement，不传入参数。
 // rea decompile_all
 // name: QTextEngine::positionAfterVisualMovement
 // address: 0x1e3410

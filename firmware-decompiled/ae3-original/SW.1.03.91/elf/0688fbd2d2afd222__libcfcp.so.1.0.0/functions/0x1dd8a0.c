@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<unsigned_int*>::move_iterator
 // address: 0x1dd8a0

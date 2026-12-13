@@ -1,3 +1,4 @@
+// 功能：析构 AEvent 对象。
 // rea decompile_all
 // name: AEvent::~AEvent
 // address: 0x137520

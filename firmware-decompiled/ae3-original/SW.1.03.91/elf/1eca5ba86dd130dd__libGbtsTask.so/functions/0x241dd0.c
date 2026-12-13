@@ -1,3 +1,4 @@
+// 功能：设置 oob_mode。
 // rea decompile_all
 // name: set_oob_mode
 // address: 0x241dd0

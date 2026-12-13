@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::availableHeight、QQuickTumbler::visibleItemCount 的调用。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_updateItemHeights
 // address: 0x1d842c

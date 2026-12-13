@@ -1,3 +1,4 @@
+// 功能：使用掩码 0x80000000 提取并返回指定位。
 // rea decompile_all
 // name: FUN_ffffff80084018b4
 // address: 0xffffff80084018b4

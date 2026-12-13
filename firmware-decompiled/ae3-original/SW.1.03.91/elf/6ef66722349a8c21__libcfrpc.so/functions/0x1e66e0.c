@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_check_len
 // address: 0x1e66e0

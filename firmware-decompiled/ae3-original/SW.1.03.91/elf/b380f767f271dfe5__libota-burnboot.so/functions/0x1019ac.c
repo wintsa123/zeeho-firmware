@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 checkUbootSum、check_is_ubi 的调用。
 // rea decompile_all
 // name: burnNandUboot
 // address: 0x1019ac

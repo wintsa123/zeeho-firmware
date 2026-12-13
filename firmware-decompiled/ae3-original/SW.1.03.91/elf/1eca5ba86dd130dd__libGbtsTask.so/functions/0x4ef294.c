@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_create_address_field、write_uint8 的调用。
 // rea decompile_all
 // name: rfc_precalc_fcs_values
 // address: 0x4ef294

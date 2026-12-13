@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002f32b0。
 // rea decompile_all
 // name: QBrush::cleanUp
 // address: 0x2f10a0

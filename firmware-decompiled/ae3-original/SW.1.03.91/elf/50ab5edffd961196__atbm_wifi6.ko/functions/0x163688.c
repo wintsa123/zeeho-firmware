@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_CmdLine_GetToken 的调用。
 // rea decompile_all
 // name: atbm_CmdLine_GetSignInteger
 // address: 0x163688

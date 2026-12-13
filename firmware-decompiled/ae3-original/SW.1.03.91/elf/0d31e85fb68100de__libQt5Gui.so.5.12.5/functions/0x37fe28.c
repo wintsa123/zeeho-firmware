@@ -1,3 +1,4 @@
+// 功能：QIntValidator：设置 Bottom。
 // rea decompile_all
 // name: QIntValidator::setBottom
 // address: 0x37fe28

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::_Rb_tree_rebalance_for_erase。
 // rea decompile_all
 // name: <EXTERNAL>::std::_Rb_tree_rebalance_for_erase
 // address: 0x18f450

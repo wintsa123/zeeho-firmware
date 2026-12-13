@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_erase
 // address: 0x440fc8

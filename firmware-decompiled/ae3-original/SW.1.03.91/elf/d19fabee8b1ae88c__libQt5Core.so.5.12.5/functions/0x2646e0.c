@@ -1,3 +1,4 @@
+// 功能：析构 QTemporaryDir 对象。
 // rea decompile_all
 // name: QTemporaryDir::~QTemporaryDir
 // address: 0x2646e0

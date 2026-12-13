@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toFillPolygon。
 // rea decompile_all
 // name: QPainterPath::toFillPolygon
 // address: 0x1eb750

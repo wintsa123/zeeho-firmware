@@ -1,3 +1,4 @@
+// 功能：构造 QSignalMapper 对象。
 // rea decompile_all
 // name: QSignalMapper::QSignalMapper
 // address: 0x2eb114

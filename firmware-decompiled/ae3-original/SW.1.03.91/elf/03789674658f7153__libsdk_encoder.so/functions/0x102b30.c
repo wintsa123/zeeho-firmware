@@ -1,3 +1,4 @@
+// 功能：构造 AWVideoEncoderImpl 对象。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::AWVideoEncoderImpl
 // address: 0x102b30

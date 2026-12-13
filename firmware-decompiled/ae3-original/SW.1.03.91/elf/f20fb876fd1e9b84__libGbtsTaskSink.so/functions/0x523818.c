@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalRemoveRecursivelyCfm 消息。
 // rea decompile_all
 // name: CsrFsalRemoveRecursivelyCfmSer
 // address: 0x523818

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorProxyJob：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::updateCurrentTime
 // address: 0x252638

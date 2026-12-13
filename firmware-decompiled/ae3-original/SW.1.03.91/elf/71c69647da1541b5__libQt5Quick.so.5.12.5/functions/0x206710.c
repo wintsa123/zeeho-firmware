@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomPadding。
 // rea decompile_all
 // name: QQuickTextInput::bottomPadding
 // address: 0x206710

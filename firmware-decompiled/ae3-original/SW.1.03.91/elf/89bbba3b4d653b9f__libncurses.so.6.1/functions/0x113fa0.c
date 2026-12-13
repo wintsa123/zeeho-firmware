@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tigetnum，不传入参数。
 // rea decompile_all
 // name: tigetnum
 // address: 0x113fa0

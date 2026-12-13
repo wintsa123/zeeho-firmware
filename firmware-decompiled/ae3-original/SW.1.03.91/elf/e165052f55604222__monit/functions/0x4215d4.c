@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 State_close、open64 的调用。
 // rea decompile_all
 // name: State_open
 // address: 0x4215d4

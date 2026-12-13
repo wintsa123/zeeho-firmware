@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_QMetaEnum_debugOperator。
 // rea decompile_all
 // name: <EXTERNAL>::qt_QMetaEnum_debugOperator
 // address: 0x2052e0

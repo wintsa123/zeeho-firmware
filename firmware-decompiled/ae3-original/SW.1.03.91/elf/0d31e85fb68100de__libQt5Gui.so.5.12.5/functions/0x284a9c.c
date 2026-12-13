@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointSizes。
 // rea decompile_all
 // name: QFontDatabase::smoothSizes
 // address: 0x284a9c

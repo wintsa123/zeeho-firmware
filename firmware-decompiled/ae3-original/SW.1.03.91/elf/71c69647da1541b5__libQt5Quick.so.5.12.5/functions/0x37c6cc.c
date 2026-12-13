@@ -1,3 +1,4 @@
+// 功能：析构 QQuickGenericShaderEffect 对象。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::~QQuickGenericShaderEffect
 // address: 0x37c6cc

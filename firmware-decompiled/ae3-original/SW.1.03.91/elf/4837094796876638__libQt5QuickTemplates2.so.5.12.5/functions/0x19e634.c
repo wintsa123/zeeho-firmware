@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：添加 ImplicitSizeListener。
 // rea decompile_all
 // name: QQuickControlPrivate::addImplicitSizeListener
 // address: 0x19e634

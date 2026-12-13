@@ -1,3 +1,4 @@
+// 功能：将调用转交给 video_signal_type。
 // rea decompile_all
 // name: video_signal_type
 // address: 0x103230

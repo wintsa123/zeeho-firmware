@@ -1,3 +1,4 @@
+// 功能：调用 OCSP_sendreq_nbio 并返回其结果。
 // rea decompile_all
 // name: OCSP_sendreq_nbio
 // address: 0x1925e0

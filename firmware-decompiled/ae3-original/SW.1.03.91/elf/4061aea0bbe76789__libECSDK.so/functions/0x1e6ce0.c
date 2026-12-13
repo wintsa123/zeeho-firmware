@@ -1,3 +1,4 @@
+// 功能：将调用转交给 continueTimeout。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::continueTimeout
 // address: 0x1e6ce0

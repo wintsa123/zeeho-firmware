@@ -1,3 +1,4 @@
+// 功能：调用 utf8_to_utf16_no_null_terminator 并返回其结果。
 // rea decompile_all
 // name: utf8_to_utf16_no_null_terminator
 // address: 0x10a3c0

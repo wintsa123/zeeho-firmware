@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、strlen 的调用。
 // rea decompile_all
 // name: FUN_0043f26c
 // address: 0x43f26c

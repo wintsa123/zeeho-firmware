@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 SourceModel。
 // rea decompile_all
 // name: QSortFilterProxyModel::setSourceModel
 // address: 0x2b63a0

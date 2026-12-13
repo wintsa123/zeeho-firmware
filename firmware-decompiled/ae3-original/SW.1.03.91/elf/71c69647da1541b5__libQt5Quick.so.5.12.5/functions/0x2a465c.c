@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEvent 的调用。
 // rea decompile_all
 // name: FUN_002a465c
 // address: 0x2a465c

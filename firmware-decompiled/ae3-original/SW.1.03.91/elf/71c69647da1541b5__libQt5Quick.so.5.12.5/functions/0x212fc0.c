@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::setLetterSpacing。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::setLetterSpacing
 // address: 0x212fc0

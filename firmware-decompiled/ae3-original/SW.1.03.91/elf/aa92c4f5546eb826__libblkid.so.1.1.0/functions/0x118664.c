@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: blkid_partition_get_flags
 // address: 0x118664

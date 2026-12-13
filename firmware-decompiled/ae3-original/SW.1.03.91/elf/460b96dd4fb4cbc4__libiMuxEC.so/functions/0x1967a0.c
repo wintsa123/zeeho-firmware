@@ -1,3 +1,4 @@
+// 功能：调用 BIO_callback_ctrl 并返回其结果。
 // rea decompile_all
 // name: BIO_callback_ctrl
 // address: 0x1967a0

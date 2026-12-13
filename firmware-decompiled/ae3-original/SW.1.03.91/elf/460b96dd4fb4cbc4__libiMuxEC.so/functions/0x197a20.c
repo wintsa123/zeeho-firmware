@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__find_if<__gnu_cxx::__normal_iterator<std::shared_ptr<CarbitECSDK::imuxDevice>*,std::vector<std::shared_ptr<CarbitECSDK::imuxDevice>,std::allocator<std::shared_ptr<CarbitECSDK::imuxDevice>>>>,__gnu_cxx::__ops::_Iter_equals_val<std::shared_ptr<CarbitECSDK::imuxDevice>const>>
 // address: 0x197a20

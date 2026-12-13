@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_dfa_exec。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_dfa_exec
 // address: 0x401890

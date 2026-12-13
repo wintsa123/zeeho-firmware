@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_set_negative。
 // rea decompile_all
 // name: BN_set_negative
 // address: 0x1912c0

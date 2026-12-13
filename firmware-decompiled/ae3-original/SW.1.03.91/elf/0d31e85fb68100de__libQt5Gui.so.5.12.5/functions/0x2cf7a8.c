@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、QDistanceFieldData::QDistanceFieldData 的调用。
 // rea decompile_all
 // name: QDistanceField::copy
 // address: 0x2cf7a8

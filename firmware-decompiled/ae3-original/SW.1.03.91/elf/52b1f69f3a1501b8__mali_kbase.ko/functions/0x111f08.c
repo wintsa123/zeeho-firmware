@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_hwcnt_context_disable_atomic 的调用。
 // rea decompile_all
 // name: kbase_hwcnt_context_disable
 // address: 0x111f08

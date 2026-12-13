@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PageListReceived 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPageListReceived
 // address: 0x149bb8

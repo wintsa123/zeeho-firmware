@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canRedoChanged。
 // rea decompile_all
 // name: QQuickTextInput::canRedoChanged
 // address: 0x205a30

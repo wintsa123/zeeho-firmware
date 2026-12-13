@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_aggregate_context、sqlite3_result_int64 的调用。
 // rea decompile_all
 // name: FUN_00137890
 // address: 0x137890

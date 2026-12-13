@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<nlohmann::detail::input_stream_adapter,std::allocator<nlohmann::detail::input_stream_adapter>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x2d50f0

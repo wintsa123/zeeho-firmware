@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::qt_metacall
 // address: 0x130290

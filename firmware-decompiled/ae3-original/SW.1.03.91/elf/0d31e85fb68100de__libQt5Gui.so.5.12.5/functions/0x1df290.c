@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doneCurrent。
 // rea decompile_all
 // name: QOpenGLWindow::doneCurrent
 // address: 0x1df290

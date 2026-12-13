@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<void*,unsigned_long>::pair<asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>*,unsigned_long&,true>
 // address: 0x1ec310

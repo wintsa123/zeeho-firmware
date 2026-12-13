@@ -1,3 +1,4 @@
+// 功能：AudioCapThread：设置 CaptureStat。
 // rea decompile_all
 // name: AudioCapThread::setCaptureStat
 // address: 0x10a4e0

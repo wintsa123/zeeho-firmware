@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>>>::construct<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>,std::shared_ptr<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>>&>
 // address: 0x136088

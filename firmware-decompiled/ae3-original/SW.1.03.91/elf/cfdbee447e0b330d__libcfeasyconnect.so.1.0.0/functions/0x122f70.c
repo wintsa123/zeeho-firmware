@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：启动 Mirror。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::startMirror
 // address: 0x122f70

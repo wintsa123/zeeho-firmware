@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUuid::createUuid。
 // rea decompile_all
 // name: <EXTERNAL>::QUuid::createUuid
 // address: 0x1e8010

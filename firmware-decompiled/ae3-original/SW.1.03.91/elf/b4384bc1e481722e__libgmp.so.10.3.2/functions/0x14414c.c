@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: __gmpn_sec_mul_itch
 // address: 0x14414c

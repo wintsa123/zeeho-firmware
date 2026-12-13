@@ -1,3 +1,4 @@
+// 功能：调用 CMS_add0_CertificateChoices 并返回其结果。
 // rea decompile_all
 // name: CMS_add0_CertificateChoices
 // address: 0x190a70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changed，不传入参数。
 // rea decompile_all
 // name: QClipboard::changed
 // address: 0x1e2f50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 uuid_compare。
 // rea decompile_all
 // name: FUN_00102398
 // address: 0x102398

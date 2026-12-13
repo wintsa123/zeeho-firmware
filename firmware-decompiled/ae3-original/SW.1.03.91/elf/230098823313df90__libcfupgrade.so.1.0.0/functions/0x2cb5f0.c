@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<std::vector<S19Segment,std::allocator<S19Segment>>,std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::begin
 // address: 0x2cb5f0

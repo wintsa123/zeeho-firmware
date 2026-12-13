@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::filebuf::_M_destroy_internal_buffer、std::filebuf::_M_set_buffer 的调用。
 // rea decompile_all
 // name: FUN_00213f28
 // address: 0x213f28

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ENGINE_get_cipher_engine 的调用。
 // rea decompile_all
 // name: EVP_CipherInit_ex
 // address: 0x242340

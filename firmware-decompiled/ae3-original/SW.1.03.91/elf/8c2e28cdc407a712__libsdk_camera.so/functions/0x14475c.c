@@ -1,3 +1,4 @@
+// 功能：RecordCamera：启动 Record。
 // rea decompile_all
 // name: RecordCamera::startRecord
 // address: 0x14475c

@@ -1,3 +1,4 @@
+// 功能：QColor：判断是否为 ValidColor。
 // rea decompile_all
 // name: QColor::isValidColor
 // address: 0x2f735c

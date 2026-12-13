@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dropQueue。
 // rea decompile_all
 // name: AutAudioEnc::dropQueue
 // address: 0x102220

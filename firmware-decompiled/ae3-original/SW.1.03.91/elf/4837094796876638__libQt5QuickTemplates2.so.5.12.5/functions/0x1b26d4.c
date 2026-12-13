@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::childAt、QQuickPopup::isVisible 的调用。
 // rea decompile_all
 // name: FUN_001b26d4
 // address: 0x1b26d4

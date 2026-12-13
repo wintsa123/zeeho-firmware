@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_text_set_from，不传入参数。
 // rea decompile_all
 // name: rtnl_ematch_text_set_from
 // address: 0x11b0b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Str_isEqual、Mem_free 的调用。
 // rea decompile_all
 // name: FUN_0040bfe4
 // address: 0x40bfe4

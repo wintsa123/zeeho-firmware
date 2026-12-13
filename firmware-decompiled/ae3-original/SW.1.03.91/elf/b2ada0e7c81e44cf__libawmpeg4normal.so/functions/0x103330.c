@@ -1,3 +1,4 @@
+// 功能：调用 div_twoslash 并返回其结果。
 // rea decompile_all
 // name: div_twoslash
 // address: 0x103330

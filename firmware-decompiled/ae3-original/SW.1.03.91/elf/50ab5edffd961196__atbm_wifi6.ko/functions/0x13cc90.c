@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_Get_MCS_LUT_Addr 的调用。
 // rea decompile_all
 // name: FUN_0013cc90
 // address: 0x13cc90

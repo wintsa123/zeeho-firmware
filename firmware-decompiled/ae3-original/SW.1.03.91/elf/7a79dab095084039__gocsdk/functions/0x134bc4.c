@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_remote_device_cod_fromfile、snprintf 的调用。
 // rea decompile_all
 // name: FUN_00134bc4
 // address: 0x134bc4

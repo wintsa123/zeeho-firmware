@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 poll、close 的调用。
 // rea decompile_all
 // name: FUN_0011a73c
 // address: 0x11a73c

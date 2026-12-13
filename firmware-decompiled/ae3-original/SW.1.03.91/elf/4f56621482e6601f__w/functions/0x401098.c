@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00401748，不传入参数。
 // rea decompile_all
 // name: _DT_INIT
 // address: 0x401098

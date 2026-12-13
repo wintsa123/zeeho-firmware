@@ -1,3 +1,4 @@
+// 功能：unordered_map：插入元素。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::SystemIdTypeEnum,std::__cxx11::string,std::hash<mmi::system::SystemIdTypeEnum>,std::equal_to<mmi::system::SystemIdTypeEnum>,std::allocator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>>>::insert<std::pair<mmi::system::SystemIdTypeEnum,std::__cxx11::string>>
 // address: 0x1918c0

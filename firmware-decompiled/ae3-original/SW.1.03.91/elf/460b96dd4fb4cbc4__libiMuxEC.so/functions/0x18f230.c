@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_get_ciphers_by_id，不传入参数。
 // rea decompile_all
 // name: ssl_get_ciphers_by_id
 // address: 0x18f230

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 PageSize。
 // rea decompile_all
 // name: QPdfEngine::setPageSize
 // address: 0x1e97c0

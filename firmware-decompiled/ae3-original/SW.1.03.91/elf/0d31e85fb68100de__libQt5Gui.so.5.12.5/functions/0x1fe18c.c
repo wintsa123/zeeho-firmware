@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：发出 LocaleChanged。
 // rea decompile_all
 // name: QPlatformInputContext::emitLocaleChanged
 // address: 0x1fe18c

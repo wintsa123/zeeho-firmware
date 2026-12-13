@@ -1,3 +1,4 @@
+// 功能：_Hash_code_base：计算哈希桶索引。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<unsigned_int,std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__detail::_Select1st,std::hash<unsigned_int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_bucket_index
 // address: 0x1e5ec0

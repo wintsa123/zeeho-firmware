@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_set_tty_mode_sp，不传入参数。
 // rea decompile_all
 // name: _nc_set_tty_mode_sp
 // address: 0x113d60

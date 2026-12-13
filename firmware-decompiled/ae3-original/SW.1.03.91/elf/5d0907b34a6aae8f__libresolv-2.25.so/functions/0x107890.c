@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dn_expand、__res_nameinquery 的调用。
 // rea decompile_all
 // name: __res_queriesmatch
 // address: 0x107890

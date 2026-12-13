@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、create_device_tracker 的调用。
 // rea decompile_all
 // name: host_service_to_socket
 // address: 0x2e7e80

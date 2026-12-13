@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSolid。
 // rea decompile_all
 // name: QPen::isSolid
 // address: 0x1e3880

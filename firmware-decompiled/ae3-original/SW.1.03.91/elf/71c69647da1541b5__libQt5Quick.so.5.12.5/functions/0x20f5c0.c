@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxLength。
 // rea decompile_all
 // name: QQuickTextInput::maxLength
 // address: 0x20f5c0

@@ -1,3 +1,4 @@
+// 功能：读取 QParallelAnimationGroupJob 的时长。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::duration
 // address: 0x331b68

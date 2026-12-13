@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DEC_ACELP_45_85，不传入参数。
 // rea decompile_all
 // name: DEC_ACELP_45_85
 // address: 0x104320

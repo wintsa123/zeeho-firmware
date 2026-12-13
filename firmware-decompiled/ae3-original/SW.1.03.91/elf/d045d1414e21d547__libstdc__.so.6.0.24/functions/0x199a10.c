@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tie。
 // rea decompile_all
 // name: std::wios::tie
 // address: 0x199a10

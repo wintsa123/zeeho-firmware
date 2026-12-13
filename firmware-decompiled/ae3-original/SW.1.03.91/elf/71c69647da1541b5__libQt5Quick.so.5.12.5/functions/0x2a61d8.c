@@ -1,3 +1,4 @@
+// 功能：构造 QQuickEventTouchPoint 对象。
 // rea decompile_all
 // name: QQuickEventTouchPoint::QQuickEventTouchPoint
 // address: 0x2a61d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_busy_handler，不传入参数。
 // rea decompile_all
 // name: sqlite3_busy_handler
 // address: 0x10e280

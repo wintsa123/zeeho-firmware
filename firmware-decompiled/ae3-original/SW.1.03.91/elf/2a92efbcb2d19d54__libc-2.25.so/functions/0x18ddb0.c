@@ -1,3 +1,4 @@
+// 功能：读取当前日历时间。
 // rea decompile_all
 // name: time
 // address: 0x18ddb0

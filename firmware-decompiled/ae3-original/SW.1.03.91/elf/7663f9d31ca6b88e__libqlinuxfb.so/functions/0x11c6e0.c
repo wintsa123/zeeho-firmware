@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformServices::QPlatformServices。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformServices::QPlatformServices
 // address: 0x11c6e0

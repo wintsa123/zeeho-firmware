@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_type、snd_config_get_string 的调用。
 // rea decompile_all
 // name: tplg_parse_data_refs
 // address: 0x1ae784

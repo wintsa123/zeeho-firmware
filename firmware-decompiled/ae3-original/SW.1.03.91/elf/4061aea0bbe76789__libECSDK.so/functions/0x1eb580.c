@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IntoElem。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::IntoElem
 // address: 0x1eb580

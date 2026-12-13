@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x8a) 的值。
 // rea decompile_all
 // name: QQuickTransition::enabled
 // address: 0x23a168

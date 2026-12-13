@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BASIC_CONSTRAINTS_free。
 // rea decompile_all
 // name: BASIC_CONSTRAINTS_free
 // address: 0x195d20

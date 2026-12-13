@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 BottomInset。
 // rea decompile_all
 // name: QQuickControl::setBottomInset
 // address: 0x189c30

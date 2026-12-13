@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGBatchRenderer::Renderer::nodeWasAdded。
 // rea decompile_all
 // name: FUN_0026c720
 // address: 0x26c720

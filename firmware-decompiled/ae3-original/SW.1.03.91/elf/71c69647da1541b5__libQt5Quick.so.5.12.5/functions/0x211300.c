@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::intersects。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::intersects
 // address: 0x211300

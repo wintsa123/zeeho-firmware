@@ -1,3 +1,4 @@
+// 功能：调用 Vc1HwLookBits 并返回其结果。
 // rea decompile_all
 // name: Vc1HwLookBits
 // address: 0x102a20

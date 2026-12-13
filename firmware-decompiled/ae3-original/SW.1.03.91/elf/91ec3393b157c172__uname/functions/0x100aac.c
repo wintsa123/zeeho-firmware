@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 uname_builtin。
 // rea decompile_all
 // name: FUN_00100aac
 // address: 0x100aac

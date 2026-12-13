@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 containsValue、containsExpression 的调用。
 // rea decompile_all
 // name: QQuickPropertyChanges::containsProperty
 // address: 0x2354a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::focusObjectChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::focusObjectChanged
 // address: 0x2046c0

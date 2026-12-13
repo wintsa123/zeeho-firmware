@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getrlimit、setrlimit 的调用。
 // rea decompile_all
 // name: vlimit
 // address: 0x1c1f70

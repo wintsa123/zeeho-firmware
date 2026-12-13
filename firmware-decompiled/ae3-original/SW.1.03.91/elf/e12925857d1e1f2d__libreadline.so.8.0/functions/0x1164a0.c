@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_cleanup_after_signal，不传入参数。
 // rea decompile_all
 // name: rl_cleanup_after_signal
 // address: 0x1164a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_history。
 // rea decompile_all
 // name: <EXTERNAL>::write_history
 // address: 0x403fc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::y、QQuickItemViewTransitionableItem::itemY 的调用。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::itemY
 // address: 0x3714c0

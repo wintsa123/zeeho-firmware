@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isStateActive 的调用。
 // rea decompile_all
 // name: QQuickState::changeBindingInRevertList
 // address: 0x231020

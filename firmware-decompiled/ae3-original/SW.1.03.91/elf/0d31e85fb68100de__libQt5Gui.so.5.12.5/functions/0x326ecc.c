@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Pixmap。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawPixmap
 // address: 0x326ecc

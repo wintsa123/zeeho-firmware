@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __atan2_finite。
 // rea decompile_all
 // name: FUN_0012ba18
 // address: 0x12ba18

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open，不传入参数。
 // rea decompile_all
 // name: QIODevice::open
 // address: 0x1857c0

@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::onError
 // address: 0x2d5fc8

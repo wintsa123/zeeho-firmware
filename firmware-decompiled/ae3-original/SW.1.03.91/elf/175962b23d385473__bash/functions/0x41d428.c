@@ -1,3 +1,4 @@
+// 功能：读取 command。
 // rea decompile_all
 // name: read_command
 // address: 0x41d428

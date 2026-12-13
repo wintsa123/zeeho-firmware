@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idForInterface。
 // rea decompile_all
 // name: QAccessibleCache::idForInterface
 // address: 0x1e78e0

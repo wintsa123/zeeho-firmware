@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找子串、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: FUN_0011d328
 // address: 0x11d328

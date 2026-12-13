@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5dd 处的字段。
 // rea decompile_all
 // name: CsrBtCmRoleSwitchBeforeScoSetupNeeded
 // address: 0x3fb640

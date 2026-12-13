@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 AccessibleProperty。
 // rea decompile_all
 // name: QQuickPopup::setAccessibleProperty
 // address: 0x1bb1c4

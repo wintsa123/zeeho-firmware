@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BUF_strdup 的调用。
 // rea decompile_all
 // name: UI_dup_verify_string
 // address: 0x2cbb70

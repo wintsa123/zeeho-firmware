@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmReplayStartInd 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmReplayStartIndSer
 // address: 0x52edf0

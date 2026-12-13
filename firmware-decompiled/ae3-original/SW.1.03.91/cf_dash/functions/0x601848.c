@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UpgradedFailed。
 // rea decompile_all
 // name: BackDoorData::UpgradedFailed
 // address: 0x601848

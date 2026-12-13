@@ -1,3 +1,4 @@
+// 功能：计算两个迭代器之间的距离。
 // rea decompile_all
 // name: std::distance<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x244668

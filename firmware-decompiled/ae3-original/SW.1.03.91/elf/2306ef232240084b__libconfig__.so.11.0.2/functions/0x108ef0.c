@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getParent。
 // rea decompile_all
 // name: libconfig::Setting::getParent
 // address: 0x108ef0

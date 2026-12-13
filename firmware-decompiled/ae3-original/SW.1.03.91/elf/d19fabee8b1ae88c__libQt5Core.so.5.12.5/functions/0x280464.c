@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、waitForStarted 的调用。
 // rea decompile_all
 // name: QProcess::waitForFinished
 // address: 0x280464

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 join。
 // rea decompile_all
 // name: std::thread::join
 // address: 0x1ed8d0

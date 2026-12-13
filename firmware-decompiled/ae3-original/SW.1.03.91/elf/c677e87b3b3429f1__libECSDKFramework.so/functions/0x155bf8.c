@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManager::getInstance
 // address: 0x155bf8

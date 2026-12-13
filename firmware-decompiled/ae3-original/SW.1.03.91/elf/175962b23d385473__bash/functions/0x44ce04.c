@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 run_interrupt_trap、run_exit_trap 的调用。
 // rea decompile_all
 // name: maybe_call_trap_handler
 // address: 0x44ce04

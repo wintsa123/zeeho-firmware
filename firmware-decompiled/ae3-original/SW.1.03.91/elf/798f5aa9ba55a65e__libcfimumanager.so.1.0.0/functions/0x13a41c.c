@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__detail::_Hash_node_base*>::~allocator
 // address: 0x13a41c

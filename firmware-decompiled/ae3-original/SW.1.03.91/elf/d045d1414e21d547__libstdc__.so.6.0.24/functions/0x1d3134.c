@@ -1,3 +1,4 @@
+// 功能：调用 pthread_cond_destroy 并返回其结果。
 // rea decompile_all
 // name: FUN_001d3134
 // address: 0x1d3134

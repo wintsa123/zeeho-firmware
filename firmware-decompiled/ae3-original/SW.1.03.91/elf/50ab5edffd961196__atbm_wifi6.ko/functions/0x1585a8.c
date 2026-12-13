@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_write_mib 的调用。
 // rea decompile_all
 // name: wsm_set_max_power_for_specific_channel
 // address: 0x1585a8

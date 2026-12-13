@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QEglFSScreen::~QEglFSScreen。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSScreen::~QEglFSScreen
 // address: 0x103a70

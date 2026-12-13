@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::handleScreenRemoved。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleScreenRemoved
 // address: 0x1174d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SendBslHouseCleaning，不传入参数。
 // rea decompile_all
 // name: SendBslHouseCleaning
 // address: 0x238360

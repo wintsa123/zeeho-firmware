@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeEventAdvertisingInd 消息。
 // rea decompile_all
 // name: CsrBtCmLeEventAdvertisingIndSer
 // address: 0x43dac4

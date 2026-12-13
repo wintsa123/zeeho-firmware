@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_str_value，不传入参数。
 // rea decompile_all
 // name: sqlite3_str_value
 // address: 0x10e650

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 type。
 // rea decompile_all
 // name: QTransform::type
 // address: 0x1e4910

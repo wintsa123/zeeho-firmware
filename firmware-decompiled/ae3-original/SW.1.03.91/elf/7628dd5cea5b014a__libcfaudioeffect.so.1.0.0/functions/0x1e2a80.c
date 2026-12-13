@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、size 的调用。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::playPCM
 // address: 0x1e2a80

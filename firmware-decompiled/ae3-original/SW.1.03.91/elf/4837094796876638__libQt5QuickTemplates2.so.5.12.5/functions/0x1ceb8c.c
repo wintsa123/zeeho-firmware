@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeViewAttached：判断是否为 CurrentItem。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isCurrentItem
 // address: 0x1ceb8c

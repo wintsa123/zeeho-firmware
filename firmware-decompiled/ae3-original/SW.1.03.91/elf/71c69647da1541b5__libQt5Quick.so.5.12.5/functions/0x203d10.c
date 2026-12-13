@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQmlIncubator::~QQmlIncubator。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlIncubator::~QQmlIncubator
 // address: 0x203d10

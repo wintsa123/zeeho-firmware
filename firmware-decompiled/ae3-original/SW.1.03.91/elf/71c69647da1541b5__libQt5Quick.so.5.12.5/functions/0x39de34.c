@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、QPainterPath 的调用。
 // rea decompile_all
 // name: FUN_0039de34
 // address: 0x39de34

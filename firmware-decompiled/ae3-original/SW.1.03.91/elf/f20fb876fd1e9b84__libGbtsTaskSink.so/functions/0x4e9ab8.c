@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_BusyInd、timer_cancel 的调用。
 // rea decompile_all
 // name: FUN_004e9ab8
 // address: 0x4e9ab8

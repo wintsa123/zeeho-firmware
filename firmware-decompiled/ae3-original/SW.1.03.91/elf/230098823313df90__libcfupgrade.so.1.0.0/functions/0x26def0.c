@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::move_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>*>::base
 // address: 0x26def0

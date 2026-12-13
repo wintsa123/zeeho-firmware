@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QString::append 的调用。
 // rea decompile_all
 // name: QV4::CompiledData::Binding::escapedString
 // address: 0x1d27ac

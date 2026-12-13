@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::_M_replace、strlen 的调用。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::failure
 // address: 0x1c2b38

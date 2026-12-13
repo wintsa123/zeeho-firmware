@@ -1,3 +1,4 @@
+// 功能：发出 QQuickActionGroupAttached 的 groupChanged 信号。
 // rea decompile_all
 // name: QQuickActionGroupAttached::groupChanged
 // address: 0x18f83c

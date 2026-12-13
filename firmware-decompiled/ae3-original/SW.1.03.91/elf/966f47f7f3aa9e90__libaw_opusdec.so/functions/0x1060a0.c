@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_sum_sqr_shift，不传入参数。
 // rea decompile_all
 // name: silk_sum_sqr_shift
 // address: 0x1060a0

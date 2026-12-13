@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValueType。
 // rea decompile_all
 // name: QQmlPropertyPrivate::isValueType
 // address: 0x1acc70

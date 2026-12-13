@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickButtonGroup::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickButtonGroup::classBegin
 // address: 0x1317b0

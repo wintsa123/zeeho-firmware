@@ -1,3 +1,4 @@
+// 功能：析构 QSGNodeVisitor 对象。
 // rea decompile_all
 // name: QSGNodeVisitor::~QSGNodeVisitor
 // address: 0x20a550

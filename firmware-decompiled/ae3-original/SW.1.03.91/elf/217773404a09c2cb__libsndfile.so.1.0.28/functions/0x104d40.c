@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sf_command，不传入参数。
 // rea decompile_all
 // name: sf_command
 // address: 0x104d40

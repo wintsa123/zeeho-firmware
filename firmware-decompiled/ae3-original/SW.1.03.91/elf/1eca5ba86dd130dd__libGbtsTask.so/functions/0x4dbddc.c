@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CIDME_GetCidcb、CH_Connect 的调用。
 // rea decompile_all
 // name: MCB_MapFixedCidRsp
 // address: 0x4dbddc

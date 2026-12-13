@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbumpc。
 // rea decompile_all
 // name: std::streambuf::sbumpc
 // address: 0x19b900

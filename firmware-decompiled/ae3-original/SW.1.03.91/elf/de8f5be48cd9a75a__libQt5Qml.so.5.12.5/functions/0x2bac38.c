@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002bb218、FUN_002bb818。
 // rea decompile_all
 // name: QQmlOpenMetaObject::value
 // address: 0x2bac38

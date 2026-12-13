@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uninitFramebuffer。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::uninitFramebuffer
 // address: 0x144ff0

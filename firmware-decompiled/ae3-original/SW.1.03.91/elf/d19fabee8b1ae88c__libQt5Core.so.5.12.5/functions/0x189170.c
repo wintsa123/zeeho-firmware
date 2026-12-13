@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractDynamicMetaObject 对象。
 // rea decompile_all
 // name: QAbstractDynamicMetaObject::~QAbstractDynamicMetaObject
 // address: 0x189170

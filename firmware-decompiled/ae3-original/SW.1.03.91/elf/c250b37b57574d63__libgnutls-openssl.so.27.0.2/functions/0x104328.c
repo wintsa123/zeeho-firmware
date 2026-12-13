@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x61U < 0x1a 的值。
 // rea decompile_all
 // name: c_islower
 // address: 0x104328

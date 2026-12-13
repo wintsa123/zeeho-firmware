@@ -1,3 +1,4 @@
+// 功能：QQuickScrollView：过滤 Qt 事件。
 // rea decompile_all
 // name: QQuickScrollView::eventFilter
 // address: 0x1c3a8c

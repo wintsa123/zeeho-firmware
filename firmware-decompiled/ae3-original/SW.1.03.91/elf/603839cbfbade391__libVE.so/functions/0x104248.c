@@ -1,3 +1,4 @@
+// 功能：设置 IcVeFreq。
 // rea decompile_all
 // name: setIcVeFreq
 // address: 0x104248

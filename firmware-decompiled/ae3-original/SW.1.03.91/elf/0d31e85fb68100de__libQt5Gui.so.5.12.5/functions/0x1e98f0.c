@@ -1,3 +1,4 @@
+// 功能：构造 QTextListFormat 对象。
 // rea decompile_all
 // name: QTextListFormat::QTextListFormat
 // address: 0x1e98f0

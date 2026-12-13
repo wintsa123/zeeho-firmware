@@ -1,3 +1,4 @@
+// 功能：QQuickToolSeparator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickToolSeparator::metaObject
 // address: 0x1e904c

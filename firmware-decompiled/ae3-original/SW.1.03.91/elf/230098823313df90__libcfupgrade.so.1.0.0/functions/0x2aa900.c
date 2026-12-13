@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::rollback
 // address: 0x2aa900

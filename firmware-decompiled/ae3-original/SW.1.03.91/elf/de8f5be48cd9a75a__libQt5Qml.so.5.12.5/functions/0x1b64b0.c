@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyCacheForType。
 // rea decompile_all
 // name: QQmlEnginePrivate::propertyCacheForType
 // address: 0x1b64b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Showbits 的调用。
 // rea decompile_all
 // name: Mp4CheckStuffingcode
 // address: 0x103f18

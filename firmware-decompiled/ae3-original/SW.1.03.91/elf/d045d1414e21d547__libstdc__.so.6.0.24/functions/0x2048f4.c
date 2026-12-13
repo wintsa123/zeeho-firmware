@@ -1,3 +1,4 @@
+// 功能：析构 time_get 对象。
 // rea decompile_all
 // name: std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::~time_get
 // address: 0x2048f4

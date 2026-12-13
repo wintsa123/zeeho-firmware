@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CompiledData::CompilationUnit::templateObjectAt。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::getTemplateObject
 // address: 0x2a8e64

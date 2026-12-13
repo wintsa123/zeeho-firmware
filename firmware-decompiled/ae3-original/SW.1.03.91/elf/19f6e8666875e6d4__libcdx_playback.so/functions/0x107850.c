@@ -1,3 +1,4 @@
+// 功能：调用 PlayerReset 并返回其结果。
 // rea decompile_all
 // name: PlayerReset
 // address: 0x107850

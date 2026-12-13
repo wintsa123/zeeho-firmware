@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkReadHead、CIDME_GetCidcbWithHandle 的调用。
 // rea decompile_all
 // name: CH_DataRx
 // address: 0x4d8e4c

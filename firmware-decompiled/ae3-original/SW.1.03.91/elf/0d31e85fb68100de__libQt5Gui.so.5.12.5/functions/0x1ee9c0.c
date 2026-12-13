@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentPosRange。
 // rea decompile_all
 // name: QScrollPrepareEvent::contentPosRange
 // address: 0x1ee9c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DemuxCompDestroy。
 // rea decompile_all
 // name: DemuxCompDestroy
 // address: 0x104530

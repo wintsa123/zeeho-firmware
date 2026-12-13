@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aligned_new。
 // rea decompile_all
 // name: asio::aligned_new
 // address: 0x1ed770

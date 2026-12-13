@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: asio::local::stream_protocol::family
 // address: 0x20c360

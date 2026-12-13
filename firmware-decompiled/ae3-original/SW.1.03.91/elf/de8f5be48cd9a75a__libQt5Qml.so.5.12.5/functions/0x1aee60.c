@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwURIError。
 // rea decompile_all
 // name: QV4::ExecutionEngine::throwURIError
 // address: 0x1aee60

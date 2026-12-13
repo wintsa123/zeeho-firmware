@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：清除 Frame。
 // rea decompile_all
 // name: QTextDocumentPrivate::clearFrame
 // address: 0x1e8630

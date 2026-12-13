@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerCacheIsFull 并返回其结果。
 // rea decompile_all
 // name: CacheManagerCacheIsFull
 // address: 0x103920

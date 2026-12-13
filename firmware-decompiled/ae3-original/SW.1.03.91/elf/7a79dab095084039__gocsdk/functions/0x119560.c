@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_regiter_subscriber_number_info。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_regiter_subscriber_number_info
 // address: 0x119560

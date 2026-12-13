@@ -1,3 +1,4 @@
+// 功能：用指定值填充元素区间。
 // rea decompile_all
 // name: std::fill<short*,short>
 // address: 0x1aaaa0

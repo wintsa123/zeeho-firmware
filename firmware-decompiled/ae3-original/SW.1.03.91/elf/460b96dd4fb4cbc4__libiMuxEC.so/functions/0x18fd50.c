@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BIO_copy_next_retry。
 // rea decompile_all
 // name: BIO_copy_next_retry
 // address: 0x18fd50

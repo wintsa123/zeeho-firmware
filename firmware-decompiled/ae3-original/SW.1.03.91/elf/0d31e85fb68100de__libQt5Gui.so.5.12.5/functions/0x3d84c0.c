@@ -1,3 +1,4 @@
+// 功能：调用 QDrag::actionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d84c0
 // address: 0x3d84c0

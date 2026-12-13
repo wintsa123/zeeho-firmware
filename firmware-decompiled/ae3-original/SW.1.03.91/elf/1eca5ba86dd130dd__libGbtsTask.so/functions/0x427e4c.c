@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvQosInd 消息。
 // rea decompile_all
 // name: CsrBtAvQosIndSer
 // address: 0x427e4c

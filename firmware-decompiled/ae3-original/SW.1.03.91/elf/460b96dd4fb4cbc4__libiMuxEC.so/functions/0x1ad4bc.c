@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function、plist_new_dict 的调用。
 // rea decompile_all
 // name: FUN_001ad4bc
 // address: 0x1ad4bc

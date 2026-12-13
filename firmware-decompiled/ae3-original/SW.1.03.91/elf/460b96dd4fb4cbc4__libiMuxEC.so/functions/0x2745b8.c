@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num 的调用。
 // rea decompile_all
 // name: X509_policy_level_node_count
 // address: 0x2745b8

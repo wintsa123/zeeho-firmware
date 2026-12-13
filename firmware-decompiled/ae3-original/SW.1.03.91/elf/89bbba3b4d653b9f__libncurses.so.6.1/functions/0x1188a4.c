@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、_nc_get_tty_mode_sp 的调用。
 // rea decompile_all
 // name: wgetnstr
 // address: 0x1188a4

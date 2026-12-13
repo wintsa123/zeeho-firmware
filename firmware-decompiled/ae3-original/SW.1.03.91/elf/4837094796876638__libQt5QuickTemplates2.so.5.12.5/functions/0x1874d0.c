@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：检查 状态。
 // rea decompile_all
 // name: QQuickCheckDelegate::checkState
 // address: 0x1874d0

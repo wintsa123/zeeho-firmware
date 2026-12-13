@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: sm_reduce_enc_key_size
 // address: 0x4d96b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1[1] 分派处理分支。
 // rea decompile_all
 // name: FUN_00052ca2
 // address: 0x52ca2

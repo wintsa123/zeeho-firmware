@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciSendAclDataInd，不传入参数。
 // rea decompile_all
 // name: CsrHciSendAclDataInd
 // address: 0x241970

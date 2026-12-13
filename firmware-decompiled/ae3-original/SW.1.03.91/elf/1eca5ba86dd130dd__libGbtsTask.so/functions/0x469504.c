@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDbAllocReq 消息。
 // rea decompile_all
 // name: CsrBtGattDbAllocReqSer
 // address: 0x469504

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_packet_get_nb_samples，不传入参数。
 // rea decompile_all
 // name: opus_packet_get_nb_samples
 // address: 0x105f10

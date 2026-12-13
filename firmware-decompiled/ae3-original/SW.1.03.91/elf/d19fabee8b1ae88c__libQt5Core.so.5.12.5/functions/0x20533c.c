@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QChar::digitValue。
 // rea decompile_all
 // name: FUN_0020533c
 // address: 0x20533c

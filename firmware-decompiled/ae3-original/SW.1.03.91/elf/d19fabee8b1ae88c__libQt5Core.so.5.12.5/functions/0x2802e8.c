@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 InputChannelMode。
 // rea decompile_all
 // name: QProcess::setInputChannelMode
 // address: 0x2802e8

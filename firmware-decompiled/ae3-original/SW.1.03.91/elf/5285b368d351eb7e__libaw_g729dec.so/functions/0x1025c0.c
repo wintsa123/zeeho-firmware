@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Gain_update，不传入参数。
 // rea decompile_all
 // name: Gain_update
 // address: 0x1025c0

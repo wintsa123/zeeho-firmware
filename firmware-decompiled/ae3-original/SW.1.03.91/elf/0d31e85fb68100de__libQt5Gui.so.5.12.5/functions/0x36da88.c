@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTriangulatingStroker::arcPoints。
 // rea decompile_all
 // name: FUN_0036da88
 // address: 0x36da88

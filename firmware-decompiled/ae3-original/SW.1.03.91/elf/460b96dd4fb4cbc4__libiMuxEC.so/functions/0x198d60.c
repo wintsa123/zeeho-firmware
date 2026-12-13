@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_template_free。
 // rea decompile_all
 // name: ASN1_template_free
 // address: 0x198d60

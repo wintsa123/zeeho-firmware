@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::cp::ChannelReadHandler>::construct<mmi::cp::ChannelReadHandler,mmi::cp::AbsCpChannelHandler*>
 // address: 0x1e1560

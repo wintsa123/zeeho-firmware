@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLocked。
 // rea decompile_all
 // name: QBlittable::isLocked
 // address: 0x1ec220

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::system::SystemHandler>>::destroy<mmi::system::SystemHandler>
 // address: 0x1b93b8

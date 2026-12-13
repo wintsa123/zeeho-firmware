@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 absolute_program、mbschr 的调用。
 // rea decompile_all
 // name: exportable_function_name
 // address: 0x42744c

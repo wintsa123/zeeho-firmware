@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1 * (long)param_2 >> 0x20 的值。
 // rea decompile_all
 // name: AW_MULSHIFT32
 // address: 0x10dd08

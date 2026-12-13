@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_bytes、SSL_has_matching_session_id 的调用。
 // rea decompile_all
 // name: FUN_001f9ea8
 // address: 0x1f9ea8

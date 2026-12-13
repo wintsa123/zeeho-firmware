@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x90 处的字段。
 // rea decompile_all
 // name: TS_RESP_CTX_get_request
 // address: 0x26cf04

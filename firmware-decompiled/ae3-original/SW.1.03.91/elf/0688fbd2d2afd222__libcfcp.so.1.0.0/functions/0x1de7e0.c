@@ -1,3 +1,4 @@
+// 功能：将调用转交给 controlRpc。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::controlRpc
 // address: 0x1de7e0

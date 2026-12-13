@@ -1,3 +1,4 @@
+// 功能：调用 asn1_enc_restore 并返回其结果。
 // rea decompile_all
 // name: asn1_enc_restore
 // address: 0x191960

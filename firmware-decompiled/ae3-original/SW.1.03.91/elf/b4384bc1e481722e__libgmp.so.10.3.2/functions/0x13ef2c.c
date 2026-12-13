@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sbpi1_div_qr、__gmpn_dcpi1_div_qr_n 的调用。
 // rea decompile_all
 // name: __gmpn_dcpi1_divappr_q_n
 // address: 0x13ef2c

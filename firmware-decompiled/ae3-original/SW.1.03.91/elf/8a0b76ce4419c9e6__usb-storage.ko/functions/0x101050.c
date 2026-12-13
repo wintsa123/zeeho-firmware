@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_stor_access_xfer_buf 的调用。
 // rea decompile_all
 // name: usb_stor_set_xfer_buf
 // address: 0x101050

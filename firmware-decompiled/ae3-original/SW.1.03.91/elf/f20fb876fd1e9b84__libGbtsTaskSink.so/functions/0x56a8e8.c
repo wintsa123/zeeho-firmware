@@ -1,3 +1,4 @@
+// 功能：读取 gattId_by_priuuid。
 // rea decompile_all
 // name: get_gattId_by_priuuid
 // address: 0x56a8e8

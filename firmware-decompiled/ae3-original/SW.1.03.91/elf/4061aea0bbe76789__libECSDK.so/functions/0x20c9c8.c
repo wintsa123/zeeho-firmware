@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__cxx11::string::_M_assign。
 // rea decompile_all
 // name: CarbitECSDK::PXC::getIp
 // address: 0x20c9c8

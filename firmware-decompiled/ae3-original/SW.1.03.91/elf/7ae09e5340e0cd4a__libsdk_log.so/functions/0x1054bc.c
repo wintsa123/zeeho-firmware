@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vsnprintf、__android_log_write 的调用。
 // rea decompile_all
 // name: __android_log_vprint
 // address: 0x1054bc

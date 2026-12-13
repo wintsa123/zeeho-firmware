@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SDS_UnRegister_Request、SDS_Config_Request 的调用。
 // rea decompile_all
 // name: sdp_ts_handler
 // address: 0x4bbd3c

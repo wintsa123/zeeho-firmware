@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: X509_LOOKUP_meth_get_get_by_fingerprint
 // address: 0x277590

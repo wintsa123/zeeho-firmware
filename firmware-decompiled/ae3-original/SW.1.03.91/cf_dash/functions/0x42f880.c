@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::start，用于启动 Qt 定时器。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::start
 // address: 0x42f880

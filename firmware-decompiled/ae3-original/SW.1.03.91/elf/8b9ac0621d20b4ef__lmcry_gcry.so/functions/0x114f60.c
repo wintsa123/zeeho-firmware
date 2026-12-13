@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doEscape，不传入参数。
 // rea decompile_all
 // name: doEscape
 // address: 0x114f60

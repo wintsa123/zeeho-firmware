@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setCurrentAnimation、animationActualTotalDuration 的调用。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::advanceForwards
 // address: 0x331518

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: DM_HCI_CSB_RECEIVE_IND_TDes
 // address: 0x4779c4

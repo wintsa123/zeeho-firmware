@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getopt_long、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_0040a2e0
 // address: 0x40a2e0

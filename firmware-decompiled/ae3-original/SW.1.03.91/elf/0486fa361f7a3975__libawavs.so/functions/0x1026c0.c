@@ -1,3 +1,4 @@
+// 功能：调用 AvsParseSequenceInfo 并返回其结果。
 // rea decompile_all
 // name: AvsParseSequenceInfo
 // address: 0x1026c0

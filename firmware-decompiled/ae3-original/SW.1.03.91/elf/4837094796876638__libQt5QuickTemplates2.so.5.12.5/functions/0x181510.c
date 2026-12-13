@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeItem。
 // rea decompile_all
 // name: QQuickMenu::takeItem
 // address: 0x181510

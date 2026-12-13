@@ -1,3 +1,4 @@
+// 功能：QRawFontPrivate：加载 FromData。
 // rea decompile_all
 // name: QRawFontPrivate::loadFromData
 // address: 0x2cc588

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 emittersChanged。
 // rea decompile_all
 // name: QQuickParticleSystem::emittersChanged
 // address: 0x11ccd0

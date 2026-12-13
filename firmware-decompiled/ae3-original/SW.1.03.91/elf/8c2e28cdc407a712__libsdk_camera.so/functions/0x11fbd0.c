@@ -1,3 +1,4 @@
+// 功能：析构 DiHandle 对象。
 // rea decompile_all
 // name: DiHandle::~DiHandle
 // address: 0x11fbd0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTftpDeactivateCfm 消息。
 // rea decompile_all
 // name: CsrTftpDeactivateCfmSer
 // address: 0x52b730

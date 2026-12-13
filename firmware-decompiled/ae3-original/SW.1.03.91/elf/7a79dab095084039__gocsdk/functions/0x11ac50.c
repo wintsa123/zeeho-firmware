@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_get_status。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_get_status
 // address: 0x11ac50

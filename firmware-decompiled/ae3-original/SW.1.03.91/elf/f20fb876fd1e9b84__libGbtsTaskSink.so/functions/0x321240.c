@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 convertfs 的调用。
 // rea decompile_all
 // name: getfespeech
 // address: 0x321240

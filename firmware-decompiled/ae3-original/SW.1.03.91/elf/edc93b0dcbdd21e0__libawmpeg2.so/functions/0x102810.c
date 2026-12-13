@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ProcessPictureFinish。
 // rea decompile_all
 // name: Mpeg2ProcessPictureFinish
 // address: 0x102810

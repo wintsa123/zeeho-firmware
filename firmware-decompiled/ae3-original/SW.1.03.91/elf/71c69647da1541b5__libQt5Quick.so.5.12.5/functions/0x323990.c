@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 maximumFlickVelocityChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::maximumFlickVelocityChanged
 // address: 0x323990

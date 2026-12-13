@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copy。
 // rea decompile_all
 // name: QQmlPropertyCache::copy
 // address: 0x1b4e30

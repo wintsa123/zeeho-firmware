@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_is_ulp_keys_secure_connection，不传入参数。
 // rea decompile_all
 // name: dm_sm_is_ulp_keys_secure_connection
 // address: 0x2378c0

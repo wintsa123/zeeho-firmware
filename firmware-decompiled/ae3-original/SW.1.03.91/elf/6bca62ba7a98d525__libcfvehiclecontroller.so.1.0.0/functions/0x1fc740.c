@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetBsdLedSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetBsdLedSetting
 // address: 0x1fc740

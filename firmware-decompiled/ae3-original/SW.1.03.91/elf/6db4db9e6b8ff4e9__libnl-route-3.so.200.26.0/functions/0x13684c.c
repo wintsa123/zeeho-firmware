@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_vlan_flags2str、nl_dump_line 的调用。
 // rea decompile_all
 // name: FUN_0013684c
 // address: 0x13684c

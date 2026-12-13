@@ -1,3 +1,4 @@
+// 功能：将调用转交给 begin，不传入参数。
 // rea decompile_all
 // name: QTextDocument::begin
 // address: 0x1e5600

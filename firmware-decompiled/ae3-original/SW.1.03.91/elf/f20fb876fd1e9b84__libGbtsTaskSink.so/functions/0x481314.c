@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfGetCurrentCallListReq 消息。
 // rea decompile_all
 // name: CsrBtHfGetCurrentCallListReqSer
 // address: 0x481314

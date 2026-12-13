@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioAMRD_ACELP_decode_4t。
 // rea decompile_all
 // name: FUN_0010a7e0
 // address: 0x10a7e0

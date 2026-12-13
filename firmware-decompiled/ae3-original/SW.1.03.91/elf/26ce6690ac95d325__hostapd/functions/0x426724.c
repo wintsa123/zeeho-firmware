@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_004a2080。
 // rea decompile_all
 // name: FUN_00426724
 // address: 0x426724

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bufferFromData 的调用。
 // rea decompile_all
 // name: android::SharedBuffer::sizeFromData
 // address: 0x139530

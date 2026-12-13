@@ -1,3 +1,4 @@
+// 功能：StatisticsManager：读取 Instance。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::getInstance
 // address: 0x31c868

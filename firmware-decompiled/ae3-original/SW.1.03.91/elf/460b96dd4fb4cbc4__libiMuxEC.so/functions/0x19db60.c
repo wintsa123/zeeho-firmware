@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、Json::Value::Value 的调用。
 // rea decompile_all
 // name: FUN_0019db60
 // address: 0x19db60

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEasingCurve::toCubicSpline。
 // rea decompile_all
 // name: <EXTERNAL>::QEasingCurve::toCubicSpline
 // address: 0x1b4d30

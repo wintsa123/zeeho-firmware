@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<_IO_FILE,int(*)(_IO_FILE*)>::unique_ptr
 // address: 0x1068b0

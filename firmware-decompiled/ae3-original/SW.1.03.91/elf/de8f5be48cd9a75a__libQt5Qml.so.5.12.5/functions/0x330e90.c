@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QDebug 的调用。
 // rea decompile_all
 // name: QAnimationGroupJob::debugChildren
 // address: 0x330e90

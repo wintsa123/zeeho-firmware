@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fstatfs64 的调用。
 // rea decompile_all
 // name: fstatvfs64
 // address: 0x1bc8e0

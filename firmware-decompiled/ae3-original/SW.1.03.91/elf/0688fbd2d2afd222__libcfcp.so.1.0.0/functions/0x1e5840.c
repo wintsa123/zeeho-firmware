@@ -1,3 +1,4 @@
+// 功能：构造 CpRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpRpcRequestHandler::CpRpcRequestHandler
 // address: 0x1e5840

@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 EffectiveVisibleRecur。
 // rea decompile_all
 // name: QQuickItemPrivate::setEffectiveVisibleRecur
 // address: 0x2b72b0

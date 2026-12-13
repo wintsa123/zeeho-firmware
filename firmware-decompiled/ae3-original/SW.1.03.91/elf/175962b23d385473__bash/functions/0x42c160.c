@@ -1,3 +1,4 @@
+// 功能：将调用转交给 coproc_checkfd。
 // rea decompile_all
 // name: coproc_fdchk
 // address: 0x42c160

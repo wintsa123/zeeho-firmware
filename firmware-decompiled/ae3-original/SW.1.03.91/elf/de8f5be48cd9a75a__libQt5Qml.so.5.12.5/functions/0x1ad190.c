@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: QV4::SparseArrayData::allocate
 // address: 0x1ad190

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::upgrade::UpgradeSubFileInfo>>::allocate
 // address: 0x2b8154

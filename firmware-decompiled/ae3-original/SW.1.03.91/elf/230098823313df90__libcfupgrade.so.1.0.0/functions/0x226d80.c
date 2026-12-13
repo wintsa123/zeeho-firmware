@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delayHandleVehiclePowerStatusChanged。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::delayHandleVehiclePowerStatusChanged
 // address: 0x226d80

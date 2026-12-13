@@ -1,3 +1,4 @@
+// 功能：UpgradeService：发送 RequestForUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::sendRequestForUpgrade
 // address: 0x2765bc

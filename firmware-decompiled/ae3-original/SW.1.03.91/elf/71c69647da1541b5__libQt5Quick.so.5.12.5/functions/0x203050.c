@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::log。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::log
 // address: 0x203050

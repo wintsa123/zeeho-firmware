@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SDPrePare 的调用。
 // rea decompile_all
 // name: ATMScaleDownPrepare
 // address: 0x101998

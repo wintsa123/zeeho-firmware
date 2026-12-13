@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 clipChanged 信号。
 // rea decompile_all
 // name: QQuickItem::clipChanged
 // address: 0x2aed4c

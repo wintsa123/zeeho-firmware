@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::_Vector_base
 // address: 0x214e04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_init、config_read_file 的调用。
 // rea decompile_all
 // name: FUN_00414e00
 // address: 0x414e00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImageProviderOptions、QUrl 的调用。
 // rea decompile_all
 // name: FUN_0023d294
 // address: 0x23d294

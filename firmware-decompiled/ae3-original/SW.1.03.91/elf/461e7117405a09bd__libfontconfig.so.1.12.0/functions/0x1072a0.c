@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Select_Charmap。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Select_Charmap
 // address: 0x1072a0

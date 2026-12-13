@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_meth_set_gets。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_meth_set_gets
 // address: 0x41e490

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00500870，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdcCmMsgHandler
 // address: 0x500fd4

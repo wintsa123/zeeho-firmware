@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>,std::allocator<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>,std::shared_ptr<mmi::utils::CFSharedState<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>&>
 // address: 0x226870

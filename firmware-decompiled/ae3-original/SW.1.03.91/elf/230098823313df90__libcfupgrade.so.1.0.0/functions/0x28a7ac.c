@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeStatusToCloudEx。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeStatusToCloudEx
 // address: 0x28a7ac

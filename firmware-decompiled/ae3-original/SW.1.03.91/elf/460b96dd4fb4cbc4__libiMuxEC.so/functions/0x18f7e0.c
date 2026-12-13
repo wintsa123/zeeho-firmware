@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_claim_interface。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_claim_interface
 // address: 0x18f7e0

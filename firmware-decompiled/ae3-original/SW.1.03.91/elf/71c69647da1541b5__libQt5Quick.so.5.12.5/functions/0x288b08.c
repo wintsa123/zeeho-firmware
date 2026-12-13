@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0045090c 的值。
 // rea decompile_all
 // name: QSGSmoothTextureMaterial::type
 // address: 0x288b08

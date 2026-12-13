@@ -1,3 +1,4 @@
+// 功能：将调用转交给 WavpackGetReducedChannels，不传入参数。
 // rea decompile_all
 // name: WavpackGetReducedChannels
 // address: 0x1015e0

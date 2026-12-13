@@ -1,3 +1,4 @@
+// 功能：构造 QQmlObjectCreator 对象。
 // rea decompile_all
 // name: QQmlObjectCreator::QQmlObjectCreator
 // address: 0x1b3b10

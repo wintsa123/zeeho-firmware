@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppRegisterDataPathHandleReq 消息。
 // rea decompile_all
 // name: CsrBtSppRegisterDataPathHandleReqSer
 // address: 0x4b0434

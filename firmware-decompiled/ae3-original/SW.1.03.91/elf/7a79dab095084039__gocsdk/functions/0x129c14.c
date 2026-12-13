@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gap_debond_req、delete_pairlist_by_addr 的调用。
 // rea decompile_all
 // name: delay_debond_device_func
 // address: 0x129c14

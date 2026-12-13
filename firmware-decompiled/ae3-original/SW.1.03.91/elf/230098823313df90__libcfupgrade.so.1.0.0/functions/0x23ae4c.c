@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 ModuleExitUpgradeByMcu。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyModuleExitUpgradeByMcu
 // address: 0x23ae4c

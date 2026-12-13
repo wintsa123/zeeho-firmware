@@ -1,3 +1,4 @@
+// 功能：构造 UDSDeviceUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::UDSDeviceUpgrade
 // address: 0x225a60

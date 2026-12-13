@@ -1,3 +1,4 @@
+// 功能：构造 scheduler_task 对象。
 // rea decompile_all
 // name: asio::detail::scheduler_task::scheduler_task
 // address: 0x207bb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、unique_ptr 的调用。
 // rea decompile_all
 // name: mmi::input::InputManagerService::start
 // address: 0x15ff3c

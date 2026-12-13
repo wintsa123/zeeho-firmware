@@ -1,3 +1,4 @@
+// 功能：filebuf：交换对象内容。
 // rea decompile_all
 // name: std::filebuf::swap
 // address: 0x1edc30

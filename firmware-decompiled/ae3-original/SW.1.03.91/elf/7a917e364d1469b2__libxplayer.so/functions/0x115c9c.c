@@ -1,3 +1,4 @@
+// 功能：设置 CacheNodeAudio。
 // rea decompile_all
 // name: setCacheNodeAudio
 // address: 0x115c9c

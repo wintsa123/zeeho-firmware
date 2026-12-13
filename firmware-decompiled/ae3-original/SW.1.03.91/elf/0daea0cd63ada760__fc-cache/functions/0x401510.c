@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigEnableHome。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigEnableHome
 // address: 0x401510

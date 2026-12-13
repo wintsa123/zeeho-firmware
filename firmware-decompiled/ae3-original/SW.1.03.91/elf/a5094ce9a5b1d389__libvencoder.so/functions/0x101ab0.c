@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncIspDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::EncIspDestroy
 // address: 0x101ab0

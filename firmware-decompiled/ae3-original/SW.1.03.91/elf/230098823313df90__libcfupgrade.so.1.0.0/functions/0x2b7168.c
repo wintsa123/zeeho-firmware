@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<FirmInfo*,FirmInfo*,std::allocator<FirmInfo>>
 // address: 0x2b7168

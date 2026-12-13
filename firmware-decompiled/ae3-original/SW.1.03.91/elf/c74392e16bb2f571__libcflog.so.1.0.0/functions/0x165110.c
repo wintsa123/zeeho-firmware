@@ -1,3 +1,4 @@
+// 功能：string：交换对象内容。
 // rea decompile_all
 // name: std::__cxx11::string::swap
 // address: 0x165110

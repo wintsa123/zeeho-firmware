@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrDirGetCurrentWorkingDir，不传入参数。
 // rea decompile_all
 // name: CsrDirGetCurrentWorkingDir
 // address: 0x244ab0

@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：设置 TopPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::setTopPadding
 // address: 0x11e8e4

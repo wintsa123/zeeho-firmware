@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_device_cache_descriptor、usbi_log 的调用。
 // rea decompile_all
 // name: usbi_sanitize_device
 // address: 0x1056c0

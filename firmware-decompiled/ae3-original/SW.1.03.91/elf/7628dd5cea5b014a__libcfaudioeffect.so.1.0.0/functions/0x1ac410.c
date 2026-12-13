@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_read。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_read
 // address: 0x1ac410

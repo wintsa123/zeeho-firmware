@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_Vector_base
 // address: 0x1fd700

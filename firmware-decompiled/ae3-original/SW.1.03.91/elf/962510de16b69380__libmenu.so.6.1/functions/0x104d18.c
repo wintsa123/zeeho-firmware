@@ -1,3 +1,4 @@
+// 功能：设置 menu_spacing。
 // rea decompile_all
 // name: set_menu_spacing
 // address: 0x104d18

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_SM_KEY_REQUEST_IND_T 消息。
 // rea decompile_all
 // name: DM_SM_KEY_REQUEST_IND_TSer
 // address: 0x45cab4

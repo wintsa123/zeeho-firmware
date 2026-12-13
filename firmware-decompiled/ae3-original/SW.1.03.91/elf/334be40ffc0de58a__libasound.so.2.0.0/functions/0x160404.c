@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_type、snd_config_iterator_first 的调用。
 // rea decompile_all
 // name: _snd_pcm_parse_config_chmaps
 // address: 0x160404

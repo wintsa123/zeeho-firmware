@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientation。
 // rea decompile_all
 // name: QPageLayout::orientation
 // address: 0x1e83d0

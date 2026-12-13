@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_ucmp 的调用。
 // rea decompile_all
 // name: BN_nist_mod_func
 // address: 0x1a8e48

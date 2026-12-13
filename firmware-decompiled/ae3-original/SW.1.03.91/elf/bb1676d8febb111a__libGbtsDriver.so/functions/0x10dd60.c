@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_get_module，不传入参数。
 // rea decompile_all
 // name: driver_get_module
 // address: 0x10dd60

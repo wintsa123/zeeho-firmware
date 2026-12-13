@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 max_size、size 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_M_check_length
 // address: 0x16ada4

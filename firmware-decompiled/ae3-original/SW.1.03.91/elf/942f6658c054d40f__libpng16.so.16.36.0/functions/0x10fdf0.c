@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 lVar4 偏移 0x178 处的操作。
 // rea decompile_all
 // name: png_image_begin_read_from_memory
 // address: 0x10fdf0

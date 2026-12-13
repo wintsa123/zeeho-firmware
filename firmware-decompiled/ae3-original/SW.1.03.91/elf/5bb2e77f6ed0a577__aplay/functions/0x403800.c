@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_access_mask_none。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_access_mask_none
 // address: 0x403800

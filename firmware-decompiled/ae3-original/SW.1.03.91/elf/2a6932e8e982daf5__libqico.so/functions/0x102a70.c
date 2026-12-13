@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QImageIOPlugin::~QImageIOPlugin。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
 // address: 0x102a70

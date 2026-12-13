@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sweep。
 // rea decompile_all
 // name: QV4::IdentifierTable::sweep
 // address: 0x1ae820

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 key_comp，不传入参数。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_char,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::key_comp
 // address: 0x15e840

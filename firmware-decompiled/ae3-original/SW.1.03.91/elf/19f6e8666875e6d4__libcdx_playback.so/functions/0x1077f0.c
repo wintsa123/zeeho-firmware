@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerGetFrameInfo 并返回其结果。
 // rea decompile_all
 // name: StreamManagerGetFrameInfo
 // address: 0x1077f0

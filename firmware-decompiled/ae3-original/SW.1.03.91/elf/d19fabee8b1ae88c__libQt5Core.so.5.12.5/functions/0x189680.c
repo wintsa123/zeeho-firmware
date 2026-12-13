@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idealThreadCount，不传入参数。
 // rea decompile_all
 // name: QThread::idealThreadCount
 // address: 0x189680

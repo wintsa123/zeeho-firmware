@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetUint8Direct 的调用。
 // rea decompile_all
 // name: CsrBtHidhSdpCountryCode
 // address: 0x3729b4

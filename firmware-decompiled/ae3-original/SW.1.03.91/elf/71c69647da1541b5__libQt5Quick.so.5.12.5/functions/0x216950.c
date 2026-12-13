@@ -1,3 +1,4 @@
+// 功能：析构 QQuickBehavior 对象。
 // rea decompile_all
 // name: QQuickBehavior::~QQuickBehavior
 // address: 0x216950

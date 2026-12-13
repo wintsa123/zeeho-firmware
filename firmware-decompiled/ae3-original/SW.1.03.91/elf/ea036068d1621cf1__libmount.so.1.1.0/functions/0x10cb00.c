@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_fs_get_tid，不传入参数。
 // rea decompile_all
 // name: mnt_fs_get_tid
 // address: 0x10cb00

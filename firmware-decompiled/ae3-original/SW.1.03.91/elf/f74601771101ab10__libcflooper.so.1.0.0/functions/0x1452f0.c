@@ -1,3 +1,4 @@
+// 功能：list：返回尾后迭代器。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::end
 // address: 0x1452f0

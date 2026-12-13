@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::horizontalVelocityChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00326bc4
 // address: 0x326bc4

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 preventStealingChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::preventStealingChanged
 // address: 0x31e7e4

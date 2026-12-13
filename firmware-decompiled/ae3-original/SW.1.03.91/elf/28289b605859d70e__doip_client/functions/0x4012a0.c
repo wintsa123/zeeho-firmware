@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inet_pton。
 // rea decompile_all
 // name: <EXTERNAL>::inet_pton
 // address: 0x4012a0

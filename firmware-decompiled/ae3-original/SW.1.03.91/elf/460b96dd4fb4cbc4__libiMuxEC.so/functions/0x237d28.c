@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、BUF_strndup 的调用。
 // rea decompile_all
 // name: BUF_strdup
 // address: 0x237d28

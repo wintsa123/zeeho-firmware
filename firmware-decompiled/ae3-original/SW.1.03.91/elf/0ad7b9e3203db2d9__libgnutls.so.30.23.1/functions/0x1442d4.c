@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dh_params_export2_pkcs3、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_dh_params_export_pkcs3
 // address: 0x1442d4

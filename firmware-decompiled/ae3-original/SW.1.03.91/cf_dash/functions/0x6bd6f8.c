@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 showBlackScreenChanged 信号。
 // rea decompile_all
 // name: PowerController::showBlackScreenChanged
 // address: 0x6bd6f8

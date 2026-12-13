@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_write_link_superv_timeout，不传入参数。
 // rea decompile_all
 // name: dm_hci_write_link_superv_timeout
 // address: 0x2436e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_8 - lVar1。
 // rea decompile_all
 // name: FUN_0040f108
 // address: 0x40f108

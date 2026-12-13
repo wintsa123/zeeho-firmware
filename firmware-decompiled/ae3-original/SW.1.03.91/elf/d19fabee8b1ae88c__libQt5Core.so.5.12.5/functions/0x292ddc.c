@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00292ddc
 // address: 0x292ddc

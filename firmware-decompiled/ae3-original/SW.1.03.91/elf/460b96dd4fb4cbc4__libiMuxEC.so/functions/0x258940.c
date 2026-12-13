@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PBEPARAM_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS5_pbe_set0_algor
 // address: 0x258940

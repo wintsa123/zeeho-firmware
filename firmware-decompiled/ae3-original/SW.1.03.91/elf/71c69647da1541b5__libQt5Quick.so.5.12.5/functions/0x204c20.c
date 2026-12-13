@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodHintsChanged。
 // rea decompile_all
 // name: QQuickTextEdit::inputMethodHintsChanged
 // address: 0x204c20

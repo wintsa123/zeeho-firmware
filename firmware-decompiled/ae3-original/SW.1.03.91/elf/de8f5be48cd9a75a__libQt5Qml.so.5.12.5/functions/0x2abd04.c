@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::throwTypeError、ExecutionEngine::newObject 的调用。
 // rea decompile_all
 // name: QV4::Runtime::method_createClass
 // address: 0x2abd04

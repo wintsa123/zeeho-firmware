@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdpExtractUint、CsrBtUtilSdpExtractDataElementSequence 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdpExtractServiceClassIdList
 // address: 0x502888

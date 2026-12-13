@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciAclDataReq 消息。
 // rea decompile_all
 // name: CsrHciAclDataReqSer
 // address: 0x51f9e8

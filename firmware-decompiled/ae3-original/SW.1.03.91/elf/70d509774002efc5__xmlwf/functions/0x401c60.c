@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_SetProcessingInstructionHandler。
 // rea decompile_all
 // name: <EXTERNAL>::XML_SetProcessingInstructionHandler
 // address: 0x401c60

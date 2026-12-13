@@ -1,3 +1,4 @@
+// 功能：发出 QQmlEngine 的 warnings 信号。
 // rea decompile_all
 // name: QQmlEngine::warnings
 // address: 0x2beefc

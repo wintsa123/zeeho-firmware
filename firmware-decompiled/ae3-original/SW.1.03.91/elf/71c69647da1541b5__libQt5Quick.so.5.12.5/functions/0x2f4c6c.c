@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 wrapModeChanged 信号。
 // rea decompile_all
 // name: QQuickText::wrapModeChanged
 // address: 0x2f4c6c

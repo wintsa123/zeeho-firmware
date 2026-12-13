@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_get_pcm_type，不传入参数。
 // rea decompile_all
 // name: driver_get_pcm_type
 // address: 0x10dcc0

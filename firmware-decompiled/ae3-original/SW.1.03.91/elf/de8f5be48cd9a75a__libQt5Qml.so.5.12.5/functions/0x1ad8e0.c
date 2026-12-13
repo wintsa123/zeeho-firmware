@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextPropertyNameAsString。
 // rea decompile_all
 // name: QV4::ObjectIterator::nextPropertyNameAsString
 // address: 0x1ad8e0

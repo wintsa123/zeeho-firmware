@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcslen、CallSupervisor 的调用。
 // rea decompile_all
 // name: fputws
 // address: 0x162e40

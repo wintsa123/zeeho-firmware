@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<std::move_iterator<S19Segment*>,S19Segment*,S19Segment>
 // address: 0x21b8c0

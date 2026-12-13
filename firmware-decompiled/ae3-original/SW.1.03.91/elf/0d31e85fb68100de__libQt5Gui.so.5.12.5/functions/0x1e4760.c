@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonObject::contains。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonObject::contains
 // address: 0x1e4760

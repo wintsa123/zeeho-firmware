@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<mmi::cp::CpUartHandler::ReadState_const>
 // address: 0x231c48

@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_item_decrypt_d2i 并返回其结果。
 // rea decompile_all
 // name: PKCS12_item_decrypt_d2i
 // address: 0x195df0

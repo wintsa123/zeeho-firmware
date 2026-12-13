@@ -1,3 +1,4 @@
+// 功能：StyledStreamWriter：判断是否为 MultineArray。
 // rea decompile_all
 // name: Json::StyledStreamWriter::isMultineArray
 // address: 0x2fe278

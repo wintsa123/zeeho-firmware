@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_aes_192_ecb、EVP_aes_256_ecb 的调用。
 // rea decompile_all
 // name: FUN_00248e2c
 // address: 0x248e2c

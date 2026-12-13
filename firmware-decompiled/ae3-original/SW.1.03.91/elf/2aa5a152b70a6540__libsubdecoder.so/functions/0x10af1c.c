@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 curSubItem->eAlignment 分派处理分支。
 // rea decompile_all
 // name: sub_ssa_ass_get_disply_pos
 // address: 0x10af1c

@@ -1,3 +1,4 @@
+// 功能：析构 ECOTAUpdateSoftware 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECOTAUpdateSoftware::~ECOTAUpdateSoftware
 // address: 0x14b1d8

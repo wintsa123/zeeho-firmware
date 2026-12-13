@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 FrameWidth。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getFrameWidth
 // address: 0x141c5c

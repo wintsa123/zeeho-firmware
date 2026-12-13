@@ -1,3 +1,4 @@
+// 功能：QTouchDevice：设置 Capabilities。
 // rea decompile_all
 // name: QTouchDevice::setCapabilities
 // address: 0x229214

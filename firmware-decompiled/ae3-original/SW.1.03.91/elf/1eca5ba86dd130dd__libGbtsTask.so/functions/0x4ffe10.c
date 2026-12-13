@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrGetServiceHandle、CsrBtUtilSdrGetLocalServerChannel 的调用。
 // rea decompile_all
 // name: FUN_004ffe10
 // address: 0x4ffe10

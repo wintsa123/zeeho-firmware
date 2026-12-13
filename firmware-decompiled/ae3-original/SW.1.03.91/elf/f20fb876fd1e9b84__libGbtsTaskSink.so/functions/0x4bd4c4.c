@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sds_fn_connect_cfm_pos
 // address: 0x4bd4c4

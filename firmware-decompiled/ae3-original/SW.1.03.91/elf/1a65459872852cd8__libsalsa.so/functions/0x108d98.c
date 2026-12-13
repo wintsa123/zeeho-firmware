@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hw_is_mask、hw_param_interval 的调用。
 // rea decompile_all
 // name: hw_param_set_max
 // address: 0x108d98

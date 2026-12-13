@@ -1,3 +1,4 @@
+// 功能：将调用转交给 local_connect。
 // rea decompile_all
 // name: local_connect
 // address: 0x1ef280

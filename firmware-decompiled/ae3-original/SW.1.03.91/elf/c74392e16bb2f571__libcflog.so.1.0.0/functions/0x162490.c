@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectSystemSnapshot。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectSystemSnapshot
 // address: 0x162490

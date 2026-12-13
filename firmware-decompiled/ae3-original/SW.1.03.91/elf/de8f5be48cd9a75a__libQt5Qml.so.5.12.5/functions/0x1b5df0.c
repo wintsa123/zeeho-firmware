@@ -1,3 +1,4 @@
+// 功能：析构 QJSEngine 对象。
 // rea decompile_all
 // name: QJSEngine::~QJSEngine
 // address: 0x1b5df0

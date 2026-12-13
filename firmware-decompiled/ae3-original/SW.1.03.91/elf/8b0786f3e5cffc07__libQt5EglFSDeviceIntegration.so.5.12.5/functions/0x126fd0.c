@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractEventDispatcher::closingDown。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractEventDispatcher::closingDown
 // address: 0x126fd0

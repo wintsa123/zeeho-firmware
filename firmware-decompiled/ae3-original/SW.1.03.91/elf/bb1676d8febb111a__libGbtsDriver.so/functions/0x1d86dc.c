@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtBrcm 事件。
 // rea decompile_all
 // name: onHciEvtBrcm
 // address: 0x1d86dc

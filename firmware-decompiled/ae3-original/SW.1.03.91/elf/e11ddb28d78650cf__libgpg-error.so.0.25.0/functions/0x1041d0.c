@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gpg_err_code_from_syserror，不传入参数。
 // rea decompile_all
 // name: gpg_err_code_from_syserror
 // address: 0x1041d0

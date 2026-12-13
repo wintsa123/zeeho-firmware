@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalDirFindCloseReq 消息。
 // rea decompile_all
 // name: CsrFsalDirFindCloseReqSer
 // address: 0x52296c

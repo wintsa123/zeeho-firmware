@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(this + 0x158) >> 6 & 7 的值。
 // rea decompile_all
 // name: QSGDefaultImageNode::anisotropyLevel
 // address: 0x28d718

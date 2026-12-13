@@ -1,3 +1,4 @@
+// 功能：PXC：查询 时间。
 // rea decompile_all
 // name: CarbitECSDK::PXC::queryTime
 // address: 0x20c0c8

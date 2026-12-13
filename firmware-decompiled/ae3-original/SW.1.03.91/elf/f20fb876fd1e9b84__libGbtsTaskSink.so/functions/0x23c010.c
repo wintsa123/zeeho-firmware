@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_ble_advertising_setting，不传入参数。
 // rea decompile_all
 // name: dm_ble_advertising_setting
 // address: 0x23c010

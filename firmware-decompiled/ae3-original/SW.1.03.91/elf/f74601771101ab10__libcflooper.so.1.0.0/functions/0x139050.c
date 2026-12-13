@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_condattr_init。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_condattr_init
 // address: 0x139050

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: thunk_FUN_003a4640
 // address: 0x3889c0

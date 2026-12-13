@@ -1,3 +1,4 @@
+// 功能：ExecutionEngine：初始化 RootContext。
 // rea decompile_all
 // name: QV4::ExecutionEngine::initRootContext
 // address: 0x29c5ec

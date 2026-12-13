@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverPressOrReleaseEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverPressOrReleaseEvent
 // address: 0x20abc0

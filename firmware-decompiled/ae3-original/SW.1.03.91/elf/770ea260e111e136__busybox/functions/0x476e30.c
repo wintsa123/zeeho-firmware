@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 regexec、strstr 的调用。
 // rea decompile_all
 // name: FUN_00476e30
 // address: 0x476e30

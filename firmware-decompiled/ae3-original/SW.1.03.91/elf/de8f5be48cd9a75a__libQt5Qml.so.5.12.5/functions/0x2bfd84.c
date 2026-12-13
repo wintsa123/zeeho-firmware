@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：发送 Quit。
 // rea decompile_all
 // name: QQmlEnginePrivate::sendQuit
 // address: 0x2bfd84

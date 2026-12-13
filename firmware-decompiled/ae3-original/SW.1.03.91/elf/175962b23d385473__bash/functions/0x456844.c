@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mbschr、skip_to_histexp 的调用。
 // rea decompile_all
 // name: FUN_00456844
 // address: 0x456844

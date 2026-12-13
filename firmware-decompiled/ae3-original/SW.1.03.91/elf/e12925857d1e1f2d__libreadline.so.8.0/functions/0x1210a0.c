@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_move_vert、rl_crlf 的调用。
 // rea decompile_all
 // name: FUN_001210a0
 // address: 0x1210a0

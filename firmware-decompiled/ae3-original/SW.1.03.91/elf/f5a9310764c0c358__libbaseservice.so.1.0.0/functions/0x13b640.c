@@ -1,3 +1,4 @@
+// 功能：__weak_count：执行赋值操作。
 // rea decompile_all
 // name: std::__weak_count<(__gnu_cxx::_Lock_policy)2>::operator=
 // address: 0x13b640

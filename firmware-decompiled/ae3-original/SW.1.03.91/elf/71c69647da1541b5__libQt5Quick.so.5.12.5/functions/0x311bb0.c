@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 selectedTextChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::selectedTextChanged
 // address: 0x311bb0

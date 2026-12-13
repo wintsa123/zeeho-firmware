@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OBJECT_free、OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: FUN_00281490
 // address: 0x281490

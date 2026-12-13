@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfg_calling，不传入参数。
 // rea decompile_all
 // name: hfg_calling
 // address: 0x2353a0

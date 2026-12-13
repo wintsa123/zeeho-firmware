@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_object_size、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: i2d_ASN1_BOOLEAN
 // address: 0x2dcf88

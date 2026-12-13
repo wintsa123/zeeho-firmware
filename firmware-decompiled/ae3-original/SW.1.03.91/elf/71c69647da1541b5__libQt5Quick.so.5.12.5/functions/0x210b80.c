@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glDrawElements。
 // rea decompile_all
 // name: QOpenGLFunctions::glDrawElements
 // address: 0x210b80

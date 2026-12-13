@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Read4or5byteHeadAndCheck，不传入参数。
 // rea decompile_all
 // name: Read4or5byteHeadAndCheck
 // address: 0x102700

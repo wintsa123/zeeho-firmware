@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compressPieceTable。
 // rea decompile_all
 // name: QTextDocumentPrivate::compressPieceTable
 // address: 0x1ea4d0

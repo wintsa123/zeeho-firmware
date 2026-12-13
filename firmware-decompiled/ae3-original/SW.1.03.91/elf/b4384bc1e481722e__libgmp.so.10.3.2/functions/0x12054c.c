@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_realloc、LZCOUNT 的调用。
 // rea decompile_all
 // name: __gmpq_set_f
 // address: 0x12054c

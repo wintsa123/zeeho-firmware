@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changed。
 // rea decompile_all
 // name: QValidator::changed
 // address: 0x1e8270

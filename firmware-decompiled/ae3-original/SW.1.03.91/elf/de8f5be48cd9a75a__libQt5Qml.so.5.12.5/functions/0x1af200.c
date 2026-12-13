@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureResolved。
 // rea decompile_all
 // name: QQmlPropertyCache::ensureResolved
 // address: 0x1af200

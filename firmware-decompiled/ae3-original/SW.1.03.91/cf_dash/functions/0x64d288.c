@@ -1,3 +1,4 @@
+// 功能：调用 BackdDoorPage::rollChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0064d288
 // address: 0x64d288

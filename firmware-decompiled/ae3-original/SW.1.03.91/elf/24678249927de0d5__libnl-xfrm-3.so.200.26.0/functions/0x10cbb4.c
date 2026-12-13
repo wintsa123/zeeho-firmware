@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sel_put、xfrmnl_sel_get 的调用。
 // rea decompile_all
 // name: xfrmnl_sp_set_sel
 // address: 0x10cbb4

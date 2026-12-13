@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：判断是否为 SceneGraphInitialized。
 // rea decompile_all
 // name: QQuickWindow::isSceneGraphInitialized
 // address: 0x2c4d58

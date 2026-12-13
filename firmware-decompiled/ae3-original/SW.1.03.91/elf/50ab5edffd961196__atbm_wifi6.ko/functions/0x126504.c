@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cfg80211_put_bss 的调用。
 // rea decompile_all
 // name: FUN_00126504
 // address: 0x126504

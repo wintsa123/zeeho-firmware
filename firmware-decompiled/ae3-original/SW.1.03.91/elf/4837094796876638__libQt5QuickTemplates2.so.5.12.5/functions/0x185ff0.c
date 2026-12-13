@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitBackgroundHeightChanged。
 // rea decompile_all
 // name: QQuickTextArea::implicitBackgroundHeightChanged
 // address: 0x185ff0

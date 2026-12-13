@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endEditBlock。
 // rea decompile_all
 // name: QTextCursor::endEditBlock
 // address: 0x1ee070

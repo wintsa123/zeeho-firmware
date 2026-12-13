@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 assertType、config_setting_get_int 的调用。
 // rea decompile_all
 // name: libconfig::Setting::operator.cast.to.int
 // address: 0x10df88

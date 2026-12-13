@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_set、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00282d20
 // address: 0x282d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 != 0x80000000。
 // rea decompile_all
 // name: L_negate
 // address: 0x10a820

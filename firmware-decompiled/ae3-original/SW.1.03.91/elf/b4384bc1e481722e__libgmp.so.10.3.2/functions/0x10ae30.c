@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_bc_mulmod_bnm1，不传入参数。
 // rea decompile_all
 // name: __gmpn_bc_mulmod_bnm1
 // address: 0x10ae30

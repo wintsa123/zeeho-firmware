@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dictionary_del。
 // rea decompile_all
 // name: dictionary_del
 // address: 0x101b20

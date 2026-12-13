@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 BaseUrl。
 // rea decompile_all
 // name: QTextDocument::setBaseUrl
 // address: 0x2a1c78

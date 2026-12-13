@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlMetaType::removeCachedUnitLookupFunction、qmlUnregisterType 的调用。
 // rea decompile_all
 // name: QQmlPrivate::qmlunregister
 // address: 0x2dd454

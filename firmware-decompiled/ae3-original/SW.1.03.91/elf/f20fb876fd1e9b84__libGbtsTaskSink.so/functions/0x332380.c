@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getIdConnectionByScoHandle、gettimeofday 的调用。
 // rea decompile_all
 // name: sco_fifo_put_data
 // address: 0x332380

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isModified。
 // rea decompile_all
 // name: QTextDocument::isModified
 // address: 0x1e5070

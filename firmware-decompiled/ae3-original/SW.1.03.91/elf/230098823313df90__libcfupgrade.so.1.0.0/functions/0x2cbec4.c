@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::vector<S19Segment,std::allocator<S19Segment>>,std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x2cbec4

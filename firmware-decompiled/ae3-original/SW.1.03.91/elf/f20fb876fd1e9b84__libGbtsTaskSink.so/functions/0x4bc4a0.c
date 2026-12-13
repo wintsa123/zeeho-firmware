@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free_attribute_list、writePtrValue 的调用。
 // rea decompile_all
 // name: sds_deinit
 // address: 0x4bc4a0

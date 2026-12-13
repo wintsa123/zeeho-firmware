@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_init_wbio_buffer，不传入参数。
 // rea decompile_all
 // name: ssl_init_wbio_buffer
 // address: 0x195920

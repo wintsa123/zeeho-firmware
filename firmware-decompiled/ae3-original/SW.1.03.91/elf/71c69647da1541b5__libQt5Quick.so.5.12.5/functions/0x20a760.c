@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rebound。
 // rea decompile_all
 // name: QQuickFlickable::rebound
 // address: 0x20a760

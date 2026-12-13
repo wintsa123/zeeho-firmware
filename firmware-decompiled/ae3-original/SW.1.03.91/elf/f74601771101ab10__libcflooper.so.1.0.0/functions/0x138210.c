@@ -1,3 +1,4 @@
+// 功能：析构 _ReuseOrAllocNode 对象。
 // rea decompile_all
 // name: std::__detail::_ReuseOrAllocNode<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>,true>>>::~_ReuseOrAllocNode
 // address: 0x138210

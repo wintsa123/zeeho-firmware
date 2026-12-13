@@ -1,3 +1,4 @@
+// 功能：调用 CdxBitReaderGetBits 并返回其结果。
 // rea decompile_all
 // name: CdxBitReaderGetBits
 // address: 0x104600

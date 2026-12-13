@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 jpeg_CreateDecompress。
 // rea decompile_all
 // name: <EXTERNAL>::jpeg_CreateDecompress
 // address: 0x406110

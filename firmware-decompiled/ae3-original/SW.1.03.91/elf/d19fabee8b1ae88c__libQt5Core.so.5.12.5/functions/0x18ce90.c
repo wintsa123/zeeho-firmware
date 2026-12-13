@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginMoveRows。
 // rea decompile_all
 // name: QAbstractItemModel::beginMoveRows
 // address: 0x18ce90

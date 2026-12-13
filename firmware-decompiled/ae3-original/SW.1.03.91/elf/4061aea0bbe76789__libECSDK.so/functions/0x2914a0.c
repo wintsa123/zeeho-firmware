@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_snprintf、ConvertDomainLabelToCString_withescape 的调用。
 // rea decompile_all
 // name: mDNS_vsnprintf
 // address: 0x2914a0

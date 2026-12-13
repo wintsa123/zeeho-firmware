@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateModel 的 filterGroupChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateModel::filterGroupChanged
 // address: 0x348e2c

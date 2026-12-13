@@ -1,3 +1,4 @@
+// 功能：调用 Avs2ReadBits 并返回其结果。
 // rea decompile_all
 // name: Avs2ReadBits
 // address: 0x101e50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_mutate 的调用。
 // rea decompile_all
 // name: std::string::_M_leak_hard
 // address: 0x10724d4

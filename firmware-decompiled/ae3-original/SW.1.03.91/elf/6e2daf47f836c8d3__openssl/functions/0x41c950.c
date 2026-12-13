@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_verify。
 // rea decompile_all
 // name: <EXTERNAL>::X509_verify
 // address: 0x41c950

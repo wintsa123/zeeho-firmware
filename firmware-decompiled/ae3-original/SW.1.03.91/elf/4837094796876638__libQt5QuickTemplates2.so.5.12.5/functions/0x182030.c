@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttonChange，不传入参数。
 // rea decompile_all
 // name: QQuickAbstractButton::buttonChange
 // address: 0x182030

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iteration_loop，不传入参数。
 // rea decompile_all
 // name: iteration_loop
 // address: 0x104950

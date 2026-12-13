@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Medium。
 // rea decompile_all
 // name: QCss::Parser::parseMedium
 // address: 0x1eecb0

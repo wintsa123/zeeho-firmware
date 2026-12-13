@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、strdup 的调用。
 // rea decompile_all
 // name: utmpname
 // address: 0x1fe020

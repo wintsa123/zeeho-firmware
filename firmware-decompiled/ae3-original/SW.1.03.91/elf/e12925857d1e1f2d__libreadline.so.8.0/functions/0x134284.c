@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_free_history_entry 的调用。
 // rea decompile_all
 // name: _rl_free_saved_history_line
 // address: 0x134284

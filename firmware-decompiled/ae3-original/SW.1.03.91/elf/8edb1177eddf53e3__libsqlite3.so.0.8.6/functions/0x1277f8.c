@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001276b0、FUN_00127674。
 // rea decompile_all
 // name: sqlite3_column_value
 // address: 0x1277f8

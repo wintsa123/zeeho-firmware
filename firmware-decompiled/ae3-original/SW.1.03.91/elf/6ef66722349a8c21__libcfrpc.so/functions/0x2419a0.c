@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>::construct<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::io_context&>
 // address: 0x2419a0

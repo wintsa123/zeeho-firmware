@@ -1,3 +1,4 @@
+// 功能：QObject：设置 Property。
 // rea decompile_all
 // name: QObject::setProperty
 // address: 0x2e8d90

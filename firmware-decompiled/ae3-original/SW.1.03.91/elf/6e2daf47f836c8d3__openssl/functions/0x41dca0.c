@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get0_peername。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get0_peername
 // address: 0x41dca0

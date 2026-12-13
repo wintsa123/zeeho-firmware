@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<2ul,cfcp_adv_channel_t&&,false>::_Head_base<cfcp_adv_channel_t>
 // address: 0x1f14e8

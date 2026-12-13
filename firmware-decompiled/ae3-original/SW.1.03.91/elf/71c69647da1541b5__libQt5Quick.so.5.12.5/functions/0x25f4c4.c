@@ -1,3 +1,4 @@
+// 功能：QSGMaterialShader：设置 ShaderSourceFiles。
 // rea decompile_all
 // name: QSGMaterialShader::setShaderSourceFiles
 // address: 0x25f4c4

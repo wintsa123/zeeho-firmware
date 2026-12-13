@@ -1,3 +1,4 @@
+// 功能：QOffscreenSurface：判断是否为 Valid。
 // rea decompile_all
 // name: QOffscreenSurface::isValid
 // address: 0x215480

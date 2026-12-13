@@ -1,3 +1,4 @@
+// 功能：imuxTcp：处理 input。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::handle_input
 // address: 0x1a5760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_allocate_internal_buffer。
 // rea decompile_all
 // name: std::wfilebuf::_M_allocate_internal_buffer
 // address: 0x19b560

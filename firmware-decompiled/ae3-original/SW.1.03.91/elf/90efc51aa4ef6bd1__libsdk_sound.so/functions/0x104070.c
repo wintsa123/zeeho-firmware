@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sdk_log_tag_print。
 // rea decompile_all
 // name: <EXTERNAL>::sdk_log_tag_print
 // address: 0x104070

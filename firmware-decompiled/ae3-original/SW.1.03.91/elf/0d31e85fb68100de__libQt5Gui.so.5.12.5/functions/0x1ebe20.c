@@ -1,3 +1,4 @@
+// 功能：QRawFont：加载 FromData。
 // rea decompile_all
 // name: QRawFont::loadFromData
 // address: 0x1ebe20

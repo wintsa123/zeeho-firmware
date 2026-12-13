@@ -1,3 +1,4 @@
+// 功能：判断是否为 pts_test。
 // rea decompile_all
 // name: is_pts_test
 // address: 0x2483d0

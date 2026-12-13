@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_knuth_lfib_init。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_knuth_lfib_init
 // address: 0x400880

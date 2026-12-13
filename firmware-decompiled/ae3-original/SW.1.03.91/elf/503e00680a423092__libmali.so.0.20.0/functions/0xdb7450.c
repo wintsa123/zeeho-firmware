@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar3 + 0x90 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_00db7450
 // address: 0xdb7450

@@ -1,3 +1,4 @@
+// 功能：AudioManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::onRpcRequest
 // address: 0x15db18

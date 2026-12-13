@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::_Sp_counted_ptr<CarbitECSDK::AEvent*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
 // address: 0x204aa8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acceptTouchEvents。
 // rea decompile_all
 // name: QQuickItem::acceptTouchEvents
 // address: 0x20eb30

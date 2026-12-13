@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003175ac、FUN_00315a8c。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::toVariant
 // address: 0x315c84

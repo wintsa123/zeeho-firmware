@@ -1,3 +1,4 @@
+// 功能：调用 VeProcInfoReset 并返回其结果。
 // rea decompile_all
 // name: VeProcInfoReset
 // address: 0x101f40

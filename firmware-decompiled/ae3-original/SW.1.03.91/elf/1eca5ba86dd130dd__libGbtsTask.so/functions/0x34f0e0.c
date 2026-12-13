@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileOpen 的调用。
 // rea decompile_all
 // name: CsrBtFopenByMode
 // address: 0x34f0e0

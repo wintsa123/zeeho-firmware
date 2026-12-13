@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_io_capability_request_rsp，不传入参数。
 // rea decompile_all
 // name: dm_sm_io_capability_request_rsp
 // address: 0x23fca0

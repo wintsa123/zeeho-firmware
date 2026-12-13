@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::antialiasing、QFont::setStyleStrategy 的调用。
 // rea decompile_all
 // name: QQuickText::itemChange
 // address: 0x2f9e20

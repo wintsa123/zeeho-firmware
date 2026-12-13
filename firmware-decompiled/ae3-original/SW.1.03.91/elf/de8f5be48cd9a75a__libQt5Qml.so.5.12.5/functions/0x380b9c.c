@@ -1,3 +1,4 @@
+// 功能：QQmlComponentAttached：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQmlComponentAttached::qt_metacall
 // address: 0x380b9c

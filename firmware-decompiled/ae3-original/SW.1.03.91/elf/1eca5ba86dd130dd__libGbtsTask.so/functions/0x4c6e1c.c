@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: Send_Master_Link_Key_Complete
 // address: 0x4c6e1c

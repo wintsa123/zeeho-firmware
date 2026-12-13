@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_has_mouse，不传入参数。
 // rea decompile_all
 // name: has_mouse_sp
 // address: 0x119f5c

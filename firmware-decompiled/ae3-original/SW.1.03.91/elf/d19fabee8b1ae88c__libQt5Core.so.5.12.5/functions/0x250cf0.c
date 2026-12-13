@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x2f。
 // rea decompile_all
 // name: QDir::separator
 // address: 0x250cf0

@@ -1,3 +1,4 @@
+// 功能：QQuickOverlayAttached：设置 Modal。
 // rea decompile_all
 // name: QQuickOverlayAttached::setModal
 // address: 0x1823d0

@@ -1,3 +1,4 @@
+// 功能：error：读取 misc_category。
 // rea decompile_all
 // name: asio::error::get_misc_category
 // address: 0x1f2a88

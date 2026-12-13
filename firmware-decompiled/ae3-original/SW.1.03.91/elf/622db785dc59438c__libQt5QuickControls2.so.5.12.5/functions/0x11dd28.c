@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::itemChange、watch 的调用。
 // rea decompile_all
 // name: QQuickItemGroup::itemChange
 // address: 0x11dd28

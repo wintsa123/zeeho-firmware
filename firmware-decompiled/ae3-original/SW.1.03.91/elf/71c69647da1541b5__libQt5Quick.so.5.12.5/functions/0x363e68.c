@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTableView::columnsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00363e68
 // address: 0x363e68

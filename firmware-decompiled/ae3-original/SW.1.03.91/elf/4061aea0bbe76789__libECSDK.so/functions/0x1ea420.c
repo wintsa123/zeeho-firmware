@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPhoneBluetoothName_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneBluetoothName[abi:cxx11]
 // address: 0x1ea420

@@ -1,3 +1,4 @@
+// 功能：调用 SMIME_crlf_copy 并返回其结果。
 // rea decompile_all
 // name: SMIME_crlf_copy
 // address: 0x195eb0

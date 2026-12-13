@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglBindAPI、eglGetProcAddress 的调用。
 // rea decompile_all
 // name: FUN_001a480c
 // address: 0x1a480c

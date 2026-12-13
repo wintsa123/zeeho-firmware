@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelIndex。
 // rea decompile_all
 // name: QImage::pixelIndex
 // address: 0x1df1b0

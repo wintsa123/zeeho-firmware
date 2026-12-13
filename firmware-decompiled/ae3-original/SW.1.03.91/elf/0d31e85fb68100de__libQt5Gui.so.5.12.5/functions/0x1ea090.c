@@ -1,3 +1,4 @@
+// 功能：构造 QPageLayout 对象。
 // rea decompile_all
 // name: QPageLayout::QPageLayout
 // address: 0x1ea090

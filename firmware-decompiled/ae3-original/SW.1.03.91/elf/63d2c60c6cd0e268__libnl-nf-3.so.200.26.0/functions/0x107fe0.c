@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_test_zone，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_test_zone
 // address: 0x107fe0

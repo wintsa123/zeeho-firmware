@@ -1,3 +1,4 @@
+// 功能：进入无限循环，未见退出路径。
 // rea decompile_all
 // name: FUN_100799e8
 // address: 0x100799e8

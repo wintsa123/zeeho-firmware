@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、CRYPTO_free 的调用。
 // rea decompile_all
 // name: i2b_PVK_bio
 // address: 0x23ffac

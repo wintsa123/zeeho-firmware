@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 visibleChanged 信号。
 // rea decompile_all
 // name: QQuickItem::visibleChanged
 // address: 0x2aedfc

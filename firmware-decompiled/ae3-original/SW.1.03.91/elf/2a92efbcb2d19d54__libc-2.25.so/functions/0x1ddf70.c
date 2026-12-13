@@ -1,3 +1,4 @@
+// 功能：调用 ether_aton_r 并返回其结果。
 // rea decompile_all
 // name: ether_aton
 // address: 0x1ddf70

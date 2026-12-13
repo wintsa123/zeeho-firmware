@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<1ul,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>>
 // address: 0x1efb68

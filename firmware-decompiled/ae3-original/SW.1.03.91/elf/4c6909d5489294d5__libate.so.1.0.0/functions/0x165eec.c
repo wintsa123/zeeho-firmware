@@ -1,3 +1,4 @@
+// 功能：构造 _Bit_iterator_base 对象。
 // rea decompile_all
 // name: std::_Bit_iterator_base::_Bit_iterator_base
 // address: 0x165eec

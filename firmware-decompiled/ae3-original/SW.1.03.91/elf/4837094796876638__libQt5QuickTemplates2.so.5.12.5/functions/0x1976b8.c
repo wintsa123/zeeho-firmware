@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPopup::isVisible 的调用。
 // rea decompile_all
 // name: FUN_001976b8
 // address: 0x1976b8

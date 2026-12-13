@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigSubscribeCfm 消息。
 // rea decompile_all
 // name: CsrIpIfconfigSubscribeCfmSer
 // address: 0x527a00

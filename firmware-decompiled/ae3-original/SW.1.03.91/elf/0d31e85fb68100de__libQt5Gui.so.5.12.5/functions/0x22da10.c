@@ -1,3 +1,4 @@
+// 功能：QInputDeviceManager：设置 KeyboardModifiers。
 // rea decompile_all
 // name: QInputDeviceManager::setKeyboardModifiers
 // address: 0x22da10

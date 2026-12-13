@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x18) + 0x10) 的值。
 // rea decompile_all
 // name: QOpenGLPaintDevice::context
 // address: 0x3a08b8

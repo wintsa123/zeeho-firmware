@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __res_maybe_init。
 // rea decompile_all
 // name: <EXTERNAL>::__res_maybe_init
 // address: 0x100db0

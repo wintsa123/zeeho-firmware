@@ -1,3 +1,4 @@
+// 功能：构造 QByteArrayMatcher 对象。
 // rea decompile_all
 // name: QByteArrayMatcher::QByteArrayMatcher
 // address: 0x1b4148

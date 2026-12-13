@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrH4Panic，不传入参数。
 // rea decompile_all
 // name: CsrH4Panic
 // address: 0x10cbe0

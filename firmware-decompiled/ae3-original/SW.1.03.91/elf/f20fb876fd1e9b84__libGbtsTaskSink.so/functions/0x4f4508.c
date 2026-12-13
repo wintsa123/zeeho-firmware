@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_client_connect_cfm、rfc_send_server_connect_cfm 的调用。
 // rea decompile_all
 // name: FUN_004f4508
 // address: 0x4f4508

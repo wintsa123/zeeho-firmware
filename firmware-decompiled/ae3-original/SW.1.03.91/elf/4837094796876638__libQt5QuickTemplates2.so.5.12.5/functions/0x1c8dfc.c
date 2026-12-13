@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x80。
 // rea decompile_all
 // name: QQuickStackView::accessibleRole
 // address: 0x1c8dfc

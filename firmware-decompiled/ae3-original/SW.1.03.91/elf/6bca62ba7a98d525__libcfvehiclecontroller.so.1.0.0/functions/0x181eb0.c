@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetElectronicBrakeSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetElectronicBrakeSetting
 // address: 0x181eb0

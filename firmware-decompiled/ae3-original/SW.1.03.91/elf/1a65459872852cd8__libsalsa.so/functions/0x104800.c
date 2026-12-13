@@ -1,3 +1,4 @@
+// 功能：加载 card_info。
 // rea decompile_all
 // name: load_card_info
 // address: 0x104800

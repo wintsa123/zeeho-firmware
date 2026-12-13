@@ -1,3 +1,4 @@
+// 功能：移除 simple_element。
 // rea decompile_all
 // name: remove_simple_element
 // address: 0x10cb80

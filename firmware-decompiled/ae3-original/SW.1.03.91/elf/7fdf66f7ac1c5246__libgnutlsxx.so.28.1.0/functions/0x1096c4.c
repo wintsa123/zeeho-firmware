@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_session_get_ptr。
 // rea decompile_all
 // name: gnutls::session::get_user_ptr
 // address: 0x1096c4

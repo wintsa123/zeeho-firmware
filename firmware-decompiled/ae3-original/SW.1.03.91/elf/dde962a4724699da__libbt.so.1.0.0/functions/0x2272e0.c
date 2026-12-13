@@ -1,3 +1,4 @@
+// 功能：_Optional_base：访问内部保存的值。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>::_M_get
 // address: 0x2272e0

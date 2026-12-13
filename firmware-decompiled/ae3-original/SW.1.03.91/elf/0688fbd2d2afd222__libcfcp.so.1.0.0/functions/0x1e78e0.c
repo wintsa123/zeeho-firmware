@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_iterator 对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>::_Rb_tree_iterator
 // address: 0x1e78e0

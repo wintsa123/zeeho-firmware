@@ -1,3 +1,4 @@
+// 功能：ChannelReadHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::cp::ChannelReadHandler::onMessageReceived
 // address: 0x1e9e54

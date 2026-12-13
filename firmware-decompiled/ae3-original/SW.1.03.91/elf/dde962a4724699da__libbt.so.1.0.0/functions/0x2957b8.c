@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<std::__cxx11::string>>>::construct<mmi::utils::CFSharedState<std::__cxx11::string>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x2957b8

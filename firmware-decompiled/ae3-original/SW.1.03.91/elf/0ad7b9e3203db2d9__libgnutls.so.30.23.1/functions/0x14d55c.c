@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_3 写入 piVar1 偏移 2 处的操作。
 // rea decompile_all
 // name: gnutls_credentials_set
 // address: 0x14d55c

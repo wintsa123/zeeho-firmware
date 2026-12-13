@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AmrProbe 的调用。
 // rea decompile_all
 // name: __AmrParserProbe
 // address: 0x1b9e7c

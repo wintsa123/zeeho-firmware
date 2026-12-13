@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<std::__cxx11::string>,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x227790

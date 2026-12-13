@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_add_cert。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_add_cert
 // address: 0x11d480

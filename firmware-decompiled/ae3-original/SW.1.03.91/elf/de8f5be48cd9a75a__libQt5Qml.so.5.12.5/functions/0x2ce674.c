@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QQmlEngine::rootContext 的调用。
 // rea decompile_all
 // name: QQmlComponent::create
 // address: 0x2ce674

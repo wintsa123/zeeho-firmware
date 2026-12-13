@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recordError。
 // rea decompile_all
 // name: QmlIR::IRBuilder::recordError
 // address: 0x1af370

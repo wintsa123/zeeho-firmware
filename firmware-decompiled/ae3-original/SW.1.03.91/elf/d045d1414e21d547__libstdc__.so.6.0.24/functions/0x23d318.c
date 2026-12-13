@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pptr、epptr 的调用。
 // rea decompile_all
 // name: std::wstreambuf::sputc
 // address: 0x23d318

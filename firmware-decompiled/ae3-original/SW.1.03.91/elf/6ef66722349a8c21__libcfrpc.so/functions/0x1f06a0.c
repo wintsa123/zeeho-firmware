@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<asio::io_context,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<asio::io_context,asio::io_context>
 // address: 0x1f06a0

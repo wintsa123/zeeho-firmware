@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_ConnectDevice。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_ConnectDevice
 // address: 0x418290

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 posix_fadvise64。
 // rea decompile_all
 // name: <EXTERNAL>::posix_fadvise64
 // address: 0x1075c0

@@ -1,3 +1,4 @@
+// 功能：清除 all_number。
 // rea decompile_all
 // name: clear_all_number
 // address: 0x3158e8

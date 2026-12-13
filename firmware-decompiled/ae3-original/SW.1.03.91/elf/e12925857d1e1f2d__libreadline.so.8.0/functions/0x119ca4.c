@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_reset_prompt 的调用。
 // rea decompile_all
 // name: rl_vi_insertion_mode
 // address: 0x119ca4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWindowSystemInterfacePrivate::nonUserInputEventsQueued，不传入参数。
 // rea decompile_all
 // name: QWindowSystemInterface::nonUserInputEventsQueued
 // address: 0x1f6b78

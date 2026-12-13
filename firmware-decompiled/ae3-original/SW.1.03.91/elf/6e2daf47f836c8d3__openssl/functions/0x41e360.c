@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_get_RSA。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_get_RSA
 // address: 0x41e360

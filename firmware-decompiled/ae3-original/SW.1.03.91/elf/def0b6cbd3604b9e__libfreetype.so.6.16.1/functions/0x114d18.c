@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_List_Add 的调用。
 // rea decompile_all
 // name: FT_New_Size
 // address: 0x114d18

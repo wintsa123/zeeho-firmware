@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_str2cstr、getpwnam_r 的调用。
 // rea decompile_all
 // name: FUN_004509ac
 // address: 0x4509ac

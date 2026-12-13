@@ -1,3 +1,4 @@
+// 功能：处理 ScAcceptPairing。
 // rea decompile_all
 // name: handleScAcceptPairing
 // address: 0x241010

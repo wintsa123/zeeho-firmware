@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciDiscardSavedMessages，不传入参数。
 // rea decompile_all
 // name: CsrHciDiscardSavedMessages
 // address: 0x240b30

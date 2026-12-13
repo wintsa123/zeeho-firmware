@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f778 是否为空。
 // rea decompile_all
 // name: ap_get_max_phonebook
 // address: 0x2673f4

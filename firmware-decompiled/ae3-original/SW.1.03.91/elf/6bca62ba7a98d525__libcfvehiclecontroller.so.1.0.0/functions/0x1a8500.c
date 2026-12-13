@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getFuelInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getFuelInfo
 // address: 0x1a8500

@@ -1,3 +1,4 @@
+// 功能：构造 Mutex 对象。
 // rea decompile_all
 // name: android::Mutex::Mutex
 // address: 0x1128c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isQueueBusy。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::isQueueBusy
 // address: 0x1ae630

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: QQuickToolTip::qmlAttachedProperties
 // address: 0x1d6e88

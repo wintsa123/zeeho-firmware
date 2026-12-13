@@ -1,3 +1,4 @@
+// 功能：QPen：设置 Brush。
 // rea decompile_all
 // name: QPen::setBrush
 // address: 0x1e78b0

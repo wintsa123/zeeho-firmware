@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xe0 处的字段。
 // rea decompile_all
 // name: gnutls_sign_algorithm_get
 // address: 0x1ce5a4

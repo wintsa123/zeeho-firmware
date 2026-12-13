@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DefaultCursorMoveStyle。
 // rea decompile_all
 // name: QTextDocument::setDefaultCursorMoveStyle
 // address: 0x2a1d14

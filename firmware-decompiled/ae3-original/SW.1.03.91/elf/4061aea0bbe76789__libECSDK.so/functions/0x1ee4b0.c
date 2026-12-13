@@ -1,3 +1,4 @@
+// 功能：DeviceManager：添加 AndroidDevice。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::addAndroidDevice
 // address: 0x1ee4b0

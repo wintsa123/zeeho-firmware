@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、mmi::utils::Looper::stop 的调用。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::stop
 // address: 0x1e892c

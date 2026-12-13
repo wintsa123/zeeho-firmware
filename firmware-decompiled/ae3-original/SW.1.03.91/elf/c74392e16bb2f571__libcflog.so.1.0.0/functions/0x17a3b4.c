@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::atomic_flag::_S_init
 // address: 0x17a3b4

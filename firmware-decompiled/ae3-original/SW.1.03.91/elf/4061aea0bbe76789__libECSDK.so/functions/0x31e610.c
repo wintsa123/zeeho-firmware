@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 final 的调用。
 // rea decompile_all
 // name: MD5::digest
 // address: 0x31e610

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::numpunct<char>::decimal_point
 // address: 0x103b684

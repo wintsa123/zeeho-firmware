@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 0x17e0) != 0 的值。
 // rea decompile_all
 // name: SSL_waiting_for_async
 // address: 0x131adc

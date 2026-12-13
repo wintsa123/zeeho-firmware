@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemAt、QQuickItem::activeFocusOnTab 的调用。
 // rea decompile_all
 // name: QQuickMenuPrivate::activatePreviousItem
 // address: 0x1ad570

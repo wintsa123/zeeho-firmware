@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRect::contains 的调用。
 // rea decompile_all
 // name: QRegion::contains
 // address: 0x361be0

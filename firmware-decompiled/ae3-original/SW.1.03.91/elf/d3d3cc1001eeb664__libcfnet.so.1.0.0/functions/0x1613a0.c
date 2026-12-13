@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,Json::StreamWriter*,std::default_delete<Json::StreamWriter>>
 // address: 0x1613a0

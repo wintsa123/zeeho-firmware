@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_GetPhandleFromFixedCid，不传入参数。
 // rea decompile_all
 // name: MCB_GetPhandleFromFixedCid
 // address: 0x2465d0

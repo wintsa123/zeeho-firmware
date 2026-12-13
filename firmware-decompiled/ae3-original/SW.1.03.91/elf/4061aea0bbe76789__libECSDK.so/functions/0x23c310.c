@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneSupportEnc。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneSupportEnc
 // address: 0x23c310

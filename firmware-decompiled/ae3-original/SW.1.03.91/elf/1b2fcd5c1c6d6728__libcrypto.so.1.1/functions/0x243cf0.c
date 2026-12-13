@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_f_md、BIO_new 的调用。
 // rea decompile_all
 // name: FUN_00243cf0
 // address: 0x243cf0

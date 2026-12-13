@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickDeceleration。
 // rea decompile_all
 // name: QQuickPathView::flickDeceleration
 // address: 0x2151b0

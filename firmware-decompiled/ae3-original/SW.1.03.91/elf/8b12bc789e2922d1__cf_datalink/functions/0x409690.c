@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::regex_error::~regex_error。
 // rea decompile_all
 // name: <EXTERNAL>::std::regex_error::~regex_error
 // address: 0x409690

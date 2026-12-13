@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid、nis_local_host 的调用。
 // rea decompile_all
 // name: FUN_00106ac0
 // address: 0x106ac0

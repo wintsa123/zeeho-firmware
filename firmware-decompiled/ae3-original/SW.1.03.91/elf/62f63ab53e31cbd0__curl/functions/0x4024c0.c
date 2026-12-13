@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_url_cleanup。
 // rea decompile_all
 // name: <EXTERNAL>::curl_url_cleanup
 // address: 0x4024c0

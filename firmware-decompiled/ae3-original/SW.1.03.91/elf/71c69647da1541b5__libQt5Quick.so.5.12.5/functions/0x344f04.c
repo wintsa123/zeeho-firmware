@@ -1,3 +1,4 @@
+// 功能：读取 QQuickWindowAttached 的高度。
 // rea decompile_all
 // name: QQuickWindowAttached::height
 // address: 0x344f04

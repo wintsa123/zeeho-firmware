@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dvr_factory::takePicture
 // address: 0x14c19c

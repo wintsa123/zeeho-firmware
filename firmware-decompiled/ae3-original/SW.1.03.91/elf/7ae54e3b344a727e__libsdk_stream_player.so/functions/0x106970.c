@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：读取 InputBuf。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::readInputBuf
 // address: 0x106970

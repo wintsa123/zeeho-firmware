@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 switchD_00be080c::default。
 // rea decompile_all
 // name: FUN_00f115ec
 // address: 0xf115ec

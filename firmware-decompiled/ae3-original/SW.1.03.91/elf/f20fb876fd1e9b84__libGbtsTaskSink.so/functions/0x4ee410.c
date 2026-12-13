@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_handle_value_cfm 的调用。
 // rea decompile_all
 // name: att_handle_handle_value_cfm
 // address: 0x4ee410

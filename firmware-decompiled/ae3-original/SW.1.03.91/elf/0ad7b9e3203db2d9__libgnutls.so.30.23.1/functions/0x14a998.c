@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x5460。
 // rea decompile_all
 // name: gnutls_db_get_default_cache_expiration
 // address: 0x14a998

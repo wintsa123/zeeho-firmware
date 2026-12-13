@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 malloc 的调用。
 // rea decompile_all
 // name: matroska_index_init
 // address: 0x186348

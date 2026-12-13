@@ -1,3 +1,4 @@
+// 功能：构造 _List_const_iterator 对象。
 // rea decompile_all
 // name: std::_List_const_iterator<mmi::utils::Looper::Event>::_List_const_iterator
 // address: 0x138880

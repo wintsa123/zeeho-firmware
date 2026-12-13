@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、strcpy 的调用。
 // rea decompile_all
 // name: pcap_dump_open_append
 // address: 0x11bfb4

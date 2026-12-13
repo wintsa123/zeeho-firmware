@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlContextData::findObjectId。
 // rea decompile_all
 // name: QQmlContext::nameForObject
 // address: 0x2d42e4

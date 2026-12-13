@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::log::HttpClient,std::default_delete<mmi::log::HttpClient>>::unique_ptr<std::default_delete<mmi::log::HttpClient>,void>
 // address: 0x17da20

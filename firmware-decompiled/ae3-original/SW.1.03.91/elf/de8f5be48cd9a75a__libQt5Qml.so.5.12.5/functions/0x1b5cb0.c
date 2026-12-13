@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shouldRunGC。
 // rea decompile_all
 // name: QV4::MemoryManager::shouldRunGC
 // address: 0x1b5cb0

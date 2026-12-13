@@ -1,3 +1,4 @@
+// 功能：析构 AWVideoEncoder 对象。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoder::~AWVideoEncoder
 // address: 0x102a30

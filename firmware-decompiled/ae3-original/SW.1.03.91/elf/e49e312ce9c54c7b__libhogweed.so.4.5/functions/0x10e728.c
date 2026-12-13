@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_mpz_set_str_256_u、__gmpz_tdiv_q_2exp 的调用。
 // rea decompile_all
 // name: _nettle_dsa_hash
 // address: 0x10e728

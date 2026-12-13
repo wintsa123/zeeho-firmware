@@ -1,3 +1,4 @@
+// 功能：构造 PasswordManagerService 对象。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::PasswordManagerService
 // address: 0x144f40

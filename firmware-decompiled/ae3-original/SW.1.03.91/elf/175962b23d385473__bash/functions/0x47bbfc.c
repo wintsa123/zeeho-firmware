@@ -1,3 +1,4 @@
+// 功能：调整已分配内存的大小（realloc）。
 // rea decompile_all
 // name: strvec_mresize
 // address: 0x47bbfc

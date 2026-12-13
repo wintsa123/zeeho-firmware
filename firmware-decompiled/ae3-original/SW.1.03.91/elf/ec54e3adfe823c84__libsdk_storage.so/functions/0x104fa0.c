@@ -1,3 +1,4 @@
+// 功能：调用 Instance 并返回其结果。
 // rea decompile_all
 // name: AutEvent::Instance
 // address: 0x104fa0

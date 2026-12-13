@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_hexchar2int。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_hexchar2int
 // address: 0x41d910

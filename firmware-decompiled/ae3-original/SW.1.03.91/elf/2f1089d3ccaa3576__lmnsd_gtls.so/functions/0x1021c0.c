@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_credentials_set。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_credentials_set
 // address: 0x1021c0

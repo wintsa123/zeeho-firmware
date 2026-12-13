@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcPatternCreate、FcPatternAdd 的调用。
 // rea decompile_all
 // name: FcPatternVaBuild
 // address: 0x11c4cc

@@ -1,3 +1,4 @@
+// 功能：_List_iterator：执行递减操作。
 // rea decompile_all
 // name: std::_List_iterator<mmi::utils::Looper::Event>::operator--
 // address: 0x145aa4

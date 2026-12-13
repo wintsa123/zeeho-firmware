@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 WrapMode。
 // rea decompile_all
 // name: QQuickTextInput::setWrapMode
 // address: 0x211750

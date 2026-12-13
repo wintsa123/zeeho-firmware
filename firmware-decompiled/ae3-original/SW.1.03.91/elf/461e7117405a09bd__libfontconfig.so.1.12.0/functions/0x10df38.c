@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FcCharSetDelChar。
 // rea decompile_all
 // name: FUN_0010df38
 // address: 0x10df38

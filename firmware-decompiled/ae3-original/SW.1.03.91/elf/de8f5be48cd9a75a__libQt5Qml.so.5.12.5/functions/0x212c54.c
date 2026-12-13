@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Number。
 // rea decompile_all
 // name: QJSValue::isNumber
 // address: 0x212c54

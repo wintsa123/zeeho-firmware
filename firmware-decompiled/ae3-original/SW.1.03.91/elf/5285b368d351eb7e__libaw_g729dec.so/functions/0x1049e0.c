@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioG729sature。
 // rea decompile_all
 // name: AudioG729sub
 // address: 0x1049e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actionConstruct，不传入参数。
 // rea decompile_all
 // name: actionConstruct
 // address: 0x115240

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::audio::AudioEffectHandler,std::allocator<mmi::audio::AudioEffectHandler>,mmi::audio::AudioEffectService*>
 // address: 0x1abfe0

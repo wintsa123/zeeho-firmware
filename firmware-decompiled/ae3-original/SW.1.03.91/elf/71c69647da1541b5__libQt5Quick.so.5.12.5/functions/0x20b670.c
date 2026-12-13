@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInteractive。
 // rea decompile_all
 // name: QQuickPathView::isInteractive
 // address: 0x20b670

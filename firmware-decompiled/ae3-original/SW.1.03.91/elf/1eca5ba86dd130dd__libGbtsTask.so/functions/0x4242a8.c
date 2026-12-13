@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvSecurityControlCfm 消息。
 // rea decompile_all
 // name: CsrBtAvSecurityControlCfmDes
 // address: 0x4242a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 XML_GetCurrentLineNumber、vfprintf 的调用。
 // rea decompile_all
 // name: FUN_0011f8b8
 // address: 0x11f8b8

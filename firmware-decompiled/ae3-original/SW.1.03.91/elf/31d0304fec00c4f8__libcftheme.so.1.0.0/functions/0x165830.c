@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::_M_allocate
 // address: 0x165830

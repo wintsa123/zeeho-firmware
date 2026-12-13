@@ -1,3 +1,4 @@
+// 功能：析构 AddmBaseInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::AddmBaseInfo::~AddmBaseInfo
 // address: 0x11f000

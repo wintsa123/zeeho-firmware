@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Value::isArray、Value::isValidIndex 的调用。
 // rea decompile_all
 // name: Json::Path::resolve
 // address: 0x11add4

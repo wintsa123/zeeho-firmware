@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free。
 // rea decompile_all
 // name: EVP_CIPHER_meth_free
 // address: 0x2172b4

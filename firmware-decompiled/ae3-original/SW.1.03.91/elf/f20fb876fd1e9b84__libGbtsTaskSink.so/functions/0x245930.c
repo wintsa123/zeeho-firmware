@@ -1,3 +1,4 @@
+// 功能：设置 autoPairReqEnable。
 // rea decompile_all
 // name: set_autoPairReqEnable
 // address: 0x245930

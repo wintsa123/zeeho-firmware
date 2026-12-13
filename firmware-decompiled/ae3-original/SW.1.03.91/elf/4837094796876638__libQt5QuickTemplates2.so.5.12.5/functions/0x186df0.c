@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentChanged。
 // rea decompile_all
 // name: QQuickPopup::parentChanged
 // address: 0x186df0

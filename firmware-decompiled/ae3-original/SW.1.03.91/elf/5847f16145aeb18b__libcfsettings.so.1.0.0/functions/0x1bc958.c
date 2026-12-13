@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base 的调用。
 // rea decompile_all
 // name: std::__niter_base<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x1bc958

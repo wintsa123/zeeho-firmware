@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、ctime 的调用。
 // rea decompile_all
 // name: FUN_0041ae4c
 // address: 0x41ae4c

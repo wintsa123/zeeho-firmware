@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IsSlcEstablished、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtHfBvraHandler
 // address: 0x3af874

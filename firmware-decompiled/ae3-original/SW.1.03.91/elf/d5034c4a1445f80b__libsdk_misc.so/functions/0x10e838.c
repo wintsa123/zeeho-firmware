@@ -1,3 +1,4 @@
+// 功能：删除 Timer。
 // rea decompile_all
 // name: deleteTimer
 // address: 0x10e838

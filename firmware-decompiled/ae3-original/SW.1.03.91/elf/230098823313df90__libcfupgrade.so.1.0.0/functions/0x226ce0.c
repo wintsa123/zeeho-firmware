@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::emplace_back<FirmInfo&>
 // address: 0x226ce0

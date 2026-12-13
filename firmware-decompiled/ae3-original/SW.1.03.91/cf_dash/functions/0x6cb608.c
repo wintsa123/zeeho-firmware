@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 pitchChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::pitchChanged
 // address: 0x6cb608

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint16、att_read_uuid 的调用。
 // rea decompile_all
 // name: att_handle_read_by_common_req
 // address: 0x4ee878

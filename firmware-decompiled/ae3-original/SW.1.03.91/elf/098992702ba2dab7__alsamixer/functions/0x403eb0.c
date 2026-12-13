@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 free_form。
 // rea decompile_all
 // name: <EXTERNAL>::free_form
 // address: 0x403eb0

@@ -1,3 +1,4 @@
+// 功能：QDir：添加 SearchPath。
 // rea decompile_all
 // name: QDir::addSearchPath
 // address: 0x254198

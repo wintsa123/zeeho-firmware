@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 GPSTimestamp。
 // rea decompile_all
 // name: android::CallbackNotifier::setGPSTimestamp
 // address: 0x141dcc

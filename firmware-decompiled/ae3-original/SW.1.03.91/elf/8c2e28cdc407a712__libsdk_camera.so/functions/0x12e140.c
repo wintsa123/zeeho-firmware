@@ -1,3 +1,4 @@
+// 功能：析构 DoSmartPictureThread 对象。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoSmartPictureThread::~DoSmartPictureThread
 // address: 0x12e140

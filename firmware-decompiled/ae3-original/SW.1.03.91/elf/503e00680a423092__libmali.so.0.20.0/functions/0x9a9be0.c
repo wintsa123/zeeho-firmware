@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 auVar9[0] 分派处理分支。
 // rea decompile_all
 // name: FUN_009a9be0
 // address: 0x9a9be0

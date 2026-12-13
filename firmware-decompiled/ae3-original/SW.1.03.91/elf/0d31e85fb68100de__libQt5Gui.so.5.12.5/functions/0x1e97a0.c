@@ -1,3 +1,4 @@
+// 功能：析构 QPaintEnginePrivate 对象。
 // rea decompile_all
 // name: QPaintEnginePrivate::~QPaintEnginePrivate
 // address: 0x1e97a0

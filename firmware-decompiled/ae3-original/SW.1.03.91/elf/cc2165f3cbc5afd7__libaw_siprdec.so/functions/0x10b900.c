@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shl、negate 的调用。
 // rea decompile_all
 // name: pred_lt
 // address: 0x10b900

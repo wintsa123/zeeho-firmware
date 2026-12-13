@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：禁用 Messages。
 // rea decompile_all
 // name: QOpenGLDebugLogger::disableMessages
 // address: 0x3b4f4c

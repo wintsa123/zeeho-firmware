@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __deque_buf_size、_M_allocate_map 的调用。
 // rea decompile_all
 // name: std::_Deque_base<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::_M_initialize_map
 // address: 0x2d94d4

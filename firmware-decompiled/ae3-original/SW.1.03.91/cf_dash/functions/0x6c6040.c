@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 tempUnitChanged 信号。
 // rea decompile_all
 // name: VehichleData::tempUnitChanged
 // address: 0x6c6040

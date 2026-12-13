@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_multi_setopt、curl_multi_add_handle 的调用。
 // rea decompile_all
 // name: curl_easy_perform
 // address: 0x122320

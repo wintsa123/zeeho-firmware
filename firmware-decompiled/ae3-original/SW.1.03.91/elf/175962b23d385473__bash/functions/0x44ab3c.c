@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc 的调用。
 // rea decompile_all
 // name: hash_create
 // address: 0x44ab3c

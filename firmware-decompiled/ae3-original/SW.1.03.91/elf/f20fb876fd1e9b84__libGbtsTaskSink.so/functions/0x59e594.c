@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sbc_get_implementation_info
 // address: 0x59e594

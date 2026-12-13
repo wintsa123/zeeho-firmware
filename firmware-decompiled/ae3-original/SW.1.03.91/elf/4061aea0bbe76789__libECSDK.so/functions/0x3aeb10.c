@@ -1,3 +1,4 @@
+// 功能：析构 __iosfail_type_info 对象。
 // rea decompile_all
 // name: std::__iosfail_type_info::~__iosfail_type_info
 // address: 0x3aeb10

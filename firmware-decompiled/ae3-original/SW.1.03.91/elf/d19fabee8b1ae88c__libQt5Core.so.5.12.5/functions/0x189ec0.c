@@ -1,3 +1,4 @@
+// 功能：QByteArray：设置 Num。
 // rea decompile_all
 // name: QByteArray::setNum
 // address: 0x189ec0

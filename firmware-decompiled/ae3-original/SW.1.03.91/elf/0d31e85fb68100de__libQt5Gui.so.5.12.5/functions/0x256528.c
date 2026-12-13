@@ -1,3 +1,4 @@
+// 功能：构造 QRasterPlatformPixmap 对象。
 // rea decompile_all
 // name: QRasterPlatformPixmap::QRasterPlatformPixmap
 // address: 0x256528

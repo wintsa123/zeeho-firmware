@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_read_key，不传入参数。
 // rea decompile_all
 // name: rl_read_key
 // address: 0x115f80

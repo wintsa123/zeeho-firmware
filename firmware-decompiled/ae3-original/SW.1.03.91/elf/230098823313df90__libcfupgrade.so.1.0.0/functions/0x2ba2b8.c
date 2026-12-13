@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“Preparing UDS device upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::prepare
 // address: 0x2ba2b8

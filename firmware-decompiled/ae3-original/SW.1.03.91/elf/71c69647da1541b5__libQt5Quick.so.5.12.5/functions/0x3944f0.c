@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QPainterPath::addText 的调用。
 // rea decompile_all
 // name: FUN_003944f0
 // address: 0x3944f0

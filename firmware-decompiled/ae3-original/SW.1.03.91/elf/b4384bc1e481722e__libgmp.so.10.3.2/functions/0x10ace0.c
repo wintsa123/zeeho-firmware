@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_invalid_operation，不传入参数。
 // rea decompile_all
 // name: __gmp_invalid_operation
 // address: 0x10ace0

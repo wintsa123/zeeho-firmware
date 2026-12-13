@@ -1,3 +1,4 @@
+// 功能：构造 inquiry_cancel 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_inquiry_cancel
 // address: 0x4fd7d0

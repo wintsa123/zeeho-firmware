@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathArc 的 directionChanged 信号。
 // rea decompile_all
 // name: QQuickPathArc::directionChanged
 // address: 0x257b34

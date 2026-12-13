@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelTouchMouseSynthesis。
 // rea decompile_all
 // name: QQuickWindowPrivate::cancelTouchMouseSynthesis
 // address: 0x20e020

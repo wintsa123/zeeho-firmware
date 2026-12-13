@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmReadLocalOobDataReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmReadLocalOobDataReqDes
 // address: 0x43e358

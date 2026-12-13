@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_keygen、__errno_location 的调用。
 // rea decompile_all
 // name: nl_hash_table_add
 // address: 0x1159e4

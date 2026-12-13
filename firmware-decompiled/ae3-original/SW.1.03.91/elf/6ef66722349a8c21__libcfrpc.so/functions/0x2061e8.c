@@ -1,3 +1,4 @@
+// 功能：析构 service 对象。
 // rea decompile_all
 // name: asio::execution_context::service::~service
 // address: 0x2061e8

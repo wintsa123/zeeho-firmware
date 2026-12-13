@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_packet_parse_impl。
 // rea decompile_all
 // name: opus_packet_parse
 // address: 0x115370

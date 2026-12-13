@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 madvise。
 // rea decompile_all
 // name: <EXTERNAL>::madvise
 // address: 0x1b0950

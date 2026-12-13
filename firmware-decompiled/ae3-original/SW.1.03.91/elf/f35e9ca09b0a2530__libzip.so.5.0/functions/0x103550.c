@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_stat_init，不传入参数。
 // rea decompile_all
 // name: zip_stat_init
 // address: 0x103550

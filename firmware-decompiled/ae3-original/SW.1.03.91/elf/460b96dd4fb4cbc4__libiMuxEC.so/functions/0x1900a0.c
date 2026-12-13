@@ -1,3 +1,4 @@
+// 功能：调用 BIO_get_retry_reason 并返回其结果。
 // rea decompile_all
 // name: BIO_get_retry_reason
 // address: 0x1900a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_reset_iter、getpid 的调用。
 // rea decompile_all
 // name: mnt_monitor_next_change
 // address: 0x1295fc

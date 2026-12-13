@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBuffer::data。
 // rea decompile_all
 // name: <EXTERNAL>::QBuffer::data
 // address: 0x104e00

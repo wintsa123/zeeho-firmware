@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getbits 的调用。
 // rea decompile_all
 // name: h265_parse_sps_profile_tier_level
 // address: 0x11307c

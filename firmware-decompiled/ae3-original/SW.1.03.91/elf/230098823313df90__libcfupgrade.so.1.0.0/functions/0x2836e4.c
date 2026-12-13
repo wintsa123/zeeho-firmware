@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_reset 的调用。
 // rea decompile_all
 // name: std::_Rb_tree_header::_M_move_data
 // address: 0x2836e4

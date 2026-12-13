@@ -1,3 +1,4 @@
+// 功能：将调用转交给 return_gatt_write_type，不传入参数。
 // rea decompile_all
 // name: return_gatt_write_type
 // address: 0x239060

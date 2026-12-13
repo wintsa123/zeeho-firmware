@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::end
 // address: 0x255550

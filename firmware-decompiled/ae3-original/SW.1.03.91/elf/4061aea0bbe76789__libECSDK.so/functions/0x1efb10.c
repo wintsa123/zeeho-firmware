@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreStartListen，不传入参数。
 // rea decompile_all
 // name: sdkCoreStartListen
 // address: 0x1efb10

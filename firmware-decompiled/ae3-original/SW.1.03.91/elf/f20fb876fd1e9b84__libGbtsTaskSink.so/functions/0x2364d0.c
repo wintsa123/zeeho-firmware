@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validate_number，不传入参数。
 // rea decompile_all
 // name: validate_number
 // address: 0x2364d0

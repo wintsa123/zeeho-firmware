@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::alertDacColorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00626a40
 // address: 0x626a40

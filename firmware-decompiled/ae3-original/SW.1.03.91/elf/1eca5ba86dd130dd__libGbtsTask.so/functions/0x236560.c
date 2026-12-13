@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_pkt_write，不传入参数。
 // rea decompile_all
 // name: att_pkt_write
 // address: 0x236560

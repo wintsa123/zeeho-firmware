@@ -1,3 +1,4 @@
+// 功能：运行 Qt 图形事件循环。
 // rea decompile_all
 // name: QGuiApplication::exec
 // address: 0x20631c

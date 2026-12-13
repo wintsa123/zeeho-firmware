@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 malloc 的调用。
 // rea decompile_all
 // name: plist_dict_new_iter
 // address: 0x1b1768

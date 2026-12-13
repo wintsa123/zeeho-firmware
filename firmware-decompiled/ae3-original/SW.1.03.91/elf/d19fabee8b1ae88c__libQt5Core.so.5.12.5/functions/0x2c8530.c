@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a4d84。
 // rea decompile_all
 // name: QCoreApplicationPrivate::threadRequiresCoreApplication
 // address: 0x2c8530

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getloc，不传入参数。
 // rea decompile_all
 // name: std::ios_base::getloc
 // address: 0x163170

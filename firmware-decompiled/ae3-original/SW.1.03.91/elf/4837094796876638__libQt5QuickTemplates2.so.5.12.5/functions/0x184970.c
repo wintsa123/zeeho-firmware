@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTristate。
 // rea decompile_all
 // name: QQuickCheckBox::isTristate
 // address: 0x184970

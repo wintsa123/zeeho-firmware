@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_next 的调用。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>,true>::_M_incr
 // address: 0x1f48bc

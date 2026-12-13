@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::ate::BtMacListener,std::allocator<mmi::ate::BtMacListener>,mmi::ate::AteManagerService*>
 // address: 0x15e540

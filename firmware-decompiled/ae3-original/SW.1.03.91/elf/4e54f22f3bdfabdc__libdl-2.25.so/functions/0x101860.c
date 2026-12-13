@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 _dlfcn_hook + 0x38 处的函数指针间接调用。
 // rea decompile_all
 // name: dlinfo
 // address: 0x101860

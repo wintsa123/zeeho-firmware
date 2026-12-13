@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVbswap_32，不传入参数。
 // rea decompile_all
 // name: AudioWAVbswap_32
 // address: 0x102a00

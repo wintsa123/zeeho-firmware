@@ -1,3 +1,4 @@
+// 功能：将调用转交给 combiningClass。
 // rea decompile_all
 // name: QChar::combiningClass
 // address: 0x18c1a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghGattPrimHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghGattPrimHandler
 // address: 0x2413b0

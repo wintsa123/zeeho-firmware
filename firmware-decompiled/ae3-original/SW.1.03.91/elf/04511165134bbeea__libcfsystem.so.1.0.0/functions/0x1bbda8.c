@@ -1,3 +1,4 @@
+// 功能：system：判断是否为 ValidString。
 // rea decompile_all
 // name: mmi::system::isValidString
 // address: 0x1bbda8

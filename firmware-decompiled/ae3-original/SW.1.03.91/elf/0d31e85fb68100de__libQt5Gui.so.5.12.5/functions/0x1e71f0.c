@@ -1,3 +1,4 @@
+// 功能：将调用转交给 updated。
 // rea decompile_all
 // name: QMovie::updated
 // address: 0x1e71f0

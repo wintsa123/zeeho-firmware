@@ -1,3 +1,4 @@
+// 功能：调用 SbmHevcHwSearchStartCode 并返回其结果。
 // rea decompile_all
 // name: SbmHevcHwSearchStartCode
 // address: 0x101c10

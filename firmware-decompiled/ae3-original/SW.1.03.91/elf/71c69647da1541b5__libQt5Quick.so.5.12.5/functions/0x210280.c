@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeYChanged。
 // rea decompile_all
 // name: QQuickCurve::relativeYChanged
 // address: 0x210280

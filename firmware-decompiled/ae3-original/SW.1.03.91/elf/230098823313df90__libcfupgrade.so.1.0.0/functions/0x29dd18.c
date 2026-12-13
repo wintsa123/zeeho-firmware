@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“Failed to notify module exit upgrade”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::unInit
 // address: 0x29dd18

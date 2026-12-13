@@ -1,3 +1,4 @@
+// 功能：QFileDevice：读取 数据。
 // rea decompile_all
 // name: QFileDevice::readData
 // address: 0x25a8d8

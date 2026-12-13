@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算前导零位数、检查独占访问条件的操作。
 // rea decompile_all
 // name: FUN_0033fb20
 // address: 0x33fb20

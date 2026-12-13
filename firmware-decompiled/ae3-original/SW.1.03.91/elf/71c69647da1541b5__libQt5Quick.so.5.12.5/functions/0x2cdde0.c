@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickWindowPrivate::handleMouseEvent。
 // rea decompile_all
 // name: QQuickWindow::mouseDoubleClickEvent
 // address: 0x2cdde0

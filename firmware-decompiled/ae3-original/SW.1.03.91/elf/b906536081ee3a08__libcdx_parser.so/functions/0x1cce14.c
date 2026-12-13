@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamClose、CdxParserClose 的调用。
 // rea decompile_all
 // name: __Id3v2ParserClose
 // address: 0x1cce14

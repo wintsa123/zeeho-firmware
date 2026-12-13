@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：设置 启用状态。
 // rea decompile_all
 // name: QQuickActionGroup::setEnabled
 // address: 0x18f9e8

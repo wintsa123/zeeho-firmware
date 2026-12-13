@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 probeH265RefPictureNumber。
 // rea decompile_all
 // name: <EXTERNAL>::probeH265RefPictureNumber
 // address: 0x104310

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_send_Vgs_cmd。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_send_Vgs_cmd
 // address: 0x11a8b0

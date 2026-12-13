@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 ImplicitContentSize。
 // rea decompile_all
 // name: QQuickControlPrivate::updateImplicitContentSize
 // address: 0x19e53c

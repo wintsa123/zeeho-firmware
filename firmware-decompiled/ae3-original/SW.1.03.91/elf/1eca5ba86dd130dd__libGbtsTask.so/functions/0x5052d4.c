@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00718d30。
 // rea decompile_all
 // name: CsrPanicInit
 // address: 0x5052d4

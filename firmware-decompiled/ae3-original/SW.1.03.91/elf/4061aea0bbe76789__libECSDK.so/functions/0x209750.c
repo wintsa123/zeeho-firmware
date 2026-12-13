@@ -1,3 +1,4 @@
+// 功能：DataService：读取 FreeBufSize。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getFreeBufSize
 // address: 0x209750

@@ -1,3 +1,4 @@
+// 功能：调用 CheckPes 并返回其结果。
 // rea decompile_all
 // name: CheckPes
 // address: 0x10e550

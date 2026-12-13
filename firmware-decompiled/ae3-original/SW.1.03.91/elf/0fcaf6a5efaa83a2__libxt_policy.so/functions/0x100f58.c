@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、xt_xlate_add 的调用。
 // rea decompile_all
 // name: FUN_00100f58
 // address: 0x100f58

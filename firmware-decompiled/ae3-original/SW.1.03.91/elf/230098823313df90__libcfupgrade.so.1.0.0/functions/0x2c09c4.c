@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Total segment size is 0, nothing to transfer”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::transferData
 // address: 0x2c09c4

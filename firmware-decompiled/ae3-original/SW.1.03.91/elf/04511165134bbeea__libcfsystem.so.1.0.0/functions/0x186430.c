@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::system::SystemCPListener,std::allocator<mmi::system::SystemCPListener>,mmi::system::SystemManagerService*>
 // address: 0x186430

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_malloc。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_malloc
 // address: 0x4031f0

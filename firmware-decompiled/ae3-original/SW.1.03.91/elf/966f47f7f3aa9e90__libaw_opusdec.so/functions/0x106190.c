@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_decoder_set_fs，不传入参数。
 // rea decompile_all
 // name: silk_decoder_set_fs
 // address: 0x106190

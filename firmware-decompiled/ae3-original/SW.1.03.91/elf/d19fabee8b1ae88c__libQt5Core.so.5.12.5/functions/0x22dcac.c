@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：显示 Version。
 // rea decompile_all
 // name: QCommandLineParser::showVersion
 // address: 0x22dcac

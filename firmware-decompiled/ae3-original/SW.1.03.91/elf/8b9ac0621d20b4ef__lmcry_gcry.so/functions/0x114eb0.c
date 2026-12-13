@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_addBuf。
 // rea decompile_all
 // name: <EXTERNAL>::es_addBuf
 // address: 0x114eb0

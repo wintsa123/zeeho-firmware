@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ObexUtilDeinit、CsrCmnListDeinit 的调用。
 // rea decompile_all
 // name: FUN_0037b59c
 // address: 0x37b59c

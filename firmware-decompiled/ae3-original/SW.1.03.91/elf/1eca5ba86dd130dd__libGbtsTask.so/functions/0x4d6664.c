@@ -1,3 +1,4 @@
+// 功能：发送 dm_common_ind。
 // rea decompile_all
 // name: send_dm_common_ind
 // address: 0x4d6664

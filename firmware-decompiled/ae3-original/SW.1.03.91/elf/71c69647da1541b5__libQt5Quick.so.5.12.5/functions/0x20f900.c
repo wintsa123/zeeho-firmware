@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：启动 AngleChanged。
 // rea decompile_all
 // name: QQuickPathAngleArc::startAngleChanged
 // address: 0x20f900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 __x * 1.0。
 // rea decompile_all
 // name: modff
 // address: 0x130c48

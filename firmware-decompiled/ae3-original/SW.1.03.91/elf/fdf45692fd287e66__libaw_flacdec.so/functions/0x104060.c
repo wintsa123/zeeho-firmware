@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_stream_decoder_process_until_end_of_metadata，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_process_until_end_of_metadata
 // address: 0x104060

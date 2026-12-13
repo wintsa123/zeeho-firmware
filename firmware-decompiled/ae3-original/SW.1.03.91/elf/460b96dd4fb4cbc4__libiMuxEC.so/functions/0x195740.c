@@ -1,3 +1,4 @@
+// 功能：调用 PKCS8_pkey_get0 并返回其结果。
 // rea decompile_all
 // name: PKCS8_pkey_get0
 // address: 0x195740

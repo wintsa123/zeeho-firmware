@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeClean：执行函数调用运算。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::AlsaVolumeClean::operator()
 // address: 0x15d184

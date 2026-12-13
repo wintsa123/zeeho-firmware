@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 has_colors。
 // rea decompile_all
 // name: <EXTERNAL>::has_colors
 // address: 0x403a40

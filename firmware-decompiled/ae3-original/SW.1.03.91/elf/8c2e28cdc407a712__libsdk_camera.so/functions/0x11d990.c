@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NetlinkManager::start。
 // rea decompile_all
 // name: <EXTERNAL>::NetlinkManager::start
 // address: 0x11d990

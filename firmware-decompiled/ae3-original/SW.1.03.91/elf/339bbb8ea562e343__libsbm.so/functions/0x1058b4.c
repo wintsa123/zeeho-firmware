@@ -1,3 +1,4 @@
+// 功能：检查 BitStreamTypeWithStartCode。
 // rea decompile_all
 // name: checkBitStreamTypeWithStartCode
 // address: 0x1058b4

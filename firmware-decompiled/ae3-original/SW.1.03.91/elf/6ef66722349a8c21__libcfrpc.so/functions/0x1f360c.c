@@ -1,3 +1,4 @@
+// 功能：构造 tss_ptr 对象。
 // rea decompile_all
 // name: asio::detail::tss_ptr<asio::detail::call_stack<asio::detail::thread_context,asio::detail::thread_info_base>::context>::tss_ptr
 // address: 0x1f360c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowCount。
 // rea decompile_all
 // name: QQmlAdaptorModel::rowCount
 // address: 0x1b03f0

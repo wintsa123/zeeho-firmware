@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAppHUD 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAppHUD
 // address: 0x142a68

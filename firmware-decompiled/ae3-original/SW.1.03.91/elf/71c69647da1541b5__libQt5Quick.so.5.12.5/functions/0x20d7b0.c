@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextList::remove。
 // rea decompile_all
 // name: <EXTERNAL>::QTextList::remove
 // address: 0x20d7b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 until，不传入参数。
 // rea decompile_all
 // name: QCss::Parser::until
 // address: 0x1e1270

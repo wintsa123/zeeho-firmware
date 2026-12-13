@@ -1,3 +1,4 @@
+// 功能：atomic：执行赋值操作。
 // rea decompile_all
 // name: std::atomic<mmi::audio::PlayState>::operator=
 // address: 0x1e5cf8

@@ -1,3 +1,4 @@
+// 功能：析构 noncopyable 对象。
 // rea decompile_all
 // name: asio::detail::noncopyable::~noncopyable
 // address: 0x1ead90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_ConnectIndRetry，不传入参数。
 // rea decompile_all
 // name: CID_ConnectIndRetry
 // address: 0x2426b0

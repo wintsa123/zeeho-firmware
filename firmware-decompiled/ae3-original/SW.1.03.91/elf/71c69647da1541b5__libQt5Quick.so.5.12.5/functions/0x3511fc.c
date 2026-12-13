@@ -1,3 +1,4 @@
+// 功能：析构 QQuickItemView 对象。
 // rea decompile_all
 // name: QQuickItemView::~QQuickItemView
 // address: 0x3511fc

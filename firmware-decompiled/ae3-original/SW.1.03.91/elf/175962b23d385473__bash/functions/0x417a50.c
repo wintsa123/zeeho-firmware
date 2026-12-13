@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcgetattr。
 // rea decompile_all
 // name: <EXTERNAL>::tcgetattr
 // address: 0x417a50

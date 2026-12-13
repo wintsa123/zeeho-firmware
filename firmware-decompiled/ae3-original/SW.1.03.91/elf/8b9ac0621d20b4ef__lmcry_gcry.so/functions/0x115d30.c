@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cstrConstruct，不传入参数。
 // rea decompile_all
 // name: cstrConstruct
 // address: 0x115d30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREADID_set_numeric。
 // rea decompile_all
 // name: CRYPTO_THREADID_set_numeric
 // address: 0x196f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 digest、bytesToHexString_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: MD5::toString[abi:cxx11]
 // address: 0x31e720

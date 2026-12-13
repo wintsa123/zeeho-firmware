@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a35e0。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::screenDepth
 // address: 0x12c978

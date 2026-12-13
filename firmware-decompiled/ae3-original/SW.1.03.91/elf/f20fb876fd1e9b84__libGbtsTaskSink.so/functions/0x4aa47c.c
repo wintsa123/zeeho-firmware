@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScBondInd 消息。
 // rea decompile_all
 // name: CsrBtScBondIndSer
 // address: 0x4aa47c

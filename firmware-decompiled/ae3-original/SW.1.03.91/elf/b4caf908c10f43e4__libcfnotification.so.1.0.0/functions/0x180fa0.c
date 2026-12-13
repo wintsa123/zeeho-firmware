@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::notification::NotificationRpcRequestHandler2>::shared_ptr<std::allocator<mmi::notification::NotificationRpcRequestHandler2>,mmi::notification::NotificationManagerService2*>
 // address: 0x180fa0

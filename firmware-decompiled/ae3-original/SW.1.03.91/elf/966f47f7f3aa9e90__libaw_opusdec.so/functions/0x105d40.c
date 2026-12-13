@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_stereo_quant_pred，不传入参数。
 // rea decompile_all
 // name: silk_stereo_quant_pred
 // address: 0x105d40

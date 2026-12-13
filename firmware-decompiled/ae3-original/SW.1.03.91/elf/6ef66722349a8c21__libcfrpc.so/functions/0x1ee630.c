@@ -1,3 +1,4 @@
+// 功能：析构 config_service 对象。
 // rea decompile_all
 // name: asio::config_service::~config_service
 // address: 0x1ee630

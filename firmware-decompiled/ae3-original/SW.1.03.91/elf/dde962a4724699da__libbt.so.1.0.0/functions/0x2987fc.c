@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::__cxx11::string>::~CFPromise
 // address: 0x2987fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioSIPRrm_unpack16，不传入参数。
 // rea decompile_all
 // name: AudioSIPRrm_unpack16
 // address: 0x104070

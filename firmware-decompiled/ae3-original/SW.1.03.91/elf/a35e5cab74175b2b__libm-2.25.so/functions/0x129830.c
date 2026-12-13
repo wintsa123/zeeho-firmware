@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00155cd8、FUN_00155b90。
 // rea decompile_all
 // name: __iseqsigl
 // address: 0x129830

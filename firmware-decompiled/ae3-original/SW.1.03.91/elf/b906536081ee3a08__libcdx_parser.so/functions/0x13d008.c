@@ -1,3 +1,4 @@
+// 功能：调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: FUN_0013d008
 // address: 0x13d008

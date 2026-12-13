@@ -1,3 +1,4 @@
+// 功能：将调用转交给 advance。
 // rea decompile_all
 // name: QQuickAnimatedNode::advance
 // address: 0x117b90

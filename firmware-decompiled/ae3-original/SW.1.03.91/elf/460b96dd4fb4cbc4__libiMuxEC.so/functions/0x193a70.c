@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SEED_cfb128_encrypt。
 // rea decompile_all
 // name: SEED_cfb128_encrypt
 // address: 0x193a70

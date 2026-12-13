@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topChanged。
 // rea decompile_all
 // name: QDoubleValidator::topChanged
 // address: 0x1e4040

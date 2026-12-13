@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_raw_uih_frame 的调用。
 // rea decompile_all
 // name: FUN_004f7d7c
 // address: 0x4f7d7c

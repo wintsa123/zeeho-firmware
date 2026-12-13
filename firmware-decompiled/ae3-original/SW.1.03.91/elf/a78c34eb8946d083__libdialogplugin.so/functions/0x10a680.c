@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformDialogHelper::buttonLayout。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformDialogHelper::buttonLayout
 // address: 0x10a680

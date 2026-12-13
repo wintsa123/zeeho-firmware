@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Red。
 // rea decompile_all
 // name: QColor::setRed
 // address: 0x2f6b74

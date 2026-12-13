@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpriority、setpriority 的调用。
 // rea decompile_all
 // name: FUN_0045ec7c
 // address: 0x45ec7c

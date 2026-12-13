@@ -1,3 +1,4 @@
+// 功能：调用 CMAC_Init 并返回其结果。
 // rea decompile_all
 // name: CMAC_Init
 // address: 0x18f2b0

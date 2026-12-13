@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::QPen 的调用。
 // rea decompile_all
 // name: QPaintEngineState::pen
 // address: 0x33633c

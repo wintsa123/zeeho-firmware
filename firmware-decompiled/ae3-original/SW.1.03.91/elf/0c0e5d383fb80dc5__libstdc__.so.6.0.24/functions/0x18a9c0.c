@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__ostream_insert<char,std::char_traits<char>>
 // address: 0x18a9c0

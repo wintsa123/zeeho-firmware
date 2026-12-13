@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_x509_crt_deinit。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_x509_crt_deinit
 // address: 0x103030

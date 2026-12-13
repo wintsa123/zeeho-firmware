@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nlmsg_append 的调用。
 // rea decompile_all
 // name: FUN_0013fb78
 // address: 0x13fb78

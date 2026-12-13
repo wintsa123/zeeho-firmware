@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
 // rea decompile_all
 // name: OSSL_STORE_close
 // address: 0x269304

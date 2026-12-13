@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_List_node<mmi::utils::PendingData>>>::allocate
 // address: 0x1e59f0

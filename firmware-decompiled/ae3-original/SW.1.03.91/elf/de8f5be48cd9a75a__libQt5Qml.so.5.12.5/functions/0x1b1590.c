@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: QV4::WeakValue::free
 // address: 0x1b1590

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_get_hf_status，不传入参数。
 // rea decompile_all
 // name: hfp_get_hf_status
 // address: 0x23fee0

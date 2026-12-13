@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGOpaqueTextureMaterial::setTexture、QSGGeometry::allocate 的调用。
 // rea decompile_all
 // name: FUN_0010e718
 // address: 0x10e718

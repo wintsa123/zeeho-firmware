@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 < 0x10。
 // rea decompile_all
 // name: CRYPTO_xts128_encrypt
 // address: 0x2343ac

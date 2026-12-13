@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIconLabel::geometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIconLabel::geometryChanged
 // address: 0x110570

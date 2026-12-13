@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::artistChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0060f540
 // address: 0x60f540

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_table_get_nents，不传入参数。
 // rea decompile_all
 // name: mnt_table_get_nents
 // address: 0x10cc30

@@ -1,3 +1,4 @@
+// 功能：QQuickIconImagePrivate：更新 DevicePixelRatio。
 // rea decompile_all
 // name: QQuickIconImagePrivate::updateDevicePixelRatio
 // address: 0x11bb74

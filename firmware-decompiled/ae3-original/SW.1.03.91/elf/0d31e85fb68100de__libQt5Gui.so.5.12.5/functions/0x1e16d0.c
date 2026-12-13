@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tightBoundingBox。
 // rea decompile_all
 // name: QFontEngine::tightBoundingBox
 // address: 0x1e16d0

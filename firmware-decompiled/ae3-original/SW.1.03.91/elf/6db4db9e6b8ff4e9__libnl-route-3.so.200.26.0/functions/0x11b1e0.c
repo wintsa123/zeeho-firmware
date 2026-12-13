@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_route_set_table，不传入参数。
 // rea decompile_all
 // name: rtnl_route_set_table
 // address: 0x11b1e0

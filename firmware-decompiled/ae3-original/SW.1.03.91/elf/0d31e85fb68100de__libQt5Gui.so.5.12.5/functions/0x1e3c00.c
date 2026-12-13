@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 TextureImage。
 // rea decompile_all
 // name: QBrush::setTextureImage
 // address: 0x1e3c00

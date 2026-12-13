@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::four_g::FourGCPListener,std::allocator<mmi::four_g::FourGCPListener>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::four_g::FourGCPListener>
 // address: 0x1bf2b8

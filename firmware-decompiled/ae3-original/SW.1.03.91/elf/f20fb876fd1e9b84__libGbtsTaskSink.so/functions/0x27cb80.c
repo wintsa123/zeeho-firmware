@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrStrDup 的调用。
 // rea decompile_all
 // name: FUN_0027cb80
 // address: 0x27cb80

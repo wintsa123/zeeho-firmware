@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStandardPaths::findExecutable。
 // rea decompile_all
 // name: <EXTERNAL>::QStandardPaths::findExecutable
 // address: 0x126ce0

@@ -1,3 +1,4 @@
+// 功能：设置 log_level。
 // rea decompile_all
 // name: set_log_level
 // address: 0x2464f0

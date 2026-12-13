@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_seq_event_output_buffer、snd_seq_drain_output 的调用。
 // rea decompile_all
 // name: snd_seq_event_output
 // address: 0x1a1030

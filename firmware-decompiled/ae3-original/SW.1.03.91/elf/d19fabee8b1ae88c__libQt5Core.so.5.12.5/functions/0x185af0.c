@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalizedSignature。
 // rea decompile_all
 // name: QMetaObject::normalizedSignature
 // address: 0x185af0

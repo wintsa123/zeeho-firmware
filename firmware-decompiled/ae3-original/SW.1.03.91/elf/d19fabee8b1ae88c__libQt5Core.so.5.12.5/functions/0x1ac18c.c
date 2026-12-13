@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：执行赋值操作。
 // rea decompile_all
 // name: QFutureInterfaceBase::operator=
 // address: 0x1ac18c

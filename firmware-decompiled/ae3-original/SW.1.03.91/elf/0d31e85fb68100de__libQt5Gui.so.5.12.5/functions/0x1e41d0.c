@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extraFunctions，不传入参数。
 // rea decompile_all
 // name: QOpenGLContext::extraFunctions
 // address: 0x1e41d0

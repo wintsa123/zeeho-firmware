@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryGeneratingTranslationBinding。
 // rea decompile_all
 // name: QmlIR::IRBuilder::tryGeneratingTranslationBinding
 // address: 0x1adf70

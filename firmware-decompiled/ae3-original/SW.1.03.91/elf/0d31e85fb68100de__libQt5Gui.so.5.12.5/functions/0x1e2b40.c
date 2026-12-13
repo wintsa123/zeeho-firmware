@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEquivalentTo。
 // rea decompile_all
 // name: QPageSize::isEquivalentTo
 // address: 0x1e2b40

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgSearchInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgSearchIndSer
 // address: 0x4270ac

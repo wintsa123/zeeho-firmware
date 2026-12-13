@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sbc_get_codesize、sbc_get_frame_length 的调用。
 // rea decompile_all
 // name: sbc_encode
 // address: 0x59e134

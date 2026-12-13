@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextOption::~QTextOption。
 // rea decompile_all
 // name: FUN_002a14d0
 // address: 0x2a14d0

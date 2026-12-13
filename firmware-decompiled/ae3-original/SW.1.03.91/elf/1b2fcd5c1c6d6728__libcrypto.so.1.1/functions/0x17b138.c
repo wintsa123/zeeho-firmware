@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 << 0x1e | param_1 >> 2 的值。
 // rea decompile_all
 // name: FUN_0017b138
 // address: 0x17b138

@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncodeCompGetExtradata 并返回其结果。
 // rea decompile_all
 // name: VideoEncodeCompGetExtradata
 // address: 0x102590

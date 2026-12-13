@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applyCursor。
 // rea decompile_all
 // name: QWindowPrivate::applyCursor
 // address: 0x1ed5c0

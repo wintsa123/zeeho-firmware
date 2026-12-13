@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackView 的 replaceEnterChanged 信号。
 // rea decompile_all
 // name: QQuickStackView::replaceEnterChanged
 // address: 0x1e4df8

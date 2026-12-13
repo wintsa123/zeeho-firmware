@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_wNAF_mul 的调用。
 // rea decompile_all
 // name: EC_POINTs_mul
 // address: 0x22e948

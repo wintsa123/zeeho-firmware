@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RAND_write_file。
 // rea decompile_all
 // name: <EXTERNAL>::RAND_write_file
 // address: 0x41bc20

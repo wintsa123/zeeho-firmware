@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>>>::end
 // address: 0x22ac20

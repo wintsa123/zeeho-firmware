@@ -1,3 +1,4 @@
+// 功能：将调用转交给 history_list，不传入参数。
 // rea decompile_all
 // name: history_list
 // address: 0x1160e0

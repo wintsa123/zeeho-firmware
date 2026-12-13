@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_clear_event，不传入参数。
 // rea decompile_all
 // name: usbi_clear_event
 // address: 0x104640

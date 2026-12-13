@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_new、putchar 的调用。
 // rea decompile_all
 // name: FUN_00409dc8
 // address: 0x409dc8

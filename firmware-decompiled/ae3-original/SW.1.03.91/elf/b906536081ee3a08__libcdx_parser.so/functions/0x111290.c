@@ -1,3 +1,4 @@
+// 功能：读取 SeGolomb。
 // rea decompile_all
 // name: getSeGolomb
 // address: 0x111290

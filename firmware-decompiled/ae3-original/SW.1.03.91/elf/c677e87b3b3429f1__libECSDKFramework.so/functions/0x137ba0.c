@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase。
 // rea decompile_all
 // name: std::_Rb_tree<ECSDKFrameWork::ECAudioType,std::pair<ECSDKFrameWork::ECAudioType_const,unsigned_int>,std::_Select1st<std::pair<ECSDKFrameWork::ECAudioType_const,unsigned_int>>,std::less<ECSDKFrameWork::ECAudioType>,std::allocator<std::pair<ECSDKFrameWork::ECAudioType_const,unsigned_int>>>::_M_erase
 // address: 0x137ba0

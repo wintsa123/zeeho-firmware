@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CIPHER_get_version。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CIPHER_get_version
 // address: 0x419da0

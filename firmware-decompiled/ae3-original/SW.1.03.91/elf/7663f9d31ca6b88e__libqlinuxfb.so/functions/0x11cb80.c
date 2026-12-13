@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Load_Sfnt_Table，不传入参数。
 // rea decompile_all
 // name: FT_Load_Sfnt_Table
 // address: 0x11cb80

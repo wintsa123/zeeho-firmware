@@ -1,3 +1,4 @@
+// 功能：QTextEngine：设置 Formats。
 // rea decompile_all
 // name: QTextEngine::setFormats
 // address: 0x1e9360

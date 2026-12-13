@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __deque_buf_size、_M_allocate_map 的调用。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_initialize_map
 // address: 0x110fac

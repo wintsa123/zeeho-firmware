@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTimeZone::systemTimeZone、QTimeZone::utc 的调用。
 // rea decompile_all
 // name: QDateTime::timeZone
 // address: 0x1d5134

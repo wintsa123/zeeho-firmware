@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgMicGainReq 消息。
 // rea decompile_all
 // name: CsrBtHfgMicGainReqSer
 // address: 0x47b4d0

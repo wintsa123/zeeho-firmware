@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、fileno 的调用。
 // rea decompile_all
 // name: FUN_0014a02c
 // address: 0x14a02c

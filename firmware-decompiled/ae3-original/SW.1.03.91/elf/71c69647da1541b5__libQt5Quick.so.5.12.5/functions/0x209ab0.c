@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::primaryOrientation。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::primaryOrientation
 // address: 0x209ab0

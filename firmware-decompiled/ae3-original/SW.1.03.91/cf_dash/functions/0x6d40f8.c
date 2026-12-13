@@ -1,3 +1,4 @@
+// 功能：发出 DashboardPage 的 tabNumChanged 信号。
 // rea decompile_all
 // name: DashboardPage::tabNumChanged
 // address: 0x6d40f8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::sendWindowSystemEvents。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents
 // address: 0x1056d0

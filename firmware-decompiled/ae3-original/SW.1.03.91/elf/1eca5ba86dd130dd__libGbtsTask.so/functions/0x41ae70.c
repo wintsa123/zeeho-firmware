@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgNotiCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiCfmSer
 // address: 0x41ae70

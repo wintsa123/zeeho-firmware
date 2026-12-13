@@ -1,3 +1,4 @@
+// 功能：QObjectPrivate：添加 Connection。
 // rea decompile_all
 // name: QObjectPrivate::addConnection
 // address: 0x2e6324

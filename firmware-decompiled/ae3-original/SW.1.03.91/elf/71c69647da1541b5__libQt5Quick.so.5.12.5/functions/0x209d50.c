@@ -1,3 +1,4 @@
+// 功能：将调用转交给 footerPositioningChanged。
 // rea decompile_all
 // name: QQuickListView::footerPositioningChanged
 // address: 0x209d50

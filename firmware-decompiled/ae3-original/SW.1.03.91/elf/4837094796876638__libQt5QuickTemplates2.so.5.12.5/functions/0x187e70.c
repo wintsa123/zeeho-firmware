@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rejected。
 // rea decompile_all
 // name: QQuickDialog::rejected
 // address: 0x187e70

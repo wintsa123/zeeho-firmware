@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_get_syscall_clamp。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_get_syscall_clamp
 // address: 0x10bd30

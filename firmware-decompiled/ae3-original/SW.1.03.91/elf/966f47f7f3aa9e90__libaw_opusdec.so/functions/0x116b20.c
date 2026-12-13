@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 1。
 // rea decompile_all
 // name: opus_packet_get_nb_frames
 // address: 0x116b20

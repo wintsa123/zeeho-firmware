@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecSequenceLayerTable265 并返回其结果。
 // rea decompile_all
 // name: Vc1DecSequenceLayerTable265
 // address: 0x102860

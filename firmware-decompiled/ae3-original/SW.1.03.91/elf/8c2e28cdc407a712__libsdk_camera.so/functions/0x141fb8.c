@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CCameraConfig::minExposureCompensationValue
 // address: 0x141fb8

@@ -1,3 +1,4 @@
+// 功能：从标准输入读取字符。
 // rea decompile_all
 // name: getchar
 // address: 0x1682d8

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_List_node<mmi::utils::Looper::Event>>::construct<mmi::utils::Looper::Event,mmi::utils::Looper::Event_const&>
 // address: 0x14641c

@@ -1,3 +1,4 @@
+// 功能：调用 CalculatePosIndex 并返回其结果。
 // rea decompile_all
 // name: CalculatePosIndex
 // address: 0x10e1f0

@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：查找 Items。
 // rea decompile_all
 // name: QStandardItemModel::findItems
 // address: 0x3c3b48

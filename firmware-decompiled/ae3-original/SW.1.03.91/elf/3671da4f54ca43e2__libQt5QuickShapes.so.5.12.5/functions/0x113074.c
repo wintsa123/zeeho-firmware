@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x174) 的值。
 // rea decompile_all
 // name: QQuickShape::rendererType
 // address: 0x113074

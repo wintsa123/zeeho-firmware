@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhDataInd 消息。
 // rea decompile_all
 // name: CsrBtHidhDataIndSer
 // address: 0x482a14

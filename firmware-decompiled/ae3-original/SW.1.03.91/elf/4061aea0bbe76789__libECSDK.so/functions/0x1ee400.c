@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mkcopyinfo。
 // rea decompile_all
 // name: mkcopyinfo
 // address: 0x1ee400

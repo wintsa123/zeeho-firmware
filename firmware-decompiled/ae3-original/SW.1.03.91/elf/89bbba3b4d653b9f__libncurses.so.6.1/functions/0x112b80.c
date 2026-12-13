@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_restore_sp，不传入参数。
 // rea decompile_all
 // name: slk_restore_sp
 // address: 0x112b80

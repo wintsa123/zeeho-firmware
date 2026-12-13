@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: att_attr_next
 // address: 0x4ecfd8

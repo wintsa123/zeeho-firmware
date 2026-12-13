@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasRelativeControl2X。
 // rea decompile_all
 // name: QQuickPathCubic::hasRelativeControl2X
 // address: 0x205fe0

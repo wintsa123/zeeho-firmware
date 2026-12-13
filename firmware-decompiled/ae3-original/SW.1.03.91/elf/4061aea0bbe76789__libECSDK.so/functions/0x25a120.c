@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isalnum、sprintf 的调用。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::encodeURL
 // address: 0x25a120

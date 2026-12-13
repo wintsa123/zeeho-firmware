@@ -1,3 +1,4 @@
+// 功能：调用 AwStreamRegister 并返回其结果。
 // rea decompile_all
 // name: AwStreamRegister
 // address: 0x103f00

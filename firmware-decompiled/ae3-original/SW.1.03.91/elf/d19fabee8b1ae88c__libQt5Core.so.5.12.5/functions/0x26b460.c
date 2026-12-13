@@ -1,3 +1,4 @@
+// 功能：QUrl：检查是否具有 Fragment。
 // rea decompile_all
 // name: QUrl::hasFragment
 // address: 0x26b460

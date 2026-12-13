@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedView。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedView
 // address: 0x18aba0

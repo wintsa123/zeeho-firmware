@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SelectFbmBufIndex。
 // rea decompile_all
 // name: Avs2SelectFbmBufIndex
 // address: 0x101f10

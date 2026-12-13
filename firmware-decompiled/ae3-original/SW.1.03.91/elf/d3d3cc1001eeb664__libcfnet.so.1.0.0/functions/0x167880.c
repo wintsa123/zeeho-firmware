@@ -1,3 +1,4 @@
+// 功能：NetRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::net::NetRpcRequestHandler::handleRequest
 // address: 0x167880

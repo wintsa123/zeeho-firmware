@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 Code。
 // rea decompile_all
 // name: SocketClient::sendCode
 // address: 0x105910

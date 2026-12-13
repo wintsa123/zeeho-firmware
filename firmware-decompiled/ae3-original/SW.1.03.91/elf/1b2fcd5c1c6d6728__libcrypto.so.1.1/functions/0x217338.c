@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: EVP_CIPHER_meth_get_do_cipher
 // address: 0x217338

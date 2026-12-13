@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qHBLoadFace。
 // rea decompile_all
 // name: <EXTERNAL>::qHBLoadFace
 // address: 0x1dfed0

@@ -1,3 +1,4 @@
+// 功能：QQuickUniformAnimatorJob：写入 Back。
 // rea decompile_all
 // name: QQuickUniformAnimatorJob::writeBack
 // address: 0x252314

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImage::convertToFormat。
 // rea decompile_all
 // name: FUN_00237eb0
 // address: 0x237eb0

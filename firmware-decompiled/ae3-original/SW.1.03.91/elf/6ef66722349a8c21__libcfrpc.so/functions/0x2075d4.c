@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x38 处的函数指针转发调用。
 // rea decompile_all
 // name: asio::detail::reactor_op::perform
 // address: 0x2075d4

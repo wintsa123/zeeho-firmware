@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrZero、CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: CsrBtHiddActivateIdleHandler
 // address: 0x375350

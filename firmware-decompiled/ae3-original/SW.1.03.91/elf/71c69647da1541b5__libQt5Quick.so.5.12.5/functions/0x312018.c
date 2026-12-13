@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 canRedoChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::canRedoChanged
 // address: 0x312018

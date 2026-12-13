@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toFloat。
 // rea decompile_all
 // name: QVariant::toFloat
 // address: 0x189de0

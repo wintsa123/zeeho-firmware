@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_vsnprintf，不传入参数。
 // rea decompile_all
 // name: FUN_0028efdc
 // address: 0x28efdc

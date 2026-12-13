@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pubkey_init、gnutls_pubkey_import 的调用。
 // rea decompile_all
 // name: gnutls_pcert_import_rawpk_raw
 // address: 0x166f60

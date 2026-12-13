@@ -1,3 +1,4 @@
+// 功能：构造 error_condition 对象。
 // rea decompile_all
 // name: std::error_condition::error_condition<std::errc,void>
 // address: 0x2858e0

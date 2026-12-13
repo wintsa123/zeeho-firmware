@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_RemoveCidcb，不传入参数。
 // rea decompile_all
 // name: CH_RemoveCidcb
 // address: 0x23b5e0

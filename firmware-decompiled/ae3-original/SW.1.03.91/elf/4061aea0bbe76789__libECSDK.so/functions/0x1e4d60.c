@@ -1,3 +1,4 @@
+// 功能：将调用转交给 permitSendHIDControlEvent，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDDeviceManager::permitSendHIDControlEvent
 // address: 0x1e4d60

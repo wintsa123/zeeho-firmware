@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 VRStatus。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleVRStatus
 // address: 0x1ee9b0

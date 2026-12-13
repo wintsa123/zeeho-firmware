@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_privkey_export_dsa_raw、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_dh_params_import_dsa
 // address: 0x1433a8

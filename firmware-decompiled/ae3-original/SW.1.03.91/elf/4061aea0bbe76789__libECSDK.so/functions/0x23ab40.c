@@ -1,3 +1,4 @@
+// 功能：ECContext：初始化 Transport。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::initTransport
 // address: 0x23ab40

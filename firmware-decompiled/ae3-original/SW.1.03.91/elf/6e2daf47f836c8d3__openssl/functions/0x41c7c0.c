@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_decrypt_skey。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_decrypt_skey
 // address: 0x41c7c0

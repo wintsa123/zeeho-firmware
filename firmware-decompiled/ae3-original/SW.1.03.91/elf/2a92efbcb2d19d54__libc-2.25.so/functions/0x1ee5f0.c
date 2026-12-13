@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_string、xdr_des_block 的调用。
 // rea decompile_all
 // name: xdr_cryptkeyarg
 // address: 0x1ee5f0

@@ -1,3 +1,4 @@
+// 功能：QTimer：设置 Interval。
 // rea decompile_all
 // name: QTimer::setInterval
 // address: 0x2ecbcc

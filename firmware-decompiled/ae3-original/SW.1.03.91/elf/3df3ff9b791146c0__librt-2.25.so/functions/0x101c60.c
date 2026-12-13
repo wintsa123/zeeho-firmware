@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __pthread_barrier_wait。
 // rea decompile_all
 // name: <EXTERNAL>::__pthread_barrier_wait
 // address: 0x101c60

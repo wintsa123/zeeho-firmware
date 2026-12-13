@@ -1,3 +1,4 @@
+// 功能：调用 s2i_ASN1_INTEGER 并返回其结果。
 // rea decompile_all
 // name: s2i_ASN1_INTEGER
 // address: 0x1924a0

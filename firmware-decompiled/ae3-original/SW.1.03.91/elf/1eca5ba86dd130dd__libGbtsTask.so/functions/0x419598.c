@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgChangePathInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgChangePathIndSer
 // address: 0x419598

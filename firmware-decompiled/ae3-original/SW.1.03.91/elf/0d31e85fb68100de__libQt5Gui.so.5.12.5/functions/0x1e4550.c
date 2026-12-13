@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertTable。
 // rea decompile_all
 // name: QTextCursor::insertTable
 // address: 0x1e4550

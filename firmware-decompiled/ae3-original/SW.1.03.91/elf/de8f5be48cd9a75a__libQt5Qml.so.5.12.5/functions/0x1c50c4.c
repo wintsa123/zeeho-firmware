@@ -1,3 +1,4 @@
+// 功能：MemoryManager：读取 AllocatedMem。
 // rea decompile_all
 // name: QV4::MemoryManager::getAllocatedMem
 // address: 0x1c50c4

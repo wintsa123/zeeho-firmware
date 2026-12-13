@@ -1,3 +1,4 @@
+// 功能：读取 IndexFromAvConnId。
 // rea decompile_all
 // name: getIndexFromAvConnId
 // address: 0x2e6ae0

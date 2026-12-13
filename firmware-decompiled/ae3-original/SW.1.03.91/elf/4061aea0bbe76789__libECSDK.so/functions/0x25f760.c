@@ -1,3 +1,4 @@
+// 功能：OTAManager：关闭 FtpConnection。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::closeFtpConnection
 // address: 0x25f760

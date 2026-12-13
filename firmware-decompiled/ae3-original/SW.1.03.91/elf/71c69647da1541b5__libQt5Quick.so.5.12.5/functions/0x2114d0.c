@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObject::bindDefault。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObject::bindDefault
 // address: 0x2114d0

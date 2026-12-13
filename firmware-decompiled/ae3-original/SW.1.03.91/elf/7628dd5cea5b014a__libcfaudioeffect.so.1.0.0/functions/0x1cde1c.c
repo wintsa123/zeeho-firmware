@@ -1,3 +1,4 @@
+// 功能：AudioEffectRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::audio::AudioEffectRpcRequestHandler::handleRequest
 // address: 0x1cde1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::processMouseEvent。
 // rea decompile_all
 // name: FUN_002052b0
 // address: 0x2052b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data 的调用。
 // rea decompile_all
 // name: rtnl_qdisc_plug_release_indefinite
 // address: 0x14201c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 crank_channel_fsm 的调用。
 // rea decompile_all
 // name: rfc_dlc_release
 // address: 0x4efb0c

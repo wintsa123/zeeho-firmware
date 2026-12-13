@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::logic_error::logic_error、string 的调用。
 // rea decompile_all
 // name: FUN_001d822c
 // address: 0x1d822c

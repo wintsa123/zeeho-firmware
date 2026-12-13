@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002c7cec。
 // rea decompile_all
 // name: QTextList::itemNumber
 // address: 0x2c7848

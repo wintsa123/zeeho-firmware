@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRectangle::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRectangle::qt_metacast
 // address: 0x119720

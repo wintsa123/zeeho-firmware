@@ -1,3 +1,4 @@
+// 功能：将调用转交给 installNativeEventFilter。
 // rea decompile_all
 // name: QAbstractEventDispatcher::installNativeEventFilter
 // address: 0x18ace0

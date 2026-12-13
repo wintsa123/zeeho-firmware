@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stopped。
 // rea decompile_all
 // name: QQuickAnimatedNode::stopped
 // address: 0x117af0

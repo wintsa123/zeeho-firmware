@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023f790。
 // rea decompile_all
 // name: b2i_PublicKey
 // address: 0x23fdc0

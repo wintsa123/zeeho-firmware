@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::toSecsSinceEpoch。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::toSecsSinceEpoch
 // address: 0x1e5160

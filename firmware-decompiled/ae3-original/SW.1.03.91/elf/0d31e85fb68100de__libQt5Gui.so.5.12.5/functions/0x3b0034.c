@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBrush::QBrush、QBrush::isOpaque 的调用。
 // rea decompile_all
 // name: FUN_003b0034
 // address: 0x3b0034

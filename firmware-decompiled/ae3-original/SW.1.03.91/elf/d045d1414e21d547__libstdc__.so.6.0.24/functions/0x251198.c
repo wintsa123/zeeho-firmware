@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::wstring::c_str。
 // rea decompile_all
 // name: std::messages<wchar_t>::_M_convert_to_char
 // address: 0x251198

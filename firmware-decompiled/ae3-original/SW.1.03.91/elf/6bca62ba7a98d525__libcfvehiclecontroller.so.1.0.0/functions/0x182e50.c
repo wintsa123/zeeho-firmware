@@ -1,3 +1,4 @@
+// 功能：析构 VehicleControllerManager 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::~VehicleControllerManager
 // address: 0x182e50

@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 InitiallySelectedMimeTypeFilter。
 // rea decompile_all
 // name: QFileDialogOptions::setInitiallySelectedMimeTypeFilter
 // address: 0x229fbc

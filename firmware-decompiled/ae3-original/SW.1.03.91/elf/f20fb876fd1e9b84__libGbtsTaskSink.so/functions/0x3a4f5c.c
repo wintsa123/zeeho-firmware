@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint8、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_003a4f5c
 // address: 0x3a4f5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_rewind。
 // rea decompile_all
 // name: snd1_pcm_generic_rewind
 // address: 0x169ed0

@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldShiftedStyleTextMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGDistanceFieldShiftedStyleTextMaterial::createShader
 // address: 0x2885d8

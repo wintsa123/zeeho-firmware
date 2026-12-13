@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get_key_update_type。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get_key_update_type
 // address: 0x419e40

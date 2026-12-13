@@ -1,3 +1,4 @@
+// 功能：QTouchDevice：设置 MaximumTouchPoints。
 // rea decompile_all
 // name: QTouchDevice::setMaximumTouchPoints
 // address: 0x229220

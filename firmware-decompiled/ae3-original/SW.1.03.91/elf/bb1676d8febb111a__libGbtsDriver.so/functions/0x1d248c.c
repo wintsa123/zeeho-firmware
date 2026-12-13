@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_CsrUartDrvTx、CsrH4Event 的调用。
 // rea decompile_all
 // name: CsrH4UartBytesSend
 // address: 0x1d248c

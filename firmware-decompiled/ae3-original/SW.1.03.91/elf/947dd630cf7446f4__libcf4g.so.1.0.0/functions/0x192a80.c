@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::four_g::FourGCPListener,std::allocator<mmi::four_g::FourGCPListener>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::four_g::FourGManagerService*>
 // address: 0x192a80

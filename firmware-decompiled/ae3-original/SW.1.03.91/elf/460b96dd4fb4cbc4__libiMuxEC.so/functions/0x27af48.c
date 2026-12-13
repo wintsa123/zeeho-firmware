@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ALGOR_new、ASN1_OBJECT_free 的调用。
 // rea decompile_all
 // name: PKCS7_simple_smimecap
 // address: 0x27af48

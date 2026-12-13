@@ -1,3 +1,4 @@
+// 功能：查找 tempenv_variable。
 // rea decompile_all
 // name: find_tempenv_variable
 // address: 0x4326f0

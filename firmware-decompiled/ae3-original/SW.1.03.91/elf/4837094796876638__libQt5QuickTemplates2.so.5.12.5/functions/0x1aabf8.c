@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickLabel::setBackground。
 // rea decompile_all
 // name: FUN_001aabf8
 // address: 0x1aabf8

@@ -1,3 +1,4 @@
+// 功能：hash：执行函数调用运算。
 // rea decompile_all
 // name: std::hash<unsigned_short>::operator()
 // address: 0x1acd10

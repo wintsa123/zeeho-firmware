@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattSubscriptionReq 消息。
 // rea decompile_all
 // name: CsrBtGattSubscriptionReqDes
 // address: 0x46f84c

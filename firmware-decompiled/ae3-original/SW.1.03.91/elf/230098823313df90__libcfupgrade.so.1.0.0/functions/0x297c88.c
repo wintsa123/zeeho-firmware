@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 max_size、size 的调用。
 // rea decompile_all
 // name: std::vector<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>,std::allocator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>>>::_M_check_len
 // address: 0x297c88

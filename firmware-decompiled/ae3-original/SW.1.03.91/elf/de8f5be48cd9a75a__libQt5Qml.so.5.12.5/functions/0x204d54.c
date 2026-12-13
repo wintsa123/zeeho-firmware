@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlJS::Engine::pool。
 // rea decompile_all
 // name: FUN_00204d54
 // address: 0x204d54

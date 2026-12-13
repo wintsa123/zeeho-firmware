@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_0069f4f4
 // address: 0x69f4f4

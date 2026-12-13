@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QWheelEvent::~QWheelEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWheelEvent::~QWheelEvent
 // address: 0x20d760

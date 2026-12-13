@@ -1,3 +1,4 @@
+// 功能：将 DAT_003120c0 + 1 写入 DAT_003120c0。
 // rea decompile_all
 // name: OPENSSL_fork_child
 // address: 0x22adc0

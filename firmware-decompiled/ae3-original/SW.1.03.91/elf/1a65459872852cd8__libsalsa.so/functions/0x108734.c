@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: _snd_pcm_hw_params_any
 // address: 0x108734

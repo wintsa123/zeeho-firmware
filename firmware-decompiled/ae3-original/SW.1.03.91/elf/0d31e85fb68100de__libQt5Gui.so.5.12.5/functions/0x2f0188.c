@@ -1,3 +1,4 @@
+// 功能：QLinearGradient：设置 Start。
 // rea decompile_all
 // name: QLinearGradient::setStart
 // address: 0x2f0188

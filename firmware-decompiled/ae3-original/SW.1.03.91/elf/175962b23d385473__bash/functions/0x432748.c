@@ -1,3 +1,4 @@
+// 功能：添加 or_supercede_exported_var。
 // rea decompile_all
 // name: add_or_supercede_exported_var
 // address: 0x432748

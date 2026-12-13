@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_value_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::_Hash_node_value_base
 // address: 0x1be5ac

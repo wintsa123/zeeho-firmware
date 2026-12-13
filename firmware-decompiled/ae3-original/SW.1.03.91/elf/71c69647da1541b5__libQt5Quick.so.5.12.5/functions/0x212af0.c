@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionCriteria。
 // rea decompile_all
 // name: QQuickListView::sectionCriteria
 // address: 0x212af0

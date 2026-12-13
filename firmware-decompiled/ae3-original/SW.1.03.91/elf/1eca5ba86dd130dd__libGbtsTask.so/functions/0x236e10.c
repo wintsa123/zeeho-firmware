@@ -1,3 +1,4 @@
+// 功能：将调用转交给 avrcp_check_a2dp_cancel，不传入参数。
 // rea decompile_all
 // name: avrcp_check_a2dp_cancel
 // address: 0x236e10

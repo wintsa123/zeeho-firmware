@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_socket_set_local_port，不传入参数。
 // rea decompile_all
 // name: nl_socket_set_local_port
 // address: 0x1080c0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgPassThroughInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgPassThroughIndSer
 // address: 0x41aa04

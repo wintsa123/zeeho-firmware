@@ -1,3 +1,4 @@
+// 功能：QPicture：执行赋值操作。
 // rea decompile_all
 // name: QPicture::operator=
 // address: 0x24e5e4

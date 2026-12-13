@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalLastMileageUpdated 信号。
 // rea decompile_all
 // name: VehichleData::signalLastMileageUpdated
 // address: 0x6c5ef0

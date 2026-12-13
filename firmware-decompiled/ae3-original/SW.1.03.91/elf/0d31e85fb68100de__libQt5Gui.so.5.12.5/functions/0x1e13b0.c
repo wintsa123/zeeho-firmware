@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glUniform4fv。
 // rea decompile_all
 // name: QOpenGLFunctions::glUniform4fv
 // address: 0x1e13b0

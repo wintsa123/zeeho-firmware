@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存、逐字节比较两段内存的操作。
 // rea decompile_all
 // name: std::ctype<char>::_M_widen_init
 // address: 0x1b6b08

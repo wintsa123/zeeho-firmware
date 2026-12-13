@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_copyd 的调用。
 // rea decompile_all
 // name: _nettle_ecc_a_to_j
 // address: 0x1129dc

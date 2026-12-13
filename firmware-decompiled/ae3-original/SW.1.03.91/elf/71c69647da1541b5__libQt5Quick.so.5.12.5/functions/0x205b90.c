@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLibraryInfo::location。
 // rea decompile_all
 // name: <EXTERNAL>::QLibraryInfo::location
 // address: 0x205b90

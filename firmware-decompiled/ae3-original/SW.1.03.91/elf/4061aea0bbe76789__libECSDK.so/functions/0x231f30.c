@@ -1,3 +1,4 @@
+// 功能：析构 deque 对象。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::AudioUnit>,std::allocator<std::shared_ptr<CarbitECSDK::AudioUnit>>>::~deque
 // address: 0x231f30

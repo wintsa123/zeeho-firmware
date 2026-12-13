@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_addr_get_binary_addr，不传入参数。
 // rea decompile_all
 // name: nl_addr_get_binary_addr
 // address: 0x1084e0

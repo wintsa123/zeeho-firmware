@@ -1,3 +1,4 @@
+// 功能：读取 pid_digits。
 // rea decompile_all
 // name: get_pid_digits
 // address: 0x10aa94

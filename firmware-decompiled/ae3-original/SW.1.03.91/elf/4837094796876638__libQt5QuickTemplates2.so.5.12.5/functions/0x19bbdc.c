@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlObjectModel::get、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemAt
 // address: 0x19bbdc

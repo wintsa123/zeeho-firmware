@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: X509_STORE_CTX_get0_store
 // address: 0x263370

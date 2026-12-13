@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refreshTime。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::refreshTime
 // address: 0x111480

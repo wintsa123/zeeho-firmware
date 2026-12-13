@@ -1,3 +1,4 @@
+// 功能：构造 initiate_async_connect 对象。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::initiate_async_connect::initiate_async_connect
 // address: 0x214b24

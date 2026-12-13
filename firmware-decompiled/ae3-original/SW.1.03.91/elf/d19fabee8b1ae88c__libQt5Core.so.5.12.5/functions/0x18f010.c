@@ -1,3 +1,4 @@
+// 功能：QByteArray：在末尾追加内容。
 // rea decompile_all
 // name: QByteArray::append
 // address: 0x18f010

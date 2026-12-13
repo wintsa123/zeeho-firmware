@@ -1,3 +1,4 @@
+// 功能：构造 QQuickDialogButtonBoxAttached 对象。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::QQuickDialogButtonBoxAttached
 // address: 0x1a5dec

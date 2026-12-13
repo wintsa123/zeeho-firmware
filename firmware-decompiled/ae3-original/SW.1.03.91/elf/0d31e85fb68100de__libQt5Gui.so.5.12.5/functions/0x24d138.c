@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 Gamma。
 // rea decompile_all
 // name: QPictureIO::setGamma
 // address: 0x24d138

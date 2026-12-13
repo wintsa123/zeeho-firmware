@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 WHIRLPOOL 的调用。
 // rea decompile_all
 // name: FUN_00445d0c
 // address: 0x445d0c

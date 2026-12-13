@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::weather::WeatherManagerRpcClientListener>::shared_ptr<std::allocator<mmi::weather::WeatherManagerRpcClientListener>,mmi::weather::WeatherManager*>
 // address: 0x182680

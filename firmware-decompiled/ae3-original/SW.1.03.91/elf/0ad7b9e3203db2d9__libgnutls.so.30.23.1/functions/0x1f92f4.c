@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_tstbit、_gnutls_log 的调用。
 // rea decompile_all
 // name: _rsa_generate_fips186_4_keypair
 // address: 0x1f92f4

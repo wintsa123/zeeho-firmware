@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_sign_algorithm_get_requested
 // address: 0x1ce4cc

@@ -1,3 +1,4 @@
+// 功能：构造 QTemporaryFile 对象。
 // rea decompile_all
 // name: QTemporaryFile::QTemporaryFile
 // address: 0x18ab90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 patch_done == 1。
 // rea decompile_all
 // name: driver_is_patch_done
 // address: 0x110ca0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf8StrNCpyZero，不传入参数。
 // rea decompile_all
 // name: CsrUtf8StrNCpyZero
 // address: 0x244fd0

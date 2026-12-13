@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 ctl->info->type 分派处理分支。
 // rea decompile_all
 // name: mixer_ctl_get_type_string
 // address: 0x40242c

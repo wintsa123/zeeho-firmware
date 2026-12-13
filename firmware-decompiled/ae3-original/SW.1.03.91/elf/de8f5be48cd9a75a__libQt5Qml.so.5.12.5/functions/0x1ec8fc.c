@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::Codegen::Reference::asRValue 的调用。
 // rea decompile_all
 // name: FUN_001ec8fc
 // address: 0x1ec8fc

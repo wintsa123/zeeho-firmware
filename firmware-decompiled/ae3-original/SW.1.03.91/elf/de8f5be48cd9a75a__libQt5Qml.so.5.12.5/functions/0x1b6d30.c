@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsList。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsList
 // address: 0x1b6d30

@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,mmi::log::FourGMonitor*>::_Tuple_impl<mmi::log::FourGMonitor*>
 // address: 0x166060

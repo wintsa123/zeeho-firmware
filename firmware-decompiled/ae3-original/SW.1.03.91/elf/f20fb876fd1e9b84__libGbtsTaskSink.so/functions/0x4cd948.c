@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、gettimeofday 的调用。
 // rea decompile_all
 // name: dm_ble_advertising_set_enable
 // address: 0x4cd948

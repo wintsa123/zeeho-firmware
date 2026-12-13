@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggerReconnect。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::triggerReconnect
 // address: 0x1ea800

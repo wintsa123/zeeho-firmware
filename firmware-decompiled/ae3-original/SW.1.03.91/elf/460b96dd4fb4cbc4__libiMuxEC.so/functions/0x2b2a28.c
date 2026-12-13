@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、EVP_MD_CTX_init 的调用。
 // rea decompile_all
 // name: ECDH_KDF_X9_62
 // address: 0x2b2a28

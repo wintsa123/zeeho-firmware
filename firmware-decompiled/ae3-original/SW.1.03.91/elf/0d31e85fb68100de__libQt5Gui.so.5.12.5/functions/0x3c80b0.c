@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStandardItem::setData。
 // rea decompile_all
 // name: FUN_003c80b0
 // address: 0x3c80b0

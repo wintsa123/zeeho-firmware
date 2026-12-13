@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickStackView::get。
 // rea decompile_all
 // name: FUN_001ca990
 // address: 0x1ca990

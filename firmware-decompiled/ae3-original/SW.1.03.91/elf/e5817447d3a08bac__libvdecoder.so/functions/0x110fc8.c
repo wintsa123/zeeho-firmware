@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmSetNewDispRelease 的调用。
 // rea decompile_all
 // name: SetVideoFbmBufRelease
 // address: 0x110fc8

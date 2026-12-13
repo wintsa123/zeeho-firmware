@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nativeResourceForIntegration。
 // rea decompile_all
 // name: QEglFSIntegration::nativeResourceForIntegration
 // address: 0x12e7b0

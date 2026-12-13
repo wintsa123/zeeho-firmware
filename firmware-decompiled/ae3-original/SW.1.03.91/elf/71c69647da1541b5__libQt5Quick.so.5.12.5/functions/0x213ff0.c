@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariantAnimationPrivate::getInterpolator。
 // rea decompile_all
 // name: <EXTERNAL>::QVariantAnimationPrivate::getInterpolator
 // address: 0x213ff0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlBinding::create。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlBinding::create
 // address: 0x20fc80

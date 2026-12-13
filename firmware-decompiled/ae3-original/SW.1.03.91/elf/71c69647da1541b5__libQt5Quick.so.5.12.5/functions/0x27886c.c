@@ -1,3 +1,4 @@
+// 功能：发出 QSGRenderContext 的 initialized 信号。
 // rea decompile_all
 // name: QSGRenderContext::initialized
 // address: 0x27886c

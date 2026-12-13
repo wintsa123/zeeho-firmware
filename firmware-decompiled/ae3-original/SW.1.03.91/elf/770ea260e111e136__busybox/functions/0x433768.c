@@ -1,3 +1,4 @@
+// 功能：调用 fflush 刷新流缓冲区。
 // rea decompile_all
 // name: FUN_00433768
 // address: 0x433768

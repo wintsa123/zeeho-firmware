@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattDisconnect，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattDisconnect
 // address: 0x23bef0

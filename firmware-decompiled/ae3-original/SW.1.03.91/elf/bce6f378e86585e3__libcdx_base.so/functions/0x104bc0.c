@@ -1,3 +1,4 @@
+// 功能：调用 CdxDeliverCreate 并返回其结果。
 // rea decompile_all
 // name: CdxDeliverCreate
 // address: 0x104bc0

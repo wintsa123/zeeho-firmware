@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<void(mmi::mmi_error_t),mmi::vehicle_controller::VehicleControllerSettingManager::setSetting<mmi::vehicle_controller::DrivingRecordSettingItem>(unsigned_int,mmi::vehicle_controller::DrivingRecordSettingItem_const&,unsigned_int)::{lambda(mmi::mmi_error_t)#2}>::_M_invoke
 // address: 0x1c8b08

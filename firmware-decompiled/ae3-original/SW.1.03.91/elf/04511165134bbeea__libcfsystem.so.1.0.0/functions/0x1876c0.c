@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：执行递增操作。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,false,false>::operator++
 // address: 0x1876c0

@@ -1,3 +1,4 @@
+// 功能：处理 AvDeactivateCfm。
 // rea decompile_all
 // name: handleAvDeactivateCfm
 // address: 0x239fe0

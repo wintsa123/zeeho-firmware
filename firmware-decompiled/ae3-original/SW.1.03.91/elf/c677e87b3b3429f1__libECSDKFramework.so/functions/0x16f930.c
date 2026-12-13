@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManager::getInstance
 // address: 0x16f930

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setkey_r。
 // rea decompile_all
 // name: setkey
 // address: 0x103a40

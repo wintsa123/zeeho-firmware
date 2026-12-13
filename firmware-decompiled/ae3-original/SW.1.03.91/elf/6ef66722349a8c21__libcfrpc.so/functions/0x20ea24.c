@@ -1,3 +1,4 @@
+// 功能：构造 object_pool 对象。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::object_pool<bool,int>
 // address: 0x20ea24

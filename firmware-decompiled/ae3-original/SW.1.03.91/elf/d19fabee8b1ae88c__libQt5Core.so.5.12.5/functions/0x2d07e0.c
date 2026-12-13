@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(this + 0x10) 的值。
 // rea decompile_all
 // name: QMetaProperty::enumerator
 // address: 0x2d07e0

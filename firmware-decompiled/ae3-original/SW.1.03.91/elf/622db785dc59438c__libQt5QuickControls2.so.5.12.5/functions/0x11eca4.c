@@ -1,3 +1,4 @@
+// 功能：QQuickPlaceholderText：更新 Alignment。
 // rea decompile_all
 // name: QQuickPlaceholderText::updateAlignment
 // address: 0x11eca4

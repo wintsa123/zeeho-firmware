@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<char,std::allocator<char>>::vector<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,void>
 // address: 0x21f1c0

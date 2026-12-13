@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_prepare、snd_pcm_resume 的调用。
 // rea decompile_all
 // name: snd_pcm_recover
 // address: 0x107034

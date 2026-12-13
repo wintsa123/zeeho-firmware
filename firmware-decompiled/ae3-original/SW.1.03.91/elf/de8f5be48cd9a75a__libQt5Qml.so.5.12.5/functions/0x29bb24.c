@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(this + 0x2ac) 的值。
 // rea decompile_all
 // name: QV4::ExecutionEngine::global
 // address: 0x29bb24

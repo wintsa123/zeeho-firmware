@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::mousePressAndHoldInterval。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::mousePressAndHoldInterval
 // address: 0x183840

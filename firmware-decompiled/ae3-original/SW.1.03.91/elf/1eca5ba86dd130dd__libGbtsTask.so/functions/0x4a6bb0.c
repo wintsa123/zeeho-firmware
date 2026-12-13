@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringSerLen 的调用。
 // rea decompile_all
 // name: CsrBtScPasskeyIndSizeof
 // address: 0x4a6bb0

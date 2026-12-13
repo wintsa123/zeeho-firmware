@@ -1,3 +1,4 @@
+// 功能：QPixmap：创建 HeuristicMask。
 // rea decompile_all
 // name: QPixmap::createHeuristicMask
 // address: 0x25140c

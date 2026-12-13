@@ -1,3 +1,4 @@
+// 功能：调用 operator_delete 释放对象存储空间。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::~failure
 // address: 0x1e1e4c

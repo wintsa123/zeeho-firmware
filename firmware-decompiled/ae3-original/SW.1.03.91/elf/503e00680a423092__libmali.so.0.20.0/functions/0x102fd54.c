@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gxx_personality_v0。
 // rea decompile_all
 // name: FUN_0102fd54
 // address: 0x102fd54

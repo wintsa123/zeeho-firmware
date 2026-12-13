@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：创建 状态。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::createState
 // address: 0x3ad3b0

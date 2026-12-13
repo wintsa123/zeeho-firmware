@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmRequestBuffer、FbmReturnBuffer 的调用。
 // rea decompile_all
 // name: vp8_get_empty_frm_buf
 // address: 0x1048f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplicationPrivate::mouseEventCaps、QGuiApplicationPrivate::mouseEventVelocity 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::cloneMouseEvent
 // address: 0x2c46d8

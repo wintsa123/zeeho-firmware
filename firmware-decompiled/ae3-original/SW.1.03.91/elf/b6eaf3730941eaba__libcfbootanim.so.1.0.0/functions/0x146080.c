@@ -1,3 +1,4 @@
+// 功能：析构 BootAnimationService 对象。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::~BootAnimationService
 // address: 0x146080

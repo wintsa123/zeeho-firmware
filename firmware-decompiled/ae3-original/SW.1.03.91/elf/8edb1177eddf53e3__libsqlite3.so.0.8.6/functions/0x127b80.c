@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x8601 写入 param_1 偏移 1 处的操作。
 // rea decompile_all
 // name: sqlite3_result_pointer
 // address: 0x127b80

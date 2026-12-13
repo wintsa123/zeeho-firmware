@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 isUsbCheckChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::isUsbCheckChanged
 // address: 0x6cb548

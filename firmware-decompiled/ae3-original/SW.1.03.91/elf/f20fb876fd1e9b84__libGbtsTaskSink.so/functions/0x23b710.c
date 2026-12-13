@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_UnRegister_Request，不传入参数。
 // rea decompile_all
 // name: SDS_UnRegister_Request
 // address: 0x23b710

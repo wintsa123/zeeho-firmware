@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchDevice。
 // rea decompile_all
 // name: QQuickPointerDevice::touchDevice
 // address: 0x214ca0

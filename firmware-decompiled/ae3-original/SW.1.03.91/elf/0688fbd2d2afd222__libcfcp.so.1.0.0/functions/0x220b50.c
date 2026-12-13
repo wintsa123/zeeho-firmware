@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::shared_ptr<mmi::cp::ICPPropertyListener>,std::_Identity<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::_M_get_insert_unique_pos
 // address: 0x220b50

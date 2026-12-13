@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyPrivate::create。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyPrivate::create
 // address: 0x204b30

@@ -1,3 +1,4 @@
+// 功能：处理 A2dpSetConfigurationCfm。
 // rea decompile_all
 // name: handleA2dpSetConfigurationCfm
 // address: 0x2376c0

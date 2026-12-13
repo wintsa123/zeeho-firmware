@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 u32、GetBinaryProb 的调用。
 // rea decompile_all
 // name: Vp9AdaptModeContext
 // address: 0x11349c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unique_ptr 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>>
 // address: 0x272f04

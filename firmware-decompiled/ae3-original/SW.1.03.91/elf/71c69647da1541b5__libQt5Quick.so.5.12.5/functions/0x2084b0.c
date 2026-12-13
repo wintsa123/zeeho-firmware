@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textDirection。
 // rea decompile_all
 // name: QQuickTextEditPrivate::textDirection
 // address: 0x2084b0

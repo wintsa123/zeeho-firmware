@@ -1,3 +1,4 @@
+// 功能：将调用转交给 turnNodeIntoBatchRoot。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::turnNodeIntoBatchRoot
 // address: 0x212f30

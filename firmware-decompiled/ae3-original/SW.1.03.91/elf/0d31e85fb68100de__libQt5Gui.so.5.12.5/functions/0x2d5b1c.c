@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QFontMetrics::xHeight 的调用。
 // rea decompile_all
 // name: FUN_002d5b1c
 // address: 0x2d5b1c

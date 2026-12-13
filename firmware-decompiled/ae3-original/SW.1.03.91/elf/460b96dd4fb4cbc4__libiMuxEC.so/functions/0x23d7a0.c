@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_finish 的调用。
 // rea decompile_all
 // name: RAND_set_rand_method
 // address: 0x23d7a0

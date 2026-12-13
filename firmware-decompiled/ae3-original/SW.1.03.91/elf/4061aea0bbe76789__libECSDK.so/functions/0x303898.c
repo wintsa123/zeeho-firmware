@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rb_tree_decrement、_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::_M_insert_unique<CarbitECSDK::ECDelayEvent*const&>
 // address: 0x303898

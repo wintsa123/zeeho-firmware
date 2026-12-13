@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime_r、strftime 的调用。
 // rea decompile_all
 // name: FUN_00fe3720
 // address: 0xfe3720

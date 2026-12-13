@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_pop_free 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_client_CA_list
 // address: 0x1f9210

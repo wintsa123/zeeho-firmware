@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_pkey_asn1_meth_engine、ENGINE_get_pkey_asn1_meth 的调用。
 // rea decompile_all
 // name: EVP_PKEY_asn1_find
 // address: 0x181130

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_write_cfm、read_uint16 的调用。
 // rea decompile_all
 // name: att_handle_write_common_rsp
 // address: 0x4ecc78

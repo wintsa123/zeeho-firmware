@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_synchook，不传入参数。
 // rea decompile_all
 // name: _nc_synchook
 // address: 0x113d50

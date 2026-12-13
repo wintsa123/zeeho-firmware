@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: QQuickPixmap::clear
 // address: 0x204040

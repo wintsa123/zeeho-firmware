@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 UploadGSPInfo。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadGSPInfo
 // address: 0x14f6e0

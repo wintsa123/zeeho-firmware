@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x6e8) 的值。
 // rea decompile_all
 // name: QQuickItemView::footer
 // address: 0x34fad4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_reply_open 的调用。
 // rea decompile_all
 // name: FUN_001141c0
 // address: 0x1141c0

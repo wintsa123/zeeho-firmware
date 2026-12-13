@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 check_one_fd 的调用。
 // rea decompile_all
 // name: __libc_check_standard_fds
 // address: 0x115c08

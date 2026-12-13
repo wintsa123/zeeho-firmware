@@ -1,3 +1,4 @@
+// 功能：析构 QQmlParserStatus 对象。
 // rea decompile_all
 // name: QQmlParserStatus::~QQmlParserStatus
 // address: 0x2e3bf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、ebml_peek_id 的调用。
 // rea decompile_all
 // name: matroska_parse_seek_cluster
 // address: 0x18d7d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QListData::append 的调用。
 // rea decompile_all
 // name: FUN_00270f84
 // address: 0x270f84

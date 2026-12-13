@@ -1,3 +1,4 @@
+// 功能：初始化 job_stats。
 // rea decompile_all
 // name: init_job_stats
 // address: 0x439e24

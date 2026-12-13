@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_SIG_INFO_get
 // address: 0x27807c

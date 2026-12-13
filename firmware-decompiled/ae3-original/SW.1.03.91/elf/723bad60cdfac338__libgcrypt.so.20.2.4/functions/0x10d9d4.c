@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001aa678。
 // rea decompile_all
 // name: gcry_set_gettext_handler
 // address: 0x10d9d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linux_netlink_stop_event_monitor，不传入参数。
 // rea decompile_all
 // name: linux_netlink_stop_event_monitor
 // address: 0x104840

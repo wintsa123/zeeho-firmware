@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Hash_bytes 的调用。
 // rea decompile_all
 // name: FUN_0018e954
 // address: 0x18e954

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<cfcp_adv_channel_t_const,bool>>::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>>
 // address: 0x2075b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ioctl。
 // rea decompile_all
 // name: <EXTERNAL>::ioctl
 // address: 0x1041c0

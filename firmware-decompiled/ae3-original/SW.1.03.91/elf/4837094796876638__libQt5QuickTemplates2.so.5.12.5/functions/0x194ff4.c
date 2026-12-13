@@ -1,3 +1,4 @@
+// 功能：构造 QQuickButtonGroup 对象。
 // rea decompile_all
 // name: QQuickButtonGroup::QQuickButtonGroup
 // address: 0x194ff4

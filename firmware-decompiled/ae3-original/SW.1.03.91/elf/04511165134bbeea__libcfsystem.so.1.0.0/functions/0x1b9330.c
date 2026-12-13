@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::system::SystemRpcRequestHandler>>::destroy<mmi::system::SystemRpcRequestHandler>
 // address: 0x1b9330

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00108bf0。
 // rea decompile_all
 // name: nis_stats
 // address: 0x10b320

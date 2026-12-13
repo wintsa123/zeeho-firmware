@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBrush::QBrush、QBrush 的调用。
 // rea decompile_all
 // name: QPaintEngineEx::draw
 // address: 0x324090

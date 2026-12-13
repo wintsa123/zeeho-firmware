@@ -1,3 +1,4 @@
+// 功能：将调用转交给 smoothScaled。
 // rea decompile_all
 // name: QImage::smoothScaled
 // address: 0x1ecc50

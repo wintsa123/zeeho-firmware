@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_sn2nid 并返回其结果。
 // rea decompile_all
 // name: OBJ_sn2nid
 // address: 0x190e00

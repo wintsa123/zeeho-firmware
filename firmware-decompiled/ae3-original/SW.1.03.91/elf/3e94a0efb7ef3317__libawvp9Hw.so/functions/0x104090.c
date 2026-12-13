@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicSetPictureDimensions。
 // rea decompile_all
 // name: Vp9AsicSetPictureDimensions
 // address: 0x104090

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00136870 的值。
 // rea decompile_all
 // name: mpg123_supported_decoders
 // address: 0x10b588

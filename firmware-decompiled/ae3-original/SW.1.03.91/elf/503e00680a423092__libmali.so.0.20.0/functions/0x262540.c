@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 eglMakeCurrent。
 // rea decompile_all
 // name: FUN_00262540
 // address: 0x262540

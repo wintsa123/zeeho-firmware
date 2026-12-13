@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentContext。
 // rea decompile_all
 // name: QQmlContext::parentContext
 // address: 0x1adad0

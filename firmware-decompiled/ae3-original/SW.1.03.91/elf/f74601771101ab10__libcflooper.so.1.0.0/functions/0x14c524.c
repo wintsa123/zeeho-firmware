@@ -1,3 +1,4 @@
+// 功能：Condition：通知 all。
 // rea decompile_all
 // name: mmi::utils::Condition::notify_all
 // address: 0x14c524

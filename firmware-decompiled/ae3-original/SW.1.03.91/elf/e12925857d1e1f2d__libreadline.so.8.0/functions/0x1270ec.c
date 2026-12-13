@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00126ef4。
 // rea decompile_all
 // name: rl_reverse_search_history
 // address: 0x1270ec

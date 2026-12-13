@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmAlwaysSupportMasterRoleReq 消息。
 // rea decompile_all
 // name: CsrBtCmAlwaysSupportMasterRoleReqSer
 // address: 0x4436cc

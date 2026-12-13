@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 scanString、QChar::isSpace_helper 的调用。
 // rea decompile_all
 // name: QQmlJS::Lexer::scanToken
 // address: 0x1d012c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SearchSliceStartCode。
 // rea decompile_all
 // name: Avs2SearchSliceStartCode
 // address: 0x1020d0

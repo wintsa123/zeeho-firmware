@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImageProviderOptions::autoTransform、QQuickPixmap::autoTransform 的调用。
 // rea decompile_all
 // name: QQuickImageBase::autoTransform
 // address: 0x31ae4c

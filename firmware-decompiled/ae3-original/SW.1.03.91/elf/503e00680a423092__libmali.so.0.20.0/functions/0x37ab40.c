@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stdlibp_neon_f32x4_to_f16x4、stdlibp_neon_f32x16_to_f16x16 的调用。
 // rea decompile_all
 // name: FUN_0037ab40
 // address: 0x37ab40

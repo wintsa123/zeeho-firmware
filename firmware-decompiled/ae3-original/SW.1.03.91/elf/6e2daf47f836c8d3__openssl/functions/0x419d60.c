@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_MD_CTX_md。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_MD_CTX_md
 // address: 0x419d60

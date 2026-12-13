@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<unsigned_int,mmi::utils::AsioWaitData,std::hash<unsigned_int>,std::equal_to<unsigned_int>,std::allocator<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>>>::~unordered_map
 // address: 0x20caa8

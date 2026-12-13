@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_set_default_password。
 // rea decompile_all
 // name: <EXTERNAL>::zip_set_default_password
 // address: 0x401a80

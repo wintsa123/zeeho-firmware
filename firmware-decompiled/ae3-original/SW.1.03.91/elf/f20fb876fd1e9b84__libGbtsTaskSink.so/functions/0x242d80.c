@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_data_unsign_key_returned，不传入参数。
 // rea decompile_all
 // name: sm_data_unsign_key_returned
 // address: 0x242d80

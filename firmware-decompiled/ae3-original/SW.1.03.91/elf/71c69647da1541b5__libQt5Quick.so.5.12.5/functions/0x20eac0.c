@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxYExtent。
 // rea decompile_all
 // name: QQuickItemView::maxYExtent
 // address: 0x20eac0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_init、PKCS12_pack_authsafes 的调用。
 // rea decompile_all
 // name: PKCS12_add_safes
 // address: 0x240bec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cstrConstruct、parsSkipWhitespace 的调用。
 // rea decompile_all
 // name: parsDelimCStr
 // address: 0x142b8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::locale、locale::facet::_S_get_c_locale 的调用。
 // rea decompile_all
 // name: std::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::do_put
 // address: 0x3a55f8

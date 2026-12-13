@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_base16_encode_single 的调用。
 // rea decompile_all
 // name: nettle_base16_encode_update
 // address: 0x10b43c

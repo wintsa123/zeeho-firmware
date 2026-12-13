@@ -1,3 +1,4 @@
+// 功能：QTextObject：设置 格式。
 // rea decompile_all
 // name: QTextObject::setFormat
 // address: 0x29e300

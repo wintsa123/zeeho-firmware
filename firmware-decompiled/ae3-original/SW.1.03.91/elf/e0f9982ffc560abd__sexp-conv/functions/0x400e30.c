@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_buffer_init。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_buffer_init
 // address: 0x400e30

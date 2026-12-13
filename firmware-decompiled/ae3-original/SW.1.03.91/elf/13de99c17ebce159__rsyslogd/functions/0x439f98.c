@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、timeoutComp 的调用。
 // rea decompile_all
 // name: FUN_00439f98
 // address: 0x439f98

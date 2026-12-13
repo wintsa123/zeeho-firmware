@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowPrivate::clearFocusInScope。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowPrivate::clearFocusInScope
 // address: 0x1820e0

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cfmonitor::MonitorManager>::shared_ptr<std::allocator<mmi::cfmonitor::MonitorManager>>
 // address: 0x10c330

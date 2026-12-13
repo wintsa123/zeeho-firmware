@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetSeatSensorSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetSeatSensorSetting
 // address: 0x1f4508

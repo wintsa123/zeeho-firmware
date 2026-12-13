@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _nc_scrolln_sp。
 // rea decompile_all
 // name: FUN_001222d4
 // address: 0x1222d4

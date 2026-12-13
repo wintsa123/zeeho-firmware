@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion、QTransform::map 的调用。
 // rea decompile_all
 // name: FUN_0029d8f0
 // address: 0x29d8f0

@@ -1,3 +1,4 @@
+// 功能：调用 SHA512_Update 并返回其结果。
 // rea decompile_all
 // name: SHA512_Update
 // address: 0x1930e0

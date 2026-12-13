@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x47 写入 puVar2 偏移 9 处的操作。
 // rea decompile_all
 // name: FUN_004cc29c
 // address: 0x4cc29c

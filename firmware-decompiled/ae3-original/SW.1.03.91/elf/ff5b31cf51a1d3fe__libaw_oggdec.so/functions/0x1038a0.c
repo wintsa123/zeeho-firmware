@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_ilog，不传入参数。
 // rea decompile_all
 // name: AudioOGG_ilog
 // address: 0x1038a0

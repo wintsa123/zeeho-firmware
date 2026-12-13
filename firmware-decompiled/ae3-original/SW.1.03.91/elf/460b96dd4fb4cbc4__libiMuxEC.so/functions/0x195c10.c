@@ -1,3 +1,4 @@
+// 功能：将调用转交给 private_RC4_set_key。
 // rea decompile_all
 // name: private_RC4_set_key
 // address: 0x195c10

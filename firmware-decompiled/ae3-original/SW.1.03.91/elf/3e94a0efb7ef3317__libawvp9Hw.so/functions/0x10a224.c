@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ClipProb 的调用。
 // rea decompile_all
 // name: GetProb
 // address: 0x10a224

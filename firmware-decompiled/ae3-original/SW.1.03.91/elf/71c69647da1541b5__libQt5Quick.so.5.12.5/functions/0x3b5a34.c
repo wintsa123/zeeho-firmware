@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：检查是否具有 BindingForProperty。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::hasBindingForProperty
 // address: 0x3b5a34

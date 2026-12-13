@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleColor，不传入参数。
 // rea decompile_all
 // name: QQuickText::styleColor
 // address: 0x20e0c0

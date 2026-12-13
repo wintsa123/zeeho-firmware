@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSwitchStream 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSwitchStream
 // address: 0x1072c0

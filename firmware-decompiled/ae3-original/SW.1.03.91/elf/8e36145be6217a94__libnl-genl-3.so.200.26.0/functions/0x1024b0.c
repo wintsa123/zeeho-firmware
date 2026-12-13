@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_register，不传入参数。
 // rea decompile_all
 // name: genl_register
 // address: 0x1024b0

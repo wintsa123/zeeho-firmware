@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventDispatcherUNIX::remainingTime。
 // rea decompile_all
 // name: <EXTERNAL>::QEventDispatcherUNIX::remainingTime
 // address: 0x115ca0

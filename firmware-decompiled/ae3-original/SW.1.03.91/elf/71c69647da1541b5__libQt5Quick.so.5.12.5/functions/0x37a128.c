@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectMesh 的 geometryChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectMesh::geometryChanged
 // address: 0x37a128

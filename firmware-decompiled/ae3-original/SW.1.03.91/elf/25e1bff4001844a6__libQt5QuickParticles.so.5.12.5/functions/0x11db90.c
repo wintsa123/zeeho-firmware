@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveExtruder。
 // rea decompile_all
 // name: QQuickParticleEmitter::effectiveExtruder
 // address: 0x11db90

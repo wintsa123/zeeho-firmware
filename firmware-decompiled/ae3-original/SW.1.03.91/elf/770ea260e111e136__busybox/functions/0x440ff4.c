@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0x18] != 0。
 // rea decompile_all
 // name: FUN_00440ff4
 // address: 0x440ff4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_tpf 的调用。
 // rea decompile_all
 // name: mpg123_timeframe_64
 // address: 0x10e508

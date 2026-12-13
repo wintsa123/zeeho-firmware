@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_signal_handler、_nc_handle_sigwinch 的调用。
 // rea decompile_all
 // name: doupdate_sp
 // address: 0x123478

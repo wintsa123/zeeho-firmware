@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_block_size 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_block_size
 // address: 0x1915f0

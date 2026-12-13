@@ -1,3 +1,4 @@
+// 功能：通知 and_cleanup。
 // rea decompile_all
 // name: notify_and_cleanup
 // address: 0x43b658

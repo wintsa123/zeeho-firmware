@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ffi_prep_closure_loc，不传入参数。
 // rea decompile_all
 // name: ffi_prep_closure
 // address: 0x101e08

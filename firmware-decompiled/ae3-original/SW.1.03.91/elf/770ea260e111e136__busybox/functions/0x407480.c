@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ns_name_uncompress。
 // rea decompile_all
 // name: <EXTERNAL>::ns_name_uncompress
 // address: 0x407480

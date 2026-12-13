@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_get_builtin_optmap、mnt_optstr_apply_flags 的调用。
 // rea decompile_all
 // name: mnt_context_set_mflags
 // address: 0x11e350

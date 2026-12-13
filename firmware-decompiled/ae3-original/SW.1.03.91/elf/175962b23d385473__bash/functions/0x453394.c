@@ -1,3 +1,4 @@
+// 功能：查找 or_make_array_variable。
 // rea decompile_all
 // name: find_or_make_array_variable
 // address: 0x453394

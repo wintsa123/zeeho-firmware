@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginInsertColumns。
 // rea decompile_all
 // name: QAbstractItemModel::beginInsertColumns
 // address: 0x18a4c0

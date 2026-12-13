@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markObjects。
 // rea decompile_all
 // name: QV4::Heap::StringOrSymbol::markObjects
 // address: 0x1ae4e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::devicePixelRatio
 // address: 0x256c54

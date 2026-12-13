@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error 的调用。
 // rea decompile_all
 // name: FUN_00462c10
 // address: 0x462c10

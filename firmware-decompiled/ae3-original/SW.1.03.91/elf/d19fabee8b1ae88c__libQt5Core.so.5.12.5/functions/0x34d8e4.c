@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf、mmap 的调用。
 // rea decompile_all
 // name: FUN_0034d8e4
 // address: 0x34d8e4

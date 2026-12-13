@@ -1,3 +1,4 @@
+// 功能：TimeRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::time::TimeRpcRequestHandler::handleRequest
 // address: 0x17a494

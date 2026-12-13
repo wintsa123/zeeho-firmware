@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::ExceptionStore::throwPossibleException、isRunning 的调用。
 // rea decompile_all
 // name: QFutureInterfaceBase::waitForResult
 // address: 0x1aaea4

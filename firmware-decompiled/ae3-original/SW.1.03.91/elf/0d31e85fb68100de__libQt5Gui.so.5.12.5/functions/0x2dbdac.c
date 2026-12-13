@@ -1,3 +1,4 @@
+// 功能：StyleSheet：构建 Indexes。
 // rea decompile_all
 // name: QCss::StyleSheet::buildIndexes
 // address: 0x2dbdac

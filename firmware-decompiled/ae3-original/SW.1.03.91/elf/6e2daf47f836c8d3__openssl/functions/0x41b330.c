@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CONF_load。
 // rea decompile_all
 // name: <EXTERNAL>::CONF_load
 // address: 0x41b330

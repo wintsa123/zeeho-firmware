@@ -1,3 +1,4 @@
+// 功能：LogUpload：设置 Uploadinfo。
 // rea decompile_all
 // name: mmi::log::LogUpload::setUploadinfo
 // address: 0x17628c

@@ -1,3 +1,4 @@
+// 功能：_State_impl：执行关联的任务。
 // rea decompile_all
 // name: std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECAsyncEventBase::*)(),ECAsyncEventBase*>>>::_M_run
 // address: 0x13b3d8

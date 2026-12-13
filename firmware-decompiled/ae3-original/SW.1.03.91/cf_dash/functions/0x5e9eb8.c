@@ -1,3 +1,4 @@
+// 功能：计算非空字符串长度，调用 QString::fromAscii_helper 转换并写入输出对象。
 // rea decompile_all
 // name: FUN_005e9eb8
 // address: 0x5e9eb8

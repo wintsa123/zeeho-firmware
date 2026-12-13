@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickListView::QQuickListView。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickListView::QQuickListView
 // address: 0x119330

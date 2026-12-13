@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::open
 // address: 0x1ed7b0

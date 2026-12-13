@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::default_delete<mmi::cp::CpRpcRequestHandler>,true>::_Sp_ebo_helper
 // address: 0x21461c

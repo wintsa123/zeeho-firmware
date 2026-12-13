@@ -1,3 +1,4 @@
+// 功能：构造 QTimerInfoList 对象。
 // rea decompile_all
 // name: QTimerInfoList::QTimerInfoList
 // address: 0x2fdbfc

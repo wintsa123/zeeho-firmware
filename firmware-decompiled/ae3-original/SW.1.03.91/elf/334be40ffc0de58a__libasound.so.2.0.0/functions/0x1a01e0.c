@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、snd_seq_create_queue 的调用。
 // rea decompile_all
 // name: snd_seq_alloc_named_queue
 // address: 0x1a01e0

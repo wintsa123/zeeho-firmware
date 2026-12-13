@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_get_inh_flags
 // address: 0x27cd44

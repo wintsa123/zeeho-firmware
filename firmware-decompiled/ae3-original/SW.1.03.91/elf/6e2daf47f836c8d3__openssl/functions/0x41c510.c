@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_realloc。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_realloc
 // address: 0x41c510

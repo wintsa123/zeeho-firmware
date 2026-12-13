@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string_list、dispose_words 的调用。
 // rea decompile_all
 // name: FUN_00449660
 // address: 0x449660

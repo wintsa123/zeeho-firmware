@@ -1,3 +1,4 @@
+// 功能：LogService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::log::LogService::onCPProperty
 // address: 0x16ab80

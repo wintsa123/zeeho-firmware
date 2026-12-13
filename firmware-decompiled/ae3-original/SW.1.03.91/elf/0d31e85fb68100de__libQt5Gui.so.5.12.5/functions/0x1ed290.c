@@ -1,3 +1,4 @@
+// 功能：析构 QStatusTipEvent 对象。
 // rea decompile_all
 // name: QStatusTipEvent::~QStatusTipEvent
 // address: 0x1ed290

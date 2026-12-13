@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_context_is_nocanonicalize、mnt_new_cache 的调用。
 // rea decompile_all
 // name: mnt_context_get_cache
 // address: 0x11e2d8

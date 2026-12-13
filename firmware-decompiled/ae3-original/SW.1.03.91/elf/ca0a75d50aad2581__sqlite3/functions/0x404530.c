@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_db_config。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_db_config
 // address: 0x404530

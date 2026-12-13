@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x18 处的字段。
 // rea decompile_all
 // name: CT_POLICY_EVAL_CTX_set_time
 // address: 0x1bde14

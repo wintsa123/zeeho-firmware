@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc1f8。
 // rea decompile_all
 // name: QQuickText::fontSizeMode
 // address: 0x2f5e4c

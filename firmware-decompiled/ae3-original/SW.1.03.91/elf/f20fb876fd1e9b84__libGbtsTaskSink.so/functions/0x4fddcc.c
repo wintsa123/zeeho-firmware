@@ -1,3 +1,4 @@
+// 功能：构造 remote_name_req_cancel 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_remote_name_req_cancel
 // address: 0x4fddcc

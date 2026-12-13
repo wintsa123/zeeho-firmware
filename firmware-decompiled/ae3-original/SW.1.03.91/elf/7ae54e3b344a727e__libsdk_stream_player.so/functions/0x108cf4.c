@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：保存 RotPicture。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::saveRotPicture
 // address: 0x108cf4

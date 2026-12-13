@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigaction、fuse_fs_unlink 的调用。
 // rea decompile_all
 // name: fuse_destroy
 // address: 0x1109b0

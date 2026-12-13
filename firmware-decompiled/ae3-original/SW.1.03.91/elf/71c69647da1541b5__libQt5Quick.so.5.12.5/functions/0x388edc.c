@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickStochasticEngine::setCount。
 // rea decompile_all
 // name: FUN_00388edc
 // address: 0x388edc

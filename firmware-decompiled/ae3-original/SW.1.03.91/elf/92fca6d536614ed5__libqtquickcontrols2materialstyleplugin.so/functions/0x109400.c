@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setClip。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setClip
 // address: 0x109400

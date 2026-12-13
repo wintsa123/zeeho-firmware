@@ -1,3 +1,4 @@
+// 功能：PXC：发送 DrivingStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendDrivingStatus
 // address: 0x1eaa50

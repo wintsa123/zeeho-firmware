@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowsRemoved。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::rowsRemoved
 // address: 0x187a10

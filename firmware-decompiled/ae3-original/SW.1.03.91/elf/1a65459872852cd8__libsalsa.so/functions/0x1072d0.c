@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_pcm_access_name
 // address: 0x1072d0

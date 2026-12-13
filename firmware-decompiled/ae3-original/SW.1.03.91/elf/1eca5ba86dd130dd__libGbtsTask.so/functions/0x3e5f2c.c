@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnAclConnectionElement、dm_hci_create_connection_cancel 的调用。
 // rea decompile_all
 // name: CsrBtCmDmCancelPageOrDetach
 // address: 0x3e5f2c

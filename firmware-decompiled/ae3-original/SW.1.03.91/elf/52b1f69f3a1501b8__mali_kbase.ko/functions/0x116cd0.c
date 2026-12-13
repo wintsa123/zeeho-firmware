@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ktime_get 的调用。
 // rea decompile_all
 // name: kbasep_soft_job_timeout_worker
 // address: 0x116cd0

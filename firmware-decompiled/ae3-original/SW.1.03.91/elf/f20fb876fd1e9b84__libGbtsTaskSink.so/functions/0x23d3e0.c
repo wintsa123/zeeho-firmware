@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTmBlueCoreTransportStop，不传入参数。
 // rea decompile_all
 // name: CsrTmBlueCoreTransportStop
 // address: 0x23d3e0

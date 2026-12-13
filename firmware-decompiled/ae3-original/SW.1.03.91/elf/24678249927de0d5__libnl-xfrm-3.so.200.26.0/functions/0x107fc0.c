@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_ae_get_replay_maxage
 // address: 0x107fc0

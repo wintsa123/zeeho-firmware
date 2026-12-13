@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unique_lock、wait 的调用。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>::wait
 // address: 0x278714

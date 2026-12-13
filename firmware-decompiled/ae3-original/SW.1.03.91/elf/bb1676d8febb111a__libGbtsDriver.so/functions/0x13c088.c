@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、driver_get_goc_dir 的调用。
 // rea decompile_all
 // name: FUN_0013c088
 // address: 0x13c088

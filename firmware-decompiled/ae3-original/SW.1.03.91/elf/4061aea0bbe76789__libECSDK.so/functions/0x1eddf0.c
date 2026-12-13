@@ -1,3 +1,4 @@
+// 功能：PXC：发送 RequestInstallPage。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendRequestInstallPage
 // address: 0x1eddf0

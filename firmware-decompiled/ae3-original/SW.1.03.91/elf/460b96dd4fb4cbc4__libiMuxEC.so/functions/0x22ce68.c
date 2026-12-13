@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_GROUP_get_mont_data
 // address: 0x22ce68

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parts。
 // rea decompile_all
 // name: QQmlDelegateModel::parts
 // address: 0x1b4690

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_encode_string，不传入参数。
 // rea decompile_all
 // name: blkid_encode_string
 // address: 0x10a550

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yyfree。
 // rea decompile_all
 // name: libconfig_yyfree
 // address: 0x1035a0

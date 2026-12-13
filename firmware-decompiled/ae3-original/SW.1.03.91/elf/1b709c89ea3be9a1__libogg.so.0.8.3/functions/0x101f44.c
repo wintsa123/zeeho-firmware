@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_stream_clear 的调用。
 // rea decompile_all
 // name: ogg_stream_destroy
 // address: 0x101f44

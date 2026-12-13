@@ -1,3 +1,4 @@
+// 功能：QQuickTransitionManager：判断是否为 Running。
 // rea decompile_all
 // name: QQuickTransitionManager::isRunning
 // address: 0x23320c

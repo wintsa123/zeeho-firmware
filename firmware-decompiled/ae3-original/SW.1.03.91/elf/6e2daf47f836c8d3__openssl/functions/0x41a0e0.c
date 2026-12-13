@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CONF_CTX_set_flags。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CONF_CTX_set_flags
 // address: 0x41a0e0

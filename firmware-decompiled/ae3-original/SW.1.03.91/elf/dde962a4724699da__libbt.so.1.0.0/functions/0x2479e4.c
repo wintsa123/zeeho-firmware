@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>*,std::weak_ptr<mmi::bt::IClassicBtMusicObserver>*,std::allocator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>>
 // address: 0x2479e4

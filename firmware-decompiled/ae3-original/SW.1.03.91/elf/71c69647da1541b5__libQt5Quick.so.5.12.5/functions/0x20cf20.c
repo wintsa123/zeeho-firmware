@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：设置 RelativeControl2X。
 // rea decompile_all
 // name: QQuickPathCubic::setRelativeControl2X
 // address: 0x20cf20

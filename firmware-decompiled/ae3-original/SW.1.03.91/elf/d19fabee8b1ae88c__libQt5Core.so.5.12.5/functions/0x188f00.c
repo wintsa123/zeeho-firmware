@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sortRole。
 // rea decompile_all
 // name: QSortFilterProxyModel::sortRole
 // address: 0x188f00

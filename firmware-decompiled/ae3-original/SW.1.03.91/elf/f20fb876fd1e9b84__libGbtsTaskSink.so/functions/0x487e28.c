@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhGetReportReq 消息。
 // rea decompile_all
 // name: CsrBtHidhGetReportReqSer
 // address: 0x487e28

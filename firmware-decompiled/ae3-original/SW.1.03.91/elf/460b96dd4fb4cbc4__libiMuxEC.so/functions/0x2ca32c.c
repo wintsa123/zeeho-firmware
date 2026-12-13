@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_new、sk_num 的调用。
 // rea decompile_all
 // name: FUN_002ca32c
 // address: 0x2ca32c

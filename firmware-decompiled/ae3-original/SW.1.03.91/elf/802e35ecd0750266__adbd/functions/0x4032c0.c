@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、strpbrk 的调用。
 // rea decompile_all
 // name: FUN_004032c0
 // address: 0x4032c0

@@ -1,3 +1,4 @@
+// 功能：string：预留存储容量。
 // rea decompile_all
 // name: std::string::reserve
 // address: 0x1ef22c

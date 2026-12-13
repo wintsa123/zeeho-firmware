@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::bind、QOpenGLShaderProgram::setUniformValue 的调用。
 // rea decompile_all
 // name: FUN_0012867c
 // address: 0x12867c

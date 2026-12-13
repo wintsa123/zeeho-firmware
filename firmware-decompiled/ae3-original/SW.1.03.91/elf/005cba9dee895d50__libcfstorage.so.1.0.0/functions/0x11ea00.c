@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 Double。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getDouble
 // address: 0x11ea00

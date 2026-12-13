@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::compare、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: FUN_00390cd8
 // address: 0x390cd8

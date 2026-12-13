@@ -1,3 +1,4 @@
+// 功能：注册 printf_type。
 // rea decompile_all
 // name: register_printf_type
 // address: 0x14b258

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_malloc、strlen 的调用。
 // rea decompile_all
 // name: FUN_00133cb0
 // address: 0x133cb0

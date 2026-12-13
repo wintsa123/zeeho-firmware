@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::thread::_State,std::default_delete<std::thread::_State>>::__uniq_ptr_impl
 // address: 0x196480

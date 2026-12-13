@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inverted。
 // rea decompile_all
 // name: QMatrix::inverted
 // address: 0x1e26b0

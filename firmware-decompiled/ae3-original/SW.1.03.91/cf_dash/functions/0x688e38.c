@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::compare_helper、QEventLoop::QEventLoop 的调用。
 // rea decompile_all
 // name: FUN_00688e38
 // address: 0x688e38

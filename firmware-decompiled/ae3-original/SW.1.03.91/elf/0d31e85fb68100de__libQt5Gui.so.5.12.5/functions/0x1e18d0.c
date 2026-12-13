@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtual_hook。
 // rea decompile_all
 // name: QIconEngine::virtual_hook
 // address: 0x1e18d0

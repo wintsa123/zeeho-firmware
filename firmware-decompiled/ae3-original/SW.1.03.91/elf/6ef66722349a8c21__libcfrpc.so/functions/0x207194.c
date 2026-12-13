@@ -1,3 +1,4 @@
+// 功能：构造 config_service 对象。
 // rea decompile_all
 // name: asio::config_service::config_service
 // address: 0x207194

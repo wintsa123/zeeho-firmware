@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_free 的调用。
 // rea decompile_all
 // name: png_free_data
 // address: 0x1060b4

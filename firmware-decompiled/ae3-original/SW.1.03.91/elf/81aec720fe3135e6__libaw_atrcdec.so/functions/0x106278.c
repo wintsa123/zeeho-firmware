@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCput_bits 的调用。
 // rea decompile_all
 // name: AudioATRCff_put_string
 // address: 0x106278

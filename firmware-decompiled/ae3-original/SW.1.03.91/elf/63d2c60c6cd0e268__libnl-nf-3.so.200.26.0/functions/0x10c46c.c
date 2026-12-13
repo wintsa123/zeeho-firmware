@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x8c 处的字段。
 // rea decompile_all
 // name: nfnl_log_msg_get_gid
 // address: 0x10c46c

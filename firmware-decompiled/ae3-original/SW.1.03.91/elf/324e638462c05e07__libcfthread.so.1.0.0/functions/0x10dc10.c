@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_map_allocator，不传入参数。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_get_map_allocator
 // address: 0x10dc10

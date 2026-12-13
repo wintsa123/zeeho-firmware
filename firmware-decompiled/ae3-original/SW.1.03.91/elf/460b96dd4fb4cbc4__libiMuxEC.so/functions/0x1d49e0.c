@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Json::OurReader::good
 // address: 0x1d49e0

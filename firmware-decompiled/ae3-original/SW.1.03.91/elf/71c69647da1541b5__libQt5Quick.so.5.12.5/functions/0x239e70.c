@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlExecuteDeferred、QParallelAnimationGroupJob::QParallelAnimationGroupJob 的调用。
 // rea decompile_all
 // name: QQuickTransition::prepare
 // address: 0x239e70

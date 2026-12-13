@@ -1,3 +1,4 @@
+// 功能：QIODevice：设置 OpenMode。
 // rea decompile_all
 // name: QIODevice::setOpenMode
 // address: 0x18da50

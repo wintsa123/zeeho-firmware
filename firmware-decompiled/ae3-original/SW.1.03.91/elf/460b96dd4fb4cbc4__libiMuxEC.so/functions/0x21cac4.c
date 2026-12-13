@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_peek、pqueue_pop 的调用。
 // rea decompile_all
 // name: FUN_0021cac4
 // address: 0x21cac4

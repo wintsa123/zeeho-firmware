@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_ctl_poll_descriptor、snd_async_add_handler 的调用。
 // rea decompile_all
 // name: snd_async_add_ctl_handler
 // address: 0x147754

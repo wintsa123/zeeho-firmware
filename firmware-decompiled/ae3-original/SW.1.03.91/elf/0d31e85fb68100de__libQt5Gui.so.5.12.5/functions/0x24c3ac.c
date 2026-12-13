@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDataStream、QPaintEnginePrivate 的调用。
 // rea decompile_all
 // name: FUN_0024c3ac
 // address: 0x24c3ac

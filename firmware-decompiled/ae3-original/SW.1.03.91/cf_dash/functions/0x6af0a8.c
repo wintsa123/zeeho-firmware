@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QString::fromUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_006af0a8
 // address: 0x6af0a8

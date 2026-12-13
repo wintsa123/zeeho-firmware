@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_cleanse、ASN1_STRING_free 的调用。
 // rea decompile_all
 // name: ASN1_STRING_clear_free
 // address: 0x182c20

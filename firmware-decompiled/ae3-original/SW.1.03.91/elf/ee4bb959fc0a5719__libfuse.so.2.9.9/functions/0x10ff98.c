@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_req_getgroups 的调用。
 // rea decompile_all
 // name: fuse_getgroups
 // address: 0x10ff98

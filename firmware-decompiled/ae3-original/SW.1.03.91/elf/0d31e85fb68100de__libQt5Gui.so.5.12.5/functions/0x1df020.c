@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::disconnect，用于断开 Qt 信号连接。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::disconnect
 // address: 0x1df020

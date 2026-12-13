@@ -1,3 +1,4 @@
+// 功能：调用 i2d_DSAparams 并返回其结果。
 // rea decompile_all
 // name: i2d_DSAparams
 // address: 0x18e860

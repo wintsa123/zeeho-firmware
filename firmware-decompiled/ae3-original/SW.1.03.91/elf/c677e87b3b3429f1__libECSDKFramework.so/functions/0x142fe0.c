@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAppMusicInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAppMusicInfo
 // address: 0x142fe0

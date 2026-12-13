@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_find、OPENSSL_sk_value 的调用。
 // rea decompile_all
 // name: EVP_PBE_find
 // address: 0x22237c

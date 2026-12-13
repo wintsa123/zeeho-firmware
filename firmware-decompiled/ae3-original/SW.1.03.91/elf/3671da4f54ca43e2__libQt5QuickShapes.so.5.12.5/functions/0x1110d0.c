@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGTexture::setVerticalWrapMode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGTexture::setVerticalWrapMode
 // address: 0x1110d0

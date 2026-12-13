@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 overlapChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::overlapChanged
 // address: 0x1abba4

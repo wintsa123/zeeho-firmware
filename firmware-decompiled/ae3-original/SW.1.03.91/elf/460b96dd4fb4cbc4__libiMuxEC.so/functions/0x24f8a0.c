@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_indent、BIO_printf 的调用。
 // rea decompile_all
 // name: ASN1_bn_print
 // address: 0x24f8a0

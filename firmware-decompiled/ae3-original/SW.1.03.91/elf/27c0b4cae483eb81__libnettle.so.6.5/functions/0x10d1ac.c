@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010cd14。
 // rea decompile_all
 // name: nettle_camellia256_set_encrypt_key
 // address: 0x10d1ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_get0_attr、OPENSSL_uni2utf8 的调用。
 // rea decompile_all
 // name: PKCS12_get_friendlyname
 // address: 0x2406b8

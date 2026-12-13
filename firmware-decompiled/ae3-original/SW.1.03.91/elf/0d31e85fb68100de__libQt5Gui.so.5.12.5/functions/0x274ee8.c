@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、convertToPostscriptFontFamilyName 的调用。
 // rea decompile_all
 // name: QFontEngine::properties
 // address: 0x274ee8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_ptr。
 // rea decompile_all
 // name: std::__array_traits<char,128ul>::_S_ptr
 // address: 0x1035d0

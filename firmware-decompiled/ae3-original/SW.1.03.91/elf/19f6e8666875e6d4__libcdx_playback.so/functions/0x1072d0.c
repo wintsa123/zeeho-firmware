@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ResetSubtitleDecoder。
 // rea decompile_all
 // name: <EXTERNAL>::ResetSubtitleDecoder
 // address: 0x1072d0

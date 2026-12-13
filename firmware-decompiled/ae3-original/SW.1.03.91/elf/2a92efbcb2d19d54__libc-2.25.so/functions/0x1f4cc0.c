@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f4bb8。
 // rea decompile_all
 // name: __rpc_thread_svc_pollfd
 // address: 0x1f4cc0

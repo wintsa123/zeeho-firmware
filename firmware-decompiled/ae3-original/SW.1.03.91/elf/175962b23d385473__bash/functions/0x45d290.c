@@ -1,3 +1,4 @@
+// 功能：设置 default_locale。
 // rea decompile_all
 // name: set_default_locale
 // address: 0x45d290

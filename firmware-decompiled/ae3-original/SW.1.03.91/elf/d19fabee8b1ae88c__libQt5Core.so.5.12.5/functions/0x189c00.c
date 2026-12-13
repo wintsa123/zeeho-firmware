@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canConvert。
 // rea decompile_all
 // name: QVariant::canConvert
 // address: 0x189c00

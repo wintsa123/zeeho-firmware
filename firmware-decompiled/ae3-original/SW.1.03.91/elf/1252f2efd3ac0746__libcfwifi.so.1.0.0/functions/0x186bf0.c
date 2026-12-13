@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<mmi::wifi::WiFiNetwork,std::move_iterator<mmi::wifi::WiFiNetwork*>>
 // address: 0x186bf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_check_pending_queue，不传入参数。
 // rea decompile_all
 // name: att_check_pending_queue
 // address: 0x23b330

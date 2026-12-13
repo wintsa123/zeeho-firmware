@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStorageInfo。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::getStorageInfo
 // address: 0x14ac20

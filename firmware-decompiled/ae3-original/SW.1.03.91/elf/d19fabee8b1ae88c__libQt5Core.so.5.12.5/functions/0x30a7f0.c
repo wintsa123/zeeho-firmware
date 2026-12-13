@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size 的调用。
 // rea decompile_all
 // name: QCborMap::detach
 // address: 0x30a7f0

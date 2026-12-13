@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompGetSubtitleStreamCnt 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompGetSubtitleStreamCnt
 // address: 0x107cb0

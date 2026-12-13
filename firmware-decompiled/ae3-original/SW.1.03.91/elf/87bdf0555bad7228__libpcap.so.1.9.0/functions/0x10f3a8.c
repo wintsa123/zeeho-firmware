@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x600。
 // rea decompile_all
 // name: FUN_0010f3a8
 // address: 0x10f3a8

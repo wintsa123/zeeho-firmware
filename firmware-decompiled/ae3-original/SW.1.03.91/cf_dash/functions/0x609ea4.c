@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“Invalid device address received”。
 // rea decompile_all
 // name: FUN_00609ea4
 // address: 0x609ea4

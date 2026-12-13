@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Setting 日志“restore factory success”。
 // rea decompile_all
 // name: FUN_001c575c
 // address: 0x1c575c

@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Constant。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setConstant
 // address: 0x2db564

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImage::setFillMode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImage::setFillMode
 // address: 0x1184a0

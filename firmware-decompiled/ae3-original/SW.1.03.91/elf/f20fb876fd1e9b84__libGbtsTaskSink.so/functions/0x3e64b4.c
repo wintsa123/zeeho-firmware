@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilDLGetCountFromSize、CsrBtSdBuildReadDeviceListCfm 的调用。
 // rea decompile_all
 // name: CsrBtSdUtilGenerateReadDLInd
 // address: 0x3e64b4

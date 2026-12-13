@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractTextDocumentLayout 的 documentSizeChanged 信号。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::documentSizeChanged
 // address: 0x2b08d8

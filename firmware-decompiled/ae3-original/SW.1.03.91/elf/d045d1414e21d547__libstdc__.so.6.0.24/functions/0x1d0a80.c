@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__codecvt_utf16_base<char16_t>::do_unshift
 // address: 0x1d0a80

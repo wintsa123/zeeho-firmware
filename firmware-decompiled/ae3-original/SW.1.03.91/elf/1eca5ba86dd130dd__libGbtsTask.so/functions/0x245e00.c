@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_pkt，不传入参数。
 // rea decompile_all
 // name: get_pkt
 // address: 0x245e00

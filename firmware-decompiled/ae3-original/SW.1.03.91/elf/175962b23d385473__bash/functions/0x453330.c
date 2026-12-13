@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004531b0。
 // rea decompile_all
 // name: bind_array_element
 // address: 0x453330

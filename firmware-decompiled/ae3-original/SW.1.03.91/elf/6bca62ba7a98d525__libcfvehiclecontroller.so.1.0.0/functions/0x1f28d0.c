@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCSService 日志“VehicleControllerSettingManagerService::stop”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::stop
 // address: 0x1f28d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clone。
 // rea decompile_all
 // name: QTextDocument::clone
 // address: 0x1edb30

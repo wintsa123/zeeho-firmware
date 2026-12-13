@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001989f0。
 // rea decompile_all
 // name: stbi_ldr_to_hdr_gamma
 // address: 0x149d78

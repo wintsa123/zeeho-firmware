@@ -1,3 +1,4 @@
+// 功能：将调用转交给 can_change_color_sp。
 // rea decompile_all
 // name: can_change_color
 // address: 0x11638c

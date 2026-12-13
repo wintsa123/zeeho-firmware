@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00212538、FUN_0022de24。
 // rea decompile_all
 // name: QV4::Object::virtualHasProperty
 // address: 0x238ac4

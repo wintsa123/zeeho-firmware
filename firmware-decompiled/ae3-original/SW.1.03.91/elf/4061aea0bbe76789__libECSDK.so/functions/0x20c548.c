@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GetPageList。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGetPageList
 // address: 0x20c548

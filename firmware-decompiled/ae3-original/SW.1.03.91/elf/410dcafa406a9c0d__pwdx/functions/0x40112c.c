@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0040112c
 // address: 0x40112c

@@ -1,3 +1,4 @@
+// 功能：QQmlType：判断是否为 ExtendedType。
 // rea decompile_all
 // name: QQmlType::isExtendedType
 // address: 0x2debec

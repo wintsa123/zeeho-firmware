@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 FontRecur。
 // rea decompile_all
 // name: QQuickControlPrivate::updateFontRecur
 // address: 0x19f630

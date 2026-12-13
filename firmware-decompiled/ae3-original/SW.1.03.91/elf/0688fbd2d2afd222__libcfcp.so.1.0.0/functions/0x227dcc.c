@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpRpcClientEventListener>>::construct<mmi::cp::CpRpcClientEventListener,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x227dcc

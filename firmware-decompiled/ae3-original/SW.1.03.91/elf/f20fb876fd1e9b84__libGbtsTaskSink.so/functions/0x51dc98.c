@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmStreamCpCloseReq 消息。
 // rea decompile_all
 // name: CsrDspmStreamCpCloseReqSer
 // address: 0x51dc98

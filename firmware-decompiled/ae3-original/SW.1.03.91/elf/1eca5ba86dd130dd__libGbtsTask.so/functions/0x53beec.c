@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 cJSON_ParseWithOpts。
 // rea decompile_all
 // name: FUN_0053beec
 // address: 0x53beec

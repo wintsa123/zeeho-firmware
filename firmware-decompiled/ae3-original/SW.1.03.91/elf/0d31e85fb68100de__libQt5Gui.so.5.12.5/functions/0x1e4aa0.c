@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkMapMemory。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkMapMemory
 // address: 0x1e4aa0

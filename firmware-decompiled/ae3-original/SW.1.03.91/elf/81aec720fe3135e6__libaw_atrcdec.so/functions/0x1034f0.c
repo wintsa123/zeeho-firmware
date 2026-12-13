@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRComa_free_header，不传入参数。
 // rea decompile_all
 // name: AudioATRComa_free_header
 // address: 0x1034f0

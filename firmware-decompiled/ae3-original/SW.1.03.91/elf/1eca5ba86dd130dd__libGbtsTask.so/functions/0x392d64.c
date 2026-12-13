@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrBtAvClearStream 的调用。
 // rea decompile_all
 // name: CsrBtAvClearConnection
 // address: 0x392d64

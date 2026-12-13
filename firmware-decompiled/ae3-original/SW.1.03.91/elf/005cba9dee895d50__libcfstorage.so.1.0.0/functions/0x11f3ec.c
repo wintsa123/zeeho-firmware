@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 AllKeys。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getAllKeys
 // address: 0x11f3ec

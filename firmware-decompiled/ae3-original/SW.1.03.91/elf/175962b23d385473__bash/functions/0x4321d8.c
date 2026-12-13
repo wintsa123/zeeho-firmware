@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_remove、dispose_function_def 的调用。
 // rea decompile_all
 // name: unbind_function_def
 // address: 0x4321d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SignalEvent::wait。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::waitEventHandle
 // address: 0x3095b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 if_nametoindex 的调用。
 // rea decompile_all
 // name: FUN_0044b438
 // address: 0x44b438

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“getPairedDevices”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getPairedDevices
 // address: 0x27706c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
 // rea decompile_all
 // name: __libc_scratch_buffer_set_array_size
 // address: 0x177578

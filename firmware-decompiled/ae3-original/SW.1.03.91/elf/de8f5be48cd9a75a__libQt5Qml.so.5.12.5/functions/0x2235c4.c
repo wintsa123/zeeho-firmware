@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Object::insertMember 的调用。
 // rea decompile_all
 // name: FUN_002235c4
 // address: 0x2235c4

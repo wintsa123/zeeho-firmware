@@ -1,3 +1,4 @@
+// 功能：调用 UTF8_putc 并返回其结果。
 // rea decompile_all
 // name: UTF8_putc
 // address: 0x191cc0

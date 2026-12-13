@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_PUBKEY_set 的调用。
 // rea decompile_all
 // name: X509_REQ_set_pubkey
 // address: 0x27defc

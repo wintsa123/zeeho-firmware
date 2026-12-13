@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arienco_done_encoding，不传入参数。
 // rea decompile_all
 // name: arienco_done_encoding
 // address: 0x105d10

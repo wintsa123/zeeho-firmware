@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 6。
 // rea decompile_all
 // name: AudioAACENCCalcBits
 // address: 0x10d648

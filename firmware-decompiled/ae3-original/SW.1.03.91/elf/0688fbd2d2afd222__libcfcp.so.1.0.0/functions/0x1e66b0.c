@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>>::_M_valptr
 // address: 0x1e66b0

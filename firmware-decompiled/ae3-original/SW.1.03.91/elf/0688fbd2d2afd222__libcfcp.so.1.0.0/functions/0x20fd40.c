@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>,std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>,(__gnu_cxx::_Lock_policy)2>>::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>
 // address: 0x20fd40

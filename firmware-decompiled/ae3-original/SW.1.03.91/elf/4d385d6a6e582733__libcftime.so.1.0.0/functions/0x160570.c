@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryTimeFromCP。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::queryTimeFromCP
 // address: 0x160570

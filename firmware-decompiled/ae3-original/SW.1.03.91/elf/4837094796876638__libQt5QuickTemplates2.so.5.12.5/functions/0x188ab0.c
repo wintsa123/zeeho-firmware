@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stepSizeChanged。
 // rea decompile_all
 // name: QQuickRangeSlider::stepSizeChanged
 // address: 0x188ab0

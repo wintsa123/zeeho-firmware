@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 AlertState。
 // rea decompile_all
 // name: QPlatformWindow::setAlertState
 // address: 0x2023b0

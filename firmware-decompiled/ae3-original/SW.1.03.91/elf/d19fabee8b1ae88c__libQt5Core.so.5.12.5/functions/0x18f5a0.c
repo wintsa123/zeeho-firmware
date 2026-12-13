@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decimalPoint。
 // rea decompile_all
 // name: QLocale::decimalPoint
 // address: 0x18f5a0

@@ -1,3 +1,4 @@
+// 功能：将 1 写入 param_1 偏移 0x548 处的字段。
 // rea decompile_all
 // name: gnutls_record_cork
 // address: 0x1353e0

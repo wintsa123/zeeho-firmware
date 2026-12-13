@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ref_recording_list0，不传入参数。
 // rea decompile_all
 // name: ref_recording_list0
 // address: 0x105900

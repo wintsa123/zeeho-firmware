@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQml_setColorProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQml_setColorProvider
 // address: 0x212070

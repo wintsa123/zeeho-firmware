@@ -1,3 +1,4 @@
+// 功能：将调用转交给 findpitch，不传入参数。
 // rea decompile_all
 // name: findpitch
 // address: 0x2363e0

@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractTextDocumentLayout 对象。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::~QAbstractTextDocumentLayout
 // address: 0x2b0ab8

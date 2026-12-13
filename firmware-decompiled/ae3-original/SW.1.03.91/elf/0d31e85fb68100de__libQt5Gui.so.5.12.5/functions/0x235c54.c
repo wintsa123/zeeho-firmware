@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::defaultFramebufferObject 的调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glBindFramebuffer
 // address: 0x235c54

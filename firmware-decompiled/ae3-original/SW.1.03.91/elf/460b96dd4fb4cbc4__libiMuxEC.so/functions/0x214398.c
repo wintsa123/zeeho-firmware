@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl3_cbc_remove_padding
 // address: 0x214398

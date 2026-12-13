@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __acos_finite。
 // rea decompile_all
 // name: FUN_0014f7e0
 // address: 0x14f7e0

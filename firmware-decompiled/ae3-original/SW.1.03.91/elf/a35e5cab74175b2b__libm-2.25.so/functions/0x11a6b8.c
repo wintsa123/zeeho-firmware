@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00154488、FUN_00155cd8。
 // rea decompile_all
 // name: atanl
 // address: 0x11a6b8

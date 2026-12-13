@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mmu_disable 的调用。
 // rea decompile_all
 // name: kbase_ctx_sched_remove_ctx
 // address: 0x1090d0

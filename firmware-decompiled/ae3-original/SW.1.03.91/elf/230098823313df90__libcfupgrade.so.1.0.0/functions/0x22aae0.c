@@ -1,3 +1,4 @@
+// 功能：析构 IDataLinkHandler 对象。
 // rea decompile_all
 // name: mmi::datalink::IDataLinkHandler::~IDataLinkHandler
 // address: 0x22aae0

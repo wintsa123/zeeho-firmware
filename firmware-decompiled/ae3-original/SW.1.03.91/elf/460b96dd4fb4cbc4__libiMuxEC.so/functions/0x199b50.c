@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_BLINDING_free。
 // rea decompile_all
 // name: BN_BLINDING_free
 // address: 0x199b50

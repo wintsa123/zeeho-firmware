@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loops。
 // rea decompile_all
 // name: QQuickAbstractAnimation::loops
 // address: 0x2122c0

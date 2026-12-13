@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUnderMouse，不传入参数。
 // rea decompile_all
 // name: QQuickItem::isUnderMouse
 // address: 0x20b140

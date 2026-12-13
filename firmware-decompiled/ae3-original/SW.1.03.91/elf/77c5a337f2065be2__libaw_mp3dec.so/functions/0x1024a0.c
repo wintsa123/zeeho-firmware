@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mad_layer_II，不传入参数。
 // rea decompile_all
 // name: mad_layer_II
 // address: 0x1024a0

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 SeatSensorSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifySeatSensorSettingChanged
 // address: 0x1f83d0

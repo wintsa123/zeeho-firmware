@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInputPrivate::handleFocusEvent、QQuickItem::hoverLeaveEvent 的调用。
 // rea decompile_all
 // name: QQuickTextInput::focusOutEvent
 // address: 0x3097a0

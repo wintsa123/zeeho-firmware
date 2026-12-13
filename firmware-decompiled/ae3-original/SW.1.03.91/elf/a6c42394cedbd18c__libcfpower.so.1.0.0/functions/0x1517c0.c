@@ -1,3 +1,4 @@
+// 功能：vector：返回只读起始迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::power::IPowerObserver>,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>::cbegin
 // address: 0x1517c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、AwMessageQueueCreate__ 的调用。
 // rea decompile_all
 // name: VideoRenderCompCreate
 // address: 0x121e14

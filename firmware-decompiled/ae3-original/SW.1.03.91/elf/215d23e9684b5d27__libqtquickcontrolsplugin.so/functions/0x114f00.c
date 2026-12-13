@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::decimalPoint。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::decimalPoint
 // address: 0x114f00

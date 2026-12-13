@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTabBarAttached 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickTabBarAttached::positionChanged
 // address: 0x1e7104

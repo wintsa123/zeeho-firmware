@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__niter_base<char*>
 // address: 0x2cc2b4

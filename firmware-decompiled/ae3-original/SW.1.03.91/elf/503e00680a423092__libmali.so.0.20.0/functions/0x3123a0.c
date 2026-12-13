@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglp_get_attribute_value、egl_color_buffer_group_get_num_layers 的调用。
 // rea decompile_all
 // name: FUN_003123a0
 // address: 0x3123a0

@@ -1,3 +1,4 @@
+// 功能：析构 NotifyData 对象。
 // rea decompile_all
 // name: NotifyData::~NotifyData
 // address: 0x629f70

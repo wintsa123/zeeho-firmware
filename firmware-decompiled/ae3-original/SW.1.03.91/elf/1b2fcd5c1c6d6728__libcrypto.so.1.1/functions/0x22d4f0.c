@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0022ce08。
 // rea decompile_all
 // name: MD4_Transform
 // address: 0x22d4f0

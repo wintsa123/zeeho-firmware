@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::FourGManagerRpcClientListener>>::destroy<mmi::four_g::FourGManagerRpcClientListener>
 // address: 0x1aa8b8

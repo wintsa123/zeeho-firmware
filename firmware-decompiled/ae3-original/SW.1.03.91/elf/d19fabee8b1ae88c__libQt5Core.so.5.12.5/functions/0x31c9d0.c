@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextStream::setIntegerBase 的调用。
 // rea decompile_all
 // name: hex
 // address: 0x31c9d0

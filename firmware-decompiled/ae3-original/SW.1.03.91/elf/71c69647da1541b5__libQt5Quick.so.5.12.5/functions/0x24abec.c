@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMatrix4x4::inverted。
 // rea decompile_all
 // name: FUN_0024abec
 // address: 0x24abec

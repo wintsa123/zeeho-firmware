@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iswprint。
 // rea decompile_all
 // name: <EXTERNAL>::iswprint
 // address: 0x104600

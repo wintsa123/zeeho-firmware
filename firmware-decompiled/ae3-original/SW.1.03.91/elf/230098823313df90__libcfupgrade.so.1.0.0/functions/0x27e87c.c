@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 DownloadStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getDownloadStatus
 // address: 0x27e87c

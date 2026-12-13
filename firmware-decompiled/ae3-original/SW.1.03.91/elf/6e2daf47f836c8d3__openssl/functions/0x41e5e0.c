@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_parse。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_parse
 // address: 0x41e5e0

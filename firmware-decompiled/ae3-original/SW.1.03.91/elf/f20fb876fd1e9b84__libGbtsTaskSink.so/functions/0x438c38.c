@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadTxPowerLevelReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadTxPowerLevelReqSer
 // address: 0x438c38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_DM_Switch_Role_Complete，不传入参数。
 // rea decompile_all
 // name: Send_DM_Switch_Role_Complete
 // address: 0x240df0

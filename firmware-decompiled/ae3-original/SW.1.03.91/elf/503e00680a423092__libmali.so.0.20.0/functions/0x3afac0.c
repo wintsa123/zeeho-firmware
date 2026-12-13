@@ -1,3 +1,4 @@
+// 功能：调用 munmap 并返回其结果。
 // rea decompile_all
 // name: FUN_003afac0
 // address: 0x3afac0

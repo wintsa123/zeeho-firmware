@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：处理 UpdatePaintNode。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::handleUpdatePaintNode
 // address: 0x2167e0

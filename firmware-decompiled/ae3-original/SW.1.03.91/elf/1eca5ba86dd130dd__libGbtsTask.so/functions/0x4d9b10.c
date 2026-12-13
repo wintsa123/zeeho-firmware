@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004d99e8。
 // rea decompile_all
 // name: CH_DisconnectInd
 // address: 0x4d9b10

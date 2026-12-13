@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_pop_front_aux 的调用。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::pop_front
 // address: 0x110228

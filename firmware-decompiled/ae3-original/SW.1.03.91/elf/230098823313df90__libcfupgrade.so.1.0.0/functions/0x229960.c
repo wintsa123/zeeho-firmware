@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinable。
 // rea decompile_all
 // name: std::thread::joinable
 // address: 0x229960

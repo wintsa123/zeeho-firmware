@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_ns_id。
 // rea decompile_all
 // name: <EXTERNAL>::get_ns_id
 // address: 0x401640

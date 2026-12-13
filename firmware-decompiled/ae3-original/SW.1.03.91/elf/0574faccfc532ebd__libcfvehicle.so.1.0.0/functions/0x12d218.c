@@ -1,3 +1,4 @@
+// 功能：VehicleInfoHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoHandler::onMessageReceived
 // address: 0x12d218

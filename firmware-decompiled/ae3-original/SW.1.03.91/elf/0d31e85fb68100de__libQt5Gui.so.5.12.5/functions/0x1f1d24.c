@@ -1,3 +1,4 @@
+// 功能：QAccessibleActionInterface：显示 MenuAction。
 // rea decompile_all
 // name: QAccessibleActionInterface::showMenuAction
 // address: 0x1f1d24

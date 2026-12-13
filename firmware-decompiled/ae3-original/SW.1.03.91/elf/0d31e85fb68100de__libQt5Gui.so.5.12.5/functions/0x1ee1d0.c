@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 ViewTransformEnabled。
 // rea decompile_all
 // name: QPainter::setViewTransformEnabled
 // address: 0x1ee1d0

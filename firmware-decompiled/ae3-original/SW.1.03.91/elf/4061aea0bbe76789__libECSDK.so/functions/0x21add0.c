@@ -1,3 +1,4 @@
+// 功能：C2PService：检查 AppNetworkingCapability。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::checkAppNetworkingCapability
 // address: 0x21add0

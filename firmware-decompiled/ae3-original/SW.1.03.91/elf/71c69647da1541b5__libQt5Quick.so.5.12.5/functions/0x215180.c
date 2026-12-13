@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scrollUpAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollUpAction
 // address: 0x215180

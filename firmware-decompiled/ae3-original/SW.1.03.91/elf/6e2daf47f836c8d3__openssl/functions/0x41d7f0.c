@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_register_all_complete。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_register_all_complete
 // address: 0x41d7f0

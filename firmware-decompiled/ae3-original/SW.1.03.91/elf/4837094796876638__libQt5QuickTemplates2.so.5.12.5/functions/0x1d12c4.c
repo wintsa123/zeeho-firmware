@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEdit::contentWidth、QQuickTextEdit::leftPadding 的调用。
 // rea decompile_all
 // name: FUN_001d12c4
 // address: 0x1d12c4

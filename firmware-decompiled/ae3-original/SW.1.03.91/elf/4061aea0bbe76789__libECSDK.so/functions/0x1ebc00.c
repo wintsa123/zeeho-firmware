@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetAuthInfoForName_internal，不传入参数。
 // rea decompile_all
 // name: GetAuthInfoForName_internal
 // address: 0x1ebc00

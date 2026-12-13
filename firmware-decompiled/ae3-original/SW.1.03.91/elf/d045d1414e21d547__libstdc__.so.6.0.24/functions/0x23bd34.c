@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__cxx11::wstring::swap。
 // rea decompile_all
 // name: FUN_0023bd34
 // address: 0x23bd34

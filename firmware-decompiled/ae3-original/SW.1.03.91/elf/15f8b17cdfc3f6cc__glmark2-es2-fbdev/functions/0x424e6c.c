@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glBindBuffer、glDeleteBuffers 的调用。
 // rea decompile_all
 // name: FUN_00424e6c
 // address: 0x424e6c

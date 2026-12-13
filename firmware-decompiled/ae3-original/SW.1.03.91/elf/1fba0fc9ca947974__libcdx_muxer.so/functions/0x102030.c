@@ -1,3 +1,4 @@
+// 功能：设置 TsVideoInfo。
 // rea decompile_all
 // name: setTsVideoInfo
 // address: 0x102030

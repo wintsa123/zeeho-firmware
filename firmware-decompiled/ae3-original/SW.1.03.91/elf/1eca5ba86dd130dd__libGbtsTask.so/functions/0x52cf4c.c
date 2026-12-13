@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementRemove 的调用。
 // rea decompile_all
 // name: CsrCmnListDeinit
 // address: 0x52cf4c

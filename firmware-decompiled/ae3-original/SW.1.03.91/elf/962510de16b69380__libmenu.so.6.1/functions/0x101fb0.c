@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Disconnect_Items，不传入参数。
 // rea decompile_all
 // name: _nc_Disconnect_Items
 // address: 0x101fb0

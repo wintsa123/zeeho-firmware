@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pdestroy_array、Send_DM_Extended_Inquiry_Result 的调用。
 // rea decompile_all
 // name: FUN_004bdcd0
 // address: 0x4bdcd0

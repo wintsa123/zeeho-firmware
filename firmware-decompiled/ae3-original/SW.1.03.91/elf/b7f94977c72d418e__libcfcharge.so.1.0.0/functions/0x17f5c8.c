@@ -1,3 +1,4 @@
+// 功能：构造 ChargeListenHandler 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeListenHandler::ChargeListenHandler
 // address: 0x17f5c8

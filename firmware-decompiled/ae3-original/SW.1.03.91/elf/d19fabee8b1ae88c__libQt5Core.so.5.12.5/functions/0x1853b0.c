@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flagsExtended，不传入参数。
 // rea decompile_all
 // name: QMetaType::flagsExtended
 // address: 0x1853b0

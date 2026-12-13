@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x228 处的字段。
 // rea decompile_all
 // name: SSL_SESSION_get0_hostname
 // address: 0x1396c0

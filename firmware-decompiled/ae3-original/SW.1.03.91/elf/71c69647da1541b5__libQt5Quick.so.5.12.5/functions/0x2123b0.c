@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setOption。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setOption
 // address: 0x2123b0

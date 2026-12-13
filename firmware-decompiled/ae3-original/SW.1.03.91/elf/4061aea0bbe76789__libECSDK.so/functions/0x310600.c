@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、std::__cxx11::string::_M_append 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_EncodeCDATASection[abi:cxx11]
 // address: 0x310600

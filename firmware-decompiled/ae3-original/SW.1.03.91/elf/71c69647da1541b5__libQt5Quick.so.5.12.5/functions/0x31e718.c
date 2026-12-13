@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 acceptedButtonsChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::acceptedButtonsChanged
 // address: 0x31e718

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_gzseek64，不传入参数。
 // rea decompile_all
 // name: z_gzseek64
 // address: 0x18bd90

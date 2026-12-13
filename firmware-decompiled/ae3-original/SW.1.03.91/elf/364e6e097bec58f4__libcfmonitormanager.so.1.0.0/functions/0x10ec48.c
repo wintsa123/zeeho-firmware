@@ -1,3 +1,4 @@
+// 功能：构造 MonitorManager 对象。
 // rea decompile_all
 // name: mmi::cfmonitor::MonitorManager::MonitorManager
 // address: 0x10ec48

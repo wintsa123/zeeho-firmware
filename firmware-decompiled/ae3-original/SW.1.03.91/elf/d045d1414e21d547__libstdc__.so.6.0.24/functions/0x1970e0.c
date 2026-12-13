@@ -1,3 +1,4 @@
+// 功能：stringbuf：交换对象内容。
 // rea decompile_all
 // name: std::stringbuf::swap
 // address: 0x1970e0

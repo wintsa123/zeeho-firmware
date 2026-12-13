@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 100 处的字段。
 // rea decompile_all
 // name: QQuickPathArc::direction
 // address: 0x2592cc

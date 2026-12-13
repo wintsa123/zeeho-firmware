@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlMetaType::propertyCache。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlMetaType::propertyCache
 // address: 0x2040e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::loopCount。
 // rea decompile_all
 // name: QMovie::loopCount
 // address: 0x261624

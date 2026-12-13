@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0022d734。
 // rea decompile_all
 // name: MD5_Transform
 // address: 0x22e274

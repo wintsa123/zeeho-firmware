@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_init、pixman_region32_rectangles 的调用。
 // rea decompile_all
 // name: pixman_composite_glyphs_no_mask
 // address: 0x137dd4

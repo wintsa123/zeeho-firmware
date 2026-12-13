@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<mmi::notification::NotificationInfo*,mmi::notification::NotificationInfo>
 // address: 0x19f730

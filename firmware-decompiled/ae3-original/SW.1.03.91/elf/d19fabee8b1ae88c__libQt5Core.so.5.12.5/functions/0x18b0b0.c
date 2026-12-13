@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare_helper，不传入参数。
 // rea decompile_all
 // name: QString::compare_helper
 // address: 0x18b0b0

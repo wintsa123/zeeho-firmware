@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movementDirection。
 // rea decompile_all
 // name: QQuickPathView::movementDirection
 // address: 0x20dd90

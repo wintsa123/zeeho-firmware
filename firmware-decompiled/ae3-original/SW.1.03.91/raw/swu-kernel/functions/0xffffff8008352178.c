@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 s_SUNXI_ffffff80087b47d0。
 // rea decompile_all
 // name: FUN_ffffff8008352178
 // address: 0xffffff8008352178

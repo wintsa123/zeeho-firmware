@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、mmi::upgrade::defaultUpgradeManager 的调用。
 // rea decompile_all
 // name: mmi::net::NetManagerService::localP2PUpdate
 // address: 0x165e08

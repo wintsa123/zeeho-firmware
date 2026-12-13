@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_set0_security_ex_data
 // address: 0x134e9c

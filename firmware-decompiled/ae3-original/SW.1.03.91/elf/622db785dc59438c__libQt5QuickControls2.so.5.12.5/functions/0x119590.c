@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::hAlign。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::hAlign
 // address: 0x119590

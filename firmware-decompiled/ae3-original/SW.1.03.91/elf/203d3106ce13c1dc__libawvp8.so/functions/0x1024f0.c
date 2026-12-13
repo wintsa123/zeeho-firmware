@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_parse_coeff_probs。
 // rea decompile_all
 // name: vp8_parse_coeff_probs
 // address: 0x1024f0

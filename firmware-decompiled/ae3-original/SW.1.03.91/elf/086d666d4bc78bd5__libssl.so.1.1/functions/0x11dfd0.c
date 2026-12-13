@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 err_free_strings_int。
 // rea decompile_all
 // name: <EXTERNAL>::err_free_strings_int
 // address: 0x11dfd0

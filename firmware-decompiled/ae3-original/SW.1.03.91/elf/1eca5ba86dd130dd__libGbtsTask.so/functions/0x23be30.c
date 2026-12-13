@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilDLAdd，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilDLAdd
 // address: 0x23be30

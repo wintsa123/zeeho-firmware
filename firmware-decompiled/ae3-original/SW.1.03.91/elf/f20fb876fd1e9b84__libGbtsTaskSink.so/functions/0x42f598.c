@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtBslDisconnectInd 消息。
 // rea decompile_all
 // name: CsrBtBslDisconnectIndSer
 // address: 0x42f598

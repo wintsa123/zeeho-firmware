@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[2] == 2。
 // rea decompile_all
 // name: libusb_get_usb_2_0_extension_descriptor
 // address: 0x1075fc

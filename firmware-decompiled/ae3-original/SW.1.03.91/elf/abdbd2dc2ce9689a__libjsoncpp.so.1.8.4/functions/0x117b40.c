@@ -1,3 +1,4 @@
+// 功能：deque：调整元素数量。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::resize
 // address: 0x117b40

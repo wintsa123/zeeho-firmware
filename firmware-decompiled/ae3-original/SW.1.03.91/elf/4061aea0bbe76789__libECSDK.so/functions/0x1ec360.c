@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 QueryAiPetInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleQueryAiPetInfo
 // address: 0x1ec360

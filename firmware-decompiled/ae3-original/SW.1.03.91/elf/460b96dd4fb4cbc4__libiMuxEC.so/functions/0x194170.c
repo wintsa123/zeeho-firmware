@@ -1,3 +1,4 @@
+// 功能：调用 TLSv1_2_method 并返回其结果。
 // rea decompile_all
 // name: TLSv1_2_method
 // address: 0x194170

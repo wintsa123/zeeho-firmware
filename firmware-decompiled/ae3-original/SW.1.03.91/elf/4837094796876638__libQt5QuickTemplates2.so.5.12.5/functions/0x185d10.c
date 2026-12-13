@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modalChanged。
 // rea decompile_all
 // name: QQuickOverlay::modalChanged
 // address: 0x185d10

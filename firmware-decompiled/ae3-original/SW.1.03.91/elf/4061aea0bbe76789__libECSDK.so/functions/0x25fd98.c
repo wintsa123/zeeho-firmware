@@ -1,3 +1,4 @@
+// 功能：OTAManager：停止 OTAThread。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::stopOTAThread
 // address: 0x25fd98

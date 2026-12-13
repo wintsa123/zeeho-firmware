@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_DRBG_get0_public、RAND_DRBG_bytes 的调用。
 // rea decompile_all
 // name: FUN_0024a188
 // address: 0x24a188

@@ -1,3 +1,4 @@
+// 功能：FutureHolder：移除 Future。
 // rea decompile_all
 // name: mmi::utils::FutureHolder::removeFuture
 // address: 0x1a5148

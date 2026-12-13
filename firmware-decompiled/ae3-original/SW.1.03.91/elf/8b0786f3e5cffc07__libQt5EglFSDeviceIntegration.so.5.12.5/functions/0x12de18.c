@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：加载 KeymapStatic。
 // rea decompile_all
 // name: QEglFSIntegration::loadKeymapStatic
 // address: 0x12de18

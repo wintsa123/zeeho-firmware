@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::defaultFont
 // address: 0x133460

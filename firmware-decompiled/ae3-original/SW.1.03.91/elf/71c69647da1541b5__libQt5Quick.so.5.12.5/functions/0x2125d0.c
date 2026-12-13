@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prependToItem。
 // rea decompile_all
 // name: QQuickTransform::prependToItem
 // address: 0x2125d0

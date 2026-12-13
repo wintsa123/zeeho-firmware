@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaMethod::fromSignalImpl 的调用。
 // rea decompile_all
 // name: QFutureWatcherBase::connectNotify
 // address: 0x1acf94

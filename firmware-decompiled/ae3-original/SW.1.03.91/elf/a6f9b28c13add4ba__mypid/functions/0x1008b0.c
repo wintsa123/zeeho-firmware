@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 unbind_variable。
 // rea decompile_all
 // name: <EXTERNAL>::unbind_variable
 // address: 0x1008b0

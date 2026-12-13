@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 Program。
 // rea decompile_all
 // name: QProcess::setProgram
 // address: 0x280628

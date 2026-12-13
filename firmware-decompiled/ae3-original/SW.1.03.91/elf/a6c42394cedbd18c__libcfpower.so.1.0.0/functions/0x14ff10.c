@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::power::IPowerObserver>,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>::_M_check_len
 // address: 0x14ff10

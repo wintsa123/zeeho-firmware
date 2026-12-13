@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BN_is_bit_set
 // address: 0x1a4e48

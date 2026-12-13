@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkedCast。
 // rea decompile_all
 // name: QQuickImageProviderWithOptions::checkedCast
 // address: 0x210e10

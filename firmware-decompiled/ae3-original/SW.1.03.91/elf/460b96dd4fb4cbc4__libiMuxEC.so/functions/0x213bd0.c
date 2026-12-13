@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、CRYPTO_free 的调用。
 // rea decompile_all
 // name: ssl3_release_write_buffer
 // address: 0x213bd0

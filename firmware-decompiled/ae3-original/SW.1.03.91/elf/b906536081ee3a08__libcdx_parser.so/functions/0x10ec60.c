@@ -1,3 +1,4 @@
+// 功能：调用 BSWAP16 并返回其结果。
 // rea decompile_all
 // name: BSWAP16
 // address: 0x10ec60

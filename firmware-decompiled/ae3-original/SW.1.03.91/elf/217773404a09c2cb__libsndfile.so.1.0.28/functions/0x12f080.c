@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sf_command、sf_seek 的调用。
 // rea decompile_all
 // name: FUN_0012f080
 // address: 0x12f080

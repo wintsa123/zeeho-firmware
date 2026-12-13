@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_get_ex_new_index 的调用。
 // rea decompile_all
 // name: FUN_002717a4
 // address: 0x2717a4

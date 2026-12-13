@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::dashPattern、QPen::widthF 的调用。
 // rea decompile_all
 // name: FUN_00353474
 // address: 0x353474

@@ -1,3 +1,4 @@
+// 功能：调用 BIO_new 并返回其结果。
 // rea decompile_all
 // name: BIO_new
 // address: 0x191c40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckPadBit，不传入参数。
 // rea decompile_all
 // name: CheckPadBit
 // address: 0x102460

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_has_client_custom_ext、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_ct_validation_callback
 // address: 0x135890

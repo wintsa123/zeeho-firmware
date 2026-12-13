@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_dlc_new，不传入参数。
 // rea decompile_all
 // name: rfc_dlc_new
 // address: 0x2429f0

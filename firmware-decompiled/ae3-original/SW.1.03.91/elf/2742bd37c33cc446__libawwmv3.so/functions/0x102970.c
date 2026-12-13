@@ -1,3 +1,4 @@
+// 功能：调用 Vc1ReleaseBitStreamData 并返回其结果。
 // rea decompile_all
 // name: Vc1ReleaseBitStreamData
 // address: 0x102970

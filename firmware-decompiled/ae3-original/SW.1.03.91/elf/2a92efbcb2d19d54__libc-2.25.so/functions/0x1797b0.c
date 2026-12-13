@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 64 位加法进位、计算前导零位数的操作。
 // rea decompile_all
 // name: memchr
 // address: 0x1797b0

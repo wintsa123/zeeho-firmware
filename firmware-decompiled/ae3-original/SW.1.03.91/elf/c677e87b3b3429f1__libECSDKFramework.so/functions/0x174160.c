@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 QueryGPS。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleQueryGPS
 // address: 0x174160

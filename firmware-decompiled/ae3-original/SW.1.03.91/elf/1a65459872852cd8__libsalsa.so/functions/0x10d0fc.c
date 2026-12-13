@@ -1,3 +1,4 @@
+// 功能：更新 simple_element。
 // rea decompile_all
 // name: update_simple_element
 // address: 0x10d0fc

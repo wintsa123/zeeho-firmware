@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromRawData。
 // rea decompile_all
 // name: QByteArray::fromRawData
 // address: 0x1863f0

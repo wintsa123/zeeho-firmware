@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 tcsLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::tcsLampChanged
 // address: 0x6c78d8

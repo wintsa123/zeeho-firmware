@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::power::vehicle_power_state_t>>>::construct<mmi::utils::CFFuture<mmi::power::vehicle_power_state_t>,std::shared_ptr<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>&>
 // address: 0x165d98

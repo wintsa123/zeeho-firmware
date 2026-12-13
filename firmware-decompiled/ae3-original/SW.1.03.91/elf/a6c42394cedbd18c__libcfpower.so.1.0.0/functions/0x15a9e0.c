@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::power::PowerManager>::shared_ptr<mmi::power::PowerManager,void>
 // address: 0x15a9e0

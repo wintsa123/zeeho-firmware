@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_home_terminfo，不传入参数。
 // rea decompile_all
 // name: _nc_home_terminfo
 // address: 0x113da0

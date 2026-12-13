@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGapInsertDeviceInKeyList，不传入参数。
 // rea decompile_all
 // name: CsrBtGapInsertDeviceInKeyList
 // address: 0x2436b0

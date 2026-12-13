@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAccessibleCache::insert。
 // rea decompile_all
 // name: FUN_001f4e6c
 // address: 0x1f4e6c

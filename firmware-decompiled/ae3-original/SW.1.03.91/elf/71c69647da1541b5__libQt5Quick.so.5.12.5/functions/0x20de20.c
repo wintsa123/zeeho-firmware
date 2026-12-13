@@ -1,3 +1,4 @@
+// 功能：构造 QSGDefaultInternalRectangleNode 对象。
 // rea decompile_all
 // name: QSGDefaultInternalRectangleNode::QSGDefaultInternalRectangleNode
 // address: 0x20de20

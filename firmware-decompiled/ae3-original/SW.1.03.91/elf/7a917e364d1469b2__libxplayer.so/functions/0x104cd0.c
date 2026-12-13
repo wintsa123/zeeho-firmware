@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetHdcpOps 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetHdcpOps
 // address: 0x104cd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 str，不传入参数。
 // rea decompile_all
 // name: std::stringbuf::str
 // address: 0x1948a0

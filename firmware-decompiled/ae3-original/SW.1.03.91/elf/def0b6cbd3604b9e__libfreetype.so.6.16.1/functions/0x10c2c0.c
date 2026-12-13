@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Stroker_Rewind，不传入参数。
 // rea decompile_all
 // name: FT_Stroker_Rewind
 // address: 0x10c2c0

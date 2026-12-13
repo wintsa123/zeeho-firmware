@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 9。
 // rea decompile_all
 // name: spp_get_uuid
 // address: 0x36185c

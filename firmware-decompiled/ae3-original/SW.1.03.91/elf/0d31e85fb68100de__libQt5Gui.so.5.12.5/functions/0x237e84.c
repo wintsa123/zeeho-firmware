@@ -1,3 +1,4 @@
+// 功能：读取 QImage 的颜色。
 // rea decompile_all
 // name: QImage::color
 // address: 0x237e84

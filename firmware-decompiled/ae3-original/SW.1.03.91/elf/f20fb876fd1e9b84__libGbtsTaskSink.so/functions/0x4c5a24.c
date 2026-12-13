@@ -1,3 +1,4 @@
+// 功能：发送 to_hci_with_handle。
 // rea decompile_all
 // name: send_to_hci_with_handle
 // address: 0x4c5a24

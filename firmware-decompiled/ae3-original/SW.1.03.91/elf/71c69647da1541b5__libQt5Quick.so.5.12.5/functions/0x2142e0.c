@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalCenter。
 // rea decompile_all
 // name: QQuickItemPrivate::horizontalCenter
 // address: 0x2142e0

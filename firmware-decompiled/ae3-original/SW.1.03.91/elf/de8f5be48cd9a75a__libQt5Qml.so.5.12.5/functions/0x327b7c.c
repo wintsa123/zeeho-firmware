@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV8Engine::consoleCountHelper。
 // rea decompile_all
 // name: FUN_00327b7c
 // address: 0x327b7c

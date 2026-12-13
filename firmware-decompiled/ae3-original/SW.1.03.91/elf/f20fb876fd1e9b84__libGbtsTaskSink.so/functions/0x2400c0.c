@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilConvertEir2Info，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilConvertEir2Info
 // address: 0x2400c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 0x1d。
 // rea decompile_all
 // name: EVP_PBE_get
 // address: 0x22262c

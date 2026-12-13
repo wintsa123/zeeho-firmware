@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fclose、FileErrorAddResult 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileClose
 // address: 0x312e10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uriValue，不传入参数。
 // rea decompile_all
 // name: QCss::Declaration::uriValue
 // address: 0x1eee60

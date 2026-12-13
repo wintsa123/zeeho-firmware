@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 newpad。
 // rea decompile_all
 // name: <EXTERNAL>::newpad
 // address: 0x101fc0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExp::caseSensitivity。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::caseSensitivity
 // address: 0x1b59a0

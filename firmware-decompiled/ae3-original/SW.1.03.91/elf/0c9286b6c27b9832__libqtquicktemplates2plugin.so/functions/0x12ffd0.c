@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickContainer::itemRemoved。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickContainer::itemRemoved
 // address: 0x12ffd0

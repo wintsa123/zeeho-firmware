@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 ABuffer。
 // rea decompile_all
 // name: AEvent::setABuffer
 // address: 0x138a00

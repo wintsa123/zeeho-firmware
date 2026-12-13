@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 PhoneControlCar。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handlePhoneControlCar
 // address: 0x226c78

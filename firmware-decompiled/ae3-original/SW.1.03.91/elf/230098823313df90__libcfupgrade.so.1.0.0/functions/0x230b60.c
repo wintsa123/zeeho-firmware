@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::upgrade::PowerObserver>::shared_ptr<std::allocator<mmi::upgrade::PowerObserver>,mmi::upgrade::UpgradeService*>
 // address: 0x230b60

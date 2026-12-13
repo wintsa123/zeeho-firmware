@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemPrivate::implicitHeightChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001bb954
 // address: 0x1bb954

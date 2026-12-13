@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<mmi::cp::CpWaitItem*,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>
 // address: 0x1e6020

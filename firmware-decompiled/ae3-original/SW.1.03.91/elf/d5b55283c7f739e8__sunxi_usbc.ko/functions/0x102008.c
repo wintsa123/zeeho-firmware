@@ -1,3 +1,4 @@
+// 功能：读取 usb_role。
 // rea decompile_all
 // name: get_usb_role
 // address: 0x102008

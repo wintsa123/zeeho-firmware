@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUseSubProcess。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isUseSubProcess
 // address: 0x1e5d20

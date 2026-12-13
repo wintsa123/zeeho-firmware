@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpUartHandler>>::destroy<mmi::cp::CpUartHandler>
 // address: 0x215b80

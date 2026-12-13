@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSendAtSpeakerGain 的调用。
 // rea decompile_all
 // name: CsrBtHfgConnectedHfgSpeakerGainReqHandler
 // address: 0x3bb324

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_wbio、BIO_method_type 的调用。
 // rea decompile_all
 // name: SSL_set_rfd
 // address: 0x1316e8

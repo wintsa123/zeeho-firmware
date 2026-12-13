@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_prepare_v3、sqlite3_free 的调用。
 // rea decompile_all
 // name: FUN_001885e8
 // address: 0x1885e8

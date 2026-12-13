@@ -1,3 +1,4 @@
+// 功能：调用 X509_verify 并返回其结果。
 // rea decompile_all
 // name: X509_verify
 // address: 0x194fb0

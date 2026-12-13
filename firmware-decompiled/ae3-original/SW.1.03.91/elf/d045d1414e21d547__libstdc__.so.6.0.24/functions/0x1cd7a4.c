@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::string::insert。
 // rea decompile_all
 // name: FUN_001cd7a4
 // address: 0x1cd7a4

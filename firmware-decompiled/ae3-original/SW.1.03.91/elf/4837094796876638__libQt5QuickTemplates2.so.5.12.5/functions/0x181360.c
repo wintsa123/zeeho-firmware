@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 ClosePolicy。
 // rea decompile_all
 // name: QQuickPopup::setClosePolicy
 // address: 0x181360

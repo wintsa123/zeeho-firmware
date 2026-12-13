@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::bt::ClassicBtMusicManagerClient>
 // address: 0x23d52c

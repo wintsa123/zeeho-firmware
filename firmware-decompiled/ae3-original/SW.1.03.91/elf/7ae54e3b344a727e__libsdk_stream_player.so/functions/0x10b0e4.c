@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_pop_front_aux 的调用。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::pop_front
 // address: 0x10b0e4

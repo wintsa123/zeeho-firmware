@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inflateInit2_、deflateInit2_ 的调用。
 // rea decompile_all
 // name: FUN_00103ea0
 // address: 0x103ea0

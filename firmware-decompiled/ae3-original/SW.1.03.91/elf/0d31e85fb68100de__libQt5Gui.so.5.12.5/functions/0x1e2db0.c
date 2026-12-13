@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topLevelWindow，不传入参数。
 // rea decompile_all
 // name: QWindowPrivate::topLevelWindow
 // address: 0x1e2db0

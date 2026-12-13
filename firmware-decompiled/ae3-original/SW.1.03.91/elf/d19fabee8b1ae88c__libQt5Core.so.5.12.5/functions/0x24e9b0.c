@@ -1,3 +1,4 @@
+// 功能：QBuffer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QBuffer::metaObject
 // address: 0x24e9b0

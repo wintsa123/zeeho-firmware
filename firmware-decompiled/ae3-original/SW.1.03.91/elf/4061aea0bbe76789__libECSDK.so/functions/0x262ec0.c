@@ -1,3 +1,4 @@
+// 功能：OTAManager：更新 ReqList。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::updateReqList
 // address: 0x262ec0

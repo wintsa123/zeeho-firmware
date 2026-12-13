@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_OBJECT_up_ref_count。
 // rea decompile_all
 // name: X509_OBJECT_up_ref_count
 // address: 0x1953e0

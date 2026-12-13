@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __deregister_frame_info_bases，不传入参数。
 // rea decompile_all
 // name: __deregister_frame_info_bases
 // address: 0x1026c0

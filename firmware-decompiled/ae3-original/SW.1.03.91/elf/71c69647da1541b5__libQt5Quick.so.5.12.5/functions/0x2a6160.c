@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickEventPoint::localizePosition。
 // rea decompile_all
 // name: QQuickPointerScrollEvent::localize
 // address: 0x2a6160

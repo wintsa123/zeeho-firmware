@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::upgrade::ADDMUpgrade>>::construct<mmi::upgrade::ADDMUpgrade,mmi::upgrade::UpgradeService*,mmi::upgrade::ComponentInfo&>
 // address: 0x289000

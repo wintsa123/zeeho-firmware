@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeRadialGradient 的 focalYChanged 信号。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalYChanged
 // address: 0x11269c

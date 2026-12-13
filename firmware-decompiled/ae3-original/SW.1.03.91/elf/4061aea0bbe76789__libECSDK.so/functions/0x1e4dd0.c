@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_begin_catch，不传入参数。
 // rea decompile_all
 // name: __cxa_begin_catch
 // address: 0x1e4dd0

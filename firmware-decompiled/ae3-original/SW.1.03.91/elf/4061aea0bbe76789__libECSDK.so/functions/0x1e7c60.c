@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileRead。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileRead
 // address: 0x1e7c60

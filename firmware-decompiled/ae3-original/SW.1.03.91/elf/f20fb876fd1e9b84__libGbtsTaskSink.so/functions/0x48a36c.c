@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIcmpPortUnreachableInd 消息。
 // rea decompile_all
 // name: CsrBtIcmpPortUnreachableIndSer
 // address: 0x48a36c

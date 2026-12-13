@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncgetc。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::syncgetc
 // address: 0x19bb10

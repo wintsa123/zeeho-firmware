@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_create。
 // rea decompile_all
 // name: fdevent_create
 // address: 0x1eba20

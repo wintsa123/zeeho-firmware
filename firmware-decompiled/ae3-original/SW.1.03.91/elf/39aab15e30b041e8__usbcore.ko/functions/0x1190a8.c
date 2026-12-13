@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、CARRY8 的调用。
 // rea decompile_all
 // name: FUN_001190a8
 // address: 0x1190a8

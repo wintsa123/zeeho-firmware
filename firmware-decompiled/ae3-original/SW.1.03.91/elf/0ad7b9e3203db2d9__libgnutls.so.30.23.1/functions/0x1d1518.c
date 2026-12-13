@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0016085c。
 // rea decompile_all
 // name: gnutls_heartbeat_get_timeout
 // address: 0x1d1518

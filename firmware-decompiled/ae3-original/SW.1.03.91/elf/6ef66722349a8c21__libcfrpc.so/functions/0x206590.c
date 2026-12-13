@@ -1,3 +1,4 @@
+// 功能：构造 cancellation_slot 对象。
 // rea decompile_all
 // name: asio::cancellation_slot::cancellation_slot
 // address: 0x206590

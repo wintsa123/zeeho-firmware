@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_0048a9f0 的操作。
 // rea decompile_all
 // name: glblProcessMainQCnf
 // address: 0x410af8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dev_warn 的调用。
 // rea decompile_all
 // name: usb_root_hub_lost_power
 // address: 0x101638

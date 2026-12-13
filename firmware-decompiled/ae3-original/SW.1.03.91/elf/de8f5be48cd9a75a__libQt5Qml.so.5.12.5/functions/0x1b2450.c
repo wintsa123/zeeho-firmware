@@ -1,3 +1,4 @@
+// 功能：将调用转交给 add。
 // rea decompile_all
 // name: QQmlTypeNameCache::add
 // address: 0x1b2450

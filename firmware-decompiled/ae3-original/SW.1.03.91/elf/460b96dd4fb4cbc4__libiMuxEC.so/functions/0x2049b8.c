@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_get_req_cert_type、SSL_get_client_CA_list 的调用。
 // rea decompile_all
 // name: ssl3_send_certificate_request
 // address: 0x2049b8

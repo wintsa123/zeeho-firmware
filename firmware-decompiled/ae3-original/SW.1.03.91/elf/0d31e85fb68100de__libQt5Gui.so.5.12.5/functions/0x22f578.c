@@ -1,3 +1,4 @@
+// 功能：QDrag：设置 DragCursor。
 // rea decompile_all
 // name: QDrag::setDragCursor
 // address: 0x22f578

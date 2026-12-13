@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>::allocator
 // address: 0x150340

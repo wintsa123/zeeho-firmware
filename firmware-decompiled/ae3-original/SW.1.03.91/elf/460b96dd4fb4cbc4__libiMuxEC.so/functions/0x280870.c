@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_cmp 的调用。
 // rea decompile_all
 // name: SRP_check_known_gN_param
 // address: 0x280870

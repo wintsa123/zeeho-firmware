@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExp::exactMatch。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::exactMatch
 // address: 0x213d90

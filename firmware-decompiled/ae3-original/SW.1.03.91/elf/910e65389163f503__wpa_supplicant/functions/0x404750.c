@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 atoi。
 // rea decompile_all
 // name: <EXTERNAL>::atoi
 // address: 0x404750

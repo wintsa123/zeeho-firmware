@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMemDup 的调用。
 // rea decompile_all
 // name: rfc_queue_prim
 // address: 0x4f4cb0

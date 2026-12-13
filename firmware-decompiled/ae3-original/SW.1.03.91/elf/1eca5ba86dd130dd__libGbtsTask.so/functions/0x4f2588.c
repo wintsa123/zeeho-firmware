@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rfc_update_msc_fc_status
 // address: 0x4f2588

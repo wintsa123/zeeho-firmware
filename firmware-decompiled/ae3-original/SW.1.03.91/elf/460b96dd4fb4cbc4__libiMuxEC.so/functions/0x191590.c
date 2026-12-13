@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_mul_low_recursive，不传入参数。
 // rea decompile_all
 // name: bn_mul_low_recursive
 // address: 0x191590

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_cache。
 // rea decompile_all
 // name: std::__moneypunct_cache<char,true>::_M_cache
 // address: 0x1ebc40

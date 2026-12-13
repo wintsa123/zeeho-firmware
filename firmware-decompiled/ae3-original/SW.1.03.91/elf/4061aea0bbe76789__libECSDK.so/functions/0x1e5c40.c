@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adbCheckStatus。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::adbCheckStatus
 // address: 0x1e5c40

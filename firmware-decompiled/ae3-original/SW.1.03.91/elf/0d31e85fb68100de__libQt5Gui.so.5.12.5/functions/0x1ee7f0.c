@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toUtf8。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toUtf8
 // address: 0x1ee7f0

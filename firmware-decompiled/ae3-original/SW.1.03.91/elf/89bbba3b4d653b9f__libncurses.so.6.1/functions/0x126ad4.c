@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、setenv 的调用。
 // rea decompile_all
 // name: _nc_setenv_num
 // address: 0x126ad4

@@ -1,3 +1,4 @@
+// 功能：构造 ICustomDataResponseImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::ICustomDataResponseImpl
 // address: 0x17b1b0

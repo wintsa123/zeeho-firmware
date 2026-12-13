@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdx_read_golomb、getbits8 的调用。
 // rea decompile_all
 // name: h264_parse_sps
 // address: 0x16e534

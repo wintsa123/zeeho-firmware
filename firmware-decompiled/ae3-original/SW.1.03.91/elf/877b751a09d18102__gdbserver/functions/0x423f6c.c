@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
 // rea decompile_all
 // name: FUN_00423f6c
 // address: 0x423f6c

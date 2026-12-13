@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x33) & 0x7f 的值。
 // rea decompile_all
 // name: QFont::weight
 // address: 0x26b1b4

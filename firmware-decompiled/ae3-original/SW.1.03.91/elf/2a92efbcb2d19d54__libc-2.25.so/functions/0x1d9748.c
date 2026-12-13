@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __chk_fail 的调用。
 // rea decompile_all
 // name: __explicit_bzero_chk
 // address: 0x1d9748

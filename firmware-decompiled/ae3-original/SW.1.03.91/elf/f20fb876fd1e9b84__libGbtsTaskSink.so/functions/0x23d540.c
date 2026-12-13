@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattDbInitiateSearch，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattDbInitiateSearch
 // address: 0x23d540

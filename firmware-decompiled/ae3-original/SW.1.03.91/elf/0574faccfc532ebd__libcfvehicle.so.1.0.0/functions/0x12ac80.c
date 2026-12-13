@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：处理 VehRecogSts。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::handleVehRecogSts
 // address: 0x12ac80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sha384_init、nettle_sha512_update 的调用。
 // rea decompile_all
 // name: FUN_001f9764
 // address: 0x1f9764

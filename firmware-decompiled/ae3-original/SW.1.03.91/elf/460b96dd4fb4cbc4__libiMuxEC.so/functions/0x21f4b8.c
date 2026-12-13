@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_dbg_malloc、CRYPTO_is_mem_check_on 的调用。
 // rea decompile_all
 // name: CRYPTO_dbg_realloc
 // address: 0x21f4b8

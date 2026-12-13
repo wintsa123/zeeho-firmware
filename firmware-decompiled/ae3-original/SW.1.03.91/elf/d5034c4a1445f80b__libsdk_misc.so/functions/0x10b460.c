@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SharedBuffer::bufferFromData、SharedBuffer::size 的调用。
 // rea decompile_all
 // name: android::VectorImpl::capacity
 // address: 0x10b460

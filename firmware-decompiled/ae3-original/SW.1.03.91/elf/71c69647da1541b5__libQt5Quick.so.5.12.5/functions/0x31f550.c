@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 启用状态。
 // rea decompile_all
 // name: QQuickMouseArea::setEnabled
 // address: 0x31f550

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: mDNSPlatformMemFree
 // address: 0x27df90

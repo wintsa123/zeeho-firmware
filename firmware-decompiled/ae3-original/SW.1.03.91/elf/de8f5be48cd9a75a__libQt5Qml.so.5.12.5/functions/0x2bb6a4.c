@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlOpenMetaObject::~QQmlOpenMetaObject。
 // rea decompile_all
 // name: FUN_002bb6a4
 // address: 0x2bb6a4

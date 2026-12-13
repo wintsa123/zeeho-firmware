@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GENERAL_NAME_free。
 // rea decompile_all
 // name: GENERAL_NAME_free
 // address: 0x18f380

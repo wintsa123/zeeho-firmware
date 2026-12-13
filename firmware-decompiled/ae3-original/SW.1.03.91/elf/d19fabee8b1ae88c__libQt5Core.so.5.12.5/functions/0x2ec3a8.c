@@ -1,3 +1,4 @@
+// 功能：QSocketNotifier：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSocketNotifier::metaObject
 // address: 0x2ec3a8

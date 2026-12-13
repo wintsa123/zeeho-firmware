@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013df0c、FUN_0013ddf4。
 // rea decompile_all
 // name: rtnl_pktloc_lookup
 // address: 0x13e0e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_setb 的调用。
 // rea decompile_all
 // name: FUN_00168bb0
 // address: 0x168bb0

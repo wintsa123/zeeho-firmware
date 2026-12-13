@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OPENSSL_gmtime_diff
 // address: 0x282570

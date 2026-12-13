@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_ex_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_00188f40
 // address: 0x188f40

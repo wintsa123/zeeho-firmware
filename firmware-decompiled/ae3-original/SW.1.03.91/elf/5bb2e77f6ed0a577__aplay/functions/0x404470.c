@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_device_name_hint、snd_device_name_get_hint 的调用。
 // rea decompile_all
 // name: FUN_00404470
 // address: 0x404470

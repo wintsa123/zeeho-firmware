@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_des3_set_key。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_des3_set_key
 // address: 0x130260

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSlider 的 implicitHandleHeightChanged 信号。
 // rea decompile_all
 // name: QQuickSlider::implicitHandleHeightChanged
 // address: 0x1e39ac

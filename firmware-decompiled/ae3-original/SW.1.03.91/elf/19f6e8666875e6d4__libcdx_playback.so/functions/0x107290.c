@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetEOS 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetEOS
 // address: 0x107290

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moved。
 // rea decompile_all
 // name: QQuickSlider::moved
 // address: 0x183670

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0041dc9c。
 // rea decompile_all
 // name: parser_restore_alias
 // address: 0x41e6e4

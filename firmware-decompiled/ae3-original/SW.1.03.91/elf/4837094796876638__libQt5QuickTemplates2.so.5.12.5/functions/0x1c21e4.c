@@ -1,3 +1,4 @@
+// 功能：读取 QQuickScrollIndicator 的位置。
 // rea decompile_all
 // name: QQuickScrollIndicator::position
 // address: 0x1c21e4

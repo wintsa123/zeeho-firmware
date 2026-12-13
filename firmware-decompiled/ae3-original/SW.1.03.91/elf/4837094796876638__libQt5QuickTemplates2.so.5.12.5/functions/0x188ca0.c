@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::setData。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::setData
 // address: 0x188ca0

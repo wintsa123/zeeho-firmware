@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomMarginChanged。
 // rea decompile_all
 // name: QQuickPopup::bottomMarginChanged
 // address: 0x189230

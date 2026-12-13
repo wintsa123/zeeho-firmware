@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdateAlfPraramToEntryPointBuf。
 // rea decompile_all
 // name: Avs2UpdateAlfPraramToEntryPointBuf
 // address: 0x102050

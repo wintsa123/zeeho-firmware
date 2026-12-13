@@ -1,3 +1,4 @@
+// 功能：构造 AEvent 对象。
 // rea decompile_all
 // name: AEvent::AEvent
 // address: 0x136ca0

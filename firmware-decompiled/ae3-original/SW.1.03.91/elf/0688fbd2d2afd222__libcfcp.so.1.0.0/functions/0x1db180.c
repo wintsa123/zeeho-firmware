@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator_base 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,false>::_Node_iterator_base
 // address: 0x1db180

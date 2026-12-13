@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioRAinit_144，不传入参数。
 // rea decompile_all
 // name: AudioRAinit_144
 // address: 0x101120

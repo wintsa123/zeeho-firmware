@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaType::hasRegisteredDebugStreamOperator。
 // rea decompile_all
 // name: FUN_002d95e0
 // address: 0x2d95e0

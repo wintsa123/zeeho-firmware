@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLower_helper、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_0024a3c4
 // address: 0x24a3c4

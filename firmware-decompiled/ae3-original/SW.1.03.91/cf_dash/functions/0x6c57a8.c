@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 bottomBarConfigChanged 信号。
 // rea decompile_all
 // name: SettingData::bottomBarConfigChanged
 // address: 0x6c57a8

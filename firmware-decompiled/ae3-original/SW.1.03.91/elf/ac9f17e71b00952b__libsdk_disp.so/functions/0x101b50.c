@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDispOp，不传入参数。
 // rea decompile_all
 // name: getDispOp
 // address: 0x101b50

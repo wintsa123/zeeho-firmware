@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<std::__future_base::_State_baseV2,std::__future_base::_State_baseV2>
 // address: 0x22e630

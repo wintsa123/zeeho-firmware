@@ -1,3 +1,4 @@
+// 功能：发出 InputKeyConfig 的 hasLeftRightKeyChanged 信号。
 // rea decompile_all
 // name: InputKeyConfig::hasLeftRightKeyChanged
 // address: 0x6bdf38

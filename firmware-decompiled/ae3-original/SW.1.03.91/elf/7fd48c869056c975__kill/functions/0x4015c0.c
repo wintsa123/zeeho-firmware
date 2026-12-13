@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 unix_print_signals。
 // rea decompile_all
 // name: <EXTERNAL>::unix_print_signals
 // address: 0x4015c0

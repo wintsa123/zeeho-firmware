@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: (*&&std::forward<int(*)(_IO_FILE*)>(std::remove_reference<int(*)(_IO_FILE*)>::type&))
 // address: 0x1038b0

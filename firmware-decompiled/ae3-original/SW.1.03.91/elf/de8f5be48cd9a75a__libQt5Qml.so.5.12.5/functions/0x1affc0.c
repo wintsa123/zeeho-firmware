@@ -1,3 +1,4 @@
+// 功能：将调用转交给 condition。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::condition
 // address: 0x1affc0

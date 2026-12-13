@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepareRecycler。
 // rea decompile_all
 // name: QQuickParticleGroupData::prepareRecycler
 // address: 0x11dca0

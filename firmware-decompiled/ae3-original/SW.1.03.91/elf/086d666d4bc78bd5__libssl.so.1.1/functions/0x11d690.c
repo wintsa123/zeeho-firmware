@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_idea_cbc。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_idea_cbc
 // address: 0x11d690

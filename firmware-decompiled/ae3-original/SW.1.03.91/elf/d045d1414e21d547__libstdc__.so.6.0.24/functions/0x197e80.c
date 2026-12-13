@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pos_format。
 // rea decompile_all
 // name: std::moneypunct<char,false>::pos_format
 // address: 0x197e80

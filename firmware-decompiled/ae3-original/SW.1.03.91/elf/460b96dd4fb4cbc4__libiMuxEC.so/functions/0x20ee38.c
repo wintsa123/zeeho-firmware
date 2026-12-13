@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl_get_algorithm2
 // address: 0x20ee38

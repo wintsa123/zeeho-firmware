@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、i2d_OCSP_RESPONSE 的调用。
 // rea decompile_all
 // name: FUN_0042ce78
 // address: 0x42ce78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: nfnl_str2verdict
 // address: 0x10c908

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::replace 的调用。
 // rea decompile_all
 // name: QtPrivate::QStringList_replaceInStrings
 // address: 0x20766c

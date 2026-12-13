@@ -1,3 +1,4 @@
+// 功能：设置 login_shell。
 // rea decompile_all
 // name: set_login_shell
 // address: 0x470de8

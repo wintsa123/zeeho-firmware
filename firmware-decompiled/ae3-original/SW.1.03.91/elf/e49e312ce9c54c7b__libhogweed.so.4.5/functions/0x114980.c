@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)*(ushort *)(param_1 + 2) * 0xc 的值。
 // rea decompile_all
 // name: nettle_ecc_ecdsa_sign_itch
 // address: 0x114980

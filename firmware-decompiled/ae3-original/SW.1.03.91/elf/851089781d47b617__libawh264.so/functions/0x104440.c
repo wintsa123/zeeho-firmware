@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ComputeOffset。
 // rea decompile_all
 // name: H264ComputeOffset
 // address: 0x104440

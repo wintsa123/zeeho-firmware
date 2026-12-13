@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _List_iterator 的调用。
 // rea decompile_all
 // name: std::_List_const_iterator<mmi::utils::PendingData>::_M_const_cast
 // address: 0x216304

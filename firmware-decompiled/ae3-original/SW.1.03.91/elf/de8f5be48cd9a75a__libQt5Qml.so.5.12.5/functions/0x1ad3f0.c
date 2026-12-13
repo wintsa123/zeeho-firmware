@@ -1,3 +1,4 @@
+// 功能：IRBuilder：追加 Binding。
 // rea decompile_all
 // name: QmlIR::IRBuilder::appendBinding
 // address: 0x1ad3f0

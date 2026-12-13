@@ -1,3 +1,4 @@
+// 功能：构造 QQmlDirParser 对象。
 // rea decompile_all
 // name: QQmlDirParser::QQmlDirParser
 // address: 0x1ad980

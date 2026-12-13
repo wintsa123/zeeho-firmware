@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPropertyChanges 对象。
 // rea decompile_all
 // name: QQuickPropertyChanges::QQuickPropertyChanges
 // address: 0x234f14

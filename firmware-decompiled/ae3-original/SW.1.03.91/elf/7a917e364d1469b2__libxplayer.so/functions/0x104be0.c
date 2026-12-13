@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompGetBufferingSettings 并返回其结果。
 // rea decompile_all
 // name: DemuxCompGetBufferingSettings
 // address: 0x104be0

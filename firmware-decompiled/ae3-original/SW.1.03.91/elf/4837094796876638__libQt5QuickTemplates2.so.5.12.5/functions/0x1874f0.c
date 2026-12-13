@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemViewTransitionableItem::prepareTransition。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemViewTransitionableItem::prepareTransition
 // address: 0x1874f0

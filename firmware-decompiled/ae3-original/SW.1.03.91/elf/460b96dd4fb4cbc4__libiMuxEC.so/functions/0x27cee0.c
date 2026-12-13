@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_cmp、ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_kekri_id_cmp
 // address: 0x27cee0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once 的调用。
 // rea decompile_all
 // name: ERR_reason_error_string
 // address: 0x213524

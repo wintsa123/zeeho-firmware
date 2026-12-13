@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 SettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifySettingChanged<mmi::vehicle_controller::AccOtaSetting>
 // address: 0x181c40

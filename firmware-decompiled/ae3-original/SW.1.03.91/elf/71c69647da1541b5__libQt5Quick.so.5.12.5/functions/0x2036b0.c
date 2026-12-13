@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 CacheItemCount。
 // rea decompile_all
 // name: QQuickPathView::setCacheItemCount
 // address: 0x2036b0

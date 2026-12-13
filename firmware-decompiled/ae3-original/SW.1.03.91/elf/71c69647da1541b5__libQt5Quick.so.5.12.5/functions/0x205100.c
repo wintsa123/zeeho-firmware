@@ -1,3 +1,4 @@
+// 功能：QQuickState：设置 When。
 // rea decompile_all
 // name: QQuickState::setWhen
 // address: 0x205100

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>>::deallocate
 // address: 0x410038

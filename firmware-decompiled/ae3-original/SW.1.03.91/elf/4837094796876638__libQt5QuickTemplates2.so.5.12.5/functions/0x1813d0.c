@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 BrightText。
 // rea decompile_all
 // name: QQuickPalette::resetBrightText
 // address: 0x1813d0

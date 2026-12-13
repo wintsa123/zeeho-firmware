@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rollbackTransaction。
 // rea decompile_all
 // name: QIODevice::rollbackTransaction
 // address: 0x18a1f0

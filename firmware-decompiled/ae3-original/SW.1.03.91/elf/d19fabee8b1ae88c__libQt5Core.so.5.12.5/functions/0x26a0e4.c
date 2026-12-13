@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isOpen、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QSaveFile::open
 // address: 0x26a0e4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_l2cap_data，不传入参数。
 // rea decompile_all
 // name: dm_hci_l2cap_data
 // address: 0x23bac0

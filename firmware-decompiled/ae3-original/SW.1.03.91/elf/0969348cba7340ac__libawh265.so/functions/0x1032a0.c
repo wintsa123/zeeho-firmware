@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecodeNalVps 并返回其结果。
 // rea decompile_all
 // name: HevcDecodeNalVps
 // address: 0x1032a0

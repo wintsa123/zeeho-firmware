@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::postEvent
 // address: 0x1ed460

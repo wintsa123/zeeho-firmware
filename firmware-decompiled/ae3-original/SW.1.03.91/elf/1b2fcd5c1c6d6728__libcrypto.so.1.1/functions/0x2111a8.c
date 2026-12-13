@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、PEM_read_bio_PrivateKey 的调用。
 // rea decompile_all
 // name: FUN_002111a8
 // address: 0x2111a8

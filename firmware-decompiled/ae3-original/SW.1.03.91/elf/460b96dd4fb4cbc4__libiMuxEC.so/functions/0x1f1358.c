@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_get_handshake_digest、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_001f1358
 // address: 0x1f1358

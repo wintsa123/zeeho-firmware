@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QtQml::qmlExecuteDeferred。
 // rea decompile_all
 // name: qmlExecuteDeferred
 // address: 0x2c2478

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_async_del_handler。
 // rea decompile_all
 // name: <EXTERNAL>::snd_async_del_handler
 // address: 0x4023e0

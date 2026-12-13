@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_dup_ex_data。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_dup_ex_data
 // address: 0x11e1d0

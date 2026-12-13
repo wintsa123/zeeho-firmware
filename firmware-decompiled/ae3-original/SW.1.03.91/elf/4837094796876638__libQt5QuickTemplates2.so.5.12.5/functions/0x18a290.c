@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressAndHold。
 // rea decompile_all
 // name: QQuickTextArea::pressAndHold
 // address: 0x18a290

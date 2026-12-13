@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressed。
 // rea decompile_all
 // name: QQuickTextArea::pressed
 // address: 0x189dd0

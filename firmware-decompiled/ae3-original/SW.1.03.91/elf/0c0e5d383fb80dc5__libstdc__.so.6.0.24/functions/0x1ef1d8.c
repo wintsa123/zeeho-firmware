@@ -1,3 +1,4 @@
+// 功能：fstream：交换对象内容。
 // rea decompile_all
 // name: std::fstream::swap
 // address: 0x1ef1d8

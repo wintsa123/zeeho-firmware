@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rltty_set_default_bindings。
 // rea decompile_all
 // name: FUN_0011e0b0
 // address: 0x11e0b0

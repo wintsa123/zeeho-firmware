@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls1_ec_nid2curve_id，不传入参数。
 // rea decompile_all
 // name: tls1_ec_nid2curve_id
 // address: 0x199a40

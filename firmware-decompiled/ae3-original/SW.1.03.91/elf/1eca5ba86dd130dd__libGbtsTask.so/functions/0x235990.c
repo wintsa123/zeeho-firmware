@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtImagingClientDisconnectIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtImagingClientDisconnectIndHandler
 // address: 0x235990

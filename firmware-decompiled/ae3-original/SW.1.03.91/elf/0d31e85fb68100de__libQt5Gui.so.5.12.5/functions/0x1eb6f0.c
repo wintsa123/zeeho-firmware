@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateFramebuffer。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCreateFramebuffer
 // address: 0x1eb6f0

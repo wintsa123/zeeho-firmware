@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86a8、FUN_002ffb44。
 // rea decompile_all
 // name: QString::toUtf8_helper
 // address: 0x1fc0b8

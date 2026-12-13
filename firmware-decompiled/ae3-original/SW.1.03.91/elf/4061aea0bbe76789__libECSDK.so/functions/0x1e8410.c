@@ -1,3 +1,4 @@
+// 功能：将调用转交给 permitSendHIDTouchEvent，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::permitSendHIDTouchEvent
 // address: 0x1e8410

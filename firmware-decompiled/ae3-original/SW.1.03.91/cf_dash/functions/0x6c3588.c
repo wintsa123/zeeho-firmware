@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 reversingChanged 信号。
 // rea decompile_all
 // name: NotifyData::reversingChanged
 // address: 0x6c3588

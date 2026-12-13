@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_deflateReset、z_deflateEnd 的调用。
 // rea decompile_all
 // name: z_deflateInit2_
 // address: 0x21069c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、X509_PUBKEY_get0_param 的调用。
 // rea decompile_all
 // name: NETSCAPE_SPKI_print
 // address: 0x188290

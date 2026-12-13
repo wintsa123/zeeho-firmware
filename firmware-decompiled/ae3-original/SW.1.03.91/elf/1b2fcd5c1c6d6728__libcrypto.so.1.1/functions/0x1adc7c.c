@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CAST_encrypt 的调用。
 // rea decompile_all
 // name: CAST_cfb64_encrypt
 // address: 0x1adc7c

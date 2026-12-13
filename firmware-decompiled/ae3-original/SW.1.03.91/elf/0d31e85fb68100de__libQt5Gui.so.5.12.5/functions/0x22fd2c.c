@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::isNull、QPainter::QPainter 的调用。
 // rea decompile_all
 // name: FUN_0022fd2c
 // address: 0x22fd2c

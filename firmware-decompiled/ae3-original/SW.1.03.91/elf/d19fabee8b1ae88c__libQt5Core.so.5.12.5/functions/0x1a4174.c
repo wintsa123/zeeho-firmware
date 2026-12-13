@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWaitCondition、QMutex 的调用。
 // rea decompile_all
 // name: FUN_001a4174
 // address: 0x1a4174

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_raw_spin_lock_bh 的调用。
 // rea decompile_all
 // name: atbm_sdio_have_enough_space
 // address: 0x178ed0

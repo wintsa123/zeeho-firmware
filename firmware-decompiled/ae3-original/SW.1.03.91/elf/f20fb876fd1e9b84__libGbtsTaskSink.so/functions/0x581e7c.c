@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrStateEventExceptionWithInfo、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralEnableScan
 // address: 0x581e7c

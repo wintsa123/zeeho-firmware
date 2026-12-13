@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_out_of_range_fmt。
 // rea decompile_all
 // name: std::__throw_out_of_range_fmt
 // address: 0x194e40

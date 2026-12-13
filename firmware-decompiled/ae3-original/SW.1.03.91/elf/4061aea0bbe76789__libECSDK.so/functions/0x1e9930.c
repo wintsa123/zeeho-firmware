@@ -1,3 +1,4 @@
+// 功能：QTDeviceTimerManager：移除 Timer。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::removeTimer
 // address: 0x1e9930

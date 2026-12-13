@@ -1,3 +1,4 @@
+// 功能：QV8Engine：初始化 QmlGlobalObject。
 // rea decompile_all
 // name: QV8Engine::initQmlGlobalObject
 // address: 0x1ad7a0

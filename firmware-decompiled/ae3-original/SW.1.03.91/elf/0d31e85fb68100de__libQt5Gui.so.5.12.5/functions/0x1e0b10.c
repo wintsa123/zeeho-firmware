@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_addBitmapToPath。
 // rea decompile_all
 // name: qt_addBitmapToPath
 // address: 0x1e0b10

@@ -1,3 +1,4 @@
+// 功能：调用 libconfig_yyalloc 并返回其结果。
 // rea decompile_all
 // name: libconfig_yyalloc
 // address: 0x108920

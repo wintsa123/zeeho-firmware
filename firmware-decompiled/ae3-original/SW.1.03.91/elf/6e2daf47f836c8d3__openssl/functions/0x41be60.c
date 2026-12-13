@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_stateless。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_stateless
 // address: 0x41be60

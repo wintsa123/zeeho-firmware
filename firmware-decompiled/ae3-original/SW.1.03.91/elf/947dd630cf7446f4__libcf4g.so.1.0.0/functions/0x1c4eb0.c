@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>,std::allocator<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x1c4eb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCarUUID_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getCarUUID[abi:cxx11]
 // address: 0x1eb5c0

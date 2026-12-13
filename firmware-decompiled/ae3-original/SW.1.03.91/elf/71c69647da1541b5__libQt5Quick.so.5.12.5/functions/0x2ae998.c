@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar3 + 0x80 处的函数指针间接调用。
 // rea decompile_all
 // name: QQuickItem::textureProvider
 // address: 0x2ae998

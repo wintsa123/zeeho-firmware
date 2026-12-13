@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、syscall 的调用。
 // rea decompile_all
 // name: driver_bt_vendor_send_ssp_cmd
 // address: 0x19f278

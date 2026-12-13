@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeCPListener 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeCPListener::UpgradeCPListener
 // address: 0x245178

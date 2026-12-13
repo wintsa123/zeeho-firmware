@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCompressed。
 // rea decompile_all
 // name: QResource::isCompressed
 // address: 0x18bc30

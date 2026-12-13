@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_GFp_simple_group_finish，不传入参数。
 // rea decompile_all
 // name: ec_GFp_simple_group_finish
 // address: 0x1903f0

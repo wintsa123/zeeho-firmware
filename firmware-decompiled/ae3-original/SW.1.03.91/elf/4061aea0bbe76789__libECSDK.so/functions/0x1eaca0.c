@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CompassBearing。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCompassBearing
 // address: 0x1eaca0

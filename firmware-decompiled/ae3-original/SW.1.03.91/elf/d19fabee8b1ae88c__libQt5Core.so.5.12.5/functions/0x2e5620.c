@@ -1,3 +1,4 @@
+// 功能：断开 Qt 信号连接。
 // rea decompile_all
 // name: QObject::disconnect
 // address: 0x2e5620

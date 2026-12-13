@@ -1,3 +1,4 @@
+// 功能：BaseService：注销 Property。
 // rea decompile_all
 // name: mmi::utils::BaseService::unregisterProperty
 // address: 0x13c3e4

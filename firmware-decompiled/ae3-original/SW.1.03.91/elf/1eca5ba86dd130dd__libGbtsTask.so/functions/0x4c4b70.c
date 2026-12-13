@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_set_link_policy、kick_policy_manager 的调用。
 // rea decompile_all
 // name: dm_acl_set_active_mode
 // address: 0x4c4b70

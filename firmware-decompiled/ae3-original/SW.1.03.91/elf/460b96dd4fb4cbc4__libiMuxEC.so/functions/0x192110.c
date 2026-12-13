@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecdsa_check，不传入参数。
 // rea decompile_all
 // name: ecdsa_check
 // address: 0x192110

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_io_history_resize 的调用。
 // rea decompile_all
 // name: FUN_0012a9d0
 // address: 0x12a9d0

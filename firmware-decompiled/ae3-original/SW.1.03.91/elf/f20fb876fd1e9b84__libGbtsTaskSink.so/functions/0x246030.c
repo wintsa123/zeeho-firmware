@@ -1,3 +1,4 @@
+// 功能：发送 Bia。
 // rea decompile_all
 // name: sendBia
 // address: 0x246030

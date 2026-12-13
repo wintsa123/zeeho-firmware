@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: X509_REVOKED_get0_serialNumber
 // address: 0x27d580

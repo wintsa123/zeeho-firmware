@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00174338，不传入参数。
 // rea decompile_all
 // name: aligned_alloc
 // address: 0x1749b0

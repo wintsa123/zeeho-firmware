@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onRpcRequest
 // address: 0x19ad38

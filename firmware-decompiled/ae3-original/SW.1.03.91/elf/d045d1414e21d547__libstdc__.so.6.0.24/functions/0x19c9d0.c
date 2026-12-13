@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 1。
 // rea decompile_all
 // name: std::string::_M_move
 // address: 0x19c9d0

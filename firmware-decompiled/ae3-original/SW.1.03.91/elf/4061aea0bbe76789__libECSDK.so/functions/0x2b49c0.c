@@ -1,3 +1,4 @@
+// 功能：创建 AEvent2。
 // rea decompile_all
 // name: createAEvent2
 // address: 0x2b49c0

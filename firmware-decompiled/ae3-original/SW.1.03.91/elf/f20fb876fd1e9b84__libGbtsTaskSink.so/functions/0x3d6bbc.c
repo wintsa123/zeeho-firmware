@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMessageQueueRestore。
 // rea decompile_all
 // name: CsrBtScDmRestoreMessages
 // address: 0x3d6bbc

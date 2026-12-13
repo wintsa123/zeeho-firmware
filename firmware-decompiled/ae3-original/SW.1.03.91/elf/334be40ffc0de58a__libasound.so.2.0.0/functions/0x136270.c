@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_update_r，不传入参数。
 // rea decompile_all
 // name: snd_config_update_r
 // address: 0x136270

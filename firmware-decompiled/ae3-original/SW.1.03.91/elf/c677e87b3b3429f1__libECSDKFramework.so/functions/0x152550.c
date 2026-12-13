@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：查询 PageList。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::queryPageList
 // address: 0x152550

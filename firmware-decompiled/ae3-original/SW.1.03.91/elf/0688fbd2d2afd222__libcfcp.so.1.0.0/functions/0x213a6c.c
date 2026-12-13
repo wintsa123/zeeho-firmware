@@ -1,3 +1,4 @@
+// 功能：_Head_base：访问内部首部成员。
 // rea decompile_all
 // name: std::_Head_base<0ul,cfcp_adv_channel_t_const&,false>::_M_head
 // address: 0x213a6c

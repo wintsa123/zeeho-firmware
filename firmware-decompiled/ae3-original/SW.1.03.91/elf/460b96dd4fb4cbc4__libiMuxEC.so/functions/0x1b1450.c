@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: plist_new_plist_data
 // address: 0x1b1450

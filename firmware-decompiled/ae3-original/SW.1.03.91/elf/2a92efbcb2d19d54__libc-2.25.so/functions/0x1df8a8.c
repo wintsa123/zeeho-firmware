@@ -1,3 +1,4 @@
+// 功能：调用 ruserok_af 并返回其结果。
 // rea decompile_all
 // name: ruserok
 // address: 0x1df8a8

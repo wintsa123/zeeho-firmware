@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_nettle_umac_poly128 的调用。
 // rea decompile_all
 // name: _nettle_umac_l2_final
 // address: 0x120888

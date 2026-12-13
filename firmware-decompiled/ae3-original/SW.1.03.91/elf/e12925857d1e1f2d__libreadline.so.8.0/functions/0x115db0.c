@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_kill_text，不传入参数。
 // rea decompile_all
 // name: rl_kill_text
 // address: 0x115db0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmBluecoreInitializedInd 消息。
 // rea decompile_all
 // name: CsrBtCmBluecoreInitializedIndSer
 // address: 0x4387a4

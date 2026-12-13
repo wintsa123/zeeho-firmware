@@ -1,3 +1,4 @@
+// 功能：ECSDKCarInfoManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKCarInfoManager::getInstance
 // address: 0x15d6f8

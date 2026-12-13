@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b2e28。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::create
 // address: 0x3b3168

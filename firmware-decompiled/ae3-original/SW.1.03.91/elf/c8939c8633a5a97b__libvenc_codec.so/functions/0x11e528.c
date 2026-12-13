@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IspDestroy、BitStreamDestroy 的调用。
 // rea decompile_all
 // name: H264EncClose
 // address: 0x11e528

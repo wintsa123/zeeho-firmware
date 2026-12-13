@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::QObjectMethod::callInternal。
 // rea decompile_all
 // name: FUN_00259f64
 // address: 0x259f64

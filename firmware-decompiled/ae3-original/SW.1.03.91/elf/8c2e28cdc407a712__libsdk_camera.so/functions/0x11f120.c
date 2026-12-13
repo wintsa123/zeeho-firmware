@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::String8::String8。
 // rea decompile_all
 // name: <EXTERNAL>::android::String8::String8
 // address: 0x11f120

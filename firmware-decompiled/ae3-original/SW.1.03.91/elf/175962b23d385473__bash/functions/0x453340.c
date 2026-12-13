@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 err_readonly 的调用。
 // rea decompile_all
 // name: bind_assoc_variable
 // address: 0x453340

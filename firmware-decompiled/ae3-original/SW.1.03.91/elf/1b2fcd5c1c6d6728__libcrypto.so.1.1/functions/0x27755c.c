@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x30 处的操作。
 // rea decompile_all
 // name: X509_LOOKUP_meth_set_get_by_subject
 // address: 0x27755c

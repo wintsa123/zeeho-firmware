@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMatrix4x4::QMatrix4x4 的调用。
 // rea decompile_all
 // name: FUN_003760e4
 // address: 0x3760e4

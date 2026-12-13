@@ -1,3 +1,4 @@
+// 功能：初始化 SDC。
 // rea decompile_all
 // name: init_SDC
 // address: 0x242a10

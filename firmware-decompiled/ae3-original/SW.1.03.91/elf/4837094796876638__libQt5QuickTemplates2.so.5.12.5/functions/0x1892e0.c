@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indicatorChanged。
 // rea decompile_all
 // name: QQuickSpinButton::indicatorChanged
 // address: 0x1892e0

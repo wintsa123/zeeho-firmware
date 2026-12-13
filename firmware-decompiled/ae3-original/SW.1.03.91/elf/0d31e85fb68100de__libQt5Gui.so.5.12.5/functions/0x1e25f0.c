@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shares，不传入参数。
 // rea decompile_all
 // name: QOpenGLContextGroup::shares
 // address: 0x1e25f0

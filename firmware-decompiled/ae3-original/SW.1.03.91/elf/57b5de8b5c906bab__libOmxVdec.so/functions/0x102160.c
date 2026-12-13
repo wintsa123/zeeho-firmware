@@ -1,3 +1,4 @@
+// 功能：调用 OmxDestroySem 并返回其结果。
 // rea decompile_all
 // name: OmxDestroySem
 // address: 0x102160

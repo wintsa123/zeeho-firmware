@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accessibleName，不传入参数。
 // rea decompile_all
 // name: QQuickControl::accessibleName
 // address: 0x187ab0

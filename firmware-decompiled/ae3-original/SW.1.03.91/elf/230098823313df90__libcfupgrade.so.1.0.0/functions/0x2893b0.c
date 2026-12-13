@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::upgrade::ADDMUpgrade>::construct<mmi::upgrade::ADDMUpgrade,mmi::upgrade::UpgradeService*,mmi::upgrade::ComponentInfo&>
 // address: 0x2893b0

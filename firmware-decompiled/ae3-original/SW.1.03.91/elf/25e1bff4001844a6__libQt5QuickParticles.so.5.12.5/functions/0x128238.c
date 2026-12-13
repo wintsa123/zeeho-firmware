@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::uniformLocation、entry 的调用。
 // rea decompile_all
 // name: FUN_00128238
 // address: 0x128238

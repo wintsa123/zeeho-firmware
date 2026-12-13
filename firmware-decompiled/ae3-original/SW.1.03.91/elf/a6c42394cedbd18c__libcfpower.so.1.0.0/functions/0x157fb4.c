@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::power::PowerManager>::~weak_ptr
 // address: 0x157fb4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_vtab_config，不传入参数。
 // rea decompile_all
 // name: sqlite3_vtab_config
 // address: 0x10e0d0

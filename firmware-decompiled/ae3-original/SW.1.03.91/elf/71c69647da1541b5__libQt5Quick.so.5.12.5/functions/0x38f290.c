@@ -1,3 +1,4 @@
+// 功能：调用 QSGTextureProvider::textureChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0038f290
 // address: 0x38f290

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mbschr、legal_identifier 的调用。
 // rea decompile_all
 // name: valid_array_reference
 // address: 0x453988

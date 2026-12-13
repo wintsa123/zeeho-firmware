@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPaused。
 // rea decompile_all
 // name: QFutureInterfaceBase::isPaused
 // address: 0x188a30

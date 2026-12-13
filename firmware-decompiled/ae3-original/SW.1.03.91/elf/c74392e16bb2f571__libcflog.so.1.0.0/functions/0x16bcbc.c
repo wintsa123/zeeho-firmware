@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::BaseService::removeMessages、function 的调用。
 // rea decompile_all
 // name: mmi::log::LogService::LogUploadByRetry
 // address: 0x16bcbc

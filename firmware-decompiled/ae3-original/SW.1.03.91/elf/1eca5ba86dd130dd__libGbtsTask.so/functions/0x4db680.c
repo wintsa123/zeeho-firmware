@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: MCB_CidIsAvailable
 // address: 0x4db680

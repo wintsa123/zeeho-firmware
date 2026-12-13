@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_encode_bin 的调用。
 // rea decompile_all
 // name: ec_laplace_encode
 // address: 0x110058

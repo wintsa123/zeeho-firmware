@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、查找子串的操作。
 // rea decompile_all
 // name: hasmntopt
 // address: 0x1c4058

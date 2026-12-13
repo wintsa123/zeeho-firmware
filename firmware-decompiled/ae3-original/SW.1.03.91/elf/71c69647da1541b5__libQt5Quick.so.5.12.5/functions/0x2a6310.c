@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：判断是否为 UpdateEvent。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::isUpdateEvent
 // address: 0x2a6310

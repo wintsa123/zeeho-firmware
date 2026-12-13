@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _UCD_get_threadinfo，不传入参数。
 // rea decompile_all
 // name: _UCD_get_threadinfo
 // address: 0x101110

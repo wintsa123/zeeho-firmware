@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_WRITE_CACHED_PAGE_MODE_REQ_T 消息。
 // rea decompile_all
 // name: DM_WRITE_CACHED_PAGE_MODE_REQ_TSer
 // address: 0x462f40

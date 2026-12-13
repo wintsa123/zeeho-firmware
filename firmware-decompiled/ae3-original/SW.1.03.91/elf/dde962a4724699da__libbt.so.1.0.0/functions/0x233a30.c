@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<mmi::bt::ConnectionState>::operator=
 // address: 0x233a30

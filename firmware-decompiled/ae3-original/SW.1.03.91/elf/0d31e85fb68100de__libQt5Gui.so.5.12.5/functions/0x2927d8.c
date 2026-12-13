@@ -1,3 +1,4 @@
+// 功能：QTextLayout：判断是否为 ValidCursorPosition。
 // rea decompile_all
 // name: QTextLayout::isValidCursorPosition
 // address: 0x2927d8

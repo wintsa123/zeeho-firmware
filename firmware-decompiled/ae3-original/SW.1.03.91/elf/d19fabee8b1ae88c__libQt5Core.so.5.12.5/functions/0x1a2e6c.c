@@ -1,3 +1,4 @@
+// 功能：QRandomGenerator：执行赋值操作。
 // rea decompile_all
 // name: QRandomGenerator::operator=
 // address: 0x1a2e6c

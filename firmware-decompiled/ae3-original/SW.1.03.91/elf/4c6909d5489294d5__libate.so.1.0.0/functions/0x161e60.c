@@ -1,3 +1,4 @@
+// 功能：构造 AteManager 对象。
 // rea decompile_all
 // name: mmi::ate::AteManager::AteManager
 // address: 0x161e60

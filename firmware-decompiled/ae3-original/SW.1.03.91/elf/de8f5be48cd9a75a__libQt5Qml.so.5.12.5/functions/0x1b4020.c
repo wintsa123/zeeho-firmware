@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getQmldir。
 // rea decompile_all
 // name: QQmlTypeLoader::getQmldir
 // address: 0x1b4020

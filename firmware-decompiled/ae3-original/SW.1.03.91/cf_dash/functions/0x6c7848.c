@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 downhillBrakeControlLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::downhillBrakeControlLampChanged
 // address: 0x6c7848

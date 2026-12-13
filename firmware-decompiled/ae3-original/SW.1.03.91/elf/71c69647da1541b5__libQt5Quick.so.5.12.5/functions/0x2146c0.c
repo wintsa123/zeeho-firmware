@@ -1,3 +1,4 @@
+// 功能：析构 QSGAbstractSoftwareRenderer 对象。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::~QSGAbstractSoftwareRenderer
 // address: 0x2146c0

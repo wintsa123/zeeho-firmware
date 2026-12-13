@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStrTrimHead、CdxStrTrimTail 的调用。
 // rea decompile_all
 // name: CdxStrTrim
 // address: 0x10dc0c

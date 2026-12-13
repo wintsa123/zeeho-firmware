@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLine::naturalTextWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLine::naturalTextWidth
 // address: 0x214260

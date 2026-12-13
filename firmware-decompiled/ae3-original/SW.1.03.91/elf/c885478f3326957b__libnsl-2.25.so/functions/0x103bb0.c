@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_bytes。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_bytes
 // address: 0x103bb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tAtLength。
 // rea decompile_all
 // name: QBezier::tAtLength
 // address: 0x1eb440

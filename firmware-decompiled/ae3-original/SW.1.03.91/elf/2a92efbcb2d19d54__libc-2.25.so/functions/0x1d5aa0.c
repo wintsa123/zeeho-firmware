@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、CallSupervisor 的调用。
 // rea decompile_all
 // name: __register_atfork
 // address: 0x1d5aa0

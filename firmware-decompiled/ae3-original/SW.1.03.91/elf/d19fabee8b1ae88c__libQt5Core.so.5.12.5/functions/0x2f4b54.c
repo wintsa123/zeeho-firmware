@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant、canConvert 的调用。
 // rea decompile_all
 // name: QVariant::cmp
 // address: 0x2f4b54

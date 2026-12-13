@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检查独占访问条件、读取独占访问状态的操作。
 // rea decompile_all
 // name: FUN_0018ef7c
 // address: 0x18ef7c

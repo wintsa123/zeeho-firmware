@@ -1,3 +1,4 @@
+// 功能：构造 QQmlJavaScriptExpression 对象。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::QQmlJavaScriptExpression
 // address: 0x30d4d8

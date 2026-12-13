@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<gnutls_datum_t,std::allocator<gnutls_datum_t>>::_M_realloc_insert<gnutls_datum_t_const&>
 // address: 0x1086c0

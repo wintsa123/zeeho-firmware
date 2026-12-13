@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asn1_get_tag_der
 // address: 0x105b80

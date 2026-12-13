@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::condition_variable::notify_one 的调用。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::stop
 // address: 0x2725c0

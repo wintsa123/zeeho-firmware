@@ -1,3 +1,4 @@
+// 功能：调用 bn_mul_words 并返回其结果。
 // rea decompile_all
 // name: bn_mul_words
 // address: 0x18ee90

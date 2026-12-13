@@ -1,3 +1,4 @@
+// 功能：启动 HidhConnecting。
 // rea decompile_all
 // name: startHidhConnecting
 // address: 0x288b80

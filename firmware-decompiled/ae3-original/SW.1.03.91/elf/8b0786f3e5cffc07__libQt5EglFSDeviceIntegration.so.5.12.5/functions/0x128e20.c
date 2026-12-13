@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createPlatformMenuItem。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createPlatformMenuItem
 // address: 0x128e20

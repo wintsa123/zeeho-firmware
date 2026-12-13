@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：移除 PostedEvents。
 // rea decompile_all
 // name: QCoreApplication::removePostedEvents
 // address: 0x188530

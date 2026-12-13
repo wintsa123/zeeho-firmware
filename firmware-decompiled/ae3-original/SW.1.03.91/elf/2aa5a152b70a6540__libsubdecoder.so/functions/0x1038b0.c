@@ -1,3 +1,4 @@
+// 功能：调用 process_sp_dcsqt 并返回其结果。
 // rea decompile_all
 // name: process_sp_dcsqt
 // address: 0x1038b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_hw_open、snd_ctl_card_info 的调用。
 // rea decompile_all
 // name: snd_card_get_longname
 // address: 0x142524

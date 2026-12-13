@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x30 处的字段。
 // rea decompile_all
 // name: OPENSSL_LH_set_down_load
 // address: 0x22cdb0

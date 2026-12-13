@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 activeChanged 信号。
 // rea decompile_all
 // name: QWindow::activeChanged
 // address: 0x20fb38

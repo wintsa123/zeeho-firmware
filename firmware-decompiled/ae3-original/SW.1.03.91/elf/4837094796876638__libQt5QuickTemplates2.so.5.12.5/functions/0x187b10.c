@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：停止 HoverTimer。
 // rea decompile_all
 // name: QQuickMenuPrivate::stopHoverTimer
 // address: 0x187b10

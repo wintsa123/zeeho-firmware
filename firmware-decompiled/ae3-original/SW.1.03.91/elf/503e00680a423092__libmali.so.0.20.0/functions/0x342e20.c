@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x18。
 // rea decompile_all
 // name: FUN_00342e20
 // address: 0x342e20

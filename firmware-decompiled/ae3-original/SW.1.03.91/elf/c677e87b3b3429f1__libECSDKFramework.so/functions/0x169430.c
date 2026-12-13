@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：读取 ECCallback。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::getECCallback
 // address: 0x169430

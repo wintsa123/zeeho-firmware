@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECSDKFrameWork::ECSDKConfig::setCommonConfig。
 // rea decompile_all
 // name: <EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setCommonConfig
 // address: 0x40cb40

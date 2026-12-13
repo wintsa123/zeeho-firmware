@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtls1_link_min_mtu，不传入参数。
 // rea decompile_all
 // name: dtls1_link_min_mtu
 // address: 0x18ec30

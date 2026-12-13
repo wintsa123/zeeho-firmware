@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Unwind_Resume_or_Rethrow。
 // rea decompile_all
 // name: <EXTERNAL>::_Unwind_Resume_or_Rethrow
 // address: 0x209d40

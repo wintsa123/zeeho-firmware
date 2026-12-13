@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemGetPhysicAddress、SUB32 的调用。
 // rea decompile_all
 // name: AvsConfigureFrameInfoRegister
 // address: 0x10a8a4

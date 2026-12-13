@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toPointF。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toPointF
 // address: 0x1857e0

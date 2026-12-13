@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：更新 尺寸。
 // rea decompile_all
 // name: QQuickTextPrivate::updateSize
 // address: 0x214430

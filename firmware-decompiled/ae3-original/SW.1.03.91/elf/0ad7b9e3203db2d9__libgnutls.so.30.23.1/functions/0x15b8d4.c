@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_privkey_export_rsa_raw2，不传入参数。
 // rea decompile_all
 // name: gnutls_privkey_export_rsa_raw
 // address: 0x15b8d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ostream::sentry::sentry、std::ostream::sentry::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: std::operator<<
 // address: 0x17c880

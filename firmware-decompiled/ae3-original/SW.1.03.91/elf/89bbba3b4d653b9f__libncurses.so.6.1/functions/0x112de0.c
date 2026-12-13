@@ -1,3 +1,4 @@
+// 功能：将调用转交给 whline，不传入参数。
 // rea decompile_all
 // name: whline
 // address: 0x112de0

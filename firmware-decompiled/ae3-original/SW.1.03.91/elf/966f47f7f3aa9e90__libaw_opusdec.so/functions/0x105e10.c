@@ -1,3 +1,4 @@
+// 功能：将调用转交给 anti_collapse，不传入参数。
 // rea decompile_all
 // name: anti_collapse
 // address: 0x105e10

@@ -1,3 +1,4 @@
+// 功能：停止 Select。
 // rea decompile_all
 // name: stopSelect
 // address: 0x2b8570

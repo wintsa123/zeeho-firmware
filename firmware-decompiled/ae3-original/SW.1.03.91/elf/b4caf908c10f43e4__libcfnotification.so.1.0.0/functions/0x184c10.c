@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __extendsftf2。
 // rea decompile_all
 // name: <EXTERNAL>::__extendsftf2
 // address: 0x184c10

@@ -1,3 +1,4 @@
+// 功能：构造 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::CFSharedState
 // address: 0x22c3b0

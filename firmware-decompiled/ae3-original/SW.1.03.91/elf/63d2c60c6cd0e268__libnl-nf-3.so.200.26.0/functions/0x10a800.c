@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x3a 处的字段。
 // rea decompile_all
 // name: nfnl_ct_get_tcp_state
 // address: 0x10a800

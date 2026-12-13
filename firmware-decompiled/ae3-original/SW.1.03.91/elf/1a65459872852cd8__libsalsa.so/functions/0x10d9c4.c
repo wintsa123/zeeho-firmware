@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_info_sizeof、snd_ctl_elem_info_set_numid 的调用。
 // rea decompile_all
 // name: snd_mixer_selem_get_enum_item_name
 // address: 0x10d9c4

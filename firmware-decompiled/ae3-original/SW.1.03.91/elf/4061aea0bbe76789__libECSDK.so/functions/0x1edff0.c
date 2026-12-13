@@ -1,3 +1,4 @@
+// 功能：C2PService：启动 Heartbeat。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::startHeartbeat
 // address: 0x1edff0

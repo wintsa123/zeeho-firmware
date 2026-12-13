@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 宽度。
 // rea decompile_all
 // name: QPainterPathStroker::setWidth
 // address: 0x1eae20

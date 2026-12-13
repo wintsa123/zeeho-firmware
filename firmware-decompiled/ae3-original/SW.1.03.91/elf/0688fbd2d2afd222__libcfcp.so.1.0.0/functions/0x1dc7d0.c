@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>::empty
 // address: 0x1dc7d0

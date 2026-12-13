@@ -1,3 +1,4 @@
+// 功能：发出 QFutureWatcherBase 的 canceled 信号。
 // rea decompile_all
 // name: QFutureWatcherBase::canceled
 // address: 0x1ac630

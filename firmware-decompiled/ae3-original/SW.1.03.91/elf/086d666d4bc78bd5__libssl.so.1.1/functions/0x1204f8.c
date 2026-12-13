@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00177d38 的值。
 // rea decompile_all
 // name: DTLSv1_2_client_method
 // address: 0x1204f8

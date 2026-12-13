@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：查找 AmPm。
 // rea decompile_all
 // name: QDateTimeParser::findAmPm
 // address: 0x224650

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_eq 的调用。
 // rea decompile_all
 // name: le_browser_get_connection_by_addr
 // address: 0x54fd20

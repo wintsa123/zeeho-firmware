@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtPassThroughCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtPassThroughReqHandler
 // address: 0x399d20

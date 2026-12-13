@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdc_service_attribute_req，不传入参数。
 // rea decompile_all
 // name: sdc_service_attribute_req
 // address: 0x240950

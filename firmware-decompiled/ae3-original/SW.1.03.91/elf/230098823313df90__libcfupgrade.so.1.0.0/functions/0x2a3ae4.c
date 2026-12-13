@@ -1,3 +1,4 @@
+// 功能：S19Format：读取 S19DataSize。
 // rea decompile_all
 // name: S19Format::getS19DataSize
 // address: 0x2a3ae4

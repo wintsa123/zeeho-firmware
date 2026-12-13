@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QIODevicePrivate::setReadChannelCount。
 // rea decompile_all
 // name: FUN_00261354
 // address: 0x261354

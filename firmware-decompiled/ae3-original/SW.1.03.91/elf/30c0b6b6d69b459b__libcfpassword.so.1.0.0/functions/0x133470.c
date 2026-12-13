@@ -1,3 +1,4 @@
+// 功能：构造 _Node_const_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false,false>::_Node_const_iterator
 // address: 0x133470

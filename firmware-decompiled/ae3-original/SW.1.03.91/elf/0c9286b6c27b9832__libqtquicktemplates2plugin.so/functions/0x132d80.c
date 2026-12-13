@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::mirrorChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::mirrorChange
 // address: 0x132d80

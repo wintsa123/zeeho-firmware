@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *param_3 + 0x40 处的函数指针间接调用。
 // rea decompile_all
 // name: __dynamic_cast
 // address: 0x107db1c

@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 Device。
 // rea decompile_all
 // name: QImageReader::setDevice
 // address: 0x1e8e90

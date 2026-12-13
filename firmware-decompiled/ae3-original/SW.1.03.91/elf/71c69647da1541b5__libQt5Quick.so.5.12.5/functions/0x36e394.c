@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 Offset。
 // rea decompile_all
 // name: QQuickPathView::setOffset
 // address: 0x36e394

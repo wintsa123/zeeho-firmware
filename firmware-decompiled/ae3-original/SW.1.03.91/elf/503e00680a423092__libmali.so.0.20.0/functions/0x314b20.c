@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x3000 写入 plVar2 偏移 3 处的操作。
 // rea decompile_all
 // name: eglWaitNative
 // address: 0x314b20

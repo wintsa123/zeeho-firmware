@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _ITM_memcpyRnWt。
 // rea decompile_all
 // name: <EXTERNAL>::_ITM_memcpyRnWt
 // address: 0x18ab50

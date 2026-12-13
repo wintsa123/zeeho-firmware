@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 (&PTR_PTR_ffffff8008693038)[(param_1 & 0xffffffff) >> 0x1a]。
 // rea decompile_all
 // name: FUN_ffffff800800afc0
 // address: 0xffffff800800afc0

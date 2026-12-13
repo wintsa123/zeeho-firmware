@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_OBJECT_free。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_OBJECT_free
 // address: 0x41d610

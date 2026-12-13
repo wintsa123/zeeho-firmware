@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScRejectPendingMsg、CsrBtCmScDmAuthoriseResSimpleInclInstReset 的调用。
 // rea decompile_all
 // name: FUN_003d2758
 // address: 0x3d2758

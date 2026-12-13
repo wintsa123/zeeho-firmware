@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_add0_RevocationInfoChoice 的调用。
 // rea decompile_all
 // name: FUN_002ce04c
 // address: 0x2ce04c

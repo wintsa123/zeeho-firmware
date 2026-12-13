@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::updatePaintNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::updatePaintNode
 // address: 0x180f90

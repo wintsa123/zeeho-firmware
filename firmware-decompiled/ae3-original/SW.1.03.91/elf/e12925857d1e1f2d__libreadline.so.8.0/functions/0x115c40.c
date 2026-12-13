@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_history_entry，不传入参数。
 // rea decompile_all
 // name: free_history_entry
 // address: 0x115c40

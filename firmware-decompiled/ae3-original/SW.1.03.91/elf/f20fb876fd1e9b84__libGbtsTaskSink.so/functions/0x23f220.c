@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcStartHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcStartHandler
 // address: 0x23f220

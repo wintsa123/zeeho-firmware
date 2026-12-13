@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc 的调用。
 // rea decompile_all
 // name: CreateVp9HwDecoder
 // address: 0x104978

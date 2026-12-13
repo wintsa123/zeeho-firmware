@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_get_audio_connection_by_sco_handle
 // address: 0x30812c

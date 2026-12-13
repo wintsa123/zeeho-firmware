@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::openGLModuleType。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::openGLModuleType
 // address: 0x110750

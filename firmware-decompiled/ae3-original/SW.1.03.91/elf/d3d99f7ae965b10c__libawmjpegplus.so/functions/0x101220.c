@@ -1,3 +1,4 @@
+// 功能：调用 JpegReadMarkersPlus 并返回其结果。
 // rea decompile_all
 // name: JpegReadMarkersPlus
 // address: 0x101220

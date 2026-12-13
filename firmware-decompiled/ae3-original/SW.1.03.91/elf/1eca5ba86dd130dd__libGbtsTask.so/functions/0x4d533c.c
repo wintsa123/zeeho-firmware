@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
 // rea decompile_all
 // name: sm_is_buf_zero
 // address: 0x4d533c

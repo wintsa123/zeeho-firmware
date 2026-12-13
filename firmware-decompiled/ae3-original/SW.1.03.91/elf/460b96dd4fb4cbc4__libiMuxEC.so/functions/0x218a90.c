@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_new、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: dtls1_new
 // address: 0x218a90

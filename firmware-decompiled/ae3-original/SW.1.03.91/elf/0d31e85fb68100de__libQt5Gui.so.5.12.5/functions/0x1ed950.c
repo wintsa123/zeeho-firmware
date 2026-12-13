@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveMaxSize。
 // rea decompile_all
 // name: QGridLayoutItem::effectiveMaxSize
 // address: 0x1ed950

@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_deleter<mmi::input::InputRpcRequestHandler*,std::default_delete<mmi::input::InputRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::allocate
 // address: 0x15ae00

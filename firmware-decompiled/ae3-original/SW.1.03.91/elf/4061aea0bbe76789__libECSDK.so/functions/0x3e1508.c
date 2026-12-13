@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __uselocale、memchr 的调用。
 // rea decompile_all
 // name: std::codecvt<wchar_t,char,__mbstate_t>::do_length
 // address: 0x3e1508

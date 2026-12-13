@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 Weather。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryWeather
 // address: 0x1f6ad0

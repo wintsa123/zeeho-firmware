@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、EVP_MD_CTX_init 的调用。
 // rea decompile_all
 // name: EVP_MD_CTX_create
 // address: 0x240e18

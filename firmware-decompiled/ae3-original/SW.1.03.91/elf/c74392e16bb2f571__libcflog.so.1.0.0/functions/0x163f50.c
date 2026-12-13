@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eq_int_type。
 // rea decompile_all
 // name: std::char_traits<char>::eq_int_type
 // address: 0x163f50

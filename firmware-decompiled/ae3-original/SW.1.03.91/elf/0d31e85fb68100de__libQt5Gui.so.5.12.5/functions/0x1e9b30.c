@@ -1,3 +1,4 @@
+// 功能：QRegExpValidator：设置 RegExp。
 // rea decompile_all
 // name: QRegExpValidator::setRegExp
 // address: 0x1e9b30

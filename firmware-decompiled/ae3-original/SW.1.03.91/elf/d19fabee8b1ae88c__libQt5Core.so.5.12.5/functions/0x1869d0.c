@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toMSecsSinceEpoch。
 // rea decompile_all
 // name: QDateTime::toMSecsSinceEpoch
 // address: 0x1869d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SameDomainName、SameDomainLabel 的调用。
 // rea decompile_all
 // name: FUN_00297688
 // address: 0x297688

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、OPENSSL_sk_free 的调用。
 // rea decompile_all
 // name: DSO_free
 // address: 0x1cd690

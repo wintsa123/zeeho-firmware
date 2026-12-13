@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ota_download_fw_patch，不传入参数。
 // rea decompile_all
 // name: ota_download_fw_patch
 // address: 0x10d1b0

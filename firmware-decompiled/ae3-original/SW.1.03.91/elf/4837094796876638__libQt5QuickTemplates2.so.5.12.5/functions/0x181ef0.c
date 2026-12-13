@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 Palette。
 // rea decompile_all
 // name: QQuickControl::resetPalette
 // address: 0x181ef0

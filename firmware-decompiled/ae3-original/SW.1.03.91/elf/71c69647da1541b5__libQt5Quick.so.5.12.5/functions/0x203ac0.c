@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorShapeChanged。
 // rea decompile_all
 // name: QQuickMouseArea::cursorShapeChanged
 // address: 0x203ac0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::desktopSettingsAware。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::desktopSettingsAware
 // address: 0x128270

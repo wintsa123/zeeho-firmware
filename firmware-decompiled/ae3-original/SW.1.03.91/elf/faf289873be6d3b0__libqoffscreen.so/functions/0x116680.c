@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::fallbacksForFamily。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::fallbacksForFamily
 // address: 0x116680

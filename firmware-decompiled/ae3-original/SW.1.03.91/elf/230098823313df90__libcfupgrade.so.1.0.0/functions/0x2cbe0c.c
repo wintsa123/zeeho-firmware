@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,void(mmi::upgrade::UDSDeviceCanUpgrade::*)(),mmi::upgrade::UDSDeviceCanUpgrade*>::_M_tail
 // address: 0x2cbe0c

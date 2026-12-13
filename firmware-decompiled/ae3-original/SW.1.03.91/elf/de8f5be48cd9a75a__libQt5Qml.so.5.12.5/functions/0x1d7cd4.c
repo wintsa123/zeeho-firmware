@@ -1,3 +1,4 @@
+// 功能：构造 StringTableGenerator 对象。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::StringTableGenerator
 // address: 0x1d7cd4

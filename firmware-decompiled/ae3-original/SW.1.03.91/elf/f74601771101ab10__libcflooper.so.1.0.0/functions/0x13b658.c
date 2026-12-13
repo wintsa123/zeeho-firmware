@@ -1,3 +1,4 @@
+// 功能：Message：设置 Priority。
 // rea decompile_all
 // name: mmi::utils::Message::setPriority
 // address: 0x13b658

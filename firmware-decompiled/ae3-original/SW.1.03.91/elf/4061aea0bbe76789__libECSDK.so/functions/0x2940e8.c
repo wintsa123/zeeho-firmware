@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 md5_block_host_order、md5_block_data_order 的调用。
 // rea decompile_all
 // name: MD5_Update
 // address: 0x2940e8

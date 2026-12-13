@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcPatternCreate。
 // rea decompile_all
 // name: <EXTERNAL>::FcPatternCreate
 // address: 0x4011d0

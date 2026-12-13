@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::messages<wchar_t>>
 // address: 0x252d4c

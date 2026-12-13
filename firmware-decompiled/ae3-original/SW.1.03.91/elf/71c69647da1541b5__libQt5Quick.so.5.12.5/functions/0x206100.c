@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationGroupJob::appendAnimation。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationGroupJob::appendAnimation
 // address: 0x206100

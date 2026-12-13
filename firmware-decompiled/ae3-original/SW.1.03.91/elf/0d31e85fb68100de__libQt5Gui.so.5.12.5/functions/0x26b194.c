@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(double *)(*(long *)this + 0x28) 的值。
 // rea decompile_all
 // name: QFont::pixelSize
 // address: 0x26b194

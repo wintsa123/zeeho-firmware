@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qEnvironmentVariableIsEmpty、QString::lastIndexOf 的调用。
 // rea decompile_all
 // name: qt_findAtNxFile
 // address: 0x258590

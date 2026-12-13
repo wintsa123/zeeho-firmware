@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存。
 // rea decompile_all
 // name: collection_init
 // address: 0x19d2d8

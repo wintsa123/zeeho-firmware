@@ -1,3 +1,4 @@
+// 功能：析构 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>::~CFSharedState
 // address: 0x1dbfa0

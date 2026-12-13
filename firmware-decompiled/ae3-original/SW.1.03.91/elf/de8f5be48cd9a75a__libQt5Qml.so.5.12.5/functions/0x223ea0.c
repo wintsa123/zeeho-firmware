@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Heap::Object::markObjects 的调用。
 // rea decompile_all
 // name: FUN_00223ea0
 // address: 0x223ea0

@@ -1,3 +1,4 @@
+// 功能：析构 QEvent 对象。
 // rea decompile_all
 // name: QEvent::~QEvent
 // address: 0x2cd81c

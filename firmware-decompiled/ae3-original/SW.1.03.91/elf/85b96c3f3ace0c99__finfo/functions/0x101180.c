@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sh_getopt。
 // rea decompile_all
 // name: <EXTERNAL>::sh_getopt
 // address: 0x101180

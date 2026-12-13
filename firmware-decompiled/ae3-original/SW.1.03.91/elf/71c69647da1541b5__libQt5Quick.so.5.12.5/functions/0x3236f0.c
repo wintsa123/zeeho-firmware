@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 contentWidthChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::contentWidthChanged
 // address: 0x3236f0

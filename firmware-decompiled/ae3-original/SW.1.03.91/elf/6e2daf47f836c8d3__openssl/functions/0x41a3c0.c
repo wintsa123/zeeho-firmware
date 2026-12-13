@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_SESSION_new。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_SESSION_new
 // address: 0x41a3c0

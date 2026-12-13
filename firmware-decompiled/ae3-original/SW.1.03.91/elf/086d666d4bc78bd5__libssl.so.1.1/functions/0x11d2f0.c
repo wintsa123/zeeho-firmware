@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_start_job。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_start_job
 // address: 0x11d2f0

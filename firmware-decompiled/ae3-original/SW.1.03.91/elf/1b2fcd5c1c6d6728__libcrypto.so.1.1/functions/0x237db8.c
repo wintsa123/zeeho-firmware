@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: OCSP_REQ_CTX_get0_mem_bio
 // address: 0x237db8

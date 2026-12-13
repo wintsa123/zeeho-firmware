@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickPointerHandler::qt_metacall
 // address: 0x3be054

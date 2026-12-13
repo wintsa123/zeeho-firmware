@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcCancelUuid128RfcSearchReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcCancelUuid128RfcSearchReq_struct
 // address: 0x238350

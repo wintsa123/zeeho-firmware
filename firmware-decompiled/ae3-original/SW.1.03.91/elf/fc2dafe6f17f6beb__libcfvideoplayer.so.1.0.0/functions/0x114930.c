@@ -1,3 +1,4 @@
+// 功能：vector：返回只读尾后迭代器。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::cend
 // address: 0x114930

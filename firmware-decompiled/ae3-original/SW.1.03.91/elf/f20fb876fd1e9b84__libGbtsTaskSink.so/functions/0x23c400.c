@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgLibPasValueNext，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasValueNext
 // address: 0x23c400

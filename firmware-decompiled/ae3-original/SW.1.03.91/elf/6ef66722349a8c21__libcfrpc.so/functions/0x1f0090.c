@@ -1,3 +1,4 @@
+// 功能：base_from_completion_cond：检查 for_completion。
 // rea decompile_all
 // name: asio::detail::base_from_completion_cond<asio::detail::transfer_all_t>::check_for_completion
 // address: 0x1f0090

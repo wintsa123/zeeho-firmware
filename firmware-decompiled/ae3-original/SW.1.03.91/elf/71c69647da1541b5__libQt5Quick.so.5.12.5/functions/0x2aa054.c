@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPointerTouchEvent::reset。
 // rea decompile_all
 // name: FUN_002aa054
 // address: 0x2aa054

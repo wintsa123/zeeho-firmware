@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneAppPackage。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneAppPackage
 // address: 0x1e88b0

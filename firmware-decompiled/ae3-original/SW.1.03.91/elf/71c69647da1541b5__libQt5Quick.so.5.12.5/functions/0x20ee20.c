@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::deletePreviousChar。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::deletePreviousChar
 // address: 0x20ee20

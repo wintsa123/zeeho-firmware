@@ -1,3 +1,4 @@
+// 功能：设置 SuperFrameCfg。
 // rea decompile_all
 // name: setSuperFrameCfg
 // address: 0x1027c0

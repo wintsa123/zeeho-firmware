@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_create、strlen 的调用。
 // rea decompile_all
 // name: strlist_merge
 // address: 0x47b688

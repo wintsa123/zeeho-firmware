@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxAcquireMutex、isInputPort 的调用。
 // rea decompile_all
 // name: doFlushPortBuffer
 // address: 0x10a13c

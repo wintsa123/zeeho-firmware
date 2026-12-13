@@ -1,3 +1,4 @@
+// 功能：构造 allocator_t 对象。
 // rea decompile_all
 // name: asio::execution::allocator_t<std::allocator<void>>::allocator_t
 // address: 0x1e4420

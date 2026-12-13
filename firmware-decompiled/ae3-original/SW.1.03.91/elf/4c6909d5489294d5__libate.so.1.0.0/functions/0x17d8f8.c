@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::function<void(bool_const&)>*>,std::function<void(bool_const&)>*>
 // address: 0x17d8f8

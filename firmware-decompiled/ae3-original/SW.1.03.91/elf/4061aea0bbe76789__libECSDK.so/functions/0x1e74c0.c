@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_current_exception_type，不传入参数。
 // rea decompile_all
 // name: __cxa_current_exception_type
 // address: 0x1e74c0

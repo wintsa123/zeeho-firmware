@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_menu_cursor_pos，不传入参数。
 // rea decompile_all
 // name: _nc_menu_cursor_pos
 // address: 0x101ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 num_octets_for_struct，不传入参数。
 // rea decompile_all
 // name: num_octets_for_struct
 // address: 0x23b940

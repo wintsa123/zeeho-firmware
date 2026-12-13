@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_connect。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_connect
 // address: 0x11ab20

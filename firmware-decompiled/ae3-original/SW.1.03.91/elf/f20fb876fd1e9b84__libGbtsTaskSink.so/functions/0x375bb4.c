@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_pts_test、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtHiddDataConnectedHandler
 // address: 0x375bb4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_divide_by_zero，不传入参数。
 // rea decompile_all
 // name: __gmp_divide_by_zero
 // address: 0x10ab00

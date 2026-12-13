@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::bytesPerLine。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::bytesPerLine
 // address: 0x102c40

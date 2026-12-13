@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filtering。
 // rea decompile_all
 // name: QSGTexture::filtering
 // address: 0x204810

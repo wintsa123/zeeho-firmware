@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ptr::reset、std_fenced_block::std_fenced_block 的调用。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function_view,std::allocator<void>,asio::detail::scheduler_operation>::do_complete
 // address: 0x22aa54

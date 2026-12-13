@@ -1,3 +1,4 @@
+// 功能：QFontEngine：读取 TrueTypeGlyphIndex。
 // rea decompile_all
 // name: QFontEngine::getTrueTypeGlyphIndex
 // address: 0x27229c

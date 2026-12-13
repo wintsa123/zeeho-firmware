@@ -1,3 +1,4 @@
+// 功能：读取 QQuickTabBar 的位置。
 // rea decompile_all
 // name: QQuickTabBar::position
 // address: 0x1d0390

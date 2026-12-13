@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::titleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006d0d78
 // address: 0x6d0d78

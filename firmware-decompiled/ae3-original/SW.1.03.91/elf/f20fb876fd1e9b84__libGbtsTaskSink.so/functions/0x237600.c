@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScRemoveAclFromList，不传入参数。
 // rea decompile_all
 // name: CsrBtScRemoveAclFromList
 // address: 0x237600

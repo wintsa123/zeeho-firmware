@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSynchronous。
 // rea decompile_all
 // name: QQmlFile::isSynchronous
 // address: 0x1ad9c0

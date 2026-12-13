@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointerEvent。
 // rea decompile_all
 // name: QQuickEventPoint::pointerEvent
 // address: 0x203800

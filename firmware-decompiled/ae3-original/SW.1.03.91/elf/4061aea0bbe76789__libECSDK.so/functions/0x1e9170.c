@@ -1,3 +1,4 @@
+// 功能：将调用转交给 haveLicense。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::haveLicense
 // address: 0x1e9170

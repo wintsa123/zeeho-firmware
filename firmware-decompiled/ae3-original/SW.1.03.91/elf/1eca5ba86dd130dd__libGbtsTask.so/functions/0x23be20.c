@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sync_acl_ready，不传入参数。
 // rea decompile_all
 // name: dm_sync_acl_ready
 // address: 0x23be20

@@ -1,3 +1,4 @@
+// 功能：调用 AudioEncodeCompInputBuffer 并返回其结果。
 // rea decompile_all
 // name: AudioEncodeCompInputBuffer
 // address: 0x102390

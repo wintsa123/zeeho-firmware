@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、getpid 的调用。
 // rea decompile_all
 // name: mnt_context_do_mount
 // address: 0x124674

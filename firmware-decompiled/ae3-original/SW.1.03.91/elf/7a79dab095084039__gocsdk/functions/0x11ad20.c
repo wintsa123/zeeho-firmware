@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_autoconnect。
 // rea decompile_all
 // name: <EXTERNAL>::write_autoconnect
 // address: 0x11ad20

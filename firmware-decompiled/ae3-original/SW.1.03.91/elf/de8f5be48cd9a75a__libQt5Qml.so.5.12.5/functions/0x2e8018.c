@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：加载 WithStaticDataThread。
 // rea decompile_all
 // name: QQmlTypeLoader::loadWithStaticDataThread
 // address: 0x2e8018

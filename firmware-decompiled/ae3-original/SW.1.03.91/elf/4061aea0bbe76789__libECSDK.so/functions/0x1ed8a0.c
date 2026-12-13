@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UpdateAoAString。
 // rea decompile_all
 // name: UpdateAoAString
 // address: 0x1ed8a0

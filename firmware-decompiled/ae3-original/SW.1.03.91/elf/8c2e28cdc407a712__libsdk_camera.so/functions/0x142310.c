@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 autoFocusThread 的调用。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::threadLoop
 // address: 0x142310

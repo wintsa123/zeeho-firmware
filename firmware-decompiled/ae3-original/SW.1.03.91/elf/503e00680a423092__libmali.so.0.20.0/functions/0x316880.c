@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00393820。
 // rea decompile_all
 // name: mali_egl_image_get_format
 // address: 0x316880

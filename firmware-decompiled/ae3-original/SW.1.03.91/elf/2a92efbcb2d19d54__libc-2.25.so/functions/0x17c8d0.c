@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rindex 的调用。
 // rea decompile_all
 // name: basename
 // address: 0x17c8d0

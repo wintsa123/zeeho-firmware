@@ -1,3 +1,4 @@
+// 功能：析构 QPixmap 对象。
 // rea decompile_all
 // name: QPixmap::~QPixmap
 // address: 0x1e5bc0

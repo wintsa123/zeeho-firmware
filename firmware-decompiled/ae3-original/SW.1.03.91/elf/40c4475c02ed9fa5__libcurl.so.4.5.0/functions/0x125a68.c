@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_multi_timeout。
 // rea decompile_all
 // name: FUN_00125a68
 // address: 0x125a68

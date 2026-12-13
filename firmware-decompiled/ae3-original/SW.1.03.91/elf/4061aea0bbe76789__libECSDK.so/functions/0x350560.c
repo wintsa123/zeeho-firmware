@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::locale::facet::_S_get_c_name
 // address: 0x350560

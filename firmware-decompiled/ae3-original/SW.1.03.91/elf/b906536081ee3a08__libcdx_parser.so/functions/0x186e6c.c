@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_read_header、ebml_peek_id 的调用。
 // rea decompile_all
 // name: matroska_read_header
 // address: 0x186e6c

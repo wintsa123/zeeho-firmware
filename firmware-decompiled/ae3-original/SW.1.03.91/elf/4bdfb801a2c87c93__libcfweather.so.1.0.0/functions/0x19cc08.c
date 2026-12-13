@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_lock、setValue 的调用。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::getLocationViaCp
 // address: 0x19cc08

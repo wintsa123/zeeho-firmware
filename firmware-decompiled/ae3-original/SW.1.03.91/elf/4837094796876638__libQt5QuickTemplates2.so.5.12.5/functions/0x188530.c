@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decrease。
 // rea decompile_all
 // name: QQuickSpinBox::decrease
 // address: 0x188530

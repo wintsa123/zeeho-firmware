@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_obtain_connection_details，不传入参数。
 // rea decompile_all
 // name: dm_acl_obtain_connection_details
 // address: 0x2389f0

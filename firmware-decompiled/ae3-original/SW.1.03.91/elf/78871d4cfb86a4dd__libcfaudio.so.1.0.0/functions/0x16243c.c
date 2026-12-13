@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<cfcp_adv_channel_t>::begin
 // address: 0x16243c

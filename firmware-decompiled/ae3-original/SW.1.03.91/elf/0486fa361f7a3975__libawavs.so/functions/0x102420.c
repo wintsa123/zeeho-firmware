@@ -1,3 +1,4 @@
+// 功能：调用 AvsSearchNextPicStartcode 并返回其结果。
 // rea decompile_all
 // name: AvsSearchNextPicStartcode
 // address: 0x102420

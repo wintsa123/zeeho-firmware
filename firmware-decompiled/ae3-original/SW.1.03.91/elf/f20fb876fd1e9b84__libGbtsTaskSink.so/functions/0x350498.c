@@ -1,3 +1,4 @@
+// 功能：删除 all_photo。
 // rea decompile_all
 // name: delete_all_photo
 // address: 0x350498

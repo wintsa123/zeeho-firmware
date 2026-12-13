@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBasicMutex::unlockInternal。
 // rea decompile_all
 // name: <EXTERNAL>::QBasicMutex::unlockInternal
 // address: 0x215e30

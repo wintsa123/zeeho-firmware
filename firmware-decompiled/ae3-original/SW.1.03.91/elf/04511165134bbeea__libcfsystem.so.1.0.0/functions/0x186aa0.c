@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::system::SystemHandler,std::allocator<mmi::system::SystemHandler>,mmi::system::SystemManagerService*>
 // address: 0x186aa0

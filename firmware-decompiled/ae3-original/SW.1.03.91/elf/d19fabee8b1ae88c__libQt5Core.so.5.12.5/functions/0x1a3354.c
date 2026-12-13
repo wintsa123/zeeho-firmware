@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicMutex::lockInternal 的调用。
 // rea decompile_all
 // name: FUN_001a3354
 // address: 0x1a3354

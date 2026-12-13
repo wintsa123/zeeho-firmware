@@ -1,3 +1,4 @@
+// 功能：检查 dev_tty。
 // rea decompile_all
 // name: check_dev_tty
 // address: 0x42700c

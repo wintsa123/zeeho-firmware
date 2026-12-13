@@ -1,3 +1,4 @@
+// 功能：析构 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::~list
 // address: 0x1e8da0

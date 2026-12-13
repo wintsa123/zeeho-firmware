@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::arctencalStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063d6b0
 // address: 0x63d6b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEdit::QQuickTextEdit 的调用。
 // rea decompile_all
 // name: FUN_002d33d0
 // address: 0x2d33d0

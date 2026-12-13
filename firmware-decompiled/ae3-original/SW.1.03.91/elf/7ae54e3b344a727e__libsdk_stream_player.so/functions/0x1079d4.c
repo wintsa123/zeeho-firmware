@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MemAdapterGetOpsS、CreateVideoDecoder 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::initial
 // address: 0x1079d4

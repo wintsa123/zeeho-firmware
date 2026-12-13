@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_label_sp。
 // rea decompile_all
 // name: slk_label
 // address: 0x11f490

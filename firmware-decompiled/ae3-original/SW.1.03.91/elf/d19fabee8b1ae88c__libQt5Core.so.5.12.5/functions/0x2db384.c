@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Resettable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setResettable
 // address: 0x2db384

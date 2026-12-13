@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::mmi_error_t>::optional
 // address: 0x1617c0

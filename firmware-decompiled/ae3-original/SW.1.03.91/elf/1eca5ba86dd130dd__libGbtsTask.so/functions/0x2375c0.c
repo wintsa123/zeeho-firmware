@@ -1,3 +1,4 @@
+// 功能：将调用转交给 btsnoop_capture，不传入参数。
 // rea decompile_all
 // name: btsnoop_capture
 // address: 0x2375c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DM_SendMessageAMphandle，不传入参数。
 // rea decompile_all
 // name: DM_SendMessageAMphandle
 // address: 0x2427e0

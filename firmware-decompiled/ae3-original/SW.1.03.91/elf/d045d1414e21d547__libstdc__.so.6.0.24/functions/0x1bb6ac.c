@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 freeze、streambuf::eback 的调用。
 // rea decompile_all
 // name: std::strstreambuf::str
 // address: 0x1bb6ac

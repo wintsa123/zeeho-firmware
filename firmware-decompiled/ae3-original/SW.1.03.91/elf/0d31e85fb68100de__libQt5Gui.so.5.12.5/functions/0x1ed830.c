@@ -1,3 +1,4 @@
+// 功能：构造 QBlitterPaintEngine 对象。
 // rea decompile_all
 // name: QBlitterPaintEngine::QBlitterPaintEngine
 // address: 0x1ed830

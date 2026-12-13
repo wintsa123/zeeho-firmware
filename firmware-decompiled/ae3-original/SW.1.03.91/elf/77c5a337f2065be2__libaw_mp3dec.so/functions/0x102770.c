@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_mad_bit_read，不传入参数。
 // rea decompile_all
 // name: aw_mad_bit_read
 // address: 0x102770

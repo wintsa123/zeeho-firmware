@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 leftInsetChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::leftInsetChanged
 // address: 0x1df100

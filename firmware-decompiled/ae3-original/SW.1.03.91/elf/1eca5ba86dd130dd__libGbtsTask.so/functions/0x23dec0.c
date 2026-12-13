@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilUpdateTrustedDeviceList，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilUpdateTrustedDeviceList
 // address: 0x23dec0

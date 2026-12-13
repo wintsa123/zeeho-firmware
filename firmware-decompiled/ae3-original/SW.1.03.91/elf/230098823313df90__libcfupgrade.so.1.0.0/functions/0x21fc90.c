@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false>>>::_M_allocate_node<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>const&>
 // address: 0x21fc90

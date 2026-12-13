@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d 并返回其结果。
 // rea decompile_all
 // name: i2d_ESS_SIGNING_CERT
 // address: 0x26aa10

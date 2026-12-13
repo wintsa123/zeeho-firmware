@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_config_imake_string。
 // rea decompile_all
 // name: <EXTERNAL>::snd_config_imake_string
 // address: 0x4055e0

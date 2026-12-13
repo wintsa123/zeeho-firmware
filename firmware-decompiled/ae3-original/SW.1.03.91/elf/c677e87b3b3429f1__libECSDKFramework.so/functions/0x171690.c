@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKOTAManager 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManager::ECSDKOTAManager
 // address: 0x171690

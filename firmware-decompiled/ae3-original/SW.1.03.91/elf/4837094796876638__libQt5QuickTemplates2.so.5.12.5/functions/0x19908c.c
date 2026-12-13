@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：过滤 Qt 事件。
 // rea decompile_all
 // name: QQuickComboBox::eventFilter
 // address: 0x19908c

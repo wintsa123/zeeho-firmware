@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)(this + 0x30) + 8) + 0x14) 的值。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::propertyCount
 // address: 0x2b9ee4

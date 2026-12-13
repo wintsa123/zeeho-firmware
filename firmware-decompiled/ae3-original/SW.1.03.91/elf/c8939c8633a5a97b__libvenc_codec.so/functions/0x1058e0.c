@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h265EncFrame，不传入参数。
 // rea decompile_all
 // name: h265EncFrame
 // address: 0x1058e0

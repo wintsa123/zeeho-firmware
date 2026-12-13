@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 TyreSize。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getTyreSize
 // address: 0x1b9aa8

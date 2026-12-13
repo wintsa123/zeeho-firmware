@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxXExtent。
 // rea decompile_all
 // name: QQuickFlickable::maxXExtent
 // address: 0x203230

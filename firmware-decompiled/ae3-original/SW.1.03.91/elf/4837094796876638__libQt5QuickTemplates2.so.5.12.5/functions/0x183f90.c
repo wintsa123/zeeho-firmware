@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arrow。
 // rea decompile_all
 // name: QQuickMenuItem::arrow
 // address: 0x183f90

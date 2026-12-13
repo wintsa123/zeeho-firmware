@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lower_bound 的调用。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::lower_bound
 // address: 0x40e53c

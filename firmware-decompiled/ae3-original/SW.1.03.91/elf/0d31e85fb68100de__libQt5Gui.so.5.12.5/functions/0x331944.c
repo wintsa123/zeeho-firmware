@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Rects。
 // rea decompile_all
 // name: QRasterPaintEngine::drawRects
 // address: 0x331944

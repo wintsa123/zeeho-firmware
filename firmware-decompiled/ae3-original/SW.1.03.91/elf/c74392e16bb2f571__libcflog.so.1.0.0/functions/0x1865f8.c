@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_at_eof 的调用。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::equal
 // address: 0x1865f8

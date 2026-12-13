@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 HighlightMoveDuration。
 // rea decompile_all
 // name: QQuickItemView::setHighlightMoveDuration
 // address: 0x34f4d8

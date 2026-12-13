@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QRegExp::~QRegExp。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::~QRegExp
 // address: 0x1acda0

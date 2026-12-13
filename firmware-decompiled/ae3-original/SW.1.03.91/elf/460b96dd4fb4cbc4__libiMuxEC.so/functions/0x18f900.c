@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_alloc_transfer。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_alloc_transfer
 // address: 0x18f900

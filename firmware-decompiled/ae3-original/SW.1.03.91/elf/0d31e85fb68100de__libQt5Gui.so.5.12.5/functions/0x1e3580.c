@@ -1,3 +1,4 @@
+// 功能：构造 QPaintDeviceWindow 对象。
 // rea decompile_all
 // name: QPaintDeviceWindow::QPaintDeviceWindow
 // address: 0x1e3580

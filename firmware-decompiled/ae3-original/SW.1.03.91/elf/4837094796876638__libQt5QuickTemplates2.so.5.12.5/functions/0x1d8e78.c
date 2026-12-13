@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：设置 模型。
 // rea decompile_all
 // name: QQuickTumbler::setModel
 // address: 0x1d8e78

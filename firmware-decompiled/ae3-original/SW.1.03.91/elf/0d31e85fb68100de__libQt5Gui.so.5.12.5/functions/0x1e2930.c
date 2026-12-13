@@ -1,3 +1,4 @@
+// 功能：QTextLayout：创建 Line。
 // rea decompile_all
 // name: QTextLayout::createLine
 // address: 0x1e2930

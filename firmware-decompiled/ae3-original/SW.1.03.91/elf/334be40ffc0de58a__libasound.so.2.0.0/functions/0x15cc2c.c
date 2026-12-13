@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_get。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_periods
 // address: 0x15cc2c

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>>>::construct<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>>
 // address: 0x1aed80

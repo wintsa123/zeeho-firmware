@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_dl_find_dso_for_object 的调用。
 // rea decompile_all
 // name: __cxa_thread_atexit_impl
 // address: 0x133ef0

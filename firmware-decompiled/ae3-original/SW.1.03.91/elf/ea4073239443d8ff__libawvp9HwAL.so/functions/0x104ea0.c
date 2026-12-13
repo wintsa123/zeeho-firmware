@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9SetTopSecReg。
 // rea decompile_all
 // name: Vp9SetTopSecReg
 // address: 0x104ea0

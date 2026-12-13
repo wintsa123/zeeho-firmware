@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtCmL2caConftabNoReconf
 // address: 0x400d78

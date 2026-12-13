@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::ChannelReadHandler>::shared_ptr<std::allocator<mmi::cp::ChannelReadHandler>,mmi::cp::AbsCpChannelHandler*>
 // address: 0x1ec284

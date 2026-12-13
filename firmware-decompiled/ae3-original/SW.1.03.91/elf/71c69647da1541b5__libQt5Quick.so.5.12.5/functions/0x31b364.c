@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickImage::geometryChanged。
 // rea decompile_all
 // name: FUN_0031b364
 // address: 0x31b364

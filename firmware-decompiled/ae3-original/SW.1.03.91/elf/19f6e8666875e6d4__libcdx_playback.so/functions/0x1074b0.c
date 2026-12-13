@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompCurrentStreamIndex 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompCurrentStreamIndex
 // address: 0x1074b0

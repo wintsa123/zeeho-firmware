@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_volume_range 的调用。
 // rea decompile_all
 // name: snd_mixer_selem_set_capture_volume_range
 // address: 0x10d634

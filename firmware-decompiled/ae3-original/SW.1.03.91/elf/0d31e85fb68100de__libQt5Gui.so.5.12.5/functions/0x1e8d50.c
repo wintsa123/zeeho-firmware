@@ -1,3 +1,4 @@
+// 功能：析构 QTextCursorPrivate 对象。
 // rea decompile_all
 // name: QTextCursorPrivate::~QTextCursorPrivate
 // address: 0x1e8d50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xt_xlate_add。
 // rea decompile_all
 // name: <EXTERNAL>::xt_xlate_add
 // address: 0x100a00

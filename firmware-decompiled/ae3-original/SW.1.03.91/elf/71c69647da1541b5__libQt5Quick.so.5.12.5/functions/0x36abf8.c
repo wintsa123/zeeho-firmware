@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：判断是否为 Flicking。
 // rea decompile_all
 // name: QQuickPathView::isFlicking
 // address: 0x36abf8

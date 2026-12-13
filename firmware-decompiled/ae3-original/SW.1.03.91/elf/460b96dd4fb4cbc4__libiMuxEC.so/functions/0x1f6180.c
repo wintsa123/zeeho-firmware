@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_set_cert_cb。
 // rea decompile_all
 // name: SSL_set_cert_cb
 // address: 0x1f6180

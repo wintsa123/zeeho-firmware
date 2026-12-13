@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __val_comp_iter，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__val_comp_iter
 // address: 0x161450

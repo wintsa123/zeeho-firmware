@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reuseItems。
 // rea decompile_all
 // name: QQuickTableView::reuseItems
 // address: 0x213ea0

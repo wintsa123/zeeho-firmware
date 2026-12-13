@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_system_category、std::error_code::error_code 的调用。
 // rea decompile_all
 // name: asio::error::make_error_code
 // address: 0x205328

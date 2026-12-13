@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_make。
 // rea decompile_all
 // name: snd_config_make_pointer
 // address: 0x139830

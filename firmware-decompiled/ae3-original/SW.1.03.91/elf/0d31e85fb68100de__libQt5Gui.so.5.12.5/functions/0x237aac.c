@@ -1,3 +1,4 @@
+// 功能：QImage：检查是否具有 AlphaChannel。
 // rea decompile_all
 // name: QImage::hasAlphaChannel
 // address: 0x237aac

@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::ADDMUpgrade,std::default_delete<mmi::upgrade::ADDMUpgrade>>::unique_ptr<std::default_delete<mmi::upgrade::ADDMUpgrade>,void>
 // address: 0x22ff50

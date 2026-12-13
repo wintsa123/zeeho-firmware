@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTopLevel。
 // rea decompile_all
 // name: QWindow::isTopLevel
 // address: 0x1e74c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CIPHER_get_digest_nid、OBJ_nid2sn 的调用。
 // rea decompile_all
 // name: FUN_0012ec08
 // address: 0x12ec08

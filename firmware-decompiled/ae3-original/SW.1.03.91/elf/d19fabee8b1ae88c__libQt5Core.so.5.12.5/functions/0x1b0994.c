@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nulTerminated 的调用。
 // rea decompile_all
 // name: QByteArray::toUShort
 // address: 0x1b0994

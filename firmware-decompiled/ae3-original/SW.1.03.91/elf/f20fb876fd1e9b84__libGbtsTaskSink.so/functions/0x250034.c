@@ -1,3 +1,4 @@
+// 功能：读取 last_pair_addr。
 // rea decompile_all
 // name: read_last_pair_addr
 // address: 0x250034

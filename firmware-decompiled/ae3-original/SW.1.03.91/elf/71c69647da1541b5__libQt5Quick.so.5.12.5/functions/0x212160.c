@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scrollGestureEnabledChanged。
 // rea decompile_all
 // name: QQuickMouseArea::scrollGestureEnabledChanged
 // address: 0x212160

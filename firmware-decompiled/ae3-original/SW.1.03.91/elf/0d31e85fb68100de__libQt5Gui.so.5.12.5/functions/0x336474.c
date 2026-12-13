@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::brush、QBrush 的调用。
 // rea decompile_all
 // name: QPaintEngineState::penNeedsResolving
 // address: 0x336474

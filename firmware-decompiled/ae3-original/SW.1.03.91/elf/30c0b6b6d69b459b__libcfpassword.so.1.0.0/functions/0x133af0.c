@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__detail::_Hash_node<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false>>::allocator
 // address: 0x133af0

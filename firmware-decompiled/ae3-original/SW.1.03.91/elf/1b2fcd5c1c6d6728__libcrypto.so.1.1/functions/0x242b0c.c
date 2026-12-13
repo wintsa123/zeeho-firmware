@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_get0_type
 // address: 0x242b0c

@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPathAngleArc::metaObject
 // address: 0x25790c

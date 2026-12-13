@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 LoopCount。
 // rea decompile_all
 // name: QTimeLine::setLoopCount
 // address: 0x1877f0

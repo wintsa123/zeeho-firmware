@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlMetaType::isModule、QQmlError::QQmlError 的调用。
 // rea decompile_all
 // name: FUN_003074a4
 // address: 0x3074a4

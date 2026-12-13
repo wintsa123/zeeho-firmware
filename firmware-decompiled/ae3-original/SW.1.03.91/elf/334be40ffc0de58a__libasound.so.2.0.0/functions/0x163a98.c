@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 boundary_lt、snd1_pcm_hw_param_set_near 的调用。
 // rea decompile_all
 // name: FUN_00163a98
 // address: 0x163a98

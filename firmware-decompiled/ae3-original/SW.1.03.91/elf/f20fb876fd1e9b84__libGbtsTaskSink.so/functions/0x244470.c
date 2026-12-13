@@ -1,3 +1,4 @@
+// 功能：设置 downContactPic。
 // rea decompile_all
 // name: set_downContactPic
 // address: 0x244470

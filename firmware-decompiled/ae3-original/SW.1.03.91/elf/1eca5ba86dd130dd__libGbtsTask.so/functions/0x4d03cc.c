@@ -1,3 +1,4 @@
+// 功能：发送 dm_sm_common。
 // rea decompile_all
 // name: send_dm_sm_common
 // address: 0x4d03cc

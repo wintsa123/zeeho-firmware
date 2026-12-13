@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：启动 Polling。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::startPolling
 // address: 0x1c4110

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DH_KDF_X9_42，不传入参数。
 // rea decompile_all
 // name: DH_KDF_X9_42
 // address: 0x1963d0

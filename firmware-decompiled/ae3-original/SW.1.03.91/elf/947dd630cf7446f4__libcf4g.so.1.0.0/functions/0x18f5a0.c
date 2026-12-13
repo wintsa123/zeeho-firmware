@@ -1,3 +1,4 @@
+// 功能：构造 FourGCPListener 对象。
 // rea decompile_all
 // name: mmi::four_g::FourGCPListener::FourGCPListener
 // address: 0x18f5a0

@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 文本。
 // rea decompile_all
 // name: QPainterPath::addText
 // address: 0x3461cc

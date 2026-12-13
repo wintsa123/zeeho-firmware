@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、adb_connect 的调用。
 // rea decompile_all
 // name: adb_download_buffer
 // address: 0x2c4cb0

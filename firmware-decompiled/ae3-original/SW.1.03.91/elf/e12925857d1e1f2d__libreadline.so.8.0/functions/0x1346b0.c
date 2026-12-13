@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _rl_set_insert_mode
 // address: 0x1346b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“GetConnectedDevice Error:”。
 // rea decompile_all
 // name: FUN_00603510
 // address: 0x603510

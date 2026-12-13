@@ -1,3 +1,4 @@
+// 功能：dh_params：执行赋值操作。
 // rea decompile_all
 // name: gnutls::dh_params::operator=
 // address: 0x10a0fc

@@ -1,3 +1,4 @@
+// 功能：QQuickRotationAnimator：创建 Job。
 // rea decompile_all
 // name: QQuickRotationAnimator::createJob
 // address: 0x24f9fc

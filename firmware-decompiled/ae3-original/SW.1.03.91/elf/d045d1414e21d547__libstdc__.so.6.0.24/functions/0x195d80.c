@@ -1,3 +1,4 @@
+// 功能：构造 ios_base 对象。
 // rea decompile_all
 // name: std::ios_base::ios_base
 // address: 0x195d80

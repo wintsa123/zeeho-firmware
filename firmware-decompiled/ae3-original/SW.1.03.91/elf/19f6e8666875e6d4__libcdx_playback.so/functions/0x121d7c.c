@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CdxDiExpectPixelFormat
 // address: 0x121d7c

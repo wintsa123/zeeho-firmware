@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储地址。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>>::_M_addr
 // address: 0x2149a4

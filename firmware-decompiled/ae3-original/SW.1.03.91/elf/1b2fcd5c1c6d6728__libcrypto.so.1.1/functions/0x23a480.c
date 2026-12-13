@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_new、ASN1_OCTET_STRING_set 的调用。
 // rea decompile_all
 // name: FUN_0023a480
 // address: 0x23a480

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、snd1_pcm_hw_param_set_min 的调用。
 // rea decompile_all
 // name: snd1_pcm_hw_param_set_near
 // address: 0x163868

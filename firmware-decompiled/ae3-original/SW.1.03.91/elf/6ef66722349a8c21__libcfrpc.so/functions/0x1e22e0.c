@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: asio::detail::socket_ops::close
 // address: 0x1e22e0

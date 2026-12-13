@@ -1,3 +1,4 @@
+// 功能：发出 BaseSettingsPage 的 noticeTextChanged 信号。
 // rea decompile_all
 // name: BaseSettingsPage::noticeTextChanged
 // address: 0x6cf4f0

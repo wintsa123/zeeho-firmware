@@ -1,3 +1,4 @@
+// 功能：unique_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::unique_ptr<SocketClient,std::default_delete<SocketClient>>::operator=
 // address: 0x10c670

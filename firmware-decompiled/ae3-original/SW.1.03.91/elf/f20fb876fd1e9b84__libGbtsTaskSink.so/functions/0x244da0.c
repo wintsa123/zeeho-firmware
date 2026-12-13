@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghChangeConnState，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghChangeConnState
 // address: 0x244da0

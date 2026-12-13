@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgets_unlocked、strchr 的调用。
 // rea decompile_all
 // name: getmntent_r
 // address: 0x1c3968

@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 OpenFtpServer。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleOpenFtpServer
 // address: 0x1368d0

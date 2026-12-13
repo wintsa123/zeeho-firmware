@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、SSL_set_ct_validation_callback 的调用。
 // rea decompile_all
 // name: SSL_enable_ct
 // address: 0x135b08

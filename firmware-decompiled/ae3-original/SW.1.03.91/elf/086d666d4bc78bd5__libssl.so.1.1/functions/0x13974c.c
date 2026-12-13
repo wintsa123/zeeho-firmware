@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_SESSION_get0_ticket
 // address: 0x13974c

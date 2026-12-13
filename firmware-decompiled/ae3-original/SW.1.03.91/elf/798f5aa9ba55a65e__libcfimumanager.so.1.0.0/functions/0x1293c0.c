@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::imu::IMURpcListener,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::imu::IMURpcListener>,std::weak_ptr<mmi::imu::IMUManager>&>
 // address: 0x1293c0

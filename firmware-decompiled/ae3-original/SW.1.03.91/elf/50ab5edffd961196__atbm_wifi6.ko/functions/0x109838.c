@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、set_bit 的调用。
 // rea decompile_all
 // name: ieee80211_ht_cap_to_sta_channel_type
 // address: 0x109838

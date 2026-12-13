@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 matchRule、QHashData::nextNode 的调用。
 // rea decompile_all
 // name: QCss::StyleSelector::styleRulesForNode
 // address: 0x2dcc60

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 SetPhoneScreenBrightness。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendSetPhoneScreenBrightness
 // address: 0x20bb48

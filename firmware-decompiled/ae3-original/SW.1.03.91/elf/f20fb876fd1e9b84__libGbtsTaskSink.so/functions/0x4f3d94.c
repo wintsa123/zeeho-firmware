@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_handle_init_req、rfc_handle_register_req 的调用。
 // rea decompile_all
 // name: rfc_host_handler
 // address: 0x4f3d94

@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：查找 TimeZone。
 // rea decompile_all
 // name: QDateTimeParser::findTimeZone
 // address: 0x222cd4

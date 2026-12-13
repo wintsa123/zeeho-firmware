@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::power::sys_power_state_t_const&)>,std::allocator<std::function<void(mmi::power::sys_power_state_t_const&)>>>::end
 // address: 0x15b1f4

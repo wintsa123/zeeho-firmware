@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::notification::NotificationID2>::allocator<std::__detail::_Hash_node<mmi::notification::NotificationID2,false>>
 // address: 0x1a8260

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_vendor_init，不传入参数。
 // rea decompile_all
 // name: goc_vendor_init
 // address: 0x10d980

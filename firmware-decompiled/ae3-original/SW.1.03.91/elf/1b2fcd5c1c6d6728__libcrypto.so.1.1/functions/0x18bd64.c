@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x48 处的字段。
 // rea decompile_all
 // name: ASN1_SCTX_set_app_data
 // address: 0x18bd64

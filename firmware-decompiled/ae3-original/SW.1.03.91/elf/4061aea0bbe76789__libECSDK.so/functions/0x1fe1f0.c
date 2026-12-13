@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：设置 WirelessDirectConnectPhoneIp。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::setWirelessDirectConnectPhoneIp
 // address: 0x1fe1f0

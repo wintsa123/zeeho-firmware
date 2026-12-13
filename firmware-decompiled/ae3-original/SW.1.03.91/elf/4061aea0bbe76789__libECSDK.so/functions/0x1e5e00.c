@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMirrorRequestReconnect。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isMirrorRequestReconnect
 // address: 0x1e5e00

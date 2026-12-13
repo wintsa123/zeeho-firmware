@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DoMatchImpl，不传入参数。
 // rea decompile_all
 // name: pcrecpp::RE::DoMatchImpl
 // address: 0x103670

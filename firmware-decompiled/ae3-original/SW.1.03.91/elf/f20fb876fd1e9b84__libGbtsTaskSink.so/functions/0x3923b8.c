@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: FUN_003923b8
 // address: 0x3923b8

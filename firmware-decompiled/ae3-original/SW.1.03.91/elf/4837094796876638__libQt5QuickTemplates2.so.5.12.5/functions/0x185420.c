@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeAction。
 // rea decompile_all
 // name: QQuickMenu::takeAction
 // address: 0x185420

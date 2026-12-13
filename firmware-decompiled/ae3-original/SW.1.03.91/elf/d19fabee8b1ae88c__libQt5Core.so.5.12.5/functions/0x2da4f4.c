@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：设置 Flags。
 // rea decompile_all
 // name: QMetaObjectBuilder::setFlags
 // address: 0x2da4f4

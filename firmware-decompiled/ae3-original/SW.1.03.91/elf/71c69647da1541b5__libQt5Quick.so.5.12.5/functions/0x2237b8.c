@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve、QAbstractAnimationJob 的调用。
 // rea decompile_all
 // name: FUN_002237b8
 // address: 0x2237b8

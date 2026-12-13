@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(int,DownloadState)>::~function
 // address: 0x16dfa8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: L2CA_RAW_DATA_REQ_TSizeof
 // address: 0x4899e8

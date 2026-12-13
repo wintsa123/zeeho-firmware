@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: AudioOGGaw_v_staticbook_destroy
 // address: 0x1090d0

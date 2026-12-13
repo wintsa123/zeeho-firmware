@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 rowHeightProviderChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::rowHeightProviderChanged
 // address: 0x362464

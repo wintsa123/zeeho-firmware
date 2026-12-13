@@ -1,3 +1,4 @@
+// 功能：QBrush：判断是否为 Opaque。
 // rea decompile_all
 // name: QBrush::isOpaque
 // address: 0x2f19dc

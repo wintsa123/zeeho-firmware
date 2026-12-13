@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_PLC_Reset，不传入参数。
 // rea decompile_all
 // name: silk_PLC_Reset
 // address: 0x106290

@@ -1,3 +1,4 @@
+// 功能：构造 QVector4D 对象。
 // rea decompile_all
 // name: QVector4D::QVector4D
 // address: 0x399878

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::string::_M_limit
 // address: 0x21f3f8

@@ -1,3 +1,4 @@
+// 功能：string：判断是否为空。
 // rea decompile_all
 // name: std::__cxx11::string::empty
 // address: 0x448488

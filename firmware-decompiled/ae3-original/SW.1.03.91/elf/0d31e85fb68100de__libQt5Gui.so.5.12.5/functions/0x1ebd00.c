@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highByte。
 // rea decompile_all
 // name: QFontEngineMulti::highByte
 // address: 0x1ebd00

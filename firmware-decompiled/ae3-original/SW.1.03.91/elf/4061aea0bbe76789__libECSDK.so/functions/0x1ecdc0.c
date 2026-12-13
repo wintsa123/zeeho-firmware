@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __towupper_l。
 // rea decompile_all
 // name: <EXTERNAL>::__towupper_l
 // address: 0x1ecdc0

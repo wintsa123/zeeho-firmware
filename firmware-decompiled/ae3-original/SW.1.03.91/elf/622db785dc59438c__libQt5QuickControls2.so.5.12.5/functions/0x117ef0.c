@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignment。
 // rea decompile_all
 // name: QQuickIconLabel::alignment
 // address: 0x117ef0

@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Success 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::weather::LocationInfo>::onSuccess
 // address: 0x17b920

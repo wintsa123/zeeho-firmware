@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cdc_malloc。
 // rea decompile_all
 // name: <EXTERNAL>::cdc_malloc
 // address: 0x101340

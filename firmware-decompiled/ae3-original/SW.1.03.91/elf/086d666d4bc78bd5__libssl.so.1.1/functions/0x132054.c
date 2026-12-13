@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x764 处的字段。
 // rea decompile_all
 // name: SSL_get_key_update_type
 // address: 0x132054

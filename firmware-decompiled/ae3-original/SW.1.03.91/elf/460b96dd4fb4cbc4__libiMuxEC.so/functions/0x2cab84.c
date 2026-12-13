@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002cab84
 // address: 0x2cab84

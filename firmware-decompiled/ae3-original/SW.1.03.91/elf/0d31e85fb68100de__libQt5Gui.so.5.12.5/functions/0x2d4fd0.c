@@ -1,3 +1,4 @@
+// 功能：调用 QChar::combiningClass 并返回其结果。
 // rea decompile_all
 // name: FUN_002d4fd0
 // address: 0x2d4fd0

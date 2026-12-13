@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeDrawGeometry。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeDrawGeometry
 // address: 0x2154c0

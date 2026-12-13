@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattPrivateUnregisterReq 消息。
 // rea decompile_all
 // name: CsrBtGattPrivateUnregisterReqDes
 // address: 0x46ab58

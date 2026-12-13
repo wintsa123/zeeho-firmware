@@ -1,3 +1,4 @@
+// 功能：map：返回尾后迭代器。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_int,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::end
 // address: 0x15b660

@@ -1,3 +1,4 @@
+// 功能：session：设置 priority。
 // rea decompile_all
 // name: gnutls::session::set_priority
 // address: 0x109a08

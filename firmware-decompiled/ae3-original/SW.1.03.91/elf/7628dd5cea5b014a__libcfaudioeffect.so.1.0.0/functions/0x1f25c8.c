@@ -1,3 +1,4 @@
+// 功能：StrategyFactory：读取 Instance。
 // rea decompile_all
 // name: mmi::audio::StrategyFactory::getInstance
 // address: 0x1f25c8

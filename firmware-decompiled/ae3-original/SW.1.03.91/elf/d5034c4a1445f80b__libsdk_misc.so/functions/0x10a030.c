@@ -1,3 +1,4 @@
+// 功能：调用 size 并返回其结果。
 // rea decompile_all
 // name: android::SharedBuffer::size
 // address: 0x10a030

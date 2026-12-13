@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、fflush 的调用。
 // rea decompile_all
 // name: FUN_00103fec
 // address: 0x103fec

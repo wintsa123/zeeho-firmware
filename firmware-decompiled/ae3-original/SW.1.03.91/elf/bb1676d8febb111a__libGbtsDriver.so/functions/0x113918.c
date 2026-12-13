@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pwd_mcu_513b_pwd5_no_pwd。
 // rea decompile_all
 // name: FUN_00113918
 // address: 0x113918

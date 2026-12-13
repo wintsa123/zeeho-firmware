@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_send_key_request，不传入参数。
 // rea decompile_all
 // name: sm_send_key_request
 // address: 0x23b7a0

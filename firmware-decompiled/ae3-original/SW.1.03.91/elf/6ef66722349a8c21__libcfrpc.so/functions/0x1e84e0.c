@@ -1,3 +1,4 @@
+// 功能：epoll_reactor：注册 descriptor。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::register_descriptor
 // address: 0x1e84e0

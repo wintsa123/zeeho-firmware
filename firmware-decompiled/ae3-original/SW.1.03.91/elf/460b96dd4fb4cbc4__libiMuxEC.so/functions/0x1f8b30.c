@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cert_set0_chain、X509_chain_up_ref 的调用。
 // rea decompile_all
 // name: ssl_cert_set1_chain
 // address: 0x1f8b30

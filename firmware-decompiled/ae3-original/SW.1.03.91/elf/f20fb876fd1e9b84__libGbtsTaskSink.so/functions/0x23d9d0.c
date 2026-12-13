@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_prepare_write_cfm，不传入参数。
 // rea decompile_all
 // name: att_prepare_write_cfm
 // address: 0x23d9d0

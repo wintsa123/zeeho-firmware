@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callGetStringStatus，不传入参数。
 // rea decompile_all
 // name: callGetStringStatus
 // address: 0x237ae0

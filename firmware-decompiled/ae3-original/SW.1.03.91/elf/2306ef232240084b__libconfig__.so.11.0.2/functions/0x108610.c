@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strbuf_append_char，不传入参数。
 // rea decompile_all
 // name: strbuf_append_char
 // address: 0x108610

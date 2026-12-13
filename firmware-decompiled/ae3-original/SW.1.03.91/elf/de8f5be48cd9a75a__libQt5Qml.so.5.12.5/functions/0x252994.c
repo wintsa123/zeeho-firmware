@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newString、QObject::disconnect 的调用。
 // rea decompile_all
 // name: FUN_00252994
 // address: 0x252994

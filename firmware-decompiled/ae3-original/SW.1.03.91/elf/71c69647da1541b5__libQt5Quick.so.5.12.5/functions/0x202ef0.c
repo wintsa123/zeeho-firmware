@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 LeftPadding。
 // rea decompile_all
 // name: QQuickTextEdit::setLeftPadding
 // address: 0x202ef0

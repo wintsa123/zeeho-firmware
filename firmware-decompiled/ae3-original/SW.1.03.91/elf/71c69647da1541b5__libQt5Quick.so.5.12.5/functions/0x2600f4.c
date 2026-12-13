@@ -1,3 +1,4 @@
+// 功能：QSGNode：追加 ChildNode。
 // rea decompile_all
 // name: QSGNode::appendChildNode
 // address: 0x2600f4

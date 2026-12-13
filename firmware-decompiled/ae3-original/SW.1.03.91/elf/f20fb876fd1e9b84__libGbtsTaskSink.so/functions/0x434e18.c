@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmPortnegCfm 消息。
 // rea decompile_all
 // name: CsrBtCmPortnegCfmDes
 // address: 0x434e18

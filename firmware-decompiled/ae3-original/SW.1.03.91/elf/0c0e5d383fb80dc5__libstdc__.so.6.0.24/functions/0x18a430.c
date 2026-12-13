@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_move。
 // rea decompile_all
 // name: std::ios_base::_M_move
 // address: 0x18a430

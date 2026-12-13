@@ -1,3 +1,4 @@
+// 功能：调用 COMP_zlib 并返回其结果。
 // rea decompile_all
 // name: COMP_zlib
 // address: 0x194ca0

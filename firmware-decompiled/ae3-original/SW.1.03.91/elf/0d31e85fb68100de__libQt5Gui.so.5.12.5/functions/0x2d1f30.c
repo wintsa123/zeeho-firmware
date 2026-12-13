@@ -1,3 +1,4 @@
+// 功能：QFontEngineQPF2：添加 OutlineToPath。
 // rea decompile_all
 // name: QFontEngineQPF2::addOutlineToPath
 // address: 0x2d1f30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Kerning 的调用。
 // rea decompile_all
 // name: FT_Get_PFR_Kerning
 // address: 0x118ca0

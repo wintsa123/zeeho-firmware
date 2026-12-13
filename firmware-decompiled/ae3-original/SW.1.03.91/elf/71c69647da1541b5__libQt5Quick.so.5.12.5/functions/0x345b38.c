@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowPrivate::flushFrameSynchronousEvents、QQuickWindowPrivate::polishItems 的调用。
 // rea decompile_all
 // name: QQuickRenderControl::polishItems
 // address: 0x345b38

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 pathChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::pathChanged
 // address: 0x369f8c

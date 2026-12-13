@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002ae75c、FUN_002b05d0。
 // rea decompile_all
 // name: QTextDocumentPrivate::joinPreviousEditBlock
 // address: 0x2ab42c

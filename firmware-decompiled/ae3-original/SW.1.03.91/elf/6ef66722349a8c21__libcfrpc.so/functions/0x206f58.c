@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this != 0 的值。
 // rea decompile_all
 // name: asio::detail::posix_thread::joinable
 // address: 0x206f58

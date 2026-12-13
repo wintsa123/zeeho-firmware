@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 VisualNavigation。
 // rea decompile_all
 // name: QTextCursor::setVisualNavigation
 // address: 0x2c0708

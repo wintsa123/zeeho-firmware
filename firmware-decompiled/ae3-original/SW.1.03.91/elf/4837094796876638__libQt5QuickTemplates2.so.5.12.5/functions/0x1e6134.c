@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipeDelegateAttached 的 clicked 信号。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::clicked
 // address: 0x1e6134

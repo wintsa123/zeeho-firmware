@@ -1,3 +1,4 @@
+// 功能：WeatherManager：移除 Listener。
 // rea decompile_all
 // name: mmi::weather::WeatherManager::removeListener
 // address: 0x185d14

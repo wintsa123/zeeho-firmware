@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_divrem_1、__gmpn_div_qr_2n_pi1 的调用。
 // rea decompile_all
 // name: FUN_0011acd4
 // address: 0x11acd4

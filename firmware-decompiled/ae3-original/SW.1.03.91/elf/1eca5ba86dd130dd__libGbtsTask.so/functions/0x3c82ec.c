@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScMapToDmKeyType、tbdaddr_copy_to_bd_addr 的调用。
 // rea decompile_all
 // name: CsrBtScDmSmLinkKeyIndIdleS
 // address: 0x3c82ec

@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：设置 FragmentShader。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::setFragmentShader
 // address: 0x37ce44

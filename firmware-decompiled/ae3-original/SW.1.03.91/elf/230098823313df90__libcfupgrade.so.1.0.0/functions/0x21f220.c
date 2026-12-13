@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 SocUpgradeStatusToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifySocUpgradeStatusToCloud
 // address: 0x21f220

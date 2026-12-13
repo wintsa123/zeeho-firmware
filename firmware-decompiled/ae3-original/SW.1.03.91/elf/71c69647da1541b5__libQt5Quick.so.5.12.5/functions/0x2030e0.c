@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlExpression::hasError。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlExpression::hasError
 // address: 0x2030e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_Close，不传入参数。
 // rea decompile_all
 // name: CH_Close
 // address: 0x241690

@@ -1,3 +1,4 @@
+// 功能：QTextBlock：设置 UserState。
 // rea decompile_all
 // name: QTextBlock::setUserState
 // address: 0x29e9f4

@@ -1,3 +1,4 @@
+// 功能：vector：在末尾添加元素。
 // rea decompile_all
 // name: std::vector<char,std::allocator<char>>::push_back
 // address: 0x1ac850

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xrealloc。
 // rea decompile_all
 // name: strvec_resize
 // address: 0x47bbf4

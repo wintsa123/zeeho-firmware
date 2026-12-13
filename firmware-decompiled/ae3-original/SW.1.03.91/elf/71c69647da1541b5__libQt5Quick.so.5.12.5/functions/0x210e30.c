@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usedAnchors。
 // rea decompile_all
 // name: QQuickAnchors::usedAnchors
 // address: 0x210e30

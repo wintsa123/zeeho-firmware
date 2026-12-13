@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::classBegin
 // address: 0x1327e0

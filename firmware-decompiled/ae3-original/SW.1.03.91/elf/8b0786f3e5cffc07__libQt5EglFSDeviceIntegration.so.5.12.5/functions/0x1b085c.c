@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::makeCurrent 的调用。
 // rea decompile_all
 // name: FUN_001b085c
 // address: 0x1b085c

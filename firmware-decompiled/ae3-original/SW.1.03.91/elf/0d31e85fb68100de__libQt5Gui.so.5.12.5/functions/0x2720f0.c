@@ -1,3 +1,4 @@
+// 功能：QFontEngine：添加 GlyphsToPath。
 // rea decompile_all
 // name: QFontEngine::addGlyphsToPath
 // address: 0x2720f0

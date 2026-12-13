@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、write 的调用。
 // rea decompile_all
 // name: FUN_0017c374
 // address: 0x17c374

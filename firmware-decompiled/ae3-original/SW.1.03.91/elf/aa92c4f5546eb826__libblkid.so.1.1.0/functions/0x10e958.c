@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_init_debug、getpid 的调用。
 // rea decompile_all
 // name: blkid_evaluate_tag
 // address: 0x10e958

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_unregister，不传入参数。
 // rea decompile_all
 // name: genl_unregister
 // address: 0x102350

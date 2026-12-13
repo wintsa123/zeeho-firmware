@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_mem_ctrl。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_mem_ctrl
 // address: 0x11e1b0

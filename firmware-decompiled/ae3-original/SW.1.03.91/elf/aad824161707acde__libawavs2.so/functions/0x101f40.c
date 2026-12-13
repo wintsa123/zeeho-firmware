@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SetTopReg。
 // rea decompile_all
 // name: Avs2SetTopReg
 // address: 0x101f40

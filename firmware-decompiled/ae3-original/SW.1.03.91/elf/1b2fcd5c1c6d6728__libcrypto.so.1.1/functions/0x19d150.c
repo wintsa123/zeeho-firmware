@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168 的调用。
 // rea decompile_all
 // name: FUN_0019d150
 // address: 0x19d150

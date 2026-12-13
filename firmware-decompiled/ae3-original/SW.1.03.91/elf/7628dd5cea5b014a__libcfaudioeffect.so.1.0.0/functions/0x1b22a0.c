@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<std::shared_ptr<mmi::audio::EffectStrategy>()>::~function
 // address: 0x1b22a0

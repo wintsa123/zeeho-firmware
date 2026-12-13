@@ -1,3 +1,4 @@
+// 功能：将调用转交给 COMP_CTX_free。
 // rea decompile_all
 // name: COMP_CTX_free
 // address: 0x18ec20

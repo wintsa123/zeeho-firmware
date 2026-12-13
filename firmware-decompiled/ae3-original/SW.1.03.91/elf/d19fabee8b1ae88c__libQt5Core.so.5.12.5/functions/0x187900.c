@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qIsInf。
 // rea decompile_all
 // name: qIsInf
 // address: 0x187900

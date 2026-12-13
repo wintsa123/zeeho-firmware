@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsComputePicPts。
 // rea decompile_all
 // name: AvsComputePicPts
 // address: 0x1024e0

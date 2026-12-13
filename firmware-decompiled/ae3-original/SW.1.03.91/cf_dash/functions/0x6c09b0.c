@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 coverPathChanged 信号。
 // rea decompile_all
 // name: BTMusicData::coverPathChanged
 // address: 0x6c09b0

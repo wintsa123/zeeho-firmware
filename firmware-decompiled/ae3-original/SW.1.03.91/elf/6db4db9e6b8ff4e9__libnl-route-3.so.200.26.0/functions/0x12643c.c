@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_ops_lookup、rtnl_link_af_alloc 的调用。
 // rea decompile_all
 // name: FUN_0012643c
 // address: 0x12643c

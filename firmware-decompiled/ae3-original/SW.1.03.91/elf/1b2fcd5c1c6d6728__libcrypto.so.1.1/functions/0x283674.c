@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_push、IPAddressOrRange_free 的调用。
 // rea decompile_all
 // name: X509v3_addr_add_prefix
 // address: 0x283674

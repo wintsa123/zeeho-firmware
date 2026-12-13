@@ -1,3 +1,4 @@
+// 功能：构造 QScreen 对象。
 // rea decompile_all
 // name: QScreen::QScreen
 // address: 0x226184

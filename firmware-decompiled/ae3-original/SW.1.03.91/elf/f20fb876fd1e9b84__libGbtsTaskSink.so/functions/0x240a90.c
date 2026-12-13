@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gn340_send_hci_get_linkey，不传入参数。
 // rea decompile_all
 // name: gn340_send_hci_get_linkey
 // address: 0x240a90

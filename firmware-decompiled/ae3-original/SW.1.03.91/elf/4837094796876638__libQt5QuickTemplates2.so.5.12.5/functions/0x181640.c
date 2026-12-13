@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：设置 CheckState。
 // rea decompile_all
 // name: QQuickCheckDelegate::setCheckState
 // address: 0x181640

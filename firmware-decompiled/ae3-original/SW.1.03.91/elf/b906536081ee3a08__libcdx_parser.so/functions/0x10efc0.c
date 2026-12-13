@@ -1,3 +1,4 @@
+// 功能：调用 VideoInProgram 并返回其结果。
 // rea decompile_all
 // name: VideoInProgram
 // address: 0x10efc0

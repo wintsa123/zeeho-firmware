@@ -1,3 +1,4 @@
+// 功能：构造 QTDeviceTimerManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::QTDeviceTimerManager
 // address: 0x1eaf20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
 // rea decompile_all
 // name: FUN_001631c0
 // address: 0x1631c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetCurrentSurface。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetCurrentSurface
 // address: 0x117b80

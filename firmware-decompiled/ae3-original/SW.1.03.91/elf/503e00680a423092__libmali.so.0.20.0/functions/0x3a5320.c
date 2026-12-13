@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 egl_color_buffer_flush_mapping_to_gpu。
 // rea decompile_all
 // name: FUN_003a5320
 // address: 0x3a5320

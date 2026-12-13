@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00443d60。
 // rea decompile_all
 // name: do_assignment_no_expand
 // address: 0x4441ac

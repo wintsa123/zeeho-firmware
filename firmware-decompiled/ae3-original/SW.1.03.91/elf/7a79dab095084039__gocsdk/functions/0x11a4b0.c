@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CsrSchedTimerCancel。
 // rea decompile_all
 // name: <EXTERNAL>::CsrSchedTimerCancel
 // address: 0x11a4b0

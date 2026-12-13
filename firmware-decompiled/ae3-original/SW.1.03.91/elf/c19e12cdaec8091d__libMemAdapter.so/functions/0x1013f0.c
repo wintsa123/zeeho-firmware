@@ -1,3 +1,4 @@
+// 功能：调用 ion_alloc_phy2vir_cpu 并返回其结果。
 // rea decompile_all
 // name: ion_alloc_phy2vir_cpu
 // address: 0x1013f0

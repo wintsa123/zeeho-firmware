@@ -1,3 +1,4 @@
+// 功能：set：返回起始迭代器。
 // rea decompile_all
 // name: std::set<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::begin
 // address: 0x21c538

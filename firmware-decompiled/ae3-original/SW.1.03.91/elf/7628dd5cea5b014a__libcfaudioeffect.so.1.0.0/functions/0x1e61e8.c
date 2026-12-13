@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<short_const*,std::vector<short,std::allocator<short>>>::__normal_iterator<short*>
 // address: 0x1e61e8

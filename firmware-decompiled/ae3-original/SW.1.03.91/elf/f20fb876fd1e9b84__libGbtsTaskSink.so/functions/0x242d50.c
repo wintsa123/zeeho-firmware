@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf8StringLengthInBytes，不传入参数。
 // rea decompile_all
 // name: CsrUtf8StringLengthInBytes
 // address: 0x242d50

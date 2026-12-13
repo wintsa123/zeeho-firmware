@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmA2dpBitRateInd 消息。
 // rea decompile_all
 // name: CsrBtCmA2dpBitRateIndDes
 // address: 0x4313fc

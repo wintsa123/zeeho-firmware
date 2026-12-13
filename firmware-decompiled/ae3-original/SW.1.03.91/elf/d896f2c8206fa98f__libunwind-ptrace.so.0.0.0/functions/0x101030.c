@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Uaarch64_get_elf_image。
 // rea decompile_all
 // name: <EXTERNAL>::_Uaarch64_get_elf_image
 // address: 0x101030

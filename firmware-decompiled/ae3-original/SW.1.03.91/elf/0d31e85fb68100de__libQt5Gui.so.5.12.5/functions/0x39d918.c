@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x14) & 1 的值。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::mipmap
 // address: 0x39d918

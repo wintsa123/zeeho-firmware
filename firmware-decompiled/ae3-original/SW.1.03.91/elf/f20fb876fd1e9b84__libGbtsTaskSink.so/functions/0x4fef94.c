@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: dm_sync_connect_rsp
 // address: 0x4fef94

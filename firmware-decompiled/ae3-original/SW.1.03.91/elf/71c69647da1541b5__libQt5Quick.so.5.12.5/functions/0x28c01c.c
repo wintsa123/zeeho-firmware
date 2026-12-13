@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 OpaquePainting。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setOpaquePainting
 // address: 0x28c01c

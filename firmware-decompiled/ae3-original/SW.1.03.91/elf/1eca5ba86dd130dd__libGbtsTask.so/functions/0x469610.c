@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattWhitelistReadCfm 消息。
 // rea decompile_all
 // name: CsrBtGattWhitelistReadCfmSer
 // address: 0x469610

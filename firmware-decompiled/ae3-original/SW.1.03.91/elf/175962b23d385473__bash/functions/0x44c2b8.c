@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0044c294。
 // rea decompile_all
 // name: maybe_set_error_trap
 // address: 0x44c2b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sdio_writew 的调用。
 // rea decompile_all
 // name: FUN_00177f1c
 // address: 0x177f1c

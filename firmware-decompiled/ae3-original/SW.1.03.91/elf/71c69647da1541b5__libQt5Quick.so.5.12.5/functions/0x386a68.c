@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStochasticState::nameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00386a68
 // address: 0x386a68

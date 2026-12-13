@@ -1,3 +1,4 @@
+// 功能：调用 Vp9DecodeHeaders 并返回其结果。
 // rea decompile_all
 // name: Vp9DecodeHeaders
 // address: 0x105140

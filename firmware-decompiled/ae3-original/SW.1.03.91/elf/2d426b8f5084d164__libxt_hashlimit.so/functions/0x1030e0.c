@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_option_parse、xtables_param_act 的调用。
 // rea decompile_all
 // name: FUN_001030e0
 // address: 0x1030e0

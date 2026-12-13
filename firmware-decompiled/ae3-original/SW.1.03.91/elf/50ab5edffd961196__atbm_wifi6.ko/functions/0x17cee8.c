@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_alloc_tx_buffer 的调用。
 // rea decompile_all
 // name: wsm_release_buffer_to_fw
 // address: 0x17cee8

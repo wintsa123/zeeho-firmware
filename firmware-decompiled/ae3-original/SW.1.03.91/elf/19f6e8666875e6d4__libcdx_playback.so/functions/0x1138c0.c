@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FlushSubtitleItem、sem_getvalue 的调用。
 // rea decompile_all
 // name: SubtitleDecCompFlushSubtitleItem
 // address: 0x1138c0

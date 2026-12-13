@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketUdpDataCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpDataCfmDes
 // address: 0x5260f0

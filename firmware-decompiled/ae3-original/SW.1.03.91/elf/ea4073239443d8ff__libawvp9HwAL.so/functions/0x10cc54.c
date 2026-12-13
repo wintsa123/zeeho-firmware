@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vp9_swap_current_and_last_seg_map
 // address: 0x10cc54

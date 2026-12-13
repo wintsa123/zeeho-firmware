@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::sync。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::sync
 // address: 0x116770

@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_dataInit 并返回其结果。
 // rea decompile_all
 // name: PKCS7_dataInit
 // address: 0x194a40

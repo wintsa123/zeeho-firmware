@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_salsa20r12_crypt。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_salsa20r12_crypt
 // address: 0x131010

@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 Rects。
 // rea decompile_all
 // name: QPaintEngineEx::drawRects
 // address: 0x1ebf00

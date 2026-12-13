@@ -1,3 +1,4 @@
+// 功能：CompilationUnit：设置 UnitData。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::setUnitData
 // address: 0x1d2d8c

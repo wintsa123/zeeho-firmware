@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 pbVar2 != pbVar3。
 // rea decompile_all
 // name: FUN_0011183c
 // address: 0x11183c

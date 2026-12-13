@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_raw_spin_unlock_irqrestore 的调用。
 // rea decompile_all
 // name: kbase_tlstream_msgbuf_release
 // address: 0x127728

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)param_1 | (param_2 & 0xff) << 8 | (param_3 & 0xff) << 0x10 的值。
 // rea decompile_all
 // name: FUN_0050b420
 // address: 0x50b420

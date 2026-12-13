@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Libve_dec2。
 // rea decompile_all
 // name: Libve_dec2
 // address: 0x11eda0

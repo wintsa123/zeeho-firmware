@@ -1,3 +1,4 @@
+// 功能：构造 SystemManager 对象。
 // rea decompile_all
 // name: mmi::system::SystemManager::SystemManager
 // address: 0x18979c

@@ -1,3 +1,4 @@
+// 功能：QCollator：设置 CaseSensitivity。
 // rea decompile_all
 // name: QCollator::setCaseSensitivity
 // address: 0x1b480c

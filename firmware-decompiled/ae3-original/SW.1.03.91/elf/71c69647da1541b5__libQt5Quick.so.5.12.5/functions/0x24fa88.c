@@ -1,3 +1,4 @@
+// 功能：QQuickYAnimator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickYAnimator::metaObject
 // address: 0x24fa88

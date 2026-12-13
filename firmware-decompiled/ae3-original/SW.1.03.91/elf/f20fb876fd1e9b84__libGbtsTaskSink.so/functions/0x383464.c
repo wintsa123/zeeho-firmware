@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0038326c，不传入参数。
 // rea decompile_all
 // name: CsrBtObexImgDescriptorHeaderIndex
 // address: 0x383464

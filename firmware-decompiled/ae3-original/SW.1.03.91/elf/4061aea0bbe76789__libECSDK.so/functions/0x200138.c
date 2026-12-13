@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：添加 WifiDevice。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::addWifiDevice
 // address: 0x200138

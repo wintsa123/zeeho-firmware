@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpn_cnd_swap
 // address: 0x120ba8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PlsParserForceStop、CdxStreamClose 的调用。
 // rea decompile_all
 // name: __PlsParserClose
 // address: 0x1d1560

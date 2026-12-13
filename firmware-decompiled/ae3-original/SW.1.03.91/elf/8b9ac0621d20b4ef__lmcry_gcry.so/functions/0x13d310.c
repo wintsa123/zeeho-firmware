@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_rdlock、pthread_rwlock_unlock 的调用。
 // rea decompile_all
 // name: lookupKey
 // address: 0x13d310

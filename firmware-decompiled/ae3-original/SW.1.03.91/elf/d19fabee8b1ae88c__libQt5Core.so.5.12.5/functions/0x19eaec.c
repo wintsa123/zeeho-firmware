@@ -1,3 +1,4 @@
+// 功能：返回表达式 1.79769313486232e+308 < ABS(param_1) 的值。
 // rea decompile_all
 // name: qIsInf
 // address: 0x19eaec

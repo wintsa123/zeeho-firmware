@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceModel。
 // rea decompile_all
 // name: QAbstractProxyModel::sourceModel
 // address: 0x189a40

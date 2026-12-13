@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、strvec_len 的调用。
 // rea decompile_all
 // name: all_aliases
 // address: 0x4515a0

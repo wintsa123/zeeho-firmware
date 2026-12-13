@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QParallelAnimationGroupJob::updateCurrentTime。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::updateCurrentTime
 // address: 0x20d3b0

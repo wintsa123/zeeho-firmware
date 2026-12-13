@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformVulkanInstance。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformVulkanInstance
 // address: 0x1fe8bc

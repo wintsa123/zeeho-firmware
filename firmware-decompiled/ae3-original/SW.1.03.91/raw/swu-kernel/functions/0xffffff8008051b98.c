@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(int *)(param_1 + 0x68) + -100。
 // rea decompile_all
 // name: FUN_ffffff8008051b98
 // address: 0xffffff8008051b98

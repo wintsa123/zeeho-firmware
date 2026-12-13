@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、EVP_PKEY_sign 的调用。
 // rea decompile_all
 // name: EVP_DigestSignFinal
 // address: 0x2235c4

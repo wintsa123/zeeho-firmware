@@ -1,3 +1,4 @@
+// 功能：调用 H264VeIsr 并返回其结果。
 // rea decompile_all
 // name: H264VeIsr
 // address: 0x103e40

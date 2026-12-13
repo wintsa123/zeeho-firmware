@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、devm_regulator_get_optional 的调用。
 // rea decompile_all
 // name: mmc_regulator_get_supply
 // address: 0x103cb0

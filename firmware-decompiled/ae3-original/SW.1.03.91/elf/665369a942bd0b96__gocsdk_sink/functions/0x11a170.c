@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_register_remote_sink_read_data_callback。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_register_remote_sink_read_data_callback
 // address: 0x11a170

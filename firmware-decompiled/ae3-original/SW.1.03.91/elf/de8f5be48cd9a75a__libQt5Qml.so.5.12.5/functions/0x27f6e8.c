@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<int,std::allocator<int>>::vector
 // address: 0x27f6e8

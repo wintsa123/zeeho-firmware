@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(ulong *)(param_1 + 200) >> 10。
 // rea decompile_all
 // name: FUN_ffffff8008049050
 // address: 0xffffff8008049050

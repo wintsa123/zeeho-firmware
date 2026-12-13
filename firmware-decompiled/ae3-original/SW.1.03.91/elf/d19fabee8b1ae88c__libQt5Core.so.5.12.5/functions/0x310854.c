@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00310234。
 // rea decompile_all
 // name: QCborValueRef::toJsonValue
 // address: 0x310854

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: QBlittable::lock
 // address: 0x1ea900

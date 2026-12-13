@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_DisconnectCleanup、L2CA_DisconnectInd 的调用。
 // rea decompile_all
 // name: CID_FsmDisconnectIndInvalidCid
 // address: 0x4e0968

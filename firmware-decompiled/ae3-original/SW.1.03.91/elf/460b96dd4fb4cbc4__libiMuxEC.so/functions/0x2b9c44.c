@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、ASN1_UTCTIME_check 的调用。
 // rea decompile_all
 // name: FUN_002b9c44
 // address: 0x2b9c44

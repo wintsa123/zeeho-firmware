@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_cget 的调用。
 // rea decompile_all
 // name: FUN_004163d0
 // address: 0x4163d0

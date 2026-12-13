@@ -1,3 +1,4 @@
+// 功能：构造 CpWaitItem 对象。
 // rea decompile_all
 // name: mmi::cp::CpWaitItem::CpWaitItem
 // address: 0x1f9720

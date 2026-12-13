@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_in_init、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00123720
 // address: 0x123720

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setttyent、getttyent 的调用。
 // rea decompile_all
 // name: getttynam
 // address: 0x1c4ae0

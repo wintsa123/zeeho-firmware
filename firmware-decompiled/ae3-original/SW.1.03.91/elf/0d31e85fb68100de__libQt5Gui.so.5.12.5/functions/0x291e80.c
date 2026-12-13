@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGlyphRun、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_00291e80
 // address: 0x291e80

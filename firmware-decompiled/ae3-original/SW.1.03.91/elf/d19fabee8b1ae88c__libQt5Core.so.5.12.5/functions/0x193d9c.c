@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUnifiedTimer::startTimers、QUnifiedTimer::stopTimer 的调用。
 // rea decompile_all
 // name: FUN_00193d9c
 // address: 0x193d9c

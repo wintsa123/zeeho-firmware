@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)this - (int)param_1 的值。
 // rea decompile_all
 // name: QSGMaterial::compare
 // address: 0x25f034

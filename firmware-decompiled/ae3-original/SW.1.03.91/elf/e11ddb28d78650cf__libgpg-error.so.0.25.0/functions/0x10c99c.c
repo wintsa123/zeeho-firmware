@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tmpfile64、fileno 的调用。
 // rea decompile_all
 // name: gpgrt_tmpfile
 // address: 0x10c99c

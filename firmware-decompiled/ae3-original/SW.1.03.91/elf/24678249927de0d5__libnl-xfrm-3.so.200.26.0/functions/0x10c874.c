@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010bcdc。
 // rea decompile_all
 // name: xfrmnl_sp_build_add_request
 // address: 0x10c874

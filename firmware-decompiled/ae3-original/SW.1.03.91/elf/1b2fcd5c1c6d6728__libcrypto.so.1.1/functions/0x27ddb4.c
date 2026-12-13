@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_NAME_ENTRY_get_data
 // address: 0x27ddb4

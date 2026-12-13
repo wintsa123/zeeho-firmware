@@ -1,3 +1,4 @@
+// 功能：QLibraryInfo：判断是否为 DebugBuild。
 // rea decompile_all
 // name: QLibraryInfo::isDebugBuild
 // address: 0x19de50

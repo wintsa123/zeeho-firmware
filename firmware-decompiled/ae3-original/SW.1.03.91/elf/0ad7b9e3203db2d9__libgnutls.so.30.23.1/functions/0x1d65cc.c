@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 200 处的字段。
 // rea decompile_all
 // name: gnutls_record_get_max_early_data_size
 // address: 0x1d65cc

@@ -1,3 +1,4 @@
+// 功能：wstring：判断是否为空。
 // rea decompile_all
 // name: std::__cxx11::wstring::empty
 // address: 0x1965b0

@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：停止 Thread。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::stopThread
 // address: 0x1080b0

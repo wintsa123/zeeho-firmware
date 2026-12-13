@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_i2d_bio、BIO_new_NDEF 的调用。
 // rea decompile_all
 // name: i2d_ASN1_bio_stream
 // address: 0x1845b0

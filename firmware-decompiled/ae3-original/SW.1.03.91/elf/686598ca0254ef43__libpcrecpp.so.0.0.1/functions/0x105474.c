@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ulong_octal。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ulong_octal
 // address: 0x105474

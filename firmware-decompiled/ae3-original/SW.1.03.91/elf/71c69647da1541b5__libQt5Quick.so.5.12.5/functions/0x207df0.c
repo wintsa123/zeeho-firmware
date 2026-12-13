@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::clipboard。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::clipboard
 // address: 0x207df0

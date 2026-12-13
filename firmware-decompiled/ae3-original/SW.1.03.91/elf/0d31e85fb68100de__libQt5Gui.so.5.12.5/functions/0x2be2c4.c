@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentPrivate::frameAt、QTextTable::cellAt 的调用。
 // rea decompile_all
 // name: QTextCursorPrivate::aboutToRemoveCell
 // address: 0x2be2c4

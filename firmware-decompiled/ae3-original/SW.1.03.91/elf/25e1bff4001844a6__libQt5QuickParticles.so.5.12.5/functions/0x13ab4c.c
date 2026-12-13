@@ -1,3 +1,4 @@
+// 功能：QQuickParticleData：执行赋值操作。
 // rea decompile_all
 // name: QQuickParticleData::operator=
 // address: 0x13ab4c

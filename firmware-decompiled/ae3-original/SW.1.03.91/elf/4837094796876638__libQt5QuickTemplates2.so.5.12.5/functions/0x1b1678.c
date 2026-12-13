@@ -1,3 +1,4 @@
+// 功能：将调用转交给 componentComplete。
 // rea decompile_all
 // name: QQuickMenuItem::componentComplete
 // address: 0x1b1678

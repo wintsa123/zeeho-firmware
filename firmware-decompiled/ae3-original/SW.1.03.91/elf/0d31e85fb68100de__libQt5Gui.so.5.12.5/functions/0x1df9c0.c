@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glDrawArrays。
 // rea decompile_all
 // name: QOpenGLFunctions::glDrawArrays
 // address: 0x1df9c0

@@ -1,3 +1,4 @@
+// 功能：CpMcuHandler：打开 Device。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::openDevice
 // address: 0x22c9c0

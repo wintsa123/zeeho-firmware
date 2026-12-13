@@ -1,3 +1,4 @@
+// 功能：析构 QColorDialogOptions 对象。
 // rea decompile_all
 // name: QColorDialogOptions::~QColorDialogOptions
 // address: 0x1ea610

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::exec，用于运行 Qt 图形事件循环。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::exec
 // address: 0x42ee00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::__exception_ptr::exception_ptr::~exception_ptr。
 // rea decompile_all
 // name: <EXTERNAL>::std::__exception_ptr::exception_ptr::~exception_ptr
 // address: 0x409bd0

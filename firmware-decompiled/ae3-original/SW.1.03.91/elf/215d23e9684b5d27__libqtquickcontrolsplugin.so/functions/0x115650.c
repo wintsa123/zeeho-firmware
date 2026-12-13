@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::month。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::month
 // address: 0x115650

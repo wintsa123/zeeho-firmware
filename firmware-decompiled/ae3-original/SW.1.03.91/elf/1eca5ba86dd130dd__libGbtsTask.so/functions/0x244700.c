@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_write_class_of_device，不传入参数。
 // rea decompile_all
 // name: dm_hci_write_class_of_device
 // address: 0x244700

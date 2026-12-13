@@ -1,3 +1,4 @@
+// 功能：_Head_base：访问内部首部成员。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,false>::_M_head
 // address: 0x1f1698

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::metaObject
 // address: 0x130680

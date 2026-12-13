@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::audio::AudioEffectType_const&>::tuple
 // address: 0x1af0d0

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 RegisterCarUuidResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleRegisterCarUuidResult
 // address: 0x1e6df0

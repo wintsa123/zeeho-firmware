@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_Init、debugf_ 的调用。
 // rea decompile_all
 // name: mDNSInterface_PublishService
 // address: 0x27c648

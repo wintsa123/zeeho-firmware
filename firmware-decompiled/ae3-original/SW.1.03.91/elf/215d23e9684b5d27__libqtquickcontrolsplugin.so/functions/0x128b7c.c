@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、QPersistentModelIndex::QPersistentModelIndex 的调用。
 // rea decompile_all
 // name: FUN_00128b7c
 // address: 0x128b7c

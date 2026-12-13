@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::P2CService::stop、condition_variable 的调用。
 // rea decompile_all
 // name: FUN_0023113c
 // address: 0x23113c

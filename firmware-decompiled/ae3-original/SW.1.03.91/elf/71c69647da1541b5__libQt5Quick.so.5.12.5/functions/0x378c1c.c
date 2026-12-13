@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 HideSource。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setHideSource
 // address: 0x378c1c

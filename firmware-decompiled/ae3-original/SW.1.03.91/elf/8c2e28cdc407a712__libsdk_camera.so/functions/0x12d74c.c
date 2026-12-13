@@ -1,3 +1,4 @@
+// 功能：DoSmartPictureThread：启动 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoSmartPictureThread::startThread
 // address: 0x12d74c

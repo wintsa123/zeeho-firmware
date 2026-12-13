@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_alloc_transfer，不传入参数。
 // rea decompile_all
 // name: libusb_alloc_transfer
 // address: 0x103c50

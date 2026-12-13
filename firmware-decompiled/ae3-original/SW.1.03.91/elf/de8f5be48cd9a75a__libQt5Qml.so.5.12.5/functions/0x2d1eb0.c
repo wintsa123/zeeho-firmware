@@ -1,3 +1,4 @@
+// 功能：QQmlIncubator：判断是否为 Loading。
 // rea decompile_all
 // name: QQmlIncubator::isLoading
 // address: 0x2d1eb0

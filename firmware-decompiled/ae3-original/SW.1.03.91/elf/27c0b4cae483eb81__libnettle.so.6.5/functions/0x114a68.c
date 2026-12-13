@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_nettle_write_le32 的调用。
 // rea decompile_all
 // name: nettle_gosthash94_digest
 // address: 0x114a68

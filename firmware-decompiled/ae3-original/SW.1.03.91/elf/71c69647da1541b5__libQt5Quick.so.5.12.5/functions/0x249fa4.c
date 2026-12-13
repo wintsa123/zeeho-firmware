@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVector3D::length 的调用。
 // rea decompile_all
 // name: FUN_00249fa4
 // address: 0x249fa4

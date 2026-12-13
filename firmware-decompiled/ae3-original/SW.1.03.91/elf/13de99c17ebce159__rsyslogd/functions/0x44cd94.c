@@ -1,3 +1,4 @@
+// 功能：分配堆内存 并返回调用结果。
 // rea decompile_all
 // name: yyalloc
 // address: 0x44cd94

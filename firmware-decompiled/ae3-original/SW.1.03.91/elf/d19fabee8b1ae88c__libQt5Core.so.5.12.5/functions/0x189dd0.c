@@ -1,3 +1,4 @@
+// 功能：析构 QSequentialAnimationGroup 对象。
 // rea decompile_all
 // name: QSequentialAnimationGroup::~QSequentialAnimationGroup
 // address: 0x189dd0

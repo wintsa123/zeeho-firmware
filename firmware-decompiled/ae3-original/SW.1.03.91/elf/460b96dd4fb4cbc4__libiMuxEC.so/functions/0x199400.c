@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_add_signer 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add_signer
 // address: 0x199400

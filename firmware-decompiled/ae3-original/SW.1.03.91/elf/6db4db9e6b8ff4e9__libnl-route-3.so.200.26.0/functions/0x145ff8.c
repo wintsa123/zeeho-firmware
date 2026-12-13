@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_send_simple 的调用。
 // rea decompile_all
 // name: nl_rtgen_request
 // address: 0x145ff8

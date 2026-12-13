@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isspace、std::__throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::trimString
 // address: 0x233ef0

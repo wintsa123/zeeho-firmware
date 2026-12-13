@@ -1,3 +1,4 @@
+// 功能：QOpenGLFunctions：检查是否具有 OpenGLFeature。
 // rea decompile_all
 // name: QOpenGLFunctions::hasOpenGLFeature
 // address: 0x39c864

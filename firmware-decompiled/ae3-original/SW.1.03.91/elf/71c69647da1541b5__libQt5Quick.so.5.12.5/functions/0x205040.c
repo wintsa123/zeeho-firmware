@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spriteWidth。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteWidth
 // address: 0x205040

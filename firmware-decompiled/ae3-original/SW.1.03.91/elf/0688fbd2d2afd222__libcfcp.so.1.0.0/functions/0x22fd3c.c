@@ -1,3 +1,4 @@
+// 功能：CpUartHandler：打开 Device。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::openDevice
 // address: 0x22fd3c

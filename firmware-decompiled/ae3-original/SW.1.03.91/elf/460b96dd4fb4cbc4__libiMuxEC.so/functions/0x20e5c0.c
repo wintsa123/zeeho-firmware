@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_bsearch_ssl_cipher_id 的调用。
 // rea decompile_all
 // name: ssl3_get_cipher_by_char
 // address: 0x20e5c0

@@ -1,3 +1,4 @@
+// 功能：处理 PowerController 的 OtaState 槽调用。
 // rea decompile_all
 // name: PowerController::slotsOtaState
 // address: 0x5f8690

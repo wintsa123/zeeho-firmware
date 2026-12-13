@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：设置 BlockFormat。
 // rea decompile_all
 // name: QTextDocumentPrivate::setBlockFormat
 // address: 0x1e06b0

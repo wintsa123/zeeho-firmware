@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTumblerAttached 对象。
 // rea decompile_all
 // name: QQuickTumblerAttached::QQuickTumblerAttached
 // address: 0x185600

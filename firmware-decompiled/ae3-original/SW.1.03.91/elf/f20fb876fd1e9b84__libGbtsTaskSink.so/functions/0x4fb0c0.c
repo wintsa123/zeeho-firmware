@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: attlib_remove_req
 // address: 0x4fb0c0

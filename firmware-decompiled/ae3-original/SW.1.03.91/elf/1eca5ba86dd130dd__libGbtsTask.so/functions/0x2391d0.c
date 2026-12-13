@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_data_sign_check，不传入参数。
 // rea decompile_all
 // name: sm_data_sign_check
 // address: 0x2391d0

@@ -1,3 +1,4 @@
+// 功能：session：设置 user_ptr。
 // rea decompile_all
 // name: gnutls::session::set_user_ptr
 // address: 0x1096bc

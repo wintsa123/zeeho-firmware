@@ -1,3 +1,4 @@
+// 功能：QQuickPath：检查是否具有 StartX。
 // rea decompile_all
 // name: QQuickPath::hasStartX
 // address: 0x258104

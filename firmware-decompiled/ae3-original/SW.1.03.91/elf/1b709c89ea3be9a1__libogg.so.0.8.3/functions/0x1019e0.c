@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ogg_sync_check，不传入参数。
 // rea decompile_all
 // name: ogg_sync_check
 // address: 0x1019e0

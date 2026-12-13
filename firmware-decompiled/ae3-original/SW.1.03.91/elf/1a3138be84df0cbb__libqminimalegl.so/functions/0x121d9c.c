@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0xffffU & 0xffffffffffff0000 的值。
 // rea decompile_all
 // name: FT_CeilFix
 // address: 0x121d9c

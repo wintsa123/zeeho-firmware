@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::vector
 // address: 0x295594

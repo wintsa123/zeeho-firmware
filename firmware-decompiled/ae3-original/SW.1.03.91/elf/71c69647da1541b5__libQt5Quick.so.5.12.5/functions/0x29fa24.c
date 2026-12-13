@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion、QBackingStore::beginPaint 的调用。
 // rea decompile_all
 // name: QSGSoftwareRenderer::render
 // address: 0x29fa24

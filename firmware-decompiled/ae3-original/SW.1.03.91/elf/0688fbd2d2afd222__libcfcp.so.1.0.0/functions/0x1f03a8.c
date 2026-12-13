@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::ChannelWriteHandler>>::construct<mmi::cp::ChannelWriteHandler,mmi::cp::AbsCpChannelHandler*>
 // address: 0x1f03a8

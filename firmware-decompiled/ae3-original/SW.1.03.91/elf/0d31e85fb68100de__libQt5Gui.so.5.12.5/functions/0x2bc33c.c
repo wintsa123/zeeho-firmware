@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextTableCell::format、QTextFormat::QTextFormat 的调用。
 // rea decompile_all
 // name: FUN_002bc33c
 // address: 0x2bc33c

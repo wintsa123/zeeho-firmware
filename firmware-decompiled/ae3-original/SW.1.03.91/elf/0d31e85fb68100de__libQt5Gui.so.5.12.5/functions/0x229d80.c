@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x10。
 // rea decompile_all
 // name: QColorDialogOptions::customColorCount
 // address: 0x229d80

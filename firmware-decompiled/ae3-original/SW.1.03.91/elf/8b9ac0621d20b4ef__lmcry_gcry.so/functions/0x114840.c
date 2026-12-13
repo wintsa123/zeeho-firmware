@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ochConstruct，不传入参数。
 // rea decompile_all
 // name: ochConstruct
 // address: 0x114840

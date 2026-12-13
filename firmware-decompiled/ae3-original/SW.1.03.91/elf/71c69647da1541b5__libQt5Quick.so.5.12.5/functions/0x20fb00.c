@@ -1,3 +1,4 @@
+// 功能：将调用转交给 createdItem。
 // rea decompile_all
 // name: QQuickItemView::createdItem
 // address: 0x20fb00

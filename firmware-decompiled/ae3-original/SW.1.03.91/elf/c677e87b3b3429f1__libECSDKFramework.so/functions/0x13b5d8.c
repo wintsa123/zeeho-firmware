@@ -1,3 +1,4 @@
+// 功能：ECAudioDelay：启用 Delay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDelay::enableDelay
 // address: 0x13b5d8

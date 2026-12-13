@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 InformativeText。
 // rea decompile_all
 // name: QMessageDialogOptions::setInformativeText
 // address: 0x22a038

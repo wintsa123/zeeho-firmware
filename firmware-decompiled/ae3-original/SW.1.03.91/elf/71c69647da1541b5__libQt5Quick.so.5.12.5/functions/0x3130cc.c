@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 FocusOnPress。
 // rea decompile_all
 // name: QQuickTextEdit::setFocusOnPress
 // address: 0x3130cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::applicationPid、QByteArray::number 的调用。
 // rea decompile_all
 // name: FUN_0026162c
 // address: 0x26162c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMsgConvInsert。
 // rea decompile_all
 // name: CsrBtL2capConverterInit
 // address: 0x4857d0

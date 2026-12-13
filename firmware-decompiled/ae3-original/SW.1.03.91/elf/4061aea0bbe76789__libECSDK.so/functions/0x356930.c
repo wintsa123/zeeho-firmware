@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003566e0、FUN_00355ee0。
 // rea decompile_all
 // name: std::__codecvt_utf16_base<char16_t>::do_in
 // address: 0x356930

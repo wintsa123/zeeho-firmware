@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、inet_ntop 的调用。
 // rea decompile_all
 // name: dump_entries6
 // address: 0x1020a0

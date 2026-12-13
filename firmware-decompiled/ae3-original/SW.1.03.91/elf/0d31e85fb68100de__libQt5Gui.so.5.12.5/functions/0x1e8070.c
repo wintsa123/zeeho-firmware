@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSaveFile::commit。
 // rea decompile_all
 // name: <EXTERNAL>::QSaveFile::commit
 // address: 0x1e8070

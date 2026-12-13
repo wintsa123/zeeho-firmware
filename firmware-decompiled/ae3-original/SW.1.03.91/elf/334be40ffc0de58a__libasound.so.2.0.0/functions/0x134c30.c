@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_sw_params_set_silence_size，不传入参数。
 // rea decompile_all
 // name: snd_pcm_sw_params_set_silence_size
 // address: 0x134c30

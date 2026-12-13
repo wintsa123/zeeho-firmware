@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_check_all_versions、_exit 的调用。
 // rea decompile_all
 // name: version_check_doit
 // address: 0x101440

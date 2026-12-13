@@ -1,3 +1,4 @@
+// 功能：将调用转交给 killchar_sp。
 // rea decompile_all
 // name: killchar
 // address: 0x127364

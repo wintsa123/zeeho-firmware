@@ -1,3 +1,4 @@
+// 功能：error：读取 addrinfo_category。
 // rea decompile_all
 // name: asio::error::get_addrinfo_category
 // address: 0x1f283c

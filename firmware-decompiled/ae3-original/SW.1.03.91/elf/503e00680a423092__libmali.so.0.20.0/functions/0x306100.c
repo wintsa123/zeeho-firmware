@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: egl_color_buffer_force_cpu_sync
 // address: 0x306100

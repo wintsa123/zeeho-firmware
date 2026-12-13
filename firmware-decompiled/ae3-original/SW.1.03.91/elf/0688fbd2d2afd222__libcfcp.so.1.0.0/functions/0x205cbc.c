@@ -1,3 +1,4 @@
+// 功能：构造 _AllocNode 对象。
 // rea decompile_all
 // name: std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_AllocNode
 // address: 0x205cbc

@@ -1,3 +1,4 @@
+// 功能：Config：设置 TabWidth。
 // rea decompile_all
 // name: libconfig::Config::setTabWidth
 // address: 0x10d83c

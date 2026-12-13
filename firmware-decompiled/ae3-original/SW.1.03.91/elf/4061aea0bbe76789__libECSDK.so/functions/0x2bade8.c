@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recvmsg 的调用。
 // rea decompile_all
 // name: ancil_recv_fds_with_buffer
 // address: 0x2bade8

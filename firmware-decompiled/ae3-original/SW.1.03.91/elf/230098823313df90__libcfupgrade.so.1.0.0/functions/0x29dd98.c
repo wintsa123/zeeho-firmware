@@ -1,3 +1,4 @@
+// 功能：RS485DeviceUpgrade：读取 VendorInfo。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::getVendorInfo
 // address: 0x29dd98

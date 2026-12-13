@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QKeyEvent::QKeyEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QKeyEvent::QKeyEvent
 // address: 0x20acb0

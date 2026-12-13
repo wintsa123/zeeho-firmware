@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmAlwaysMasterDevicesCfm 消息。
 // rea decompile_all
 // name: CsrBtCmAlwaysMasterDevicesCfmSer
 // address: 0x43b9fc

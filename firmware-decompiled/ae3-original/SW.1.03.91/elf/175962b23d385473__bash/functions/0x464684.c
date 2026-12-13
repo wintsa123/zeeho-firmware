@@ -1,3 +1,4 @@
+// 功能：读取 job_spec。
 // rea decompile_all
 // name: get_job_spec
 // address: 0x464684

@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：设置 启用状态。
 // rea decompile_all
 // name: QQuickParticleEmitter::setEnabled
 // address: 0x11d8b0

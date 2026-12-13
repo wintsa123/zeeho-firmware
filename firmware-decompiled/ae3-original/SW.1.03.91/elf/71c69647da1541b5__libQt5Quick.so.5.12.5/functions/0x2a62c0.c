@@ -1,3 +1,4 @@
+// 功能：QQuickPointerMouseEvent：判断是否为 ReleaseEvent。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::isReleaseEvent
 // address: 0x2a62c0

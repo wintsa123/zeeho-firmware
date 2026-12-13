@@ -1,3 +1,4 @@
+// 功能：处理 AvOpenInd。
 // rea decompile_all
 // name: handleAvOpenInd
 // address: 0x23ed90

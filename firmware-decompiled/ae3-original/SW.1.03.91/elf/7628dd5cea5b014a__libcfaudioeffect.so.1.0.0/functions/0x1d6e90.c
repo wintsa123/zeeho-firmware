@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_access 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<mmi::audio::AudioEffectHandler::playInLooper(std::shared_ptr<mmi::utils::Message>)::{lambda()#1}*>
 // address: 0x1d6e90

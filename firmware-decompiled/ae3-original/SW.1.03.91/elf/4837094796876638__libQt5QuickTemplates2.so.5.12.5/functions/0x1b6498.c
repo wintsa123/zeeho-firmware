@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPane 的 contentChildrenChanged 信号。
 // rea decompile_all
 // name: QQuickPane::contentChildrenChanged
 // address: 0x1b6498

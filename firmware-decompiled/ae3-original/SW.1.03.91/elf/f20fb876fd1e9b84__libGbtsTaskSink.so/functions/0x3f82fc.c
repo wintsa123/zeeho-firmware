@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_authorise_rsp、CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2 的调用。
 // rea decompile_all
 // name: CsrBtCmSmAuthoriseResHandler
 // address: 0x3f82fc

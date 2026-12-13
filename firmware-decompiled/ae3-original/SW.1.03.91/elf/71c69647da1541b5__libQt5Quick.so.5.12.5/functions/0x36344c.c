@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 ColumnSpacing。
 // rea decompile_all
 // name: QQuickTableView::setColumnSpacing
 // address: 0x36344c

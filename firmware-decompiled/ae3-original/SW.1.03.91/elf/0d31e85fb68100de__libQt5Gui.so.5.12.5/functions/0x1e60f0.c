@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：设置 MouseEventFlags。
 // rea decompile_all
 // name: QGuiApplicationPrivate::setMouseEventFlags
 // address: 0x1e60f0

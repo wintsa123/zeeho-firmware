@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isVisible、QQuickItem::implicitHeight 的调用。
 // rea decompile_all
 // name: QQuickPage::implicitFooterHeight
 // address: 0x1b4a7c

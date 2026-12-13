@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: rate_index_to_wsm_rate_mode
 // address: 0x1429a0

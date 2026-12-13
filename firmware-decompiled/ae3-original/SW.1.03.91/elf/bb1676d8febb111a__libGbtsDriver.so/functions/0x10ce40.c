@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freq_get_serial_fd，不传入参数。
 // rea decompile_all
 // name: freq_get_serial_fd
 // address: 0x10ce40

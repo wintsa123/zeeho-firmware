@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Nvs_RemoveHidInfo，不传入参数。
 // rea decompile_all
 // name: Nvs_RemoveHidInfo
 // address: 0x239550

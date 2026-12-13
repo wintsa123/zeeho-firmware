@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: CsrBtDmHciDeinit
 // address: 0x4c8140

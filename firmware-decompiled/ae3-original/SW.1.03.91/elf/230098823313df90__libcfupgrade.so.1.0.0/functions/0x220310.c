@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：禁用 Communication。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::disableCommunication
 // address: 0x220310

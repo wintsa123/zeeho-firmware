@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asPropertyKey。
 // rea decompile_all
 // name: QV4::IdentifierTable::asPropertyKey
 // address: 0x1b5f90

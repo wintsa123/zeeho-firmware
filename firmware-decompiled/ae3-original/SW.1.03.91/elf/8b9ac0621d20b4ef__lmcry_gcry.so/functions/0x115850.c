@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 varDelete。
 // rea decompile_all
 // name: <EXTERNAL>::varDelete
 // address: 0x115850

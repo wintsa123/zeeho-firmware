@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_range_initialize<cfcp_adv_channel_t_const*>
 // address: 0x1624c8

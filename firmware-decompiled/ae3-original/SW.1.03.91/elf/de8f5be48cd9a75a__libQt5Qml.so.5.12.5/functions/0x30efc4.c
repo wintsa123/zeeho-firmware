@@ -1,3 +1,4 @@
+// 功能：发出 QQmlApplication 的 aboutToQuit 信号。
 // rea decompile_all
 // name: QQmlApplication::aboutToQuit
 // address: 0x30efc4

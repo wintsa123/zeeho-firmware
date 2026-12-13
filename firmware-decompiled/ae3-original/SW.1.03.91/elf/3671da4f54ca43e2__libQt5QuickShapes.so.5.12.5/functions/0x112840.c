@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShape 的 containsModeChanged 信号。
 // rea decompile_all
 // name: QQuickShape::containsModeChanged
 // address: 0x112840

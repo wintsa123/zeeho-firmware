@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stoll。
 // rea decompile_all
 // name: std::__cxx11::stoll
 // address: 0x11ca50

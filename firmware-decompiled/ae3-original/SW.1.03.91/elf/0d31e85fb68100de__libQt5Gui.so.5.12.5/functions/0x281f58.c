@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：判断是否为 SmoothlyScalable。
 // rea decompile_all
 // name: QFontDatabase::isSmoothlyScalable
 // address: 0x281f58

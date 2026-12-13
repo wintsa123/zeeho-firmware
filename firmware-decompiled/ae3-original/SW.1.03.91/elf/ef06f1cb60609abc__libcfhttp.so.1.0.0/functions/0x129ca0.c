@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>>>::destroy<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>>
 // address: 0x129ca0

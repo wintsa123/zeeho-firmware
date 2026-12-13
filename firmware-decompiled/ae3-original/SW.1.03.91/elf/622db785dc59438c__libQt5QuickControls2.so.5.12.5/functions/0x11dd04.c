@@ -1,3 +1,4 @@
+// 功能：QQuickItemGroup：更新 ImplicitSize。
 // rea decompile_all
 // name: QQuickItemGroup::updateImplicitSize
 // address: 0x11dd04

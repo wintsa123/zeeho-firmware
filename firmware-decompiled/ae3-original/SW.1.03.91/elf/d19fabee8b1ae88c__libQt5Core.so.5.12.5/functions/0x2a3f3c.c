@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QItemSelection::QItemSelection 的调用。
 // rea decompile_all
 // name: QItemSelectionModel::select
 // address: 0x2a3f3c

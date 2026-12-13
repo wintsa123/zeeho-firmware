@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlAnimationTimer::startAnimations。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlAnimationTimer::startAnimations
 // address: 0x206da0

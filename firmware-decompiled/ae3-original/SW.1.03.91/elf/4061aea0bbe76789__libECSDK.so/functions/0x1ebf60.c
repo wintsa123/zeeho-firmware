@@ -1,3 +1,4 @@
+// 功能：OTAManager：添加 OTAResult。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::addOTAResult
 // address: 0x1ebf60

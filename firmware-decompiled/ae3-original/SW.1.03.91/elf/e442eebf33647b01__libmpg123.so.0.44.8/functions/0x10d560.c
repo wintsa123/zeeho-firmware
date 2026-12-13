@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_parnew。
 // rea decompile_all
 // name: mpg123_new
 // address: 0x10d560

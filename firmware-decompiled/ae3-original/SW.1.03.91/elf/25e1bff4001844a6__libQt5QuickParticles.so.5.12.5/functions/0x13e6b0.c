@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 moveGroups 的调用。
 // rea decompile_all
 // name: QQuickParticleSystem::particleStateChange
 // address: 0x13e6b0

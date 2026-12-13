@@ -1,3 +1,4 @@
+// 功能：将调用转交给 initialize，不传入参数。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::initialize
 // address: 0x137ef0

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 Crop。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setCrop
 // address: 0x11df70

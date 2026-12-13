@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_init、EVP_PBE_CipherInit 的调用。
 // rea decompile_all
 // name: PKCS12_pbe_crypt
 // address: 0x2caf18

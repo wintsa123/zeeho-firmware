@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS5_v2_scrypt_keyivgen
 // address: 0x187af4

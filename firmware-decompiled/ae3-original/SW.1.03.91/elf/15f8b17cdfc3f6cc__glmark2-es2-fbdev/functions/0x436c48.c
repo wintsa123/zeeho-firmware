@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glBindBuffer、glVertexAttribPointer 的调用。
 // rea decompile_all
 // name: FUN_00436c48
 // address: 0x436c48

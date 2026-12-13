@@ -1,3 +1,4 @@
+// 功能：将调用转交给 csrBtHfgSendCmScoConnectReq，不传入参数。
 // rea decompile_all
 // name: csrBtHfgSendCmScoConnectReq
 // address: 0x23d1a0

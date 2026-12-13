@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resumeDownload。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::resumeDownload
 // address: 0x22bd80

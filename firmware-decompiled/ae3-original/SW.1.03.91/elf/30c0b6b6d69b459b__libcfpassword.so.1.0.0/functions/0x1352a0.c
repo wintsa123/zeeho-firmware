@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>
 // address: 0x1352a0

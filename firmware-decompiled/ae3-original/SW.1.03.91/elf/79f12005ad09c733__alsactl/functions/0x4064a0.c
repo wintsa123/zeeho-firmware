@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inotify_add_watch。
 // rea decompile_all
 // name: <EXTERNAL>::inotify_add_watch
 // address: 0x4064a0

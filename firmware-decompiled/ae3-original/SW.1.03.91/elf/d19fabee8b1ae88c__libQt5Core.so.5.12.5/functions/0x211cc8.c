@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、memcpy 的调用。
 // rea decompile_all
 // name: z_gzgets
 // address: 0x211cc8

@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 不透明度。
 // rea decompile_all
 // name: QQuickItem::setOpacity
 // address: 0x207800

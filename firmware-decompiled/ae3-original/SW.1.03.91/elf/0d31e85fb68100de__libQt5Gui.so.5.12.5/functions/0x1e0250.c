@@ -1,3 +1,4 @@
+// 功能：将调用转交给 directoryEntered。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::directoryEntered
 // address: 0x1e0250

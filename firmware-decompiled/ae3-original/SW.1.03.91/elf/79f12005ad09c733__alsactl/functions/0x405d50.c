@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_value_set_boolean。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_value_set_boolean
 // address: 0x405d50

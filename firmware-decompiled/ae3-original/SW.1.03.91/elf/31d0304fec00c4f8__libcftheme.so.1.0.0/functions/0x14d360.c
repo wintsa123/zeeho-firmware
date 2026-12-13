@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkThemePath_abi_cxx11_。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::checkThemePath[abi:cxx11]
 // address: 0x14d360

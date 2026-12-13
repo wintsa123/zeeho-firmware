@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPlaying。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::isPlaying
 // address: 0x1b14b0

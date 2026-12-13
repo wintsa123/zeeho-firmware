@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGaw_v_synthesis_restart，不传入参数。
 // rea decompile_all
 // name: AudioOGGaw_v_synthesis_restart
 // address: 0x1036d0

@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 CenterIn。
 // rea decompile_all
 // name: QQuickAnchors::setCenterIn
 // address: 0x2ac1ac

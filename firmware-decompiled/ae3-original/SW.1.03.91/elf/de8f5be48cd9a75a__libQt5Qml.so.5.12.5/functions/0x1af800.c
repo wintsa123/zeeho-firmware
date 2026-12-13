@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newIdentifier。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newIdentifier
 // address: 0x1af800

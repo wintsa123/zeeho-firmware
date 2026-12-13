@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::mouseMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::mouseMoveEvent
 // address: 0x1330a0

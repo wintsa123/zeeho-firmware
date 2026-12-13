@@ -1,3 +1,4 @@
+// 功能：解析 StreamInf。
 // rea decompile_all
 // name: parseStreamInf
 // address: 0x17c0a0

@@ -1,3 +1,4 @@
+// 功能：读取 QOpenGLFramebufferObject 的尺寸。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::size
 // address: 0x39daa8

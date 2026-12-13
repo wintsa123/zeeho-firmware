@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_initialize_funmap，不传入参数。
 // rea decompile_all
 // name: rl_initialize_funmap
 // address: 0x115a40

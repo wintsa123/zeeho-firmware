@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickApplicationWindow::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickApplicationWindow::classBegin
 // address: 0x131470

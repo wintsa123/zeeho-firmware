@@ -1,3 +1,4 @@
+// 功能：certificate_server_credentials：设置 params_function。
 // rea decompile_all
 // name: gnutls::certificate_server_credentials::set_params_function
 // address: 0x1096f8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isConstant。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isConstant
 // address: 0x1b1e70

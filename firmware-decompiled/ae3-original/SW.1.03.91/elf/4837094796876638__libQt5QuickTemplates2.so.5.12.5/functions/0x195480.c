@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：添加 Button。
 // rea decompile_all
 // name: QQuickButtonGroup::addButton
 // address: 0x195480

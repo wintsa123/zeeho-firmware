@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509v3_add_ext 的调用。
 // rea decompile_all
 // name: OCSP_BASICRESP_add_ext
 // address: 0x237830

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、tbdaddr_copy_to_bd_addr 的调用。
 // rea decompile_all
 // name: dm_acl_get_bd_addr_by_handle
 // address: 0x4cd6b8

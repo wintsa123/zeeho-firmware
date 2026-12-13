@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movementStarted。
 // rea decompile_all
 // name: QQuickPathView::movementStarted
 // address: 0x203620

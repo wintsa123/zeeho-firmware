@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint16、att_attr_find 的调用。
 // rea decompile_all
 // name: att_handle_write_common_req
 // address: 0x4ef2ec

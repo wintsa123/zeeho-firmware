@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 + (long)(((int)param_1[1] + 7) / 8) 的值。
 // rea decompile_all
 // name: oggpack_bytes
 // address: 0x103a94

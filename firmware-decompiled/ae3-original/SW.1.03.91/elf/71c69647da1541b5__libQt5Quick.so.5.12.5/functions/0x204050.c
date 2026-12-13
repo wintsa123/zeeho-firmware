@@ -1,3 +1,4 @@
+// 功能：将调用转交给 depthStencilBufferManager。
 // rea decompile_all
 // name: QSGDefaultRenderContext::depthStencilBufferManager
 // address: 0x204050

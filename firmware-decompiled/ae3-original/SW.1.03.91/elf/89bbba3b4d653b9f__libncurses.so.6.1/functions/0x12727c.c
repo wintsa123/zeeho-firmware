@@ -1,3 +1,4 @@
+// 功能：检查是否具有 il_sp。
 // rea decompile_all
 // name: has_il_sp
 // address: 0x12727c

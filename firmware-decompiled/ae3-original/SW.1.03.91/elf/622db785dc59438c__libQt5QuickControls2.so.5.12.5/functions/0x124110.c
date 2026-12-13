@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaddedRectangle 的 bottomPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickPaddedRectangle::bottomPaddingChanged
 // address: 0x124110

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglBindAPI。
 // rea decompile_all
 // name: <EXTERNAL>::eglBindAPI
 // address: 0x118060

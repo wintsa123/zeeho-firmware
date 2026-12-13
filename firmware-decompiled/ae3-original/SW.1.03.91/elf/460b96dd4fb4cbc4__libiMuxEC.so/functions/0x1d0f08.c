@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_set_ctx、X509V3_EXT_conf_nid 的调用。
 // rea decompile_all
 // name: FUN_001d0f08
 // address: 0x1d0f08

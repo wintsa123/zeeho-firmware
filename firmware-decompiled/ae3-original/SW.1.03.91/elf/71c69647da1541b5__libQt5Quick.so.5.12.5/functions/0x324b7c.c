@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 AtXEnd。
 // rea decompile_all
 // name: QQuickFlickable::isAtXEnd
 // address: 0x324b7c

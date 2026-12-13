@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: egl_color_buffer_set_crop_rectangle
 // address: 0x307960

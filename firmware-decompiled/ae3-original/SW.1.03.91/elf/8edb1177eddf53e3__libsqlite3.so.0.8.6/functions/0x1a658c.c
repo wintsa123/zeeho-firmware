@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: sqlite3_global_recover
 // address: 0x1a658c

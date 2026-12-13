@@ -1,3 +1,4 @@
+// 功能：PXC：发送 ParkingBrakeStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendParkingBrakeStatus
 // address: 0x20b740

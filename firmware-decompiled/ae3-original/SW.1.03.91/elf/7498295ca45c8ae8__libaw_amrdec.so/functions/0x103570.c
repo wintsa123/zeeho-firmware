@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_LPC_isp_a_conversion，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_LPC_isp_a_conversion
 // address: 0x103570

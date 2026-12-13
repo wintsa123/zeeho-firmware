@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate 的调用。
 // rea decompile_all
 // name: FUN_003c1f24
 // address: 0x3c1f24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、__assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_netem_set_duplicate_correlation
 // address: 0x1417e0

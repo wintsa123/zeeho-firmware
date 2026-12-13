@@ -1,3 +1,4 @@
+// 功能：构造 null_event 对象。
 // rea decompile_all
 // name: asio::detail::null_event::null_event
 // address: 0x1e5e50

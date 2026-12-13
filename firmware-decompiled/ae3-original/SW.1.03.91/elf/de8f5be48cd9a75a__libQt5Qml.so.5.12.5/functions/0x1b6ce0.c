@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stringFromNumber。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::stringFromNumber
 // address: 0x1b6ce0

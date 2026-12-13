@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneBluetoothName。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneBluetoothName
 // address: 0x23b318

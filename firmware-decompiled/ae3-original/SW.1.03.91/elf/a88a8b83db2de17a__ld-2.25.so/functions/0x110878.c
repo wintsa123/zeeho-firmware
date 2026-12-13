@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_dl_signal_error 的调用。
 // rea decompile_all
 // name: _dl_add_to_slotinfo
 // address: 0x110878

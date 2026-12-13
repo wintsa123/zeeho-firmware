@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incrementCurrentIndex。
 // rea decompile_all
 // name: QQuickPathView::incrementCurrentIndex
 // address: 0x2030b0

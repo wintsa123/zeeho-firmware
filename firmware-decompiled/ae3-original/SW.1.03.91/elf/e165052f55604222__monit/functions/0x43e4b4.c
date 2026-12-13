@@ -1,3 +1,4 @@
+// 功能：检查 spamassassin。
 // rea decompile_all
 // name: check_spamassassin
 // address: 0x43e4b4

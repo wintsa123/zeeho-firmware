@@ -1,3 +1,4 @@
+// 功能：读取 FileOccupySizeMb。
 // rea decompile_all
 // name: getFileOccupySizeMb
 // address: 0x14dda4

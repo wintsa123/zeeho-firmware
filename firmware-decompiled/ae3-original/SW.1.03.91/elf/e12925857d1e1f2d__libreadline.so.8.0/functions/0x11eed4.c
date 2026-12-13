@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 closedir、strlen 的调用。
 // rea decompile_all
 // name: rl_filename_completion_function
 // address: 0x11eed4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetEstBandwidthKbps 的调用。
 // rea decompile_all
 // name: dlCacheState
 // address: 0x10a8dc

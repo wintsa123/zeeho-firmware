@@ -1,3 +1,4 @@
+// 功能：将第二个参数的最低位写入目标字的第 30 位，保留其余位。
 // rea decompile_all
 // name: FUN_0001bdd4
 // address: 0x1bdd4

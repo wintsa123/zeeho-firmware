@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcDirCacheCreateUUID。
 // rea decompile_all
 // name: <EXTERNAL>::FcDirCacheCreateUUID
 // address: 0x401590

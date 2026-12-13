@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screen。
 // rea decompile_all
 // name: QOpenGLContext::screen
 // address: 0x1e0d00

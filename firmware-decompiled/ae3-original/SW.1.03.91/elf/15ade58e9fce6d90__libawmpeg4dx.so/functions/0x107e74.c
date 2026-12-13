@@ -1,3 +1,4 @@
+// 功能：读取 vlc2。
 // rea decompile_all
 // name: get_vlc2
 // address: 0x107e74

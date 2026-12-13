@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Sfnt_Table、QFontEngine::xHeight 的调用。
 // rea decompile_all
 // name: FUN_00127d0c
 // address: 0x127d0c

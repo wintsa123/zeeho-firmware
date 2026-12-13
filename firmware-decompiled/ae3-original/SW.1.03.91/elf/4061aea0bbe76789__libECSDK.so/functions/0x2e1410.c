@@ -1,3 +1,4 @@
+// 功能：析构 type_error 对象。
 // rea decompile_all
 // name: nlohmann::detail::type_error::~type_error
 // address: 0x2e1410

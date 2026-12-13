@@ -1,3 +1,4 @@
+// 功能：构造 ChargeRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeRpcClientListener::ChargeRpcClientListener
 // address: 0x162bd0

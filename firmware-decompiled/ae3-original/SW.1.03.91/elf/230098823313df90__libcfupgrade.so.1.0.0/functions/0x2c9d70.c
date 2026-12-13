@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<std::vector<S19Segment,std::allocator<S19Segment>>,std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::capacity
 // address: 0x2c9d70

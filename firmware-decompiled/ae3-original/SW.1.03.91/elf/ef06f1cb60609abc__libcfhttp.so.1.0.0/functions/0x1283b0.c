@@ -1,3 +1,4 @@
+// 功能：构造 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>::CFSharedState
 // address: 0x1283b0

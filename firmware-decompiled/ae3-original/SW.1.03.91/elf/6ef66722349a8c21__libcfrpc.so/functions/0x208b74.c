@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_mutex::scoped_lock::scoped_lock、epoll_ctl 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::deregister_descriptor
 // address: 0x208b74

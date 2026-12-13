@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_GetObjectItem、gettimeofday 的调用。
 // rea decompile_all
 // name: default_setting_discovery_timeout
 // address: 0x54a6f0

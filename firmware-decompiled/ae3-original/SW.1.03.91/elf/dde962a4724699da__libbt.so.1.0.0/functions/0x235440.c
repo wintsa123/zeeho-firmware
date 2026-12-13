@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::bt::ConnectionState_const&)>,std::allocator<std::function<void(mmi::bt::ConnectionState_const&)>>>::end
 // address: 0x235440

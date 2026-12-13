@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 access。
 // rea decompile_all
 // name: <EXTERNAL>::access
 // address: 0x11e310

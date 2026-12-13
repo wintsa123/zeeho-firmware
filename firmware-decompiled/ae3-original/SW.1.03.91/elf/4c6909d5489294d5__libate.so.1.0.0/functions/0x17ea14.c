@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::function<void(bool_const&)>,std::function<void(bool_const&)>>
 // address: 0x17ea14

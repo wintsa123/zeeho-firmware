@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_ASN1_SEQUENCE_ANY、sk_num 的调用。
 // rea decompile_all
 // name: FUN_0024f764
 // address: 0x24f764

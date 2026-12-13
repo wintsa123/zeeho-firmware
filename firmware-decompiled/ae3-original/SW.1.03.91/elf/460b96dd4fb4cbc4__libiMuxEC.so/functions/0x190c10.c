@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_malloc_locked 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_malloc_locked
 // address: 0x190c10

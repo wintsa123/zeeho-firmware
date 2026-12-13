@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_transform_point，不传入参数。
 // rea decompile_all
 // name: pixman_transform_point
 // address: 0x108150

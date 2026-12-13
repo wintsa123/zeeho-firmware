@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)(*plVar2 + 0x28) 分派处理分支。
 // rea decompile_all
 // name: QJSValue::errorType
 // address: 0x213fcc

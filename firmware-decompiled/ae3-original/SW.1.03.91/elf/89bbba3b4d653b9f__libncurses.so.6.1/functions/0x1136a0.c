@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wechochar，不传入参数。
 // rea decompile_all
 // name: wechochar
 // address: 0x1136a0

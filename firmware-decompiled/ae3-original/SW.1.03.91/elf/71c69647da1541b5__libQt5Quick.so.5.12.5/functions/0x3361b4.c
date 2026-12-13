@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 readOnlyChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::readOnlyChanged
 // address: 0x3361b4

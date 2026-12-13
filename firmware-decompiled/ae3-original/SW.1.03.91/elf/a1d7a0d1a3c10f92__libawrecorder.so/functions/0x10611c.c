@@ -1,3 +1,4 @@
+// 功能：设置 EncodeType。
 // rea decompile_all
 // name: setEncodeType
 // address: 0x10611c

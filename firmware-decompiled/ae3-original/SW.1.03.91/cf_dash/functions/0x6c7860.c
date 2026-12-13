@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 epbLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::epbLampChanged
 // address: 0x6c7860

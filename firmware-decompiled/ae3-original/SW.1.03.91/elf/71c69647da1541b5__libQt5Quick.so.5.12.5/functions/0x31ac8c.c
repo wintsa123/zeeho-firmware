@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qEnvironmentVariableIsEmpty、QQmlFile::urlToLocalFileOrQrc 的调用。
 // rea decompile_all
 // name: QQuickImageBase::resolve2xLocalFile
 // address: 0x31ac8c

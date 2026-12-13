@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::Connection::Connection、addConnection 的调用。
 // rea decompile_all
 // name: QObjectPrivate::connectImpl
 // address: 0x2e7830

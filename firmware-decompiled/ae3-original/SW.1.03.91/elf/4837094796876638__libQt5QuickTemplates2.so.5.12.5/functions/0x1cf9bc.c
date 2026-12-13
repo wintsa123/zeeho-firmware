@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSwitchDelegate 对象。
 // rea decompile_all
 // name: QQuickSwitchDelegate::QQuickSwitchDelegate
 // address: 0x1cf9bc

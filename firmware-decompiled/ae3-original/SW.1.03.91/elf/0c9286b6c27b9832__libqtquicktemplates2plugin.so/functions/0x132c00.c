@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::QQuickText。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::QQuickText
 // address: 0x132c00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_put，不传入参数。
 // rea decompile_all
 // name: nla_put
 // address: 0x108430

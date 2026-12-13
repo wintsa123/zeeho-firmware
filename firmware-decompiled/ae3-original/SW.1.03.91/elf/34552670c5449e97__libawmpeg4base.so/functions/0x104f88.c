@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr、Mp4SetInternalIntrEnableBits 的调用。
 // rea decompile_all
 // name: Mp4ClearStatusReg
 // address: 0x104f88

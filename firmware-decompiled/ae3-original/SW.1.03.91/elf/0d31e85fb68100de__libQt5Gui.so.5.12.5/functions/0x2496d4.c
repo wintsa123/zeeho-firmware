@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Transformation。
 // rea decompile_all
 // name: QImageWriter::setTransformation
 // address: 0x2496d4

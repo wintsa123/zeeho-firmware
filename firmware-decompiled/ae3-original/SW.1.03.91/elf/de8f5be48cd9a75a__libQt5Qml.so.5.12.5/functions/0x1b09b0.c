@@ -1,3 +1,4 @@
+// 功能：QPauseAnimationJob：设置 时长。
 // rea decompile_all
 // name: QPauseAnimationJob::setDuration
 // address: 0x1b09b0

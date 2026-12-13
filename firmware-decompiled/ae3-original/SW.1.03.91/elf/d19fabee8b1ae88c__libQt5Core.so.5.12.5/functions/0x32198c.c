@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 DefaultNamespace。
 // rea decompile_all
 // name: QXmlStreamWriter::writeDefaultNamespace
 // address: 0x32198c

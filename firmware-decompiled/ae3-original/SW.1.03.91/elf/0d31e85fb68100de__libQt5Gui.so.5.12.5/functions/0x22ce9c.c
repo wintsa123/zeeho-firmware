@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metric。
 // rea decompile_all
 // name: QRasterWindow::metric
 // address: 0x22ce9c

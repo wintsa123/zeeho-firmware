@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QV4::Value::toQString 的调用。
 // rea decompile_all
 // name: QQuickStackView::pop
 // address: 0x1c9cdc

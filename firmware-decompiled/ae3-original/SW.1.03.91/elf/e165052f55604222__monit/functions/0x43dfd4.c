@@ -1,3 +1,4 @@
+// 功能：检查 sip。
 // rea decompile_all
 // name: check_sip
 // address: 0x43dfd4

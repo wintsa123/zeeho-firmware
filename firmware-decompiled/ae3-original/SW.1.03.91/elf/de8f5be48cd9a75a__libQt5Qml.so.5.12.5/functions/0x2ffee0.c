@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlTypeNameCache::add。
 // rea decompile_all
 // name: FUN_002ffee0
 // address: 0x2ffee0

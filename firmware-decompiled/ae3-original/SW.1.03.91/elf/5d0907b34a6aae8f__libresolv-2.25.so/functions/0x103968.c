@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ns_put16。
 // rea decompile_all
 // name: __putshort
 // address: 0x103968

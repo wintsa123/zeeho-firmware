@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_get0_generator 的调用。
 // rea decompile_all
 // name: FUN_002091ac
 // address: 0x2091ac

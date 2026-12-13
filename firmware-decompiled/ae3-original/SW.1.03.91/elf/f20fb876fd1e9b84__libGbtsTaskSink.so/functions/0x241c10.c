@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScLeSspComplete，不传入参数。
 // rea decompile_all
 // name: CsrBtScLeSspComplete
 // address: 0x241c10

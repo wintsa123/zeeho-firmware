@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigVbvRegisters。
 // rea decompile_all
 // name: H264ConfigVbvRegisters
 // address: 0x104210

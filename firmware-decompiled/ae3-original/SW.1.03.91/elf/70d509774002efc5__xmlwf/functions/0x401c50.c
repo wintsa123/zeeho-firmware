@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_ErrorString。
 // rea decompile_all
 // name: <EXTERNAL>::XML_ErrorString
 // address: 0x401c50

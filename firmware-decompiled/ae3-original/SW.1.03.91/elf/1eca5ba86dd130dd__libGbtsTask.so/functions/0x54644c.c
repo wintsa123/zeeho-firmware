@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00706f74。
 // rea decompile_all
 // name: default_setting_get_VendorSource
 // address: 0x54644c

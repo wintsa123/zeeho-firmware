@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarItem：设置 Menu。
 // rea decompile_all
 // name: QQuickMenuBarItem::setMenu
 // address: 0x184860

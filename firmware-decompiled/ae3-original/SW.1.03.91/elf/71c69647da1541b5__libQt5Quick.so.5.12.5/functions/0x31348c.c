@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030d944。
 // rea decompile_all
 // name: QQuickTextEdit::redo
 // address: 0x31348c

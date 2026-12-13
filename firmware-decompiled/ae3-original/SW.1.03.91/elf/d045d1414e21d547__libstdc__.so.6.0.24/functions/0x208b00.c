@@ -1,3 +1,4 @@
+// 功能：调用 ungetwc 并返回其结果。
 // rea decompile_all
 // name: FUN_00208b00
 // address: 0x208b00

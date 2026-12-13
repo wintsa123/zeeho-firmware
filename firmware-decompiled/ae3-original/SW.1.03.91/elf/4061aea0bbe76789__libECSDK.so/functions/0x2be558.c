@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：发送 HidTouchReport。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::sendHidTouchReport
 // address: 0x2be558

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupCurl。
 // rea decompile_all
 // name: mmi::log::HttpClient::cleanupCurl
 // address: 0x1618a0

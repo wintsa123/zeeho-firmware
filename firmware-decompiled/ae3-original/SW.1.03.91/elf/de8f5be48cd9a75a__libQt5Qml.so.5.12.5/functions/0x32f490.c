@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：设置 EnableUserControl。
 // rea decompile_all
 // name: QAbstractAnimationJob::setEnableUserControl
 // address: 0x32f490

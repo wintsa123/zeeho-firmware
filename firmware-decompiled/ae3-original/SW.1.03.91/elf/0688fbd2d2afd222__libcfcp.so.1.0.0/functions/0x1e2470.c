@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 mmi::utils::Condition::~Condition。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Condition::~Condition
 // address: 0x1e2470

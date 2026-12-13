@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<cfcp_adv_channel_t&,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&>
 // address: 0x1fbf50

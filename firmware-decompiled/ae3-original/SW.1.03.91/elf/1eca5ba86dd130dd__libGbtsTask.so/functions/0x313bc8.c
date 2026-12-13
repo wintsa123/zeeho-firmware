@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_hfp_call_by_addr、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_00313bc8
 // address: 0x313bc8

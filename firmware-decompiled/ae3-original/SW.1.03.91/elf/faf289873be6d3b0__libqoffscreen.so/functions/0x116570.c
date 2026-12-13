@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventDispatcherUNIX::wakeUp。
 // rea decompile_all
 // name: <EXTERNAL>::QEventDispatcherUNIX::wakeUp
 // address: 0x116570

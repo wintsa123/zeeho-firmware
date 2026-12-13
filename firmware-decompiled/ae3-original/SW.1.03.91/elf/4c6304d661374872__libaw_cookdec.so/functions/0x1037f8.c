@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_3 偏移 2 处的操作。
 // rea decompile_all
 // name: AudioCOOKrm_cleanup_rule_map
 // address: 0x1037f8

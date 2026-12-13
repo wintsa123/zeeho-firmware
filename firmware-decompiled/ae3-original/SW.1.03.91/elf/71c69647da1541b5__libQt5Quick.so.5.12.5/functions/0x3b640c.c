@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPropertyChanges::object 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupportPropertyChanges::targetObject
 // address: 0x3b640c

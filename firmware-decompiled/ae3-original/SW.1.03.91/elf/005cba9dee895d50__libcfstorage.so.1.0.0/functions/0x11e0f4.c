@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 String。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getString
 // address: 0x11e0f4

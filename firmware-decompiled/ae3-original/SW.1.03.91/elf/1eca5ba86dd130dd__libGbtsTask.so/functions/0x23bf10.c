@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghFindReportInfoByHandle，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghFindReportInfoByHandle
 // address: 0x23bf10

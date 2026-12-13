@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlValueTypeProvider::createStringFrom。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlValueTypeProvider::createStringFrom
 // address: 0x187950

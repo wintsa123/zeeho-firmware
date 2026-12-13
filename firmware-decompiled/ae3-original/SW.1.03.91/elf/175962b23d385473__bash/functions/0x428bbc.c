@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、strlen 的调用。
 // rea decompile_all
 // name: make_coproc_command
 // address: 0x428bbc

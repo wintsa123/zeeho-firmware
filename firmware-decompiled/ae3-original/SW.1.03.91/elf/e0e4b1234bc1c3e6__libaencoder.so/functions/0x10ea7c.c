@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAACENCAllocMemory、AudioAACENCLtpEnd 的调用。
 // rea decompile_all
 // name: FUN_0010ea7c
 // address: 0x10ea7c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_identical、nl_hash_table_lookup 的调用。
 // rea decompile_all
 // name: nl_cache_search
 // address: 0x10bba4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformTheme::standardButtonText、QCoreApplication::translate 的调用。
 // rea decompile_all
 // name: FUN_00132298
 // address: 0x132298

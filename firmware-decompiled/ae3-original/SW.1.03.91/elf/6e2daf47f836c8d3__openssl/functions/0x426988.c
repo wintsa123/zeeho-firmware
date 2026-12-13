@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_X509_CRL_bio、PEM_read_bio_X509_CRL 的调用。
 // rea decompile_all
 // name: FUN_00426988
 // address: 0x426988

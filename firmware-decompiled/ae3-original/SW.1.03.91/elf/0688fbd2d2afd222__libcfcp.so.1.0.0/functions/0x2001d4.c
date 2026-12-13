@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::pair<std::__cxx11::string,unsigned_int>,std::allocator<std::pair<std::__cxx11::string,unsigned_int>>>::_Vector_impl::~_Vector_impl
 // address: 0x2001d4

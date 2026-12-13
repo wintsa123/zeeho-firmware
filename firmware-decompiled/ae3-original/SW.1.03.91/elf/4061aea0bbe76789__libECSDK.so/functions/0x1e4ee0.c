@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ResourceRecordAnswersQuestion，不传入参数。
 // rea decompile_all
 // name: ResourceRecordAnswersQuestion
 // address: 0x1e4ee0

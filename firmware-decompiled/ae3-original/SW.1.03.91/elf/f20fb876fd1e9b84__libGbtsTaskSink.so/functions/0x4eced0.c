@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 sVar2 == sVar1。
 // rea decompile_all
 // name: att_attr_match
 // address: 0x4eced0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __flags2str。
 // rea decompile_all
 // name: <EXTERNAL>::__flags2str
 // address: 0x103670

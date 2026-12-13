@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001c06e8。
 // rea decompile_all
 // name: QQuickScrollBar::hoverChange
 // address: 0x1c0ae8

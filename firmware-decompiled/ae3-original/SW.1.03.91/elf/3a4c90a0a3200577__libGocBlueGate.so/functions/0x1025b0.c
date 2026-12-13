@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HFP_ConnectStates_Cb，不传入参数。
 // rea decompile_all
 // name: HFP_ConnectStates_Cb
 // address: 0x1025b0

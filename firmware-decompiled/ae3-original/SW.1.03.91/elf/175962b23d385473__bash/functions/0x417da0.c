@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getgrent。
 // rea decompile_all
 // name: <EXTERNAL>::getgrent
 // address: 0x417da0

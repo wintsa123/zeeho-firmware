@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：启用 Channel。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::enableChannel
 // address: 0x1e8a54

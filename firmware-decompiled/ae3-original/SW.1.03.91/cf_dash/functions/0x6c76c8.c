@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 accFCTargetShowChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::accFCTargetShowChanged
 // address: 0x6c76c8

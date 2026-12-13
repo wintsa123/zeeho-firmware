@@ -1,3 +1,4 @@
+// 功能：调用 CONF_module_add 并返回其结果。
 // rea decompile_all
 // name: FUN_001bc8c4
 // address: 0x1bc8c4

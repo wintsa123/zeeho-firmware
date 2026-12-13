@@ -1,3 +1,4 @@
+// 功能：析构 credentials 对象。
 // rea decompile_all
 // name: gnutls::credentials::~credentials
 // address: 0x10a274

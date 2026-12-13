@@ -1,3 +1,4 @@
+// 功能：String8：追加 格式。
 // rea decompile_all
 // name: android::String8::appendFormat
 // address: 0x11060c

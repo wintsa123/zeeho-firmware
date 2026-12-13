@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_free_downstream_primitive，不传入参数。
 // rea decompile_all
 // name: dm_free_downstream_primitive
 // address: 0x23fde0

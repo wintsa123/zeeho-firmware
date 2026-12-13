@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_cond_node 的调用。
 // rea decompile_all
 // name: FUN_004242c0
 // address: 0x4242c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 complete。
 // rea decompile_all
 // name: QQmlComponentPrivate::complete
 // address: 0x1b3c10

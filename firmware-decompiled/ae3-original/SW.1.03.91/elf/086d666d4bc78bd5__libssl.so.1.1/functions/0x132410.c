@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_ctrl、X509_VERIFY_PARAM_set1_host 的调用。
 // rea decompile_all
 // name: SSL_dane_enable
 // address: 0x132410

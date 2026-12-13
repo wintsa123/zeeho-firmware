@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToShow。
 // rea decompile_all
 // name: QQuickPopup::aboutToShow
 // address: 0x186830

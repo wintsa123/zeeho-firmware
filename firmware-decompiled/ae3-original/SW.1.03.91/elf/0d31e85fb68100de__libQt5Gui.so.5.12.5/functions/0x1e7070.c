@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinModeForJoin，不传入参数。
 // rea decompile_all
 // name: QStroker::joinModeForJoin
 // address: 0x1e7070

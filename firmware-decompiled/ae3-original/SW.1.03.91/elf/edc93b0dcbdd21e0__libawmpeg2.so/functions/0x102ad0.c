@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ParseQuantMatrixExtension。
 // rea decompile_all
 // name: Mpeg2ParseQuantMatrixExtension
 // address: 0x102ad0

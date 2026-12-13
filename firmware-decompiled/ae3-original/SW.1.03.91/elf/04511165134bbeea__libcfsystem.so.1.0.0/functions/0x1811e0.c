@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_buckets。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>>>::_M_deallocate_buckets
 // address: 0x1811e0

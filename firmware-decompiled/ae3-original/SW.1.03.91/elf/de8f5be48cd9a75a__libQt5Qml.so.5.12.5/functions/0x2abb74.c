@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Runtime::method_iteratorClose。
 // rea decompile_all
 // name: FUN_002abb74
 // address: 0x2abb74

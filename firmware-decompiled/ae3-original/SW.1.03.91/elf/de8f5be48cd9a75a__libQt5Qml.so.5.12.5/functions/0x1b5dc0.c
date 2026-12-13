@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::toUpper_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::toUpper_helper
 // address: 0x1b5dc0

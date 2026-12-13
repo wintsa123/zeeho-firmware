@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tcps_sessClassInit，不传入参数。
 // rea decompile_all
 // name: tcps_sessClassInit
 // address: 0x101920

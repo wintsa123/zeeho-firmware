@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::service_registry::make_service<asio::detail::scheduler,bool>
 // address: 0x1ef9b0

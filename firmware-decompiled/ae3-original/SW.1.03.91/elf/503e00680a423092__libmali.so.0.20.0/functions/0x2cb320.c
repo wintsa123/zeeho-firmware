@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glGenerateMipmapOES。
 // rea decompile_all
 // name: FUN_002cb320
 // address: 0x2cb320

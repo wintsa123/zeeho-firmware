@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_policy_reset，不传入参数。
 // rea decompile_all
 // name: dm_acl_policy_reset
 // address: 0x23afe0

@@ -1,3 +1,4 @@
+// 功能：构造 server_session 对象。
 // rea decompile_all
 // name: gnutls::server_session::server_session
 // address: 0x109830

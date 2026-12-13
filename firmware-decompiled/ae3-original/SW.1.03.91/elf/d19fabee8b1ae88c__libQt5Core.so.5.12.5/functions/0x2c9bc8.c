@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_call_post_routines。
 // rea decompile_all
 // name: FUN_002c9bc8
 // address: 0x2c9bc8

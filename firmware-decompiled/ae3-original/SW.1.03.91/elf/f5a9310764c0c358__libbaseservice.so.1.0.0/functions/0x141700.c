@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::BaseServicePowerObserver,std::allocator<mmi::utils::BaseServicePowerObserver>,mmi::utils::BaseService*>
 // address: 0x141700

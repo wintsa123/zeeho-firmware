@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_alloc，不传入参数。
 // rea decompile_all
 // name: nl_cache_alloc
 // address: 0x108750

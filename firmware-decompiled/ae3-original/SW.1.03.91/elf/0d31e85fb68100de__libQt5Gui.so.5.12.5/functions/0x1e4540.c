@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkResetFences。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkResetFences
 // address: 0x1e4540

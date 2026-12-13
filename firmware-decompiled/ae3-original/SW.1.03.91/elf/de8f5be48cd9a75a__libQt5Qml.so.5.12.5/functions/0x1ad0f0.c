@@ -1,3 +1,4 @@
+// 功能：MemoryManager：注册 WeakMap。
 // rea decompile_all
 // name: QV4::MemoryManager::registerWeakMap
 // address: 0x1ad0f0

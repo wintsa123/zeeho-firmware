@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: QQuickHandlerPoint::reset
 // address: 0x206a40

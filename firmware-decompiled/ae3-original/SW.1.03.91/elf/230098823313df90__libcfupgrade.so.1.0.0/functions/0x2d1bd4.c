@@ -1,3 +1,4 @@
+// 功能：TimeObserver：处理 TimeUpdated 事件。
 // rea decompile_all
 // name: mmi::upgrade::TimeObserver::onTimeUpdated
 // address: 0x2d1bd4

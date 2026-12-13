@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PSISectionClear 的调用。
 // rea decompile_all
 // name: ResetPSISection
 // address: 0x1628f8

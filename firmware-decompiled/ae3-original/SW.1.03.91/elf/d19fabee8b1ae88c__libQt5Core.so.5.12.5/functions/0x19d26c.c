@@ -1,3 +1,4 @@
+// 功能：QInternal：注册 Callback。
 // rea decompile_all
 // name: QInternal::registerCallback
 // address: 0x19d26c

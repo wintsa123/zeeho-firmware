@@ -1,3 +1,4 @@
+// 功能：QBlittablePlatformPixmap：设置 DevicePixelRatio。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::setDevicePixelRatio
 // address: 0x256c5c

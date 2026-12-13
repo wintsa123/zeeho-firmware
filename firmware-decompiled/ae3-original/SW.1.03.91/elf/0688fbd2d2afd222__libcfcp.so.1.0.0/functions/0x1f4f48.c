@@ -1,3 +1,4 @@
+// 功能：CpManagerService：检查 HeartbeatTimeout。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::checkHeartbeatTimeout
 // address: 0x1f4f48

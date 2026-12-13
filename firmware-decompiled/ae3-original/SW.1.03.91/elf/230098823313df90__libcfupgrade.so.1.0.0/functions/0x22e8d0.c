@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 DownloadFailedToServer。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyDownloadFailedToServer
 // address: 0x22e8d0

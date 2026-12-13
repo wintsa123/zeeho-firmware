@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、std::runtime_error::runtime_error 的调用。
 // rea decompile_all
 // name: mmi::notification::NotificationInfoSerializer::read<unsigned_int>
 // address: 0x19cecc

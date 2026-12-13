@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x3c8 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glUniform3fv
 // address: 0x3a54e4

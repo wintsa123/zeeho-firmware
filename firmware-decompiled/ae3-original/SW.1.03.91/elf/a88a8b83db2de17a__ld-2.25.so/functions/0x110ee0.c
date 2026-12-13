@@ -1,3 +1,4 @@
+// 功能：添加 to_global。
 // rea decompile_all
 // name: add_to_global
 // address: 0x110ee0

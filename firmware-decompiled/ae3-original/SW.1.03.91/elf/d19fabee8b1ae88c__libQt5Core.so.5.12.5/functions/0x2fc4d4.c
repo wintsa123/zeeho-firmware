@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eventfd_write、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_002fc4d4
 // address: 0x2fc4d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detach_grow。
 // rea decompile_all
 // name: QListData::detach_grow
 // address: 0x18f3a0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImage 的 fillModeChanged 信号。
 // rea decompile_all
 // name: QQuickImage::fillModeChanged
 // address: 0x31b444

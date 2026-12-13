@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScBondReqIdlePostLisbonS，不传入参数。
 // rea decompile_all
 // name: CsrBtScBondReqIdlePostLisbonS
 // address: 0x23b2b0

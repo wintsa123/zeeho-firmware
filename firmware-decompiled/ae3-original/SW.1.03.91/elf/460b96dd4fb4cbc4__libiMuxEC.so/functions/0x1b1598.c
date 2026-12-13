@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_plist_data、__strdup 的调用。
 // rea decompile_all
 // name: plist_new_string
 // address: 0x1b1598

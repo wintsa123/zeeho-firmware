@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrH4RxMsgPut 的调用。
 // rea decompile_all
 // name: processReassembledPacket
 // address: 0x1cfbf4

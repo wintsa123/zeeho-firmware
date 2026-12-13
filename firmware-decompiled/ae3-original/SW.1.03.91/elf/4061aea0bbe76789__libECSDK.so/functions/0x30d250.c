@@ -1,3 +1,4 @@
+// 功能：CMarkup：执行赋值操作。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::operator=
 // address: 0x30d250

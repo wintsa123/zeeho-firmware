@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickContainer::itemAt、QQuickItem::implicitHeight 的调用。
 // rea decompile_all
 // name: FUN_001a5b24
 // address: 0x1a5b24

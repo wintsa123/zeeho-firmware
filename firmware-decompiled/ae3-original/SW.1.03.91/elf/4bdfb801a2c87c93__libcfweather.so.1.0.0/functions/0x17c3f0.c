@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::weather::WeatherInfo>,std::allocator<mmi::utils::CFFuture<mmi::weather::WeatherInfo>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::weather::WeatherInfo>>&>
 // address: 0x17c3f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar5 偏移 0x80 处的操作。
 // rea decompile_all
 // name: _nc_freewin
 // address: 0x11ba30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MakeNegativeCacheRecord，不传入参数。
 // rea decompile_all
 // name: MakeNegativeCacheRecord
 // address: 0x1ee0c0

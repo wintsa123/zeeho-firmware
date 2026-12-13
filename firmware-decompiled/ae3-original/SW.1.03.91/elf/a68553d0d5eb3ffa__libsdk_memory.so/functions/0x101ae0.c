@@ -1,3 +1,4 @@
+// 功能：打开 Ve。
 // rea decompile_all
 // name: openVe
 // address: 0x101ae0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcPutObjectInd 消息。
 // rea decompile_all
 // name: CsrBtOpcPutObjectIndSer
 // address: 0x49aa6c

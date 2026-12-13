@@ -1,3 +1,4 @@
+// 功能：RecordCamera：停止 Record。
 // rea decompile_all
 // name: RecordCamera::stopRecord
 // address: 0x144934

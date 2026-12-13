@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigUnsubscribeReq 消息。
 // rea decompile_all
 // name: CsrIpIfconfigUnsubscribeReqSer
 // address: 0x527b78

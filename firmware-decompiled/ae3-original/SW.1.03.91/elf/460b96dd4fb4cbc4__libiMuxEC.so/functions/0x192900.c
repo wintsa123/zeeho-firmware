@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_chain_check_suiteb，不传入参数。
 // rea decompile_all
 // name: X509_chain_check_suiteb
 // address: 0x192900

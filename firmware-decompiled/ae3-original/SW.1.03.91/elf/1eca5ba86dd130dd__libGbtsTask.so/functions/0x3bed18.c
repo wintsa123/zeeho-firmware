@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdcRfcDeinit、CsrBtHfgResetProfile 的调用。
 // rea decompile_all
 // name: CsrBtHfgDeinit
 // address: 0x3bed18

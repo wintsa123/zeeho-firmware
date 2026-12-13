@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::asprintf 的调用。
 // rea decompile_all
 // name: FUN_002f5e6c
 // address: 0x2f5e6c

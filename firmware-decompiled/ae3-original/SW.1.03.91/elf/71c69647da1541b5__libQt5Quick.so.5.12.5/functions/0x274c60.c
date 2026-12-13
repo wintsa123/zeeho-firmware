@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGTexture::filtering、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: FUN_00274c60
 // address: 0x274c60

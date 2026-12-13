@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、lt__realloc 的调用。
 // rea decompile_all
 // name: lt_dladderror
 // address: 0x102d5c

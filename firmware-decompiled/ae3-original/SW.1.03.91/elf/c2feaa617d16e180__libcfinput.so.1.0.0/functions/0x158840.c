@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree 对象。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>,std::_Select1st<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::_Rb_tree
 // address: 0x158840

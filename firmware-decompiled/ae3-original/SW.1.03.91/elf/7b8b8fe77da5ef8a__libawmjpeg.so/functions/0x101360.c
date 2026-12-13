@@ -1,3 +1,4 @@
+// 功能：调用 JpegHwDec 并返回其结果。
 // rea decompile_all
 // name: JpegHwDec
 // address: 0x101360

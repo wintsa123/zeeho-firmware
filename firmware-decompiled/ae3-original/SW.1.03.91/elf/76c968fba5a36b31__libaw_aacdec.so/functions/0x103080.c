@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMF_Synthesis，不传入参数。
 // rea decompile_all
 // name: QMF_Synthesis
 // address: 0x103080

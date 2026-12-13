@@ -1,3 +1,4 @@
+// 功能：将调用转交给 args，不传入参数。
 // rea decompile_all
 // name: QQmlApplication::args
 // address: 0x1b0750

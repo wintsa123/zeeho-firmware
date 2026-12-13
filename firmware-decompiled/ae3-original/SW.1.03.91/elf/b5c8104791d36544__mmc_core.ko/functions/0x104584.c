@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__const_udelay 的调用。
 // rea decompile_all
 // name: FUN_00104584
 // address: 0x104584

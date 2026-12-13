@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：关闭 CameraDev。
 // rea decompile_all
 // name: android::V4L2CameraDevice::closeCameraDev
 // address: 0x11f6f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toInt。
 // rea decompile_all
 // name: QString::toInt
 // address: 0x1878c0

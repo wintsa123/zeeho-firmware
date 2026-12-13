@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_KEY_METHOD_get_compute_key
 // address: 0x1db838

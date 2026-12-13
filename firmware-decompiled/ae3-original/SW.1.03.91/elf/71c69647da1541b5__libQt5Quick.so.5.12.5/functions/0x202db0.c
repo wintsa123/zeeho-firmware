@@ -1,3 +1,4 @@
+// 功能：QQuickState：移除 AllEntriesFromRevertList。
 // rea decompile_all
 // name: QQuickState::removeAllEntriesFromRevertList
 // address: 0x202db0

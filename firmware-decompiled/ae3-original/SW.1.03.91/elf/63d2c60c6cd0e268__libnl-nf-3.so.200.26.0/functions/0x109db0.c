@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_cmp、nl_addr_cmp_prefix 的调用。
 // rea decompile_all
 // name: FUN_00109db0
 // address: 0x109db0

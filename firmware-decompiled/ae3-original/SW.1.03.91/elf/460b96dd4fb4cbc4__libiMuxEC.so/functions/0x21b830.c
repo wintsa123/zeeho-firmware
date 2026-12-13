@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_free、EVP_MD_CTX_destroy 的调用。
 // rea decompile_all
 // name: dtls1_hm_fragment_free
 // address: 0x21b830

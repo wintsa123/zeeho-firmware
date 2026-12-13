@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 RpmInfoWorkData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendRpmInfoWorkData
 // address: 0x1adf90

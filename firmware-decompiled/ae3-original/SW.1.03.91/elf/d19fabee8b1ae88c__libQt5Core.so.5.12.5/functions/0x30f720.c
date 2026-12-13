@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonValue::toString、QtPrivate::isLatin1 的调用。
 // rea decompile_all
 // name: FUN_0030f720
 // address: 0x30f720

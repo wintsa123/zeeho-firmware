@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestTimeCalibrate。
 // rea decompile_all
 // name: mmi::time::TimeManager::requestTimeCalibrate
 // address: 0x162910

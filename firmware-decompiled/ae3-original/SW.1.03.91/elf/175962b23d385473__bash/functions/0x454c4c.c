@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、ansic_shouldquote 的调用。
 // rea decompile_all
 // name: assoc_to_assign
 // address: 0x454c4c

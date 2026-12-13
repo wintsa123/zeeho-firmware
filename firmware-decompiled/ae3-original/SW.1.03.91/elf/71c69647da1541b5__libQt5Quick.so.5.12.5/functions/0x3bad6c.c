@@ -1,3 +1,4 @@
+// 功能：QSGCompressedTexture：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGCompressedTexture::metaObject
 // address: 0x3bad6c

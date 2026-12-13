@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SCT_get_validation_status。
 // rea decompile_all
 // name: <EXTERNAL>::SCT_get_validation_status
 // address: 0x11d930

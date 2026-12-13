@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glEnable。
 // rea decompile_all
 // name: QOpenGLFunctions::glEnable
 // address: 0x20e180

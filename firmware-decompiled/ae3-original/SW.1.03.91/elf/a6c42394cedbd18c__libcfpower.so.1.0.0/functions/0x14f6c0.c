@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::power::sys_power_state_t>::_M_construct<mmi::power::sys_power_state_t>
 // address: 0x14f6c0

@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::four_g::FourGPowerObserver,std::allocator<mmi::four_g::FourGPowerObserver>,(__gnu_cxx::_Lock_policy)2>>::new_allocator
 // address: 0x193680

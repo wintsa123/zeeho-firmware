@@ -1,3 +1,4 @@
+// 功能：QTemporaryDir：设置 AutoRemove。
 // rea decompile_all
 // name: QTemporaryDir::setAutoRemove
 // address: 0x2643c0

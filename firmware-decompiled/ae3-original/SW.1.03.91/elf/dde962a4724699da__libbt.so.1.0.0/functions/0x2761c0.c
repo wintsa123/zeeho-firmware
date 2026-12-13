@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：注销 BtStateObserver。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::unregisterBtStateObserver
 // address: 0x2761c0

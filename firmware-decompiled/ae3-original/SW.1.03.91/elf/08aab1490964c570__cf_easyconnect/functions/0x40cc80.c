@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECSDKFrameWork::ECSDKAudioManager::getInstance。
 // rea decompile_all
 // name: <EXTERNAL>::ECSDKFrameWork::ECSDKAudioManager::getInstance
 // address: 0x40cc80

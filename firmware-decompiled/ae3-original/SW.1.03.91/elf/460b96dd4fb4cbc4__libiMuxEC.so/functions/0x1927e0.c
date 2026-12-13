@@ -1,3 +1,4 @@
+// 功能：调用 RSA_setup_blinding 并返回其结果。
 // rea decompile_all
 // name: RSA_setup_blinding
 // address: 0x1927e0

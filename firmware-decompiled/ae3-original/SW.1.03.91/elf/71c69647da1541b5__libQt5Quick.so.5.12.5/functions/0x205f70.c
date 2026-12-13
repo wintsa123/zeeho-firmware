@@ -1,3 +1,4 @@
+// 功能：将调用转交给 emptyData。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::emptyData
 // address: 0x205f70

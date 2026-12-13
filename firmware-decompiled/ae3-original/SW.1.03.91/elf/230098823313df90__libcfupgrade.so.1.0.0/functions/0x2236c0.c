@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__do_alloc_on_copy<std::allocator<FirmInfo>>
 // address: 0x2236c0

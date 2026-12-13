@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_move_assign，不传入参数。
 // rea decompile_all
 // name: std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::_M_move_assign
 // address: 0x185710

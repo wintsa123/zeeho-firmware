@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0047e9f8。
 // rea decompile_all
 // name: driver_get_bt_use_enable
 // address: 0x170bbc

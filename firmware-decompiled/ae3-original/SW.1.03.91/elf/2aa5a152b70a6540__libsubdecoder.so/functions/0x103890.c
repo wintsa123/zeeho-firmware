@@ -1,3 +1,4 @@
+// 功能：调用 SubInternalInit 并返回其结果。
 // rea decompile_all
 // name: SubInternalInit
 // address: 0x103890

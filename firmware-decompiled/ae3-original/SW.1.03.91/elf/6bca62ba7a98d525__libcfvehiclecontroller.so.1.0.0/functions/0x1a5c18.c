@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSpeedInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getSpeedInfo
 // address: 0x1a5c18

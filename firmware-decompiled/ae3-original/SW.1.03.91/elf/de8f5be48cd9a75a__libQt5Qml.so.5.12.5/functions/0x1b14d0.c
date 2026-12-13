@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodReturnType。
 // rea decompile_all
 // name: QQmlMetaObject::methodReturnType
 // address: 0x1b14d0

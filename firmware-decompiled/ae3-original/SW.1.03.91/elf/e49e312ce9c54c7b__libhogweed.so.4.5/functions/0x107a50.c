@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_dsa_openssl_private_key_from_der_iterator，不传入参数。
 // rea decompile_all
 // name: nettle_dsa_openssl_private_key_from_der_iterator
 // address: 0x107a50

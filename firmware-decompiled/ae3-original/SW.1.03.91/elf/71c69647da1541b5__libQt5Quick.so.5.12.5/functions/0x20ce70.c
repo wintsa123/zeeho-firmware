@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::setUniformValue。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::setUniformValue
 // address: 0x20ce70

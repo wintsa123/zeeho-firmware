@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize、QByteArray::append 的调用。
 // rea decompile_all
 // name: FUN_0031e45c
 // address: 0x31e45c

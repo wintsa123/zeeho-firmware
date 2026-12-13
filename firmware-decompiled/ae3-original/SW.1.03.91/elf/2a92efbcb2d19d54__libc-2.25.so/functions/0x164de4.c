@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_switch_to_wget_mode 的调用。
 // rea decompile_all
 // name: FUN_00164de4
 // address: 0x164de4

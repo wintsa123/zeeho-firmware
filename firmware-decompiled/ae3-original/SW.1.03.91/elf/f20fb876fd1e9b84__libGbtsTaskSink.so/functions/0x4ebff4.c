@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_AutoConnectReq 的调用。
 // rea decompile_all
 // name: att_connect_req
 // address: 0x4ebff4

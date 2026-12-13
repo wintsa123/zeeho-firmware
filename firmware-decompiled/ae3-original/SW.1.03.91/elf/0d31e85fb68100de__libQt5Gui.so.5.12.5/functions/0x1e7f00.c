@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pseudoElement，不传入参数。
 // rea decompile_all
 // name: QCss::Selector::pseudoElement
 // address: 0x1e7f00

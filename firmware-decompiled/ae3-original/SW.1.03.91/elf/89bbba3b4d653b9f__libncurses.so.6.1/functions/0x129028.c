@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tgetent_sp。
 // rea decompile_all
 // name: tgetent
 // address: 0x129028

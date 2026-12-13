@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accessibleAttached。
 // rea decompile_all
 // name: QQuickControlPrivate::accessibleAttached
 // address: 0x18a5f0

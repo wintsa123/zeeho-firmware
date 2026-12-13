@@ -1,3 +1,4 @@
+// 功能：move_iterator：执行递增操作。
 // rea decompile_all
 // name: std::move_iterator<std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>*>::operator++
 // address: 0x29a644

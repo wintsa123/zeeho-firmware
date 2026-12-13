@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scaleChanged。
 // rea decompile_all
 // name: QQuickItem::scaleChanged
 // address: 0x20d930

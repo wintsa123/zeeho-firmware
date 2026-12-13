@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 Dim。
 // rea decompile_all
 // name: QQuickPopup::resetDim
 // address: 0x1b97a4

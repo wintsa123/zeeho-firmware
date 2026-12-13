@@ -1,3 +1,4 @@
+// 功能：将调用转交给 passwordMaskDelayChanged。
 // rea decompile_all
 // name: QQuickTextInput::passwordMaskDelayChanged
 // address: 0x210120

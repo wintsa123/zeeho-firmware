@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回元素数量。
 // rea decompile_all
 // name: std::initializer_list<cfcp_adv_channel_t>::size
 // address: 0x1b4e30

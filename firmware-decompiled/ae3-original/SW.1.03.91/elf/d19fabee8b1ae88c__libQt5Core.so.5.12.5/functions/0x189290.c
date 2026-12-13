@@ -1,3 +1,4 @@
+// 功能：ResultStoreBase：设置 FilterMode。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::setFilterMode
 // address: 0x189290

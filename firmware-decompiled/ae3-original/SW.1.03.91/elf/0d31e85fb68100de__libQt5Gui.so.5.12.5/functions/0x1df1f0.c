@@ -1,3 +1,4 @@
+// 功能：QImage：设置 Offset。
 // rea decompile_all
 // name: QImage::setOffset
 // address: 0x1df1f0

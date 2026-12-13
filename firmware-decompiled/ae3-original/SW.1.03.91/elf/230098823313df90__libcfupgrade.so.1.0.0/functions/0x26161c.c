@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<FirmInfo*,FirmInfo*>
 // address: 0x26161c

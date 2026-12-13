@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalPopDailog 信号。
 // rea decompile_all
 // name: StackController::signalPopDailog
 // address: 0x6bf008

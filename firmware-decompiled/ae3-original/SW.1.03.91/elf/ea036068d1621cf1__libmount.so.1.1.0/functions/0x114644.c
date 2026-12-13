@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid 的调用。
 // rea decompile_all
 // name: mnt_table_find_next_fs
 // address: 0x114644

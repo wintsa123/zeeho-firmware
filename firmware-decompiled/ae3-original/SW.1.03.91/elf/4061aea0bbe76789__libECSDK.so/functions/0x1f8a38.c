@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：设置 ConnectedBTAddress。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::setConnectedBTAddress
 // address: 0x1f8a38

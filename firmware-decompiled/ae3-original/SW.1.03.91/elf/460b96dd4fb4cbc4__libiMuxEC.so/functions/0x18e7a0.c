@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_SIGN_ENVELOPE_new 并返回其结果。
 // rea decompile_all
 // name: PKCS7_SIGN_ENVELOPE_new
 // address: 0x18e7a0

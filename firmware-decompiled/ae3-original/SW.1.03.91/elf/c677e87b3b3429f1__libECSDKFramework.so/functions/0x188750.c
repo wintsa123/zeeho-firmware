@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 8) >> 2 的值。
 // rea decompile_all
 // name: Json::Value::CZString::length
 // address: 0x188750

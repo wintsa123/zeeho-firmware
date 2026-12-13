@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010ecfc，不传入参数。
 // rea decompile_all
 // name: gpgrt_log_printhex
 // address: 0x10d0fc

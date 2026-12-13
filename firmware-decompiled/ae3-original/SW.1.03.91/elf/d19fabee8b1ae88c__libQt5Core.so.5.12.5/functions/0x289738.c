@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 Path。
 // rea decompile_all
 // name: QSettings::setPath
 // address: 0x289738

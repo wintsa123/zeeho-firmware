@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __type2str。
 // rea decompile_all
 // name: idiagnl_tcpstate2str
 // address: 0x1057a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_exists、timer_start 的调用。
 // rea decompile_all
 // name: FUN_004cfef4
 // address: 0x4cfef4

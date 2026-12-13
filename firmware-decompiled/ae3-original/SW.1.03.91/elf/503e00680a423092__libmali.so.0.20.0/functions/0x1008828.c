@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x2020 写入 puVar2 偏移 2 处的操作。
 // rea decompile_all
 // name: FUN_01008828
 // address: 0x1008828

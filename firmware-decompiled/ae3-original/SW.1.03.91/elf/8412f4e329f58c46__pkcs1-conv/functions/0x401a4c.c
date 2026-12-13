@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_base64_decode_init、nettle_base64_decode_update 的调用。
 // rea decompile_all
 // name: FUN_00401a4c
 // address: 0x401a4c

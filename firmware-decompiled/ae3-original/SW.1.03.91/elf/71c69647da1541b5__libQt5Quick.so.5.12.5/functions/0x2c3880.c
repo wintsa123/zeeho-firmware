@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 beforeSynchronizing 信号。
 // rea decompile_all
 // name: QQuickWindow::beforeSynchronizing
 // address: 0x2c3880

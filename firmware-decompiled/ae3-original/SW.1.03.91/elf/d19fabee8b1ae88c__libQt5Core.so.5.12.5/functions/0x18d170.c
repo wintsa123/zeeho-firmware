@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toTime，不传入参数。
 // rea decompile_all
 // name: QLocale::toTime
 // address: 0x18d170

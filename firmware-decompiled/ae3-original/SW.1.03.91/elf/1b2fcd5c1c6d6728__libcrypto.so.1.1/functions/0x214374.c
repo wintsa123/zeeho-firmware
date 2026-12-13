@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_fp、ERR_print_errors_cb 的调用。
 // rea decompile_all
 // name: ERR_print_errors_fp
 // address: 0x214374

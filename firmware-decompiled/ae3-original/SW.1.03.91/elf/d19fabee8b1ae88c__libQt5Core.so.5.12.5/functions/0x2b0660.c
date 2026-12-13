@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAbstractItemModel::beginResetModel。
 // rea decompile_all
 // name: FUN_002b0660
 // address: 0x2b0660

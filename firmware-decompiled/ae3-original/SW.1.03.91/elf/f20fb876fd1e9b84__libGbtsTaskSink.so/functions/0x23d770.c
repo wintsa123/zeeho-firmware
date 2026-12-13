@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_Buffer_Size_Ind，不传入参数。
 // rea decompile_all
 // name: LYM_Buffer_Size_Ind
 // address: 0x23d770

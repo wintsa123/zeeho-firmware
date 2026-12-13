@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_sexp_transport_vformat，不传入参数。
 // rea decompile_all
 // name: nettle_sexp_transport_vformat
 // address: 0x107ac0

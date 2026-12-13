@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 capset。
 // rea decompile_all
 // name: <EXTERNAL>::capset
 // address: 0x406580

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beep_sp。
 // rea decompile_all
 // name: beep
 // address: 0x115248

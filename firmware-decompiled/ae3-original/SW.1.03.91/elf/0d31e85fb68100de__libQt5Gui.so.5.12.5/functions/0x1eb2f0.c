@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::setImageData。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::setImageData
 // address: 0x1eb2f0

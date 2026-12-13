@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toRotationMatrix 的调用。
 // rea decompile_all
 // name: QQuaternion::getAxes
 // address: 0x397d50

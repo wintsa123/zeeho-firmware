@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bezierOnInterval。
 // rea decompile_all
 // name: QBezier::bezierOnInterval
 // address: 0x1ea6b0

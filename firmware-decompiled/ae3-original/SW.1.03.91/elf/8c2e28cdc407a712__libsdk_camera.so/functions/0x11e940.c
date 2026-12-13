@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 NewCrop。
 // rea decompile_all
 // name: android::CameraHardware::setNewCrop
 // address: 0x11e940

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmBnepExtendedDataInd 消息。
 // rea decompile_all
 // name: CsrBtCmBnepExtendedDataIndSer
 // address: 0x4438f8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setp。
 // rea decompile_all
 // name: std::streambuf::setp
 // address: 0x194890

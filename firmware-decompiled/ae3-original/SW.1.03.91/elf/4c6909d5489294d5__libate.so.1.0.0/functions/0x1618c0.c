@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::mmi_error_t)>>::deallocate
 // address: 0x1618c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sd_is_socket_unix。
 // rea decompile_all
 // name: <EXTERNAL>::sd_is_socket_unix
 // address: 0x102290

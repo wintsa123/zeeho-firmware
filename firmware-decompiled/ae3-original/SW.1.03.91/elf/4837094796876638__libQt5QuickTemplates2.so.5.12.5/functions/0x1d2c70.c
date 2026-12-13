@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEdit::mousePressEvent、QQuickTextEdit::mouseMoveEvent 的调用。
 // rea decompile_all
 // name: QQuickTextArea::mouseMoveEvent
 // address: 0x1d2c70

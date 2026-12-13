@@ -1,3 +1,4 @@
+// 功能：ECAudioDelay：添加 DelayTime。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDelay::addDelayTime
 // address: 0x138100

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslFindBdAddrIndex，不传入参数。
 // rea decompile_all
 // name: CsrBtBslFindBdAddrIndex
 // address: 0x23d020

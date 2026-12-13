@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Highlight。
 // rea decompile_all
 // name: QQuickPalette::resetHighlight
 // address: 0x183910

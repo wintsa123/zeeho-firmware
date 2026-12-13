@@ -1,3 +1,4 @@
+// 功能：调用 hex_to_string 并返回其结果。
 // rea decompile_all
 // name: i2s_ASN1_OCTET_STRING
 // address: 0x26c9e8

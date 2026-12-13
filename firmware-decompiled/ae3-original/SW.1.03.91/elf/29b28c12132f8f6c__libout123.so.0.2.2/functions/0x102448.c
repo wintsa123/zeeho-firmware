@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_errcode、out123_plain_strerror 的调用。
 // rea decompile_all
 // name: out123_strerror
 // address: 0x102448

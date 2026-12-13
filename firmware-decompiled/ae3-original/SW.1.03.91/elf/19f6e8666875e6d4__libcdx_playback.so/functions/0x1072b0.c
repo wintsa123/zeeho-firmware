@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetAudioOutBalance 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetAudioOutBalance
 // address: 0x1072b0

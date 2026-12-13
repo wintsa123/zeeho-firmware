@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCinit_vlc_sparse，不传入参数。
 // rea decompile_all
 // name: AudioATRCinit_vlc_sparse
 // address: 0x103460

@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<Json::CharReader,std::default_delete<Json::CharReader>>::__uniq_ptr_impl
 // address: 0x163d48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractItemModel::decodeData。
 // rea decompile_all
 // name: FUN_002a191c
 // address: 0x2a191c

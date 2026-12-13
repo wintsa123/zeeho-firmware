@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::power::sys_power_state_t>,std::allocator<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::power::sys_power_state_t>>&>
 // address: 0x14c8e0

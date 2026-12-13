@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIconImage::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIconImage::componentComplete
 // address: 0x110550

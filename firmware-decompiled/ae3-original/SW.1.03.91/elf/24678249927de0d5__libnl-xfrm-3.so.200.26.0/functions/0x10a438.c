@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sa_build_get_request、nl_send_auto 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_get_kernel
 // address: 0x10a438

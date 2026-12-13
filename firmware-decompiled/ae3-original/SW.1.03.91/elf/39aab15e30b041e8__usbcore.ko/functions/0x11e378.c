@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、of_get_next_child 的调用。
 // rea decompile_all
 // name: usb_of_get_child_node
 // address: 0x11e378

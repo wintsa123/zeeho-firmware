@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_bwexpander
 // address: 0x118f08

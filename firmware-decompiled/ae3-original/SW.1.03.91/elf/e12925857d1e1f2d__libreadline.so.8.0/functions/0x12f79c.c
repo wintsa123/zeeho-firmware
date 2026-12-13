@@ -1,3 +1,4 @@
+// 功能：调用 _IO_putc 并返回其结果。
 // rea decompile_all
 // name: _rl_output_character_function
 // address: 0x12f79c

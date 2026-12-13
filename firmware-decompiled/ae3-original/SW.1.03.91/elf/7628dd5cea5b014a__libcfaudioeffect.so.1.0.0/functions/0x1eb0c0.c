@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::SimpleMixer,std::allocator<mmi::audio::SimpleMixer>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
 // address: 0x1eb0c0

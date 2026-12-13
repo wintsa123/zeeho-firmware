@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 hoveredChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::hoveredChanged
 // address: 0x1e8528

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9Reset。
 // rea decompile_all
 // name: Vp9Reset
 // address: 0x101f00

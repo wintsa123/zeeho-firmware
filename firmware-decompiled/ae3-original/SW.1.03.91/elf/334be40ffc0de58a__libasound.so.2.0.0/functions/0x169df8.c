@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_pcm_hw_params_internal。
 // rea decompile_all
 // name: snd1_pcm_generic_hw_params
 // address: 0x169df8

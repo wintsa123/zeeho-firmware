@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_data_count，不传入参数。
 // rea decompile_all
 // name: sqlite3_data_count
 // address: 0x10e490

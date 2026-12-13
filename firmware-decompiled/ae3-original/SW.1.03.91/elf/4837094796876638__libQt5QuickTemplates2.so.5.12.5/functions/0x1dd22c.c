@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 footerChanged 信号。
 // rea decompile_all
 // name: QQuickDialog::footerChanged
 // address: 0x1dd22c

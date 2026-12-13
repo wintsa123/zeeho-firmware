@@ -1,3 +1,4 @@
+// 功能：SystemClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::system::SystemClientListener::onNotify
 // address: 0x18fb4c

@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldGlyphCache：设置 GlyphsTexture。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::setGlyphsTexture
 // address: 0x2776d0

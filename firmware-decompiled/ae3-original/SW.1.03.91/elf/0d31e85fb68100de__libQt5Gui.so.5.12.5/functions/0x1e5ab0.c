@@ -1,3 +1,4 @@
+// 功能：QPageLayout：绘制 Rect。
 // rea decompile_all
 // name: QPageLayout::paintRect
 // address: 0x1e5ab0

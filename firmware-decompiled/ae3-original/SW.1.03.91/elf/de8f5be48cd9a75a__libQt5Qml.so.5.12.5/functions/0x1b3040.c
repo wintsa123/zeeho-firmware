@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destroy。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::destroy
 // address: 0x1b3040

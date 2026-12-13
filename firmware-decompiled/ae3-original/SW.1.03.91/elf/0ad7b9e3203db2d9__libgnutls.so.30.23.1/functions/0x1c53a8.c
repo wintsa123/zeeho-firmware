@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、asn1_create_element 的调用。
 // rea decompile_all
 // name: gnutls_x509_ext_import_tlsfeatures
 // address: 0x1c53a8

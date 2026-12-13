@@ -1,3 +1,4 @@
+// 功能：检查 update。
 // rea decompile_all
 // name: check_update
 // address: 0x103b04

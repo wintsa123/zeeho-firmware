@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 != 0xffffffff && *param_1 >> 0x10 != 0 的值。
 // rea decompile_all
 // name: FUN_0030eb6c
 // address: 0x30eb6c

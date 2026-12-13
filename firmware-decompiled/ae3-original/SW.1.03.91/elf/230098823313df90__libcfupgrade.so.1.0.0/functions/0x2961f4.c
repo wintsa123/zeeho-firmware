@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<UpgradeStatus_const*,std::vector<UpgradeStatus,std::allocator<UpgradeStatus>>>::__normal_iterator
 // address: 0x2961f4

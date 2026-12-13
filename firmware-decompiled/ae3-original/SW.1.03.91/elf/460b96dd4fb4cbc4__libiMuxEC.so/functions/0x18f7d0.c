@@ -1,3 +1,4 @@
+// 功能：调用 DHparams_dup 并返回其结果。
 // rea decompile_all
 // name: DHparams_dup
 // address: 0x18f7d0

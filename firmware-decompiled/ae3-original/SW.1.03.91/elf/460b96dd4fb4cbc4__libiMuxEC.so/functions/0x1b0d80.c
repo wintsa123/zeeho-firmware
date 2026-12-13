@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 node_create、node_first_child 的调用。
 // rea decompile_all
 // name: node_copy_deep
 // address: 0x1b0d80

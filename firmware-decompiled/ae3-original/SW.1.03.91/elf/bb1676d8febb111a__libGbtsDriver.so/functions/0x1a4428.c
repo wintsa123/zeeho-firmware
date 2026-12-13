@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_CsrPmemAlloc、syscall 的调用。
 // rea decompile_all
 // name: goc_vendor_send_hci
 // address: 0x1a4428

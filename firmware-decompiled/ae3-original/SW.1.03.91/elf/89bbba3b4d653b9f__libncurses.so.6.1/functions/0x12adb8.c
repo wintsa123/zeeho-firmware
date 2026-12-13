@@ -1,3 +1,4 @@
+// 功能：将调用转交给 def_shell_mode_sp。
 // rea decompile_all
 // name: def_shell_mode
 // address: 0x12adb8

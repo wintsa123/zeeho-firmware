@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFutureWatcherBase::cancel。
 // rea decompile_all
 // name: <EXTERNAL>::QFutureWatcherBase::cancel
 // address: 0x42eee0

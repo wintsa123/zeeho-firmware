@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInterface。
 // rea decompile_all
 // name: QQmlMetaType::isInterface
 // address: 0x1b4dd0

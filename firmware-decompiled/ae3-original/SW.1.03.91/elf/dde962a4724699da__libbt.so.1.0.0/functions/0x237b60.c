@@ -1,3 +1,4 @@
+// 功能：ClassicBtMusicManagerClient：设置 SoundChannel。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::setSoundChannel
 // address: 0x237b60

@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>const*,std::vector<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>,std::allocator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>>>::__normal_iterator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>*>
 // address: 0x2226b0

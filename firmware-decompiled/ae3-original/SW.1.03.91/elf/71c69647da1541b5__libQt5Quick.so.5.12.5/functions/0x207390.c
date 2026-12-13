@@ -1,3 +1,4 @@
+// 功能：将调用转交给 durationChanged。
 // rea decompile_all
 // name: QQuickAnimator::durationChanged
 // address: 0x207390

@@ -1,3 +1,4 @@
+// 功能：list：在末尾就地构造元素。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::emplace_back<mmi::utils::PendingData&>
 // address: 0x212224

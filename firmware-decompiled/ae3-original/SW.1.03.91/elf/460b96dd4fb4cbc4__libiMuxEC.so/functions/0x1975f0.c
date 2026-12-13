@@ -1,3 +1,4 @@
+// 功能：将调用转交给 property_list_service_receive_plist，不传入参数。
 // rea decompile_all
 // name: property_list_service_receive_plist
 // address: 0x1975f0

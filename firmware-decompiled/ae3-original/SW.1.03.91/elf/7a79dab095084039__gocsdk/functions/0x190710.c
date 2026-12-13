@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __get___global_lock、abort 的调用。
 // rea decompile_all
 // name: __gnu_profile::__report
 // address: 0x190710

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00128b48
 // address: 0x128b48

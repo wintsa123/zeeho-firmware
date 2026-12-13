@@ -1,3 +1,4 @@
+// 功能：QColor：设置 NamedColor。
 // rea decompile_all
 // name: QColor::setNamedColor
 // address: 0x1eef90

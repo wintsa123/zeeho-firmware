@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: thunk_FUN_007c8f34
 // address: 0x7c8f20

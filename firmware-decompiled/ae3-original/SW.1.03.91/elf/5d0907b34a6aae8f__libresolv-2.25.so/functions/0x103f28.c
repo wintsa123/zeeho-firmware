@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dn_expand、_IO_putc 的调用。
 // rea decompile_all
 // name: __p_cdnname
 // address: 0x103f28

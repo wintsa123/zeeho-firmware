@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 SafeAreaMarginsChanged。
 // rea decompile_all
 // name: QWindowSystemInterface::handleSafeAreaMarginsChanged<QWindowSystemInterface::AsynchronousDelivery>
 // address: 0x1fb4b4

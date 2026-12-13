@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 dashPatternChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::dashPatternChanged
 // address: 0x1127dc

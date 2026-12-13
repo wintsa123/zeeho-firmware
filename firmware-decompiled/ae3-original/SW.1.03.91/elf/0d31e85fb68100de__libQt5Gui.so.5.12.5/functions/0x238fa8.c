@@ -1,3 +1,4 @@
+// 功能：析构 QImage 对象。
 // rea decompile_all
 // name: QImage::~QImage
 // address: 0x238fa8

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 BottomInset。
 // rea decompile_all
 // name: QQuickPopup::setBottomInset
 // address: 0x1b9c50

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 cursorVisibleChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::cursorVisibleChanged
 // address: 0x302614

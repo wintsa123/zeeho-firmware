@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mp4_cal_scaledown_picture_pts
 // address: 0x10c8cc

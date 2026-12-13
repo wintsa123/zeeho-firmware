@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、curl_slist_free_all 的调用。
 // rea decompile_all
 // name: curl_easy_duphandle
 // address: 0x1225a8

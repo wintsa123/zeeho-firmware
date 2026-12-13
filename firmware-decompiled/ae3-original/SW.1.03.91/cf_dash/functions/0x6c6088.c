@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 todayPowerConsumptionChanged 信号。
 // rea decompile_all
 // name: VehichleData::todayPowerConsumptionChanged
 // address: 0x6c6088

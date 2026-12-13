@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 RightPadding。
 // rea decompile_all
 // name: QQuickTextInput::resetRightPadding
 // address: 0x20f880

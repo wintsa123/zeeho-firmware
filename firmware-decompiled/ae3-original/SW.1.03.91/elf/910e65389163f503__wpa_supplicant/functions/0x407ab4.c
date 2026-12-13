@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找字符串中的字符、比较两个字符串的操作。
 // rea decompile_all
 // name: FUN_00407ab4
 // address: 0x407ab4

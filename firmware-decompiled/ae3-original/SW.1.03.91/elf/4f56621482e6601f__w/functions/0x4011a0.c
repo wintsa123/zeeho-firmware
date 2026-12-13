@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 print_uptime。
 // rea decompile_all
 // name: <EXTERNAL>::print_uptime
 // address: 0x4011a0

@@ -1,3 +1,4 @@
+// 功能：QtPrivate：转换 ToLocal8Bit。
 // rea decompile_all
 // name: QtPrivate::convertToLocal8Bit
 // address: 0x1fa924

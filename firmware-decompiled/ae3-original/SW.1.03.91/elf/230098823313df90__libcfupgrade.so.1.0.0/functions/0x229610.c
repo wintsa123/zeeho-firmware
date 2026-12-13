@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 aboot_tiny_register_cb。
 // rea decompile_all
 // name: <EXTERNAL>::aboot_tiny_register_cb
 // address: 0x229610

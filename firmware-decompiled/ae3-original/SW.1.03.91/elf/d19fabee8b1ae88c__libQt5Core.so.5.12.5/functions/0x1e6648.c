@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001e6490。
 // rea decompile_all
 // name: QLocale::toDouble
 // address: 0x1e6648

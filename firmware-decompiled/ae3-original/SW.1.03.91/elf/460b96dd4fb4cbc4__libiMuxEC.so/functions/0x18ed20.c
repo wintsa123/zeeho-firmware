@@ -1,3 +1,4 @@
+// 功能：调用 BN_get0_nist_prime_521 并返回其结果。
 // rea decompile_all
 // name: BN_get0_nist_prime_521
 // address: 0x18ed20

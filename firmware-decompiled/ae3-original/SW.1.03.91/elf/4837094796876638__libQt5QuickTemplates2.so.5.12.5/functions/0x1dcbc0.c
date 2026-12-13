@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 angleChanged 信号。
 // rea decompile_all
 // name: QQuickDial::angleChanged
 // address: 0x1dcbc0

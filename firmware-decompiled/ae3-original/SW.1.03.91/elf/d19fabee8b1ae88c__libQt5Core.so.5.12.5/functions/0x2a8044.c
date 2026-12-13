@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QItemSelection::merge 的调用。
 // rea decompile_all
 // name: QItemSelectionModel::select
 // address: 0x2a8044

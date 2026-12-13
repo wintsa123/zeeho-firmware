@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qsort。
 // rea decompile_all
 // name: <EXTERNAL>::qsort
 // address: 0x11cb20

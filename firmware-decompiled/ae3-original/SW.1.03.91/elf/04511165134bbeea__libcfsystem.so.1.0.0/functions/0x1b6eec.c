@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<cfcp_adv_channel_t_const,bool>::pair<cfcp_adv_channel_t_const&>
 // address: 0x1b6eec

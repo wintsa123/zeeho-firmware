@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_DataSendQueued，不传入参数。
 // rea decompile_all
 // name: CH_DataSendQueued
 // address: 0x23d560

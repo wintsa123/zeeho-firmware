@@ -1,3 +1,4 @@
+// 功能：QQuickProgressBar：判断是否为 Indeterminate。
 // rea decompile_all
 // name: QQuickProgressBar::isIndeterminate
 // address: 0x1bd82c

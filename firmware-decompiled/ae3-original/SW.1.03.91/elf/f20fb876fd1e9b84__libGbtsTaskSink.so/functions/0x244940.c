@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrEventWait，不传入参数。
 // rea decompile_all
 // name: CsrEventWait
 // address: 0x244940

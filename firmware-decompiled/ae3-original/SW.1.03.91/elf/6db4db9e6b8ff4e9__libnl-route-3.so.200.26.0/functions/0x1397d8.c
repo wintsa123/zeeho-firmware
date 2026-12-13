@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_vxlan_set_l2miss。
 // rea decompile_all
 // name: rtnl_link_vxlan_disable_l2miss
 // address: 0x1397d8

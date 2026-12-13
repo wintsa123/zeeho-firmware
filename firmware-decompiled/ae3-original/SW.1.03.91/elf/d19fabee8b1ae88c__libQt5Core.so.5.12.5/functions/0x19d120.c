@@ -1,3 +1,4 @@
+// 功能：QInternal：注销 Callback。
 // rea decompile_all
 // name: QInternal::unregisterCallback
 // address: 0x19d120

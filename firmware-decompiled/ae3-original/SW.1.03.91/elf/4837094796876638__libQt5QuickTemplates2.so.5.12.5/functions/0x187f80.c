@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentTextChanged。
 // rea decompile_all
 // name: QQuickComboBox::currentTextChanged
 // address: 0x187f80

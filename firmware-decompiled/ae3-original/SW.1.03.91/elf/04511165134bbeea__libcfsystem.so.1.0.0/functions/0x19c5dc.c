@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__detail::_Node_iterator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,false,false>,bool>::pair<std::__detail::_Node_iterator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,false,false>,bool,true>
 // address: 0x19c5dc

@@ -1,3 +1,4 @@
+// 功能：读取 QTextItem 的宽度。
 // rea decompile_all
 // name: QTextItem::width
 // address: 0x322f54

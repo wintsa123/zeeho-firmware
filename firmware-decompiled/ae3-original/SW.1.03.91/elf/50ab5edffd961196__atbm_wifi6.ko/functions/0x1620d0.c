@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_load_firmware 的调用。
 // rea decompile_all
 // name: atbm_reinit_firmware
 // address: 0x1620d0

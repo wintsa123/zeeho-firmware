@@ -1,3 +1,4 @@
+// 功能：调用 scaled_x 并返回其结果。
 // rea decompile_all
 // name: scaled_x
 // address: 0x104a60

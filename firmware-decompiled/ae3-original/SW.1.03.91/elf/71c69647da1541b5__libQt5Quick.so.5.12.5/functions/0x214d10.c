@@ -1,3 +1,4 @@
+// 功能：将调用转交给 radiusChanged。
 // rea decompile_all
 // name: QQuickRectangle::radiusChanged
 // address: 0x214d10

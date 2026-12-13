@@ -1,3 +1,4 @@
+// 功能：将调用转交给 programId。
 // rea decompile_all
 // name: QOpenGLShaderProgram::programId
 // address: 0x1e25b0

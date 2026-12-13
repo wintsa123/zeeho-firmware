@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DNSDigest_SignMessage，不传入参数。
 // rea decompile_all
 // name: DNSDigest_SignMessage
 // address: 0x1e66e0

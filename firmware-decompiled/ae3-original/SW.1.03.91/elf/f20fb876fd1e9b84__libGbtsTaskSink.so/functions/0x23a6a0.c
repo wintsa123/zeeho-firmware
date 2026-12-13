@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CIDME_GetCidcbRemoteWithHandle，不传入参数。
 // rea decompile_all
 // name: CIDME_GetCidcbRemoteWithHandle
 // address: 0x23a6a0

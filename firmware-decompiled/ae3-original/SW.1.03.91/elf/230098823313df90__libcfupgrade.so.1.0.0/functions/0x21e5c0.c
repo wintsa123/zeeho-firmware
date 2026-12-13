@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<std::vector<S19Segment,std::allocator<S19Segment>>,std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::reserve
 // address: 0x21e5c0

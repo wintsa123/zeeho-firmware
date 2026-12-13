@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：读取 QObjectProperty。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::readQObjectProperty
 // address: 0x3b5a54

@@ -1,3 +1,4 @@
+// 功能：调用 defaultPictureSizeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultPictureSizeValue
 // address: 0x11d790

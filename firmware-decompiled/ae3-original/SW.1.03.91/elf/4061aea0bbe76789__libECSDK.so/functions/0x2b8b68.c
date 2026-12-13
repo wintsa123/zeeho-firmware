@@ -1,3 +1,4 @@
+// 功能：创建 SelectListener。
 // rea decompile_all
 // name: createSelectListener
 // address: 0x2b8b68

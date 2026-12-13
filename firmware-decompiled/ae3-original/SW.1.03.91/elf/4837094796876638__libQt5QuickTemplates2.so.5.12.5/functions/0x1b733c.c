@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 aboutToHide 信号。
 // rea decompile_all
 // name: QQuickPopup::aboutToHide
 // address: 0x1b733c

@@ -1,3 +1,4 @@
+// 功能：调用 ebml_read_binary 并返回其结果。
 // rea decompile_all
 // name: ebml_read_binary
 // address: 0x10dd70

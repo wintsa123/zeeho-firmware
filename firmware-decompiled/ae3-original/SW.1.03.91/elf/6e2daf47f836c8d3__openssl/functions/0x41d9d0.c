@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_REVOKED_set_serialNumber。
 // rea decompile_all
 // name: <EXTERNAL>::X509_REVOKED_set_serialNumber
 // address: 0x41d9d0

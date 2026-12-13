@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_doprnt_integer，不传入参数。
 // rea decompile_all
 // name: __gmp_doprnt_integer
 // address: 0x10b770

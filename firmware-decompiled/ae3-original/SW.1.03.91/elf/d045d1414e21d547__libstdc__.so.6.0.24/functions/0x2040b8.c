@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、__cxx11::wstring::wstring 的调用。
 // rea decompile_all
 // name: std::__cxx11::numpunct<wchar_t>::do_falsename
 // address: 0x2040b8

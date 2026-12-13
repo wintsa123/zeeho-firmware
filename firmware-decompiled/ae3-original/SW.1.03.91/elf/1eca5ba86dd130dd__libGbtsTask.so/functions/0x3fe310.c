@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、L2CA_DataReadRsp 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caDataResHandler
 // address: 0x3fe310

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 instance，不传入参数。
 // rea decompile_all
 // name: QFontCache::instance
 // address: 0x1ec660

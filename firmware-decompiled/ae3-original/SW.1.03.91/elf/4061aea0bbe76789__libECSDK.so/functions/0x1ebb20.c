@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 grantpt。
 // rea decompile_all
 // name: <EXTERNAL>::grantpt
 // address: 0x1ebb20

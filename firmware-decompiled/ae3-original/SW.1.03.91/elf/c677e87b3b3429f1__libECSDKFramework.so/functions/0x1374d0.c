@@ -1,3 +1,4 @@
+// 功能：析构 IECAPPManagerListener 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAPPManagerListener::~IECAPPManagerListener
 // address: 0x1374d0

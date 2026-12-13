@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcModeChangeIndMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcModeChangeIndMsgSend
 // address: 0x2431d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 append。
 // rea decompile_all
 // name: QQuickTextEdit::append
 // address: 0x208c60

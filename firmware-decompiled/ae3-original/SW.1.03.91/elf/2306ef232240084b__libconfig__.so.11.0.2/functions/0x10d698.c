@@ -1,3 +1,4 @@
+// 功能：构造 SettingException 对象。
 // rea decompile_all
 // name: libconfig::SettingException::SettingException
 // address: 0x10d698

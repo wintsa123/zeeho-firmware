@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_state、snd_pcm_direct_slave_recover 的调用。
 // rea decompile_all
 // name: FUN_0018756c
 // address: 0x18756c

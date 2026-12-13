@@ -1,3 +1,4 @@
+// 功能：析构 wostream 对象。
 // rea decompile_all
 // name: std::wostream::~wostream
 // address: 0x20dca0

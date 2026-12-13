@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRC_FLOW_AddFcs，不传入参数。
 // rea decompile_all
 // name: CRC_FLOW_AddFcs
 // address: 0x2395c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlMode。
 // rea decompile_all
 // name: QQmlJS::Lexer::qmlMode
 // address: 0x1afec0

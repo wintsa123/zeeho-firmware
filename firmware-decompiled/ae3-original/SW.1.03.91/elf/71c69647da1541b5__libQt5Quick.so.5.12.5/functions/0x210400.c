@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickableDirectionChanged。
 // rea decompile_all
 // name: QQuickFlickable::flickableDirectionChanged
 // address: 0x210400

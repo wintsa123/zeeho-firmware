@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable 的调用。
 // rea decompile_all
 // name: make_funcname_visible
 // address: 0x431114

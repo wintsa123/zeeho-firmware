@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 Orientation。
 // rea decompile_all
 // name: QPageLayout::setOrientation
 // address: 0x31f3ec

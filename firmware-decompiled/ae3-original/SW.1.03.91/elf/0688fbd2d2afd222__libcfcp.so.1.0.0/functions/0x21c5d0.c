@@ -1,3 +1,4 @@
+// 功能：解引用 _Rb_tree_const_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>::operator*
 // address: 0x21c5d0

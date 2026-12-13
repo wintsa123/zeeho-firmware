@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPlaceholderText::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPlaceholderText::componentComplete
 // address: 0x10f3f0

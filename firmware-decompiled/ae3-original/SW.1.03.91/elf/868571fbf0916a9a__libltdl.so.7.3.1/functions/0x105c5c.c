@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt__zalloc、lt__error_string 的调用。
 // rea decompile_all
 // name: dlopen_LTX_get_vtable
 // address: 0x105c5c

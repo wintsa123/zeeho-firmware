@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bs_open_read，不传入参数。
 // rea decompile_all
 // name: bs_open_read
 // address: 0x101650

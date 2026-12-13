@@ -1,3 +1,4 @@
+// 功能：构造 FrameParser 对象。
 // rea decompile_all
 // name: mmi::utils::FrameParser::FrameParser
 // address: 0x20c3b8

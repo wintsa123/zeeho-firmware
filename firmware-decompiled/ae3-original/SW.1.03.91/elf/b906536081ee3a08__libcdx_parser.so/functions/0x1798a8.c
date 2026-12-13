@@ -1,3 +1,4 @@
+// 功能：查找 String。
 // rea decompile_all
 // name: findString
 // address: 0x1798a8

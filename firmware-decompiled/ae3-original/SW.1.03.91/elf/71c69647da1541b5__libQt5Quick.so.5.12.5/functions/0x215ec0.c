@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::valueF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::valueF
 // address: 0x215ec0

@@ -1,3 +1,4 @@
+// 功能：QDir：判断是否为 Root。
 // rea decompile_all
 // name: QDir::isRoot
 // address: 0x250c74

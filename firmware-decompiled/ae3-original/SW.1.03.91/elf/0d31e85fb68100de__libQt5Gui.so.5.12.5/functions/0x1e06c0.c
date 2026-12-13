@@ -1,3 +1,4 @@
+// 功能：QHighDpiScaling：初始化 HighDpiScaling。
 // rea decompile_all
 // name: QHighDpiScaling::initHighDpiScaling
 // address: 0x1e06c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDepthMask。
 // rea decompile_all
 // name: <EXTERNAL>::glDepthMask
 // address: 0x4058a0

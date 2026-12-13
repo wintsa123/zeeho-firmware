@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 paletteChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::paletteChanged
 // address: 0x1e8550

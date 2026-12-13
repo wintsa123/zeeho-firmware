@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isReadOnly。
 // rea decompile_all
 // name: QQuickTextEdit::isReadOnly
 // address: 0x204fc0

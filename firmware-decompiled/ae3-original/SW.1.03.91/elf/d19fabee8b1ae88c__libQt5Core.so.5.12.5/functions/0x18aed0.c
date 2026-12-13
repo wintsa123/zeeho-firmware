@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Url。
 // rea decompile_all
 // name: QUrl::setUrl
 // address: 0x18aed0

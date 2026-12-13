@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_com 的调用。
 // rea decompile_all
 // name: FUN_00123cb8
 // address: 0x123cb8

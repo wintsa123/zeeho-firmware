@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Class。
 // rea decompile_all
 // name: QCss::Parser::parseClass
 // address: 0x1e5350

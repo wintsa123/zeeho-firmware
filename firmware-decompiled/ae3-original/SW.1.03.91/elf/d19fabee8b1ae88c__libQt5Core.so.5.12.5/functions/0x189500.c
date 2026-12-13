@@ -1,3 +1,4 @@
+// 功能：将调用转交给 debugStream。
 // rea decompile_all
 // name: QMetaType::debugStream
 // address: 0x189500

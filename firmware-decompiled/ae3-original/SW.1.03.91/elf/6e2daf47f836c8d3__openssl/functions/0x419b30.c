@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_read_bio_NETSCAPE_CERT_SEQUENCE。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_read_bio_NETSCAPE_CERT_SEQUENCE
 // address: 0x419b30

@@ -1,3 +1,4 @@
+// 功能：移动可重叠的内存区间 并返回调用结果。
 // rea decompile_all
 // name: lzo_memmove
 // address: 0x116eb4

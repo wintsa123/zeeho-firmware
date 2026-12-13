@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：判断是否为 Detached。
 // rea decompile_all
 // name: QUrlQuery::isDetached
 // address: 0x273674

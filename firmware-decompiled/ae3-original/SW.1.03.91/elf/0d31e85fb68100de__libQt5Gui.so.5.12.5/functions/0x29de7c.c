@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDataStream::status、QIODevice::isTransactionStarted 的调用。
 // rea decompile_all
 // name: FUN_0029de7c
 // address: 0x29de7c

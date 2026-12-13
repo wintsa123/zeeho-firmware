@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_CRLID_new、ASN1_IA5STRING_new 的调用。
 // rea decompile_all
 // name: OCSP_crlID_new
 // address: 0x2379f4

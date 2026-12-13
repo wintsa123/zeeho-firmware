@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 bVar9 与掩码 0x80 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0046b2c0
 // address: 0x46b2c0

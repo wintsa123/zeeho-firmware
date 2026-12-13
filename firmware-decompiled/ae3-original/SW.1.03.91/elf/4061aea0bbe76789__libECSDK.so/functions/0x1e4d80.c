@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_set_tcp_specifics。
 // rea decompile_all
 // name: adb_set_tcp_specifics
 // address: 0x1e4d80

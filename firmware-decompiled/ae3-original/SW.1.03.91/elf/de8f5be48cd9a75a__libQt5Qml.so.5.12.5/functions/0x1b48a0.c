@@ -1,3 +1,4 @@
+// 功能：将调用转交给 property。
 // rea decompile_all
 // name: QQmlPropertyCache::property
 // address: 0x1b48a0

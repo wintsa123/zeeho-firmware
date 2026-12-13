@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：重置 PreferredHighlightEnd。
 // rea decompile_all
 // name: QQuickItemView::resetPreferredHighlightEnd
 // address: 0x209510

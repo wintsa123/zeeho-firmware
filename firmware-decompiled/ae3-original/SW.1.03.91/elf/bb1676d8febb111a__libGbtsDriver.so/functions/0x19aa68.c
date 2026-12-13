@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_004ae4f8。
 // rea decompile_all
 // name: CsrUartDrvGetResetBaudrate
 // address: 0x19aa68

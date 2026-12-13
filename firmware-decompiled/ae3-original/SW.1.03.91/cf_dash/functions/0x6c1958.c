@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 signalStopCallTimer 信号。
 // rea decompile_all
 // name: BtPhoneData::signalStopCallTimer
 // address: 0x6c1958

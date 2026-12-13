@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtUtilSdpUintData
 // address: 0x4fced8

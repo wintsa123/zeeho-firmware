@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QTextFormat::hasProperty 的调用。
 // rea decompile_all
 // name: FUN_002fdf38
 // address: 0x2fdf38

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::pixelDensity。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::pixelDensity
 // address: 0x103f20

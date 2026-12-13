@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*param_1 + 0x188) 的值。
 // rea decompile_all
 // name: fuse_req_userdata
 // address: 0x114b00

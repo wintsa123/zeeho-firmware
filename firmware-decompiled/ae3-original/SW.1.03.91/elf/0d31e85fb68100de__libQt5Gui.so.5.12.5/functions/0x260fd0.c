@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 updated 信号。
 // rea decompile_all
 // name: QMovie::updated
 // address: 0x260fd0

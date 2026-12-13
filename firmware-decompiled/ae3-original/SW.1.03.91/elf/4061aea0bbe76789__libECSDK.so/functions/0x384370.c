@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(uint *)(this + 0x20) & 5) != 0 的值。
 // rea decompile_all
 // name: std::ios::operator!
 // address: 0x384370

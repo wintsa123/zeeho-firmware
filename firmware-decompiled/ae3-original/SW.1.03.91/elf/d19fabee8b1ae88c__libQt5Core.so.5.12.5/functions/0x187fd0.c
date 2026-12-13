@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::count
 // address: 0x187fd0

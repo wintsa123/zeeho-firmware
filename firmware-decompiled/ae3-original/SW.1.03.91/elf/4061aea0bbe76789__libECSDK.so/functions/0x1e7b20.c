@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformGetPrimaryInterface，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformGetPrimaryInterface
 // address: 0x1e7b20

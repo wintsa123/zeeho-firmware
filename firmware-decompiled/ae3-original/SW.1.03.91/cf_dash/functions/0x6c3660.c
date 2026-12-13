@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 faultContentChanged 信号。
 // rea decompile_all
 // name: NotifyData::faultContentChanged
 // address: 0x6c3660

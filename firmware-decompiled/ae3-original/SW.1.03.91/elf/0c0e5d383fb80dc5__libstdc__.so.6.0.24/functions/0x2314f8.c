@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_check
 // address: 0x2314f8

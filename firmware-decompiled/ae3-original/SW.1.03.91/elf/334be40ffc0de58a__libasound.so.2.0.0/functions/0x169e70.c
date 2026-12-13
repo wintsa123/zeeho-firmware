@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_drop。
 // rea decompile_all
 // name: snd1_pcm_generic_drop
 // address: 0x169e70

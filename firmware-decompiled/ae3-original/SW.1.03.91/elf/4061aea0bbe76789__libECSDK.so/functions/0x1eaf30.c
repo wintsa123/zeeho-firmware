@@ -1,3 +1,4 @@
+// 功能：ECHIDTransferLinux：添加 UsbDevice。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTransferLinux::addUsbDevice
 // address: 0x1eaf30

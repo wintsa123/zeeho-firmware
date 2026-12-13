@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0021be08 的值。
 // rea decompile_all
 // name: gnutls_certificate_type_list
 // address: 0x1e3dc0

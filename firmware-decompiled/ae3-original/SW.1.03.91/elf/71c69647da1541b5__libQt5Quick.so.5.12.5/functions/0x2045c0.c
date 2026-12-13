@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapToGlobal。
 // rea decompile_all
 // name: QQuickItem::mapToGlobal
 // address: 0x2045c0

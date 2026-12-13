@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010bd4c，不传入参数。
 // rea decompile_all
 // name: gpgrt_snprintf
 // address: 0x10cb14

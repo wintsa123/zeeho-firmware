@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gethostbyname 的调用。
 // rea decompile_all
 // name: pcap_nametoaddr
 // address: 0x11a814

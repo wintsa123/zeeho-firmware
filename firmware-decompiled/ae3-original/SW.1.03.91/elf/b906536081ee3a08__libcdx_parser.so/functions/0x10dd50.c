@@ -1,3 +1,4 @@
+// 功能：调用 AsfPsrCoreInit 并返回其结果。
 // rea decompile_all
 // name: AsfPsrCoreInit
 // address: 0x10dd50

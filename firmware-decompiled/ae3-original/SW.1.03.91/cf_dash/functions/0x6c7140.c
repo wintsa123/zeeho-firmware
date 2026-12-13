@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 isAutoHoldChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::isAutoHoldChanged
 // address: 0x6c7140

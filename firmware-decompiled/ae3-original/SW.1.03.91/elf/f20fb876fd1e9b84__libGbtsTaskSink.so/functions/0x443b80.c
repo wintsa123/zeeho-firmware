@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDmUpdateAndClearCachedParamReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmUpdateAndClearCachedParamReqSer
 // address: 0x443b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 headerChanged。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::headerChanged
 // address: 0x187260

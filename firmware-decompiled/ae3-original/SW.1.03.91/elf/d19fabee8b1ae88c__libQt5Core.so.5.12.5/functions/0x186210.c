@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：读取 ElementText。
 // rea decompile_all
 // name: QXmlStreamReader::readElementText
 // address: 0x186210

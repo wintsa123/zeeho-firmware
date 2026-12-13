@@ -1,3 +1,4 @@
+// 功能：析构 PasswordManager 对象。
 // rea decompile_all
 // name: mmi::password::PasswordManager::~PasswordManager
 // address: 0x135fe0

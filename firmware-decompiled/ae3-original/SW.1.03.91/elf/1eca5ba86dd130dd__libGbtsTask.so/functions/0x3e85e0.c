@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmUpdateAndClearCachedParamDirect。
 // rea decompile_all
 // name: CsrBtCmDmUpdateAndClearCachedParamReqHandler
 // address: 0x3e85e0

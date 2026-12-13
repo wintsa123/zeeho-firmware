@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 des_setparity 的调用。
 // rea decompile_all
 // name: passwd2des
 // address: 0x1f6938

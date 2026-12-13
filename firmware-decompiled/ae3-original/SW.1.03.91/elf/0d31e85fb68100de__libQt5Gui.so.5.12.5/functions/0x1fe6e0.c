@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformOffscreenSurface。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformOffscreenSurface
 // address: 0x1fe6e0

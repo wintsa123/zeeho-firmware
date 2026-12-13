@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_scan_cancel 的调用。
 // rea decompile_all
 // name: ieee80211_pre_restart_hw_sync
 // address: 0x100b00

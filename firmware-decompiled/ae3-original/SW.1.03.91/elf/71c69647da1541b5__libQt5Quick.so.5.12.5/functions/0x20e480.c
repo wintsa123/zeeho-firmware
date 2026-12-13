@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlValueTypeFactory::isValueType。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlValueTypeFactory::isValueType
 // address: 0x20e480

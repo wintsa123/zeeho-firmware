@@ -1,3 +1,4 @@
+// 功能：按字段序列化 L2CA_DISCONNECT_REQ_T 消息。
 // rea decompile_all
 // name: L2CA_DISCONNECT_REQ_TSer
 // address: 0x491208

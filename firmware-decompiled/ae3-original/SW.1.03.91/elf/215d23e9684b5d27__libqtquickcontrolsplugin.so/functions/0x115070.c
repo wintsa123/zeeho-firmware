@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageProvider::flags。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageProvider::flags
 // address: 0x115070

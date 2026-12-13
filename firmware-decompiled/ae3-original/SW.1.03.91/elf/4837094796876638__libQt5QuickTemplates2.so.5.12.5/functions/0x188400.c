@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::setHighlightRangeMode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::setHighlightRangeMode
 // address: 0x188400

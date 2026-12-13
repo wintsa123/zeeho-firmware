@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::touchEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::touchEvent
 // address: 0x130e70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_srp_client_pwd_callback。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_srp_client_pwd_callback
 // address: 0x41a9c0

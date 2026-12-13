@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：启动 HoverTimer。
 // rea decompile_all
 // name: QQuickMenuPrivate::startHoverTimer
 // address: 0x1abd18

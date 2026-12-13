@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_strerror，不传入参数。
 // rea decompile_all
 // name: gnutls_strerror
 // address: 0x12f0a0

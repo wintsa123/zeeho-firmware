@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<1ul,void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>
 // address: 0x163440

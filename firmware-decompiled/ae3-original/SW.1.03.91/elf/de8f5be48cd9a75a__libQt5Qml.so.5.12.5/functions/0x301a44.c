@@ -1,3 +1,4 @@
+// 功能：QQmlImports：判断是否为 Local。
 // rea decompile_all
 // name: QQmlImports::isLocal
 // address: 0x301a44

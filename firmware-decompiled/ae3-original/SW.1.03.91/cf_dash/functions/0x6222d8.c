@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 PowerOffChargePage::onChargeGunStateChanged。
 // rea decompile_all
 // name: FUN_006222d8
 // address: 0x6222d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStorageInfo::~QStorageInfo。
 // rea decompile_all
 // name: FUN_00263e0c
 // address: 0x263e0c

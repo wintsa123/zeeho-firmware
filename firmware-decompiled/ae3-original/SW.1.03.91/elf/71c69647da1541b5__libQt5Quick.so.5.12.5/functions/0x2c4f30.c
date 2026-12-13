@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 ClearBeforeRendering。
 // rea decompile_all
 // name: QQuickWindow::setClearBeforeRendering
 // address: 0x2c4f30

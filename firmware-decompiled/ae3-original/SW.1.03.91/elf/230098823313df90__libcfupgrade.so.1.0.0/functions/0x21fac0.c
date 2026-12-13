@@ -1,3 +1,4 @@
+// 功能：构造 promise 对象。
 // rea decompile_all
 // name: std::promise<bool>::promise
 // address: 0x21fac0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 moved 信号。
 // rea decompile_all
 // name: QQuickDial::moved
 // address: 0x1dcc38

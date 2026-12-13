@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_file_set_comment、zip_error_set 的调用。
 // rea decompile_all
 // name: zip_set_file_comment
 // address: 0x10b0d0

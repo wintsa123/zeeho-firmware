@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_GENERALIZEDTIME_set_string。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_GENERALIZEDTIME_set_string
 // address: 0x41c6c0

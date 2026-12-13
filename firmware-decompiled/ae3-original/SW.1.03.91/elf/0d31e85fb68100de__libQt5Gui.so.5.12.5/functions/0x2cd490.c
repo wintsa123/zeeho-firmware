@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 StrikeOut。
 // rea decompile_all
 // name: QGlyphRun::setStrikeOut
 // address: 0x2cd490

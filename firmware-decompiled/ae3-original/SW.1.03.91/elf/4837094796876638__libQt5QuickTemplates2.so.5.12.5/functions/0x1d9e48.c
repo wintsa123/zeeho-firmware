@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAbstractButton::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d9e48
 // address: 0x1d9e48

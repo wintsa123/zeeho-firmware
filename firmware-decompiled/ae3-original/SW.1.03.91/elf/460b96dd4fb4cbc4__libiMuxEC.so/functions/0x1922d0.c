@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_SignerIdentifier_get0_signer_id，不传入参数。
 // rea decompile_all
 // name: cms_SignerIdentifier_get0_signer_id
 // address: 0x1922d0

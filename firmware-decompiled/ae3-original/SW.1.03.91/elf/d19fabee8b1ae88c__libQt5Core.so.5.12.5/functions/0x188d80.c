@@ -1,3 +1,4 @@
+// 功能：将调用转交给 caseSensitivity。
 // rea decompile_all
 // name: QCollator::caseSensitivity
 // address: 0x188d80

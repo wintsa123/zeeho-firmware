@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 runningChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::runningChanged
 // address: 0x2239a4

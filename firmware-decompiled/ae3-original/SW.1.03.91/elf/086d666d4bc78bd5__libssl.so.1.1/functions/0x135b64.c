@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CTLOG_STORE_load_default_file。
 // rea decompile_all
 // name: SSL_CTX_set_default_ctlog_list_file
 // address: 0x135b64

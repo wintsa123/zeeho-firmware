@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 epbFaultLampIsFlasherChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::epbFaultLampIsFlasherChanged
 // address: 0x6c7890

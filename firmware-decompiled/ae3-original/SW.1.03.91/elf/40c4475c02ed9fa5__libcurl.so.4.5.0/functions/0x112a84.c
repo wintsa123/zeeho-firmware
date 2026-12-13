@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_00112a84
 // address: 0x112a84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mpg123_init。
 // rea decompile_all
 // name: FUN_00113e44
 // address: 0x113e44

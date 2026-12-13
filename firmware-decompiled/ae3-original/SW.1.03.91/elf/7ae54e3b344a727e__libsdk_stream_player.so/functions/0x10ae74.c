@@ -1,3 +1,4 @@
+// 功能：析构 _Deque_base 对象。
 // rea decompile_all
 // name: std::_Deque_base<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::~_Deque_base
 // address: 0x10ae74

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bind。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::bind
 // address: 0x1ed1c0

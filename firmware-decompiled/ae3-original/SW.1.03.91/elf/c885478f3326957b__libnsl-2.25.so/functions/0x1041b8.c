@@ -1,3 +1,4 @@
+// 功能：调用 xdr_bytes 并返回其结果。
 // rea decompile_all
 // name: xdr_valdat
 // address: 0x1041b8

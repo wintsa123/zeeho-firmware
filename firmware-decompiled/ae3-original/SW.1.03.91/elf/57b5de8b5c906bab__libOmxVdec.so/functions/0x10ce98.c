@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 liDealWithInitData、liGetStreamInfo 的调用。
 // rea decompile_all
 // name: __liPrepare
 // address: 0x10ce98

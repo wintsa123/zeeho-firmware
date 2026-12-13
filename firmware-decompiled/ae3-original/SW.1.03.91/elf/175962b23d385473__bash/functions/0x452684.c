@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_create、array_assign_list 的调用。
 // rea decompile_all
 // name: array_from_word_list
 // address: 0x452684

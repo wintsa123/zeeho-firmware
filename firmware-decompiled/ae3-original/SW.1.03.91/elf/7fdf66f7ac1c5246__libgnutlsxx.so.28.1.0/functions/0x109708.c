@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_free_keys。
 // rea decompile_all
 // name: gnutls::certificate_credentials::free_keys
 // address: 0x109708

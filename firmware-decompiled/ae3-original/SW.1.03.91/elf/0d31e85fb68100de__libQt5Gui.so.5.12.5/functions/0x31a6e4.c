@@ -1,3 +1,4 @@
+// 功能：QMatrix：执行赋值操作。
 // rea decompile_all
 // name: QMatrix::operator=
 // address: 0x31a6e4

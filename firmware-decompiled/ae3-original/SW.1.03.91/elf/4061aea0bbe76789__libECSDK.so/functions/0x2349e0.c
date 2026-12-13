@@ -1,3 +1,4 @@
+// 功能：DeviceManager：处理 PhoneEvent 事件。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::onPhoneEvent
 // address: 0x2349e0

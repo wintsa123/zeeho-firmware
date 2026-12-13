@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、sprintf 的调用。
 // rea decompile_all
 // name: _gnutls_bin2hex
 // address: 0x15d654

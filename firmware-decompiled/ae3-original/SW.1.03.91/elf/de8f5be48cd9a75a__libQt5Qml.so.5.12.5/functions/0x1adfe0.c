@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootContext。
 // rea decompile_all
 // name: QQmlEngine::rootContext
 // address: 0x1adfe0

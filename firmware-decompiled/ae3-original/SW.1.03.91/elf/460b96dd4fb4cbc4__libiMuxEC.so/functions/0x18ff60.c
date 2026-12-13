@@ -1,3 +1,4 @@
+// 功能：调用 BN_BLINDING_new 并返回其结果。
 // rea decompile_all
 // name: BN_BLINDING_new
 // address: 0x18ff60

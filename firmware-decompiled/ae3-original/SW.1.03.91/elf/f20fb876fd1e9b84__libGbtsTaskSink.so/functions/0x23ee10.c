@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmFlushCmCacheStopTimer，不传入参数。
 // rea decompile_all
 // name: CsrBtCmFlushCmCacheStopTimer
 // address: 0x23ee10

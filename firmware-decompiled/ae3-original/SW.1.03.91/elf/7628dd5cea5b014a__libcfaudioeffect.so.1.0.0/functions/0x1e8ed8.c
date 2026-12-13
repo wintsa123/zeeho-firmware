@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::_Destroy_aux<true>::__destroy<__gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>>
 // address: 0x1e8ed8

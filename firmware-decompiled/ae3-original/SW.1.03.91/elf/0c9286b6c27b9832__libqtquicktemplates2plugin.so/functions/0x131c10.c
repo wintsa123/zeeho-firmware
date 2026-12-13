@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::localeChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::localeChange
 // address: 0x131c10

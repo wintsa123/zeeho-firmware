@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_find、sk_value 的调用。
 // rea decompile_all
 // name: OBJ_find_sigid_algs
 // address: 0x222960

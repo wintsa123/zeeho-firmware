@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：判断是否为 SetuidAllowed。
 // rea decompile_all
 // name: QCoreApplication::isSetuidAllowed
 // address: 0x2c8620

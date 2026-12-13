@@ -1,3 +1,4 @@
+// 功能：session：设置 credentials。
 // rea decompile_all
 // name: gnutls::session::set_credentials
 // address: 0x109b08

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShape::QQuickShape。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShape::QQuickShape
 // address: 0x104a60

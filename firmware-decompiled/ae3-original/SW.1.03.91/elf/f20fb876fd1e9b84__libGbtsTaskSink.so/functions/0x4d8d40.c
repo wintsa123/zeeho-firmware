@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_acl_update_cache 的调用。
 // rea decompile_all
 // name: FUN_004d8d40
 // address: 0x4d8d40

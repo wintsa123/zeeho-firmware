@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfXStateHfSetExtErrorReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfXStateHfSetExtErrorReqHandler
 // address: 0x237a90

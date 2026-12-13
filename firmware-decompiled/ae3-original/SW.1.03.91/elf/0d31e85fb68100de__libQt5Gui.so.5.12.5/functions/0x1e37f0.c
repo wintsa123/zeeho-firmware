@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerRadius。
 // rea decompile_all
 // name: QRadialGradient::centerRadius
 // address: 0x1e37f0

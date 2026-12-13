@@ -1,3 +1,4 @@
+// 功能：发送 error。
 // rea decompile_all
 // name: send_error
 // address: 0x435e18

@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Fonts。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeFonts
 // address: 0x3533c8

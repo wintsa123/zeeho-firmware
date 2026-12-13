@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ns_initparse。
 // rea decompile_all
 // name: <EXTERNAL>::ns_initparse
 // address: 0x406300

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QParallelAnimationGroupJob::updateDirection。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::updateDirection
 // address: 0x213ba0

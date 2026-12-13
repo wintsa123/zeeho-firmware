@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_bye、gnutls_deinit 的调用。
 // rea decompile_all
 // name: nsd_gtlsDestruct
 // address: 0x102b08

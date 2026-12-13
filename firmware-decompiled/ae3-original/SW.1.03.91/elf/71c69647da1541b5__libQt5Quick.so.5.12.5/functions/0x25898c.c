@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：设置 RelativeControlY。
 // rea decompile_all
 // name: QQuickPathQuad::setRelativeControlY
 // address: 0x25898c

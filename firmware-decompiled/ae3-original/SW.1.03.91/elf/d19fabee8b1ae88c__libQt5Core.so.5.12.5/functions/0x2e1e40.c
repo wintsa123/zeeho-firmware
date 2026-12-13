@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QObjectData::dynamicMetaObject
 // address: 0x2e1e40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、nettle_random_prime 的调用。
 // rea decompile_all
 // name: nettle_dsa_generate_params
 // address: 0x10e130

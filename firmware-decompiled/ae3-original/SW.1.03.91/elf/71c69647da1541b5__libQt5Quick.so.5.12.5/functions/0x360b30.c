@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HighlightFollowsCurrentItem。
 // rea decompile_all
 // name: QQuickListView::setHighlightFollowsCurrentItem
 // address: 0x360b30

@@ -1,3 +1,4 @@
+// 功能：移除 quoted_escapes。
 // rea decompile_all
 // name: remove_quoted_escapes
 // address: 0x4424e0

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Hyperlink。
 // rea decompile_all
 // name: QPdfEngine::drawHyperlink
 // address: 0x34ffd4

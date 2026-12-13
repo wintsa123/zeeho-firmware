@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、fputs 的调用。
 // rea decompile_all
 // name: uptime
 // address: 0x10983c

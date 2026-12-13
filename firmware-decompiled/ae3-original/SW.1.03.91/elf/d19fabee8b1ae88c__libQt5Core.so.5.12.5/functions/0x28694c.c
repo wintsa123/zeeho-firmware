@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 DefaultFormat。
 // rea decompile_all
 // name: QSettings::setDefaultFormat
 // address: 0x28694c

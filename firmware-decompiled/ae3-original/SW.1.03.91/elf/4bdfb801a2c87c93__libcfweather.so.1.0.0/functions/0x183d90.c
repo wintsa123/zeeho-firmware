@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<void>::shared_ptr<mmi::utils::CFFuture<mmi::weather::LocationInfo>>
 // address: 0x183d90

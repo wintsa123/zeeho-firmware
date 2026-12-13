@@ -1,3 +1,4 @@
+// 功能：调用 releaseWaterMarkMultiple 并返回其结果。
 // rea decompile_all
 // name: releaseWaterMarkMultiple
 // address: 0x11fb60

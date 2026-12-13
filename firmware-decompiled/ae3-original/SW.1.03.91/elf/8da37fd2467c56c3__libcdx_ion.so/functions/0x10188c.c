@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、getenv 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_palloc
 // address: 0x10188c

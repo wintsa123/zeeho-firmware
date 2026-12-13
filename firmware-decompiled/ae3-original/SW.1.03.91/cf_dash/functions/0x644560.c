@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTimer::stop、drivingRecordResettingResultChanged 的调用。
 // rea decompile_all
 // name: VehicleControllerSettingData::DrivingRecordOperationTimeoutFlagReset
 // address: 0x644560

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bind。
 // rea decompile_all
 // name: <EXTERNAL>::bind
 // address: 0x41a140

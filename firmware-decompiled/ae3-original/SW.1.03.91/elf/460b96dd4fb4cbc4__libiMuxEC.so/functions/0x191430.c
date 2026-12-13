@@ -1,3 +1,4 @@
+// 功能：调用 BN_bn2bin 并返回其结果。
 // rea decompile_all
 // name: BN_bn2bin
 // address: 0x191430

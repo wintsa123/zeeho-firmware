@@ -1,3 +1,4 @@
+// 功能：QTextFormatCollection：检查是否具有 FormatCached。
 // rea decompile_all
 // name: QTextFormatCollection::hasFormatCached
 // address: 0x29aae8

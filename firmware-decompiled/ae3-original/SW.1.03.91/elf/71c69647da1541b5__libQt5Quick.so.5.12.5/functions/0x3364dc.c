@@ -1,3 +1,4 @@
+// 功能：QQuickAccessibleAttached：设置 Role。
 // rea decompile_all
 // name: QQuickAccessibleAttached::setRole
 // address: 0x3364dc

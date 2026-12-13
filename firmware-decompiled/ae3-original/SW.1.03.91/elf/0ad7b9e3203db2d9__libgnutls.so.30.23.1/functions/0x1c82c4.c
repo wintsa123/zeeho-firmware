@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ocsp_resp_export2。
 // rea decompile_all
 // name: gnutls_ocsp_resp_export
 // address: 0x1c82c4

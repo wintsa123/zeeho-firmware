@@ -1,3 +1,4 @@
+// 功能：写入 pairlist。
 // rea decompile_all
 // name: write_pairlist
 // address: 0x24ac0c

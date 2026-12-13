@@ -1,3 +1,4 @@
+// 功能：析构 DeviceManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::~DeviceManager
 // address: 0x234738

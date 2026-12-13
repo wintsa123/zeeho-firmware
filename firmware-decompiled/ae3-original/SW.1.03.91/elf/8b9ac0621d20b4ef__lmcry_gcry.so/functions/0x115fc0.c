@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cnfstmtPrint。
 // rea decompile_all
 // name: <EXTERNAL>::cnfstmtPrint
 // address: 0x115fc0

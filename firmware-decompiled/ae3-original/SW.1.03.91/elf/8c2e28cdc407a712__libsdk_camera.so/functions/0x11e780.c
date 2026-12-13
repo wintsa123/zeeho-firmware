@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NetlinkEvent::findParam。
 // rea decompile_all
 // name: <EXTERNAL>::NetlinkEvent::findParam
 // address: 0x11e780

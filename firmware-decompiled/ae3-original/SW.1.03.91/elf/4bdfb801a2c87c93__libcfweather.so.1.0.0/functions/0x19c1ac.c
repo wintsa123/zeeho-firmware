@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：解析 Weather。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::parseWeather
 // address: 0x19c1ac

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObjectPrivate::disconnect。
 // rea decompile_all
 // name: <EXTERNAL>::QObjectPrivate::disconnect
 // address: 0x20ca60

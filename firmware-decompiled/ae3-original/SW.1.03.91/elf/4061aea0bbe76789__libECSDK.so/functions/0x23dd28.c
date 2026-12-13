@@ -1,3 +1,4 @@
+// 功能：析构 ECContext 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::~ECContext
 // address: 0x23dd28

@@ -1,3 +1,4 @@
+// 功能：QQuickShapeConicalGradient：设置 CenterX。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::setCenterX
 // address: 0x110b30

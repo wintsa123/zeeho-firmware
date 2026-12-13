@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp6_ac_get_bit_prob、vp6_ac_get_bits 的调用。
 // rea decompile_all
 // name: vp6_parse_vector_models_changes
 // address: 0x10661c

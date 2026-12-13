@@ -1,3 +1,4 @@
+// 功能：set：返回尾后迭代器。
 // rea decompile_all
 // name: std::set<mmi::input::KeyCode,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::end
 // address: 0x15c040

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 malloc、memset 的调用。
 // rea decompile_all
 // name: _UPT_create
 // address: 0x101b00

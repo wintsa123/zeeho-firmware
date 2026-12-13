@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、queue_work_on 的调用。
 // rea decompile_all
 // name: usb_serial_port_softint
 // address: 0x100638

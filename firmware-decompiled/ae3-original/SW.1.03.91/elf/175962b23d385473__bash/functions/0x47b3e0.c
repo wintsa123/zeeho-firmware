@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_mktmpfd、fdopen 的调用。
 // rea decompile_all
 // name: sh_mktmpfp
 // address: 0x47b3e0

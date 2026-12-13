@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 EventDispatcher。
 // rea decompile_all
 // name: QCoreApplication::setEventDispatcher
 // address: 0x2cbabc

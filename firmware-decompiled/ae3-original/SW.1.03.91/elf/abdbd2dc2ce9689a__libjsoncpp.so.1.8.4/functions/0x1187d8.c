@@ -1,3 +1,4 @@
+// 功能：CommentInfo：设置 Comment。
 // rea decompile_all
 // name: Json::Value::CommentInfo::setComment
 // address: 0x1187d8

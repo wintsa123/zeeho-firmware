@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFPromise<mmi::four_g::MaintainInfo>>,true>::~_Sp_ebo_helper
 // address: 0x192d50

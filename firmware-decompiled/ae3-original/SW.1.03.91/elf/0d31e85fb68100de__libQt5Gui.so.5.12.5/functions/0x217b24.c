@@ -1,3 +1,4 @@
+// 功能：析构 QShowEvent 对象。
 // rea decompile_all
 // name: QShowEvent::~QShowEvent
 // address: 0x217b24

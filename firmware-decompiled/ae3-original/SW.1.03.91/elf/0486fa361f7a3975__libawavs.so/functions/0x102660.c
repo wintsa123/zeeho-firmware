@@ -1,3 +1,4 @@
+// 功能：调用 AvsParsePBPictureInfo 并返回其结果。
 // rea decompile_all
 // name: AvsParsePBPictureInfo
 // address: 0x102660

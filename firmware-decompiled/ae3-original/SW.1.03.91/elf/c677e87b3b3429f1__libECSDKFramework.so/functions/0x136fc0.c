@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 CarbitECSDK::IECCallback::~IECCallback。
 // rea decompile_all
 // name: <EXTERNAL>::CarbitECSDK::IECCallback::~IECCallback
 // address: 0x136fc0

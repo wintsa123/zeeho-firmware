@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_stream_decoder_set_md5_checking，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_set_md5_checking
 // address: 0x103ed0

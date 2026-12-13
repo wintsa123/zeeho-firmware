@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<mmi::upgrade::UpgradeSubFileInfo,mmi::upgrade::UpgradeSubFileInfo_const&>
 // address: 0x2b9938

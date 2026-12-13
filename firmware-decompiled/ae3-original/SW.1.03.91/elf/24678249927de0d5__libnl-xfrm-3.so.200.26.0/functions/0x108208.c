@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 1。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_put
 // address: 0x108208

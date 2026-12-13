@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 dirs_builtin。
 // rea decompile_all
 // name: FUN_0046b080
 // address: 0x46b080

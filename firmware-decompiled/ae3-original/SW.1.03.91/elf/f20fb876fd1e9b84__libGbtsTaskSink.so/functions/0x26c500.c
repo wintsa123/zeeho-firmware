@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_007351a0 是否为空。
 // rea decompile_all
 // name: ap_is_default_auto_connect
 // address: 0x26c500

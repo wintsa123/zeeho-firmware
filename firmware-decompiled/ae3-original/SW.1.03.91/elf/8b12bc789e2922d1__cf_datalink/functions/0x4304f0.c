@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
 // rea decompile_all
 // name: FUN_004304f0
 // address: 0x4304f0

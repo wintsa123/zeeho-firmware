@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete 的调用。
 // rea decompile_all
 // name: FUN_00a82a4c
 // address: 0xa82a4c

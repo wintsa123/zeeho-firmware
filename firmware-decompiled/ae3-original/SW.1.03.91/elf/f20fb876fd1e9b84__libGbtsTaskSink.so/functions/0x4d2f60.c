@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1 & 0x1c 分派处理分支。
 // rea decompile_all
 // name: dm_acl_find_physical_transport_by_flags
 // address: 0x4d2f60

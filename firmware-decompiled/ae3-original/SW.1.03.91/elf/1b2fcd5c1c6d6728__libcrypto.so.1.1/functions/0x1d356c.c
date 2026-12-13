@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、OPENSSL_cleanse 的调用。
 // rea decompile_all
 // name: FUN_001d356c
 // address: 0x1d356c

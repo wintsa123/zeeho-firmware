@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_Auto_Connect_Indication，不传入参数。
 // rea decompile_all
 // name: SDS_Auto_Connect_Indication
 // address: 0x2381e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::isTransparentForPositioner。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::isTransparentForPositioner
 // address: 0x182ef0

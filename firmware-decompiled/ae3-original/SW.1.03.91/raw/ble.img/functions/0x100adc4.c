@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isCurrentModePrivileged、enableIRQinterrupts 的调用。
 // rea decompile_all
 // name: FUN_0100adc4
 // address: 0x100adc4

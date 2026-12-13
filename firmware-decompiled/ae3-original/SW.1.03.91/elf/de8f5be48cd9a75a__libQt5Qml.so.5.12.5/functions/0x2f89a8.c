@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaMethod::parameterCount、memcpy 的调用。
 // rea decompile_all
 // name: QQmlMetaObject::methodParameterTypes
 // address: 0x2f89a8

@@ -1,3 +1,4 @@
+// 功能：构造 moneypunct 对象。
 // rea decompile_all
 // name: std::moneypunct<char,false>::moneypunct
 // address: 0x1ff778

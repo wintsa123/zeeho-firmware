@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、xmalloc 的调用。
 // rea decompile_all
 // name: quote_globbing_chars
 // address: 0x44e498

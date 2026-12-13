@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_error_name。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_error_name
 // address: 0x196850

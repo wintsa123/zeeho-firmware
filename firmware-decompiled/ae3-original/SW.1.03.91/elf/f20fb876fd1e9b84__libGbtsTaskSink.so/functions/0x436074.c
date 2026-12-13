@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteInquiryscanTypeReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteInquiryscanTypeReqSer
 // address: 0x436074

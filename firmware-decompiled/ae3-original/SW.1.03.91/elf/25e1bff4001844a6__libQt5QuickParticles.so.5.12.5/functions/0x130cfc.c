@@ -1,3 +1,4 @@
+// 功能：析构 QQuickParticleEmitter 对象。
 // rea decompile_all
 // name: QQuickParticleEmitter::~QQuickParticleEmitter
 // address: 0x130cfc

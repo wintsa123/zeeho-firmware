@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_dsa_keypair_to_sexp。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_dsa_keypair_to_sexp
 // address: 0x4014d0

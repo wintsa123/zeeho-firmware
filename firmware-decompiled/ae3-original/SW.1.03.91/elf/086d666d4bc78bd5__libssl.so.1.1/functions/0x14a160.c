@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509 的调用。
 // rea decompile_all
 // name: FUN_0014a160
 // address: 0x14a160

@@ -1,3 +1,4 @@
+// 功能：Message：查找 Object。
 // rea decompile_all
 // name: mmi::utils::Message::findObject<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>
 // address: 0x1d8e10

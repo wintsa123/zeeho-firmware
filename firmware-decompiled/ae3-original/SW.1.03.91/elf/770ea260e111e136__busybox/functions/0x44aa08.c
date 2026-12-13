@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pivot_root 的调用。
 // rea decompile_all
 // name: FUN_0044aa08
 // address: 0x44aa08

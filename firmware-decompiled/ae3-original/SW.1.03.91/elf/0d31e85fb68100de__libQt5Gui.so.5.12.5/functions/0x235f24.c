@@ -1,3 +1,4 @@
+// 功能：构造 QBitmap 对象。
 // rea decompile_all
 // name: QBitmap::QBitmap
 // address: 0x235f24

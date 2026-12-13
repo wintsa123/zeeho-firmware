@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、memcpy 的调用。
 // rea decompile_all
 // name: _nss_netgroup_parseline
 // address: 0x1069d8

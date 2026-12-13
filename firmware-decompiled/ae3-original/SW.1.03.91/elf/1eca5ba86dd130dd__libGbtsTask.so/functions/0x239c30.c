@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattVerifyAddressList，不传入参数。
 // rea decompile_all
 // name: CsrBtGattVerifyAddressList
 // address: 0x239c30

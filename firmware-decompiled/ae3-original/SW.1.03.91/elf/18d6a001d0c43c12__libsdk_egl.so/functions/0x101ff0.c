@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glShaderSource。
 // rea decompile_all
 // name: <EXTERNAL>::glShaderSource
 // address: 0x101ff0

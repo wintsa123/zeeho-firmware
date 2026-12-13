@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、_dl_mcount_wrapper_check 的调用。
 // rea decompile_all
 // name: getprotobynumber_r
 // address: 0x1dc580

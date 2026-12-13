@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存的操作。
 // rea decompile_all
 // name: CsrUint8ArrayToHex
 // address: 0x56fc90

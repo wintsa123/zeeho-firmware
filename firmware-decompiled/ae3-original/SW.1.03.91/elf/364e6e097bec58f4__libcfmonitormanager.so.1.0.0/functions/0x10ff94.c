@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<SocketClient,std::default_delete<SocketClient>>::_M_deleter
 // address: 0x10ff94

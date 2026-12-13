@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitmath_ilog2，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitmath_ilog2
 // address: 0x103f80

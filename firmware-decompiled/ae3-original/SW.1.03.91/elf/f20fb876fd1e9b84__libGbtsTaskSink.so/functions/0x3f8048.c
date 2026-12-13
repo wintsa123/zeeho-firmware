@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_pin_request_rsp 的调用。
 // rea decompile_all
 // name: CsrBtCmSmPinRequestResHandler
 // address: 0x3f8048

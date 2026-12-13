@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHoghSetReportReq 消息。
 // rea decompile_all
 // name: CsrBtHoghSetReportReqDes
 // address: 0x4883a4

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetFollowMeHomeSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetFollowMeHomeSetting
 // address: 0x1f4e78

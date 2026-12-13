@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCustomProtocolImp::replyCustomData
 // address: 0x14cd38

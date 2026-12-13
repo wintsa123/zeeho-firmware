@@ -1,3 +1,4 @@
+// 功能：QJsonArray：执行赋值操作。
 // rea decompile_all
 // name: QJsonArray::operator=
 // address: 0x3156ec

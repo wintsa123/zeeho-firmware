@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheGetBufferFullness 并返回其结果。
 // rea decompile_all
 // name: StreamCacheGetBufferFullness
 // address: 0x1044e0

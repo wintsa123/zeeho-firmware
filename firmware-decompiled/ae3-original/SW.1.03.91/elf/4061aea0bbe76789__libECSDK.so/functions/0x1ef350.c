@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LocateOptRR，不传入参数。
 // rea decompile_all
 // name: LocateOptRR
 // address: 0x1ef350

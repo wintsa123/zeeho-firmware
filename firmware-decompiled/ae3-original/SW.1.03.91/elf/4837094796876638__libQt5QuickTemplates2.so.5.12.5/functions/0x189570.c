@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 Locale。
 // rea decompile_all
 // name: QQuickPopup::resetLocale
 // address: 0x189570

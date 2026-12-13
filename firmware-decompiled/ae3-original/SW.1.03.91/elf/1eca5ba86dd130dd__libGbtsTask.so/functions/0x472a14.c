@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: ATT_ADD_DB_REQ_TSizeof
 // address: 0x472a14

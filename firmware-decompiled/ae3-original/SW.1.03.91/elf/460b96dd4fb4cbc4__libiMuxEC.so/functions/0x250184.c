@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、asn1_set_choice_selector 的调用。
 // rea decompile_all
 // name: FUN_00250184
 // address: 0x250184

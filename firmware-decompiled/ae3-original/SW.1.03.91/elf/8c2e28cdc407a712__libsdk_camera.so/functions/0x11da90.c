@@ -1,3 +1,4 @@
+// 功能：调用 defaultWhiteBalanceValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultWhiteBalanceValue
 // address: 0x11da90

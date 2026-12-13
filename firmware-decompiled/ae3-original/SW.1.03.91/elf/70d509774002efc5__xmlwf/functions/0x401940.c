@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_ParserCreateNS。
 // rea decompile_all
 // name: <EXTERNAL>::XML_ParserCreateNS
 // address: 0x401940

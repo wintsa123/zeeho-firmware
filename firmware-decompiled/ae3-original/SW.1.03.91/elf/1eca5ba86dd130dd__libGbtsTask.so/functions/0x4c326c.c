@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_match、CsrPmemFree 的调用。
 // rea decompile_all
 // name: dm_sm_trust
 // address: 0x4c326c

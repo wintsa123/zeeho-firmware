@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_setcancelstate、MsgAddRef 的调用。
 // rea decompile_all
 // name: FUN_00138800
 // address: 0x138800

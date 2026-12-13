@@ -1,3 +1,4 @@
+// 功能：QTextList：移除 Item。
 // rea decompile_all
 // name: QTextList::removeItem
 // address: 0x2c7784

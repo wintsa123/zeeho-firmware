@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nsdpoll_ptcpClassExit
 // address: 0x1033c8

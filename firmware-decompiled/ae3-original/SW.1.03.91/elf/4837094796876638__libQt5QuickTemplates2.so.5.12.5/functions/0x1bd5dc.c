@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickProgressBar::to
 // address: 0x1bd5dc

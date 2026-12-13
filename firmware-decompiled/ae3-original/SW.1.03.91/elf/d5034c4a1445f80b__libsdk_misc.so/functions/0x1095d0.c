@@ -1,3 +1,4 @@
+// 功能：调用 indexOf 并返回其结果。
 // rea decompile_all
 // name: android::SortedVectorImpl::indexOf
 // address: 0x1095d0

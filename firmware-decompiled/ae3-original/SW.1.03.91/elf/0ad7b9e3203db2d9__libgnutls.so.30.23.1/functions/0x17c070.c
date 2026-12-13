@@ -1,3 +1,4 @@
+// 功能：通过函数指针 gnutls_free 转发调用。
 // rea decompile_all
 // name: gnutls_anti_replay_deinit
 // address: 0x17c070

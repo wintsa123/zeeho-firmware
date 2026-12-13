@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、gmtime64_r 的调用。
 // rea decompile_all
 // name: localtime64_r
 // address: 0x1b8178

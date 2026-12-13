@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 WorldMatrix。
 // rea decompile_all
 // name: QPainter::setWorldMatrix
 // address: 0x336794

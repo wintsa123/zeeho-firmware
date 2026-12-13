@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 AlignWhenCentered。
 // rea decompile_all
 // name: QQuickAnchors::setAlignWhenCentered
 // address: 0x2153f0

@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 StandardOutputProcess。
 // rea decompile_all
 // name: QProcess::setStandardOutputProcess
 // address: 0x280bc4

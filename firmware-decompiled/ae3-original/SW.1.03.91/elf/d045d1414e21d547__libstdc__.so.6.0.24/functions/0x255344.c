@@ -1,3 +1,4 @@
+// 功能：wstring：返回只读起始迭代器。
 // rea decompile_all
 // name: std::__cxx11::wstring::cbegin
 // address: 0x255344

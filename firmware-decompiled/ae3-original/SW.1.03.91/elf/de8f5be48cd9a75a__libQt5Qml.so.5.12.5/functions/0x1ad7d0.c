@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qdeclarativeelement_destructor。
 // rea decompile_all
 // name: QQmlPrivate::qdeclarativeelement_destructor
 // address: 0x1ad7d0

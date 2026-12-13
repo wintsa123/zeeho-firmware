@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deallocate。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::config_from_concurrency_hint_service>::deallocate
 // address: 0x1eecc0

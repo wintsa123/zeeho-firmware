@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_free。
 // rea decompile_all
 // name: curl_free
 // address: 0x109660

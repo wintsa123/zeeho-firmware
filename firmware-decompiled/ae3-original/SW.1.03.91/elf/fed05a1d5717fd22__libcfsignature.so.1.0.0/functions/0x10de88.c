@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::pair<std::__cxx11::string,std::__cxx11::string>,std::pair<std::__cxx11::string_const,std::__cxx11::string>const&>
 // address: 0x10de88

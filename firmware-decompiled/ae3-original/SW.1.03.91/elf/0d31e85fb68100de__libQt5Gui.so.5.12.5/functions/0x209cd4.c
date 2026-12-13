@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：发送 ApplicationPaletteChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::sendApplicationPaletteChange
 // address: 0x209cd4

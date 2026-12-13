@@ -1,3 +1,4 @@
+// 功能：设置 signal。
 // rea decompile_all
 // name: set_signal
 // address: 0x44c0ac

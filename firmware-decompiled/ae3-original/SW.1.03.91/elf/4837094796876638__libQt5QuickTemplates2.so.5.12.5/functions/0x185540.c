@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop。
 // rea decompile_all
 // name: QQuickStackView::pop
 // address: 0x185540

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickMouseArea::hoveredChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0031fcc8
 // address: 0x31fcc8

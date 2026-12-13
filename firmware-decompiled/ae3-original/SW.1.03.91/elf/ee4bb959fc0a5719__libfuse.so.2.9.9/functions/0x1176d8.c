@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_mount。
 // rea decompile_all
 // name: fuse_mount_compat1
 // address: 0x1176d8

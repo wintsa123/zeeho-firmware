@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_revert_all_lines，不传入参数。
 // rea decompile_all
 // name: _rl_revert_all_lines
 // address: 0x115d40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPageLayout::margins、QPageLayout 的调用。
 // rea decompile_all
 // name: QPagedPaintDevice::margins
 // address: 0x31ddc0

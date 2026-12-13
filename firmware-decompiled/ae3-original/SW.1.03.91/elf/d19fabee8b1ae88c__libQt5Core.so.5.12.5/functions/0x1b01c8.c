@@ -1,3 +1,4 @@
+// 功能：QByteArray：设置 RawData。
 // rea decompile_all
 // name: QByteArray::setRawData
 // address: 0x1b01c8

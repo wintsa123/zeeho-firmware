@@ -1,3 +1,4 @@
+// 功能：构造 wiostream 对象。
 // rea decompile_all
 // name: std::wiostream::wiostream
 // address: 0x367888

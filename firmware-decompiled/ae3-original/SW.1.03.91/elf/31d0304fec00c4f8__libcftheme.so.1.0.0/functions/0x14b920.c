@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::theme::FileInfo*,mmi::theme::FileInfo*,std::allocator<mmi::theme::FileInfo>>
 // address: 0x14b920

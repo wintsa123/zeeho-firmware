@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_proberesp_get 的调用。
 // rea decompile_all
 // name: FUN_0015bd10
 // address: 0x15bd10

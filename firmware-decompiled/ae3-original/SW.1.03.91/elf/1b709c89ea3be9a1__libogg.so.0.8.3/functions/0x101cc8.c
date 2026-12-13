@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*param_1 + 0xe) 的值。
 // rea decompile_all
 // name: ogg_page_serialno
 // address: 0x101cc8

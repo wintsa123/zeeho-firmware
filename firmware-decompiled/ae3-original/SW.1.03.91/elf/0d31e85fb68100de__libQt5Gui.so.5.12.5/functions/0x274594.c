@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qHBNewFace、hb_qt_face_get_for_engine 的调用。
 // rea decompile_all
 // name: QFontEngine::harfbuzzFace
 // address: 0x274594

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::static_pointer_cast<void,mmi::utils::CFFuture<mmi::weather::LocationInfo>>
 // address: 0x17be60

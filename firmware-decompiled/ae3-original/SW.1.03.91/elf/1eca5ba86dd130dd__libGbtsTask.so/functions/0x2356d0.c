@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgGetTotalNumberOfItemsIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgGetTotalNumberOfItemsIndSend
 // address: 0x2356d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::MemoryManager::runGC、QV4::MemoryManager::shouldRunGC 的调用。
 // rea decompile_all
 // name: FUN_001c79c8
 // address: 0x1c79c8

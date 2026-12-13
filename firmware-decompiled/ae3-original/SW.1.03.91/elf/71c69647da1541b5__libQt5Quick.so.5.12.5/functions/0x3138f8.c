@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEditPrivate::determineHorizontalAlignment、QQuickTextEditPrivate::updateDefaultTextOption 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::q_updateAlignment
 // address: 0x3138f8

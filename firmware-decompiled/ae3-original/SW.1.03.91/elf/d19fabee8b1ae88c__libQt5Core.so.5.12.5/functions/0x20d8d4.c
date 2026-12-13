@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_003e83dc 的值。
 // rea decompile_all
 // name: z_get_crc_table
 // address: 0x20d8d4

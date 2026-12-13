@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::function<void(mmi::utils::HttpResponseBinary_const&)>,std::move_iterator<std::function<void(mmi::utils::HttpResponseBinary_const&)>*>>
 // address: 0x1936f0

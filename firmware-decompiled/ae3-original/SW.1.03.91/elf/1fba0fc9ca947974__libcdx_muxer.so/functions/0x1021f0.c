@@ -1,3 +1,4 @@
+// 功能：调用 AwMuxerRegister 并返回其结果。
 // rea decompile_all
 // name: AwMuxerRegister
 // address: 0x1021f0

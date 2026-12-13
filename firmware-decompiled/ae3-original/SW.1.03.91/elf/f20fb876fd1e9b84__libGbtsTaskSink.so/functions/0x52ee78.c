@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreUnregisterCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreUnregisterCfmSer
 // address: 0x52ee78

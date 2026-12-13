@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、SameDomainName 的调用。
 // rea decompile_all
 // name: FUN_00297f3c
 // address: 0x297f3c

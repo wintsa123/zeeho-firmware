@@ -1,3 +1,4 @@
+// 功能：处理 SppDeactivateCfm。
 // rea decompile_all
 // name: handleSppDeactivateCfm
 // address: 0x365748

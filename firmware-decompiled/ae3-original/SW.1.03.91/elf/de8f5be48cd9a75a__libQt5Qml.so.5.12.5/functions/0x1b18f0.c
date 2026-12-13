@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：设置 状态。
 // rea decompile_all
 // name: QAbstractAnimationJob::setState
 // address: 0x1b18f0

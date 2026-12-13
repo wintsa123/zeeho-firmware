@@ -1,3 +1,4 @@
+// 功能：调用 wmv2_decode_picture_header 并返回其结果。
 // rea decompile_all
 // name: wmv2_decode_picture_header
 // address: 0x104b50

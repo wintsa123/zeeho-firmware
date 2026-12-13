@@ -1,3 +1,4 @@
+// 功能：QQuickDefaultClipNode：更新 Geometry。
 // rea decompile_all
 // name: QQuickDefaultClipNode::updateGeometry
 // address: 0x32cf8c

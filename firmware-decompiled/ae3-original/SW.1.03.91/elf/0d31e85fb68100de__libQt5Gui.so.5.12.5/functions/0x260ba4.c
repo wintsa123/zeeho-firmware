@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::QPixmap、QPainter::QPainter 的调用。
 // rea decompile_all
 // name: QIconEngine::pixmap
 // address: 0x260ba4

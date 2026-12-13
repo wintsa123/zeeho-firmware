@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、__j0_finite 的调用。
 // rea decompile_all
 // name: __jn_finite
 // address: 0x12f910

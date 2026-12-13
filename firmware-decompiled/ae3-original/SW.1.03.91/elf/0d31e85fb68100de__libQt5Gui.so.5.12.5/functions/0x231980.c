@@ -1,3 +1,4 @@
+// 功能：QOpenGLContextPrivate：设置 CurrentContext。
 // rea decompile_all
 // name: QOpenGLContextPrivate::setCurrentContext
 // address: 0x231980

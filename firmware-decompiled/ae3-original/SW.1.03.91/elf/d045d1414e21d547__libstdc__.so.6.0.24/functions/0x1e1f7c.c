@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __si_class_type_info 的调用。
 // rea decompile_all
 // name: FUN_001e1f7c
 // address: 0x1e1f7c

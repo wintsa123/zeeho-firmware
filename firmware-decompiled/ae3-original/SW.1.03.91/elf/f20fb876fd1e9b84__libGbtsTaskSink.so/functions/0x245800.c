@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_has_a2dp，不传入参数。
 // rea decompile_all
 // name: ap_has_a2dp
 // address: 0x245800

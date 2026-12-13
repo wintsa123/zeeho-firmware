@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tgetflag_sp。
 // rea decompile_all
 // name: tgetflag
 // address: 0x129130

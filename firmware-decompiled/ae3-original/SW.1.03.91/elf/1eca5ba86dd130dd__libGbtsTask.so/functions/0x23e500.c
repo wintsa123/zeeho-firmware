@@ -1,3 +1,4 @@
+// 功能：处理 AvSecurityControlInd。
 // rea decompile_all
 // name: handleAvSecurityControlInd
 // address: 0x23e500

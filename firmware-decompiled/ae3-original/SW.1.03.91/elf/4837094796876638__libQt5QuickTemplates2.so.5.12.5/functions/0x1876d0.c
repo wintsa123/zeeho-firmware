@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 PopEnter。
 // rea decompile_all
 // name: QQuickStackView::setPopEnter
 // address: 0x1876d0

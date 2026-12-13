@@ -1,3 +1,4 @@
+// 功能：ClassicBtPhoneManagerClient：设置 SoundChannel。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::setSoundChannel
 // address: 0x25bc94

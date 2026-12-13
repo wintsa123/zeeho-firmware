@@ -1,3 +1,4 @@
+// 功能：调用 CdxParserCreate 并返回其结果。
 // rea decompile_all
 // name: CdxParserCreate
 // address: 0x10ea50

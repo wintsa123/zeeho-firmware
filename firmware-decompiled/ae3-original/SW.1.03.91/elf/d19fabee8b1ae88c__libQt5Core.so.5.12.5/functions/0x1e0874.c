@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined2 *)(**(long **)this + 0xc) 的值。
 // rea decompile_all
 // name: QLocale::percent
 // address: 0x1e0874

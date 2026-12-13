@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assertType，不传入参数。
 // rea decompile_all
 // name: libconfig::Setting::assertType
 // address: 0x108a90

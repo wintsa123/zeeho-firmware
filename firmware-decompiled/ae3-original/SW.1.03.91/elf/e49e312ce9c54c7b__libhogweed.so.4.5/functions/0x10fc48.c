@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_asn1_der_iterator_first 的调用。
 // rea decompile_all
 // name: nettle_asn1_der_decode_bitstring
 // address: 0x10fc48

@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<mmi::utils::CFFuture<mmi::mmi_error_t>>::_M_ptr
 // address: 0x194a50

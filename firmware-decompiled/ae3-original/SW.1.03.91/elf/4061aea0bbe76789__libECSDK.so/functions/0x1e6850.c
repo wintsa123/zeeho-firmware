@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MemoryPool_Alloc，不传入参数。
 // rea decompile_all
 // name: MemoryPool_Alloc
 // address: 0x1e6850

@@ -1,3 +1,4 @@
+// 功能：析构 IECAccessDevice 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAccessDevice::~IECAccessDevice
 // address: 0x167ca8

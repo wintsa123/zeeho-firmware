@@ -1,3 +1,4 @@
+// 功能：QSGGeometryNode：设置 InheritedOpacity。
 // rea decompile_all
 // name: QSGGeometryNode::setInheritedOpacity
 // address: 0x25fea4

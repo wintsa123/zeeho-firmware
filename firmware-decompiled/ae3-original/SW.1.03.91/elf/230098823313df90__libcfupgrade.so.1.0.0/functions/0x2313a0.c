@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 PowerState。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setPowerState
 // address: 0x2313a0

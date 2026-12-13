@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、putchar 的调用。
 // rea decompile_all
 // name: FUN_00427e04
 // address: 0x427e04

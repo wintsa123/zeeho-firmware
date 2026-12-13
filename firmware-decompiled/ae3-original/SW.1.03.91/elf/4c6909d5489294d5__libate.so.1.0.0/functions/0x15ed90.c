@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::ate::AteHandler::onMessageReceived、_lambda 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}*>
 // address: 0x15ed90

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalImageNode：设置 MipmapFiltering。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::setMipmapFiltering
 // address: 0x288cfc

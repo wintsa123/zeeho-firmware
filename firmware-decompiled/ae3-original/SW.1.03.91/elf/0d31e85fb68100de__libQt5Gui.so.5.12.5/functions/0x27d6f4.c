@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::category、QFontPrivate::smallCapsFontPrivate 的调用。
 // rea decompile_all
 // name: QFontMetricsF::horizontalAdvance
 // address: 0x27d6f4

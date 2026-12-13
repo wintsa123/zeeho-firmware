@@ -1,3 +1,4 @@
+// 功能：QFile：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QFile::metaObject
 // address: 0x2581c8

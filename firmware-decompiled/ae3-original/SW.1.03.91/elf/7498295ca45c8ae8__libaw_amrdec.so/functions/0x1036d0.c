@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_GAIN_adaptive_codebook_excitation，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_GAIN_adaptive_codebook_excitation
 // address: 0x1036d0

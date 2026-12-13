@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLocal。
 // rea decompile_all
 // name: QQmlImports::isLocal
 // address: 0x1b48f0

@@ -1,3 +1,4 @@
+// 功能：检查是否具有 ic_sp。
 // rea decompile_all
 // name: has_ic_sp
 // address: 0x1271fc

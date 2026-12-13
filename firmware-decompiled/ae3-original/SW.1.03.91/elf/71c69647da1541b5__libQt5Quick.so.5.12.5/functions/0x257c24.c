@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPath 的 startXChanged 信号。
 // rea decompile_all
 // name: QQuickPath::startXChanged
 // address: 0x257c24

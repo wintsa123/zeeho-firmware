@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAction 对象。
 // rea decompile_all
 // name: QQuickAction::~QQuickAction
 // address: 0x1879a0

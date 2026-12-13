@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_result_error_nomem，不传入参数。
 // rea decompile_all
 // name: sqlite3_result_error_nomem
 // address: 0x10ea80

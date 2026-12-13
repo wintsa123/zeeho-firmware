@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::append、QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: FUN_00369474
 // address: 0x369474

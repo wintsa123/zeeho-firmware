@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_slist_free_all 的调用。
 // rea decompile_all
 // name: curl_mime_headers
 // address: 0x1397bc

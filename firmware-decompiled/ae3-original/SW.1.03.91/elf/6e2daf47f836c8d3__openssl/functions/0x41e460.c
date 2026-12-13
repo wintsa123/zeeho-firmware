@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509V3_add_value。
 // rea decompile_all
 // name: <EXTERNAL>::X509V3_add_value
 // address: 0x41e460

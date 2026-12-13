@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::stringValue。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::stringValue
 // address: 0x186670

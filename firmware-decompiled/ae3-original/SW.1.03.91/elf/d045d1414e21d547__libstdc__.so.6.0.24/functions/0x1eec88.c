@@ -1,3 +1,4 @@
+// 功能：析构 string 对象。
 // rea decompile_all
 // name: std::string::~string
 // address: 0x1eec88

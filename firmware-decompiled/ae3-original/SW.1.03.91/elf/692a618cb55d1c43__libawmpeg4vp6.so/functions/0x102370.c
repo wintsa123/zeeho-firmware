@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_set_sram_data。
 // rea decompile_all
 // name: vp6_set_sram_data
 // address: 0x102370

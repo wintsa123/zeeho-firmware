@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)(int)param_1[1] + *param_1 * 8 的值。
 // rea decompile_all
 // name: oggpack_bits
 // address: 0x103ab0

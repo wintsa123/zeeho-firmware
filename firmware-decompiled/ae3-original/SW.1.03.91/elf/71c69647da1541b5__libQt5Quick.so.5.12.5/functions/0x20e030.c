@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWhenKnown。
 // rea decompile_all
 // name: QQuickState::isWhenKnown
 // address: 0x20e030

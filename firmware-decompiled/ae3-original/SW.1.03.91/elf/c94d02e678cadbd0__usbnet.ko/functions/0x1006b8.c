@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、skb_queue_purge 的调用。
 // rea decompile_all
 // name: usbnet_purge_paused_rxq
 // address: 0x1006b8

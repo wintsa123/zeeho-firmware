@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：加载 InitialSystemConfig。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::loadInitialSystemConfig
 // address: 0x1a9244

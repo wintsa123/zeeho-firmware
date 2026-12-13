@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __nss_database_lookup。
 // rea decompile_all
 // name: FUN_001e88a4
 // address: 0x1e88a4

@@ -1,3 +1,4 @@
+// 功能：CameraHardware：通知 PictureMsg。
 // rea decompile_all
 // name: android::CameraHardware::notifyPictureMsg
 // address: 0x11fff0

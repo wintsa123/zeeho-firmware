@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_use_PrivateKey_file、SSL_use_PrivateKey_file 的调用。
 // rea decompile_all
 // name: FUN_0012f394
 // address: 0x12f394

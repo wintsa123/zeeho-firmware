@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 200 写入 puVar10 偏移 9 处的操作。
 // rea decompile_all
 // name: FUN_0017b900
 // address: 0x17b900

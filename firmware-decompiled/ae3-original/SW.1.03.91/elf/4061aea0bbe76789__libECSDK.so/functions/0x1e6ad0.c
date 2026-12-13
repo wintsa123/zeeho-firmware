@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTimestamp_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getTimestamp[abi:cxx11]
 // address: 0x1e6ad0

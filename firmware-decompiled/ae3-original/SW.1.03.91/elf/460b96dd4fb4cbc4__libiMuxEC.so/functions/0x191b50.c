@@ -1,3 +1,4 @@
+// 功能：Muxer：启动 connect。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::start_connect
 // address: 0x191b50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00104280。
 // rea decompile_all
 // name: config_setting_get_float
 // address: 0x104350

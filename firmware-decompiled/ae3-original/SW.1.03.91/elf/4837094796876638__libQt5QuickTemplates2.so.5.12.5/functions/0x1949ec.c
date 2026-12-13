@@ -1,3 +1,4 @@
+// 功能：QQuickBusyIndicator：判断是否为 Running。
 // rea decompile_all
 // name: QQuickBusyIndicator::isRunning
 // address: 0x1949ec

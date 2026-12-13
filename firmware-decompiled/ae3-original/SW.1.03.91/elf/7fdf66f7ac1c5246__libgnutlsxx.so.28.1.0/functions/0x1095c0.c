@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_activation_time_peers。
 // rea decompile_all
 // name: gnutls::session::get_peers_certificate_activation_time
 // address: 0x1095c0

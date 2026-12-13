@@ -1,3 +1,4 @@
+// 功能：构造 overflow_error 对象。
 // rea decompile_all
 // name: std::overflow_error::overflow_error
 // address: 0x196fa0

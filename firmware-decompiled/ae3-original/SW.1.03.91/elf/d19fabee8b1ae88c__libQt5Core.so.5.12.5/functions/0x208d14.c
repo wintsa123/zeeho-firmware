@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)this 分派处理分支。
 // rea decompile_all
 // name: QTextBoundaryFinder::boundaryReasons
 // address: 0x208d14

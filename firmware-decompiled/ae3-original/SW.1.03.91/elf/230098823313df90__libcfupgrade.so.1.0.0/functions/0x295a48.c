@@ -1,3 +1,4 @@
+// 功能：解引用 _Node_const_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>,false,true>::operator*
 // address: 0x295a48

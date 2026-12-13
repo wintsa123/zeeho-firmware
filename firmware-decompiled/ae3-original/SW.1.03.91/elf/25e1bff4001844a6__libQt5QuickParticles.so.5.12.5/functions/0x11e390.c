@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::constScanLine。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::constScanLine
 // address: 0x11e390

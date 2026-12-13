@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_sync_object_set_and_broadcast、osup_sync_object_wait 的调用。
 // rea decompile_all
 // name: FUN_00345b60
 // address: 0x345b60

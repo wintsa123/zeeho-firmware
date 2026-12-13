@@ -1,3 +1,4 @@
+// 功能：wstring：返回元素数量。
 // rea decompile_all
 // name: std::__cxx11::wstring::size
 // address: 0x3cf148

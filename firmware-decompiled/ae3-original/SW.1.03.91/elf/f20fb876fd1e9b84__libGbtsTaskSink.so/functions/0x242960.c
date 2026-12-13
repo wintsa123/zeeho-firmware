@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_ULP_Set_Event_Mask，不传入参数。
 // rea decompile_all
 // name: LYM_ULP_Set_Event_Mask
 // address: 0x242960

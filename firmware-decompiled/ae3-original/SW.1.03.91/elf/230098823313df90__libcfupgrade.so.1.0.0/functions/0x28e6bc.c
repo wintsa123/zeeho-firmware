@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x430] 的值。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::needReboot
 // address: 0x28e6bc

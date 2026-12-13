@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<1ul,std::default_delete<std::thread::_State>>
 // address: 0x146180

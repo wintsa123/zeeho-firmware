@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::thread::_State,std::default_delete<std::thread::_State>>::_M_deleter
 // address: 0x425134

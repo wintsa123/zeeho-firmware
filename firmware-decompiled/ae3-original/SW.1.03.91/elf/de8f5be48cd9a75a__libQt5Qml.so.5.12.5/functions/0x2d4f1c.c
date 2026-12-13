@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::QQmlType、QQmlImports::resolveType 的调用。
 // rea decompile_all
 // name: QQmlCustomParser::resolveType
 // address: 0x2d4f1c

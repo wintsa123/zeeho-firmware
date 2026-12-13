@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcGetConversationListingCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcGetConversationListingCfmSer
 // address: 0x494ca0

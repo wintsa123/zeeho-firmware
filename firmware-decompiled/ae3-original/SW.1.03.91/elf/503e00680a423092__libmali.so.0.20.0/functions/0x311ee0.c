@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_mutex_static_get 的调用。
 // rea decompile_all
 // name: eglReleaseTexImage
 // address: 0x311ee0

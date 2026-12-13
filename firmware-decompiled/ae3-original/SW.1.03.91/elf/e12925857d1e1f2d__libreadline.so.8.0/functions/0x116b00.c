@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_get_keymap_name_from_edit_mode，不传入参数。
 // rea decompile_all
 // name: rl_get_keymap_name_from_edit_mode
 // address: 0x116b00

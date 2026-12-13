@@ -1,3 +1,4 @@
+// 功能：构造 prefer_only 对象。
 // rea decompile_all
 // name: asio::execution::prefer_only<asio::execution::detail::outstanding_work::tracked_t<0>>::prefer_only
 // address: 0x2129a8

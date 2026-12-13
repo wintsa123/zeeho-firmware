@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 next、NAN 的调用。
 // rea decompile_all
 // name: QV4::ObjectIterator::nextPropertyName
 // address: 0x24cd58

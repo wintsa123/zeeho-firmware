@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar3 与掩码 0x40000 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00250b2c
 // address: 0x250b2c

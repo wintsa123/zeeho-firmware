@@ -1,3 +1,4 @@
+// 功能：析构 ControlSocketWiFiHAL 对象。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::~ControlSocketWiFiHAL
 // address: 0x1b5394

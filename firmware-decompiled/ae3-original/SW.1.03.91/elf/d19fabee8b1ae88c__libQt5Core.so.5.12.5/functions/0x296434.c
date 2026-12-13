@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::organizationName、QCoreApplication::applicationName 的调用。
 // rea decompile_all
 // name: FUN_00296434
 // address: 0x296434

@@ -1,3 +1,4 @@
+// 功能：调用 blockIntra_wmv 并返回其结果。
 // rea decompile_all
 // name: blockIntra_wmv
 // address: 0x104960

@@ -1,3 +1,4 @@
+// 功能：析构 QPictureIO 对象。
 // rea decompile_all
 // name: QPictureIO::~QPictureIO
 // address: 0x1ede90

@@ -1,3 +1,4 @@
+// 功能：QQmlListReference：执行赋值操作。
 // rea decompile_all
 // name: QQmlListReference::operator=
 // address: 0x30ccb4

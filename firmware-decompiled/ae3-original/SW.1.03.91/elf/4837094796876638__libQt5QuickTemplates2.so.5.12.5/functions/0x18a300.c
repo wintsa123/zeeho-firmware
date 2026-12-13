@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitFooterWidth。
 // rea decompile_all
 // name: QQuickPage::implicitFooterWidth
 // address: 0x18a300

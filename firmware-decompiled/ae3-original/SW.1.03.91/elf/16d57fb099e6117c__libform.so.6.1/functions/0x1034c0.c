@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_field，不传入参数。
 // rea decompile_all
 // name: free_field
 // address: 0x1034c0

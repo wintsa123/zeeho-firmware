@@ -1,3 +1,4 @@
+// 功能：QBuffer：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QBuffer::qt_metacast
 // address: 0x24f38c

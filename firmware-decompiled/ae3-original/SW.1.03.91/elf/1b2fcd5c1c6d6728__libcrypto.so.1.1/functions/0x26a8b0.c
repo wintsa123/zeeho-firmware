@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: TS_STATUS_INFO_free
 // address: 0x26a8b0

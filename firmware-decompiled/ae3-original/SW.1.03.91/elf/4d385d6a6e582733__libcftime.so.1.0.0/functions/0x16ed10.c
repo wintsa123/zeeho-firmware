@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::time::ITimeObserver>>::construct<std::weak_ptr<mmi::time::ITimeObserver>,std::weak_ptr<mmi::time::ITimeObserver>>
 // address: 0x16ed10

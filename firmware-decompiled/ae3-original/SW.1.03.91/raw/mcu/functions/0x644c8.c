@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 CONCAT11(param_2[2],param_2[3]) 分派处理分支。
 // rea decompile_all
 // name: FUN_000644c8
 // address: 0x644c8

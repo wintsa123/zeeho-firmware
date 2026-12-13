@@ -1,3 +1,4 @@
+// 功能：更新 panels_sp。
 // rea decompile_all
 // name: update_panels_sp
 // address: 0x100c60

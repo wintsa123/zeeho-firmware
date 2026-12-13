@@ -1,3 +1,4 @@
+// 功能：析构 QStringMatcher 对象。
 // rea decompile_all
 // name: QStringMatcher::~QStringMatcher
 // address: 0x1f9920

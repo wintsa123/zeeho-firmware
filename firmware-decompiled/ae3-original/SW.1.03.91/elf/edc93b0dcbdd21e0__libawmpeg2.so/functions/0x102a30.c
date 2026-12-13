@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2DecodeSetSbmBuf。
 // rea decompile_all
 // name: Mpeg2DecodeSetSbmBuf
 // address: 0x102a30

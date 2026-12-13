@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 key_secretkey_is_set。
 // rea decompile_all
 // name: <EXTERNAL>::key_secretkey_is_set
 // address: 0x103ae0

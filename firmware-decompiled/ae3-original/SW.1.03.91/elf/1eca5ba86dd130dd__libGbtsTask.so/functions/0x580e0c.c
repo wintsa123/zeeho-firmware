@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrStateEventExceptionWithInfo、CsrBtGattQueueRestoreHandler 的调用。
 // rea decompile_all
 // name: FUN_00580e0c
 // address: 0x580e0c

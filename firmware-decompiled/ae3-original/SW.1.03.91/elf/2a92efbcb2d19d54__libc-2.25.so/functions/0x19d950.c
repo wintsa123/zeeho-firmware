@@ -1,3 +1,4 @@
+// 功能：按指定时间暂停执行。
 // rea decompile_all
 // name: nanosleep
 // address: 0x19d950

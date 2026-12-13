@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：创建 TransformNode。
 // rea decompile_all
 // name: QQuickItemPrivate::createTransformNode
 // address: 0x2aea7c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 baselineChanged。
 // rea decompile_all
 // name: QQuickAnchors::baselineChanged
 // address: 0x215b10

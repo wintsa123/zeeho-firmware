@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：创建 Renderer。
 // rea decompile_all
 // name: QVulkanWindow::createRenderer
 // address: 0x3cb2f4

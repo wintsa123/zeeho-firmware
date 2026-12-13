@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pbap_set_vcard_decode_type。
 // rea decompile_all
 // name: <EXTERNAL>::pbap_set_vcard_decode_type
 // address: 0x11a120

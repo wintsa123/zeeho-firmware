@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flock、close 的调用。
 // rea decompile_all
 // name: FUN_00417e80
 // address: 0x417e80

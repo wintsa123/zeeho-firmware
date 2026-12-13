@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_hash_code。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::system::SystemIdTypeEnum,std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,std::__detail::_Select1st,std::hash<mmi::system::SystemIdTypeEnum>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_hash_code
 // address: 0x180d60

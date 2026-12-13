@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dev_err 的调用。
 // rea decompile_all
 // name: sunxi_mmc_do_shutdown_com
 // address: 0x104d50

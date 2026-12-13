@@ -1,3 +1,4 @@
+// 功能：创建 server_socket_unix。
 // rea decompile_all
 // name: create_server_socket_unix
 // address: 0x41dec8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_AddDNSServer，不传入参数。
 // rea decompile_all
 // name: mDNS_AddDNSServer
 // address: 0x1ecee0

@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>::emplace_back<UDSDevice::OneProgramData>
 // address: 0x2bcfd0

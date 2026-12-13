@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSyncDisconnectRfcHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSyncDisconnectRfcHandler
 // address: 0x241870

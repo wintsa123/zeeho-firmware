@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：移除 FromDirtyList。
 // rea decompile_all
 // name: QQuickItemPrivate::removeFromDirtyList
 // address: 0x2b17e4

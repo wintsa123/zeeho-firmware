@@ -1,3 +1,4 @@
+// 功能：Renderer：设置 ActiveShader。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::setActiveShader
 // address: 0x20d310

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACBitBufferReadOne，不传入参数。
 // rea decompile_all
 // name: AudioALACBitBufferReadOne
 // address: 0x1019e0

@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 FilterMode。
 // rea decompile_all
 // name: QFutureInterfaceBase::setFilterMode
 // address: 0x1aab14

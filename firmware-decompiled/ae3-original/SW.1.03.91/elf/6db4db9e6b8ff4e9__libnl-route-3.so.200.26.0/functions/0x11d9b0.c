@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_get_u32、nla_get_u16 的调用。
 // rea decompile_all
 // name: FUN_0011d9b0
 // address: 0x11d9b0

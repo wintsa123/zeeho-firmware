@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 applyDfltTZ。
 // rea decompile_all
 // name: <EXTERNAL>::applyDfltTZ
 // address: 0x1009b0

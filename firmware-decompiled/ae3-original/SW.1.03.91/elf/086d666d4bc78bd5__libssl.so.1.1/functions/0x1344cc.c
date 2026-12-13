@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x3b8 处的字段。
 // rea decompile_all
 // name: SSL_CTX_set_record_padding_callback_arg
 // address: 0x1344cc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_delete__。
 // rea decompile_all
 // name: operator.delete[]
 // address: 0x1a19d8

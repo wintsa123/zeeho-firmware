@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uniformChanged。
 // rea decompile_all
 // name: QQuickUniformAnimator::uniformChanged
 // address: 0x2093a0

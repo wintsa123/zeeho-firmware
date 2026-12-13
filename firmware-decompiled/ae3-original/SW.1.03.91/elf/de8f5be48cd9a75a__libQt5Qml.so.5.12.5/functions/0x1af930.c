@@ -1,3 +1,4 @@
+// 功能：将调用转交给 illegalNames。
 // rea decompile_all
 // name: QV8Engine::illegalNames
 // address: 0x1af930

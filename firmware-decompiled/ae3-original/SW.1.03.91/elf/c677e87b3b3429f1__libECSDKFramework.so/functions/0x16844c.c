@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
 // rea decompile_all
 // name: FUN_0016844c
 // address: 0x16844c

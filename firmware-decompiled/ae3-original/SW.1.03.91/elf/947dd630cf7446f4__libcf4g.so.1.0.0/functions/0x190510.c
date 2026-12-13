@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>,std::allocator<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>>>::emplace_back<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>>
 // address: 0x190510

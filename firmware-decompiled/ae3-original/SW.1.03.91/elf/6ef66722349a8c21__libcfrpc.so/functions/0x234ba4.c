@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reactive_socket_accept_op_base 的调用。
 // rea decompile_all
 // name: FUN_00234ba4
 // address: 0x234ba4

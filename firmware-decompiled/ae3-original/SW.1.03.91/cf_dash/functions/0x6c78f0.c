@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 crawlerModeLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::crawlerModeLampChanged
 // address: 0x6c78f0

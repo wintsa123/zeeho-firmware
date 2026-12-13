@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QGuiApplication::focusWindow
 // address: 0x20603c

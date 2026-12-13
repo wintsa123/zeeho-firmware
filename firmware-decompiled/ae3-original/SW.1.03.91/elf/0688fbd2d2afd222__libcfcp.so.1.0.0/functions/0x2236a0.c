@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：执行递减操作。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>::operator--
 // address: 0x2236a0

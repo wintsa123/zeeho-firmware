@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_pop_free、RAND_set_rand_method 的调用。
 // rea decompile_all
 // name: ENGINE_cleanup
 // address: 0x2b3908

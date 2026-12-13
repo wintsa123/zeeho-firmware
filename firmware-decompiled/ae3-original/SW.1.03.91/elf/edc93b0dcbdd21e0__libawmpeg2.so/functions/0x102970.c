@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2ReleaseBitstreamData 并返回其结果。
 // rea decompile_all
 // name: Mpeg2ReleaseBitstreamData
 // address: 0x102970

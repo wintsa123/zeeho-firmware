@@ -1,3 +1,4 @@
+// 功能：将调用转交给 download_patch_freq_h5，不传入参数。
 // rea decompile_all
 // name: download_patch_freq_h5
 // address: 0x10c7d0

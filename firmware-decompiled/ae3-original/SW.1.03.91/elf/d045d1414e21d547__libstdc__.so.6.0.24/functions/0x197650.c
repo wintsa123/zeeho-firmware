@@ -1,3 +1,4 @@
+// 功能：将调用转交给 failure。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::failure
 // address: 0x197650

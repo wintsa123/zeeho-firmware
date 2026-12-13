@@ -1,3 +1,4 @@
+// 功能：posix_tss_ptr：执行赋值操作。
 // rea decompile_all
 // name: asio::detail::posix_tss_ptr<asio::detail::call_stack<asio::detail::thread_context,asio::detail::thread_info_base>::context>::operator=
 // address: 0x1ed870

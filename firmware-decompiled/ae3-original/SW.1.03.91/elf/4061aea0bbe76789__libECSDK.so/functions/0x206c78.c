@@ -1,3 +1,4 @@
+// 功能：构造 CtrlService 对象。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::CtrlService
 // address: 0x206c78

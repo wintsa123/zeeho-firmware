@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vsnprintf、memcpy 的调用。
 // rea decompile_all
 // name: z_gzvprintf
 // address: 0x212600

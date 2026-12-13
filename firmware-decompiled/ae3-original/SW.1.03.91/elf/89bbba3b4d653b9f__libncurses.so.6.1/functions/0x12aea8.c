@@ -1,3 +1,4 @@
+// 功能：重置 shell_mode_sp。
 // rea decompile_all
 // name: reset_shell_mode_sp
 // address: 0x12aea8

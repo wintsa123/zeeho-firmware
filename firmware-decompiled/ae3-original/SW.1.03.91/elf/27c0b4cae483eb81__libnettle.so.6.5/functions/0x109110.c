@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ccm_decrypt_message，不传入参数。
 // rea decompile_all
 // name: nettle_ccm_decrypt_message
 // address: 0x109110

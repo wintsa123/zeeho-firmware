@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __exp10_finite、ABS 的调用。
 // rea decompile_all
 // name: pow10
 // address: 0x10aba8

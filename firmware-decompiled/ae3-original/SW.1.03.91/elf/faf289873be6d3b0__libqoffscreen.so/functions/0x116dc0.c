@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::invalidateSurface。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::invalidateSurface
 // address: 0x116dc0

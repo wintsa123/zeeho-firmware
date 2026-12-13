@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<unsigned_int>::begin
 // address: 0x1a400c

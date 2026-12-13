@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__throw_bad_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::std::__throw_bad_alloc
 // address: 0x104150

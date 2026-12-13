@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Rb_tree_node<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>
 // address: 0x1642a8

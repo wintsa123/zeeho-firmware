@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reparseAsFormalParameterList。
 // rea decompile_all
 // name: QQmlJS::AST::ExpressionNode::reparseAsFormalParameterList
 // address: 0x1af380

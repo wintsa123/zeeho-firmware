@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 WrapMode。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setWrapMode
 // address: 0x2125e0

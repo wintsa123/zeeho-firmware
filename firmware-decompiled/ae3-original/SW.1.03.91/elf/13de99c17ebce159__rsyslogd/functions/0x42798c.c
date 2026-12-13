@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_destroy、hashtable_destroy 的调用。
 // rea decompile_all
 // name: statsobjClassExit
 // address: 0x42798c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 msgPropDescrDestruct 的调用。
 // rea decompile_all
 // name: tplDeleteNew
 // address: 0x1473b8

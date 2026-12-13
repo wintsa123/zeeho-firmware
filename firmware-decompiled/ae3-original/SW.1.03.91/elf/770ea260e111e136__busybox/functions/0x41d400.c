@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、ether_aton_r 的调用。
 // rea decompile_all
 // name: FUN_0041d400
 // address: 0x41d400

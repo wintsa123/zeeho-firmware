@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 2。
 // rea decompile_all
 // name: FUN_00404cbc
 // address: 0x404cbc

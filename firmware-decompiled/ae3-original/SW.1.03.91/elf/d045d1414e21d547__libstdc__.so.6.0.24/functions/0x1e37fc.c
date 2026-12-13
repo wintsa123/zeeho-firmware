@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dynamic_cast、__numpunct_cache 的调用。
 // rea decompile_all
 // name: FUN_001e37fc
 // address: 0x1e37fc

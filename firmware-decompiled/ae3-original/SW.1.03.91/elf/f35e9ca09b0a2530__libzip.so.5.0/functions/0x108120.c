@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00105f8c、FUN_0010ea54。
 // rea decompile_all
 // name: zip_file_get_comment
 // address: 0x108120

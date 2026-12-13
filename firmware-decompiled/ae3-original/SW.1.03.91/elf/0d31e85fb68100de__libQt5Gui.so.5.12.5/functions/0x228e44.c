@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 TabFocusBehavior。
 // rea decompile_all
 // name: QStyleHints::setTabFocusBehavior
 // address: 0x228e44

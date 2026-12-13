@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、QSGTextureProvider::qt_metacast 的调用。
 // rea decompile_all
 // name: FUN_0031b3e8
 // address: 0x31b3e8

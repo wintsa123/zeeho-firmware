@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: EXTENDED_KEY_USAGE_free
 // address: 0x2c91e8

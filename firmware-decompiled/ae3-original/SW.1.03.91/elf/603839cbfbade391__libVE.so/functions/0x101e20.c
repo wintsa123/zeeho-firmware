@@ -1,3 +1,4 @@
+// 功能：调用 VeSetSpeed 并返回其结果。
 // rea decompile_all
 // name: VeSetSpeed
 // address: 0x101e20

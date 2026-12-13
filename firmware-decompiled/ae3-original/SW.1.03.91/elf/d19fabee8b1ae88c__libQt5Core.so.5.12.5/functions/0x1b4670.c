@@ -1,3 +1,4 @@
+// 功能：QCollator：执行赋值操作。
 // rea decompile_all
 // name: QCollator::operator=
 // address: 0x1b4670

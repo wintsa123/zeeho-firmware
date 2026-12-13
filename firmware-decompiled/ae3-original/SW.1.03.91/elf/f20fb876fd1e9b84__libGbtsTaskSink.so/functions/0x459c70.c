@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HANDLE_DEVICE_BLACK_LIST_REQ_T 消息。
 // rea decompile_all
 // name: DM_HANDLE_DEVICE_BLACK_LIST_REQ_TSer
 // address: 0x459c70

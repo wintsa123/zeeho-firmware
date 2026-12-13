@@ -1,3 +1,4 @@
+// 功能：设置 check_file_name。
 // rea decompile_all
 // name: set_check_file_name
 // address: 0x16d104

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookThroughShaderCode，不传入参数。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::lookThroughShaderCode
 // address: 0x20c780

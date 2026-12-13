@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancellation_handler 的调用。
 // rea decompile_all
 // name: asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>::destroy
 // address: 0x22e4ac

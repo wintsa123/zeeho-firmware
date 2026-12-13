@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DH_get_1024_160、EVP_PKEY_security_bits 的调用。
 // rea decompile_all
 // name: FUN_00155de8
 // address: 0x155de8

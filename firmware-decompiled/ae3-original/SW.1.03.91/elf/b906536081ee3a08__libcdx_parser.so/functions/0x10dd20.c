@@ -1,3 +1,4 @@
+// 功能：调用 CheckVideoIdNo1172 并返回其结果。
 // rea decompile_all
 // name: CheckVideoIdNo1172
 // address: 0x10dd20

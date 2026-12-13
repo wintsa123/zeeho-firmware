@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x94 处的字段。
 // rea decompile_all
 // name: X509_STORE_CTX_get_num_untrusted
 // address: 0x27c6b8

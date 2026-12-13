@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_check_map_versions 的调用。
 // rea decompile_all
 // name: _dl_check_all_versions
 // address: 0x10eed0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 if_nametoindex。
 // rea decompile_all
 // name: <EXTERNAL>::if_nametoindex
 // address: 0x405740

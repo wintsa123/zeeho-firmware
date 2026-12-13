@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_strip_prompt，不传入参数。
 // rea decompile_all
 // name: _rl_strip_prompt
 // address: 0x115720

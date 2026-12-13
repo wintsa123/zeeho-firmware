@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDhcpServerDestroyReq 消息。
 // rea decompile_all
 // name: CsrDhcpServerDestroyReqSer
 // address: 0x51cea8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_malloc、sqlite3_create_function_v2 的调用。
 // rea decompile_all
 // name: sqlite3_rtree_geometry_callback
 // address: 0x1a6594

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_GF2m_mod_sqr_arr。
 // rea decompile_all
 // name: ec_GF2m_simple_field_sqr
 // address: 0x2a0240

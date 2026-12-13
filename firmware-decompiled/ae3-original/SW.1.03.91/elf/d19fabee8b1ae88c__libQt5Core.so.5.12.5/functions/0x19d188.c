@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019bc40、FUN_0019dba0。
 // rea decompile_all
 // name: QInternal::activateCallbacks
 // address: 0x19d188

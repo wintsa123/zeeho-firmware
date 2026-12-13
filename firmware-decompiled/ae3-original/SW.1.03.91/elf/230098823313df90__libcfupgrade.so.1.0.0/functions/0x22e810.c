@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_retrieved_flag。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_set_retrieved_flag
 // address: 0x22e810

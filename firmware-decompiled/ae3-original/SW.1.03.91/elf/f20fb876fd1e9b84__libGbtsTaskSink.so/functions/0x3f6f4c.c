@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancelDmMsg、CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: CsrBtCmCancelReadRemoteNameReqHandler
 // address: 0x3f6f4c

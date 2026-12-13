@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplicationPrivate::maybeQuit。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplicationPrivate::maybeQuit
 // address: 0x1dfbf0

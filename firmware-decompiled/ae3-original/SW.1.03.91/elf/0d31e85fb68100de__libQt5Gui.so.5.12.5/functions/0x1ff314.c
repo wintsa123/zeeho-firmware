@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformScreen 对象。
 // rea decompile_all
 // name: QPlatformScreen::QPlatformScreen
 // address: 0x1ff314

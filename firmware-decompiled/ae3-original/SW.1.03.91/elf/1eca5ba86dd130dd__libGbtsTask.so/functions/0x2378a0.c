@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_write_int，不传入参数。
 // rea decompile_all
 // name: config_write_int
 // address: 0x2378a0

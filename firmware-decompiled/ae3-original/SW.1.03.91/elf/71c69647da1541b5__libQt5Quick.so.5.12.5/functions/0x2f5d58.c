@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x209) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickText::truncated
 // address: 0x2f5d58

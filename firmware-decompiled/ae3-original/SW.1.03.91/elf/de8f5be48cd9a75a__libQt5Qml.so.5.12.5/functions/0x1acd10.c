@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootIndexChanged。
 // rea decompile_all
 // name: QQmlDelegateModel::rootIndexChanged
 // address: 0x1acd10

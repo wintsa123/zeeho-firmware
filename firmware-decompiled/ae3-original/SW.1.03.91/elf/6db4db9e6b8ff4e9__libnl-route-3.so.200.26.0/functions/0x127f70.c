@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、rtnl_link_info_ops_lookup 的调用。
 // rea decompile_all
 // name: rtnl_link_set_type
 // address: 0x127f70

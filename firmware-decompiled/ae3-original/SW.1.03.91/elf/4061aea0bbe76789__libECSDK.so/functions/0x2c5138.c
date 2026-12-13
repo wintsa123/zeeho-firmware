@@ -1,3 +1,4 @@
+// 功能：查找 sync_dirs。
 // rea decompile_all
 // name: find_sync_dirs
 // address: 0x2c5138

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_txt2obj、X509_VERIFY_PARAM_add0_policy 的调用。
 // rea decompile_all
 // name: FUN_004563f0
 // address: 0x4563f0

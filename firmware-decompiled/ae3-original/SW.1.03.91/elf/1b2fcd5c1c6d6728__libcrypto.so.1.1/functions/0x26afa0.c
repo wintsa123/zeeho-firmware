@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string 的调用。
 // rea decompile_all
 // name: TS_CONF_get_tsa_section
 // address: 0x26afa0

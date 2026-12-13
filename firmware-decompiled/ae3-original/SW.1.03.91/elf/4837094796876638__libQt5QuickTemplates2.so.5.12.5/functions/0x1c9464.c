@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 PushExit。
 // rea decompile_all
 // name: QQuickStackView::setPushExit
 // address: 0x1c9464

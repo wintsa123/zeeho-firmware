@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_get_hash_info、_nc_get_table 的调用。
 // rea decompile_all
 // name: _nc_find_type_entry
 // address: 0x126158

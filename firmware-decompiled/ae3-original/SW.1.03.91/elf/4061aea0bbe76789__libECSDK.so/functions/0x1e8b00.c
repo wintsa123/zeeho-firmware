@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getInfo。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::getInfo
 // address: 0x1e8b00

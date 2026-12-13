@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<std::__cxx11::string_const,std::shared_ptr<mmi::utils::FrameParser>>>::destroy<std::pair<std::__cxx11::string_const,std::shared_ptr<mmi::utils::FrameParser>>>
 // address: 0x2408b4

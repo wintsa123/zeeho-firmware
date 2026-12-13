@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>*>::base
 // address: 0x230970

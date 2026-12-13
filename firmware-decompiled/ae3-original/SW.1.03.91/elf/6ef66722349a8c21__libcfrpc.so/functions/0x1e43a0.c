@@ -1,3 +1,4 @@
+// 功能：posix_thread：执行赋值操作。
 // rea decompile_all
 // name: asio::detail::posix_thread::operator=
 // address: 0x1e43a0

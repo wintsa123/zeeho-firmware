@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 TouchEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleTouchEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1e4770

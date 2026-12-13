@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_transfer。
 // rea decompile_all
 // name: std::__detail::_List_node_base::_M_transfer
 // address: 0x1ecec0

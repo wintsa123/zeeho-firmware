@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphAboutToStop。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphAboutToStop
 // address: 0x213d00

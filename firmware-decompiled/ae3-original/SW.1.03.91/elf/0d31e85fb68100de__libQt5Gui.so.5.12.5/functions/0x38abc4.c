@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QShaderNode::uuid 的调用。
 // rea decompile_all
 // name: QShaderGraph::Statement::uuid
 // address: 0x38abc4

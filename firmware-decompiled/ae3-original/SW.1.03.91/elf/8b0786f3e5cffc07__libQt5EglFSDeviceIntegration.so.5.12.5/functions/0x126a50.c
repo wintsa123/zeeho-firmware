@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：重置 Resources。
 // rea decompile_all
 // name: QEglFSCursor::resetResources
 // address: 0x126a50

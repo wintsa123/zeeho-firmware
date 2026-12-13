@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：设置 Delegate。
 // rea decompile_all
 // name: QQmlInstantiator::setDelegate
 // address: 0x1b45f0

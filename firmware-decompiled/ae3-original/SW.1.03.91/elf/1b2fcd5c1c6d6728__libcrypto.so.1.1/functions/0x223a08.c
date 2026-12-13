@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_MD *)&DAT_002f02a8 的值。
 // rea decompile_all
 // name: EVP_whirlpool
 // address: 0x223a08

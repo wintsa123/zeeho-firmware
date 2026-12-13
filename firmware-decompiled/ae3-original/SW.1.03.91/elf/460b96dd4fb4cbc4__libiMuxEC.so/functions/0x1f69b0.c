@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_add_session、CRYPTO_add_lock 的调用。
 // rea decompile_all
 // name: ssl_update_cache
 // address: 0x1f69b0

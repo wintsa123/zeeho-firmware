@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00126520。
 // rea decompile_all
 // name: gpgrt_set_fixed_string_mapper
 // address: 0x10d208

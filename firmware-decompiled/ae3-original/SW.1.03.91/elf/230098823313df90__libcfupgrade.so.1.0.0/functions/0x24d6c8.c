@@ -1,3 +1,4 @@
+// 功能：PackageFileInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::upgrade::PackageFileInfo::operator=
 // address: 0x24d6c8

@@ -1,3 +1,4 @@
+// 功能：IPowerObserver：处理 DelayedPowerOff2 事件。
 // rea decompile_all
 // name: mmi::power::IPowerObserver::onDelayedPowerOff2
 // address: 0x1a8af8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_stream、snd_pcm_stream_name 的调用。
 // rea decompile_all
 // name: snd_pcm_set_params
 // address: 0x16069c

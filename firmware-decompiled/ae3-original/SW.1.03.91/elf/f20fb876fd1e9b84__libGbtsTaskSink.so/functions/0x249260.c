@@ -1,3 +1,4 @@
+// 功能：设置 pts_test。
 // rea decompile_all
 // name: set_pts_test
 // address: 0x249260

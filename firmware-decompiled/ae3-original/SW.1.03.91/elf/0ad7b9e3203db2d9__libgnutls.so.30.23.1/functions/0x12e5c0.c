@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_cipher_deinit，不传入参数。
 // rea decompile_all
 // name: gnutls_cipher_deinit
 // address: 0x12e5c0

@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmModeChangeReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmL2caDisconnectReqHandler
 // address: 0x4043f8

@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKConfig 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::ECSDKConfig
 // address: 0x167d60

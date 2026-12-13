@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00156c88 是否为空。
 // rea decompile_all
 // name: kbasep_debug_assert_call_hook
 // address: 0x118d60

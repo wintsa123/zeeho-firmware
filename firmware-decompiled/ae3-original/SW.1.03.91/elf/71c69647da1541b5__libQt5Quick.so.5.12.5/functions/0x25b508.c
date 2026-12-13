@@ -1,3 +1,4 @@
+// 功能：QQuickPath：设置 StartX。
 // rea decompile_all
 // name: QQuickPath::setStartX
 // address: 0x25b508

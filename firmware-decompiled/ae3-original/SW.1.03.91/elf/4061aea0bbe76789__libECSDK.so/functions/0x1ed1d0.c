@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_insert_hint_unique_pos，不传入参数。
 // rea decompile_all
 // name: std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_get_insert_hint_unique_pos
 // address: 0x1ed1d0

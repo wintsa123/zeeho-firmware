@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containsExpression。
 // rea decompile_all
 // name: QQuickPropertyChanges::containsExpression
 // address: 0x207e20

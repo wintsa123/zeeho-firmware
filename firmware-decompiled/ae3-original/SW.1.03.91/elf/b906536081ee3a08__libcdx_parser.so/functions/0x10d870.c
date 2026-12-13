@@ -1,3 +1,4 @@
+// 功能：调用 TryToGetNextChunkEntry 并返回其结果。
 // rea decompile_all
 // name: TryToGetNextChunkEntry
 // address: 0x10d870

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlockFormat::QTextBlockFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlockFormat::QTextBlockFormat
 // address: 0x211dc0

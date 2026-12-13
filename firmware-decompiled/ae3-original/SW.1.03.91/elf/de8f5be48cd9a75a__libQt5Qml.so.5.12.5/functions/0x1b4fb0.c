@@ -1,3 +1,4 @@
+// 功能：将调用转交给 customParser。
 // rea decompile_all
 // name: QQmlType::customParser
 // address: 0x1b4fb0

@@ -1,3 +1,4 @@
+// 功能：析构 client_session 对象。
 // rea decompile_all
 // name: gnutls::client_session::~client_session
 // address: 0x1087f0

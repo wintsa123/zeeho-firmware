@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2GetPictureType。
 // rea decompile_all
 // name: Avs2GetPictureType
 // address: 0x101e10

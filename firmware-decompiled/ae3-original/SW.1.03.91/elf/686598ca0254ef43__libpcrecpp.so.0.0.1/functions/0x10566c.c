@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RE::Consume、_M_check_len 的调用。
 // rea decompile_all
 // name: pcrecpp::Scanner::ConsumeSkip
 // address: 0x10566c

@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：创建 PlatformSystemTrayIcon。
 // rea decompile_all
 // name: QPlatformTheme::createPlatformSystemTrayIcon
 // address: 0x200860

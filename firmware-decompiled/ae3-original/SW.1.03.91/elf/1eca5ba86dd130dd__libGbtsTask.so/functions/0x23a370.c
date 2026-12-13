@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgRejectAvcSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgRejectAvcSend
 // address: 0x23a370

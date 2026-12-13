@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004b4a48、FUN_004b45e4。
 // rea decompile_all
 // name: sdc_fn_search_complete_open
 // address: 0x4b5dd8

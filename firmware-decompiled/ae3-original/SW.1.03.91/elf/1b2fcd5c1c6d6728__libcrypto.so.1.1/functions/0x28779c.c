@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_add_value_bool、X509V3_add_value_int 的调用。
 // rea decompile_all
 // name: FUN_0028779c
 // address: 0x28779c

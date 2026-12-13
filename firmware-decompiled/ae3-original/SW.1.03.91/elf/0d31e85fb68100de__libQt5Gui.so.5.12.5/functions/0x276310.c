@@ -1,3 +1,4 @@
+// 功能：QFontEngine：加载 KerningPairs。
 // rea decompile_all
 // name: QFontEngine::loadKerningPairs
 // address: 0x276310

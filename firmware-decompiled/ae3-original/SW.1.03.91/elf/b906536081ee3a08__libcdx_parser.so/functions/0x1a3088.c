@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、MpgStatusInitParamsProcess 的调用。
 // rea decompile_all
 // name: MpgRead
 // address: 0x1a3088

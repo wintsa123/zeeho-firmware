@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CopyIdxTableItem。
 // rea decompile_all
 // name: CopyIdxTableItem
 // address: 0x10df60

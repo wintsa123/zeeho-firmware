@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontDialogOptions::options、QFontDialogOptions::setOptions 的调用。
 // rea decompile_all
 // name: FUN_001140fc
 // address: 0x1140fc

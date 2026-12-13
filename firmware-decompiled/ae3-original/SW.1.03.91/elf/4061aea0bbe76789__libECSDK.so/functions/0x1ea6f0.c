@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 BulkDataToPhone。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendBulkDataToPhone
 // address: 0x1ea6f0

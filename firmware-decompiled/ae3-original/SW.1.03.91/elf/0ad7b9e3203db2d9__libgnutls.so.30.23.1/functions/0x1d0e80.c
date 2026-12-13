@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0014ccac。
 // rea decompile_all
 // name: gnutls_heartbeat_enable
 // address: 0x1d0e80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strcspn。
 // rea decompile_all
 // name: <EXTERNAL>::strcspn
 // address: 0x401450

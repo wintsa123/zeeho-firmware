@@ -1,3 +1,4 @@
+// 功能：调用 BtConnectData::newDeviceStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00605ab8
 // address: 0x605ab8

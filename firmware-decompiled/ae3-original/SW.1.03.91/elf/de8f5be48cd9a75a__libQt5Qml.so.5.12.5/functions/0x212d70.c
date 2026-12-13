@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Undefined。
 // rea decompile_all
 // name: QJSValue::isUndefined
 // address: 0x212d70

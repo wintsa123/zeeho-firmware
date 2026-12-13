@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_IO_setb 的调用。
 // rea decompile_all
 // name: _IO_str_overflow
 // address: 0x16ef48

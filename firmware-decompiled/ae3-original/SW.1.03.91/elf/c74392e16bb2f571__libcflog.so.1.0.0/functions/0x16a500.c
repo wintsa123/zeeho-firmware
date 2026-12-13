@@ -1,3 +1,4 @@
+// 功能：LogService：读取 IMEI。
 // rea decompile_all
 // name: mmi::log::LogService::getIMEI
 // address: 0x16a500

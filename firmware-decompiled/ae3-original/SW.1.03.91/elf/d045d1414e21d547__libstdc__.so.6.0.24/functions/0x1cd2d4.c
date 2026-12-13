@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__distance。
 // rea decompile_all
 // name: FUN_001cd2d4
 // address: 0x1cd2d4

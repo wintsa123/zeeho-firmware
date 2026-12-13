@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、X509V3_EXT_add_nconf 的调用。
 // rea decompile_all
 // name: FUN_002673bc
 // address: 0x2673bc

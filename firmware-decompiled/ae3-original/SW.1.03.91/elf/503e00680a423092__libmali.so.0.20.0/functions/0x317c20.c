@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_age、egl_color_buffer_set_age 的调用。
 // rea decompile_all
 // name: FUN_00317c20
 // address: 0x317c20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Vp6MallocDecodeBuffer、CdcVeGetIcVeVersion 的调用。
 // rea decompile_all
 // name: Mp4Vp6MallocBuffer
 // address: 0x1035a4

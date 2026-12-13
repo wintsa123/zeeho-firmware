@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 WiFiService。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openWiFiService
 // address: 0x1fd398

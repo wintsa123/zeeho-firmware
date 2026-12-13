@@ -1,3 +1,4 @@
+// 功能：QSGShaderSourceBuilder：追加 SourceFile。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::appendSourceFile
 // address: 0x276280

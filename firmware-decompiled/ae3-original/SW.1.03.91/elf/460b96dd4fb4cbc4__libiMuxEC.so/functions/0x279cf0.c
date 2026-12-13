@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EVP_MD_CTX_init 的调用。
 // rea decompile_all
 // name: PKCS7_dataFinal
 // address: 0x279cf0

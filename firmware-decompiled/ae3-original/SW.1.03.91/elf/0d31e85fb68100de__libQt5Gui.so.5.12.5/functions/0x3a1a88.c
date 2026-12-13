@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：判断是否为 Linked。
 // rea decompile_all
 // name: QOpenGLShaderProgram::isLinked
 // address: 0x3a1a88

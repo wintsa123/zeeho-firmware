@@ -1,3 +1,4 @@
+// 功能：PositionedItem：更新 Padding。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::updatePadding
 // address: 0x37159c

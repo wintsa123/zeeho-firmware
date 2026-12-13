@@ -1,3 +1,4 @@
+// 功能：QEglFSWindow：设置 Geometry。
 // rea decompile_all
 // name: QEglFSWindow::setGeometry
 // address: 0x12af68

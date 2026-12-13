@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、复制字符串的操作。
 // rea decompile_all
 // name: string_build_path
 // address: 0x1d2570

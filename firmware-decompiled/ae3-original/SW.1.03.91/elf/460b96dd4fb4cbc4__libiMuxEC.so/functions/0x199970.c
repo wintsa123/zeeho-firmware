@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_SignerInfo_get0_algs。
 // rea decompile_all
 // name: CMS_SignerInfo_get0_algs
 // address: 0x199970

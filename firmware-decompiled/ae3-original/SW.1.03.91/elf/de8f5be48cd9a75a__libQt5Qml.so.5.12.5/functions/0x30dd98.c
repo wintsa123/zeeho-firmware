@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::QmlContext::create、QV4::PersistentValue::set 的调用。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::evalFunction
 // address: 0x30dd98

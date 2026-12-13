@@ -1,3 +1,4 @@
+// 功能：移除 transport_disconnect。
 // rea decompile_all
 // name: remove_transport_disconnect
 // address: 0x2cfaa8

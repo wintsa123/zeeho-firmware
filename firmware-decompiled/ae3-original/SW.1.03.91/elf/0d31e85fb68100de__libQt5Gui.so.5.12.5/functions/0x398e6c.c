@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 crossProduct、normalized 的调用。
 // rea decompile_all
 // name: QVector3D::normal
 // address: 0x398e6c

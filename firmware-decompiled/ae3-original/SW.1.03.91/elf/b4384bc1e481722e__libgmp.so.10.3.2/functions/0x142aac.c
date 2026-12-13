@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_divexact_1、LZCOUNT 的调用。
 // rea decompile_all
 // name: __gmpn_divexact
 // address: 0x142aac

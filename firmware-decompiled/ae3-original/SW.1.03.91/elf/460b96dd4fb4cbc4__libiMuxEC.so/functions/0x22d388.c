@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
 // rea decompile_all
 // name: EC_EX_DATA_free_all_data
 // address: 0x22d388

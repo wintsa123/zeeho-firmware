@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_octal。
 // rea decompile_all
 // name: <EXTERNAL>::read_octal
 // address: 0x100db0

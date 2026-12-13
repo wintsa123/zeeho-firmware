@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error 的调用。
 // rea decompile_all
 // name: sh_nojobs
 // address: 0x463ec8

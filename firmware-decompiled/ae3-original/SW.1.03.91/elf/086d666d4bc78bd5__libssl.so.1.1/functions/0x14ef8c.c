@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SSL_verify_client_post_handshake。
 // rea decompile_all
 // name: FUN_0014ef8c
 // address: 0x14ef8c

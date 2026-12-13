@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：检查 索引。
 // rea decompile_all
 // name: QAbstractItemModel::checkIndex
 // address: 0x29ae60

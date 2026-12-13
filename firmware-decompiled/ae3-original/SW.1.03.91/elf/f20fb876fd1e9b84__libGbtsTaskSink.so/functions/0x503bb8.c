@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00502dbc。
 // rea decompile_all
 // name: CsrBtUtilSdrCreateServiceHandleEntryFromUuid128
 // address: 0x503bb8

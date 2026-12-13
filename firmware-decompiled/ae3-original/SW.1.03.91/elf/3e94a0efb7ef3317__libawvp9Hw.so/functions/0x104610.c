@@ -1,3 +1,4 @@
+// 功能：调用 Vp9DecodeCoeffUpdate 并返回其结果。
 // rea decompile_all
 // name: Vp9DecodeCoeffUpdate
 // address: 0x104610

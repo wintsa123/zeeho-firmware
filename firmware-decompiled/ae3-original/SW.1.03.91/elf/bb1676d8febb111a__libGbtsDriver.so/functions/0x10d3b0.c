@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtk_get_fw_project_id，不传入参数。
 // rea decompile_all
 // name: rtk_get_fw_project_id
 // address: 0x10d3b0

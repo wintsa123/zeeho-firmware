@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 scaleChanged 信号。
 // rea decompile_all
 // name: QQuickItem::scaleChanged
 // address: 0x2aee38

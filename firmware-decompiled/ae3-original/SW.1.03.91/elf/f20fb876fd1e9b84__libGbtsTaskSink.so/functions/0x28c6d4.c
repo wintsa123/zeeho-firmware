@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Nvs_GetFreeListEntry
 // address: 0x28c6d4

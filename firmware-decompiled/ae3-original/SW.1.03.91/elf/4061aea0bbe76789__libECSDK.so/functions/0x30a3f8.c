@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 ABuffer。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setABuffer
 // address: 0x30a3f8

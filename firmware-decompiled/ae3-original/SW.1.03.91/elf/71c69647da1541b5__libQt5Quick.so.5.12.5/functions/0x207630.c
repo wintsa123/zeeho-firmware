@@ -1,3 +1,4 @@
+// 功能：构造 QSGOpaqueTextureMaterialShader 对象。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterialShader::QSGOpaqueTextureMaterialShader
 // address: 0x207630

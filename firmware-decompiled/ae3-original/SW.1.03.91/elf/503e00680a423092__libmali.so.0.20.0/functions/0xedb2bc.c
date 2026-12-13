@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*param_1 + 0x550) 的值。
 // rea decompile_all
 // name: FUN_00edb2bc
 // address: 0xedb2bc

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentLayout：调整大小 InlineObject。
 // rea decompile_all
 // name: QTextDocumentLayout::resizeInlineObject
 // address: 0x2b5004

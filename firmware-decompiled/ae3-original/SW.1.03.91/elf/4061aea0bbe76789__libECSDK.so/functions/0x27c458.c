@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 outsig_add、mDNSPosixGetFDSet 的调用。
 // rea decompile_all
 // name: service_thread
 // address: 0x27c458

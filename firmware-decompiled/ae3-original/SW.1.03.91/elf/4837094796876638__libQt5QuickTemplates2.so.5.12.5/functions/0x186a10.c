@@ -1,3 +1,4 @@
+// 功能：将调用转交给 angleChanged。
 // rea decompile_all
 // name: QQuickDial::angleChanged
 // address: 0x186a10

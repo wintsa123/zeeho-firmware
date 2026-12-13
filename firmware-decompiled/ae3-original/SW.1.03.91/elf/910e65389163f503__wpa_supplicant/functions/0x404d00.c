@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_ok。
 // rea decompile_all
 // name: <EXTERNAL>::nla_ok
 // address: 0x404d00

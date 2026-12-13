@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011ad64，不传入参数。
 // rea decompile_all
 // name: QQuickAttachedObject::attachedChildren
 // address: 0x11a304

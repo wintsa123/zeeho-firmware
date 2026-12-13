@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[uVar11] == 0x5c。
 // rea decompile_all
 // name: FUN_004c688c
 // address: 0x4c688c

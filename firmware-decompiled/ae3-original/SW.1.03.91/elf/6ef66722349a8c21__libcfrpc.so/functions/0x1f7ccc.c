@@ -1,3 +1,4 @@
+// 功能：析构 service_id 对象。
 // rea decompile_all
 // name: asio::detail::service_id<asio::detail::strand_service>::~service_id
 // address: 0x1f7ccc

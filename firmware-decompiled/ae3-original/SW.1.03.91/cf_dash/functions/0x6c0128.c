@@ -1,3 +1,4 @@
+// 功能：发出 BtConnectData 的 dashboardNameChanged 信号。
 // rea decompile_all
 // name: BtConnectData::dashboardNameChanged
 // address: 0x6c0128

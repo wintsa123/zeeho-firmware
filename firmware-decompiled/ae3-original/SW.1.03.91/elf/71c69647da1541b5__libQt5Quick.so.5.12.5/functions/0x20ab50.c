@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::overline。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::overline
 // address: 0x20ab50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_discard，不传入参数。
 // rea decompile_all
 // name: zip_discard
 // address: 0x103720

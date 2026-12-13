@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDebugging。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::isDebugging
 // address: 0x1b23b0

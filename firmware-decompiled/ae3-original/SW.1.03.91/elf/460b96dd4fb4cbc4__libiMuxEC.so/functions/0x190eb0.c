@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_send。
 // rea decompile_all
 // name: usb_send
 // address: 0x190eb0

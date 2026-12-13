@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmCallbackUnblock，不传入参数。
 // rea decompile_all
 // name: CsrBtCmCallbackUnblock
 // address: 0x23d480

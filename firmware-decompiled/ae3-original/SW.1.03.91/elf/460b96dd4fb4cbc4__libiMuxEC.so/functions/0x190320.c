@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d2i_DHxparams，不传入参数。
 // rea decompile_all
 // name: d2i_DHxparams
 // address: 0x190320

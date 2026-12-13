@@ -1,3 +1,4 @@
+// 功能：deque：返回起始迭代器。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::begin
 // address: 0x1068e0

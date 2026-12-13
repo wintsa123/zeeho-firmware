@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>::clear
 // address: 0x24e9dc

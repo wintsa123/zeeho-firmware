@@ -1,3 +1,4 @@
+// 功能：构造 IBootAnimationManager 对象。
 // rea decompile_all
 // name: mmi::boot_animation::IBootAnimationManager::IBootAnimationManager
 // address: 0x145510

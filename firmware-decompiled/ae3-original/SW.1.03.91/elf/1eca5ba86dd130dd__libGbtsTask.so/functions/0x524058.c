@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpNewReq 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpNewReqSer
 // address: 0x524058

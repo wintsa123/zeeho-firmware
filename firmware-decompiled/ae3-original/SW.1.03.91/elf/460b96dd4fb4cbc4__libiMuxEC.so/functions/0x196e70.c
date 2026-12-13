@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lh_free。
 // rea decompile_all
 // name: lh_free
 // address: 0x196e70

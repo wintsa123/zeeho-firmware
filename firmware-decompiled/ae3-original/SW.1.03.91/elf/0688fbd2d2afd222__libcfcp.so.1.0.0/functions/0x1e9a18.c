@@ -1,3 +1,4 @@
+// 功能：ChannelWriteHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::cp::ChannelWriteHandler::onMessageReceived
 // address: 0x1e9a18

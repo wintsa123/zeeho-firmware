@@ -1,3 +1,4 @@
+// 功能：wstring：按位置访问元素。
 // rea decompile_all
 // name: std::wstring::at
 // address: 0x380f50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genlmsg_hdr，不传入参数。
 // rea decompile_all
 // name: genlmsg_hdr
 // address: 0x1023f0

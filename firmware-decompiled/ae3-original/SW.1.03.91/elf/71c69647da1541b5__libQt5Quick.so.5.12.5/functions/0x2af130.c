@@ -1,3 +1,4 @@
+// 功能：发出 QQuickKeyNavigationAttached 的 downChanged 信号。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::downChanged
 // address: 0x2af130

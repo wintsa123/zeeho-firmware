@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ns_get32。
 // rea decompile_all
 // name: _getlong
 // address: 0x103970

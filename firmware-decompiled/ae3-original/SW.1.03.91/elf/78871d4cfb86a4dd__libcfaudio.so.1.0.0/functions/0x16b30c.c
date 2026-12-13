@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AlsaVolumeController 日志“fail to find LINEOUT Switch.”。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::prepareDevices
 // address: 0x16b30c

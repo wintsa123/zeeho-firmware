@@ -1,3 +1,4 @@
+// 功能：发送 phone_localnumber_ex。
 // rea decompile_all
 // name: send_phone_localnumber_ex
 // address: 0x134d84

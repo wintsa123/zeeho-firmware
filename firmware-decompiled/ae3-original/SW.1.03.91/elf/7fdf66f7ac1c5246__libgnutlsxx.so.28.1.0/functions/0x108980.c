@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_server_name_get。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_server_name_get
 // address: 0x108980

@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：检查是否具有 PointerHandlers。
 // rea decompile_all
 // name: QQuickItemPrivate::hasPointerHandlers
 // address: 0x2b2ba4

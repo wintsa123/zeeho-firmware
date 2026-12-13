@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_get_bool_val，不传入参数。
 // rea decompile_all
 // name: plist_get_bool_val
 // address: 0x191330

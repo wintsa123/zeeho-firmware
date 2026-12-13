@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 CarDescription。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getCarDescription
 // address: 0x239770

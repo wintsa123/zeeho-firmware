@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0047ea7c。
 // rea decompile_all
 // name: driver_get_log_level
 // address: 0x175f10

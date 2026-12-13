@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_check_import_flags 的调用。
 // rea decompile_all
 // name: kbase_mem_import
 // address: 0x11a5f0

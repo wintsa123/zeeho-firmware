@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012ae20。
 // rea decompile_all
 // name: bindtextdomain
 // address: 0x12b230

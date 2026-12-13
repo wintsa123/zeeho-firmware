@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_idle_timeout_change。
 // rea decompile_all
 // name: dm_acl_idle_timeout_extend_short
 // address: 0x4d1c0c

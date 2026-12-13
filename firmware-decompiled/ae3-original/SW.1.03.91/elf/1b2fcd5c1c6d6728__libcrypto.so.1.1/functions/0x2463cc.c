@@ -1,3 +1,4 @@
+// 功能：调用 PEM_write_bio_ASN1_stream 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS7_stream
 // address: 0x2463cc

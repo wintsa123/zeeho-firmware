@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：判断是否为 ReleaseEvent。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::isReleaseEvent
 // address: 0x2a632c

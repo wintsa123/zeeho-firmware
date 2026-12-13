@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)*param_1 < 2 的值。
 // rea decompile_all
 // name: FUN_00320f0c
 // address: 0x320f0c

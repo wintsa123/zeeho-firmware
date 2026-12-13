@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBezier::fromPoints、QTransform::map 的调用。
 // rea decompile_all
 // name: FUN_0031c7d8
 // address: 0x31c7d8

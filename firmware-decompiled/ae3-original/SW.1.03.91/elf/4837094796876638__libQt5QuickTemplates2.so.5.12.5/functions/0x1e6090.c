@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeDelegate：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickSwipeDelegate::metaObject
 // address: 0x1e6090

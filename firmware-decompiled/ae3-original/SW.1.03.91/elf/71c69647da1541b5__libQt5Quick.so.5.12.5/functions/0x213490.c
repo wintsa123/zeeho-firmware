@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateTextureProvider。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::invalidateTextureProvider
 // address: 0x213490

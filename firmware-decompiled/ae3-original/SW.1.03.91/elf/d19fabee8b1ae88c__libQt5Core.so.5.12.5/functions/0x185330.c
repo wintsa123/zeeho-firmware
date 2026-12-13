@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zeroDigit。
 // rea decompile_all
 // name: QLocale::zeroDigit
 // address: 0x185330

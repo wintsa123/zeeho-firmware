@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：判断是否为 ReadOnly。
 // rea decompile_all
 // name: QQuickTextInput::isReadOnly
 // address: 0x30321c

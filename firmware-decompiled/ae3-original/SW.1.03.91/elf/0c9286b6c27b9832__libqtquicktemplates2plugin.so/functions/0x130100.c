@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::QQuickToolTip。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::QQuickToolTip
 // address: 0x130100

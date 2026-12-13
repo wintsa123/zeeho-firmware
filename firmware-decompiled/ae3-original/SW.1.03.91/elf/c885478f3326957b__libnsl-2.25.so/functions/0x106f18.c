@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00106e30 并返回其结果。
 // rea decompile_all
 // name: nis_write_obj
 // address: 0x106f18

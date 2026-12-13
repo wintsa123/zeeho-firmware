@@ -1,3 +1,4 @@
+// 功能：QPersistentModelIndex：比较两个值的先后次序。
 // rea decompile_all
 // name: QPersistentModelIndex::operator<
 // address: 0x299eb4

@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::CpRpcClientListener>::~shared_ptr
 // address: 0x1db8e0

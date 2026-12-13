@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::easy::EasyConnectManagerClient>::~shared_ptr
 // address: 0x1215a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 atoll。
 // rea decompile_all
 // name: <EXTERNAL>::atoll
 // address: 0x101900

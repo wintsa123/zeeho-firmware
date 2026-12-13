@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prep。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::prep
 // address: 0x104c00

@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 UseSubProcess。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isUseSubProcess
 // address: 0x2395e8

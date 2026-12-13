@@ -1,3 +1,4 @@
+// 功能：析构 BootAnimationClient 对象。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationClient::~BootAnimationClient
 // address: 0x1448e0

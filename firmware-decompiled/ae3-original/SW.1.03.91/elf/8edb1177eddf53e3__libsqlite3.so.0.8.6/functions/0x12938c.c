@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 1000。
 // rea decompile_all
 // name: sqlite3_db_config
 // address: 0x12938c

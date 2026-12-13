@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mixer_get_num_ctls。
 // rea decompile_all
 // name: <EXTERNAL>::mixer_get_num_ctls
 // address: 0x101cb0

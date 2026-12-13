@@ -1,3 +1,4 @@
+// 功能：调整大小 term_sp。
 // rea decompile_all
 // name: resize_term_sp
 // address: 0x12416c

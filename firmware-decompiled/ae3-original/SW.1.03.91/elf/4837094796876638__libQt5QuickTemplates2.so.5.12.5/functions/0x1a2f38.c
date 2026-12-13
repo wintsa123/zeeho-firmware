@@ -1,3 +1,4 @@
+// 功能：QQuickDelayButton：设置 Delay。
 // rea decompile_all
 // name: QQuickDelayButton::setDelay
 // address: 0x1a2f38

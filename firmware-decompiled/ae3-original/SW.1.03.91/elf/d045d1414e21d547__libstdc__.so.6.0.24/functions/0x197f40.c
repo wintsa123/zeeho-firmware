@@ -1,3 +1,4 @@
+// 功能：wostream：交换对象内容。
 // rea decompile_all
 // name: std::wostream::swap
 // address: 0x197f40

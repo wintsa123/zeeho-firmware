@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::functions 的调用。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::supportsWrap
 // address: 0x288c58

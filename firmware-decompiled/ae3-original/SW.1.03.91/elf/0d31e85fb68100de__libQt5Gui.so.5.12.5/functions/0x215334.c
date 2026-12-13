@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ffe30、FUN_0020e228。
 // rea decompile_all
 // name: QWindowPrivate::disconnectFromScreen
 // address: 0x215334

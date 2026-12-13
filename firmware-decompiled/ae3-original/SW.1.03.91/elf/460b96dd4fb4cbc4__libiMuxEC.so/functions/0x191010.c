@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_KEY_free。
 // rea decompile_all
 // name: EC_KEY_free
 // address: 0x191010

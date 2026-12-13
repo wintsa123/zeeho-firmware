@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“No music information.”。
 // rea decompile_all
 // name: FUN_00432688
 // address: 0x432688

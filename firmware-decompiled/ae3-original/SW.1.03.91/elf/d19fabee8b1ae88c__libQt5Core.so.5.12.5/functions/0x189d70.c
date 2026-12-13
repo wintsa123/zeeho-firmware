@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncPendingResults。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::syncPendingResults
 // address: 0x189d70

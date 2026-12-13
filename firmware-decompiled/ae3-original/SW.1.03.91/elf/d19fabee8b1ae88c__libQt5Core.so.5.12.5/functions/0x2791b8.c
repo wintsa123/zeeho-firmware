@@ -1,3 +1,4 @@
+// 功能：构造 QFileSelectorPrivate 对象。
 // rea decompile_all
 // name: QFileSelectorPrivate::QFileSelectorPrivate
 // address: 0x2791b8

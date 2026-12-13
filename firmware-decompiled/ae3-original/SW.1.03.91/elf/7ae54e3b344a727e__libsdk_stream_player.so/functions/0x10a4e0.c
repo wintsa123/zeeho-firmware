@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：显示 Picture_TV。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::showPicture_TV
 // address: 0x10a4e0

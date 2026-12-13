@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _IO_str_seekoff。
 // rea decompile_all
 // name: FUN_0016f408
 // address: 0x16f408

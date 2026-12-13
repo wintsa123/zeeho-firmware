@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：注册 Timer。
 // rea decompile_all
 // name: QEventDispatcherUNIX::registerTimer
 // address: 0x2fc348

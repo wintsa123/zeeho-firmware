@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextPrivate::lineHeightOffset。
 // rea decompile_all
 // name: FUN_002fc1dc
 // address: 0x2fc1dc

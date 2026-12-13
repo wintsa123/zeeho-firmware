@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynstats_destroyAllBuckets，不传入参数。
 // rea decompile_all
 // name: dynstats_destroyAllBuckets
 // address: 0x1147e0

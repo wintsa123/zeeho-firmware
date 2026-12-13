@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“close nfcStatus success”。
 // rea decompile_all
 // name: FUN_0062b608
 // address: 0x62b608

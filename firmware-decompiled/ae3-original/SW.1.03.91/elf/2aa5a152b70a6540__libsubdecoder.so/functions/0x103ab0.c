@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_select_update_idx。
 // rea decompile_all
 // name: sub_select_update_idx
 // address: 0x103ab0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 norm_l、L_shl 的调用。
 // rea decompile_all
 // name: Log2
 // address: 0x10c0e8

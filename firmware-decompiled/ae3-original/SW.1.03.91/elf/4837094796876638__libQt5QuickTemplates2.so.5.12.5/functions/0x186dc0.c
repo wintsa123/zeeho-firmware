@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 TopInset。
 // rea decompile_all
 // name: QQuickTextArea::setTopInset
 // address: 0x186dc0

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickRectangle 对象。
 // rea decompile_all
 // name: QQuickRectangle::QQuickRectangle
 // address: 0x20d110

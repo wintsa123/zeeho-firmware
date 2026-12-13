@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IConv。
 // rea decompile_all
 // name: ECSDK_MARKUP::TextEncoding::IConv
 // address: 0x1e98d0

@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>>::tuple<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,true>
 // address: 0x187e80

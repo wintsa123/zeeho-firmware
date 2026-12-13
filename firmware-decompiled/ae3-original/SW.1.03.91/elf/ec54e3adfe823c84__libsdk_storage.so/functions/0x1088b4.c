@@ -1,3 +1,4 @@
+// 功能：析构 NetlinkEvent 对象。
 // rea decompile_all
 // name: NetlinkEvent::~NetlinkEvent
 // address: 0x1088b4

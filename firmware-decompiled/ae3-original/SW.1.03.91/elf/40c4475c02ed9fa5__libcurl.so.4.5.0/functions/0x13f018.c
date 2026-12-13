@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_msnprintf、curl_maprintf 的调用。
 // rea decompile_all
 // name: curl_url_get
 // address: 0x13f018

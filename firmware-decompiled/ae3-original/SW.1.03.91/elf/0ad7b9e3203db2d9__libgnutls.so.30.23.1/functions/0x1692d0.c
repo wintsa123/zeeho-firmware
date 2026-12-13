@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_ecc_curve_get_size 的调用。
 // rea decompile_all
 // name: gnutls_pubkey_import_ecc_raw
 // address: 0x1692d0

@@ -1,3 +1,4 @@
+// 功能：调用 IonAlloc 并返回其结果。
 // rea decompile_all
 // name: IonAlloc
 // address: 0x100f90

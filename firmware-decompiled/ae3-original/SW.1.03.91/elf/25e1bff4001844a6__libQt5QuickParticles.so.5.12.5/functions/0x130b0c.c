@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 maximumEmittedChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::maximumEmittedChanged
 // address: 0x130b0c

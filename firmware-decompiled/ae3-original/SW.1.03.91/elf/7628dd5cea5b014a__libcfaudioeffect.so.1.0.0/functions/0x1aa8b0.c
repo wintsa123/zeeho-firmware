@@ -1,3 +1,4 @@
+// 功能：构造 AudioEffectConfig 对象。
 // rea decompile_all
 // name: mmi::audio::AudioEffectConfig::AudioEffectConfig
 // address: 0x1aa8b0

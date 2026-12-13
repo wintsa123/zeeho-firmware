@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：处理 ItemTriggered 事件。
 // rea decompile_all
 // name: QQuickMenuPrivate::onItemTriggered
 // address: 0x1ad79c

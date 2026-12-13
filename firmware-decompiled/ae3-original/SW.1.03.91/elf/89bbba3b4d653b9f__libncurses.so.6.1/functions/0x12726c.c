@@ -1,3 +1,4 @@
+// 功能：将调用转交给 has_ic_sp。
 // rea decompile_all
 // name: has_ic
 // address: 0x12726c

@@ -1,3 +1,4 @@
+// 功能：构造 QHelpEvent 对象。
 // rea decompile_all
 // name: QHelpEvent::QHelpEvent
 // address: 0x218e90

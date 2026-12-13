@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_insert_hint_unique_pos，不传入参数。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>,std::_Select1st<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>::_M_get_insert_hint_unique_pos
 // address: 0x15a650

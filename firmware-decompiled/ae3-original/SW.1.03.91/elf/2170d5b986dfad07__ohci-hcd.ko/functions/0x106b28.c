@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 platform_driver_unregister、debugfs_remove 的调用。
 // rea decompile_all
 // name: cleanup_module
 // address: 0x106b28

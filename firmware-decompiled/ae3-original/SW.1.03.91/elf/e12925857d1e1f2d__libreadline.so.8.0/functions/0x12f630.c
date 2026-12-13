@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_nsearch_cleanup、_rl_isearch_cleanup 的调用。
 // rea decompile_all
 // name: rl_callback_sigcleanup
 // address: 0x12f630

@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：判断是否为 QObject。
 // rea decompile_all
 // name: QQmlMetaType::isQObject
 // address: 0x2d7bf4

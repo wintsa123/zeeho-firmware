@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,mmi::audio::OperateID&&>
 // address: 0x1a99b0

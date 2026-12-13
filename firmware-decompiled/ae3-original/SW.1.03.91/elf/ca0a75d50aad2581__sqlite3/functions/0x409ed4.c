@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_user_data、sqlite3_value_int 的调用。
 // rea decompile_all
 // name: FUN_00409ed4
 // address: 0x409ed4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(this + 0x20) == 0 的值。
 // rea decompile_all
 // name: std::ios::good
 // address: 0x1f61c0

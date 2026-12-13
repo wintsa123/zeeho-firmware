@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowIcon。
 // rea decompile_all
 // name: QGuiApplication::windowIcon
 // address: 0x1e4470

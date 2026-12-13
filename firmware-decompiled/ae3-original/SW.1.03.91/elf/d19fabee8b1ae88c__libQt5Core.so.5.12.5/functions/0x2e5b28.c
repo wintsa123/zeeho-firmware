@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002e1c70、FUN_002e5440。
 // rea decompile_all
 // name: QObjectPrivate::disconnect
 // address: 0x2e5b28

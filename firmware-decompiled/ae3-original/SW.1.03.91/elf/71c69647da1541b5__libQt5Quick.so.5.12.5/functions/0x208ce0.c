@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectPathElements。
 // rea decompile_all
 // name: QQuickPath::disconnectPathElements
 // address: 0x208ce0

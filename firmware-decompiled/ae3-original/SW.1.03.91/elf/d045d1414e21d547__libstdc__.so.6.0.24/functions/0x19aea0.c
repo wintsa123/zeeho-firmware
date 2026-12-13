@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_setstate，不传入参数。
 // rea decompile_all
 // name: std::wios::_M_setstate
 // address: 0x19aea0

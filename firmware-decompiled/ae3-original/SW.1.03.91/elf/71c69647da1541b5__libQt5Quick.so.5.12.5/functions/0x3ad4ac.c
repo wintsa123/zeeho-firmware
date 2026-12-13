@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、hex 的调用。
 // rea decompile_all
 // name: FUN_003ad4ac
 // address: 0x3ad4ac

@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtNotiPlaybackStatusInd。
 // rea decompile_all
 // name: handleAvrcpCtNotiPlaybackStatusInd
 // address: 0x2c56a8

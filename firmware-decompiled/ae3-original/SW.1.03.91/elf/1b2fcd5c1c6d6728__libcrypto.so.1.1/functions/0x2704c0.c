@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0026fdd4 并返回其结果。
 // rea decompile_all
 // name: UI_add_info_string
 // address: 0x2704c0

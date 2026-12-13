@@ -1,3 +1,4 @@
+// 功能：析构 VehicleControllerHandler 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerHandler::~VehicleControllerHandler
 // address: 0x1a9440

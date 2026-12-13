@@ -1,3 +1,4 @@
+// 功能：构造 UploadConfig 对象。
 // rea decompile_all
 // name: mmi::log::UploadConfig::UploadConfig
 // address: 0x1693b0

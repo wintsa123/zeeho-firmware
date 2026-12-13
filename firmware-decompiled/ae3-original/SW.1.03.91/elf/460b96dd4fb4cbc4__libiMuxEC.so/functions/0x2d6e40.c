@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
 // rea decompile_all
 // name: BN_GF2m_mod_div
 // address: 0x2d6e40

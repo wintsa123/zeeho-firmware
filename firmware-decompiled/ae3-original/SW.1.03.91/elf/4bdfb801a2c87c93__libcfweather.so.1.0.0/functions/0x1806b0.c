@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,std::default_delete<Json::CharReader>,true>::_Head_base
 // address: 0x1806b0

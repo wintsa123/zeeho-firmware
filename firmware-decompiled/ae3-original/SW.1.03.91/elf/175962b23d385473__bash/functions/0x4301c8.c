@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_directory_stack、array_from_word_list 的调用。
 // rea decompile_all
 // name: FUN_004301c8
 // address: 0x4301c8

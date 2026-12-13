@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clt_mdct_backward，不传入参数。
 // rea decompile_all
 // name: clt_mdct_backward
 // address: 0x106280

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTransition 对象。
 // rea decompile_all
 // name: QQuickTransition::QQuickTransition
 // address: 0x20a9b0

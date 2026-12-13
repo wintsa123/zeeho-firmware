@@ -1,3 +1,4 @@
+// 功能：读取 tmp_uuid。
 // rea decompile_all
 // name: get_tmp_uuid
 // address: 0x11f504

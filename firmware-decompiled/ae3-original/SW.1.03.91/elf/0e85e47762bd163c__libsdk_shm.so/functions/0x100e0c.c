@@ -1,3 +1,4 @@
+// 功能：构造 CShareMem 对象。
 // rea decompile_all
 // name: CShareMem::CShareMem
 // address: 0x100e0c

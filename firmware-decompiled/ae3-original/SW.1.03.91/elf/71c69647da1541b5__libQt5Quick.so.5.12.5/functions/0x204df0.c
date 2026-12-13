@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leaveClipNode。
 // rea decompile_all
 // name: QSGNodeUpdater::leaveClipNode
 // address: 0x204df0

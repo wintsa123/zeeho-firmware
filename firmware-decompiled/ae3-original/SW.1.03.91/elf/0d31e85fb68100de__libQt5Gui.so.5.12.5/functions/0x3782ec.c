@@ -1,3 +1,4 @@
+// 功能：QPlatformTextureList：追加 Texture。
 // rea decompile_all
 // name: QPlatformTextureList::appendTexture
 // address: 0x3782ec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_subject_name、X509_NAME_get_index_by_NID 的调用。
 // rea decompile_all
 // name: NAME_CONSTRAINTS_check_CN
 // address: 0x28bc60

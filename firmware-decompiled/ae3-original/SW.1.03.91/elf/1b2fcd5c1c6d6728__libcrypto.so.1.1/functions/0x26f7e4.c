@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_new、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: TXT_DB_write
 // address: 0x26f7e4

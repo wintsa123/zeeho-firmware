@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_easy_escape。
 // rea decompile_all
 // name: <EXTERNAL>::curl_easy_escape
 // address: 0x402580

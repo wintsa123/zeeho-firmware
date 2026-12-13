@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckVideoAudioInfo。
 // rea decompile_all
 // name: CheckVideoAudioInfo
 // address: 0x10de20

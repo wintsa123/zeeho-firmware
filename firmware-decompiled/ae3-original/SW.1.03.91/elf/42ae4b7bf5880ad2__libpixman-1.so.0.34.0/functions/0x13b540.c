@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_f_transform_from_pixman_transform、pixman_f_transform_invert 的调用。
 // rea decompile_all
 // name: pixman_transform_invert
 // address: 0x13b540

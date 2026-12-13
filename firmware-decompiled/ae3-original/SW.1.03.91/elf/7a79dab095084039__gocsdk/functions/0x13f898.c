@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addr_to_str、gettimeofday 的调用。
 // rea decompile_all
 // name: ap_send_hid_status
 // address: 0x13f898

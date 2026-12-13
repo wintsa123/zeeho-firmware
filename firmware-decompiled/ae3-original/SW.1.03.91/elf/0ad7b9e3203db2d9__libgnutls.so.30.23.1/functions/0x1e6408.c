@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e63c8。
 // rea decompile_all
 // name: gnutls_pk_to_sign
 // address: 0x1e6408

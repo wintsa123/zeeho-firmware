@@ -1,3 +1,4 @@
+// 功能：Mirror：处理 MirrorRequestReconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::onMirrorRequestReconnect
 // address: 0x203b88

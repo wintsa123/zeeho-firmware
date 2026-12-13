@@ -1,3 +1,4 @@
+// 功能：构造 QQmlAnimationTimer 对象。
 // rea decompile_all
 // name: QQmlAnimationTimer::QQmlAnimationTimer
 // address: 0x1b1550

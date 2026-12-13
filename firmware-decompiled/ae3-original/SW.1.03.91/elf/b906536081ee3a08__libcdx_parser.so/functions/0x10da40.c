@@ -1,3 +1,4 @@
+// 功能：读取 frame_header_。
 // rea decompile_all
 // name: read_frame_header_
 // address: 0x10da40

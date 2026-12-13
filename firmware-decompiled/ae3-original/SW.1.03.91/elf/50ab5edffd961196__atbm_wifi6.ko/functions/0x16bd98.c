@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ETF_PHY_Cont_Rx_Param_Parse 的调用。
 // rea decompile_all
 // name: atbm_ETF_PHY_Start_Rx
 // address: 0x16bd98

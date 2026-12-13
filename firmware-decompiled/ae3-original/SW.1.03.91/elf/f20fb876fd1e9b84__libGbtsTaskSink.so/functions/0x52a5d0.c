@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpDataCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpDataCfmSer
 // address: 0x52a5d0

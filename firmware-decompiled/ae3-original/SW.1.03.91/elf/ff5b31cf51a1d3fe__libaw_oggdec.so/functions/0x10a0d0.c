@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MULT32 的调用。
 // rea decompile_all
 // name: mdct_backward
 // address: 0x10a0d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endRemoveColumns。
 // rea decompile_all
 // name: QAbstractItemModel::endRemoveColumns
 // address: 0x185750

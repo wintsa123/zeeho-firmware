@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc188。
 // rea decompile_all
 // name: QQuickText::padding
 // address: 0x2f6104

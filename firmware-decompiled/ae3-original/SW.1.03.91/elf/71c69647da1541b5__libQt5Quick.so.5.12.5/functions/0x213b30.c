@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObjectType::propertyCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObjectType::propertyCount
 // address: 0x213b30

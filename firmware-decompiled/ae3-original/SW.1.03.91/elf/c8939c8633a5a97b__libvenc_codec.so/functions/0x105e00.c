@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SliceHeader_sw，不传入参数。
 // rea decompile_all
 // name: SliceHeader_sw
 // address: 0x105e00

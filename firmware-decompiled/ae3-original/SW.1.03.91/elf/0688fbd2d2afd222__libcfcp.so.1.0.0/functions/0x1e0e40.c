@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>const&>
 // address: 0x1e0e40

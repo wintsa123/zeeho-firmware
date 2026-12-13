@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_get_pw_prompt
 // address: 0x2b7ef8

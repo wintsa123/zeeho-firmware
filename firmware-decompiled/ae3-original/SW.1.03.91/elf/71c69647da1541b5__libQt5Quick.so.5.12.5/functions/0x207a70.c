@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionChanged。
 // rea decompile_all
 // name: QQuickItemViewAttached::sectionChanged
 // address: 0x207a70

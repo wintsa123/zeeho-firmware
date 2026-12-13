@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Hsv。
 // rea decompile_all
 // name: QColor::setHsv
 // address: 0x2f664c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 newwin。
 // rea decompile_all
 // name: <EXTERNAL>::newwin
 // address: 0x403c90

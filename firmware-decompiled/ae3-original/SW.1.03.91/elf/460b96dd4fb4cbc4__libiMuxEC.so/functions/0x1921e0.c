@@ -1,3 +1,4 @@
+// 功能：调用 thread_once 并返回其结果。
 // rea decompile_all
 // name: thread_once
 // address: 0x1921e0

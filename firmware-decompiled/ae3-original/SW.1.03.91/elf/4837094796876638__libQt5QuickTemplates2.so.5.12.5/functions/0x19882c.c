@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Editable。
 // rea decompile_all
 // name: QQuickComboBox::setEditable
 // address: 0x19882c

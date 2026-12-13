@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDown。
 // rea decompile_all
 // name: QQuickAbstractButton::isDown
 // address: 0x189290

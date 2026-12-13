@@ -1,3 +1,4 @@
+// 功能：QQuickEventPoint：设置 GrabberPointerHandler。
 // rea decompile_all
 // name: QQuickEventPoint::setGrabberPointerHandler
 // address: 0x20c640

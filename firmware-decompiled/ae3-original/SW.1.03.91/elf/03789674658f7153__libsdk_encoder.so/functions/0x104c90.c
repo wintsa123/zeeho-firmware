@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：设置 VBR。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::setVBR
 // address: 0x104c90

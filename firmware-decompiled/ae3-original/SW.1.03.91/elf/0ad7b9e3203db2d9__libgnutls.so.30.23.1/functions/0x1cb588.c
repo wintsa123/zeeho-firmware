@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_x509_crt_equals 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_resp_verify_direct
 // address: 0x1cb588

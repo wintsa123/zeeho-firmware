@@ -1,3 +1,4 @@
+// 功能：将调用转交给 max，不传入参数。
 // rea decompile_all
 // name: std::numeric_limits<unsigned_long>::max
 // address: 0x1e5cb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcPatternDestroy 的调用。
 // rea decompile_all
 // name: FcFontSetDestroy
 // address: 0x114ff8

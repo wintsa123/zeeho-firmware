@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_MONT_CTX_init。
 // rea decompile_all
 // name: BN_MONT_CTX_init
 // address: 0x1927f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 durationVariationChanged。
 // rea decompile_all
 // name: QQuickStochasticState::durationVariationChanged
 // address: 0x209e30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::lineForTextPosition。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::lineForTextPosition
 // address: 0x212f70

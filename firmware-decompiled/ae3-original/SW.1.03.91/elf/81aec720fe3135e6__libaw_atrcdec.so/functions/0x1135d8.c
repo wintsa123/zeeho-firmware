@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCff_check_alignment 的调用。
 // rea decompile_all
 // name: AudioATRCdsputil_init
 // address: 0x1135d8

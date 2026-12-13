@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 decompose_rpath 的调用。
 // rea decompile_all
 // name: cache_rpath.part.6
 // address: 0x1073f0

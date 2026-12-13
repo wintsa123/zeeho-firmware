@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 MediaMutedFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseMediaMutedFeedback
 // address: 0x1c8be4

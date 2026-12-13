@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationVersionChanged。
 // rea decompile_all
 // name: QCoreApplication::applicationVersionChanged
 // address: 0x18d080

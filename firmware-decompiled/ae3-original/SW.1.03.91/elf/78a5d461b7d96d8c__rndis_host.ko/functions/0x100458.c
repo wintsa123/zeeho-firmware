@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kmem_cache_alloc_trace 的调用。
 // rea decompile_all
 // name: generic_rndis_bind
 // address: 0x100458

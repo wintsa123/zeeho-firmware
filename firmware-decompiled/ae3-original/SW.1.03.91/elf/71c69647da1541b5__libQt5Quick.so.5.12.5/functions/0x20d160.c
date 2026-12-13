@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightPaddingChanged。
 // rea decompile_all
 // name: QQuickTextEdit::rightPaddingChanged
 // address: 0x20d160

@@ -1,3 +1,4 @@
+// 功能：NetlinkEvent：解析 AsciiNetlinkMessage。
 // rea decompile_all
 // name: NetlinkEvent::parseAsciiNetlinkMessage
 // address: 0x108e4c

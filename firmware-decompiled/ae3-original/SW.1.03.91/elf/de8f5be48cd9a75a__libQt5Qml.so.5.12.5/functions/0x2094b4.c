@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Script::precompile。
 // rea decompile_all
 // name: FUN_002094b4
 // address: 0x2094b4

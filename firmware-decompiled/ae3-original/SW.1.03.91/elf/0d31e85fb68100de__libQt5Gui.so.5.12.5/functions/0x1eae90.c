@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compositionModeChanged。
 // rea decompile_all
 // name: QRasterPaintEngine::compositionModeChanged
 // address: 0x1eae90

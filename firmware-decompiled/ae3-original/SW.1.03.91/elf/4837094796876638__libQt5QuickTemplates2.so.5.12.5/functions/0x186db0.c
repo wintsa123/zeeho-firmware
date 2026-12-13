@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchEvent。
 // rea decompile_all
 // name: QQuickControl::touchEvent
 // address: 0x186db0

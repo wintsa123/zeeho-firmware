@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fflush，用于刷新流缓冲区。
 // rea decompile_all
 // name: <EXTERNAL>::fflush
 // address: 0x10d570

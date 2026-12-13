@@ -1,3 +1,4 @@
+// 功能：释放互斥锁。
 // rea decompile_all
 // name: pthread_mutex_unlock
 // address: 0x10acf8

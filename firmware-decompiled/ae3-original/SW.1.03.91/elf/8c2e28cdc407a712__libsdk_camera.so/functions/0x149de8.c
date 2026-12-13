@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::CallbackNotifier::storeMetaDataInBuffers
 // address: 0x149de8

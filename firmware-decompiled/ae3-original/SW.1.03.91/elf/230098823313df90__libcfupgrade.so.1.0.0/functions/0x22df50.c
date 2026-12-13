@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeSubFileInfo*,std::vector<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>>::operator++
 // address: 0x22df50

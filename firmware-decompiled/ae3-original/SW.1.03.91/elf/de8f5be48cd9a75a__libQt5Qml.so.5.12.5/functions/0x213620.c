@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 RegExp。
 // rea decompile_all
 // name: QJSValue::isRegExp
 // address: 0x213620

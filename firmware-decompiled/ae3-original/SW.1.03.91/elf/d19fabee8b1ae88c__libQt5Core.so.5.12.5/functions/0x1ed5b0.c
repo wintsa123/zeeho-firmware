@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::reallocData、QString::append 的调用。
 // rea decompile_all
 // name: QRegExp::escape
 // address: 0x1ed5b0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 & 7 的值。
 // rea decompile_all
 // name: xfrmnl_sp_index2dir
 // address: 0x10c1ac

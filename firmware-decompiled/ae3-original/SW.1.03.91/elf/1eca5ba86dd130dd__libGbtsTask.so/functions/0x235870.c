@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_l2cap_handler，不传入参数。
 // rea decompile_all
 // name: rfc_l2cap_handler
 // address: 0x235870

@@ -1,3 +1,4 @@
+// 功能：停止 making_children。
 // rea decompile_all
 // name: stop_making_children
 // address: 0x439e4c

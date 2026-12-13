@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_write_be32，不传入参数。
 // rea decompile_all
 // name: _nettle_write_be32
 // address: 0x1094a0

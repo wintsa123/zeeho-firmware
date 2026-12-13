@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtl_set_local_addr
 // address: 0x1b3a18

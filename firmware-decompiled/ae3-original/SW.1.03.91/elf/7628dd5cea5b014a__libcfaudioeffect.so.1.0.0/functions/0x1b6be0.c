@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::audio::IAudioEffectManager>::~weak_ptr
 // address: 0x1b6be0

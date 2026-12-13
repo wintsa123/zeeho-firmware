@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_user_tmpl_get_calgos，不传入参数。
 // rea decompile_all
 // name: xfrmnl_user_tmpl_get_calgos
 // address: 0x1068d0

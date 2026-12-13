@@ -1,3 +1,4 @@
+// 功能：调用 QRegExpValidator::regExpChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d9bd0
 // address: 0x3d9bd0

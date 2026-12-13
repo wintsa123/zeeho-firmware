@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 load_file、init_module 的调用。
 // rea decompile_all
 // name: FUN_00172754
 // address: 0x172754

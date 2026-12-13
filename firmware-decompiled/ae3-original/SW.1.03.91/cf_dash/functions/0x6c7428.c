@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 rcwSwitchStatusChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::rcwSwitchStatusChanged
 // address: 0x6c7428

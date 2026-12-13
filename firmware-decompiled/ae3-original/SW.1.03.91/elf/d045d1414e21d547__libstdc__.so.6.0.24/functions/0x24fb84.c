@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f87c0、FUN_0020802c。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_wday_or_month
 // address: 0x24fb84

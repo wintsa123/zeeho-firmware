@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::QString、QString::append 的调用。
 // rea decompile_all
 // name: QTextFragment::text
 // address: 0x29fa10

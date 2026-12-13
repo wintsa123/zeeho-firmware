@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __aw_mem_list_del 的调用。
 // rea decompile_all
 // name: aw_mem_list_del
 // address: 0x101440

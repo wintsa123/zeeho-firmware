@@ -1,3 +1,4 @@
+// 功能：QWindowPrivate：设置 Cursor。
 // rea decompile_all
 // name: QWindowPrivate::setCursor
 // address: 0x1e1ff0

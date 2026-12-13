@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPage::spacingChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPage::spacingChange
 // address: 0x132ea0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMutex::unlock，不传入参数。
 // rea decompile_all
 // name: FUN_0018f930
 // address: 0x18f930

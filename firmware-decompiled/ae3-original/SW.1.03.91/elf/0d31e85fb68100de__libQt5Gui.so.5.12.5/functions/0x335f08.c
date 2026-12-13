@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Window。
 // rea decompile_all
 // name: QPainter::setWindow
 // address: 0x335f08

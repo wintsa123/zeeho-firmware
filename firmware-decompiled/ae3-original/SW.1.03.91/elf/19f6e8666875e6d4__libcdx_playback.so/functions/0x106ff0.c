@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompStreamFrameNum 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompStreamFrameNum
 // address: 0x106ff0

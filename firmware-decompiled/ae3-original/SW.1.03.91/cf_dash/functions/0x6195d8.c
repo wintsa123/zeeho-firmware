@@ -1,3 +1,4 @@
+// 功能：BtPhoneData：停止 CallTimer。
 // rea decompile_all
 // name: BtPhoneData::stopCallTimer
 // address: 0x6195d8

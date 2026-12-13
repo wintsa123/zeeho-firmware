@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policyChanged。
 // rea decompile_all
 // name: QQuickScrollBar::policyChanged
 // address: 0x182a30

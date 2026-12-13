@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BN_GENCB_call
 // address: 0x29b870

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickFlickable 对象。
 // rea decompile_all
 // name: QQuickFlickable::QQuickFlickable
 // address: 0x3249f8

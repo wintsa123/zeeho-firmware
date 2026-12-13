@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_ctrl_cmd。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_ctrl_cmd
 // address: 0x109420

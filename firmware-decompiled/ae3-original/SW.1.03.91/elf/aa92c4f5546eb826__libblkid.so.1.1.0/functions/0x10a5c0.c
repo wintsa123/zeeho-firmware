@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_find_dev_with_tag，不传入参数。
 // rea decompile_all
 // name: blkid_find_dev_with_tag
 // address: 0x10a5c0

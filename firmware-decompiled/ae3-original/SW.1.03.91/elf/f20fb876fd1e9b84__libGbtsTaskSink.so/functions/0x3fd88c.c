@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmHciModeChangeReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteLpSettingsCompleteHandler
 // address: 0x3fd88c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 bottomInsetChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::bottomInsetChanged
 // address: 0x1df128

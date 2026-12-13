@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickComboBox::isPressed
 // address: 0x197abc

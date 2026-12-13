@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：添加 TransportInfo。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::addTransportInfo
 // address: 0x1371f0

@@ -1,3 +1,4 @@
+// 功能：复制 function_def。
 // rea decompile_all
 // name: copy_function_def
 // address: 0x436138

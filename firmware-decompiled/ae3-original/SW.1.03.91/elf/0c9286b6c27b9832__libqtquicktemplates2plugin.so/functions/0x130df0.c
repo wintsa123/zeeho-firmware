@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextArea::QQuickTextArea。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextArea::QQuickTextArea
 // address: 0x130df0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComponentComplete。
 // rea decompile_all
 // name: QQuickPopup::isComponentComplete
 // address: 0x183260

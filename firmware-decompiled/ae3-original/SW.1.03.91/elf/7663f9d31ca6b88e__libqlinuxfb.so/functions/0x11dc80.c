@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSupportedWritingSystems::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QSupportedWritingSystems::operator=
 // address: 0x11dc80

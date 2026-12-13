@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcGetObjectReq 消息。
 // rea decompile_all
 // name: CsrBtOpcGetObjectReqSer
 // address: 0x499c38

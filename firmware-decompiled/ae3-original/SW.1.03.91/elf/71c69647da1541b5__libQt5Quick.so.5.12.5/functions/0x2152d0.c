@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIntValidator::setRange。
 // rea decompile_all
 // name: <EXTERNAL>::QIntValidator::setRange
 // address: 0x2152d0

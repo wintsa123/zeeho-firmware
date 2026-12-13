@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Unwind_GetTextRelBase，不传入参数。
 // rea decompile_all
 // name: _Unwind_GetTextRelBase
 // address: 0x1026b0

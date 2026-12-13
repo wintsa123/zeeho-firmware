@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 expand_string_unsplit_to_string、maybe_execute_file 的调用。
 // rea decompile_all
 // name: FUN_0041cec4
 // address: 0x41cec4

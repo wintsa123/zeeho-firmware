@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dsa_generate_dss_pq、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001fa7f8
 // address: 0x1fa7f8

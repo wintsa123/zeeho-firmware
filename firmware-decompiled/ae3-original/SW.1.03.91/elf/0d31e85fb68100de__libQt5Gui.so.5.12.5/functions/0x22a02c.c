@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 文本。
 // rea decompile_all
 // name: QMessageDialogOptions::setText
 // address: 0x22a02c

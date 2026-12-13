@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveTo。
 // rea decompile_all
 // name: QPainterPath::moveTo
 // address: 0x1e8fb0

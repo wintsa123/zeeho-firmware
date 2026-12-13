@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQml_removeValueTypeProvider 的调用。
 // rea decompile_all
 // name: QQuickPaletteProvider::cleanup
 // address: 0x1b5d88

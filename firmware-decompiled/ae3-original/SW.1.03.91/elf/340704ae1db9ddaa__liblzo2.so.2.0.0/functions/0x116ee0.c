@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lzo_version_date
 // address: 0x116ee0

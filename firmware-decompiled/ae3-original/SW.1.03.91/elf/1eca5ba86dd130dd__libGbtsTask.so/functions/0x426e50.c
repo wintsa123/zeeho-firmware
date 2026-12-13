@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvOpenCfm 消息。
 // rea decompile_all
 // name: CsrBtAvOpenCfmSer
 // address: 0x426e50

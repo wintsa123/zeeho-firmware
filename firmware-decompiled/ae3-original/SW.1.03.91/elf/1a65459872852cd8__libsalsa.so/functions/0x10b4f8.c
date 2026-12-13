@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x4c8。
 // rea decompile_all
 // name: snd_ctl_elem_value_sizeof
 // address: 0x10b4f8

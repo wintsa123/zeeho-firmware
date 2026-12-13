@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlContextData::propertyNames。
 // rea decompile_all
 // name: FUN_002d4aac
 // address: 0x2d4aac

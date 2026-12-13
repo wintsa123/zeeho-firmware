@@ -1,3 +1,4 @@
+// 功能：析构 wofstream 对象。
 // rea decompile_all
 // name: std::wofstream::~wofstream
 // address: 0x361240

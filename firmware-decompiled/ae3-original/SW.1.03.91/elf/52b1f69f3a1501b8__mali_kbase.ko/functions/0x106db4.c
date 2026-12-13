@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mmu_hw_do_operation 的调用。
 // rea decompile_all
 // name: FUN_00106db4
 // address: 0x106db4

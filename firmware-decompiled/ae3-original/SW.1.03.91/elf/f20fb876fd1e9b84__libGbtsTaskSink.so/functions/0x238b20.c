@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_send_portneg_cfm，不传入参数。
 // rea decompile_all
 // name: rfc_send_portneg_cfm
 // address: 0x238b20

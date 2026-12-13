@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformFileDialogHelper 的 filterSelected 信号。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::filterSelected
 // address: 0x3d7148

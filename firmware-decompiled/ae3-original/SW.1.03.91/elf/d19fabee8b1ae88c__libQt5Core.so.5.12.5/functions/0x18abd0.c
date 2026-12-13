@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _enterContainer_helper。
 // rea decompile_all
 // name: QCborStreamReader::_enterContainer_helper
 // address: 0x18abd0

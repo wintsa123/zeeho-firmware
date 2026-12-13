@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010adac。
 // rea decompile_all
 // name: gzopen
 // address: 0x10b080

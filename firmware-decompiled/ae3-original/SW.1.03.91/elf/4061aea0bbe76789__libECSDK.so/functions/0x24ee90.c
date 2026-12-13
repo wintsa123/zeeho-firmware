@@ -1,3 +1,4 @@
+// 功能：EventManager：添加 Listener。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::addListener
 // address: 0x24ee90

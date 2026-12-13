@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::layoutChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002aedd4
 // address: 0x2aedd4

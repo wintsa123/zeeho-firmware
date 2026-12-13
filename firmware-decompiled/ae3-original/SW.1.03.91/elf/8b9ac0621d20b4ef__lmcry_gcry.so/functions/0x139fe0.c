@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: rulesetKeyDestruct
 // address: 0x139fe0

@@ -1,3 +1,4 @@
+// 功能：_Optional_base：访问内部保存的值。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<unsigned_char,std::allocator<unsigned_char>>>::_M_get
 // address: 0x18f1d4

@@ -1,3 +1,4 @@
+// 功能：QQuickRenderControl：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickRenderControl::metaObject
 // address: 0x345874

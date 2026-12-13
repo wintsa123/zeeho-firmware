@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spacing。
 // rea decompile_all
 // name: QQuickPopup::spacing
 // address: 0x1875f0

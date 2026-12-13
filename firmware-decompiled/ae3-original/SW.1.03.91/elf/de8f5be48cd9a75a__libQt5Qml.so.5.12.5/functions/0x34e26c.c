@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlInstanceModel::destroyingItem 的调用。
 // rea decompile_all
 // name: FUN_0034e26c
 // address: 0x34e26c

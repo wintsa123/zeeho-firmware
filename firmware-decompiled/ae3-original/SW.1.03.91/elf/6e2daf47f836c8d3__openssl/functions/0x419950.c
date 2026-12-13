@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_read_bio_RSAPublicKey。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_read_bio_RSAPublicKey
 // address: 0x419950

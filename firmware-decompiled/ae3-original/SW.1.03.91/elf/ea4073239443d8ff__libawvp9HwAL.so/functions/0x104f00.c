@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_setup_scale_factors_for_frame。
 // rea decompile_all
 // name: vp9_setup_scale_factors_for_frame
 // address: 0x104f00

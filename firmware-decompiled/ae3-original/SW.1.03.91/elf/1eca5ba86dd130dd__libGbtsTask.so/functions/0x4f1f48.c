@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_get_reg_server_chan 的调用。
 // rea decompile_all
 // name: rfc_get_reg_server_chan_by_dlci
 // address: 0x4f1f48

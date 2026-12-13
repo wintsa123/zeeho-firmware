@@ -1,3 +1,4 @@
+// 功能：将调用转交给 raise。
 // rea decompile_all
 // name: QWindow::raise
 // address: 0x1e9d40

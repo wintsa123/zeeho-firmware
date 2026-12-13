@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 availablePhysicalDevices、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QVulkanWindow::supportedSampleCounts
 // address: 0x3cc554

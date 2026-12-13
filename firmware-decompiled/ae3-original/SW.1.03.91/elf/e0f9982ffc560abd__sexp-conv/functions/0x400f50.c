@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_buffer_grow。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_buffer_grow
 // address: 0x400f50

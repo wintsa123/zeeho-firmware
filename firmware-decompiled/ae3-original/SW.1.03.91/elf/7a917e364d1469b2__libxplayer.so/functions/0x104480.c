@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetFirstPts。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetFirstPts
 // address: 0x104480

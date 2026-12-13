@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::setMirrorLoop、Util::sleep 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::configMirror
 // address: 0x204420

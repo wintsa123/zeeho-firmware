@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppExtendedUuidConnectReq 消息。
 // rea decompile_all
 // name: CsrBtSppExtendedUuidConnectReqSer
 // address: 0x4af6b8

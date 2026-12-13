@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__advance<__gnu_cxx::__normal_iterator<short*,std::vector<short,std::allocator<short>>>,long>
 // address: 0x1e97b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、serializeUpgradeDetailInfo 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::serializeOtaNotifyInfo
 // address: 0x2b3a6c

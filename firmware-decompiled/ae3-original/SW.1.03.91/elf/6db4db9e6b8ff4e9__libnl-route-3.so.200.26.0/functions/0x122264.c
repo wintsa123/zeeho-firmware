@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump、__type2str 的调用。
 // rea decompile_all
 // name: FUN_00122264
 // address: 0x122264

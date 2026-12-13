@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadFileWithControl，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::downloadFileWithControl
 // address: 0x222530

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_unicode_locale，不传入参数。
 // rea decompile_all
 // name: _nc_unicode_locale
 // address: 0x113ab0

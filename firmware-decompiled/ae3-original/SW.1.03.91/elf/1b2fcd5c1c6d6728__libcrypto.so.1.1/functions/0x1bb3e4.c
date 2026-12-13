@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、ERR_put_error 的调用。
 // rea decompile_all
 // name: CONF_load
 // address: 0x1bb3e4

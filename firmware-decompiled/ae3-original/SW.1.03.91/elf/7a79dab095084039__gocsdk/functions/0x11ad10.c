@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Client_gattDbAllocReq。
 // rea decompile_all
 // name: <EXTERNAL>::Client_gattDbAllocReq
 // address: 0x11ad10

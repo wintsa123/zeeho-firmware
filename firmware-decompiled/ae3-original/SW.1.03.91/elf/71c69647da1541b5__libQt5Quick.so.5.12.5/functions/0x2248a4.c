@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：判断是否为 Paused。
 // rea decompile_all
 // name: QQuickAbstractAnimation::isPaused
 // address: 0x2248a4

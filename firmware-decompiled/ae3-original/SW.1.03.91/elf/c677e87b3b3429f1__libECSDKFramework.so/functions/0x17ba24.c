@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Features::Features 的调用。
 // rea decompile_all
 // name: FUN_0017ba24
 // address: 0x17ba24

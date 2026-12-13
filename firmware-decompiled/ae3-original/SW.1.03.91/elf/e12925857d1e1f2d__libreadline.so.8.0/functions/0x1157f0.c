@@ -1,3 +1,4 @@
+// 功能：将调用转交给 history_is_stifled，不传入参数。
 // rea decompile_all
 // name: history_is_stifled
 // address: 0x1157f0

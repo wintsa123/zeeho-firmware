@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_decorr_terms、read_decorr_weights 的调用。
 // rea decompile_all
 // name: process_metadata
 // address: 0x1021a0

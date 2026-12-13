@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createIconEngine。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createIconEngine
 // address: 0x116ce0

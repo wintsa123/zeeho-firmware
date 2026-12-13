@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 NetLinkService。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeNetLinkService
 // address: 0x1fd9e8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qEnvironmentVariableIntValue。
 // rea decompile_all
 // name: <EXTERNAL>::qEnvironmentVariableIntValue
 // address: 0x183a40

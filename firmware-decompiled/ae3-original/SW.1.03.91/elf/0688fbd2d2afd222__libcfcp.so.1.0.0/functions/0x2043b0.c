@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 max_size、size 的调用。
 // rea decompile_all
 // name: std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>::_M_check_len
 // address: 0x2043b0

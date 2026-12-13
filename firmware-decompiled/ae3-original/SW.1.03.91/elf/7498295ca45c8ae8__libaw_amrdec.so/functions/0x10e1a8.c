@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_GAIN_init、AudioAMRD_GAIN_lag_concealment_init 的调用。
 // rea decompile_all
 // name: AudioAMRD_MAIN_reset
 // address: 0x10e1a8

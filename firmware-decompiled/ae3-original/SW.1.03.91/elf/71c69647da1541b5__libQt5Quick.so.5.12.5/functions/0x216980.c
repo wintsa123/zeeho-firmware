@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateSequentialHistory。
 // rea decompile_all
 // name: QQuickPath::invalidateSequentialHistory
 // address: 0x216980

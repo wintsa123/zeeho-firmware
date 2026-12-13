@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_conjure_hashtable。
 // rea decompile_all
 // name: std::__detail::_Insert_base<mmi::notification::NotificationID2,mmi::notification::NotificationID2,std::allocator<mmi::notification::NotificationID2>,std::__detail::_Identity,std::equal_to<mmi::notification::NotificationID2>,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_conjure_hashtable
 // address: 0x17d3c0

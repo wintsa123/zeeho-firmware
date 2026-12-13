@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 firstCppMetaObject、QMetaObject::method 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::resolve
 // address: 0x2f77a4

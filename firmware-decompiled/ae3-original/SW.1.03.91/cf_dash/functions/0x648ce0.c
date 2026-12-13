@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ThemeData::signalIsBgPathChangeUpdated、QString::fromAscii_helper 的调用。
 // rea decompile_all
 // name: FUN_00648ce0
 // address: 0x648ce0

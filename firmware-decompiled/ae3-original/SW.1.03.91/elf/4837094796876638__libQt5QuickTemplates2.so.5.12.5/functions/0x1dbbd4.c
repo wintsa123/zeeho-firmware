@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 baselineOffsetChanged 信号。
 // rea decompile_all
 // name: QQuickControl::baselineOffsetChanged
 // address: 0x1dbbd4

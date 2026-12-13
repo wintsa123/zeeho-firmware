@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_name_unpack、ns_name_ntop 的调用。
 // rea decompile_all
 // name: ns_name_uncompress
 // address: 0x10a588

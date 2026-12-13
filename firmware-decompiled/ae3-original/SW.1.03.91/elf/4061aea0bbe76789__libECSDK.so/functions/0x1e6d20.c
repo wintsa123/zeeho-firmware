@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelTimer。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimer::cancelTimer
 // address: 0x1e6d20

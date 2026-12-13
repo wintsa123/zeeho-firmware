@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::uniformLocation。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::uniformLocation
 // address: 0x1119a0

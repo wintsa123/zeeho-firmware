@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 n & 0xffffffff 分派处理分支。
 // rea decompile_all
 // name: X509_verify_cert_error_string
 // address: 0x278788

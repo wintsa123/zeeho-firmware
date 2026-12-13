@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_limbs_write、_nettle_ecc_mod_random 的调用。
 // rea decompile_all
 // name: nettle_ecdsa_sign
 // address: 0x114acc

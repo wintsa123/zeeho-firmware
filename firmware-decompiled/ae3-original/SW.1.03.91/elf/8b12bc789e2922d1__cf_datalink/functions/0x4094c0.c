@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::streambuf::setbuf。
 // rea decompile_all
 // name: <EXTERNAL>::std::streambuf::setbuf
 // address: 0x4094c0

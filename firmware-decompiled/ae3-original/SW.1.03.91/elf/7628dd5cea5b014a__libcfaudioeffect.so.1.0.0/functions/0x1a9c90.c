@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::audio::Mp3Player>::~allocator
 // address: 0x1a9c90

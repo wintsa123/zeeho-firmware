@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_new_reserve 的调用。
 // rea decompile_all
 // name: FUN_00286120
 // address: 0x286120

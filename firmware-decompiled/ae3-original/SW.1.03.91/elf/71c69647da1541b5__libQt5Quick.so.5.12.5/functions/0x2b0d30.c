@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::itemToWindowTransform、QQuickItemPrivate::windowToItemTransform 的调用。
 // rea decompile_all
 // name: QQuickItem::itemTransform
 // address: 0x2b0d30

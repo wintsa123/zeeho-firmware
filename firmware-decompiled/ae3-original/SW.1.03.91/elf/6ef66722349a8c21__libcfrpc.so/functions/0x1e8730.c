@@ -1,3 +1,4 @@
+// 功能：将调用转交给 send1。
 // rea decompile_all
 // name: asio::detail::socket_ops::send1
 // address: 0x1e8730

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid、getpwuid_r 的调用。
 // rea decompile_all
 // name: FUN_00341d78
 // address: 0x341d78

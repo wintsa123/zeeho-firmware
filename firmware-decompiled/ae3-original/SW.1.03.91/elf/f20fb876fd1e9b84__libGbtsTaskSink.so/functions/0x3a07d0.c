@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtSetBrowsedPlayerCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetBrowsedPlayerReqHandler
 // address: 0x3a07d0

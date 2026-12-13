@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_color_from_string。
 // rea decompile_all
 // name: FUN_003a1fa8
 // address: 0x3a1fa8

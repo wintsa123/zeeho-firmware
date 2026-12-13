@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonArray::QJsonArray、toArray 的调用。
 // rea decompile_all
 // name: QJsonValue::toArray
 // address: 0x316610

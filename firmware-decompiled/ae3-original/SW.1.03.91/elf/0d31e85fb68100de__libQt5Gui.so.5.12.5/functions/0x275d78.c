@@ -1,3 +1,4 @@
+// 功能：QFontEngineMulti：创建 MultiFontEngine。
 // rea decompile_all
 // name: QFontEngineMulti::createMultiFontEngine
 // address: 0x275d78

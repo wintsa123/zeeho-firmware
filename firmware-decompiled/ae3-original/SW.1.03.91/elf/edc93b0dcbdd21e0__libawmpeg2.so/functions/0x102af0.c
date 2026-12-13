@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2SetRotateScaleBuf。
 // rea decompile_all
 // name: Mpeg2SetRotateScaleBuf
 // address: 0x102af0

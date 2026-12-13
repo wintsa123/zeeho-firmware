@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::resize、std::string::_M_leak_hard 的调用。
 // rea decompile_all
 // name: FUN_00ffc4c4
 // address: 0xffc4c4

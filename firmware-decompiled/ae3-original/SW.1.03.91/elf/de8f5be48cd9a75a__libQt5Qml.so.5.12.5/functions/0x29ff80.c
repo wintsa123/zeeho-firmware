@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 lVar1 偏移 0x18 处的操作。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newNumberObject
 // address: 0x29ff80

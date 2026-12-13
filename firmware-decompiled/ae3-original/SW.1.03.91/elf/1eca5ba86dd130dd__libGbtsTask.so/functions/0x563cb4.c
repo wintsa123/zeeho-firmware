@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_gatt_by_gattId、gettimeofday 的调用。
 // rea decompile_all
 // name: gattDisConnect
 // address: 0x563cb4

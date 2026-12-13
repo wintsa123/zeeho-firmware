@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x108 的值。
 // rea decompile_all
 // name: mnt_context_get_target_ns
 // address: 0x11f2fc

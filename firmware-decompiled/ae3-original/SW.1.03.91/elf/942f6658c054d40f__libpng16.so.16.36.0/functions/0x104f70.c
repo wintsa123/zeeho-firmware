@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_create_info_struct，不传入参数。
 // rea decompile_all
 // name: png_create_info_struct
 // address: 0x104f70

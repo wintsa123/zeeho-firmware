@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::_Any_data::_M_access。
 // rea decompile_all
 // name: FUN_004354cc
 // address: 0x4354cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmReturnBuffer、Vc1CheckReturnBuffer 的调用。
 // rea decompile_all
 // name: Vc1FlushPictures
 // address: 0x109e10

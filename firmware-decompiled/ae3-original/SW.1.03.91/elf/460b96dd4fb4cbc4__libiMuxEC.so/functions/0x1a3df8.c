@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 accept_client、imux_log 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxClientManager::loopEvent
 // address: 0x1a3df8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_Lock_、mDNS_StopQuery_internal 的调用。
 // rea decompile_all
 // name: FUN_0029ff9c
 // address: 0x29ff9c

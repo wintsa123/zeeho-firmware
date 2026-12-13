@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2SetHwStartCodeInfo 并返回其结果。
 // rea decompile_all
 // name: Mpeg2SetHwStartCodeInfo
 // address: 0x102b30

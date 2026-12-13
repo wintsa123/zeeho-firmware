@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickText::componentComplete、QAccessible::isActive 的调用。
 // rea decompile_all
 // name: QQuickLabel::componentComplete
 // address: 0x1ab6c8

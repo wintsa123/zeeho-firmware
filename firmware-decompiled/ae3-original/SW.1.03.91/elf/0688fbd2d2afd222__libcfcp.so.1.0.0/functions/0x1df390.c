@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_erase_at_end
 // address: 0x1df390

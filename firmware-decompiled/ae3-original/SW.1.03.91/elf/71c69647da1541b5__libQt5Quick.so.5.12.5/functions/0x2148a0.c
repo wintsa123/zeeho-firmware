@@ -1,3 +1,4 @@
+// 功能：将调用转交给 padding。
 // rea decompile_all
 // name: QQuickBasePositioner::padding
 // address: 0x2148a0

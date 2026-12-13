@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractFileEngineIterator 对象。
 // rea decompile_all
 // name: QAbstractFileEngineIterator::QAbstractFileEngineIterator
 // address: 0x24e45c

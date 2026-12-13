@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：停止 SmartPicture。
 // rea decompile_all
 // name: android::V4L2CameraDevice::stopSmartPicture
 // address: 0x128644

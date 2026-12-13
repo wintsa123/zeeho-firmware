@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ThemeData 日志“Storage initialized successfully.”。
 // rea decompile_all
 // name: FUN_00649440
 // address: 0x649440

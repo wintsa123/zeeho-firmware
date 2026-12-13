@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal 的调用。
 // rea decompile_all
 // name: install_sig_handler
 // address: 0x402738

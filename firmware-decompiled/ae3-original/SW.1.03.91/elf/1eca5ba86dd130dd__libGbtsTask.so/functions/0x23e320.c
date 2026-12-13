@@ -1,3 +1,4 @@
+// 功能：启动 Connecting。
 // rea decompile_all
 // name: startConnecting
 // address: 0x23e320

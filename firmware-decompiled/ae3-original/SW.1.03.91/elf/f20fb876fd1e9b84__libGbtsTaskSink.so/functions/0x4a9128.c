@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScSetSecurityModeCfm 消息。
 // rea decompile_all
 // name: CsrBtScSetSecurityModeCfmDes
 // address: 0x4a9128

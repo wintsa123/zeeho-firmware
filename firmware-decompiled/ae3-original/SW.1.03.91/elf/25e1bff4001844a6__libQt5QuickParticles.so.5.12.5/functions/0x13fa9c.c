@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleSystem::emittersChanged。
 // rea decompile_all
 // name: FUN_0013fa9c
 // address: 0x13fa9c

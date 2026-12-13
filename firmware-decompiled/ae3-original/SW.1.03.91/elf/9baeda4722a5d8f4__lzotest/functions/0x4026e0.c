@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo1c_6_compress。
 // rea decompile_all
 // name: <EXTERNAL>::lzo1c_6_compress
 // address: 0x4026e0

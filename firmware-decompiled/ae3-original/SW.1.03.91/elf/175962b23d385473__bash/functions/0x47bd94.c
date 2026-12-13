@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_len、qsort 的调用。
 // rea decompile_all
 // name: strvec_sort
 // address: 0x47bd94

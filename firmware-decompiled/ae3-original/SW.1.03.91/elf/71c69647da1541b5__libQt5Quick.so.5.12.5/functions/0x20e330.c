@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sweepAngle。
 // rea decompile_all
 // name: QQuickPathAngleArc::sweepAngle
 // address: 0x20e330

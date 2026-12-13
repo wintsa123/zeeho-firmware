@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：加载 InitialInternalVersions。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::loadInitialInternalVersions
 // address: 0x183840

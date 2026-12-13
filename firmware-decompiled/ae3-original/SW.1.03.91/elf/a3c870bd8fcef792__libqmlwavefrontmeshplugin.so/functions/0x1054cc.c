@@ -1,3 +1,4 @@
+// 功能：QVector3D：判断是否为 Null。
 // rea decompile_all
 // name: QVector3D::isNull
 // address: 0x1054cc

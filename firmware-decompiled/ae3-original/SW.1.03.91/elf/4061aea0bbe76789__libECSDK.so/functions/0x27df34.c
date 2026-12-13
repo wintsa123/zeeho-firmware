@@ -1,3 +1,4 @@
+// 功能：计算字符串长度（strlen）。
 // rea decompile_all
 // name: FUN_0027df34
 // address: 0x27df34

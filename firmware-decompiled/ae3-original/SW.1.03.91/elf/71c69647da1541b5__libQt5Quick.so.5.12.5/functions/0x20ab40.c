@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glDepthMask。
 // rea decompile_all
 // name: QOpenGLFunctions::glDepthMask
 // address: 0x20ab40

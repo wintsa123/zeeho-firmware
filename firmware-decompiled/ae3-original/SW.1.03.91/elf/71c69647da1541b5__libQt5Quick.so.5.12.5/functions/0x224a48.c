@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setPaused。
 // rea decompile_all
 // name: QQuickAbstractAnimation::resume
 // address: 0x224a48

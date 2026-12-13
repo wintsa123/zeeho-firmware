@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 eglInitialize。
 // rea decompile_all
 // name: FUN_0030c1c0
 // address: 0x30c1c0

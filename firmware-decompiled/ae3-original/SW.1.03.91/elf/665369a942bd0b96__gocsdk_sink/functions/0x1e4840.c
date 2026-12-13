@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_001e4840
 // address: 0x1e4840

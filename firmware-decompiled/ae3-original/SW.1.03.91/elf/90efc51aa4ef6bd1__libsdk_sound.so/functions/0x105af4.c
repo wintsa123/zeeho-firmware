@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、ioctl 的调用。
 // rea decompile_all
 // name: mixer_ctl_set_enum_by_string
 // address: 0x105af4

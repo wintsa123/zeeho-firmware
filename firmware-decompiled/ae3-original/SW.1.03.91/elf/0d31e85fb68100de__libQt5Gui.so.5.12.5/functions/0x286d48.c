@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::category、QChar::joiningType 的调用。
 // rea decompile_all
 // name: FUN_00286d48
 // address: 0x286d48

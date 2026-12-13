@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：打开 WiFiService。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::openWiFiService
 // address: 0x136a20

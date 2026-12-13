@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 osup_register_unload_callback。
 // rea decompile_all
 // name: FUN_0053b240
 // address: 0x53b240

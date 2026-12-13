@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QCoreApplication::translate。
 // rea decompile_all
 // name: QFileDialogOptions::defaultNameFilterString
 // address: 0x229e84

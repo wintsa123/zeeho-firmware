@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_code_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::notification::NotificationID2,std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,std::__detail::_Select1st,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_Hash_code_base
 // address: 0x42c4f8

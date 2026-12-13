@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __pthread_register_cancel
 // address: 0x10fb60

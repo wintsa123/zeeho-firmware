@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRemoveSavedOutgoingConnectMessage，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRemoveSavedOutgoingConnectMessage
 // address: 0x23e720

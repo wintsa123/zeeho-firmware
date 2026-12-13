@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickSlider::metaObject
 // address: 0x1e3878

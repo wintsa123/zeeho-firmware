@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 key_gendes。
 // rea decompile_all
 // name: <EXTERNAL>::key_gendes
 // address: 0x103ba0

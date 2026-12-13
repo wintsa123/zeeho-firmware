@@ -1,3 +1,4 @@
+// 功能：析构 __weak_count 对象。
 // rea decompile_all
 // name: std::__weak_count<(__gnu_cxx::_Lock_policy)2>::~__weak_count
 // address: 0x16a314

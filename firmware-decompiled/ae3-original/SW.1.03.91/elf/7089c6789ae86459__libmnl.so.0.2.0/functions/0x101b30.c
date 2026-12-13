@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnl_attr_put_check，不传入参数。
 // rea decompile_all
 // name: mnl_attr_put_check
 // address: 0x101b30

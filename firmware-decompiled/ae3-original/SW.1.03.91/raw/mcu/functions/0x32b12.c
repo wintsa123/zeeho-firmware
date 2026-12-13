@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
 // rea decompile_all
 // name: FUN_00032b12
 // address: 0x32b12

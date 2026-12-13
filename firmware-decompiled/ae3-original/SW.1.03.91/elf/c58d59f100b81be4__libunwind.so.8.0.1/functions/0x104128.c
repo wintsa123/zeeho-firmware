@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_get_accessors 的调用。
 // rea decompile_all
 // name: _ULaarch64_is_signal_frame
 // address: 0x104128

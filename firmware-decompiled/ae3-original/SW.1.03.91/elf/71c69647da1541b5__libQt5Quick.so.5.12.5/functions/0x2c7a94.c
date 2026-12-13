@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：重置 OpenGLState。
 // rea decompile_all
 // name: QQuickWindow::resetOpenGLState
 // address: 0x2c7a94

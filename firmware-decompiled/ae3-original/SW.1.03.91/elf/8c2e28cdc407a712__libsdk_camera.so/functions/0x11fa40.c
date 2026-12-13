@@ -1,3 +1,4 @@
+// 功能：CameraHardware：初始化 DefaultParameters。
 // rea decompile_all
 // name: android::CameraHardware::initDefaultParameters
 // address: 0x11fa40

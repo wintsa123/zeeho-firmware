@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTesterPresentMsg。
 // rea decompile_all
 // name: UDSDevice::getTesterPresentMsg
 // address: 0x21f790

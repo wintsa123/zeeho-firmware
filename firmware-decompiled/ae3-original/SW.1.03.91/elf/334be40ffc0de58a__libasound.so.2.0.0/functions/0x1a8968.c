@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_add_mixer_object、tplg_add_enum_object 的调用。
 // rea decompile_all
 // name: snd_tplg_add_object
 // address: 0x1a8968

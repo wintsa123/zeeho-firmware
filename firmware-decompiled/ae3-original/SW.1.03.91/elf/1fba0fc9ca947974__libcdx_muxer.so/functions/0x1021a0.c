@@ -1,3 +1,4 @@
+// 功能：调用 Mp4CreateTmpFile 并返回其结果。
 // rea decompile_all
 // name: Mp4CreateTmpFile
 // address: 0x1021a0

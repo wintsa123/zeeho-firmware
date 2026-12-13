@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::Codegen::enterBlock、QV4::Compiler::Codegen::statementList 的调用。
 // rea decompile_all
 // name: FUN_001ef068
 // address: 0x1ef068

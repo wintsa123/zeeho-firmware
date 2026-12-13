@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvStartReq 消息。
 // rea decompile_all
 // name: CsrBtAvStartReqSer
 // address: 0x425108

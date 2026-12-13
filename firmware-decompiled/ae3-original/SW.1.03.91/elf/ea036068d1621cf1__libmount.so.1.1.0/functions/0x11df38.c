@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_get_userdata 的调用。
 // rea decompile_all
 // name: mnt_context_get_fs_userdata
 // address: 0x11df38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nla_put 的调用。
 // rea decompile_all
 // name: FUN_0013fa6c
 // address: 0x13fa6c

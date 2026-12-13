@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mp4Vp6InitReg、Mp4SetInternalIntrEnableBits 的调用。
 // rea decompile_all
 // name: Mp4Vp6DecoderDecode
 // address: 0x104a24

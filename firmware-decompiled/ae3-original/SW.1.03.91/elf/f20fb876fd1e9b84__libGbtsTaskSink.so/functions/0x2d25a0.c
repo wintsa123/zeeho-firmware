@@ -1,3 +1,4 @@
+// 功能：调用 fread 从文件流读取数据。
 // rea decompile_all
 // name: ReadInputArea
 // address: 0x2d25a0

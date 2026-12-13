@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_strlcpy、strchr 的调用。
 // rea decompile_all
 // name: OSSL_STORE_open
 // address: 0x268ff4

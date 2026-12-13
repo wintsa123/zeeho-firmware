@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRasterPaintEngine::begin 的调用。
 // rea decompile_all
 // name: QBlitterPaintEngine::begin
 // address: 0x3279f0

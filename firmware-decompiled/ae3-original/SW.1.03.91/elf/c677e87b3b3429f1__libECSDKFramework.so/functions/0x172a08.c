@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：启动 OTAUpdate。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::startOTAUpdate
 // address: 0x172a08

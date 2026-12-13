@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forceLayout，不传入参数。
 // rea decompile_all
 // name: QQuickText::doLayout
 // address: 0x2fabe4

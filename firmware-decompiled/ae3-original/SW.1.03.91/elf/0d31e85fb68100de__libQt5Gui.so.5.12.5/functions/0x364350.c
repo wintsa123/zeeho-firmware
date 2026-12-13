@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRegion::QRegion。
 // rea decompile_all
 // name: FUN_00364350
 // address: 0x364350

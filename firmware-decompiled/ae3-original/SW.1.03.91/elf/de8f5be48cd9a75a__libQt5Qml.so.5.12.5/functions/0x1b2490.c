@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::remove。
 // rea decompile_all
 // name: <EXTERNAL>::QString::remove
 // address: 0x1b2490

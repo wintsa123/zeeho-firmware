@@ -1,3 +1,4 @@
+// 功能：调用 MpgOpenFindPackStart 并返回其结果。
 // rea decompile_all
 // name: MpgOpenFindPackStart
 // address: 0x10f1d0

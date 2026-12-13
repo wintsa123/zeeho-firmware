@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(string **)this == this + 0x10 的值。
 // rea decompile_all
 // name: std::__cxx11::string::_M_is_local
 // address: 0x21f258

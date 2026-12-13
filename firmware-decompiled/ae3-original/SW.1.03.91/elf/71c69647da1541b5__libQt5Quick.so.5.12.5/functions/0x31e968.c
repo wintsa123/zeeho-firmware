@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 containsPressChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::containsPressChanged
 // address: 0x31e968

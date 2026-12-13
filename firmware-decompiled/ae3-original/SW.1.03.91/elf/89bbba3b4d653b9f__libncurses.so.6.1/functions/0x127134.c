@@ -1,3 +1,4 @@
+// 功能：设置 curterm。
 // rea decompile_all
 // name: set_curterm
 // address: 0x127134

@@ -1,3 +1,4 @@
+// 功能：QQuickStylePlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickStylePlugin::metaObject
 // address: 0x124584

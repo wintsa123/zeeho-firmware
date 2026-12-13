@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_set_cert_masks、ssl_cipher_get_cert_index 的调用。
 // rea decompile_all
 // name: ssl_get_server_send_pkey
 // address: 0x1f67c8

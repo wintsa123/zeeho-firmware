@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetPosition。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetPosition
 // address: 0x104500

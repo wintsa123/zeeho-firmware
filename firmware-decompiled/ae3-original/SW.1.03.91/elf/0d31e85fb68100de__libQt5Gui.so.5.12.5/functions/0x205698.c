@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 fontChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::fontChanged
 // address: 0x205698

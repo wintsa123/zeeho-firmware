@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003c6b90、FUN_003c6cd0。
 // rea decompile_all
 // name: QStandardItem::child
 // address: 0x3c19d8

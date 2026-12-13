@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleActionInterface 对象。
 // rea decompile_all
 // name: QAccessibleActionInterface::~QAccessibleActionInterface
 // address: 0x1ef620

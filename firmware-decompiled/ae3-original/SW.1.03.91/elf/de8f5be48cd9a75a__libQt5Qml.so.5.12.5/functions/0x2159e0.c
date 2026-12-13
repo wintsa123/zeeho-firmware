@@ -1,3 +1,4 @@
+// 功能：ExecutionContext：读取 Property。
 // rea decompile_all
 // name: QV4::ExecutionContext::getProperty
 // address: 0x2159e0

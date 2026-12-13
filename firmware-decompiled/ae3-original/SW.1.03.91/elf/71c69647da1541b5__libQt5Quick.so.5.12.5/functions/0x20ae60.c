@@ -1,3 +1,4 @@
+// 功能：将调用转交给 started。
 // rea decompile_all
 // name: QQuickAbstractAnimation::started
 // address: 0x20ae60

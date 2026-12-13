@@ -1,3 +1,4 @@
+// 功能：QQuickScaleAnimator：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickScaleAnimator::qt_metacast
 // address: 0x250aa4

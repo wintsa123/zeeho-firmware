@@ -1,3 +1,4 @@
+// 功能：发送 hfg_connected。
 // rea decompile_all
 // name: send_hfg_connected
 // address: 0x139d44

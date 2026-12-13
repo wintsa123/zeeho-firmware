@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmStoreActualMode，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmStoreActualMode
 // address: 0x23c8e0

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 isFontTireValidChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::isFontTireValidChanged
 // address: 0x6c7740

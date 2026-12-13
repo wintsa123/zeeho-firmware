@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 const_buffer::size 的调用。
 // rea decompile_all
 // name: asio::detail::buffer_sequence_adapter<asio::const_buffer,asio::const_buffer>::all_empty
 // address: 0x22b764

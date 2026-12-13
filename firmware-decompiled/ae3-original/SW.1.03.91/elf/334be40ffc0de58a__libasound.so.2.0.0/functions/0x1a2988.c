@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_midi_event_no_status
 // address: 0x1a2988

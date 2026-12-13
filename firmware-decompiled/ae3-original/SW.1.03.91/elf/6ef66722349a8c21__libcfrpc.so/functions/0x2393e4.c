@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::error_code、get_service 的调用。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::cancel
 // address: 0x2393e4

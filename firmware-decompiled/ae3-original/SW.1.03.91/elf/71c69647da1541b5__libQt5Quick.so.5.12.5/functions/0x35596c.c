@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xffffffff 写入 plVar3 偏移 0xb7 处的操作。
 // rea decompile_all
 // name: QQuickItemView::createdItem
 // address: 0x35596c

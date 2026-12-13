@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 8。
 // rea decompile_all
 // name: plist_is_binary
 // address: 0x1b1128

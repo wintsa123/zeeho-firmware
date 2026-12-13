@@ -1,3 +1,4 @@
+// 功能：析构 QQuickView 对象。
 // rea decompile_all
 // name: QQuickView::~QQuickView
 // address: 0x32dac4

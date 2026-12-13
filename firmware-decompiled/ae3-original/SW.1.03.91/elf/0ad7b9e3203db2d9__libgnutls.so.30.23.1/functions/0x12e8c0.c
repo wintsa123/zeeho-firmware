@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ocsp_resp_deinit，不传入参数。
 // rea decompile_all
 // name: gnutls_ocsp_resp_deinit
 // address: 0x12e8c0

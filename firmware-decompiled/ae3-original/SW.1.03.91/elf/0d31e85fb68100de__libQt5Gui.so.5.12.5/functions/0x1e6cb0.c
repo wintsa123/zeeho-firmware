@@ -1,3 +1,4 @@
+// 功能：QImage：创建 MaskFromColor。
 // rea decompile_all
 // name: QImage::createMaskFromColor
 // address: 0x1e6cb0

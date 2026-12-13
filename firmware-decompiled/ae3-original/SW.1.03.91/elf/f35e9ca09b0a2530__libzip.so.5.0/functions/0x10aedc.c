@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_file_rename，不传入参数。
 // rea decompile_all
 // name: zip_rename
 // address: 0x10aedc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 list_length、xmalloc 的调用。
 // rea decompile_all
 // name: strvec_from_word_list
 // address: 0x47bdc0

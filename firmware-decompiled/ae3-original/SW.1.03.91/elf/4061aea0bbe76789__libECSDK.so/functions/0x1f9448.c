@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 AppPage。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openAppPage
 // address: 0x1f9448

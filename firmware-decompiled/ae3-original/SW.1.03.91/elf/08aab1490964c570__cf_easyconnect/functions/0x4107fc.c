@@ -1,3 +1,4 @@
+// 功能：将 &PTR_FUN_0041c638 写入 *param_1。
 // rea decompile_all
 // name: FUN_004107fc
 // address: 0x4107fc

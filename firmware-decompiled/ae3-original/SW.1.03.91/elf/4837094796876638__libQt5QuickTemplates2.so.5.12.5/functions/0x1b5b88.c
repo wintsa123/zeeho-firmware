@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Window。
 // rea decompile_all
 // name: QQuickPalette::setWindow
 // address: 0x1b5b88

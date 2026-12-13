@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_DecodeTransform，不传入参数。
 // rea decompile_all
 // name: cook_DecodeTransform
 // address: 0x102e20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createData、QVariant 的调用。
 // rea decompile_all
 // name: FUN_003c82dc
 // address: 0x3c82dc

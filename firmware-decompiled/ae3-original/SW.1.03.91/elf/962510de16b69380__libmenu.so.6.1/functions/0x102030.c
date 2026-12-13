@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ungetmouse。
 // rea decompile_all
 // name: <EXTERNAL>::ungetmouse
 // address: 0x102030

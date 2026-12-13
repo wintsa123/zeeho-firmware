@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShaderEffectMesh::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001049c0
 // address: 0x1049c0

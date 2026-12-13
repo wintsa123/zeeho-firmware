@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002537e8。
 // rea decompile_all
 // name: QPixmapCache::cacheLimit
 // address: 0x2539f0

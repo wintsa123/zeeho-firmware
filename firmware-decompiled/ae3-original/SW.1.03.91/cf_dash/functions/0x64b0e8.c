@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 WiFiData 日志“m_cast_Indicator waitchanged :”。
 // rea decompile_all
 // name: FUN_0064b0e8
 // address: 0x64b0e8

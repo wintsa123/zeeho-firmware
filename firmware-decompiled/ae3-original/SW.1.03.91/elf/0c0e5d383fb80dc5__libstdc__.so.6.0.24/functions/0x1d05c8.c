@@ -1,3 +1,4 @@
+// 功能：wistringstream：执行赋值操作。
 // rea decompile_all
 // name: std::wistringstream::operator=
 // address: 0x1d05c8

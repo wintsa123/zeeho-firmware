@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy 的调用。
 // rea decompile_all
 // name: dm_own_addrt_get
 // address: 0x4d3250

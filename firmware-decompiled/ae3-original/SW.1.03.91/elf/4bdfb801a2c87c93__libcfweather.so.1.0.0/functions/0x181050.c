@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::append<bool>
 // address: 0x181050

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_forward_char_internal，不传入参数。
 // rea decompile_all
 // name: _rl_forward_char_internal
 // address: 0x116b10

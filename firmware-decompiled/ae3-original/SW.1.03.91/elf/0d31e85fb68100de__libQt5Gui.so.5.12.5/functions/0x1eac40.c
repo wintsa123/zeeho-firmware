@@ -1,3 +1,4 @@
+// 功能：将调用转交给 index，不传入参数。
 // rea decompile_all
 // name: QStandardItem::index
 // address: 0x1eac40

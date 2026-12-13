@@ -1,3 +1,4 @@
+// 功能：调用 AviReleaseDataChunkBuf 并返回其结果。
 // rea decompile_all
 // name: AviReleaseDataChunkBuf
 // address: 0x10ec30

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0015cf70 并返回其结果。
 // rea decompile_all
 // name: mkstemp64
 // address: 0x1c3170

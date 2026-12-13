@@ -1,3 +1,4 @@
+// 功能：将调用转交给 codeToCountry，不传入参数。
 // rea decompile_all
 // name: QLocalePrivate::codeToCountry
 // address: 0x189d90

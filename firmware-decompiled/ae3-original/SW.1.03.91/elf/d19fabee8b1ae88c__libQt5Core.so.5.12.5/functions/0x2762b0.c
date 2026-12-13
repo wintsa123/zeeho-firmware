@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: QFSFileEngine::beginEntryList
 // address: 0x2762b0

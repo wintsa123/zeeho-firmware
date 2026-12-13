@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_neigh_flags2str，不传入参数。
 // rea decompile_all
 // name: rtnl_neigh_flags2str
 // address: 0x11ac90

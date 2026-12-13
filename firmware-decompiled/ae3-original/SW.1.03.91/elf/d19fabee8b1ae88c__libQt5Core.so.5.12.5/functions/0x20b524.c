@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *in_x0 与掩码 1 按位与的结果是否为零。
 // rea decompile_all
 // name: QVersionNumber::segments
 // address: 0x20b524

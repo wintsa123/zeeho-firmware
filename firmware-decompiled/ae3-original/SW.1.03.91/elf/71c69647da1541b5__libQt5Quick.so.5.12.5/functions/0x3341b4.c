@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QQuickStateOperation::QQuickStateOperation 的调用。
 // rea decompile_all
 // name: FUN_003341b4
 // address: 0x3341b4

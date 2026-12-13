@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、ecLog 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::forwardToPhone
 // address: 0x236918

@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存；调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: FUN_004151d0
 // address: 0x4151d0

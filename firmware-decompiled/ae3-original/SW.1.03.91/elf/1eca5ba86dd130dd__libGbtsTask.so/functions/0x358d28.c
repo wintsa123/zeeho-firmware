@@ -1,3 +1,4 @@
+// 功能：写入 log。
 // rea decompile_all
 // name: write_log
 // address: 0x358d28

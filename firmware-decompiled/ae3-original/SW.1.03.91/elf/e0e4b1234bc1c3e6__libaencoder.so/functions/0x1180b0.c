@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00117b38。
 // rea decompile_all
 // name: ResetAudioEncoder
 // address: 0x1180b0

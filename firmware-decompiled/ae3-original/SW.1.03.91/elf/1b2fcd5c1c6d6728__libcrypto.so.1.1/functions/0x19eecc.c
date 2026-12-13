@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_current_id、CRYPTO_THREAD_compare_id 的调用。
 // rea decompile_all
 // name: BN_BLINDING_is_current_thread
 // address: 0x19eecc

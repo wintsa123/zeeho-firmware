@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __kfifo_out_peek，不传入参数。
 // rea decompile_all
 // name: __kfifo_out_peek
 // address: 0x241230

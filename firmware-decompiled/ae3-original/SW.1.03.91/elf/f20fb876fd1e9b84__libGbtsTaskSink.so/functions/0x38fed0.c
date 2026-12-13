@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport 的调用。
 // rea decompile_all
 // name: CsrBtAvCmL2caConnectCfmHandlerCleanup
 // address: 0x38fed0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_context_tab_applied、getpid 的调用。
 // rea decompile_all
 // name: mnt_context_apply_fstab
 // address: 0x121178

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stack_list_del、_dl_deallocate_tls 的调用。
 // rea decompile_all
 // name: __free_stacks
 // address: 0x105fd0

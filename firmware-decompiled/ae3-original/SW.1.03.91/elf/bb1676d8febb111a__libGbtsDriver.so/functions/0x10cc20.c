@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetWifiAddr，不传入参数。
 // rea decompile_all
 // name: GetWifiAddr
 // address: 0x10cc20

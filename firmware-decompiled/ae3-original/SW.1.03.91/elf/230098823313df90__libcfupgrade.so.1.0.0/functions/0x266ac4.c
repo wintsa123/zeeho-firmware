@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>>::destroy<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>
 // address: 0x266ac4

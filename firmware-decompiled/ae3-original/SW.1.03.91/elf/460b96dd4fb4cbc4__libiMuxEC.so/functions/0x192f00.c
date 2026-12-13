@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_EXT_nconf_nid 并返回其结果。
 // rea decompile_all
 // name: X509V3_EXT_nconf_nid
 // address: 0x192f00

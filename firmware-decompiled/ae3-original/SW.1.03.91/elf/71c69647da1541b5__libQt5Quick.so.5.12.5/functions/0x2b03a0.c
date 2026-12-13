@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 Accessible。
 // rea decompile_all
 // name: QQuickItemPrivate::setAccessible
 // address: 0x2b03a0

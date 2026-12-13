@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonObject::QJsonObject、QJsonObject::insert 的调用。
 // rea decompile_all
 // name: FUN_0031015c
 // address: 0x31015c

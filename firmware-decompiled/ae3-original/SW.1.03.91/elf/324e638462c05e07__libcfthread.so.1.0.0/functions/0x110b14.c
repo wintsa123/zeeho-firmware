@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_buffer_size 的调用。
 // rea decompile_all
 // name: std::_Deque_iterator<std::function<void()>,std::function<void()>&,std::function<void()>*>::_M_set_node
 // address: 0x110b14

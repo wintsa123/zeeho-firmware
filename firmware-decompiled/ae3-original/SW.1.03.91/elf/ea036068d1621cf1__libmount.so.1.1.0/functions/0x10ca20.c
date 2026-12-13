@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strstr，用于查找子串。
 // rea decompile_all
 // name: <EXTERNAL>::strstr
 // address: 0x10ca20

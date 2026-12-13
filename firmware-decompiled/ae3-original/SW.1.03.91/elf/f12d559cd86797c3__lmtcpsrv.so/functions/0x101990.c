@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 objGetObjInterface。
 // rea decompile_all
 // name: <EXTERNAL>::objGetObjInterface
 // address: 0x101990

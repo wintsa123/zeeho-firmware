@@ -1,3 +1,4 @@
+// 功能：Codegen：初始化 AndDestructureBindingElement。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::initializeAndDestructureBindingElement
 // address: 0x1e8c04

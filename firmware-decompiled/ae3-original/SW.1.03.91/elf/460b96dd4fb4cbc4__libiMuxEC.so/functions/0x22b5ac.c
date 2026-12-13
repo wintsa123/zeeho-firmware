@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word、BN_sub_word 的调用。
 // rea decompile_all
 // name: FUN_0022b5ac
 // address: 0x22b5ac

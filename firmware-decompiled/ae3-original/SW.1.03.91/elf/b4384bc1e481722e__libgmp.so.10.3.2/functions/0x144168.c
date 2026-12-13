@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * 3 + 4 的值。
 // rea decompile_all
 // name: __gmpn_sec_div_qr_itch
 // address: 0x144168

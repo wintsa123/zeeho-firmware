@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputc、strchr 的调用。
 // rea decompile_all
 // name: FUN_0040fde4
 // address: 0x40fde4

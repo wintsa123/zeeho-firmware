@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessageGet，不传入参数。
 // rea decompile_all
 // name: CsrSchedMessageGet
 // address: 0x23e3d0

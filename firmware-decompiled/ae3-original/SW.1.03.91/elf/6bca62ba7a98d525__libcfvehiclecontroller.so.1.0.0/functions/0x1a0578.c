@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getCrsTakeOverReqInfo response”。
 // rea decompile_all
 // name: FUN_001a0578
 // address: 0x1a0578

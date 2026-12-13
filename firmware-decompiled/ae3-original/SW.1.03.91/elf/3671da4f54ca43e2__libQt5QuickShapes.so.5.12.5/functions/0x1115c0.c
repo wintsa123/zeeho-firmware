@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathAngleArc::moveToStart。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathAngleArc::moveToStart
 // address: 0x1115c0

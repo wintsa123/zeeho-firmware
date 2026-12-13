@@ -1,3 +1,4 @@
+// 功能：析构 CpRpcClientEventListener 对象。
 // rea decompile_all
 // name: mmi::cp::CpRpcClientEventListener::~CpRpcClientEventListener
 // address: 0x22b488

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QV4::MemoryManager::allocateObject<QV4::QObjectWrapper>
 // address: 0x1aed00

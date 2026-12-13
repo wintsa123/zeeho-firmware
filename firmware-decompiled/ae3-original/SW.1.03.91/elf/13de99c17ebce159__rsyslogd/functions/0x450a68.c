@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_str2cstr、getgrnam_r 的调用。
 // rea decompile_all
 // name: FUN_00450a68
 // address: 0x450a68

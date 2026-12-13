@@ -1,3 +1,4 @@
+// 功能：QTDeviceTimerManager：判断是否为 SwitchQT。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::isSwitchQT
 // address: 0x271338

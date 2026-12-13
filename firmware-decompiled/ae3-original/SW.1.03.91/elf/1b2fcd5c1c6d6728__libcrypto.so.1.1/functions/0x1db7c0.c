@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x48 处的字段。
 // rea decompile_all
 // name: EC_KEY_METHOD_set_compute_key
 // address: 0x1db7c0

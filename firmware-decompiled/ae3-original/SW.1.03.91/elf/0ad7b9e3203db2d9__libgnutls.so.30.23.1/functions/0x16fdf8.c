@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffffffffffff。
 // rea decompile_all
 // name: gnutls_openpgp_crt_get_expiration_time
 // address: 0x16fdf8

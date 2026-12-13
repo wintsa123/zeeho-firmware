@@ -1,3 +1,4 @@
+// 功能：构造 QSessionManager 对象。
 // rea decompile_all
 // name: QSessionManager::QSessionManager
 // address: 0x2042a4

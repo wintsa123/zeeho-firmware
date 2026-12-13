@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_sel_get_userid，不传入参数。
 // rea decompile_all
 // name: xfrmnl_sel_get_userid
 // address: 0x106f10

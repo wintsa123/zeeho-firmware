@@ -1,3 +1,4 @@
+// 功能：读取 AddrConnection。
 // rea decompile_all
 // name: getAddrConnection
 // address: 0x329204

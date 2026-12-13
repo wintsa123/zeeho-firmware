@@ -1,3 +1,4 @@
+// 功能：调用 Avs2WqGetDefaultMatrix 并返回其结果。
 // rea decompile_all
 // name: Avs2WqGetDefaultMatrix
 // address: 0x101ff0

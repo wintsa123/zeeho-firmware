@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Signal。
 // rea decompile_all
 // name: QMetaObjectBuilder::addSignal
 // address: 0x18ad30

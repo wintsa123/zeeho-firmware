@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[0xb] != 0。
 // rea decompile_all
 // name: FUN_0012d740
 // address: 0x12d740

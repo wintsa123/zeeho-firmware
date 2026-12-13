@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4InitGlobalVariable。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4InitGlobalVariable
 // address: 0x1047d0

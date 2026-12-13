@@ -1,3 +1,4 @@
+// 功能：调用 UI_get_default_method 并返回其结果。
 // rea decompile_all
 // name: UI_get_default_method
 // address: 0x1953a0

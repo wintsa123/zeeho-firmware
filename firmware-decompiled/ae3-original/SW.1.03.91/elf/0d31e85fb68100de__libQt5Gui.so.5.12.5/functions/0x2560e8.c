@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImage::devicePixelRatio。
 // rea decompile_all
 // name: QRasterPlatformPixmap::devicePixelRatio
 // address: 0x2560e8

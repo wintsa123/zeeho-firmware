@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickableChanged。
 // rea decompile_all
 // name: QQuickTextAreaAttached::flickableChanged
 // address: 0x1829b0

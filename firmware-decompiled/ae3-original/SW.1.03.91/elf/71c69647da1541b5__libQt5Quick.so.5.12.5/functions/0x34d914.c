@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0034d914
 // address: 0x34d914

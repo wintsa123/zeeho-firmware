@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSdcUuid128RfcSearchReq 消息。
 // rea decompile_all
 // name: CsrBtCmSdcUuid128RfcSearchReqSer
 // address: 0x43442c

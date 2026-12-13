@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDir。
 // rea decompile_all
 // name: QFileInfo::isDir
 // address: 0x18fac0

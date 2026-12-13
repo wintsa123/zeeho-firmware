@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xffff 写入 this 偏移 4 处的操作。
 // rea decompile_all
 // name: QColor::invalidate
 // address: 0x2f403c

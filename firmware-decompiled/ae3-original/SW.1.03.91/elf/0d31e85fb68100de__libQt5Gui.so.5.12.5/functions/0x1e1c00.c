@@ -1,3 +1,4 @@
+// 功能：将调用转交给 brush，不传入参数。
 // rea decompile_all
 // name: QPalette::brush
 // address: 0x1e1c00

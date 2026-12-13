@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fcntl、__errno_location 的调用。
 // rea decompile_all
 // name: CdxSockSetBlocking
 // address: 0x10c434

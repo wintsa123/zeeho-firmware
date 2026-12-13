@@ -1,3 +1,4 @@
+// 功能：调用 stristr 并返回其结果。
 // rea decompile_all
 // name: stristr
 // address: 0x1034f0

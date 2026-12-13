@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001023f0。
 // rea decompile_all
 // name: uuid_unparse_upper
 // address: 0x102470

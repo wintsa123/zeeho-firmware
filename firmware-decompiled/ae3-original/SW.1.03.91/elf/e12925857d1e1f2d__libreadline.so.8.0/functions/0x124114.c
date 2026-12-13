@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_untranslate_keyseq、rl_bind_keyseq_if_unbound_in_map 的调用。
 // rea decompile_all
 // name: rl_bind_key_if_unbound
 // address: 0x124114

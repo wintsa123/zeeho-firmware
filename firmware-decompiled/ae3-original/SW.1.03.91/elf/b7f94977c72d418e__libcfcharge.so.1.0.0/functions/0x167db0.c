@@ -1,3 +1,4 @@
+// 功能：_Invoker：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::thread::_Invoker<std::tuple<std::function<void()>>>::_M_invoke<0ul>
 // address: 0x167db0

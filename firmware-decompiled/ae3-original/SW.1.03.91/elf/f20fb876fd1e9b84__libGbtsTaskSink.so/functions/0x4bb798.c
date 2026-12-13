@@ -1,3 +1,4 @@
+// 功能：构建 attr_srch_resp。
 // rea decompile_all
 // name: build_attr_srch_resp
 // address: 0x4bb798

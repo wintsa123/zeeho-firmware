@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 Background。
 // rea decompile_all
 // name: QQuickTextArea::setBackground
 // address: 0x188710

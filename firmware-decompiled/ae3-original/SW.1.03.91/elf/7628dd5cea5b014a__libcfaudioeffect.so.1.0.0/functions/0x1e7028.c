@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<short,std::allocator<short>>::_M_deallocate
 // address: 0x1e7028

@@ -1,3 +1,4 @@
+// 功能：QResource：设置 Locale。
 // rea decompile_all
 // name: QResource::setLocale
 // address: 0x266cb8

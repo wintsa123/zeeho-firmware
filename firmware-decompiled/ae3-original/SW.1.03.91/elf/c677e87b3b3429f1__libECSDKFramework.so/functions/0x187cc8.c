@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + 0x30 的值。
 // rea decompile_all
 // name: Json::ValueIteratorBase::deref
 // address: 0x187cc8

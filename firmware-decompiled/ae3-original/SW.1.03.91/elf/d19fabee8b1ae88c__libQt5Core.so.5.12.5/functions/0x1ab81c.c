@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancel 的调用。
 // rea decompile_all
 // name: QFutureInterfaceBase::reportCanceled
 // address: 0x1ab81c

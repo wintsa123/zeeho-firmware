@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__iter_equals_val<std::__cxx11::string_const>
 // address: 0x1e1840

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipeView 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickSwipeView::orientationChanged
 // address: 0x1e64bc

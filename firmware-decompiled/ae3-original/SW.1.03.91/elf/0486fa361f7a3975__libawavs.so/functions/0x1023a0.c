@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsFlushPictures。
 // rea decompile_all
 // name: AvsFlushPictures
 // address: 0x1023a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHqMsgResHandler，不传入参数。
 // rea decompile_all
 // name: CsrHqMsgResHandler
 // address: 0x237f60

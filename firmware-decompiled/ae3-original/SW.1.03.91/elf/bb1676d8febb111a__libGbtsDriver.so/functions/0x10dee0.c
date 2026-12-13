@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspTshyTimedEvent，不传入参数。
 // rea decompile_all
 // name: CsrAbcspTshyTimedEvent
 // address: 0x10dee0

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlApplicationEnginePrivate 对象。
 // rea decompile_all
 // name: QQmlApplicationEnginePrivate::~QQmlApplicationEnginePrivate
 // address: 0x313df8

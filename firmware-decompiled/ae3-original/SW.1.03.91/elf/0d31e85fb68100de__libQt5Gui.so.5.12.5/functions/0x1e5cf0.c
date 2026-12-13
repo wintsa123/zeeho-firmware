@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLineF::length。
 // rea decompile_all
 // name: <EXTERNAL>::QLineF::length
 // address: 0x1e5cf0

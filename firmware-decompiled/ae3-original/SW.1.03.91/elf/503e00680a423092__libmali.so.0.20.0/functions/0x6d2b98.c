@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<bool(*)(llvm::Bifrost::ModId,llvm::Bifrost::FamId)>::_M_manager
 // address: 0x6d2b98

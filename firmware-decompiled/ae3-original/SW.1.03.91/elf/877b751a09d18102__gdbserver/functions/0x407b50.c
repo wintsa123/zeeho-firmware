@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见刷新流缓冲区的操作。
 // rea decompile_all
 // name: FUN_00407b50
 // address: 0x407b50

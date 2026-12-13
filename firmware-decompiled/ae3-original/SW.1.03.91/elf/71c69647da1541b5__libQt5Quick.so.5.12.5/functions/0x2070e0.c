@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveCursorSelection。
 // rea decompile_all
 // name: QQuickTextInput::moveCursorSelection
 // address: 0x2070e0

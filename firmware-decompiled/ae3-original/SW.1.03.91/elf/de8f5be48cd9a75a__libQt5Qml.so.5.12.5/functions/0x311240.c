@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：检查是否具有 Dependencies。
 // rea decompile_all
 // name: QQmlBinding::hasDependencies
 // address: 0x311240

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractTextDocumentLayout::registerHandler。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractTextDocumentLayout::registerHandler
 // address: 0x2060b0

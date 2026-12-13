@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDC_Datawrite_Confirm，不传入参数。
 // rea decompile_all
 // name: SDC_Datawrite_Confirm
 // address: 0x23b1f0

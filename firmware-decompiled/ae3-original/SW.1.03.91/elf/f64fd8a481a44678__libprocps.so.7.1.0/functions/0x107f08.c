@@ -1,3 +1,4 @@
+// 功能：读取 ns_name。
 // rea decompile_all
 // name: get_ns_name
 // address: 0x107f08

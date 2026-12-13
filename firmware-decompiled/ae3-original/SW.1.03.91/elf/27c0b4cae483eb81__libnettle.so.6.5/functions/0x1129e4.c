@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_memxor3、__assert_fail 的调用。
 // rea decompile_all
 // name: nettle_eax_digest
 // address: 0x1129e4

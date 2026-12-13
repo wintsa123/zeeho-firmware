@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__int_to_char<char,unsigned_long>
 // address: 0x1ef860

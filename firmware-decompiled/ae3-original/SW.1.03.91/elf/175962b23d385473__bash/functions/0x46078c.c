@@ -1,3 +1,4 @@
+// 功能：设置 itemlist_dirty。
 // rea decompile_all
 // name: set_itemlist_dirty
 // address: 0x46078c

@@ -1,3 +1,4 @@
+// 功能：构造 QLockFile 对象。
 // rea decompile_all
 // name: QLockFile::QLockFile
 // address: 0x185300

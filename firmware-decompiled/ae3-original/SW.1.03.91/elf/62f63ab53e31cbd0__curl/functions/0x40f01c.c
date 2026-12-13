@@ -1,3 +1,4 @@
+// 功能：调用 poll 并返回其结果。
 // rea decompile_all
 // name: FUN_0040f01c
 // address: 0x40f01c

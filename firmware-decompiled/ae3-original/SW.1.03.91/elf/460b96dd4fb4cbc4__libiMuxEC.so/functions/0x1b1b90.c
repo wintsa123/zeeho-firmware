@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_get_node_type、node_attach 的调用。
 // rea decompile_all
 // name: plist_array_append_item
 // address: 0x1b1b90

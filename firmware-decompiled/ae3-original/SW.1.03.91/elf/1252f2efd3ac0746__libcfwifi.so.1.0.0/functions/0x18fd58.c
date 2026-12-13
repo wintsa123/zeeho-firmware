@@ -1,3 +1,4 @@
+// 功能：WiFiRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::wifi::WiFiRpcRequestHandler::handleRequest
 // address: 0x18fd58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sqlite3_data_count
 // address: 0x114ff0

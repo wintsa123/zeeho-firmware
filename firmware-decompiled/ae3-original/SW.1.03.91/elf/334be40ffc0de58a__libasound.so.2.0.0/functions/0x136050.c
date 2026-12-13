@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_chmap_parse_string，不传入参数。
 // rea decompile_all
 // name: snd_pcm_chmap_parse_string
 // address: 0x136050

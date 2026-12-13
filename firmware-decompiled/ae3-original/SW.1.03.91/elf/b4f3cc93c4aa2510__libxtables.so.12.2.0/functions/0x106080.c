@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ip6mask_to_cidr、strcpy 的调用。
 // rea decompile_all
 // name: xtables_ip6mask_to_numeric
 // address: 0x106080

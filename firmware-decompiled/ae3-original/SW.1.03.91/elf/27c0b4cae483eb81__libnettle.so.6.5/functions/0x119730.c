@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_salsa20_128_set_key
 // address: 0x119730

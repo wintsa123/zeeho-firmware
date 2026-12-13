@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isEnabled、QQuickItem::isVisible 的调用。
 // rea decompile_all
 // name: FUN_0033f254
 // address: 0x33f254

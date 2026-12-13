@@ -1,3 +1,4 @@
+// 功能：将调用转交给 peek。
 // rea decompile_all
 // name: QIODevice::peek
 // address: 0x18b500

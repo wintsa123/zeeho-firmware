@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 AutoFocusWind。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setAutoFocusWind
 // address: 0x12bbd0

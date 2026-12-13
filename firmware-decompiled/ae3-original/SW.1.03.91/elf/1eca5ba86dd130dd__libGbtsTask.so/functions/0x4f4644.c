@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerSet、CsrPanic 的调用。
 // rea decompile_all
 // name: timer_start
 // address: 0x4f4644

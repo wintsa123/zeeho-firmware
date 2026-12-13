@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callInternal。
 // rea decompile_all
 // name: QV4::QObjectMethod::callInternal
 // address: 0x1b04a0

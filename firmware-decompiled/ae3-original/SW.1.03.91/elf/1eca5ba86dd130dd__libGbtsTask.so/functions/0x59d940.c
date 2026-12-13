@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(param_1 + 0x20) + 1) 的值。
 // rea decompile_all
 // name: CsrSbcGetNumBlocks
 // address: 0x59d940

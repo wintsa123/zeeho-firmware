@@ -1,3 +1,4 @@
+// 功能：将调用转交给 children_count。
 // rea decompile_all
 // name: QQuickItemPrivate::children_count
 // address: 0x215210

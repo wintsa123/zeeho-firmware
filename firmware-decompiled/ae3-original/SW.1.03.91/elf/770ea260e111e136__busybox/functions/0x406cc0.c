@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hstrerror。
 // rea decompile_all
 // name: <EXTERNAL>::hstrerror
 // address: 0x406cc0

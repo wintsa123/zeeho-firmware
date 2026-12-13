@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resultReadyAt。
 // rea decompile_all
 // name: QFutureWatcherBase::resultReadyAt
 // address: 0x18eaa0

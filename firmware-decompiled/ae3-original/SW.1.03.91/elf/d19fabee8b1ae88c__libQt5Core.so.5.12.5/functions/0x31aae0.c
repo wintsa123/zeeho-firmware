@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0031a1dc。
 // rea decompile_all
 // name: QTextStream::flush
 // address: 0x31aae0

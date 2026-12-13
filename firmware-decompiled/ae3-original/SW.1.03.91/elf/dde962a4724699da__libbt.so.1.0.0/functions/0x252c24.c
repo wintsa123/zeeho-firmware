@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::bt::SoundChannel>>::construct<mmi::utils::CFFuture<mmi::bt::SoundChannel>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::SoundChannel>>&>
 // address: 0x252c24

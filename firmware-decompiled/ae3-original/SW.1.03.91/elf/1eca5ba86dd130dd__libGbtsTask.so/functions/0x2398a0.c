@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattValidateBtConnIdByMtu，不传入参数。
 // rea decompile_all
 // name: CsrBtGattValidateBtConnIdByMtu
 // address: 0x2398a0

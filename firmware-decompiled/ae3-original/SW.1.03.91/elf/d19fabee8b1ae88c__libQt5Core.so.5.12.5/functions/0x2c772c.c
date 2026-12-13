@@ -1,3 +1,4 @@
+// 功能：QElapsedTimer：检查是否具有 Expired。
 // rea decompile_all
 // name: QElapsedTimer::hasExpired
 // address: 0x2c772c

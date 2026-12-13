@@ -1,3 +1,4 @@
+// 功能：QQuickItem：检查是否具有 ActiveFocus。
 // rea decompile_all
 // name: QQuickItem::hasActiveFocus
 // address: 0x2b23cc

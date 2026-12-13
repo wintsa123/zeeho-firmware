@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AdaptCoefProbs。
 // rea decompile_all
 // name: Vp9AdaptCoefProbs
 // address: 0x104030

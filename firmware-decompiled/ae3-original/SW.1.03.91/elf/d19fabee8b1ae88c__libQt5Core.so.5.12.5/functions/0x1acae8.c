@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFutureInterfaceBase::progressMinimum 的调用。
 // rea decompile_all
 // name: QFutureWatcherBase::progressMinimum
 // address: 0x1acae8

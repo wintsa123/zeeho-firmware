@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stbi_info_from_file、fclose 的调用。
 // rea decompile_all
 // name: stbi_info
 // address: 0x15e4c4

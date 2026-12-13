@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibilityChanged。
 // rea decompile_all
 // name: QQuickWindowAttached::visibilityChanged
 // address: 0x207920

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cancel_down_bits，不传入参数。
 // rea decompile_all
 // name: nl_cancel_down_bits
 // address: 0x108810

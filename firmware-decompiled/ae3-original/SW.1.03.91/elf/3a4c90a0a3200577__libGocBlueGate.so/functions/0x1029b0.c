@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_call_state_by_bt，不传入参数。
 // rea decompile_all
 // name: get_call_state_by_bt
 // address: 0x1029b0

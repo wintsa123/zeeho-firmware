@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::find_first_of、std::__throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::splitString
 // address: 0x236780

@@ -1,3 +1,4 @@
+// 功能：创建 Socket。
 // rea decompile_all
 // name: createSocket
 // address: 0x2b8c38

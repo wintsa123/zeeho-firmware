@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clear，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::free_list::_M_clear
 // address: 0x18a940

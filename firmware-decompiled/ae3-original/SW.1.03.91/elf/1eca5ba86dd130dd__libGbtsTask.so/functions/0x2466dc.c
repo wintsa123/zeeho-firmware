@@ -1,3 +1,4 @@
+// 功能：处理 rx_data 事件。
 // rea decompile_all
 // name: on_rx_data
 // address: 0x2466dc

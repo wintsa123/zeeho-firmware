@@ -1,3 +1,4 @@
+// 功能：构造 basic_endpoint 对象。
 // rea decompile_all
 // name: asio::local::basic_endpoint<asio::local::stream_protocol>::basic_endpoint
 // address: 0x1ef250

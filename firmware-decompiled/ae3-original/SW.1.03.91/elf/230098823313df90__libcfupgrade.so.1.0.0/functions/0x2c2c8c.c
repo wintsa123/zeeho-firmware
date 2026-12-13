@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：读取 AndLogDID。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::readAndLogDID
 // address: 0x2c2c8c

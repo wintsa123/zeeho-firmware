@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：发送 DataToServer。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::sendDataToServer
 // address: 0x158dc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::removeProperty。
 // rea decompile_all
 // name: FUN_002deb10
 // address: 0x2deb10

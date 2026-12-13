@@ -1,3 +1,4 @@
+// 功能：调用 doTakePicture 并返回其结果。
 // rea decompile_all
 // name: android::CameraHardware::doTakePicture
 // address: 0x11f7a0

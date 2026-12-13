@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::notification::NotificationRpcRequestHandler2,mmi::notification::NotificationManagerService2*>
 // address: 0x182c90

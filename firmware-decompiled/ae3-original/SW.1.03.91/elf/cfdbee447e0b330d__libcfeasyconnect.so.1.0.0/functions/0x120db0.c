@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::move_iterator<std::weak_ptr<mmi::easy::IEasyConnectObserver>*>>
 // address: 0x120db0

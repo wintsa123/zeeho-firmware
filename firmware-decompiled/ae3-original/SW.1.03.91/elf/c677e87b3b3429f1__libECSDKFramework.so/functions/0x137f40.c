@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidUUID。
 // rea decompile_all
 // name: ECSDKFrameWork::ECUtil::isValidUUID
 // address: 0x137f40

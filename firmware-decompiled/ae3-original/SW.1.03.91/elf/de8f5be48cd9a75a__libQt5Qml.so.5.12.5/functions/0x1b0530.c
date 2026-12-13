@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_objectLiteral。
 // rea decompile_all
 // name: QV4::Runtime::method_objectLiteral
 // address: 0x1b0530

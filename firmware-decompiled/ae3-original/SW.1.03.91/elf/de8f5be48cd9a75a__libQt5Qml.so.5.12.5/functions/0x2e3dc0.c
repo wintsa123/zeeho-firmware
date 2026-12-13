@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlDataBlob::addDependency。
 // rea decompile_all
 // name: FUN_002e3dc0
 // address: 0x2e3dc0

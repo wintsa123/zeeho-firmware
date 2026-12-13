@@ -1,3 +1,4 @@
+// 功能：读取 job_by_name。
 // rea decompile_all
 // name: get_job_by_name
 // address: 0x4644f0

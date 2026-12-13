@@ -1,3 +1,4 @@
+// 功能：transfer_all_t：执行函数调用运算。
 // rea decompile_all
 // name: asio::detail::transfer_all_t::operator()
 // address: 0x20f7b0

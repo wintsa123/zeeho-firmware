@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScBondReqCancelHandler。
 // rea decompile_all
 // name: CsrBtScBondReqCancelHandlerAllowReset
 // address: 0x3d7c88

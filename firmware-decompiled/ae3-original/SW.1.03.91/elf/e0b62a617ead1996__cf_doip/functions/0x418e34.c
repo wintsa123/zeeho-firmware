@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zero 的调用。
 // rea decompile_all
 // name: std::chrono::duration<long,std::ratio<1l,1000000000l>>::zero
 // address: 0x418e34

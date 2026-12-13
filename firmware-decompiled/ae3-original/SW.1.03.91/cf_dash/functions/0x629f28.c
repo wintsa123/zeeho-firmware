@@ -1,3 +1,4 @@
+// 功能：处理 NotifyData 的 ShutDown 槽调用。
 // rea decompile_all
 // name: NotifyData::slotsShutDown
 // address: 0x629f28

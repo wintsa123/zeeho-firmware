@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveLayoutMirror。
 // rea decompile_all
 // name: QQuickItemPrivate::resolveLayoutMirror
 // address: 0x208c30

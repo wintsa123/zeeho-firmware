@@ -1,3 +1,4 @@
+// 功能：设置 zero。
 // rea decompile_all
 // name: set_zero
 // address: 0x10bfb8

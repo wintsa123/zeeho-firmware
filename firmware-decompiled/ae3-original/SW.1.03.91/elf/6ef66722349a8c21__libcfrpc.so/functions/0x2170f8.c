@@ -1,3 +1,4 @@
+// 功能：service_registry：初始化 key。
 // rea decompile_all
 // name: asio::detail::service_registry::init_key<asio::detail::epoll_reactor>
 // address: 0x2170f8

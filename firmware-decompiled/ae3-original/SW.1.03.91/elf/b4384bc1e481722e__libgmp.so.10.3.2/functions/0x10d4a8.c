@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpf_set_d 的调用。
 // rea decompile_all
 // name: __gmpf_init_set_d
 // address: 0x10d4a8

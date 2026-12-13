@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlListReference::canCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlListReference::canCount
 // address: 0x2085b0

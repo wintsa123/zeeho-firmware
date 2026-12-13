@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_xts128_encrypt 的调用。
 // rea decompile_all
 // name: FUN_002453d8
 // address: 0x2453d8

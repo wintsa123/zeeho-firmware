@@ -1,3 +1,4 @@
+// 功能：QTextStream：重置 状态。
 // rea decompile_all
 // name: QTextStream::resetStatus
 // address: 0x31af98

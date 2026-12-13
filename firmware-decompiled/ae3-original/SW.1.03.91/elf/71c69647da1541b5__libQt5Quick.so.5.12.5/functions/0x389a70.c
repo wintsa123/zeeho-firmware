@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 frameWidthChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::frameWidthChanged
 // address: 0x389a70

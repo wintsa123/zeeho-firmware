@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 == (char *)0x0 的值。
 // rea decompile_all
 // name: __gnu_cxx::__is_null_pointer<char_const>
 // address: 0x104750

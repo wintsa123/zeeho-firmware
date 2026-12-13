@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_cmp_prefix 的调用。
 // rea decompile_all
 // name: xfrmnl_sel_cmp
 // address: 0x10b5b0

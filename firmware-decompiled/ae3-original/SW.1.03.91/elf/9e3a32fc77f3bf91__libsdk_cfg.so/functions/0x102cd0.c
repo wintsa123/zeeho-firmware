@@ -1,3 +1,4 @@
+// 功能：设置 ini_value。
 // rea decompile_all
 // name: set_ini_value
 // address: 0x102cd0

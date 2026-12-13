@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x30 的值。
 // rea decompile_all
 // name: QRasterPlatformPixmap::buffer
 // address: 0x255f20

@@ -1,3 +1,4 @@
+// 功能：发出 QItemSelectionModel 的 currentChanged 信号。
 // rea decompile_all
 // name: QItemSelectionModel::currentChanged
 // address: 0x2a2e0c

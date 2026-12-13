@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_open_ptms，不传入参数。
 // rea decompile_all
 // name: profile_open_ptms
 // address: 0x23bf10

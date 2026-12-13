@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase。
 // rea decompile_all
 // name: std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::_M_erase
 // address: 0x1e8ce0

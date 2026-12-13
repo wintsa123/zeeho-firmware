@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509V3_EXT_val_prn。
 // rea decompile_all
 // name: X509V3_EXT_val_prn
 // address: 0x196780

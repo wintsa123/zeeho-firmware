@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLTextureBlitter::setOpacity。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLTextureBlitter::setOpacity
 // address: 0x127bf0

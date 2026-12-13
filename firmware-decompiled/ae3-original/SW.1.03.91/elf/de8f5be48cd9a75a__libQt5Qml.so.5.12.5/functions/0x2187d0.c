@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::IdentifierTable::asPropertyKeyImpl、QV4::Heap::String::simplifyString 的调用。
 // rea decompile_all
 // name: FUN_002187d0
 // address: 0x2187d0

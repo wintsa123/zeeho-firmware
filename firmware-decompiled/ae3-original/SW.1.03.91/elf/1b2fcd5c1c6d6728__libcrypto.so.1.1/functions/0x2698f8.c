@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OSSL_STORE_eof、OSSL_STORE_INFO_get_type 的调用。
 // rea decompile_all
 // name: OSSL_STORE_load
 // address: 0x2698f8

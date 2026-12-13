@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enumValue。
 // rea decompile_all
 // name: QQmlType::enumValue
 // address: 0x1acb80

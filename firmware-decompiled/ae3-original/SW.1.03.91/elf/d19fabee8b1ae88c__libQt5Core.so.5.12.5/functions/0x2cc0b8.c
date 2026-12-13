@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initLocale、appName 的调用。
 // rea decompile_all
 // name: QCoreApplicationPrivate::init
 // address: 0x2cc0b8

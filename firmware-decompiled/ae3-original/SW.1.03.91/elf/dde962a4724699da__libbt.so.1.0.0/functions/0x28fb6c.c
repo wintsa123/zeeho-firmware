@@ -1,3 +1,4 @@
+// 功能：返回 __allocated_ptr 持有的指针。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFPromise<std::__cxx11::string>,std::allocator<mmi::utils::CFPromise<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>>>::get
 // address: 0x28fb6c

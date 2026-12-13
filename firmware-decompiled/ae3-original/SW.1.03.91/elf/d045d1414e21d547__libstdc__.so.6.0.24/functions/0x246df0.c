@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 grouping、std::string::size 的调用。
 // rea decompile_all
 // name: std::__numpunct_cache<wchar_t>::_M_cache
 // address: 0x246df0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::device。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::device
 // address: 0x2155f0

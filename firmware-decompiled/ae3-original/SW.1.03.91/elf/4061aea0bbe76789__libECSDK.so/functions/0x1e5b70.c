@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 StopPhoneVR。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendStopPhoneVR
 // address: 0x1e5b70

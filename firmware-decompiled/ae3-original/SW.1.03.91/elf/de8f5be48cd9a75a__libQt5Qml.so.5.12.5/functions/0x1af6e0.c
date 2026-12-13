@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWritable。
 // rea decompile_all
 // name: QQmlProperty::isWritable
 // address: 0x1af6e0

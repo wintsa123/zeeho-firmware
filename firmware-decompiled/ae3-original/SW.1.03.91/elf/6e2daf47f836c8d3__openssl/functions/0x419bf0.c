@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_pkey_ctx_ctrl。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_pkey_ctx_ctrl
 // address: 0x419bf0

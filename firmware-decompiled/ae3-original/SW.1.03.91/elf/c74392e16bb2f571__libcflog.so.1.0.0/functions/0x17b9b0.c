@@ -1,3 +1,4 @@
+// 功能：构造 __atomic_futex_unsigned 对象。
 // rea decompile_all
 // name: std::__atomic_futex_unsigned<2147483648u>::__atomic_futex_unsigned
 // address: 0x17b9b0

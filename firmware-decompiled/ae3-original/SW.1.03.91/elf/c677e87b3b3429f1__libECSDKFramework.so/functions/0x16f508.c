@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 5。
 // rea decompile_all
 // name: ECSDKHelper::transferBtnEventType
 // address: 0x16f508

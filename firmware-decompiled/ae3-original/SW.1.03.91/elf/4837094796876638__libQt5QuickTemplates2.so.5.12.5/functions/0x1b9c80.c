@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::forceActiveFocus。
 // rea decompile_all
 // name: QQuickPopup::forceActiveFocus
 // address: 0x1b9c80

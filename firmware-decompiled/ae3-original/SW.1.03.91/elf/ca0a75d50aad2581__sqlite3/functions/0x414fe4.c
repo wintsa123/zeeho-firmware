@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、strncmp 的调用。
 // rea decompile_all
 // name: FUN_00414fe4
 // address: 0x414fe4

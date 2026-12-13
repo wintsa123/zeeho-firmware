@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、strcmp 的调用。
 // rea decompile_all
 // name: install_app
 // address: 0x2c5238

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_create、strlen 的调用。
 // rea decompile_all
 // name: FUN_00432e3c
 // address: 0x432e3c

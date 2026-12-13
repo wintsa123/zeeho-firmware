@@ -1,3 +1,4 @@
+// 功能：QAnimationDriver：启动 时间。
 // rea decompile_all
 // name: QAnimationDriver::startTime
 // address: 0x191dec

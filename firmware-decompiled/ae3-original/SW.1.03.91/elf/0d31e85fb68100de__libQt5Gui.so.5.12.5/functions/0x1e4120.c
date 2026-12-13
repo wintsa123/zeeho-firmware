@@ -1,3 +1,4 @@
+// 功能：QKeySequence：执行赋值操作。
 // rea decompile_all
 // name: QKeySequence::operator=
 // address: 0x1e4120

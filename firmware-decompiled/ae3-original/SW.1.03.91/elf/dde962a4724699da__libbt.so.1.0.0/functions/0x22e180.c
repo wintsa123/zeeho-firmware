@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::bt::Contact,mmi::bt::Contact_const&>
 // address: 0x22e180

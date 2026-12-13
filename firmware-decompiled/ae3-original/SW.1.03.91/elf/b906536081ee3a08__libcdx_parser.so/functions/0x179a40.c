@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncasecmp、strlen 的调用。
 // rea decompile_all
 // name: MakeURL
 // address: 0x179a40

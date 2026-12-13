@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::qt_metacall
 // address: 0x130870

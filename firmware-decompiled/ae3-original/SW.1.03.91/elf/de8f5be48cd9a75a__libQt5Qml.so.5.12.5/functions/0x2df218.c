@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qmlProtectModule。
 // rea decompile_all
 // name: FUN_002df218
 // address: 0x2df218

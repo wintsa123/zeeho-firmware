@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 1000000。
 // rea decompile_all
 // name: nl_cancel_down_us
 // address: 0x1145d0

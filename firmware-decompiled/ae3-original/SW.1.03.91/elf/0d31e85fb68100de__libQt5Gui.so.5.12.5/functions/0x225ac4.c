@@ -1,3 +1,4 @@
+// 功能：QScreen：设置 OrientationUpdateMask。
 // rea decompile_all
 // name: QScreen::setOrientationUpdateMask
 // address: 0x225ac4

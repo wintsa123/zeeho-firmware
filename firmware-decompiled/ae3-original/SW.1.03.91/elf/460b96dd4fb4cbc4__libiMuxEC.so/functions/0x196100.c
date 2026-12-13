@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asInt64。
 // rea decompile_all
 // name: Json::Value::asInt64
 // address: 0x196100

@@ -1,3 +1,4 @@
+// 功能：AsioServerHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::utils::AsioServerHandler::onMessageReceived
 // address: 0x2382bc

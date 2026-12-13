@@ -1,3 +1,4 @@
+// 功能：QQuickContentItem：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickContentItem::metaObject
 // address: 0x1db974

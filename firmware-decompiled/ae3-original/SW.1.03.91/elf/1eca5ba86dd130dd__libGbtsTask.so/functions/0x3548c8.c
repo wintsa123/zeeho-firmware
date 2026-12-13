@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_serial_port、strcpy 的调用。
 // rea decompile_all
 // name: CsrBtAppTransportSetDefault
 // address: 0x3548c8

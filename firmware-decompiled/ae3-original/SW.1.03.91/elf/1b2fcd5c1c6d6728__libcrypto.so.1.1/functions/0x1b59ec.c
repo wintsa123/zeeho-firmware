@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_TYPE_unpack_sequence 的调用。
 // rea decompile_all
 // name: FUN_001b59ec
 // address: 0x1b59ec

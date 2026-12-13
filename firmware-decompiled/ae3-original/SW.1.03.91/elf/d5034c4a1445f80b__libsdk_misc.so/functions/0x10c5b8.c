@@ -1,3 +1,4 @@
+// 功能：SortedVectorImpl：执行赋值操作。
 // rea decompile_all
 // name: android::SortedVectorImpl::operator=
 // address: 0x10c5b8

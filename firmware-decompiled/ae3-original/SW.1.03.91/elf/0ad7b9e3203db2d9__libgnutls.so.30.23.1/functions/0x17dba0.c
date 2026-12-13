@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_psk_set_server_credentials_hint
 // address: 0x17dba0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::charFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::charFormat
 // address: 0x20dd60

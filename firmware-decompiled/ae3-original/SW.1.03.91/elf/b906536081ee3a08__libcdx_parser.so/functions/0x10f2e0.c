@@ -1,3 +1,4 @@
+// 功能：调用 cdx_vorbis_comment 并返回其结果。
 // rea decompile_all
 // name: cdx_vorbis_comment
 // address: 0x10f2e0

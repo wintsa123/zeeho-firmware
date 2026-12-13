@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set_hostflags
 // address: 0x265fb0

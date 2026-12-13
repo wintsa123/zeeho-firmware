@@ -1,3 +1,4 @@
+// 功能：解引用 _Node_const_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<unsigned_int_const,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>,false,false>::operator*
 // address: 0x290f60

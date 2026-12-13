@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmRejectRfcConnectionInd 消息。
 // rea decompile_all
 // name: CsrBtCmRejectRfcConnectionIndSer
 // address: 0x44aae0

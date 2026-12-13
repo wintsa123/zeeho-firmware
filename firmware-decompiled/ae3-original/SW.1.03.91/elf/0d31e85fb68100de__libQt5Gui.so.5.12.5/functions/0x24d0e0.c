@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 Quality。
 // rea decompile_all
 // name: QPictureIO::setQuality
 // address: 0x24d0e0

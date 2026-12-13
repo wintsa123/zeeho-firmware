@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_find、memcpy 的调用。
 // rea decompile_all
 // name: dtls1_retransmit_message
 // address: 0x21c7c8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgMpUnregisterReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgMpUnregisterReqSer
 // address: 0x41b770

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::id、QTouchEvent::TouchPoint::state 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::acceptTouch
 // address: 0x19dd98

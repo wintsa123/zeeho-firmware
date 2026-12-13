@@ -1,3 +1,4 @@
+// 功能：调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: AudioAMRAMRCopyright
 // address: 0x103b98

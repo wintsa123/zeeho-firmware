@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_ulp_receiver_test_req、CsrBtCmCallbackSendSimpleBlock 的调用。
 // rea decompile_all
 // name: CsrBtCmLeReceiverTestReqHandler
 // address: 0x41204c

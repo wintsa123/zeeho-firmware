@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notify4GAddmInfo，不传入参数。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notify4GAddmInfo
 // address: 0x184570

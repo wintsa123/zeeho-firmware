@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: __gmp_default_free
 // address: 0x10c1bc

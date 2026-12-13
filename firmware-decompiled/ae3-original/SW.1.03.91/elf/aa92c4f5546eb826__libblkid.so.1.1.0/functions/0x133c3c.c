@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vfscanf、fclose 的调用。
 // rea decompile_all
 // name: FUN_00133c3c
 // address: 0x133c3c

@@ -1,3 +1,4 @@
+// 功能：MmiStorage：判断是否为 Initialized。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::isInitialized
 // address: 0x11f4c8

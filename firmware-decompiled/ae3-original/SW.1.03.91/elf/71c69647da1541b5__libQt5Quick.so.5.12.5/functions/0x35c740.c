@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::footerItemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035c740
 // address: 0x35c740

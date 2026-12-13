@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl::_Vector_impl
 // address: 0x1e27e0

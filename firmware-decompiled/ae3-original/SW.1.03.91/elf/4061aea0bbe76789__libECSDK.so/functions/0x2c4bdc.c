@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 help 的调用。
 // rea decompile_all
 // name: FUN_002c4bdc
 // address: 0x2c4bdc

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_MD_CTX_create 并返回其结果。
 // rea decompile_all
 // name: EVP_MD_CTX_create
 // address: 0x190e10

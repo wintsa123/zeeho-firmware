@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Engine_hasAllow、LogError 的调用。
 // rea decompile_all
 // name: can_http
 // address: 0x41b968

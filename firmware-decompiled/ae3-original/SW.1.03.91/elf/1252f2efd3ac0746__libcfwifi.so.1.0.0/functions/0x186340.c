@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attachEvents。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::attachEvents
 // address: 0x186340

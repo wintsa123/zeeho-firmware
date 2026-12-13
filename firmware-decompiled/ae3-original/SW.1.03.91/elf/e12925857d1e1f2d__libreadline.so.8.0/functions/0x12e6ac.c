@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _rl_unget_char。
 // rea decompile_all
 // name: FUN_0012e6ac
 // address: 0x12e6ac

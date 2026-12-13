@@ -1,3 +1,4 @@
+// 功能：析构 QPersistentModelIndex 对象。
 // rea decompile_all
 // name: QPersistentModelIndex::~QPersistentModelIndex
 // address: 0x18ccb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EncDataCompDestory。
 // rea decompile_all
 // name: EncDataCompDestory
 // address: 0x1023e0

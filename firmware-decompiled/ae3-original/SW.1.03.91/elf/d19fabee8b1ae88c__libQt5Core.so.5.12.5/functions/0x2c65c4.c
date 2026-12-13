@@ -1,3 +1,4 @@
+// 功能：QAbstractEventDispatcher：移除 NativeEventFilter。
 // rea decompile_all
 // name: QAbstractEventDispatcher::removeNativeEventFilter
 // address: 0x2c65c4

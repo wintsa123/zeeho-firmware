@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x1e 处的字段。
 // rea decompile_all
 // name: xfrmnl_sel_get_sportmask
 // address: 0x10b804

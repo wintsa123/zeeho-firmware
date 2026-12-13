@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::screen、QGuiApplication::primaryScreen 的调用。
 // rea decompile_all
 // name: QPaintDeviceWindow::metric
 // address: 0x22ca5c

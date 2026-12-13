@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSdSearchResultInd 消息。
 // rea decompile_all
 // name: CsrBtSdSearchResultIndDes
 // address: 0x4aaaf4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unsetError。
 // rea decompile_all
 // name: QFileDevice::unsetError
 // address: 0x18ec90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeConvertToUTC，不传入参数。
 // rea decompile_all
 // name: timeConvertToUTC
 // address: 0x1158e0

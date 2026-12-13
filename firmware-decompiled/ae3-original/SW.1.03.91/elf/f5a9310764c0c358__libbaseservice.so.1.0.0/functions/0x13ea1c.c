@@ -1,3 +1,4 @@
+// 功能：构造 BaseServiceRequestHandler 对象。
 // rea decompile_all
 // name: mmi::utils::BaseServiceRequestHandler::BaseServiceRequestHandler
 // address: 0x13ea1c

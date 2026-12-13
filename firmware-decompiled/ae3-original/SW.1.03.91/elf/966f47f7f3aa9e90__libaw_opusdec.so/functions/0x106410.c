@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ff_opus_error_to_averror，不传入参数。
 // rea decompile_all
 // name: ff_opus_error_to_averror
 // address: 0x106410

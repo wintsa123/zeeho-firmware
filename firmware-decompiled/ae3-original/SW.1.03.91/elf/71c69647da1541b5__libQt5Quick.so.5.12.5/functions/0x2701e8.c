@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 RectangleNode。
 // rea decompile_all
 // name: QSGEngine::createRectangleNode
 // address: 0x2701e8

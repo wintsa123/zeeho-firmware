@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaEnumBuilder::setIsScoped。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaEnumBuilder::setIsScoped
 // address: 0x1b2e70

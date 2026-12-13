@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getVeAwOpsS、getVeVp9OpsS 的调用。
 // rea decompile_all
 // name: GetVeOpsS
 // address: 0x107d0c

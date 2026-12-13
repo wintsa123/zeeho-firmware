@@ -1,3 +1,4 @@
+// 功能：QGridLayoutItem：设置 RowSpan。
 // rea decompile_all
 // name: QGridLayoutItem::setRowSpan
 // address: 0x381194

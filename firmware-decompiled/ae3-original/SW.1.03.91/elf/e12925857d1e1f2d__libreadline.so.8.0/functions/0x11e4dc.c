@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_block_sigint、fileno 的调用。
 // rea decompile_all
 // name: rl_prep_terminal
 // address: 0x11e4dc

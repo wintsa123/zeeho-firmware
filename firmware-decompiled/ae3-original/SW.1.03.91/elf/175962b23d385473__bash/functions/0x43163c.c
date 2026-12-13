@@ -1,3 +1,4 @@
+// 功能：查找 variable_nameref_for_create。
 // rea decompile_all
 // name: find_variable_nameref_for_create
 // address: 0x43163c

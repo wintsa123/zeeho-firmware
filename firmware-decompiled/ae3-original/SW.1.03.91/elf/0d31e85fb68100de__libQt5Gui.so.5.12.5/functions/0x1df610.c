@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populate。
 // rea decompile_all
 // name: QTextureGlyphCache::populate
 // address: 0x1df610

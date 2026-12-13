@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear，不传入参数。
 // rea decompile_all
 // name: QSortFilterProxyModel::clear
 // address: 0x18a6e0

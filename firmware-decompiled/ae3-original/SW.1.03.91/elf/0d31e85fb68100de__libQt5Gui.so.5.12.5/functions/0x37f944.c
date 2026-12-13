@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qHash 的调用。
 // rea decompile_all
 // name: FUN_0037f944
 // address: 0x37f944

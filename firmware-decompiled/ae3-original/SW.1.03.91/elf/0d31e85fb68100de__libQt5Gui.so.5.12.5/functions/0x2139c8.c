@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Cursor。
 // rea decompile_all
 // name: QWindow::setCursor
 // address: 0x2139c8

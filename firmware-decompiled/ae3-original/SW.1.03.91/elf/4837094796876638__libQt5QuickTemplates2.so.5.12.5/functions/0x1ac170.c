@@ -1,3 +1,4 @@
+// 功能：读取 QQuickMenu 的当前索引。
 // rea decompile_all
 // name: QQuickMenu::currentIndex
 // address: 0x1ac170

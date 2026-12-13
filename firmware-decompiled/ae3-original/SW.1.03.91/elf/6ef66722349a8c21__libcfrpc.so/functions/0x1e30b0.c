@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: asio::detail::get_recycling_allocator<std::allocator<void>,asio::detail::thread_info_base::executor_function_tag>::get
 // address: 0x1e30b0

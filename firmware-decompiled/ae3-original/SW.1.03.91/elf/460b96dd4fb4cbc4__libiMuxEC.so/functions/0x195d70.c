@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_client_factory_start_service，不传入参数。
 // rea decompile_all
 // name: service_client_factory_start_service
 // address: 0x195d70

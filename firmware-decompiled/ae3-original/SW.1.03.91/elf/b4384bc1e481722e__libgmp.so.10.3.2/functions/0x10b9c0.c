@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_randinit_lc_2exp，不传入参数。
 // rea decompile_all
 // name: __gmp_randinit_lc_2exp
 // address: 0x10b9c0

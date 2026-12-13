@@ -1,3 +1,4 @@
+// 功能：析构 _Rb_tree_impl 对象。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::_Rb_tree_impl<std::less<std::__cxx11::string>,true>::~_Rb_tree_impl
 // address: 0x21ff40

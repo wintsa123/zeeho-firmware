@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OBJ_txt2nid 的调用。
 // rea decompile_all
 // name: OCSP_accept_responses_new
 // address: 0x237ab8

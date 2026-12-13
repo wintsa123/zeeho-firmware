@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoRepeatDelayChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::autoRepeatDelayChanged
 // address: 0x1839b0

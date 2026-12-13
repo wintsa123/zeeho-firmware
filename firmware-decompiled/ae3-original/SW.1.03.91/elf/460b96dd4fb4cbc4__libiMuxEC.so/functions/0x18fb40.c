@@ -1,3 +1,4 @@
+// 功能：调用 X509_ATTRIBUTE_count 并返回其结果。
 // rea decompile_all
 // name: X509_ATTRIBUTE_count
 // address: 0x18fb40

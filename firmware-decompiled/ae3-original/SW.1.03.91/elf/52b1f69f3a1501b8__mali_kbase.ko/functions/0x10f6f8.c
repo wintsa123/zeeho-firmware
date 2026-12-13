@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_tl_attrib_atom_state 的调用。
 // rea decompile_all
 // name: kbase_event_post
 // address: 0x10f6f8

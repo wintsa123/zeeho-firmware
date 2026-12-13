@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wbkgdset。
 // rea decompile_all
 // name: bkgdset
 // address: 0x116cf8

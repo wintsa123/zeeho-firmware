@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformSurface::surface。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformSurface::surface
 // address: 0x127ec0

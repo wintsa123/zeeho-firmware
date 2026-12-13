@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：设置 NamespaceProcessing。
 // rea decompile_all
 // name: QXmlStreamReader::setNamespaceProcessing
 // address: 0x31e238

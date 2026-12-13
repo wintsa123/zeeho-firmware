@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 cVar1 == cVar2。
 // rea decompile_all
 // name: FUN_00200518
 // address: 0x200518

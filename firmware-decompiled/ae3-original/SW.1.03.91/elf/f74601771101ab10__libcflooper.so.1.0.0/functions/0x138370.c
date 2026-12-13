@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::allocator::allocator。
 // rea decompile_all
 // name: <EXTERNAL>::std::allocator<char>::allocator
 // address: 0x138370

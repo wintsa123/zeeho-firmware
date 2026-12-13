@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::applicationState。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::applicationState
 // address: 0x204690

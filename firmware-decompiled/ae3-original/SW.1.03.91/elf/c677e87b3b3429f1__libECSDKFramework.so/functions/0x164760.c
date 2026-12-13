@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKFrameContext 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::ECSDKFrameContext
 // address: 0x164760

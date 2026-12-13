@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 progressChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::progressChanged
 // address: 0x31a270

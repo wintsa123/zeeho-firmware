@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：设置 ImplicitResizeEnabled。
 // rea decompile_all
 // name: QQuickTextEditPrivate::setImplicitResizeEnabled
 // address: 0x31579c

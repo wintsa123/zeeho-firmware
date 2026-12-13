@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 == (Object *)0x0 的值。
 // rea decompile_all
 // name: QV4::Module::virtualSetPrototypeOf
 // address: 0x269bd0

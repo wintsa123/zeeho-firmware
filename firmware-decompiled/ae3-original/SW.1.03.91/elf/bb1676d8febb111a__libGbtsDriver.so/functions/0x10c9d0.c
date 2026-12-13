@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_app_wifi_status，不传入参数。
 // rea decompile_all
 // name: get_app_wifi_status
 // address: 0x10c9d0

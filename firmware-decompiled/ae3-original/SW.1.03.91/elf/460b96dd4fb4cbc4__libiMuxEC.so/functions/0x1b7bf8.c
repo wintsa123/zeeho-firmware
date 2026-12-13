@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mktime64，不传入参数。
 // rea decompile_all
 // name: timelocal64
 // address: 0x1b7bf8

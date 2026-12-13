@@ -1,3 +1,4 @@
+// 功能：解析 Descriptor。
 // rea decompile_all
 // name: parseDescriptor
 // address: 0x15fc80

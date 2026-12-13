@@ -1,3 +1,4 @@
+// 功能：调用 requestEmptyFramePic 并返回其结果。
 // rea decompile_all
 // name: requestEmptyFramePic
 // address: 0x101c20

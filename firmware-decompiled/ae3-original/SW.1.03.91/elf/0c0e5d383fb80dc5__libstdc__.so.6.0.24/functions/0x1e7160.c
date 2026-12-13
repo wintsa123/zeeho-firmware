@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::_M_convert_from_char
 // address: 0x1e7160

@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: iterator_create
 // address: 0x1a7d90

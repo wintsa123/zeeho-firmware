@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fread、fileno 的调用。
 // rea decompile_all
 // name: pcap_fopen_offline_with_tstamp_precision
 // address: 0x11b35c

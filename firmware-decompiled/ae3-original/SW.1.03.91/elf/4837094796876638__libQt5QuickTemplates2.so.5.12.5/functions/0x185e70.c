@@ -1,3 +1,4 @@
+// 功能：QQuickOverlay：设置 Modeless。
 // rea decompile_all
 // name: QQuickOverlay::setModeless
 // address: 0x185e70

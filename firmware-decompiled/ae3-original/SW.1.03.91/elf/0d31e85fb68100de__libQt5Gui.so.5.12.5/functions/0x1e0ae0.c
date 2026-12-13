@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::lastPos
 // address: 0x1e0ae0

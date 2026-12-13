@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLoggingCategory::setEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QLoggingCategory::setEnabled
 // address: 0x1041b0

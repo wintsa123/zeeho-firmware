@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentAggregatedBytes。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::currentAggregatedBytes
 // address: 0x224540

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e041c、FUN_001e0dd0。
 // rea decompile_all
 // name: QLocalePrivate::bcp47Name
 // address: 0x1e0fc0

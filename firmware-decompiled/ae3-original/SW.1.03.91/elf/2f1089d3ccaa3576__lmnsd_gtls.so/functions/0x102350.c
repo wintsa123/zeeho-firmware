@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_x509_crt_get_pk_algorithm。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_x509_crt_get_pk_algorithm
 // address: 0x102350

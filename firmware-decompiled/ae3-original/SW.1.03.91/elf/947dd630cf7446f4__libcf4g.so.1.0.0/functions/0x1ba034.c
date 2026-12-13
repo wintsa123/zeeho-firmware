@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::four_g::BasicSimDateInfo,false,false>::_M_construct<mmi::four_g::BasicSimDateInfo_const&>
 // address: 0x1ba034

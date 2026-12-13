@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：设置 FocusInScope。
 // rea decompile_all
 // name: QQuickWindowPrivate::setFocusInScope
 // address: 0x2ca0d0

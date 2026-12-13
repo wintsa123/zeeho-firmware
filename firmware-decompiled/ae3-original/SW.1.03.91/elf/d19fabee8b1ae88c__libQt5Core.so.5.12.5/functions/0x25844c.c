@@ -1,3 +1,4 @@
+// 功能：构造 QFile 对象。
 // rea decompile_all
 // name: QFile::QFile
 // address: 0x25844c

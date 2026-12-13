@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_free、EC_KEY_free 的调用。
 // rea decompile_all
 // name: FUN_001debd0
 // address: 0x1debd0

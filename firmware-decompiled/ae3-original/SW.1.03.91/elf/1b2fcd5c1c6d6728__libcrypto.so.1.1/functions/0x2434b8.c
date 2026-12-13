@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_ndef_i2d 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS7_NDEF
 // address: 0x2434b8

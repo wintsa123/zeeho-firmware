@@ -1,3 +1,4 @@
+// 功能：QStyleHints：显示 IsMaximized。
 // rea decompile_all
 // name: QStyleHints::showIsMaximized
 // address: 0x1e34a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightPaddingChanged。
 // rea decompile_all
 // name: QQuickPopup::rightPaddingChanged
 // address: 0x188830

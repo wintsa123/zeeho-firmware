@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x30 处的字段。
 // rea decompile_all
 // name: std::wstreambuf::epptr
 // address: 0x3b15e8

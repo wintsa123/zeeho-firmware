@@ -1,3 +1,4 @@
+// 功能：析构 QQmlAdaptorModel 对象。
 // rea decompile_all
 // name: QQmlAdaptorModel::~QQmlAdaptorModel
 // address: 0x1afb20

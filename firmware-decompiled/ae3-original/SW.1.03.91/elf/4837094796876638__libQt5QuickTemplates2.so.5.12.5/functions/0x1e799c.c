@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextAreaAttached 的 flickableChanged 信号。
 // rea decompile_all
 // name: QQuickTextAreaAttached::flickableChanged
 // address: 0x1e799c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 textureSizeChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::textureSizeChanged
 // address: 0x378708

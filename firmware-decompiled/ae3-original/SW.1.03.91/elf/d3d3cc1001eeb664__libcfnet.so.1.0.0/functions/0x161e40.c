@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回起始迭代器。
 // rea decompile_all
 // name: std::_Rb_tree<UpgradeFailedCode,std::pair<UpgradeFailedCode_const,std::__cxx11::string>,std::_Select1st<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::begin
 // address: 0x161e40

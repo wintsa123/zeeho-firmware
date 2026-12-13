@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、fdatasync 的调用。
 // rea decompile_all
 // name: FUN_00141494
 // address: 0x141494

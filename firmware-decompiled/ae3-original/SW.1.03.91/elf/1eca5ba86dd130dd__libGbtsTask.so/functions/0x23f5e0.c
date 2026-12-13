@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfHandleMultipleAtCommand，不传入参数。
 // rea decompile_all
 // name: CsrBtHfHandleMultipleAtCommand
 // address: 0x23f5e0

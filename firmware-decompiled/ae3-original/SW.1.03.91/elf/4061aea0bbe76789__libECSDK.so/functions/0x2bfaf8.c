@@ -1,3 +1,4 @@
+// 功能：构造 ECHIDTransfer 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTransfer::ECHIDTransfer
 // address: 0x2bfaf8

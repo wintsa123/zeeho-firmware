@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_newStrFromCStr。
 // rea decompile_all
 // name: <EXTERNAL>::es_newStrFromCStr
 // address: 0x114980

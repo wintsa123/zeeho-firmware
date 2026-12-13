@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 NoBlocked。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setNoBlocked
 // address: 0x31b520

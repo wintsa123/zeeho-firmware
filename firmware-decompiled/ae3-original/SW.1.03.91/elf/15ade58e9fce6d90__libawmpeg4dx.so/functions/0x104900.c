@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetMbInfo。
 // rea decompile_all
 // name: Mp4SetMbInfo
 // address: 0x104900

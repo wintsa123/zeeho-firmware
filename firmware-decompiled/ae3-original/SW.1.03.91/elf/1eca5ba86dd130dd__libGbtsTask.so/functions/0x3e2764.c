@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、CsrBtGattFindInclServicesReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtSdGattDbSearchHandler
 // address: 0x3e2764

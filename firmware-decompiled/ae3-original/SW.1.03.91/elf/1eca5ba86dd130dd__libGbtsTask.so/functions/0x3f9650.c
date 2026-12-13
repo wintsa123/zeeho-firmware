@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003f9108。
 // rea decompile_all
 // name: CsrBtCmPropgateSyncDiscIndEvents
 // address: 0x3f9650

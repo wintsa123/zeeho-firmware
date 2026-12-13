@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::onCPProperty
 // address: 0x1c7a7c

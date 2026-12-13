@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEglFSDeviceIntegrationFactory::keys、qEnvironmentVariableIsSet 的调用。
 // rea decompile_all
 // name: qt_egl_device_integration
 // address: 0x12bd04

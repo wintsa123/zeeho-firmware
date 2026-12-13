@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：设置 CharFormat。
 // rea decompile_all
 // name: QTextDocumentPrivate::setCharFormat
 // address: 0x2ac9a8

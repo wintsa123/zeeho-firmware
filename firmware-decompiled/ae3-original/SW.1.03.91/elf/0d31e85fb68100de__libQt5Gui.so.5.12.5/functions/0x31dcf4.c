@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPageLayout::pageSize、QPageSize::id 的调用。
 // rea decompile_all
 // name: QPagedPaintDevice::pageSize
 // address: 0x31dcf4

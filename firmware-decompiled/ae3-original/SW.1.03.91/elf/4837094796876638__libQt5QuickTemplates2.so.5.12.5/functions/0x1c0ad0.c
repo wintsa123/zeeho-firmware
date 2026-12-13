@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001bfef8。
 // rea decompile_all
 // name: QQuickScrollBar::visualPosition
 // address: 0x1c0ad0

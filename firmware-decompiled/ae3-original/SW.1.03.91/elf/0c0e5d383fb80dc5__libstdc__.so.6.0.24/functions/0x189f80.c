@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_internal_buffer。
 // rea decompile_all
 // name: std::filebuf::_M_destroy_internal_buffer
 // address: 0x189f80

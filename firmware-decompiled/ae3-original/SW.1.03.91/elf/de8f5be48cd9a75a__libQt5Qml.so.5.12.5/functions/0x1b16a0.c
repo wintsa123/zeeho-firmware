@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::groupSeparator。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::groupSeparator
 // address: 0x1b16a0

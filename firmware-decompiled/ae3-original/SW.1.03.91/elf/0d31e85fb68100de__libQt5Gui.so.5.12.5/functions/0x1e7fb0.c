@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToBeDestroyed。
 // rea decompile_all
 // name: QOpenGLContext::aboutToBeDestroyed
 // address: 0x1e7fb0

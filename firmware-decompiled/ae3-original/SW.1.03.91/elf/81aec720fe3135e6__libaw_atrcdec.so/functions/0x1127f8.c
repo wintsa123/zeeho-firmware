@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00109100、FUN_001093e8。
 // rea decompile_all
 // name: AudioATRCff_avg_qpel8_mc33_old_c
 // address: 0x1127f8

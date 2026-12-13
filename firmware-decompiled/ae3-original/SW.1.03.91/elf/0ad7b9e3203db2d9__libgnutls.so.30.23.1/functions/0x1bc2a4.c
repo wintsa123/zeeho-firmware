@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_ext_import_name_constraints、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crt_get_name_constraints
 // address: 0x1bc2a4

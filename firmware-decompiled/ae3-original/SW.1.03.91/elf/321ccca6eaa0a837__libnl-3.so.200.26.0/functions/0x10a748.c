@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_tail、__assert_fail 的调用。
 // rea decompile_all
 // name: nla_nest_cancel
 // address: 0x10a748

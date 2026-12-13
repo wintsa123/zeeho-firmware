@@ -1,3 +1,4 @@
+// 功能：将调用转交给 simplified，不传入参数。
 // rea decompile_all
 // name: QPainterPath::simplified
 // address: 0x1e43a0

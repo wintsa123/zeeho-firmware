@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_loop_mt，不传入参数。
 // rea decompile_all
 // name: fuse_loop_mt
 // address: 0x1086b0

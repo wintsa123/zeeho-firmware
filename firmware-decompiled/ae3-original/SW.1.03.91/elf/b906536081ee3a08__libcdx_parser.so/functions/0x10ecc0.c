@@ -1,3 +1,4 @@
+// 功能：调用 AVIGetSubStreamInfo 并返回其结果。
 // rea decompile_all
 // name: AVIGetSubStreamInfo
 // address: 0x10ecc0

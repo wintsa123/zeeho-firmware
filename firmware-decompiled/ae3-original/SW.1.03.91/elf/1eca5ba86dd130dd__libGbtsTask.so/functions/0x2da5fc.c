@@ -1,3 +1,4 @@
+// 功能：处理 AvCloseInd。
 // rea decompile_all
 // name: handleAvCloseInd
 // address: 0x2da5fc

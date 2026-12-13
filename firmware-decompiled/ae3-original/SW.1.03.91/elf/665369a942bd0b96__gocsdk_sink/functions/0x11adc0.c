@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gatt_set_advertising_parameters。
 // rea decompile_all
 // name: <EXTERNAL>::gatt_set_advertising_parameters
 // address: 0x11adc0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 free_history_entry。
 // rea decompile_all
 // name: <EXTERNAL>::free_history_entry
 // address: 0x417c60

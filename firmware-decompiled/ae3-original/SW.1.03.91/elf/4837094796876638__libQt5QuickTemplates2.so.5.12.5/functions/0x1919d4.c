@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 MenuBar。
 // rea decompile_all
 // name: QQuickApplicationWindow::setMenuBar
 // address: 0x1919d4

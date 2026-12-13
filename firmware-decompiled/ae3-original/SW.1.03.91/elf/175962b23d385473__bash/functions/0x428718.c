@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 internal_error、string_quote_removal 的调用。
 // rea decompile_all
 // name: make_here_document
 // address: 0x428718

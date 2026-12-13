@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>,std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>
 // address: 0x1b917c

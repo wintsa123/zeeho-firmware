@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Locale。
 // rea decompile_all
 // name: QQuickPopup::setLocale
 // address: 0x1b8e88

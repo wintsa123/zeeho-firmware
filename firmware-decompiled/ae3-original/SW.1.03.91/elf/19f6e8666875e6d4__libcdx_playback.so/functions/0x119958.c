@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubtitleRenderCompSetSubControl 的调用。
 // rea decompile_all
 // name: PlayerSetSubCtrl
 // address: 0x119958

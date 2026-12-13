@@ -1,3 +1,4 @@
+// 功能：写入 TagStream。
 // rea decompile_all
 // name: writeTagStream
 // address: 0x1085dc

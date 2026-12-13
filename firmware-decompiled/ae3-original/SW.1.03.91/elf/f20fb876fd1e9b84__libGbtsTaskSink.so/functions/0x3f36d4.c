@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmPropgateEvent。
 // rea decompile_all
 // name: CsrBtCmA2DPBitrateHandler
 // address: 0x3f36d4

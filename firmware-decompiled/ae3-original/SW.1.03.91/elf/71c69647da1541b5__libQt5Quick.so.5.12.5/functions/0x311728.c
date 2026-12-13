@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::updateSize。
 // rea decompile_all
 // name: FUN_00311728
 // address: 0x311728

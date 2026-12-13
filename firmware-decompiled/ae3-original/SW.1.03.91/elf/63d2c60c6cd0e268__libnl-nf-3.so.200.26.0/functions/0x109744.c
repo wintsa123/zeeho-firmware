@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_ct_get_family、nfnlmsg_alloc_simple 的调用。
 // rea decompile_all
 // name: FUN_00109744
 // address: 0x109744

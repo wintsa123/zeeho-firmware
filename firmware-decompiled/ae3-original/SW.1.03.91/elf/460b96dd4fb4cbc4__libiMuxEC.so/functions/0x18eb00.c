@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_set_bio。
 // rea decompile_all
 // name: SSL_set_bio
 // address: 0x18eb00

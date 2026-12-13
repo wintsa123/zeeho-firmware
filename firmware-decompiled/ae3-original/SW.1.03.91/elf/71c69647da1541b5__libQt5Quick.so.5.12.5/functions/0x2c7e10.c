@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::setParent、QQmlEngine::setObjectOwnership 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::init
 // address: 0x2c7e10

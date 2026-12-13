@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_write_bio_ECPrivateKey。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_write_bio_ECPrivateKey
 // address: 0x41c8f0

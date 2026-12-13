@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmRepairInd 消息。
 // rea decompile_all
 // name: CsrBtCmSmRepairIndDes
 // address: 0x440e24

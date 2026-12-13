@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_sw_params。
 // rea decompile_all
 // name: snd1_pcm_generic_sw_params
 // address: 0x169de0

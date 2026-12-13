@@ -1,3 +1,4 @@
+// 功能：构造 DoCaptureThread 对象。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoCaptureThread::DoCaptureThread
 // address: 0x11db10

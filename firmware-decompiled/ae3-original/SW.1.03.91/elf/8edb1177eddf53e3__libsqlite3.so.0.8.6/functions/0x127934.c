@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_context_db_handle、sqlite3_last_insert_rowid 的调用。
 // rea decompile_all
 // name: FUN_00127934
 // address: 0x127934

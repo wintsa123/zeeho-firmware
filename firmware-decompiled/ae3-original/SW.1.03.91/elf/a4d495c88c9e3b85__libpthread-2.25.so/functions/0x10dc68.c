@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pthread_condattr_setpshared
 // address: 0x10dc68

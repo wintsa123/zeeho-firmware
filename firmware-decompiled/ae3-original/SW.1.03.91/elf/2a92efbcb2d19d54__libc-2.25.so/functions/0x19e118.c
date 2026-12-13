@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execvpe 的调用。
 // rea decompile_all
 // name: execlp
 // address: 0x19e118

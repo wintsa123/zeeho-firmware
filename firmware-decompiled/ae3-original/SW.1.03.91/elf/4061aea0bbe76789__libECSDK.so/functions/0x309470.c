@@ -1,3 +1,4 @@
+// 功能：AEvent：读取 Listener。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::getListener
 // address: 0x309470

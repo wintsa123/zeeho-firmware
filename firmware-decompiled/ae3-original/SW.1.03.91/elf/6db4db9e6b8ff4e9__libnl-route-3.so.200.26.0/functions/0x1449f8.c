@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_get，不传入参数。
 // rea decompile_all
 // name: rtnl_route_get
 // address: 0x1449f8

@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：判断是否为 Null。
 // rea decompile_all
 // name: QJsonDocument::isNull
 // address: 0x312744

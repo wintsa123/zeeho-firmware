@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 Item。
 // rea decompile_all
 // name: QSGDefaultLayer::setItem
 // address: 0x28e1d8

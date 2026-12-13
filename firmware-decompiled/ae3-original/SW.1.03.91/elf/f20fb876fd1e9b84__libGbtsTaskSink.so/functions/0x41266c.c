@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmReadLocalBdAddrReq_struct、CsrBtCmMsgTransport 的调用。
 // rea decompile_all
 // name: CsrBtBslRegisterStateBslRegisterReqHandler
 // address: 0x41266c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00404078。
 // rea decompile_all
 // name: CsrBtCmL2caDisconnectCfmHandler
 // address: 0x40449c

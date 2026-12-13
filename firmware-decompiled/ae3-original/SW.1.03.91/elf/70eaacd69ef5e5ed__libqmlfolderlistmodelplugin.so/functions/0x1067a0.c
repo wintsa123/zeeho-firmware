@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSystemWatcher::removePath。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSystemWatcher::removePath
 // address: 0x1067a0

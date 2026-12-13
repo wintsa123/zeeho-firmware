@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometryNode::QSGGeometryNode、QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: FUN_002993f8
 // address: 0x2993f8

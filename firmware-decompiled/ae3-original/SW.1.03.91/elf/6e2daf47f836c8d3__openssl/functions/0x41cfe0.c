@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get_peer_certificate。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get_peer_certificate
 // address: 0x41cfe0

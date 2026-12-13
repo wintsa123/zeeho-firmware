@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00212784、FUN_00214be4。
 // rea decompile_all
 // name: QJSValue::toQObject
 // address: 0x214900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_access 的调用。
 // rea decompile_all
 // name: std::_Any_data::_M_access<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}*>
 // address: 0x1717ec

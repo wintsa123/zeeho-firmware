@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_delete_num_entry。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_delete_num_entry
 // address: 0x402fb0

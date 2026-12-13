@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtInformDispCharsetCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtInformDispCharsetCfmSer
 // address: 0x41cb64

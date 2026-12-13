@@ -1,3 +1,4 @@
+// 功能：读取 QTextBlock 的位置。
 // rea decompile_all
 // name: QTextBlock::position
 // address: 0x29eeec

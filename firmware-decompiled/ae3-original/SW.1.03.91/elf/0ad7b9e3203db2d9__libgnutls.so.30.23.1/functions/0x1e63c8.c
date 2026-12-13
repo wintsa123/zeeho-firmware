@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_privkey_sign_hash。
 // rea decompile_all
 // name: FUN_001e63c8
 // address: 0x1e63c8

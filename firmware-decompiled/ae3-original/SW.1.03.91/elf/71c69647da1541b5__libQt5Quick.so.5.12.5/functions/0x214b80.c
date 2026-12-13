@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asTouchEvent。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::asTouchEvent
 // address: 0x214b80

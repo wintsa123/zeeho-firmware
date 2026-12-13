@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cache_rpath_part_6、add_path_isra_2_constprop_8 的调用。
 // rea decompile_all
 // name: _dl_rtld_di_serinfo
 // address: 0x108110

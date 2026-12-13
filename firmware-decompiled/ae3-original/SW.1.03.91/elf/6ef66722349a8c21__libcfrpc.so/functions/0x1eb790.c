@@ -1,3 +1,4 @@
+// 功能：将调用转交给 post_deferred_completions。
 // rea decompile_all
 // name: asio::detail::scheduler::post_deferred_completions
 // address: 0x1eb790

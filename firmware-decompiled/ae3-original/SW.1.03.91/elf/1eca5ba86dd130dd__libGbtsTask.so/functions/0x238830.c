@@ -1,3 +1,4 @@
+// 功能：读取 pair_list_by_index。
 // rea decompile_all
 // name: read_pair_list_by_index
 // address: 0x238830

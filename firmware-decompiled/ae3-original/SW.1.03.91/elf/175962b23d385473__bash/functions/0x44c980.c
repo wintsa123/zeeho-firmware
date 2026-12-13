@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 run_trap_cleanup 的调用。
 // rea decompile_all
 // name: run_interrupt_trap
 // address: 0x44c980

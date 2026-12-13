@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rawFont，不传入参数。
 // rea decompile_all
 // name: QGlyphRun::rawFont
 // address: 0x1eed00

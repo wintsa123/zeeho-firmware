@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 select。
 // rea decompile_all
 // name: <EXTERNAL>::select
 // address: 0x1e79f0

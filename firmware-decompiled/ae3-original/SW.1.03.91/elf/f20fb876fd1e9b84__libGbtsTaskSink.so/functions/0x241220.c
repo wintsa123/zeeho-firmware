@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_default_btsnoop_path，不传入参数。
 // rea decompile_all
 // name: get_default_btsnoop_path
 // address: 0x241220

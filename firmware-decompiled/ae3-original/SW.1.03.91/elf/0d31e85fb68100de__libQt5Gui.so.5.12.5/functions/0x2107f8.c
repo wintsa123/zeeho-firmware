@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 SizeIncrement。
 // rea decompile_all
 // name: QWindow::setSizeIncrement
 // address: 0x2107f8

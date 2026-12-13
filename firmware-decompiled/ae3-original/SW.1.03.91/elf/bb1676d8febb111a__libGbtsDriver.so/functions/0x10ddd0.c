@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patch_qcom_get_addr_from_file，不传入参数。
 // rea decompile_all
 // name: patch_qcom_get_addr_from_file
 // address: 0x10ddd0

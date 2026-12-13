@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0053beec。
 // rea decompile_all
 // name: cJSON_CreateBool
 // address: 0x53e454

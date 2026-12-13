@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasIndex。
 // rea decompile_all
 // name: QAbstractItemModel::hasIndex
 // address: 0x18eee0

@@ -1,3 +1,4 @@
+// 功能：QMimeData：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QMimeData::qt_metacast
 // address: 0x2e11f0

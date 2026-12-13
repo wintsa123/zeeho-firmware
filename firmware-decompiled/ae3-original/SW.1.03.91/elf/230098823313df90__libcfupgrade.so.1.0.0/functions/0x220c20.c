@@ -1,3 +1,4 @@
+// 功能：析构 UDSDeviceCanUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::~UDSDeviceCanUpgrade
 // address: 0x220c20

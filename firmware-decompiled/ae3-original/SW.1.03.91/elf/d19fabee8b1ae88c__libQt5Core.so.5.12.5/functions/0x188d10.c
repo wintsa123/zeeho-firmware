@@ -1,3 +1,4 @@
+// 功能：将调用转交给 left。
 // rea decompile_all
 // name: QStringRef::left
 // address: 0x188d10

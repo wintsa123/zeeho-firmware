@@ -1,3 +1,4 @@
+// 功能：构造 AteListenHandler 对象。
 // rea decompile_all
 // name: mmi::ate::AteListenHandler::AteListenHandler
 // address: 0x16cea4

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 parentChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::parentChanged
 // address: 0x1b7594

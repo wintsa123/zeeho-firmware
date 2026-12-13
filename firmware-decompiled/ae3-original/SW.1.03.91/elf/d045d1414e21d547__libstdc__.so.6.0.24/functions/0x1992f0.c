@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pubseekpos，不传入参数。
 // rea decompile_all
 // name: std::wstreambuf::pubseekpos
 // address: 0x1992f0

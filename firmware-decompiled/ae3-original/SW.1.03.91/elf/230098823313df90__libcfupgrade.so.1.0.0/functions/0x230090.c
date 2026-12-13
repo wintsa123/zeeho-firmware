@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finalize。
 // rea decompile_all
 // name: CRC32::finalize
 // address: 0x230090

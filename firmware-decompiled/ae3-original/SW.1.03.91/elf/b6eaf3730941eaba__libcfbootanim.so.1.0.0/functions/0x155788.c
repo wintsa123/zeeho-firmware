@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00198ab0。
 // rea decompile_all
 // name: stbi_set_unpremultiply_on_load
 // address: 0x155788

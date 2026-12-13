@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_PLTE、png_set_tRNS 的调用。
 // rea decompile_all
 // name: FUN_0011b134
 // address: 0x11b134

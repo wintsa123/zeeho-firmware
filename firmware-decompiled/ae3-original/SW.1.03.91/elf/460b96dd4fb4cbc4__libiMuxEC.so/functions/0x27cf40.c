@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cms_get0_enveloped、ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_add0_recipient_key
 // address: 0x27cf40

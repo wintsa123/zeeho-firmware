@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getChar。
 // rea decompile_all
 // name: QIODevice::getChar
 // address: 0x187ed0

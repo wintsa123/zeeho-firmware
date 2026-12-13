@@ -1,3 +1,4 @@
+// 功能：QMimeData：设置 ImageData。
 // rea decompile_all
 // name: QMimeData::setImageData
 // address: 0x2e0f00

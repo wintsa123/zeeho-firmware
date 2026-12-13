@@ -1,3 +1,4 @@
+// 功能：BaseService：通知 Client。
 // rea decompile_all
 // name: mmi::utils::BaseService::notifyClient
 // address: 0x13cc70

@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::mmi_error_t)>,std::allocator<std::function<void(mmi::mmi_error_t)>>>::swap
 // address: 0x19e454

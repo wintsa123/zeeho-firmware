@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::function<void(mmi::mmi_error_t)>>>::_S_on_swap
 // address: 0x22094c

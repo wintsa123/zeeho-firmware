@@ -1,3 +1,4 @@
+// 功能：QImage：设置 ColorTable。
 // rea decompile_all
 // name: QImage::setColorTable
 // address: 0x23a73c

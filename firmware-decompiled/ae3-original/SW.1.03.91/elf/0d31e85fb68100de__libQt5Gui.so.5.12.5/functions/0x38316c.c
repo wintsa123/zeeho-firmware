@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 RowSizeHint。
 // rea decompile_all
 // name: QGridLayoutEngine::setRowSizeHint
 // address: 0x38316c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSetConfigurationCfm 消息。
 // rea decompile_all
 // name: CsrBtAvSetConfigurationCfmSer
 // address: 0x42a338

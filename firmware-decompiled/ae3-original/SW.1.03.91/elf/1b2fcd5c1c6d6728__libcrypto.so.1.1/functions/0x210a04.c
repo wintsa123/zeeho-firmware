@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、ERR_put_error 的调用。
 // rea decompile_all
 // name: ENGINE_get_last
 // address: 0x210a04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_freep 的调用。
 // rea decompile_all
 // name: AudioATRCinit_vlc_sparse
 // address: 0x1063f8

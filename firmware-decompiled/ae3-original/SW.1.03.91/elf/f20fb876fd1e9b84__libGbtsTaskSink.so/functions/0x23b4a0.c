@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHogdAppCreateDb，不传入参数。
 // rea decompile_all
 // name: CsrBtHogdAppCreateDb
 // address: 0x23b4a0

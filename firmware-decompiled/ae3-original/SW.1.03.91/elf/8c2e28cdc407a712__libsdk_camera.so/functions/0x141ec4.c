@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 SaveFolderPath。
 // rea decompile_all
 // name: android::CallbackNotifier::setSaveFolderPath
 // address: 0x141ec4

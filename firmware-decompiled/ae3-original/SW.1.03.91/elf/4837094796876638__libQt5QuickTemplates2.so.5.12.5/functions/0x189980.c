@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientation。
 // rea decompile_all
 // name: QQuickToolSeparator::orientation
 // address: 0x189980

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_areas_from_bufs、snd1_pcm_write_areas 的调用。
 // rea decompile_all
 // name: snd_pcm_mmap_writen
 // address: 0x168ee8

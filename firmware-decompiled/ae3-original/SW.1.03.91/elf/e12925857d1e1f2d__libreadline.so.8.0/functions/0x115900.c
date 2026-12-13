@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_vi_eWord，不传入参数。
 // rea decompile_all
 // name: rl_vi_eWord
 // address: 0x115900

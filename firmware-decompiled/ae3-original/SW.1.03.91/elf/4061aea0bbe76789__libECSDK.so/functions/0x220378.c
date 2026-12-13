@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 QueryThemeInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleQueryThemeInfo
 // address: 0x220378

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFontEngine::calculatedCapHeight。
 // rea decompile_all
 // name: QFontEngineQPF2::capHeight
 // address: 0x2d1f34

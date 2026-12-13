@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::cp::CpUartHandler,std::allocator<mmi::cp::CpUartHandler>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<char_const(&)[11],cfcp_adv_channel_t>
 // address: 0x20f8b4

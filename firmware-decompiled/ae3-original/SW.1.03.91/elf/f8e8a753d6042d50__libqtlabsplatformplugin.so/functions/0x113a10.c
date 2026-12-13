@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QFileDialogOptions::initialDirectory 的调用。
 // rea decompile_all
 // name: FUN_00113a10
 // address: 0x113a10

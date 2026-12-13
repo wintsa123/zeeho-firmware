@@ -1,3 +1,4 @@
+// 功能：调用 X509_CERT_AUX_print 并返回其结果。
 // rea decompile_all
 // name: X509_CERT_AUX_print
 // address: 0x195450

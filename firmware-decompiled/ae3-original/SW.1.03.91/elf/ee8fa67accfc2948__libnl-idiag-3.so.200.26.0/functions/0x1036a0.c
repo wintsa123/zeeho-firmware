@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_addr_build。
 // rea decompile_all
 // name: <EXTERNAL>::nl_addr_build
 // address: 0x1036a0

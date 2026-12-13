@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xb0) 的值。
 // rea decompile_all
 // name: QTextStream::fieldAlignment
 // address: 0x31aea0

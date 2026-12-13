@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 DraggingVertically。
 // rea decompile_all
 // name: QQuickFlickable::isDraggingVertically
 // address: 0x325c50

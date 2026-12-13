@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frac_digits。
 // rea decompile_all
 // name: std::moneypunct<char,true>::frac_digits
 // address: 0x1961e0

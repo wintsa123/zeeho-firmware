@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcLog2 的调用。
 // rea decompile_all
 // name: HevcCeilLog2
 // address: 0x1147f8

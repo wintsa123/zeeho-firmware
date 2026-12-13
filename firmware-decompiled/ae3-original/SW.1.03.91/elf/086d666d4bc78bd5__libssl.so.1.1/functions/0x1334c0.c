@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x17d8 处的字段。
 // rea decompile_all
 // name: SSL_set_default_passwd_cb_userdata
 // address: 0x1334c0

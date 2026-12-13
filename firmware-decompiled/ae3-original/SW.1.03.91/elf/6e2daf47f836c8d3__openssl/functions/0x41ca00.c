@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_is_capable。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_is_capable
 // address: 0x41ca00

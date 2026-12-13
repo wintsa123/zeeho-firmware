@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DocumentMargin。
 // rea decompile_all
 // name: QTextDocument::setDocumentMargin
 // address: 0x1ee310

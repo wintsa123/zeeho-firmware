@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b399c，不传入参数。
 // rea decompile_all
 // name: QByteArray::simplified_helper
 // address: 0x1b35a8

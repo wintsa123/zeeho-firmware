@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBezier::fromPoints、QBezier::bounds 的调用。
 // rea decompile_all
 // name: QTriangulatingStroker::cubicTo
 // address: 0x36c530

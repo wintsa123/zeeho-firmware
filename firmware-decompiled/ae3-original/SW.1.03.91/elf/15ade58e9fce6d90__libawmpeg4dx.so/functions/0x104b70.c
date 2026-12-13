@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4Divx311CalScaledownPicturePts。
 // rea decompile_all
 // name: mp4Divx311CalScaledownPicturePts
 // address: 0x104b70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_escdelay。
 // rea decompile_all
 // name: <EXTERNAL>::set_escdelay
 // address: 0x403960

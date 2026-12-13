@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::push_back、std::string::reserve 的调用。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_float
 // address: 0x22b2f8

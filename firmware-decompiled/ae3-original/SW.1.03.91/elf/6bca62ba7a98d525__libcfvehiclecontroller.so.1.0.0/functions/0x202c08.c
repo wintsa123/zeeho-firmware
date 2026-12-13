@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingCPListener::onPropertyUpdate
 // address: 0x202c08

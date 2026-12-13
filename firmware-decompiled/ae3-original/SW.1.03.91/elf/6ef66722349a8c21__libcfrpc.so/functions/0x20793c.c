@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *local_10 + 0x18 处的函数指针间接调用。
 // rea decompile_all
 // name: asio::detail::timer_queue_set::wait_duration_msec
 // address: 0x20793c

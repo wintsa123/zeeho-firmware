@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Adjust_HighFreq，不传入参数。
 // rea decompile_all
 // name: Adjust_HighFreq
 // address: 0x102fe0

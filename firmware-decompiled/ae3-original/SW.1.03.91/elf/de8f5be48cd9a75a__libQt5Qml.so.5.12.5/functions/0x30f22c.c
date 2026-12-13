@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：创建 ValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::createValueType
 // address: 0x30f22c

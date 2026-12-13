@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_resp_get0_signature。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_resp_get0_signature
 // address: 0x41ab50

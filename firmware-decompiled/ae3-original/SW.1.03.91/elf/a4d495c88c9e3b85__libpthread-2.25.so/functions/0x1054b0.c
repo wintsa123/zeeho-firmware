@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _dl_allocate_tls_init。
 // rea decompile_all
 // name: <EXTERNAL>::_dl_allocate_tls_init
 // address: 0x1054b0

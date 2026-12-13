@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmNonAudioGainConfigPresent，不传入参数。
 // rea decompile_all
 // name: CsrAmNonAudioGainConfigPresent
 // address: 0x237d80

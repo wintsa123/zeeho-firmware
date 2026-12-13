@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSecurityControlRes 消息。
 // rea decompile_all
 // name: CsrBtAvSecurityControlResSer
 // address: 0x42939c

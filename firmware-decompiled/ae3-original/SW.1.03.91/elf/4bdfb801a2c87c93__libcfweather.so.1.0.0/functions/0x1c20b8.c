@@ -1,3 +1,4 @@
+// 功能：析构 WeatherManagerService 对象。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::~WeatherManagerService
 // address: 0x1c20b8

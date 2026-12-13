@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 removeChildNode 的调用。
 // rea decompile_all
 // name: QSGNode::destroy
 // address: 0x2601dc

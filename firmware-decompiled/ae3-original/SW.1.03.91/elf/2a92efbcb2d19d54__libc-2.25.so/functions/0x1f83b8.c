@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见从文件流读取数据的操作。
 // rea decompile_all
 // name: FUN_001f83b8
 // address: 0x1f83b8

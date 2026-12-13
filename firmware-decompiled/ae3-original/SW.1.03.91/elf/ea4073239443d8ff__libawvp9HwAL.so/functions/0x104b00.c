@@ -1,3 +1,4 @@
+// 功能：读取 fixed_point_scale_factor。
 // rea decompile_all
 // name: get_fixed_point_scale_factor
 // address: 0x104b00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assume_default_colors_sp。
 // rea decompile_all
 // name: use_default_colors_sp
 // address: 0x123d20

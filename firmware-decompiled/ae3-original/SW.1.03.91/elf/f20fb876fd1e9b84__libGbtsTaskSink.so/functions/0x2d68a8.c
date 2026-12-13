@@ -1,3 +1,4 @@
+// 功能：启动 Deactivate。
 // rea decompile_all
 // name: startDeactivate
 // address: 0x2d68a8

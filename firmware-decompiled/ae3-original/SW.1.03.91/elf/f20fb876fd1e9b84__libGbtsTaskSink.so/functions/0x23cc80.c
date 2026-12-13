@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfAtClccSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHfAtClccSend
 // address: 0x23cc80

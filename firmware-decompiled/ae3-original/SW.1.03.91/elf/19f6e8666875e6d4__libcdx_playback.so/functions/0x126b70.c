@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwMessageQueueGetCount、AwMessageQueuePostMessage 的调用。
 // rea decompile_all
 // name: BaseCompContinue
 // address: 0x126b70

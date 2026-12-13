@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 != 10 || param_1 != 0x100d 的值。
 // rea decompile_all
 // name: CsrBtCmRfcReleaseStatus
 // address: 0x406744

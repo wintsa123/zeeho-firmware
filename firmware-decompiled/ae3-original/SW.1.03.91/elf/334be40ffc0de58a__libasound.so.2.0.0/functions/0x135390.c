@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_selem_id_free。
 // rea decompile_all
 // name: snd_mixer_selem_id_free
 // address: 0x135390

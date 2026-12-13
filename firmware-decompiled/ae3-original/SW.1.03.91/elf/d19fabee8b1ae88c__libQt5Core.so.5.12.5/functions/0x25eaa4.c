@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 TextModeEnabled。
 // rea decompile_all
 // name: QIODevice::isTextModeEnabled
 // address: 0x25eaa4

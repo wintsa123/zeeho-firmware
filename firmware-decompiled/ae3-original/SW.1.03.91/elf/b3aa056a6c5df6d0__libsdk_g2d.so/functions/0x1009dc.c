@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open 的调用。
 // rea decompile_all
 // name: g2dapi::g2dInit
 // address: 0x1009dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QTextBlock::isValid 的调用。
 // rea decompile_all
 // name: FUN_002b1b88
 // address: 0x2b1b88

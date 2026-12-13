@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_connected_by_bd_addr 的调用。
 // rea decompile_all
 // name: dm_acl_update_cache
 // address: 0x4d37a0

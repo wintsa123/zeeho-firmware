@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_wait_for_req 的调用。
 // rea decompile_all
 // name: mmc_wait_for_cmd
 // address: 0x1021b0

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultImageNode：设置 Filtering。
 // rea decompile_all
 // name: QSGDefaultImageNode::setFiltering
 // address: 0x28d4ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureDirectoryExists，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::ensureDirectoryExists
 // address: 0x220440

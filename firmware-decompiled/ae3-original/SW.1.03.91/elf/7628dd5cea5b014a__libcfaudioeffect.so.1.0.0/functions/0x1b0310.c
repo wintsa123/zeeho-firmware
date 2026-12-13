@@ -1,3 +1,4 @@
+// 功能：将调用转交给 to_string。
 // rea decompile_all
 // name: std::__cxx11::to_string
 // address: 0x1b0310

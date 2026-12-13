@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::IRpcRequestHandler,(__gnu_cxx::_Lock_policy)2>::_S_raw_ptr<mmi::upgrade::UpgradeRpcRequestHandler>
 // address: 0x224830

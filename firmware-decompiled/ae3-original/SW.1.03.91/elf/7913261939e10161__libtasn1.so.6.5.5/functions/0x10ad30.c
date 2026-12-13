@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node 的调用。
 // rea decompile_all
 // name: asn1_number_of_elements
 // address: 0x10ad30

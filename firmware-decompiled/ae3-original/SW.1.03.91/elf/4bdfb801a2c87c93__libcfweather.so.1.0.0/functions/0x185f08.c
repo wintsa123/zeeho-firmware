@@ -1,3 +1,4 @@
+// 功能：WeatherManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManager::onRpcNotify
 // address: 0x185f08

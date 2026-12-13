@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_register_access_enable 的调用。
 // rea decompile_all
 // name: kbase_backend_gpuprops_get_features
 // address: 0x12fa48

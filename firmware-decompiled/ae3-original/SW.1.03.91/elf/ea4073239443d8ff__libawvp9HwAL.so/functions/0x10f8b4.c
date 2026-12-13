@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SwGetBits、vp9_enable_segfeature 的调用。
 // rea decompile_all
 // name: DecodeSegmentationData
 // address: 0x10f8b4

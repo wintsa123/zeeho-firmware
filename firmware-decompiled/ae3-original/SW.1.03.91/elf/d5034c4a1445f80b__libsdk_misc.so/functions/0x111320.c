@@ -1,3 +1,4 @@
+// 功能：String8：转换 ToResPath。
 // rea decompile_all
 // name: android::String8::convertToResPath
 // address: 0x111320

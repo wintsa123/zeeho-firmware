@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCmL2caConftabInit 的调用。
 // rea decompile_all
 // name: CsrBtCml2caConnectAcceptReq_struct
 // address: 0x4074ac

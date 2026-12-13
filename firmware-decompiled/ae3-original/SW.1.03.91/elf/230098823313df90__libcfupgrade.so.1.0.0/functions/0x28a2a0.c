@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeStatusToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeStatusToCloud
 // address: 0x28a2a0

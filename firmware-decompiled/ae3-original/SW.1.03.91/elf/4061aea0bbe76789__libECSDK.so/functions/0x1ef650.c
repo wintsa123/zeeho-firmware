@@ -1,3 +1,4 @@
+// 功能：PXC：发送 QueryVRTips。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendQueryVRTips
 // address: 0x1ef650

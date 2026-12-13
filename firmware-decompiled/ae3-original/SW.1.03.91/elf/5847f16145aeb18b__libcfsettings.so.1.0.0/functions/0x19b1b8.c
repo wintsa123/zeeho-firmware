@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、mmi::utils::defaultFutureHolder 的调用。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::getTimeFormat
 // address: 0x19b1b8

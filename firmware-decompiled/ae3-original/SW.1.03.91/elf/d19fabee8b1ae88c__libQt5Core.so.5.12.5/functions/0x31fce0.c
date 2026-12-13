@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：判断是否为 Whitespace。
 // rea decompile_all
 // name: QXmlStreamReader::isWhitespace
 // address: 0x31fce0

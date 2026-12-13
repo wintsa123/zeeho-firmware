@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 valid_ref_frame_size、get_fixed_point_scale_factor 的调用。
 // rea decompile_all
 // name: vp9_setup_scale_factors_for_frame
 // address: 0x10f180

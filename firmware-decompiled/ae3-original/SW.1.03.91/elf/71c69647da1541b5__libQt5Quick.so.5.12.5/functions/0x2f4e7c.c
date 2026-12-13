@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 baseUrlChanged 信号。
 // rea decompile_all
 // name: QQuickText::baseUrlChanged
 // address: 0x2f4e7c

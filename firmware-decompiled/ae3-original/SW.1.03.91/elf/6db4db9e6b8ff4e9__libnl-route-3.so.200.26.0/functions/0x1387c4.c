@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_addr_get_family 的调用。
 // rea decompile_all
 // name: rtnl_link_vxlan_set_group
 // address: 0x1387c4

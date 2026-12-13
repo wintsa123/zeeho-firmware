@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_find_chan_by_id、rfc_is_timer_running 的调用。
 // rea decompile_all
 // name: rfc_handle_portneg_req
 // address: 0x4f3000

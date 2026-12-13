@@ -1,3 +1,4 @@
+// 功能：RecordFileThread：启动 Thread。
 // rea decompile_all
 // name: RecordCamera::RecordFileThread::startThread
 // address: 0x1478cc

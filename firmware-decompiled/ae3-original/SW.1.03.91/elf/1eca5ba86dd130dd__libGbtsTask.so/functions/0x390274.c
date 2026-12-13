@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrBtAvReconfigureCfmSend 的调用。
 // rea decompile_all
 // name: CsrBtAvReconfigureReqHandler
 // address: 0x390274

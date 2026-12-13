@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TokenPos::ParseNode、x_SetPos 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::FindNode
 // address: 0x3150a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::operator[]。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::operator[]
 // address: 0x1e0820

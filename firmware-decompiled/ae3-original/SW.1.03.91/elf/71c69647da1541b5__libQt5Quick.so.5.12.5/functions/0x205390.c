@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::undo。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::undo
 // address: 0x205390

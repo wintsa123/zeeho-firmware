@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_hwdep_hw_open，不传入参数。
 // rea decompile_all
 // name: snd_hwdep_hw_open
 // address: 0x136c80

@@ -1,3 +1,4 @@
+// 功能：复制字符串 并返回调用结果。
 // rea decompile_all
 // name: mDNSPlatformStrCopy
 // address: 0x27df30

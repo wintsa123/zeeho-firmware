@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_new。
 // rea decompile_all
 // name: FUN_001d8608
 // address: 0x1d8608

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AACFreeDecoder 的调用。
 // rea decompile_all
 // name: AACDecExit
 // address: 0x1035a0

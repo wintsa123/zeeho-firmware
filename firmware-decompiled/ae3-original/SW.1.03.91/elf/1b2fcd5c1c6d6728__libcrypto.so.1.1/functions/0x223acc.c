@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2sn、OBJ_NAME_add 的调用。
 // rea decompile_all
 // name: EVP_add_digest
 // address: 0x223acc

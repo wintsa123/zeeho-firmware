@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tableCellFormatIndex。
 // rea decompile_all
 // name: QTextTableCell::tableCellFormatIndex
 // address: 0x1e1870

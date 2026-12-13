@@ -1,3 +1,4 @@
+// 功能：读取 QPicture 的尺寸。
 // rea decompile_all
 // name: QPicture::size
 // address: 0x24cef4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformBackingStore::graphicsBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformBackingStore::graphicsBuffer
 // address: 0x11d3b0

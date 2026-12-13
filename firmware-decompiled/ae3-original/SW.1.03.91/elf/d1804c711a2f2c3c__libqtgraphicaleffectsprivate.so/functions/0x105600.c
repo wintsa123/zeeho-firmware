@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShaderEffectSource::setSourceItem。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShaderEffectSource::setSourceItem
 // address: 0x105600

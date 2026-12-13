@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_pipe，不传入参数。
 // rea decompile_all
 // name: usbi_pipe
 // address: 0x104740

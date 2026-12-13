@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPath::path、QPainterPath::length 的调用。
 // rea decompile_all
 // name: FUN_0036acbc
 // address: 0x36acbc

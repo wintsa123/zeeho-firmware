@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x454 处的字段。
 // rea decompile_all
 // name: rtnl_link_get_num_tx_queues
 // address: 0x128560

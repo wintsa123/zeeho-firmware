@@ -1,3 +1,4 @@
+// 功能：将调用转交给 geometry。
 // rea decompile_all
 // name: QPlatformWindow::geometry
 // address: 0x1e97f0

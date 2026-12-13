@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_pairlist。
 // rea decompile_all
 // name: <EXTERNAL>::write_pairlist
 // address: 0x119db0

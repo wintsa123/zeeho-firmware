@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 1000 处的操作。
 // rea decompile_all
 // name: SSL_CTX_set_allow_early_data_cb
 // address: 0x13669c

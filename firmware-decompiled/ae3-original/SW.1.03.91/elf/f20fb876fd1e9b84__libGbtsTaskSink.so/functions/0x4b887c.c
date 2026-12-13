@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rdpdu_type 的调用。
 // rea decompile_all
 // name: rdpdu_struct
 // address: 0x4b887c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0044e6a8、FUN_00457958。
 // rea decompile_all
 // name: ps_get_thread_area
 // address: 0x44f06c

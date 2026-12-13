@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0028eb40
 // address: 0x28eb40

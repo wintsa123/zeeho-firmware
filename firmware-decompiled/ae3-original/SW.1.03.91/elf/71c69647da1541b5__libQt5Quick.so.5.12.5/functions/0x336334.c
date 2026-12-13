@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 searchEditChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::searchEditChanged
 // address: 0x336334

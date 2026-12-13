@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_credentials_clear。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_credentials_clear
 // address: 0x108a80

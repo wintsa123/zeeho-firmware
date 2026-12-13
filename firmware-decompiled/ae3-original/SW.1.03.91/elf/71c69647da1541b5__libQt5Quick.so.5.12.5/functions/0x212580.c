@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::familyName。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::familyName
 // address: 0x212580

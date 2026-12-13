@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QChar::toUpper。
 // rea decompile_all
 // name: FUN_00220510
 // address: 0x220510

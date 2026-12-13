@@ -1,3 +1,4 @@
+// 功能：调用 QObject::disconnect 断开 Qt 信号连接。
 // rea decompile_all
 // name: FUN_00254624
 // address: 0x254624

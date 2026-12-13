@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sc_read_oob_data。
 // rea decompile_all
 // name: <EXTERNAL>::sc_read_oob_data
 // address: 0x11ad70

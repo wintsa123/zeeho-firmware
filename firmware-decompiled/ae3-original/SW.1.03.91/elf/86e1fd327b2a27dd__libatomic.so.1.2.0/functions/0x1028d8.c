@@ -1,3 +1,4 @@
+// 功能：执行内存屏障（DataMemoryBarrier）。
 // rea decompile_all
 // name: atomic_thread_fence
 // address: 0x1028d8

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 activeFocusOnTabChanged 信号。
 // rea decompile_all
 // name: QQuickItem::activeFocusOnTabChanged
 // address: 0x2aec58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __p_fqnname、fputs 的调用。
 // rea decompile_all
 // name: __p_fqname
 // address: 0x104080

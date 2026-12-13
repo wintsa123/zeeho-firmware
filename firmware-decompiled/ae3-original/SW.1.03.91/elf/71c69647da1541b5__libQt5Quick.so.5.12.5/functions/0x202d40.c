@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::scrollUpAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::scrollUpAction
 // address: 0x202d40

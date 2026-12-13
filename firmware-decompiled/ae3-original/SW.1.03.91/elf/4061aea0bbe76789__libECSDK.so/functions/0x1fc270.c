@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getWifiPhoneIp_abi_cxx11_、std::__cxx11::string::_M_assign 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::getWifiPhoneIp
 // address: 0x1fc270

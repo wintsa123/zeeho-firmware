@@ -1,3 +1,4 @@
+// 功能：构造 ValueConstIterator 对象。
 // rea decompile_all
 // name: Json::ValueConstIterator::ValueConstIterator
 // address: 0x192f20

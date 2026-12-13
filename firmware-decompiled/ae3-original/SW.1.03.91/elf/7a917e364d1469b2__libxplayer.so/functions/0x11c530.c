@@ -1,3 +1,4 @@
+// 功能：清除 MediaInfo。
 // rea decompile_all
 // name: clearMediaInfo
 // address: 0x11c530

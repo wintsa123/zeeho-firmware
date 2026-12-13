@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameSyncChanged。
 // rea decompile_all
 // name: QQuickSprite::frameSyncChanged
 // address: 0x20b2e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::money_base::_S_construct_pattern
 // address: 0x1c26a8

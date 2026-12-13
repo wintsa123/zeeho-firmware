@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: FUN_004234a8
 // address: 0x4234a8

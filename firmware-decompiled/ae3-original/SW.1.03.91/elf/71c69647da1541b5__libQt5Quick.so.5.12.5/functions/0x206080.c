@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unsetCursor。
 // rea decompile_all
 // name: QQuickItem::unsetCursor
 // address: 0x206080

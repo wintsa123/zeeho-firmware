@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPixmap 对象。
 // rea decompile_all
 // name: QQuickPixmap::~QQuickPixmap
 // address: 0x209870

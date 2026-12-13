@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0029428c，不传入参数。
 // rea decompile_all
 // name: QDir::homePath
 // address: 0x250cf8

@@ -1,3 +1,4 @@
+// 功能：QV8Engine：初始化 Global。
 // rea decompile_all
 // name: QV8Engine::initializeGlobal
 // address: 0x1b6600

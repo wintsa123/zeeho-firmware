@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stopRpcService、std::__shared_ptr::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::stop
 // address: 0x177f2c

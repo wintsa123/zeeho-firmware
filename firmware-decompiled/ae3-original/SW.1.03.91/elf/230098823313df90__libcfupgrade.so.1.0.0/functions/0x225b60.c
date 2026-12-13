@@ -1,3 +1,4 @@
+// 功能：构造 UserConfirmInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::UserConfirmInfo::UserConfirmInfo
 // address: 0x225b60

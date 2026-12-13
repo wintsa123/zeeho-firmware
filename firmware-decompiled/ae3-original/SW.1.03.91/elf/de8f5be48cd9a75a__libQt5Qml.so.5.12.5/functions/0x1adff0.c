@@ -1,3 +1,4 @@
+// 功能：将调用转交给 storeOnStack，不传入参数。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::RValue::storeOnStack
 // address: 0x1adff0

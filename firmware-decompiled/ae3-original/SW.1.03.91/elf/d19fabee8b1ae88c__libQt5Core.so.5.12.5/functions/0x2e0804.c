@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002dfe3c、FUN_00198570。
 // rea decompile_all
 // name: QMimeData::imageData
 // address: 0x2e0804

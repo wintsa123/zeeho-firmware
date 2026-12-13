@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_or_make_array_variable、assign_array_var_from_string 的调用。
 // rea decompile_all
 // name: assign_array_from_string
 // address: 0x453ec4

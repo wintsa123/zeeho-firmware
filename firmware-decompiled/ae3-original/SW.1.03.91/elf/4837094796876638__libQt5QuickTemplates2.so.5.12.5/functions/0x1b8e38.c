@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::bottomPadding。
 // rea decompile_all
 // name: QQuickPopup::bottomPadding
 // address: 0x1b8e38

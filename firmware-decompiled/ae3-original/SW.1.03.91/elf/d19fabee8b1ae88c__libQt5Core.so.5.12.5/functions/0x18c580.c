@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentLoopTime。
 // rea decompile_all
 // name: QAbstractAnimation::currentLoopTime
 // address: 0x18c580

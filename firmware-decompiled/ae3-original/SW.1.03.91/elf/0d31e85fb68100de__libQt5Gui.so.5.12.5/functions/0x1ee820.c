@@ -1,3 +1,4 @@
+// 功能：Parser：解析 NextDeclaration。
 // rea decompile_all
 // name: QCss::Parser::parseNextDeclaration
 // address: 0x1ee820

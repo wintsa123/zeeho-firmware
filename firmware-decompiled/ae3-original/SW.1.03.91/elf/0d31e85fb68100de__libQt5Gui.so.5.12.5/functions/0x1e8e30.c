@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accessibleInterface。
 // rea decompile_all
 // name: QAccessible::accessibleInterface
 // address: 0x1e8e30

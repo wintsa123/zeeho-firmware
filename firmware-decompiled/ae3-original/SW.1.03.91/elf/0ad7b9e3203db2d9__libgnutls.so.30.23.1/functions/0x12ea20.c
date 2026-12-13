@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_sqrt。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_sqrt
 // address: 0x12ea20

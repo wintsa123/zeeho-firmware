@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::four_g::FourGRpcRequestHandler>::shared_ptr<std::allocator<mmi::four_g::FourGRpcRequestHandler>,mmi::four_g::FourGManagerService*>
 // address: 0x1b8a08

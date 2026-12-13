@@ -1,3 +1,4 @@
+// 功能：将调用转交给 process。
 // rea decompile_all
 // name: QCommandLineParser::process
 // address: 0x186070

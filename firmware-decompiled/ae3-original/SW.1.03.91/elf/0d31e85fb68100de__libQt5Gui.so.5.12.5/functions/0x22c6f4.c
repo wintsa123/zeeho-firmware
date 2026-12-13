@@ -1,3 +1,4 @@
+// 功能：QPlatformSessionManager：设置 DiscardCommand。
 // rea decompile_all
 // name: QPlatformSessionManager::setDiscardCommand
 // address: 0x22c6f4

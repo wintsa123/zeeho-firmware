@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OpenSSL_version。
 // rea decompile_all
 // name: <EXTERNAL>::OpenSSL_version
 // address: 0x41e3e0

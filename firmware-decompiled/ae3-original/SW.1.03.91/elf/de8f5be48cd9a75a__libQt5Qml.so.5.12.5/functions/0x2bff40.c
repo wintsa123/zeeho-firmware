@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：添加 PluginPath。
 // rea decompile_all
 // name: QQmlEngine::addPluginPath
 // address: 0x2bff40

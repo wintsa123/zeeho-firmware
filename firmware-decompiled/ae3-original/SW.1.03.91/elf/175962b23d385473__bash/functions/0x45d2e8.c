@@ -1,3 +1,4 @@
+// 功能：设置 default_locale_vars。
 // rea decompile_all
 // name: set_default_locale_vars
 // address: 0x45d2e8

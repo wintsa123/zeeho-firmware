@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubtitleRenderCompSetVideoOrAudioFirstPts 的调用。
 // rea decompile_all
 // name: PlayerSetFirstPts
 // address: 0x11acbc

@@ -1,3 +1,4 @@
+// 功能：写入 scoplace。
 // rea decompile_all
 // name: write_scoplace
 // address: 0x24a068

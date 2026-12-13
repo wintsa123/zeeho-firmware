@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 AutoDetectUnicode。
 // rea decompile_all
 // name: QTextStream::setAutoDetectUnicode
 // address: 0x31ce34

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_set_keymap_from_edit_mode，不传入参数。
 // rea decompile_all
 // name: rl_set_keymap_from_edit_mode
 // address: 0x1164d0

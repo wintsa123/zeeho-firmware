@@ -1,3 +1,4 @@
+// 功能：析构 ComponentCompleteDisabler 对象。
 // rea decompile_all
 // name: ComponentCompleteDisabler::~ComponentCompleteDisabler
 // address: 0x2066a0

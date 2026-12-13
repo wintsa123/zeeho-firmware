@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 adb_get_emulator_console_port、__errno_location 的调用。
 // rea decompile_all
 // name: adb_send_emulator_command
 // address: 0x2c8ab8

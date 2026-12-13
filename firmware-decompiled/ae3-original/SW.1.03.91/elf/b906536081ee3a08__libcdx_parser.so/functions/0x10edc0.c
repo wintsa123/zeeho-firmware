@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxWriteSyncsafeInteger。
 // rea decompile_all
 // name: CdxWriteSyncsafeInteger
 // address: 0x10edc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OCSP_RESPID_free。
 // rea decompile_all
 // name: OCSP_RESPID_free
 // address: 0x1936f0

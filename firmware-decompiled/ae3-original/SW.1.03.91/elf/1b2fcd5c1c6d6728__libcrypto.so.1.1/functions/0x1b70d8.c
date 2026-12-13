@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b7030、FUN_001b708c。
 // rea decompile_all
 // name: CMS_add_standard_smimecap
 // address: 0x1b70d8

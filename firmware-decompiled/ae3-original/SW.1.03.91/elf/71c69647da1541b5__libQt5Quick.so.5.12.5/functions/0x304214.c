@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：判断是否为 RightToLeft。
 // rea decompile_all
 // name: QQuickTextInput::isRightToLeft
 // address: 0x304214

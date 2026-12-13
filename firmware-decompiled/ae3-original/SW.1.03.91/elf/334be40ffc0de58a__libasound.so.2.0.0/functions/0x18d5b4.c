@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_info、strncpy 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_info
 // address: 0x18d5b4

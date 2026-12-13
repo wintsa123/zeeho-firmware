@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ConfirmDialogReminder::signalShowInfoUpdated 的调用。
 // rea decompile_all
 // name: FUN_006a79d8
 // address: 0x6a79d8

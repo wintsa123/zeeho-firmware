@@ -1,3 +1,4 @@
+// 功能：QInternalMimeData：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QInternalMimeData::qt_metacast
 // address: 0x3d56d0

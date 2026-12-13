@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_panelhook_sp。
 // rea decompile_all
 // name: _nc_panelhook
 // address: 0x120e34

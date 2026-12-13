@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00319d90。
 // rea decompile_all
 // name: QTextStream::reset
 // address: 0x31aad4

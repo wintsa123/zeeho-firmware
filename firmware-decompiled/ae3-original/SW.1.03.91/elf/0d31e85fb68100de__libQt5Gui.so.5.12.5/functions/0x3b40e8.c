@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QObject::disconnect 的调用。
 // rea decompile_all
 // name: QOpenGLDebugLogger::initialize
 // address: 0x3b40e8

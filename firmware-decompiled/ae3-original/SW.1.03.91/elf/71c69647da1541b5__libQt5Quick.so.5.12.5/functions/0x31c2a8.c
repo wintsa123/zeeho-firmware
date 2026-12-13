@@ -1,3 +1,4 @@
+// 功能：QQuickImage：设置 FillMode。
 // rea decompile_all
 // name: QQuickImage::setFillMode
 // address: 0x31c2a8

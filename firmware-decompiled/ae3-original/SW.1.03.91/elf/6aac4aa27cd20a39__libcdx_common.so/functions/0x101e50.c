@@ -1,3 +1,4 @@
+// 功能：调用 iniparser_getsecname 并返回其结果。
 // rea decompile_all
 // name: iniparser_getsecname
 // address: 0x101e50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AviProbe 的调用。
 // rea decompile_all
 // name: __CdxAviParserProbe
 // address: 0x15ac8c

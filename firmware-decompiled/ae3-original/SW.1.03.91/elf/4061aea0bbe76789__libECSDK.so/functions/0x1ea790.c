@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneIp。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneIp
 // address: 0x1ea790

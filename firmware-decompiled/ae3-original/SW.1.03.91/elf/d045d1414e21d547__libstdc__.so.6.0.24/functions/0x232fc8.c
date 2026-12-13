@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wios::rdbuf、wstreambuf::pubsync 的调用。
 // rea decompile_all
 // name: std::wostream::flush
 // address: 0x232fc8

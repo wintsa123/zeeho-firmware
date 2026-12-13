@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、hfp_get_connection 的调用。
 // rea decompile_all
 // name: hfp_dial
 // address: 0x30b334

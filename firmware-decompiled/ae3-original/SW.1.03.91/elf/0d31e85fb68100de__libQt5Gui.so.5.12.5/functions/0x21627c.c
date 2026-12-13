@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsMode。
 // rea decompile_all
 // name: QClipboard::supportsSelection
 // address: 0x21627c

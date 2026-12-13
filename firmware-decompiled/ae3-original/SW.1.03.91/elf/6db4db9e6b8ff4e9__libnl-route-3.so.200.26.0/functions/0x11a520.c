@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_tree_alloc，不传入参数。
 // rea decompile_all
 // name: rtnl_ematch_tree_alloc
 // address: 0x11a520

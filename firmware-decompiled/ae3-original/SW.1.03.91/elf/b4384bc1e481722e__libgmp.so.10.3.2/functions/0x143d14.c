@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_sec_div_r 的调用。
 // rea decompile_all
 // name: FUN_00143d14
 // address: 0x143d14

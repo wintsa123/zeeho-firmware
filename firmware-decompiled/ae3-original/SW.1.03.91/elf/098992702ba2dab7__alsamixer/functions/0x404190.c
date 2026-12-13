@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 item_userptr。
 // rea decompile_all
 // name: <EXTERNAL>::item_userptr
 // address: 0x404190

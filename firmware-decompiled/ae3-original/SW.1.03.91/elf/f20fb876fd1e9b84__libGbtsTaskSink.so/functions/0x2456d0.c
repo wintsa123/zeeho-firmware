@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgNotiVolumeReq，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiVolumeReq
 // address: 0x2456d0

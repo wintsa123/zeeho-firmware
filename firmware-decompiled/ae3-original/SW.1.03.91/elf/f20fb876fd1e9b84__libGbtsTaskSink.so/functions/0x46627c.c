@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_AMPM_DISCONNECT_CHANNEL_IND_T 消息。
 // rea decompile_all
 // name: DM_AMPM_DISCONNECT_CHANNEL_IND_TSer
 // address: 0x46627c

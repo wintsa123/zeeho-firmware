@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilPutRequestEx，不传入参数。
 // rea decompile_all
 // name: ObexUtilPutRequestEx
 // address: 0x23d1d0

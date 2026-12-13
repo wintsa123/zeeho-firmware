@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QFontEngine::~QFontEngine。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::~QFontEngine
 // address: 0x117c40

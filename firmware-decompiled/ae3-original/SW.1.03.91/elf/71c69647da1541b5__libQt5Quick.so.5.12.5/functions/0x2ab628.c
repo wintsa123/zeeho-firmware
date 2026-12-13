@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 marginsChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::marginsChanged
 // address: 0x2ab628

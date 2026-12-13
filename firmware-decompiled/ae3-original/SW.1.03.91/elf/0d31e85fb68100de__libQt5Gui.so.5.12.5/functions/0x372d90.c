@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调整已分配内存的大小的操作。
 // rea decompile_all
 // name: FUN_00372d90
 // address: 0x372d90

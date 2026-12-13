@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 compare_type 的调用。
 // rea decompile_all
 // name: android::strictly_order_type
 // address: 0x139588

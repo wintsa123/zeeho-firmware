@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPageSize::id。
 // rea decompile_all
 // name: FUN_003225cc
 // address: 0x3225cc

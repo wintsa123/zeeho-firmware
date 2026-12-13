@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEditPrivate::isLinkHoveredConnected 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::hoverMoveEvent
 // address: 0x313f5c

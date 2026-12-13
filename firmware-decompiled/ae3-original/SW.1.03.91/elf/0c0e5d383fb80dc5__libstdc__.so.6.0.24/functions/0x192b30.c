@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __class_type_info::__do_upcast、strcmp 的调用。
 // rea decompile_all
 // name: __cxxabiv1::__vmi_class_type_info::__do_upcast
 // address: 0x192b30

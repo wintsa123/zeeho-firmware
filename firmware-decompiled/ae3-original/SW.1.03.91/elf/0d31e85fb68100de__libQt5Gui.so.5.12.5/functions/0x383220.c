@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 RowSpacing。
 // rea decompile_all
 // name: QGridLayoutEngine::setRowSpacing
 // address: 0x383220

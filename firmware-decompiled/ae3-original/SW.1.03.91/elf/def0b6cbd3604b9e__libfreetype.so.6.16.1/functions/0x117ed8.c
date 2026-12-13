@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FT_Glyph_Get_CBox
 // address: 0x117ed8

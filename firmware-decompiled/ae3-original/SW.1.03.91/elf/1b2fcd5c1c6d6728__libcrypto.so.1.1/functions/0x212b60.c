@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00211f38。
 // rea decompile_all
 // name: ENGINE_get_default_EC
 // address: 0x212b60

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createPlatformDialogHelper。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createPlatformDialogHelper
 // address: 0x126240

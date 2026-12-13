@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetDecRegister。
 // rea decompile_all
 // name: SetDecRegister
 // address: 0x104210

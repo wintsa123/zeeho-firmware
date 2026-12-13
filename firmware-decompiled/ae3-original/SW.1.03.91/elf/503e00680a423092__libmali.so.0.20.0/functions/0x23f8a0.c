@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xbad 写入 DAT_013e99e0 的操作。
 // rea decompile_all
 // name: _INIT_119
 // address: 0x23f8a0

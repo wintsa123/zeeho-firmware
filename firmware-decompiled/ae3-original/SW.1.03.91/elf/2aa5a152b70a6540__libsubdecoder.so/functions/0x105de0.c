@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_read_line、remove_strim_blank_data 的调用。
 // rea decompile_all
 // name: probe_idxsub_language
 // address: 0x105de0

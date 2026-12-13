@@ -1,3 +1,4 @@
+// 功能：构造 QThreadPool 对象。
 // rea decompile_all
 // name: QThreadPool::QThreadPool
 // address: 0x1a7abc

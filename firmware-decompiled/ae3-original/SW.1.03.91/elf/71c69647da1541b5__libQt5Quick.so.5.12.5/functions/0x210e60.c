@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::resource。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::resource
 // address: 0x210e60

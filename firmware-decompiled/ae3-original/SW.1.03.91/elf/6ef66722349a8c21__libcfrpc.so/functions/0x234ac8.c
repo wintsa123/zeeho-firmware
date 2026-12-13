@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: FUN_00234ac8
 // address: 0x234ac8

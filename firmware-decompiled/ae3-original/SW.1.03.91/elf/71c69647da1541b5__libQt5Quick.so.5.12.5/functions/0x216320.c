@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightChanged。
 // rea decompile_all
 // name: QQuickAnchors::rightChanged
 // address: 0x216320

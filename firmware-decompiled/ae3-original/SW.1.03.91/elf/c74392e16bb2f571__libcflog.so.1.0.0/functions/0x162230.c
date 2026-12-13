@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: std::unique_ptr<mmi::log::HttpClient,std::default_delete<mmi::log::HttpClient>>::reset
 // address: 0x162230

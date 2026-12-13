@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrUint32 消息。
 // rea decompile_all
 // name: CsrUint32Ser
 // address: 0x242d90

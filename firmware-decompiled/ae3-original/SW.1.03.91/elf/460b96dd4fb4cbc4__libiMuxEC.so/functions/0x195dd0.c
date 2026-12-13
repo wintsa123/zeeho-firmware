@@ -1,3 +1,4 @@
+// 功能：将调用转交给 string_concat，不传入参数。
 // rea decompile_all
 // name: string_concat
 // address: 0x195dd0

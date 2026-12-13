@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformed。
 // rea decompile_all
 // name: QBitmap::transformed
 // address: 0x1e3cd0

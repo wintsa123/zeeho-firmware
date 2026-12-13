@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iniparser_find_entry、strlen 的调用。
 // rea decompile_all
 // name: iniparser_dumpsection_ini
 // address: 0x105a68

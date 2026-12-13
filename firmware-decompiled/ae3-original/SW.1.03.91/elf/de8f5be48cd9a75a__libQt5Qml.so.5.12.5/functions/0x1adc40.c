@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelGroup：设置 DefaultInclude。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::setDefaultInclude
 // address: 0x1adc40

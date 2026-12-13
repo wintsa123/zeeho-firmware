@@ -1,3 +1,4 @@
+// 功能：将调用转交给 min，不传入参数。
 // rea decompile_all
 // name: std::numeric_limits<long>::min
 // address: 0x1edef0

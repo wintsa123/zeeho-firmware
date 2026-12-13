@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 btphonedata 日志“Manager is NULL,”。
 // rea decompile_all
 // name: FUN_0061f7e0
 // address: 0x61f7e0

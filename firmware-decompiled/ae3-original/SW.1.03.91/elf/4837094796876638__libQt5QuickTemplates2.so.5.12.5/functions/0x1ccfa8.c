@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeDelegateAttached：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::isPressed
 // address: 0x1ccfa8

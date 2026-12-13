@@ -1,3 +1,4 @@
+// 功能：调用 EraseId3 并返回其结果。
 // rea decompile_all
 // name: EraseId3
 // address: 0x10ee30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BitStreamDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::BitStreamDestroy
 // address: 0x1057c0

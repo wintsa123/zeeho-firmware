@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlEngine、QQuickWindow::contentItem 的调用。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::classBegin
 // address: 0x34029c

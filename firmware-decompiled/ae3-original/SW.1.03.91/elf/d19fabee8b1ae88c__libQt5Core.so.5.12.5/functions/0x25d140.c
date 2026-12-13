@@ -1,3 +1,4 @@
+// 功能：QFileInfo：设置 File。
 // rea decompile_all
 // name: QFileInfo::setFile
 // address: 0x25d140

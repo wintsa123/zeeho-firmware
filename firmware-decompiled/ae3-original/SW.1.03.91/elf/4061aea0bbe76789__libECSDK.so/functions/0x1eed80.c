@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_setServiceType，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_setServiceType
 // address: 0x1eed80

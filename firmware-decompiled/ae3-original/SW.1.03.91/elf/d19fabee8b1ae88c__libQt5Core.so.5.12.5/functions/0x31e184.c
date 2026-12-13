@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：添加 数据。
 // rea decompile_all
 // name: QXmlStreamReader::addData
 // address: 0x31e184

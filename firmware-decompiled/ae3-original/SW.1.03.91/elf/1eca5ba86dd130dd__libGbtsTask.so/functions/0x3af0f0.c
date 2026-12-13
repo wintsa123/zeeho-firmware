@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrBtHfFreeInactiveLinkData 的调用。
 // rea decompile_all
 // name: CsrBtHfDeinit
 // address: 0x3af0f0

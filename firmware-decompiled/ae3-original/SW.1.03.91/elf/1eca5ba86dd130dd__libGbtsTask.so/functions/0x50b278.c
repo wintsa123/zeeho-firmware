@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存；调用 strcpy 复制字符串。
 // rea decompile_all
 // name: btsnoop_setpath
 // address: 0x50b278

@@ -1,3 +1,4 @@
+// 功能：QIconLoader：查找 IconHelper。
 // rea decompile_all
 // name: QIconLoader::findIconHelper
 // address: 0x1efd10

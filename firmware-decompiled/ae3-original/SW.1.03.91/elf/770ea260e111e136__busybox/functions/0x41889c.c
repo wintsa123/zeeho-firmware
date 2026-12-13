@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf、ether_aton_r 的调用。
 // rea decompile_all
 // name: FUN_0041889c
 // address: 0x41889c

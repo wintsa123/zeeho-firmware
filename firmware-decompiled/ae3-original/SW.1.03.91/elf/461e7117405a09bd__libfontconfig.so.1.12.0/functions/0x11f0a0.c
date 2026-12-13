@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见执行内存屏障的操作。
 // rea decompile_all
 // name: FcStrListCreate
 // address: 0x11f0a0

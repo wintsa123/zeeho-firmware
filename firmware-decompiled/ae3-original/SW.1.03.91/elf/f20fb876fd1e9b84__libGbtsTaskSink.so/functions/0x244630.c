@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtPasAttIdCfmBuild，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasAttIdCfmBuild
 // address: 0x244630

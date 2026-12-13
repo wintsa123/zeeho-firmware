@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__iter_equals_val<cfcp_adv_channel_t_const>
 // address: 0x1e19e0

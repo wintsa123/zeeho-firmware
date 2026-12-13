@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 EllipseDiameters。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setEllipseDiameters
 // address: 0x21a900

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::epoll_reactor>::allocator<void>
 // address: 0x21ae9c

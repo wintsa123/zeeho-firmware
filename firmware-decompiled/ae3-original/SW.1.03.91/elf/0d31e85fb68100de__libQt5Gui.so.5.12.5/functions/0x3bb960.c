@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MinMagFilters。
 // rea decompile_all
 // name: QOpenGLTexture::setMinMagFilters
 // address: 0x3bb960

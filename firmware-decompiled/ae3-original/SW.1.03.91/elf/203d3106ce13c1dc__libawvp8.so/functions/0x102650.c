@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_flush_pictures。
 // rea decompile_all
 // name: vp8_flush_pictures
 // address: 0x102650

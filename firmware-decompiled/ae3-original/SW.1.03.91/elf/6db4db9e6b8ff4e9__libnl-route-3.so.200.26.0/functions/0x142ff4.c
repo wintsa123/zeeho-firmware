@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、__assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_qdisc_tbf_set_limit
 // address: 0x142ff4

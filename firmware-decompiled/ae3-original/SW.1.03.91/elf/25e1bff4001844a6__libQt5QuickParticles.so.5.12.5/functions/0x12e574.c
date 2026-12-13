@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPixmap::clear、QUrl::isEmpty 的调用。
 // rea decompile_all
 // name: FUN_0012e574
 // address: 0x12e574

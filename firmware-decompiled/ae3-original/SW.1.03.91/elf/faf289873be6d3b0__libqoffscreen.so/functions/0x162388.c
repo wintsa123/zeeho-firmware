@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_New_Size、FT_Activate_Size 的调用。
 // rea decompile_all
 // name: FUN_00162388
 // address: 0x162388

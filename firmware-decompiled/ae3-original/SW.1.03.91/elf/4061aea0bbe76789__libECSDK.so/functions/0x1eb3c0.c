@@ -1,3 +1,4 @@
+// 功能：RVMirror：启动 RV。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::startRV
 // address: 0x1eb3c0

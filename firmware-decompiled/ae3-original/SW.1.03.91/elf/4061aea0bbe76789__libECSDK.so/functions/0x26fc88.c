@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Socket::open
 // address: 0x26fc88

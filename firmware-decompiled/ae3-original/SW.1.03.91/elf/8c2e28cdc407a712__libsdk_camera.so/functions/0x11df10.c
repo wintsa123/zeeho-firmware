@@ -1,3 +1,4 @@
+// 功能：调用 numberOfCamera 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::numberOfCamera
 // address: 0x11df10

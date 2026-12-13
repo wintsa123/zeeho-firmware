@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 RealNumberPrecision。
 // rea decompile_all
 // name: QTextStream::setRealNumberPrecision
 // address: 0x31af24

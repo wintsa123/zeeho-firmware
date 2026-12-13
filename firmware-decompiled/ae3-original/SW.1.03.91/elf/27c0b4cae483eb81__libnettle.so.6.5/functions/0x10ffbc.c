@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_chacha_set_key，不传入参数。
 // rea decompile_all
 // name: nettle_chacha_poly1305_set_key
 // address: 0x10ffbc

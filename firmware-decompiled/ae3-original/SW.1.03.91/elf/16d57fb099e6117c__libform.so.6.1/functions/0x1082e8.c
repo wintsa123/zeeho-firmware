@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、_nc_First_Active_Field 的调用。
 // rea decompile_all
 // name: form_driver
 // address: 0x1082e8

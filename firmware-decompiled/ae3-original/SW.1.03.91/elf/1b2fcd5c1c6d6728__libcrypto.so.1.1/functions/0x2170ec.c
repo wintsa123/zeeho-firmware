@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_md4、EVP_add_digest 的调用。
 // rea decompile_all
 // name: FUN_002170ec
 // address: 0x2170ec

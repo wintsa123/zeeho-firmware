@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::drawPath。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::drawPath
 // address: 0x110bd0

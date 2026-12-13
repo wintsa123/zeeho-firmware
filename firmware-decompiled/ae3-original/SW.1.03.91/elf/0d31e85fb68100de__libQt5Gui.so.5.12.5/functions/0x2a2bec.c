@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::midRef、QStringRef::compare 的调用。
 // rea decompile_all
 // name: Qt::mightBeRichText
 // address: 0x2a2bec

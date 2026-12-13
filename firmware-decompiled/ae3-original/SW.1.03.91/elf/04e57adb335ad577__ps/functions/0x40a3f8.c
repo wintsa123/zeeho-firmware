@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _DT_INIT 的调用。
 // rea decompile_all
 // name: FUN_0040a3f8
 // address: 0x40a3f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (long)(char)pbVar9[uVar3] * 4 + 0xd2f234 分派处理分支。
 // rea decompile_all
 // name: FUN_00d2f17c
 // address: 0xd2f17c

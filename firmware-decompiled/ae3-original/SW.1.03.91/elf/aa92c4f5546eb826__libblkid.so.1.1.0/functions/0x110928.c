@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_probe_lookup_value、strtoumax 的调用。
 // rea decompile_all
 // name: blkid_do_wipe
 // address: 0x110928

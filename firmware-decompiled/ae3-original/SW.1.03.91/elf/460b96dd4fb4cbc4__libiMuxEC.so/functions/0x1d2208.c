@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_dict_new_iter、plist_dict_next_item 的调用。
 // rea decompile_all
 // name: FUN_001d2208
 // address: 0x1d2208

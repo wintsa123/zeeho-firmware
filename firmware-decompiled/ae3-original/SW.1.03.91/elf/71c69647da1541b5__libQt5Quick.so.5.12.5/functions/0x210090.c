@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：更新 OrRemoveGeometryChangeListener。
 // rea decompile_all
 // name: QQuickItemPrivate::updateOrRemoveGeometryChangeListener
 // address: 0x210090

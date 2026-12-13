@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::time::ITimeObserver>,std::weak_ptr<mmi::time::ITimeObserver>>
 // address: 0x17406c

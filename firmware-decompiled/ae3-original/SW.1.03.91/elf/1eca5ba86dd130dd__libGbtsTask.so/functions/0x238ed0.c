@@ -1,3 +1,4 @@
+// 功能：构建 HfgServiceTagList。
 // rea decompile_all
 // name: buildHfgServiceTagList
 // address: 0x238ed0

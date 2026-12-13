@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTabButton 对象。
 // rea decompile_all
 // name: QQuickTabButton::QQuickTabButton
 // address: 0x1d0fac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGRenderContext::initialized 的调用。
 // rea decompile_all
 // name: FUN_00295b20
 // address: 0x295b20

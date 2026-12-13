@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDialogOptions::defaultSuffix。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDialogOptions::defaultSuffix
 // address: 0x10b0f0

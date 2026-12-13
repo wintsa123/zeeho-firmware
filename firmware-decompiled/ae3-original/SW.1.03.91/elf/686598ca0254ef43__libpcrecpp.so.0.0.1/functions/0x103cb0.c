@@ -1,3 +1,4 @@
+// 功能：析构 RE 对象。
 // rea decompile_all
 // name: pcrecpp::RE::~RE
 // address: 0x103cb0

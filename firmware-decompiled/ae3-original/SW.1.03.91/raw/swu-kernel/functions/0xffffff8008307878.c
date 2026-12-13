@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 *_DAT_ffffff8008accc10 执行掩码为 1 的按位或操作。
 // rea decompile_all
 // name: FUN_ffffff8008307878
 // address: 0xffffff8008307878

@@ -1,3 +1,4 @@
+// 功能：QQmlComponentPrivate：初始化 ObjectWithInitialProperties。
 // rea decompile_all
 // name: QQmlComponentPrivate::initializeObjectWithInitialProperties
 // address: 0x2cfc08

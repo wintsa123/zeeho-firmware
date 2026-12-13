@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_new、EC_GROUP_get_curve 的调用。
 // rea decompile_all
 // name: FUN_00260748
 // address: 0x260748

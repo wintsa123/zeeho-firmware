@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLVersionProfile 对象。
 // rea decompile_all
 // name: QOpenGLVersionProfile::~QOpenGLVersionProfile
 // address: 0x1e74e0

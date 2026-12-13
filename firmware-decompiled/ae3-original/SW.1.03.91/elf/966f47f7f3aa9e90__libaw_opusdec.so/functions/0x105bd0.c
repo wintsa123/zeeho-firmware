@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_enc_uint，不传入参数。
 // rea decompile_all
 // name: ec_enc_uint
 // address: 0x105bd0

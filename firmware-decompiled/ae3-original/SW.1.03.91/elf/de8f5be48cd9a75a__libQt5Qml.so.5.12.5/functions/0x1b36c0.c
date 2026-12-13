@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strictlyEquals。
 // rea decompile_all
 // name: QJSValue::strictlyEquals
 // address: 0x1b36c0

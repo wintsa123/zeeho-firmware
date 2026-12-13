@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 Moving。
 // rea decompile_all
 // name: QQuickFlickable::isMoving
 // address: 0x325f48

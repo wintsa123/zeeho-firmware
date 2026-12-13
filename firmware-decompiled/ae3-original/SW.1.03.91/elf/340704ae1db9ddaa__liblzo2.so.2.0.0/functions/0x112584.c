@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lzo1y_decompress
 // address: 0x112584

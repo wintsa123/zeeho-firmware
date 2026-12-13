@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciVendorSpecificEventInd 消息。
 // rea decompile_all
 // name: CsrHciVendorSpecificEventIndSer
 // address: 0x524a5c

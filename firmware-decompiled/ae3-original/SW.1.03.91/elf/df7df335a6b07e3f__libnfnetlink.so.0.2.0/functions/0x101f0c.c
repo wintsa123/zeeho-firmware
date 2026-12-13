@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nfnl_sendmsg 的调用。
 // rea decompile_all
 // name: nfnl_sendiov
 // address: 0x101f0c

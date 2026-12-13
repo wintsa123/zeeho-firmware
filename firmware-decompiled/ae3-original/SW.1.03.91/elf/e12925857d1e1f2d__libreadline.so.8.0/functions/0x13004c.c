@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_init_terminal_io 的调用。
 // rea decompile_all
 // name: rl_reset_terminal
 // address: 0x13004c

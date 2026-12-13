@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_set_mark_at_pos 的调用。
 // rea decompile_all
 // name: rl_set_mark
 // address: 0x132874

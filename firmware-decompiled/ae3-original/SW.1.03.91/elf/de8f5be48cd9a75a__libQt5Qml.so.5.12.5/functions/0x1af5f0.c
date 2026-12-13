@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_itemsMoved。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_itemsMoved
 // address: 0x1af5f0

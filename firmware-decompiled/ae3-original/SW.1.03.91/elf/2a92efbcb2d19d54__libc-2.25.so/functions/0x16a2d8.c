@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_addr、__libc_fatal 的调用。
 // rea decompile_all
 // name: FUN_0016a2d8
 // address: 0x16a2d8

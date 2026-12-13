@@ -1,3 +1,4 @@
+// 功能：处理 A2dpCloseInd。
 // rea decompile_all
 // name: handleA2dpCloseInd
 // address: 0x238a10

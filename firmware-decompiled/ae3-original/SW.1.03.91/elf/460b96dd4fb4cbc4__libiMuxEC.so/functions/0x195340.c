@@ -1,3 +1,4 @@
+// 功能：析构 Manager 对象。
 // rea decompile_all
 // name: tihmstar::Manager::~Manager
 // address: 0x195340

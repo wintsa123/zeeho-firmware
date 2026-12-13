@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、pthread_mutex_destroy 的调用。
 // rea decompile_all
 // name: FUN_00109bc0
 // address: 0x109bc0

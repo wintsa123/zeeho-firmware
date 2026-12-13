@@ -1,3 +1,4 @@
+// 功能：调用 requestStream 并返回其结果。
 // rea decompile_all
 // name: requestStream
 // address: 0x101e40

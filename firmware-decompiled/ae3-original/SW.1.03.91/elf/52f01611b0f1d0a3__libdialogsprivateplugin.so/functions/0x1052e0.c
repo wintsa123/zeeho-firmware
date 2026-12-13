@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::submit。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::submit
 // address: 0x1052e0

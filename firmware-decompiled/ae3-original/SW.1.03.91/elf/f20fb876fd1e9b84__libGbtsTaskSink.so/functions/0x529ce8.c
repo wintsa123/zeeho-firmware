@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketRawNewReq 消息。
 // rea decompile_all
 // name: CsrIpSocketRawNewReqDes
 // address: 0x529ce8

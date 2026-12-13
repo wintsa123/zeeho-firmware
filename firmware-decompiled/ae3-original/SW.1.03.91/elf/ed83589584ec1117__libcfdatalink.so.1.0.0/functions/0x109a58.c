@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：注册 Handler。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::registerHandler
 // address: 0x109a58

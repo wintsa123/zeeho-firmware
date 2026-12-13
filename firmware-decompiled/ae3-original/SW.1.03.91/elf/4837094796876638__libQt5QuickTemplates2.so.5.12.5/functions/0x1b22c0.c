@@ -1,3 +1,4 @@
+// 功能：QQuickOverlay：过滤 Qt 事件。
 // rea decompile_all
 // name: QQuickOverlay::eventFilter
 // address: 0x1b22c0

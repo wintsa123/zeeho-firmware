@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar2 + 0xe8 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_009abc38
 // address: 0x9abc38

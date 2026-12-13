@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(*(long *)this + 0xe0) + 1 的值。
 // rea decompile_all
 // name: QXmlStreamReader::lineNumber
 // address: 0x31ed34

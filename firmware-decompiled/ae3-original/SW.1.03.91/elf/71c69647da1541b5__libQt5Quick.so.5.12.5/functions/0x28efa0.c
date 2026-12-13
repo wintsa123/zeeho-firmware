@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::isVisible、QWindow::isExposed 的调用。
 // rea decompile_all
 // name: FUN_0028efa0
 // address: 0x28efa0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_config、memcpy 的调用。
 // rea decompile_all
 // name: sqlite3_config
 // address: 0x12f008

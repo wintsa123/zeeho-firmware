@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pitem_free。
 // rea decompile_all
 // name: pitem_free
 // address: 0x1936d0

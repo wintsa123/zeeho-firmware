@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 scrollGestureEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::scrollGestureEnabledChanged
 // address: 0x31e6f0

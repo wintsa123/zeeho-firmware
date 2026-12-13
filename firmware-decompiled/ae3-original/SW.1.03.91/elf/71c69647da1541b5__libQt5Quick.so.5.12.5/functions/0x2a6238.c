@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickSinglePointEvent::allUpdatedPointsAccepted
 // address: 0x2a6238

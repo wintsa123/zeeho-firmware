@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTheme::font。
 // rea decompile_all
 // name: QQuickButton::defaultFont
 // address: 0x194c04

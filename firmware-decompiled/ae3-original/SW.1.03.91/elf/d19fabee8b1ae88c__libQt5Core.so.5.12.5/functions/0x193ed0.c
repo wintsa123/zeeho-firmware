@@ -1,3 +1,4 @@
+// 功能：QAnimationDriver：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QAnimationDriver::qt_metacast
 // address: 0x193ed0

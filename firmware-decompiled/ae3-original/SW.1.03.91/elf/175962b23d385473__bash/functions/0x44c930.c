@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0044b998。
 // rea decompile_all
 // name: run_return_trap
 // address: 0x44c930

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_attroff_sp。
 // rea decompile_all
 // name: slk_attroff
 // address: 0x11f228

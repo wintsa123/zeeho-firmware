@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_cmp 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_cmp
 // address: 0x192950

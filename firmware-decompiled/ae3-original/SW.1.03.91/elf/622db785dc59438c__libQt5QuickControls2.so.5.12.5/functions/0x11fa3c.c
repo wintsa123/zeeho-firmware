@@ -1,3 +1,4 @@
+// 功能：QQuickStylePrivate：读取 Palette。
 // rea decompile_all
 // name: QQuickStylePrivate::readPalette
 // address: 0x11fa3c

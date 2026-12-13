@@ -1,3 +1,4 @@
+// 功能：构造 __basic_future 对象。
 // rea decompile_all
 // name: std::__basic_future<void>::__basic_future
 // address: 0x22fda0

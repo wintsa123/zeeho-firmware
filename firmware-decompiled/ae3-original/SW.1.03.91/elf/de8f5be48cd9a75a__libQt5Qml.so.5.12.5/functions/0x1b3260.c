@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLockedModule。
 // rea decompile_all
 // name: QQmlMetaType::isLockedModule
 // address: 0x1b3260

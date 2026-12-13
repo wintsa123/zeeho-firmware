@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clear_history 的调用。
 // rea decompile_all
 // name: bash_clear_history
 // address: 0x456b0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_assign 的调用。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::system::SystemConfig>::_M_weak_assign<mmi::system::SystemConfig>
 // address: 0x19ecc4

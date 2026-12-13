@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::_M_realloc_insert<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>
 // address: 0x297370

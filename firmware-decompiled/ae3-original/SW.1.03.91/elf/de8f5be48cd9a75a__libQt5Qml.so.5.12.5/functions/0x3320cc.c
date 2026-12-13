@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroupJob：更新 状态。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::updateState
 // address: 0x3320cc

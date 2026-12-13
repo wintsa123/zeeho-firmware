@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_strbufcmp。
 // rea decompile_all
 // name: <EXTERNAL>::es_strbufcmp
 // address: 0x100af0

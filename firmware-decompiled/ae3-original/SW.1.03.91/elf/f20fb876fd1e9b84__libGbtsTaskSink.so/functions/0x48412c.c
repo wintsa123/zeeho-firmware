@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddStatusInd 消息。
 // rea decompile_all
 // name: CsrBtHiddStatusIndSer
 // address: 0x48412c

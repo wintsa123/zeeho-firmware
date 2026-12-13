@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toLocal8Bit。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toLocal8Bit
 // address: 0x1b52f0

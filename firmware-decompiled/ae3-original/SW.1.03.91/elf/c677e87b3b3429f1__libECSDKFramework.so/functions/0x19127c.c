@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::hasComment、std::__cxx11::string::_M_mutate 的调用。
 // rea decompile_all
 // name: FUN_0019127c
 // address: 0x19127c

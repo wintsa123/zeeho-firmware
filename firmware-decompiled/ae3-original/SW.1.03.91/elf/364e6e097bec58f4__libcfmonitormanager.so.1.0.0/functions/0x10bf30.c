@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 socket。
 // rea decompile_all
 // name: <EXTERNAL>::socket
 // address: 0x10bf30

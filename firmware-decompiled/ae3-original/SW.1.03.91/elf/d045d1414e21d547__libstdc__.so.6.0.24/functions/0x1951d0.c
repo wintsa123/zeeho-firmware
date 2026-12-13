@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curr_symbol，不传入参数。
 // rea decompile_all
 // name: std::moneypunct<char,true>::curr_symbol
 // address: 0x1951d0

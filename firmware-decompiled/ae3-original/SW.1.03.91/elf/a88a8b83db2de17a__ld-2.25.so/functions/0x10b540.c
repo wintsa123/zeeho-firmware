@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_build_local_scope 的调用。
 // rea decompile_all
 // name: _dl_build_local_scope
 // address: 0x10b540

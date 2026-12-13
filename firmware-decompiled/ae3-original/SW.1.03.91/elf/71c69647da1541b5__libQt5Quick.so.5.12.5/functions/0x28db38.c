@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObject::texture 的调用。
 // rea decompile_all
 // name: QSGDefaultLayer::textureId
 // address: 0x28db38

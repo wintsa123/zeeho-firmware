@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::drawImage。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::drawImage
 // address: 0x2105e0

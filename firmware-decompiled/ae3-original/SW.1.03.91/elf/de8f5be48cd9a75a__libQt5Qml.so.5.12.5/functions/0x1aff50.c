@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：注册 Animation。
 // rea decompile_all
 // name: QQmlAnimationTimer::registerAnimation
 // address: 0x1aff50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_state、snd_pcm_drop 的调用。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::safeStopAlsa
 // address: 0x1e3580

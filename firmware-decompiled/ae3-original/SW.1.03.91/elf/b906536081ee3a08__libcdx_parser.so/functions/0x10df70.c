@@ -1,3 +1,4 @@
+// 功能：调用 decodeWmv3SequenceHeader 并返回其结果。
 // rea decompile_all
 // name: decodeWmv3SequenceHeader
 // address: 0x10df70

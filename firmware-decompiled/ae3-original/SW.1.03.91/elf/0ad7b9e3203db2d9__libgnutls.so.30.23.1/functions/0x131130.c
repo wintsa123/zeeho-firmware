@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pk_to_sign，不传入参数。
 // rea decompile_all
 // name: gnutls_pk_to_sign
 // address: 0x131130

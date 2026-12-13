@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformTextureList::clipRect、QPlatformTextureList::geometry 的调用。
 // rea decompile_all
 // name: FUN_0037804c
 // address: 0x37804c

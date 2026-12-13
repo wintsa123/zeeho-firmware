@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QCryptographicHash::~QCryptographicHash。
 // rea decompile_all
 // name: <EXTERNAL>::QCryptographicHash::~QCryptographicHash
 // address: 0x1efe90

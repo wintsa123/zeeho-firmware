@@ -1,3 +1,4 @@
+// 功能：Arg：解析 long。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_long
 // address: 0x105444

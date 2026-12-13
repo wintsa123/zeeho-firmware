@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 modGetName、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_0012dab0
 // address: 0x12dab0

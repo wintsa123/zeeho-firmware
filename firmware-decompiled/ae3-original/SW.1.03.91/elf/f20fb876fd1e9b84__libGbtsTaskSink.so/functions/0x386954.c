@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ObexUtilServSetPutContinueFunc
 // address: 0x386954

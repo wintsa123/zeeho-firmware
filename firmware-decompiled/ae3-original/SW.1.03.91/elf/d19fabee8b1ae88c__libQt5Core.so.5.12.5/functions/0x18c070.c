@@ -1,3 +1,4 @@
+// 功能：将调用转交给 groupSeparator。
 // rea decompile_all
 // name: QLocale::groupSeparator
 // address: 0x18c070

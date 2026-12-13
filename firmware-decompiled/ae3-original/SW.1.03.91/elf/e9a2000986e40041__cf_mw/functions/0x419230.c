@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::settings::SettingsManagerService::SettingsManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::settings::SettingsManagerService::SettingsManagerService
 // address: 0x419230

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 FlickableDirection。
 // rea decompile_all
 // name: QQuickFlickable::setFlickableDirection
 // address: 0x324c28

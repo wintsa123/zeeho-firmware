@@ -1,3 +1,4 @@
+// 功能：读取 SubString。
 // rea decompile_all
 // name: getSubString
 // address: 0x421234

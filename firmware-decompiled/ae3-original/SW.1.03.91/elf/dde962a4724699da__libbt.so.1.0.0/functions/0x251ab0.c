@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::bt::SoundChannel>>>::construct<mmi::utils::CFFuture<mmi::bt::SoundChannel>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::SoundChannel>>&>
 // address: 0x251ab0

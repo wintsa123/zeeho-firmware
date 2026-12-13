@@ -1,3 +1,4 @@
+// 功能：调用 subGetBitsCount 并返回其结果。
 // rea decompile_all
 // name: subGetBitsCount
 // address: 0x103a50

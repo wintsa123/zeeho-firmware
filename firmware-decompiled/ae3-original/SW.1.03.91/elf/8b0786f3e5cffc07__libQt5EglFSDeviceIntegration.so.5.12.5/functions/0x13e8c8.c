@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Char_Index、FT_Get_Next_Char 的调用。
 // rea decompile_all
 // name: FT_Get_First_Char
 // address: 0x13e8c8

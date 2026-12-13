@@ -1,3 +1,4 @@
+// 功能：析构 ThemeData 对象。
 // rea decompile_all
 // name: ThemeData::~ThemeData
 // address: 0x647be8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setImplicitWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setImplicitWidth
 // address: 0x1046c0

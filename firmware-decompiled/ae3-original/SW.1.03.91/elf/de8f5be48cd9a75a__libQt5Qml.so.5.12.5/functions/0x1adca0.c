@@ -1,3 +1,4 @@
+// 功能：构造 Document 对象。
 // rea decompile_all
 // name: QmlIR::Document::Document
 // address: 0x1adca0

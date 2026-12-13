@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xdr_u_hyper
 // address: 0x1f7170

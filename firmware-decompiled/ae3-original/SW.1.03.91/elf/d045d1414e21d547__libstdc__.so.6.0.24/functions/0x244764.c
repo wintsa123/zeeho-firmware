@@ -1,3 +1,4 @@
+// 功能：构造 money_get 对象。
 // rea decompile_all
 // name: std::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::money_get
 // address: 0x244764

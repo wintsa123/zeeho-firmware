@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_acl_from_pairing、sm_aes_enc_distribute 的调用。
 // rea decompile_all
 // name: sm_send_keys_to_peer
 // address: 0x4d4780

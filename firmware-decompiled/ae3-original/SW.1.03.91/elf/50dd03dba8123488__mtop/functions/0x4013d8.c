@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_hardware_name、strncmp 的调用。
 // rea decompile_all
 // name: main
 // address: 0x4013d8

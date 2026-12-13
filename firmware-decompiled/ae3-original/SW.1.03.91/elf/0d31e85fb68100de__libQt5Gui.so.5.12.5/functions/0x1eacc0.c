@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rgba64。
 // rea decompile_all
 // name: QColor::rgba64
 // address: 0x1eacc0

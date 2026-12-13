@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strpbrk。
 // rea decompile_all
 // name: <EXTERNAL>::strpbrk
 // address: 0x402a80

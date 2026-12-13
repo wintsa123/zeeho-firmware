@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0051273c。
 // rea decompile_all
 // name: CsrSchedMessageBroadcast
 // address: 0x513088

@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 BehindItem。
 // rea decompile_all
 // name: QQuickSwipe::setBehindItem
 // address: 0x1cca0c

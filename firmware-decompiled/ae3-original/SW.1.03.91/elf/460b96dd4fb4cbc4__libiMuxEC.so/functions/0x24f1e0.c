@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_obj2nid 并返回其结果。
 // rea decompile_all
 // name: X509_get_signature_nid
 // address: 0x24f1e0

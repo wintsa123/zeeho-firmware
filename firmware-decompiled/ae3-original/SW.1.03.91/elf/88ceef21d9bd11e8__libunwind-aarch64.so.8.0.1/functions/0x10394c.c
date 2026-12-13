@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: _Uaarch64_destroy_addr_space
 // address: 0x10394c

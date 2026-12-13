@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_bin2bn。
 // rea decompile_all
 // name: BN_get_rfc2409_prime_1024
 // address: 0x19f428

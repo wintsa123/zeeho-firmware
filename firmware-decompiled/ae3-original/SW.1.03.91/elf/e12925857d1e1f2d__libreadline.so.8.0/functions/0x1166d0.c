@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_reset_argument，不传入参数。
 // rea decompile_all
 // name: _rl_reset_argument
 // address: 0x1166d0

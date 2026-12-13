@@ -1,3 +1,4 @@
+// 功能：LogUpload：读取 FileSize。
 // rea decompile_all
 // name: mmi::log::LogUpload::getFileSize
 // address: 0x174ed4

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0035e7a0。
 // rea decompile_all
 // name: internal_set_debug_level
 // address: 0x1d2f70

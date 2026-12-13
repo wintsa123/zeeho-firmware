@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：添加 Changed。
 // rea decompile_all
 // name: QQuickBasePositioner::addChanged
 // address: 0x20b810

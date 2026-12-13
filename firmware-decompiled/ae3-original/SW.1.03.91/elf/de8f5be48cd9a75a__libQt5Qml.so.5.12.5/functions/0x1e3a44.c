@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Reference::loadInAccumulator、addCJump 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::jumpBinop
 // address: 0x1e3a44

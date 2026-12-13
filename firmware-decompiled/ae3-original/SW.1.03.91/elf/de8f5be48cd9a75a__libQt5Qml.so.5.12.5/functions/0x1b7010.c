@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：发送 Exit。
 // rea decompile_all
 // name: QQmlEnginePrivate::sendExit
 // address: 0x1b7010

@@ -1,3 +1,4 @@
+// 功能：判断是否为 paired_by_addr。
 // rea decompile_all
 // name: is_paired_by_addr
 // address: 0x253390

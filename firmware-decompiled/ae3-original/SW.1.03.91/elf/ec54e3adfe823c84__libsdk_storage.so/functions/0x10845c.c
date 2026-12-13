@@ -1,3 +1,4 @@
+// 功能：_Node：读取 Next。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::getNext
 // address: 0x10845c

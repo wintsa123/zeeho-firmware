@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickSpinButton::qt_metacast
 // address: 0x1e4ac0

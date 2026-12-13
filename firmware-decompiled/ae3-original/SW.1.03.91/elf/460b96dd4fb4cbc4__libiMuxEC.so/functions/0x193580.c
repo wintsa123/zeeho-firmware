@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_init，不传入参数。
 // rea decompile_all
 // name: OPENSSL_init
 // address: 0x193580

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_RSAPrivateKey、EVP_PKEY_assign 的调用。
 // rea decompile_all
 // name: FUN_0024ecec
 // address: 0x24ecec

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x30 处的字段。
 // rea decompile_all
 // name: RSA_meth_get_bn_mod_exp
 // address: 0x251cb8

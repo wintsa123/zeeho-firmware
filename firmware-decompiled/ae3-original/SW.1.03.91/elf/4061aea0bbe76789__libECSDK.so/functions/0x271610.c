@@ -1,3 +1,4 @@
+// 功能：UsbManager：检查是否具有 Valeria。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::hasValeria
 // address: 0x271610

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_begin_undo_group、rl_insert_text 的调用。
 // rea decompile_all
 // name: FUN_0011873c
 // address: 0x11873c

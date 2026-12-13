@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
 // rea decompile_all
 // name: sub_internal_check_valid_buf
 // address: 0x112498

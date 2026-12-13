@@ -1,3 +1,4 @@
+// 功能：将调用转交给 log，不传入参数。
 // rea decompile_all
 // name: QQuickShaderEffect::log
 // address: 0x2080c0

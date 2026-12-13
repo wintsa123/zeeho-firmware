@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: defaultsetting_set_max_pair_device_size
 // address: 0x545ec8

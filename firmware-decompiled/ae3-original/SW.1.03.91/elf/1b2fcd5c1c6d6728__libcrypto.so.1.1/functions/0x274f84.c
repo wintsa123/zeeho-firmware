@@ -1,3 +1,4 @@
+// 功能：调用 X509_print_ex_fp 并返回其结果。
 // rea decompile_all
 // name: X509_print_fp
 // address: 0x274f84

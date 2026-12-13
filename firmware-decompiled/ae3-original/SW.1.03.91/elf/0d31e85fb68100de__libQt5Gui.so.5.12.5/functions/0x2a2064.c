@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextDocumentPrivate::plainText，不传入参数。
 // rea decompile_all
 // name: QTextDocument::toRawText
 // address: 0x2a2064

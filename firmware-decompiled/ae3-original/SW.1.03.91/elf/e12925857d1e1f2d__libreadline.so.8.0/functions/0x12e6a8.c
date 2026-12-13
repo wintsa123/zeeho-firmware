@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_with_macro_input，不传入参数。
 // rea decompile_all
 // name: rl_push_macro_input
 // address: 0x12e6a8

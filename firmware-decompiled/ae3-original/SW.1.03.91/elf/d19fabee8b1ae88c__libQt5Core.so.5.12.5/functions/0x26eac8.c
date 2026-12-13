@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toString 的调用。
 // rea decompile_all
 // name: QUrl::url
 // address: 0x26eac8

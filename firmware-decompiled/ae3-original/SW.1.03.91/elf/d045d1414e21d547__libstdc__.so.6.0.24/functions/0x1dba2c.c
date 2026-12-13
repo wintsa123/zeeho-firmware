@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _V2::generic_category 的调用。
 // rea decompile_all
 // name: std::__throw_system_error
 // address: 0x1dba2c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mempcpy。
 // rea decompile_all
 // name: <EXTERNAL>::mempcpy
 // address: 0x405580

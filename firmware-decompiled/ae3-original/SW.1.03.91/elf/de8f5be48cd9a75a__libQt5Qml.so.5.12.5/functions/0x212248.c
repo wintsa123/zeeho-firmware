@@ -1,3 +1,4 @@
+// 功能：构造 QJSEngine 对象。
 // rea decompile_all
 // name: QJSEngine::QJSEngine
 // address: 0x212248

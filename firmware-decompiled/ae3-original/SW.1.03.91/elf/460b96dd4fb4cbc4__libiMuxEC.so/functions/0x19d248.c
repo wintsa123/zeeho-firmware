@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 byte_array_grow、memcpy 的调用。
 // rea decompile_all
 // name: byte_array_append
 // address: 0x19d248

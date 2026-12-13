@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcStrListCreate、FcStrListNext 的调用。
 // rea decompile_all
 // name: FcLangSetHasLang
 // address: 0x116990

@@ -1,3 +1,4 @@
+// 功能：移除 history。
 // rea decompile_all
 // name: remove_history
 // address: 0x134fd8

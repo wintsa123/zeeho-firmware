@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 signalKey1TriggerChanged 信号。
 // rea decompile_all
 // name: SettingData::signalKey1TriggerChanged
 // address: 0x6c5790

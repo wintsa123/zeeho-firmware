@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init2、__gmpz_setbit 的调用。
 // rea decompile_all
 // name: FUN_00148e80
 // address: 0x148e80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGRenderNode::inheritedOpacity。
 // rea decompile_all
 // name: <EXTERNAL>::QSGRenderNode::inheritedOpacity
 // address: 0x112170

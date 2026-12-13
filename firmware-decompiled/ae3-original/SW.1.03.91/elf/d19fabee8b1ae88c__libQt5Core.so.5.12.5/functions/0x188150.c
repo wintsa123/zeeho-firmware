@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endRemoveRows。
 // rea decompile_all
 // name: QAbstractItemModel::endRemoveRows
 // address: 0x188150

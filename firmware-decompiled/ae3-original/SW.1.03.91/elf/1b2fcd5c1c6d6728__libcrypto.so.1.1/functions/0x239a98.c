@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509_STORE_CTX_new 的调用。
 // rea decompile_all
 // name: OCSP_basic_verify
 // address: 0x239a98

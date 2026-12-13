@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strstr 的调用。
 // rea decompile_all
 // name: FUN_004c061c
 // address: 0x4c061c

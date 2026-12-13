@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGRenderNode::inheritedOpacity、QOpenGLExtraFunctions::glProgramUniform1f 的调用。
 // rea decompile_all
 // name: FUN_0011cef8
 // address: 0x11cef8

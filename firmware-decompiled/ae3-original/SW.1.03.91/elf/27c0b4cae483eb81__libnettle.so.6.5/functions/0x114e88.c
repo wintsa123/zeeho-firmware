@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_sha256_update。
 // rea decompile_all
 // name: nettle_hmac_sha256_update
 // address: 0x114e88

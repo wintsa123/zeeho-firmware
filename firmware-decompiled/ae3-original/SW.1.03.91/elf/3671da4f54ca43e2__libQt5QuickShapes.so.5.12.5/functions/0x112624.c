@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeLinearGradient 的 y1Changed 信号。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::y1Changed
 // address: 0x112624

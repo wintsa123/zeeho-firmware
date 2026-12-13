@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplProcessCnf，不传入参数。
 // rea decompile_all
 // name: tplProcessCnf
 // address: 0x116090

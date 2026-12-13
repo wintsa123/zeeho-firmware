@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_control_conftab、L2CA_AutoConnectRsp 的调用。
 // rea decompile_all
 // name: sds_fn_connection_rsp
 // address: 0x4bd474

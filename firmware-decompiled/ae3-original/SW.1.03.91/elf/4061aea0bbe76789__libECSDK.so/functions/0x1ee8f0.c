@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileFlush。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileFlush
 // address: 0x1ee8f0

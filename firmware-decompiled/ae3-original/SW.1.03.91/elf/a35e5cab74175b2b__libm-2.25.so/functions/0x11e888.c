@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 frexpl 的调用。
 // rea decompile_all
 // name: __log2l_finite
 // address: 0x11e888

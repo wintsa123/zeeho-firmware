@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ff_bswapdsp_init，不传入参数。
 // rea decompile_all
 // name: ff_bswapdsp_init
 // address: 0x100c80

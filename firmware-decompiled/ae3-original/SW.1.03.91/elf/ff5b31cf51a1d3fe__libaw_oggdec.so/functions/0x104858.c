@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: alib_calloc
 // address: 0x104858

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_rsa_compute_root_tr，不传入参数。
 // rea decompile_all
 // name: nettle_rsa_compute_root_tr
 // address: 0x1076c0

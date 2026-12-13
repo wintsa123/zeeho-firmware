@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PBE2PARAM_free。
 // rea decompile_all
 // name: PBE2PARAM_free
 // address: 0x198d90

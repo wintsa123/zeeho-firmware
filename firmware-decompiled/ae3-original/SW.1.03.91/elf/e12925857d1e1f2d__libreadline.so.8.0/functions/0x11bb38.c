@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_callback_data_alloc、strncpy 的调用。
 // rea decompile_all
 // name: rl_vi_change_char
 // address: 0x11bb38

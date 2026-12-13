@@ -1,3 +1,4 @@
+// 功能：MemoryManager：读取 LargeItemsMem。
 // rea decompile_all
 // name: QV4::MemoryManager::getLargeItemsMem
 // address: 0x1c5114

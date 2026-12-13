@@ -1,3 +1,4 @@
+// 功能：QCborStreamWriter：追加 ByteString。
 // rea decompile_all
 // name: QCborStreamWriter::appendByteString
 // address: 0x18d6d0

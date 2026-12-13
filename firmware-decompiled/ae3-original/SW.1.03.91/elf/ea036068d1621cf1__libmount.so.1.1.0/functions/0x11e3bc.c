@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_get_options、mnt_get_builtin_optmap 的调用。
 // rea decompile_all
 // name: mnt_context_get_mflags
 // address: 0x11e3bc

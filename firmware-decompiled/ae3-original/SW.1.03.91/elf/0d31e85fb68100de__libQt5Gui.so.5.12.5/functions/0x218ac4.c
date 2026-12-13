@@ -1,3 +1,4 @@
+// 功能：QInputMethodEvent：设置 CommitString。
 // rea decompile_all
 // name: QInputMethodEvent::setCommitString
 // address: 0x218ac4

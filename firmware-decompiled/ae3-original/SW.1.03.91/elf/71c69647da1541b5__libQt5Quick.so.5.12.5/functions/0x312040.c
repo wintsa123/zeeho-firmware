@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 effectiveHorizontalAlignmentChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::effectiveHorizontalAlignmentChanged
 // address: 0x312040

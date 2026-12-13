@@ -1,3 +1,4 @@
+// 功能：禁用 Ve。
 // rea decompile_all
 // name: disableVe
 // address: 0x101cd0

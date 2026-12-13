@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeX。
 // rea decompile_all
 // name: QQuickCurve::relativeX
 // address: 0x206e60

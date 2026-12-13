@@ -1,3 +1,4 @@
+// 功能：std：复制 backward。
 // rea decompile_all
 // name: std::copy_backward<awstreamplayer::AWStreamPlayerImpl::videoData_**,awstreamplayer::AWStreamPlayerImpl::videoData_**>
 // address: 0x10be2c

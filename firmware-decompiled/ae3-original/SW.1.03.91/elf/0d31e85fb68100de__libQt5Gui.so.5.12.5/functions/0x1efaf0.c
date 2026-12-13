@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGetShaderiv。
 // rea decompile_all
 // name: QOpenGLFunctions::glGetShaderiv
 // address: 0x1efaf0

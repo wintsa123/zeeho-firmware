@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessagePut。
 // rea decompile_all
 // name: CsrBtPanMessagePut
 // address: 0x40efac

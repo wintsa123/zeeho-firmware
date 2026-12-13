@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1SetReconstructBuffer。
 // rea decompile_all
 // name: Vc1SetReconstructBuffer
 // address: 0x102810

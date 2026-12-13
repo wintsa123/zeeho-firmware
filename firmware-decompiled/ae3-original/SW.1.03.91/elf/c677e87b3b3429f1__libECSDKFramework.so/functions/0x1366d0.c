@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::type_info::__do_upcast。
 // rea decompile_all
 // name: <EXTERNAL>::std::type_info::__do_upcast
 // address: 0x1366d0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 -1。
 // rea decompile_all
 // name: ion_alloc_setup
 // address: 0x103d58

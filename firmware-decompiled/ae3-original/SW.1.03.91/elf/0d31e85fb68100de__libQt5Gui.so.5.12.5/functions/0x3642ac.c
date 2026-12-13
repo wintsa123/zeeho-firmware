@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRegion::setRects。
 // rea decompile_all
 // name: FUN_003642ac
 // address: 0x3642ac

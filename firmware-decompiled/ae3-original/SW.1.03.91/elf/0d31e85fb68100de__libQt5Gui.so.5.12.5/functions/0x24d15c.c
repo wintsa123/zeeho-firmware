@@ -1,3 +1,4 @@
+// 功能：构造 QPicture 对象。
 // rea decompile_all
 // name: QPicture::QPicture
 // address: 0x24d15c

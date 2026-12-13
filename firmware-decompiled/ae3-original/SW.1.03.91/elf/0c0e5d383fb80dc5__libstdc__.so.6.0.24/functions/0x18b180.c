@@ -1,3 +1,4 @@
+// 功能：将调用转交给 name_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: std::locale::name[abi:cxx11]
 // address: 0x18b180

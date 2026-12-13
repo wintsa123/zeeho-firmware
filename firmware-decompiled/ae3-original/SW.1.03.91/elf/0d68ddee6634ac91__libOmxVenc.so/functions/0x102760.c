@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GetOneAllocInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::GetOneAllocInputBuffer
 // address: 0x102760

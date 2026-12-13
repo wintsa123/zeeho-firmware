@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>,false,false>::_M_construct<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&>
 // address: 0x232880

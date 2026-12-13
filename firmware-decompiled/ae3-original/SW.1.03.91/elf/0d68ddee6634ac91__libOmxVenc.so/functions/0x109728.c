@@ -1,3 +1,4 @@
+// 功能：设置 SVCSkipCfg。
 // rea decompile_all
 // name: setSVCSkipCfg
 // address: 0x109728

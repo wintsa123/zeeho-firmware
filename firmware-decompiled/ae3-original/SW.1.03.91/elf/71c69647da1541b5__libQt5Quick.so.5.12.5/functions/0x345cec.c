@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickRenderControl::renderRequested。
 // rea decompile_all
 // name: FUN_00345cec
 // address: 0x345cec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::toString、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QCss::Declaration::originValue
 // address: 0x2da3a8

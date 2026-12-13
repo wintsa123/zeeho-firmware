@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x530) 的值。
 // rea decompile_all
 // name: QQuickFlickable::boundsMovement
 // address: 0x327860

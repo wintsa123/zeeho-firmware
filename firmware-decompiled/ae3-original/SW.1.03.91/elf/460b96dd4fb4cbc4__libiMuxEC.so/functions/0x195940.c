@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_data_new，不传入参数。
 // rea decompile_all
 // name: policy_data_new
 // address: 0x195940

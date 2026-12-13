@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickRangeSlider::mousePressEvent
 // address: 0x1bf684

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QWindowSystemInterfacePrivate::clearPointIdMap。
 // rea decompile_all
 // name: FUN_001fb9e8
 // address: 0x1fb9e8

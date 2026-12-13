@@ -1,3 +1,4 @@
+// 功能：_ListIterator：读取 Node。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_ListIterator<SocketClient*,_android::sysutils::List<SocketClient*>::NON_CONST_ITERATOR>::getNode
 // address: 0x104b20

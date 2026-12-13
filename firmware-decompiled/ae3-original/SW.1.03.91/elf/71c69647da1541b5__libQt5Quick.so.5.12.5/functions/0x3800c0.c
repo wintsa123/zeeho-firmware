@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectCommon：更新 Material。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::updateMaterial
 // address: 0x3800c0

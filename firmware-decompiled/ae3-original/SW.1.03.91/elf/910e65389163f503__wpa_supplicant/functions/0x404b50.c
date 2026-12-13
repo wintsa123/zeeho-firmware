@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AES_unwrap_key。
 // rea decompile_all
 // name: <EXTERNAL>::AES_unwrap_key
 // address: 0x404b50

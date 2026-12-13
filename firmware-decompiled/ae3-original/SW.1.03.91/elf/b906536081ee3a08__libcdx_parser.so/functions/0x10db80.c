@@ -1,3 +1,4 @@
+// 功能：调用 MpgTimePts2Ms 并返回其结果。
 // rea decompile_all
 // name: MpgTimePts2Ms
 // address: 0x10db80

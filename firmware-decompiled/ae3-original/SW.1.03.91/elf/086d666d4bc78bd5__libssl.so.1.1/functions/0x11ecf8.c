@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_f_buffer、BIO_new 的调用。
 // rea decompile_all
 // name: BIO_new_buffer_ssl_connect
 // address: 0x11ecf8

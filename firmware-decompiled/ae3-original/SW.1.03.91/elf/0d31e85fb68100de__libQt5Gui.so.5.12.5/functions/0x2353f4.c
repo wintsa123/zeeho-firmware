@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：调整大小 GL。
 // rea decompile_all
 // name: QOpenGLWindow::resizeGL
 // address: 0x2353f4

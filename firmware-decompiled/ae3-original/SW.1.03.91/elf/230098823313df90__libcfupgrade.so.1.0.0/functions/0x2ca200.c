@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回尾后迭代器。
 // rea decompile_all
 // name: std::initializer_list<unsigned_char>::end
 // address: 0x2ca200

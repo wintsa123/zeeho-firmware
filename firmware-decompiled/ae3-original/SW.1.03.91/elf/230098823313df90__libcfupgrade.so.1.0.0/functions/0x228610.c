@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：初始化 OverallProgressIfNeeded。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::initOverallProgressIfNeeded
 // address: 0x228610

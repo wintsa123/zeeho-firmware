@@ -1,3 +1,4 @@
+// 功能：SegmentStorage：设置 Vector。
 // rea decompile_all
 // name: QVersionNumber::SegmentStorage::setVector
 // address: 0x20b698

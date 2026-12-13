@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: (std::thread::*&&std::forward<void(std::thread::*)()>(std::remove_reference<void(std::thread::*)()>::type&))
 // address: 0x17d7cc

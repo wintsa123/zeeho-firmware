@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIconLoaderEngine::entryForSize。
 // rea decompile_all
 // name: <EXTERNAL>::QIconLoaderEngine::entryForSize
 // address: 0x118510

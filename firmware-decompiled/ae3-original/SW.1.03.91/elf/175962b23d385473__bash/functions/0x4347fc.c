@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 var_lookup、find_variable_nameref 的调用。
 // rea decompile_all
 // name: unbind_variable
 // address: 0x4347fc

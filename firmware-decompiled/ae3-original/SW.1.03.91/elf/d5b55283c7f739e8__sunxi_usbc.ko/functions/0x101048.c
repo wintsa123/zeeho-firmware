@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、get_usb_role 的调用。
 // rea decompile_all
 // name: FUN_00101048
 // address: 0x101048

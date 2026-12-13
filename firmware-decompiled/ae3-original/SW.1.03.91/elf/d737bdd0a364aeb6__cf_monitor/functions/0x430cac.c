@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Function_base 的调用。
 // rea decompile_all
 // name: FUN_00430cac
 // address: 0x430cac

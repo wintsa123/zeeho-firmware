@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::four_g::FourGCPListener,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::four_g::FourGCPListener>,mmi::four_g::FourGManagerService*>
 // address: 0x1bae30

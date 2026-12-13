@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_session、SSL_set_session 的调用。
 // rea decompile_all
 // name: FUN_001f494c
 // address: 0x1f494c

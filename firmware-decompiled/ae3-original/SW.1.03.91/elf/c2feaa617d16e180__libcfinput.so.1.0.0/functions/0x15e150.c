@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::input::InputManagerClient>::weak_ptr<mmi::input::InputManagerClient,void>
 // address: 0x15e150

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptSaveLongLong，不传入参数。
 // rea decompile_all
 // name: poptSaveLongLong
 // address: 0x101fd0

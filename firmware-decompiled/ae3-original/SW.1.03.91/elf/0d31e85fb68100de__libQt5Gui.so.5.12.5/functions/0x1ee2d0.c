@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameAt。
 // rea decompile_all
 // name: QTextDocument::frameAt
 // address: 0x1ee2d0

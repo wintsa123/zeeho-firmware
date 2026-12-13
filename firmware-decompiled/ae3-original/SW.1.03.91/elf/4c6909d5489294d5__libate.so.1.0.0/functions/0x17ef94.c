@@ -1,3 +1,4 @@
+// 功能：析构 AteManagerService 对象。
 // rea decompile_all
 // name: mmi::ate::AteManagerService::~AteManagerService
 // address: 0x17ef94

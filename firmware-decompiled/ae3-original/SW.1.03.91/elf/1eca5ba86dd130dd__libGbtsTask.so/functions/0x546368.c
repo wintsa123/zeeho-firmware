@@ -1,3 +1,4 @@
+// 功能：设置 pairIoCap。
 // rea decompile_all
 // name: set_pairIoCap
 // address: 0x546368

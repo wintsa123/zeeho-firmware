@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_block_size、memcpy 的调用。
 // rea decompile_all
 // name: CMAC_Update
 // address: 0x1b1630

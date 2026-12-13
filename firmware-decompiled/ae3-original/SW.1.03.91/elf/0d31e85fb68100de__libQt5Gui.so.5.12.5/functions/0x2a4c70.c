@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DefaultStyleSheet。
 // rea decompile_all
 // name: QTextDocument::setDefaultStyleSheet
 // address: 0x2a4c70

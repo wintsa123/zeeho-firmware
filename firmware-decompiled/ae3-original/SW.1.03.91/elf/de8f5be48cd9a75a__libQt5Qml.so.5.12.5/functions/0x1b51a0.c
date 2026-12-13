@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<QString,std::allocator<QString>>::vector
 // address: 0x1b51a0

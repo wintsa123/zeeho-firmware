@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigemptyset、sigaddset 的调用。
 // rea decompile_all
 // name: FUN_00409c20
 // address: 0x409c20

@@ -1,3 +1,4 @@
+// 功能：读取 vop_complexity_estimation_header。
 // rea decompile_all
 // name: read_vop_complexity_estimation_header
 // address: 0x1031d0

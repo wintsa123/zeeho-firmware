@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVariant，不传入参数。
 // rea decompile_all
 // name: QV4::QmlListWrapper::toVariant
 // address: 0x1b47c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrInsertLocalServerChannel 的调用。
 // rea decompile_all
 // name: CsrBtHfgStartSdcSearch
 // address: 0x3c0dcc

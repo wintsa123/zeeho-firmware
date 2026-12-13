@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlApplicationEngine::objectCreated、QQmlApplicationEngine::load 的调用。
 // rea decompile_all
 // name: FUN_00314a08
 // address: 0x314a08

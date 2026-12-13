@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: PKCS7_ISSUER_AND_SERIAL_free
 // address: 0x243558

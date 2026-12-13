@@ -1,3 +1,4 @@
+// 功能：析构 WiFiNetwork 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiNetwork::~WiFiNetwork
 // address: 0x18a120

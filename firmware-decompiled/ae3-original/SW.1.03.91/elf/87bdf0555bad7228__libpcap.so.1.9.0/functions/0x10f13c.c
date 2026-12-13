@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcap_create、pcap_set_snaplen 的调用。
 // rea decompile_all
 // name: pcap_open_live
 // address: 0x10f13c

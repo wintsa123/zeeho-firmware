@@ -1,3 +1,4 @@
+// 功能：QPlatformTextureList：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QPlatformTextureList::qt_metacast
 // address: 0x3d9638

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _UCD_add_backing_file_at_segment 的调用。
 // rea decompile_all
 // name: _UCD_add_backing_file_at_vaddr
 // address: 0x1014ec

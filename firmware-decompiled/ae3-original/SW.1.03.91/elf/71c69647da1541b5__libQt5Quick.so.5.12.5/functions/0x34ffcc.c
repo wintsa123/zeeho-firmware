@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::height、QQuickItem::width 的调用。
 // rea decompile_all
 // name: FUN_0034ffcc
 // address: 0x34ffcc

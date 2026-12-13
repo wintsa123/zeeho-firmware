@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcSetOutputConfigReg。
 // rea decompile_all
 // name: HevcSetOutputConfigReg
 // address: 0x103090

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00212568、FUN_0022352c。
 // rea decompile_all
 // name: QV4::Runtime::method_div
 // address: 0x2a7ce0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock 的调用。
 // rea decompile_all
 // name: ENGINE_load_private_key
 // address: 0x2118c8

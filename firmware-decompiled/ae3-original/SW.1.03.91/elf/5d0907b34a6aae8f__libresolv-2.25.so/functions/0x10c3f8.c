@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_sprintrrf 的调用。
 // rea decompile_all
 // name: ns_sprintrr
 // address: 0x10c3f8

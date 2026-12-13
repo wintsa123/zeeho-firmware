@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_queue_build_pf_bind 的调用。
 // rea decompile_all
 // name: nfnl_queue_pf_bind
 // address: 0x10cd80

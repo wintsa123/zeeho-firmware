@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDiscoverCharacReq 消息。
 // rea decompile_all
 // name: CsrBtGattDiscoverCharacReqSer
 // address: 0x46ae64

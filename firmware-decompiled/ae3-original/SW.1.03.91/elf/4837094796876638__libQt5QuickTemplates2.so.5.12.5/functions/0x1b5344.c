@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::touchEvent 的调用。
 // rea decompile_all
 // name: QQuickPageIndicator::touchEvent
 // address: 0x1b5344

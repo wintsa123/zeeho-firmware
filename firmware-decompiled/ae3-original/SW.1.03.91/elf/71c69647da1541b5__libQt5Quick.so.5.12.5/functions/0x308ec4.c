@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 MaxLength。
 // rea decompile_all
 // name: QQuickTextInput::setMaxLength
 // address: 0x308ec4

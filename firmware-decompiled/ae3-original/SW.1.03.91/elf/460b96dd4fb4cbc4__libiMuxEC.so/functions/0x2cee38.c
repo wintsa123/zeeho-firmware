@@ -1,3 +1,4 @@
+// 功能：调用 cms_SignerIdentifier_get0_signer_id 并返回其结果。
 // rea decompile_all
 // name: CMS_SignerInfo_get0_signer_id
 // address: 0x2cee38

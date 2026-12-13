@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 状态。
 // rea decompile_all
 // name: QQuickItem::setState
 // address: 0x2bcf14

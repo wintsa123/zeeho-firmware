@@ -1,3 +1,4 @@
+// 功能：设置 VideoStreamDataInfo。
 // rea decompile_all
 // name: setVideoStreamDataInfo
 // address: 0x115420

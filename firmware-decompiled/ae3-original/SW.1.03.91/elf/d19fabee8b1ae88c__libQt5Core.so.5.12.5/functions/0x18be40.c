@@ -1,3 +1,4 @@
+// 功能：QString：执行赋值操作。
 // rea decompile_all
 // name: QString::operator=
 // address: 0x18be40

@@ -1,3 +1,4 @@
+// 功能：构造 CRC32 对象。
 // rea decompile_all
 // name: CRC32::CRC32
 // address: 0x2a2bc8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVpredictor_zero，不传入参数。
 // rea decompile_all
 // name: AudioWAVpredictor_zero
 // address: 0x102a80

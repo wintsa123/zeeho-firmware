@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_qdisc_build_update_request。
 // rea decompile_all
 // name: rtnl_qdisc_build_change_request
 // address: 0x13e9b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uDNS_ReceiveMsg，不传入参数。
 // rea decompile_all
 // name: uDNS_ReceiveMsg
 // address: 0x1e8d20

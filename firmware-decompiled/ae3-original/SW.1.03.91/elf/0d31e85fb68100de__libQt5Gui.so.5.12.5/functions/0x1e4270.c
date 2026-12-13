@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capabilities。
 // rea decompile_all
 // name: QBlittable::capabilities
 // address: 0x1e4270

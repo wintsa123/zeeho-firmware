@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::four_g::BasicSimDateInfo>::~CFPromise
 // address: 0x1c7adc

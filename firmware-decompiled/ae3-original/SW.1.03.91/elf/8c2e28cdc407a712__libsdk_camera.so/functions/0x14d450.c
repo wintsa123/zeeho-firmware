@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RecordCamera::dataCallbackTimestamp 的调用。
 // rea decompile_all
 // name: dvr_factory::__data_cb_timestamp
 // address: 0x14d450

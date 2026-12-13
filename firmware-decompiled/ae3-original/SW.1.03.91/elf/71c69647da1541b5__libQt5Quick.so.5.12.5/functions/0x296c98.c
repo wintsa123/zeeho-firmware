@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGAbstractSoftwareRenderer::backgroundRect。
 // rea decompile_all
 // name: FUN_00296c98
 // address: 0x296c98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_get_issuer_unique_id，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crt_get_issuer_unique_id
 // address: 0x12f5d0

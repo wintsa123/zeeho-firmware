@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 GPSMethod。
 // rea decompile_all
 // name: android::CallbackNotifier::setGPSMethod
 // address: 0x11e3b0

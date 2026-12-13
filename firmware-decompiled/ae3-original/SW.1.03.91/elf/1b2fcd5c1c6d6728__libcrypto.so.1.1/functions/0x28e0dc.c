@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_PURPOSE_get_by_id、X509_PURPOSE_get0 的调用。
 // rea decompile_all
 // name: X509_check_purpose
 // address: 0x28e0dc

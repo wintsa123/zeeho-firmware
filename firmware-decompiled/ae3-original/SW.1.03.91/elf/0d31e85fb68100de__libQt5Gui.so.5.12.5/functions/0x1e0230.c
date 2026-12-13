@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModelPrivate::invalidatePersistentIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModelPrivate::invalidatePersistentIndex
 // address: 0x1e0230

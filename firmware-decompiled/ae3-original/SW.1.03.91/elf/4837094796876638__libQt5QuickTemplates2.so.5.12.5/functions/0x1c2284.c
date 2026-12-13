@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：设置 Active。
 // rea decompile_all
 // name: QQuickScrollIndicator::setActive
 // address: 0x1c2284

@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 Html。
 // rea decompile_all
 // name: QMimeData::hasHtml
 // address: 0x2dfb98

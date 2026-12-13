@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,false>::_Hash_node
 // address: 0x1e18e0

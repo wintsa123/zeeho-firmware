@@ -1,3 +1,4 @@
+// 功能：构造 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::time::TimeCalibrationStatus>::CFPromise
 // address: 0x174b28

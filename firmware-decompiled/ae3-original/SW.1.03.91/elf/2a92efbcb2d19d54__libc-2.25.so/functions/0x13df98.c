@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013e020。
 // rea decompile_all
 // name: strfmon
 // address: 0x13df98

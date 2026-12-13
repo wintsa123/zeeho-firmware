@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort 的调用。
 // rea decompile_all
 // name: ffi_java_raw_size
 // address: 0x102108

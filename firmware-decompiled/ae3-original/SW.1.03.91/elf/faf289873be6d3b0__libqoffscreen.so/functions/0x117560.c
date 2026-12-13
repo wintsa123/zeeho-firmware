@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::minLeftBearing。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::minLeftBearing
 // address: 0x117560

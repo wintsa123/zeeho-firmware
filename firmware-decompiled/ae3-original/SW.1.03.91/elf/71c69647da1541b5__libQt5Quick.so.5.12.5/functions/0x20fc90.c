@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlType::sourceUrl。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlType::sourceUrl
 // address: 0x20fc90

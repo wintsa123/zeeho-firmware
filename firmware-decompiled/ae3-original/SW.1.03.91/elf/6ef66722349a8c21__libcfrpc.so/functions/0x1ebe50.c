@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asio_handler_is_continuation。
 // rea decompile_all
 // name: asio::asio_handler_is_continuation
 // address: 0x1ebe50

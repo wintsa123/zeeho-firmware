@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::shared_ptr<mmi::ate::AteListenHandler>&>
 // address: 0x1610d0

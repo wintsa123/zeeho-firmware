@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 lVar3 + 0x211U & 0xffffffff 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff80081adb18
 // address: 0xffffff80081adb18

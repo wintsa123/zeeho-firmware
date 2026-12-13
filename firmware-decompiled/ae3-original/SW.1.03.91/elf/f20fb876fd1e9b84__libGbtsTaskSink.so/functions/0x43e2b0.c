@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDmWriteAutoFlushTimeoutReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmWriteAutoFlushTimeoutReqSer
 // address: 0x43e2b0

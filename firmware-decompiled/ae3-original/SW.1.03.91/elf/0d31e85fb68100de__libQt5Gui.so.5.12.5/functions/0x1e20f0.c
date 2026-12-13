@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderHints。
 // rea decompile_all
 // name: QPaintEngineState::renderHints
 // address: 0x1e20f0

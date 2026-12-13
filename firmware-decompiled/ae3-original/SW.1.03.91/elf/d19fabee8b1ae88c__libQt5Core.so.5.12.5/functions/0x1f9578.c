@@ -1,3 +1,4 @@
+// 功能：QChar：检查是否具有 Mirrored。
 // rea decompile_all
 // name: QChar::hasMirrored
 // address: 0x1f9578

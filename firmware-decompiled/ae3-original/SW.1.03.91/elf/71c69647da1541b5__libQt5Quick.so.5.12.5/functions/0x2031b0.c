@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::timerEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::timerEvent
 // address: 0x2031b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_block_sigint，不传入参数。
 // rea decompile_all
 // name: _rl_block_sigint
 // address: 0x1153d0

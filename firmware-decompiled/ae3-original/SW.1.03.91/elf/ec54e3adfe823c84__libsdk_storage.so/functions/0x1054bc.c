@@ -1,3 +1,4 @@
+// 功能：构造 SocketClient 对象。
 // rea decompile_all
 // name: SocketClient::SocketClient
 // address: 0x1054bc

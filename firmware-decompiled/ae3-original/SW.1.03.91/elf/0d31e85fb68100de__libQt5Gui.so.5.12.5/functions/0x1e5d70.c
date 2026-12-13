@@ -1,3 +1,4 @@
+// 功能：析构 QInputMethod 对象。
 // rea decompile_all
 // name: QInputMethod::~QInputMethod
 // address: 0x1e5d70

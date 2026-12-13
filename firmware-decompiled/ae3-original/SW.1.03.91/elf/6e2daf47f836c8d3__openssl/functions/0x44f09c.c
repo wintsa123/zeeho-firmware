@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、OpenSSL_version_num 的调用。
 // rea decompile_all
 // name: FUN_0044f09c
 // address: 0x44f09c

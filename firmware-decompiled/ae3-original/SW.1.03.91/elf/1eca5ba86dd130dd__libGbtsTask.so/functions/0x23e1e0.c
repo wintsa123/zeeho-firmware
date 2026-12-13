@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattSdReadDeviceInfoCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtGattSdReadDeviceInfoCfmHandler
 // address: 0x23e1e0

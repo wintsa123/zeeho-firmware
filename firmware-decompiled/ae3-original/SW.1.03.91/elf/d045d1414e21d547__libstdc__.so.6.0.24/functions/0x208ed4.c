@@ -1,3 +1,4 @@
+// 功能：stdio_sync_filebuf：执行赋值操作。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::operator=
 // address: 0x208ed4

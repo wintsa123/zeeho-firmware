@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 cVar8 分派处理分支。
 // rea decompile_all
 // name: FUN_00dc5640
 // address: 0xdc5640

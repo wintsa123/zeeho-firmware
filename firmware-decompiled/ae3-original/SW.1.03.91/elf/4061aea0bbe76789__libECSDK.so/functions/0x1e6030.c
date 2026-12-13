@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unInitMirrorInfo。
 // rea decompile_all
 // name: CarbitECSDK::EventManager::unInitMirrorInfo
 // address: 0x1e6030

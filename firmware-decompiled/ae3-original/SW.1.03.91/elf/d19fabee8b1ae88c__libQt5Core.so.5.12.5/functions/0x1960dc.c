@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 KeyValues。
 // rea decompile_all
 // name: QVariantAnimation::setKeyValues
 // address: 0x1960dc

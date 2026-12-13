@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mcount，不传入参数。
 // rea decompile_all
 // name: ieee80211_wep_free
 // address: 0x13fd10

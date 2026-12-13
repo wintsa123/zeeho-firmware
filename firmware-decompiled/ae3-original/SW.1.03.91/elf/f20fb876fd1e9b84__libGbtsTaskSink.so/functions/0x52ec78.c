@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmStatusReplayErrorInd 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusReplayErrorIndSer
 // address: 0x52ec78

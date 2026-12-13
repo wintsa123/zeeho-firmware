@@ -1,3 +1,4 @@
+// 功能：service_registry：初始化 key。
 // rea decompile_all
 // name: asio::detail::service_registry::init_key<asio::detail::scheduler>
 // address: 0x216ef0

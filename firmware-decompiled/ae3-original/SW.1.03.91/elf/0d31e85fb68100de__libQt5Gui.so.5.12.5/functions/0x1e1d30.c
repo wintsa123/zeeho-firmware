@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：添加 ConstantAlphaObject。
 // rea decompile_all
 // name: QPdfEnginePrivate::addConstantAlphaObject
 // address: 0x1e1d30

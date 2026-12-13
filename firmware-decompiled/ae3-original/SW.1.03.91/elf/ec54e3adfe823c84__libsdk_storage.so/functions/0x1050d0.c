@@ -1,3 +1,4 @@
+// 功能：析构 _Node 对象。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::~_Node
 // address: 0x1050d0

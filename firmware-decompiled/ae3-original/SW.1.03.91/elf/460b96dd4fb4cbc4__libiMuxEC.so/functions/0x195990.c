@@ -1,3 +1,4 @@
+// 功能：调用 DSA_do_sign 并返回其结果。
 // rea decompile_all
 // name: DSA_do_sign
 // address: 0x195990

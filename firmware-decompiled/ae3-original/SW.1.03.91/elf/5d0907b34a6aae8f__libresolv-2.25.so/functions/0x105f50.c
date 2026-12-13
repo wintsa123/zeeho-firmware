@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_nmkquery、__assert_fail 的调用。
 // rea decompile_all
 // name: __libc_res_nquery
 // address: 0x105f50

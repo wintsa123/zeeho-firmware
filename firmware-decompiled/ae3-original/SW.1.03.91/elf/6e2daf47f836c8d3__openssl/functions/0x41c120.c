@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_set_verify_cb。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_set_verify_cb
 // address: 0x41c120

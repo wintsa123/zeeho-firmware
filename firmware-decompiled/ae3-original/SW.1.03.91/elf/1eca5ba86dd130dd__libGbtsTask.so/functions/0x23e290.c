@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_recreate_ltk，不传入参数。
 // rea decompile_all
 // name: sm_aes_recreate_ltk
 // address: 0x23e290

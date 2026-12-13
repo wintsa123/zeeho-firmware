@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_gpu_vm_lock 的调用。
 // rea decompile_all
 // name: kbase_context_get_unmapped_area
 // address: 0x12ae00

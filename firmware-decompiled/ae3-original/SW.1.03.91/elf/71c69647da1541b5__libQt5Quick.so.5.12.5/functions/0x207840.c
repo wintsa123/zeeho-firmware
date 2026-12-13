@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_findAtNxFile。
 // rea decompile_all
 // name: <EXTERNAL>::qt_findAtNxFile
 // address: 0x207840

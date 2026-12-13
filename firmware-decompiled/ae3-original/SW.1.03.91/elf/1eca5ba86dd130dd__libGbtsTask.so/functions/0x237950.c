@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdcFindServiceClassUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtSdcFindServiceClassUuid
 // address: 0x237950

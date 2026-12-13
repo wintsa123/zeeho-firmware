@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rtnl_is_locked 的调用。
 // rea decompile_all
 // name: atbm_ieee80211_init_rate_ctrl_alg
 // address: 0x141e90

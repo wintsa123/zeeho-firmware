@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShapePathPrivate 对象。
 // rea decompile_all
 // name: QQuickShapePathPrivate::QQuickShapePathPrivate
 // address: 0x114df4

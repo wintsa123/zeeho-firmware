@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 highByte、ensureEngineAt 的调用。
 // rea decompile_all
 // name: QFontEngineMulti::getGlyphBearings
 // address: 0x2758c0

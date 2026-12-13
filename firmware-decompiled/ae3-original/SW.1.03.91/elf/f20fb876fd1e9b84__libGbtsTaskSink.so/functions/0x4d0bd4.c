@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_callback_closed 的调用。
 // rea decompile_all
 // name: dm_acl_hci_disconnect_failure
 // address: 0x4d0bd4

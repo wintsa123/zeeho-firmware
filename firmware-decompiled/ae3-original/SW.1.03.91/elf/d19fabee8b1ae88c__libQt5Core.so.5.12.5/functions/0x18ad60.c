@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closestPausedAnimationTimerTimeToFinish。
 // rea decompile_all
 // name: QUnifiedTimer::closestPausedAnimationTimerTimeToFinish
 // address: 0x18ad60

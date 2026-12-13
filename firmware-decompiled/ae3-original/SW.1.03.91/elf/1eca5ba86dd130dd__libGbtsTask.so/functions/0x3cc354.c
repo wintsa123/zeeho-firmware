@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScCopyFriendlyName、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtScGattHandler
 // address: 0x3cc354

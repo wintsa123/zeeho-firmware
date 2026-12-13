@@ -1,3 +1,4 @@
+// 功能：调用 X509_VERIFY_PARAM_set_trust 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_set_trust
 // address: 0x130bd0

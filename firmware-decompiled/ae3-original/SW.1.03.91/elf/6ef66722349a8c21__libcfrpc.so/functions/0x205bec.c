@@ -1,3 +1,4 @@
+// 功能：构造 service_registry 对象。
 // rea decompile_all
 // name: asio::detail::service_registry::service_registry
 // address: 0x205bec

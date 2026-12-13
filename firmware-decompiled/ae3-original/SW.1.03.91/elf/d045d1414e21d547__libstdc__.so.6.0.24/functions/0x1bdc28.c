@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001bdb54。
 // rea decompile_all
 // name: std::_Rb_tree_decrement
 // address: 0x1bdc28

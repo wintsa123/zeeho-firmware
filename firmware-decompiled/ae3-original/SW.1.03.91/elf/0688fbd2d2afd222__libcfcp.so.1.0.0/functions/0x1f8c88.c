@@ -1,3 +1,4 @@
+// 功能：析构 _Hashtable_alloc 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false>>>::~_Hashtable_alloc
 // address: 0x1f8c88

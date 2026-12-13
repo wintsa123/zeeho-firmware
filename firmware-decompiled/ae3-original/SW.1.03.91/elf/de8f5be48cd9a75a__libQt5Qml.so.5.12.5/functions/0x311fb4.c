@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：设置 启用状态。
 // rea decompile_all
 // name: QQmlBinding::setEnabled
 // address: 0x311fb4

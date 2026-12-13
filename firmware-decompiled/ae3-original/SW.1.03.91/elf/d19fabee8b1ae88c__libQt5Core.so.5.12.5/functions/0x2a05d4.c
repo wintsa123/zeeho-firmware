@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractItemModelPrivate::movePersistentIndexes。
 // rea decompile_all
 // name: FUN_002a05d4
 // address: 0x2a05d4

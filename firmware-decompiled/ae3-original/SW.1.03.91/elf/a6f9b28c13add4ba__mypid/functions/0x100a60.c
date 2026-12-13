@@ -1,3 +1,4 @@
+// 功能：启用 mypid_builtin_unload。
 // rea decompile_all
 // name: enable_mypid_builtin_unload
 // address: 0x100a60

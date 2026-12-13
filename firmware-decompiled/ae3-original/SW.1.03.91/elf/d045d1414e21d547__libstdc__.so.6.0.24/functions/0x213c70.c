@@ -1,3 +1,4 @@
+// 功能：wfstream：交换对象内容。
 // rea decompile_all
 // name: std::wfstream::swap
 // address: 0x213c70

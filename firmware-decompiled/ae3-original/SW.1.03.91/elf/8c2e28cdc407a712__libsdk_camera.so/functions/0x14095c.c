@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 CameraFlipStatus。
 // rea decompile_all
 // name: android::CameraHardware::setCameraFlipStatus
 // address: 0x14095c

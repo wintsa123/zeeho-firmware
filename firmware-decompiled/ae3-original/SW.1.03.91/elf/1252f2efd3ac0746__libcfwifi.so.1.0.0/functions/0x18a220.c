@@ -1,3 +1,4 @@
+// 功能：WiFiManagerService：处理 PowerStatusChange。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::handlePowerStatusChange
 // address: 0x18a220

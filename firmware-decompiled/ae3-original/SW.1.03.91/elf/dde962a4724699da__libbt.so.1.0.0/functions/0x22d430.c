@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::operator=
 // address: 0x22d430

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionDataInd 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDataIndSer
 // address: 0x527a74

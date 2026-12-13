@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_callback_read_char，不传入参数。
 // rea decompile_all
 // name: rl_callback_read_char
 // address: 0x116a80

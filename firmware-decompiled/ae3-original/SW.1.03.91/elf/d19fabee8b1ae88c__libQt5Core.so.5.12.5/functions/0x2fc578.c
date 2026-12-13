@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc4d4。
 // rea decompile_all
 // name: QEventDispatcherUNIX::wakeUp
 // address: 0x2fc578

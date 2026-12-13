@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 字体。
 // rea decompile_all
 // name: QQuickTextInput::setFont
 // address: 0x3069b4

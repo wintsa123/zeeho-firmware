@@ -1,3 +1,4 @@
+// 功能：__atomic_base：执行递增操作。
 // rea decompile_all
 // name: std::__atomic_base<long>::operator++
 // address: 0x20e61c

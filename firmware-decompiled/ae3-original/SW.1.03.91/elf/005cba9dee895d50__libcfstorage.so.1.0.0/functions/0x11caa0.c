@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CfSqliteStorage,std::allocator<mmi::utils::CfSqliteStorage>,std::__cxx11::string&,bool&>
 // address: 0x11caa0

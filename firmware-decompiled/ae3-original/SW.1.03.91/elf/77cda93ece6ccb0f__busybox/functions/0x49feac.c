@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0049f930，不传入参数。
 // rea decompile_all
 // name: FUN_0049feac
 // address: 0x49feac

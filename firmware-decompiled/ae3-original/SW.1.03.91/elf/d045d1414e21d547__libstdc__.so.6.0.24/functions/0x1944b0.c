@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thousands_sep。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::thousands_sep
 // address: 0x1944b0

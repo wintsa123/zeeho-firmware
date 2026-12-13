@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_Unwind_GetCFA 的调用。
 // rea decompile_all
 // name: _Unwind_RaiseException
 // address: 0x10dbc0

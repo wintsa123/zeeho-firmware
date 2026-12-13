@@ -1,3 +1,4 @@
+// 功能：调用 ether_ntoa_r 并返回其结果。
 // rea decompile_all
 // name: ether_ntoa
 // address: 0x1de378

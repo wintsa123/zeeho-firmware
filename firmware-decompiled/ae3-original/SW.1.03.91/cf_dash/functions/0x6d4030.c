@@ -1,3 +1,4 @@
+// 功能：发出 DashboardPage 的 hasQrCodeChanged 信号。
 // rea decompile_all
 // name: DashboardPage::hasQrCodeChanged
 // address: 0x6d4030

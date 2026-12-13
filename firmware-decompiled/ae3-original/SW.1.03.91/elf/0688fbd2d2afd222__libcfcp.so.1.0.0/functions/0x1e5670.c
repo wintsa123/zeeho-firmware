@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clone，不传入参数。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::_Bind<void(mmi::cp::AbsCpChannelHandler::*(mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>))(unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t)>>::_M_clone
 // address: 0x1e5670

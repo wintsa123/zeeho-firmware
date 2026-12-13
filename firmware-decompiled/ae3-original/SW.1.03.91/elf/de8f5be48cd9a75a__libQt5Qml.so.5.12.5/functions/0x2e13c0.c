@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlMetaType::registerInternalCompositeType。
 // rea decompile_all
 // name: FUN_002e13c0
 // address: 0x2e13c0

@@ -1,3 +1,4 @@
+// 功能：清除 PageCache。
 // rea decompile_all
 // name: clearPageCache
 // address: 0x101660

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_join、fclose 的调用。
 // rea decompile_all
 // name: a2dp_source_close
 // address: 0x2fbb10

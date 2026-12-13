@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::lastIndexOf、QString::leftRef 的调用。
 // rea decompile_all
 // name: FUN_0026f854
 // address: 0x26f854

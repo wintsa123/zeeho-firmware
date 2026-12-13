@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorJob：设置 Target。
 // rea decompile_all
 // name: QQuickAnimatorJob::setTarget
 // address: 0x207750

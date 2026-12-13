@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_limit。
 // rea decompile_all
 // name: std::wstring::_M_limit
 // address: 0x199130

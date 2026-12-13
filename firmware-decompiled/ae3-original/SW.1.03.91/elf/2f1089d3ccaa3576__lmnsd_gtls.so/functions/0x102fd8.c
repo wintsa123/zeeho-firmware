@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_strerror、strdup 的调用。
 // rea decompile_all
 // name: gtlsStrerror
 // address: 0x102fd8

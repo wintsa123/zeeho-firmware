@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x78] >> 5 & 3 的值。
 // rea decompile_all
 // name: QQuickShaderEffectSource::textureMirroring
 // address: 0x378d18

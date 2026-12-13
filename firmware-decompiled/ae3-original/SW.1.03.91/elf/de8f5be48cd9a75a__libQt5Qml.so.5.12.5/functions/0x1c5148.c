@@ -1,3 +1,4 @@
+// 功能：MemoryManager：注册 WeakSet。
 // rea decompile_all
 // name: QV4::MemoryManager::registerWeakSet
 // address: 0x1c5148

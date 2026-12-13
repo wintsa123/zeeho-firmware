@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseBuffer。
 // rea decompile_all
 // name: android::BufferListManager::releaseBuffer
 // address: 0x11e840

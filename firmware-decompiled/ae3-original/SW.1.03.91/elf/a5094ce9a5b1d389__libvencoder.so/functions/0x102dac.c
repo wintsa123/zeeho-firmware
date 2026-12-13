@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ReturnOneAllocateInputBuffer 的调用。
 // rea decompile_all
 // name: ReturnOneAllocInputBuffer
 // address: 0x102dac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_profile::__get___global_lock、abort 的调用。
 // rea decompile_all
 // name: FUN_0019a198
 // address: 0x19a198

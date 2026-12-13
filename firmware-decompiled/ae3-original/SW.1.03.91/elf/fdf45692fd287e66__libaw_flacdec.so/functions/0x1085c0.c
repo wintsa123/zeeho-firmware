@@ -1,3 +1,4 @@
+// 功能：返回表达式 8 - (*(uint *)(param_1 + 0x18) & 7) 的值。
 // rea decompile_all
 // name: AudioFLAC_bitreader_bits_left_for_byte_alignment
 // address: 0x1085c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_close。
 // rea decompile_all
 // name: snd_ctl_ext_delete
 // address: 0x14dcc0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickGroupBox 的 titleChanged 信号。
 // rea decompile_all
 // name: QQuickGroupBox::titleChanged
 // address: 0x1de934

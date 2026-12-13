@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_ConfigCfm，不传入参数。
 // rea decompile_all
 // name: CID_ConfigCfm
 // address: 0x242160

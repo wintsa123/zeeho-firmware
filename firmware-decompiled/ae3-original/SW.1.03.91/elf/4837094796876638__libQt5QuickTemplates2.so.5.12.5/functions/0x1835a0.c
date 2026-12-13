@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::object。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::object
 // address: 0x1835a0

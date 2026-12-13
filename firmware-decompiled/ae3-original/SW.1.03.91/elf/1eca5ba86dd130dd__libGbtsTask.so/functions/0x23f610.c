@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_write_extended_inquiry_response_data，不传入参数。
 // rea decompile_all
 // name: dm_hci_write_extended_inquiry_response_data
 // address: 0x23f610

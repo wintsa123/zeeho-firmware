@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait_async。
 // rea decompile_all
 // name: tihmstar::Event::wait_async
 // address: 0x18f5b0

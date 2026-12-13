@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<std::vector<unsigned_int,std::allocator<unsigned_int>>,std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x1dacd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_init_acs_sp。
 // rea decompile_all
 // name: _nc_init_acs
 // address: 0x126f2c

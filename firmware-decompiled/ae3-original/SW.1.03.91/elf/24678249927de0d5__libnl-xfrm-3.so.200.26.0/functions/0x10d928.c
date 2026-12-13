@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get 的调用。
 // rea decompile_all
 // name: xfrmnl_user_tmpl_set_daddr
 // address: 0x10d928

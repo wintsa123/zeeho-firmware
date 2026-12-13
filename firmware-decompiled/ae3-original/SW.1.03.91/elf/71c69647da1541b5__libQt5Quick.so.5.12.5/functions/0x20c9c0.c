@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deserialize。
 // rea decompile_all
 // name: QSGAreaAllocator::deserialize
 // address: 0x20c9c0

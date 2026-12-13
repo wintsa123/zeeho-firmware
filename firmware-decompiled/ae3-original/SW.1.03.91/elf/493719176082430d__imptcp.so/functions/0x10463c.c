@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、epoll_create1 的调用。
 // rea decompile_all
 // name: FUN_0010463c
 // address: 0x10463c

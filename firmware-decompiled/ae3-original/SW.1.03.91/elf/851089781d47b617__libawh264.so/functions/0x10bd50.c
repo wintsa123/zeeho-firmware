@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: H264DirectRefListInit
 // address: 0x10bd50

@@ -1,3 +1,4 @@
+// 功能：启动 Abort。
 // rea decompile_all
 // name: startAbort
 // address: 0x2d405c

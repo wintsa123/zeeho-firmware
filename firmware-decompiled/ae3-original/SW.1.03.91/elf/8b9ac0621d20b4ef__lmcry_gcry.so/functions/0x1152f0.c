@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gcryGetKeyFromFile，不传入参数。
 // rea decompile_all
 // name: gcryGetKeyFromFile
 // address: 0x1152f0

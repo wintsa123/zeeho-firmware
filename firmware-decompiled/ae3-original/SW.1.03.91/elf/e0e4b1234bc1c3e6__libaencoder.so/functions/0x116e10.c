@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lame_encode_mp3_frame 的调用。
 // rea decompile_all
 // name: lame_encode_buffer_sample_t
 // address: 0x116e10

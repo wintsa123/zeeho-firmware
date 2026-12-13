@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstreambuf::pbump
 // address: 0x3b15f0

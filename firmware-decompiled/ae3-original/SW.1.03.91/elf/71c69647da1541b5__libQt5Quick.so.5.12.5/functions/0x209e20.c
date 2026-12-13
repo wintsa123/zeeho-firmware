@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorShape，不传入参数。
 // rea decompile_all
 // name: QQuickMouseArea::cursorShape
 // address: 0x209e20

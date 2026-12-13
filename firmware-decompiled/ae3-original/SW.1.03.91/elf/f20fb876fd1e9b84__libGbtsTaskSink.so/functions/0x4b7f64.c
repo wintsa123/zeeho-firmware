@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtUdpRegisterPortReq 消息。
 // rea decompile_all
 // name: CsrBtUdpRegisterPortReqSer
 // address: 0x4b7f64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、Hint_Prefetch 的调用。
 // rea decompile_all
 // name: rate_control_put
 // address: 0x141e28

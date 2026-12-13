@@ -1,3 +1,4 @@
+// 功能：析构 socket_base 对象。
 // rea decompile_all
 // name: asio::socket_base::~socket_base
 // address: 0x1ea080

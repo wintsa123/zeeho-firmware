@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvAbortInd 消息。
 // rea decompile_all
 // name: CsrBtAvAbortIndDes
 // address: 0x429c48

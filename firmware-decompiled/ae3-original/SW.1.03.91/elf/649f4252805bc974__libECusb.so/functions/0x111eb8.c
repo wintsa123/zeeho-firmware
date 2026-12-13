@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutexattr_init、pthread_mutexattr_settype 的调用。
 // rea decompile_all
 // name: usbi_mutex_init_recursive
 // address: 0x111eb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_reply_err、memcpy 的调用。
 // rea decompile_all
 // name: fuse_reply_iov
 // address: 0x112760

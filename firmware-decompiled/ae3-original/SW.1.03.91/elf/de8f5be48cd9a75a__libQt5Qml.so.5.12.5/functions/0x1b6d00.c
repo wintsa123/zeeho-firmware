@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::addSlot。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::addSlot
 // address: 0x1b6d00

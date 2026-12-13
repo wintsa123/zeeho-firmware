@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fopen，用于打开文件流。
 // rea decompile_all
 // name: <EXTERNAL>::fopen
 // address: 0x1159e0

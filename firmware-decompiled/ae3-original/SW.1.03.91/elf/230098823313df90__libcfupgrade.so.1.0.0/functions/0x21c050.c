@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::allocate
 // address: 0x21c050

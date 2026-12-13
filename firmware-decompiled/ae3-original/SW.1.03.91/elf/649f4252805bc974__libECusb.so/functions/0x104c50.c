@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_handle_events_timeout_completed，不传入参数。
 // rea decompile_all
 // name: libusb_handle_events_timeout_completed
 // address: 0x104c50

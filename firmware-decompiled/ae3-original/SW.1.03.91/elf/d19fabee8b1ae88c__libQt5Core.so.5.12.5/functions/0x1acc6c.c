@@ -1,3 +1,4 @@
+// 功能：构造 QFutureWatcherBase 对象。
 // rea decompile_all
 // name: QFutureWatcherBase::QFutureWatcherBase
 // address: 0x1acc6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWaiting。
 // rea decompile_all
 // name: QQmlDataBlob::isWaiting
 // address: 0x1af5e0

@@ -1,3 +1,4 @@
+// 功能：QSGTransformNode：设置 CombinedMatrix。
 // rea decompile_all
 // name: QSGTransformNode::setCombinedMatrix
 // address: 0x25ff80

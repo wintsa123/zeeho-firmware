@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 Rect。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setRect
 // address: 0x27ac2c

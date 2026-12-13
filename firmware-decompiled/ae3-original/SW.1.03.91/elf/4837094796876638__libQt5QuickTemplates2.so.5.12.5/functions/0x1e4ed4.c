@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackViewAttached 的 visibleChanged 信号。
 // rea decompile_all
 // name: QQuickStackViewAttached::visibleChanged
 // address: 0x1e4ed4

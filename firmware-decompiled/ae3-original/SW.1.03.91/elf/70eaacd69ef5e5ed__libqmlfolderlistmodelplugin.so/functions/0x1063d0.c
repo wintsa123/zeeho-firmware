@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::isEmpty
 // address: 0x1063d0

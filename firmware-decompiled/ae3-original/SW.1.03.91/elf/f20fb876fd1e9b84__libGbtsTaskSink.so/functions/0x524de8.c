@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrHciScoDataReq 消息。
 // rea decompile_all
 // name: CsrHciScoDataReqDes
 // address: 0x524de8

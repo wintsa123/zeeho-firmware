@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constructor。
 // rea decompile_all
 // name: QMetaObject::constructor
 // address: 0x18fe10

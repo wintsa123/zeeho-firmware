@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: opus_packet_get_bandwidth
 // address: 0x116628

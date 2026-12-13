@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VP9SetSecReg。
 // rea decompile_all
 // name: VP9SetSecReg
 // address: 0x104f10

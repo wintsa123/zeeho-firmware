@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 DisplayMarginBeginning。
 // rea decompile_all
 // name: QQuickItemView::setDisplayMarginBeginning
 // address: 0x206cc0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEncGetParameter。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEncGetParameter
 // address: 0x102ae0

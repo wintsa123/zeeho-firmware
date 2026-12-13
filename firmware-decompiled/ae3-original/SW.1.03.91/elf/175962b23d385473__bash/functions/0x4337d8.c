@@ -1,3 +1,4 @@
+// 功能：设置 pwd。
 // rea decompile_all
 // name: set_pwd
 // address: 0x4337d8

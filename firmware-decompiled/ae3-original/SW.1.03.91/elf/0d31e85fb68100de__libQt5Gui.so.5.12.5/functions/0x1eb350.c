@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCMap。
 // rea decompile_all
 // name: QFontEngine::getCMap
 // address: 0x1eb350

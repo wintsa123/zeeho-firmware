@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push_var_context。
 // rea decompile_all
 // name: push_scope
 // address: 0x433fdc

@@ -1,3 +1,4 @@
+// 功能：设置 serial_bandrate。
 // rea decompile_all
 // name: set_serial_bandrate
 // address: 0x2399f0

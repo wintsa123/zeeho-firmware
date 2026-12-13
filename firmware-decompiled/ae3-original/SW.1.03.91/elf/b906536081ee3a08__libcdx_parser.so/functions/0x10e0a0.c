@@ -1,3 +1,4 @@
+// 功能：调用 decode_zlib_data 并返回其结果。
 // rea decompile_all
 // name: decode_zlib_data
 // address: 0x10e0a0

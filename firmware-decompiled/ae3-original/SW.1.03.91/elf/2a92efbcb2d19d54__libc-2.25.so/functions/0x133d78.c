@@ -1,3 +1,4 @@
+// 功能：执行已登记的终止清理函数。
 // rea decompile_all
 // name: __cxa_finalize
 // address: 0x133d78

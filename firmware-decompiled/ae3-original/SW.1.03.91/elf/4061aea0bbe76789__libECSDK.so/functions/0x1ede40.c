@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveBatchCheckUpdateResponse。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::resolveBatchCheckUpdateResponse
 // address: 0x1ede40

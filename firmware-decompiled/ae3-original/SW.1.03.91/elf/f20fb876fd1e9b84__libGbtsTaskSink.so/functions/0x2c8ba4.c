@@ -1,3 +1,4 @@
+// 功能：注册 av_play_status_ex。
 // rea decompile_all
 // name: register_av_play_status_ex
 // address: 0x2c8ba4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SoundDeviceStop
 // address: 0x10c55c

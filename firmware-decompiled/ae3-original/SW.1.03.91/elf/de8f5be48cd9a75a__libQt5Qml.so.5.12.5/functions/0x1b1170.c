@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canInsertAutomaticSemicolon。
 // rea decompile_all
 // name: QQmlJS::Lexer::canInsertAutomaticSemicolon
 // address: 0x1b1170

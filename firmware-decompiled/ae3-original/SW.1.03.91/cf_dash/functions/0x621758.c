@@ -1,3 +1,4 @@
+// 功能：调用 ChargeData::battTypeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00621758
 // address: 0x621758

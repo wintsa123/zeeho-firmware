@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preeditText。
 // rea decompile_all
 // name: QQuickTextInput::preeditText
 // address: 0x20bf00

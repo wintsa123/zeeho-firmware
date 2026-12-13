@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrefresh。
 // rea decompile_all
 // name: refresh
 // address: 0x117ca8

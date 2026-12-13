@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、__errno_location 的调用。
 // rea decompile_all
 // name: _nc_get_screensize
 // address: 0x128224

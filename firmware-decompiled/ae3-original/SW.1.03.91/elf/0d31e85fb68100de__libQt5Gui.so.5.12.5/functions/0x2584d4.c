@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIconLoader::instance 的调用。
 // rea decompile_all
 // name: QIcon::themeName
 // address: 0x2584d4

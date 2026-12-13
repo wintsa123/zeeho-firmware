@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：写入 EnumProperty。
 // rea decompile_all
 // name: QQmlPropertyPrivate::writeEnumProperty
 // address: 0x1b70a0

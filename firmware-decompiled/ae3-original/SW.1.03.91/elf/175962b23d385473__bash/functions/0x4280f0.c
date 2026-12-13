@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、make_command 的调用。
 // rea decompile_all
 // name: make_for_command
 // address: 0x4280f0

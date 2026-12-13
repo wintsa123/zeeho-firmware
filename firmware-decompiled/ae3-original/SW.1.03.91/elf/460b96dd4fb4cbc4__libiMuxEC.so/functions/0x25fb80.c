@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509_NAME_cmp 的调用。
 // rea decompile_all
 // name: X509_CRL_diff
 // address: 0x25fb80

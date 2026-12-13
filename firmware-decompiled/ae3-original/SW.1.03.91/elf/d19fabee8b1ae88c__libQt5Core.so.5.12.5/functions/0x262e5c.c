@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QNonContiguousByteDeviceFactory::create
 // address: 0x262e5c

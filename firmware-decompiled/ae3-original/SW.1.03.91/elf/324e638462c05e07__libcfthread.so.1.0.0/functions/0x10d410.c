@@ -1,3 +1,4 @@
+// 功能：构造 queue 对象。
 // rea decompile_all
 // name: std::queue<std::function<void()>,std::deque<std::function<void()>,std::allocator<std::function<void()>>>>::queue<std::deque<std::function<void()>,std::allocator<std::function<void()>>>,void>
 // address: 0x10d410

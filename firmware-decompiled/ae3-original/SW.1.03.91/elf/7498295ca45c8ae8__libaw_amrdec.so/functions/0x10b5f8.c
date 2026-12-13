@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_LPC_isf_noise_d、AudioAMRD_UTIL_random 的调用。
 // rea decompile_all
 // name: AudioAMRD_DTX_exe
 // address: 0x10b5f8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattParamConnChangedInd 消息。
 // rea decompile_all
 // name: CsrBtGattParamConnChangedIndSer
 // address: 0x4666b0

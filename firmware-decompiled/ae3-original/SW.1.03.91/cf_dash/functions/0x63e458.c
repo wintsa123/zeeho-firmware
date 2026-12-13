@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::accTarVehSpdChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e458
 // address: 0x63e458

@@ -1,3 +1,4 @@
+// 功能：构造 QStandardItem 对象。
 // rea decompile_all
 // name: QStandardItem::QStandardItem
 // address: 0x3c3d88

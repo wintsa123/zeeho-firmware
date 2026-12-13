@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::focusOutEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::focusOutEvent
 // address: 0x131540

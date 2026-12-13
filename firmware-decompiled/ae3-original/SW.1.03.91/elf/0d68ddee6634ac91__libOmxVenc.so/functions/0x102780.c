@@ -1,3 +1,4 @@
+// 功能：打开 VencDriver。
 // rea decompile_all
 // name: openVencDriver
 // address: 0x102780

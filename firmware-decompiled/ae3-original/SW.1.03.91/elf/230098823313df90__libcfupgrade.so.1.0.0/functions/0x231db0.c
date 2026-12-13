@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::UDSDeviceCanUpgrade::*&&std::forward<void(mmi::upgrade::UDSDeviceCanUpgrade::*)()>(std::remove_reference<void(mmi::upgrade::UDSDeviceCanUpgrade::*)()>::type&))
 // address: 0x231db0

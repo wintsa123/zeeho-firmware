@@ -1,3 +1,4 @@
+// 功能：将调用转交给 formatJsonStr。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::formatJsonStr
 // address: 0x186500

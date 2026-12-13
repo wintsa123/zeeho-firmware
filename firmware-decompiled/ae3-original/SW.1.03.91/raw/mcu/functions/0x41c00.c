@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(DAT_00041c0c + 0x24e) & 3 的值。
 // rea decompile_all
 // name: FUN_00041c00
 // address: 0x41c00

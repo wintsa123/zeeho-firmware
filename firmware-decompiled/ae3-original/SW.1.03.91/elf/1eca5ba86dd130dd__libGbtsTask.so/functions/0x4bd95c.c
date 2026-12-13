@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、dm_sm_hci_remote_host_supported_features 的调用。
 // rea decompile_all
 // name: FUN_004bd95c
 // address: 0x4bd95c

@@ -1,3 +1,4 @@
+// 功能：构造 QBrush 对象。
 // rea decompile_all
 // name: QBrush::QBrush
 // address: 0x1e2d40

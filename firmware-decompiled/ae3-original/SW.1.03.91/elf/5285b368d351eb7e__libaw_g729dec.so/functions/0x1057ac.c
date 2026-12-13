@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Log2、Pow2 的调用。
 // rea decompile_all
 // name: FUN_001057ac
 // address: 0x1057ac

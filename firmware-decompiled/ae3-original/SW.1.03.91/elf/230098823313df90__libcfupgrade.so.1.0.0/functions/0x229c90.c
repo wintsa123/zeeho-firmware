@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::streambuf::sbumpc。
 // rea decompile_all
 // name: <EXTERNAL>::std::streambuf::sbumpc
 // address: 0x229c90

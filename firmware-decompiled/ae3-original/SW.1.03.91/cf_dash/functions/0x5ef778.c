@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: BasePage::pageCreateType
 // address: 0x5ef778

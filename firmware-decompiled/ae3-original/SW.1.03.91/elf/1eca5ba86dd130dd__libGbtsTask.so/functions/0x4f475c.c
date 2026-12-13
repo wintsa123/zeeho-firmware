@@ -1,3 +1,4 @@
+// 功能：读取 uint32。
 // rea decompile_all
 // name: read_uint32
 // address: 0x4f475c

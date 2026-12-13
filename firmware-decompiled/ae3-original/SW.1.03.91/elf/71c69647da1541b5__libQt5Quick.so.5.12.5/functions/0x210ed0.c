@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::completeCreate。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::completeCreate
 // address: 0x210ed0

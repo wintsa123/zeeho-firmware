@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
 // rea decompile_all
 // name: genl_ctrl_search_by_name
 // address: 0x102cf4

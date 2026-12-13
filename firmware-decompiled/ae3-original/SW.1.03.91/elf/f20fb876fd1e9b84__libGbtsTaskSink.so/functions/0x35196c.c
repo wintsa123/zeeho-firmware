@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)(param_1 >> 8) & 0x1f 分派处理分支。
 // rea decompile_all
 // name: CodDecodeDeviceClass
 // address: 0x35196c

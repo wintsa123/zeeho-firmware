@@ -1,3 +1,4 @@
+// 功能：打开 stream。
 // rea decompile_all
 // name: open_stream
 // address: 0x104f9c

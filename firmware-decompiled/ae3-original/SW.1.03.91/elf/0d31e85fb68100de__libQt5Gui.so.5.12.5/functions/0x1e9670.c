@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modality。
 // rea decompile_all
 // name: QWindow::modality
 // address: 0x1e9670

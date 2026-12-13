@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SHA256 的调用。
 // rea decompile_all
 // name: FUN_00445dfc
 // address: 0x445dfc

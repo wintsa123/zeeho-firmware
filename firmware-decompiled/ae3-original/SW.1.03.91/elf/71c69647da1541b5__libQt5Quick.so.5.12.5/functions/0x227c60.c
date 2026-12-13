@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::split、QString::trimmed_helper 的调用。
 // rea decompile_all
 // name: FUN_00227c60
 // address: 0x227c60

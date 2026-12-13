@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_prepare、ioctl 的调用。
 // rea decompile_all
 // name: pcm_start
 // address: 0x156b6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasPartialMatch。
 // rea decompile_all
 // name: QRegularExpressionMatch::hasPartialMatch
 // address: 0x18d880

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPageSize::sizePixels 的调用。
 // rea decompile_all
 // name: FUN_0031ea0c
 // address: 0x31ea0c

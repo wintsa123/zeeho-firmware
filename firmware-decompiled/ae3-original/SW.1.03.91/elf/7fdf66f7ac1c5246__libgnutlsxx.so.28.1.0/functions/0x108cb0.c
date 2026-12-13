@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_handshake_set_private_extensions。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_handshake_set_private_extensions
 // address: 0x108cb0

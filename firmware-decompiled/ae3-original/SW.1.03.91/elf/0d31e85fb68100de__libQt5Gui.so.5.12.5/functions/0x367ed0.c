@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextureGlyphCache::textureMapForGlyph、QImage::bits 的调用。
 // rea decompile_all
 // name: QImageTextureGlyphCache::fillTexture
 // address: 0x367ed0

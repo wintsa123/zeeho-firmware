@@ -1,3 +1,4 @@
+// 功能：credentials：读取 type。
 // rea decompile_all
 // name: gnutls::credentials::get_type
 // address: 0x109784

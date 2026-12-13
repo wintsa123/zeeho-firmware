@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>::pair<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion,true>
 // address: 0x185170

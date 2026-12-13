@@ -1,3 +1,4 @@
+// 功能：析构 enable_shared_from_this 对象。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::audio::Mp3Player>::~enable_shared_from_this
 // address: 0x1e5dc8

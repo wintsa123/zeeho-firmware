@@ -1,3 +1,4 @@
+// 功能：写入 pairlist_except_connected_devices。
 // rea decompile_all
 // name: write_pairlist_except_connected_devices
 // address: 0x23def0

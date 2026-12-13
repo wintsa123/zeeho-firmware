@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::equal_to<mmi::audio::AudioStreamType>,true>::_Hashtable_ebo_helper<std::equal_to<mmi::audio::AudioStreamType>const&>
 // address: 0x1665b0

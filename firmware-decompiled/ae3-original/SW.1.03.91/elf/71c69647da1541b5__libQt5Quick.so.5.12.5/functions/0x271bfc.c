@@ -1,3 +1,4 @@
+// 功能：QSGTexture：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QSGTexture::qt_metacall
 // address: 0x271bfc

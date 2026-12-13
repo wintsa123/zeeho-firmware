@@ -1,3 +1,4 @@
+// 功能：将调用转交给 liveChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::liveChanged
 // address: 0x207110

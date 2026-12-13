@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SHA512。
 // rea decompile_all
 // name: <EXTERNAL>::SHA512
 // address: 0x419c60

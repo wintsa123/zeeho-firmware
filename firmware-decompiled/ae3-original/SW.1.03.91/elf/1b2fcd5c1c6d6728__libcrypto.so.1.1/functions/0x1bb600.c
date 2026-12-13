@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ERR_add_error_data 的调用。
 // rea decompile_all
 // name: NCONF_get_string
 // address: 0x1bb600

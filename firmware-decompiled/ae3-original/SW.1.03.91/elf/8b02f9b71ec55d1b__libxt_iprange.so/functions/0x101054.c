@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xt_xlate_add。
 // rea decompile_all
 // name: FUN_00101054
 // address: 0x101054

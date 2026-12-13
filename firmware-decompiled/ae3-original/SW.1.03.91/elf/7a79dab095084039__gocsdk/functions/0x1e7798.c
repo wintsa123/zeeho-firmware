@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_destroy 并返回其结果。
 // rea decompile_all
 // name: FUN_001e7798
 // address: 0x1e7798

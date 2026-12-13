@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDeadlineTimer::remainingTime。
 // rea decompile_all
 // name: <EXTERNAL>::QDeadlineTimer::remainingTime
 // address: 0x1df8d0

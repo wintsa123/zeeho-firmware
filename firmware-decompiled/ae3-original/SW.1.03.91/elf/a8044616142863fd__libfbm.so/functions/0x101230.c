@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cdc_calloc。
 // rea decompile_all
 // name: <EXTERNAL>::cdc_calloc
 // address: 0x101230

@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QVariantAnimation::qt_metacast
 // address: 0x185c80

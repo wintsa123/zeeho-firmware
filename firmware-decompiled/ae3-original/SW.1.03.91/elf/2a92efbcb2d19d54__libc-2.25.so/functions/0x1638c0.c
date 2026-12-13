@@ -1,3 +1,4 @@
+// 功能：向标准输出写入字符。
 // rea decompile_all
 // name: putchar
 // address: 0x1638c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContext::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContext::isValid
 // address: 0x182700

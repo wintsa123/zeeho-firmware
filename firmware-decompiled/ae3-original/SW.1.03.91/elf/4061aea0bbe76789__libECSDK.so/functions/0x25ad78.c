@@ -1,3 +1,4 @@
+// 功能：NetworkLicense：检查 UuidThread。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::checkUuidThread
 // address: 0x25ad78

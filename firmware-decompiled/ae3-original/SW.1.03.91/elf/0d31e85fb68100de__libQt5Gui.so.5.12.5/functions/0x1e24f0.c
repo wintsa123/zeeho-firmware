@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qcoreVariantHandler。
 // rea decompile_all
 // name: <EXTERNAL>::qcoreVariantHandler
 // address: 0x1e24f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_build_huff_tree。
 // rea decompile_all
 // name: vp6_build_huff_tree
 // address: 0x102490

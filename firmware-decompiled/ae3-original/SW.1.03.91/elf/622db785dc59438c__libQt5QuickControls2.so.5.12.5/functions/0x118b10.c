@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：设置 ClipHeight。
 // rea decompile_all
 // name: QQuickClippedText::setClipHeight
 // address: 0x118b10

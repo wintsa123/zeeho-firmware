@@ -1,3 +1,4 @@
+// 功能：初始化 signames。
 // rea decompile_all
 // name: initialize_signames
 // address: 0x46222c

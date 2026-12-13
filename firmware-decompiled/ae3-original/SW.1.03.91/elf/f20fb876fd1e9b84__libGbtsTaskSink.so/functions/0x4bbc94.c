@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sdp_uint16_w
 // address: 0x4bbc94

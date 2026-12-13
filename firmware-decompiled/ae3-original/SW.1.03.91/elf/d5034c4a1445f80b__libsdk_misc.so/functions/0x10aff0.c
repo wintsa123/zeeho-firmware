@@ -1,3 +1,4 @@
+// 功能：DurationTimer：添加 ToTimeval。
 // rea decompile_all
 // name: android::DurationTimer::addToTimeval
 // address: 0x10aff0

@@ -1,3 +1,4 @@
+// 功能：调用 mutex_unlock 并返回其结果。
 // rea decompile_all
 // name: mutex_unlock
 // address: 0x18f4f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: tihmstar::Event::wait
 // address: 0x18fd60

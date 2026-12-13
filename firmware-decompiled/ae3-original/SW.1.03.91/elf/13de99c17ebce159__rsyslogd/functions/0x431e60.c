@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rulesetGetRuleset、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_00431e60
 // address: 0x431e60

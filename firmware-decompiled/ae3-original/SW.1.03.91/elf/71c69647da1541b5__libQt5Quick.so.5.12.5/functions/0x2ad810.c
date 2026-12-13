@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 HorizontalCenter。
 // rea decompile_all
 // name: QQuickAnchors::setHorizontalCenter
 // address: 0x2ad810

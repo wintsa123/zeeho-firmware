@@ -1,3 +1,4 @@
+// 功能：AWVideoDecoderImpl：读取 FrameBitSize。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::getFrameBitSize
 // address: 0x102300

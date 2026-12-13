@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patch_reset_rtl，不传入参数。
 // rea decompile_all
 // name: patch_reset_rtl
 // address: 0x10ded0

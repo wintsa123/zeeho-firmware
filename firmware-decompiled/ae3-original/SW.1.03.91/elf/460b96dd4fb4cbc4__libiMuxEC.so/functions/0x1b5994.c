@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function、get_device_record_path_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: FUN_001b5994
 // address: 0x1b5994

@@ -1,3 +1,4 @@
+// 功能：NetManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::net::NetManagerService::onRpcRequest
 // address: 0x160a80

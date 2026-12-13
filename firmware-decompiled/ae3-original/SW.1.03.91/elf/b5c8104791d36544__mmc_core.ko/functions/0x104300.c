@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、of_get_next_child 的调用。
 // rea decompile_all
 // name: mmc_of_find_child_device
 // address: 0x104300

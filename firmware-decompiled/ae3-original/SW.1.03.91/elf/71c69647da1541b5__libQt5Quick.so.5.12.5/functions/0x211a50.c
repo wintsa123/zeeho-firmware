@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayText。
 // rea decompile_all
 // name: QQuickTextInput::displayText
 // address: 0x211a50

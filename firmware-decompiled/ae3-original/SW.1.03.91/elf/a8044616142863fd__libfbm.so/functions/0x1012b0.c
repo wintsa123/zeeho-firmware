@@ -1,3 +1,4 @@
+// 功能：调用 FbmAllocatePictureBuffer 并返回其结果。
 // rea decompile_all
 // name: FbmAllocatePictureBuffer
 // address: 0x1012b0

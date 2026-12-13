@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_peek、pqueue_pop 的调用。
 // rea decompile_all
 // name: dtls1_get_record
 // address: 0x219b18

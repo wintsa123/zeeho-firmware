@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObject：判断是否为 Bound。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::isBound
 // address: 0x39db98

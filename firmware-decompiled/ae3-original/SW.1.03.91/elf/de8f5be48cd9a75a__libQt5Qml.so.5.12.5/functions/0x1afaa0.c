@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minorVersion。
 // rea decompile_all
 // name: QQmlType::minorVersion
 // address: 0x1afaa0

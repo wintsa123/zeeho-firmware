@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：判断是否为 Array。
 // rea decompile_all
 // name: QJsonDocument::isArray
 // address: 0x31237c

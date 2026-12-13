@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined2 *)(**(long **)this + 2) 的值。
 // rea decompile_all
 // name: QLocale::script
 // address: 0x1e06f8

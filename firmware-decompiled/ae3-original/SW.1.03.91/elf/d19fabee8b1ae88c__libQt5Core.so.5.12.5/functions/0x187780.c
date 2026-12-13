@@ -1,3 +1,4 @@
+// 功能：将调用转交给 global，不传入参数。
 // rea decompile_all
 // name: QRandomGenerator64::global
 // address: 0x187780

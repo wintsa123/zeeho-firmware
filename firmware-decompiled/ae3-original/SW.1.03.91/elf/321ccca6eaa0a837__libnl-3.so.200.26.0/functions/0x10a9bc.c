@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
 // rea decompile_all
 // name: nla_parse_nested
 // address: 0x10a9bc

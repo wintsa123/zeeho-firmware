@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell 的调用。
 // rea decompile_all
 // name: CdxMp3ParserPrefetch
 // address: 0x1bd1bc

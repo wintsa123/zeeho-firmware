@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Pressed。
 // rea decompile_all
 // name: QQuickAbstractButton::setPressed
 // address: 0x18b050

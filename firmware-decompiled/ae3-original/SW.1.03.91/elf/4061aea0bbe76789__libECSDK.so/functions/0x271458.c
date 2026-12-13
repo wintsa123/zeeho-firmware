@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 AppleDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAppleDevice
 // address: 0x271458

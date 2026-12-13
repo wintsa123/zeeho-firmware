@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 removeChildNode、appendChildNode 的调用。
 // rea decompile_all
 // name: QSGNode::reparentChildNodesTo
 // address: 0x2604f4

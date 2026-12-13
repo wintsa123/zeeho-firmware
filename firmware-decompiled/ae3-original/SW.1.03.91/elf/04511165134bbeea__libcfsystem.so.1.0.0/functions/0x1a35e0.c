@@ -1,3 +1,4 @@
+// 功能：move_iterator：执行递增操作。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>::operator++
 // address: 0x1a35e0

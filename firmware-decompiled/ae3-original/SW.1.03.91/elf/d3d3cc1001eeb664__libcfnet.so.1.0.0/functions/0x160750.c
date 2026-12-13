@@ -1,3 +1,4 @@
+// 功能：NetManagerService：初始化 Socket。
 // rea decompile_all
 // name: mmi::net::NetManagerService::initSocket
 // address: 0x160750

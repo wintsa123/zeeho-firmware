@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopup::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickDrawer::geometryChanged
 // address: 0x1a8df4

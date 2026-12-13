@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<unsigned_int,std::allocator<unsigned_int>>::_M_push_back_aux<unsigned_int_const&>
 // address: 0x9d1744

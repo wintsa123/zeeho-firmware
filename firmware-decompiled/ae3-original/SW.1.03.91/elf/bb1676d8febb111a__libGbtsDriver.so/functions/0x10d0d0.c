@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_version，不传入参数。
 // rea decompile_all
 // name: driver_version
 // address: 0x10d0d0

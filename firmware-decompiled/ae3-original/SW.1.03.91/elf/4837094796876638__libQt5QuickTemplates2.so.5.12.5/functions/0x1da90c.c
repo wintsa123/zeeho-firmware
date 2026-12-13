@@ -1,3 +1,4 @@
+// 功能：发出 QQuickButton 的 flatChanged 信号。
 // rea decompile_all
 // name: QQuickButton::flatChanged
 // address: 0x1da90c

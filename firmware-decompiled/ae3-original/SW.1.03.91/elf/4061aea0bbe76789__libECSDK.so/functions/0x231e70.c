@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、std::__throw_invalid_argument 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<long,int,char,int>
 // address: 0x231e70

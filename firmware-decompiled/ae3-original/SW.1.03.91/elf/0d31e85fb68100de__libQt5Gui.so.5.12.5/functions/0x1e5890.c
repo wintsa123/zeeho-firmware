@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toChar。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toChar
 // address: 0x1e5890

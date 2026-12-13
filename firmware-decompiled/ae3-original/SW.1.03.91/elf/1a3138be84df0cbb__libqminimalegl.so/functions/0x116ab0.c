@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::requestUpdate。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::requestUpdate
 // address: 0x116ab0

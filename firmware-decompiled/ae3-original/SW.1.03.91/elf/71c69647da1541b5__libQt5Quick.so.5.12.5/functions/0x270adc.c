@@ -1,3 +1,4 @@
+// 功能：QSGSimpleTextureNode：设置 SourceRect。
 // rea decompile_all
 // name: QSGSimpleTextureNode::setSourceRect
 // address: 0x270adc

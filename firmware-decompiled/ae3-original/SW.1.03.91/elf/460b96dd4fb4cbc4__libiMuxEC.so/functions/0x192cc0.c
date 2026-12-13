@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_ENCRYPT_new 并返回其结果。
 // rea decompile_all
 // name: PKCS7_ENCRYPT_new
 // address: 0x192cc0

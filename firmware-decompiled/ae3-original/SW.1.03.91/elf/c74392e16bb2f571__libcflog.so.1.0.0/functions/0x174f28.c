@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)param_2 < *(int *)((ulong)(uint)param_1 + 0xc) 的值。
 // rea decompile_all
 // name: mmi::log::LogUpload::shouldRetry
 // address: 0x174f28

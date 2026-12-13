@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate 的调用。
 // rea decompile_all
 // name: FUN_002e2a84
 // address: 0x2e2a84

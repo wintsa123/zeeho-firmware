@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 runtime_error::what 的调用。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::what
 // address: 0x1c22e0

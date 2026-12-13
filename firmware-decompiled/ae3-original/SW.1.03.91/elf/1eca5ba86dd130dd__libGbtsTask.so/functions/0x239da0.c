@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSetSecOutLevel，不传入参数。
 // rea decompile_all
 // name: CsrBtScSetSecOutLevel
 // address: 0x239da0

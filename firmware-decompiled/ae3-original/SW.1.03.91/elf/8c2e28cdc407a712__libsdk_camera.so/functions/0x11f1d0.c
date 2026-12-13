@@ -1,3 +1,4 @@
+// 功能：读取 FileSize。
 // rea decompile_all
 // name: getFileSize
 // address: 0x11f1d0

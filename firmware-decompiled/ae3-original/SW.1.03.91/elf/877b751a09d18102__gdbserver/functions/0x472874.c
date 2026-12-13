@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setns。
 // rea decompile_all
 // name: FUN_00472874
 // address: 0x472874

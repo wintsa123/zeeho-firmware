@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popup。
 // rea decompile_all
 // name: QQuickMenu::popup
 // address: 0x181be0

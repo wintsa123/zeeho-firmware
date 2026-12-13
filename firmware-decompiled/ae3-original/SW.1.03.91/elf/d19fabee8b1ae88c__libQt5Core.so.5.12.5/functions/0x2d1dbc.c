@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inherits、className 的调用。
 // rea decompile_all
 // name: QMetaObject::newInstance
 // address: 0x2d1dbc

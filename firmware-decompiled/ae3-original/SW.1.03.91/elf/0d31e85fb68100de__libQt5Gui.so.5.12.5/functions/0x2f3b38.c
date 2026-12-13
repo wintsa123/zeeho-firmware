@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Rgba。
 // rea decompile_all
 // name: QColor::setRgba
 // address: 0x2f3b38

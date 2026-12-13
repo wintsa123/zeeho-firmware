@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_0020d068
 // address: 0x20d068

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free。
 // rea decompile_all
 // name: ASN1_SCTX_free
 // address: 0x18bd3c

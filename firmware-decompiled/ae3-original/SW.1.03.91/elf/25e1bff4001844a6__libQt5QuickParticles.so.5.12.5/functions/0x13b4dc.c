@@ -1,3 +1,4 @@
+// 功能：QQuickParticleGroupData：初始化 List。
 // rea decompile_all
 // name: QQuickParticleGroupData::initList
 // address: 0x13b4dc

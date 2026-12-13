@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error、_M_reallocate_map 的调用。
 // rea decompile_all
 // name: std::deque<Json::OurReader::ErrorInfo,std::allocator<Json::OurReader::ErrorInfo>>::_M_new_elements_at_back
 // address: 0x187930

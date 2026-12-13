@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::use_facet。
 // rea decompile_all
 // name: <EXTERNAL>::std::use_facet<std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>>
 // address: 0x409800

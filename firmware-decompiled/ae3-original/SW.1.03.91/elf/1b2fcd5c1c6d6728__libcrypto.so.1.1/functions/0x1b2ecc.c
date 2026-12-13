@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_encrypt_init 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_encrypt
 // address: 0x1b2ecc

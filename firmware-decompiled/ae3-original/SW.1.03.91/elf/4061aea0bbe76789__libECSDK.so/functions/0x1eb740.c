@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::processDevice
 // address: 0x1eb740

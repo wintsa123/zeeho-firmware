@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_get_any_port_info，不传入参数。
 // rea decompile_all
 // name: snd_seq_get_any_port_info
 // address: 0x1346f0

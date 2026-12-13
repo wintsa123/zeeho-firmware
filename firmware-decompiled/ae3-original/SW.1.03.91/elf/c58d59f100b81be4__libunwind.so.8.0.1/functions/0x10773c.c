@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_get_exe_image_path、open64 的调用。
 // rea decompile_all
 // name: FUN_0010773c
 // address: 0x10773c

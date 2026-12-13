@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_init、gnutls_x509_crt_import 的调用。
 // rea decompile_all
 // name: gnutls_certificate_set_key
 // address: 0x156e70

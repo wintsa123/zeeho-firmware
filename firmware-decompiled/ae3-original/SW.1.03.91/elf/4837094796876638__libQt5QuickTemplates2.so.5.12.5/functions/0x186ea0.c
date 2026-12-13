@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：设置 值。
 // rea decompile_all
 // name: QQuickSlider::setValue
 // address: 0x186ea0

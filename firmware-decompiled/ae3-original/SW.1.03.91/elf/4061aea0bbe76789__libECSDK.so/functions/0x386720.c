@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ostream::sentry::sentry、__throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::__ostream_insert<char,std::char_traits<char>>
 // address: 0x386720

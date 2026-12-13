@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExpValidator::QRegExpValidator。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExpValidator::QRegExpValidator
 // address: 0x20a730

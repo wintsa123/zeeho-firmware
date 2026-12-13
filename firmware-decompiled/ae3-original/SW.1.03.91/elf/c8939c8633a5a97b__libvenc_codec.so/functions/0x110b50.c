@@ -1,3 +1,4 @@
+// 功能：发出 byte。
 // rea decompile_all
 // name: emit_byte
 // address: 0x110b50

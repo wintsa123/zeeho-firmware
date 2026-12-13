@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x20 的值。
 // rea decompile_all
 // name: X509_get0_tbs_sigalg
 // address: 0x278074

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opendir、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_0011d4e8
 // address: 0x11d4e8

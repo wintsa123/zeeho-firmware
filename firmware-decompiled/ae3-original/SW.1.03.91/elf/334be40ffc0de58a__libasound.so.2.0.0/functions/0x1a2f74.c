@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: snd_instr_iwffff_close
 // address: 0x1a2f74

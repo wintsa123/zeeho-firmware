@@ -1,3 +1,4 @@
+// 功能：在给定长度内比较字符串。
 // rea decompile_all
 // name: strncmp
 // address: 0x17871c

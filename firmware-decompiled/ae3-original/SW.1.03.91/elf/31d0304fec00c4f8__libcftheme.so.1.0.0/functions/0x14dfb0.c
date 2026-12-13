@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::theme::IThemeObserver>,std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>::end
 // address: 0x14dfb0

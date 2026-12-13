@@ -1,3 +1,4 @@
+// 功能：调用 __fxstat64 并返回其结果。
 // rea decompile_all
 // name: FUN_001b07c0
 // address: 0x1b07c0

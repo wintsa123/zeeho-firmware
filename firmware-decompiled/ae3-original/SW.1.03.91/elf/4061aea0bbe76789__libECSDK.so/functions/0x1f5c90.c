@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 MirrorConnection。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeMirrorConnection
 // address: 0x1f5c90

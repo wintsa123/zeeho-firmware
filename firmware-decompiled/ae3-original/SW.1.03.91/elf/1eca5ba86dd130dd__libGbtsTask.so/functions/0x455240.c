@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_BLUESTACK_STATE_TRANSITION_ENTRY_IND_T 消息。
 // rea decompile_all
 // name: DM_BLUESTACK_STATE_TRANSITION_ENTRY_IND_TSer
 // address: 0x455240

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTextureList::clipRect。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTextureList::clipRect
 // address: 0x126300

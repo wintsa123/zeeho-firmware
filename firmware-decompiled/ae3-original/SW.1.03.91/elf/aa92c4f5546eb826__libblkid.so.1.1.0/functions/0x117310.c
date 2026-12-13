@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xbc 处的操作。
 // rea decompile_all
 // name: blkid_probe_set_partitions_flags
 // address: 0x117310

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::getEventType、handleStartOTAUpdate 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::callECSDKEvent
 // address: 0x1722b8

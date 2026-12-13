@@ -1,3 +1,4 @@
+// 功能：QQmlImports：执行赋值操作。
 // rea decompile_all
 // name: QQmlImports::operator=
 // address: 0x301b80

@@ -1,3 +1,4 @@
+// 功能：析构 imuxClient 对象。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::~imuxClient
 // address: 0x1a1540

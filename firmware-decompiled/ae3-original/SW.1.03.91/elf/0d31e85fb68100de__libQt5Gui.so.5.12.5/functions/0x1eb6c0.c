@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpression::setPatternOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpression::setPatternOptions
 // address: 0x1eb6c0

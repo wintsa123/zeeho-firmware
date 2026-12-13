@@ -1,3 +1,4 @@
+// 功能：将调用转交给 epptr。
 // rea decompile_all
 // name: std::streambuf::epptr
 // address: 0x1950d0

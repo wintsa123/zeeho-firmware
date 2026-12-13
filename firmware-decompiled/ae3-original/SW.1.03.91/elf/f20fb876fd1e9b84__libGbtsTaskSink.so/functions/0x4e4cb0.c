@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_FsmRun。
 // rea decompile_all
 // name: CID_ConfigInd
 // address: 0x4e4cb0

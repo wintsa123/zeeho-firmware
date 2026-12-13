@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ec_GFp_simple_oct2point 的调用。
 // rea decompile_all
 // name: FUN_00231f64
 // address: 0x231f64

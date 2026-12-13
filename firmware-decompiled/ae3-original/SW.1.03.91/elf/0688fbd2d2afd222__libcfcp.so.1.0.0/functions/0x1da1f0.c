@@ -1,3 +1,4 @@
+// 功能：析构 CpUartHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::~CpUartHandler
 // address: 0x1da1f0

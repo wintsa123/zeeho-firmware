@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_destroy、Destroy_ResampleInfo 的调用。
 // rea decompile_all
 // name: DestroyAudioDecoder
 // address: 0x1037f8

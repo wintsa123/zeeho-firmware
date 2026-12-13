@@ -1,3 +1,4 @@
+// 功能：设置 fieldtype_choice。
 // rea decompile_all
 // name: set_fieldtype_choice
 // address: 0x104040

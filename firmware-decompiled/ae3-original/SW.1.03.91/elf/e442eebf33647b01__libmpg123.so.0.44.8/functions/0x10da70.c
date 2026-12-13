@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 2。
 // rea decompile_all
 // name: mpg123_geteq
 // address: 0x10da70

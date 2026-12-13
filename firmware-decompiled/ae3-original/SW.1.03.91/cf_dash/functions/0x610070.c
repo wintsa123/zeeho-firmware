@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::hasLyricChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00610070
 // address: 0x610070

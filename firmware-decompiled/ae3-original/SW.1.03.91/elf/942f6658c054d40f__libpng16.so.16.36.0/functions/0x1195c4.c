@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_sCAL_s、png_warning 的调用。
 // rea decompile_all
 // name: png_set_sCAL
 // address: 0x1195c4

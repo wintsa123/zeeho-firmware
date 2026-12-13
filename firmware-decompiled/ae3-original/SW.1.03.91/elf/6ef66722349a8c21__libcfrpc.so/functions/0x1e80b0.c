@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_Node_allocator。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_get_Node_allocator
 // address: 0x1e80b0

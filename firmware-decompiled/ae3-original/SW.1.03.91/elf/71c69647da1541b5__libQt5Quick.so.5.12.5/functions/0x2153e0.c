@@ -1,3 +1,4 @@
+// 功能：QQuickViewSection：设置 Property。
 // rea decompile_all
 // name: QQuickViewSection::setProperty
 // address: 0x2153e0

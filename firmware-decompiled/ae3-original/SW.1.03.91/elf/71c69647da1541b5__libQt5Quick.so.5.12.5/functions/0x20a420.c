@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preeditText，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::preeditText
 // address: 0x20a420

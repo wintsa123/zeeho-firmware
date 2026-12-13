@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRandomGenerator64::global、sincos 的调用。
 // rea decompile_all
 // name: FUN_0011f004
 // address: 0x11f004

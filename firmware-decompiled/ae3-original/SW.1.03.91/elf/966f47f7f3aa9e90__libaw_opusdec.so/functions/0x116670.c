@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_2 / 0x32。
 // rea decompile_all
 // name: opus_packet_get_samples_per_frame
 // address: 0x116670

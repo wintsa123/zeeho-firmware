@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rule。
 // rea decompile_all
 // name: QShaderNode::rule
 // address: 0x1ed570

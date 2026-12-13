@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractItemModel 的 dataChanged 信号。
 // rea decompile_all
 // name: QAbstractItemModel::dataChanged
 // address: 0x2995b8

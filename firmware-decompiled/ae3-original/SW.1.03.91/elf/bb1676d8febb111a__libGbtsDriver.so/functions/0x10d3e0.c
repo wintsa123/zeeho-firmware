@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transport_start_inter_auth，不传入参数。
 // rea decompile_all
 // name: transport_start_inter_auth
 // address: 0x10d3e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightMarginChanged。
 // rea decompile_all
 // name: QQuickPopup::rightMarginChanged
 // address: 0x1855e0

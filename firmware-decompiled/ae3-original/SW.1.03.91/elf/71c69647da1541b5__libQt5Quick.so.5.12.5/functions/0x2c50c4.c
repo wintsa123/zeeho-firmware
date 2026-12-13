@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：检查是否具有 DefaultAlphaBuffer。
 // rea decompile_all
 // name: QQuickWindow::hasDefaultAlphaBuffer
 // address: 0x2c50c4

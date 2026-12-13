@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setup。
 // rea decompile_all
 // name: QQuickItemGrabResult::setup
 // address: 0x204a50

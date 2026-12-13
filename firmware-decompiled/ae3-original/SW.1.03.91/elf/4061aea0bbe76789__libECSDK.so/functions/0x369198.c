@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 this 偏移 0x10 处的操作。
 // rea decompile_all
 // name: std::string::_Rep::_M_set_length_and_sharable
 // address: 0x369198

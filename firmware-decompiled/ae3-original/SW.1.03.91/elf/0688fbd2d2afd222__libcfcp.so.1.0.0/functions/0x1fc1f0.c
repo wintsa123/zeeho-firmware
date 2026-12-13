@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::cp::CpWaitItem*,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>::operator*
 // address: 0x1fc1f0

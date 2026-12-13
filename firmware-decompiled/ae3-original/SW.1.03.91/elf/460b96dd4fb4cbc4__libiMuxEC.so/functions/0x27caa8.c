@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_sendreq_new、OCSP_sendreq_nbio 的调用。
 // rea decompile_all
 // name: OCSP_sendreq_bio
 // address: 0x27caa8

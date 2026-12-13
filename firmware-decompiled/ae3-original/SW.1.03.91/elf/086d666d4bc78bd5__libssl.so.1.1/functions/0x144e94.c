@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get0_DH、DH_get0_key 的调用。
 // rea decompile_all
 // name: FUN_00144e94
 // address: 0x144e94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、strrchr 的调用。
 // rea decompile_all
 // name: xtables_ipparse_any
 // address: 0x105e8c

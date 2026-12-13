@@ -1,3 +1,4 @@
+// 功能：调用 pop 并返回其结果。
 // rea decompile_all
 // name: android::BufferListManager::pop
 // address: 0x11db00

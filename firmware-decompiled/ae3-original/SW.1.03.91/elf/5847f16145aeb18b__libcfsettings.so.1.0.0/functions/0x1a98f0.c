@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(unsigned_char_const&)>,std::allocator<std::function<void(unsigned_char_const&)>>>::end
 // address: 0x1a98f0

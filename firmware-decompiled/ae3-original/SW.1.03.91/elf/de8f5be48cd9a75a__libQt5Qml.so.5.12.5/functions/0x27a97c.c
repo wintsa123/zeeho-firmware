@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::metacall 的调用。
 // rea decompile_all
 // name: FUN_0027a97c
 // address: 0x27a97c

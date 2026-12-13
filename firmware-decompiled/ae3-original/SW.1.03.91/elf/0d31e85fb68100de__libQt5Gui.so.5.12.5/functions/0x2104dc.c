@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 WindowState。
 // rea decompile_all
 // name: QWindow::setWindowState
 // address: 0x2104dc

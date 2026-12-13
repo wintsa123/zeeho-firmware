@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 SourceItem。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setSourceItem
 // address: 0x37888c

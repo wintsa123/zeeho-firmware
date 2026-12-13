@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subSkipBits。
 // rea decompile_all
 // name: subSkipBits
 // address: 0x1036d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQmlChangeSet::~QQmlChangeSet。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlChangeSet::~QQmlChangeSet
 // address: 0x20ed70

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 bottomMarginChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::bottomMarginChanged
 // address: 0x1b74ec

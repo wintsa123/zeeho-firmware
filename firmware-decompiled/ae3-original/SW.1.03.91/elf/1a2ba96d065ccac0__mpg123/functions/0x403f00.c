@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_new_pars。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_new_pars
 // address: 0x403f00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_encode_simple_der。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_encode_simple_der
 // address: 0x1312b0

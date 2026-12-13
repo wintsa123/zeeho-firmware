@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexChanged。
 // rea decompile_all
 // name: QQmlDelegateChoice::indexChanged
 // address: 0x1b1080

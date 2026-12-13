@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleAffector::groupsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001305c4
 // address: 0x1305c4

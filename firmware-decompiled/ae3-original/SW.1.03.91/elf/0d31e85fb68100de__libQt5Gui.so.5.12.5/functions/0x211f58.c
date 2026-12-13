@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ffe30。
 // rea decompile_all
 // name: QWindow::transientParent
 // address: 0x211f58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmove、vwscanw 的调用。
 // rea decompile_all
 // name: mvwscanw
 // address: 0x11d098

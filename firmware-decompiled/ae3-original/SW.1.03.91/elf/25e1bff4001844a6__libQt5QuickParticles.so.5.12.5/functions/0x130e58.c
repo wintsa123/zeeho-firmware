@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：判断是否为 EmitConnected。
 // rea decompile_all
 // name: QQuickParticleEmitter::isEmitConnected
 // address: 0x130e58

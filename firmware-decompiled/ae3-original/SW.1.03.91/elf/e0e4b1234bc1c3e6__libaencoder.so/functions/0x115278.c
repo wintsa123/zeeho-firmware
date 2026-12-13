@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * param_2 >> 0x1e 的值。
 // rea decompile_all
 // name: AudioMP3ENCmuls2
 // address: 0x115278

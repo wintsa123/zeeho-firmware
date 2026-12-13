@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 uc_mgr_free_value。
 // rea decompile_all
 // name: FUN_001a2fb4
 // address: 0x1a2fb4

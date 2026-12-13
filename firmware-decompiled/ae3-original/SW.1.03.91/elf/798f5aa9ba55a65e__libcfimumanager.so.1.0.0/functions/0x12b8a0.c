@@ -1,3 +1,4 @@
+// 功能：解引用 move_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::move_iterator<std::weak_ptr<mmi::imu::IIMUObserver>*>::operator*
 // address: 0x12b8a0

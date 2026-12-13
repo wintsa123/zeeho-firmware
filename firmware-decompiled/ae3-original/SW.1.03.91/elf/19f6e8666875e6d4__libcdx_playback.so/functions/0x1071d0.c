@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompStop 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompStop
 // address: 0x1071d0

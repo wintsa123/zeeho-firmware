@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __xpg_basename。
 // rea decompile_all
 // name: <EXTERNAL>::__xpg_basename
 // address: 0x403480

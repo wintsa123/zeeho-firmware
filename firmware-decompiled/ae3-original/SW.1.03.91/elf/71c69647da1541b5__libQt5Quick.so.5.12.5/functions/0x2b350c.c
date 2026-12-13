@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Cursor。
 // rea decompile_all
 // name: QQuickItem::setCursor
 // address: 0x2b350c

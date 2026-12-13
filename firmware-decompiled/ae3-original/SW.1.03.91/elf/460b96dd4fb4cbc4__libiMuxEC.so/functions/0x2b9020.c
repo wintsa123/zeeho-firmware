@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS8_pkey_get0、EVP_PKEY_new 的调用。
 // rea decompile_all
 // name: EVP_PKCS82PKEY
 // address: 0x2b9020

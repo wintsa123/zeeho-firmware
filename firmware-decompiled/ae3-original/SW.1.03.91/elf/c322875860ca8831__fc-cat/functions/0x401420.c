@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcStrSetAddFilename。
 // rea decompile_all
 // name: <EXTERNAL>::FcStrSetAddFilename
 // address: 0x401420

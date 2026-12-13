@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renameOverwrite。
 // rea decompile_all
 // name: QFSFileEngine::renameOverwrite
 // address: 0x189790

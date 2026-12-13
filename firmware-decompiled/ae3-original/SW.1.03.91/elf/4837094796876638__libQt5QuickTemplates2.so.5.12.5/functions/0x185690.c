@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editableChanged。
 // rea decompile_all
 // name: QQuickSpinBox::editableChanged
 // address: 0x185690

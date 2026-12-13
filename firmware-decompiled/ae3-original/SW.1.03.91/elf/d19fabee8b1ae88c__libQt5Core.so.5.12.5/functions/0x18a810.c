@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：启动 Timers。
 // rea decompile_all
 // name: QUnifiedTimer::startTimers
 // address: 0x18a810

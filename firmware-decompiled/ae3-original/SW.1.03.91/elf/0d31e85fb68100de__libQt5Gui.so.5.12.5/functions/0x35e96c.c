@@ -1,3 +1,4 @@
+// 功能：通过函数指针 *param_1 转发调用。
 // rea decompile_all
 // name: FUN_0035e96c
 // address: 0x35e96c

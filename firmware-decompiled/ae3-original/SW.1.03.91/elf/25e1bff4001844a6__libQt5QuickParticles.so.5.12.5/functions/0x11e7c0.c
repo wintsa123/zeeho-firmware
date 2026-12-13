@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QV4::PersistentValue::~PersistentValue。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::PersistentValue::~PersistentValue
 // address: 0x11e7c0

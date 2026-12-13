@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destructurePattern。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::destructurePattern
 // address: 0x1afe50

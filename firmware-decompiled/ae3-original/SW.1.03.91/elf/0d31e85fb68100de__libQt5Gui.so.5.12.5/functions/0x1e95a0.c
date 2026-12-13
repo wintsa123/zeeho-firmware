@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorFlashTimeChanged。
 // rea decompile_all
 // name: QStyleHints::cursorFlashTimeChanged
 // address: 0x1e95a0

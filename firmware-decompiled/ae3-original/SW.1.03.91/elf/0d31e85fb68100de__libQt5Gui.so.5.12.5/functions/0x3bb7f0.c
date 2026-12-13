@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 ComparisonFunction。
 // rea decompile_all
 // name: QOpenGLTexture::setComparisonFunction
 // address: 0x3bb7f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStroker::joinForJoinMode。
 // rea decompile_all
 // name: QPainterPathStroker::joinStyle
 // address: 0x341b14

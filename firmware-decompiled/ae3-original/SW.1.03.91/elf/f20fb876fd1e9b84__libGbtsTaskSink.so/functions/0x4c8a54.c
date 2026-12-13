@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c8110、FUN_004c7e1c。
 // rea decompile_all
 // name: dm_sm_update_keys
 // address: 0x4c8a54

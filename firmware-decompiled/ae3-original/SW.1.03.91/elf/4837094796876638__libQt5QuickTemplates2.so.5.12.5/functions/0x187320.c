@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy。
 // rea decompile_all
 // name: QQuickScrollBar::policy
 // address: 0x187320

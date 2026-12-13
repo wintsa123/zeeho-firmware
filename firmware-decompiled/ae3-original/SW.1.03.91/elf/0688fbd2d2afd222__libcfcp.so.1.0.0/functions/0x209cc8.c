@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::pair<std::__cxx11::string,unsigned_int>,std::move_iterator<std::pair<std::__cxx11::string,unsigned_int>*>>
 // address: 0x209cc8

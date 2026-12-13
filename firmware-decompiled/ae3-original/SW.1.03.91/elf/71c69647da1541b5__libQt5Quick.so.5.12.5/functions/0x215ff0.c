@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useLargeArcChanged。
 // rea decompile_all
 // name: QQuickPathArc::useLargeArcChanged
 // address: 0x215ff0

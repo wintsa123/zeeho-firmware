@@ -1,3 +1,4 @@
+// 功能：初始化 env。
 // rea decompile_all
 // name: init_env
 // address: 0x417f38

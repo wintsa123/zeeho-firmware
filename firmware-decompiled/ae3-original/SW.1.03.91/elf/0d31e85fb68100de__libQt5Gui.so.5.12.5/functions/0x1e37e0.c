@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 MatrixEnabled。
 // rea decompile_all
 // name: QPainter::setMatrixEnabled
 // address: 0x1e37e0

@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmConnectCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmRfcCommonErrorHandler
 // address: 0x403db8

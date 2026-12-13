@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、dm_acl_open 的调用。
 // rea decompile_all
 // name: FUN_004bb528
 // address: 0x4bb528

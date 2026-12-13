@@ -1,3 +1,4 @@
+// 功能：QLineF：设置 Angle。
 // rea decompile_all
 // name: QLineF::setAngle
 // address: 0x1decc0

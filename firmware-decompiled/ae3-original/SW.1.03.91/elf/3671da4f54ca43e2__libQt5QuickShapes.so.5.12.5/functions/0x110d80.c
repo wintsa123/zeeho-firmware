@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focalRadius。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalRadius
 // address: 0x110d80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_mul_2exp。
 // rea decompile_all
 // name: FUN_0016b080
 // address: 0x16b080

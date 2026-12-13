@@ -1,3 +1,4 @@
+// 功能：QQuickStylePrivate：判断是否为 DarkSystemTheme。
 // rea decompile_all
 // name: QQuickStylePrivate::isDarkSystemTheme
 // address: 0x11f208

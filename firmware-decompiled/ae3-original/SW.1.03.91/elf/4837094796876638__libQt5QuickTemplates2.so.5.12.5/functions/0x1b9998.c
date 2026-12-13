@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 启用状态。
 // rea decompile_all
 // name: QQuickPopup::setEnabled
 // address: 0x1b9998

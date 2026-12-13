@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::constant
 // address: 0x1d79d8

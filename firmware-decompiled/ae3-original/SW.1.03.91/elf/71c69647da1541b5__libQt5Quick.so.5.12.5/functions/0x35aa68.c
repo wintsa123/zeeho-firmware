@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HighlightResizeDuration。
 // rea decompile_all
 // name: QQuickListView::setHighlightResizeDuration
 // address: 0x35aa68

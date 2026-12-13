@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventDispatcherUNIX::unregisterTimers。
 // rea decompile_all
 // name: <EXTERNAL>::QEventDispatcherUNIX::unregisterTimers
 // address: 0x1172b0

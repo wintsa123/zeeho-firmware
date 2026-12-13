@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：查询 Weather。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::queryWeather
 // address: 0x152738

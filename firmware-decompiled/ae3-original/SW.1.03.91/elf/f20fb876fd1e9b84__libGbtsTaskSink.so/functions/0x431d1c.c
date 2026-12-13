@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmRoleSwitchConfigReq 消息。
 // rea decompile_all
 // name: CsrBtCmRoleSwitchConfigReqDes
 // address: 0x431d1c

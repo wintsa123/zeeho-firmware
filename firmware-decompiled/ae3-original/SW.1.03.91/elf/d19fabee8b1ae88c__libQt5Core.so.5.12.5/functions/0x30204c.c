@@ -1,3 +1,4 @@
+// 功能：QTextEncoder：检查是否具有 Failure。
 // rea decompile_all
 // name: QTextEncoder::hasFailure
 // address: 0x30204c

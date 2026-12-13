@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar1 >> 0x3f。
 // rea decompile_all
 // name: FUN_0010bd44
 // address: 0x10bd44

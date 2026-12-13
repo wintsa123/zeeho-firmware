@@ -1,3 +1,4 @@
+// 功能：调用 CdxMovClose 并返回其结果。
 // rea decompile_all
 // name: CdxMovClose
 // address: 0x10e7d0

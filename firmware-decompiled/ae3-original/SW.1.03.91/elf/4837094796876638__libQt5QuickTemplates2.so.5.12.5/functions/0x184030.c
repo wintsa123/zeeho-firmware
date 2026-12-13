@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indicator。
 // rea decompile_all
 // name: QQuickComboBox::indicator
 // address: 0x184030

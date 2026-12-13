@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitStreamWriteOffset、BitStreamFreeBufferSize 的调用。
 // rea decompile_all
 // name: h264_init_sps_pps
 // address: 0x11ba50

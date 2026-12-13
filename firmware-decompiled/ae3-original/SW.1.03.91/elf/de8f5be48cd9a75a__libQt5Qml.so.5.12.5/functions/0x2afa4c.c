@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Runtime::method_cloneBlockContext 的调用。
 // rea decompile_all
 // name: FUN_002afa4c
 // address: 0x2afa4c

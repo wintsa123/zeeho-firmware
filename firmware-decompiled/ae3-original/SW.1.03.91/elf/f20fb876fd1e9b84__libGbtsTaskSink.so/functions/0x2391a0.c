@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmWriteCodReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmWriteCodReq_struct
 // address: 0x2391a0

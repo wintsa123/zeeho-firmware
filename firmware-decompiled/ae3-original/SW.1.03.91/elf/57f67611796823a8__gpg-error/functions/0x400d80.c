@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_log_set_prefix。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_log_set_prefix
 // address: 0x400d80

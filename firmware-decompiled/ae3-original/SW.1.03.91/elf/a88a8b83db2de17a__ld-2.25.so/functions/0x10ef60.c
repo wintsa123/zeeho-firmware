@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __profile_frequency、strlen 的调用。
 // rea decompile_all
 // name: _dl_start_profile
 // address: 0x10ef60

@@ -1,3 +1,4 @@
+// 功能：读取 ExpirationTime。
 // rea decompile_all
 // name: getExpirationTime
 // address: 0x10e79c

@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：设置 ShortcutEnabled。
 // rea decompile_all
 // name: QShortcutMap::setShortcutEnabled
 // address: 0x2274e4

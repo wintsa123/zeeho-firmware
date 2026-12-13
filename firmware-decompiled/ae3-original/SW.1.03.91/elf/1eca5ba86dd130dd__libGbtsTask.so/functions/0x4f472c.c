@@ -1,3 +1,4 @@
+// 功能：写入 uint32。
 // rea decompile_all
 // name: write_uint32
 // address: 0x4f472c

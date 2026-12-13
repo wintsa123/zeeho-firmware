@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availablePhysicalDevices，不传入参数。
 // rea decompile_all
 // name: QVulkanWindow::availablePhysicalDevices
 // address: 0x1edb80

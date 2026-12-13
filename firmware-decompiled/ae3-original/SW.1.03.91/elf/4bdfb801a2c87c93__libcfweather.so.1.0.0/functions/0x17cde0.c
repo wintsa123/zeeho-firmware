@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLocationViaCp，不传入参数。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::getLocationViaCp
 // address: 0x17cde0

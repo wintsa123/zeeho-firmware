@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __tdelete。
 // rea decompile_all
 // name: <EXTERNAL>::__tdelete
 // address: 0x1052c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_set_flags
 // address: 0x222198

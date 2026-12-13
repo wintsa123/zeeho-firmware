@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get、parseSizesList 的调用。
 // rea decompile_all
 // name: android::CameraParameters::getSupportedPreviewSizes
 // address: 0x138dc0

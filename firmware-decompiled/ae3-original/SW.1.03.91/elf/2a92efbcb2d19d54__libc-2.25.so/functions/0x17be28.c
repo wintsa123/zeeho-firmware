@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rawmemchr 的调用。
 // rea decompile_all
 // name: argz_next
 // address: 0x17be28

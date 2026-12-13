@@ -1,3 +1,4 @@
+// 功能：写入 obd_addr。
 // rea decompile_all
 // name: write_obd_addr
 // address: 0x24844c

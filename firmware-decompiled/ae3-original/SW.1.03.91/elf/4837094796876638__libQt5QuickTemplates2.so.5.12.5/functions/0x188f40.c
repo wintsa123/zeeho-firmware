@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHovered。
 // rea decompile_all
 // name: QQuickSpinButton::isHovered
 // address: 0x188f40

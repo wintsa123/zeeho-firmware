@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::CameraManager::composeBufInit。
 // rea decompile_all
 // name: <EXTERNAL>::android::CameraManager::composeBufInit
 // address: 0x11e2e0

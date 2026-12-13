@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 iptc_flush_entries。
 // rea decompile_all
 // name: FUN_001023a4
 // address: 0x1023a4

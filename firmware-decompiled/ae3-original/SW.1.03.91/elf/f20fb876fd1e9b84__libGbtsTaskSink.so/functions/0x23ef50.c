@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgRecordUpdate，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgRecordUpdate
 // address: 0x23ef50

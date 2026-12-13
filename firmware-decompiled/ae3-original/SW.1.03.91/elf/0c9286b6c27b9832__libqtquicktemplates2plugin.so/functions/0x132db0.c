@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::componentComplete
 // address: 0x132db0

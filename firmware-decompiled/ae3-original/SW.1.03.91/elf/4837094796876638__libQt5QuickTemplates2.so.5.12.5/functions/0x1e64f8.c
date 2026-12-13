@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipeViewAttached 的 viewChanged 信号。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::viewChanged
 // address: 0x1e64f8

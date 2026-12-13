@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEngineSetSbm。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEngineSetSbm
 // address: 0x1035e0

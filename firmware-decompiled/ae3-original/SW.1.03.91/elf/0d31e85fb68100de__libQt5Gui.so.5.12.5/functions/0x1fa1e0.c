@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformWindow::closestAcceptableGeometry。
 // rea decompile_all
 // name: FUN_001fa1e0
 // address: 0x1fa1e0

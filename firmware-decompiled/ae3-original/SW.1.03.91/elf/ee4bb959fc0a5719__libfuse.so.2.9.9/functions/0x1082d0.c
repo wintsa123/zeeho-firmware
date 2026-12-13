@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_start_cleanup_thread，不传入参数。
 // rea decompile_all
 // name: fuse_start_cleanup_thread
 // address: 0x1082d0

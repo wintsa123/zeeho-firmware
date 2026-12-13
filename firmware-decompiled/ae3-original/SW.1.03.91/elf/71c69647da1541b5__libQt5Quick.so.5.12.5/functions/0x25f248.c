@@ -1,3 +1,4 @@
+// 功能：析构 QSGMaterial 对象。
 // rea decompile_all
 // name: QSGMaterial::~QSGMaterial
 // address: 0x25f248

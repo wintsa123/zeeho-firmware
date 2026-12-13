@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMassStorageInterface。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isMassStorageInterface
 // address: 0x1ead40

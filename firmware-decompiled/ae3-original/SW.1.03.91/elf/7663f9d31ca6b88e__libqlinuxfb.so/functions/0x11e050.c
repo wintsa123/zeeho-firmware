@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformCursorImage::set。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformCursorImage::set
 // address: 0x11e050

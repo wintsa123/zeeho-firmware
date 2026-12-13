@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcConfigGetCurrent 的调用。
 // rea decompile_all
 // name: FcFileScan
 // address: 0x1110d0

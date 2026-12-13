@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_strnlen、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_00237c74
 // address: 0x237c74

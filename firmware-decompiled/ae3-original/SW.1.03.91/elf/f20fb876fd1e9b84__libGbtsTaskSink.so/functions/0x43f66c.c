@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmEncryptChangeInd 消息。
 // rea decompile_all
 // name: CsrBtCmEncryptChangeIndSer
 // address: 0x43f66c

@@ -1,3 +1,4 @@
+// 功能：设置 term。
 // rea decompile_all
 // name: set_term
 // address: 0x113c20

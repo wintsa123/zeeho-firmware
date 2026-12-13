@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002c9b60。
 // rea decompile_all
 // name: QQmlExpression::hasError
 // address: 0x2c99d0

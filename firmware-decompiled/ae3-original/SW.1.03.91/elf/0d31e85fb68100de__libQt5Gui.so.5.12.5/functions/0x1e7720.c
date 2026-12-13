@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detachButKeepEngineData。
 // rea decompile_all
 // name: QFontPrivate::detachButKeepEngineData
 // address: 0x1e7720

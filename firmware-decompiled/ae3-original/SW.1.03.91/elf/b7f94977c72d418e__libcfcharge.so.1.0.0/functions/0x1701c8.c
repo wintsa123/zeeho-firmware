@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get 的调用。
 // rea decompile_all
 // name: std::optional<int>::operator*
 // address: 0x1701c8

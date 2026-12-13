@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Value::isObject、Value::isArray 的调用。
 // rea decompile_all
 // name: Json::Path::make
 // address: 0x18e850

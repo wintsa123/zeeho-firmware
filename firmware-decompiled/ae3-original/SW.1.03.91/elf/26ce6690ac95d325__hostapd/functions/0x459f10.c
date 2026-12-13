@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_CTX_new、HMAC_Init_ex 的调用。
 // rea decompile_all
 // name: FUN_00459f10
 // address: 0x459f10

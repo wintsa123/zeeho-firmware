@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDouble。
 // rea decompile_all
 // name: QByteArray::toDouble
 // address: 0x18e740

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 backtrace_symbols。
 // rea decompile_all
 // name: <EXTERNAL>::backtrace_symbols
 // address: 0x18cf90

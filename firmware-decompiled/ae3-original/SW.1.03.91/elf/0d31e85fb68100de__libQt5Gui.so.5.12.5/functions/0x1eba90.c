@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::screenPos
 // address: 0x1eba90

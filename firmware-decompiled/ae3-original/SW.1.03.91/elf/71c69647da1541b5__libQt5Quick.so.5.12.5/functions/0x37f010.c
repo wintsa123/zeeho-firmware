@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：设置 CullMode。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::setCullMode
 // address: 0x37f010

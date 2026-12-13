@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write_terminating_bit 的调用。
 // rea decompile_all
 // name: p_skip_mb_encode
 // address: 0x13746c

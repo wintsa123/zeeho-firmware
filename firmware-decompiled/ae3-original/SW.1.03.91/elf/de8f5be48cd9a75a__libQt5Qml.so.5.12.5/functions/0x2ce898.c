@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：判断是否为 Null。
 // rea decompile_all
 // name: QQmlComponent::isNull
 // address: 0x2ce898

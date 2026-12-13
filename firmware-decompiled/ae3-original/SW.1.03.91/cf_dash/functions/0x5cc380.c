@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_005cc380
 // address: 0x5cc380

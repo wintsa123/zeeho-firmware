@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_tlv_convert_from_dB 的调用。
 // rea decompile_all
 // name: snd_ctl_convert_from_dB
 // address: 0x142f3c

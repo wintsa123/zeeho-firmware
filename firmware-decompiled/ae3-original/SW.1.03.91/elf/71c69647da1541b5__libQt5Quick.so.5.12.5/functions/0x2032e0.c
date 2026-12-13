@@ -1,3 +1,4 @@
+// 功能：将调用转交给 size。
 // rea decompile_all
 // name: QQuickItem::size
 // address: 0x2032e0

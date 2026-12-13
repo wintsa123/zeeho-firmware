@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：查找 SignalByName。
 // rea decompile_all
 // name: QQmlPropertyPrivate::findSignalByName
 // address: 0x2ca2b0

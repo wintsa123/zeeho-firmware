@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检查独占访问条件、读取独占访问状态的操作。
 // rea decompile_all
 // name: __atomic_sub_fetch_1
 // address: 0x1029e8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alg_unquant，不传入参数。
 // rea decompile_all
 // name: alg_unquant
 // address: 0x105ea0

@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>&>
 // address: 0x1e5b60

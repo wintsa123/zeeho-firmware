@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0xcb。
 // rea decompile_all
 // name: FUN_0010c504
 // address: 0x10c504

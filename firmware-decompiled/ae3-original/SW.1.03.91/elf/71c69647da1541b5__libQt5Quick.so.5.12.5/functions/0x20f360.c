@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLPaintDevice::setDevicePixelRatio。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLPaintDevice::setDevicePixelRatio
 // address: 0x20f360

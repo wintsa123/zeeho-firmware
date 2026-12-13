@@ -1,3 +1,4 @@
+// 功能：将调用转交给 msgPropDescrDestruct，不传入参数。
 // rea decompile_all
 // name: msgPropDescrDestruct
 // address: 0x115a50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_menu_cursor_pos、wmove 的调用。
 // rea decompile_all
 // name: pos_menu_cursor
 // address: 0x1023c0

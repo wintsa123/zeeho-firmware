@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 particleCountChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::particleCountChanged
 // address: 0x130b40

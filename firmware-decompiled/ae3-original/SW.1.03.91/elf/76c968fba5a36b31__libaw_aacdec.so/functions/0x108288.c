@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_ecodeNextElement、aw_ecodeNoiselessData 的调用。
 // rea decompile_all
 // name: aw_etADTSChannelMapping
 // address: 0x108288

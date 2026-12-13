@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 0x28) + 0x8c) & 1 的值。
 // rea decompile_all
 // name: QQuickSinglePointEvent::allPointsAccepted
 // address: 0x2a6228

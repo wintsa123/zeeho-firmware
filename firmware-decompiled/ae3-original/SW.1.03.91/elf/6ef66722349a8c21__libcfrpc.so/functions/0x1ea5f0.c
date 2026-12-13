@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>,true>>::allocate
 // address: 0x1ea5f0

@@ -1,3 +1,4 @@
+// 功能：析构 P2pGoProfile 对象。
 // rea decompile_all
 // name: mmi::wifi::P2pGoProfile::~P2pGoProfile
 // address: 0x190a58

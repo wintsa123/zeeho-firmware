@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 CustomStage。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setCustomStage
 // address: 0x1e32c0

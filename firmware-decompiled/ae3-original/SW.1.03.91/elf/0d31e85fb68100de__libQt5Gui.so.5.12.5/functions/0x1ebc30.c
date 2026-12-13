@@ -1,3 +1,4 @@
+// 功能：QColor：设置 RgbF。
 // rea decompile_all
 // name: QColor::setRgbF
 // address: 0x1ebc30

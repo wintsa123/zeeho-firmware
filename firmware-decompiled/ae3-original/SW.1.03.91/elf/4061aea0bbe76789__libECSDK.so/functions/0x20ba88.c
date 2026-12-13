@@ -1,3 +1,4 @@
+// 功能：PXC：发送 VehicleInfo。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendVehicleInfo
 // address: 0x20ba88

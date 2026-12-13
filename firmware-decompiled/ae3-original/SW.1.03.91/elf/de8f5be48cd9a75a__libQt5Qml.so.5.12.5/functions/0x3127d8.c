@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::propertyCount、QMetaObject::property 的调用。
 // rea decompile_all
 // name: QQmlBinding::dependencies
 // address: 0x3127d8

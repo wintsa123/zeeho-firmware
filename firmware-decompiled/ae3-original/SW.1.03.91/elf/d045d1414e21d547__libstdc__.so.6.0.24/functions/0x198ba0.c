@@ -1,3 +1,4 @@
+// 功能：auto_ptr：提供指针式成员访问。
 // rea decompile_all
 // name: std::auto_ptr<std::Catalog_info>::operator->
 // address: 0x198ba0

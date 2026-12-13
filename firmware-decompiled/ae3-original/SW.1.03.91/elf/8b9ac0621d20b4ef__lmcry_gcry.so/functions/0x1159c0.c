@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setgroups。
 // rea decompile_all
 // name: <EXTERNAL>::setgroups
 // address: 0x1159c0

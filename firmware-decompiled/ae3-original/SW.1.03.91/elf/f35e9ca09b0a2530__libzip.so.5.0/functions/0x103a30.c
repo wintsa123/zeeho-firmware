@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_error_fini，不传入参数。
 // rea decompile_all
 // name: zip_error_fini
 // address: 0x103a30

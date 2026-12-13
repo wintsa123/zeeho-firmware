@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_copy_text、rl_add_undo 的调用。
 // rea decompile_all
 // name: rl_delete_text
 // address: 0x130468

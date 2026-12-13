@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unregCfSysLineHdlrs4Owner，不传入参数。
 // rea decompile_all
 // name: unregCfSysLineHdlrs4Owner
 // address: 0x115760

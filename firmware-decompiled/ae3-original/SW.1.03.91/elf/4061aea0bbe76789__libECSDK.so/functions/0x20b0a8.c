@@ -1,3 +1,4 @@
+// 功能：DataSocket：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::DataSocket::getName
 // address: 0x20b0a8

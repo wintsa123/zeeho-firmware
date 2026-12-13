@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::customKey1TriggerSwitchMainInterfaceChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00632e24
 // address: 0x632e24

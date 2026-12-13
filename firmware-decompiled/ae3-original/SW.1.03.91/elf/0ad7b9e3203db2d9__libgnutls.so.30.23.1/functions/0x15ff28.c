@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_credentials_clear、gnutls_memset 的调用。
 // rea decompile_all
 // name: gnutls_deinit
 // address: 0x15ff28

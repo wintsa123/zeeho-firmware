@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddControlInd 消息。
 // rea decompile_all
 // name: CsrBtHiddControlIndSer
 // address: 0x485450

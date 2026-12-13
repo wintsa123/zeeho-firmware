@@ -1,3 +1,4 @@
+// 功能：将调用转交给 persistedItems。
 // rea decompile_all
 // name: QQmlDelegateModel::persistedItems
 // address: 0x1adb50

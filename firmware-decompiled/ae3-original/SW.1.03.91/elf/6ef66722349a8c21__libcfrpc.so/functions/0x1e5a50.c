@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>,(__gnu_cxx::_Lock_policy)2>>>::allocate
 // address: 0x1e5a50

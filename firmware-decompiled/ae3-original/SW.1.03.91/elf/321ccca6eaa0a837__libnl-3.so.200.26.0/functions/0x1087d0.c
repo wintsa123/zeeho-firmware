@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_hash_table_free，不传入参数。
 // rea decompile_all
 // name: nl_hash_table_free
 // address: 0x1087d0

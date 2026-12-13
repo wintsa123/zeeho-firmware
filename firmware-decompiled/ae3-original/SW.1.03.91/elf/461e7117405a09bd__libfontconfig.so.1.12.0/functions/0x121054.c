@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcStrCmp、FcConfigHome 的调用。
 // rea decompile_all
 // name: FUN_00121054
 // address: 0x121054

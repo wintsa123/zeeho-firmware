@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e8404、FUN_00201a3c。
 // rea decompile_all
 // name: QStringRef::indexOf
 // address: 0x201b0c

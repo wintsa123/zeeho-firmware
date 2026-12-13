@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_pubkey_verify_hash2。
 // rea decompile_all
 // name: FUN_001e5e78
 // address: 0x1e5e78

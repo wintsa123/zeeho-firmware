@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_bad_cast。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_bad_cast
 // address: 0x409c20

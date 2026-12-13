@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 triggered 的调用。
 // rea decompile_all
 // name: QQmlTimer::ticked
 // address: 0x3572a8

@@ -1,3 +1,4 @@
+// 功能：ChargeListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::charge::ChargeListenHandler::handleClientListening
 // address: 0x17f60c

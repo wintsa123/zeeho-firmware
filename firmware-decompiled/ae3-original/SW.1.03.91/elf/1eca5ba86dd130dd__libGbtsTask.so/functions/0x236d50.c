@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_ReadGetInfoType，不传入参数。
 // rea decompile_all
 // name: SIG_ReadGetInfoType
 // address: 0x236d50

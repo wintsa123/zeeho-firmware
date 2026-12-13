@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localP2PUpdate。
 // rea decompile_all
 // name: mmi::net::NetManagerService::localP2PUpdate
 // address: 0x15f6f0

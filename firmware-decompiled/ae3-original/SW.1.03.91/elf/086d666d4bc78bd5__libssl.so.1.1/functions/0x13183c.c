@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(undefined8 *)((ulong)(uint)param_1 + 0x568) 的值。
 // rea decompile_all
 // name: SSL_get_verify_callback
 // address: 0x13183c

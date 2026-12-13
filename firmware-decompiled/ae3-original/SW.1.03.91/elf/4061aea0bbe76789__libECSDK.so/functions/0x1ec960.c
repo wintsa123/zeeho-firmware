@@ -1,3 +1,4 @@
+// 功能：将调用转交给 final。
 // rea decompile_all
 // name: MD5::final
 // address: 0x1ec960

@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：更新 SystemConfig。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::updateSystemConfig
 // address: 0x17f810

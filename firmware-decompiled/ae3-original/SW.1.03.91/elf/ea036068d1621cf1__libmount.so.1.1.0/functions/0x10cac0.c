@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_context_is_parent，不传入参数。
 // rea decompile_all
 // name: mnt_context_is_parent
 // address: 0x10cac0

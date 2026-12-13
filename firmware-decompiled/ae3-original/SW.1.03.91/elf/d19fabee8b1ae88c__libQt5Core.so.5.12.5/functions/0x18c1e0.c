@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decomposition。
 // rea decompile_all
 // name: QChar::decomposition
 // address: 0x18c1e0

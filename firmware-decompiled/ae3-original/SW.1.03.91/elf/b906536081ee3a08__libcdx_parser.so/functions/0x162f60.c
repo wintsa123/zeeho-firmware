@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、fwrite 的调用。
 // rea decompile_all
 // name: TSResync
 // address: 0x162f60

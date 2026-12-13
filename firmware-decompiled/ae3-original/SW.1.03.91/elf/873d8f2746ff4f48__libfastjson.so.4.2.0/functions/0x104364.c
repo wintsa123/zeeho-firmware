@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xf。
 // rea decompile_all
 // name: fjson_tokener_error_desc
 // address: 0x104364

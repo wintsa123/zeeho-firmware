@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPdfEnginePrivate::newPage、setupGraphicsState 的调用。
 // rea decompile_all
 // name: QPdfEngine::newPage
 // address: 0x356b2c

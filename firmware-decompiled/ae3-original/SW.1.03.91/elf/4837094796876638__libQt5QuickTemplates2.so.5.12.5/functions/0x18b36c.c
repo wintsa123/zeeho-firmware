@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Indicator。
 // rea decompile_all
 // name: QQuickAbstractButton::setIndicator
 // address: 0x18b36c

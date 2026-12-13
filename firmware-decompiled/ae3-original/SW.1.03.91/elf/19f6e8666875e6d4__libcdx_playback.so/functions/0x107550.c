@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetForceWriteToDeviceFlag 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetForceWriteToDeviceFlag
 // address: 0x107550

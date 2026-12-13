@@ -1,3 +1,4 @@
+// 功能：析构 QQuickVector3dAnimation 对象。
 // rea decompile_all
 // name: QQuickVector3dAnimation::~QQuickVector3dAnimation
 // address: 0x202da0

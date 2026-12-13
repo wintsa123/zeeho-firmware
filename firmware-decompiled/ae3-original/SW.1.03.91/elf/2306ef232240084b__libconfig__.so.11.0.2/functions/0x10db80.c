@@ -1,3 +1,4 @@
+// 功能：Setting：读取 SourceLine。
 // rea decompile_all
 // name: libconfig::Setting::getSourceLine
 // address: 0x10db80

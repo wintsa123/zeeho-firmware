@@ -1,3 +1,4 @@
+// 功能：读取 QJsonArray 的尺寸。
 // rea decompile_all
 // name: QJsonArray::size
 // address: 0x315260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iniparser_getstring、strtol 的调用。
 // rea decompile_all
 // name: iniparser_getint
 // address: 0x103a58

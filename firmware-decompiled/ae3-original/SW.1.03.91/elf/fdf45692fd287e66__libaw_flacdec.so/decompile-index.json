@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x103e20.c",
-      "sha256": "eee5e4f3593b90be8c81e7165faf60f7597667659143b9ca8d312d39d19a89b8",
+      "sha256": "b48e5860f2a80b706edc43904b6ed2176c32fef3ddc64d0bbe7ef53aeee14e7a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00103e40",
       "status": "written",
       "relative_path": "functions/0x103e40.c",
-      "sha256": "0c769a64aaba0e8e7b2c00270e85636be12384bfbe14f04bee372996e077a4b4",
+      "sha256": "3c98b18c54deff7a5ec6a680e9266a619c56572e84dcc4a551990c56a750b36f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x103e60.c",
-      "sha256": "61273fa362fdc93bf75a7067631e224ed2727262418068cf6f161b3b90cff6c0",
+      "sha256": "26a039e9a17ac25748394bd1ebe6dde6ddfcf625ed95b612a8d77b118faba26b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "AudioFLACfuntion",
       "status": "written",
       "relative_path": "functions/0x103e70.c",
-      "sha256": "e4a62a7383b2bc6dff5fc10f3c6adbf7f5f4b095dc5bee71965f825c8e0ffc19",
+      "sha256": "c7888b89d77d67687ad7cc70d73773e058b1fa86e8cf0806295dec9c4a752700",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "AudioFLAC_bitreader_skip_byte_block_aligned_no_crc",
       "status": "written",
       "relative_path": "functions/0x103e80.c",
-      "sha256": "c11934b1948c0807157f8292f3528a15fb7ce48dc93332c0446e3801e11df722",
+      "sha256": "ba61559f94f58a09b3eccd36cbfda09108f5b7f91b03e6d6616012b8e8a118ae",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "AudioFLAC_stream_decoder_delete",
       "status": "written",
       "relative_path": "functions/0x103e90.c",
-      "sha256": "9e97668dc5d3470c683351ca166ce79eb222c17f4e5efb5ccf24c2ffac247846",
+      "sha256": "b75b902c27f3333cf9cd385d7beac3af44bac8638f29a61ccd6b086733b76988",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "AudioFLAC_stream_decoder_reset",
       "status": "written",
       "relative_path": "functions/0x103ea0.c",
-      "sha256": "0f88256ca96aad181908c9dbf8a1aa1b6162dfe08f1d662aa80bb7c50b23f010",
+      "sha256": "245daf5c4fb9e04c9f91206ee599c1c9a8219f0a989d7cf11f6d9ee818f48695",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "AudioFLAC_format_get_max_rice_partition_order_from_blocksize_limited_max_and_predictor_order",
       "status": "written",
       "relative_path": "functions/0x103eb0.c",
-      "sha256": "77139640421cc303f2a55340de99902e56f34c850e464406e6598829bf4613f9",
+      "sha256": "088b9461988ce3c173d24206f2c994fbc88d24d58505822ca461f5cf90105d67",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x103ec0.c",
-      "sha256": "bc310ba5da61ae2ed1751bafee977f6eb9a93e2efd0ba1deac9bbf979ed177da",
+      "sha256": "30ea2307ca36a1f1755fcebeac3d3daa03fc3c79203162072ec4e912884c0d26",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "AudioFLAC_stream_decoder_set_md5_checking",
       "status": "written",
       "relative_path": "functions/0x103ed0.c",
-      "sha256": "db9339e7f07aa0010e3ea235ff4434015e895949b9b33fbd938c3363d2075335",
+      "sha256": "110cb8c061bf40d255b53db418c56200fd2c23c00a872cabf76ca9268bfbc954",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "<EXTERNAL>::fputc",
       "status": "written",
       "relative_path": "functions/0x103ee0.c",
-      "sha256": "920477107c9f5fc654a244bd53ec764c1a72487c8956d2f6737e86feb0cd3654",
+      "sha256": "2487ef78c20dffd2cfdeaeef14760e58feff800d6fae732dbddbf8e76f40f86a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "AudioFLAC_bitreader_free",
       "status": "written",
       "relative_path": "functions/0x103ef0.c",
-      "sha256": "4c89155444446236d386c8516f55dce9437ec471a05ab257dd54350bdc563589",
+      "sha256": "c709bea1a0da3b433792e6bf74c7f234571f21688b70fc01e2a748fb295c9b0a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "AudioFLAC_crc8",
       "status": "written",
       "relative_path": "functions/0x103f00.c",
-      "sha256": "a11ac226d84d81d5de00c0a55b6dff313d40dbe790e5ef01cf008d13f5912628",
+      "sha256": "ce038721b8786e1deaf73bbe5630975963f7e4cc9b88d38840a854b447cc1e97",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "AudioFLAC_stream_decoder_init_FILE",
       "status": "written",
       "relative_path": "functions/0x103f10.c",
-      "sha256": "a68a4a509e4e3160a2505703517d8d1c62ecc3465421a56a2f3125d85b24269d",
+      "sha256": "e16ecac3b2988e9302100abb013cd53c2fd62742cef15e27b80e012a466bd8c3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x103f20.c",
-      "sha256": "7accfd24012339d8148f40abccde54adceea88f5969fb192b48b137ed7626517",
+      "sha256": "40f7288ddf23f645a29b24649f53be57aceb94a573635734822dd04b76a0948f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "AudioFLAC_bitreader_read_utf8_uint64",
       "status": "written",
       "relative_path": "functions/0x103f30.c",
-      "sha256": "aa61eadde67554334e89bd9b5c56acc31dfa70b469738241ce1ee0150931fc8c",
+      "sha256": "7e3a1dc94074b7a89138a48ab69873a363de06550a30e0fe62b1590e4c6eb180",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x103f40.c",
-      "sha256": "3ce5eebe0778bbc06dfb8f855881ed5ed8c8f32e923f7ca1258fda0de3301ecf",
+      "sha256": "1920a97923c2147db3764209532e470a722e28e0cfca17cc6d7e428532ab62eb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "AudioFLACframe_sync_",
       "status": "written",
       "relative_path": "functions/0x103f50.c",
-      "sha256": "5fef2148592256b694ccdec9c248bec70596fb21bc96f910fd3939b7dafdedb6",
+      "sha256": "3331129cca72ae71a17d1f0a08ae60cfcdd34e70f46a13940371f3a03e5cc6d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "AudioFLAC_stream_decoder_flush",
       "status": "written",
       "relative_path": "functions/0x103f60.c",
-      "sha256": "273f122ddfdffaf355256f23f4e16d3cf3572dd3fbf6bad340e64180669b2585",
+      "sha256": "e422e675e80a66e4fe5637965a081a3d7865dc2ac32ead77f91a33f68b170195",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "AudioFLAC_bitreader_get_read_crc16",
       "status": "written",
       "relative_path": "functions/0x103f70.c",
-      "sha256": "0dabfc153b54b9a8a8b501e29b2a6ce7c0df1c918048f3ae130e8751100b4b12",
+      "sha256": "a007ce74eaa7a60ff23ca1625de3fee8126be2e94fc4ac3816fd73aa05267e2d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "AudioFLAC_bitmath_ilog2",
       "status": "written",
       "relative_path": "functions/0x103f80.c",
-      "sha256": "bd4c2bbfea8d0f23af44e444b9c0f957f8d4a7b02d9a87ef8e4ac235ff4c0c91",
+      "sha256": "88a3c0a9bc38818a7d55514891125e3898ac044a0addc0eaa8f5b2a6bdd8becb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "AudioFLAC_bitreader_read_unary_unsigned",
       "status": "written",
       "relative_path": "functions/0x103f90.c",
-      "sha256": "bc38b927ab402d8c954157f7e6577c614a30a8ce3305c72ef517b446a77e90c9",
+      "sha256": "ac2f202ae97a955929ceba5ddbf91e84451e3e95ef699666972f4c13e0ecd5e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x103fa0.c",
-      "sha256": "966076aa6883b8e66b60a73c02f414565a913d2d0ffe8e409afa9278006182d2",
+      "sha256": "91771e13f8dd45dc3814cf8cbbf42268252a573ffe874e4932d97dd890c006d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "AudioFLAC_bitmath_silog2_wide",
       "status": "written",
       "relative_path": "functions/0x103fb0.c",
-      "sha256": "52e0aec40b62a4f64db9c5d274fd60218ec6244e637a11ef4f7301024d986f83",
+      "sha256": "b2292c7deb29253d4db2a2c4b288991f2d8063adbfc8ff5bb8d40e0cbc3d5fbb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_clear",
       "status": "written",
       "relative_path": "functions/0x103fc0.c",
-      "sha256": "fdf2e70d6c4804fb2942b8f9581920f760171f1864e2563c32e927ab0d02eb80",
+      "sha256": "930621ed0b0df2bd444ca83fa409b2bb19c2045e8d742555ed49b0f3997544e6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x103fd0.c",
-      "sha256": "209346eb0ee17a006ff47536ccd30cac6da81282abd52c0c40a04208b5dd2abb",
+      "sha256": "4d3ccc48536fe9f793ce7d352a19a148a0da1836a3e4052c69fa0cf860ba67b8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "AudioFLAC_stream_decoder_new",
       "status": "written",
       "relative_path": "functions/0x103fe0.c",
-      "sha256": "4228e199caa5dfb9f55bd7814fa20953d6eafaa0b79d512221e3c18428ccf214",
+      "sha256": "3b15e87acaaad083d09d03cdd3cf65f3258e6181358ddf7d2884c3ab10e4977a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "AudioFLACbitreader_read_from_client_",
       "status": "written",
       "relative_path": "functions/0x103ff0.c",
-      "sha256": "c898cd522af54dad891f6e90f6f47941156e015e3e6b49b44b861921dd954bf2",
+      "sha256": "15b2bb4db28a774a47e9115ad428dbefef2fd8c008c759ff99b152eee2d5dfb8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "AudioFLAC_bitreader_clear",
       "status": "written",
       "relative_path": "functions/0x104000.c",
-      "sha256": "984994d348e870a2489bc9191b54adbe28568402c838a0a36bd2669aababe471",
+      "sha256": "de38ad76a2d0ccd6e2541f98aa6ce4503a0b9bee824b4371048500c4a2666e55",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x104010.c",
-      "sha256": "b6150012f2aeecaad56b79051a00b49c1a946f5feb9761b573b1b693409fdf46",
+      "sha256": "03de26c1e48db18105bfa50f11979064ed8ea6404384a5152ff4f4fe00a8eaad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "AudioFLAC_bitreader_read_raw_int32",
       "status": "written",
       "relative_path": "functions/0x104020.c",
-      "sha256": "ea53d97e4dbb3585da231bfb9bb9a7a34cf3cc38732782beb42983b7c0817583",
+      "sha256": "b97ddd1f0bac368e96aa753857bfbfb384f854d2d9815130b0df7c3672ec28ab",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "AudioFLAC_bitreader_delete",
       "status": "written",
       "relative_path": "functions/0x104030.c",
-      "sha256": "da0ef6265c4c001e559fd4e31b4de92564d1d55d7909853ace6f4adc88344969",
+      "sha256": "235c0dbb83eb1003b84c12ebc10cf48d6e0abbdfff9811ee07a0431f07f74312",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "AudioFLAC_bitreader_read_raw_uint32",
       "status": "written",
       "relative_path": "functions/0x104040.c",
-      "sha256": "c84d4140cd4f0ad78351c7adac4d82295e766945841bc6e00a3ff32f482493a1",
+      "sha256": "20af69e9d3f0ba377744f1681ec4b11b3330c3f2db18ae4642632a81c6bcb6a6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "raw_parse",
       "status": "written",
       "relative_path": "functions/0x104050.c",
-      "sha256": "3291c94b4e935551f6f4020ba430b65ac647bd5942633407b9bad015c0377533",
+      "sha256": "bc0e42605ef4adc0ba2578ff0a3290fb02a72a49b4d931898b2130012a74e496",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "AudioFLAC_stream_decoder_process_until_end_of_metadata",
       "status": "written",
       "relative_path": "functions/0x104060.c",
-      "sha256": "f59497787fba7cdf257c6d5eb633864420713ddee9c8300cd2f4fd151a0b50e5",
+      "sha256": "24ac8a4e2cb99f937a82429be361c23d46cbe06dd4ad2cc6ae3598321686b1e6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "AudioFLAC_stream_decoder_finish",
       "status": "written",
       "relative_path": "functions/0x104070.c",
-      "sha256": "866df5934f361c312ab71f035cee2241f62b0d863cac8cd66b94c8c3d8789aeb",
+      "sha256": "c497cb56408cc47fc4877c276fbd2c880dbc29e830d5df82a400d761bce9dac2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "AudioFLAC_fixed_restore_signal",
       "status": "written",
       "relative_path": "functions/0x104080.c",
-      "sha256": "5b668f37401244e16e0de24e3f598929b396406ce668504aada2008e17f6388d",
+      "sha256": "ef74bf94556dc526dcdc1b08432cb1694e42caca2d47e24fda3a4e4406f7a7ee",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "AudioFLAC_bitreader_read_utf8_uint32",
       "status": "written",
       "relative_path": "functions/0x104090.c",
-      "sha256": "ab5b3fb6a605b76cc6c6a01ba8bb4984f695690f624e83a09e30d4855943d22f",
+      "sha256": "e3ef6e3326e2f00d408c03f6986253297d0c22db8e0f77364d95f0be8b838d1e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_init",
       "status": "written",
       "relative_path": "functions/0x1040a0.c",
-      "sha256": "a45e1e675efe5626f8cb236d69d013f0a8589fc7e49bf4ffa7c30b0a22e94784",
+      "sha256": "4f1f9c1df2f3fd006c11b155c30524c7101de455d8bbf912b1054a952e674d44",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "AudioFLAC_bitreader_reset_read_crc16",
       "status": "written",
       "relative_path": "functions/0x1040b0.c",
-      "sha256": "d41a6824c9815ec1ce005a46cf321f88d0b7c95fa7eb203c15a7c1a1cefb5ccd",
+      "sha256": "28861716f7f96c63cd145b6715809e5459615710597617db8fdeefd7f241dcd1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "AudioFLAC_bitreader_new",
       "status": "written",
       "relative_path": "functions/0x1040c0.c",
-      "sha256": "90b560347de3aadbab15d89f659b58c67006cf736b03e2fe9854835b4e3103a9",
+      "sha256": "4d8fb2d5bcd5707f3362067052d8d2ed88609d921d799694050bd92f3c3a819c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x1040d0.c",
-      "sha256": "8a4d47ca0a2916cb377ee4c1f4b4e21f0810aa371f9bc9d6c234821e9b7e5ea6",
+      "sha256": "7b0066f850fa296c68ba92f5af1b594d7b08532ec39e83f30c58bb647da968a9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "AudioFLAC_bitreader_is_consumed_byte_aligned",
       "status": "written",
       "relative_path": "functions/0x1040e0.c",
-      "sha256": "00324fb59534b4f6c37e206d82f9053a05b1e4cb27229440f14c0794d99942d9",
+      "sha256": "5d0d74cc1c7ae07a691e807cb2a4a4226c43b060ec1da09610b16e91a82ccfe4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "AudioFLAC_stream_decoder_process_oneframe_stream",
       "status": "written",
       "relative_path": "functions/0x1040f0.c",
-      "sha256": "b2029363819ccfb03fc14a9891ab3b6560f4c8d184074f9083b2bc8635dd9aec",
+      "sha256": "789bdaaafcabeff64b1baf3383a72203f7aebc68acc1c0ff84678b2ae1fae378",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "AudioFLAC_bitreader_bits_left_for_byte_alignment",
       "status": "written",
       "relative_path": "functions/0x104100.c",
-      "sha256": "9257d0d34f4d26fc64d1b1860755f6f78c7d6f8c0be62bcf84b23f980e9c2680",
+      "sha256": "3118b2fb384f1328c112ddcf8e157e72fa99c064463e55bc185942f384000e56",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x104110.c",
-      "sha256": "090a2c04865acb13ea559e414a541299c15936dd4dbe07b078446d57fce5f91b",
+      "sha256": "19ade02e1c6a869afffecb7d6ccb4ad4a7a32bcb908ae2d73a7eb58bad0262e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "AudioFLAC_format_get_max_rice_partition_order_from_blocksize",
       "status": "written",
       "relative_path": "functions/0x104120.c",
-      "sha256": "8d8180dfb72e62589cf9f8ed9d5bf5a7174168694668f71e49742bd0fe582023",
+      "sha256": "945c2e89456e310124f12fa197e5989fccb88a1b36b1a8761e34067a1d5ec948",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "AudioFLACread_frame_header_",
       "status": "written",
       "relative_path": "functions/0x104130.c",
-      "sha256": "04bb65eb76bfeae73e405b62fdf054674a772d84212822f9c99eada134ccfc73",
+      "sha256": "3aa58a3b39b88289d1071ac8d31b139e13919d807e4e0a24b3f67772a56ab6c6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_ensure_size",
       "status": "written",
       "relative_path": "functions/0x104140.c",
-      "sha256": "637f6408f6236edf15650d015cdaf3cf751c8a69defa263941736f18e3baca76",
+      "sha256": "2d83e8e539b1bcd90053c6e1f7852df55b521083e43aa68c8037c8ba2e9230e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "AudioFLACfindsync",
       "status": "written",
       "relative_path": "functions/0x104150.c",
-      "sha256": "b27980dd7ef9de6102dda8d3901da9cd1c1fa1eb5894a260e5d07bba0890f5a5",
+      "sha256": "f0060a5ec07549c7bab98aaeedadb5bb97f752b857e4ca095601920e9e5f0d11",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "AudioFLAC_bitreader_read_byte_block_aligned_no_crc",
       "status": "written",
       "relative_path": "functions/0x104160.c",
-      "sha256": "d5f0b2e7f26b5874a22e18eaea28fed19453579e0b3e858f2c7d3cb821c7f714",
+      "sha256": "6dcb2637788792082dcecf43bc55e81440de321039c3fbe3b6f6f4dbdc611f29",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x104170.c",
-      "sha256": "346099ca74ceca45c9b5c23c8acf9d88ea8b4cb972e538f4d7450b199996d0e8",
+      "sha256": "4355fafe94b20d68ed826dc19e9a787ac5ed6bd1cd8a5aac721fc2ce6e6ad2f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "AudioFLAC_bitreader_read_raw_uint64",
       "status": "written",
       "relative_path": "functions/0x104180.c",
-      "sha256": "3dc2102f29607ae06ed064e8b53e9a9fec8904e7011e8f5b335ba59df9be5212",
+      "sha256": "e72d543c315736645c972956dce74af19c61de31f758b8999295bbc275e32803",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "AudioFLAC_bitreader_init",
       "status": "written",
       "relative_path": "functions/0x104190.c",
-      "sha256": "b26588ec4760371259f104aadbad6fe749000b8e170e488b9cc2165e072c58b8",
+      "sha256": "c3d7dfe02269c7d7a5ba4edc86d7abf32e394bf91e7095800f6b0884d2d02bf8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "AudioFLAC_stream_decoder_get_total_samples",
       "status": "written",
       "relative_path": "functions/0x1041a0.c",
-      "sha256": "ac9584eb0178791ae1e8e4e4efad082a30fd61bbae6b464c9b5ed8358e5ce31f",
+      "sha256": "2b50afe0c2a79206b6820df8caf8d7dc90f7939e49d3b8c39af6cc9040dd5723",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x1041b0.c",
-      "sha256": "740110371b1e3ff883738139c7f05d8929d8545e50796eda80f6b4c7753d1bc7",
+      "sha256": "62530cec0dec78bb757f849a70be5f56cdcd567d4e67896db73973ae31703691",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "entry",
       "status": "written",
       "relative_path": "functions/0x1041c0.c",
-      "sha256": "9f02d20b763e467d931dddae3095c24c81bcb9495cf2159b598581cbeb3fae3c",
+      "sha256": "6a894a6e3c14cae10af3f97b8aa8fb67a7ae2606aa493504fda43853bb7e3282",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "FUN_001041d8",
       "status": "written",
       "relative_path": "functions/0x1041d8.c",
-      "sha256": "4135b20fe0e5b9d096197f697d5d2ef93e8185f568779bfaedcf0630d101b3b4",
+      "sha256": "654a7aea9a848eab9144432d5f1a999b0812424b23d4bde8794928db6f057684",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "FUN_00104210",
       "status": "written",
       "relative_path": "functions/0x104210.c",
-      "sha256": "f078a1a7a6d71d7fae8f8c046c79fb910df518652416bd71cb912aea8f5fe156",
+      "sha256": "435dc8c542eab0e6d38bca1eddf6c0459ecbbfe96756275ff5de9eac58eaaf35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1929,7 +1929,7 @@
       "name": "FUN_0010424c",
       "status": "written",
       "relative_path": "functions/0x10424c.c",
-      "sha256": "57d8aec317c54ca16dbd9a24dcdcab61716293c40d5aa375e1cae59d8ebf08f8",
+      "sha256": "680de922138a3cb7745831ac89086d3d51585f8173247dd19dd60ea230db3d14",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1960,7 +1960,7 @@
       "name": "_FINI_0",
       "status": "written",
       "relative_path": "functions/0x104250.c",
-      "sha256": "5cd567715b74f8f6fe0a17e24ed4dc9d2ffbecbb23d20d3165c86bc8afd654ed",
+      "sha256": "1cd7d60d70841c291869503b763504cbf3839c0b853148814ddd6cb059604227",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1991,7 +1991,7 @@
       "name": "_INIT_0",
       "status": "written",
       "relative_path": "functions/0x104298.c",
-      "sha256": "2e4da1f1619ac912e4899f701f8e989e541f7c47b81bdd361b0861fe3f4526b0",
+      "sha256": "cab67312ead9257a04c33c3388ac20ff1df22e27b6c3f20ee8ffeb6b9426534c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2028,7 +2028,7 @@
       "name": "AudioFLACDecInit",
       "status": "written",
       "relative_path": "functions/0x1042d0.c",
-      "sha256": "61537fb97a02173eb4a18067e254bf1382002d22ea1fd09edb6c1043be7525ef",
+      "sha256": "892307d2ac741c28dfc40c26941f5e9d548b7ba248036f3d3e267c3a2b640b83",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2059,7 +2059,7 @@
       "name": "AudioFLACDecExit",
       "status": "written",
       "relative_path": "functions/0x104338.c",
-      "sha256": "bc1c1da5e12cde9dfd136a30ebf0f57ed7023f2ea5d023316fdaa9e36ce71cfd",
+      "sha256": "5b3bd1b9c865ca4e953d454af8669a3e722d5d899a6a823706fec616b543e89b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2090,7 +2090,7 @@
       "name": "FUN_00104e2c",
       "status": "written",
       "relative_path": "functions/0x104e2c.c",
-      "sha256": "b7152bc1dd2442156b1f505594bc6768d73387e1f74aa29920c6dd88f177b3d2",
+      "sha256": "fe590369f08c3bb04b232cac663e24612374a613db30ef96a2383babe4821801",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2121,7 +2121,7 @@
       "name": "FLACDecInit",
       "status": "written",
       "relative_path": "functions/0x104e30.c",
-      "sha256": "9c0ad777f5397b7fd366351101830128e1ead56d86dbd927be6840e38f3cd71f",
+      "sha256": "07e17de7b1716e7b026a292eea63660ce68e331b1e41fd9b58a38af3819b934f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2152,7 +2152,7 @@
       "name": "FLACDecExit",
       "status": "written",
       "relative_path": "functions/0x104f30.c",
-      "sha256": "d581774be63701a00177213449b84ab8cf39e46a01892f46e594d976c3e887ed",
+      "sha256": "f2815de21a7323e58eea45793a7126101e655f9bce9b9a5b967f6ad2078bff42",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2183,7 +2183,7 @@
       "name": "FLACframeDec",
       "status": "written",
       "relative_path": "functions/0x104f88.c",
-      "sha256": "78c3e9344389b543304365a91b844909e77d6f01674b46cd055269f8c860ae7f",
+      "sha256": "67fa7cd224831c9d12f56a77a3ac35b6b3779d253849ae0b5abbd5bd16f137dc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2222,7 +2222,7 @@
       "name": "AudioFLACfile_read_callback_",
       "status": "written",
       "relative_path": "functions/0x1051e0.c",
-      "sha256": "6fc6b3a5462af7f1019d0c3af91148180d059dd2bc0425697e6130013b542d14",
+      "sha256": "8d625c6356e0d88c15af8876cd420f869811ce3d0f253faee1d5fc1bd29f2d9b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2257,7 +2257,7 @@
       "name": "AudioFLACfile_eof_callback_",
       "status": "written",
       "relative_path": "functions/0x105258.c",
-      "sha256": "5c3cf8d7a8b75f0f5f0e6ef57805fd75d413ab3bc4d2b548f062109a3b43cd18",
+      "sha256": "4f846f6c4bb5008e2bfcb9cdd998f63bb05afe4fca866e0cdc026e6c0f968c35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2288,7 +2288,7 @@
       "name": "AudioFLACfindsync",
       "status": "written",
       "relative_path": "functions/0x105260.c",
-      "sha256": "b47378e9e44164c16d9eb2f5842e284429eb0e8f36dd1e88d654dcb3cced9665",
+      "sha256": "7c767618cbb5f6f7380c0f435b8bad378ad3ebfcc5d977dcb0755d9318315b9d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2319,7 +2319,7 @@
       "name": "AudioFLACfuntion",
       "status": "written",
       "relative_path": "functions/0x105310.c",
-      "sha256": "829aaf721b12e1aa2c0b7febd6d1542aad09ce9bacb08efe70f0748b02b35c1f",
+      "sha256": "b68bb2de8cd6f77ce859b5eb18b0cf95588efc2a14c9e8e6f89556b171db037a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2354,7 +2354,7 @@
       "name": "FUN_001054e8",
       "status": "written",
       "relative_path": "functions/0x1054e8.c",
-      "sha256": "9eaf4de85f1028ba364951ffc156b7e355647d10a78ea991e51a0a6b0543c8c4",
+      "sha256": "11bcba435fb40e52ec64c3359407ee9b229727d6a4cf5259d19fe6aae659d784",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "FUN_0010579c",
       "status": "written",
       "relative_path": "functions/0x10579c.c",
-      "sha256": "45b6422957535b96120463db5c15716a3c8b51ffab922267c6b14de20ab5d5d0",
+      "sha256": "235758c84f5fef5486bb46d2ad423da533d3c37e25b165ce992b750becb2f68e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2436,7 +2436,7 @@
       "name": "FUN_001057a0",
       "status": "written",
       "relative_path": "functions/0x1057a0.c",
-      "sha256": "43a9336cf9a2ec35460e75d6100c8b4acd9b951e04eed3f1b012b17dd27b113e",
+      "sha256": "158a21b4e474e8e7be15e3ad3cf5acc99d6624ae7e9eb3ee9bc6e464f305bf94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2475,7 +2475,7 @@
       "name": "FUN_001058a4",
       "status": "written",
       "relative_path": "functions/0x1058a4.c",
-      "sha256": "3963da57f75858b811ca4ee010b3dd8386464ee185243a82d9baca3d1378e4c9",
+      "sha256": "25b8eae7d4537ad6357de736611f1ea9846370784e4b889ed8013579b84c918b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2506,7 +2506,7 @@
       "name": "FUN_001058a8",
       "status": "written",
       "relative_path": "functions/0x1058a8.c",
-      "sha256": "b15aeab2b34876a1b215d3606f8ff64a0009c8d7c1653f7ba32981c4e4393ef8",
+      "sha256": "dac9dda6e6f85fa61671a41b3f0da491ca4371dd0ad5a810ce47be64c824a0ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2537,7 +2537,7 @@
       "name": "FUN_00105908",
       "status": "written",
       "relative_path": "functions/0x105908.c",
-      "sha256": "14c0274390a1129421ac99a60b53bd2d95826687deff73f493bcec7638c1283f",
+      "sha256": "c0aa0a9e23a876796116cb025cd6fb9b3adb299533f55cecfb6cd0ee711e4712",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2576,7 +2576,7 @@
       "name": "FUN_00105b40",
       "status": "written",
       "relative_path": "functions/0x105b40.c",
-      "sha256": "b5e4821035368849ecd99e9b1609dca26dd0eb44472791a87c398e29d92a489a",
+      "sha256": "a2ace89679d0e56dd719581376ca30584dfe896a367a399a29fcd85d00485b1a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2607,7 +2607,7 @@
       "name": "FUN_00105d54",
       "status": "written",
       "relative_path": "functions/0x105d54.c",
-      "sha256": "7ae04795a0c6634416a807286a49a97f04e3f693a24fb3981f58349f62b3525c",
+      "sha256": "ab46822dc9b2e931340115c56c45c3d6be930872197393a61e46bd3d76519e74",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2638,7 +2638,7 @@
       "name": "FUN_00105d58",
       "status": "written",
       "relative_path": "functions/0x105d58.c",
-      "sha256": "9b853295013a4749f9595c4d2ba071f0995663b5420cf6f14f363dbdc573b2c6",
+      "sha256": "f260d91e5e8973ee1c4f575951c977b0f1ff64ca364f5e7e3ef861893532ec1a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2673,7 +2673,7 @@
       "name": "FUN_00105e8c",
       "status": "written",
       "relative_path": "functions/0x105e8c.c",
-      "sha256": "663fdb745d9e5e2e2b74bf782fac785da036bf7737edab88c68db39a14e0192c",
+      "sha256": "b11db8a38f32d63dc7179bde54be6cef0349cdec838121033b8807923779fb74",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2704,7 +2704,7 @@
       "name": "AudioFLAC_stream_decoder_new",
       "status": "written",
       "relative_path": "functions/0x105e90.c",
-      "sha256": "79e8e70354ca7e194810e660fe20ded2e73bbc3f26313b8add71268f155eca52",
+      "sha256": "b4f5836fd3660c7e7adc12a3236af8ff4a899fc3d7285af72962175f7785ad62",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2735,7 +2735,7 @@
       "name": "AudioFLAC_stream_decoder_finish",
       "status": "written",
       "relative_path": "functions/0x105ff8.c",
-      "sha256": "d8502842f5e8f768557e695141eff4a5c385d56f0420501c94d750578ac245a4",
+      "sha256": "4a5222e7667e2453c6760366ea0da1143f2b9b2dc456eac7d3e4dcd634704385",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2766,7 +2766,7 @@
       "name": "AudioFLAC_stream_decoder_delete",
       "status": "written",
       "relative_path": "functions/0x106100.c",
-      "sha256": "14eebee103a171b6e611e4f4dc1b1ab64692a96c88ce51afe8c69f0697ecf00b",
+      "sha256": "5fc30b8b6d8c0c1ed53e1cd02cd95baae1b2dbd0d7eb15f576a7b0f244712aa9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2798,7 +2798,7 @@
       "name": "AudioFLAC_stream_decoder_set_md5_checking",
       "status": "written",
       "relative_path": "functions/0x106180.c",
-      "sha256": "6a9b14ee7295913df80fd43f6b853e807fc3458cb4d03523baec9802e3e617a9",
+      "sha256": "a0eca1655b1ecacce4517cf53c510cab452f7158185b3ffb47b530e514a36312",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2829,7 +2829,7 @@
       "name": "AudioFLAC_stream_decoder_get_state",
       "status": "written",
       "relative_path": "functions/0x1061a8.c",
-      "sha256": "bd89f296fd76eb39150245cd29eb8b8e39eab7690846704a70de4ee8190de1c5",
+      "sha256": "f12948847cde293c52010f56df16c9441df31952c861bbeba95afc8d2c3c927e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2860,7 +2860,7 @@
       "name": "AudioFLAC_stream_decoder_get_total_samples",
       "status": "written",
       "relative_path": "functions/0x1061b8.c",
-      "sha256": "19cb20644f7ff4866b544ccdb7e8b88ea066a90133fb8bb543c2c8a393c15a1c",
+      "sha256": "c55d719abb2a0cfe739812c5c3b2c8095abcffcb690f64f1b97dfd5bfd14bde6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2895,7 +2895,7 @@
       "name": "AudioFLAC_stream_decoder_get_channels",
       "status": "written",
       "relative_path": "functions/0x1061d8.c",
-      "sha256": "7947bd9e7d68aefd52e6007223d328179c62ff87c7f0e3eba68cfe8d1ebf9a06",
+      "sha256": "eebe971a0f33390e9ca25515c064c62f31f742222a5aceef4e884a0939470ff1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2926,7 +2926,7 @@
       "name": "AudioFLAC_stream_decoder_get_channel_assignment",
       "status": "written",
       "relative_path": "functions/0x1061e8.c",
-      "sha256": "9637849a37c94bc1078dccc8fba488d3f4a84f7c23ce927fa4dcfe9b8e99e27a",
+      "sha256": "b924c58220077b37590ac35ba018972d861e7c0ed1a17e87c3f5dcd79b61676b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2957,7 +2957,7 @@
       "name": "AudioFLAC_stream_decoder_get_bits_per_sample",
       "status": "written",
       "relative_path": "functions/0x1061f8.c",
-      "sha256": "6785e785c8d819c7775108c7d48c08e187b0c1ba3cfcb5380ed1b155185dd9a7",
+      "sha256": "d9d0066b171542bd6ff70bd6885fd2d49a12dc3daf9d98ed3b8fcbf165c33cf7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2988,7 +2988,7 @@
       "name": "AudioFLAC_stream_decoder_get_sample_rate",
       "status": "written",
       "relative_path": "functions/0x106208.c",
-      "sha256": "312c856ea59ea22abbab0995dc8834576f131d978923f147a3b3cfabd4aa1b53",
+      "sha256": "5da35c14ede215f60560805047cc07f94ae77a85a441fad692c343daea716bf8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3019,7 +3019,7 @@
       "name": "AudioFLAC_stream_decoder_get_blocksize",
       "status": "written",
       "relative_path": "functions/0x106218.c",
-      "sha256": "0cd80988fb33f57170f8f5a615113fd9144e8fcc87c40deb295293856ac0ea51",
+      "sha256": "f2723b775170da7e918d06821978f3facc40f48c06a04a01c8adccd7a1953ec8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3050,7 +3050,7 @@
       "name": "FUN_00106224",
       "status": "written",
       "relative_path": "functions/0x106224.c",
-      "sha256": "1ebd0ad5cc2b589cb1bb67f3b1e2d828e17ae41454cb095a730e9ab158623a42",
+      "sha256": "b539edf79492ad18478ca6d1dc5ca4690ba5544047d363caea1ae09362a4d1ae",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3081,7 +3081,7 @@
       "name": "AudioFLAC_stream_decoder_flush",
       "status": "written",
       "relative_path": "functions/0x106228.c",
-      "sha256": "354da315e070a8574dc1c6031717b0d3d91f14895d7fc7da0cab5d77b5a5ff2a",
+      "sha256": "a5525ffe7670a8fb2b57d7e3e21f74259349e45268a080bd8f850e89b819e207",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3116,7 +3116,7 @@
       "name": "FUN_00106284",
       "status": "written",
       "relative_path": "functions/0x106284.c",
-      "sha256": "5e03bfcd67766bfd9532d5c1c600fbe980390ae36298067727290f8db7c6e166",
+      "sha256": "ac8ae7fd8d1091bbad401accb0a1b1d1b21971fdcbaf67ff184ba39514d8a68c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3147,7 +3147,7 @@
       "name": "AudioFLAC_stream_decoder_reset",
       "status": "written",
       "relative_path": "functions/0x106288.c",
-      "sha256": "2abf63adb380a3e66ca4766d54ff9d30e30c418cab663df2baea3cb657816b77",
+      "sha256": "ca5bd4d822a098ea82de33a63ee1c92f521f65f8ba7b2469e521b4d8f3f2a280",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3178,7 +3178,7 @@
       "name": "FUN_001062f0",
       "status": "written",
       "relative_path": "functions/0x1062f0.c",
-      "sha256": "49dbde2dc7a14058e0e7ac0a6950e1775edcea345771c282fdfeaaa2d3a336fa",
+      "sha256": "fb0226b6430e8dae545d1095e5c658b47a81075c43ef3b2255adfa15dbbe0bd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3213,7 +3213,7 @@
       "name": "AudioFLAC_stream_decoder_init_stream",
       "status": "written",
       "relative_path": "functions/0x106430.c",
-      "sha256": "654e83a958d5d2e093cbaa9e0b58de40a2cbed7abf34d843e847e4e99dbd276f",
+      "sha256": "a0784a9d53f527cfc69157a792b526b644565b7d045bf19573445a2fb40b8365",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3244,7 +3244,7 @@
       "name": "AudioFLAC_stream_decoder_init_FILE",
       "status": "written",
       "relative_path": "functions/0x106438.c",
-      "sha256": "15c48fafef7902c4d624e57aeec32d70cf73324047353b712e763b12a22efb98",
+      "sha256": "ca3a4b5ce2c320d3df1e2de00151dd822642bd70701a631b827de77c725a0eab",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3279,7 +3279,7 @@
       "name": "AudioFLAC_stream_decoder_process_until_end_of_metadata",
       "status": "written",
       "relative_path": "functions/0x1064d0.c",
-      "sha256": "44b8a6bf5ac637a5b6f3e535ba8c3e32716bd04d18433a8352321d9ca4e7e5a7",
+      "sha256": "e055cf3953d4227b0994601db36c6c8d68018d15783f2acb87ed4d332132b310",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3318,7 +3318,7 @@
       "name": "FUN_0010657c",
       "status": "written",
       "relative_path": "functions/0x10657c.c",
-      "sha256": "7003e02b8ce80b0289cb74c0e3bf43b337ab489e6730219b7dede5b57d7f9d8e",
+      "sha256": "f6c1e72ef97d411b5caa9263bf454285f2b34231e541ebb44fccfc2c0f45951d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3349,7 +3349,7 @@
       "name": "raw_parse",
       "status": "written",
       "relative_path": "functions/0x106580.c",
-      "sha256": "e361746432249065f62ea7a70986db031a9f9e4e3b0bca93925003fb2a1aae03",
+      "sha256": "3665c1dc7fccd836c658c68431245afbb3355ce1b525fcd08f553888288eb6c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3380,7 +3380,7 @@
       "name": "AudioFLACframe_sync_",
       "status": "written",
       "relative_path": "functions/0x106608.c",
-      "sha256": "89446cd973ecacdf59b703465cec8c5561b07455dee407bcdb724763006b8073",
+      "sha256": "af73603fa8c3b38b0b26b30f6c3989144f06191a4fe3e790cc86b96ede85b377",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3419,7 +3419,7 @@
       "name": "AudioFLACread_frame_header_",
       "status": "written",
       "relative_path": "functions/0x1067c8.c",
-      "sha256": "a366a4df5fbc16f9e930b32884b01b1f10e2507d88f4faba7173542f8eb50307",
+      "sha256": "5f2879e00aeeac56d806c3f9b865b60960ddb3e62752a8ff47857601905cae70",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3518,7 +3518,7 @@
       "name": "FUN_00106e78",
       "status": "written",
       "relative_path": "functions/0x106e78.c",
-      "sha256": "2c68ff5802e83b6257eee1447fbd22853e0ecffcacc1b76250cc95f80656a257",
+      "sha256": "a05eec53544fbad48aecb21d3107a3c91cf4a734ab8a403b3e4c5c64de0bfe3f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3601,7 +3601,7 @@
       "name": "AudioFLAC_stream_decoder_process_single",
       "status": "written",
       "relative_path": "functions/0x107b70.c",
-      "sha256": "bdd0cc1cb681a384f0e6420f19c1cd4b7ead628eca5221f98f91fb39f5435f50",
+      "sha256": "6b9e5334a31aee6bf658b4574b065133c817ea738e4875a2f087282f26345026",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3640,7 +3640,7 @@
       "name": "AudioFLAC_stream_decoder_process_until_end_of_stream",
       "status": "written",
       "relative_path": "functions/0x107c40.c",
-      "sha256": "a97f987455766694a6117b2ca068923fdba40433c841127bcf98b5c3b85456d8",
+      "sha256": "994a40665cc1c65613c4e4c1f3f15f4b208a85a1b41a511e8ce64ad5aa6c9e56",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3675,7 +3675,7 @@
       "name": "AudioFLAC_stream_decoder_process_oneframe_stream",
       "status": "written",
       "relative_path": "functions/0x107cf0.c",
-      "sha256": "432117df8948676f035bc35ad320ba3cd2c9ce4b51ad53e8a55813c749bc5462",
+      "sha256": "c08b357d643b447a6838695d4d4fd771e2f184915602e3ab8b598def03b17f06",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3714,7 +3714,7 @@
       "name": "FUN_00107dcc",
       "status": "written",
       "relative_path": "functions/0x107dcc.c",
-      "sha256": "198a3b2841f190a3f584500fd506174c69cf6101d975e59d81098c3c6b815f94",
+      "sha256": "037c6ee47492cb2bfc2fb9e90a16be470373b4801c517049721ba5a4efbfa502",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3745,7 +3745,7 @@
       "name": "AudioFLAC_stream_decoder_skip_single_frame",
       "status": "written",
       "relative_path": "functions/0x107dd0.c",
-      "sha256": "691ca0629e86aa3a15fec80acb1574f1e025b4e5e1bfc6873e875b2cabef4a37",
+      "sha256": "23ca817866837594b4c46dc7cf67713446e59cbd085029fae28ca893edf45f26",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3776,7 +3776,7 @@
       "name": "AudioFLAC_bitmath_ilog2",
       "status": "written",
       "relative_path": "functions/0x107e70.c",
-      "sha256": "c2eb7c21ce6569960625ebc9aecbef5e1ead8af9b108ffb86612820a2967230a",
+      "sha256": "5fcdcfed0fe19b3442cc644c8e8c1e02682d54682772dd7a640755f10104e927",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3807,7 +3807,7 @@
       "name": "AudioFLAC_bitmath_silog2",
       "status": "written",
       "relative_path": "functions/0x107e90.c",
-      "sha256": "3c371ba700b441314172abcc88c123aefd2189c0cc55617775735770146566d2",
+      "sha256": "4d928962b6b2dc65502b1f4e3a6d09624402fe4b4e360721efc7e04d63a880e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3838,7 +3838,7 @@
       "name": "AudioFLAC_bitmath_silog2_wide",
       "status": "written",
       "relative_path": "functions/0x107ed8.c",
-      "sha256": "3e38bbe1e3008841da0d88354ed4829290eb300de86826ba96c6a20a0685fb52",
+      "sha256": "79eacc37e43c2217ef926d2ac43706ef07a5427b6fd4cfb4e5f4f06227c9865b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3869,7 +3869,7 @@
       "name": "AudioFLAC_crc8_update",
       "status": "written",
       "relative_path": "functions/0x107f20.c",
-      "sha256": "45419d48482dc194164196018f7b0f50382ac1db0c8319ba86314a669aaca7f2",
+      "sha256": "fce5c6ad1c3fb5ed55a7a4dd2d61e356983bcd674c56fe8a473346cf92e21dde",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3900,7 +3900,7 @@
       "name": "AudioFLAC_crc8_update_block",
       "status": "written",
       "relative_path": "functions/0x107f40.c",
-      "sha256": "4434bc844059a03c6238119bd0a55e9470e52984d2af805d26eb5cc6601fb29f",
+      "sha256": "ab4b732707944a6d713e5d3d9ead7a7fe2e3fc12a53d01e851ebae81c8b84d0d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3931,7 +3931,7 @@
       "name": "AudioFLAC_crc8",
       "status": "written",
       "relative_path": "functions/0x107f80.c",
-      "sha256": "18c4551f2198a71867d8d3f46d6fd13ae7701f9b609773126f2029c1b0956e30",
+      "sha256": "02816e89de593616537e24f0efcaf840b1d5351c2dec4a2cb3761ba84816afdd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3962,7 +3962,7 @@
       "name": "AudioFLAC_crc16",
       "status": "written",
       "relative_path": "functions/0x107fc8.c",
-      "sha256": "36ea623df488eda220b298dfac9f07730bfa520b9624f4e3ab44167b67d04e9a",
+      "sha256": "cbbbdcea9991061ba62ae3792b801e28dab2c00634a6c0f7ef2136e7352a31ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3993,7 +3993,7 @@
       "name": "FUN_00108018",
       "status": "written",
       "relative_path": "functions/0x108018.c",
-      "sha256": "87ab62b8d758f6b7834bb63105d5b64310276f1dfc2eb9904325eb5286c7dd97",
+      "sha256": "fc286e4adfa4690cc8d0b7f5fbc2395660f9d3580e547857f33b3f741cd95608",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4024,7 +4024,7 @@
       "name": "AudioFLACbitreader_read_from_client_",
       "status": "written",
       "relative_path": "functions/0x1080c8.c",
-      "sha256": "78b3432eebb1bb659d4d3d0bf2c556d51312613dc79429ac0496ad880fa913b8",
+      "sha256": "65985fe8bd14d23ac6a16595425a5ea4f0f24f90ccbbe3ce61dbe140a4733357",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4055,7 +4055,7 @@
       "name": "AudioFLAC_bitreader_new",
       "status": "written",
       "relative_path": "functions/0x1081e8.c",
-      "sha256": "687d6840f54e60e5fe20456d21665c6c87a7fe28a0ac2c3fbbba139f874a1e41",
+      "sha256": "30b1e44651573a8ecf0487f281dce93fc4be53a34ad7d4be5a0554b5265f40d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4087,7 +4087,7 @@
       "name": "FUN_001081f4",
       "status": "written",
       "relative_path": "functions/0x1081f4.c",
-      "sha256": "87cee7746ea3bab1e909352fdd13d4fe6fc2e4b2a48ed2558d1b2aedaa40be60",
+      "sha256": "1ecbfabbf1d7616b163d3148b6d9df26c8eaa48ce88bbb7edaeaba1083d21ba7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4118,7 +4118,7 @@
       "name": "AudioFLAC_bitreader_init",
       "status": "written",
       "relative_path": "functions/0x1081f8.c",
-      "sha256": "a1b71d97612907d1b07b9190e2e1bf73931acf3ae36a97529d7093837d0c90cb",
+      "sha256": "13ce8bcfa5efb193716e8616be91841255931fbee91e8878f3de578bbcd867bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4153,7 +4153,7 @@
       "name": "FUN_0010828c",
       "status": "written",
       "relative_path": "functions/0x10828c.c",
-      "sha256": "6b6e8efc4a28a4fa78861bf55ed0cb554777189e2c12804973e1e034d54ed3ed",
+      "sha256": "2858def917a9f605a703533a97c7dc38677e81c82cd6cecca95a1a47184202fb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4184,7 +4184,7 @@
       "name": "AudioFLAC_bitreader_free",
       "status": "written",
       "relative_path": "functions/0x108290.c",
-      "sha256": "291ec71db454423e7aab2491905ece49e747420c07206034fe9ee896352e6640",
+      "sha256": "7081f62e7b36114f2a20c33bb8d5efe24a0e5eb3d81d18d15def4746eca3ca4c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4215,7 +4215,7 @@
       "name": "FUN_001082cc",
       "status": "written",
       "relative_path": "functions/0x1082cc.c",
-      "sha256": "616ea7b972920f0694eee596c274269b8d71f93f8e467ca6801c2fdb2d7ab25c",
+      "sha256": "0efade151ee888743df10e7818928091cd5ae911f0af876d9c3994ef16a81d38",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4246,7 +4246,7 @@
       "name": "AudioFLAC_bitreader_delete",
       "status": "written",
       "relative_path": "functions/0x1082d0.c",
-      "sha256": "c31c8224b5c0c8500044750396435e987375c3ba5f2b32255167c73d0f8abdb4",
+      "sha256": "dba528238e29c91bfc6831159c5f5654ed8012f4114c9b56a7c2b008e585353d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4278,7 +4278,7 @@
       "name": "AudioFLAC_bitreader_clear",
       "status": "written",
       "relative_path": "functions/0x1082f8.c",
-      "sha256": "e2becfa6e4e257a8d37652ae996e1d3e290d9847a9b750b68dab60c1a344059b",
+      "sha256": "857e40adcc4d4447793fc23a4e329bd55c2fbe7c6a839f249deb3304d43c57b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4309,7 +4309,7 @@
       "name": "AudioFLAC_bitreader_dump",
       "status": "written",
       "relative_path": "functions/0x108310.c",
-      "sha256": "77090f995580ccc4c1e9fd806340509a520973f3023604e4aae20292310df402",
+      "sha256": "0b9f163a621d8ae9c48172e49513a419440dc199ab795cc177451efd1b097c20",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4342,7 +4342,7 @@
       "name": "AudioFLAC_bitreader_reset_read_crc16",
       "status": "written",
       "relative_path": "functions/0x108528.c",
-      "sha256": "3da0e4adcc72cb3659957019bb83887c638a8ca0d86a2ccf809487126a1a4135",
+      "sha256": "a79901952cf8962e8685d0578b498c40554906df0cbe5760a89cfdd33d9aaf3c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4373,7 +4373,7 @@
       "name": "AudioFLAC_bitreader_get_read_crc16",
       "status": "written",
       "relative_path": "functions/0x108538.c",
-      "sha256": "29ec480343212fb61742b2f481743d30ec1b9d02bba3151b4d27ae919bd56ff5",
+      "sha256": "c545f370af0ee3cbb6a5c989f4ff24ba2796ca870f2fb6297d781ae615f71fce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4404,7 +4404,7 @@
       "name": "AudioFLAC_bitreader_is_consumed_byte_aligned",
       "status": "written",
       "relative_path": "functions/0x1085b0.c",
-      "sha256": "abafb3b0820fce051cbcdeec1115c19089933c49494ee7fee34a444d7068e1ef",
+      "sha256": "0a14815ad6aa8467c5214818d6ec42db8ad2d748d947e9619c24ef075562ebc2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4435,7 +4435,7 @@
       "name": "AudioFLAC_bitreader_bits_left_for_byte_alignment",
       "status": "written",
       "relative_path": "functions/0x1085c0.c",
-      "sha256": "4b9db65ce39b3cf16a51073f5869ec5f3fa8b4dcf44b333fd228f32e78e700bc",
+      "sha256": "3e645394e61aaac0f46c82b4d0d2c3f394357791d8c4b88b69a193b10ea12dc4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4466,7 +4466,7 @@
       "name": "AudioFLAC_bitreader_get_input_bits_unconsumed",
       "status": "written",
       "relative_path": "functions/0x1085d8.c",
-      "sha256": "537a3cc6c6de02e77f1cd62a32723dfec592e4afeec6fd55bf8f11b2d45c0454",
+      "sha256": "7a2d7cb182bce29d2557b9663bb4cc130b158675295814a682fb698db461e81e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4497,7 +4497,7 @@
       "name": "FUN_001085f4",
       "status": "written",
       "relative_path": "functions/0x1085f4.c",
-      "sha256": "dcc386f2c2b4ff2038020fd7a5197fd428ffc93b23307ec8f105f846e9abe45c",
+      "sha256": "4e0e09b81cf947abd7812c93f941f50db406592b1d826bdcb1b30954b72618a6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4528,7 +4528,7 @@
       "name": "AudioFLAC_bitreader_read_raw_uint32",
       "status": "written",
       "relative_path": "functions/0x1085f8.c",
-      "sha256": "0f6c7d184984c1faa801607eb02ae3ff6bacfa70e875f36762385f217443c876",
+      "sha256": "b9d8cf2456be996ff5817331d114e5e69b128494ffb0c056bd27abe9767f2f69",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4563,7 +4563,7 @@
       "name": "AudioFLAC_bitreader_read_raw_int32",
       "status": "written",
       "relative_path": "functions/0x1087d0.c",
-      "sha256": "1ae1c4c17677c22338437604529fa97dae7040d7d90aba0ebd13a3fa5ca4b073",
+      "sha256": "67350f07a2a39233a78f7b88ac4e7e942b7962a6b60e78d9f33d49c9966c4296",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4594,7 +4594,7 @@
       "name": "FUN_00108814",
       "status": "written",
       "relative_path": "functions/0x108814.c",
-      "sha256": "d22eda1a099530c33f5f81f75224749a30b3e43d5678179300046089e17e6809",
+      "sha256": "a9c3e7108baea8af9dd6e280b3f963cdf8d56b0042cfe0ad47a2014b591736d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4625,7 +4625,7 @@
       "name": "AudioFLAC_bitreader_read_raw_uint64",
       "status": "written",
       "relative_path": "functions/0x108818.c",
-      "sha256": "c2217165a4c3cc761afbbd83eade18731ab173c699f27571a8175ecc356100ec",
+      "sha256": "00b4aab1955c78978f770ee54e08780b14206802bfa8e82e8f0fa0969e677b13",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4664,7 +4664,7 @@
       "name": "AudioFLAC_bitreader_read_uint32_little_endian",
       "status": "written",
       "relative_path": "functions/0x1088a8.c",
-      "sha256": "a883a8a2962f95f4a46c80008eea5ac44fea73ba9f6f0720fd2e6b62ba8cb08f",
+      "sha256": "4dba039cae4fc490cc85e4a35c290e44743a9f2e9423ae185937c12086616c94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4699,7 +4699,7 @@
       "name": "AudioFLAC_bitreader_skip_byte_block_aligned_no_crc",
       "status": "written",
       "relative_path": "functions/0x108960.c",
-      "sha256": "3ddc8e4fafc287ea58e970015f714eb55295b8d6a28f3e8f2556edad155cb61e",
+      "sha256": "df8c1ae62c2e28556914e385ec4752c7476b03b4eec2891f16154438f1ae9c6d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4738,7 +4738,7 @@
       "name": "AudioFLAC_bitreader_skip_bits_no_crc",
       "status": "written",
       "relative_path": "functions/0x108a50.c",
-      "sha256": "079a809e2b5299ad7cc4bc05d9aa8b6bb6cf4cc626862c71398cab33afaabb7c",
+      "sha256": "e5a1784c63f6799004a9387863216fb233c5806499286f2763c713e32f1fb64b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4773,7 +4773,7 @@
       "name": "AudioFLAC_bitreader_read_byte_block_aligned_no_crc",
       "status": "written",
       "relative_path": "functions/0x108b18.c",
-      "sha256": "c4b8639a9f1e659d87103d4ace99d7e08bfefee477691d41b87081b952731090",
+      "sha256": "db0c184e6b7b233e74b830f349295206f41e3cc05d22fcd50f23584f0310f639",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4812,7 +4812,7 @@
       "name": "AudioFLAC_bitreader_read_unary_unsigned",
       "status": "written",
       "relative_path": "functions/0x108c50.c",
-      "sha256": "aa759a6308c828faf7888fee6a836d4199bdb70a4abfda915fc7451745d60a7d",
+      "sha256": "07c952ddbad4c52d0b7b47b0237c0a466be8175e5ff02f4eccea19dea151f893",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4855,7 +4855,7 @@
       "name": "FUN_00108ec4",
       "status": "written",
       "relative_path": "functions/0x108ec4.c",
-      "sha256": "c10e4d5f9fdc697cdf258119200606d89c0a67275dde5fecd23a4fc8f9b73a36",
+      "sha256": "7cd9f0e0c334d654e24da1258feeb8c7a1a6c66449b1934abba1685ceece0136",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4886,7 +4886,7 @@
       "name": "AudioFLAC_bitreader_read_rice_signed",
       "status": "written",
       "relative_path": "functions/0x108ec8.c",
-      "sha256": "46bea330bc735ffc2bb602c8d1c99ebbeaf583f3c4b2363c662ba0a453c0c3a2",
+      "sha256": "344f084777fc502570702ac5ee8102a631618b26866b631dd9a806298ed433f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4917,7 +4917,7 @@
       "name": "AudioFLAC_bitreader_read_rice_signed_block",
       "status": "written",
       "relative_path": "functions/0x108f60.c",
-      "sha256": "af9d241eb012a96625e2c5fd1898a4acb87b5cae3c6606d8a23348953fe02dd9",
+      "sha256": "9455f7a3791cdfe971009f3876b7fe94f50a897459bcafd262eebf39f08e7263",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4964,7 +4964,7 @@
       "name": "AudioFLAC_bitreader_read_utf8_uint32",
       "status": "written",
       "relative_path": "functions/0x109318.c",
-      "sha256": "9723ce351c3cecf914537407bb68bb96ae5feb2d7182acb5716f6980e9675e90",
+      "sha256": "e4123b1276c84ec9e495a9c60b5e8e953772d99415fa0302cd1a28c46978e370",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5007,7 +5007,7 @@
       "name": "FUN_001094c4",
       "status": "written",
       "relative_path": "functions/0x1094c4.c",
-      "sha256": "0dadf1a9b9ed326eed11c3fdbb61bc56e787d79c91f63fce072752e3fcaab697",
+      "sha256": "01f4985fa5c6ccb63bb3be35e344f368edb215e8578f2236fdd6c15d067b7fd7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5038,7 +5038,7 @@
       "name": "AudioFLAC_bitreader_read_utf8_uint64",
       "status": "written",
       "relative_path": "functions/0x1094c8.c",
-      "sha256": "a51f0fbfa7080e314b6508c860375a8ba16e0e9e96f65ed6a3ce83af1a4aa373",
+      "sha256": "fa2d87d3e1fd1f5e43900659a231cad3c42e507e73d0a41e9edfeac14bfc4bb3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5085,7 +5085,7 @@
       "name": "AudioFLAC_fixed_restore_signal",
       "status": "written",
       "relative_path": "functions/0x109690.c",
-      "sha256": "c7649cc2e4cb58d734c760333d148117a5212a8ff6785eb9828bc6d16da02e4d",
+      "sha256": "4bbdfaa6b53c8601bb26c29a3936285063ee9274f1405041064079d16cbe3d39",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5117,7 +5117,7 @@
       "name": "AudioFLAC_format_get_max_rice_partition_order_from_blocksize",
       "status": "written",
       "relative_path": "functions/0x1097e0.c",
-      "sha256": "088eb7100708e11715a0e8bf73bf995352666eeb30b81e88e848b0a3487a5d63",
+      "sha256": "5c7389d91e7fc723ac212d3bc05999e767340a0ec4c16f336de38631b71067ad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5148,7 +5148,7 @@
       "name": "AudioFLAC_format_get_max_rice_partition_order_from_blocksize_limited_max_and_predictor_order",
       "status": "written",
       "relative_path": "functions/0x109810.c",
-      "sha256": "2a0448e72b3fb346f6a5fe64c99974192224ab5937238ae9f347b0a9b3540292",
+      "sha256": "d5a662e76fa9f49fbddb3c7c5fe794ea58f250cc0ac52d062d1e4ea88982be30",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5183,7 +5183,7 @@
       "name": "AudioFLAC_format_get_max_rice_partition_order",
       "status": "written",
       "relative_path": "functions/0x109840.c",
-      "sha256": "8eda66b1fc41130fb4b283aad88f23d381835e6c785b47de4d8409907537e921",
+      "sha256": "1b15573d7ceb15f9ef7c97384e4979f4eddb2bf18e86ac427989e426972a84fc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5215,7 +5215,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_init",
       "status": "written",
       "relative_path": "functions/0x109870.c",
-      "sha256": "4027505ec1997a36282b97f510cedd822f2eeda632d0e1e449262de70740c96a",
+      "sha256": "89a6e5b7ae6b108c2378ad1d2eaeeee6b50b8b50f967ce0d43a1ac18ed724e23",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5246,7 +5246,7 @@
       "name": "FUN_0010987c",
       "status": "written",
       "relative_path": "functions/0x10987c.c",
-      "sha256": "95991cf9cbbab803f3c2f575ec72774ef8a83271a54fe0e436d5e39bef3717bb",
+      "sha256": "33a5d90c42ad121a8cede98e9b0573b284cec4e5cb5e2bafecfc97f5bef0b470",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5277,7 +5277,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_clear",
       "status": "written",
       "relative_path": "functions/0x109880.c",
-      "sha256": "86e06e68083371aa2130832b13d3dc0293a7a49a42049b4ccaae4583a94618bb",
+      "sha256": "316251d51100d8a5cd87c86bc4c616cd5e5a1ca824189df0124775f14a9bbb0a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5309,7 +5309,7 @@
       "name": "AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_ensure_size",
       "status": "written",
       "relative_path": "functions/0x1098b8.c",
-      "sha256": "63e4c5a126831cccf7faa67c4f7c24e395ba9ecf330f56c48386f5f8503b603b",
+      "sha256": "fabcbc259bf60e3a72d03bb19e8cd0ef23280e12f324b6f842b8c021967102bc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5348,7 +5348,7 @@
       "name": "AudioFLAC_lpc_restore_signal",
       "status": "written",
       "relative_path": "functions/0x109960.c",
-      "sha256": "aeb233d482cc948715d6ba718e1365c8d9c4040a388f73b32406a726c6b18962",
+      "sha256": "450b1a4b7a7adb23931839ecac74bb4fb6604c128c2c8b317786745a4882ffa9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5379,7 +5379,7 @@
       "name": "AudioFLAC_lpc_restore_signal_wide",
       "status": "written",
       "relative_path": "functions/0x1099c8.c",
-      "sha256": "9678844fdd020fbf556f14aeda6d7d39b6aa6058d2ef992c1cb0011cd617d765",
+      "sha256": "31f22c3af26fb5a6d93a07898ce2fea0cb10103eb547ed008d545b72be8d16e0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5410,7 +5410,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x109a98.c",
-      "sha256": "e21c4ddcde86d2b16a7c4d6f62f338fdeb9448d23f1506f7aa2e7cb451ffd277",
+      "sha256": "7eab51f9a086f3ac4ad0baf75a0245eec77e6d78af40a3d88e69aa3c5abaf94c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5441,7 +5441,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x11c000.c",
-      "sha256": "67358ab5e0b20034ad6346f50e9f9cf1ea8d3c1d69cf1806d28f97b902a9a5f6",
+      "sha256": "04e54489e3c6aede5b675355e33c573ebdb5076b27365a81e99df796a586b8be",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5472,7 +5472,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11c008.c",
-      "sha256": "33530970240cbd7e89e208bc004db93d6d9e2f875bdd920b3109a8ae41b7e677",
+      "sha256": "f0f22ec0a31fb208a956affedcd8b2d81df2a7fdec3e78c4d97b5873357d2f83",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5503,7 +5503,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x11c010.c",
-      "sha256": "851793766cc71f4650da872153277ae1cd5bc334bce76b77739176e40bfd0718",
+      "sha256": "f2d80b1a63c952b17beaf1aabfc913e48ae1227cc2bee4e70e20ca1b335981d1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5534,7 +5534,7 @@
       "name": "<EXTERNAL>::fputc",
       "status": "written",
       "relative_path": "functions/0x11c018.c",
-      "sha256": "d2a821558ee4fa429a9fe988a4b4c34eb58adfc8b12d84fb6a195034a566edca",
+      "sha256": "3e992f297e95b58d148a91e1497e15ed15aed8e70dafb41af56fdeae60db3a1f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5565,7 +5565,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x11c020.c",
-      "sha256": "38f2e6410840abf2e095bb18838366e2084f9e0b7ca7ae81c1d2b05269148283",
+      "sha256": "3c07bfab7896e89aab8657dd0fb6d255d8136e5bb7914e6c7716b178774753b0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5596,7 +5596,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x11c028.c",
-      "sha256": "8071651687abc9abe0bb4c7e8738f9da20fbd2b1c7c9ca9b94ef6da940a77618",
+      "sha256": "40d74a7057fcaa8d0689cba621f1fef11cc7194f913f9dbda54936a5e6df9885",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5627,7 +5627,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x11c030.c",
-      "sha256": "7e933c8768f398abfd2a018261d02ed56317a6ee5caa3e81a422f72b450b08d9",
+      "sha256": "2bc1da2019aa6b5b19a2f6b74fd82910e363580da5892abcb85c27e784c38385",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5658,7 +5658,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x11c038.c",
-      "sha256": "950b7ed7ffc0926ca16dc3cb30dd62de8d32b94372e0c57917179b690e0052df",
+      "sha256": "fa6546cc13f069184a2da8c7d185a5ffd2103e8f003a77514bfb41d2ff1f5aaa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5689,7 +5689,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x11c040.c",
-      "sha256": "7f84375ef8ca9995e11e1db7acbc7b0cbadd3c7f2c8a6cad05baae8462f0d999",
+      "sha256": "be3769d7b90ee200db819077d6b817727a2b06b036176d5dccf9b708422ea4ae",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5720,7 +5720,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x11c048.c",
-      "sha256": "68926d1e4021c430a2aa2b1e0d079e0fcbb09d45410e7c14779953846b4acad4",
+      "sha256": "1301564d526f369293d0ad2517537a49989a85cd8eb6561e54d9604d882d47ec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5751,7 +5751,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x11c050.c",
-      "sha256": "5bdecfded3081a433a6169c932a6b5763f19966685e51d6cfcb2789540cf47dc",
+      "sha256": "a61c7a28175559ce08dacb0418285e92878db610081d8670e45e2f88b11c0fd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5782,7 +5782,7 @@
       "name": "<EXTERNAL>::_Jv_RegisterClasses",
       "status": "written",
       "relative_path": "functions/0x11c058.c",
-      "sha256": "973c417925533ab78cf6ff5e3bfc4394f9364aeca7f1508876261ff2aab417c7",
+      "sha256": "d119ad6e9e34612635b39b80fdbae572dffe1ce5db7b99e568a60ced03a078ca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5813,7 +5813,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11c060.c",
-      "sha256": "da778290ca92fa7645b52bacd25cd26a376bdd5e881845439fc4365a3a8af801",
+      "sha256": "ff24e9f3dcf5b1c5ab25b0dca6e383f9f56bd3a0ba0626c8f982702e70d751c6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5844,7 +5844,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x11c068.c",
-      "sha256": "2fccfb4fbcfa19d6b305617c25a0c49e95b657f5f2b3ab8dbe87330098e866a2",
+      "sha256": "6578f7fdd051df2bf58a27ba7204bf53acb66a3d015196989424de33c881a365",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5875,7 +5875,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x11c070.c",
-      "sha256": "d01abd38bedc2fd0579ce4c04d76fed62628d93812c0cfa5e70fe8a50b174cdb",
+      "sha256": "24f3978adc59515144469128dcd541855e2cc94e507483b0ed591f60652c1d3e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

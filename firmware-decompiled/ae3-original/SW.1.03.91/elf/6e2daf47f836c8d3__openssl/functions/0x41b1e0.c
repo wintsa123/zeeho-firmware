@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_load_private_key。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_load_private_key
 // address: 0x41b1e0

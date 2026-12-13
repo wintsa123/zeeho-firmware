@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pclose_ext_tmp，不传入参数。
 // rea decompile_all
 // name: pclose_ext_tmp
 // address: 0x10d170

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLineLaidOutConnected。
 // rea decompile_all
 // name: QQuickTextPrivate::isLineLaidOutConnected
 // address: 0x20afb0

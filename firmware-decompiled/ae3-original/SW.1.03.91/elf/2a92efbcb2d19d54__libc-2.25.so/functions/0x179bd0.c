@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: bzero
 // address: 0x179bd0

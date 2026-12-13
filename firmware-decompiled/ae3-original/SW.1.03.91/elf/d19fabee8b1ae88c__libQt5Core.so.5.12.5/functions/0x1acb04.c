@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFutureInterfaceBase::progressMaximum 的调用。
 // rea decompile_all
 // name: QFutureWatcherBase::progressMaximum
 // address: 0x1acb04

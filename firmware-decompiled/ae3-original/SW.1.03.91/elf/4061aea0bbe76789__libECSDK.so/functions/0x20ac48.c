@@ -1,3 +1,4 @@
+// 功能：DataService：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getName
 // address: 0x20ac48

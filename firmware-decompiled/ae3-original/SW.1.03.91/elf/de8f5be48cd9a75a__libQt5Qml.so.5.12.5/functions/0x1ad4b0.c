@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evalCall。
 // rea decompile_all
 // name: QV4::EvalFunction::evalCall
 // address: 0x1ad4b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reportContentOrientationChange，不传入参数。
 // rea decompile_all
 // name: QWindow::reportContentOrientationChange
 // address: 0x1e3b10

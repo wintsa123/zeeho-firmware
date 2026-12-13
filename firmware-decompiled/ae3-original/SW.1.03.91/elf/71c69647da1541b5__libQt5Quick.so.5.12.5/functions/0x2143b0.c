@@ -1,3 +1,4 @@
+// 功能：将调用转交给 q_contentsChange。
 // rea decompile_all
 // name: QQuickTextEdit::q_contentsChange
 // address: 0x2143b0

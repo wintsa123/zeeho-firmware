@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alphaBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::alphaBufferSize
 // address: 0x1eaec0

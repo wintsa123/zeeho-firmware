@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::weak_ptr<mmi::cp::ICPPropertyListener>>
 // address: 0x1d9e50

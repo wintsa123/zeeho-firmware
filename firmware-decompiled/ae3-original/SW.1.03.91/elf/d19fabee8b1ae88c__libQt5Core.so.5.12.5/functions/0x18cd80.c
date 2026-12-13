@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seek。
 // rea decompile_all
 // name: QFileDevice::seek
 // address: 0x18cd80

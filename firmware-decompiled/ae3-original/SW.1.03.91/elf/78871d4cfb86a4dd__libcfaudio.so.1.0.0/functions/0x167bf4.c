@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_2 - param_1 >> 3) * -0x3333333333333333 的值。
 // rea decompile_all
 // name: std::__distance<std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>const*>
 // address: 0x167bf4

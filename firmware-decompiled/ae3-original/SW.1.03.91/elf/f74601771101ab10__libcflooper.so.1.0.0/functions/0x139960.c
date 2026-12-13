@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>>::destroy<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>>
 // address: 0x139960

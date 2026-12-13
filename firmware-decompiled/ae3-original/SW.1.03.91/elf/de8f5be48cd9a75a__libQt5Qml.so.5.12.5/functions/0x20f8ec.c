@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
 // rea decompile_all
 // name: FUN_0020f8ec
 // address: 0x20f8ec

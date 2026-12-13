@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 - param_1 >> 2 的值。
 // rea decompile_all
 // name: std::__distance<wchar_t_const*>
 // address: 0x1f82a0

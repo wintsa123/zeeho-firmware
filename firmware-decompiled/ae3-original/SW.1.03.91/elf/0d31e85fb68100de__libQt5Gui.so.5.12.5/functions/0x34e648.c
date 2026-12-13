@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xc。
 // rea decompile_all
 // name: QPdfEngine::type
 // address: 0x34e648

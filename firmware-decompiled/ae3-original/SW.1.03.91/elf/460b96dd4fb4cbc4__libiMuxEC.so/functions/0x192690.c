@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_set_verbose，不传入参数。
 // rea decompile_all
 // name: socket_set_verbose
 // address: 0x192690

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnl_nlmsg_get_payload、mnl_nlmsg_size 的调用。
 // rea decompile_all
 // name: FUN_00102064
 // address: 0x102064

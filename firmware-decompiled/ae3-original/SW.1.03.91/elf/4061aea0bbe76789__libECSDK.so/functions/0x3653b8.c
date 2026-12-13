@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring、std::wstring::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: std::__facet_shims::__messages_get<wchar_t>
 // address: 0x3653b8

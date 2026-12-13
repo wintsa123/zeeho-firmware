@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 CarUuidChecked。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setCarUuidChecked
 // address: 0x23f758

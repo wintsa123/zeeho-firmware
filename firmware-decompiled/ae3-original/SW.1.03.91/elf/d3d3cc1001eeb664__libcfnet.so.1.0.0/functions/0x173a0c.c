@@ -1,3 +1,4 @@
+// 功能：NetManager：注销 Observer。
 // rea decompile_all
 // name: mmi::net::NetManager::unregisterObserver
 // address: 0x173a0c

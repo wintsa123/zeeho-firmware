@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、X509V3_EXT_nconf_nid 的调用。
 // rea decompile_all
 // name: X509V3_EXT_conf_nid
 // address: 0x2885fc

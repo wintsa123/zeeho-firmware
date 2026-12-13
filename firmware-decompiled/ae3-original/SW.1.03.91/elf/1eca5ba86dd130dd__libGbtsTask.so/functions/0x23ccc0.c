@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfgBuildLocalHfIndicatorList，不传入参数。
 // rea decompile_all
 // name: hfgBuildLocalHfIndicatorList
 // address: 0x23ccc0

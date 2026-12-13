@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_INTEGER_get。
 // rea decompile_all
 // name: X509_CRL_get_version
 // address: 0x27d4b8

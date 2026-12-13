@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_get_previous_history、rl_maybe_replace_line 的调用。
 // rea decompile_all
 // name: rl_get_next_history
 // address: 0x134604

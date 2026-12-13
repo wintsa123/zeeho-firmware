@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 DTD。
 // rea decompile_all
 // name: QXmlStreamWriter::writeDTD
 // address: 0x1900f0

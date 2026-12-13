@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttons。
 // rea decompile_all
 // name: QTabletEvent::buttons
 // address: 0x1ecc10

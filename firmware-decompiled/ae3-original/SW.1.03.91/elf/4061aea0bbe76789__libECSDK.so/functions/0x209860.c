@@ -1,3 +1,4 @@
+// 功能：DataService：发送 Next。
 // rea decompile_all
 // name: CarbitECSDK::DataService::sendNext
 // address: 0x209860

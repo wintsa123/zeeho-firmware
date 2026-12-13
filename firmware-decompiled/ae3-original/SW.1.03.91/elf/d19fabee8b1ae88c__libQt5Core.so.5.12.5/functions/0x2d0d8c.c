@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Constant。
 // rea decompile_all
 // name: QMetaProperty::isConstant
 // address: 0x2d0d8c

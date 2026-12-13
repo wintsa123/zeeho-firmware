@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterBlock。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::enterBlock
 // address: 0x1ae800

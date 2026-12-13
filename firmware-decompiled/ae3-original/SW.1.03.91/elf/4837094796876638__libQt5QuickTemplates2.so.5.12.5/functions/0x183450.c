@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressX。
 // rea decompile_all
 // name: QQuickAbstractButton::pressX
 // address: 0x183450

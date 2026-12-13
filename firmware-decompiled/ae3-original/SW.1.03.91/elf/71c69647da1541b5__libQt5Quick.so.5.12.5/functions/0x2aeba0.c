@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 baselineOffsetChanged 信号。
 // rea decompile_all
 // name: QQuickItem::baselineOffsetChanged
 // address: 0x2aeba0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentChildrenChanged。
 // rea decompile_all
 // name: QQuickContainer::contentChildrenChanged
 // address: 0x189180

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFSFileEngine::setSize。
 // rea decompile_all
 // name: FUN_00278118
 // address: 0x278118

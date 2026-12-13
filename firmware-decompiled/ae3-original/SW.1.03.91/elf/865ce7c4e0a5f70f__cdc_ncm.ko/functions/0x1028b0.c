@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_altnum_to_altsetting 的调用。
 // rea decompile_all
 // name: cdc_ncm_select_altsetting
 // address: 0x1028b0

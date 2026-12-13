@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ilogb、__scalb_finite 的调用。
 // rea decompile_all
 // name: significand
 // address: 0x1355c0

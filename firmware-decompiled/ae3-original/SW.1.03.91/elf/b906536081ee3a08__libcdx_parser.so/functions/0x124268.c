@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usleep、CdxStreamSize 的调用。
 // rea decompile_all
 // name: __CdxMovParserGetMediaInfo
 // address: 0x124268

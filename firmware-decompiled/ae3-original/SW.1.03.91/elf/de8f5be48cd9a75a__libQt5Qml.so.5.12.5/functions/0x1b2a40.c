@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentTimeChanged。
 // rea decompile_all
 // name: QAbstractAnimationJob::currentTimeChanged
 // address: 0x1b2a40

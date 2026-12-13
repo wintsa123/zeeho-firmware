@@ -1,3 +1,4 @@
+// 功能：设置 startBtMusicType。
 // rea decompile_all
 // name: set_startBtMusicType
 // address: 0x238f80

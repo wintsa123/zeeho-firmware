@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFFuture<mmi::four_g::BasicSimDateInfo>>::~allocator
 // address: 0x193530

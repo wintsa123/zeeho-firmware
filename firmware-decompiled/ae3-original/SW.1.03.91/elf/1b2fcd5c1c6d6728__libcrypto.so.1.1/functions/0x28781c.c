@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BASIC_CONSTRAINTS_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0028781c
 // address: 0x28781c

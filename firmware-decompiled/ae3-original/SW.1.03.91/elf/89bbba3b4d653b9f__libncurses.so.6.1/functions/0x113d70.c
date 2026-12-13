@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_get_hash_table，不传入参数。
 // rea decompile_all
 // name: _nc_get_hash_table
 // address: 0x113d70

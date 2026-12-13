@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper、compileSourceCode 的调用。
 // rea decompile_all
 // name: QOpenGLShader::compileSourceCode
 // address: 0x3a441c

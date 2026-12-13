@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderType。
 // rea decompile_all
 // name: QQuickTextEdit::renderType
 // address: 0x213b10

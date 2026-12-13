@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getMSG、getRawMsg 的调用。
 // rea decompile_all
 // name: FUN_00101a24
 // address: 0x101a24

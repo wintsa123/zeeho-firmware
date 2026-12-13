@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001db7e8。
 // rea decompile_all
 // name: std::_V2::error_category::default_error_condition
 // address: 0x1dbb5c

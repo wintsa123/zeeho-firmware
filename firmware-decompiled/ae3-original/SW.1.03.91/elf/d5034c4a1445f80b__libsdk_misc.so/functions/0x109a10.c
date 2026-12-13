@@ -1,3 +1,4 @@
+// 功能：调用 stringForIndent 并返回其结果。
 // rea decompile_all
 // name: android::stringForIndent
 // address: 0x109a10

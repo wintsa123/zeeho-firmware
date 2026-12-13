@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select、fwrite 的调用。
 // rea decompile_all
 // name: FUN_0042dcd4
 // address: 0x42dcd4

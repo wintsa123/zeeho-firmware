@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItem::implicitHeightChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickItemPrivate::implicitHeightChanged
 // address: 0x2b7788

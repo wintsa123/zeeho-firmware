@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: dm_sm_write_authenticated_payload_timeout_cc
 // address: 0x4d1700

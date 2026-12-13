@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::run。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::run
 // address: 0x20eb90

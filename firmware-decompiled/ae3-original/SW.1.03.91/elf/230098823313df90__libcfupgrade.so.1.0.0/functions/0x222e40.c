@@ -1,3 +1,4 @@
+// 功能：构造 _Async_state_commonV2 对象。
 // rea decompile_all
 // name: std::__future_base::_Async_state_commonV2::_Async_state_commonV2
 // address: 0x222e40

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 - param_1[1] 的值。
 // rea decompile_all
 // name: profile_ckfifo_len
 // address: 0x35dc90

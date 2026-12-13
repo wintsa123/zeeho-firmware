@@ -1,3 +1,4 @@
+// 功能：将调用转交给 advance。
 // rea decompile_all
 // name: QQuickText::advance
 // address: 0x20b840

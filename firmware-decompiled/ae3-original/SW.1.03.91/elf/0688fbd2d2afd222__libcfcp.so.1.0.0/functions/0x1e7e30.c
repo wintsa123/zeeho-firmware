@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Message::findString。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Message::findString
 // address: 0x1e7e30

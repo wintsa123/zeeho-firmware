@@ -1,3 +1,4 @@
+// 功能：将调用转交给 omx_sem_timeddown。
 // rea decompile_all
 // name: omx_sem_timeddown
 // address: 0x1027a0

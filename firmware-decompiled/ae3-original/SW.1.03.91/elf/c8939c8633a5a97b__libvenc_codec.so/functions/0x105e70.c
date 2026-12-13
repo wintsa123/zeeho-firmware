@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BitStreamCreate。
 // rea decompile_all
 // name: <EXTERNAL>::BitStreamCreate
 // address: 0x105e70

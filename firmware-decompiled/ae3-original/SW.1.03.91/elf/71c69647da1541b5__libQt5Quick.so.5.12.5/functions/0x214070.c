@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowPrivate::setVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowPrivate::setVisible
 // address: 0x214070

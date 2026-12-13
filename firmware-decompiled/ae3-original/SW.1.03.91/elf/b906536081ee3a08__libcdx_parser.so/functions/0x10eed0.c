@@ -1,3 +1,4 @@
+// 功能：调用 GenerateId3 并返回其结果。
 // rea decompile_all
 // name: GenerateId3
 // address: 0x10eed0

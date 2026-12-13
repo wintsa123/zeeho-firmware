@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRect::normalized 的调用。
 // rea decompile_all
 // name: FUN_003605bc
 // address: 0x3605bc

@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 ImagePaintEngine。
 // rea decompile_all
 // name: QPlatformIntegration::createImagePaintEngine
 // address: 0x1fe6a4

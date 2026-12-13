@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::convert。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::convert
 // address: 0x1b5480

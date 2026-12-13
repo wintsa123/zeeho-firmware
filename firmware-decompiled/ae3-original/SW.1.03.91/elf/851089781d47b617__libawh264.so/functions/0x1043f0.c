@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264InitGetBitsSw。
 // rea decompile_all
 // name: H264InitGetBitsSw
 // address: 0x1043f0

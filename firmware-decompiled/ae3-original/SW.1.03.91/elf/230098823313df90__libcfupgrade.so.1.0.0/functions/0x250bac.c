@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: std::static_pointer_cast<std::vector<unsigned_char,std::allocator<unsigned_char>>,void>
 // address: 0x250bac

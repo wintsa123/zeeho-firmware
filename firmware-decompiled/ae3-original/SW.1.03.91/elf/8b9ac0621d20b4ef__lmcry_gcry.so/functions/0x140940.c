@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 modGetName、strcmp 的调用。
 // rea decompile_all
 // name: actionDestruct
 // address: 0x140940

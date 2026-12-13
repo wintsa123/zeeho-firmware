@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 titleChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::titleChanged
 // address: 0x1abb38

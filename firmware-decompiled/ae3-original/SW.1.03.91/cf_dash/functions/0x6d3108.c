@@ -1,3 +1,4 @@
+// 功能：发出 DialogReminder 的 cancelDialogReminder 信号。
 // rea decompile_all
 // name: DialogReminder::cancelDialogReminder
 // address: 0x6d3108

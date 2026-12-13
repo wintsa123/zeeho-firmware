@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRrm_stream_is_realaudio_mimetype、AudioSIPRrm_stream_is_realvideo_mimetype 的调用。
 // rea decompile_all
 // name: AudioSIPRrm_stream_is_real_mimetype
 // address: 0x105218

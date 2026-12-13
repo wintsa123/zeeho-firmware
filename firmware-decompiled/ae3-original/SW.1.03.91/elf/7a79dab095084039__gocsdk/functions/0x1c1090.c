@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xd。
 // rea decompile_all
 // name: FUN_001c1090
 // address: 0x1c1090

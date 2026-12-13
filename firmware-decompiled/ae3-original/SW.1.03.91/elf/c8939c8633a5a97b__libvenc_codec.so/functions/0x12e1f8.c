@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flm_flag_double_p、flm_flag_normal_p 的调用。
 // rea decompile_all
 // name: h264_config_registers
 // address: 0x12e1f8

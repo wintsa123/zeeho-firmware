@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickMnemonicLabel::text、QQuickMnemonicLabel::isMnemonicVisible 的调用。
 // rea decompile_all
 // name: FUN_00123e60
 // address: 0x123e60

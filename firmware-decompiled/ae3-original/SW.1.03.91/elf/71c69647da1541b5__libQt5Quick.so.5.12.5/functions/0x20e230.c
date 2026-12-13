@@ -1,3 +1,4 @@
+// 功能：QSGOpaqueTextureMaterial：设置 Texture。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterial::setTexture
 // address: 0x20e230

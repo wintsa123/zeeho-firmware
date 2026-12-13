@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS7_add_certificate
 // address: 0x277e88

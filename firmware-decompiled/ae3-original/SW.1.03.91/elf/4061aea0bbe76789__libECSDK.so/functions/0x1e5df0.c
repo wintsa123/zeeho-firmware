@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 StopService。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleStopService
 // address: 0x1e5df0

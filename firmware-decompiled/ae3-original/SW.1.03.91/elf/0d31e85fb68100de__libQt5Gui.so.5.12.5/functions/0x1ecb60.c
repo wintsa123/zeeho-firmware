@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertColumn。
 // rea decompile_all
 // name: QStandardItem::insertColumn
 // address: 0x1ecb60

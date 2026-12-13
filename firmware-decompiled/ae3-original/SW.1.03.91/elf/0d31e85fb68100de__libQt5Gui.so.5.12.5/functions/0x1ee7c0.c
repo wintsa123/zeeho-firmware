@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alpha。
 // rea decompile_all
 // name: QColor::alpha
 // address: 0x1ee7c0

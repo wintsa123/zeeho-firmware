@@ -1,3 +1,4 @@
+// 功能：设置 patch_done。
 // rea decompile_all
 // name: set_patch_done
 // address: 0x52f274

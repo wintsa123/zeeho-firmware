@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::begin。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::begin
 // address: 0x162920

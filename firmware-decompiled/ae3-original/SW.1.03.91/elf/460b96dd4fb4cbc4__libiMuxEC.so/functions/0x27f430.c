@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cms_env_asn1_ctrl、EVP_CIPHER_CTX_key_length 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_decrypt
 // address: 0x27f430

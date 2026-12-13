@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bag_del，不传入参数。
 // rea decompile_all
 // name: bag_del
 // address: 0x135430

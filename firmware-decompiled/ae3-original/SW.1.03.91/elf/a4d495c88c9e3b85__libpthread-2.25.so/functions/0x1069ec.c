@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lll_lock_wait_private、CallSupervisor 的调用。
 // rea decompile_all
 // name: FUN_001069ec
 // address: 0x1069ec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleTextInterface::textAfterOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleTextInterface::textAfterOffset
 // address: 0x2065c0

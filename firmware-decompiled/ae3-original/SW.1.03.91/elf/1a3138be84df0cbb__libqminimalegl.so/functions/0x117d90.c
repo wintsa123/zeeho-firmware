@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::initialize。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::initialize
 // address: 0x117d90

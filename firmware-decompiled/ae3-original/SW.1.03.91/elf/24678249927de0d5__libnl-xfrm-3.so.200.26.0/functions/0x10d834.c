@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr2str、nl_af2str 的调用。
 // rea decompile_all
 // name: xfrmnl_user_tmpl_dump
 // address: 0x10d834

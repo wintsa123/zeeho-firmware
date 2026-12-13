@@ -1,3 +1,4 @@
+// 功能：Codegen：处理 Call。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::handleCall
 // address: 0x1e4e54

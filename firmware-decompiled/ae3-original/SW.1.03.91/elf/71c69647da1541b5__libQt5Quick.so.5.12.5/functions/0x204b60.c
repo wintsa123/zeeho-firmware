@@ -1,3 +1,4 @@
+// 功能：将调用转交给 map。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::map
 // address: 0x204b60

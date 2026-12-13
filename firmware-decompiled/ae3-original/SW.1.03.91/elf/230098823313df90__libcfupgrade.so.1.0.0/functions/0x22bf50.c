@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>*>,std::vector<unsigned_char,std::allocator<unsigned_char>>*>
 // address: 0x22bf50

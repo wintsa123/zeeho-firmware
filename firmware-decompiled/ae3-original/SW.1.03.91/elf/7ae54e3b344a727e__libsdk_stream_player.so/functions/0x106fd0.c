@@ -1,3 +1,4 @@
+// 功能：deque：返回元素数量。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::size
 // address: 0x106fd0

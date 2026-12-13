@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_init。
 // rea decompile_all
 // name: BN_init
 // address: 0x18f4c0

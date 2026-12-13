@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_stuff_char、rl_vi_change_to 的调用。
 // rea decompile_all
 // name: rl_vi_subst
 // address: 0x11bc28

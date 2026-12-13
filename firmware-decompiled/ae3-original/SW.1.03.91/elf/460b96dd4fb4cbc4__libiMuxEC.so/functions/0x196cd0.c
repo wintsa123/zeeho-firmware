@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imux_log，不传入参数。
 // rea decompile_all
 // name: imux_log
 // address: 0x196cd0

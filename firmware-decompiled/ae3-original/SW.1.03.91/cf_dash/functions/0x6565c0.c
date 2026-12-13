@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::deallocate、mmi::input::IInputManager::getDefault 的调用。
 // rea decompile_all
 // name: FUN_006565c0
 // address: 0x6565c0

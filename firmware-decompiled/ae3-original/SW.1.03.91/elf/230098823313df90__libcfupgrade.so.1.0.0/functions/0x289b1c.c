@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__future_base::_State_baseV2>>::destroy<std::__future_base::_State_baseV2>
 // address: 0x289b1c

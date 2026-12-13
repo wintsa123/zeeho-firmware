@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 bitAllocate。
 // rea decompile_all
 // name: FUN_0059cf80
 // address: 0x59cf80

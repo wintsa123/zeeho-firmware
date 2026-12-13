@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_prepare_v2。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_prepare_v2
 // address: 0x11be50

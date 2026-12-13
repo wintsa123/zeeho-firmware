@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 GeometryChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleGeometryChange<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fd6c0

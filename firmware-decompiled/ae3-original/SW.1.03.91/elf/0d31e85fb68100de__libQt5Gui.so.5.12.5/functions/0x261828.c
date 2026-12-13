@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 FileName。
 // rea decompile_all
 // name: QMovie::setFileName
 // address: 0x261828

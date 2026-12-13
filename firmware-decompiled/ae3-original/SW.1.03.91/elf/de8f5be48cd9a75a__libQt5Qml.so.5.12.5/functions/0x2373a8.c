@@ -1,3 +1,4 @@
+// 功能：Object：设置 PrototypeUnchecked。
 // rea decompile_all
 // name: QV4::Object::setPrototypeUnchecked
 // address: 0x2373a8

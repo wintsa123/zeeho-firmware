@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iMuxForward。
 // rea decompile_all
 // name: iMuxForward
 // address: 0x18f320

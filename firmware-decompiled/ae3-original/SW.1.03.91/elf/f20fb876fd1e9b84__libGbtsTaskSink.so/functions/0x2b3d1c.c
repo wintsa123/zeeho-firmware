@@ -1,3 +1,4 @@
+// 功能：读取 AvrcpOpId。
 // rea decompile_all
 // name: getAvrcpOpId
 // address: 0x2b3d1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、CdxStreamSeek 的调用。
 // rea decompile_all
 // name: ogg_replace_stream
 // address: 0x195890

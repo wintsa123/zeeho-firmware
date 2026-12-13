@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processScreenOrientationChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenOrientationChange
 // address: 0x1dfc70

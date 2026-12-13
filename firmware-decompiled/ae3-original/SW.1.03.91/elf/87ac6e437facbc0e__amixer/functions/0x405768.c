@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_selem_id_sizeof、snd_mixer_selem_get_id 的调用。
 // rea decompile_all
 // name: FUN_00405768
 // address: 0x405768

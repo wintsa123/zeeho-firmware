@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepareBeforeUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::prepareBeforeUpgrade
 // address: 0x221f30

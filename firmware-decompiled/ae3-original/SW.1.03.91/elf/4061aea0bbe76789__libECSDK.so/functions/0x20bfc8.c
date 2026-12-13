@@ -1,3 +1,4 @@
+// 功能：PXC：发送 AudioPlayEnd。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendAudioPlayEnd
 // address: 0x20bfc8

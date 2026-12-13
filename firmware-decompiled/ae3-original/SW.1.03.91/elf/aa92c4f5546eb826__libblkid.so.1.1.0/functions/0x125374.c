@@ -1,3 +1,4 @@
+// 功能：调用 mkostemp64 并返回其结果。
 // rea decompile_all
 // name: FUN_00125374
 // address: 0x125374

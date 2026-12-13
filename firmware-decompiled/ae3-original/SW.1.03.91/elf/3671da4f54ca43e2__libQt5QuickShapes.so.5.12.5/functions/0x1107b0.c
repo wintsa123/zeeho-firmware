@@ -1,3 +1,4 @@
+// 功能：QQuickShapeGradient：设置 Spread。
 // rea decompile_all
 // name: QQuickShapeGradient::setSpread
 // address: 0x1107b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 groupsChanged。
 // rea decompile_all
 // name: QQuickParticleAffector::groupsChanged
 // address: 0x11da40

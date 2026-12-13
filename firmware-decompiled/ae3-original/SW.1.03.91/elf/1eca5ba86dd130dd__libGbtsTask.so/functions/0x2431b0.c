@@ -1,3 +1,4 @@
+// 功能：追加 String。
 // rea decompile_all
 // name: appendString
 // address: 0x2431b0

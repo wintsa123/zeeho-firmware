@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_import_url，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crt_import_url
 // address: 0x130d20

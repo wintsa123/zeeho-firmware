@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_00118a88
 // address: 0x118a88

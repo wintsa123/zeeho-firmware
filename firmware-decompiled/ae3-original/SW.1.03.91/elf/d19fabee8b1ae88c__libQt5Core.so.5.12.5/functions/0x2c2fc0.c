@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002c2d88。
 // rea decompile_all
 // name: QLibrary::load
 // address: 0x2c2fc0

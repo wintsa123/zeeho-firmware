@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTableCellInterface 对象。
 // rea decompile_all
 // name: QAccessibleTableCellInterface::~QAccessibleTableCellInterface
 // address: 0x1e6810

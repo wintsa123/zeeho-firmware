@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、Exception_throw 的调用。
 // rea decompile_all
 // name: FUN_00448008
 // address: 0x448008

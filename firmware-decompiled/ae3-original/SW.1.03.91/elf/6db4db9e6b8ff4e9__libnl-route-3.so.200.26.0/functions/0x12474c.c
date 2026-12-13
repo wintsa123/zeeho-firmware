@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_af_data。
 // rea decompile_all
 // name: FUN_0012474c
 // address: 0x12474c

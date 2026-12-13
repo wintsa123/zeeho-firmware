@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_cleanse。
 // rea decompile_all
 // name: OPENSSL_cleanse
 // address: 0x190bf0

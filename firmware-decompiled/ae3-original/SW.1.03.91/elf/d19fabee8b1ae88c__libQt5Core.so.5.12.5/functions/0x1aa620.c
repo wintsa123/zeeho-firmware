@@ -1,3 +1,4 @@
+// 功能：ExceptionStore：检查是否具有 Exception。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::hasException
 // address: 0x1aa620

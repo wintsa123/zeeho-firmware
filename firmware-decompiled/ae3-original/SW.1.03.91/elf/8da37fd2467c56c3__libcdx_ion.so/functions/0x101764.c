@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_mem_list_del、close 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_close
 // address: 0x101764

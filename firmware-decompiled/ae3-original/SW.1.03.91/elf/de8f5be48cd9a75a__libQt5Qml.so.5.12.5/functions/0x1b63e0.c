@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exists。
 // rea decompile_all
 // name: QQmlDataBlob::SourceCodeData::exists
 // address: 0x1b63e0

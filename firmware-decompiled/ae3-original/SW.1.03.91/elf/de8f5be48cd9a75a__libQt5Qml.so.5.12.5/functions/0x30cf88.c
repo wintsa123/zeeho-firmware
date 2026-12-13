@@ -1,3 +1,4 @@
+// 功能：QQmlListReference：判断是否为 Valid。
 // rea decompile_all
 // name: QQmlListReference::isValid
 // address: 0x30cf88

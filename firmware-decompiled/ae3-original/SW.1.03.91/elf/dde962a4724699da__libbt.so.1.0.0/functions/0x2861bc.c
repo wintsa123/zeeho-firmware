@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::BluetoothDevice>::setValue
 // address: 0x2861bc

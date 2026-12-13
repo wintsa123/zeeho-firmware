@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_sync_bufferin，不传入参数。
 // rea decompile_all
 // name: AudioOGG_sync_bufferin
 // address: 0x1036c0

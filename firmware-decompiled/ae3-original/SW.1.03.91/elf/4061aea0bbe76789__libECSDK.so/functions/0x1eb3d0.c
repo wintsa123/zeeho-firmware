@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EncodeCharUTF8。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::EncodeCharUTF8
 // address: 0x1eb3d0

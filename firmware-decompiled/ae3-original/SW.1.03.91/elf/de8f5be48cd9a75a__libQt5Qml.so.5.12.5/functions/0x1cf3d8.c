@@ -1,3 +1,4 @@
+// 功能：Lexer：判断是否为 HexDigit。
 // rea decompile_all
 // name: QQmlJS::Lexer::isHexDigit
 // address: 0x1cf3d8

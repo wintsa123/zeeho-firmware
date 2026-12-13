@@ -1,3 +1,4 @@
+// 功能：QQuickAction：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickAction::qt_metacast
 // address: 0x18e2a8

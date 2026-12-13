@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScCopyFriendlyName、CsrBtScRemoveLastPendingMessage 的调用。
 // rea decompile_all
 // name: CsrBtScCmReadRemoteNameCfmUiS
 // address: 0x3d68a4

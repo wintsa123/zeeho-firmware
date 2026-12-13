@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<void(),mmi::audio::AudioEffectHandler::playInLooper(std::shared_ptr<mmi::utils::Message>)::{lambda()#1}>::_M_invoke
 // address: 0x1d2de4

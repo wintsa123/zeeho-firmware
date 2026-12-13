@@ -1,3 +1,4 @@
+// 功能：QQuickStylePlugin：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickStylePlugin::qt_metacast
 // address: 0x1245a0

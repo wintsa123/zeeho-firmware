@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf 的调用。
 // rea decompile_all
 // name: ion_alloc_get_ve_addr_offset
 // address: 0x103d68

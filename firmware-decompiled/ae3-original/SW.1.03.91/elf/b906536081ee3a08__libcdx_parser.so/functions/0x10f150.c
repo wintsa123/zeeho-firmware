@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxUtf32toUtf8。
 // rea decompile_all
 // name: CdxUtf32toUtf8
 // address: 0x10f150

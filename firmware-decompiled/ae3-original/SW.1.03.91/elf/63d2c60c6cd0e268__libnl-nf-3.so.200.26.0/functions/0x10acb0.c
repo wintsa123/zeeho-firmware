@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_3 写入 lVar2 偏移 0x13 处的操作。
 // rea decompile_all
 // name: nfnl_ct_set_icmp_code
 // address: 0x10acb0

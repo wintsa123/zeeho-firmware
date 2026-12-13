@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 8。
 // rea decompile_all
 // name: CsrBtAvrcpUtilDataCheckPT
 // address: 0x39be8c

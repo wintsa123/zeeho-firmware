@@ -1,3 +1,4 @@
+// 功能：QImage：创建 HeuristicMask。
 // rea decompile_all
 // name: QImage::createHeuristicMask
 // address: 0x23b7cc

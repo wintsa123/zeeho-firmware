@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_aes128_set_encrypt_key、nettle_eax_set_key 的调用。
 // rea decompile_all
 // name: nettle_eax_aes128_set_key
 // address: 0x112ac8

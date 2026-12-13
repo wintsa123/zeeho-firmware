@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fjson_tokener_new_ex。
 // rea decompile_all
 // name: fjson_tokener_new
 // address: 0x104444

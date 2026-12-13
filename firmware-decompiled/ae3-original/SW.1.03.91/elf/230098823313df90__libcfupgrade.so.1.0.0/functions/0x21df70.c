@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBigModuleDefaultUpgradeSec。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::getBigModuleDefaultUpgradeSec
 // address: 0x21df70

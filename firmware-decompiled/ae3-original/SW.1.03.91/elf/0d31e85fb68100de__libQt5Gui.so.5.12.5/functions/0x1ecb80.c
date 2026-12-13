@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layout_helper。
 // rea decompile_all
 // name: QTextLine::layout_helper
 // address: 0x1ecb80

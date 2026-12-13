@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticState：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickStochasticState::metaObject
 // address: 0x3852b0

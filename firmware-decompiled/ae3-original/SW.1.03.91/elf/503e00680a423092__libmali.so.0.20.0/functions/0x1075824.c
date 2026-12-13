@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast、operator_new__ 的调用。
 // rea decompile_all
 // name: std::wfilebuf::underflow
 // address: 0x1075824

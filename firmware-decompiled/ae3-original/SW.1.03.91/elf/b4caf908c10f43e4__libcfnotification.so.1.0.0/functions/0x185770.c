@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>::_M_construct<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>
 // address: 0x185770

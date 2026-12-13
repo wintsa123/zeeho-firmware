@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：重置 Wrap。
 // rea decompile_all
 // name: QQuickTumbler::resetWrap
 // address: 0x184eb0

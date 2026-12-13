@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetAdtsFixedHeader，不传入参数。
 // rea decompile_all
 // name: GetAdtsFixedHeader
 // address: 0x242350

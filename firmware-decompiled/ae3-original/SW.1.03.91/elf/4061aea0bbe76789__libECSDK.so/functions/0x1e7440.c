@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_next_bkt。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_next_bkt
 // address: 0x1e7440

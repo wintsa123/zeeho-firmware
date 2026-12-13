@@ -1,3 +1,4 @@
+// 功能：UpgradeService：清除 WakeupSrcToMcuIfNeeded。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::clearWakeupSrcToMcuIfNeeded
 // address: 0x23ff18

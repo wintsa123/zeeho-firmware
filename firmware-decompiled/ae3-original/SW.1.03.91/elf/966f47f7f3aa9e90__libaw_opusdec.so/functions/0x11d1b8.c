@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_biquad_alt 的调用。
 // rea decompile_all
 // name: silk_LP_variable_cutoff
 // address: 0x11d1b8

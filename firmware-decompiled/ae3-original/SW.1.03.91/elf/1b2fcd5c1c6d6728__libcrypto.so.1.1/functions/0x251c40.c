@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x50 处的字段。
 // rea decompile_all
 // name: RSA_meth_get0_app_data
 // address: 0x251c40

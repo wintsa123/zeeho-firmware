@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cfg80211_mgmt_tx_status 的调用。
 // rea decompile_all
 // name: ieee80211_roc_notify_destroy
 // address: 0x14bd18

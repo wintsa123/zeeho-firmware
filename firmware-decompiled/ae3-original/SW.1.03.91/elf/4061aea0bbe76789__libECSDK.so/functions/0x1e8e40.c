@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_send_emulator_command。
 // rea decompile_all
 // name: adb_send_emulator_command
 // address: 0x1e8e40

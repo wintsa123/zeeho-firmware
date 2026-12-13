@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发起系统调用或异常请求的操作。
 // rea decompile_all
 // name: select
 // address: 0x1c2a18

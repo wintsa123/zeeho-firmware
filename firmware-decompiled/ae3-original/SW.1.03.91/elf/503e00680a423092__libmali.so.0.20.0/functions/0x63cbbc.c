@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 local_f0 分派处理分支。
 // rea decompile_all
 // name: FUN_0063cbbc
 // address: 0x63cbbc

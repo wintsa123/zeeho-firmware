@@ -1,3 +1,4 @@
+// 功能：调用 DTLSv1_server_method 并返回其结果。
 // rea decompile_all
 // name: DTLSv1_server_method
 // address: 0x1933b0

@@ -1,3 +1,4 @@
+// 功能：descriptor_state：设置 ready_events。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::descriptor_state::set_ready_events
 // address: 0x1e5c30

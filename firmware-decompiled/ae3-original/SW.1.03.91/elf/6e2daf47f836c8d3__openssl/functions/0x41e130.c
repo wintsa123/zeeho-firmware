@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_LH_doall。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_LH_doall
 // address: 0x41e130

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimationJob::setDisableUserControl。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimationJob::setDisableUserControl
 // address: 0x205680

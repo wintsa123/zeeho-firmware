@@ -1,3 +1,4 @@
+// 功能：QProcess：读取 AllStandardOutput。
 // rea decompile_all
 // name: QProcess::readAllStandardOutput
 // address: 0x2809e4

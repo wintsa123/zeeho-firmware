@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_set_default。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_set_default
 // address: 0x11c7d0

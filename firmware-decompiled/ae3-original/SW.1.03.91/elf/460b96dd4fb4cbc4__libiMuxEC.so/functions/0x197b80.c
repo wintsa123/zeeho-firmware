@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_CTX_start。
 // rea decompile_all
 // name: BN_CTX_start
 // address: 0x197b80

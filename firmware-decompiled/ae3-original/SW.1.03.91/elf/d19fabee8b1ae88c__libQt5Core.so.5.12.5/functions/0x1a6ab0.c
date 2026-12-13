@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tryLockForRead 的调用。
 // rea decompile_all
 // name: QReadWriteLock::lockForRead
 // address: 0x1a6ab0

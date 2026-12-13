@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b0480。
 // rea decompile_all
 // name: gnutls_x509_crt_check_key_purpose
 // address: 0x1b4dc4

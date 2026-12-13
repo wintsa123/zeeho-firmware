@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、iabs 的调用。
 // rea decompile_all
 // name: h264EncMotionDetectVBR
 // address: 0x12ef28

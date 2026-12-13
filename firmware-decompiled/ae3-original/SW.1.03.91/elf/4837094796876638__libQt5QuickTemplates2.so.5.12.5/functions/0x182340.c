@@ -1,3 +1,4 @@
+// 功能：将调用转交给 released。
 // rea decompile_all
 // name: QQuickAbstractButton::released
 // address: 0x182340

@@ -1,3 +1,4 @@
+// 功能：调用 remove 并返回其结果。
 // rea decompile_all
 // name: EC_RemoveFile
 // address: 0x2b6b88

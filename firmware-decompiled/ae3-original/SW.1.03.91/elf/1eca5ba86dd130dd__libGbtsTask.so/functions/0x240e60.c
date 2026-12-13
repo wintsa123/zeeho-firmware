@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_exit_sniff_mode，不传入参数。
 // rea decompile_all
 // name: dm_hci_exit_sniff_mode
 // address: 0x240e60

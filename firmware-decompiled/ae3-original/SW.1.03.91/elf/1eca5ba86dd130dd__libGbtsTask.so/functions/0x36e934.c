@@ -1,3 +1,4 @@
+// 功能：读取 SlotHandle。
 // rea decompile_all
 // name: getSlotHandle
 // address: 0x36e934

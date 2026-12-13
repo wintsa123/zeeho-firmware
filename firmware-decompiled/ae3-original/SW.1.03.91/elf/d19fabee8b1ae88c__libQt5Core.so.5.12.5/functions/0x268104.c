@@ -1,3 +1,4 @@
+// 功能：构造 QResource 对象。
 // rea decompile_all
 // name: QResource::QResource
 // address: 0x268104

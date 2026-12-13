@@ -1,3 +1,4 @@
+// 功能：AudioEncThread：启动 Thread。
 // rea decompile_all
 // name: AutAudioEnc::AudioEncThread::startThread
 // address: 0x1022f0

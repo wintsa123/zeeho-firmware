@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 Live。
 // rea decompile_all
 // name: QQuickRangeSlider::setLive
 // address: 0x1beb88

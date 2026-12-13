@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformAccessibility 对象。
 // rea decompile_all
 // name: QPlatformAccessibility::QPlatformAccessibility
 // address: 0x1e7e10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011b0cc。
 // rea decompile_all
 // name: QQuickAttachedObject::attachedParent
 // address: 0x11a4f4

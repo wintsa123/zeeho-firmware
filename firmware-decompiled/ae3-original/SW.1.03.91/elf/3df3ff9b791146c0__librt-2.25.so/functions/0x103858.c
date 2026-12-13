@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_once、pthread_attr_init 的调用。
 // rea decompile_all
 // name: timer_create
 // address: 0x103858

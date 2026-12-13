@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_variable_value。
 // rea decompile_all
 // name: <EXTERNAL>::rl_variable_value
 // address: 0x418290

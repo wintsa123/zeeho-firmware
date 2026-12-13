@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swap。
 // rea decompile_all
 // name: Json::Value::CZString::swap
 // address: 0x190b90

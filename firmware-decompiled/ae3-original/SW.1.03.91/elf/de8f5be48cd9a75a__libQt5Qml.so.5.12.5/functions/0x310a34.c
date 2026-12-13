@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::scheme、QString::compare 的调用。
 // rea decompile_all
 // name: QQmlFile::urlToLocalFileOrQrc
 // address: 0x310a34

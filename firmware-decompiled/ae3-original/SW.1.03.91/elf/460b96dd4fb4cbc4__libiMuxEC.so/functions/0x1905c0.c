@@ -1,3 +1,4 @@
+// 功能：调用 DSA_size 并返回其结果。
 // rea decompile_all
 // name: DSA_size
 // address: 0x1905c0

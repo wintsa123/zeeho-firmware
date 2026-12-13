@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 poll、read 的调用。
 // rea decompile_all
 // name: FUN_001f5ba0
 // address: 0x1f5ba0

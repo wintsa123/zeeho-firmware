@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaintedItem 的 fillColorChanged 信号。
 // rea decompile_all
 // name: QQuickPaintedItem::fillColorChanged
 // address: 0x2f39c8

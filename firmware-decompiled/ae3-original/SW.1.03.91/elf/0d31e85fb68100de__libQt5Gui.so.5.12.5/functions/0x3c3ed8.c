@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 HorizontalHeaderItem。
 // rea decompile_all
 // name: QStandardItemModel::setHorizontalHeaderItem
 // address: 0x3c3ed8

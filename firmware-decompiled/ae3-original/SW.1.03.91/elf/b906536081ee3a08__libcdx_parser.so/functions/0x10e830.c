@@ -1,3 +1,4 @@
+// 功能：调用 ConvertAudStreamidToArrayNum 并返回其结果。
 // rea decompile_all
 // name: ConvertAudStreamidToArrayNum
 // address: 0x10e830

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickViewPrivate 对象。
 // rea decompile_all
 // name: QQuickViewPrivate::QQuickViewPrivate
 // address: 0x32d2f0

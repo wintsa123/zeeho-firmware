@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_configure_rx_credits、L2CA_DataWriteReqEx 的调用。
 // rea decompile_all
 // name: rfc_af_server_par_neg_rsp
 // address: 0x4f11ec

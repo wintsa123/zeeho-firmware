@@ -1,3 +1,4 @@
+// 功能：AudioManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::audio::AudioManagerRpcClientListener::onNotify
 // address: 0x15523c

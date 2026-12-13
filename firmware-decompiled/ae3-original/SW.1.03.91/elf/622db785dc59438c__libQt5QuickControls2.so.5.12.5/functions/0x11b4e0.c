@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clipX、clipY 的调用。
 // rea decompile_all
 // name: QQuickClippedText::clipRect
 // address: 0x11b4e0

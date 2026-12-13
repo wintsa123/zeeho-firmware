@@ -1,3 +1,4 @@
+// 功能：__allocated_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_List_node<mmi::utils::Looper::Event>>>::operator=
 // address: 0x14619c

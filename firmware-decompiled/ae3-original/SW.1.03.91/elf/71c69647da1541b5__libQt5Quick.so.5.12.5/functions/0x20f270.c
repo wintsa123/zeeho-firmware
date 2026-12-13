@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterOpacityNode。
 // rea decompile_all
 // name: QSGNodeUpdater::enterOpacityNode
 // address: 0x20f270

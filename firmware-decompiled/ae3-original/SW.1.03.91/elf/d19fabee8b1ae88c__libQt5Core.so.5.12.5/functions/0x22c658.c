@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：设置 ApplicationDescription。
 // rea decompile_all
 // name: QCommandLineParser::setApplicationDescription
 // address: 0x22c658

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumblerAttached 的 displacementChanged 信号。
 // rea decompile_all
 // name: QQuickTumblerAttached::displacementChanged
 // address: 0x1d7a2c

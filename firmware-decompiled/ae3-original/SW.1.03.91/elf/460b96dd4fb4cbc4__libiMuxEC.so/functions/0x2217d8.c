@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OBJ_new_nid
 // address: 0x2217d8

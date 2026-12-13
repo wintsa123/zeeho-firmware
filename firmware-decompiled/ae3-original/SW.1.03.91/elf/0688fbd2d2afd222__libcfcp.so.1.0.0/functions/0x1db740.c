@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>::destroy<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>
 // address: 0x1db740

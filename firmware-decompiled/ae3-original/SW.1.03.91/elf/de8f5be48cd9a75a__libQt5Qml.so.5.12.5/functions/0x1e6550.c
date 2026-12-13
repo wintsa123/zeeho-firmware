@@ -1,3 +1,4 @@
+// 功能：Codegen：处理 TaggedTemplate。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::handleTaggedTemplate
 // address: 0x1e6550

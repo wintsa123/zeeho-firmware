@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_Prime_rehash_policy::_M_need_rehash、std::__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: FUN_0054eeac
 // address: 0x54eeac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_tmp_reentrant_alloc、__gmpn_toom_eval_dgr3_pm1 的调用。
 // rea decompile_all
 // name: __gmpn_toom42_mul
 // address: 0x131718

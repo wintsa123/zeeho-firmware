@@ -1,3 +1,4 @@
+// 功能：注册 app_setting_callback。
 // rea decompile_all
 // name: register_app_setting_callback
 // address: 0x265868

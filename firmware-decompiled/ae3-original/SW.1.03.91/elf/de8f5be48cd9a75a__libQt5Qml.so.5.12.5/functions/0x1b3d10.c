@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：删除 IncubationTaskLater。
 // rea decompile_all
 // name: QQmlTableInstanceModel::deleteIncubationTaskLater
 // address: 0x1b3d10

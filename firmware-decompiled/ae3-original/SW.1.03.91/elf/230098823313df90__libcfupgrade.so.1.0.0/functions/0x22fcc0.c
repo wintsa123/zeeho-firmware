@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRequestUpgradeMsg。
 // rea decompile_all
 // name: UDSDevice::getRequestUpgradeMsg
 // address: 0x22fcc0

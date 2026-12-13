@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::SortedVectorImpl::add 的调用。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::add
 // address: 0x139b38

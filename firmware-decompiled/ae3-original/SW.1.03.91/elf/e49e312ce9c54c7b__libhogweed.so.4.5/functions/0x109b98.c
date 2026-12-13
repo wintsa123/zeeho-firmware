@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc、nettle_mpz_set_str_256_u 的调用。
 // rea decompile_all
 // name: nettle_mpz_random_size
 // address: 0x109b98

@@ -1,3 +1,4 @@
+// 功能：调用 X509_VERIFY_PARAM_set_purpose 并返回其结果。
 // rea decompile_all
 // name: SSL_set_purpose
 // address: 0x130bc8

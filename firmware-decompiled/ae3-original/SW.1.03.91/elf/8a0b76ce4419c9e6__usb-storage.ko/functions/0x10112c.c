@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_stor_invoke_transport 的调用。
 // rea decompile_all
 // name: FUN_0010112c
 // address: 0x10112c

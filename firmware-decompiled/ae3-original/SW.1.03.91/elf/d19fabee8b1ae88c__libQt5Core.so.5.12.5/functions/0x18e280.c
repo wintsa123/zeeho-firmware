@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Path。
 // rea decompile_all
 // name: QUrl::setPath
 // address: 0x18e280

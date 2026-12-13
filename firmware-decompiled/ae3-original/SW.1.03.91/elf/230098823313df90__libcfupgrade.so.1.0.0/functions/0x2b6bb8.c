@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::upgrade::PackageBucketFileInfo>>::destroy<mmi::upgrade::PackageBucketFileInfo>
 // address: 0x2b6bb8

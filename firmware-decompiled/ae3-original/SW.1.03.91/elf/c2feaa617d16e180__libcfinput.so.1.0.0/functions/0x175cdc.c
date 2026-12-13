@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_char>>>>::destroy<std::pair<mmi::input::KeyCode_const,unsigned_char>>
 // address: 0x175cdc

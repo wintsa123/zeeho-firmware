@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_ConnectHeadsetDevice。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_ConnectHeadsetDevice
 // address: 0x4185f0

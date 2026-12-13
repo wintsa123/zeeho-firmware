@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidKey。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::isValidKey
 // address: 0x11c8b0

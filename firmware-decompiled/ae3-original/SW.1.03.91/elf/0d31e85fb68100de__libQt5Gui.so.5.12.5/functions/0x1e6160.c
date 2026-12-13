@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAncestorOf，不传入参数。
 // rea decompile_all
 // name: QWindow::isAncestorOf
 // address: 0x1e6160

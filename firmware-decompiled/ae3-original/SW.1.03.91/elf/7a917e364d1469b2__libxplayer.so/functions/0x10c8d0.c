@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、DemuxCompGetLiveMode 的调用。
 // rea decompile_all
 // name: callbackProcess
 // address: 0x10c8d0

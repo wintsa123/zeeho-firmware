@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_cast_to_AsioConnectionState。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.AsioConnectionState
 // address: 0x1eb930

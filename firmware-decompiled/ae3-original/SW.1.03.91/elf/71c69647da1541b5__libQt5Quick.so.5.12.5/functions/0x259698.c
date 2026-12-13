@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x80] 的值。
 // rea decompile_all
 // name: QQuickPathAngleArc::moveToStart
 // address: 0x259698

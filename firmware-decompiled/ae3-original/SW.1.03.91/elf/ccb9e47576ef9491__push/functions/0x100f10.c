@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 exit_shell。
 // rea decompile_all
 // name: <EXTERNAL>::exit_shell
 // address: 0x100f10

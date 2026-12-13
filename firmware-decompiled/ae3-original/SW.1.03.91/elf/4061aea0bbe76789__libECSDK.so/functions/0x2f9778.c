@@ -1,3 +1,4 @@
+// 功能：将 (FastWriter)0x1 写入 this[0x29]。
 // rea decompile_all
 // name: Json::FastWriter::dropNullPlaceholders
 // address: 0x2f9778

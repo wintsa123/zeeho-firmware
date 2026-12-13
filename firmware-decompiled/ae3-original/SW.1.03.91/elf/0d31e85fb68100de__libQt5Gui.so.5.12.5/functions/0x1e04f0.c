@@ -1,3 +1,4 @@
+// 功能：将调用转交给 docHandle。
 // rea decompile_all
 // name: QTextDocument::docHandle
 // address: 0x1e04f0

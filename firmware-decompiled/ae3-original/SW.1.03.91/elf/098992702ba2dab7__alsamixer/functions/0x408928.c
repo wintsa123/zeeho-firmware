@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_attach、snd_mixer_load 的调用。
 // rea decompile_all
 // name: FUN_00408928
 // address: 0x408928

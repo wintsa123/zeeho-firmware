@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootPath。
 // rea decompile_all
 // name: QFSFileEngine::rootPath
 // address: 0x1869a0

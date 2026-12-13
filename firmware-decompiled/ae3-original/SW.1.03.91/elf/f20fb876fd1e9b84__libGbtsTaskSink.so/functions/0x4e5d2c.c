@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_SignalCreateDisconnectRsp、SIGH_DuplicateSetResponse 的调用。
 // rea decompile_all
 // name: CID_FsmDisconnectRsp
 // address: 0x4e5d2c

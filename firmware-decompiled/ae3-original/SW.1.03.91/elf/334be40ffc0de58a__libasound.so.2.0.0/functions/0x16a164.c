@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd1_pcm_plugin_rewind。
 // rea decompile_all
 // name: FUN_0016a164
 // address: 0x16a164

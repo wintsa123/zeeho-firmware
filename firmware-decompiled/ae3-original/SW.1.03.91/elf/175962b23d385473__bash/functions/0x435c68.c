@@ -1,3 +1,4 @@
+// 功能：复制 redirect。
 // rea decompile_all
 // name: copy_redirect
 // address: 0x435c68

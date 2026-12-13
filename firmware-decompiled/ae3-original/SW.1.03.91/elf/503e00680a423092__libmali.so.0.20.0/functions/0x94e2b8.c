@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、std::__throw_bad_function_call 的调用。
 // rea decompile_all
 // name: FUN_0094e2b8
 // address: 0x94e2b8

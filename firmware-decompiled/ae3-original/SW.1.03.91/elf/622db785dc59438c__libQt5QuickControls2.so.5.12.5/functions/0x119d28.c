@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x110 处的字段。
 // rea decompile_all
 // name: QQuickAnimatedNode::window
 // address: 0x119d28

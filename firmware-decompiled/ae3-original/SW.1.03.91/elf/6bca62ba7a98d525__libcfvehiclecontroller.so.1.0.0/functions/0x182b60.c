@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 EbaSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyEbaSettingChanged
 // address: 0x182b60

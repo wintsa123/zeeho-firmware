@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：加载 LocationFromStorage。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::loadLocationFromStorage
 // address: 0x17e0e0

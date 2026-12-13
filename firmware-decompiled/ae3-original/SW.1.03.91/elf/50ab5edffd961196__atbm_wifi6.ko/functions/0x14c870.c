@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_direct_write_reg_32 的调用。
 // rea decompile_all
 // name: atbm_efuse_read_byte
 // address: 0x14c870

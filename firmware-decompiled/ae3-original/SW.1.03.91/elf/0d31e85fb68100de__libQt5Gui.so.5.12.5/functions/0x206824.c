@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：判断是否为 SessionRestored。
 // rea decompile_all
 // name: QGuiApplication::isSessionRestored
 // address: 0x206824

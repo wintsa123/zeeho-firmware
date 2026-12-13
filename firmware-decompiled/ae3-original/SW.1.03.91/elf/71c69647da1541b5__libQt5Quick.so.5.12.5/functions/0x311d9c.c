@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 overwriteModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::overwriteModeChanged
 // address: 0x311d9c

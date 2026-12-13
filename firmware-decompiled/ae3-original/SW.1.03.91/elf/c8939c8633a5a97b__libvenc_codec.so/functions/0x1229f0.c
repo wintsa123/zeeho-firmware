@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x88 处的函数指针转发调用。
 // rea decompile_all
 // name: CdcVeDisableVe
 // address: 0x1229f0

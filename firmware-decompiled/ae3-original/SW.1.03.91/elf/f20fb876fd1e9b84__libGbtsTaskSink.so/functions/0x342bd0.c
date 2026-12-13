@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reverse_bytes。
 // rea decompile_all
 // name: reverse_48
 // address: 0x342bd0

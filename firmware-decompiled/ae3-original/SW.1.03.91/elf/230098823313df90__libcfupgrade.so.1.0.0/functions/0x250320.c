@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_load_and_test_until。
 // rea decompile_all
 // name: std::__atomic_futex_unsigned<2147483648u>::_M_load_and_test
 // address: 0x250320

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftChanged。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::leftChanged
 // address: 0x208110

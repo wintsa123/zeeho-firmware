@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_meth_new、BIO_meth_set_create 的调用。
 // rea decompile_all
 // name: FUN_00455598
 // address: 0x455598

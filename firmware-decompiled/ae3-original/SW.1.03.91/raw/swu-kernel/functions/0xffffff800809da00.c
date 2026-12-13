@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 DAT_ffffff80089b6a80。
 // rea decompile_all
 // name: FUN_ffffff800809da00
 // address: 0xffffff800809da00

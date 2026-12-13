@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lh_doall。
 // rea decompile_all
 // name: lh_doall
 // address: 0x192410

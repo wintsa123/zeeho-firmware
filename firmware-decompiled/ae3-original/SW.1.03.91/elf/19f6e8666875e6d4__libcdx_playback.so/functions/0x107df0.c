@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompSetSubControl 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompSetSubControl
 // address: 0x107df0

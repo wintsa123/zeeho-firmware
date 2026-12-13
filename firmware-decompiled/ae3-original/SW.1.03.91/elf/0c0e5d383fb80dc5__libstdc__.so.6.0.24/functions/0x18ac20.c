@@ -1,3 +1,4 @@
+// 功能：析构 locale 对象。
 // rea decompile_all
 // name: std::locale::~locale
 // address: 0x18ac20

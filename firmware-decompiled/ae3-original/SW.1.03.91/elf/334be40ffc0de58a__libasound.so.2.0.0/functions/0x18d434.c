@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_pcm_state 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_poll_revents
 // address: 0x18d434

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_ext_set_data。
 // rea decompile_all
 // name: FUN_0014bd80
 // address: 0x14bd80

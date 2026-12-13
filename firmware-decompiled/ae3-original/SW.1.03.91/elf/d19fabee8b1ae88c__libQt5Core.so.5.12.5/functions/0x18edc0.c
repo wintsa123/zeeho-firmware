@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qSleep。
 // rea decompile_all
 // name: QTestPrivate::qSleep
 // address: 0x18edc0

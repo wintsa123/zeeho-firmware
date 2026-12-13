@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_0011d023 的操作。
 // rea decompile_all
 // name: Mp4Vp6SetVbvBuffer
 // address: 0x1093a4

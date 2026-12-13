@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_UTF8STRING_free、ASN1_STRING_set 的调用。
 // rea decompile_all
 // name: X509_alias_set1
 // address: 0x280d78

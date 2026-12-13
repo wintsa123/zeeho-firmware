@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::system::SystemRpcRequestHandler>>::construct<mmi::system::SystemRpcRequestHandler,mmi::system::SystemManagerService*>
 // address: 0x1b7ed4

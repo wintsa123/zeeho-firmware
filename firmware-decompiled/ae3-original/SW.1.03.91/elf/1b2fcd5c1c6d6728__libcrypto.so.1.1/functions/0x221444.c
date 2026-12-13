@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CipherInit_ex 并返回其结果。
 // rea decompile_all
 // name: EVP_DecryptInit_ex
 // address: 0x221444

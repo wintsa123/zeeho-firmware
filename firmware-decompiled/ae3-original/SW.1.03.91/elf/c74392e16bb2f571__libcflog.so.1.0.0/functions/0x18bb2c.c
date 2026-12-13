@@ -1,3 +1,4 @@
+// 功能：LogRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::log::LogRpcClientListener::onNotify
 // address: 0x18bb2c

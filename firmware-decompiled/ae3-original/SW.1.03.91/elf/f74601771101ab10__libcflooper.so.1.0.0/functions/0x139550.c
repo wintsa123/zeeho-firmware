@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>,false>>>::deallocate
 // address: 0x139550

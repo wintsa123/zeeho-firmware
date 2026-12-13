@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpwuid_r。
 // rea decompile_all
 // name: <EXTERNAL>::getpwuid_r
 // address: 0x18daa0

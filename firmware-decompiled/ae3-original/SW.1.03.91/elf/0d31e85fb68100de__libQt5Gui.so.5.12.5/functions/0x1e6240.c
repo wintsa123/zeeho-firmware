@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pageSize，不传入参数。
 // rea decompile_all
 // name: QPageLayout::pageSize
 // address: 0x1e6240

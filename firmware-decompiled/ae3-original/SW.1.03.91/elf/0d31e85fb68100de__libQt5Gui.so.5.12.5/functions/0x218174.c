@@ -1,3 +1,4 @@
+// 功能：构造 QInputEvent 对象。
 // rea decompile_all
 // name: QInputEvent::QInputEvent
 // address: 0x218174

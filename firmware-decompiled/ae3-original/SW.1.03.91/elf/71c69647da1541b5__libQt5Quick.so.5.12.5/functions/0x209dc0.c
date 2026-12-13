@@ -1,3 +1,4 @@
+// 功能：将调用转交给 labelPositioningChanged。
 // rea decompile_all
 // name: QQuickViewSection::labelPositioningChanged
 // address: 0x209dc0

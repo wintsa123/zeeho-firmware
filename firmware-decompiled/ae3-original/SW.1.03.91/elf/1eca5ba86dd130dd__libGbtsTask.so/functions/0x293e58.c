@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hidd_lock、hidd_unlock 的调用。
 // rea decompile_all
 // name: hidd_data_send
 // address: 0x293e58

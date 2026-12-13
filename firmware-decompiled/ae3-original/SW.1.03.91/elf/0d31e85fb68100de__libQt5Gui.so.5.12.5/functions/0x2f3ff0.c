@@ -1,3 +1,4 @@
+// 功能：QColor：比较两个值是否不同。
 // rea decompile_all
 // name: QColor::operator!=
 // address: 0x2f3ff0

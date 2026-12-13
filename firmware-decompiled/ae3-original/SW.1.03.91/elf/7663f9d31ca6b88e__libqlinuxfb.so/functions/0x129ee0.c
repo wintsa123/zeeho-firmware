@@ -1,3 +1,4 @@
+// 功能：直接返回常量 7。
 // rea decompile_all
 // name: FT_Library_SetLcdFilterWeights
 // address: 0x129ee0

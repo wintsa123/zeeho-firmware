@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Gecko2FreeDecoder 的调用。
 // rea decompile_all
 // name: ra8lbr_decode_close
 // address: 0x1091c0

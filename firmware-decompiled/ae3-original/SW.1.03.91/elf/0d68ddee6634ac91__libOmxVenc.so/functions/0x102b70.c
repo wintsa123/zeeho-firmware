@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcIonOpen。
 // rea decompile_all
 // name: <EXTERNAL>::CdcIonOpen
 // address: 0x102b70

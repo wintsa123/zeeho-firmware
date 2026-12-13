@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_dup，不传入参数。
 // rea decompile_all
 // name: ssl_cert_dup
 // address: 0x193ca0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid 的调用。
 // rea decompile_all
 // name: QQmlListReference::canClear
 // address: 0x30d17c

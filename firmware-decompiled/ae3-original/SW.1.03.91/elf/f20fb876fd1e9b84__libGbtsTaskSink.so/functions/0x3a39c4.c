@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtPendingMsgUpdateResult、CsrBtAvrcpCtCompletePendingMsg 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtUtilPendingMsgCompleteFromPsm
 // address: 0x3a39c4

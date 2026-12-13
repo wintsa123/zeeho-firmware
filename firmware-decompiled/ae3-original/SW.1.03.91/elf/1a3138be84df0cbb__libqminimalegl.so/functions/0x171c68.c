@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 longjmp、abort 的调用。
 // rea decompile_all
 // name: FUN_00171c68
 // address: 0x171c68

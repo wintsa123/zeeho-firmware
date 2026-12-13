@@ -1,3 +1,4 @@
+// 功能：将调用转交给 map2MP3FrequencyIndex，不传入参数。
 // rea decompile_all
 // name: map2MP3FrequencyIndex
 // address: 0x104bf0

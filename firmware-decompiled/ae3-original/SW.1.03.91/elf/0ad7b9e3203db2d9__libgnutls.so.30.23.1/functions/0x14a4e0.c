@@ -1,3 +1,4 @@
+// 功能：将 0 写入 param_1 偏移 400 处的字段。
 // rea decompile_all
 // name: gnutls_session_force_valid
 // address: 0x14a4e0

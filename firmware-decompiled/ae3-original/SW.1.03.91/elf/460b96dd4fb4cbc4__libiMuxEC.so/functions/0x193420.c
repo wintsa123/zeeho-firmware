@@ -1,3 +1,4 @@
+// 功能：调用 RSA_padding_add_none 并返回其结果。
 // rea decompile_all
 // name: RSA_padding_add_none
 // address: 0x193420

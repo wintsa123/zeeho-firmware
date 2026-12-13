@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIODevice::isWritable。
 // rea decompile_all
 // name: <EXTERNAL>::QIODevice::isWritable
 // address: 0x1e1bc0

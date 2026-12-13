@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::forward_as_tuple<std::__cxx11::string>
 // address: 0x21e340

@@ -1,3 +1,4 @@
+// 功能：构造 TimeCPListener 对象。
 // rea decompile_all
 // name: mmi::time::TimeCPListener::TimeCPListener
 // address: 0x1798a4

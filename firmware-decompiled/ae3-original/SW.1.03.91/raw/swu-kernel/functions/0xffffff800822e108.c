@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 64 位加法进位、使用内存屏障的操作。
 // rea decompile_all
 // name: FUN_ffffff800822e108
 // address: 0xffffff800822e108

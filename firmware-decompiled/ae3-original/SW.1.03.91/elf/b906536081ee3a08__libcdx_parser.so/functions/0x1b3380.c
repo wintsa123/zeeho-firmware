@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf 的调用。
 // rea decompile_all
 // name: ApeIndexSearch
 // address: 0x1b3380

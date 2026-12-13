@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAccessibleAttached::setRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAccessibleAttached::setRole
 // address: 0x182c70

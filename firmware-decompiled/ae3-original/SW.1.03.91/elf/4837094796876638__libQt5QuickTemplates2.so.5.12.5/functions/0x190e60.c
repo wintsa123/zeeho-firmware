@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::backgroundChanged
 // address: 0x190e60

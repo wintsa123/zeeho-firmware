@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_pkcs11_get_pin_function
 // address: 0x16d710

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVector2D::dotProduct。
 // rea decompile_all
 // name: <EXTERNAL>::QVector2D::dotProduct
 // address: 0x208030

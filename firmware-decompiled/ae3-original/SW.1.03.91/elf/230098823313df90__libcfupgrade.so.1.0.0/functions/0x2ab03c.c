@@ -1,3 +1,4 @@
+// 功能：string：查找 last_of。
 // rea decompile_all
 // name: std::__cxx11::string::find_last_of
 // address: 0x2ab03c

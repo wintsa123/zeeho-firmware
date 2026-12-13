@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::player::IVideoPlayer*>
 // address: 0x1195a4

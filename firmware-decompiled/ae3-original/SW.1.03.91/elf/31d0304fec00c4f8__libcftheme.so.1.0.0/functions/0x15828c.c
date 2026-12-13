@@ -1,3 +1,4 @@
+// 功能：析构 ThemeManagerService 对象。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::~ThemeManagerService
 // address: 0x15828c

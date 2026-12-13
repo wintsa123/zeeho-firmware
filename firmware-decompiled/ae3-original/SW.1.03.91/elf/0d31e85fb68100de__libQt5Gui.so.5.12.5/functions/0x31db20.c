@@ -1,3 +1,4 @@
+// 功能：QPagedPaintDevice：设置 PageSizeMM。
 // rea decompile_all
 // name: QPagedPaintDevice::setPageSizeMM
 // address: 0x31db20

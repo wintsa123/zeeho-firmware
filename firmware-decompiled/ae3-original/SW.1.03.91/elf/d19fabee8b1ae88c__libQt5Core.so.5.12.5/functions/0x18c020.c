@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hex。
 // rea decompile_all
 // name: hex
 // address: 0x18c020

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHiddUnplugCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHiddUnplugCfmSend
 // address: 0x241420

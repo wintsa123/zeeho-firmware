@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkSplit，不传入参数。
 // rea decompile_all
 // name: CsrMblkSplit
 // address: 0x235d20

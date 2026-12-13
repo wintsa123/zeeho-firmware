@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_ContentInfo_new、ASN1_item_new 的调用。
 // rea decompile_all
 // name: cms_DigestedData_create
 // address: 0x2d06b8

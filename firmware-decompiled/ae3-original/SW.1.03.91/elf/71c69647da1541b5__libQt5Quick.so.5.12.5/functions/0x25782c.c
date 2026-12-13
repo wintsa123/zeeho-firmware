@@ -1,3 +1,4 @@
+// 功能：QQuickPathAttribute：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPathAttribute::metaObject
 // address: 0x25782c

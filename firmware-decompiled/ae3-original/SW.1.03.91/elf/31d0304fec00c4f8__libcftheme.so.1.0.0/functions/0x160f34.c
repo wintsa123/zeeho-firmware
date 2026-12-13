@@ -1,3 +1,4 @@
+// 功能：返回表达式 (char)param_1 的值。
 // rea decompile_all
 // name: const
 // address: 0x160f34

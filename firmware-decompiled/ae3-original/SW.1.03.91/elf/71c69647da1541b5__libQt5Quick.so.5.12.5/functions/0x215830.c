@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 字体。
 // rea decompile_all
 // name: QQuickText::setFont
 // address: 0x215830

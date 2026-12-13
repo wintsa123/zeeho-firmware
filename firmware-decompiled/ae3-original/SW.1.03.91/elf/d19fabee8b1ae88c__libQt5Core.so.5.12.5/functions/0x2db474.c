@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Editable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setEditable
 // address: 0x2db474

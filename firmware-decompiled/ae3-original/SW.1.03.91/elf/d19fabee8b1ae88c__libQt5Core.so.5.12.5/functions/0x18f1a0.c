@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocData，不传入参数。
 // rea decompile_all
 // name: QByteArray::reallocData
 // address: 0x18f1a0

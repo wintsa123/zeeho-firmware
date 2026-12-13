@@ -1,3 +1,4 @@
+// 功能：PowerManager：注册 WakeUpLock。
 // rea decompile_all
 // name: mmi::power::PowerManager::registerWakeUpLock
 // address: 0x155844

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 downChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::downChanged
 // address: 0x1dad14

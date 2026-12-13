@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：启动 Transition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::startTransition
 // address: 0x206210

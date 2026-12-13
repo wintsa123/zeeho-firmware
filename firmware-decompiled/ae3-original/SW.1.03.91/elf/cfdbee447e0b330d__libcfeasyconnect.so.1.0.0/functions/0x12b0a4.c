@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::easy::IEasyConnectObserver>*,std::vector<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>>>>
 // address: 0x12b0a4

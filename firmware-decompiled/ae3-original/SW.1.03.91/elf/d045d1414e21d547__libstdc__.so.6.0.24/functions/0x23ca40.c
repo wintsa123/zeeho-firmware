@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0019c108，不传入参数。
 // rea decompile_all
 // name: std::streambuf::overflow
 // address: 0x23ca40

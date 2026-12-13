@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00503088 的值。
 // rea decompile_all
 // name: QRandomGenerator64::system
 // address: 0x1a2e04

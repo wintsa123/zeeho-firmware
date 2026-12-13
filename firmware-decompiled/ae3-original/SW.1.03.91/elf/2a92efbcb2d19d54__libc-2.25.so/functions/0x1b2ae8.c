@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dcgettext 的调用。
 // rea decompile_all
 // name: re_compile_pattern
 // address: 0x1b2ae8

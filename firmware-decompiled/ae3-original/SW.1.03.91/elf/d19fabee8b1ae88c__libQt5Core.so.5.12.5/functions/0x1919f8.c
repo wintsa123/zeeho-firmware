@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractAnimation 的 stateChanged 信号。
 // rea decompile_all
 // name: QAbstractAnimation::stateChanged
 // address: 0x1919f8

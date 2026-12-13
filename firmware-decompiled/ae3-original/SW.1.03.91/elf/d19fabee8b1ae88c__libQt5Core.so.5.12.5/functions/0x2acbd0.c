@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractProxyModel 的 sourceModelChanged 信号。
 // rea decompile_all
 // name: QAbstractProxyModel::sourceModelChanged
 // address: 0x2acbd0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPauseAnimationJob::QPauseAnimationJob。
 // rea decompile_all
 // name: <EXTERNAL>::QPauseAnimationJob::QPauseAnimationJob
 // address: 0x20da90

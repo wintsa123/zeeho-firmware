@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L_Extract，不传入参数。
 // rea decompile_all
 // name: L_Extract
 // address: 0x1040a0

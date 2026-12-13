@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：添加 ToDirtyList。
 // rea decompile_all
 // name: QQuickItemPrivate::addToDirtyList
 // address: 0x2b16a4

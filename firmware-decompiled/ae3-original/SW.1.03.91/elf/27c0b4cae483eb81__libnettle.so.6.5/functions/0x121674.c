@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_umac_nh_n、_nettle_umac_l2 的调用。
 // rea decompile_all
 // name: nettle_umac64_digest
 // address: 0x121674

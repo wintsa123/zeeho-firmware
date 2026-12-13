@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0xe8 处的函数指针转发调用。
 // rea decompile_all
 // name: QAbstractProxyModel::supportedDragActions
 // address: 0x2acb64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ECContext::setGlobalLoop 的调用。
 // rea decompile_all
 // name: FUN_002b8e20
 // address: 0x2b8e20

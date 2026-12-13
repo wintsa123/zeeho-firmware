@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPaddedRectangle::setPadding。
 // rea decompile_all
 // name: FUN_0011e74c
 // address: 0x11e74c

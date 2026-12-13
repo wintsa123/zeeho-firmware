@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_mime_data。
 // rea decompile_all
 // name: <EXTERNAL>::curl_mime_data
 // address: 0x402850

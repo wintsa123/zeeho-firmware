@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTimerSet 的调用。
 // rea decompile_all
 // name: CsrBtAvGetChannelInfoReqHandler
 // address: 0x38ec94

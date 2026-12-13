@@ -1,3 +1,4 @@
+// 功能：QSysInfo：构建 Abi。
 // rea decompile_all
 // name: QSysInfo::buildAbi
 // address: 0x19c170

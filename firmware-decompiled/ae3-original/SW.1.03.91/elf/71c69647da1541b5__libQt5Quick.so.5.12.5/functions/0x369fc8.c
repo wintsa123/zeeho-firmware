@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 highlightRangeModeChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::highlightRangeModeChanged
 // address: 0x369fc8

@@ -1,3 +1,4 @@
+// 功能：调用 X509_ATTRIBUTE_create_by_NID 并返回其结果。
 // rea decompile_all
 // name: X509_ATTRIBUTE_create_by_NID
 // address: 0x18f280

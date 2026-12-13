@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTransitionManager 对象。
 // rea decompile_all
 // name: QQuickTransitionManager::QQuickTransitionManager
 // address: 0x2331b8

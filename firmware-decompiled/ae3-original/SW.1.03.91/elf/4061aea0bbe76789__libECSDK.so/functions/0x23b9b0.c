@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 SpeechEngineType。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getSpeechEngineType
 // address: 0x23b9b0

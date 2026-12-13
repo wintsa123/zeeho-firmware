@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Comments::has。
 // rea decompile_all
 // name: Json::Value::hasComment
 // address: 0x18bd58

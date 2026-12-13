@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngine::painter、memcpy 的调用。
 // rea decompile_all
 // name: QPaintEngineExPrivate::replayClipOperations
 // address: 0x325478

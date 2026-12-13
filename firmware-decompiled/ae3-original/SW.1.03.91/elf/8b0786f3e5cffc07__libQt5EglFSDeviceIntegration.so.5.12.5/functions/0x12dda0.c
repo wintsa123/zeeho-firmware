@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：检查是否具有 Capability。
 // rea decompile_all
 // name: QEglFSIntegration::hasCapability
 // address: 0x12dda0

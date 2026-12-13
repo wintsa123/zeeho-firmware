@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_List_node<mmi::utils::PendingData>>>::construct<mmi::utils::PendingData,mmi::utils::PendingData&>
 // address: 0x1ea6a0

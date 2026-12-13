@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00229b94。
 // rea decompile_all
 // name: QRegularExpression::optimize
 // address: 0x229d24

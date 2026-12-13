@@ -1,3 +1,4 @@
+// 功能：pair：执行赋值操作。
 // rea decompile_all
 // name: std::pair<cfcp_adv_channel_t,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::operator=
 // address: 0x1fbf9c

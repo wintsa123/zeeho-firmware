@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_cmp、sk_num 的调用。
 // rea decompile_all
 // name: policy_node_match
 // address: 0x2c9bd0

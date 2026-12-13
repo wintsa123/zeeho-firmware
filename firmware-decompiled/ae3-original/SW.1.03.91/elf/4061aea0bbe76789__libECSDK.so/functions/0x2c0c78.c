@@ -1,3 +1,4 @@
+// 功能：处理 offline。
 // rea decompile_all
 // name: handle_offline
 // address: 0x2c0c78

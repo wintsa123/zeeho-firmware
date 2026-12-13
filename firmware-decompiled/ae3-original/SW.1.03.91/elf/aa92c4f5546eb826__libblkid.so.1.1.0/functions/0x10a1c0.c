@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_do_safeprobe，不传入参数。
 // rea decompile_all
 // name: blkid_do_safeprobe
 // address: 0x10a1c0

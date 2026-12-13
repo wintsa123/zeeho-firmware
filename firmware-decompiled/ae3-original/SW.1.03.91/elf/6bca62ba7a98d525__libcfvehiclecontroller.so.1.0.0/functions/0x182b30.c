@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 FuelInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendFuelInfoData
 // address: 0x182b30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genl_connect。
 // rea decompile_all
 // name: <EXTERNAL>::genl_connect
 // address: 0x4050f0

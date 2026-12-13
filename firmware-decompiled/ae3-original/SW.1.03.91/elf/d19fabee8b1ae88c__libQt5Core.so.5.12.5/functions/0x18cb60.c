@@ -1,3 +1,4 @@
+// 功能：QRingBuffer：读取 PointerAtPosition。
 // rea decompile_all
 // name: QRingBuffer::readPointerAtPosition
 // address: 0x18cb60

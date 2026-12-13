@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ASN1_STRING_set 的调用。
 // rea decompile_all
 // name: X509_ATTRIBUTE_set1_data
 // address: 0x2c85c0

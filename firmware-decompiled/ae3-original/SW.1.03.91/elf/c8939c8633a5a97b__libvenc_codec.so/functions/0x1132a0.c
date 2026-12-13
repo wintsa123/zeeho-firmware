@@ -1,3 +1,4 @@
+// 功能：设置 exif_info。
 // rea decompile_all
 // name: set_exif_info
 // address: 0x1132a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、disable_irq 的调用。
 // rea decompile_all
 // name: mmc_stop_host
 // address: 0x105330

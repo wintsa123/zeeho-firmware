@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、ERR_clear_error 的调用。
 // rea decompile_all
 // name: CONF_modules_load
 // address: 0x1bbb88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCflush_put_bits，不传入参数。
 // rea decompile_all
 // name: AudioATRCflush_put_bits
 // address: 0x1032b0

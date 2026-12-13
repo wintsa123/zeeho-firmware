@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::loopEvent
 // address: 0x3067d0

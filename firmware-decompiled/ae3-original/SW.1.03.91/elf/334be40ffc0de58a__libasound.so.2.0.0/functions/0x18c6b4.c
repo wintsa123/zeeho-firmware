@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 semctl、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0018c6b4
 // address: 0x18c6b4

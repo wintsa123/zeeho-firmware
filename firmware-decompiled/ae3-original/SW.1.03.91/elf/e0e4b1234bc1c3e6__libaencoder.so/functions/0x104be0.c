@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCFilterBank，不传入参数。
 // rea decompile_all
 // name: AudioAACENCFilterBank
 // address: 0x104be0

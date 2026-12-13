@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exitVideoQueData。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::exitVideoQueData
 // address: 0x107210

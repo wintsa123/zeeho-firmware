@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_framebyframe_next。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_framebyframe_next
 // address: 0x400e40

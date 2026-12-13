@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant、QJsonValue 的调用。
 // rea decompile_all
 // name: FUN_002a25dc
 // address: 0x2a25dc

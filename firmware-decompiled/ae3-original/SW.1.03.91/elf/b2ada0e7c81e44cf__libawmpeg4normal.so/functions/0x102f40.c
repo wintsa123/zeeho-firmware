@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetVbvInfo。
 // rea decompile_all
 // name: Mp4SetVbvInfo
 // address: 0x102f40

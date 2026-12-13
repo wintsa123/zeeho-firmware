@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XmlSizeOfUnknownEncoding，不传入参数。
 // rea decompile_all
 // name: XmlSizeOfUnknownEncoding
 // address: 0x103b80

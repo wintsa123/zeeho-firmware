@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 Version。
 // rea decompile_all
 // name: QSurfaceFormat::setVersion
 // address: 0x204dec

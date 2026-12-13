@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageDialogOptions::setStandardButtons。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageDialogOptions::setStandardButtons
 // address: 0x10afe0

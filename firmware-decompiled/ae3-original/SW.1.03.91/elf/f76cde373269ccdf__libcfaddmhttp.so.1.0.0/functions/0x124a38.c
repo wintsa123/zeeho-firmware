@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::allocator
 // address: 0x124a38

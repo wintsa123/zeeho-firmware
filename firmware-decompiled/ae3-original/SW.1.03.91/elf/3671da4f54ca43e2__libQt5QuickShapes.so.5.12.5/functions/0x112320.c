@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::setStyle。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::setStyle
 // address: 0x112320

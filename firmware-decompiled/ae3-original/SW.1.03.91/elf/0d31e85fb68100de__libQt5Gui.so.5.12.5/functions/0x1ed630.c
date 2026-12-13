@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detach。
 // rea decompile_all
 // name: QGlyphRun::detach
 // address: 0x1ed630

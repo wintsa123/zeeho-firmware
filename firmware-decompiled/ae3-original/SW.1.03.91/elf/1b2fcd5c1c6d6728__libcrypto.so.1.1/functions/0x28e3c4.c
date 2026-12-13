@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: s2i_ASN1_OCTET_STRING
 // address: 0x28e3c4

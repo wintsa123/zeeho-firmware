@@ -1,3 +1,4 @@
+// 功能：构造 _Indexer 对象。
 // rea decompile_all
 // name: std::gslice::_Indexer::_Indexer
 // address: 0x1c0ec4

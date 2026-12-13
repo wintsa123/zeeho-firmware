@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*(long *)(this + 8) + 0x660) == 1 的值。
 // rea decompile_all
 // name: QQuickTableView::reuseItems
 // address: 0x3636f8

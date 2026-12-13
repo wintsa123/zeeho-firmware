@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hb_qt_face_get_for_engine、hb_qt_get_font_funcs 的调用。
 // rea decompile_all
 // name: hb_qt_font_get_for_engine
 // address: 0x2d4ca4

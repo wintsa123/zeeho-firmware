@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_init、ERR_put_error 的调用。
 // rea decompile_all
 // name: EVP_PKEY_set1_engine
 // address: 0x224d70

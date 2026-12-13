@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::BluetoothDevice>>::shared_ptr<std::allocator<mmi::utils::CFSharedState<mmi::bt::BluetoothDevice>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x2361f0

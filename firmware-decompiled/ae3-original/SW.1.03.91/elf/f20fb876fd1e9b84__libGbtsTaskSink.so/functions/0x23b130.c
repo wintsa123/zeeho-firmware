@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_acl_closed，不传入参数。
 // rea decompile_all
 // name: dm_sm_acl_closed
 // address: 0x23b130

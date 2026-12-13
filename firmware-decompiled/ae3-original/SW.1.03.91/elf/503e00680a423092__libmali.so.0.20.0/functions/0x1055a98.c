@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_once、_S_initialize_once 的调用。
 // rea decompile_all
 // name: std::locale::_S_initialize
 // address: 0x1055a98

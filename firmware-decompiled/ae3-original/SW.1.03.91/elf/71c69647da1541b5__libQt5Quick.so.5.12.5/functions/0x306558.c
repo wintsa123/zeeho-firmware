@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 DisplayText。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateDisplayText
 // address: 0x306558

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 stopped 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::stopped
 // address: 0x223990

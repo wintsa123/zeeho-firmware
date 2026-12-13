@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见等待条件变量的操作。
 // rea decompile_all
 // name: libusb_wait_for_event
 // address: 0x109334

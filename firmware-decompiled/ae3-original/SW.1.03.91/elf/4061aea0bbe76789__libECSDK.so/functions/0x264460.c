@@ -1,3 +1,4 @@
+// 功能：OTAManager：停止 OTAUpdate。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::stopOTAUpdate
 // address: 0x264460

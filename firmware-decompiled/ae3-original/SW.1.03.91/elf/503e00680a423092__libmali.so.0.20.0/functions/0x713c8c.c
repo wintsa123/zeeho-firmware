@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<void_const*,std::pair<void_const*const,std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>>,std::_Select1st<std::pair<void_const*const,std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>>>,std::less<void_const*>,std::allocator<std::pair<void_const*const,std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>>>>::_M_erase
 // address: 0x713c8c

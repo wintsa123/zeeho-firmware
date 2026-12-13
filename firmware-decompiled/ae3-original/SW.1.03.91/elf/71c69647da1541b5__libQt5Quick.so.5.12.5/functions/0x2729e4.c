@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::allocate、QSGGeometry::indexData 的调用。
 // rea decompile_all
 // name: QSGNinePatchNode::rebuildGeometry
 // address: 0x2729e4

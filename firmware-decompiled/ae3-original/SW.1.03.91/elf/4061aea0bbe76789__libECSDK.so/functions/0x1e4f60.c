@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recvFrame。
 // rea decompile_all
 // name: CarbitECSDK::DataService::recvFrame
 // address: 0x1e4f60

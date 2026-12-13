@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：判断是否为 Error。
 // rea decompile_all
 // name: QQmlComponent::isError
 // address: 0x2ce8d0

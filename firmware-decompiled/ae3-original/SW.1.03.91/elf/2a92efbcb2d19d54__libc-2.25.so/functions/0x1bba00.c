@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001bbc08、FUN_001bb910。
 // rea decompile_all
 // name: posix_spawn_file_actions_addclose
 // address: 0x1bba00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_nc_get_screensize 的调用。
 // rea decompile_all
 // name: _nc_setupscreen_sp
 // address: 0x11e5a8

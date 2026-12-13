@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACBitBufferWrite，不传入参数。
 // rea decompile_all
 // name: AudioALACBitBufferWrite
 // address: 0x1019b0

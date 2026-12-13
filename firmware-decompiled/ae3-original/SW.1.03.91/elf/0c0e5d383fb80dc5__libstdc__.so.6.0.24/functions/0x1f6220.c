@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0xd8 处的字段。
 // rea decompile_all
 // name: std::ios::tie
 // address: 0x1f6220

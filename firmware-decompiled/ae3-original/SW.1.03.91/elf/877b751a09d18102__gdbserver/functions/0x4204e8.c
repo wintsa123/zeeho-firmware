@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、vfprintf 的调用。
 // rea decompile_all
 // name: FUN_004204e8
 // address: 0x4204e8

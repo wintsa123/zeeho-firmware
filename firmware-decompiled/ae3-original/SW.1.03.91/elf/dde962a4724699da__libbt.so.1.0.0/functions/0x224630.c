@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>::end
 // address: 0x224630

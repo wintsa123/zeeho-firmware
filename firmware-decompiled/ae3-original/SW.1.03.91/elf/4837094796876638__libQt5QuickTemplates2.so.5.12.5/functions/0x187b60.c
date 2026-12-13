@@ -1,3 +1,4 @@
+// 功能：QQuickDialog：设置 标题。
 // rea decompile_all
 // name: QQuickDialog::setTitle
 // address: 0x187b60

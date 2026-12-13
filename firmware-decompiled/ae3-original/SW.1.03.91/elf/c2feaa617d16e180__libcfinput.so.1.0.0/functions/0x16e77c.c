@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回尾后迭代器。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::end
 // address: 0x16e77c

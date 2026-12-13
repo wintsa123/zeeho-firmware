@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0014adb8。
 // rea decompile_all
 // name: use_tioctl
 // address: 0x128214

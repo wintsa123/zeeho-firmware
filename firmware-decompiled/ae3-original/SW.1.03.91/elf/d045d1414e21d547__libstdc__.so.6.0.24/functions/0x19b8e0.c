@@ -1,3 +1,4 @@
+// 功能：析构 _Result_base 对象。
 // rea decompile_all
 // name: std::__future_base::_Result_base::~_Result_base
 // address: 0x19b8e0

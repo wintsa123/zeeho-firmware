@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickProgressBar::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickProgressBar::componentComplete
 // address: 0x1331c0

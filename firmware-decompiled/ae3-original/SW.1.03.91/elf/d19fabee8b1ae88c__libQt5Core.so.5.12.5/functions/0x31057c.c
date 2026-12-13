@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonValue::QJsonValue、QJsonObject::QJsonObject 的调用。
 // rea decompile_all
 // name: QCborValue::toJsonValue
 // address: 0x31057c

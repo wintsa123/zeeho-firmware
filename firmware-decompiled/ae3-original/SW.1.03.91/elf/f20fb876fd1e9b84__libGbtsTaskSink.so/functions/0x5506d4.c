@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtGattParamConnectionReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHogdAppStartPeripheralRole
 // address: 0x5506d4

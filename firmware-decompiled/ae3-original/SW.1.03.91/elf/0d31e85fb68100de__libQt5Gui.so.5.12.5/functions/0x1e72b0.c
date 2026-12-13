@@ -1,3 +1,4 @@
+// 功能：QWindow：显示 Minimized。
 // rea decompile_all
 // name: QWindow::showMinimized
 // address: 0x1e72b0

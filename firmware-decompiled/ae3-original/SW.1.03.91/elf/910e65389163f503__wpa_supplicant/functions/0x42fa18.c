@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00492b0c、FUN_00440a18。
 // rea decompile_all
 // name: thunk_FUN_00437824
 // address: 0x42fa18

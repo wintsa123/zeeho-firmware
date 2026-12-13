@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011d22c。
 // rea decompile_all
 // name: curl_mfprintf
 // address: 0x11e5d8

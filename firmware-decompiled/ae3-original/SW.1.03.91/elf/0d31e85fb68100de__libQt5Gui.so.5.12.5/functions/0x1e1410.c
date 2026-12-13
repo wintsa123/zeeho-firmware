@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextFrameDelay。
 // rea decompile_all
 // name: QMovie::nextFrameDelay
 // address: 0x1e1410

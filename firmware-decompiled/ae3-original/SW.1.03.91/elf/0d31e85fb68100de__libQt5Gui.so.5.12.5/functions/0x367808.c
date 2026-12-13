@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::QImage、textureMapForGlyph 的调用。
 // rea decompile_all
 // name: QTextureGlyphCache::calculateSubPixelPositionCount
 // address: 0x367808

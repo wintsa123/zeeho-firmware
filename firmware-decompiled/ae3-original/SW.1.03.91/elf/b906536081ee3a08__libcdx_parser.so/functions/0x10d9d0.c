@@ -1,3 +1,4 @@
+// 功能：调用 AviFileInDeinitial 并返回其结果。
 // rea decompile_all
 // name: AviFileInDeinitial
 // address: 0x10d9d0

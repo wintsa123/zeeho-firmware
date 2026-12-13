@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 Margins。
 // rea decompile_all
 // name: QQuickPopup::resetMargins
 // address: 0x1850c0

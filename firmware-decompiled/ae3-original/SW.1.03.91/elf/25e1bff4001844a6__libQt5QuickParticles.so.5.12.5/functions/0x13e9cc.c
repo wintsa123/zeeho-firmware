@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickParticleSystem::qt_metacast
 // address: 0x13e9cc

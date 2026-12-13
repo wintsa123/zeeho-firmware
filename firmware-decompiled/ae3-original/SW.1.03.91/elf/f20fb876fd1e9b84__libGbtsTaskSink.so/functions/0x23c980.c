@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppAppHandleSppPrim，不传入参数。
 // rea decompile_all
 // name: CsrBtSppAppHandleSppPrim
 // address: 0x23c980

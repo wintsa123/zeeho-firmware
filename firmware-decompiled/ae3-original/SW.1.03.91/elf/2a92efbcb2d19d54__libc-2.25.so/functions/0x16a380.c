@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __overflow 的调用。
 // rea decompile_all
 // name: fputc_unlocked
 // address: 0x16a380

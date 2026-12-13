@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_001048e0
 // address: 0x1048e0

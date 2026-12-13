@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: FUN_0041d6f8
 // address: 0x41d6f8

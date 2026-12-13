@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::screenSize。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::screenSize
 // address: 0x1039e0

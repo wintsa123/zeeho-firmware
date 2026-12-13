@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAccessibleAttached::passwordEditChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAccessibleAttached::passwordEditChanged
 // address: 0x182180

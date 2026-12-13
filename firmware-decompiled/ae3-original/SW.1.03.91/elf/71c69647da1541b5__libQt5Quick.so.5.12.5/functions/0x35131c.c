@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x60 处的函数指针间接调用。
 // rea decompile_all
 // name: QQuickItemView::count
 // address: 0x35131c

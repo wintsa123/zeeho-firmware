@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControl::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickRoundButton::geometryChanged
 // address: 0x1bfcbc

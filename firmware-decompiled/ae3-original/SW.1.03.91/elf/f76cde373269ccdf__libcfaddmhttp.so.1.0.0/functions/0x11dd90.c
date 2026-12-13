@@ -1,3 +1,4 @@
+// 功能：构造 AddmUpgradeData 对象。
 // rea decompile_all
 // name: mmi::upgrade::AddmUpgradeData::AddmUpgradeData
 // address: 0x11dd90

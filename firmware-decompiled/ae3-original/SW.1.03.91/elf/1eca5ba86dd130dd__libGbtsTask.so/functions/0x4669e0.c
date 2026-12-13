@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattPeripheralCfm 消息。
 // rea decompile_all
 // name: CsrBtGattPeripheralCfmSer
 // address: 0x4669e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cubicTo。
 // rea decompile_all
 // name: QPainterPath::cubicTo
 // address: 0x1e7860

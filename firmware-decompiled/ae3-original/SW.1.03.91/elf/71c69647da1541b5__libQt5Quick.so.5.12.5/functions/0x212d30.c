@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::formats。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::formats
 // address: 0x212d30

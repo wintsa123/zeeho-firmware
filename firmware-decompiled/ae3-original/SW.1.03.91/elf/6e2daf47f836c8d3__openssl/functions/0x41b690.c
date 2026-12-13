@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_DigestFinal。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_DigestFinal
 // address: 0x41b690

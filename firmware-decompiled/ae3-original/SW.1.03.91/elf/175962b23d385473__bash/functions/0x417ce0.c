@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 readline。
 // rea decompile_all
 // name: <EXTERNAL>::readline
 // address: 0x417ce0

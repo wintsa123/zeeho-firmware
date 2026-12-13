@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetSetting<mmi::vehicle_controller::QuickReduceSetting,cfcp_dash_set_quick_reduce_t>
 // address: 0x1fd2e0

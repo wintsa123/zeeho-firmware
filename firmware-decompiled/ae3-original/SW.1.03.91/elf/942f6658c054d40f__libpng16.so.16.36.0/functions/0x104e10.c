@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_set_bKGD，不传入参数。
 // rea decompile_all
 // name: png_set_bKGD
 // address: 0x104e10

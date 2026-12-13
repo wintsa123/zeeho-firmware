@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalChanged。
 // rea decompile_all
 // name: QQuickScrollBarAttached::horizontalChanged
 // address: 0x1819f0

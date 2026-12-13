@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::make_exception_ptr<asio::multiple_exceptions>
 // address: 0x1e6790

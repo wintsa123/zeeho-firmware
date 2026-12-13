@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToQuit，不传入参数。
 // rea decompile_all
 // name: QCoreApplication::aboutToQuit
 // address: 0x18e9a0

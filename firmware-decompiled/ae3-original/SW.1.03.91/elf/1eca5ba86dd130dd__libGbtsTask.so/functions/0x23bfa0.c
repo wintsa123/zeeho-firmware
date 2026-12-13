@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultsetting_set_max_pair_device_size，不传入参数。
 // rea decompile_all
 // name: defaultsetting_set_max_pair_device_size
 // address: 0x23bfa0

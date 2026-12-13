@@ -1,3 +1,4 @@
+// 功能：OTAManager：移除 OTAResultFile。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::removeOTAResultFile
 // address: 0x1e49e0

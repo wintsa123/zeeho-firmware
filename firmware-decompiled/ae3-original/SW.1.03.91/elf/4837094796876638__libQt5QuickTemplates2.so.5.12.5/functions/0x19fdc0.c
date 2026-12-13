@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 Locale。
 // rea decompile_all
 // name: QQuickControl::resetLocale
 // address: 0x19fdc0

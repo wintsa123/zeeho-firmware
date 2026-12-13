@@ -1,3 +1,4 @@
+// 功能：Mirror：打开 Mirror。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::openMirror
 // address: 0x1e5b30

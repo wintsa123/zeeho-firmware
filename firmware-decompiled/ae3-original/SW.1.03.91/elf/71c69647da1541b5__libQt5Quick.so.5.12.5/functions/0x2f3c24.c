@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 OpaquePainting。
 // rea decompile_all
 // name: QQuickPaintedItem::setOpaquePainting
 // address: 0x2f3c24

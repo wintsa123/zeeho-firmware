@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sa_alloc、nlmsg_data 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_parse
 // address: 0x109be8

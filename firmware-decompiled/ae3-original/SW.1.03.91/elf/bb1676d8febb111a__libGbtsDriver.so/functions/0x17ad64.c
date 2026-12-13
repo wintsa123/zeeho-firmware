@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Goc_MD5Init、strlen 的调用。
 // rea decompile_all
 // name: GOC_MD5_supper_check
 // address: 0x17ad64

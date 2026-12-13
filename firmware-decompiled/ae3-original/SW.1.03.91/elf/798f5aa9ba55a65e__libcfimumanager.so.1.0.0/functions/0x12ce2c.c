@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 IMUManager 日志“IMUManagerService started”。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::start
 // address: 0x12ce2c

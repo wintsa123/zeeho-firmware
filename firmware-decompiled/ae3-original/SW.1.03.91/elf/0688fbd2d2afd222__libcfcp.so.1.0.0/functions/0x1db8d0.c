@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 char_const 的调用。
 // rea decompile_all
 // name: std::allocate_shared<mmi::cp::CpUartHandler,std::allocator<mmi::cp::CpUartHandler>,char_const(&)[11],cfcp_adv_channel_t>
 // address: 0x1db8d0

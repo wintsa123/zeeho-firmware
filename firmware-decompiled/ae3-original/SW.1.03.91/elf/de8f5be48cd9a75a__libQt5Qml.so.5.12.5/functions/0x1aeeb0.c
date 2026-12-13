@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupGetter。
 // rea decompile_all
 // name: QV4::QObjectWrapper::lookupGetter
 // address: 0x1aeeb0

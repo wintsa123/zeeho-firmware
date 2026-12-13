@@ -1,3 +1,4 @@
+// 功能：将调用转交给 handle。
 // rea decompile_all
 // name: QPixmap::handle
 // address: 0x1e2de0

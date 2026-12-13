@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crq_sign2。
 // rea decompile_all
 // name: gnutls_x509_crq_sign
 // address: 0x18e240

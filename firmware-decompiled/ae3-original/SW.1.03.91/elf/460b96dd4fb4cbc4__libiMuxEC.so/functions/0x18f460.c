@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_insert 并返回其结果。
 // rea decompile_all
 // name: pqueue_insert
 // address: 0x18f460

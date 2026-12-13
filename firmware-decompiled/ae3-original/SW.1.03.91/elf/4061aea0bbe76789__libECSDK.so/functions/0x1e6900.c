@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFilterUsb。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isFilterUsb
 // address: 0x1e6900

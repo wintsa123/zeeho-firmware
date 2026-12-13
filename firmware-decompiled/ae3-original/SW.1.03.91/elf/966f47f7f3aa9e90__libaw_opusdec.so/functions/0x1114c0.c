@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 < 4。
 // rea decompile_all
 // name: celt_pitch_xcorr_c
 // address: 0x1114c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_put_indicator，不传入参数。
 // rea decompile_all
 // name: _rl_put_indicator
 // address: 0x116770

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sm_update_ir_er_div
 // address: 0x4d961c

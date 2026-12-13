@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cd_notify。
 // rea decompile_all
 // name: <EXTERNAL>::cd_notify
 // address: 0x182cf0

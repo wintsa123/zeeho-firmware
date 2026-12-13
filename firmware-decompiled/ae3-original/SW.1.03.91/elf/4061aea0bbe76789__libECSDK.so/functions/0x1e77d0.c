@@ -1,3 +1,4 @@
+// 功能：将调用转交给 local_name_to_fd。
 // rea decompile_all
 // name: local_name_to_fd
 // address: 0x1e77d0

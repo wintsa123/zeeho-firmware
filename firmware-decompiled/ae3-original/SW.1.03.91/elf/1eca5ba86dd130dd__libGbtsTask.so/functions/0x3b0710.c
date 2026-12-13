@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfDeactivateCfm。
 // rea decompile_all
 // name: CsrBtHfNullStateDeactivateReqHandler
 // address: 0x3b0710

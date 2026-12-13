@@ -1,3 +1,4 @@
+// 功能：QQuickPointerMouseEvent：判断是否为 PressEvent。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::isPressEvent
 // address: 0x2a6264

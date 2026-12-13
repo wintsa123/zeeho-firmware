@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 afterRendering 信号。
 // rea decompile_all
 // name: QQuickWindow::afterRendering
 // address: 0x2c38bc

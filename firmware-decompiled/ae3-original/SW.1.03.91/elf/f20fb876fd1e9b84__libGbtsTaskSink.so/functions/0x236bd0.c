@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_DataPresend，不传入参数。
 // rea decompile_all
 // name: FLOW_DataPresend
 // address: 0x236bd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QQuickComboBox::count
 // address: 0x185320

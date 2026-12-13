@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 ReadOnly。
 // rea decompile_all
 // name: QQuickTextEdit::setReadOnly
 // address: 0x215ad0

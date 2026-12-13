@@ -1,3 +1,4 @@
+// 功能：调用 fprintf 向文件流写入格式化内容。
 // rea decompile_all
 // name: FUN_001483a8
 // address: 0x1483a8

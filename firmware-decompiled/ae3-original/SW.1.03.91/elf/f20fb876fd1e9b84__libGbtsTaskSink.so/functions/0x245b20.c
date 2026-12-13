@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_Set_BT_Version，不传入参数。
 // rea decompile_all
 // name: LYM_Set_BT_Version
 // address: 0x245b20

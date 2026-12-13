@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDeviceInfo_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getDeviceInfo[abi:cxx11]
 // address: 0x1878a0

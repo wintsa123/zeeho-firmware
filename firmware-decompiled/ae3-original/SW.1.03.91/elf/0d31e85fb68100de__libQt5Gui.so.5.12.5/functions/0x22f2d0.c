@@ -1,3 +1,4 @@
+// 功能：QDrag：设置 MimeData。
 // rea decompile_all
 // name: QDrag::setMimeData
 // address: 0x22f2d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见打开文件流的操作。
 // rea decompile_all
 // name: FUN_00540a60
 // address: 0x540a60

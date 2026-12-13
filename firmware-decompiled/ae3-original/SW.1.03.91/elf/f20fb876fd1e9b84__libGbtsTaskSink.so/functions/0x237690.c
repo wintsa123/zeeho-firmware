@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreate，不传入参数。
 // rea decompile_all
 // name: SIG_SignalCreate
 // address: 0x237690

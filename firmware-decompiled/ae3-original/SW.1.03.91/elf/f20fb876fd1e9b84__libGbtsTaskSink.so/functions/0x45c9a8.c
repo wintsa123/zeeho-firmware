@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: DM_HCI_ULP_READ_ADVERTISING_CHANNEL_TX_POWER_CFM_TSizeof
 // address: 0x45c9a8

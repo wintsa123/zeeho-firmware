@@ -1,3 +1,4 @@
+// 功能：AWVideoDecoderImpl：写入 OutputBuf。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::writeOutputBuf
 // address: 0x1027fc

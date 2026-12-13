@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSprite 对象。
 // rea decompile_all
 // name: QQuickSprite::QQuickSprite
 // address: 0x207ac0

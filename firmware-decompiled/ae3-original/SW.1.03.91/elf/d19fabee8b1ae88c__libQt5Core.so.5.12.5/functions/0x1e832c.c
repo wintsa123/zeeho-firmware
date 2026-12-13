@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::isSpace_helper 的调用。
 // rea decompile_all
 // name: FUN_001e832c
 // address: 0x1e832c

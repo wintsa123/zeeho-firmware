@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtIpMacAddressReq 消息。
 // rea decompile_all
 // name: CsrBtIpMacAddressReqDes
 // address: 0x48ac1c

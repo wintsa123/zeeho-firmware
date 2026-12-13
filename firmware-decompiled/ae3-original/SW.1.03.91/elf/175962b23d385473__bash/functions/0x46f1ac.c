@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal_is_hard_ignored、sh_single_quote 的调用。
 // rea decompile_all
 // name: FUN_0046f1ac
 // address: 0x46f1ac

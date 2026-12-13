@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 RunningLog。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendRunningLog
 // address: 0x20d8a0

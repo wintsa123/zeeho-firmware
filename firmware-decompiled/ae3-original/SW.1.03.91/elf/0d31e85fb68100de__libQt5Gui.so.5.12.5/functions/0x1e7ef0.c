@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventLoop::QEventLoop。
 // rea decompile_all
 // name: <EXTERNAL>::QEventLoop::QEventLoop
 // address: 0x1e7ef0

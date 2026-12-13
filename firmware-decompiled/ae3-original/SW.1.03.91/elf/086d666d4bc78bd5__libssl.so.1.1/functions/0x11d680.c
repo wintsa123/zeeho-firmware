@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_get_2048_224。
 // rea decompile_all
 // name: <EXTERNAL>::DH_get_2048_224
 // address: 0x11d680

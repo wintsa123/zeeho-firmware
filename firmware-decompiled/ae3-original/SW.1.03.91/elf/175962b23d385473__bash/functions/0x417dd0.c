@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_add_defun。
 // rea decompile_all
 // name: <EXTERNAL>::rl_add_defun
 // address: 0x417dd0

@@ -1,3 +1,4 @@
+// 功能：设置 autoConnTime。
 // rea decompile_all
 // name: set_autoConnTime
 // address: 0x243450

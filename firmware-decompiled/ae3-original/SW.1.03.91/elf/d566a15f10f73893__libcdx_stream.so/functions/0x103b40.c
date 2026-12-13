@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CacheManagerCacheNodeNumInc。
 // rea decompile_all
 // name: CacheManagerCacheNodeNumInc
 // address: 0x103b40

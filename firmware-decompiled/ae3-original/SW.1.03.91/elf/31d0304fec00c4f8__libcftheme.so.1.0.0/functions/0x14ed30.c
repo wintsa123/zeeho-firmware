@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::theme::ThemeRpcClientListener>::~allocator
 // address: 0x14ed30

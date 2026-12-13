@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 escapedString、valueAsString 的调用。
 // rea decompile_all
 // name: QV4::CompiledData::Binding::valueAsScriptString
 // address: 0x1d3508

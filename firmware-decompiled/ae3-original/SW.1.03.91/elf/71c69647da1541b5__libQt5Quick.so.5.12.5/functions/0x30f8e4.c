@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::setTextFormat。
 // rea decompile_all
 // name: FUN_0030f8e4
 // address: 0x30f8e4

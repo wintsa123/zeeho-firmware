@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“start download thread”。
 // rea decompile_all
 // name: FUN_0027b228
 // address: 0x27b228

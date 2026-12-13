@@ -1,3 +1,4 @@
+// 功能：ExecutionEngine：读取 PromiseReactionHandler。
 // rea decompile_all
 // name: QV4::ExecutionEngine::getPromiseReactionHandler
 // address: 0x29b968

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcPatternDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::FcPatternDestroy
 // address: 0x400e70

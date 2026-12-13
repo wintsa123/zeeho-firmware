@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar2 偏移 0x40 处的操作。
 // rea decompile_all
 // name: thunk_FUN_004c2da0
 // address: 0x4c19c0

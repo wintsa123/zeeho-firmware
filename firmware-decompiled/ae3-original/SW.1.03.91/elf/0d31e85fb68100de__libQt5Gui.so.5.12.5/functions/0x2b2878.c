@@ -1,3 +1,4 @@
+// 功能：QTextDocumentLayout：设置 FixedColumnWidth。
 // rea decompile_all
 // name: QTextDocumentLayout::setFixedColumnWidth
 // address: 0x2b2878

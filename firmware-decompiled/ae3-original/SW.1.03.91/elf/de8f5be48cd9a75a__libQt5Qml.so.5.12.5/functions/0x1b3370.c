@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isOctalDigit。
 // rea decompile_all
 // name: QQmlJS::Lexer::isOctalDigit
 // address: 0x1b3370

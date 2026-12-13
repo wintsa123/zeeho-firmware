@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ptrace。
 // rea decompile_all
 // name: _UPT_resume
 // address: 0x101e1c

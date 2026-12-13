@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：通知 ImuCalStatus。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::notifyImuCalStatus
 // address: 0x12ceec

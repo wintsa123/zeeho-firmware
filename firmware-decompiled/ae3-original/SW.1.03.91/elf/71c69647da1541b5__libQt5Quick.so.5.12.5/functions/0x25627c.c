@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00256014。
 // rea decompile_all
 // name: qt_quick_shortcut_context_matcher
 // address: 0x25627c

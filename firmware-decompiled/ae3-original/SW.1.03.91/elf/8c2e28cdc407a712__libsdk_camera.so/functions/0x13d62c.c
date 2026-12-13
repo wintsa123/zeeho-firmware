@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::CameraHardware::releaseCamera_h
 // address: 0x13d62c

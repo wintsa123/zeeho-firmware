@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickBusyIndicator::touchEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickBusyIndicator::touchEvent
 // address: 0x132850

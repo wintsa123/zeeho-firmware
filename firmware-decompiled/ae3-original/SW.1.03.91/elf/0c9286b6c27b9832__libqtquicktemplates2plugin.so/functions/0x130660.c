@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDrawer::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDrawer::qt_metacall
 // address: 0x130660

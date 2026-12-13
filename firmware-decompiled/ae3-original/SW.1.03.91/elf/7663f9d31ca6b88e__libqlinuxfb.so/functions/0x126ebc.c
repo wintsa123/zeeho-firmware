@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::type、FT_Matrix_Multiply 的调用。
 // rea decompile_all
 // name: FUN_00126ebc
 // address: 0x126ebc

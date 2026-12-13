@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_copy_text、rl_begin_undo_group 的调用。
 // rea decompile_all
 // name: rl_modifying
 // address: 0x12e010

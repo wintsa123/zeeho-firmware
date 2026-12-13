@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::bad_function_call::what
 // address: 0x107d06c

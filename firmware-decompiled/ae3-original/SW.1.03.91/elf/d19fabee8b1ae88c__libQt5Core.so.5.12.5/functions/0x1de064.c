@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 crc32x、crc32w 的调用。
 // rea decompile_all
 // name: FUN_001de064
 // address: 0x1de064

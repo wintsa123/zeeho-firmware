@@ -1,3 +1,4 @@
+// 功能：QSGFlatColorMaterial：设置 颜色。
 // rea decompile_all
 // name: QSGFlatColorMaterial::setColor
 // address: 0x211740

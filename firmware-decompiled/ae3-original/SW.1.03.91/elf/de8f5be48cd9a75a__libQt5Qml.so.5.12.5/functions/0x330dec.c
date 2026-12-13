@@ -1,3 +1,4 @@
+// 功能：QAnimationGroupJob：设置 UncontrolledAnimationFinishTime。
 // rea decompile_all
 // name: QAnimationGroupJob::setUncontrolledAnimationFinishTime
 // address: 0x330dec

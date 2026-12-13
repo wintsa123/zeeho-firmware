@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_PUBKEY_get0_param、X509_ALGOR_get0 的调用。
 // rea decompile_all
 // name: FUN_001d7e6c
 // address: 0x1d7e6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_erase_at_end
 // address: 0x1e768c

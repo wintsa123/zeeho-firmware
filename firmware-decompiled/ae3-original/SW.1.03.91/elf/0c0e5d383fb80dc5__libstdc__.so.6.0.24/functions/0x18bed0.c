@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __wcsftime_l。
 // rea decompile_all
 // name: <EXTERNAL>::__wcsftime_l
 // address: 0x18bed0

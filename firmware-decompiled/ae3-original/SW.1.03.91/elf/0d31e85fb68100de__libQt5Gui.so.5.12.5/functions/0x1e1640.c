@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fileName。
 // rea decompile_all
 // name: QImageReader::fileName
 // address: 0x1e1640

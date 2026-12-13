@@ -1,3 +1,4 @@
+// 功能：写入 Be24Stream。
 // rea decompile_all
 // name: writeBe24Stream
 // address: 0x10869c

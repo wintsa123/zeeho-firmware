@@ -1,3 +1,4 @@
+// 功能：调用 xdr_pointer 并返回其结果。
 // rea decompile_all
 // name: xdr_obj_p
 // address: 0x10ac30

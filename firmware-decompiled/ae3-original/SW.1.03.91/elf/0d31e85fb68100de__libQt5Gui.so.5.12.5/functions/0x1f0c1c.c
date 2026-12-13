@@ -1,3 +1,4 @@
+// 功能：QAccessible：删除 AccessibleInterface。
 // rea decompile_all
 // name: QAccessible::deleteAccessibleInterface
 // address: 0x1f0c1c

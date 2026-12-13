@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QAbstractItemModel::supportedDragActions
 // address: 0x299b84

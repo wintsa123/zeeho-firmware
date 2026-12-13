@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 TextureFromId。
 // rea decompile_all
 // name: QSGEngine::createTextureFromId
 // address: 0x270100

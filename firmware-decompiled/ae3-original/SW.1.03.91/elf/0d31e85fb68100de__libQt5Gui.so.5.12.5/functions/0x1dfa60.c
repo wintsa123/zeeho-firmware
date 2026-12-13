@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentFontChanged。
 // rea decompile_all
 // name: QPlatformFontDialogHelper::currentFontChanged
 // address: 0x1dfa60

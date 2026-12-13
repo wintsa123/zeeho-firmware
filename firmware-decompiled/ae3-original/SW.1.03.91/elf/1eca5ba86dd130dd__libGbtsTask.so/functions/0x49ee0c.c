@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtPacPullVcardListCfm 消息。
 // rea decompile_all
 // name: CsrBtPacPullVcardListCfmDes
 // address: 0x49ee0c

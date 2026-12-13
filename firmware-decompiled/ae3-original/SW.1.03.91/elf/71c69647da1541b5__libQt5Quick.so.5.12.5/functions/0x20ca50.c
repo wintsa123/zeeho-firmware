@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointerEventInstance。
 // rea decompile_all
 // name: QQuickWindowPrivate::pointerEventInstance
 // address: 0x20ca50

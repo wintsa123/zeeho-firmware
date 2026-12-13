@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_family_set_version，不传入参数。
 // rea decompile_all
 // name: genl_family_set_version
 // address: 0x102230

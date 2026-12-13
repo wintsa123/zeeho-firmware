@@ -1,3 +1,4 @@
+// 功能：析构 _Bvector_impl 对象。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_Bvector_impl::~_Bvector_impl
 // address: 0x160b10

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItem::childrenRectChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002bcf1c
 // address: 0x2bcf1c

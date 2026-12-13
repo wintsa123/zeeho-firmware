@@ -1,3 +1,4 @@
+// 功能：处理 AvSuspendCfm。
 // rea decompile_all
 // name: handleAvSuspendCfm
 // address: 0x2dd3b8

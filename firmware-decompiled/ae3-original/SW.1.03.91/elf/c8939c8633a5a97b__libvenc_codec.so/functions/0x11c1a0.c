@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x38 处的操作。
 // rea decompile_all
 // name: H264SetIspInfo
 // address: 0x11c1a0

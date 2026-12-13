@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr、CdcVeLock 的调用。
 // rea decompile_all
 // name: RotateHw1663
 // address: 0x104930

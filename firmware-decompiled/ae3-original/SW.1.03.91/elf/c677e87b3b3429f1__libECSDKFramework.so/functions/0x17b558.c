@@ -1,3 +1,4 @@
+// 功能：ICustomDataResponseImpl：添加 Response。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::addResponse
 // address: 0x17b558

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unlink、rmdir 的调用。
 // rea decompile_all
 // name: remove
 // address: 0x15d358

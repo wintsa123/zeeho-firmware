@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPaintedItem::metaObject
 // address: 0x2f39ac

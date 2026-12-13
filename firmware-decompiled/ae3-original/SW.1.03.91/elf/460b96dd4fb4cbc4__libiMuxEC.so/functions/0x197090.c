@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_size 并返回其结果。
 // rea decompile_all
 // name: pqueue_size
 // address: 0x197090

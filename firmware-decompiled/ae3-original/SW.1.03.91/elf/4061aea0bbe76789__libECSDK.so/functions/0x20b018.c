@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
 // rea decompile_all
 // name: std::deque<CarbitECSDK::ABuffer*,std::allocator<CarbitECSDK::ABuffer*>>::_M_push_back_aux<CarbitECSDK::ABuffer*const&>
 // address: 0x20b018

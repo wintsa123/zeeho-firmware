@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrSize 消息。
 // rea decompile_all
 // name: CsrSizeSer
 // address: 0x23f8c0

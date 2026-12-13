@@ -1,3 +1,4 @@
+// 功能：Key：判断是否为 Valid。
 // rea decompile_all
 // name: QPixmapCache::Key::isValid
 // address: 0x253688

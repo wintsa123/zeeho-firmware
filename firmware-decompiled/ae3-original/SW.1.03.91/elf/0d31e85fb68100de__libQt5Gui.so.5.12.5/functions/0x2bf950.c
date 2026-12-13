@@ -1,3 +1,4 @@
+// 功能：QTextCursor：删除 Char。
 // rea decompile_all
 // name: QTextCursor::deleteChar
 // address: 0x2bf950

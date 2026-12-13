@@ -1,3 +1,4 @@
+// 功能：构造 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::bt::SoundChannel>::CFSharedState
 // address: 0x230780

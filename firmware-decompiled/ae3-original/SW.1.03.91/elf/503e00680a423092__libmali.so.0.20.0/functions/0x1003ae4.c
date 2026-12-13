@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间、比较两个字符串的操作。
 // rea decompile_all
 // name: FUN_01003ae4
 // address: 0x1003ae4

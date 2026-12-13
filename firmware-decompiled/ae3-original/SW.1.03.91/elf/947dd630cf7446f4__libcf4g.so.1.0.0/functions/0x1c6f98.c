@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：查询对象的删除器。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::four_g::FourGRpcRequestHandler,std::allocator<mmi::four_g::FourGRpcRequestHandler>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
 // address: 0x1c6f98

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glClearDepthf。
 // rea decompile_all
 // name: <EXTERNAL>::glClearDepthf
 // address: 0x405a50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr 的调用。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::power::sys_power_state_t>::getSharedState
 // address: 0x159358

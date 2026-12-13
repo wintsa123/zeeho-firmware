@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilGetFolderItemsMPListBuild，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilGetFolderItemsMPListBuild
 // address: 0x236f00

@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 Callbacks。
 // rea decompile_all
 // name: RecordCamera::setCallbacks
 // address: 0x143680

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupSingleton。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::lookupSingleton
 // address: 0x1adab0

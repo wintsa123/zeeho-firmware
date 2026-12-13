@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDatabaseCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtScDatabaseCfmSend
 // address: 0x245d80

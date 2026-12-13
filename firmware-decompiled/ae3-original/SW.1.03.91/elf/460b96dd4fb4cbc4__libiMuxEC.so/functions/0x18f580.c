@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_bsearch_ 并返回其结果。
 // rea decompile_all
 // name: OBJ_bsearch_
 // address: 0x18f580

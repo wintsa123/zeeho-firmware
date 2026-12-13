@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 2。
 // rea decompile_all
 // name: FUN_ffffff800859c2a0
 // address: 0xffffff800859c2a0

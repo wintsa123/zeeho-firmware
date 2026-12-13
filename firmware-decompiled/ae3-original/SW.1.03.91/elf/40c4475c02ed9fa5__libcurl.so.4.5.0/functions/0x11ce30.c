@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_easy_escape。
 // rea decompile_all
 // name: curl_escape
 // address: 0x11ce30

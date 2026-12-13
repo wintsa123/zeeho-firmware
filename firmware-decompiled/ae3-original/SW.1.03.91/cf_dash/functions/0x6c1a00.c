@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 waitingCallNameChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::waitingCallNameChanged
 // address: 0x6c1a00

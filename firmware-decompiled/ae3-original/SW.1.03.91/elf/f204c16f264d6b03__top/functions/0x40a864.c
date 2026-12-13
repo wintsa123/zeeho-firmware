@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dev_to_tty、snprintf 的调用。
 // rea decompile_all
 // name: FUN_0040a864
 // address: 0x40a864

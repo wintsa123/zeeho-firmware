@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_play_pause。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_play_pause
 // address: 0x119d70

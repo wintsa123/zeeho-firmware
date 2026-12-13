@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_elem_lookup，不传入参数。
 // rea decompile_all
 // name: tplg_elem_lookup
 // address: 0x1366f0

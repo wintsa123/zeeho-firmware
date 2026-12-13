@@ -1,3 +1,4 @@
+// 功能：更新 rx_data。
 // rea decompile_all
 // name: update_rx_data
 // address: 0x18c720

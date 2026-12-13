@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompReopenVideoEngine 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompReopenVideoEngine
 // address: 0x1072f0

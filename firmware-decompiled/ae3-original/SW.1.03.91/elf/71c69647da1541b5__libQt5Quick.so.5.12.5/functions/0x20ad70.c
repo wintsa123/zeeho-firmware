@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setClipping。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setClipping
 // address: 0x20ad70

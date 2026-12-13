@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::upgrade::UpgradeManager,std::allocator<mmi::upgrade::UpgradeManager>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::upgrade::UpgradeManager>
 // address: 0x2d0c20

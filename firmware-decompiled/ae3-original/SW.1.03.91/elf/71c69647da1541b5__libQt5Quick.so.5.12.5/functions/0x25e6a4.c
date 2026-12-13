@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 ProjectionMatrixToRect。
 // rea decompile_all
 // name: QSGAbstractRenderer::setProjectionMatrixToRect
 // address: 0x25e6a4

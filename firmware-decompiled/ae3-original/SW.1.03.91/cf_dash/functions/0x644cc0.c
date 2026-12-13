@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::accAdaptiveCruiseFollowingDistanceChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644cc0
 // address: 0x644cc0

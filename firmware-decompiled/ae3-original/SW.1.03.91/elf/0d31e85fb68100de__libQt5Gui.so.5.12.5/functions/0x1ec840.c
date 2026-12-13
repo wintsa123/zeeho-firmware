@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bytesPerLine。
 // rea decompile_all
 // name: QImage::bytesPerLine
 // address: 0x1ec840

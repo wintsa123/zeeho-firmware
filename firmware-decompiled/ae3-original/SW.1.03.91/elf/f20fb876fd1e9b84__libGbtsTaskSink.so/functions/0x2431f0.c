@@ -1,3 +1,4 @@
+// 功能：处理 SppDataCfm。
 // rea decompile_all
 // name: handleSppDataCfm
 // address: 0x2431f0

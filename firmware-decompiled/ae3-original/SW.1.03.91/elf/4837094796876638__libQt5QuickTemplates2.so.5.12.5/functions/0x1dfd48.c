@@ -1,3 +1,4 @@
+// 功能：QQuickMenuSeparator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickMenuSeparator::metaObject
 // address: 0x1dfd48

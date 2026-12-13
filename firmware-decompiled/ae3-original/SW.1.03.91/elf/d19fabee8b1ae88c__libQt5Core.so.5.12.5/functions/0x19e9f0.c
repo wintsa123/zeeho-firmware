@@ -1,3 +1,4 @@
+// 功能：调整已分配内存的大小（realloc）。
 // rea decompile_all
 // name: qRealloc
 // address: 0x19e9f0

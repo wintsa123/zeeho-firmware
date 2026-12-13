@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_mvaprintf，不传入参数。
 // rea decompile_all
 // name: curl_mvaprintf
 // address: 0x1097a0

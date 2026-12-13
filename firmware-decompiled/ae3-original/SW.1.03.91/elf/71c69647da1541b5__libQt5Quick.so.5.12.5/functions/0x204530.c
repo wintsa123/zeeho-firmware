@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFormat::toListFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFormat::toListFormat
 // address: 0x204530

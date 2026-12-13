@@ -1,3 +1,4 @@
+// 功能：QQuickDialog：设置 Header。
 // rea decompile_all
 // name: QQuickDialog::setHeader
 // address: 0x1a4eb4

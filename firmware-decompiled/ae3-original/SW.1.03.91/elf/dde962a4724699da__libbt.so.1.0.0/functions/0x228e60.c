@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>>::construct<mmi::utils::CFFuture<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>,std::shared_ptr<mmi::utils::CFSharedState<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>&>
 // address: 0x228e60

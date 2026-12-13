@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 runListener、pthread_exit 的调用。
 // rea decompile_all
 // name: SocketListener::threadStart
 // address: 0x1075b8

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * 0x19660d + 0x3c6ef35f 的值。
 // rea decompile_all
 // name: celt_lcg_rand
 // address: 0x107ab8

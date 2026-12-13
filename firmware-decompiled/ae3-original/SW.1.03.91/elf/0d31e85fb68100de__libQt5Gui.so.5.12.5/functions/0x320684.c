@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x1e。
 // rea decompile_all
 // name: QPageSize::definitionSize
 // address: 0x320684

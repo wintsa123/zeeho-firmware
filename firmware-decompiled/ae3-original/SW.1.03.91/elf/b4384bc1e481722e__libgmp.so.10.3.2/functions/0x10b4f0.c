@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_bdiv_q，不传入参数。
 // rea decompile_all
 // name: __gmpn_bdiv_q
 // address: 0x10b4f0

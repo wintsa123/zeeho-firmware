@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + -0x70) 的值。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::__cxa_exception_type
 // address: 0x108ae78

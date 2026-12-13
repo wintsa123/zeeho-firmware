@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::~allocator
 // address: 0x212a1c

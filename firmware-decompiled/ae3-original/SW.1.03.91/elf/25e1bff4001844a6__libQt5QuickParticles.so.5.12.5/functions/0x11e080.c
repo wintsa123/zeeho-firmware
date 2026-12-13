@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extendLife。
 // rea decompile_all
 // name: QQuickParticleData::extendLife
 // address: 0x11e080

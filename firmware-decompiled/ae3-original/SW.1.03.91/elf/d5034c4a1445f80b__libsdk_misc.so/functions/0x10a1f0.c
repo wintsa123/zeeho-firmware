@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8_to_utf32。
 // rea decompile_all
 // name: utf8_to_utf32
 // address: 0x10a1f0

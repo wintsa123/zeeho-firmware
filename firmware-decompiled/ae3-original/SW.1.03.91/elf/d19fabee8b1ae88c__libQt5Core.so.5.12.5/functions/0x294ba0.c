@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf、getpwuid_r 的调用。
 // rea decompile_all
 // name: FUN_00294ba0
 // address: 0x294ba0

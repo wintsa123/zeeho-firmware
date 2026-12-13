@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalFileOpenCfm 消息。
 // rea decompile_all
 // name: CsrFsalFileOpenCfmSer
 // address: 0x521bbc

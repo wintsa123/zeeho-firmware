@@ -1,3 +1,4 @@
+// 功能：析构 QUnhandledException 对象。
 // rea decompile_all
 // name: QUnhandledException::~QUnhandledException
 // address: 0x1aa464

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001088f8、FUN_00108a48。
 // rea decompile_all
 // name: DecSpectrumLong
 // address: 0x108d10

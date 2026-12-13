@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execute_command、reap_dead_jobs 的调用。
 // rea decompile_all
 // name: FUN_0041a2dc
 // address: 0x41a2dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qtTexCoordAttributeName
 // address: 0x37a1d8

@@ -1,3 +1,4 @@
+// 功能：调用 generateCRC32 并返回其结果。
 // rea decompile_all
 // name: generateCRC32
 // address: 0x101f10

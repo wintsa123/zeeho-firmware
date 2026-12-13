@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectAll。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectAll
 // address: 0x168160

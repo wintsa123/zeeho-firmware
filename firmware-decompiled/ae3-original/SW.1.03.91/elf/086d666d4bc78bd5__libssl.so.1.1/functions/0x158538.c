@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_ucmp、BN_is_zero 的调用。
 // rea decompile_all
 // name: FUN_00158538
 // address: 0x158538

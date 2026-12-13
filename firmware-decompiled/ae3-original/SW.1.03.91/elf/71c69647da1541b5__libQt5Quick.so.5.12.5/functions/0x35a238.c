@@ -1,3 +1,4 @@
+// 功能：发出 QQuickListView 的 snapModeChanged 信号。
 // rea decompile_all
 // name: QQuickListView::snapModeChanged
 // address: 0x35a238

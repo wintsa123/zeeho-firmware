@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string、overflow_error::overflow_error 的调用。
 // rea decompile_all
 // name: std::__throw_overflow_error
 // address: 0x107cc30

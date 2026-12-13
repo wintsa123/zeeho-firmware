@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idevice_get_udid，不传入参数。
 // rea decompile_all
 // name: idevice_get_udid
 // address: 0x1969c0

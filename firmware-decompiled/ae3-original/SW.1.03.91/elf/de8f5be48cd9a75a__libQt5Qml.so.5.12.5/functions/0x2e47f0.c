@@ -1,3 +1,4 @@
+// 功能：SourceCodeData：判断是否为 Empty。
 // rea decompile_all
 // name: QQmlDataBlob::SourceCodeData::isEmpty
 // address: 0x2e47f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_clear_free、OPENSSL_cleanse 的调用。
 // rea decompile_all
 // name: FUN_0022ba80
 // address: 0x22ba80

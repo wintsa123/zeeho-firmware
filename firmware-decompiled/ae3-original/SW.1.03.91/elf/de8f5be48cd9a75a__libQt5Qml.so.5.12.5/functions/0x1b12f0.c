@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delayedError。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::delayedError
 // address: 0x1b12f0

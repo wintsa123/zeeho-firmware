@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::AEvent>,std::allocator<std::shared_ptr<CarbitECSDK::AEvent>>>::_M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent>const&>
 // address: 0x243d10

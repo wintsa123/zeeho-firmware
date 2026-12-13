@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTransform::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_0032ccf4
 // address: 0x32ccf4

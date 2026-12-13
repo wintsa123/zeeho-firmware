@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x20) != 0 的值。
 // rea decompile_all
 // name: TS_REQ_get_cert_req
 // address: 0x26bf1c

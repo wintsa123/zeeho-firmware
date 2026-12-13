@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlEngine。
 // rea decompile_all
 // name: QtQml::qmlEngine
 // address: 0x1b16e0

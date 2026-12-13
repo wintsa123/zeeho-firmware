@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlContext、QQmlDelegateModel::QQmlDelegateModel 的调用。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::makeModel
 // address: 0x338d70

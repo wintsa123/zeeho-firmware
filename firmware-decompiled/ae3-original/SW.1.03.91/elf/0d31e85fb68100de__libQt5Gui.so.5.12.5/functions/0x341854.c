@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_4 偏移 8 处的操作。
 // rea decompile_all
 // name: qt_find_ellipse_coords
 // address: 0x341854

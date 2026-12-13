@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::c_str、bindtextdomain 的调用。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::open
 // address: 0x2069a0

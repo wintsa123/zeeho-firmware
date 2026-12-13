@@ -1,3 +1,4 @@
+// 功能：QQuickScaleAnimatorJob：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickScaleAnimatorJob::updateCurrentTime
 // address: 0x2515f4

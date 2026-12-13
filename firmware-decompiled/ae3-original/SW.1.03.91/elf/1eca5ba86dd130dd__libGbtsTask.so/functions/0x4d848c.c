@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004d7b4c。
 // rea decompile_all
 // name: sm_aes_csrk_distribute
 // address: 0x4d848c

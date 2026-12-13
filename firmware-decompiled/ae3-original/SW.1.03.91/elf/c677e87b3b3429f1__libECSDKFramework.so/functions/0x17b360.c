@@ -1,3 +1,4 @@
+// 功能：ICustomDataResponseImpl：处理 Error 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::onError
 // address: 0x17b360

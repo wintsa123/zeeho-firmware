@@ -1,3 +1,4 @@
+// 功能：调用 QQuickMenu::titleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001ae2c0
 // address: 0x1ae2c0

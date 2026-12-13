@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd1_pcm_generic_link_slaves
 // address: 0x169f00

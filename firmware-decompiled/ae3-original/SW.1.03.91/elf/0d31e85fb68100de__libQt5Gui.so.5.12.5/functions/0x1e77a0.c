@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorProperty。
 // rea decompile_all
 // name: QTextFormat::colorProperty
 // address: 0x1e77a0

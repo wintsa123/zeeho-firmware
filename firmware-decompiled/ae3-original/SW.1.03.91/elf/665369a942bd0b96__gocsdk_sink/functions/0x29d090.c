@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::std::__detail::_Prime_rehash_policy::_M_next_bkt
 // address: 0x29d090

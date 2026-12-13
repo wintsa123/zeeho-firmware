@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvSecurityControlInd 消息。
 // rea decompile_all
 // name: CsrBtAvSecurityControlIndDes
 // address: 0x4291a4

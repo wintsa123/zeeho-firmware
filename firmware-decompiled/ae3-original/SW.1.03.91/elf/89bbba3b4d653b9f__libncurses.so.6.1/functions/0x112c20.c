@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scr_set_sp，不传入参数。
 // rea decompile_all
 // name: scr_set_sp
 // address: 0x112c20

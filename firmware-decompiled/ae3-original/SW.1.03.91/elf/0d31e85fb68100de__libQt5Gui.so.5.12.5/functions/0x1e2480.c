@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillPath。
 // rea decompile_all
 // name: QPainter::fillPath
 // address: 0x1e2480

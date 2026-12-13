@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、_gnutls_digest_exists 的调用。
 // rea decompile_all
 // name: gnutls_oid_to_digest
 // address: 0x1e559c

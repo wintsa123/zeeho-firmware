@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: QOpenGLWindow::redirected
 // address: 0x23543c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_yank_nth_arg，不传入参数。
 // rea decompile_all
 // name: rl_yank_nth_arg
 // address: 0x1163b0

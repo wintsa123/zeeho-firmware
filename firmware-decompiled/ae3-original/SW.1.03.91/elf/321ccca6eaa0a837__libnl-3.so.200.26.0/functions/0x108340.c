@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_recv，不传入参数。
 // rea decompile_all
 // name: nl_recv
 // address: 0x108340

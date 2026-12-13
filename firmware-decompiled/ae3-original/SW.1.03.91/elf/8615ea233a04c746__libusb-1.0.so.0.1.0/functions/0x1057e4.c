@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010480c、FUN_0010a9b8。
 // rea decompile_all
 // name: libusb_clear_halt
 // address: 0x1057e4

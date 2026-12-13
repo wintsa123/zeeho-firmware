@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、QQuickItem::qt_metacast 的调用。
 // rea decompile_all
 // name: FUN_00108c54
 // address: 0x108c54

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assume_default_colors_sp，不传入参数。
 // rea decompile_all
 // name: assume_default_colors_sp
 // address: 0x113590

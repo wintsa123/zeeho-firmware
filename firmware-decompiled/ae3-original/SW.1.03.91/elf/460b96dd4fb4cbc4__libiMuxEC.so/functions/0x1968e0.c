@@ -1,3 +1,4 @@
+// 功能：调用 ECDSA_sign_ex 并返回其结果。
 // rea decompile_all
 // name: ECDSA_sign_ex
 // address: 0x1968e0

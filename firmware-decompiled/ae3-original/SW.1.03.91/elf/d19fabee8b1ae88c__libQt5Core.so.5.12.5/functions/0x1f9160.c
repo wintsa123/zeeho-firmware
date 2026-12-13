@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Print。
 // rea decompile_all
 // name: QChar::isPrint
 // address: 0x1f9160

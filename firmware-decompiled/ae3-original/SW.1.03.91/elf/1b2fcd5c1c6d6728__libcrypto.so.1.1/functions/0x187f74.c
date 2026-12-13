@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_BIT_STRING_num_asc、ASN1_BIT_STRING_set_bit 的调用。
 // rea decompile_all
 // name: ASN1_BIT_STRING_set_asc
 // address: 0x187f74

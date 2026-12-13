@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x18 处的字段。
 // rea decompile_all
 // name: snd_timer_ginfo_get_card
 // address: 0x19835c

@@ -1,3 +1,4 @@
+// 功能：wostringstream：执行赋值操作。
 // rea decompile_all
 // name: std::__cxx11::wostringstream::operator=
 // address: 0x21bef0

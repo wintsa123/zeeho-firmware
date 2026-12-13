@@ -1,3 +1,4 @@
+// 功能：QAccessibleObject：判断是否为 Valid。
 // rea decompile_all
 // name: QAccessibleObject::isValid
 // address: 0x1f529c

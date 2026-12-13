@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x14。
 // rea decompile_all
 // name: minfGetVmhdTagSize
 // address: 0x10a9b8

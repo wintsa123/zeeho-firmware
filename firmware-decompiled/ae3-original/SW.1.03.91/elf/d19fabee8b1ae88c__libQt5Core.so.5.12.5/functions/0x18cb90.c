@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blockSignals。
 // rea decompile_all
 // name: QObject::blockSignals
 // address: 0x18cb90

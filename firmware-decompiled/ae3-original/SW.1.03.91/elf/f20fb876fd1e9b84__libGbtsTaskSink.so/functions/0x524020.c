@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrFsalDirChangeCfm 消息。
 // rea decompile_all
 // name: CsrFsalDirChangeCfmDes
 // address: 0x524020

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_READ_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_TDes
 // address: 0x45ba6c

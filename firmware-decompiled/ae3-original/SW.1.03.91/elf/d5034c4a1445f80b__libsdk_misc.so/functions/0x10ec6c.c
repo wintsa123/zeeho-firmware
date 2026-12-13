@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 weakref_impl::removeStrongRef、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: android::RefBase::decStrong
 // address: 0x10ec6c

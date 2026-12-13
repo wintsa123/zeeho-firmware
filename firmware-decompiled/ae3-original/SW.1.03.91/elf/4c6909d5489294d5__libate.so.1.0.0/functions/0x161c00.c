@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_incr。
 // rea decompile_all
 // name: std::_Bit_iterator_base::_M_incr
 // address: 0x161c00

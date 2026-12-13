@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_numeric_to_ip6addr。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_numeric_to_ip6addr
 // address: 0x100b90

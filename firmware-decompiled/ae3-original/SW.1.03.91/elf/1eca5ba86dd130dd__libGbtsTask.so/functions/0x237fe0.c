@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgConnectionClose，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgConnectionClose
 // address: 0x237fe0

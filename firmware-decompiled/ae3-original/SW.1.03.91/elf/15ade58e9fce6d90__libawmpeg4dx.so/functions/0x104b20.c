@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetCBP311P 并返回其结果。
 // rea decompile_all
 // name: Mp4GetCBP311P
 // address: 0x104b20

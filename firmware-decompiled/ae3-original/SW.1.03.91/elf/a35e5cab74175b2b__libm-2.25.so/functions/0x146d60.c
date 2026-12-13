@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__expf_finite 的调用。
 // rea decompile_all
 // name: __sinhf_finite
 // address: 0x146d60

@@ -1,3 +1,4 @@
+// 功能：发出 QClipboard 的 findBufferChanged 信号。
 // rea decompile_all
 // name: QClipboard::findBufferChanged
 // address: 0x3d549c

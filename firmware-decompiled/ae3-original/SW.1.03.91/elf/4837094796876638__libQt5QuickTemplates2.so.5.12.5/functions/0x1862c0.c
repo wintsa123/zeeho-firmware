@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topInsetChanged。
 // rea decompile_all
 // name: QQuickLabel::topInsetChanged
 // address: 0x1862c0

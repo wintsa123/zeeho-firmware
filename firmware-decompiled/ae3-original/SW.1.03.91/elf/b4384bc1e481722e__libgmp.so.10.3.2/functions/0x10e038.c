@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_random2、__gmp_randinit_mt_noseed 的调用。
 // rea decompile_all
 // name: __gmpf_random2
 // address: 0x10e038

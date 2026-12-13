@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseDoubleClickEvent。
 // rea decompile_all
 // name: QQuickWindow::mouseDoubleClickEvent
 // address: 0x20c670

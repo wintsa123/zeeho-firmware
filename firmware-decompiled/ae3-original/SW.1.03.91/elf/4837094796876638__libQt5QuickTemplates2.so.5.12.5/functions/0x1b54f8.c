@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 BrightText。
 // rea decompile_all
 // name: QQuickPalette::setBrightText
 // address: 0x1b54f8

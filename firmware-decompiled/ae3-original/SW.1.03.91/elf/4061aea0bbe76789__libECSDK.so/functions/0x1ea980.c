@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_Lock_，不传入参数。
 // rea decompile_all
 // name: mDNS_Lock_
 // address: 0x1ea980

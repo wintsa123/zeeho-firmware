@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：启动 ListeningRecorderData。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::startListeningRecorderData
 // address: 0x158a48

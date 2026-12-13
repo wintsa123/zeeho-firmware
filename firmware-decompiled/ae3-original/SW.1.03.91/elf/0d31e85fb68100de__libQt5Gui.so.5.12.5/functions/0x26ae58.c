@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::testAttribute、QGuiApplication::primaryScreen 的调用。
 // rea decompile_all
 // name: qt_defaultDpiX
 // address: 0x26ae58

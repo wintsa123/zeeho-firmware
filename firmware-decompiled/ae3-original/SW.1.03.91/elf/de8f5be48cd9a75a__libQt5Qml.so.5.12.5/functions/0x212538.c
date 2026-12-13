@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QJSEngine::throwError。
 // rea decompile_all
 // name: FUN_00212538
 // address: 0x212538

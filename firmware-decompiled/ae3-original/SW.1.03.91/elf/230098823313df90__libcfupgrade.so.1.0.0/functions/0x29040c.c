@@ -1,3 +1,4 @@
+// 功能：UpgradeService：添加 UpgradeReason。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::addUpgradeReason
 // address: 0x29040c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、read 的调用。
 // rea decompile_all
 // name: FUN_00124600
 // address: 0x124600

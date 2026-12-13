@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、strchr 的调用。
 // rea decompile_all
 // name: __b64_pton
 // address: 0x1092e8

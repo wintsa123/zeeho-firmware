@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rpc_dtablesize、__rpc_thread_svc_fdset 的调用。
 // rea decompile_all
 // name: xprt_unregister
 // address: 0x1f4ee8

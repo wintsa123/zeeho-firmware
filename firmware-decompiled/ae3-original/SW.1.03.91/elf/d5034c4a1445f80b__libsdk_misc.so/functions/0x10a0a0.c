@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release_storage。
 // rea decompile_all
 // name: android::VectorImpl::release_storage
 // address: 0x10a0a0

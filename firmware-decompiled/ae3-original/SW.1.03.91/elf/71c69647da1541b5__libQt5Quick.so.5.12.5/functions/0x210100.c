@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：处理 GeometryChanged。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::handleGeometryChanged
 // address: 0x210100

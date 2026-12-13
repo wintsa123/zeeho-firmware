@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize、isLineTerminator 的调用。
 // rea decompile_all
 // name: QQmlJS::Lexer::scanRegExp
 // address: 0x1cf0d0

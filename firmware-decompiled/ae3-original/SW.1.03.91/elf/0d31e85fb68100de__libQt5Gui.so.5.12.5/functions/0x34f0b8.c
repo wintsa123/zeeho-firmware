@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 PageMargins。
 // rea decompile_all
 // name: QPdfEngine::setPageMargins
 // address: 0x34f0b8

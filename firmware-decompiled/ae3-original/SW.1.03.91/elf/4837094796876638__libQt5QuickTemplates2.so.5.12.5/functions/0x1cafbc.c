@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTransition::animations、QQuickAbstractAnimation::complete 的调用。
 // rea decompile_all
 // name: FUN_001cafbc
 // address: 0x1cafbc

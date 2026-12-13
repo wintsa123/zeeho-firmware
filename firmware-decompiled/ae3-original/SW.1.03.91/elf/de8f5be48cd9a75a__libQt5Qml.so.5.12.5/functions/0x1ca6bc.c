@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reparseAsFormalParameterList 的调用。
 // rea decompile_all
 // name: QQmlJS::AST::ExpressionNode::reparseAsFormalParameterList
 // address: 0x1ca6bc

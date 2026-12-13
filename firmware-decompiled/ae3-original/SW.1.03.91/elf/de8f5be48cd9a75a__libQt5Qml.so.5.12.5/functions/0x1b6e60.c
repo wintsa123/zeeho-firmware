@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：设置 RootIndex。
 // rea decompile_all
 // name: QQmlDelegateModel::setRootIndex
 // address: 0x1b6e60

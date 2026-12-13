@@ -1,3 +1,4 @@
+// 功能：PXC：注册 SimilarSoundingWords。
 // rea decompile_all
 // name: CarbitECSDK::PXC::registerSimilarSoundingWords
 // address: 0x1ea5b0

@@ -1,3 +1,4 @@
+// 功能：QQuickMnemonicLabel：判断是否为 MnemonicVisible。
 // rea decompile_all
 // name: QQuickMnemonicLabel::isMnemonicVisible
 // address: 0x11dfdc

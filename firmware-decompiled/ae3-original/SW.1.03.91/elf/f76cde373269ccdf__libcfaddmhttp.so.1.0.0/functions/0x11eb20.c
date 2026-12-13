@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_select_on_copy。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>>::_S_select_on_copy
 // address: 0x11eb20

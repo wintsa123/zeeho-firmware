@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickFlickable::isInteractive
 // address: 0x324b54

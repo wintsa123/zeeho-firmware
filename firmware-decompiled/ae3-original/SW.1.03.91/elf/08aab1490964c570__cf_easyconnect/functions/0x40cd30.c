@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECSDKFrameWork::ECSDKConfig::setUUID。
 // rea decompile_all
 // name: <EXTERNAL>::ECSDKFrameWork::ECSDKConfig::setUUID
 // address: 0x40cd30

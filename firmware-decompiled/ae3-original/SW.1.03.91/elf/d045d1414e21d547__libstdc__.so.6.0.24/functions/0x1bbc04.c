@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::pptr、streambuf::gptr 的调用。
 // rea decompile_all
 // name: std::strstreambuf::seekoff
 // address: 0x1bbc04

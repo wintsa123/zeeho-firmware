@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UI_method_get_opener
 // address: 0x2cc8b0

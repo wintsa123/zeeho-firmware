@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 ScreenWidth。
 // rea decompile_all
 // name: android::HwDisplay::getScreenWidth
 // address: 0x105374

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_DecryptInit_ex。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_DecryptInit_ex
 // address: 0x4052e0

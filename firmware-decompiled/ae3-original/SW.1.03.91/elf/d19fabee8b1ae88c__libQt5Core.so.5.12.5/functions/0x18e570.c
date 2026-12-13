@@ -1,3 +1,4 @@
+// 功能：构造 QMetaStringTable 对象。
 // rea decompile_all
 // name: QMetaStringTable::QMetaStringTable
 // address: 0x18e570

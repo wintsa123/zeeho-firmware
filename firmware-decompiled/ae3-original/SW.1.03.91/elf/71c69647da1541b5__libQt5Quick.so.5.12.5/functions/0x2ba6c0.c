@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 FocusNavigation。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setFocusNavigation
 // address: 0x2ba6c0

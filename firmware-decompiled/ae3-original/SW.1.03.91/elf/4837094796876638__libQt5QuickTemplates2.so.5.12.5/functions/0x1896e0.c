@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 Pressed。
 // rea decompile_all
 // name: QQuickScrollBar::setPressed
 // address: 0x1896e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapc_set_notification_enable，不传入参数。
 // rea decompile_all
 // name: mapc_set_notification_enable
 // address: 0x237590

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nlmsg_get_creds
 // address: 0x11074c

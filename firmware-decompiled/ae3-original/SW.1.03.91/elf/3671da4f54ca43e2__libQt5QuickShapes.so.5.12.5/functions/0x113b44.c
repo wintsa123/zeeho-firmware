@@ -1,3 +1,4 @@
+// 功能：QQuickShapeRadialGradient：设置 CenterY。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::setCenterY
 // address: 0x113b44

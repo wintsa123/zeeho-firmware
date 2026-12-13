@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
 // rea decompile_all
 // name: DM_DATA_TO_HCI_IND_TSerFree
 // address: 0x45f74c

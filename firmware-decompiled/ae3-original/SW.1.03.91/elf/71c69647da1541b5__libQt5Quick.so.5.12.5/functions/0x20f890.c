@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoverEnabled。
 // rea decompile_all
 // name: QQuickMouseArea::hoverEnabled
 // address: 0x20f890

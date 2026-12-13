@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 MirrorLoop。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getMirrorLoop
 // address: 0x239518

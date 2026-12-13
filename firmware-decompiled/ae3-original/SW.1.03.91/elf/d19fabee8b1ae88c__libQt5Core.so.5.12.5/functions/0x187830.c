@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginInsertRows。
 // rea decompile_all
 // name: QAbstractItemModel::beginInsertRows
 // address: 0x187830

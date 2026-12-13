@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 尺寸。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setSize
 // address: 0x28c200

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 - 4 的值。
 // rea decompile_all
 // name: nla_len
 // address: 0x109a9c

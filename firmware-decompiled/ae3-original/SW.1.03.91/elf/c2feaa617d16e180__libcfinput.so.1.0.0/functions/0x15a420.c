@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：比较两个值是否相等。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<mmi::input::KeyCode_const,unsigned_char>>::operator==
 // address: 0x15a420

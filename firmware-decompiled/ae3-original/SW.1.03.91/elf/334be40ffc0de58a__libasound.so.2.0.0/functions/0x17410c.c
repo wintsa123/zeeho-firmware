@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search 的调用。
 // rea decompile_all
 // name: snd1_pcm_rate_get_default_converter
 // address: 0x17410c

@@ -1,3 +1,4 @@
+// 功能：SparseArray：查找 Node。
 // rea decompile_all
 // name: QV4::SparseArray::findNode
 // address: 0x21e17c

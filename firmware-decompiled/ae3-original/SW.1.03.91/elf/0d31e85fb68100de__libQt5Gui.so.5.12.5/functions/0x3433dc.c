@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0034144c、FUN_003413d4。
 // rea decompile_all
 // name: QPainterPath::arcTo
 // address: 0x3433dc

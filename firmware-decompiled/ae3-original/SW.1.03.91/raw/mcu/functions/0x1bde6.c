@@ -1,3 +1,4 @@
+// 功能：将 (param_2 & 7) << 0x1b | *param_1 & 0xc7ffffff 写入 *param_1。
 // rea decompile_all
 // name: FUN_0001bde6
 // address: 0x1bde6

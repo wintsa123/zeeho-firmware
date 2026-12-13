@@ -1,3 +1,4 @@
+// 功能：处理 HidhConnectAcceptCfm。
 // rea decompile_all
 // name: handleHidhConnectAcceptCfm
 // address: 0x236670

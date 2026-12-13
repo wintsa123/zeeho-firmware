@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetAbpSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetAbpSetting
 // address: 0x181f20

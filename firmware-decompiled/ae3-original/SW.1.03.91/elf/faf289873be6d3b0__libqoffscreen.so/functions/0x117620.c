@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Select_Charmap，不传入参数。
 // rea decompile_all
 // name: FT_Select_Charmap
 // address: 0x117620

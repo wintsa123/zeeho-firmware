@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dec。
 // rea decompile_all
 // name: <EXTERNAL>::dec
 // address: 0x1b4e50

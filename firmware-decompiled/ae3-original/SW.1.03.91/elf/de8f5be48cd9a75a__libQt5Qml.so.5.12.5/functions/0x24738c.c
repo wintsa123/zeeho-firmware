@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::MemoryManager::allocData 的调用。
 // rea decompile_all
 // name: FUN_0024738c
 // address: 0x24738c

@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：重置 FilterGroup。
 // rea decompile_all
 // name: QQmlDelegateModel::resetFilterGroup
 // address: 0x1b4430

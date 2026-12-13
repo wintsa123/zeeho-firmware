@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、i2d_ASN1_INTEGER 的调用。
 // rea decompile_all
 // name: DSA_size
 // address: 0x2ad9c0

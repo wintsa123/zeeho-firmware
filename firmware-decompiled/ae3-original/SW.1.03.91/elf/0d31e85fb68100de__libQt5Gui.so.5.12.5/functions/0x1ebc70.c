@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentPos。
 // rea decompile_all
 // name: QScrollPrepareEvent::contentPos
 // address: 0x1ebc70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00502c6c。
 // rea decompile_all
 // name: CsrBtUtilSdrGetServiceUuid32AndResult
 // address: 0x502fa4

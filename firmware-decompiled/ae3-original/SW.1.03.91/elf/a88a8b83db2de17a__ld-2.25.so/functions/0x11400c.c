@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_tlsdesc_resolve_hold_fixup 的调用。
 // rea decompile_all
 // name: _dl_tlsdesc_resolve_hold
 // address: 0x11400c

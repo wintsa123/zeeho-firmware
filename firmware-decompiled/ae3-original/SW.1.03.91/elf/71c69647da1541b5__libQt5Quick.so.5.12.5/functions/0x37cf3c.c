@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：解析 Log。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::parseLog
 // address: 0x37cf3c

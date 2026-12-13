@@ -1,3 +1,4 @@
+// 功能：读取 tile_offset。
 // rea decompile_all
 // name: get_tile_offset
 // address: 0x104ca0

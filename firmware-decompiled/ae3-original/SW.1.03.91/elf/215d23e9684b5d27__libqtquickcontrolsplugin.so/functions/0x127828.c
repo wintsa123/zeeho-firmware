@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QPersistentModelIndex::operator_cast_to_QModelIndex_。
 // rea decompile_all
 // name: FUN_00127828
 // address: 0x127828

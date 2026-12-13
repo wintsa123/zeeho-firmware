@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::customParser、QMapNodeBase::nextNode 的调用。
 // rea decompile_all
 // name: FUN_00208b74
 // address: 0x208b74

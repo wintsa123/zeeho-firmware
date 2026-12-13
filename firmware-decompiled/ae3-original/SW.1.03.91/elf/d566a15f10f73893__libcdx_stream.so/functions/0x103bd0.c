@@ -1,3 +1,4 @@
+// 功能：调用 CdxHttpAuthenticate 并返回其结果。
 // rea decompile_all
 // name: CdxHttpAuthenticate
 // address: 0x103bd0

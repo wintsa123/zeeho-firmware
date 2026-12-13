@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 颜色。
 // rea decompile_all
 // name: QBrush::setColor
 // address: 0x2f12a4

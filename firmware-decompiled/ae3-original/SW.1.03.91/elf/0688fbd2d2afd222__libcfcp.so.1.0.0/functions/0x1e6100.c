@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>,std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>>
 // address: 0x1e6100

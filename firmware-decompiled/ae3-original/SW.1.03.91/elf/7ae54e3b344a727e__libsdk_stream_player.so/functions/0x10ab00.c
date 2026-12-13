@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：隐藏 Picture_TV。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::hidePicture_TV
 // address: 0x10ab00

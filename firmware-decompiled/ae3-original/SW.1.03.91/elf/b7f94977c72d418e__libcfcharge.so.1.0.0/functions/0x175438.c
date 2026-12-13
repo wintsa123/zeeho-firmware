@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(mmi::mmi_error_t)>>>::construct<std::function<void(mmi::mmi_error_t)>,std::function<void(mmi::mmi_error_t)>>
 // address: 0x175438

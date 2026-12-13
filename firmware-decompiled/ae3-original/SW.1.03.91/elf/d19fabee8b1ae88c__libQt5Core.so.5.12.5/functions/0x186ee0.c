@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scope。
 // rea decompile_all
 // name: QMetaEnum::scope
 // address: 0x186ee0

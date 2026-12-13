@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x30) + 4) 的值。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::signalOffset
 // address: 0x2b9ed8

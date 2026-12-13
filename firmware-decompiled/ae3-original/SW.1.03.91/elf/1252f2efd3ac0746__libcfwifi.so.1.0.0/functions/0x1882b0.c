@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::weak_ptr<mmi::wifi::IWiFiEventObserver>*>,std::weak_ptr<mmi::wifi::IWiFiEventObserver>*>
 // address: 0x1882b0

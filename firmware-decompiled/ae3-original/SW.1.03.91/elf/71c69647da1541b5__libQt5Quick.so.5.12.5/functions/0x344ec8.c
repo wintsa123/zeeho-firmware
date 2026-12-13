@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindow::activeFocusItem 的调用。
 // rea decompile_all
 // name: QQuickWindowAttached::activeFocusItem
 // address: 0x344ec8

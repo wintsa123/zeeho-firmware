@@ -1,3 +1,4 @@
+// 功能：读取 QBuffer 的尺寸。
 // rea decompile_all
 // name: QBuffer::size
 // address: 0x24e870

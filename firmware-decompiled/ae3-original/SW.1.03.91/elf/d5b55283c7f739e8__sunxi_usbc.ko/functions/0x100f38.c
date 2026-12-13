@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、hw_rmmod_usb_host 的调用。
 // rea decompile_all
 // name: otg_device_chose
 // address: 0x100f38

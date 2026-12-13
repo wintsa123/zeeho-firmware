@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::hueF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::hueF
 // address: 0x109830

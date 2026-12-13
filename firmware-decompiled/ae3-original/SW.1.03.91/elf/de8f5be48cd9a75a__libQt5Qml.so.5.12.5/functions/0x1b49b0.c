@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::insert。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::insert
 // address: 0x1b49b0

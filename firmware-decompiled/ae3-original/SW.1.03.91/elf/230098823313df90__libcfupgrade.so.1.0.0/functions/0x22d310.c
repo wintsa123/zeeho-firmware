@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::vector<S19Segment,std::allocator<S19Segment>>,std::move_iterator<std::vector<S19Segment,std::allocator<S19Segment>>*>>
 // address: 0x22d310

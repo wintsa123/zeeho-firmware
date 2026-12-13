@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 RenderType。
 // rea decompile_all
 // name: QQuickText::setRenderType
 // address: 0x2fa7b4

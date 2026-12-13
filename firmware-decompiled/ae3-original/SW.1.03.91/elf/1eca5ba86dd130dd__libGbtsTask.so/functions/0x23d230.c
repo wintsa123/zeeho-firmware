@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScoSetEScoParms，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScoSetEScoParms
 // address: 0x23d230

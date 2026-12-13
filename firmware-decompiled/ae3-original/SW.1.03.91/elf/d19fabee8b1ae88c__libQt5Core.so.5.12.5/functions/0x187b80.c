@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnType。
 // rea decompile_all
 // name: QMetaMethod::returnType
 // address: 0x187b80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREADID_current、CRYPTO_lock 的调用。
 // rea decompile_all
 // name: FUN_002b6328
 // address: 0x2b6328

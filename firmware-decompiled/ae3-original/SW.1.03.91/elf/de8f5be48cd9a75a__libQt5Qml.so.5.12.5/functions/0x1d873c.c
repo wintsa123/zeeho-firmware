@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 JSClass。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerJSClass
 // address: 0x1d873c

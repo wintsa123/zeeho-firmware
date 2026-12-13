@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxSockDisableTcpKeepalive。
 // rea decompile_all
 // name: <EXTERNAL>::CdxSockDisableTcpKeepalive
 // address: 0x103ca0

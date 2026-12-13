@@ -1,3 +1,4 @@
+// 功能：析构 thread 对象。
 // rea decompile_all
 // name: std::thread::~thread
 // address: 0x17d150

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: QClipboard::mimeData
 // address: 0x215eac

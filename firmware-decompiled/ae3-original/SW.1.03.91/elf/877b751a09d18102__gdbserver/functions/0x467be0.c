@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、opendir 的调用。
 // rea decompile_all
 // name: FUN_00467be0
 // address: 0x467be0

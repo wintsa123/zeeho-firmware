@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 Bottom。
 // rea decompile_all
 // name: QQuickAnchors::resetBottom
 // address: 0x20d5e0

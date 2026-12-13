@@ -1,3 +1,4 @@
+// 功能：构造 QQuickColor 对象。
 // rea decompile_all
 // name: QQuickColor::QQuickColor
 // address: 0x11b640

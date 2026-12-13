@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、sub_sort_accorind_time 的调用。
 // rea decompile_all
 // name: sub_post_process
 // address: 0x1114dc

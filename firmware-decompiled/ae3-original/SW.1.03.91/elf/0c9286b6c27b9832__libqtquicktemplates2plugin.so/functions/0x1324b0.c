@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPage::QQuickPage。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPage::QQuickPage
 // address: 0x1324b0

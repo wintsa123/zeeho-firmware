@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：处理 StatusChanged 事件。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::onStatusChanged
 // address: 0x292fdc

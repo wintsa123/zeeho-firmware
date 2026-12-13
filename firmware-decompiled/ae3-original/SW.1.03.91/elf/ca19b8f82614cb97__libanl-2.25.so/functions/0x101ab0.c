@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、pthread_setcancelstate 的调用。
 // rea decompile_all
 // name: getaddrinfo_a
 // address: 0x101ab0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f850 是否为空。
 // rea decompile_all
 // name: ap_has_a2dp
 // address: 0x26a160

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DisplayShowPic。
 // rea decompile_all
 // name: DisplayShowPic
 // address: 0x11fc70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::componentComplete、QUrl::isValid 的调用。
 // rea decompile_all
 // name: QQuickImageBase::componentComplete
 // address: 0x31a434

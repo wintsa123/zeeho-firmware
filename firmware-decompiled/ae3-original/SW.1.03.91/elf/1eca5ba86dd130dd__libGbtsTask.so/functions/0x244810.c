@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgUtilInitConnLocal，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilInitConnLocal
 // address: 0x244810

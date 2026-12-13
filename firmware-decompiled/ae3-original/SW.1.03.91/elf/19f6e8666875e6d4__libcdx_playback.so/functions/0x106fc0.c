@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSetCallback
 // address: 0x106fc0

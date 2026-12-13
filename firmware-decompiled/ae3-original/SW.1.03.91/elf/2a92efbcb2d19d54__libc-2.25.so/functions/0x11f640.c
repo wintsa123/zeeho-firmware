@@ -1,3 +1,4 @@
+// 功能：启动 C 运行时并调用主函数。
 // rea decompile_all
 // name: __libc_start_main
 // address: 0x11f640

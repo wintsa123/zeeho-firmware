@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dictionary_unset。
 // rea decompile_all
 // name: dictionary_unset
 // address: 0x101be0

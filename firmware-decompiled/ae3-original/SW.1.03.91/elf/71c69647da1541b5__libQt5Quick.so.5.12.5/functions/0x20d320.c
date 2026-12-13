@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::pixelSize。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::pixelSize
 // address: 0x20d320

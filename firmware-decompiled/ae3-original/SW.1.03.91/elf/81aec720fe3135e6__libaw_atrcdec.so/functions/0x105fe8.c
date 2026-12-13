@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCget_bits1 的调用。
 // rea decompile_all
 // name: AudioATRCdecode210
 // address: 0x105fe8

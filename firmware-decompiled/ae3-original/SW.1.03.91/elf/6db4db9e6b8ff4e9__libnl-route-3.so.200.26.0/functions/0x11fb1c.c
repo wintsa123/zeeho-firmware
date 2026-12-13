@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcasecmp、strtoul 的调用。
 // rea decompile_all
 // name: rtnl_tc_str2handle
 // address: 0x11fb1c

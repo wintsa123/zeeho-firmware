@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PBE_alg_add_type 并返回其结果。
 // rea decompile_all
 // name: EVP_PBE_alg_add_type
 // address: 0x1996a0

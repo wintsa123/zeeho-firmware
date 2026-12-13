@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_TYPE_new 的调用。
 // rea decompile_all
 // name: PKCS7_set_digest
 // address: 0x245eb0

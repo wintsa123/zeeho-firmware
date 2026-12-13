@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_delete_structure2。
 // rea decompile_all
 // name: asn1_delete_structure
 // address: 0x109f84

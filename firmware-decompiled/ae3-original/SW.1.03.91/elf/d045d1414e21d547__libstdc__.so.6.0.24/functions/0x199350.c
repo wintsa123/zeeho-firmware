@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_init_primary_exception，不传入参数。
 // rea decompile_all
 // name: __cxa_init_primary_exception
 // address: 0x199350

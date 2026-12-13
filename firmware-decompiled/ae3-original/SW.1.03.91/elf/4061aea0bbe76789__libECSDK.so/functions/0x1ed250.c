@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_command。
 // rea decompile_all
 // name: adb_command
 // address: 0x1ed250

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdx_uint8、memcmp 的调用。
 // rea decompile_all
 // name: AsfPrintGuid
 // address: 0x11b444

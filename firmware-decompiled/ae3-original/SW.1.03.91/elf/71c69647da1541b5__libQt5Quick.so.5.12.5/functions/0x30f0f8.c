@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFocusEvent::reason、QTextCursor::hasSelection 的调用。
 // rea decompile_all
 // name: FUN_0030f0f8
 // address: 0x30f0f8

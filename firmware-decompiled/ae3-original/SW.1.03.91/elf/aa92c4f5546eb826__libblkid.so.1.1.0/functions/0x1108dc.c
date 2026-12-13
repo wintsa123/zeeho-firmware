@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00110824。
 // rea decompile_all
 // name: blkid_probe_lookup_value
 // address: 0x1108dc

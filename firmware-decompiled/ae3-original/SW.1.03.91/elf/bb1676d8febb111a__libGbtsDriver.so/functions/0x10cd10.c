@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_print_uart_Rx，不传入参数。
 // rea decompile_all
 // name: driver_print_uart_Rx
 // address: 0x10cd10

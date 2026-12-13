@@ -1,3 +1,4 @@
+// 功能：析构 QObjectData 对象。
 // rea decompile_all
 // name: QObjectData::~QObjectData
 // address: 0x18b020

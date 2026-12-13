@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::keyPressEvent
 // address: 0x187b30

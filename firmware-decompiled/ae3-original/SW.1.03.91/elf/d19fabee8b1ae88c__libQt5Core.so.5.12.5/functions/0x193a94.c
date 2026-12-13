@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractAnimation::stateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00193a94
 // address: 0x193a94

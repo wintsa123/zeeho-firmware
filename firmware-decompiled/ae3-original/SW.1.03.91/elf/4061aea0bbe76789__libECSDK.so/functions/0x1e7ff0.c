@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uninstall_app，不传入参数。
 // rea decompile_all
 // name: uninstall_app
 // address: 0x1e7ff0

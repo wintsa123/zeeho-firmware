@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x480 的值。
 // rea decompile_all
 // name: rtnl_link_get_phys_port_name
 // address: 0x1285d4

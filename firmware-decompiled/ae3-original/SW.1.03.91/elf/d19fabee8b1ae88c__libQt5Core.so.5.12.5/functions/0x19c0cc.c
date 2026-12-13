@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uname、buildCpuArchitecture 的调用。
 // rea decompile_all
 // name: QSysInfo::currentCpuArchitecture
 // address: 0x19c0cc

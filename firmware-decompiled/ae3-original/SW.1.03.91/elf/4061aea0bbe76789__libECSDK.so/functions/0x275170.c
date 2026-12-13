@@ -1,3 +1,4 @@
+// 功能：UsbTransport：创建 Socket。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::createSocket
 // address: 0x275170

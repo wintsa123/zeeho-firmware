@@ -1,3 +1,4 @@
+// 功能：QString：在末尾追加内容。
 // rea decompile_all
 // name: QString::append
 // address: 0x18c310

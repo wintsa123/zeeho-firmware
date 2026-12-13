@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 InterfaceNameForID、DNSTypeName 的调用。
 // rea decompile_all
 // name: GetServerForQuestion
 // address: 0x29a9d8

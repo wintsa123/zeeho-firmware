@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: DSA_meth_get_mod_exp
 // address: 0x1cbee0

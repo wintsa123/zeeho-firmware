@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data。
 // rea decompile_all
 // name: asio::local::basic_endpoint<asio::local::stream_protocol>::data
 // address: 0x1ec7e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmBnepDisconnectRes_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtBslXStateBslDisconnectResHandler
 // address: 0x40df78

@@ -1,3 +1,4 @@
+// 功能：处理 A2dpCloseCfm。
 // rea decompile_all
 // name: handleA2dpCloseCfm
 // address: 0x2f4674

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamControl 的调用。
 // rea decompile_all
 // name: __CdxMkvParserClrForceStop
 // address: 0x1812d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libconfig_yyset_extra、__errno_location 的调用。
 // rea decompile_all
 // name: libconfig_yylex_init_extra
 // address: 0x10bae4

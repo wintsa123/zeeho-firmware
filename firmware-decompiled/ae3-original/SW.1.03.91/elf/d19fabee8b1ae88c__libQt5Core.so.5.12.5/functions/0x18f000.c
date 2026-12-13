@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromNativeSeparators。
 // rea decompile_all
 // name: QDir::fromNativeSeparators
 // address: 0x18f000

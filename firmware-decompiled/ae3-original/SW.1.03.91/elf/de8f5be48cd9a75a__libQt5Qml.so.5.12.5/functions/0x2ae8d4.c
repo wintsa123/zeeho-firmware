@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: FUN_002ae8d4
 // address: 0x2ae8d4

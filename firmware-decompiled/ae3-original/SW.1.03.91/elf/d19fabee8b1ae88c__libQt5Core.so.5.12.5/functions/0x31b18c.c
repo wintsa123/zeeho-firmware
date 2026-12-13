@@ -1,3 +1,4 @@
+// 功能：QTextStream：读取 Line。
 // rea decompile_all
 // name: QTextStream::readLine
 // address: 0x31b18c

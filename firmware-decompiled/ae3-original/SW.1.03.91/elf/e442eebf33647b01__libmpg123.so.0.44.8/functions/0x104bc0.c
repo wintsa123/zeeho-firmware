@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_errcode，不传入参数。
 // rea decompile_all
 // name: mpg123_errcode
 // address: 0x104bc0

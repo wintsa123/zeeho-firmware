@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get0、ASN1_OCTET_STRING_cmp 的调用。
 // rea decompile_all
 // name: FUN_00228998
 // address: 0x228998

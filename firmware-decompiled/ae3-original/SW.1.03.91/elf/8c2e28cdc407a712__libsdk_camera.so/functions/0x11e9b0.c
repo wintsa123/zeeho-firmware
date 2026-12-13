@@ -1,3 +1,4 @@
+// 功能：调用 supportFocusModeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportFocusModeValue
 // address: 0x11e9b0

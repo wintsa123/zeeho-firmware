@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qtTrId。
 // rea decompile_all
 // name: <EXTERNAL>::qtTrId
 // address: 0x1b3130

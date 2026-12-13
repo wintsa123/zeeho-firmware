@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxHttpStreamForceStop、httpStreamQuit 的调用。
 // rea decompile_all
 // name: __CdxHttpStreamClose
 // address: 0x10e7d4

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：禁用 ComponentComplete。
 // rea decompile_all
 // name: QQuickDesignerSupport::disableComponentComplete
 // address: 0x3b34b8

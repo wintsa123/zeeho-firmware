@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 modelChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::modelChanged
 // address: 0x369f64

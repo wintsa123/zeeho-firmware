@@ -1,3 +1,4 @@
+// 功能：QQuickView：调整大小 模式。
 // rea decompile_all
 // name: QQuickView::resizeMode
 // address: 0x32d38c

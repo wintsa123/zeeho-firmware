@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、isatty 的调用。
 // rea decompile_all
 // name: FUN_0012cc50
 // address: 0x12cc50

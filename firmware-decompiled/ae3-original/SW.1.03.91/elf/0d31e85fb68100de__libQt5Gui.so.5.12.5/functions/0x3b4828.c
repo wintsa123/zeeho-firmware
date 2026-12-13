@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugMessage：执行赋值操作。
 // rea decompile_all
 // name: QOpenGLDebugMessage::operator=
 // address: 0x3b4828

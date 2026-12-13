@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hasComment 的调用。
 // rea decompile_all
 // name: Json::Value::getComment[abi:cxx11]
 // address: 0x11a4e8

@@ -1,3 +1,4 @@
+// 功能：调用 SSLv3_server_method 并返回其结果。
 // rea decompile_all
 // name: SSLv3_server_method
 // address: 0x192100

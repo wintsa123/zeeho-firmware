@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endArray。
 // rea decompile_all
 // name: QCborStreamWriter::endArray
 // address: 0x188d40

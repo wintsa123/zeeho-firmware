@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::addCacheableShaderFromSourceFile。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::addCacheableShaderFromSourceFile
 // address: 0x110e30

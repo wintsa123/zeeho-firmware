@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toupper 的调用。
 // rea decompile_all
 // name: av_metadata_get
 // address: 0x19d31c

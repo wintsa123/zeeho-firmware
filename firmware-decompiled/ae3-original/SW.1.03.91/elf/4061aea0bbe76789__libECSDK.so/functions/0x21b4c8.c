@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 HardwareAuthState。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendHardwareAuthState
 // address: 0x21b4c8

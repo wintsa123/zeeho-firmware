@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CorrectAudioStreamId。
 // rea decompile_all
 // name: CorrectAudioStreamId
 // address: 0x10deb0

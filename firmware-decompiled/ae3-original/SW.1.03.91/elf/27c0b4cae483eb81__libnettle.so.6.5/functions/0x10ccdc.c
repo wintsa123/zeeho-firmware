@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_camellia_invert_key。
 // rea decompile_all
 // name: nettle_camellia128_invert_key
 // address: 0x10ccdc

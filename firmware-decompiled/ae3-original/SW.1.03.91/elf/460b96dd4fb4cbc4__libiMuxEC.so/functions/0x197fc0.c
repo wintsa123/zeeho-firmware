@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CipherFinal_ex 并返回其结果。
 // rea decompile_all
 // name: EVP_CipherFinal_ex
 // address: 0x197fc0

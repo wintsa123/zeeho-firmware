@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare。
 // rea decompile_all
 // name: QSGDistanceFieldStyledTextMaterial::compare
 // address: 0x213090

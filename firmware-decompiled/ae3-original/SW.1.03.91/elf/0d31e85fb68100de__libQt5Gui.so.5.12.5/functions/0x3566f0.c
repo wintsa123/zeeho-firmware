@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Image。
 // rea decompile_all
 // name: QPdfEngine::drawImage
 // address: 0x3566f0

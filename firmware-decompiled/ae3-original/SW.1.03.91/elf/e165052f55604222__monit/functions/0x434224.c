@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StringBuffer_append、getpid 的调用。
 // rea decompile_all
 // name: status_xml
 // address: 0x434224

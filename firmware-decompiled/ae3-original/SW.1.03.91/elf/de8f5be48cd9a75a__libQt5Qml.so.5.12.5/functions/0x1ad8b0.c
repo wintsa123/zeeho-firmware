@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toGadget。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::toGadget
 // address: 0x1ad8b0

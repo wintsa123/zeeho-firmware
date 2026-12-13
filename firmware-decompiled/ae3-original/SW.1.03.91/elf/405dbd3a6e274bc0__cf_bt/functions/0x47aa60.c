@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ldexpf。
 // rea decompile_all
 // name: FUN_0047aa60
 // address: 0x47aa60

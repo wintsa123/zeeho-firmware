@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_partlist_numof_partitions、blkid_partlist_get_partition 的调用。
 // rea decompile_all
 // name: FUN_0011813c
 // address: 0x11813c

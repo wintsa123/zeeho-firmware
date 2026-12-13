@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_unregister_outgoing_req，不传入参数。
 // rea decompile_all
 // name: dm_sm_unregister_outgoing_req
 // address: 0x245f40

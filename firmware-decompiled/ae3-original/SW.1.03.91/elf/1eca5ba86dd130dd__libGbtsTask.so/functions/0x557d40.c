@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ancs_gattIsActive
 // address: 0x557d40

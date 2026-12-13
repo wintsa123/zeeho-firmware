@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e0620、FUN_001e86d8。
 // rea decompile_all
 // name: QStringRef::toDouble
 // address: 0x1fc618

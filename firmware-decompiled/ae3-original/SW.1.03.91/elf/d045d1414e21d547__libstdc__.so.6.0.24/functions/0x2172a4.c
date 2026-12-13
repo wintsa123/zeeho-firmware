@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021723c、FUN_00217254。
 // rea decompile_all
 // name: std::ios_base::setf
 // address: 0x2172a4

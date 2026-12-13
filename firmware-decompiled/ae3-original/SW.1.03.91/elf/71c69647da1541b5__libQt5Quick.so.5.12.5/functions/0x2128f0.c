@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：销毁 Removed。
 // rea decompile_all
 // name: QQuickItemView::destroyRemoved
 // address: 0x2128f0

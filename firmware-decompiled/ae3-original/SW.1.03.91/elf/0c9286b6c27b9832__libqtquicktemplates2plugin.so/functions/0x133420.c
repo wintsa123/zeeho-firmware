@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::timerEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::timerEvent
 // address: 0x133420

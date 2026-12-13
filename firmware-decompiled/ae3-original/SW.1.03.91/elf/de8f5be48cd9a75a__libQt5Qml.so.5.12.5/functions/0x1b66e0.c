@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::applicationPid。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::applicationPid
 // address: 0x1b66e0

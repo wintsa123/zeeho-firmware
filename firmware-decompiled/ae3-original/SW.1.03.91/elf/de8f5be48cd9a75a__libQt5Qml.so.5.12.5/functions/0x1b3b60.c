@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::pmText。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::pmText
 // address: 0x1b3b60

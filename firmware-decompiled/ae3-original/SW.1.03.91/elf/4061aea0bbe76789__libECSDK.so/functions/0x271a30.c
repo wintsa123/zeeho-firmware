@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECHIDTransferLinux::ECHIDTransferLinux、ECHIDTransferLinux::addUsbDevice 的调用。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::bindAoaHidDevice
 // address: 0x271a30

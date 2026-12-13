@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvDelayReportReq 消息。
 // rea decompile_all
 // name: CsrBtAvDelayReportReqDes
 // address: 0x42aac8

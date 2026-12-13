@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_GetElemNum 并返回其结果。
 // rea decompile_all
 // name: OSAL_GetElemNum
 // address: 0x11e2c0

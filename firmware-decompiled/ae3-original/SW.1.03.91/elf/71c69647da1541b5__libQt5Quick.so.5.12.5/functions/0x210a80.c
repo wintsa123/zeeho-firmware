@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getImplicitHeight。
 // rea decompile_all
 // name: QQuickItemPrivate::getImplicitHeight
 // address: 0x210a80

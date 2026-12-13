@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar4 & 1。
 // rea decompile_all
 // name: Parity_Pitch
 // address: 0x106fb8

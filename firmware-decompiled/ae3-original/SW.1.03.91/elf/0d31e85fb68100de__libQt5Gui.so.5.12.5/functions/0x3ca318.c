@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0020f158，不传入参数。
 // rea decompile_all
 // name: QVulkanInstance::extensions
 // address: 0x3ca318

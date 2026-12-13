@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::pressAction
 // address: 0x20f0c0

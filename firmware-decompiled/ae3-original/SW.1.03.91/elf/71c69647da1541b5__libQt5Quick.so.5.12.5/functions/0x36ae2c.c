@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调整已分配内存的大小、移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: FUN_0036ae2c
 // address: 0x36ae2c

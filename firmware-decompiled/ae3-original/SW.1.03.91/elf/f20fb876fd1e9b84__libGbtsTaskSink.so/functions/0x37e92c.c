@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、builtin_strncpy 的调用。
 // rea decompile_all
 // name: csrBtMapcRegisterMnsRecord
 // address: 0x37e92c

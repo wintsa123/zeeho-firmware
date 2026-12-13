@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Shortcut。
 // rea decompile_all
 // name: QQuickAbstractButton::setShortcut
 // address: 0x180f70

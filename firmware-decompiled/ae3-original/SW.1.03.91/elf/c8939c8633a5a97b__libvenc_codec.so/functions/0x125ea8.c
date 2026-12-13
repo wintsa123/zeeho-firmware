@@ -1,3 +1,4 @@
+// 功能：初始化 qp_map_mode_ctrl。
 // rea decompile_all
 // name: init_qp_map_mode_ctrl
 // address: 0x125ea8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_setup_version。
 // rea decompile_all
 // name: vp8_setup_version
 // address: 0x102580

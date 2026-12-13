@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8dup_ex。
 // rea decompile_all
 // name: utf8dup
 // address: 0x276688

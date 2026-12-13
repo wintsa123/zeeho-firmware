@@ -1,3 +1,4 @@
+// 功能：设置 PcmSettings。
 // rea decompile_all
 // name: setPcmSettings
 // address: 0x240890

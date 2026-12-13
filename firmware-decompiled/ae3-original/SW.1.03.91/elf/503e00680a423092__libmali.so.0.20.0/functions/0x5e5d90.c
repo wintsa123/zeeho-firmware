@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_1 + 1。
 // rea decompile_all
 // name: FUN_005e5d90
 // address: 0x5e5d90

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 ClosePolicy。
 // rea decompile_all
 // name: QQuickPopup::resetClosePolicy
 // address: 0x1b9acc

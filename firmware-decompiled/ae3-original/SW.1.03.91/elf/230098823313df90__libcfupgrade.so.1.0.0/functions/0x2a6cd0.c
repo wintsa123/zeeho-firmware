@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485Device 日志“message length is too short”。
 // rea decompile_all
 // name: RS485Device::unpackMessage
 // address: 0x2a6cd0

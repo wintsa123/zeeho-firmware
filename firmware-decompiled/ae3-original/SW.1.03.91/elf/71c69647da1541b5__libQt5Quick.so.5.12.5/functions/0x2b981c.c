@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：更新 OrAddItemChangeListener。
 // rea decompile_all
 // name: QQuickItemPrivate::updateOrAddItemChangeListener
 // address: 0x2b981c

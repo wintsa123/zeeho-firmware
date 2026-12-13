@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1FillBitPlaneInfo。
 // rea decompile_all
 // name: Vc1FillBitPlaneInfo
 // address: 0x102680

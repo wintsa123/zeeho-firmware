@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 0。
 // rea decompile_all
 // name: qt_convert_rgb888_to_rgb32_neon
 // address: 0x3d1600

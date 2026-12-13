@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002139f0 并返回其结果。
 // rea decompile_all
 // name: ERR_peek_error_line_data
 // address: 0x213bf8

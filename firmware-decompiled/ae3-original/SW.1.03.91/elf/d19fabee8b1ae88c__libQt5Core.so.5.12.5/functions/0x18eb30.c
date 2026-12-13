@@ -1,3 +1,4 @@
+// 功能：构造 QDirIterator 对象。
 // rea decompile_all
 // name: QDirIterator::QDirIterator
 // address: 0x18eb30

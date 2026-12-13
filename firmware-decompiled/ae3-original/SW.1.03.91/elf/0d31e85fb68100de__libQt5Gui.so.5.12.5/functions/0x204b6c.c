@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 SwapBehavior。
 // rea decompile_all
 // name: QSurfaceFormat::setSwapBehavior
 // address: 0x204b6c

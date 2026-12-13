@@ -1,3 +1,4 @@
+// 功能：发出 QQuickKeyNavigationAttached 的 leftChanged 信号。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::leftChanged
 // address: 0x2af0f4

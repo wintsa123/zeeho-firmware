@@ -1,3 +1,4 @@
+// 功能：析构 __basic_future 对象。
 // rea decompile_all
 // name: std::__basic_future<bool>::~__basic_future
 // address: 0x163470

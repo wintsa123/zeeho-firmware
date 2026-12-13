@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modalityChanged，不传入参数。
 // rea decompile_all
 // name: QWindow::modalityChanged
 // address: 0x1ee490

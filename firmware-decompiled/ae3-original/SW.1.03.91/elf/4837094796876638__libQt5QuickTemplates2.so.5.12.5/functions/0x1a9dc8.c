@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：设置 宽度。
 // rea decompile_all
 // name: QQuickIcon::setWidth
 // address: 0x1a9dc8

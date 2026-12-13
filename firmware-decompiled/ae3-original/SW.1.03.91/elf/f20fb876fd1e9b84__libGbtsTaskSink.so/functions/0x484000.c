@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: CsrBtHfAudioConnectReqSerFree
 // address: 0x484000

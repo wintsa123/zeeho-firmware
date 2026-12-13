@@ -1,3 +1,4 @@
+// 功能：IRBuilder：判断是否为 SignalPropertyName。
 // rea decompile_all
 // name: QmlIR::IRBuilder::isSignalPropertyName
 // address: 0x1f0128

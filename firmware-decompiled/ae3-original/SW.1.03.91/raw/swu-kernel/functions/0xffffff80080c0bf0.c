@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发出让步提示、发出预取提示的操作。
 // rea decompile_all
 // name: FUN_ffffff80080c0bf0
 // address: 0xffffff80080c0bf0

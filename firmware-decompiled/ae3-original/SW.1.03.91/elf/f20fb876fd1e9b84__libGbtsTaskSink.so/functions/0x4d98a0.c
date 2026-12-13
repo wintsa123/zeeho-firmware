@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sm_send_hci_long_term_key_request_neg_reply
 // address: 0x4d98a0

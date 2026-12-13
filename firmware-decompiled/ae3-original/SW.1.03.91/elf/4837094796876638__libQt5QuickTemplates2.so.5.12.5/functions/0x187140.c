@@ -1,3 +1,4 @@
+// 功能：QQuickSwitchDelegate：设置 位置。
 // rea decompile_all
 // name: QQuickSwitchDelegate::setPosition
 // address: 0x187140

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScSetEncryptionKeySizeReq 消息。
 // rea decompile_all
 // name: CsrBtScSetEncryptionKeySizeReqSer
 // address: 0x4ad4a0

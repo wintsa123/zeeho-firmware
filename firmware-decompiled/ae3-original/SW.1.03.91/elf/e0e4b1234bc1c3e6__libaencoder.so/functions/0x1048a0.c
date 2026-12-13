@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ix_max，不传入参数。
 // rea decompile_all
 // name: ix_max
 // address: 0x1048a0

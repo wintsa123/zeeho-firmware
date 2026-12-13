@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“RPC client is not available.”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getBatteryLevel
 // address: 0x27b414

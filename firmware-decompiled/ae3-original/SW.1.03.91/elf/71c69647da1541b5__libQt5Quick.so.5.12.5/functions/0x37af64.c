@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 meshChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::meshChanged
 // address: 0x37af64

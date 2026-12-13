@@ -1,3 +1,4 @@
+// 功能：读取 remote_device_property_fromfile。
 // rea decompile_all
 // name: get_remote_device_property_fromfile
 // address: 0x249644

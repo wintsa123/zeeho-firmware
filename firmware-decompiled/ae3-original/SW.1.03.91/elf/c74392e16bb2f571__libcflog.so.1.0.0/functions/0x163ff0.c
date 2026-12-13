@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valid。
 // rea decompile_all
 // name: std::__basic_future<bool>::valid
 // address: 0x163ff0

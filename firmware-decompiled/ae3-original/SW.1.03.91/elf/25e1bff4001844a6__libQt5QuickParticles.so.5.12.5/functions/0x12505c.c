@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 modf、QQuickSpriteEngine::sprite 的调用。
 // rea decompile_all
 // name: FUN_0012505c
 // address: 0x12505c

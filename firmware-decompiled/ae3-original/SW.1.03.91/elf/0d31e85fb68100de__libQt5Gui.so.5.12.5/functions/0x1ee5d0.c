@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transform，不传入参数。
 // rea decompile_all
 // name: QPaintEngineState::transform
 // address: 0x1ee5d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 selectByMouseChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::selectByMouseChanged
 // address: 0x3027fc

@@ -1,3 +1,4 @@
+// 功能：判断是否为 cleared。
 // rea decompile_all
 // name: is_cleared
 // address: 0x117fbc

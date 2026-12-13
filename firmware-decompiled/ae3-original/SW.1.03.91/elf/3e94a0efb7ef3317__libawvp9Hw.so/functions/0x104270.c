@@ -1,3 +1,4 @@
+// 功能：调用 GetDecRegister 并返回其结果。
 // rea decompile_all
 // name: GetDecRegister
 // address: 0x104270

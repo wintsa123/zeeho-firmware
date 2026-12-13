@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mbrtoc32、towlower 的调用。
 // rea decompile_all
 // name: FUN_001ab148
 // address: 0x1ab148

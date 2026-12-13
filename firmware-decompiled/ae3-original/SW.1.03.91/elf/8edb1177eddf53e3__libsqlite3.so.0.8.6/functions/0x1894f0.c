@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_strnicmp、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001894f0
 // address: 0x1894f0

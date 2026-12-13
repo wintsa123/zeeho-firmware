@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BleUpgrade 日志“Retrying to send trans data msg...”。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::transferData
 // address: 0x29b59c

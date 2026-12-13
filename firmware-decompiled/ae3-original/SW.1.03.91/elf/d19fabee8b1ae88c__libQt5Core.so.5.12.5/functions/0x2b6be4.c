@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractProxyModel::mapSelectionFromSource 的调用。
 // rea decompile_all
 // name: QSortFilterProxyModel::mapSelectionFromSource
 // address: 0x2b6be4

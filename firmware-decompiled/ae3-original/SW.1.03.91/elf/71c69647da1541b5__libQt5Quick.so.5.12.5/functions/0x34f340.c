@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 footerItemChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::footerItemChanged
 // address: 0x34f340

@@ -1,3 +1,4 @@
+// 功能：析构 Init 对象。
 // rea decompile_all
 // name: std::ios_base::Init::~Init
 // address: 0x18a6e0

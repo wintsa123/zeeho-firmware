@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>::allocator
 // address: 0x186fd0

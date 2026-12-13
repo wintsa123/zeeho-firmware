@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattRegisterCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattRegisterCfmSend
 // address: 0x23c180

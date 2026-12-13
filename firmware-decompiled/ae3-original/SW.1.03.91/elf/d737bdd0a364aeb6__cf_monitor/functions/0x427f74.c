@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 cf_monitor 日志“Success to send exception info message.”。
 // rea decompile_all
 // name: FUN_00427f74
 // address: 0x427f74

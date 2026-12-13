@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SBORROW4、SBORROW8 的调用。
 // rea decompile_all
 // name: FUN_00a834fc
 // address: 0xa834fc

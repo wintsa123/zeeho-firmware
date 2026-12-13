@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_MONT_CTX_free、EC_POINT_free 的调用。
 // rea decompile_all
 // name: EC_GROUP_free
 // address: 0x1dbdf4

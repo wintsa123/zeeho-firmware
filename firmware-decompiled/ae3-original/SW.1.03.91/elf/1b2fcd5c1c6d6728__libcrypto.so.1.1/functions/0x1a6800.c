@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a66cc、FUN_001a5950。
 // rea decompile_all
 // name: BN_mod_mul_montgomery
 // address: 0x1a6800

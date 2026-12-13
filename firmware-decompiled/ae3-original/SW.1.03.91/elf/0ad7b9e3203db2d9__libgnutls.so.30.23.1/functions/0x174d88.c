@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_load_file、gnutls_certificate_set_ocsp_status_request_mem 的调用。
 // rea decompile_all
 // name: gnutls_certificate_set_ocsp_status_request_file2
 // address: 0x174d88

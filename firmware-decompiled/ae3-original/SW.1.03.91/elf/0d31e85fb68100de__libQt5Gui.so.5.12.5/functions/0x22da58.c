@@ -1,3 +1,4 @@
+// 功能：QInputDeviceManagerPrivate：设置 DeviceCount。
 // rea decompile_all
 // name: QInputDeviceManagerPrivate::setDeviceCount
 // address: 0x22da58

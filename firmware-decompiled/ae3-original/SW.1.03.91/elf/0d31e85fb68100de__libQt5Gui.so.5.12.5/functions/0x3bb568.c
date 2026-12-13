@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003b9cb0、FUN_003b7c40。
 // rea decompile_all
 // name: QOpenGLTexture::allocateStorage
 // address: 0x3bb568

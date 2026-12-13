@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fd、writev 的调用。
 // rea decompile_all
 // name: std::__basic_file<char>::xsputn_2
 // address: 0x1b1ff0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_certs_clear。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_certs_clear
 // address: 0x41e3b0

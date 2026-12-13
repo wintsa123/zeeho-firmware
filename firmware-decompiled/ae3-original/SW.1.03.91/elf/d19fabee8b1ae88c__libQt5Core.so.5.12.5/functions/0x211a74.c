@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 != 0。
 // rea decompile_all
 // name: z_gzfread
 // address: 0x211a74

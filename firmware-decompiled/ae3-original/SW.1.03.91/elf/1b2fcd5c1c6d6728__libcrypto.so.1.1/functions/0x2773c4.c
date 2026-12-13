@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x58 处的字段。
 // rea decompile_all
 // name: X509_STORE_set_cert_crl
 // address: 0x2773c4

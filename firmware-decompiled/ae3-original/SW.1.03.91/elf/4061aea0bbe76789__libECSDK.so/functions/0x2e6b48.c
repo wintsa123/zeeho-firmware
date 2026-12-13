@@ -1,3 +1,4 @@
+// 功能：构建 path。
 // rea decompile_all
 // name: build_path
 // address: 0x2e6b48

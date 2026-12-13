@@ -1,3 +1,4 @@
+// 功能：调用 ChargeData::lastFloatChargeTimeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006218d0
 // address: 0x6218d0

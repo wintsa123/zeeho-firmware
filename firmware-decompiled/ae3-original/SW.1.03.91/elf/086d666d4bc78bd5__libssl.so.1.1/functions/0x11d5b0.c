@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_KEY_can_sign。
 // rea decompile_all
 // name: <EXTERNAL>::EC_KEY_can_sign
 // address: 0x11d5b0

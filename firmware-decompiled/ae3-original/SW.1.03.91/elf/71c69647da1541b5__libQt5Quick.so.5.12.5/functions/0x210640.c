@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filtersChildMouseEvents。
 // rea decompile_all
 // name: QQuickItem::filtersChildMouseEvents
 // address: 0x210640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alg_quant，不传入参数。
 // rea decompile_all
 // name: alg_quant
 // address: 0x1061e0

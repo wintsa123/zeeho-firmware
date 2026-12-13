@@ -1,3 +1,4 @@
+// 功能：调用 TsWritePacket 并返回其结果。
 // rea decompile_all
 // name: TsWritePacket
 // address: 0x102200

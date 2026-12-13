@@ -1,3 +1,4 @@
+// 功能：加载 FirstStscAndStts。
 // rea decompile_all
 // name: loadFirstStscAndStts
 // address: 0x13228c

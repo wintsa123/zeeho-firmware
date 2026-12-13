@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 Callbacks。
 // rea decompile_all
 // name: android::CallbackNotifier::setCallbacks
 // address: 0x149afc

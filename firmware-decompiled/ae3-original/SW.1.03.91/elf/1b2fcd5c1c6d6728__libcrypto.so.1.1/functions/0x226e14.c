@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_GENCB_get_arg 的调用。
 // rea decompile_all
 // name: FUN_00226e14
 // address: 0x226e14

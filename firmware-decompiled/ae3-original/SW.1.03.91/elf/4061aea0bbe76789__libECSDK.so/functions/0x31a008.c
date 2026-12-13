@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tv_sub 的调用。
 // rea decompile_all
 // name: FUN_0031a008
 // address: 0x31a008

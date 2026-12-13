@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MotionVector、CdcMemPalloc 的调用。
 // rea decompile_all
 // name: Mp4H263MallocDecodeBuffer
 // address: 0x103d44

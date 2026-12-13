@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureBitstreamRegister。
 // rea decompile_all
 // name: H264ConfigureBitstreamRegister
 // address: 0x104090

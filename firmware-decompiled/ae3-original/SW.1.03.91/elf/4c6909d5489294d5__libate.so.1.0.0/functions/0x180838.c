@@ -1,3 +1,4 @@
+// 功能：AteManager：注销 ScreenColorObserver。
 // rea decompile_all
 // name: mmi::ate::AteManager::unregisterScreenColorObserver
 // address: 0x180838

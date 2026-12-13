@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSecurityAccessSendKeyMsg。
 // rea decompile_all
 // name: UDSDevice::getSecurityAccessSendKeyMsg
 // address: 0x2300f0

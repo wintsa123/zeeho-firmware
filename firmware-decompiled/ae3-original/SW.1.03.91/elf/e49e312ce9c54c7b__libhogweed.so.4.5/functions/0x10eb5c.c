@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sexp_iterator_first、nettle_sexp_iterator_check_type 的调用。
 // rea decompile_all
 // name: nettle_dsa_sha1_keypair_from_sexp
 // address: 0x10eb5c

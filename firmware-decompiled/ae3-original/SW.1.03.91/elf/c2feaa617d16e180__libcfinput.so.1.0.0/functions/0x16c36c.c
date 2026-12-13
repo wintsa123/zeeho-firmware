@@ -1,3 +1,4 @@
+// 功能：尝试从弱引用取得共享所有权。
 // rea decompile_all
 // name: std::weak_ptr<mmi::input::IInputEventListener>::lock
 // address: 0x16c36c

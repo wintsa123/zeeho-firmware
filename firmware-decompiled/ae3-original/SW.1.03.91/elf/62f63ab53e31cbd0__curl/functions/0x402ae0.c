@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_maprintf。
 // rea decompile_all
 // name: <EXTERNAL>::curl_maprintf
 // address: 0x402ae0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::number、QByteArray::prepend 的调用。
 // rea decompile_all
 // name: FUN_001f7154
 // address: 0x1f7154

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0071f9b8 是否为空。
 // rea decompile_all
 // name: gbts_apm_mic_out
 // address: 0x26ee58

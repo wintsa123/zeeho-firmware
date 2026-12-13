@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 KeyEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleKeyEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fc3d8

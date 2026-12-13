@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QImage::colorCount
 // address: 0x236ce8

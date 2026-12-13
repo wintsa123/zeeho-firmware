@@ -1,3 +1,4 @@
+// 功能：调用 sk_num 并返回其结果。
 // rea decompile_all
 // name: X509at_get_attr_count
 // address: 0x2c82e8

@@ -1,3 +1,4 @@
+// 功能：启用 Decoder。
 // rea decompile_all
 // name: enableDecoder
 // address: 0x10393c

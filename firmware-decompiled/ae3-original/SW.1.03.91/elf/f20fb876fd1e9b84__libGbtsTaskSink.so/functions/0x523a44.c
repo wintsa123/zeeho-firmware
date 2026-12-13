@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalFileCloseCfm 消息。
 // rea decompile_all
 // name: CsrFsalFileCloseCfmSer
 // address: 0x523a44

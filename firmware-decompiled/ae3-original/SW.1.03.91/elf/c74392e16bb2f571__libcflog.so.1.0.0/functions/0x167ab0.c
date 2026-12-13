@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectLoadavg。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectLoadavg
 // address: 0x167ab0

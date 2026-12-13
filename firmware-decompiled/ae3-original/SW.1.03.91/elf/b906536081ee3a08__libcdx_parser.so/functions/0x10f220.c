@@ -1,3 +1,4 @@
+// 功能：调用 MoovGetBe32 并返回其结果。
 // rea decompile_all
 // name: MoovGetBe32
 // address: 0x10f220

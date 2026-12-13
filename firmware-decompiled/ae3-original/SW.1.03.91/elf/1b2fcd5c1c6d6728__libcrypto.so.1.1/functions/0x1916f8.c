@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_parse_hostserv、BIO_sock_init 的调用。
 // rea decompile_all
 // name: BIO_get_accept_socket
 // address: 0x1916f8

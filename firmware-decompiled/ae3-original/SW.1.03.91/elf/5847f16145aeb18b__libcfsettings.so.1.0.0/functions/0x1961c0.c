@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::settings::DepartureShutdownSetting_const&)>,std::allocator<std::function<void(mmi::settings::DepartureShutdownSetting_const&)>>>::~vector
 // address: 0x1961c0

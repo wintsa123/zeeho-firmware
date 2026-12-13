@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_free。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_free
 // address: 0x10a0e0

@@ -1,3 +1,4 @@
+// 功能：StatisticsManager：读取 Ret。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::getRet
 // address: 0x31cdd0

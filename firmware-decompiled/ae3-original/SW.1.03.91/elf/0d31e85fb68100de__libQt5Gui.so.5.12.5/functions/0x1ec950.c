@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MinimumSize。
 // rea decompile_all
 // name: QWindow::setMinimumSize
 // address: 0x1ec950

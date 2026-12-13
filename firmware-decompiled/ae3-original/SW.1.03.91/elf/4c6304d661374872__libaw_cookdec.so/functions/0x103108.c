@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioCOOKra_decode_destroy 的调用。
 // rea decompile_all
 // name: COOKDecExit
 // address: 0x103108

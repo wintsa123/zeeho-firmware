@@ -1,3 +1,4 @@
+// 功能：调用 UpdateModeCt 并返回其结果。
 // rea decompile_all
 // name: UpdateModeCt
 // address: 0x105120

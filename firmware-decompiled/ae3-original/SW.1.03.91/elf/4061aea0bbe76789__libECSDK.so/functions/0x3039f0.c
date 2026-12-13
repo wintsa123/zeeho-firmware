@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：移除指定元素。
 // rea decompile_all
 // name: std::_Rb_tree<CarbitECSDK::ECDelayEvent*,CarbitECSDK::ECDelayEvent*,std::_Identity<CarbitECSDK::ECDelayEvent*>,std::less<CarbitECSDK::ECDelayEvent*>,std::allocator<CarbitECSDK::ECDelayEvent*>>::erase
 // address: 0x3039f0

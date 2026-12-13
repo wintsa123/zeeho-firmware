@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 timeMcuChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::timeMcuChanged
 // address: 0x6cb500

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_future_error、std::__atomic_futex_unsigned_base::_M_futex_wait_until 的调用。
 // rea decompile_all
 // name: std::__basic_future<void>::_M_get_result
 // address: 0x1a47b8

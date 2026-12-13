@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：注册 QtQuick2Types。
 // rea decompile_all
 // name: QQmlEnginePrivate::registerQtQuick2Types
 // address: 0x2c0d60

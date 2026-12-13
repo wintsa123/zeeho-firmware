@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_eq。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<unsigned_char,std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,std::__detail::_Select1st,std::equal_to<unsigned_char>,std::hash<unsigned_char>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_M_eq
 // address: 0x134f20

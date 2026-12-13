@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_Refresh_Current_Field、_nc_get_fieldbuffer 的调用。
 // rea decompile_all
 // name: _nc_Unset_Current_Field
 // address: 0x10765c

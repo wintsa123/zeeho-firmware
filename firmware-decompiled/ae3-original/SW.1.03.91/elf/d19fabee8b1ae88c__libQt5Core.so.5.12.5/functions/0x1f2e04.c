@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f1558、FUN_001f29a8。
 // rea decompile_all
 // name: QRegExp::exactMatch
 // address: 0x1f2e04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_1003ff3c，不传入参数。
 // rea decompile_all
 // name: thunk_FUN_1003ff3c
 // address: 0x100782ea

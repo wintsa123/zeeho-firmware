@@ -1,3 +1,4 @@
+// 功能：调用 append 并返回其结果。
 // rea decompile_all
 // name: android::String8::append
 // address: 0x10a310

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bindingAsString。
 // rea decompile_all
 // name: QmlIR::Object::bindingAsString
 // address: 0x1acea0

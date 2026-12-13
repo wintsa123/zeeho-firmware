@@ -1,3 +1,4 @@
+// 功能：启动 AVRCPActivate。
 // rea decompile_all
 // name: startAVRCPActivate
 // address: 0x237000

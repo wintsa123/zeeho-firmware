@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __wuflow、CallSupervisor 的调用。
 // rea decompile_all
 // name: getwchar
 // address: 0x162a00

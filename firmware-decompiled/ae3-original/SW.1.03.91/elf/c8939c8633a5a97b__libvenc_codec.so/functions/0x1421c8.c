@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 byteAlignment、writeHeader 的调用。
 // rea decompile_all
 // name: e843419@0010_00000090_4518
 // address: 0x1421c8

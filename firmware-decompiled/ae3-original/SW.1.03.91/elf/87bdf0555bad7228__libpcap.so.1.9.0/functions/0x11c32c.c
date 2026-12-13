@@ -1,3 +1,4 @@
+// 功能：调用 fflush 刷新流缓冲区。
 // rea decompile_all
 // name: pcap_dump_flush
 // address: 0x11c32c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_streq_srcpath、strcmp 的调用。
 // rea decompile_all
 // name: mnt_fs_match_source
 // address: 0x10f714

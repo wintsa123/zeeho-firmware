@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompRequestPcmData 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompRequestPcmData
 // address: 0x1075b0

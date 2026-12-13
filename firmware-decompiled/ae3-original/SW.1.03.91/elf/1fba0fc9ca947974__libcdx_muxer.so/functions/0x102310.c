@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxSemSignal。
 // rea decompile_all
 // name: CdxSemSignal
 // address: 0x102310

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_bare_word、make_word_flags 的调用。
 // rea decompile_all
 // name: make_word
 // address: 0x427f9c

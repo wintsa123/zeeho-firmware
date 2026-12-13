@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalConnParamUpdateReq，不传入参数。
 // rea decompile_all
 // name: SIG_SignalConnParamUpdateReq
 // address: 0x23e440

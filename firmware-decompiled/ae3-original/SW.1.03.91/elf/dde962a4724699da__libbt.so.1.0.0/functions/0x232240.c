@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::setValue
 // address: 0x232240

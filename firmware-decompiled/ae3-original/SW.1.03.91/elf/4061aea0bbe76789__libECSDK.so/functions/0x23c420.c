@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 EncSecData。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getEncSecData
 // address: 0x23c420

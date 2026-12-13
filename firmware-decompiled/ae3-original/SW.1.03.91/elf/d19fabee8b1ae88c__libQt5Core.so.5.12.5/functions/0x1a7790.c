@@ -1,3 +1,4 @@
+// 功能：QThreadPool：设置 StackSize。
 // rea decompile_all
 // name: QThreadPool::setStackSize
 // address: 0x1a7790

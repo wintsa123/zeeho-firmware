@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、kill 的调用。
 // rea decompile_all
 // name: Process_kill
 // address: 0x442530

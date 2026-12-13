@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：判断是否为 SortLocaleAware。
 // rea decompile_all
 // name: QSortFilterProxyModel::isSortLocaleAware
 // address: 0x2b0730

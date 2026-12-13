@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickGroupBox::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGroupBox::qt_metacall
 // address: 0x1307a0

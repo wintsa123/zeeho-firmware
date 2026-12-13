@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_004f0c10。
 // rea decompile_all
 // name: mDNSInterface_setPortNumber
 // address: 0x27c300

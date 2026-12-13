@@ -1,3 +1,4 @@
+// 功能：将调用转交给 directives。
 // rea decompile_all
 // name: QQmlJS::Engine::directives
 // address: 0x1b4f70

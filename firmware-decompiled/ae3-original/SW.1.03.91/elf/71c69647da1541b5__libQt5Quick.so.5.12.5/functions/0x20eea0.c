@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestImage。
 // rea decompile_all
 // name: QQuickImageProvider::requestImage
 // address: 0x20eea0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x68 处的函数指针间接调用。
 // rea decompile_all
 // name: QQuickPixmap::rect
 // address: 0x23d9f4

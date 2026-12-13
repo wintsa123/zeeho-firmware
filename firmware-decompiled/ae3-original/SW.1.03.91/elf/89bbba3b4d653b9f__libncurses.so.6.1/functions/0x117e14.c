@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wattr_off。
 // rea decompile_all
 // name: wattroff
 // address: 0x117e14

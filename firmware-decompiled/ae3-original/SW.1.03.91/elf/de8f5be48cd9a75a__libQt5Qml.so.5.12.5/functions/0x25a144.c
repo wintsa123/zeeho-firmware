@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::QObjectWrapper::method_connect。
 // rea decompile_all
 // name: FUN_0025a144
 // address: 0x25a144

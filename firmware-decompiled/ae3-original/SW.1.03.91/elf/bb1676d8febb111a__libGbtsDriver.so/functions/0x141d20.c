@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fcntl、connect 的调用。
 // rea decompile_all
 // name: connect_timeout
 // address: 0x141d20

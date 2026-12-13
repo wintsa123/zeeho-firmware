@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: X509_CRL_check_suiteb
 // address: 0x275f8c

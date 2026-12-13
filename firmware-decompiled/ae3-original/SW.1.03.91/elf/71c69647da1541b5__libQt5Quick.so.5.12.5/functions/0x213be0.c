@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapRectFromScene。
 // rea decompile_all
 // name: QQuickItem::mapRectFromScene
 // address: 0x213be0

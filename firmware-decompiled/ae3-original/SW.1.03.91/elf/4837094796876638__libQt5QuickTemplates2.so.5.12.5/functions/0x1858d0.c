@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：添加 Menu。
 // rea decompile_all
 // name: QQuickMenuBar::addMenu
 // address: 0x1858d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calcEffectiveVisible。
 // rea decompile_all
 // name: QQuickItemPrivate::calcEffectiveVisible
 // address: 0x210730

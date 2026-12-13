@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mipmapChanged。
 // rea decompile_all
 // name: QQuickImage::mipmapChanged
 // address: 0x205580

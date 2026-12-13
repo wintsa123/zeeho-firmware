@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f36c8、FUN_0022b708。
 // rea decompile_all
 // name: QMessageDialogOptions::customButton
 // address: 0x22a908

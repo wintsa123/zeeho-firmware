@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_write_bio 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_DHxparams
 // address: 0x25bc08

@@ -1,3 +1,4 @@
+// 功能：设置 current_flags。
 // rea decompile_all
 // name: set_current_flags
 // address: 0x4385f4

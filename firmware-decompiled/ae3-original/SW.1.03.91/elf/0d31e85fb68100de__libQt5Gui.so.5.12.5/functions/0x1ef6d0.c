@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBitArray::resize。
 // rea decompile_all
 // name: <EXTERNAL>::QBitArray::resize
 // address: 0x1ef6d0

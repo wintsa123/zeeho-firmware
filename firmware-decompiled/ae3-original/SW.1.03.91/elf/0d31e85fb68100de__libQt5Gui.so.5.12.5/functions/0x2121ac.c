@@ -1,3 +1,4 @@
+// 功能：调用 QWindow::screenChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002121ac
 // address: 0x2121ac

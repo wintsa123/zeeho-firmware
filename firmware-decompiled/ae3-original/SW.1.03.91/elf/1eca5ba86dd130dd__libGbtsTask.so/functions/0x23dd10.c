@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bitAllocate，不传入参数。
 // rea decompile_all
 // name: bitAllocate
 // address: 0x23dd10

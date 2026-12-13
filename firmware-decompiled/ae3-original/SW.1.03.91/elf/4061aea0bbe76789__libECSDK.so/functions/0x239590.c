@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 Sandbox。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isSandbox
 // address: 0x239590

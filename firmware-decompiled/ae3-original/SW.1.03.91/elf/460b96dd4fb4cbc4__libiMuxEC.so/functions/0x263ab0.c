@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_i2d_fp 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS8_fp
 // address: 0x263ab0

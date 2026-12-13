@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Time2Frame 的调用。
 // rea decompile_all
 // name: XING_SeekPosition
 // address: 0x105650

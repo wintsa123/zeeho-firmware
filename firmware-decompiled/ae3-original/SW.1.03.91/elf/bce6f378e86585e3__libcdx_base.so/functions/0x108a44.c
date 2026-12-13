@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwPalloc、CdxDeliverCreate 的调用。
 // rea decompile_all
 // name: CdxHandlerCreate
 // address: 0x108a44

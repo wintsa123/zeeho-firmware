@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Unpack_SBRHeader，不传入参数。
 // rea decompile_all
 // name: Unpack_SBRHeader
 // address: 0x102e70

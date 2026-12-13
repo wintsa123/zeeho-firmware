@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nvlstGetParams、cnfparamsPrint 的调用。
 // rea decompile_all
 // name: tplProcessCnf
 // address: 0x145c68

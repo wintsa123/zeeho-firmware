@@ -1,3 +1,4 @@
+// 功能：调用 AutAudioEncThread 并返回其结果。
 // rea decompile_all
 // name: AutAudioEnc::AutAudioEncThread
 // address: 0x102420

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)*(int *)(this + ((long)param_1 + 4) * 4) 的值。
 // rea decompile_all
 // name: mmi::audio::TableEqua::map
 // address: 0x16b750

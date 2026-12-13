@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtFclose、CsrBtFopen 的调用。
 // rea decompile_all
 // name: CsrBtFreopen
 // address: 0x34f16c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_signal_block、LogInfo 的调用。
 // rea decompile_all
 // name: FUN_004160a4
 // address: 0x4160a4

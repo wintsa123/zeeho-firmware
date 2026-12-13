@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::parentItem、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupport::renderImageForItem
 // address: 0x3b3b78

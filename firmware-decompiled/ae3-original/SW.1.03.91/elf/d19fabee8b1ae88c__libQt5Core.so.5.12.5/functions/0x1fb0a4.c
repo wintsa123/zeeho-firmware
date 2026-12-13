@@ -1,3 +1,4 @@
+// 功能：QString：判断是否为 SimpleText。
 // rea decompile_all
 // name: QString::isSimpleText
 // address: 0x1fb0a4

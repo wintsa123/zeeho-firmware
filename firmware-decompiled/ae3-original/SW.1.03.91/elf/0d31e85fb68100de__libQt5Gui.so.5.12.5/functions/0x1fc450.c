@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 TouchCancelEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleTouchCancelEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fc450

@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::capacity
 // address: 0x1e1ca0

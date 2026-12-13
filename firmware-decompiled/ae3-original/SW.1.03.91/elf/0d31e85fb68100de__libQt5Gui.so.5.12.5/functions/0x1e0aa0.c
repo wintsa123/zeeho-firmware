@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumWidthChanged。
 // rea decompile_all
 // name: QWindow::maximumWidthChanged
 // address: 0x1e0aa0

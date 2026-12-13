@@ -1,3 +1,4 @@
+// 功能：QQuickImageProviderOptions：比较两个值是否相等。
 // rea decompile_all
 // name: QQuickImageProviderOptions::operator==
 // address: 0x24802c

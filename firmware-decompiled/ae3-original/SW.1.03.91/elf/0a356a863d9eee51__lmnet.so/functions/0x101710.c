@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rsParsConstructFromSz。
 // rea decompile_all
 // name: <EXTERNAL>::rsParsConstructFromSz
 // address: 0x101710

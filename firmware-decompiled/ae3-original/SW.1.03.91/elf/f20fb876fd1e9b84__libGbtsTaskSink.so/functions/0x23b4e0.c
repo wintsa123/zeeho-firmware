@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcPortNegIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcPortNegIndHandler
 // address: 0x23b4e0

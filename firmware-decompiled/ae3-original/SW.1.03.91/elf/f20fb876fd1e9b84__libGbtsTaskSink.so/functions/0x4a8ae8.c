@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScCancelAcceptBondInd 消息。
 // rea decompile_all
 // name: CsrBtScCancelAcceptBondIndSer
 // address: 0x4a8ae8

@@ -1,3 +1,4 @@
+// 功能：QSGContext：创建 DefaultContext。
 // rea decompile_all
 // name: QSGContext::createDefaultContext
 // address: 0x27a4c8

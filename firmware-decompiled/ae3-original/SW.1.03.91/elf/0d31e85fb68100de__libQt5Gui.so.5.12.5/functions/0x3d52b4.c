@@ -1,3 +1,4 @@
+// 功能：发出 QOffscreenSurface 的 screenChanged 信号。
 // rea decompile_all
 // name: QOffscreenSurface::screenChanged
 // address: 0x3d52b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00306b10。
 // rea decompile_all
 // name: QCborStreamWriter::endMap
 // address: 0x305dcc

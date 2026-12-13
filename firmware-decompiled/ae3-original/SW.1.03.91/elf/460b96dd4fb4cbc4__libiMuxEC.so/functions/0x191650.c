@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_sqr 并返回其结果。
 // rea decompile_all
 // name: BN_mod_sqr
 // address: 0x191650

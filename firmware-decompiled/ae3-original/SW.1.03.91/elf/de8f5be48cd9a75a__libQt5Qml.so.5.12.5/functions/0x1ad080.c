@@ -1,3 +1,4 @@
+// 功能：CompilationUnit：创建 NamedObjectsPerComponent。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::createNamedObjectsPerComponent
 // address: 0x1ad080

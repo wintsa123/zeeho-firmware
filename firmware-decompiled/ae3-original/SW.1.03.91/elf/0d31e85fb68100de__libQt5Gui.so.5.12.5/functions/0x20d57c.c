@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDropEvent::QDropEvent、QCoreApplication::sendEvent 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processDrop
 // address: 0x20d57c

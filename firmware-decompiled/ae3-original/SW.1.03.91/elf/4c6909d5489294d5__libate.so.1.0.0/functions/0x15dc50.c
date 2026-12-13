@@ -1,3 +1,4 @@
+// 功能：将调用转交给 executeFactoryReset，不传入参数。
 // rea decompile_all
 // name: executeFactoryReset
 // address: 0x15dc50

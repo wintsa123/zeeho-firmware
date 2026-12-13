@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 NightMode。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendNightMode
 // address: 0x1ebff0

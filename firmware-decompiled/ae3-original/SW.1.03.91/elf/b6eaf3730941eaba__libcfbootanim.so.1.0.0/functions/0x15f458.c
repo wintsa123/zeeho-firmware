@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 munmap、close 的调用。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::uninitFramebuffer
 // address: 0x15f458

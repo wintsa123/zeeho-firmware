@@ -1,3 +1,4 @@
+// 功能：调用 X509_PUBKEY_set 并返回其结果。
 // rea decompile_all
 // name: X509_PUBKEY_set
 // address: 0x1968f0

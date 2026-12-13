@@ -1,3 +1,4 @@
+// 功能：将调用转交给 norm_s，不传入参数。
 // rea decompile_all
 // name: norm_s
 // address: 0x104200

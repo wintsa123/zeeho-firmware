@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: osup_sync_object_set_and_broadcast
 // address: 0x538ec0

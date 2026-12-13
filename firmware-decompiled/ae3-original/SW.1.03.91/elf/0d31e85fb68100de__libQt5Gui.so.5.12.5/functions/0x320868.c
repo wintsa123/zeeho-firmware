@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::arg 的调用。
 // rea decompile_all
 // name: FUN_00320868
 // address: 0x320868

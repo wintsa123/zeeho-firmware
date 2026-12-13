@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 AdditionalFormats。
 // rea decompile_all
 // name: QTextLayout::setAdditionalFormats
 // address: 0x297f80

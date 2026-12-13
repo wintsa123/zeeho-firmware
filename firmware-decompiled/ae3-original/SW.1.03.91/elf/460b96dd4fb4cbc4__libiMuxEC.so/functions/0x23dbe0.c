@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、CRYPTO_push_info_ 的调用。
 // rea decompile_all
 // name: FUN_0023dbe0
 // address: 0x23dbe0

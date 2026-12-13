@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterGroupChanged。
 // rea decompile_all
 // name: QQmlDelegateModel::filterGroupChanged
 // address: 0x1ace20

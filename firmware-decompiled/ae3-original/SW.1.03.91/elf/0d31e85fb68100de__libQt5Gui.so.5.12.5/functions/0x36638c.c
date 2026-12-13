@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、QTransform::isIdentity 的调用。
 // rea decompile_all
 // name: QStrokerOps::strokePolygon
 // address: 0x36638c

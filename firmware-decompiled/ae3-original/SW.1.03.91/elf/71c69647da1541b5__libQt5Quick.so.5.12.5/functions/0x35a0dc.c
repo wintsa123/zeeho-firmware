@@ -1,3 +1,4 @@
+// 功能：析构 QQuickListView 对象。
 // rea decompile_all
 // name: QQuickListView::~QQuickListView
 // address: 0x35a0dc

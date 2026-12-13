@@ -1,3 +1,4 @@
+// 功能：FunctionObject：创建 BuiltinFunction。
 // rea decompile_all
 // name: QV4::FunctionObject::createBuiltinFunction
 // address: 0x22cdd4

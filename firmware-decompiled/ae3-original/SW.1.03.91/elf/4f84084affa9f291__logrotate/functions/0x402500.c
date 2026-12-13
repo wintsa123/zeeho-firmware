@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptGetContext。
 // rea decompile_all
 // name: <EXTERNAL>::poptGetContext
 // address: 0x402500

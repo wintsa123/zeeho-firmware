@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfGetSubscriberNumberInformationReq 消息。
 // rea decompile_all
 // name: CsrBtHfGetSubscriberNumberInformationReqSer
 // address: 0x482730

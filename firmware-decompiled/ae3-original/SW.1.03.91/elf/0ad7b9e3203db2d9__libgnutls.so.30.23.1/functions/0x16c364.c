@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _gnutls_digest_exists。
 // rea decompile_all
 // name: FUN_0016c364
 // address: 0x16c364

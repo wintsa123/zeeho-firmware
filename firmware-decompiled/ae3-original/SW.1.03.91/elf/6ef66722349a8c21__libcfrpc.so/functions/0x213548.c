@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ulong *)this & 0xfffffffffffffffc 的值。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,0ul>::context_ptr
 // address: 0x213548

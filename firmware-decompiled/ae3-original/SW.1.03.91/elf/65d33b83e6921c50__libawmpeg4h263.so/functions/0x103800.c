@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4SetInternalIntrEnableBits。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4SetInternalIntrEnableBits
 // address: 0x103800

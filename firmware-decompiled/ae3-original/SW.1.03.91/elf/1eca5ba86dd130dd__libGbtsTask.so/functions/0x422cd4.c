@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgPlayRes 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgPlayResSer
 // address: 0x422cd4

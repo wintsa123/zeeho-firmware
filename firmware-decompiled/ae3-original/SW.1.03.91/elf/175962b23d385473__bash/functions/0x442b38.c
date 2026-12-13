@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 word_list_remove_quoted_nulls、string_list 的调用。
 // rea decompile_all
 // name: string_list_pos_params
 // address: 0x442b38

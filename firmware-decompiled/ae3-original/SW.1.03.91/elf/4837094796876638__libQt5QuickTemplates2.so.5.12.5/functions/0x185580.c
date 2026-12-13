@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swipe。
 // rea decompile_all
 // name: QQuickSwipeDelegate::swipe
 // address: 0x185580

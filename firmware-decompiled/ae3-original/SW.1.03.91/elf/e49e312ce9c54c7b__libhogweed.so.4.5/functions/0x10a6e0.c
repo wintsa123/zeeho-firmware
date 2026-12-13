@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_cnd_memcpy 的调用。
 // rea decompile_all
 // name: _nettle_pkcs1_sec_decrypt
 // address: 0x10a6e0

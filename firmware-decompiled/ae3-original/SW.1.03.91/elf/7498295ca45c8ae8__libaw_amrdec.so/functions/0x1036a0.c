@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_IF_reset，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_IF_reset
 // address: 0x1036a0

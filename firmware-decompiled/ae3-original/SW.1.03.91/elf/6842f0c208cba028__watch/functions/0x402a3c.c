@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_0041640c 执行掩码为 0x40000 的按位或操作。
 // rea decompile_all
 // name: FUN_00402a3c
 // address: 0x402a3c

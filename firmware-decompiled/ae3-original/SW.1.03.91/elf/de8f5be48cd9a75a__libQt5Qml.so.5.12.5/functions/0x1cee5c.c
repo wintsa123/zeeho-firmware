@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0xa2] 的值。
 // rea decompile_all
 // name: QQmlJS::Lexer::qmlMode
 // address: 0x1cee5c

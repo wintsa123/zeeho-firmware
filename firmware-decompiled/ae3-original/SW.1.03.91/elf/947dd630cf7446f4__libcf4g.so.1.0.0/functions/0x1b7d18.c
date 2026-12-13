@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: std::static_pointer_cast<void,mmi::utils::CFFuture<mmi::four_g::BasicSimDateInfo>>
 // address: 0x1b7d18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcConfigGetCurrent、FcFontSetSort 的调用。
 // rea decompile_all
 // name: FcFontSort
 // address: 0x119b8c

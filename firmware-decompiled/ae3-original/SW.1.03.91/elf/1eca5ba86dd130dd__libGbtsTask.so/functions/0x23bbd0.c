@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetServiceHandle，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetServiceHandle
 // address: 0x23bbd0

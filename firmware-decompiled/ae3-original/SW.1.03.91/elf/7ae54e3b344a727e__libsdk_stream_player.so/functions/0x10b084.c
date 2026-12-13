@@ -1,3 +1,4 @@
+// 功能：deque：判断是否为空。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::empty
 // address: 0x10b084

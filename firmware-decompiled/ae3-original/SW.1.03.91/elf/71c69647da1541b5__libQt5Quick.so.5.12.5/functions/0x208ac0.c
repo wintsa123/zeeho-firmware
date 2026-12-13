@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextOption::~QTextOption。
 // rea decompile_all
 // name: <EXTERNAL>::QTextOption::~QTextOption
 // address: 0x208ac0

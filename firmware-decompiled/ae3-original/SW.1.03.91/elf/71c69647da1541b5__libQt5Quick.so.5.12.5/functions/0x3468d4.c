@@ -1,3 +1,4 @@
+// 功能：QQuickItemGrabResult：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickItemGrabResult::metaObject
 // address: 0x3468d4

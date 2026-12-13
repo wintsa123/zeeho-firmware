@@ -1,3 +1,4 @@
+// 功能：dvr_factory：禁用 WaterMark。
 // rea decompile_all
 // name: dvr_factory::disableWaterMark
 // address: 0x14ceb8

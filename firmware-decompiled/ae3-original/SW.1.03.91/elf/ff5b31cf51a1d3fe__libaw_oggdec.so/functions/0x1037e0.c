@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_book_unquantize，不传入参数。
 // rea decompile_all
 // name: AudioOGG_book_unquantize
 // address: 0x1037e0

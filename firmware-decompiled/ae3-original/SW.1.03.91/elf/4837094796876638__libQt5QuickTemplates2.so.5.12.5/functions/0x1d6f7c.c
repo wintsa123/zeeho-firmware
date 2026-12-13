@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：设置 可见性。
 // rea decompile_all
 // name: QQuickToolTip::setVisible
 // address: 0x1d6f7c

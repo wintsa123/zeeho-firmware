@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_convertMargins。
 // rea decompile_all
 // name: FUN_0031e6a8
 // address: 0x31e6a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_set_time。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set_time
 // address: 0x190aa0

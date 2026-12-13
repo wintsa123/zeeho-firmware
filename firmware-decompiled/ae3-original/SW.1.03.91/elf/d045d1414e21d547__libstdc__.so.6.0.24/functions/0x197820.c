@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pubsync。
 // rea decompile_all
 // name: std::streambuf::pubsync
 // address: 0x197820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::toQObject
 // address: 0x2c1d48

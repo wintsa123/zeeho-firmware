@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endResetModel。
 // rea decompile_all
 // name: QAbstractItemModel::endResetModel
 // address: 0x1896c0

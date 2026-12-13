@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<bool(std::shared_ptr<mmi::utils::Message>)>::function
 // address: 0x1eb010

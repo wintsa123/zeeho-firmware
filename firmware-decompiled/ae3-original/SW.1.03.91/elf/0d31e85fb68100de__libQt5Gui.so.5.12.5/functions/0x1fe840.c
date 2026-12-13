@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformSharedGraphicsCache。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformSharedGraphicsCache
 // address: 0x1fe840

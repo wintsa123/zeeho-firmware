@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOffscreenSurface::QOffscreenSurface。
 // rea decompile_all
 // name: <EXTERNAL>::QOffscreenSurface::QOffscreenSurface
 // address: 0x20fd80

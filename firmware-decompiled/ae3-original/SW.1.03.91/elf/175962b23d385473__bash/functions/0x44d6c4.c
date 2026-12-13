@@ -1,3 +1,4 @@
+// 功能：保存 bash_input。
 // rea decompile_all
 // name: save_bash_input
 // address: 0x44d6c4

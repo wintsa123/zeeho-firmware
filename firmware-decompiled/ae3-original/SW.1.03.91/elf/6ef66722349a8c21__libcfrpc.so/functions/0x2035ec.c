@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::detail::std_fenced_block::std_fenced_block、std_fenced_block 的调用。
 // rea decompile_all
 // name: FUN_002035ec
 // address: 0x2035ec

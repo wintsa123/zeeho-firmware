@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OggParserForceStop、CdxStreamClose 的调用。
 // rea decompile_all
 // name: OggParserClose
 // address: 0x19b22c

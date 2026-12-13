@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_act_build_add_request、nl_send_sync 的调用。
 // rea decompile_all
 // name: rtnl_act_add
 // address: 0x11d110

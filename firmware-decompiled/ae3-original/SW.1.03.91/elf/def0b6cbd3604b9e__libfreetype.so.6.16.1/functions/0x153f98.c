@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FTC_Manager_RemoveFaceID。
 // rea decompile_all
 // name: FUN_00153f98
 // address: 0x153f98

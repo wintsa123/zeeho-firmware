@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::setShareContext。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::setShareContext
 // address: 0x128770

@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 BackgroundColor。
 // rea decompile_all
 // name: QImageReader::setBackgroundColor
 // address: 0x246a70

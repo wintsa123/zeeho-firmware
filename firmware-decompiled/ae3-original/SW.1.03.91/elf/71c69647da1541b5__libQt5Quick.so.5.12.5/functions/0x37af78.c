@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 cullModeChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::cullModeChanged
 // address: 0x37af78

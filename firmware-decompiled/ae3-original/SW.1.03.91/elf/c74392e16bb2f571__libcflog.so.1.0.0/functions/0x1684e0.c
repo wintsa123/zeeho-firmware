@@ -1,3 +1,4 @@
+// 功能：HttpClient：初始化 Curl。
 // rea decompile_all
 // name: mmi::log::HttpClient::initCurl
 // address: 0x1684e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function、imux_log 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::connect
 // address: 0x1a4818

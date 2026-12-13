@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00130ee4。
 // rea decompile_all
 // name: rl_upcase_word
 // address: 0x132280

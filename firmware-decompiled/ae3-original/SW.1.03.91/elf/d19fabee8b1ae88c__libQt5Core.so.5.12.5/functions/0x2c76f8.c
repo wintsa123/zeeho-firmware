@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x8000000000000000 写入 this 偏移 8 处的操作。
 // rea decompile_all
 // name: QElapsedTimer::invalidate
 // address: 0x2c76f8

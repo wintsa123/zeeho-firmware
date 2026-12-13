@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_attribute_list，不传入参数。
 // rea decompile_all
 // name: free_attribute_list
 // address: 0x240e10

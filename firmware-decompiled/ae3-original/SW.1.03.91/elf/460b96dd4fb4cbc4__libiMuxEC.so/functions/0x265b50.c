@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 flags 与掩码 0x780 按位与的结果是否为零。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set_flags
 // address: 0x265b50

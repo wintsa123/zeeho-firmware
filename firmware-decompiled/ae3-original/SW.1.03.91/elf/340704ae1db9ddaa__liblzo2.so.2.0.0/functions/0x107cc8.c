@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _lzo1b_do_compress 的调用。
 // rea decompile_all
 // name: lzo1b_compress
 // address: 0x107cc8

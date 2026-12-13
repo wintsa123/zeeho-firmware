@@ -1,3 +1,4 @@
+// 功能：处理 Stop。
 // rea decompile_all
 // name: handleStop
 // address: 0x10cf30

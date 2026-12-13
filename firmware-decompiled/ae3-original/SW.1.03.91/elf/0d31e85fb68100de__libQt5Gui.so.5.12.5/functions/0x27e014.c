@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::indexOf、QString::mid 的调用。
 // rea decompile_all
 // name: QFontMetrics::elidedText
 // address: 0x27e014

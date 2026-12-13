@@ -1,3 +1,4 @@
+// 功能：QColorDialogOptions：设置 Option。
 // rea decompile_all
 // name: QColorDialogOptions::setOption
 // address: 0x229d48

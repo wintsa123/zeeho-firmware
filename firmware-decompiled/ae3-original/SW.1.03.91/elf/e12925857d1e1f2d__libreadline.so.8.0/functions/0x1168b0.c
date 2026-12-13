@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_restore_tty_signals，不传入参数。
 // rea decompile_all
 // name: _rl_restore_tty_signals
 // address: 0x1168b0

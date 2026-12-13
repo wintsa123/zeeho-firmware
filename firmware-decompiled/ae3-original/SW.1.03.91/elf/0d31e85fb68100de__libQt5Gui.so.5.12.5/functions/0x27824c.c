@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPdfEnginePrivate::drawTextItem。
 // rea decompile_all
 // name: FUN_0027824c
 // address: 0x27824c

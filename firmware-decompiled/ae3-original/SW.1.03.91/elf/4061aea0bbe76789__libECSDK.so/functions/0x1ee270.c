@@ -1,3 +1,4 @@
+// 功能：设置 LogDirctory。
 // rea decompile_all
 // name: setLogDirctory
 // address: 0x1ee270

@@ -1,3 +1,4 @@
+// 功能：exception_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::operator=
 // address: 0x1ed6d0

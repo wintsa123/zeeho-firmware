@@ -1,3 +1,4 @@
+// 功能：析构 wostringstream 对象。
 // rea decompile_all
 // name: std::wostringstream::~wostringstream
 // address: 0x1033cfc

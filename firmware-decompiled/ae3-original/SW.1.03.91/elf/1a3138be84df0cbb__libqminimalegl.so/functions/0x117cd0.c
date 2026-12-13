@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::setVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::setVisible
 // address: 0x117cd0

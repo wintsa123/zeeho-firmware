@@ -1,3 +1,4 @@
+// 功能：QTextLayout：清除 AdditionalFormats。
 // rea decompile_all
 // name: QTextLayout::clearAdditionalFormats
 // address: 0x292c78

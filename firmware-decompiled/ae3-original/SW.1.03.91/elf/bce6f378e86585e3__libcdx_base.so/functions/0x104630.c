@@ -1,3 +1,4 @@
+// 功能：调用 AwPalloc 并返回其结果。
 // rea decompile_all
 // name: AwPalloc
 // address: 0x104630

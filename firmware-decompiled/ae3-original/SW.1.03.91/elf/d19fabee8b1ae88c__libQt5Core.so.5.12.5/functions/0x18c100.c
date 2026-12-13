@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwPossibleException。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::throwPossibleException
 // address: 0x18c100

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_add_file_cert_subjects_to_stack。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_add_file_cert_subjects_to_stack
 // address: 0x41e6b0

@@ -1,3 +1,4 @@
+// 功能：构造 _Deque_base 对象。
 // rea decompile_all
 // name: std::_Deque_base<Json::Value*,std::allocator<Json::Value*>>::_Deque_base
 // address: 0x1170b8

@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：重置 NextTransitionPos。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::resetNextTransitionPos
 // address: 0x3585c4

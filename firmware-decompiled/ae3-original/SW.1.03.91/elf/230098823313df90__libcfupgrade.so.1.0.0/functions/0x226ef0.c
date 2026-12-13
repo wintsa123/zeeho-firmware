@@ -1,3 +1,4 @@
+// 功能：将调用转交给 select_on_container_copy_construction。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<FirmInfo>>::select_on_container_copy_construction
 // address: 0x226ef0

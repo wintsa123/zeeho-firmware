@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<std::move_iterator<std::weak_ptr<mmi::bt::IBtStatetObserver>*>,std::weak_ptr<mmi::bt::IBtStatetObserver>*,std::weak_ptr<mmi::bt::IBtStatetObserver>>
 // address: 0x28d5d4

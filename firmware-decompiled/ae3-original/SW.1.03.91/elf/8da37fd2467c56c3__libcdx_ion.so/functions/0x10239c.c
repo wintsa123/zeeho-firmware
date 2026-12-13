@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、fwrite 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_flush_cache
 // address: 0x10239c

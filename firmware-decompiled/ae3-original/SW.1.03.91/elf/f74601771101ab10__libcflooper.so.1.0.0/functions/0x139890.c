@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::Message,std::allocator<mmi::utils::Message>,unsigned_int_const&,std::shared_ptr<mmi::utils::Handler>>
 // address: 0x139890

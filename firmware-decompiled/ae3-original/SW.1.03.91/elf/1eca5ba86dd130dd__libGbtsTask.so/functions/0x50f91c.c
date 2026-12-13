@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmFreeOperationMessage、CsrMessageQueuePop 的调用。
 // rea decompile_all
 // name: CsrAmFreeOperationMessageAndQueuedMessages
 // address: 0x50f91c

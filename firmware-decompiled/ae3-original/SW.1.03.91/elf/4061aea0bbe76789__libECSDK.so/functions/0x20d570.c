@@ -1,3 +1,4 @@
+// 功能：构造 C2PService 对象。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::C2PService
 // address: 0x20d570

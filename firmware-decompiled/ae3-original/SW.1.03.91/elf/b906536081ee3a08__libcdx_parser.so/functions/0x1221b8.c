@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 onForceStop、onClrForceStop 的调用。
 // rea decompile_all
 // name: __AsfPsrControl
 // address: 0x1221b8

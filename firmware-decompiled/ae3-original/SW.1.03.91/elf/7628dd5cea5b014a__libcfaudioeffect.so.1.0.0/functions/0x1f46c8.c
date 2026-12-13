@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::forward_as_tuple<mmi::audio::OperateID>
 // address: 0x1f46c8

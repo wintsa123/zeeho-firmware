@@ -1,3 +1,4 @@
+// 功能：发出 PasswordPage 的 passPowerOffTimeChanged 信号。
 // rea decompile_all
 // name: PasswordPage::passPowerOffTimeChanged
 // address: 0x6d4720

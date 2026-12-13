@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 s_performance_ffffff8008a64740。
 // rea decompile_all
 // name: FUN_ffffff80084613a8
 // address: 0xffffff80084613a8

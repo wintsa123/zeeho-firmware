@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::function<void(mmi::utils::HttpResponseBinary_const&)>>
 // address: 0x1940f0

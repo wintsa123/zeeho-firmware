@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0047e9c8 的值。
 // rea decompile_all
 // name: pwd_513b_pwd5_get_addr
 // address: 0x1147e4

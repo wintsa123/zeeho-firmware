@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&DAT_001aa7c8)[(ulong)*(ushort *)(param_1 + 8) & 0x1f] 的值。
 // rea decompile_all
 // name: sqlite3_value_type
 // address: 0x114ee4

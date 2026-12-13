@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSdcAttributeReq 消息。
 // rea decompile_all
 // name: CsrBtCmSdcAttributeReqSer
 // address: 0x439f60

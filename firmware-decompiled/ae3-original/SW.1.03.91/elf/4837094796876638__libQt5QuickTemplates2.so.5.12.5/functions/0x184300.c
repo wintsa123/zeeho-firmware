@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Spacing。
 // rea decompile_all
 // name: QQuickPopup::setSpacing
 // address: 0x184300

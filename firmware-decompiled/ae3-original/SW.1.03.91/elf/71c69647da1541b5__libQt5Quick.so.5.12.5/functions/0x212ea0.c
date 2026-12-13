@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acceptHoverEvents。
 // rea decompile_all
 // name: QQuickItem::acceptHoverEvents
 // address: 0x212ea0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cursorRect、update 的调用。
 // rea decompile_all
 // name: QEglFSCursor::pointerEvent
 // address: 0x12f720

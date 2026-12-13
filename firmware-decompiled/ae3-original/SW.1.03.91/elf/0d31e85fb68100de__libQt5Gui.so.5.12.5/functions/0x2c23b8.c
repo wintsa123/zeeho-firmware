@@ -1,3 +1,4 @@
+// 功能：QTextDocumentFragment：判断是否为 Empty。
 // rea decompile_all
 // name: QTextDocumentFragment::isEmpty
 // address: 0x2c23b8

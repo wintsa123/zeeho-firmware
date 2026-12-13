@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_mallocz、memcpy 的调用。
 // rea decompile_all
 // name: vorbis_header
 // address: 0x19dfcc

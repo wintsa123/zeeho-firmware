@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_check_chain。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_check_chain
 // address: 0x41afa0

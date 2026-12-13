@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioATRCff_put_qpel16_mc12_old_c。
 // rea decompile_all
 // name: FUN_00107b08
 // address: 0x107b08

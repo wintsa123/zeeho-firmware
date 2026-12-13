@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2RequestFrameMemory 并返回其结果。
 // rea decompile_all
 // name: Mpeg2RequestFrameMemory
 // address: 0x102880

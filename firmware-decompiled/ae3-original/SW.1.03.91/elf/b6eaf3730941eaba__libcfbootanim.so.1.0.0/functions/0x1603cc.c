@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：停止 Play。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::stopPlay
 // address: 0x1603cc

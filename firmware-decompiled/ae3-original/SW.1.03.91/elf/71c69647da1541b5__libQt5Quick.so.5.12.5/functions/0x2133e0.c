@@ -1,3 +1,4 @@
+// 功能：QSGSoftwareRenderableNode：添加 DirtyRegion。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::addDirtyRegion
 // address: 0x2133e0

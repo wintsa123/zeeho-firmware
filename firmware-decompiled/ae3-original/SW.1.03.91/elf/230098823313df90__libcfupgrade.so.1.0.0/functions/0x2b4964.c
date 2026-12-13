@@ -1,3 +1,4 @@
+// 功能：multimap：返回尾后迭代器。
 // rea decompile_all
 // name: std::multimap<int,mmi::upgrade::PackageFileInfo,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::end
 // address: 0x2b4964

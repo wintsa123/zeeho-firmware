@@ -1,3 +1,4 @@
+// 功能：调用 BtPhoneData::recordListChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0061f458
 // address: 0x61f458

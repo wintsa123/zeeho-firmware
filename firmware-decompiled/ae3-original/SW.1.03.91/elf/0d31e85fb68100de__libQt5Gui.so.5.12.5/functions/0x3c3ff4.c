@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 HorizontalHeaderLabels。
 // rea decompile_all
 // name: QStandardItemModel::setHorizontalHeaderLabels
 // address: 0x3c3ff4

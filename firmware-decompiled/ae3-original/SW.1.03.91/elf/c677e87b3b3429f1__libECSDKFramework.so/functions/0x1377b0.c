@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：启动 IRecorderMirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::startIRecorderMirror
 // address: 0x1377b0

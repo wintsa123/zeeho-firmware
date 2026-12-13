@@ -1,3 +1,4 @@
+// 功能：析构 output_string_adapter 对象。
 // rea decompile_all
 // name: nlohmann::detail::output_string_adapter<char,std::__cxx11::string>::~output_string_adapter
 // address: 0x1bbfe8

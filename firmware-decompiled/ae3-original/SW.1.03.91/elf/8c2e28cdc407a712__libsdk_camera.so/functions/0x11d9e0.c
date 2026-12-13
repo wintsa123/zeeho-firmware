@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waterMarkinit。
 // rea decompile_all
 // name: android::V4L2CameraDevice::waterMarkinit
 // address: 0x11d9e0

@@ -1,3 +1,4 @@
+// 功能：构造 Rule 对象。
 // rea decompile_all
 // name: QShaderNode::Rule::Rule
 // address: 0x1e8b10

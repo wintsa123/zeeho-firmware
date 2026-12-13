@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Uaarch64_flush_cache 的调用。
 // rea decompile_all
 // name: _Uaarch64_set_caching_policy
 // address: 0x1039bc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_pk_algorithm_get_name。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_pk_algorithm_get_name
 // address: 0x102390

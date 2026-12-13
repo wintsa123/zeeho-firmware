@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、verbosedebugf_ 的调用。
 // rea decompile_all
 // name: FUN_002a39b8
 // address: 0x2a39b8

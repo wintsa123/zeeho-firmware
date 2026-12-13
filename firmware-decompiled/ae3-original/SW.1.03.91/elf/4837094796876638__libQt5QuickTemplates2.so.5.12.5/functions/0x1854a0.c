@@ -1,3 +1,4 @@
+// 功能：QQuickToolTipAttached：设置 Timeout。
 // rea decompile_all
 // name: QQuickToolTipAttached::setTimeout
 // address: 0x1854a0

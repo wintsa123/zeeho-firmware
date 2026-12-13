@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxBitReaderNumBitsLeft。
 // rea decompile_all
 // name: <EXTERNAL>::CdxBitReaderNumBitsLeft
 // address: 0x10dce0

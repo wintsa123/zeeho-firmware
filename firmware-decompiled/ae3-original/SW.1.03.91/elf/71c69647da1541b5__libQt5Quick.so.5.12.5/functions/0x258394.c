@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：检查是否具有 Y。
 // rea decompile_all
 // name: QQuickCurve::hasY
 // address: 0x258394

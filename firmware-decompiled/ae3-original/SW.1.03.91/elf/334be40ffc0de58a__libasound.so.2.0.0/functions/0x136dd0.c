@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_imake_integer64，不传入参数。
 // rea decompile_all
 // name: snd_config_imake_integer64
 // address: 0x136dd0

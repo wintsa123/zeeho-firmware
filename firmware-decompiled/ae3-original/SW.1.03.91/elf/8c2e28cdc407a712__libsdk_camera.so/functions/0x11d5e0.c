@@ -1,3 +1,4 @@
+// 功能：DoCaptureThread：启动 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoCaptureThread::startThread
 // address: 0x11d5e0

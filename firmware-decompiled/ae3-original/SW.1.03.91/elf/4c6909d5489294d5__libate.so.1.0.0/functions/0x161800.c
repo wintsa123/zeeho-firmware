@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_assign。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::utils::Message,(__gnu_cxx::_Lock_policy)2>::_M_assign
 // address: 0x161800

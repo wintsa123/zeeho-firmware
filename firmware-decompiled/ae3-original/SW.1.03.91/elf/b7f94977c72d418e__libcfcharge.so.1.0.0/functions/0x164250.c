@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::Looper,std::allocator<mmi::utils::Looper>>
 // address: 0x164250

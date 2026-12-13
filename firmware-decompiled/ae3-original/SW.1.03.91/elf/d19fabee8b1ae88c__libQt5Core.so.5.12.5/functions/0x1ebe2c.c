@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qFreeAligned。
 // rea decompile_all
 // name: QContiguousCacheData::freeData
 // address: 0x1ebe2c

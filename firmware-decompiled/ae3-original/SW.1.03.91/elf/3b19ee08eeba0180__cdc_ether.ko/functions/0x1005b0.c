@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usbnet_generic_cdc_bind 的调用。
 // rea decompile_all
 // name: usbnet_cdc_bind
 // address: 0x1005b0

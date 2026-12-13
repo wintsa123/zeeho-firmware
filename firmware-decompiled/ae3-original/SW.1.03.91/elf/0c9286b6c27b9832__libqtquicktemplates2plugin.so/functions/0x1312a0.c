@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickButtonGroup::~QQuickButtonGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickButtonGroup::~QQuickButtonGroup
 // address: 0x1312a0

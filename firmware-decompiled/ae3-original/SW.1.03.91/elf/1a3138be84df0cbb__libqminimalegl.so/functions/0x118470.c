@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSupportedWritingSystems::QSupportedWritingSystems。
 // rea decompile_all
 // name: <EXTERNAL>::QSupportedWritingSystems::QSupportedWritingSystems
 // address: 0x118470

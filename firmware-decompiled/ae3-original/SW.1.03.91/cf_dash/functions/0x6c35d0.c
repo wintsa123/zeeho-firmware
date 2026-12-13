@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 nfcLearnChanged 信号。
 // rea decompile_all
 // name: NotifyData::nfcLearnChanged
 // address: 0x6c35d0

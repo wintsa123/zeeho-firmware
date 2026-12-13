@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __chk_fail、getlogin_r 的调用。
 // rea decompile_all
 // name: __getlogin_r_chk
 // address: 0x1fc7c8

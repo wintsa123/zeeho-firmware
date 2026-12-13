@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_response_status_str。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_response_status_str
 // address: 0x109e40

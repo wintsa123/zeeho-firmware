@@ -1,3 +1,4 @@
+// 功能：构造 QMovie 对象。
 // rea decompile_all
 // name: QMovie::QMovie
 // address: 0x26138c

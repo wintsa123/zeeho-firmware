@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_add_object 并返回其结果。
 // rea decompile_all
 // name: OBJ_add_object
 // address: 0x1941b0

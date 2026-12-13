@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 leftMarginChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::leftMarginChanged
 // address: 0x2ab5d8

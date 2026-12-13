@@ -1,3 +1,4 @@
+// 功能：将调用转交给 countChanged。
 // rea decompile_all
 // name: QQuickItemView::countChanged
 // address: 0x203500

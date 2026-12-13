@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Pie。
 // rea decompile_all
 // name: QPainter::drawPie
 // address: 0x33b998

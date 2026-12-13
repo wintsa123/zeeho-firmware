@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：更新 OrAddGeometryChangeListener。
 // rea decompile_all
 // name: QQuickItemPrivate::updateOrAddGeometryChangeListener
 // address: 0x207530

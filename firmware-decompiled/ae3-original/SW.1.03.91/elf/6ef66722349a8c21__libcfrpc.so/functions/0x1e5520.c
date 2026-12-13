@@ -1,3 +1,4 @@
+// 功能：vector：执行赋值操作。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator=
 // address: 0x1e5520

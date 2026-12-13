@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：启动 Preview。
 // rea decompile_all
 // name: android::PreviewWindow::startPreview
 // address: 0x1325f8

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::function<void(bool_const&)>*,std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>>::base
 // address: 0x265e04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_cnd_copy，不传入参数。
 // rea decompile_all
 // name: _nettle_cnd_copy
 // address: 0x107a00

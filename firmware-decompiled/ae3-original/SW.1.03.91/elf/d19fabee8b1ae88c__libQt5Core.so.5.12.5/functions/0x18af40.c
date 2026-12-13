@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ftruncate64。
 // rea decompile_all
 // name: <EXTERNAL>::ftruncate64
 // address: 0x18af40

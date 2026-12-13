@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RE::DoMatch 的调用。
 // rea decompile_all
 // name: pcrecpp::Scanner::LookingAt
 // address: 0x10563c

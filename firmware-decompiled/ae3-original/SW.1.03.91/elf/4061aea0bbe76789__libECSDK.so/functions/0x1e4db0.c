@@ -1,3 +1,4 @@
+// 功能：WifiManager：读取 PhoneType。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::readPhoneType
 // address: 0x1e4db0

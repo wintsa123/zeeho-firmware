@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickEventPoint::grabberItem、QQuickWindow::mouseGrabberItem 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverMouseEvent
 // address: 0x2cc8f4

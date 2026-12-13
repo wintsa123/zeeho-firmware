@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wstringbuf::str。
 // rea decompile_all
 // name: std::wostringstream::str
 // address: 0x1ed404

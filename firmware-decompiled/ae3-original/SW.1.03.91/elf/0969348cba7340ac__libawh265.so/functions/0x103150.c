@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcInitialHwStreamDecode。
 // rea decompile_all
 // name: HevcInitialHwStreamDecode
 // address: 0x103150

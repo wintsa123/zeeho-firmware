@@ -1,3 +1,4 @@
+// 功能：返回表达式 *DAT_10055008 != 0 的值。
 // rea decompile_all
 // name: FUN_10054ffc
 // address: 0x10054ffc

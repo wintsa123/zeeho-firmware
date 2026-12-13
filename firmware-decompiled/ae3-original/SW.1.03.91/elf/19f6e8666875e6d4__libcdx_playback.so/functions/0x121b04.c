@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: LayerResetNativeWindow
 // address: 0x121b04

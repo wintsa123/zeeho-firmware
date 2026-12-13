@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhonePXCVersion。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhonePXCVersion
 // address: 0x23bfc0

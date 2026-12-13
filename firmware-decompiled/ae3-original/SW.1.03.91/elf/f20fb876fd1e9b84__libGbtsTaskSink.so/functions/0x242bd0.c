@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDbAccessCompleteIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDbAccessCompleteIndSend
 // address: 0x242bd0

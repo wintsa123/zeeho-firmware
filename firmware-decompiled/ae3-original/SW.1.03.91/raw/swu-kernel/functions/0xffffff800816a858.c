@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_ffffff8008168600、FUN_ffffff800816a300。
 // rea decompile_all
 // name: switchD_ffffff80080ea234::caseD_a7
 // address: 0xffffff800816a858

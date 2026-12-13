@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_fusionPalette，不传入参数。
 // rea decompile_all
 // name: qt_fusionPalette
 // address: 0x1e0530

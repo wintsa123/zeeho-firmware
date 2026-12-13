@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ECSDK_MARKUP::ElemStack::CalcSlot
 // address: 0x30c2c8

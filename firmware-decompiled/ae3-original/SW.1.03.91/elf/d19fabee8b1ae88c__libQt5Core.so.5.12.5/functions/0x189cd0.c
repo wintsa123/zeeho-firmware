@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qInf，不传入参数。
 // rea decompile_all
 // name: qInf
 // address: 0x189cd0

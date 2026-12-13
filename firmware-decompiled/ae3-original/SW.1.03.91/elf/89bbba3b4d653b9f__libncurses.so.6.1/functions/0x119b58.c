@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tparm、_nc_putp_sp 的调用。
 // rea decompile_all
 // name: FUN_00119b58
 // address: 0x119b58

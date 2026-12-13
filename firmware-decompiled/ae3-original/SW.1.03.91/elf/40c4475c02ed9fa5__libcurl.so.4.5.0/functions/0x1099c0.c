@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_load_builtin_engines。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_load_builtin_engines
 // address: 0x1099c0

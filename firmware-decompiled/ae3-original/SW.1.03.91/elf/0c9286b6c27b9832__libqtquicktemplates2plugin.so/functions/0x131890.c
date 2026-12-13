@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRadioButton::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRadioButton::qt_metacall
 // address: 0x131890

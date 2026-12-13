@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x88) 的值。
 // rea decompile_all
 // name: QXmlStreamWriter::codec
 // address: 0x32040c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::virtualSiblings。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::virtualSiblings
 // address: 0x1039a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cancel_work_sync 的调用。
 // rea decompile_all
 // name: ieee80211_sta_tear_down_tx_BA_sessions
 // address: 0x109930

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_current_id、ERR_get_error_line_data 的调用。
 // rea decompile_all
 // name: ERR_print_errors_cb
 // address: 0x21427c

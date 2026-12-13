@@ -1,3 +1,4 @@
+// 功能：QSGDefaultImageNode：设置 Texture。
 // rea decompile_all
 // name: QSGDefaultImageNode::setTexture
 // address: 0x28d370

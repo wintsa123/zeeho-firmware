@@ -1,3 +1,4 @@
+// 功能：构造 thread 对象。
 // rea decompile_all
 // name: std::thread::thread<void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>
 // address: 0x163384

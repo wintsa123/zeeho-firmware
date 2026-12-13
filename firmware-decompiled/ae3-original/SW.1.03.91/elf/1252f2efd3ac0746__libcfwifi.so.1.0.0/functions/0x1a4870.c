@@ -1,3 +1,4 @@
+// 功能：CFSharedState：添加 SuccessCallback。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>::addSuccessCallback
 // address: 0x1a4870

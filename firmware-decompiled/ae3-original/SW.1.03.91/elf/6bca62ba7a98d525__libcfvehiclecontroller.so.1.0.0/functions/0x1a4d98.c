@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：检查 NfcCardNoUse。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::checkNfcCardNoUse
 // address: 0x1a4d98

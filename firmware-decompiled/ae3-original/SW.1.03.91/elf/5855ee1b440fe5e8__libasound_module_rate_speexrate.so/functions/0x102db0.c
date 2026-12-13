@@ -1,3 +1,4 @@
+// 功能：将 *(undefined4 *)(param_1 + 0x10) 写入 *param_2。
 // rea decompile_all
 // name: alsa_lib_resampler_get_quality
 // address: 0x102db0

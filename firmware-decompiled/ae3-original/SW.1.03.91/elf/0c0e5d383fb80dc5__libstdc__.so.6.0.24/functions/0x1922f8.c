@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_vec_delete2，不传入参数。
 // rea decompile_all
 // name: __cxa_vec_delete
 // address: 0x1922f8

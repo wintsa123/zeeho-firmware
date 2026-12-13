@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractAnimation 的调用。
 // rea decompile_all
 // name: FUN_0013eb60
 // address: 0x13eb60

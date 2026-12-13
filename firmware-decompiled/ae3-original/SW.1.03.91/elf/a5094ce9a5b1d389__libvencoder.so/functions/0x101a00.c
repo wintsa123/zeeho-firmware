@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VideoEncoderGetVeIommuAddr。
 // rea decompile_all
 // name: VideoEncoderGetVeIommuAddr
 // address: 0x101a00

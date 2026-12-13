@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::inputContext。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::inputContext
 // address: 0x1170a0

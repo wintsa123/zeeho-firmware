@@ -1,3 +1,4 @@
+// 功能：将调用转交给 save。
 // rea decompile_all
 // name: QVariant::save
 // address: 0x187c10

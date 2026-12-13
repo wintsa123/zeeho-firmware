@@ -1,3 +1,4 @@
+// 功能：调用 PowerOffChargePage::onKey1TriggerChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006d4948
 // address: 0x6d4948

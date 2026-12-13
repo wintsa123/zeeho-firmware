@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 OverrideCursor。
 // rea decompile_all
 // name: QGuiApplication::setOverrideCursor
 // address: 0x208288

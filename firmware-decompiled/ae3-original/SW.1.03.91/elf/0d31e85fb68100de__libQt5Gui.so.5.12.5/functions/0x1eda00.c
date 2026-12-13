@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTestPrivate::qSleep。
 // rea decompile_all
 // name: <EXTERNAL>::QTestPrivate::qSleep
 // address: 0x1eda00

@@ -1,3 +1,4 @@
+// 功能：TouchPoint：启动 ScreenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::startScreenPos
 // address: 0x1e2080

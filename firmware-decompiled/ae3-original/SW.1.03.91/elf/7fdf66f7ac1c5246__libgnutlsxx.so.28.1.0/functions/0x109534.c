@@ -1,3 +1,4 @@
+// 功能：session：读取 record_direction。
 // rea decompile_all
 // name: gnutls::session::get_record_direction
 // address: 0x109534

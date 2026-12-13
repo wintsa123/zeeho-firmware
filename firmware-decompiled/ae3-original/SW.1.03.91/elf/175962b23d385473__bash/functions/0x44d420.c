@@ -1,3 +1,4 @@
+// 功能：打开 buffered_stream。
 // rea decompile_all
 // name: open_buffered_stream
 // address: 0x44d420

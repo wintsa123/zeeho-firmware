@@ -1,3 +1,4 @@
+// 功能：调用 GenerateIterator 并返回其结果。
 // rea decompile_all
 // name: GenerateIterator
 // address: 0x10ed50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glProgramUniform2f。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glProgramUniform2f
 // address: 0x110c40

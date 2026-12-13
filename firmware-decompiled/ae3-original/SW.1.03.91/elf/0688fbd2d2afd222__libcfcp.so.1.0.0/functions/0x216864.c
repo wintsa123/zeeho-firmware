@@ -1,3 +1,4 @@
+// 功能：CpManager：注册 Listener。
 // rea decompile_all
 // name: mmi::cp::CpManager::registerListener
 // address: 0x216864

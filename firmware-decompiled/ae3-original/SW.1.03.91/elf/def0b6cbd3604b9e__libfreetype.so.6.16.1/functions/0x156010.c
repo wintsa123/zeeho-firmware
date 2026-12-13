@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FTC_Manager_LookupFace、FT_Set_Charmap 的调用。
 // rea decompile_all
 // name: FTC_CMapCache_Lookup
 // address: 0x156010

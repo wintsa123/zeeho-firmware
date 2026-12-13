@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_new 的调用。
 // rea decompile_all
 // name: RSA_generate_key_ex
 // address: 0x2d80c0

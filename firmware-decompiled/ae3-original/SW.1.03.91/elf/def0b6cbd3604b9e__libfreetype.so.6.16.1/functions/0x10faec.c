@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar1 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: FT_Sfnt_Table_Info
 // address: 0x10faec

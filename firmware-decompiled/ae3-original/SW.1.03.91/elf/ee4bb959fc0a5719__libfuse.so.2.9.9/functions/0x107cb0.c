@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 splice。
 // rea decompile_all
 // name: <EXTERNAL>::splice
 // address: 0x107cb0

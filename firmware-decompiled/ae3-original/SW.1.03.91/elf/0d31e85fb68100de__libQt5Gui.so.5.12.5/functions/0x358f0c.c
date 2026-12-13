@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x20) 的值。
 // rea decompile_all
 // name: QPen::joinStyle
 // address: 0x358f0c

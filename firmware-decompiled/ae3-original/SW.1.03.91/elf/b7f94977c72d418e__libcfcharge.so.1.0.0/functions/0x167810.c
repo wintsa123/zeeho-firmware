@@ -1,3 +1,4 @@
+// 功能：构造 IChargeManager 对象。
 // rea decompile_all
 // name: mmi::charge::IChargeManager::IChargeManager
 // address: 0x167810

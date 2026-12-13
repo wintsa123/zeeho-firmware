@@ -1,3 +1,4 @@
+// 功能：调用 MpgReadProcessNonISO11172 并返回其结果。
 // rea decompile_all
 // name: MpgReadProcessNonISO11172
 // address: 0x10ef60

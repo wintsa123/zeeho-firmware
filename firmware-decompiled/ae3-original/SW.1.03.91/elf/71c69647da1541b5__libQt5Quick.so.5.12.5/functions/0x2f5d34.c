@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1e4) 的值。
 // rea decompile_all
 // name: QQuickText::vAlign
 // address: 0x2f5d34

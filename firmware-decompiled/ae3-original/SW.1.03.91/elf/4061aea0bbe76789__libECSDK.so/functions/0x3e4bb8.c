@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __uselocale、__nl_langinfo_l 的调用。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,true>::_M_initialize_moneypunct
 // address: 0x3e4bb8

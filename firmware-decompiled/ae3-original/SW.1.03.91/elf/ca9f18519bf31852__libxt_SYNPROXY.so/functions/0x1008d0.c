@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_register_target。
 // rea decompile_all
 // name: libxt_SYNPROXY_init
 // address: 0x1008d0

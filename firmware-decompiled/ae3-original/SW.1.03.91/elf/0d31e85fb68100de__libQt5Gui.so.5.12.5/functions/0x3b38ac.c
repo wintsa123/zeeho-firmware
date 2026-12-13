@@ -1,3 +1,4 @@
+// 功能：发出 QOpenGLDebugLogger 的 messageLogged 信号。
 // rea decompile_all
 // name: QOpenGLDebugLogger::messageLogged
 // address: 0x3b38ac

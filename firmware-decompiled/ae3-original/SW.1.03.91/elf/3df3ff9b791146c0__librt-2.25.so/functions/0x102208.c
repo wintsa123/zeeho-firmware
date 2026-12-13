@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 aio_suspend64。
 // rea decompile_all
 // name: FUN_00102208
 // address: 0x102208

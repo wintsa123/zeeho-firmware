@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interrupt。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::interrupt
 // address: 0x1e1ba0

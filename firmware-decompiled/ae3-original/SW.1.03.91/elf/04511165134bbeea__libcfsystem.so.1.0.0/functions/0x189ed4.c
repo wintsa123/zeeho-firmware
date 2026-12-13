@@ -1,3 +1,4 @@
+// 功能：SystemManager：通知 VcdmInternalVersionsUpdated。
 // rea decompile_all
 // name: mmi::system::SystemManager::notifyVcdmInternalVersionsUpdated
 // address: 0x189ed4

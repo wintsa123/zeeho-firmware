@@ -1,3 +1,4 @@
+// 功能：析构 any_executor_base 对象。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::~any_executor_base
 // address: 0x20581c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sigfillset。
 // rea decompile_all
 // name: <EXTERNAL>::sigfillset
 // address: 0x101f50

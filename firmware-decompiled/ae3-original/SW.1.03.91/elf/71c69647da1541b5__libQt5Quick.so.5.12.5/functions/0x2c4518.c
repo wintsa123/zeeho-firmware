@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 PersistentOpenGLContext。
 // rea decompile_all
 // name: QQuickWindow::setPersistentOpenGLContext
 // address: 0x2c4518

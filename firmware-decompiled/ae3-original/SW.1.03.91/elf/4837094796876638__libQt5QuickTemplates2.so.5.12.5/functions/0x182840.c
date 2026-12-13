@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumSize。
 // rea decompile_all
 // name: QQuickScrollBar::minimumSize
 // address: 0x182840

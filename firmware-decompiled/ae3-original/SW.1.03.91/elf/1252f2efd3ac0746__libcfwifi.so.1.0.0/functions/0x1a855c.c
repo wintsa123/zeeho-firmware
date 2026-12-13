@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::wifi::WiFiNetwork*,mmi::wifi::WiFiNetwork*,std::allocator<mmi::wifi::WiFiNetwork>>
 // address: 0x1a855c

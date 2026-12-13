@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、FcPatternCreate 的调用。
 // rea decompile_all
 // name: FcNameParse
 // address: 0x11a230

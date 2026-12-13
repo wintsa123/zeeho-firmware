@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ofstream::is_open。
 // rea decompile_all
 // name: <EXTERNAL>::std::ofstream::is_open
 // address: 0x40d780

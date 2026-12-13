@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[1] < 0x4001。
 // rea decompile_all
 // name: pixman_glyph_cache_thaw
 // address: 0x137a58

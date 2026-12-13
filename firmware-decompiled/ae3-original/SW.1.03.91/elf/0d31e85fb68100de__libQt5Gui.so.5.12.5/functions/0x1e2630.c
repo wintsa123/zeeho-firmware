@@ -1,3 +1,4 @@
+// 功能：QColor：设置 RedF。
 // rea decompile_all
 // name: QColor::setRedF
 // address: 0x1e2630

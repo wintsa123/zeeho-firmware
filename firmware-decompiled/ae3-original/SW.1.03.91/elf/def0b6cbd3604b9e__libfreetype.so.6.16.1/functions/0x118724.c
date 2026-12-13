@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd8 处的操作。
 // rea decompile_all
 // name: FT_Set_Var_Design_Coordinates
 // address: 0x118724

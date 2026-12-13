@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhDataIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhDataIndSend
 // address: 0x23e0b0

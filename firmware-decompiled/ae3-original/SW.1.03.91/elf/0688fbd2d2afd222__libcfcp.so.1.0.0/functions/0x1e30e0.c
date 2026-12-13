@@ -1,3 +1,4 @@
+// 功能：vector：插入元素。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::insert<unsigned_char_const*,void>
 // address: 0x1e30e0

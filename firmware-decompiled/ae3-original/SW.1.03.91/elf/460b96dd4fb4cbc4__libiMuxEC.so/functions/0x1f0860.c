@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cert_type、X509_chain_check_suiteb 的调用。
 // rea decompile_all
 // name: tls1_check_chain
 // address: 0x1f0860

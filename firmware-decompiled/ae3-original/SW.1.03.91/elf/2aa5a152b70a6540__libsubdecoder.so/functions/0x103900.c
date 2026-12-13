@@ -1,3 +1,4 @@
+// 功能：调用 sub_parse_smi_lang_index 并返回其结果。
 // rea decompile_all
 // name: sub_parse_smi_lang_index
 // address: 0x103900

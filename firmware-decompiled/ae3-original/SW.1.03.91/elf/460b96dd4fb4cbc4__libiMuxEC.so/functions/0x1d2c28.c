@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 3。
 // rea decompile_all
 // name: ec_base64_encode
 // address: 0x1d2c28

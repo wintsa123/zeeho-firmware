@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、std::terminate 的调用。
 // rea decompile_all
 // name: __cxa_deleted_virtual
 // address: 0x1a1ee0

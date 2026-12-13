@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0xd8 的值。
 // rea decompile_all
 // name: SSL_get0_dane
 // address: 0x130ec4

@@ -1,3 +1,4 @@
+// 功能：QDragManager：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QDragManager::metaObject
 // address: 0x3d83c8

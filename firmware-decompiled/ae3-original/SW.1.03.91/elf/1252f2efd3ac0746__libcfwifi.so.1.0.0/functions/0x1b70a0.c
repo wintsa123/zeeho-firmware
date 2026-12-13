@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：启动 P2PGroup。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::startP2PGroup
 // address: 0x1b70a0

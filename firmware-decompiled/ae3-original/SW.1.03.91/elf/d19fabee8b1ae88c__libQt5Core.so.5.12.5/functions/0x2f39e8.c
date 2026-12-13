@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x80000000 写入 this 偏移 8 处的操作。
 // rea decompile_all
 // name: QVariant::clear
 // address: 0x2f39e8

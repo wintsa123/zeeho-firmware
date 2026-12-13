@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_empty_keymap
 // address: 0x11d00c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getppid。
 // rea decompile_all
 // name: <EXTERNAL>::getppid
 // address: 0x404b90

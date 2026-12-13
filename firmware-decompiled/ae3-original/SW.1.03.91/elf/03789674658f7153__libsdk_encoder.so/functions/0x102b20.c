@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 JpegRateCtrl。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initJpegRateCtrl
 // address: 0x102b20

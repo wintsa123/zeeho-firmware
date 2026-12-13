@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineNumber。
 // rea decompile_all
 // name: QV4::CppStackFrame::lineNumber
 // address: 0x1af310

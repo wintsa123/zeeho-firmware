@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 UserConfirmStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUserConfirmStatus
 // address: 0x28e7e4

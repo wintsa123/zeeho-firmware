@@ -1,3 +1,4 @@
+// 功能：调用 Avs2DecodeProcessData 并返回其结果。
 // rea decompile_all
 // name: Avs2DecodeProcessData
 // address: 0x102200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、skb_dequeue 的调用。
 // rea decompile_all
 // name: atbm_rx_bh_flush
 // address: 0x1622c0

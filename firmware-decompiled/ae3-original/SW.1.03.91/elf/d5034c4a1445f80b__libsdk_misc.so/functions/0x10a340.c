@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _do_move_forward。
 // rea decompile_all
 // name: android::VectorImpl::_do_move_forward
 // address: 0x10a340

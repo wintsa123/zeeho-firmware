@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::processEvents、QWindowSystemInterface::flushWindowSystemEvents 的调用。
 // rea decompile_all
 // name: QGuiApplication::sync
 // address: 0x20693c

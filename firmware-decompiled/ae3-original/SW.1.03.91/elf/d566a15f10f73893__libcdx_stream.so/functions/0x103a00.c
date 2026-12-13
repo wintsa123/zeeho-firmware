@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerRequestData 并返回其结果。
 // rea decompile_all
 // name: CacheManagerRequestData
 // address: 0x103a00

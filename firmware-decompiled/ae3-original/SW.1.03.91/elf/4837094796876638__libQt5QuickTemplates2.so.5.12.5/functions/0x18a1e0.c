@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitContentHeight。
 // rea decompile_all
 // name: QQuickPopup::implicitContentHeight
 // address: 0x18a1e0

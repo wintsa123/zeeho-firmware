@@ -1,3 +1,4 @@
+// 功能：构造 WeakValue 对象。
 // rea decompile_all
 // name: QV4::WeakValue::WeakValue
 // address: 0x1ae190

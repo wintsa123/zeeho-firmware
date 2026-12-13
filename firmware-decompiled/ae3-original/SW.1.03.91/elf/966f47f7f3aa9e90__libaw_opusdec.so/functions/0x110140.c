@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_decode_bin、ec_dec_update 的调用。
 // rea decompile_all
 // name: ec_laplace_decode
 // address: 0x110140

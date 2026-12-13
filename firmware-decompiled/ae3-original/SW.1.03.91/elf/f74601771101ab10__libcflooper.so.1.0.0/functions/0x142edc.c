@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 id、LooperRoster::findLooper 的调用。
 // rea decompile_all
 // name: mmi::utils::Handler::looper
 // address: 0x142edc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_sp_add_usertemplate
 // address: 0x10cf48

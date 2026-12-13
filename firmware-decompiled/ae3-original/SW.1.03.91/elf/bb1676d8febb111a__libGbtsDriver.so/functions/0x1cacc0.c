@@ -1,3 +1,4 @@
+// 功能：读取 heartbeat_from_hardware。
 // rea decompile_all
 // name: get_heartbeat_from_hardware
 // address: 0x1cacc0

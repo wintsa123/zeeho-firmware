@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>,true>::_Hash_node
 // address: 0x1e7420

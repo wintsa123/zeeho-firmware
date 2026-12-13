@@ -1,3 +1,4 @@
+// 功能：按字段序列化 RFC_ERROR_IND_T 消息。
 // rea decompile_all
 // name: RFC_ERROR_IND_TSer
 // address: 0x4a560c

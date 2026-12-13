@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_decoder_get_size，不传入参数。
 // rea decompile_all
 // name: opus_decoder_get_size
 // address: 0x105f00

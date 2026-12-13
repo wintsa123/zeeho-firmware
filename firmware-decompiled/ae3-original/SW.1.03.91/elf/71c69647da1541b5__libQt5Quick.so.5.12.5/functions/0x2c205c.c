@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickGradientStop::position、QQuickGradientStop::color 的调用。
 // rea decompile_all
 // name: QQuickGradient::gradientStops
 // address: 0x2c205c

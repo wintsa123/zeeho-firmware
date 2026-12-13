@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_str2cstr。
 // rea decompile_all
 // name: <EXTERNAL>::es_str2cstr
 // address: 0x100f50

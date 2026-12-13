@@ -1,3 +1,4 @@
+// 功能：析构 NetlinkHandler 对象。
 // rea decompile_all
 // name: NetlinkHandler::~NetlinkHandler
 // address: 0x106468

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_find_physical_transport_by_flags 的调用。
 // rea decompile_all
 // name: dm_sm_hci_refresh_encryption_key_complete
 // address: 0x4d42b4

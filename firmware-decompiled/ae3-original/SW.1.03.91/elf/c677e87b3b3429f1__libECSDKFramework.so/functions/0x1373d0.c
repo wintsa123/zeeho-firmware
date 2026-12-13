@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidPath。
 // rea decompile_all
 // name: Json::Path::invalidPath
 // address: 0x1373d0

@@ -1,3 +1,4 @@
+// 功能：构造 WeatherManager 对象。
 // rea decompile_all
 // name: mmi::weather::WeatherManager::WeatherManager
 // address: 0x18516c

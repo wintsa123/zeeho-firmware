@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgets_unlocked、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_001033f8
 // address: 0x1033f8

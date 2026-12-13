@@ -1,3 +1,4 @@
+// 功能：QQuickDial：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickDial::metaObject
 // address: 0x1dcb54

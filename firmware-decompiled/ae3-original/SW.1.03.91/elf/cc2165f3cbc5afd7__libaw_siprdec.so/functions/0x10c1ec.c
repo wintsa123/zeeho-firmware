@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_deposit_h、L_mac 的调用。
 // rea decompile_all
 // name: FUN_0010c1ec
 // address: 0x10c1ec

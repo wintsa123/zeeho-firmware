@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert。
 // rea decompile_all
 // name: QJsonArray::prepend
 // address: 0x315ae0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_synthesis_init、AudioOGGaw_v_block_init 的调用。
 // rea decompile_all
 // name: FUN_00104968
 // address: 0x104968

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004ed9d4。
 // rea decompile_all
 // name: att_attr_isaux
 // address: 0x4eda58

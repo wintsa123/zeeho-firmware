@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_SM_IO_CAPABILITY_REQUEST_NEG_RSP_T 消息。
 // rea decompile_all
 // name: DM_SM_IO_CAPABILITY_REQUEST_NEG_RSP_TDes
 // address: 0x450704

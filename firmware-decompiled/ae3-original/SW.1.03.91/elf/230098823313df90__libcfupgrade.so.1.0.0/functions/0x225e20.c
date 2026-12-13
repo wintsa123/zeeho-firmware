@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 OTAWakeupSrcToMcu。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setOTAWakeupSrcToMcu
 // address: 0x225e20

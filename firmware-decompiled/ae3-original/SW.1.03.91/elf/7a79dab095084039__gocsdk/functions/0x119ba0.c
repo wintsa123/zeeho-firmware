@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_debond_req。
 // rea decompile_all
 // name: <EXTERNAL>::gap_debond_req
 // address: 0x119ba0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_memcmp、EVP_CIPHER_flags 的调用。
 // rea decompile_all
 // name: tls1_cbc_remove_padding
 // address: 0x214430

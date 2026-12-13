@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_des_fix_parity 的调用。
 // rea decompile_all
 // name: nettle_openssl_des_set_odd_parity
 // address: 0x1125bc

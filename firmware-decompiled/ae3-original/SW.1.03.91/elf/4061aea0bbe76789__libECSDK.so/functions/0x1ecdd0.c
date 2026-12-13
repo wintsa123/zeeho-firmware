@@ -1,3 +1,4 @@
+// 功能：析构 _Deque_base 对象。
 // rea decompile_all
 // name: std::_Deque_base<apacket*,std::allocator<apacket*>>::~_Deque_base
 // address: 0x1ecdd0

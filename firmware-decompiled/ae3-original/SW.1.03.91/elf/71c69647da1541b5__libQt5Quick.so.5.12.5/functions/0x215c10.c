@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vWidth。
 // rea decompile_all
 // name: QQuickFlickable::vWidth
 // address: 0x215c10

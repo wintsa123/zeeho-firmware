@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Session keep-alive thread started”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sessionKeepAliveThread
 // address: 0x2c5990

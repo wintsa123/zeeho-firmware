@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alarm、sigaction 的调用。
 // rea decompile_all
 // name: FUN_001fd86c
 // address: 0x1fd86c

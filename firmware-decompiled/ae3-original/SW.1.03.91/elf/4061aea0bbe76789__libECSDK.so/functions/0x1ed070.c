@@ -1,3 +1,4 @@
+// 功能：OTAManager：清除 PackageTmpDir。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::clearPackageTmpDir
 // address: 0x1ed070

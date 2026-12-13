@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_send_auto。
 // rea decompile_all
 // name: <EXTERNAL>::nl_send_auto
 // address: 0x106880

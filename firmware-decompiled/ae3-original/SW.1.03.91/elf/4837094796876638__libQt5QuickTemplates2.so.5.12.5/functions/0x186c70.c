@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stepSize。
 // rea decompile_all
 // name: QQuickSpinBox::stepSize
 // address: 0x186c70

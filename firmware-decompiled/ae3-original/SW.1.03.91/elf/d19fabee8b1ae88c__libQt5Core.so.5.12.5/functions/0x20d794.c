@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_compress2，不传入参数。
 // rea decompile_all
 // name: z_compress
 // address: 0x20d794

@@ -1,3 +1,4 @@
+// 功能：QDir：设置 Filter。
 // rea decompile_all
 // name: QDir::setFilter
 // address: 0x253120

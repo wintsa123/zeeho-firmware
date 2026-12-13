@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_SSL_SESSION、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: ssl3_send_newsession_ticket
 // address: 0x206870

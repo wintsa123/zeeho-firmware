@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_pcm_state_name 的调用。
 // rea decompile_all
 // name: snd_pcm_status_dump
 // address: 0x159de4

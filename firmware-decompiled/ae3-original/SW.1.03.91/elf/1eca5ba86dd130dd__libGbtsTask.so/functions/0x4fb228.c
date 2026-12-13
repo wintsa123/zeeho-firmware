@@ -1,3 +1,4 @@
+// 功能：构造 qos_setup_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_qos_setup_req
 // address: 0x4fb228

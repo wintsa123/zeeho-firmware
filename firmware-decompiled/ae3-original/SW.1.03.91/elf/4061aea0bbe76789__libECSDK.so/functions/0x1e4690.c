@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bindAoaHidDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::bindAoaHidDevice
 // address: 0x1e4690

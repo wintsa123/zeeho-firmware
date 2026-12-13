@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPopupAnchors::QQuickPopupAnchors 的调用。
 // rea decompile_all
 // name: FUN_001b7fdc
 // address: 0x1b7fdc

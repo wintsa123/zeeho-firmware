@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ExtendedKeyEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleExtendedKeyEvent
 // address: 0x1e7670

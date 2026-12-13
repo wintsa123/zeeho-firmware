@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_unlocked_finish，不传入参数。
 // rea decompile_all
 // name: engine_unlocked_finish
 // address: 0x199860

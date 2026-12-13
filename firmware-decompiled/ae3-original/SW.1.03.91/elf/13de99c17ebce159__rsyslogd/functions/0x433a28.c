@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0xc 处的字段。
 // rea decompile_all
 // name: ratelimitSetSeverity
 // address: 0x433a28

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: RAND_OpenSSL
 // address: 0x24a250

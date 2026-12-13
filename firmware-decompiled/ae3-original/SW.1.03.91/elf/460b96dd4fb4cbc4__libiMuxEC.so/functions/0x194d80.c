@@ -1,3 +1,4 @@
+// 功能：调用 BIO_s_null 并返回其结果。
 // rea decompile_all
 // name: BIO_s_null
 // address: 0x194d80

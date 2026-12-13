@@ -1,3 +1,4 @@
+// 功能：将 rl_line_buffer 写入 DAT_00153060。
 // rea decompile_all
 // name: _rl_set_the_line
 // address: 0x1173b8

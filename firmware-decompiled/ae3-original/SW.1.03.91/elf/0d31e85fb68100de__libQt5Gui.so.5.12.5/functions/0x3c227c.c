@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar5 偏移 8 处的操作。
 // rea decompile_all
 // name: QStandardItemModel::takeHorizontalHeaderItem
 // address: 0x3c227c

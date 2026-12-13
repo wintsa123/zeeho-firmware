@@ -1,3 +1,4 @@
+// 功能：ECAudioDataArray：读取 BufferSize。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::getBufferSize
 // address: 0x13d8c8

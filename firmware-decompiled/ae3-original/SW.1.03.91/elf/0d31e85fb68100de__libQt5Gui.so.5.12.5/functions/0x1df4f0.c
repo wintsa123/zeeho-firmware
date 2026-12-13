@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeOverrideCursor。
 // rea decompile_all
 // name: QGuiApplication::changeOverrideCursor
 // address: 0x1df4f0

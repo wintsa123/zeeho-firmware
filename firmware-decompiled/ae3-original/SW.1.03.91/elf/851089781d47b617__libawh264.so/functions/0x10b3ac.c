@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 H264SplitFieldCopy 的调用。
 // rea decompile_all
 // name: H264BuildDefList
 // address: 0x10b3ac

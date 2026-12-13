@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_audio_is_msbc
 // address: 0x31f3a0

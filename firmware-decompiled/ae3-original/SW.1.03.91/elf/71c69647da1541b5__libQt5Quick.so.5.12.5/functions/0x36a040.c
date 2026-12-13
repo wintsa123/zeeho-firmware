@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 flickDecelerationChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::flickDecelerationChanged
 // address: 0x36a040

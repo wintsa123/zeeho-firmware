@@ -1,3 +1,4 @@
+// 功能：调用 SbmStreamGetStreamFrameNum 并返回其结果。
 // rea decompile_all
 // name: SbmStreamGetStreamFrameNum
 // address: 0x1037c0

@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 PageSizeMM。
 // rea decompile_all
 // name: QPdfWriter::setPageSizeMM
 // address: 0x3584c4

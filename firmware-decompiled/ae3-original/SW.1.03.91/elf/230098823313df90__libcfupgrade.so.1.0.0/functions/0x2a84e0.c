@@ -1,3 +1,4 @@
+// 功能：FourGUpgrade：读取 FileDataAndSize。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::getFileDataAndSize
 // address: 0x2a84e0

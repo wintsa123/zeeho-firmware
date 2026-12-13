@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattGetAttUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtGattGetAttUuid
 // address: 0x2441d0

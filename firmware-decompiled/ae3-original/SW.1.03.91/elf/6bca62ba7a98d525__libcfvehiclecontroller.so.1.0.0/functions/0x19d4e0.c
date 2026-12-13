@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 EcuDrvInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleEcuDrvInfoNotification
 // address: 0x19d4e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00103b54、FUN_00103670。
 // rea decompile_all
 // name: fjson_object_dump_buffered
 // address: 0x1040dc

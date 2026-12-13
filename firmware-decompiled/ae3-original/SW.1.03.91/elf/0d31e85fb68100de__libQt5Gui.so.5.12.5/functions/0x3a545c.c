@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLSharedResource 的调用。
 // rea decompile_all
 // name: FUN_003a545c
 // address: 0x3a545c

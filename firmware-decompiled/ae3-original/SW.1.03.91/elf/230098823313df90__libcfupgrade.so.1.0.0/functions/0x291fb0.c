@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UpgradeExecutor 日志“Starting multi-component upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::performUpgrade
 // address: 0x291fb0

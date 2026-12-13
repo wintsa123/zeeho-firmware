@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iconv_open。
 // rea decompile_all
 // name: <EXTERNAL>::iconv_open
 // address: 0x108390

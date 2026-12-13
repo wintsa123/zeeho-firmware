@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_send_io_op_cond 的调用。
 // rea decompile_all
 // name: FUN_0010eaac
 // address: 0x10eaac

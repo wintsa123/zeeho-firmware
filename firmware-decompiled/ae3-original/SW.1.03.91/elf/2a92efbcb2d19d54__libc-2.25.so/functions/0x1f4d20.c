@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 svc_register。
 // rea decompile_all
 // name: FUN_001f4d20
 // address: 0x1f4d20

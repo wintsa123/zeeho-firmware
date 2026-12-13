@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_Stream_OpenGzip。
 // rea decompile_all
 // name: FUN_0016cd24
 // address: 0x16cd24

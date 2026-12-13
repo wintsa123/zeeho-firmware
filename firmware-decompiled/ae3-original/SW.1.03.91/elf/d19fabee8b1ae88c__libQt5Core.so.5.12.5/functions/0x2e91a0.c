@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::tryLock、QMutex::unlock 的调用。
 // rea decompile_all
 // name: FUN_002e91a0
 // address: 0x2e91a0

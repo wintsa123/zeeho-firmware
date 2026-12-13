@@ -1,3 +1,4 @@
+// 功能：ECSDK：读取 Instance。
 // rea decompile_all
 // name: CarbitECSDK::ECSDK::getInstance
 // address: 0x1f27f8

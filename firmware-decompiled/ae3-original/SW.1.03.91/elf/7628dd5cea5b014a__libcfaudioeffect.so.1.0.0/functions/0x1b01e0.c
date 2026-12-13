@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(mmi::mmi_error_t)>*>::move_iterator
 // address: 0x1b01e0

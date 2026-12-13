@@ -1,3 +1,4 @@
+// 功能：删除 all_aliases。
 // rea decompile_all
 // name: delete_all_aliases
 // address: 0x451550

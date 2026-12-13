@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：设置 VkInstance。
 // rea decompile_all
 // name: QVulkanInstance::setVkInstance
 // address: 0x3c9e60

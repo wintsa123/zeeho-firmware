@@ -1,3 +1,4 @@
+// 功能：QUnicodeTools：初始化 CharAttributes。
 // rea decompile_all
 // name: QUnicodeTools::initCharAttributes
 // address: 0x18a940

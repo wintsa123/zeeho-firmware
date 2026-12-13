@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asio_query_fn::impl::operator。
 // rea decompile_all
 // name: asio::execution::query<asio::io_context::basic_executor_type<std::allocator<void>,4ul>,asio::execution::detail::blocking::possibly_t<0>>
 // address: 0x22b954

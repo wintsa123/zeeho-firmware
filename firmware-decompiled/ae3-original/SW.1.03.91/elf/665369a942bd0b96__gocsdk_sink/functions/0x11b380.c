@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ctype::_M_widen_init。
 // rea decompile_all
 // name: <EXTERNAL>::std::ctype<char>::_M_widen_init
 // address: 0x11b380

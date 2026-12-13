@@ -1,3 +1,4 @@
+// 功能：调用 SSL_has_matching_session_id 并返回其结果。
 // rea decompile_all
 // name: SSL_has_matching_session_id
 // address: 0x1955e0

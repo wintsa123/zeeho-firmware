@@ -1,3 +1,4 @@
+// 功能：将调用转交给 descriptionChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::descriptionChanged
 // address: 0x20f750

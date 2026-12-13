@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_DataReadRsp、att_conn_find 的调用。
 // rea decompile_all
 // name: att_l2ca_dataread_ind
 // address: 0x4e7064

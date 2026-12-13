@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：启用 DTC。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::enableDTC
 // address: 0x221600

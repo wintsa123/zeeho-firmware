@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>,std::allocator<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>,(__gnu_cxx::_Lock_policy)2>>>::deallocate
 // address: 0x1850f0

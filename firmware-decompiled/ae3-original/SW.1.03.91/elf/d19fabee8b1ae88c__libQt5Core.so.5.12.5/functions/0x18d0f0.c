@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaData，不传入参数。
 // rea decompile_all
 // name: QFactoryLoader::metaData
 // address: 0x18d0f0

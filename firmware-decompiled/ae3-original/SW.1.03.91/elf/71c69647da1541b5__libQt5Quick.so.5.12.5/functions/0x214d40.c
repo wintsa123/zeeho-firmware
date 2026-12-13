@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFormat::type。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFormat::type
 // address: 0x214d40

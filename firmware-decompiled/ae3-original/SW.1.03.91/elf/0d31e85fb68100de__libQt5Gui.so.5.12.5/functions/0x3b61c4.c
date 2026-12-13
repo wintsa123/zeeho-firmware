@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::format 的调用。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::create
 // address: 0x3b61c4

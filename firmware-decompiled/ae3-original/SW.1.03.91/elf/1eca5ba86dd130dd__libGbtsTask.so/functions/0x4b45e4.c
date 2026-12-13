@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: FUN_004b45e4
 // address: 0x4b45e4

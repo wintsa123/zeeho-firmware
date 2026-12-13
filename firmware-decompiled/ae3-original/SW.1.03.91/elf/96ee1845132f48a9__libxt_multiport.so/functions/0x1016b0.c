@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xt_xlate_add 的调用。
 // rea decompile_all
 // name: FUN_001016b0
 // address: 0x1016b0

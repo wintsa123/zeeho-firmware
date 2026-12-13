@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::drawItemDecorationList。
 // rea decompile_all
 // name: FUN_002867e8
 // address: 0x2867e8

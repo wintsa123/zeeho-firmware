@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_abs_is_word 的调用。
 // rea decompile_all
 // name: BN_is_one
 // address: 0x1a5394

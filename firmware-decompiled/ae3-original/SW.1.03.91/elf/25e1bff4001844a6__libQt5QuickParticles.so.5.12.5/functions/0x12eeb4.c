@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::enabledChanged
 // address: 0x12eeb4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nl_cache_ops_put
 // address: 0x10e7f8

@@ -1,3 +1,4 @@
+// 功能：调用 BN_cmp 并返回其结果。
 // rea decompile_all
 // name: BN_cmp
 // address: 0x199910

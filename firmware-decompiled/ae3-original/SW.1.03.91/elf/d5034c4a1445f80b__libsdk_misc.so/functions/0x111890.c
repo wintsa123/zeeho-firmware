@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、strchr 的调用。
 // rea decompile_all
 // name: android::print_float
 // address: 0x111890

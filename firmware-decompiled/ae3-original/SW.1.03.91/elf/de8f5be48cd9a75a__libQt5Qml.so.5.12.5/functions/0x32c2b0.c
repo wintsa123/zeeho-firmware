@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Object::virtualOwnPropertyKeys 的调用。
 // rea decompile_all
 // name: FUN_0032c2b0
 // address: 0x32c2b0

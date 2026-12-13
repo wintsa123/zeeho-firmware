@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Green。
 // rea decompile_all
 // name: QColor::setGreen
 // address: 0x2f6c2c

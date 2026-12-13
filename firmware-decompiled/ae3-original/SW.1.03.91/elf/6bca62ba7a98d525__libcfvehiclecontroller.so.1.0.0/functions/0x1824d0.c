@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetSeatSensorSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetSeatSensorSetting
 // address: 0x1824d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md_data、SHA1_Final 的调用。
 // rea decompile_all
 // name: FUN_00222d80
 // address: 0x222d80

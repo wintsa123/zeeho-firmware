@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_read_key、mbrtowc 的调用。
 // rea decompile_all
 // name: _rl_read_mbchar
 // address: 0x12ef80

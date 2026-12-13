@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_parse_list、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_004517d0
 // address: 0x4517d0

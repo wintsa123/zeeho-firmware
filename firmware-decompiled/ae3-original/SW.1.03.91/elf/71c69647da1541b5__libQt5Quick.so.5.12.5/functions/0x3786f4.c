@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 sourceRectChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceRectChanged
 // address: 0x3786f4

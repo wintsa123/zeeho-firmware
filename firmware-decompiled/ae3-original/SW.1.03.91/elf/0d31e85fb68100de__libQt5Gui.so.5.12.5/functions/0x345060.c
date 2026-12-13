@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 Region。
 // rea decompile_all
 // name: QPainterPath::addRegion
 // address: 0x345060

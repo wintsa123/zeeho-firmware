@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 a->meth + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: X509_CRL_verify
 // address: 0x2bf710

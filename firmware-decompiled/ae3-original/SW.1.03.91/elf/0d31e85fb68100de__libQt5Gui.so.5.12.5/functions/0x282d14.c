@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：移除 ApplicationFont。
 // rea decompile_all
 // name: QFontDatabase::removeApplicationFont
 // address: 0x282d14

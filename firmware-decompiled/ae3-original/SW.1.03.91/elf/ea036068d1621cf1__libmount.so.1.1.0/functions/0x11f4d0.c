@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、mnt_fs_get_fstype 的调用。
 // rea decompile_all
 // name: FUN_0011f4d0
 // address: 0x11f4d0

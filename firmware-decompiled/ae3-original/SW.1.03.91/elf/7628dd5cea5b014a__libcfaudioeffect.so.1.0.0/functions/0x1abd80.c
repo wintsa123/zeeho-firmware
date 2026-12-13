@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,Json::CharReader*,std::default_delete<Json::CharReader>>
 // address: 0x1abd80

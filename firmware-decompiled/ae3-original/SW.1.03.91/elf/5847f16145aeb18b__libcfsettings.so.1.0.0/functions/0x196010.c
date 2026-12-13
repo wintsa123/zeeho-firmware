@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::begin
 // address: 0x196010

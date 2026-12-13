@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00101804。
 // rea decompile_all
 // name: _UPT_get_proc_name
 // address: 0x101e00

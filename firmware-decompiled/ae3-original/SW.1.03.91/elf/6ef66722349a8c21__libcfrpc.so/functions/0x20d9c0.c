@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 posix_mutex::lock 的调用。
 // rea decompile_all
 // name: asio::detail::scoped_lock<asio::detail::posix_mutex>::lock
 // address: 0x20d9c0

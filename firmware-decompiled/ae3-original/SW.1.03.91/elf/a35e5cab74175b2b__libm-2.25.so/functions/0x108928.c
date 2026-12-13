@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lgammal_r_finite、floorl 的调用。
 // rea decompile_all
 // name: gammal
 // address: 0x108928

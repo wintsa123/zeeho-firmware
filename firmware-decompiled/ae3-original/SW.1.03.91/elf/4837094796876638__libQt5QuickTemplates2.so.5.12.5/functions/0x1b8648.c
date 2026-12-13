@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 X。
 // rea decompile_all
 // name: QQuickPopup::setX
 // address: 0x1b8648

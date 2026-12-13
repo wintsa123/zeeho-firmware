@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FreeExtraDataOfDataSource、strdup 的调用。
 // rea decompile_all
 // name: SetDataSourceByExtraDataContainer
 // address: 0x170b8c

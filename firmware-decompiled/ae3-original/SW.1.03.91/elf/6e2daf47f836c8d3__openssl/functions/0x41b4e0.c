@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_gcm128_aad。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_gcm128_aad
 // address: 0x41b4e0

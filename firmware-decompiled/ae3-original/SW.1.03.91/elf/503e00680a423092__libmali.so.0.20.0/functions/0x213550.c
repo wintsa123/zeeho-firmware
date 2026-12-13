@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、switchD_007c5b20::caseD_1 的调用。
 // rea decompile_all
 // name: FUN_00213550
 // address: 0x213550

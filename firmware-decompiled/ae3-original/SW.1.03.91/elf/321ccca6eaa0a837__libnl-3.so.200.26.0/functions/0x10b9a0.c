@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_clear、nl_cache_set_arg1 的调用。
 // rea decompile_all
 // name: nl_cache_refill
 // address: 0x10b9a0

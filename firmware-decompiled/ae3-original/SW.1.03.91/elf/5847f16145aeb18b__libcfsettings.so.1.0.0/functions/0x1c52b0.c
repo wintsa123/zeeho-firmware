@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::onSystemPowerStatus
 // address: 0x1c52b0

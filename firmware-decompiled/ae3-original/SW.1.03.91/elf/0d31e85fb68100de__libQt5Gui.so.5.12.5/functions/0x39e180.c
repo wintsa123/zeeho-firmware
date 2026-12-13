@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObjectFormat：执行赋值操作。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::operator=
 // address: 0x39e180

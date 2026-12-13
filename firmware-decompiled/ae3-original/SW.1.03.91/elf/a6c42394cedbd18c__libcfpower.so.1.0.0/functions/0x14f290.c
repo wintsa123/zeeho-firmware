@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>>::destroy<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>
 // address: 0x14f290

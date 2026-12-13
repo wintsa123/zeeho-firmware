@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<cfcp_adv_channel_t,bool,std::hash<cfcp_adv_channel_t>,std::equal_to<cfcp_adv_channel_t>,std::allocator<std::pair<cfcp_adv_channel_t_const,bool>>>::~unordered_map
 // address: 0x184d70

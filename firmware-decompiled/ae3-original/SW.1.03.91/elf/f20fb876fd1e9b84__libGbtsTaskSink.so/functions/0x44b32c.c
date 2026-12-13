@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmRemoveDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmRemoveDeviceReqSer
 // address: 0x44b32c

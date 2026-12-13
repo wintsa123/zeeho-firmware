@@ -1,3 +1,4 @@
+// 功能：将调用转交给 float_values，不传入参数。
 // rea decompile_all
 // name: float_values
 // address: 0x1014f0

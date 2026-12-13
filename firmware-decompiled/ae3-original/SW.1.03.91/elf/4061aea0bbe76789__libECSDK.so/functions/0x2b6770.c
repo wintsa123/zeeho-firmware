@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_004f0c70 的操作。
 // rea decompile_all
 // name: ecUtil_srand
 // address: 0x2b6770

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphInitialized。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::sceneGraphInitialized
 // address: 0x204180

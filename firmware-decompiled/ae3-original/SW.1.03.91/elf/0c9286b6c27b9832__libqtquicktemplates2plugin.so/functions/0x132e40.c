@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::timerEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::timerEvent
 // address: 0x132e40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 nl_connect。
 // rea decompile_all
 // name: FUN_0011308c
 // address: 0x11308c

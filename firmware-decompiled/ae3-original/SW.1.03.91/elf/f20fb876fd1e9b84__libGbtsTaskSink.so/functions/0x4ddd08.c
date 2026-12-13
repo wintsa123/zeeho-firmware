@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、sm_send_hci_long_term_key_request_neg_reply 的调用。
 // rea decompile_all
 // name: FUN_004ddd08
 // address: 0x4ddd08

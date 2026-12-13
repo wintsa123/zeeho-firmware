@@ -1,3 +1,4 @@
+// 功能：ofstream：判断是否为 open。
 // rea decompile_all
 // name: std::ofstream::is_open
 // address: 0x20dd74

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cook_DecodeSideInfo、cook_CategorizeAndExpand 的调用。
 // rea decompile_all
 // name: Gecko2Decode
 // address: 0x107b10

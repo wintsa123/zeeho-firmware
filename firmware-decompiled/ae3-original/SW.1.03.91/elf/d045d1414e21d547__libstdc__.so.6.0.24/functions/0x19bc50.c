@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_date，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_date
 // address: 0x19bc50

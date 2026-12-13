@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsa_builtin_paramgen，不传入参数。
 // rea decompile_all
 // name: dsa_builtin_paramgen
 // address: 0x196f00

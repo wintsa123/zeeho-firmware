@@ -1,3 +1,4 @@
+// 功能：构造 atomic_flag 对象。
 // rea decompile_all
 // name: std::atomic_flag::atomic_flag
 // address: 0x282b48

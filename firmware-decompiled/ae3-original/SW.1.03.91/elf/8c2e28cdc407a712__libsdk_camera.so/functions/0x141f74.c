@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CCameraConfig::numberOfCamera
 // address: 0x141f74

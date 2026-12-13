@@ -1,3 +1,4 @@
+// 功能：Renderer：创建 FramebufferObject。
 // rea decompile_all
 // name: QQuickFramebufferObject::Renderer::createFramebufferObject
 // address: 0x38e2c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_always_equal，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<char>>::_S_always_equal
 // address: 0x17bfd0

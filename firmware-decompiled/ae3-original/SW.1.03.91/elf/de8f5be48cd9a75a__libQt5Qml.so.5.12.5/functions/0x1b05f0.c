@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroupJob：设置 CurrentAnimation。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::setCurrentAnimation
 // address: 0x1b05f0

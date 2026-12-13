@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：重置 ContentHeight。
 // rea decompile_all
 // name: QQuickContainer::resetContentHeight
 // address: 0x1834b0

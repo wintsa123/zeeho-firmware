@@ -1,3 +1,4 @@
+// 功能：按指定顺序排列元素。
 // rea decompile_all
 // name: std::sort<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // address: 0x163ae0

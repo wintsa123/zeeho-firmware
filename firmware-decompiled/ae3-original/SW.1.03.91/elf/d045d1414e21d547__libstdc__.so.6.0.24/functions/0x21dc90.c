@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale、wios::rdbuf 的调用。
 // rea decompile_all
 // name: std::ws<wchar_t,std::char_traits<wchar_t>>
 // address: 0x21dc90

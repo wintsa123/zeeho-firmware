@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endsWith。
 // rea decompile_all
 // name: QByteArray::endsWith
 // address: 0x18a6d0

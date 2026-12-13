@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mod_add_fixed_top 的调用。
 // rea decompile_all
 // name: FUN_002994bc
 // address: 0x2994bc

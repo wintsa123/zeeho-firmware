@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、open64 的调用。
 // rea decompile_all
 // name: FUN_00400a70
 // address: 0x400a70

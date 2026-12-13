@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGetProgramResourceLocation。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glGetProgramResourceLocation
 // address: 0x1108f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ptr 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>>::_M_valptr
 // address: 0x1ff578

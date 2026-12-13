@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_GFp_simple_group_init，不传入参数。
 // rea decompile_all
 // name: ec_GFp_simple_group_init
 // address: 0x198f70

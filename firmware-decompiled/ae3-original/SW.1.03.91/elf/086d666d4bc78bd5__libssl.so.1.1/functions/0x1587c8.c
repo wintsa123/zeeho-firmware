@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00128870。
 // rea decompile_all
 // name: SSL_CTX_set_srp_client_pwd_callback
 // address: 0x1587c8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlIncubator::QQmlIncubator。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlIncubator::QQmlIncubator
 // address: 0x211bb0

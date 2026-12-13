@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolutionChanged。
 // rea decompile_all
 // name: QQuickGridMesh::resolutionChanged
 // address: 0x20cfa0

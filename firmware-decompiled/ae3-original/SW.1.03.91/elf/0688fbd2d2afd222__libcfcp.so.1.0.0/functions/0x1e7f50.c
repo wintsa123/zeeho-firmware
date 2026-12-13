@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::CpLooperHandler>::shared_ptr<std::allocator<mmi::cp::CpLooperHandler>,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x1e7f50

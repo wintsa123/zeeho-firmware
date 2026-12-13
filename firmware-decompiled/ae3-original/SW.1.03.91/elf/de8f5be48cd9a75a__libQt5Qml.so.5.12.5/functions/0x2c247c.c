@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 registerBaseTypes、QMetaObject::tr 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::init
 // address: 0x2c247c

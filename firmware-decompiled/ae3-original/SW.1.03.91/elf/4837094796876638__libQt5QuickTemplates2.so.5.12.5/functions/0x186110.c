@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentItemChange。
 // rea decompile_all
 // name: QQuickContainer::contentItemChange
 // address: 0x186110

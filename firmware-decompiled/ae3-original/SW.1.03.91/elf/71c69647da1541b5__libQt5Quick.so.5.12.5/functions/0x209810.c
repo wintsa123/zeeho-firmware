@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGradient::setCoordinateMode。
 // rea decompile_all
 // name: <EXTERNAL>::QGradient::setCoordinateMode
 // address: 0x209810

@@ -1,3 +1,4 @@
+// 功能：WifiManager：读取 WifiPort。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::getWifiPort
 // address: 0x27a0d0

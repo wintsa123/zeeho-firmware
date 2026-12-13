@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeGroup。
 // rea decompile_all
 // name: QQuickParticleAffector::activeGroup
 // address: 0x11d630

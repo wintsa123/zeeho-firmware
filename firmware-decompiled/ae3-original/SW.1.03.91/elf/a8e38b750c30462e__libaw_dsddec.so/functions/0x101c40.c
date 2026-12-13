@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsd_channels，不传入参数。
 // rea decompile_all
 // name: dsd_channels
 // address: 0x101c40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_get，不传入参数。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_get
 // address: 0x1989d0

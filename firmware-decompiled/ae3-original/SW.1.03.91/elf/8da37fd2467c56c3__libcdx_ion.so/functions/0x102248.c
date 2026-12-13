@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、aw_prefetch 的调用。
 // rea decompile_all
 // name: sunxi_ion_alloc_get_bufferFd
 // address: 0x102248

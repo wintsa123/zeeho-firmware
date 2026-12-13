@@ -1,3 +1,4 @@
+// 功能：读取 BufferExtractCookieOfFile。
 // rea decompile_all
 // name: getBufferExtractCookieOfFile
 // address: 0x102f68

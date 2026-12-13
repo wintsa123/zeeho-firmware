@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kmem_cache_alloc_trace 的调用。
 // rea decompile_all
 // name: usb_alloc_dev
 // address: 0x1005d0

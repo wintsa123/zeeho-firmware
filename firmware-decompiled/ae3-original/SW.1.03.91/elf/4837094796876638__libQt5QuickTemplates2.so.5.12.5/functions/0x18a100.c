@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 AccessibleName。
 // rea decompile_all
 // name: QQuickPopup::setAccessibleName
 // address: 0x18a100

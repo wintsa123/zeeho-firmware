@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newBooleanObject、QV4::Value::toInteger 的调用。
 // rea decompile_all
 // name: FUN_0026af24
 // address: 0x26af24

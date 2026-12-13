@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：发送 NotificationData。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::sendNotificationData
 // address: 0x12a9b8

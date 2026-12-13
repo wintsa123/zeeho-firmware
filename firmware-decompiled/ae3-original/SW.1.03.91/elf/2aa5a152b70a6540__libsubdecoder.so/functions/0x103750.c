@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_set_playResx_playResy。
 // rea decompile_all
 // name: sub_set_playResx_playResy
 // address: 0x103750

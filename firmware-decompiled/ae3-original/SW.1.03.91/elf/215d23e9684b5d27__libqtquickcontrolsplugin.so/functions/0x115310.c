@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::startDragDistance。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::startDragDistance
 // address: 0x115310

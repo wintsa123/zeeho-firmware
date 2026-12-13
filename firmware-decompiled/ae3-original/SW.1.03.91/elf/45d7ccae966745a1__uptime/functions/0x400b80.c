@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uptime。
 // rea decompile_all
 // name: <EXTERNAL>::uptime
 // address: 0x400b80

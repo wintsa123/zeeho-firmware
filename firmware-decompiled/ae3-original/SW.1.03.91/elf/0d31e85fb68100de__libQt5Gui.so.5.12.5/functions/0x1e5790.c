@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processScreenRefreshRateChange。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processScreenRefreshRateChange
 // address: 0x1e5790

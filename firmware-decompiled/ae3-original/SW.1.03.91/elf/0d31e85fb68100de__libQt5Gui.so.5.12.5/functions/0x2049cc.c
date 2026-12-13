@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 Stereo。
 // rea decompile_all
 // name: QSurfaceFormat::setStereo
 // address: 0x2049cc

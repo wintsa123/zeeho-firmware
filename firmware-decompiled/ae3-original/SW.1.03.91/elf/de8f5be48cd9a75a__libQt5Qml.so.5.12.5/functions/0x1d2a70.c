@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::metaObject、QMutex::lock 的调用。
 // rea decompile_all
 // name: FUN_001d2a70
 // address: 0x1d2a70

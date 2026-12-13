@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 procps_linux_version、gnu_dev_major 的调用。
 // rea decompile_all
 // name: FUN_0040391c
 // address: 0x40391c

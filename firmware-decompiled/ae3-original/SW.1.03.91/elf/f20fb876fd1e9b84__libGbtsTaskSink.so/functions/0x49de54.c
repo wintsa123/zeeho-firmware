@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsPushMessageHeaderRes 消息。
 // rea decompile_all
 // name: CsrBtMapsPushMessageHeaderResSer
 // address: 0x49de54

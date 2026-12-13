@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pkcs12_bag_get_data，不传入参数。
 // rea decompile_all
 // name: gnutls_pkcs12_bag_get_data
 // address: 0x12fd50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001200f8。
 // rea decompile_all
 // name: gcry_mac_algo_name
 // address: 0x10cbc8

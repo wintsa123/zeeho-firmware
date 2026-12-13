@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toByteArray。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toByteArray
 // address: 0x127a70

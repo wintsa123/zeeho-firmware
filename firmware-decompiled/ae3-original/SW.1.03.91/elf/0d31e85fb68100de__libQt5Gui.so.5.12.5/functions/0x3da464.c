@@ -1,3 +1,4 @@
+// 功能：发出 QVulkanWindow 的 frameGrabbed 信号。
 // rea decompile_all
 // name: QVulkanWindow::frameGrabbed
 // address: 0x3da464

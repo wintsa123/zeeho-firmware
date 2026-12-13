@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push。
 // rea decompile_all
 // name: android::Vector<android::Size>::push
 // address: 0x11f400

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 rightPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::rightPaddingChanged
 // address: 0x370c10

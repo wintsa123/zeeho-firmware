@@ -1,3 +1,4 @@
+// 功能：构造 QQuickOverlayAttached 对象。
 // rea decompile_all
 // name: QQuickOverlayAttached::QQuickOverlayAttached
 // address: 0x186170

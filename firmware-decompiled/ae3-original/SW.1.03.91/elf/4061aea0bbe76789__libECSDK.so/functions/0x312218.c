@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、x_SetData 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_SetData
 // address: 0x312218

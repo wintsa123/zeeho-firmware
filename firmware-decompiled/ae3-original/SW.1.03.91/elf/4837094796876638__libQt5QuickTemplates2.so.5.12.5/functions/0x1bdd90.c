@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickRangeSliderNode::isPressed
 // address: 0x1bdd90

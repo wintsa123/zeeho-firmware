@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAngleArc 的 sweepAngleChanged 信号。
 // rea decompile_all
 // name: QQuickPathAngleArc::sweepAngleChanged
 // address: 0x257bc0

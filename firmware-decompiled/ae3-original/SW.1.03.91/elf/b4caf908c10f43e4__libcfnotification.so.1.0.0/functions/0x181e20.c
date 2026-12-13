@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::notification::INotificationManager2*>
 // address: 0x181e20

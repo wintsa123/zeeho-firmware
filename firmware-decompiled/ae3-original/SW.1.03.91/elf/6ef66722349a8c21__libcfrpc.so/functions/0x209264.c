@@ -1,3 +1,4 @@
+// 功能：epoll_reactor：更新 timeout。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::update_timeout
 // address: 0x209264

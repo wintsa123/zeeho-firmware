@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_LH_insert。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_LH_insert
 // address: 0x41cd30

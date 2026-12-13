@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：停止 Polling。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::stopPolling
 // address: 0x1c4148

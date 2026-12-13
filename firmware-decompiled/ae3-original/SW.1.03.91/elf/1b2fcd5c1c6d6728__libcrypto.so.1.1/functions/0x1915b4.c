@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BIO_sock_init 的调用。
 // rea decompile_all
 // name: BIO_get_port
 // address: 0x1915b4

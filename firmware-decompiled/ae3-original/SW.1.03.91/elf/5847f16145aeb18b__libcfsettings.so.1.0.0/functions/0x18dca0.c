@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::destroy<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>
 // address: 0x18dca0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 pcVar4 + -0x1d4 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_ffffff8008398a80
 // address: 0xffffff8008398a80

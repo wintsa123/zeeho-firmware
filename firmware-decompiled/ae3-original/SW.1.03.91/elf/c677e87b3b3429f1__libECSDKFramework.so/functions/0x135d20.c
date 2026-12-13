@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ecLog。
 // rea decompile_all
 // name: <EXTERNAL>::ecLog
 // address: 0x135d20

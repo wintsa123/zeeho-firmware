@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RequestUpgradeFirmInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRequestUpgradeFirmInfo
 // address: 0x22f5b0

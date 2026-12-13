@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 MirrorDisconnected。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleMirrorDisconnected
 // address: 0x137d90

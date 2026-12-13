@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>::setError
 // address: 0x210670

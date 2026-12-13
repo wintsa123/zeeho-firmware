@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 isxdigit。
 // rea decompile_all
 // name: <EXTERNAL>::isxdigit
 // address: 0x22b5a0

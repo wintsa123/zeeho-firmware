@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fill、QBasicTimer::stop 的调用。
 // rea decompile_all
 // name: FUN_0030bdd4
 // address: 0x30bdd4

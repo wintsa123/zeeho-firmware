@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：设置 NativeHandle。
 // rea decompile_all
 // name: QOpenGLContext::setNativeHandle
 // address: 0x231cc0

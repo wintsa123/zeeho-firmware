@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4Vp6InitReg。
 // rea decompile_all
 // name: mp4Vp6InitReg
 // address: 0x102520

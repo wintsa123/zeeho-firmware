@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、std::__cxx11::stringstream::stringstream 的调用。
 // rea decompile_all
 // name: FUN_0041d3f0
 // address: 0x41d3f0

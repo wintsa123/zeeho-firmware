@@ -1,3 +1,4 @@
+// 功能：error_category：比较两个值是否相等。
 // rea decompile_all
 // name: std::_V2::error_category::operator==
 // address: 0x1db7c0

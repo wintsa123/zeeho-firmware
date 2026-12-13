@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 PictureFormat。
 // rea decompile_all
 // name: android::CameraParameters::setPictureFormat
 // address: 0x11d8d0

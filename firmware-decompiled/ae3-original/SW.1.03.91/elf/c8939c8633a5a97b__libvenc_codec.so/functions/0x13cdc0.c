@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h264ClusterMbMv 的调用。
 // rea decompile_all
 // name: h264ClusterMb
 // address: 0x13cdc0

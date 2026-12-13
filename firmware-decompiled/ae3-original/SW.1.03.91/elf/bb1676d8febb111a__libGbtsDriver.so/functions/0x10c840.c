@@ -1,3 +1,4 @@
+// 功能：设置 check_type。
 // rea decompile_all
 // name: set_check_type
 // address: 0x10c840

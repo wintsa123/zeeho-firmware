@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 VerticalPadding。
 // rea decompile_all
 // name: QQuickControlPrivate::setVerticalPadding
 // address: 0x185860

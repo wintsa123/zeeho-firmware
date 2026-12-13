@@ -1,3 +1,4 @@
+// 功能：string：取得内容长度。
 // rea decompile_all
 // name: std::__cxx11::string::length
 // address: 0x1b1050

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultRenderContext：创建 Texture。
 // rea decompile_all
 // name: QSGDefaultRenderContext::createTexture
 // address: 0x2895e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy 的调用。
 // rea decompile_all
 // name: CsrStrNCpyZero
 // address: 0x50a13c

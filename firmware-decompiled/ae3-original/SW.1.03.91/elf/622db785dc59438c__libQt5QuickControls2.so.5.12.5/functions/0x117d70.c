@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::cmp。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::cmp
 // address: 0x117d70

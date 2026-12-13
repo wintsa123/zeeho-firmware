@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_lib_error_set_local
 // address: 0x1418ec

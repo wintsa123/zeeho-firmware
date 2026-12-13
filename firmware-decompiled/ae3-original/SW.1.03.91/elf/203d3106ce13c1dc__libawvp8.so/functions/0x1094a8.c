@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_read_bits 的调用。
 // rea decompile_all
 // name: vp8_process_refLfDelta_info
 // address: 0x1094a8

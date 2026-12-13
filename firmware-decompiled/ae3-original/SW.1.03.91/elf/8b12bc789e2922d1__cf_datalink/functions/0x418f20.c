@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_out_of_range_fmt、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00418f20
 // address: 0x418f20

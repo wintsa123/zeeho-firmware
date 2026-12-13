@@ -1,3 +1,4 @@
+// 功能：QSGDefaultNinePatchNode：设置 Bounds。
 // rea decompile_all
 // name: QSGDefaultNinePatchNode::setBounds
 // address: 0x28d7d0

@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>>::weak_ptr<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>,void>
 // address: 0x12ac60

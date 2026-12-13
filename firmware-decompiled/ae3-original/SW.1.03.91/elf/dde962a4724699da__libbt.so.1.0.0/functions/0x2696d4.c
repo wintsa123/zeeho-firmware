@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>
 // address: 0x2696d4

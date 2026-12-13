@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_bonding_req，不传入参数。
 // rea decompile_all
 // name: dm_sm_bonding_req
 // address: 0x23d7a0

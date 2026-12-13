@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0x3be] < 0x12。
 // rea decompile_all
 // name: h264_check_capability
 // address: 0x119e80

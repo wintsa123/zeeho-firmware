@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error、_M_mutate 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_replace
 // address: 0x232510

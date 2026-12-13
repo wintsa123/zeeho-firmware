@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractItemModel 的 layoutAboutToBeChanged 信号。
 // rea decompile_all
 // name: QAbstractItemModel::layoutAboutToBeChanged
 // address: 0x299660

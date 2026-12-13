@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sunxi_usb_disable_ehci 的调用。
 // rea decompile_all
 // name: sunxi_usb_disable_hcd
 // address: 0x1015f0

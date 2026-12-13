@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdResetRes 消息。
 // rea decompile_all
 // name: CsrBccmdResetResSer
 // address: 0x515618

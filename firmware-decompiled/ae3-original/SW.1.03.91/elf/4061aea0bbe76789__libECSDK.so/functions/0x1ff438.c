@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启动 OTAUpdate。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::startOTAUpdate
 // address: 0x1ff438

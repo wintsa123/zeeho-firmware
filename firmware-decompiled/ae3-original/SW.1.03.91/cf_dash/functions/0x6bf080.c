@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalHidePowerOffPage 信号。
 // rea decompile_all
 // name: StackController::signalHidePowerOffPage
 // address: 0x6bf080

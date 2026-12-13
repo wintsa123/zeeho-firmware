@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::notification::NotificationPowerObserver,std::allocator<mmi::notification::NotificationPowerObserver>,mmi::notification::NotificationManagerService2*>
 // address: 0x181840

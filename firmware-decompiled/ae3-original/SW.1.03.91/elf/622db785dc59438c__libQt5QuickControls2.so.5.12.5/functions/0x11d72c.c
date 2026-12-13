@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：判断是否为 Mirrored。
 // rea decompile_all
 // name: QQuickIconLabel::isMirrored
 // address: 0x11d72c

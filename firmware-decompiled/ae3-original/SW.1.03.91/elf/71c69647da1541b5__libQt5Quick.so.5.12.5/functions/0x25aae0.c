@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createPointCache 的调用。
 // rea decompile_all
 // name: QQuickPath::pointAt
 // address: 0x25aae0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_connect_remote_sink。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_connect_remote_sink
 // address: 0x11b570

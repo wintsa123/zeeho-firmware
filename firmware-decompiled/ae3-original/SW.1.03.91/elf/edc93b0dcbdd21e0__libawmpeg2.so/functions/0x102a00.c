@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ProcessActiveFormat。
 // rea decompile_all
 // name: Mpeg2ProcessActiveFormat
 // address: 0x102a00

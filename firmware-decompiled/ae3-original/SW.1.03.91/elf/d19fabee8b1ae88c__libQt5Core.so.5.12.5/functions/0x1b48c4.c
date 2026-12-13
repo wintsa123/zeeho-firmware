@@ -1,3 +1,4 @@
+// 功能：析构 QCollatorSortKey 对象。
 // rea decompile_all
 // name: QCollatorSortKey::~QCollatorSortKey
 // address: 0x1b48c4

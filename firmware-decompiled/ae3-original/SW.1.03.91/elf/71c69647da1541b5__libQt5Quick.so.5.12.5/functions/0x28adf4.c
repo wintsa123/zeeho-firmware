@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 NinePatchNode。
 // rea decompile_all
 // name: QSGDefaultContext::createNinePatchNode
 // address: 0x28adf4

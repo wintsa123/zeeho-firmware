@@ -1,3 +1,4 @@
+// 功能：QTime：添加 Secs。
 // rea decompile_all
 // name: QTime::addSecs
 // address: 0x1d4a64

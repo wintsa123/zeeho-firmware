@@ -1,3 +1,4 @@
+// 功能：清除 unwind_protect_list。
 // rea decompile_all
 // name: clear_unwind_protect_list
 // address: 0x44de78

@@ -1,3 +1,4 @@
+// 功能：SignatureUtil：构建 StringToSign。
 // rea decompile_all
 // name: mmi::utils::SignatureUtil::buildStringToSign
 // address: 0x10a230

@@ -1,3 +1,4 @@
+// 功能：发送 oob_data。
 // rea decompile_all
 // name: send_oob_data
 // address: 0x131918

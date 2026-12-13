@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nsdsel_ptcpClassExit
 // address: 0x102d44

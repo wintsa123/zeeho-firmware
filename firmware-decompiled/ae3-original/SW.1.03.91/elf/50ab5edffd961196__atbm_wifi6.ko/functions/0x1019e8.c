@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wiphy_new_nm 的调用。
 // rea decompile_all
 // name: ieee80211_alloc_hw
 // address: 0x1019e8

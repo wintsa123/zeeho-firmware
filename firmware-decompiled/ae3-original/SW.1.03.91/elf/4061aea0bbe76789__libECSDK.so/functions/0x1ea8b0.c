@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_remove。
 // rea decompile_all
 // name: fdevent_remove
 // address: 0x1ea8b0

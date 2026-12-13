@@ -1,3 +1,4 @@
+// 功能：CpManagerService：设置 EmergencyMode。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::setEmergencyMode
 // address: 0x1de340

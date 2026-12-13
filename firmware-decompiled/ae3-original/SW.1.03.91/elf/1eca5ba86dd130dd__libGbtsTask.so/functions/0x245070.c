@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattQueueRestoreHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtGattQueueRestoreHandler
 // address: 0x245070

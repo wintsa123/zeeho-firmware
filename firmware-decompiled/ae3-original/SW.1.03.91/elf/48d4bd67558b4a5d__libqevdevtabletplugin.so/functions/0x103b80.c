@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::geometry。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::geometry
 // address: 0x103b80

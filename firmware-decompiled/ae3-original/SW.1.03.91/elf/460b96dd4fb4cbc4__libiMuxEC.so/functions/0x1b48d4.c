@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_check_fd、recv 的调用。
 // rea decompile_all
 // name: FUN_001b48d4
 // address: 0x1b48d4

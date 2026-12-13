@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nfnl_subsys_close 的调用。
 // rea decompile_all
 // name: nfnl_close
 // address: 0x101d58

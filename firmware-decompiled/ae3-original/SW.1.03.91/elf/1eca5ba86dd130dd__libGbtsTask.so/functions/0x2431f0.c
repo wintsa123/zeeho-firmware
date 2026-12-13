@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CAP_Start，不传入参数。
 // rea decompile_all
 // name: L2CAP_Start
 // address: 0x2431f0

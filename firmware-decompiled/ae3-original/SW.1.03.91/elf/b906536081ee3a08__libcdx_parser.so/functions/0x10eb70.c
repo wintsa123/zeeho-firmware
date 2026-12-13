@@ -1,3 +1,4 @@
+// 功能：调用 MpgReadProcessAudioPacket 并返回其结果。
 // rea decompile_all
 // name: MpgReadProcessAudioPacket
 // address: 0x10eb70

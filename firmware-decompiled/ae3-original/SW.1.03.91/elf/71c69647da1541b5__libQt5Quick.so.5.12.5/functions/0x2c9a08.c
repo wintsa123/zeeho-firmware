@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：发送 Event。
 // rea decompile_all
 // name: QQuickWindow::sendEvent
 // address: 0x2c9a08

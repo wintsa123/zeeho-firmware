@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha256 的调用。
 // rea decompile_all
 // name: FUN_0045a23c
 // address: 0x45a23c

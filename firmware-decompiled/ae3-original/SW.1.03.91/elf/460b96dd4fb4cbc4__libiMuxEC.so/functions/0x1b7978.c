@@ -1,3 +1,4 @@
+// 功能：复制 TM64_to_tm。
 // rea decompile_all
 // name: copy_TM64_to_tm
 // address: 0x1b7978

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 jump_to_top_level、maybe_make_export_env 的调用。
 // rea decompile_all
 // name: command_substitute
 // address: 0x442f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::QLocale 的调用。
 // rea decompile_all
 // name: FUN_00111458
 // address: 0x111458

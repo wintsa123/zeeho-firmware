@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：重置 Palette。
 // rea decompile_all
 // name: QQuickTextArea::resetPalette
 // address: 0x180f40

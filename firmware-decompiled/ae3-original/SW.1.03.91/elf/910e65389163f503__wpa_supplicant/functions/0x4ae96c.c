@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genlmsg_put。
 // rea decompile_all
 // name: FUN_004ae96c
 // address: 0x4ae96c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fegetround。
 // rea decompile_all
 // name: <EXTERNAL>::fegetround
 // address: 0x209e10

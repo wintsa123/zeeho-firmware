@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_STORE_CTX_cleanup。
 // rea decompile_all
 // name: X509_STORE_CTX_cleanup
 // address: 0x193120

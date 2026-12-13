@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 8 处的函数指针转发调用。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::scheduler>::allocate
 // address: 0x22152c

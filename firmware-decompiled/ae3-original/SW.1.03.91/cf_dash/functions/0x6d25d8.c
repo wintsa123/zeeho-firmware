@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 isTcActiveChanged 信号。
 // rea decompile_all
 // name: StateBarPage::isTcActiveChanged
 // address: 0x6d25d8

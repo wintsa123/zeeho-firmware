@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、rgb2yuv_fixpoint_overlay 的调用。
 // rea decompile_all
 // name: UpdateIspOverlayInfo
 // address: 0x10a250

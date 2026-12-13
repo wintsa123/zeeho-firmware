@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveReference。
 // rea decompile_all
 // name: Json::Value::resolveReference
 // address: 0x1109a0

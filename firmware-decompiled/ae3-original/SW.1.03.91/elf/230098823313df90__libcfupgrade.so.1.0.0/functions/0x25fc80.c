@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_deleter<mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::~allocator
 // address: 0x25fc80

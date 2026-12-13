@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_cmp 的调用。
 // rea decompile_all
 // name: FUN_00286358
 // address: 0x286358

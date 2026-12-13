@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemViewAttached 的 prevSectionChanged 信号。
 // rea decompile_all
 // name: QQuickItemViewAttached::prevSectionChanged
 // address: 0x34f56c

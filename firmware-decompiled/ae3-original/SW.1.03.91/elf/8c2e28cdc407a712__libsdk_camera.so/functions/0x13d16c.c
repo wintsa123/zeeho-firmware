@@ -1,3 +1,4 @@
+// 功能：CameraHardware：停止 Preview。
 // rea decompile_all
 // name: android::CameraHardware::stopPreview
 // address: 0x13d16c

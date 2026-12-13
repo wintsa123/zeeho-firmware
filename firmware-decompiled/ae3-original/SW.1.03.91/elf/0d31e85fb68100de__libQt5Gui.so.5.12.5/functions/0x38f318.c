@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QShaderFormat::supports、Rule::Rule 的调用。
 // rea decompile_all
 // name: QShaderNode::rule
 // address: 0x38f318

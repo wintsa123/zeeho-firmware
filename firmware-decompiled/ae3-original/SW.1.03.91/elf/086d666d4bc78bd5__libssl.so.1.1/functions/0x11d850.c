@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 COMP_expand_block。
 // rea decompile_all
 // name: <EXTERNAL>::COMP_expand_block
 // address: 0x11d850

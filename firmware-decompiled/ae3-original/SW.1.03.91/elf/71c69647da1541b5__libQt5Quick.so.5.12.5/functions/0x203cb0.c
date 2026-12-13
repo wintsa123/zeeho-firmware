@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：处理 FocusEvent。
 // rea decompile_all
 // name: QQuickTextEditPrivate::handleFocusEvent
 // address: 0x203cb0

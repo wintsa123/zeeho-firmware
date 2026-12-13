@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 scale_menu。
 // rea decompile_all
 // name: <EXTERNAL>::scale_menu
 // address: 0x4041c0

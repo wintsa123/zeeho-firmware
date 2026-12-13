@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preemphasis，不传入参数。
 // rea decompile_all
 // name: preemphasis
 // address: 0x1026b0

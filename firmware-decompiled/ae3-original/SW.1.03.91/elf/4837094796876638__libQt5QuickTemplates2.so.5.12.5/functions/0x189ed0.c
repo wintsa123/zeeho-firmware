@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 RightMargin。
 // rea decompile_all
 // name: QQuickPopup::setRightMargin
 // address: 0x189ed0

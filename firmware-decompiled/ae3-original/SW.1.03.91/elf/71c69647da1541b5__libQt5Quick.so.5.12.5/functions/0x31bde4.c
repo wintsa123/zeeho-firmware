@@ -1,3 +1,4 @@
+// 功能：析构 QQuickImage 对象。
 // rea decompile_all
 // name: QQuickImage::~QQuickImage
 // address: 0x31bde4

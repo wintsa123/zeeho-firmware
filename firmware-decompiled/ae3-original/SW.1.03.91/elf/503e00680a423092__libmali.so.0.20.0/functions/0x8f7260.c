@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 switchD_00947c30::caseD_f8。
 // rea decompile_all
 // name: FUN_008f7260
 // address: 0x8f7260

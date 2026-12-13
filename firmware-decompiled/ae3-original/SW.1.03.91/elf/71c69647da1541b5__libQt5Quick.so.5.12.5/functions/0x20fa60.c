@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containmentMaskChanged。
 // rea decompile_all
 // name: QQuickItem::containmentMaskChanged
 // address: 0x20fa60

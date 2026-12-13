@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::setFlag。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::setFlag
 // address: 0x110e80

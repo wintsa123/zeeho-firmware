@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmReadLocalBdAddrCfmNullS，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmReadLocalBdAddrCfmNullS
 // address: 0x236db0

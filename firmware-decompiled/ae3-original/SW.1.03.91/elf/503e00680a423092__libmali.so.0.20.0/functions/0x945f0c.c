@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (undefined1)local_88 分派处理分支。
 // rea decompile_all
 // name: FUN_00945f0c
 // address: 0x945f0c

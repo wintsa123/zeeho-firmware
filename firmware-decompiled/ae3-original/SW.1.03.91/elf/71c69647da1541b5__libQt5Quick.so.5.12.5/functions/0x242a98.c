@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBehavior 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickBehavior::enabledChanged
 // address: 0x242a98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qsort_vp6。
 // rea decompile_all
 // name: qsort_vp6
 // address: 0x1023e0

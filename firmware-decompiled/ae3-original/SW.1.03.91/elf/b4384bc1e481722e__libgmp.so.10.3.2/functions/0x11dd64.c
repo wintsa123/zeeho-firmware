@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_n_pow_ui 的调用。
 // rea decompile_all
 // name: __gmpz_ui_pow_ui
 // address: 0x11dd64

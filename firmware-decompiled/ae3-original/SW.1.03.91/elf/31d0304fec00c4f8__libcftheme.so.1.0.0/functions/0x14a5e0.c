@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::theme::IThemeObserver>,std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>::_M_check_len
 // address: 0x14a5e0

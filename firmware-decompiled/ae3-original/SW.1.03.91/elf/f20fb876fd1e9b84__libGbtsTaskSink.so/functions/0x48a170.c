@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIcmpDestinationUnreachableReq 消息。
 // rea decompile_all
 // name: CsrBtIcmpDestinationUnreachableReqSer
 // address: 0x48a170

@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickAbstractButton::isPressed
 // address: 0x18b044

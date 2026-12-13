@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_chacha_crypt、nettle_chacha_set_key 的调用。
 // rea decompile_all
 // name: FUN_001f87f0
 // address: 0x1f87f0

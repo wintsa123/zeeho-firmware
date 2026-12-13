@@ -1,3 +1,4 @@
+// 功能：调用 subShowBits 并返回其结果。
 // rea decompile_all
 // name: subShowBits
 // address: 0x1038e0

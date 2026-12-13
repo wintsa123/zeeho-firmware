@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_scratch_buffer_grow_preserve、__libc_alloca_cutoff 的调用。
 // rea decompile_all
 // name: FUN_00142b48
 // address: 0x142b48

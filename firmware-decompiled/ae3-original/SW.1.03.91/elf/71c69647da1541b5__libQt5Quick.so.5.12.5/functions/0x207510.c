@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDebugStateSaver::QDebugStateSaver。
 // rea decompile_all
 // name: <EXTERNAL>::QDebugStateSaver::QDebugStateSaver
 // address: 0x207510

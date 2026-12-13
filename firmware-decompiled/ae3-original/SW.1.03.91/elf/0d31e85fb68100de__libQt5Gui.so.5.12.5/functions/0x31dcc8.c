@@ -1,3 +1,4 @@
+// 功能：析构 QPagedPaintDevice 对象。
 // rea decompile_all
 // name: QPagedPaintDevice::~QPagedPaintDevice
 // address: 0x31dcc8

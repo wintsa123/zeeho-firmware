@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtNotiAvailablePlayersInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiAvailablePlayersIndSer
 // address: 0x423a7c

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__miter_base<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::weather::IWeatherListener>*,std::vector<std::weak_ptr<mmi::weather::IWeatherListener>,std::allocator<std::weak_ptr<mmi::weather::IWeatherListener>>>>>
 // address: 0x18f7a0

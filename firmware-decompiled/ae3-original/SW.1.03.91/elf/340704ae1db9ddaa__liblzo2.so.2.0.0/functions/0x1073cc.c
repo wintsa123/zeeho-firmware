@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lzo1b_999_compress_callback，不传入参数。
 // rea decompile_all
 // name: lzo1b_999_compress
 // address: 0x1073cc

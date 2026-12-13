@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::strikeOut。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::strikeOut
 // address: 0x2056d0

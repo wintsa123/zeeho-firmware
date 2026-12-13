@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlScriptString::QQmlScriptString 的调用。
 // rea decompile_all
 // name: FUN_0033360c
 // address: 0x33360c

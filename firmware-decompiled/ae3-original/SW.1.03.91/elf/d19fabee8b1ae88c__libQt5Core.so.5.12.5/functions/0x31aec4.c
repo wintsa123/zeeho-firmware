@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 FieldWidth。
 // rea decompile_all
 // name: QTextStream::setFieldWidth
 // address: 0x31aec4

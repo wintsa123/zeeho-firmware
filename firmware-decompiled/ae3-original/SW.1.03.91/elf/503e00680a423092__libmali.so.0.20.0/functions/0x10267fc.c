@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、memcmp 的调用。
 // rea decompile_all
 // name: FUN_010267fc
 // address: 0x10267fc

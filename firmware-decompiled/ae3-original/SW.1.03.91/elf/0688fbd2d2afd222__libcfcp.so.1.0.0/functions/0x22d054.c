@@ -1,3 +1,4 @@
+// 功能：CpMcuHandler：写入 数据。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::writeData
 // address: 0x22d054

@@ -1,3 +1,4 @@
+// 功能：QRegularExpression：设置 Pattern。
 // rea decompile_all
 // name: QRegularExpression::setPattern
 // address: 0x18fb30

@@ -1,3 +1,4 @@
+// 功能：读取 history。
 // rea decompile_all
 // name: read_history
 // address: 0x105e4c

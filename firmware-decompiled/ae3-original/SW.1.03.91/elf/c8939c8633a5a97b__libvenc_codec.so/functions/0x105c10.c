@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _H264GetPoc，不传入参数。
 // rea decompile_all
 // name: _H264GetPoc
 // address: 0x105c10

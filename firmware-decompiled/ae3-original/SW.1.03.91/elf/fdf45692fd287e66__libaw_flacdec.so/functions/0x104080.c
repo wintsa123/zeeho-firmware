@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_fixed_restore_signal，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_fixed_restore_signal
 // address: 0x104080

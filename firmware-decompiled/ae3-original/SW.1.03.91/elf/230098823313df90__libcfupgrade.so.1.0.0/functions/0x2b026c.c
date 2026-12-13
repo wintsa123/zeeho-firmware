@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：移除 DirectoryRecursive。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::removeDirectoryRecursive
 // address: 0x2b026c

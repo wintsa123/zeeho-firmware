@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264EnableIntr。
 // rea decompile_all
 // name: H264EnableIntr
 // address: 0x104020

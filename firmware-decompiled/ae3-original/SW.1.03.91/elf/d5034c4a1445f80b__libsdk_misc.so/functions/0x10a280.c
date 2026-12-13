@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _do_destroy。
 // rea decompile_all
 // name: android::VectorImpl::_do_destroy
 // address: 0x10a280

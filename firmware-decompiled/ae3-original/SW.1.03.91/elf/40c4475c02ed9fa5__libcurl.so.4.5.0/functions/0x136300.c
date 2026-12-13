@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_easy_init 的调用。
 // rea decompile_all
 // name: FUN_00136300
 // address: 0x136300

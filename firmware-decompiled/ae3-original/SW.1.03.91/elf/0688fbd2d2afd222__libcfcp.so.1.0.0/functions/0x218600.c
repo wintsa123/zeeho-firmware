@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、data 的调用。
 // rea decompile_all
 // name: mmi::cp::CpManager::requestProperty
 // address: 0x218600

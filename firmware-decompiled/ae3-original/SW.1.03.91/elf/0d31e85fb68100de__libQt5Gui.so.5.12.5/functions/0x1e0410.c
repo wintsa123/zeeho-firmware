@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cacheKey。
 // rea decompile_all
 // name: QPalette::cacheKey
 // address: 0x1e0410

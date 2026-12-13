@@ -1,3 +1,4 @@
+// 功能：将调用转交给 y。
 // rea decompile_all
 // name: QQuickItem::y
 // address: 0x213980

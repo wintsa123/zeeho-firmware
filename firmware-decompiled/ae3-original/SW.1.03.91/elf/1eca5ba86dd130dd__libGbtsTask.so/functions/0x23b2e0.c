@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdpCreateUint16Uint16，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdpCreateUint16Uint16
 // address: 0x23b2e0

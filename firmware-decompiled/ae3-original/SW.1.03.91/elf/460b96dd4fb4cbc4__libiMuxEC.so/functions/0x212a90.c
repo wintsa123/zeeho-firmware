@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_setup_write_buffer、EVP_MD_CTX_md 的调用。
 // rea decompile_all
 // name: ssl3_dispatch_alert
 // address: 0x212a90

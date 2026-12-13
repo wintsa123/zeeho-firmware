@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_patch_done、timer_start 的调用。
 // rea decompile_all
 // name: FUN_004c93d0
 // address: 0x4c93d0

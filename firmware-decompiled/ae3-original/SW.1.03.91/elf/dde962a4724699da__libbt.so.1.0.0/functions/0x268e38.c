@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>>>::_S_on_swap
 // address: 0x268e38

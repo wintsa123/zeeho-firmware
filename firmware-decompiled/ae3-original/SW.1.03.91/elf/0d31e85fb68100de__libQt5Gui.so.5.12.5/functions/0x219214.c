@@ -1,3 +1,4 @@
+// 功能：TouchPoint：启动 Pos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::startPos
 // address: 0x219214

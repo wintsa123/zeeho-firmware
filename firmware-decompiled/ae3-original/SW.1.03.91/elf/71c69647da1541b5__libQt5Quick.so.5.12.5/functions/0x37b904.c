@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::metaObject
 // address: 0x37b904

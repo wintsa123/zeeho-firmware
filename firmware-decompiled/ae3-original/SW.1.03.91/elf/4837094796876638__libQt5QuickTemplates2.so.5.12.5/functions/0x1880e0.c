@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeightChanged。
 // rea decompile_all
 // name: QQuickPopup::implicitHeightChanged
 // address: 0x1880e0

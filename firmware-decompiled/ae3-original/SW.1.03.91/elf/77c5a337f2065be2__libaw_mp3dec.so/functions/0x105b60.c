@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VBRI_SeekPosition、XING_SeekPosition 的调用。
 // rea decompile_all
 // name: VBRFseek
 // address: 0x105b60

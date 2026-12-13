@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderUnmergedBatch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::renderUnmergedBatch
 // address: 0x207160

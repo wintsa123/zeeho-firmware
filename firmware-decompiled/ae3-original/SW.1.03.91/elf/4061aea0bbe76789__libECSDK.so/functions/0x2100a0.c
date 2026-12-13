@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 DrivingStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendDrivingStatus
 // address: 0x2100a0

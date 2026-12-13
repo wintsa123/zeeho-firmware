@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processingInstructionData，不传入参数。
 // rea decompile_all
 // name: QXmlStreamReader::processingInstructionData
 // address: 0x1855d0

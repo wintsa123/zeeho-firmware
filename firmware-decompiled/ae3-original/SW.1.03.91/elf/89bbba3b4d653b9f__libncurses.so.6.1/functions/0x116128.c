@@ -1,3 +1,4 @@
+// 功能：初始化 pair。
 // rea decompile_all
 // name: init_pair
 // address: 0x116128

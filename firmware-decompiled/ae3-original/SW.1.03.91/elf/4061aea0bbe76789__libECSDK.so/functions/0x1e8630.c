@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qrcodegen_makeNumeric，不传入参数。
 // rea decompile_all
 // name: qrcodegen_makeNumeric
 // address: 0x1e8630

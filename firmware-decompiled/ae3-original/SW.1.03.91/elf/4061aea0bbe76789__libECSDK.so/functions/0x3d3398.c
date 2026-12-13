@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __wctype_l 的调用。
 // rea decompile_all
 // name: std::ctype<wchar_t>::_M_convert_to_wmask
 // address: 0x3d3398

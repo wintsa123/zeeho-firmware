@@ -1,3 +1,4 @@
+// 功能：设置 nsi_pmu_timer。
 // rea decompile_all
 // name: set_nsi_pmu_timer
 // address: 0x400f00

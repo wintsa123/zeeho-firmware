@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caDatawriteAbortCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caDatawriteAbortCfmHandler
 // address: 0x243310

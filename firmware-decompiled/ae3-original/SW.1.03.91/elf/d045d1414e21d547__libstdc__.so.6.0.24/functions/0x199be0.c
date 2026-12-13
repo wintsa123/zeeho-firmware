@@ -1,3 +1,4 @@
+// 功能：将调用转交给 date_order。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::date_order
 // address: 0x199be0

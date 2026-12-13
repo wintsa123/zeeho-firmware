@@ -1,3 +1,4 @@
+// 功能：VehicleControllerHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerHandler::onMessageReceived
 // address: 0x1b8a58

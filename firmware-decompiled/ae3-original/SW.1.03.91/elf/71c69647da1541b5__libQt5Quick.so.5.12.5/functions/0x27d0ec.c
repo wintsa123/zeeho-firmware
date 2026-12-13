@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 Texture。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setTexture
 // address: 0x27d0ec

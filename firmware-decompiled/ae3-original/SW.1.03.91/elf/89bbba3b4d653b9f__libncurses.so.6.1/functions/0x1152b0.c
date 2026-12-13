@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_render、wtouchln 的调用。
 // rea decompile_all
 // name: wbkgd
 // address: 0x1152b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTlsConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrTlsConverterInit
 // address: 0x245140

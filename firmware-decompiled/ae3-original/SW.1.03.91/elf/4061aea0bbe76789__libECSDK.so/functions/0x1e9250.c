@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize_map。
 // rea decompile_all
 // name: std::_Deque_base<std::shared_ptr<CarbitECSDK::ABuffer>,std::allocator<std::shared_ptr<CarbitECSDK::ABuffer>>>::_M_initialize_map
 // address: 0x1e9250

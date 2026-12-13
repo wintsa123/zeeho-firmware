@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::QTextCursor、QTextCursor::setPosition 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::positionToRectangle
 // address: 0x312aac

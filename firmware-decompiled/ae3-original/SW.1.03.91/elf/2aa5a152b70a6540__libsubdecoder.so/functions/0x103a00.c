@@ -1,3 +1,4 @@
+// 功能：调用 ProbeSubtitleStreamImpl 并返回其结果。
 // rea decompile_all
 // name: ProbeSubtitleStreamImpl
 // address: 0x103a00

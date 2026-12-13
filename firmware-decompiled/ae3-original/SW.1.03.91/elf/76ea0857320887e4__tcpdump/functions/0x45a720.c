@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 6。
 // rea decompile_all
 // name: FUN_0045a720
 // address: 0x45a720

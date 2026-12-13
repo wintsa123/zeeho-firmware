@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isIPhoneNotifyed。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isIPhoneNotifyed
 // address: 0x1e4850

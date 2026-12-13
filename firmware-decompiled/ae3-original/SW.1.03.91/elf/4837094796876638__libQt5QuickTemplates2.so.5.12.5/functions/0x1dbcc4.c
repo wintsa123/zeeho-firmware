@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControl::fontChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001dbcc4
 // address: 0x1dbcc4

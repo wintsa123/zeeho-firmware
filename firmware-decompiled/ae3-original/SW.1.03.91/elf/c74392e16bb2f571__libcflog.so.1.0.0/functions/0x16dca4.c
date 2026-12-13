@@ -1,3 +1,4 @@
+// 功能：构造 JsonFileInfo 对象。
 // rea decompile_all
 // name: mmi::log::JsonFileInfo::JsonFileInfo
 // address: 0x16dca4

@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 SystemKeyEvent。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendSystemKeyEvent
 // address: 0x207c68

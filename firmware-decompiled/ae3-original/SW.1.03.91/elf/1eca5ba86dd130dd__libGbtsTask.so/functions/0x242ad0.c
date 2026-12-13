@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattCheckSecurity，不传入参数。
 // rea decompile_all
 // name: CsrBtGattCheckSecurity
 // address: 0x242ad0

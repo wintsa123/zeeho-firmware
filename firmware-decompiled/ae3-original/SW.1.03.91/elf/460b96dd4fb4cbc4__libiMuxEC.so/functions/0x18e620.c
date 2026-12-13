@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_GF2m_simple_oct2point，不传入参数。
 // rea decompile_all
 // name: ec_GF2m_simple_oct2point
 // address: 0x18e620

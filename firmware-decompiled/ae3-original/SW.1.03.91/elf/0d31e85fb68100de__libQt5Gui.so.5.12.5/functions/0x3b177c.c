@@ -1,3 +1,4 @@
+// 功能：QOpenGLCustomShaderStage：设置 OnPainter。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::setOnPainter
 // address: 0x3b177c

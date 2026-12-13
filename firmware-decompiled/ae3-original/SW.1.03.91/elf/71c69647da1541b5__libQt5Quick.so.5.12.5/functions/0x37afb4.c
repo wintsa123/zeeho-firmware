@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 supportsAtlasTexturesChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::supportsAtlasTexturesChanged
 // address: 0x37afb4

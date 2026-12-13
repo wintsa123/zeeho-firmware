@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wsetscrreg，不传入参数。
 // rea decompile_all
 // name: wsetscrreg
 // address: 0x1133d0

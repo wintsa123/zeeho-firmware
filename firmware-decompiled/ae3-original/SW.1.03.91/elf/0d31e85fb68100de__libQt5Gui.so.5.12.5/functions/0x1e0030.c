@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toNormalizedFillRect。
 // rea decompile_all
 // name: QRasterPaintEngine::toNormalizedFillRect
 // address: 0x1e0030

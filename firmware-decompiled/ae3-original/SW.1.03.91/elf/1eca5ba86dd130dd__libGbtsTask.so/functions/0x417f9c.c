@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpImagingClientGetCoverartInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientGetCoverartIndDes
 // address: 0x417f9c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forcePolish。
 // rea decompile_all
 // name: QQuickWindowPrivate::forcePolish
 // address: 0x20aef0

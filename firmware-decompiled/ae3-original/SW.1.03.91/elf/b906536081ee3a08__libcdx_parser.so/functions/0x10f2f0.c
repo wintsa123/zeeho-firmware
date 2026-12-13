@@ -1,3 +1,4 @@
+// 功能：调用 CheckAudioType 并返回其结果。
 // rea decompile_all
 // name: CheckAudioType
 // address: 0x10f2f0

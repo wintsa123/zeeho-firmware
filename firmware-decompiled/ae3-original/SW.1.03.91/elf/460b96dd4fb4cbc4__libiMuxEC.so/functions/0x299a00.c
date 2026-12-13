@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_nnmod、BN_mod_lshift_quick 的调用。
 // rea decompile_all
 // name: BN_mod_lshift
 // address: 0x299a00

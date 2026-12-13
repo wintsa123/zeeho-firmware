@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_current_link_key_acceptable、gettimeofday 的调用。
 // rea decompile_all
 // name: sm_af_bond_req
 // address: 0x4d4ef8

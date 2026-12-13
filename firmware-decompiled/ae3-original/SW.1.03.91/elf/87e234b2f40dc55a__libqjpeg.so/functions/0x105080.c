@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::truncate。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::truncate
 // address: 0x105080

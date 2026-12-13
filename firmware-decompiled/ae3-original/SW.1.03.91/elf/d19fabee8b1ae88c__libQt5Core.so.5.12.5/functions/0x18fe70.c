@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timerRemainingTime。
 // rea decompile_all
 // name: QTimerInfoList::timerRemainingTime
 // address: 0x18fe70

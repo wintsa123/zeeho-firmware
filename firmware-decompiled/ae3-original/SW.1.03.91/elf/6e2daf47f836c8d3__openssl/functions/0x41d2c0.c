@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_sign。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_sign
 // address: 0x41d2c0

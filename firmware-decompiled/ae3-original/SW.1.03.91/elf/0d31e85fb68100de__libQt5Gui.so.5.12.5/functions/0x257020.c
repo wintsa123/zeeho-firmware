@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blittable、QBlittable::capabilities 的调用。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::fill
 // address: 0x257020

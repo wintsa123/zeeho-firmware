@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRangeSliderNode::handle、QQuickItem::isEnabled 的调用。
 // rea decompile_all
 // name: FUN_001bde80
 // address: 0x1bde80

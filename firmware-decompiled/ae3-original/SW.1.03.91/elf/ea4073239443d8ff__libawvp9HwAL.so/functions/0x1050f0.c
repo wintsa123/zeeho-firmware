@@ -1,3 +1,4 @@
+// 功能：调用 VP9SyncAndOutput 并返回其结果。
 // rea decompile_all
 // name: VP9SyncAndOutput
 // address: 0x1050f0

@@ -1,3 +1,4 @@
+// 功能：写入 Be32Stream。
 // rea decompile_all
 // name: writeBe32Stream
 // address: 0x1086f8

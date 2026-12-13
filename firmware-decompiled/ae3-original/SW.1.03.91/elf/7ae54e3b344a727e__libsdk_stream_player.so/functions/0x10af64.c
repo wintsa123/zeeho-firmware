@@ -1,3 +1,4 @@
+// 功能：构造 _Deque_iterator 对象。
 // rea decompile_all
 // name: std::_Deque_iterator<awstreamplayer::AWStreamPlayerImpl::videoData_,awstreamplayer::AWStreamPlayerImpl::videoData_&,awstreamplayer::AWStreamPlayerImpl::videoData_*>::_Deque_iterator
 // address: 0x10af64

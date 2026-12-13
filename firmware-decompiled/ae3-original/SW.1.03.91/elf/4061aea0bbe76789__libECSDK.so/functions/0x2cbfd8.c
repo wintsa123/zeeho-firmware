@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_make_sockaddr_un、unlink 的调用。
 // rea decompile_all
 // name: socket_local_server_bind
 // address: 0x2cbfd8

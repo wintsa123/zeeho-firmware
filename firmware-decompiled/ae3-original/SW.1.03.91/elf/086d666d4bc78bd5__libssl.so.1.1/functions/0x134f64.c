@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_bsearch_。
 // rea decompile_all
 // name: FUN_00134f64
 // address: 0x134f64

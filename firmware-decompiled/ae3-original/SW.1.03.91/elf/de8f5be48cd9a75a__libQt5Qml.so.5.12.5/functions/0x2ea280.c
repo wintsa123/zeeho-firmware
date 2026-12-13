@@ -1,3 +1,4 @@
+// 功能：Blob：更新 Qmldir。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::updateQmldir
 // address: 0x2ea280

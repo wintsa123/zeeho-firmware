@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DNSServerChangeForQuestion，不传入参数。
 // rea decompile_all
 // name: DNSServerChangeForQuestion
 // address: 0x1eadd0

@@ -1,3 +1,4 @@
+// 功能：将 (QQuickParticleEmitter)0x1 写入 this[0xac]。
 // rea decompile_all
 // name: QQuickParticleEmitter::reset
 // address: 0x130874

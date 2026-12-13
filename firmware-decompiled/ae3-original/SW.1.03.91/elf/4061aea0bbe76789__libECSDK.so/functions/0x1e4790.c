@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_to_fd。
 // rea decompile_all
 // name: service_to_fd
 // address: 0x1e4790

@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerPrepare 并返回其结果。
 // rea decompile_all
 // name: XPlayerPrepare
 // address: 0x1048c0

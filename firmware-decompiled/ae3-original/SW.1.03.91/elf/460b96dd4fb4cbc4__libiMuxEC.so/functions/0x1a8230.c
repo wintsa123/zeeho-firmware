@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_receive_timeout、fflush 的调用。
 // rea decompile_all
 // name: FUN_001a8230
 // address: 0x1a8230

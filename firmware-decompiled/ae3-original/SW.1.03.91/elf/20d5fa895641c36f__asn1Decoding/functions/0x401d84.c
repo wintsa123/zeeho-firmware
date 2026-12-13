@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fileno、ftello64 的调用。
 // rea decompile_all
 // name: FUN_00401d84
 // address: 0x401d84

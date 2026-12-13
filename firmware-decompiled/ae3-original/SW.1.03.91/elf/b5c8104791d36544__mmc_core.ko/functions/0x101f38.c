@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wait_for_completion 的调用。
 // rea decompile_all
 // name: mmc_wait_for_req_done
 // address: 0x101f38

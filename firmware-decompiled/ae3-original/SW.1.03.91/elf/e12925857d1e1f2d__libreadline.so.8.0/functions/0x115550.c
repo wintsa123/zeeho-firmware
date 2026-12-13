@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_move_cursor_relative，不传入参数。
 // rea decompile_all
 // name: _rl_move_cursor_relative
 // address: 0x115550

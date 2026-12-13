@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 Running。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setRunning
 // address: 0x20e470

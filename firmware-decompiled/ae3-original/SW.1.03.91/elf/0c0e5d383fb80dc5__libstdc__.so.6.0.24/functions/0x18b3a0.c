@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __fixunstfdi。
 // rea decompile_all
 // name: <EXTERNAL>::__fixunstfdi
 // address: 0x18b3a0

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<int_const,std::pair<bool,int>>>::allocator<std::__detail::_Hash_node<std::pair<int_const,std::pair<bool,int>>,false>>
 // address: 0x16c6cc

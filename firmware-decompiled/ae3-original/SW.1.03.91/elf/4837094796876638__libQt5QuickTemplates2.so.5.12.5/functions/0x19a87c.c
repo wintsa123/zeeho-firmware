@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::paletteChange、validator 的调用。
 // rea decompile_all
 // name: QQuickComboBox::localeChange
 // address: 0x19a87c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)this + 0xb0) + 4) 的值。
 // rea decompile_all
 // name: QRegExp::matchedLength
 // address: 0x1ed568

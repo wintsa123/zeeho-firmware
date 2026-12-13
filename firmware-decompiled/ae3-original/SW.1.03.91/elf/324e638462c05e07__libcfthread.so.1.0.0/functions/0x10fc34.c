@@ -1,3 +1,4 @@
+// 功能：queue：判断是否为空。
 // rea decompile_all
 // name: std::queue<std::function<void()>,std::deque<std::function<void()>,std::allocator<std::function<void()>>>>::empty
 // address: 0x10fc34

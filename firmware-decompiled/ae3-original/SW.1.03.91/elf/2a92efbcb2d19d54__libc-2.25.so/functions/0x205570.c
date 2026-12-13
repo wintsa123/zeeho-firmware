@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __libc_thread_freeres
 // address: 0x205570

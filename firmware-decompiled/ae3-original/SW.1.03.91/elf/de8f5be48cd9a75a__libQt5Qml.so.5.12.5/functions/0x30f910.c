@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QString::fromUtf8_helper 的调用。
 // rea decompile_all
 // name: QQml_colorProvider
 // address: 0x30f910

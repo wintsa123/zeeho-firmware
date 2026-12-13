@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 descriptionChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::descriptionChanged
 // address: 0x33638c

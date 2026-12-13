@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 SvcSkip。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initSvcSkip
 // address: 0x102bd0

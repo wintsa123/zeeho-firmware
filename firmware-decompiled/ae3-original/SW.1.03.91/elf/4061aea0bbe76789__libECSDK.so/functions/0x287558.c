@@ -1,3 +1,4 @@
+// 功能：发送 LLQRefresh。
 // rea decompile_all
 // name: sendLLQRefresh
 // address: 0x287558

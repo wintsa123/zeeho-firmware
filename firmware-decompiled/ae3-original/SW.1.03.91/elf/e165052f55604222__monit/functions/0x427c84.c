@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Event_queue_process、update_system_info 的调用。
 // rea decompile_all
 // name: validate
 // address: 0x427c84

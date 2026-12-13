@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、Str_dup 的调用。
 // rea decompile_all
 // name: Command_appendArgument
 // address: 0x4428f4

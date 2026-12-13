@@ -1,3 +1,4 @@
+// 功能：Codegen：添加 CJump。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::addCJump
 // address: 0x1e23e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_parse_coeff_models_changes。
 // rea decompile_all
 // name: vp6_parse_coeff_models_changes
 // address: 0x102450

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAbstractItemModel::sibling。
 // rea decompile_all
 // name: QStandardItemModel::sibling
 // address: 0x3c5bfc

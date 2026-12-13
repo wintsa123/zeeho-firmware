@@ -1,3 +1,4 @@
+// 功能：BtPhoneData：清除 RecordList。
 // rea decompile_all
 // name: BtPhoneData::clearRecordList
 // address: 0x61a098

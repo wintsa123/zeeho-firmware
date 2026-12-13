@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLShaderProgram::removeAllShaders。
 // rea decompile_all
 // name: FUN_003a57ac
 // address: 0x3a57ac

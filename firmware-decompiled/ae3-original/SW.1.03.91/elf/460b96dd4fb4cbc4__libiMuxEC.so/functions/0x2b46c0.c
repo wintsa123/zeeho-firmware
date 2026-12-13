@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_ctrl、ERR_put_error 的调用。
 // rea decompile_all
 // name: ENGINE_cmd_is_executable
 // address: 0x2b46c0

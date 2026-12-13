@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 Token。
 // rea decompile_all
 // name: Json::OurReader::readToken
 // address: 0x1d4610

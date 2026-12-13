@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_data_kick_all，不传入参数。
 // rea decompile_all
 // name: rfc_data_kick_all
 // address: 0x2428d0

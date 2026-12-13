@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: snd_seq_create_event
 // address: 0x1a0d60

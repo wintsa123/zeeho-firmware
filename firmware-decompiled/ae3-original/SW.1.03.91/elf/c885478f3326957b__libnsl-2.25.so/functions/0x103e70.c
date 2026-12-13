@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svctcp_create。
 // rea decompile_all
 // name: <EXTERNAL>::svctcp_create
 // address: 0x103e70

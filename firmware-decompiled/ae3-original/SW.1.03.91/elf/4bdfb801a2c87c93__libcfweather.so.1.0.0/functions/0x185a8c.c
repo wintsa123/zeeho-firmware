@@ -1,3 +1,4 @@
+// 功能：WeatherManager：添加 Listener。
 // rea decompile_all
 // name: mmi::weather::WeatherManager::addListener
 // address: 0x185a8c

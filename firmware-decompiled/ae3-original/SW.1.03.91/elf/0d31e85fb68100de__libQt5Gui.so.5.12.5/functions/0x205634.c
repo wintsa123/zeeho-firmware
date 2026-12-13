@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 saveStateRequest 信号。
 // rea decompile_all
 // name: QGuiApplication::saveStateRequest
 // address: 0x205634

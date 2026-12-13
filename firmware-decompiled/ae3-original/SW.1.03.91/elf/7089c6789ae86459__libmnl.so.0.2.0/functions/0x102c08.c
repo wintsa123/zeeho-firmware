@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnl_attr_put 的调用。
 // rea decompile_all
 // name: mnl_attr_put_check
 // address: 0x102c08

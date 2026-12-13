@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localeChanged。
 // rea decompile_all
 // name: QQuickPopup::localeChange
 // address: 0x1b7590

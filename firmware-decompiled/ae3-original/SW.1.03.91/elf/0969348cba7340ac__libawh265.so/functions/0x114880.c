@@ -1,3 +1,4 @@
+// 功能：读取 bits_left。
 // rea decompile_all
 // name: get_bits_left
 // address: 0x114880

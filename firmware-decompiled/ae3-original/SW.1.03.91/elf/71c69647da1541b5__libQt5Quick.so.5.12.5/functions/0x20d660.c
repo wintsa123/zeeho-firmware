@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlBoundSignalExpression::QQmlBoundSignalExpression。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlBoundSignalExpression::QQmlBoundSignalExpression
 // address: 0x20d660

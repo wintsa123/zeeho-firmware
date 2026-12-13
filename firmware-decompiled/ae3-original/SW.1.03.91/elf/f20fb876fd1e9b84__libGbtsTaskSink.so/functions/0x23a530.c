@@ -1,3 +1,4 @@
+// 功能：将调用转交给 crank_channel_fsm，不传入参数。
 // rea decompile_all
 // name: crank_channel_fsm
 // address: 0x23a530

@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::four_g::MaintainInfo_const&)>,std::allocator<std::function<void(mmi::four_g::MaintainInfo_const&)>>>::_M_allocate
 // address: 0x1916f0

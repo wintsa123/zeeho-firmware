@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaType::typeName、QByteArray::append 的调用。
 // rea decompile_all
 // name: FUN_0025c0e0
 // address: 0x25c0e0

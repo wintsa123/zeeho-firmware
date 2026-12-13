@@ -1,3 +1,4 @@
+// 功能：logic_error：执行赋值操作。
 // rea decompile_all
 // name: std::logic_error::operator=
 // address: 0x1d3644

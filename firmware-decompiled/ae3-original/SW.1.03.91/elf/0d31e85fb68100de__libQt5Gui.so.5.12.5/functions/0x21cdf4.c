@@ -1,3 +1,4 @@
+// 功能：QInputMethod：判断是否为 可见性。
 // rea decompile_all
 // name: QInputMethod::isVisible
 // address: 0x21cdf4

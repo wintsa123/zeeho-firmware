@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDeleteFramebuffers。
 // rea decompile_all
 // name: <EXTERNAL>::glDeleteFramebuffers
 // address: 0x4055a0

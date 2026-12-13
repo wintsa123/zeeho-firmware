@@ -1,3 +1,4 @@
+// 功能：_Alloc_node：执行函数调用运算。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::_Alloc_node::operator()
 // address: 0x15be40

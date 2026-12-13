@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDatabase：注册 FontFamily。
 // rea decompile_all
 // name: QPlatformFontDatabase::registerFontFamily
 // address: 0x2d36d0

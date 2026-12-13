@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::onError
 // address: 0x2c1768

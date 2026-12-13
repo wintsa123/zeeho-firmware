@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、egl_color_buffer_set_early_display 的调用。
 // rea decompile_all
 // name: FUN_003079c0
 // address: 0x3079c0

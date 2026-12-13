@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSmEncryptCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSmEncryptCfmHandler
 // address: 0x23faf0

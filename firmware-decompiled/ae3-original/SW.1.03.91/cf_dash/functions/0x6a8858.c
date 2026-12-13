@@ -1,3 +1,4 @@
+// 功能：调用 DashboardPage::hasQrCodeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a8858
 // address: 0x6a8858

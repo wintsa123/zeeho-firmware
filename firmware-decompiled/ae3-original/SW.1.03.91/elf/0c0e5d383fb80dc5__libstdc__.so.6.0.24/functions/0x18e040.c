@@ -1,3 +1,4 @@
+// 功能：析构 bad_typeid 对象。
 // rea decompile_all
 // name: std::bad_typeid::~bad_typeid
 // address: 0x18e040

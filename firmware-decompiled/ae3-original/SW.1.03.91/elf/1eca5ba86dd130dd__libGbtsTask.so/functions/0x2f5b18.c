@@ -1,3 +1,4 @@
+// 功能：处理 A2dpAbortInd。
 // rea decompile_all
 // name: handleA2dpAbortInd
 // address: 0x2f5b18

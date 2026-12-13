@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformDialogHelper 对象。
 // rea decompile_all
 // name: QPlatformDialogHelper::~QPlatformDialogHelper
 // address: 0x1e7430

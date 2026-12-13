@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：处理尺寸变化事件。
 // rea decompile_all
 // name: QQuickApplicationWindow::resizeEvent
 // address: 0x19155c

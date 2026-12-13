@@ -1,3 +1,4 @@
+// 功能：QXmlStreamAttribute：执行赋值操作。
 // rea decompile_all
 // name: QXmlStreamAttribute::operator=
 // address: 0x18f4d0

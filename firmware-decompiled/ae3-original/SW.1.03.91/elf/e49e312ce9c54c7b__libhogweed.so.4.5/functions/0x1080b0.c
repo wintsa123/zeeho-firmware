@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_sexp_iterator_exit_list，不传入参数。
 // rea decompile_all
 // name: nettle_sexp_iterator_exit_list
 // address: 0x1080b0

@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：判断是否为 启用状态。
 // rea decompile_all
 // name: QQuickActionGroup::isEnabled
 // address: 0x18f9dc

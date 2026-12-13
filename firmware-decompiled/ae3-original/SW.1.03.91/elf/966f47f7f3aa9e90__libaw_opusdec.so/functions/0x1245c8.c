@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_sum_sqr_shift、silk_inner_prod_aligned_scale 的调用。
 // rea decompile_all
 // name: silk_stereo_find_predictor
 // address: 0x1245c8

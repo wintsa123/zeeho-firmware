@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_pop_free。
 // rea decompile_all
 // name: X509_email_free
 // address: 0x269528

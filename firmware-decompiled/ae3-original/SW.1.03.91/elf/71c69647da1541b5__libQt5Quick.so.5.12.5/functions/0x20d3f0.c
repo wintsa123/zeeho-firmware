@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：通知 RunningChanged。
 // rea decompile_all
 // name: QQuickAbstractAnimation::notifyRunningChanged
 // address: 0x20d3f0

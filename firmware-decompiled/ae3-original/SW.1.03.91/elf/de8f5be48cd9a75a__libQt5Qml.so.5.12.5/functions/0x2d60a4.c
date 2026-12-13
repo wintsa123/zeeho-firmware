@@ -1,3 +1,4 @@
+// 功能：QQmlBoundSignalExpressionPointer：执行赋值操作。
 // rea decompile_all
 // name: QQmlBoundSignalExpressionPointer::operator=
 // address: 0x2d60a4

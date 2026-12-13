@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDisplayString，不传入参数。
 // rea decompile_all
 // name: QUrl::toDisplayString
 // address: 0x18cb40

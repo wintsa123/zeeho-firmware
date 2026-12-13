@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertItem。
 // rea decompile_all
 // name: QQuickMenu::insertItem
 // address: 0x1840b0

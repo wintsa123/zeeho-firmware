@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: DM_SM_SIMPLE_PAIRING_COMPLETE_IND_TSizeof
 // address: 0x44a32c

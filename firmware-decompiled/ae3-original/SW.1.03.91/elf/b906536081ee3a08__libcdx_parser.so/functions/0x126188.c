@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_list_rem 的调用。
 // rea decompile_all
 // name: aw_list_rem_last
 // address: 0x126188

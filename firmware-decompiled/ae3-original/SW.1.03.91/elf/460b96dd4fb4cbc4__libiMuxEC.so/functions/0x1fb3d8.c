@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: SSL_CTX_sess_get_remove_cb
 // address: 0x1fb3d8

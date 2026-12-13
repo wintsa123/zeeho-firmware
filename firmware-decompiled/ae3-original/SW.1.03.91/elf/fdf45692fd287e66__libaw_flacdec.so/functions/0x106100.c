@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_stream_decoder_finish、AudioFLAC_bitreader_delete 的调用。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_delete
 // address: 0x106100

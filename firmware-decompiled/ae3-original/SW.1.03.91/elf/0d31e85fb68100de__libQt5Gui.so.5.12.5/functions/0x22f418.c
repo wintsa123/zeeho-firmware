@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exec。
 // rea decompile_all
 // name: QDrag::exec
 // address: 0x22f418

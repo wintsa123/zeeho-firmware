@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strtof。
 // rea decompile_all
 // name: <EXTERNAL>::strtof
 // address: 0x11eaa0

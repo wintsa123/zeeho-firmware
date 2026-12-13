@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 amtDModeChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::amtDModeChanged
 // address: 0x6c73c8

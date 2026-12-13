@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::onRpcRequest
 // address: 0x1c66c8

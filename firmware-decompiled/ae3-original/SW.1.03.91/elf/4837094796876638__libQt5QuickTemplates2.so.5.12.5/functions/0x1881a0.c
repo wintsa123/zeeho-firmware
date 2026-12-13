@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exclusiveChanged。
 // rea decompile_all
 // name: QQuickButtonGroup::exclusiveChanged
 // address: 0x1881a0

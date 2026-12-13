@@ -1,3 +1,4 @@
+// 功能：QTextCharFormat：设置 字体。
 // rea decompile_all
 // name: QTextCharFormat::setFont
 // address: 0x29b3c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tcgetattr、syscall 的调用。
 // rea decompile_all
 // name: FUN_0017680c
 // address: 0x17680c

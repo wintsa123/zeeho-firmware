@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_key_gen_asc 并返回其结果。
 // rea decompile_all
 // name: PKCS12_key_gen_asc
 // address: 0x196a00

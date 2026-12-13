@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalDirMakeReq 消息。
 // rea decompile_all
 // name: CsrFsalDirMakeReqSer
 // address: 0x521e54

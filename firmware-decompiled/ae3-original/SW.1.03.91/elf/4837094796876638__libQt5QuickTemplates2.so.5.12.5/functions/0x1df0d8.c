@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 implicitBackgroundHeightChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::implicitBackgroundHeightChanged
 // address: 0x1df0d8

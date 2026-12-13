@@ -1,3 +1,4 @@
+// 功能：清除 usb_reg。
 // rea decompile_all
 // name: clear_usb_reg
 // address: 0x100710

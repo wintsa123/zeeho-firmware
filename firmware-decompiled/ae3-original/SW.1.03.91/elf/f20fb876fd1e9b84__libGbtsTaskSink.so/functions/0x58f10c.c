@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel 的调用。
 // rea decompile_all
 // name: CsrBtGattResetPrivateCentralTimer
 // address: 0x58f10c

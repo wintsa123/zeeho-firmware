@@ -1,3 +1,4 @@
+// 功能：析构 QCborMap 对象。
 // rea decompile_all
 // name: QCborMap::~QCborMap
 // address: 0x18e670

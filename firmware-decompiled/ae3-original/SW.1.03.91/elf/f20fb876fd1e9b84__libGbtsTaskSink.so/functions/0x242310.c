@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmUnRegisterReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmUnRegisterReqSend
 // address: 0x242310

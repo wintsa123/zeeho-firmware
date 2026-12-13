@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a64d0、FUN_00248b50。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newStringObject
 // address: 0x29ff2c

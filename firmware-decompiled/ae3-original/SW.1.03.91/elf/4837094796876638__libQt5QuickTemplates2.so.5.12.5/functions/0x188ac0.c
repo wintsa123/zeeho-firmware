@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dimChanged。
 // rea decompile_all
 // name: QQuickPopup::dimChanged
 // address: 0x188ac0

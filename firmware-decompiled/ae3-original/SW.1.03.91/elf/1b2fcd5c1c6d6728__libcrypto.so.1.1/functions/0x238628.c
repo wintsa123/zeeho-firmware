@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_CERTID_new、ASN1_OBJECT_free 的调用。
 // rea decompile_all
 // name: OCSP_cert_id_new
 // address: 0x238628

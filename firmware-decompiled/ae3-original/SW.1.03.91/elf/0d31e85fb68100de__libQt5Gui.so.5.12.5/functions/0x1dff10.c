@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalHeaderItem。
 // rea decompile_all
 // name: QStandardItemModel::horizontalHeaderItem
 // address: 0x1dff10

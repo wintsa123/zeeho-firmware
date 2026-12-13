@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPrivate::qdeclarativeelement_destructor。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPrivate::qdeclarativeelement_destructor
 // address: 0x10bf30

@@ -1,3 +1,4 @@
+// 功能：析构 StatisticsTool 对象。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsTool::~StatisticsTool
 // address: 0x1e49d0

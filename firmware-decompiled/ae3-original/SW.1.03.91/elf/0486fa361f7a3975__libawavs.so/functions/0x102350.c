@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsInitDecode。
 // rea decompile_all
 // name: AvsInitDecode
 // address: 0x102350

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 columnSpacingChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::columnSpacingChanged
 // address: 0x362450

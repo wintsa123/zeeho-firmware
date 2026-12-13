@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 celt_lcg_rand、renormalise_vector 的调用。
 // rea decompile_all
 // name: FUN_00107ad0
 // address: 0x107ad0

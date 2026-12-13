@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_sqr_comba4、bn_sqr_comba8 的调用。
 // rea decompile_all
 // name: bn_sqr_recursive
 // address: 0x29c3d0

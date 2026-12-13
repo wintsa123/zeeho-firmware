@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useDesignMetrics。
 // rea decompile_all
 // name: QTextDocument::useDesignMetrics
 // address: 0x1e8f60

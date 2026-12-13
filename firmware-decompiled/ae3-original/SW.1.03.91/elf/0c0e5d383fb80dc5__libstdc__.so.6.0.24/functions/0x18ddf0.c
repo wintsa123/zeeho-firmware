@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday 的调用。
 // rea decompile_all
 // name: std::chrono::system_clock::now
 // address: 0x18ddf0

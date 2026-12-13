@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar9 分派处理分支。
 // rea decompile_all
 // name: gpgrt_b64dec_proc
 // address: 0x10cc7c

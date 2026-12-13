@@ -1,3 +1,4 @@
+// 功能：将调用转交给 menuBarChanged。
 // rea decompile_all
 // name: QQuickMenuBarItem::menuBarChanged
 // address: 0x189400

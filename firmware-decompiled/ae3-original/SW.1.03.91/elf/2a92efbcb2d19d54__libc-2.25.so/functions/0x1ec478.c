@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: switchD_001ec4bc::caseD_0
 // address: 0x1ec478

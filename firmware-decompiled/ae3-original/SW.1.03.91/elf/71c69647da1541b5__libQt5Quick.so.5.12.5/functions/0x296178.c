@@ -1,3 +1,4 @@
+// 功能：QSGAbstractSoftwareRenderer：设置 BackgroundRect。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::setBackgroundRect
 // address: 0x296178

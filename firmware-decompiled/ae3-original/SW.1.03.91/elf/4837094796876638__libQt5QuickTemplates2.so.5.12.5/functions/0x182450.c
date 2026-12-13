@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shadow，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::shadow
 // address: 0x182450

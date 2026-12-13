@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strbuf_ensure_capacity，不传入参数。
 // rea decompile_all
 // name: strbuf_ensure_capacity
 // address: 0x108ad0

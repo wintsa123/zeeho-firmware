@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_seek 的调用。
 // rea decompile_all
 // name: zip_fseek
 // address: 0x108e6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>::base
 // address: 0x14f690

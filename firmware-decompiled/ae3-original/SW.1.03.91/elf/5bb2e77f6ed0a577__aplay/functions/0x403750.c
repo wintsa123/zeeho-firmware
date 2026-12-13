@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_avail_delay。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_avail_delay
 // address: 0x403750

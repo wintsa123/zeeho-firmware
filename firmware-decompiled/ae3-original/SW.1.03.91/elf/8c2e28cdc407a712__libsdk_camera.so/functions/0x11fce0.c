@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __notify_cb。
 // rea decompile_all
 // name: RecordCamera::__notify_cb
 // address: 0x11fce0

@@ -1,3 +1,4 @@
+// 功能：调用 MpgReadParserReadData 并返回其结果。
 // rea decompile_all
 // name: MpgReadParserReadData
 // address: 0x10d980

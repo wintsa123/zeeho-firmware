@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::keyReleaseEvent、isEditable 的调用。
 // rea decompile_all
 // name: QQuickComboBox::keyReleaseEvent
 // address: 0x19a5ec

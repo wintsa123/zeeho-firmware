@@ -1,3 +1,4 @@
+// 功能：处理 pipe。
 // rea decompile_all
 // name: handle_pipe
 // address: 0x53978c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_get、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: TS_RESP_verify_response
 // address: 0x26ed98

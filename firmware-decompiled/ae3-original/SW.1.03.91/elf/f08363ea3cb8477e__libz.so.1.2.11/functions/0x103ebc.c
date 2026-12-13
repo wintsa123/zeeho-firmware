@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 deflateSetDictionary。
 // rea decompile_all
 // name: FUN_00103ebc
 // address: 0x103ebc

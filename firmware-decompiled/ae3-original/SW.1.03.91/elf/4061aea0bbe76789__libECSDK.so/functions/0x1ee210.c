@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMultineArray。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::isMultineArray
 // address: 0x1ee210

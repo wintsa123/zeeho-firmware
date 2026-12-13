@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: rfc_send_disconnect_cfm
 // address: 0x4f37f0

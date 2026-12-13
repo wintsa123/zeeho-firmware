@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::EvalFunction::evalCall。
 // rea decompile_all
 // name: FUN_00230e40
 // address: 0x230e40

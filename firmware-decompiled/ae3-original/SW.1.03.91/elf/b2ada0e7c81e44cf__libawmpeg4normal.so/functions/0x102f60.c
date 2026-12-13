@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getcomplexityestimationhdr。
 // rea decompile_all
 // name: getcomplexityestimationhdr
 // address: 0x102f60

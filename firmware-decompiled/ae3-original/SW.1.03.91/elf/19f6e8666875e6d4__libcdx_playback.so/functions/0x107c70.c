@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BitrateEstimaterReset。
 // rea decompile_all
 // name: BitrateEstimaterReset
 // address: 0x107c70

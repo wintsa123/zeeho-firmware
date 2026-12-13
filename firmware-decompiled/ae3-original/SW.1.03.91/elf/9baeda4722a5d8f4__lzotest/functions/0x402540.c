@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 clock。
 // rea decompile_all
 // name: <EXTERNAL>::clock
 // address: 0x402540

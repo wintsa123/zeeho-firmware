@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rsCStrSzStrCmp。
 // rea decompile_all
 // name: <EXTERNAL>::rsCStrSzStrCmp
 // address: 0x1022a0

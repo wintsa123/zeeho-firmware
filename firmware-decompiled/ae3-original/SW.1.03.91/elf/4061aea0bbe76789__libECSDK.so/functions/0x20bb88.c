@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CheckOTAUpdateStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCheckOTAUpdateStatus
 // address: 0x20bb88

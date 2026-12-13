@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::crawlerModeLampChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063ead8
 // address: 0x63ead8

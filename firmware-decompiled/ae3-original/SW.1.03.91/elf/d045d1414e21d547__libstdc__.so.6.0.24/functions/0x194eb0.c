@@ -1,3 +1,4 @@
+// 功能：构造 locale 对象。
 // rea decompile_all
 // name: std::locale::locale
 // address: 0x194eb0

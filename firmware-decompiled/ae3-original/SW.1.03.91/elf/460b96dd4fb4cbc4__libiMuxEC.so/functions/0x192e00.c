@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_base64_decode，不传入参数。
 // rea decompile_all
 // name: ec_base64_decode
 // address: 0x192e00

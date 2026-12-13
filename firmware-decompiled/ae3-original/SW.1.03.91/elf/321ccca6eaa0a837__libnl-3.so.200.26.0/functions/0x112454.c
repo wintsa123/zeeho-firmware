@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_complete_msg，不传入参数。
 // rea decompile_all
 // name: nl_auto_complete
 // address: 0x112454

@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：判断是否为 Content。
 // rea decompile_all
 // name: QQuickDialogButtonBox::isContent
 // address: 0x1a5f1c

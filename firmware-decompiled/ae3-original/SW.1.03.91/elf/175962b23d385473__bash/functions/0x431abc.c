@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、set_lang 的调用。
 // rea decompile_all
 // name: sv_locale
 // address: 0x431abc

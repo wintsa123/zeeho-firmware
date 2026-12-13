@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>>::~allocator
 // address: 0x1f619c

@@ -1,3 +1,4 @@
+// 功能：检查 add_history。
 // rea decompile_all
 // name: check_add_history
 // address: 0x456f78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、OBJ_sn2nid 的调用。
 // rea decompile_all
 // name: FUN_001531dc
 // address: 0x1531dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_ReleaseSubDoc。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ReleaseSubDoc
 // address: 0x1ef9e0

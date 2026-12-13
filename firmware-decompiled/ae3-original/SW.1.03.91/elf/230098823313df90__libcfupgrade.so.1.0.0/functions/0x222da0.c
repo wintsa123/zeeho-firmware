@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUpgradeInfoFromHttp。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradeInfoFromHttp
 // address: 0x222da0

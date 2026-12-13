@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modifiers。
 // rea decompile_all
 // name: QKeyEvent::modifiers
 // address: 0x1eb550

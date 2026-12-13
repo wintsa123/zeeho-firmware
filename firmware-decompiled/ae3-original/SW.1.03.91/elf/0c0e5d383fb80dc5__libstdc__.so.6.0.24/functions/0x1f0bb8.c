@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::filebuf::_M_destroy_internal_buffer 的调用。
 // rea decompile_all
 // name: FUN_001f0bb8
 // address: 0x1f0bb8

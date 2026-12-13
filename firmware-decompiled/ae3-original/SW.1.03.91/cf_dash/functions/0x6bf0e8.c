@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalPushCallFloatPage 信号。
 // rea decompile_all
 // name: StackController::signalPushCallFloatPage
 // address: 0x6bf0e8

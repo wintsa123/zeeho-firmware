@@ -1,3 +1,4 @@
+// 功能：QQuickPathSvg：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickPathSvg::qt_metacall
 // address: 0x25c630

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::VectorImpl::clear。
 // rea decompile_all
 // name: <EXTERNAL>::android::VectorImpl::clear
 // address: 0x11f850

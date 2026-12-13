@@ -1,3 +1,4 @@
+// 功能：QJsonArray：比较两个值是否相等。
 // rea decompile_all
 // name: QJsonArray::operator==
 // address: 0x315448

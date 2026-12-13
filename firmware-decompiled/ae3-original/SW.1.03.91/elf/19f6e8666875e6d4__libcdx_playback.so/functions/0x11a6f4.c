@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoRenderCompDestroy、AudioRenderCompDestroy 的调用。
 // rea decompile_all
 // name: PlayerClear
 // address: 0x11a6f4

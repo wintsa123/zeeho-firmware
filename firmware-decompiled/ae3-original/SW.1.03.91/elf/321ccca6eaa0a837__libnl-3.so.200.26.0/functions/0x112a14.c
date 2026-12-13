@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: nl_object_dump
 // address: 0x112a14

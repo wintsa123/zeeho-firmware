@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 match、QRegularExpressionMatch 的调用。
 // rea decompile_all
 // name: QRegularExpression::globalMatch
 // address: 0x22af28

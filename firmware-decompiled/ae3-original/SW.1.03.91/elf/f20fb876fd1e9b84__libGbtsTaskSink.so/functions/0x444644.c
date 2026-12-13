@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDmL2caModeSettingsReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmL2caModeSettingsReqSer
 // address: 0x444644

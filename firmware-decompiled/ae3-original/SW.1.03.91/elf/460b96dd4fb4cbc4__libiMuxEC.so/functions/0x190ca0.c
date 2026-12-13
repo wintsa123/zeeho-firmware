@@ -1,3 +1,4 @@
+// 功能：调用 DSO_flags 并返回其结果。
 // rea decompile_all
 // name: DSO_flags
 // address: 0x190ca0

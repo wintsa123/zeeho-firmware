@@ -1,3 +1,4 @@
+// 功能：调用 calcCurrentTime 并返回其结果。
 // rea decompile_all
 // name: calcCurrentTime
 // address: 0x10dae0

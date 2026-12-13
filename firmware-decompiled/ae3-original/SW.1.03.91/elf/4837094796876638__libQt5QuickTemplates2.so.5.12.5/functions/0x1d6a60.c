@@ -1,3 +1,4 @@
+// 功能：QQuickToolSeparator：判断是否为 Vertical。
 // rea decompile_all
 // name: QQuickToolSeparator::isVertical
 // address: 0x1d6a60

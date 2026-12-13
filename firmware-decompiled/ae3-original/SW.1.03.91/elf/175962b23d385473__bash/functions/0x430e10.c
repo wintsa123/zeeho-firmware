@@ -1,3 +1,4 @@
+// 功能：查找 variable_nameref。
 // rea decompile_all
 // name: find_variable_nameref
 // address: 0x430e10

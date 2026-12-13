@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：注册 LongEvent。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::registerLongEvent
 // address: 0x1683ec

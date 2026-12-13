@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x10 的值。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_local_data
 // address: 0x231370

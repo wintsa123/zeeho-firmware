@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exceptions。
 // rea decompile_all
 // name: std::ios::exceptions
 // address: 0x199a00

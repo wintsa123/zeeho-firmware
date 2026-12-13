@@ -1,3 +1,4 @@
+// 功能：QShaderNode：添加 Port。
 // rea decompile_all
 // name: QShaderNode::addPort
 // address: 0x1e7580

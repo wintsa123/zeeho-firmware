@@ -1,3 +1,4 @@
+// 功能：ClassicBtPhoneManagerClient：注册 Observer。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::registerObserver
 // address: 0x25a500

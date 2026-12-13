@@ -1,3 +1,4 @@
+// 功能：调用 mixer_ctl_get_value 并返回其结果。
 // rea decompile_all
 // name: mixer_ctl_get_value
 // address: 0x104100

@@ -1,3 +1,4 @@
+// 功能：调用 CheckTagValid 并返回其结果。
 // rea decompile_all
 // name: CheckTagValid
 // address: 0x10eba0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::weather::IWeatherListener>*,std::weak_ptr<mmi::weather::IWeatherListener>*,std::allocator<std::weak_ptr<mmi::weather::IWeatherListener>>>
 // address: 0x180770

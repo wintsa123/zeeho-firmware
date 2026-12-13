@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、QDateTime::QDateTime 的调用。
 // rea decompile_all
 // name: FUN_00224d88
 // address: 0x224d88

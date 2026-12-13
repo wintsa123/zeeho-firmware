@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_cache_set_mapping，不传入参数。
 // rea decompile_all
 // name: policy_cache_set_mapping
 // address: 0x1989d0

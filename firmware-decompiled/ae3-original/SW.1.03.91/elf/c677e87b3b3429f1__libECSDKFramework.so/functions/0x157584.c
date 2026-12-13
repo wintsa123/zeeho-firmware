@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、AEvent::findVariant 的调用。
 // rea decompile_all
 // name: FUN_00157584
 // address: 0x157584

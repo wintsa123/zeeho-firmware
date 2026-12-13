@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flags、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QWindow::requestActivate
 // address: 0x2117e4

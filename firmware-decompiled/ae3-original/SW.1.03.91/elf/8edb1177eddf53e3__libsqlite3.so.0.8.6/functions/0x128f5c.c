@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011a6a4、FUN_0011b588。
 // rea decompile_all
 // name: sqlite3_bind_parameter_index
 // address: 0x128f5c

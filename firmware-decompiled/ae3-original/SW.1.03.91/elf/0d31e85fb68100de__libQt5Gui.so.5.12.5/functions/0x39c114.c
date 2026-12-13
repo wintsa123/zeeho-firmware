@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLFunctions 对象。
 // rea decompile_all
 // name: QOpenGLFunctions::QOpenGLFunctions
 // address: 0x39c114

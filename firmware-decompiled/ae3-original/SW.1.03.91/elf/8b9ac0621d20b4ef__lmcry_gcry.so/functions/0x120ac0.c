@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_00120ac0
 // address: 0x120ac0

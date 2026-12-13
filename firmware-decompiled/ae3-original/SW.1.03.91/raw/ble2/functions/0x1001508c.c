@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *DAT_100150a8 + 0x1c 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_1001508c
 // address: 0x1001508c

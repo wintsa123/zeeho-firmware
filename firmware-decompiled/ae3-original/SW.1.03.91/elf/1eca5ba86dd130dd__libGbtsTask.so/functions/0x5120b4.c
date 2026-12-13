@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmIssueGetBuildId 的调用。
 // rea decompile_all
 // name: CsrAmGetChipVersionCfm
 // address: 0x5120b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepend。
 // rea decompile_all
 // name: QByteArray::prepend
 // address: 0x188de0

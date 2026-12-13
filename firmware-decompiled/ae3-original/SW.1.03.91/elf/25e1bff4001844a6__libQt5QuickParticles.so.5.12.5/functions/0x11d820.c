@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStochasticEngine::setCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStochasticEngine::setCount
 // address: 0x11d820

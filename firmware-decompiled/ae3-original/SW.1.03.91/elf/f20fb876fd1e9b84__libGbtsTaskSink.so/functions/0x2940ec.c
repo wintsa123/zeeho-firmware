@@ -1,3 +1,4 @@
+// 功能：判断是否为 hidd_connected。
 // rea decompile_all
 // name: is_hidd_connected
 // address: 0x2940ec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolSeparator::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolSeparator::qt_metacall
 // address: 0x130f10

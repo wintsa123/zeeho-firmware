@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrStrLCpy，不传入参数。
 // rea decompile_all
 // name: CsrUtf8StrLCpy
 // address: 0x52b5d4

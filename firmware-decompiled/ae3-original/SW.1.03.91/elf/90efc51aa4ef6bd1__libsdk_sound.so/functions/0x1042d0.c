@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alsa_initHwParams。
 // rea decompile_all
 // name: AudioCapThread::alsa_initHwParams
 // address: 0x1042d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoExclusiveChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::autoExclusiveChanged
 // address: 0x188280

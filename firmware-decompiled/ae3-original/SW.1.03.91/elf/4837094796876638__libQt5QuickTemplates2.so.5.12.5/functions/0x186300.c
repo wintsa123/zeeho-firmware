@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableWidthChanged。
 // rea decompile_all
 // name: QQuickPopup::availableWidthChanged
 // address: 0x186300

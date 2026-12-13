@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 NotifyMusicInfoCover。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleNotifyMusicInfoCover
 // address: 0x1ea0e0

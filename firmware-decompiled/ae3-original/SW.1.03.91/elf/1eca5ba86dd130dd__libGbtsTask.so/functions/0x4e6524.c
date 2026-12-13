@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_FlushToH2L 的调用。
 // rea decompile_all
 // name: FLOW_FixConfig
 // address: 0x4e6524

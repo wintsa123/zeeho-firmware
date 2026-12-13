@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refreshHeartTag。
 // rea decompile_all
 // name: HeartService::refreshHeartTag
 // address: 0x181ad0

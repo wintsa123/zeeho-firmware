@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_new、out123_param 的调用。
 // rea decompile_all
 // name: FUN_00403b78
 // address: 0x403b78

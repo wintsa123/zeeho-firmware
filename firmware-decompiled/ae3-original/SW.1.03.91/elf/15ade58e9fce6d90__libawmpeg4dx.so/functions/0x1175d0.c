@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_short_311 的调用。
 // rea decompile_all
 // name: Mp4GetCBP311P
 // address: 0x1175d0

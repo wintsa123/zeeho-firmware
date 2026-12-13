@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmInitCfmSend、CsrAmFreeOperationMessage 的调用。
 // rea decompile_all
 // name: CsrAmInitReqHandler
 // address: 0x513f00

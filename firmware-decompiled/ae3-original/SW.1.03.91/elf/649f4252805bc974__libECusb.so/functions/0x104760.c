@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linux_hotplug_enumerate，不传入参数。
 // rea decompile_all
 // name: linux_hotplug_enumerate
 // address: 0x104760

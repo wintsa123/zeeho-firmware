@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrVmRegisterReq 消息。
 // rea decompile_all
 // name: CsrVmRegisterReqSer
 // address: 0x52a304

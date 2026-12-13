@@ -1,3 +1,4 @@
+// 功能：析构 task_cleanup 对象。
 // rea decompile_all
 // name: asio::detail::scheduler::task_cleanup::~task_cleanup
 // address: 0x2097e0

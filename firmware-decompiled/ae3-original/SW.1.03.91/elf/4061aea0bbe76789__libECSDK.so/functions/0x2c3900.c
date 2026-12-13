@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、ecLog 的调用。
 // rea decompile_all
 // name: _adb_connect
 // address: 0x2c3900

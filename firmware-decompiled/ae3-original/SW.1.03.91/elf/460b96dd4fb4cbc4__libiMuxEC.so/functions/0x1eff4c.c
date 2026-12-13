@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、ssl_cert_set_default_md 的调用。
 // rea decompile_all
 // name: FUN_001eff4c
 // address: 0x1eff4c

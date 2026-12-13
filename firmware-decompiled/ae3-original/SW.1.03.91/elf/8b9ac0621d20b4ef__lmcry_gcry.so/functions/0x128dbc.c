@@ -1,3 +1,4 @@
+// 功能：读取 Ordinal。
 // rea decompile_all
 // name: getOrdinal
 // address: 0x128dbc

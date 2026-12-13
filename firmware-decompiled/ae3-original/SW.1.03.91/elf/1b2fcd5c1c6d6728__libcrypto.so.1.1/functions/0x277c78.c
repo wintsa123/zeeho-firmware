@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int *)PTR_DAT_0030e3c8 的值。
 // rea decompile_all
 // name: X509_REQ_get_extension_nids
 // address: 0x277c78

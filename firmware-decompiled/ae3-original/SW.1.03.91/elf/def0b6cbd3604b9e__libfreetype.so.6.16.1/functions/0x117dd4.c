@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_Glyph_Copy。
 // rea decompile_all
 // name: FUN_00117dd4
 // address: 0x117dd4

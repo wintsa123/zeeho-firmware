@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_stereo_quant_pred
 // address: 0x125608

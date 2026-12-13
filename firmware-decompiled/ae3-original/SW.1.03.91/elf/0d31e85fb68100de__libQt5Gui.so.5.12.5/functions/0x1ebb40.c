@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenForGeometry。
 // rea decompile_all
 // name: QWindowPrivate::screenForGeometry
 // address: 0x1ebb40

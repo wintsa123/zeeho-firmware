@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003ca480。
 // rea decompile_all
 // name: QVulkanInstance::supportedLayers
 // address: 0x3ca51c

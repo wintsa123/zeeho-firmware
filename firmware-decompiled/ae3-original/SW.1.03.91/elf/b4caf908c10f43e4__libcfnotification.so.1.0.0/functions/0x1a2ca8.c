@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<void(std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>const&)>::operator()
 // address: 0x1a2ca8

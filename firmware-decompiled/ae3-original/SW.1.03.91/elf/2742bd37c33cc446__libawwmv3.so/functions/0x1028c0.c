@@ -1,3 +1,4 @@
+// 功能：调用 Vc1ResetRegister 并返回其结果。
 // rea decompile_all
 // name: Vc1ResetRegister
 // address: 0x1028c0

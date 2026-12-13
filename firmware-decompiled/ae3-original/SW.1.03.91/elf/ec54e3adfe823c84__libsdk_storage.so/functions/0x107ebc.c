@@ -1,3 +1,4 @@
+// 功能：SocketListener：发送 Broadcast。
 // rea decompile_all
 // name: SocketListener::sendBroadcast
 // address: 0x107ebc

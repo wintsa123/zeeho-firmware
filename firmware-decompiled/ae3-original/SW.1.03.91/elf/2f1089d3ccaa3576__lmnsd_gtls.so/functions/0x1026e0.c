@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gtlsStrerror，不传入参数。
 // rea decompile_all
 // name: gtlsStrerror
 // address: 0x1026e0

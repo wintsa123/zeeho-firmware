@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_aes256_decrypt。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_aes256_decrypt
 // address: 0x12e940

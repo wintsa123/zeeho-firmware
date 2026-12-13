@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incubate。
 // rea decompile_all
 // name: QQmlEnginePrivate::incubate
 // address: 0x1ae160

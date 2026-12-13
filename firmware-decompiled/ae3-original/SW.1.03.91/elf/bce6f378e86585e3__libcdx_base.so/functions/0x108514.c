@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxDeliverClearMsg、pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: CdxDeliverDestroy
 // address: 0x108514

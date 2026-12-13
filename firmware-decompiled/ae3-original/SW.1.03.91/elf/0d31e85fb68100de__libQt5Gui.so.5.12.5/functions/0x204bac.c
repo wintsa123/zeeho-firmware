@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 StencilBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::setStencilBufferSize
 // address: 0x204bac

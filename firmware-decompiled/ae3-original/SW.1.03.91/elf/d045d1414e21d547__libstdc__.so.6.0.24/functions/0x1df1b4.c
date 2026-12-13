@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::wstring、get 的调用。
 // rea decompile_all
 // name: FUN_001df1b4
 // address: 0x1df1b4

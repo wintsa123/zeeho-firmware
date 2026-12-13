@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>>::destroy<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>>
 // address: 0x21a300

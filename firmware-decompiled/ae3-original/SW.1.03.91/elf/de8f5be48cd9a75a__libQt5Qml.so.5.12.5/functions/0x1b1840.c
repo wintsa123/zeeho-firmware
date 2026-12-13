@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateChoice：设置 Row。
 // rea decompile_all
 // name: QQmlDelegateChoice::setRow
 // address: 0x1b1840

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::mapRect。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::mapRect
 // address: 0x1270c0

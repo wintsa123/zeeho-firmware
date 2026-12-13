@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 PreferredHighlightEnd。
 // rea decompile_all
 // name: QQuickItemView::setPreferredHighlightEnd
 // address: 0x34fd14

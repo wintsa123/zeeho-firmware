@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPaintEngineExPrivate::replayClipOperations 的调用。
 // rea decompile_all
 // name: FUN_003ac7cc
 // address: 0x3ac7cc

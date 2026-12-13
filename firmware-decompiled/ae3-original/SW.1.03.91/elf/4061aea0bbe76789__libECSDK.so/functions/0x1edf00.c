@@ -1,3 +1,4 @@
+// 功能：构造 condition_variable 对象。
 // rea decompile_all
 // name: std::condition_variable::condition_variable
 // address: 0x1edf00

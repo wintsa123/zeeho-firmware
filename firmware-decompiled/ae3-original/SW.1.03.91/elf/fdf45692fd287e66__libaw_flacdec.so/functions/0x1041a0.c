@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_stream_decoder_get_total_samples，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_get_total_samples
 // address: 0x1041a0

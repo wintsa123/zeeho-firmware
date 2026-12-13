@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmDmReturnActualMode、dm_hci_exit_sniff_mode 的调用。
 // rea decompile_all
 // name: CsrBtCmDmModeChangeRoleSwitchHandler
 // address: 0x3fba5c

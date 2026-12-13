@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 4 处的字段。
 // rea decompile_all
 // name: std::uniform_int_distribution<int>::param_type::b
 // address: 0x1b8e80

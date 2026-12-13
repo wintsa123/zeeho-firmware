@@ -1,3 +1,4 @@
+// 功能：调用 Mp4Divx311MallocDecodeBuffer 并返回其结果。
 // rea decompile_all
 // name: Mp4Divx311MallocDecodeBuffer
 // address: 0x104730

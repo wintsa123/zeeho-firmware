@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_set_value。
 // rea decompile_all
 // name: sysconf_set_value
 // address: 0x18ff50

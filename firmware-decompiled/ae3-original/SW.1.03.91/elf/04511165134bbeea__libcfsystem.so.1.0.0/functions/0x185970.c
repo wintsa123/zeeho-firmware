@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::mmi_error_t>>::weak_ptr<mmi::utils::CFSharedState<mmi::mmi_error_t>,void>
 // address: 0x185970

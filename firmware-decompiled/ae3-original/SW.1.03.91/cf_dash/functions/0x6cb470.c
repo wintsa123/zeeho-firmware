@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 logResultChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::logResultChanged
 // address: 0x6cb470

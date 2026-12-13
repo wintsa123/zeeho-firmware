@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_method_set_closer。
 // rea decompile_all
 // name: <EXTERNAL>::UI_method_set_closer
 // address: 0x1092e0

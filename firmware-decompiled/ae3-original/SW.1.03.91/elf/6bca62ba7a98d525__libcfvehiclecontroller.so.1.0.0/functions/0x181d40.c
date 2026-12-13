@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 CrsTakeOverReqInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleCrsTakeOverReqInfoNotification
 // address: 0x181d40

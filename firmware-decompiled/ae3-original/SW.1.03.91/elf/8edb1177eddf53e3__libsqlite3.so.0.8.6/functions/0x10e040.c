@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_set_last_insert_rowid，不传入参数。
 // rea decompile_all
 // name: sqlite3_set_last_insert_rowid
 // address: 0x10e040

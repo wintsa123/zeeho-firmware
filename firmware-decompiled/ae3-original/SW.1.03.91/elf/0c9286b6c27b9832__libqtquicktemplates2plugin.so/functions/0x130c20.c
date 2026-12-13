@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStackView::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStackView::accessibleRole
 // address: 0x130c20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::left、maskString 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalSetText
 // address: 0x308c7c

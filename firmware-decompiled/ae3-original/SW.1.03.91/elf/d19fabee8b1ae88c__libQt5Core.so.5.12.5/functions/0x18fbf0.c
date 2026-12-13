@@ -1,3 +1,4 @@
+// 功能：QMapDataBase：创建 数据。
 // rea decompile_all
 // name: QMapDataBase::createData
 // address: 0x18fbf0

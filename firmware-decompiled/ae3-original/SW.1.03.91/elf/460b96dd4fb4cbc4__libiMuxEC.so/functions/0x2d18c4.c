@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_block_size、EVP_Cipher 的调用。
 // rea decompile_all
 // name: FUN_002d18c4
 // address: 0x2d18c4

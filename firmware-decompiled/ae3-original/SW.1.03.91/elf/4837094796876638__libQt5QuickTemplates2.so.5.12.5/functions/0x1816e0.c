@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignmentChanged。
 // rea decompile_all
 // name: QQuickDialogButtonBox::alignmentChanged
 // address: 0x1816e0

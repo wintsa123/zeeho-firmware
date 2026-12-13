@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_setting_get_member 的调用。
 // rea decompile_all
 // name: FUN_0041289c
 // address: 0x41289c

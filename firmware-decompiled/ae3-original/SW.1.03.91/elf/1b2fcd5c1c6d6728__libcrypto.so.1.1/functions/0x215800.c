@@ -1,3 +1,4 @@
+// 功能：返回表达式 (BIO_METHOD *)&DAT_00306f40 的值。
 // rea decompile_all
 // name: BIO_f_cipher
 // address: 0x215800

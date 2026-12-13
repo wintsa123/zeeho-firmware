@@ -1,3 +1,4 @@
+// 功能：DeviceManager：重置 UsbDevice。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::resetUsbDevice
 // address: 0x2344f8

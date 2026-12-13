@@ -1,3 +1,4 @@
+// 功能：Arg：解析 longlong_hex。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_longlong_hex
 // address: 0x10548c

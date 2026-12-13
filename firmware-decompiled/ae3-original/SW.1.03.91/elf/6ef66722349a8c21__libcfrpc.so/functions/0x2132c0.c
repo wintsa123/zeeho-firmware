@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scheduler_operation::destroy。
 // rea decompile_all
 // name: asio::detail::op_queue_access::destroy<asio::detail::reactor_op>
 // address: 0x2132c0

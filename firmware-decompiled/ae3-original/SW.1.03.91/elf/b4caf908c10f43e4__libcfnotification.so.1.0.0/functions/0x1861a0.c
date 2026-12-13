@@ -1,3 +1,4 @@
+// 功能：构造 NotificationManagerRpcClientListener2 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerRpcClientListener2::NotificationManagerRpcClientListener2
 // address: 0x1861a0

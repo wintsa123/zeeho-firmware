@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::istream::sentry::sentry。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::sentry::sentry
 // address: 0x409990

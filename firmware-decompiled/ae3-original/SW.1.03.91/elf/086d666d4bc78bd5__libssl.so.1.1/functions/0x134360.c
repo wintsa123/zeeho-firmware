@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、CRYPTO_free 的调用。
 // rea decompile_all
 // name: SSL_use_psk_identity_hint
 // address: 0x134360

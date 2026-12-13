@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate_node 的调用。
 // rea decompile_all
 // name: std::_Deque_base<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_M_create_nodes
 // address: 0x10b9d8

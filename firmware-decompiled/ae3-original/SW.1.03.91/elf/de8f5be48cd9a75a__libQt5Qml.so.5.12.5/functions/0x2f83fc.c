@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：设置 Parent。
 // rea decompile_all
 // name: QQmlPropertyCache::setParent
 // address: 0x2f83fc

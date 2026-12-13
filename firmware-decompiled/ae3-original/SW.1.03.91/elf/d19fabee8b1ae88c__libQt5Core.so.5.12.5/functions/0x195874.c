@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：更新 CurrentTime。
 // rea decompile_all
 // name: QVariantAnimation::updateCurrentTime
 // address: 0x195874

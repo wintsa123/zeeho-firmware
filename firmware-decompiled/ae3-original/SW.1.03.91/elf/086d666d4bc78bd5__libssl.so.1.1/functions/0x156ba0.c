@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new_id、EVP_MD_size 的调用。
 // rea decompile_all
 // name: FUN_00156ba0
 // address: 0x156ba0

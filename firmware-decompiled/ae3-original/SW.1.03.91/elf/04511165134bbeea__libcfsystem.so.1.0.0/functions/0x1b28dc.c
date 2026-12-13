@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_deallocate
 // address: 0x1b28dc

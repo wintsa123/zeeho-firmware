@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：设置 MirrorConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::setMirrorConfig
 // address: 0x1704d8

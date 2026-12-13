@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 increaseAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::increaseAction
 // address: 0x3363dc

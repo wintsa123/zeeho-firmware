@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function 的调用。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::doStartRead
 // address: 0x1e8de0

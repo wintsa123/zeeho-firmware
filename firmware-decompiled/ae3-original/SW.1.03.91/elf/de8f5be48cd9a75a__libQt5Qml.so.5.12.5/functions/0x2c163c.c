@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c05e8、FUN_002c1450。
 // rea decompile_all
 // name: QtQml::qmlAttachedPropertiesObject
 // address: 0x2c163c

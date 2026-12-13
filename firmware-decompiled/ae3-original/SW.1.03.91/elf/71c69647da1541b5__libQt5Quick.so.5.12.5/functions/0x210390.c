@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointAt。
 // rea decompile_all
 // name: QQuickPath::pointAt
 // address: 0x210390

@@ -1,3 +1,4 @@
+// 功能：构造 IClassicBtManager 对象。
 // rea decompile_all
 // name: mmi::bt::IClassicBtManager::IClassicBtManager
 // address: 0x284a3c

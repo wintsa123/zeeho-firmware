@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl_cipher_id_cmp
 // address: 0x1f5098

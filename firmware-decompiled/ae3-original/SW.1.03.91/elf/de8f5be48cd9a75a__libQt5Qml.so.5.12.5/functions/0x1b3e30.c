@@ -1,3 +1,4 @@
+// 功能：构造 QQmlDataBlob 对象。
 // rea decompile_all
 // name: QQmlDataBlob::QQmlDataBlob
 // address: 0x1b3e30

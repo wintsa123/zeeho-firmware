@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_abort，不传入参数。
 // rea decompile_all
 // name: pbap_abort
 // address: 0x23f670

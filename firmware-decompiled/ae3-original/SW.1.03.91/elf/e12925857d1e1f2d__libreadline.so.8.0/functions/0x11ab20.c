@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、rl_vi_domove 的调用。
 // rea decompile_all
 // name: rl_vi_delete_to
 // address: 0x11ab20

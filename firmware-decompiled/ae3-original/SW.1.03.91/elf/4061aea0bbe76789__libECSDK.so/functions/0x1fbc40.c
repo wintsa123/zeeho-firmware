@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 CustomDataToPhone。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendCustomDataToPhone
 // address: 0x1fbc40

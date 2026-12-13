@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr、CdcMemPalloc 的调用。
 // rea decompile_all
 // name: vp8_init_decode
 // address: 0x107698

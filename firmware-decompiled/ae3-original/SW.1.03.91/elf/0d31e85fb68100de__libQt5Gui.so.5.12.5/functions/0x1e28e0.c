@@ -1,3 +1,4 @@
+// 功能：将调用转交给 velocity。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::velocity
 // address: 0x1e28e0

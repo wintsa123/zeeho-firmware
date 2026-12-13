@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxStrTrimHead。
 // rea decompile_all
 // name: CdxStrTrimHead
 // address: 0x104ce0

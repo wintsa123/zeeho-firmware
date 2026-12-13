@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>>>::_Vector_impl::~_Vector_impl
 // address: 0x28a1e4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HFG_BatteryLevel_Cb，不传入参数。
 // rea decompile_all
 // name: HFG_BatteryLevel_Cb
 // address: 0x102610

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1->purpose 的值。
 // rea decompile_all
 // name: X509_PURPOSE_get_id
 // address: 0x28d984

@@ -1,3 +1,4 @@
+// 功能：调用 IonDmaSync 并返回其结果。
 // rea decompile_all
 // name: IonDmaSync
 // address: 0x1010a0

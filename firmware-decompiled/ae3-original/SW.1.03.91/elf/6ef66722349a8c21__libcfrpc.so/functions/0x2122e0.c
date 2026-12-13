@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>::getFuturePtr
 // address: 0x2122e0

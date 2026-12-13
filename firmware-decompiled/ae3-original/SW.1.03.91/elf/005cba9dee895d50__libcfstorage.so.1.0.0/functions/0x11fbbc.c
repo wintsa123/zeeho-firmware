@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：保存 ToFile。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::saveToFile
 // address: 0x11fbbc

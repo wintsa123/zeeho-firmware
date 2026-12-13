@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentItemChange。
 // rea decompile_all
 // name: QQuickPopup::contentItemChange
 // address: 0x1842d0

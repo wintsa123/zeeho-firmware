@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SetVideoFbmBufRelease。
 // rea decompile_all
 // name: <EXTERNAL>::SetVideoFbmBufRelease
 // address: 0x1076d0

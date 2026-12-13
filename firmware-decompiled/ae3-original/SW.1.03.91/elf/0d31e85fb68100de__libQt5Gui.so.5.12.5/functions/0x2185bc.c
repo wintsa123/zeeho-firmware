@@ -1,3 +1,4 @@
+// 功能：构造 QWheelEvent 对象。
 // rea decompile_all
 // name: QWheelEvent::QWheelEvent
 // address: 0x2185bc

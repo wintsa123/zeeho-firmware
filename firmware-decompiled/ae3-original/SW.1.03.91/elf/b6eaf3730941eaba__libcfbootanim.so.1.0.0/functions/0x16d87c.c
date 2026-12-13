@@ -1,3 +1,4 @@
+// 功能：BootAnimationClient：停止 Animation。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationClient::stopAnimation
 // address: 0x16d87c

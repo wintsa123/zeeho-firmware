@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::resize。
 // rea decompile_all
 // name: <EXTERNAL>::QString::resize
 // address: 0x204b40

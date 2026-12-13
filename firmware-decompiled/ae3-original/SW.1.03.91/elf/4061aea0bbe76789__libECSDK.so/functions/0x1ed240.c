@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 execv。
 // rea decompile_all
 // name: <EXTERNAL>::execv
 // address: 0x1ed240

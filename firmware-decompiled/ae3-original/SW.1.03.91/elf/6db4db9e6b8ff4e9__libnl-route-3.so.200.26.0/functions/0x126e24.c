@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_alloc、nl_cache_set_flags 的调用。
 // rea decompile_all
 // name: rtnl_link_alloc_cache_flags
 // address: 0x126e24

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_fopen_offline_with_tstamp_precision，不传入参数。
 // rea decompile_all
 // name: pcap_fopen_offline_with_tstamp_precision
 // address: 0x105ee0

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 Rebound。
 // rea decompile_all
 // name: QQuickFlickable::setRebound
 // address: 0x3251c8

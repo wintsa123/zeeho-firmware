@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: EVP_PKEY_asn1_new
 // address: 0x1814bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x35。
 // rea decompile_all
 // name: snd_pcm_format_physical_width
 // address: 0x167f88

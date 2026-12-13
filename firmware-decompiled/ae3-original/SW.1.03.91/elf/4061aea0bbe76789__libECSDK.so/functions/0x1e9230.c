@@ -1,3 +1,4 @@
+// 功能：list：在末尾添加元素。
 // rea decompile_all
 // name: std::__cxx11::list<CarbitECSDK::OTAManager::OTAFile,std::allocator<CarbitECSDK::OTAManager::OTAFile>>::push_back
 // address: 0x1e9230

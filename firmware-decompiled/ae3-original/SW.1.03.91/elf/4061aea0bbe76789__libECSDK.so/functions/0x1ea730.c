@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileSpecifyEncoding。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileSpecifyEncoding
 // address: 0x1ea730

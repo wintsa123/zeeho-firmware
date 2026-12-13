@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：处理 Press。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::handlePress
 // address: 0x18c188

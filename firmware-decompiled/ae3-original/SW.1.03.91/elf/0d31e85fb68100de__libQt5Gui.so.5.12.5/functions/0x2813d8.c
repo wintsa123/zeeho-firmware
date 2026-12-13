@@ -1,3 +1,4 @@
+// 功能：调用 QGuiApplication::fontDatabaseChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002813d8
 // address: 0x2813d8

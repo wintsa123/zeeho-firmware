@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __tfind。
 // rea decompile_all
 // name: <EXTERNAL>::__tfind
 // address: 0x1053a0

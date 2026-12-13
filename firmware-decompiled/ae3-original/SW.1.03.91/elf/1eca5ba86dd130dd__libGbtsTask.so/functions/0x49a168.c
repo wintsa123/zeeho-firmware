@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcAuthenticateInd 消息。
 // rea decompile_all
 // name: CsrBtOpcAuthenticateIndSer
 // address: 0x49a168

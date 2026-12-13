@@ -1,3 +1,4 @@
+// 功能：hash：执行函数调用运算。
 // rea decompile_all
 // name: std::hash<std::__cxx11::string>::operator()
 // address: 0x1677e0

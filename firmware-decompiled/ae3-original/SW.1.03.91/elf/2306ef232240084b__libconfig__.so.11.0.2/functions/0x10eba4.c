@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 assertType、config_setting_lookup 的调用。
 // rea decompile_all
 // name: libconfig::Setting::lookup
 // address: 0x10eba4

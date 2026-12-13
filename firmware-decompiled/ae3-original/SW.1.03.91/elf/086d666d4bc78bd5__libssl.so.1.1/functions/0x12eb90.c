@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012c8e4。
 // rea decompile_all
 // name: SSL_CIPHER_get_auth_nid
 // address: 0x12eb90

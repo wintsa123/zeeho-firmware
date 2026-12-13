@@ -1,3 +1,4 @@
+// 功能：读取 crc_table。
 // rea decompile_all
 // name: get_crc_table
 // address: 0x10288c

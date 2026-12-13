@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 focusChanged 信号。
 // rea decompile_all
 // name: QQuickItem::focusChanged
 // address: 0x2aebf8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 shmdt。
 // rea decompile_all
 // name: <EXTERNAL>::shmdt
 // address: 0x1341a0

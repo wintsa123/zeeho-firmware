@@ -1,3 +1,4 @@
+// 功能：判断是否为 carplay_on。
 // rea decompile_all
 // name: is_carplay_on
 // address: 0x36afec

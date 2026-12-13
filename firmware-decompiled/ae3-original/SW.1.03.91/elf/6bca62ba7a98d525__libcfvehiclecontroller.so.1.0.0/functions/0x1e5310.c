@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 ShockAbsorberSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setShockAbsorberSetting
 // address: 0x1e5310

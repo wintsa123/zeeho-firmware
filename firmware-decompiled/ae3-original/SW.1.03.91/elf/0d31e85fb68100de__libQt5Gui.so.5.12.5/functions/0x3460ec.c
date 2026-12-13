@@ -1,3 +1,4 @@
+// 功能：构造 QPainterPathStroker 对象。
 // rea decompile_all
 // name: QPainterPathStroker::QPainterPathStroker
 // address: 0x3460ec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x10000000000。
 // rea decompile_all
 // name: nl_cancel_down_bytes
 // address: 0x1143cc

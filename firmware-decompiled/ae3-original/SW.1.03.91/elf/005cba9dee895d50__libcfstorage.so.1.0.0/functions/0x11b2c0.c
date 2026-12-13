@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<std::__cxx11::string_const,mmi::utils::MmiStorageImpl::StorageValue>,false,true>::_Node_iterator
 // address: 0x11b2c0

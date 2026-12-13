@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfInbandRingSettingChangedInd 消息。
 // rea decompile_all
 // name: CsrBtHfInbandRingSettingChangedIndSer
 // address: 0x47dac4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、toUpper 的调用。
 // rea decompile_all
 // name: android::String8::toUpper
 // address: 0x110b38

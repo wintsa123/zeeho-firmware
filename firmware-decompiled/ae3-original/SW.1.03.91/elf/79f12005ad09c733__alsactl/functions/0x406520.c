@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_searchv、snd_config_get_integer 的调用。
 // rea decompile_all
 // name: FUN_00406520
 // address: 0x406520

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、Hint_Prefetch 的调用。
 // rea decompile_all
 // name: atbm_mem_free
 // address: 0x100da8

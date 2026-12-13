@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 10000U < 8 || param_1 - 20000U < 0xe 的值。
 // rea decompile_all
 // name: FUN_00407344
 // address: 0x407344

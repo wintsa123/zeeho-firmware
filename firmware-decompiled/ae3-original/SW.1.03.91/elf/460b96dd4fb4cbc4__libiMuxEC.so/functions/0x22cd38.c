@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: bn_mul_mont
 // address: 0x22cd38

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtualGet，不传入参数。
 // rea decompile_all
 // name: QV4::TypedArray::virtualGet
 // address: 0x1b65f0

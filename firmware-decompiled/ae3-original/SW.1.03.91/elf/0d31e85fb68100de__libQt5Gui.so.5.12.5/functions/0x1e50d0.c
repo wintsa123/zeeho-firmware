@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dotsPerMeterX。
 // rea decompile_all
 // name: QImage::dotsPerMeterX
 // address: 0x1e50d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::RS485DeviceUpgrade,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>::release
 // address: 0x22bcb0

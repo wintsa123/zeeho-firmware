@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sched_getaffinity。
 // rea decompile_all
 // name: <EXTERNAL>::sched_getaffinity
 // address: 0x406ae0

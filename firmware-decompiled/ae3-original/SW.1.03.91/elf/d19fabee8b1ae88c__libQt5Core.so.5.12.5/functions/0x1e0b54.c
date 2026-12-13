@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QByteArray::toULongLong。
 // rea decompile_all
 // name: FUN_001e0b54
 // address: 0x1e0b54

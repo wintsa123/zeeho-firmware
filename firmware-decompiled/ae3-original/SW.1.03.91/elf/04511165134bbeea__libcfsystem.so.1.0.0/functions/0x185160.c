@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::onRpcRequest
 // address: 0x185160

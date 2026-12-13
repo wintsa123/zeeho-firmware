@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_get_d2i 并返回其结果。
 // rea decompile_all
 // name: X509_REVOKED_get_ext_d2i
 // address: 0x262018

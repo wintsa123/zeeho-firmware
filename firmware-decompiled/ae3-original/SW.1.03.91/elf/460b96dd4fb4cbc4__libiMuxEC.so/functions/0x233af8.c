@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_00233af8
 // address: 0x233af8

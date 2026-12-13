@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfg_hangup。
 // rea decompile_all
 // name: hfg_disconnect_sco
 // address: 0x329758

@@ -1,3 +1,4 @@
+// 功能：构造 deque 对象。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::deque
 // address: 0x107200

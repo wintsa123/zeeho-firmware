@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 implicitContentHeightChanged 信号。
 // rea decompile_all
 // name: QQuickControl::implicitContentHeightChanged
 // address: 0x1dbc38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002848c4。
 // rea decompile_all
 // name: QProcess::waitForReadyRead
 // address: 0x27ff40

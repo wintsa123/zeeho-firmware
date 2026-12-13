@@ -1,3 +1,4 @@
+// 功能：返回表达式 *DAT_1006a734 的值。
 // rea decompile_all
 // name: FUN_1006a72c
 // address: 0x1006a72c

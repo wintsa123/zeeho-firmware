@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_release、mmi::utils::defaultFutureHolder 的调用。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::refreshData
 // address: 0x1a49a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isIdle。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::isIdle
 // address: 0x1aa670

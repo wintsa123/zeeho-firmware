@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Mp4Showbits1
 // address: 0x103d00

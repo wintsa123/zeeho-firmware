@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillColorChanged。
 // rea decompile_all
 // name: QQuickPaintedItem::fillColorChanged
 // address: 0x20e100

@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayManage：设置 AudioCacheTime。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::setAudioCacheTime
 // address: 0x13d570

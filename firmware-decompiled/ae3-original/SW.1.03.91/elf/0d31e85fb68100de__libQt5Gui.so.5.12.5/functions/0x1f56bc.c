@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f5574、FUN_001f582c。
 // rea decompile_all
 // name: QAccessibleApplication::indexOfChild
 // address: 0x1f56bc

@@ -1,3 +1,4 @@
+// 功能：调用 watermark_blending 并返回其结果。
 // rea decompile_all
 // name: watermark_blending
 // address: 0x11d650

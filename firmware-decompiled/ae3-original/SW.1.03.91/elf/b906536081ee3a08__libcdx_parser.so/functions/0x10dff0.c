@@ -1,3 +1,4 @@
+// 功能：解析 ProgramMap。
 // rea decompile_all
 // name: parseProgramMap
 // address: 0x10dff0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 groupsChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::groupsChanged
 // address: 0x12ee8c

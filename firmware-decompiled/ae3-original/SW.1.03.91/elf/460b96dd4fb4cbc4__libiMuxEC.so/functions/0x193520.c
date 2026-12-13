@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_gmtime_diff，不传入参数。
 // rea decompile_all
 // name: OPENSSL_gmtime_diff
 // address: 0x193520

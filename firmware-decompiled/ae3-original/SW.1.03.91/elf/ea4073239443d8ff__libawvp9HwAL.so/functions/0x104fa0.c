@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9ConfigureFrameRegister。
 // rea decompile_all
 // name: Vp9ConfigureFrameRegister
 // address: 0x104fa0

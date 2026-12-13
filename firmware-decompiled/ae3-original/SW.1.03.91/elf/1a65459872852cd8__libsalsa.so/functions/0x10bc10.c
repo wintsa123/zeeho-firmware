@@ -1,3 +1,4 @@
+// 功能：添加 mixer_elem。
 // rea decompile_all
 // name: add_mixer_elem
 // address: 0x10bc10

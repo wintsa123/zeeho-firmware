@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0049d7f8。
 // rea decompile_all
 // name: QPlatformInputContext::inputMethodAccepted
 // address: 0x1fe1e0

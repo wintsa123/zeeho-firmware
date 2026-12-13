@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<DownloadTask,std::allocator<DownloadTask>>
 // address: 0x14d960

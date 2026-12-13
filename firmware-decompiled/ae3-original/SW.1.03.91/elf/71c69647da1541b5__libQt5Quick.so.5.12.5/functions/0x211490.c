@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScaleAnimator 对象。
 // rea decompile_all
 // name: QQuickScaleAnimator::QQuickScaleAnimator
 // address: 0x211490

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_set_session_ticket_ext_cb
 // address: 0x1fb1e8

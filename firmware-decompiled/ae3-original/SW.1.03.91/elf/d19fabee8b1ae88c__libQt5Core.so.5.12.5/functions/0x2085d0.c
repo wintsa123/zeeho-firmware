@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QtPrivate::QStringList_sort。
 // rea decompile_all
 // name: FUN_002085d0
 // address: 0x2085d0

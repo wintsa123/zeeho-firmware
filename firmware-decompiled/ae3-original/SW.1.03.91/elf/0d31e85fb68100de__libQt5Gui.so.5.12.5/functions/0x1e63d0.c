@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：清除 Sequence。
 // rea decompile_all
 // name: QShortcutMap::clearSequence
 // address: 0x1e63d0

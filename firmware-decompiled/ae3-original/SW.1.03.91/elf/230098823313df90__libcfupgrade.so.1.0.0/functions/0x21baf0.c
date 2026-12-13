@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deleter。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::FourGUpgrade,std::default_delete<mmi::upgrade::FourGUpgrade>>::_M_deleter
 // address: 0x21baf0

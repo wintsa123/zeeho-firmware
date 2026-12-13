@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_delay 的调用。
 // rea decompile_all
 // name: FUN_0017f328
 // address: 0x17f328

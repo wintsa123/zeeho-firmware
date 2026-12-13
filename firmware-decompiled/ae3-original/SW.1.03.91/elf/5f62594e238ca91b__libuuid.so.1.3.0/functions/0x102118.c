@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010456c、FUN_001045a8。
 // rea decompile_all
 // name: uuid_generate_sha1
 // address: 0x102118

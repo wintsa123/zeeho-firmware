@@ -1,3 +1,4 @@
+// 功能：调用 QQmlComponent::statusChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlComponentPrivate::typeDataReady
 // address: 0x2cfd54

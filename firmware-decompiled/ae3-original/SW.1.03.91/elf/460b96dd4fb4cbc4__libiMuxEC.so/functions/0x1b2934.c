@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_data_compare，不传入参数。
 // rea decompile_all
 // name: FUN_001b2934
 // address: 0x1b2934

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mq_getattr、stpcpy 的调用。
 // rea decompile_all
 // name: sd_is_mq
 // address: 0x13ee98

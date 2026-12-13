@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 CacheMode。
 // rea decompile_all
 // name: QMovie::setCacheMode
 // address: 0x1e24c0

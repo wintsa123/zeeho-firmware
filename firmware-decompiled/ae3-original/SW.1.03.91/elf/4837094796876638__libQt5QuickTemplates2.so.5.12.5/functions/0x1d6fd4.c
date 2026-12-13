@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：处理定时器事件。
 // rea decompile_all
 // name: QQuickToolTip::timerEvent
 // address: 0x1d6fd4

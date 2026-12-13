@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GOCBT_DeletePairedDevice，不传入参数。
 // rea decompile_all
 // name: GOCBT_DeletePairedDevice
 // address: 0x1029f0

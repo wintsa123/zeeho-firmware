@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmDeleteStoreLinkKeyReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmDeleteStoreLinkKeyReqSer
 // address: 0x433198

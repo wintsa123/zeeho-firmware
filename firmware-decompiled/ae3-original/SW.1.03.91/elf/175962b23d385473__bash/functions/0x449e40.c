@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 copy_word_list、dispose_words 的调用。
 // rea decompile_all
 // name: FUN_00449e40
 // address: 0x449e40

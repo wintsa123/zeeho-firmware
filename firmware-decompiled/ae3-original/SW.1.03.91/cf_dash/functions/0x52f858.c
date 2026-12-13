@@ -1,3 +1,4 @@
+// 功能：初始化 C++ 流环境并登记退出时的清理函数。
 // rea decompile_all
 // name: _INIT_96
 // address: 0x52f858

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、GetBE32 的调用。
 // rea decompile_all
 // name: MkvResync
 // address: 0x18e0a8

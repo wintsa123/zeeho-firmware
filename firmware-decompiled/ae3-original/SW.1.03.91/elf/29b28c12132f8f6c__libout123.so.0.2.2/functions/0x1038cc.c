@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_stop 的调用。
 // rea decompile_all
 // name: out123_formats
 // address: 0x1038cc

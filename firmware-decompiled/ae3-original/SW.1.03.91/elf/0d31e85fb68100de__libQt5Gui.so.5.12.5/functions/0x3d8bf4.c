@@ -1,3 +1,4 @@
+// 功能：发出 QTextDocument 的 blockCountChanged 信号。
 // rea decompile_all
 // name: QTextDocument::blockCountChanged
 // address: 0x3d8bf4

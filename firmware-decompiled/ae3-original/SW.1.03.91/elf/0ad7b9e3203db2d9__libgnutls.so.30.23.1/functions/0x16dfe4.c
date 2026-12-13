@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、gnutls_prf 的调用。
 // rea decompile_all
 // name: gnutls_prf_rfc5705
 // address: 0x16dfe4

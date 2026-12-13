@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getInterpolator。
 // rea decompile_all
 // name: QVariantAnimationPrivate::getInterpolator
 // address: 0x18aef0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 local_20 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff800860b110
 // address: 0xffffff800860b110

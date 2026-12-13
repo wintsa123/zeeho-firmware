@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompStop 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompStop
 // address: 0x107e30

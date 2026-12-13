@@ -1,3 +1,4 @@
+// 功能：LogManagerClient：启动 LogUpload。
 // rea decompile_all
 // name: mmi::log::LogManagerClient::startLogUpload
 // address: 0x18a4cc

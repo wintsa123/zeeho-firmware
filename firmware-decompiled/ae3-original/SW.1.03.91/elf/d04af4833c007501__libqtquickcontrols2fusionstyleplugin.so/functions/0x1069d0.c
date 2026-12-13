@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::isTextureProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::isTextureProvider
 // address: 0x1069d0

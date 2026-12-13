@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationDriver::start。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationDriver::start
 // address: 0x213150

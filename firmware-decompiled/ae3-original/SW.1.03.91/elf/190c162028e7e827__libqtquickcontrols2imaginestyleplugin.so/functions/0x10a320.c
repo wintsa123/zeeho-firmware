@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QSGGeometryNode::~QSGGeometryNode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometryNode::~QSGGeometryNode
 // address: 0x10a320

@@ -1,3 +1,4 @@
+// 功能：PXCService：发送 ConnectType。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::sendConnectType
 // address: 0x233a48

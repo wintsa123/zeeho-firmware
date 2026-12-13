@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swap。
 // rea decompile_all
 // name: QQuickParticleDataHeap::swap
 // address: 0x11e1b0

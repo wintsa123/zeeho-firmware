@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgInbandRingingReq 消息。
 // rea decompile_all
 // name: CsrBtHfgInbandRingingReqSer
 // address: 0x4743fc

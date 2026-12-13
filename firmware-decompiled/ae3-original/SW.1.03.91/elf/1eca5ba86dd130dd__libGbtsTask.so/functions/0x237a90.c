@@ -1,3 +1,4 @@
+// 功能：将调用转交给 default_setting_isAosp，不传入参数。
 // rea decompile_all
 // name: default_setting_isAosp
 // address: 0x237a90

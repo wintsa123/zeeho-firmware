@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillRuleChanged。
 // rea decompile_all
 // name: QQuickShapePath::fillRuleChanged
 // address: 0x111600

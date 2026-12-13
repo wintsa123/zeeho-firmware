@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ps_getpid。
 // rea decompile_all
 // name: <EXTERNAL>::ps_getpid
 // address: 0x101760

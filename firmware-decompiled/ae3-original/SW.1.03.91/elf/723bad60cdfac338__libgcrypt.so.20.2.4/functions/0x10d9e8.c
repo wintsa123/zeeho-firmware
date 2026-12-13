@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f7d0。
 // rea decompile_all
 // name: gcry_realloc
 // address: 0x10d9e8

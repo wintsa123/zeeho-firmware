@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0017df98、FUN_0014836c。
 // rea decompile_all
 // name: gnutls_cipher_get_id
 // address: 0x1e3f40

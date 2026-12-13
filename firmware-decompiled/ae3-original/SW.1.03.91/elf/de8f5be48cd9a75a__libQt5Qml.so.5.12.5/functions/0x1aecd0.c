@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incubatorStatusChanged，不传入参数。
 // rea decompile_all
 // name: QQmlTableInstanceModel::incubatorStatusChanged
 // address: 0x1aecd0

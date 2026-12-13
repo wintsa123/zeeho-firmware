@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存。
 // rea decompile_all
 // name: ecMap_create
 // address: 0x2b51b8

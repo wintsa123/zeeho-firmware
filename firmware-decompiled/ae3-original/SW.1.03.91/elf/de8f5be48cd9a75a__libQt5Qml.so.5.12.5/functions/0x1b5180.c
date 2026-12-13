@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fetchQmldir。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::fetchQmldir
 // address: 0x1b5180

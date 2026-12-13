@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、socket 的调用。
 // rea decompile_all
 // name: FUN_00179ee0
 // address: 0x179ee0

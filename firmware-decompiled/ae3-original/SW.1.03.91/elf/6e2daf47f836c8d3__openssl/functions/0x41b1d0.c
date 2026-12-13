@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_cmp_time。
 // rea decompile_all
 // name: <EXTERNAL>::X509_cmp_time
 // address: 0x41b1d0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: rtnl_route_nh_get_flags
 // address: 0x13d3a4

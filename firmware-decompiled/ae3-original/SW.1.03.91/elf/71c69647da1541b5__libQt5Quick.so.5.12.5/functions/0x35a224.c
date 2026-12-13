@@ -1,3 +1,4 @@
+// 功能：发出 QQuickListView 的 highlightResizeDurationChanged 信号。
 // rea decompile_all
 // name: QQuickListView::highlightResizeDurationChanged
 // address: 0x35a224

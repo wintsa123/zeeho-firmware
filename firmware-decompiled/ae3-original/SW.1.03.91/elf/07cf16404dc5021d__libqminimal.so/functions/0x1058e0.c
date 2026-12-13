@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::topLevelAt。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::topLevelAt
 // address: 0x1058e0

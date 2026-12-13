@@ -1,3 +1,4 @@
+// 功能：QOpenGLTextureGlyphCache：调整大小 TextureData。
 // rea decompile_all
 // name: QOpenGLTextureGlyphCache::resizeTextureData
 // address: 0x3b2258

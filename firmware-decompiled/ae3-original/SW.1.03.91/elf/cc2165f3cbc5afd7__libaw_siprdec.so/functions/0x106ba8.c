@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sipro_decode_getmaxsize
 // address: 0x106ba8

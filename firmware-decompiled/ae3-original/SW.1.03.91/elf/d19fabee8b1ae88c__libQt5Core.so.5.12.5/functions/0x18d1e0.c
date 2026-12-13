@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curveShape。
 // rea decompile_all
 // name: QTimeLine::curveShape
 // address: 0x18d1e0

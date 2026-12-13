@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001af360、FUN_001af51c。
 // rea decompile_all
 // name: __gnu_cxx::__pool<true>::_M_get_thread_id
 // address: 0x1b0c68

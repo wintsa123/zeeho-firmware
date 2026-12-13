@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、nl_object_get 的调用。
 // rea decompile_all
 // name: rtnl_link_get_by_name
 // address: 0x126f78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 emptyChanged。
 // rea decompile_all
 // name: QQuickStackView::emptyChanged
 // address: 0x1884e0

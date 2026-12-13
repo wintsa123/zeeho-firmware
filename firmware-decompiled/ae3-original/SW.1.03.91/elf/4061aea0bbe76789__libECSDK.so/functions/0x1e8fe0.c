@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryTime。
 // rea decompile_all
 // name: CarbitECSDK::PXC::queryTime
 // address: 0x1e8fe0

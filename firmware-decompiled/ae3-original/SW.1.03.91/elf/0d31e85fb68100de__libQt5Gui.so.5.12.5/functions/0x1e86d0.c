@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestUpdate。
 // rea decompile_all
 // name: QWindow::requestUpdate
 // address: 0x1e86d0

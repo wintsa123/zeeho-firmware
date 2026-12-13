@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 ThumbUsedForVideo。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setThumbUsedForVideo
 // address: 0x141b54

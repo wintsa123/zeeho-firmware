@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：检查 PlayAudioEffect。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::checkPlayAudioEffect
 // address: 0x187570

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_00241dbc
 // address: 0x241dbc

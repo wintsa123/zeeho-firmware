@@ -1,3 +1,4 @@
+// 功能：__hash_enum：执行函数调用运算。
 // rea decompile_all
 // name: std::__hash_enum<mmi::audio::AudioEffectType,true>::operator()
 // address: 0x1e0f30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterialShader::vertexShader。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterialShader::vertexShader
 // address: 0x11e3d0

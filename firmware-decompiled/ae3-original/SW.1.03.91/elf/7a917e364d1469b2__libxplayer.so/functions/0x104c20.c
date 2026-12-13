@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerStop。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerStop
 // address: 0x104c20

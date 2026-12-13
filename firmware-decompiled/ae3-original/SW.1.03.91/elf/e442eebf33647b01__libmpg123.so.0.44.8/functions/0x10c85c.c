@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mpg123_feed。
 // rea decompile_all
 // name: FUN_0010c85c
 // address: 0x10c85c

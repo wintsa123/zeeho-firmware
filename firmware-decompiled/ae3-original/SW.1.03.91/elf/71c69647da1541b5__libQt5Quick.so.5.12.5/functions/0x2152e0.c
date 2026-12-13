@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refWindow。
 // rea decompile_all
 // name: QQuickItemPrivate::refWindow
 // address: 0x2152e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_NAME_print_ex_fp。
 // rea decompile_all
 // name: <EXTERNAL>::X509_NAME_print_ex_fp
 // address: 0x41c2c0

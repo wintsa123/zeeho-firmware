@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffff。
 // rea decompile_all
 // name: std::streambuf::overflow
 // address: 0x3b0490

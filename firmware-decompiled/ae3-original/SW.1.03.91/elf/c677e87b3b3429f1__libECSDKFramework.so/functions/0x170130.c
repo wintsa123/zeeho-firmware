@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：重置 状态。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::resetStatus
 // address: 0x170130

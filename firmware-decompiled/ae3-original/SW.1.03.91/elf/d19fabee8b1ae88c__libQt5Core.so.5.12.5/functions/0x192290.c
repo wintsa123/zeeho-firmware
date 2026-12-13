@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 closestPausedAnimationTimerTimeToFinish、QBasicTimer::start 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::localRestart
 // address: 0x192290

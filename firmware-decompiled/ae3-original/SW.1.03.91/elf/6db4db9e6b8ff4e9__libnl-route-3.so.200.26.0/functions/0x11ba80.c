@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_neigh_alloc，不传入参数。
 // rea decompile_all
 // name: rtnl_neigh_alloc
 // address: 0x11ba80

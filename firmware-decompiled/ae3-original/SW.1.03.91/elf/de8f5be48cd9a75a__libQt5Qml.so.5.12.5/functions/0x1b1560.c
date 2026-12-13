@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelItemMetaType：初始化 Prototype。
 // rea decompile_all
 // name: QQmlDelegateModelItemMetaType::initializePrototype
 // address: 0x1b1560

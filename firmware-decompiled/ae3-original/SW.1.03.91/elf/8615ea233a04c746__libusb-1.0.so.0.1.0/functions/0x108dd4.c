@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: libusb_transfer_set_stream_id
 // address: 0x108dd4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_SESSION_set1_id_context。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_SESSION_set1_id_context
 // address: 0x419c20

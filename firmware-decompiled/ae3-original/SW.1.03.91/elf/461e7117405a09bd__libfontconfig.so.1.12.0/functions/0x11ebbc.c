@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、strncpy 的调用。
 // rea decompile_all
 // name: FcStrDirname
 // address: 0x11ebbc

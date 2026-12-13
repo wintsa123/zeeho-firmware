@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001946d8 并返回其结果。
 // rea decompile_all
 // name: strftime_l
 // address: 0x196278

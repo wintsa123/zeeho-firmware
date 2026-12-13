@@ -1,3 +1,4 @@
+// 功能：_Mu：执行函数调用运算。
 // rea decompile_all
 // name: std::enable_if<(2ul)<std::tuple_size<std::tuple<unsigned_int&&,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,cfcp_adv_channel_t&&>>::value,std::tuple_element<2ul,std::tuple<unsigned_int&&,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,cfcp_adv_channel_t&&>>>::type::type&&std::_Mu<std::_Placeholder<3>,false,true>::operator()
 // address: 0x1eea00

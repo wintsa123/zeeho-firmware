@@ -1,3 +1,4 @@
+// 功能：写入 MBLayerPslice_CAVLC。
 // rea decompile_all
 // name: writeMBLayerPslice_CAVLC
 // address: 0x137258

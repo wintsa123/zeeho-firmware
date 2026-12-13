@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginningOfLine。
 // rea decompile_all
 // name: QTextEngine::beginningOfLine
 // address: 0x1e7d30

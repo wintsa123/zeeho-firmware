@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPairId_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPairId[abi:cxx11]
 // address: 0x1e8430

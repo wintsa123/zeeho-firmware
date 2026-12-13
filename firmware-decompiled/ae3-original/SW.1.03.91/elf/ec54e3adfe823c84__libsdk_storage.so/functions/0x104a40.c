@@ -1,3 +1,4 @@
+// 功能：_ListIterator：执行递增操作。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_ListIterator<SocketClient*,_android::sysutils::List<SocketClient*>::NON_CONST_ITERATOR>::operator++
 // address: 0x104a40

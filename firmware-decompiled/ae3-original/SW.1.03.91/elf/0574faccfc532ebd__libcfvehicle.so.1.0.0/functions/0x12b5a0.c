@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：更新 CachedDataAndNotify。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::updateCachedDataAndNotify<cfcp_dash_power_consumption_info_t,mmi::vehicle::VehicleInfoPowerConsumption>
 // address: 0x12b5a0

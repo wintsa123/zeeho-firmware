@@ -1,3 +1,4 @@
+// 功能：QFont：设置 LetterSpacing。
 // rea decompile_all
 // name: QFont::setLetterSpacing
 // address: 0x1ed190

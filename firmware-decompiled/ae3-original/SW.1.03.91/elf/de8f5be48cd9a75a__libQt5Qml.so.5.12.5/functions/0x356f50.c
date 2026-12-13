@@ -1,3 +1,4 @@
+// 功能：发出 QQmlTimer 的 intervalChanged 信号。
 // rea decompile_all
 // name: QQmlTimer::intervalChanged
 // address: 0x356f50

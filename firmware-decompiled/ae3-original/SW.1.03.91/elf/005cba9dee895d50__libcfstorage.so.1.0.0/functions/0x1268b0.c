@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>
 // address: 0x1268b0

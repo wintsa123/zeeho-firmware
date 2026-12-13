@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__future_base::_State_baseV2::_M_set_result、function 的调用。
 // rea decompile_all
 // name: FUN_00281270
 // address: 0x281270

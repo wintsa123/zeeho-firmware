@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 SendHardwareAuthState。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleSendHardwareAuthState
 // address: 0x1359b0

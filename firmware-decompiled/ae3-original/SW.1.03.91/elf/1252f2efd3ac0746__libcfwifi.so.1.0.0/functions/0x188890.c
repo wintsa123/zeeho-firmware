@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：设置 SocketPath。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::setSocketPath
 // address: 0x188890

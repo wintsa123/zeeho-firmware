@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRegionFrom4G。
 // rea decompile_all
 // name: mmi::log::LogService::getRegionFrom4G
 // address: 0x162790

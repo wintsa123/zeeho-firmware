@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_result。
 // rea decompile_all
 // name: std::__basic_future<bool>::_M_get_result
 // address: 0x169680

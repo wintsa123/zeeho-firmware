@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 IODevice。
 // rea decompile_all
 // name: QPictureIO::setIODevice
 // address: 0x24d0bc

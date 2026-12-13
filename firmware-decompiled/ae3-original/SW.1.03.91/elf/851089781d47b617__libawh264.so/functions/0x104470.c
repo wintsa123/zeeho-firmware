@@ -1,3 +1,4 @@
+// 功能：调用 H264DecodeSliceHeader 并返回其结果。
 // rea decompile_all
 // name: H264DecodeSliceHeader
 // address: 0x104470

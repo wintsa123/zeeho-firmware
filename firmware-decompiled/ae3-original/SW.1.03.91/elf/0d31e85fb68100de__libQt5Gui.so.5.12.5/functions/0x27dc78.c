@@ -1,3 +1,4 @@
+// 功能：构造 QFontMetrics 对象。
 // rea decompile_all
 // name: QFontMetrics::QFontMetrics
 // address: 0x27dc78

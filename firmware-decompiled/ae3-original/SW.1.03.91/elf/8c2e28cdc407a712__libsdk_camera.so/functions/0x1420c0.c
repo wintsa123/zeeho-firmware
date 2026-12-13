@@ -1,3 +1,4 @@
+// 功能：DoCommandThread：启动 Thread。
 // rea decompile_all
 // name: android::CameraHardware::DoCommandThread::startThread
 // address: 0x1420c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getmouse_sp。
 // rea decompile_all
 // name: getmouse
 // address: 0x119d50

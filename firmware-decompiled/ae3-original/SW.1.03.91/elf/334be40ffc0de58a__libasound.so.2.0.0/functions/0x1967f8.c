@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xe8。
 // rea decompile_all
 // name: snd_timer_info_sizeof
 // address: 0x1967f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickListView::highlightResizeVelocity
 // address: 0x35aa1c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEngine::clearComponentCache。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEngine::clearComponentCache
 // address: 0x42dfe0

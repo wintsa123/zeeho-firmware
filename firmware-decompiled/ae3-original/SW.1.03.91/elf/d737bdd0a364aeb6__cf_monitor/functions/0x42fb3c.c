@@ -1,3 +1,4 @@
+// 功能：解引用 move_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(mmi::mmi_error_t)>*>::operator*
 // address: 0x42fb3c

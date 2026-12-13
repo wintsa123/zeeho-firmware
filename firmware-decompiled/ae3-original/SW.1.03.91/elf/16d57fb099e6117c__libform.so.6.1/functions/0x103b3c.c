@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_Copy_Argument 的调用。
 // rea decompile_all
 // name: _nc_Copy_Argument
 // address: 0x103b3c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 geometryChanged。
 // rea decompile_all
 // name: QQuickItem::geometryChanged
 // address: 0x212480

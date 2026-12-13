@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindow::openglContext、QOpenGLContext::makeCurrent 的调用。
 // rea decompile_all
 // name: QSGRenderLoop::postJob
 // address: 0x27ea00

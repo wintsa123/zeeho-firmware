@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strtof_nan 的调用。
 // rea decompile_all
 // name: nanf
 // address: 0x14df90

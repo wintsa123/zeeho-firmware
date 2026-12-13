@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Function_base::_M_empty、std::__throw_bad_function_call 的调用。
 // rea decompile_all
 // name: FUN_0047b9ac
 // address: 0x47b9ac

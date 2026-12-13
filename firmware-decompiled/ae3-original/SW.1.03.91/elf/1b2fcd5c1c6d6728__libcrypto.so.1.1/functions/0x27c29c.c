@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x28 处的操作。
 // rea decompile_all
 // name: X509_STORE_CTX_set0_trusted_stack
 // address: 0x27c29c

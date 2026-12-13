@@ -1,3 +1,4 @@
+// 功能：调用 open64 并返回其结果。
 // rea decompile_all
 // name: FUN_0040de1c
 // address: 0x40de1c

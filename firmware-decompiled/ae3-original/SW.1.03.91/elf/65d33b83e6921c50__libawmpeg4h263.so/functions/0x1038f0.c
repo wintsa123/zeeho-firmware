@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetCBPY 并返回其结果。
 // rea decompile_all
 // name: Mp4GetCBPY
 // address: 0x1038f0

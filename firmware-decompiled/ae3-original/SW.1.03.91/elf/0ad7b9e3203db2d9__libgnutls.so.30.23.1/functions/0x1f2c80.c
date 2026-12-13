@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、nettle_ecc_point_clear 的调用。
 // rea decompile_all
 // name: FUN_001f2c80
 // address: 0x1f2c80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_is_log_enable、get_log_level 的调用。
 // rea decompile_all
 // name: aosp_handle_pipe
 // address: 0x53bd84

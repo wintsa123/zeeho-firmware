@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformTheme。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformTheme
 // address: 0x1fea48

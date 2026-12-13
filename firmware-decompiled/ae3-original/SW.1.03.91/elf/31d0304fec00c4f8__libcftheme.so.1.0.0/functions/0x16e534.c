@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::utils::CFThreadPool,std::default_delete<mmi::utils::CFThreadPool>>::unique_ptr<std::default_delete<mmi::utils::CFThreadPool>,void>
 // address: 0x16e534

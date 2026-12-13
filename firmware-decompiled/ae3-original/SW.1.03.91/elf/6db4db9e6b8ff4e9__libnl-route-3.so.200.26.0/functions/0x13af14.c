@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_neigh_build_add_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: rtnl_neigh_add
 // address: 0x13af14

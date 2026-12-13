@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：初始化 Groups。
 // rea decompile_all
 // name: QQuickParticleSystem::initGroups
 // address: 0x13c37c

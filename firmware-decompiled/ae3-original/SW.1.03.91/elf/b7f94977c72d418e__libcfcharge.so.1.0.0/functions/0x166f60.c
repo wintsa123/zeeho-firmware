@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::charge::ChargeListenHandler>::shared_ptr<std::allocator<mmi::charge::ChargeListenHandler>,mmi::charge::ChargeManagerService*>
 // address: 0x166f60

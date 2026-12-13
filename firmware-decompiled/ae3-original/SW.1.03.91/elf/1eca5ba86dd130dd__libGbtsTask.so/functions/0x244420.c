@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgNotiNowPlayingRes，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiNowPlayingRes
 // address: 0x244420

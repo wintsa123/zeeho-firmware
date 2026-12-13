@@ -1,3 +1,4 @@
+// 功能：调用 nis_sperror_r 并返回其结果。
 // rea decompile_all
 // name: nis_sperror
 // address: 0x107fc0

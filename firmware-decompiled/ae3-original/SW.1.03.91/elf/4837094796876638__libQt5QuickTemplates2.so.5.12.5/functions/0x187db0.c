@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitLabelWidthChanged。
 // rea decompile_all
 // name: QQuickGroupBox::implicitLabelWidthChanged
 // address: 0x187db0

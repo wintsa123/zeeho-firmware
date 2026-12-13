@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getHslF。
 // rea decompile_all
 // name: QColor::getHslF
 // address: 0x1ec670

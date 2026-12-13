@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_enable_erroneous_reporting，不传入参数。
 // rea decompile_all
 // name: ap_is_enable_erroneous_reporting
 // address: 0x242720

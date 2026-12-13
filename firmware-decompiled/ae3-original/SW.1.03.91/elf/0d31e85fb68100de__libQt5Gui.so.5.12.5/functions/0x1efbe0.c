@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hotSpot。
 // rea decompile_all
 // name: QCursor::hotSpot
 // address: 0x1efbe0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_version，不传入参数。
 // rea decompile_all
 // name: gbts_version
 // address: 0x245e10

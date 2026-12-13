@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::get
 // address: 0x196c20

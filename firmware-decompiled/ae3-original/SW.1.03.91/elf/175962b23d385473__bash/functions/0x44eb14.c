@@ -1,3 +1,4 @@
+// 功能：初始化 terminating_signals。
 // rea decompile_all
 // name: initialize_terminating_signals
 // address: 0x44eb14

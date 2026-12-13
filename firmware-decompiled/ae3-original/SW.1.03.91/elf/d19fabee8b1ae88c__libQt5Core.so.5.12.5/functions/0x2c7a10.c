@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002c80ac。
 // rea decompile_all
 // name: QEventLoop::wakeUp
 // address: 0x2c7a10

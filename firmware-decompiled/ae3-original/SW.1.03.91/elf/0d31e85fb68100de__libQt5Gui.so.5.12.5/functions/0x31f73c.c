@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 BottomMargin。
 // rea decompile_all
 // name: QPageLayout::setBottomMargin
 // address: 0x31f73c

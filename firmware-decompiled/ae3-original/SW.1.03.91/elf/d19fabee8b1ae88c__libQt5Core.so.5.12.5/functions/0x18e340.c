@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaObjectForType。
 // rea decompile_all
 // name: QMetaType::metaObjectForType
 // address: 0x18e340

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、tty_port_tty_wakeup 的调用。
 // rea decompile_all
 // name: FUN_001009e8
 // address: 0x1009e8

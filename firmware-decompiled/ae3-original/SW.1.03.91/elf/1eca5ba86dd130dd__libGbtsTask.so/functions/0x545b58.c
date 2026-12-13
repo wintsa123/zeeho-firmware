@@ -1,3 +1,4 @@
+// 功能：设置 autoDownContactsEnable。
 // rea decompile_all
 // name: set_autoDownContactsEnable
 // address: 0x545b58

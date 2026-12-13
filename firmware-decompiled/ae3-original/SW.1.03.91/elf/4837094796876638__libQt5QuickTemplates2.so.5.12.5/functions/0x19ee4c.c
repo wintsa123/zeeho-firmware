@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 FocusPolicy。
 // rea decompile_all
 // name: QQuickControl::setFocusPolicy
 // address: 0x19ee4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xbb。
 // rea decompile_all
 // name: gnutls_cipher_suite_info
 // address: 0x1e435c

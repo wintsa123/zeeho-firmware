@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateModelGroup 的 nameChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::nameChanged
 // address: 0x348e7c

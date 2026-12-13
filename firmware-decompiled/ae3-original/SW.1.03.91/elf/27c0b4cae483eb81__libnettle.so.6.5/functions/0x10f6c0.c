@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ccm_update。
 // rea decompile_all
 // name: nettle_ccm_aes256_update
 // address: 0x10f6c0

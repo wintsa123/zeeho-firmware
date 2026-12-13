@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileDialogOptions::labelText、QFileDialogOptions::setLabelText 的调用。
 // rea decompile_all
 // name: FUN_0011249c
 // address: 0x11249c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lzo1y_999_compress_internal，不传入参数。
 // rea decompile_all
 // name: lzo1y_999_compress_internal
 // address: 0x102420

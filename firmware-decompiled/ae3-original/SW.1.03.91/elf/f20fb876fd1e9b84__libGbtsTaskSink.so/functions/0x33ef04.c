@@ -1,3 +1,4 @@
+// 功能：处理 GapSspCompareInd。
 // rea decompile_all
 // name: handleGapSspCompareInd
 // address: 0x33ef04

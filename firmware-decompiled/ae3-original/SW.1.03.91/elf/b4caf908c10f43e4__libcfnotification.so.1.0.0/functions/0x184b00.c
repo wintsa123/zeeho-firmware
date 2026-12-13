@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::notification::NotificationHandler2,std::allocator<mmi::notification::NotificationHandler2>,mmi::notification::NotificationManagerService2*>
 // address: 0x184b00

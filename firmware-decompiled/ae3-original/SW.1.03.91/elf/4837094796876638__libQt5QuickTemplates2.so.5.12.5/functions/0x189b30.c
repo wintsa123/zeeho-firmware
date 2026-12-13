@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::cancel。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::cancel
 // address: 0x189b30

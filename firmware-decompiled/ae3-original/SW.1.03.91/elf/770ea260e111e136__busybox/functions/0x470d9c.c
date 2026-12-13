@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64、ftruncate64 的调用。
 // rea decompile_all
 // name: FUN_00470d9c
 // address: 0x470d9c

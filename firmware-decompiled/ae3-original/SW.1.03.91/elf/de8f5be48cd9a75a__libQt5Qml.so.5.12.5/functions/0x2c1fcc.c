@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlMetaType::qmlType、QQmlType::metaObject 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::propertyCacheForType
 // address: 0x2c1fcc

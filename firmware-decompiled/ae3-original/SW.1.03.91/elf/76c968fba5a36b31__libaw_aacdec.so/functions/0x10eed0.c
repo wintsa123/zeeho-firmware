@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Inv_RNormalized、Sqrt_Fix 的调用。
 // rea decompile_all
 // name: Adjust_HighFreq
 // address: 0x10eed0

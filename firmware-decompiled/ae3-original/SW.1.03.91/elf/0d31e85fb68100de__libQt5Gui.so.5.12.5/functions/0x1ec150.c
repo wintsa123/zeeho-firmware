@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateTabWidth，不传入参数。
 // rea decompile_all
 // name: QTextEngine::calculateTabWidth
 // address: 0x1ec150

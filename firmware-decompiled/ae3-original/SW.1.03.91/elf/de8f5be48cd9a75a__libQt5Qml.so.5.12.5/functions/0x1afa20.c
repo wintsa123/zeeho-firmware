@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：删除 ModelItemLater。
 // rea decompile_all
 // name: QQmlTableInstanceModel::deleteModelItemLater
 // address: 0x1afa20

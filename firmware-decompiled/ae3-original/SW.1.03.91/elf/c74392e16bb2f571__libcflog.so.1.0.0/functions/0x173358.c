@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
 // rea decompile_all
 // name: mmi::log::LogUpload::packageCMD
 // address: 0x173358

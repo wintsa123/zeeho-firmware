@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_create_collation_v2，不传入参数。
 // rea decompile_all
 // name: sqlite3_create_collation
 // address: 0x145358

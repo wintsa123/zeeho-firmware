@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_selem_has_playback_volume、snd_mixer_selem_has_playback_switch 的调用。
 // rea decompile_all
 // name: FUN_0040594c
 // address: 0x40594c

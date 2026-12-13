@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 umask、open64 的调用。
 // rea decompile_all
 // name: __uuid_generate_time
 // address: 0x10193c

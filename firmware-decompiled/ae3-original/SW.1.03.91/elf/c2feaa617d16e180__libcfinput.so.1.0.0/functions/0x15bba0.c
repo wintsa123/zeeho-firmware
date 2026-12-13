@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: std::shared_mutex::lock
 // address: 0x15bba0

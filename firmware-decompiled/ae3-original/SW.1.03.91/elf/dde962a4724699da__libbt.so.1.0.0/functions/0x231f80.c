@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::bt::MusicInfo_const&)>,std::allocator<std::function<void(mmi::bt::MusicInfo_const&)>>>::vector
 // address: 0x231f80

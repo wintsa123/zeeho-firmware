@@ -1,3 +1,4 @@
+// 功能：QConicalGradient：设置 Angle。
 // rea decompile_all
 // name: QConicalGradient::setAngle
 // address: 0x2f0614

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf8_shift_and_mask 的调用。
 // rea decompile_all
 // name: utf8_to_utf32_codepoint
 // address: 0x10e2dc

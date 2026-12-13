@@ -1,3 +1,4 @@
+// 功能：更新 exc_err。
 // rea decompile_all
 // name: update_exc_err
 // address: 0x10a1a0

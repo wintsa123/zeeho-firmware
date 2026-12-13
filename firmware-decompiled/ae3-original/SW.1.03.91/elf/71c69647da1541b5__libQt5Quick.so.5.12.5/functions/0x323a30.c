@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 dragEnded 信号。
 // rea decompile_all
 // name: QQuickFlickable::dragEnded
 // address: 0x323a30

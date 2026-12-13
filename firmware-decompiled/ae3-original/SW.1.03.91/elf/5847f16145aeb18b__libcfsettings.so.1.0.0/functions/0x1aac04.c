@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<unsigned_int>::optional<unsigned_int,true>
 // address: 0x1aac04

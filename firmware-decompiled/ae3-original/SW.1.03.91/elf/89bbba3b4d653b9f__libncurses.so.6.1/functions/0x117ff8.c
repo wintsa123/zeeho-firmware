@@ -1,3 +1,4 @@
+// 功能：判断是否为 immedok。
 // rea decompile_all
 // name: is_immedok
 // address: 0x117ff8

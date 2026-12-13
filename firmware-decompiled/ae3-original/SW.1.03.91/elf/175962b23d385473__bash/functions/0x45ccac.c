@@ -1,3 +1,4 @@
+// 功能：查找 token_in_alist。
 // rea decompile_all
 // name: find_token_in_alist
 // address: 0x45ccac

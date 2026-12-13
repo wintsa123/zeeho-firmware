@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_release 的调用。
 // rea decompile_all
 // name: FUN_00307c40
 // address: 0x307c40

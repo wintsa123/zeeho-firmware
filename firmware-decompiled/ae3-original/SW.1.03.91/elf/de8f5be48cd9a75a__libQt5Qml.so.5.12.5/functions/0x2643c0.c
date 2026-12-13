@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwRangeError、NAN 的调用。
 // rea decompile_all
 // name: FUN_002643c0
 // address: 0x2643c0

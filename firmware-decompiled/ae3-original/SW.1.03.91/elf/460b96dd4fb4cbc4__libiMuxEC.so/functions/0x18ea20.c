@@ -1,3 +1,4 @@
+// 功能：调用 X509_LOOKUP_shutdown 并返回其结果。
 // rea decompile_all
 // name: X509_LOOKUP_shutdown
 // address: 0x18ea20

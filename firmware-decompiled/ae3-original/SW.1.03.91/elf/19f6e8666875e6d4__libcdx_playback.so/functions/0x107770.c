@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompDestroy 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompDestroy
 // address: 0x107770

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_detach_kernel_driver。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_detach_kernel_driver
 // address: 0x195e00

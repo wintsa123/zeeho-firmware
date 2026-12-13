@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_dump_type，不传入参数。
 // rea decompile_all
 // name: rtnl_dump_type
 // address: 0x1018d0

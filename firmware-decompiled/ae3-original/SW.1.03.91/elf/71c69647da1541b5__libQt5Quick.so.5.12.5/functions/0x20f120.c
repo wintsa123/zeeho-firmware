@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::map。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::map
 // address: 0x20f120

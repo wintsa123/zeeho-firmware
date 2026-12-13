@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002fc188。
 // rea decompile_all
 // name: QQuickText::bottomPadding
 // address: 0x2f637c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_error_strerror。
 // rea decompile_all
 // name: zip_file_strerror
 // address: 0x108b98

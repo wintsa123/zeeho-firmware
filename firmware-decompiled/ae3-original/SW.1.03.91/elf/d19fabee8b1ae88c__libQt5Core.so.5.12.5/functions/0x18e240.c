@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 CurrentTime。
 // rea decompile_all
 // name: QTimeLine::setCurrentTime
 // address: 0x18e240

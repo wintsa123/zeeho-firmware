@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 commandThread 的调用。
 // rea decompile_all
 // name: android::CameraHardware::DoCommandThread::threadLoop
 // address: 0x14217c

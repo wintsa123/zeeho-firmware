@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、all_visible_variables 的调用。
 // rea decompile_all
 // name: all_variables_matching_prefix
 // address: 0x4325bc

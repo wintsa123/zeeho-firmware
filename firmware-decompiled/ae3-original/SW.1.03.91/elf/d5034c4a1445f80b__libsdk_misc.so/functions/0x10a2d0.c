@@ -1,3 +1,4 @@
+// 功能：调用 commandThread 并返回其结果。
 // rea decompile_all
 // name: DebugLevelThread::commandThread
 // address: 0x10a2d0

@@ -1,3 +1,4 @@
+// 功能：发出 QItemSelectionModel 的 selectionChanged 信号。
 // rea decompile_all
 // name: QItemSelectionModel::selectionChanged
 // address: 0x2a2de0

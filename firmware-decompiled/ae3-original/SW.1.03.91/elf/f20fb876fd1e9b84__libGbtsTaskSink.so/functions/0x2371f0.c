@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_failed_contact_counter，不传入参数。
 // rea decompile_all
 // name: dm_hci_failed_contact_counter
 // address: 0x2371f0

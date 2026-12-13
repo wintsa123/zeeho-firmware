@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAllocatedMem。
 // rea decompile_all
 // name: QV4::MemoryManager::getAllocatedMem
 // address: 0x1af0c0

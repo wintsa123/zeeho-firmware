@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::upgrade::RS485DeviceUpgrade*,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>
 // address: 0x222370

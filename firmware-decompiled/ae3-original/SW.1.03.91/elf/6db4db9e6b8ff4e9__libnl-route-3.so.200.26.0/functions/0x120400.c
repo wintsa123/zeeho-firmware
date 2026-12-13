@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001477f8。
 // rea decompile_all
 // name: rtnl_basic_get_action
 // address: 0x120400

@@ -1,3 +1,4 @@
+// 功能：QPen：设置 DashOffset。
 // rea decompile_all
 // name: QPen::setDashOffset
 // address: 0x359b78

@@ -1,3 +1,4 @@
+// 功能：析构 misc_category 对象。
 // rea decompile_all
 // name: asio::error::detail::misc_category::~misc_category
 // address: 0x1f7b30

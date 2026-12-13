@@ -1,3 +1,4 @@
+// 功能：将调用转交给 control1YChanged。
 // rea decompile_all
 // name: QQuickPathCubic::control1YChanged
 // address: 0x2159d0

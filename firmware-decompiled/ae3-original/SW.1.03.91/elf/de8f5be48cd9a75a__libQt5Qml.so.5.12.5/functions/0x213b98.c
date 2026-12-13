@@ -1,3 +1,4 @@
+// 功能：QJSValue：删除 Property。
 // rea decompile_all
 // name: QJSValue::deleteProperty
 // address: 0x213b98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickPane::contentItemChange 的调用。
 // rea decompile_all
 // name: QQuickScrollView::contentItemChange
 // address: 0x1c3bec

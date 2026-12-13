@@ -1,3 +1,4 @@
+// 功能：调用 StreamFlush 并返回其结果。
 // rea decompile_all
 // name: StreamFlush
 // address: 0x10ee00

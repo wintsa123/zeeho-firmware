@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、strtol 的调用。
 // rea decompile_all
 // name: FUN_004371f0
 // address: 0x4371f0

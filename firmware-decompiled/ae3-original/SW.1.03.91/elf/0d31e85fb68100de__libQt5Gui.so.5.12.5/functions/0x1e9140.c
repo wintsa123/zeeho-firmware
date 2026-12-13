@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientationUpdateMask。
 // rea decompile_all
 // name: QScreen::orientationUpdateMask
 // address: 0x1e9140

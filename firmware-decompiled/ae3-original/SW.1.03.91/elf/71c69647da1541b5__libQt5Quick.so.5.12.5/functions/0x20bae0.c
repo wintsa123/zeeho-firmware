@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 ContentX。
 // rea decompile_all
 // name: QQuickFlickable::setContentX
 // address: 0x20bae0

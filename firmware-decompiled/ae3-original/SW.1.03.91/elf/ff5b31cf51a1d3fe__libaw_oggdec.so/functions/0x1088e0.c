@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alib_calloc、AudioOGG_book_maptype1_quantvals 的调用。
 // rea decompile_all
 // name: AudioOGG_book_unquantize
 // address: 0x1088e0

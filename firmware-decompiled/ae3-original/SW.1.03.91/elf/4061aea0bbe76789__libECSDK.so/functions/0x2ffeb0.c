@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_mutate 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Base64::base64_encode_http
 // address: 0x2ffeb0

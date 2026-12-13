@@ -1,3 +1,4 @@
+// 功能：Setting：读取 SourceFile。
 // rea decompile_all
 // name: libconfig::Setting::getSourceFile
 // address: 0x10db8c

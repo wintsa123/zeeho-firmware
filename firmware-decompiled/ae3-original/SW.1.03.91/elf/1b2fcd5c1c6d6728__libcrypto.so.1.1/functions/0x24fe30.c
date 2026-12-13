@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_d2i 的调用。
 // rea decompile_all
 // name: d2i_RSA_PSS_PARAMS
 // address: 0x24fe30

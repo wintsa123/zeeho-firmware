@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeBindingInRevertList。
 // rea decompile_all
 // name: QQuickState::changeBindingInRevertList
 // address: 0x20b2d0

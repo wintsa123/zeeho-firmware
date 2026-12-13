@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCompositeSingleton。
 // rea decompile_all
 // name: QQmlType::isCompositeSingleton
 // address: 0x1b04f0

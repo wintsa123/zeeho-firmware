@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_DTX_exit，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_DTX_exit
 // address: 0x103380

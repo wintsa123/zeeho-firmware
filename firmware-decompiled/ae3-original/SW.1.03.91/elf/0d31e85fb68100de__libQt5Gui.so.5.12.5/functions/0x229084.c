@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QWindowSystemInterface::registerTouchDevice。
 // rea decompile_all
 // name: FUN_00229084
 // address: 0x229084

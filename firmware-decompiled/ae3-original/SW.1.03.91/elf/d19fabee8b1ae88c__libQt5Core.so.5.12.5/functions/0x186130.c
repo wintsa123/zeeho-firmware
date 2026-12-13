@@ -1,3 +1,4 @@
+// 功能：ExternalRefCountData：设置 QObjectShared。
 // rea decompile_all
 // name: QtSharedPointer::ExternalRefCountData::setQObjectShared
 // address: 0x186130

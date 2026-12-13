@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlAdaptorModel::columnCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlAdaptorModel::columnCount
 // address: 0x215df0

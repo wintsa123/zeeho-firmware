@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assign。
 // rea decompile_all
 // name: QKeySequence::assign
 // address: 0x2202d0

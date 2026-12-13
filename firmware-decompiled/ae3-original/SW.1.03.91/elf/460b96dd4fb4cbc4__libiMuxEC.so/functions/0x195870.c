@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getString。
 // rea decompile_all
 // name: Json::Value::getString
 // address: 0x195870

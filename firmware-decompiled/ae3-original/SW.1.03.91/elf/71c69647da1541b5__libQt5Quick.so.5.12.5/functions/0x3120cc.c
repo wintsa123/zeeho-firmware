@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 leftPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::leftPaddingChanged
 // address: 0x3120cc

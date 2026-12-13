@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamAttribute、CdxStreamSize 的调用。
 // rea decompile_all
 // name: FlvReaderOpenFile
 // address: 0x13db54

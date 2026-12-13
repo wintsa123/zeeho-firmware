@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、gnutls_pkcs7_get_embedded_data_oid 的调用。
 // rea decompile_all
 // name: gnutls_pkcs7_print
 // address: 0x1c5d34

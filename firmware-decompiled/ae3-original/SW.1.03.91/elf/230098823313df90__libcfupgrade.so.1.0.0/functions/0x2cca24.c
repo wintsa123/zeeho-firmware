@@ -1,3 +1,4 @@
+// 功能：UpgradeManager：注册 Observer。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::registerObserver
 // address: 0x2cca24

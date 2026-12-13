@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextNode::addRectangleNode、QQuickTextNode::addGlyphs 的调用。
 // rea decompile_all
 // name: FUN_002ff974
 // address: 0x2ff974

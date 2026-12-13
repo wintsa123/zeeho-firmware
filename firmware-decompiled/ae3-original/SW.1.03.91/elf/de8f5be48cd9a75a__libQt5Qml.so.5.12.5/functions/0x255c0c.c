@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：查找 Property。
 // rea decompile_all
 // name: QV4::QObjectWrapper::findProperty
 // address: 0x255c0c

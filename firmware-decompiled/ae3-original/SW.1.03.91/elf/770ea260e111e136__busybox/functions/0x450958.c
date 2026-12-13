@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、gnu_dev_major 的调用。
 // rea decompile_all
 // name: FUN_00450958
 // address: 0x450958

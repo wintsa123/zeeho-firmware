@@ -1,3 +1,4 @@
+// 功能：检查 KeyFrame。
 // rea decompile_all
 // name: checkKeyFrame
 // address: 0x1230f0

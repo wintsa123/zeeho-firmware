@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0xc58) != 0 && *(int *)(param_1 + 0xc58) != 7 的值。
 // rea decompile_all
 // name: FUN_002f6b80
 // address: 0x2f6b80

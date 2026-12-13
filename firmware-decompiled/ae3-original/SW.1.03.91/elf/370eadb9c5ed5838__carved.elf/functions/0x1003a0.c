@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见使用内存屏障、同步指令流的操作。
 // rea decompile_all
 // name: __kernel_clock_gettime
 // address: 0x1003a0

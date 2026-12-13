@@ -1,3 +1,4 @@
+// 功能：AEvent：读取 UserData。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::getUserData
 // address: 0x309498

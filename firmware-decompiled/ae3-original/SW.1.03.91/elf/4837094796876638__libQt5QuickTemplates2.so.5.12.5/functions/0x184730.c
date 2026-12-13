@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forceActiveFocus，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::forceActiveFocus
 // address: 0x184730

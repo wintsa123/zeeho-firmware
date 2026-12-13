@@ -1,3 +1,4 @@
+// 功能：解析 and_execute_cleanup。
 // rea decompile_all
 // name: parse_and_execute_cleanup
 // address: 0x467054

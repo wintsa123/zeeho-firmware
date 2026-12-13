@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_fill_insert 的调用。
 // rea decompile_all
 // name: FUN_005e4e9c
 // address: 0x5e4e9c

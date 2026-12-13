@@ -1,3 +1,4 @@
+// 功能：QColor：设置 ColorFromString。
 // rea decompile_all
 // name: QColor::setColorFromString<QStringView>
 // address: 0x2f7718

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::columnsInserted、columnsInserted 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::endInsertColumns
 // address: 0x29e6dc

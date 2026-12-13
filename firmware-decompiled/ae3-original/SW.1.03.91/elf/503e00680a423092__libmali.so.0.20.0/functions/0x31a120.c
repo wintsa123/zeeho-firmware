@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x1234。
 // rea decompile_all
 // name: egl_get_winsys_surface
 // address: 0x31a120

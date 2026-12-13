@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Slot。
 // rea decompile_all
 // name: QMetaObjectBuilder::addSlot
 // address: 0x2dc00c

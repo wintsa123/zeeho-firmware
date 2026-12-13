@@ -1,3 +1,4 @@
+// 功能：LogUpload：解析 PresignedUrl。
 // rea decompile_all
 // name: mmi::log::LogUpload::parsePresignedUrl
 // address: 0x174950

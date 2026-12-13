@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 func_0x001177d0、func_0x00119e00 的调用。
 // rea decompile_all
 // name: FUN_00118234
 // address: 0x118234

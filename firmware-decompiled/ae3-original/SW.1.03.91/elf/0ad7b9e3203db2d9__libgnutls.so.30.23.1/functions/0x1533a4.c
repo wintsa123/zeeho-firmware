@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_decode_ber_rs_raw，不传入参数。
 // rea decompile_all
 // name: gnutls_decode_rs_value
 // address: 0x1533a4

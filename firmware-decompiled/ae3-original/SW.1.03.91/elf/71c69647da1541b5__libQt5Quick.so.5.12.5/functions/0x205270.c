@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEnginePrivate::defineQtQuick2Module。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEnginePrivate::defineQtQuick2Module
 // address: 0x205270

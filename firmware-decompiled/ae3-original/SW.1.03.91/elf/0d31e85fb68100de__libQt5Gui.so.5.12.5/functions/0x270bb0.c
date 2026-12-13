@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::type、glyph_metrics_t::transformed 的调用。
 // rea decompile_all
 // name: QFontEngine::boundingBox
 // address: 0x270bb0

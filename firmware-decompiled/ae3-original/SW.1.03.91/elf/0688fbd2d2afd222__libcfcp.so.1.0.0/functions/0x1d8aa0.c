@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_next。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>::_M_next
 // address: 0x1d8aa0

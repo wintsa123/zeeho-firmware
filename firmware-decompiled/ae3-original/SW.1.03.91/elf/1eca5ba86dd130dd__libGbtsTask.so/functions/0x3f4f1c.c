@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCmDmLocalQueueHandler 的调用。
 // rea decompile_all
 // name: FUN_003f4f1c
 // address: 0x3f4f1c

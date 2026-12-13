@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListIterateAllowRemove，不传入参数。
 // rea decompile_all
 // name: CsrCmnListIterateAllowRemove
 // address: 0x23cf90

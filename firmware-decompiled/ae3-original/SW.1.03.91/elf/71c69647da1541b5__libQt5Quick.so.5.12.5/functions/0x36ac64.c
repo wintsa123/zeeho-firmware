@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 MovementDirection。
 // rea decompile_all
 // name: QQuickPathView::setMovementDirection
 // address: 0x36ac64

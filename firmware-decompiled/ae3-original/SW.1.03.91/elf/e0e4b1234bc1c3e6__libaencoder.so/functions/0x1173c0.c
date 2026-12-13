@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetPcmDataSize、ReadPcmDataForEnc 的调用。
 // rea decompile_all
 // name: AudioPCMENCPCMframeEnc
 // address: 0x1173c0

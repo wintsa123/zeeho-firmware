@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_internal_init_disp_parameters。
 // rea decompile_all
 // name: sub_internal_init_disp_parameters
 // address: 0x103550

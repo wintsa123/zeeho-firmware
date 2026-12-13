@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curs_set_sp。
 // rea decompile_all
 // name: curs_set
 // address: 0x127b88

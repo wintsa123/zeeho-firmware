@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::surfaceHandle。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::surfaceHandle
 // address: 0x1307e0

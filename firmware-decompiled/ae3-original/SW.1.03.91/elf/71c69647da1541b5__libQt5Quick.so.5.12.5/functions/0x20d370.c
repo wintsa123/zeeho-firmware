@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::logChanged
 // address: 0x20d370

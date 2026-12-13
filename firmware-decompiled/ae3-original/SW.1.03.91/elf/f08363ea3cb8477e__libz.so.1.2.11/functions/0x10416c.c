@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 crc32、adler32 的调用。
 // rea decompile_all
 // name: deflateResetKeep
 // address: 0x10416c

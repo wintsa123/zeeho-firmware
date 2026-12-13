@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: kbase_hwcnt_virtualizer_metadata
 // address: 0x115448

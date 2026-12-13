@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioDecCompGetAudioStreamCnt、AudioDecCompCurrentStreamIndex 的调用。
 // rea decompile_all
 // name: PlayerSwitchAudio
 // address: 0x11c640

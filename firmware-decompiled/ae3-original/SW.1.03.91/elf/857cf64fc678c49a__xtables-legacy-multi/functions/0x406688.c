@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getprotobynumber、xtables_find_match 的调用。
 // rea decompile_all
 // name: FUN_00406688
 // address: 0x406688

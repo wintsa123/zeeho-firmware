@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processNameByPid。
 // rea decompile_all
 // name: QLockFilePrivate::processNameByPid
 // address: 0x18c060

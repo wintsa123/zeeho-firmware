@@ -1,3 +1,4 @@
+// 功能：QTextList：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTextList::metaObject
 // address: 0x3d93e0

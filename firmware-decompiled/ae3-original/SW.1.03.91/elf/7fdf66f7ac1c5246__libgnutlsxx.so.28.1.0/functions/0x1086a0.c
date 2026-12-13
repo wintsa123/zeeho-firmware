@@ -1,3 +1,4 @@
+// 功能：构造 dh_params 对象。
 // rea decompile_all
 // name: gnutls::dh_params::dh_params
 // address: 0x1086a0

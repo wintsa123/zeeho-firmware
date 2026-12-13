@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paste，不传入参数。
 // rea decompile_all
 // name: QQuickTextInputPrivate::paste
 // address: 0x20ed20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_mmap_appl_forward 的调用。
 // rea decompile_all
 // name: FUN_001875dc
 // address: 0x1875dc

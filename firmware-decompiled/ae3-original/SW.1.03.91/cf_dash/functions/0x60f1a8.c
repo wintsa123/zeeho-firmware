@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BTMusicPage 日志“mMusicManager is null”。
 // rea decompile_all
 // name: FUN_0060f1a8
 // address: 0x60f1a8

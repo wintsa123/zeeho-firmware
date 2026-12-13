@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：读取 IsMirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::getIsMirror
 // address: 0x16fa10

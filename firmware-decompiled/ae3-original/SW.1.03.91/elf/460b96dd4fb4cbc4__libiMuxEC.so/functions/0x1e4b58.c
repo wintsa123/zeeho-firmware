@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: Json::Writer::~Writer
 // address: 0x1e4b58

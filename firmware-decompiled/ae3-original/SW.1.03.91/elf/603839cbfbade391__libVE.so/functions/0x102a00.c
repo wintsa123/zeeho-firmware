@@ -1,3 +1,4 @@
+// 功能：设置 TopRegisters。
 // rea decompile_all
 // name: setTopRegisters
 // address: 0x102a00

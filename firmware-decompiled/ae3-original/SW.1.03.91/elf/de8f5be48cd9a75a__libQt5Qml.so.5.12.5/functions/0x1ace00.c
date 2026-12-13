@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUsedMem。
 // rea decompile_all
 // name: QV4::MemoryManager::getUsedMem
 // address: 0x1ace00

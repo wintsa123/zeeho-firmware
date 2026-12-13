@@ -1,3 +1,4 @@
+// 功能：QIODevicePrivate：设置 ReadChannelCount。
 // rea decompile_all
 // name: QIODevicePrivate::setReadChannelCount
 // address: 0x18dae0

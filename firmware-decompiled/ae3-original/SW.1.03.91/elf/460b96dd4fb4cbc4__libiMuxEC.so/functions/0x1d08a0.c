@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 service_receive_with_timeout、debug_info_real 的调用。
 // rea decompile_all
 // name: property_list_service_receive_plist_with_timeout
 // address: 0x1d08a0

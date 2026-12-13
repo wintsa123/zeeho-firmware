@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::four_g::MaintainInfo_const&)>,std::allocator<std::function<void(mmi::four_g::MaintainInfo_const&)>>>::_M_realloc_insert<std::function<void(mmi::four_g::MaintainInfo_const&)>>
 // address: 0x194060

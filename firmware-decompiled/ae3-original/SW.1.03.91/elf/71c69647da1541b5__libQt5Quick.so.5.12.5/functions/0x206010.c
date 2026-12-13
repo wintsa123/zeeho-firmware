@@ -1,3 +1,4 @@
+// 功能：析构 QSGTexture 对象。
 // rea decompile_all
 // name: QSGTexture::~QSGTexture
 // address: 0x206010

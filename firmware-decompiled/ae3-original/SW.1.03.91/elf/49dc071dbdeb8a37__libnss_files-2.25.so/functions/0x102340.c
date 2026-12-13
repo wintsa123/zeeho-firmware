@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __getdelim。
 // rea decompile_all
 // name: <EXTERNAL>::__getdelim
 // address: 0x102340

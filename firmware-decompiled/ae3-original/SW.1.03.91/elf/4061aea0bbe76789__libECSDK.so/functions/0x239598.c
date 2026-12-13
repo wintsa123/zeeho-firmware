@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 DisableAoaHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isDisableAoaHID
 // address: 0x239598

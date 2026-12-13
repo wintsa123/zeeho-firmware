@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real 的调用。
 // rea decompile_all
 // name: idevice_connection_get_fd
 // address: 0x1cc980

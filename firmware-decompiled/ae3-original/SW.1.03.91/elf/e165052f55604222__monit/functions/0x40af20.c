@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getdtablesize。
 // rea decompile_all
 // name: <EXTERNAL>::getdtablesize
 // address: 0x40af20

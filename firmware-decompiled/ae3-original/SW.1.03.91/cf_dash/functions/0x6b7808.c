@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 downloadPageshowChanged 信号。
 // rea decompile_all
 // name: OtaData::downloadPageshowChanged
 // address: 0x6b7808

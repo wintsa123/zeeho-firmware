@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_region32_not_empty
 // address: 0x141f64

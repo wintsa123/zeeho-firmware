@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、tls12_get_psigalgs 的调用。
 // rea decompile_all
 // name: tls1_process_sigalgs
 // address: 0x1efa58

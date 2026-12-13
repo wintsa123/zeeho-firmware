@@ -1,3 +1,4 @@
+// 功能：QVersionNumber：判断是否为 PrefixOf。
 // rea decompile_all
 // name: QVersionNumber::isPrefixOf
 // address: 0x20af14

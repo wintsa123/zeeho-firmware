@@ -1,3 +1,4 @@
+// 功能：返回全局数据 _DAT_0024d048。
 // rea decompile_all
 // name: __profile_frequency
 // address: 0x1cbcb0

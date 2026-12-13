@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettext、iostream_category 的调用。
 // rea decompile_all
 // name: std::__throw_ios_failure
 // address: 0x3af5c8

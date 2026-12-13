@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：关闭 PolicyChanged。
 // rea decompile_all
 // name: QQuickPopup::closePolicyChanged
 // address: 0x187620

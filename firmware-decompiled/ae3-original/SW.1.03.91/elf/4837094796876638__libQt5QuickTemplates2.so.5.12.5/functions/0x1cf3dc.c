@@ -1,3 +1,4 @@
+// 功能：QQuickSwitch：设置 位置。
 // rea decompile_all
 // name: QQuickSwitch::setPosition
 // address: 0x1cf3dc

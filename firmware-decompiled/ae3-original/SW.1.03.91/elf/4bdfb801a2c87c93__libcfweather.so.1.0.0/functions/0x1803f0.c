@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::weather::WeatherManager>::construct<mmi::weather::WeatherManager>
 // address: 0x1803f0

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 DoorStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendDoorStatus
 // address: 0x20b8c0

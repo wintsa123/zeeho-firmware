@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_opt_parse、fputs 的调用。
 // rea decompile_all
 // name: fuse_mount
 // address: 0x1176e8

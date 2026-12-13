@@ -1,3 +1,4 @@
+// 功能：调用 X509v3_get_ext_by_OBJ 并返回其结果。
 // rea decompile_all
 // name: X509_REVOKED_get_ext_by_OBJ
 // address: 0x2762ac

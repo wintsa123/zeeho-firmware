@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：判断是否为 Active。
 // rea decompile_all
 // name: QQuickScrollBar::isActive
 // address: 0x1c06bc

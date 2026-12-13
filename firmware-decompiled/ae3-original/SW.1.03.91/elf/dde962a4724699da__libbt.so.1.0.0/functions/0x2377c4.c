@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtMusicManagerClient 日志“Stop music”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::stop
 // address: 0x2377c4

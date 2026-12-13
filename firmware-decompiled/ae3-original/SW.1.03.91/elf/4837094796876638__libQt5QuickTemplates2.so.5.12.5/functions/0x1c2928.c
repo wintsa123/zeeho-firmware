@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x27。
 // rea decompile_all
 // name: QQuickScrollIndicator::accessibleRole
 // address: 0x1c2928

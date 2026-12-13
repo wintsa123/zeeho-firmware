@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IonAllocClose、SunxiMemClose 的调用。
 // rea decompile_all
 // name: allocClose
 // address: 0x1013dc

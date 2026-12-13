@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickContainer::QQuickContainer。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickContainer::QQuickContainer
 // address: 0x133060

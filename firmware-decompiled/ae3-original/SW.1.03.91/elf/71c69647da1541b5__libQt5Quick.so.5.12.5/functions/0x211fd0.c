@@ -1,3 +1,4 @@
+// 功能：将调用转交给 penChanged。
 // rea decompile_all
 // name: QQuickPen::penChanged
 // address: 0x211fd0

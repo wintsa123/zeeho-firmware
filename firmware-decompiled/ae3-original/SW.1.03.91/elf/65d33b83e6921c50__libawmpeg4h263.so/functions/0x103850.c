@@ -1,3 +1,4 @@
+// 功能：调用 Mp4H263GetGopHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4H263GetGopHdr
 // address: 0x103850

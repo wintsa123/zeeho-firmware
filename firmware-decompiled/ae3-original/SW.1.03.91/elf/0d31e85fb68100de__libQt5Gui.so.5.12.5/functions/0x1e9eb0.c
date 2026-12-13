@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QChar::script。
 // rea decompile_all
 // name: <EXTERNAL>::QChar::script
 // address: 0x1e9eb0

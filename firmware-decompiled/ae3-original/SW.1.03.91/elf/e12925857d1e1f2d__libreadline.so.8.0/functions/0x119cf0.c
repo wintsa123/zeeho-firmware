@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_vi_set_last、rl_begin_undo_group 的调用。
 // rea decompile_all
 // name: rl_vi_start_inserting
 // address: 0x119cf0

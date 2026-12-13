@@ -1,3 +1,4 @@
+// 功能：CfSqliteStorage：读取 String。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::getString
 // address: 0x127b84

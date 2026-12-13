@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genl_family_get_id、genl_family_put 的调用。
 // rea decompile_all
 // name: genl_ctrl_resolve
 // address: 0x102dc0

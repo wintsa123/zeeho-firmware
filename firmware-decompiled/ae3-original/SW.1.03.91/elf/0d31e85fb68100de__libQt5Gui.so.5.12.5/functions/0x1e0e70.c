@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenRect。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::screenRect
 // address: 0x1e0e70

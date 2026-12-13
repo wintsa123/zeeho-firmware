@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wios::rdbuf、wstreambuf::sputn 的调用。
 // rea decompile_all
 // name: std::wostream::_M_write
 // address: 0x232e38

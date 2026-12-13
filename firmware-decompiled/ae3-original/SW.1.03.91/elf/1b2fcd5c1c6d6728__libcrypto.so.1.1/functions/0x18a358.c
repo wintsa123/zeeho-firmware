@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0018a264 并返回其结果。
 // rea decompile_all
 // name: ASN1_item_i2d
 // address: 0x18a358

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_REQ_set_subject_name、X509_NAME_free 的调用。
 // rea decompile_all
 // name: FUN_004363e8
 // address: 0x4363e8

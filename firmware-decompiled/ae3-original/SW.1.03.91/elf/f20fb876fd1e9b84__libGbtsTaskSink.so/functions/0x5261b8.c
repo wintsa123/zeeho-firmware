@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrHciNopInd 消息。
 // rea decompile_all
 // name: CsrHciNopIndDes
 // address: 0x5261b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0038a08c，不传入参数。
 // rea decompile_all
 // name: QShaderNode::ports
 // address: 0x38f5b8

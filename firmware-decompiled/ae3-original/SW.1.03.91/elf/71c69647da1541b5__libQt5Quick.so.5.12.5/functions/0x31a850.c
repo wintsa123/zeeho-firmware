@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 400) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickImageBase::mirror
 // address: 0x31a850

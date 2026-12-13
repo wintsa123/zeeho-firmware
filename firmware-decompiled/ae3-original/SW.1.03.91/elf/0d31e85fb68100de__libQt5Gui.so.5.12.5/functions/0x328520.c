@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Ellipse。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawEllipse
 // address: 0x328520

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_new
 // address: 0x265a00

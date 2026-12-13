@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::JSUnitGenerator::registerRegExp。
 // rea decompile_all
 // name: FUN_001da0ac
 // address: 0x1da0ac

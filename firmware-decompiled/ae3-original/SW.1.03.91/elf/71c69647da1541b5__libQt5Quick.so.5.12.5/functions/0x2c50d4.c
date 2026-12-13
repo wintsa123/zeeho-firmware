@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 DefaultAlphaBuffer。
 // rea decompile_all
 // name: QQuickWindow::setDefaultAlphaBuffer
 // address: 0x2c50d4

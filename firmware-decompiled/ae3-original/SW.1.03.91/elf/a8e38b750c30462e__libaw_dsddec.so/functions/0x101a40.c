@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsf_set_stop，不传入参数。
 // rea decompile_all
 // name: dsf_set_stop
 // address: 0x101a40

@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 BottomInset。
 // rea decompile_all
 // name: QQuickControl::resetBottomInset
 // address: 0x1a08c4

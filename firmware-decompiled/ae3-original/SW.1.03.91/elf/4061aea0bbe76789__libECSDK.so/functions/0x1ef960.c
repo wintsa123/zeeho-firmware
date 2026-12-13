@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __lttf2。
 // rea decompile_all
 // name: <EXTERNAL>::__lttf2
 // address: 0x1ef960

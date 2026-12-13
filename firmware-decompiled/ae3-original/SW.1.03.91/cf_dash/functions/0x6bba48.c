@@ -1,3 +1,4 @@
+// 功能：发出 Dialogmessagemanager 的 dialogmessageChanged 信号。
 // rea decompile_all
 // name: App::Dialogmessagemanager::dialogmessageChanged
 // address: 0x6bba48

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_policy_tree_get0_policies。
 // rea decompile_all
 // name: <EXTERNAL>::X509_policy_tree_get0_policies
 // address: 0x41c450

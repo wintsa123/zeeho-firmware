@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 Transport。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openTransport
 // address: 0x200a58

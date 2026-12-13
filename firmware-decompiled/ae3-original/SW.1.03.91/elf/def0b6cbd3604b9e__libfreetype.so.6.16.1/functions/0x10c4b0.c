@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Angle_Diff，不传入参数。
 // rea decompile_all
 // name: FT_Angle_Diff
 // address: 0x10c4b0

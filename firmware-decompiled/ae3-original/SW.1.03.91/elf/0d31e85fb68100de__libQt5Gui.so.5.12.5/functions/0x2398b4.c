@@ -1,3 +1,4 @@
+// 功能：QImage：执行赋值操作。
 // rea decompile_all
 // name: QImage::operator=
 // address: 0x2398b4

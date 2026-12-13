@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::hoverLeaveEvent、QQuickRangeSliderNode::setHovered 的调用。
 // rea decompile_all
 // name: QQuickRangeSlider::hoverLeaveEvent
 // address: 0x1bf61c

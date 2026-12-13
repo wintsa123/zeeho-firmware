@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：重置 DisplayText。
 // rea decompile_all
 // name: QQuickComboBox::resetDisplayText
 // address: 0x1826a0

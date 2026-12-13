@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_SESSION_is_resumable
 // address: 0x139874

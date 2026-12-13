@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 RawFont。
 // rea decompile_all
 // name: QTextLayout::setRawFont
 // address: 0x292318

@@ -1,3 +1,4 @@
+// 功能：QJsonObject：按下标访问元素。
 // rea decompile_all
 // name: QJsonObject::operator[]
 // address: 0x314108

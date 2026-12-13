@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMovingHorizontally。
 // rea decompile_all
 // name: QQuickFlickable::isMovingHorizontally
 // address: 0x20bdf0

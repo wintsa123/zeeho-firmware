@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_end_undo_group 的调用。
 // rea decompile_all
 // name: _rl_vi_done_inserting
 // address: 0x11a2c0

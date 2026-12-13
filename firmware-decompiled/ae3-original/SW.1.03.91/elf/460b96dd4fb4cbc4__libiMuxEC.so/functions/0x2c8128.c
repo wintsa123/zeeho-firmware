@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_REQ_get_attr_by_NID、X509_REQ_get_attr 的调用。
 // rea decompile_all
 // name: X509_REQ_get_extensions
 // address: 0x2c8128

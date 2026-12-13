@@ -1,3 +1,4 @@
+// 功能：调用 CdxMatroskaRead 并返回其结果。
 // rea decompile_all
 // name: CdxMatroskaRead
 // address: 0x10f130

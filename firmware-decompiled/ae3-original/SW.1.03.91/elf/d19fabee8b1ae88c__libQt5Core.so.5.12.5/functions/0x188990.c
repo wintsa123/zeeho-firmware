@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSymLink。
 // rea decompile_all
 // name: QFileInfo::isSymLink
 // address: 0x188990

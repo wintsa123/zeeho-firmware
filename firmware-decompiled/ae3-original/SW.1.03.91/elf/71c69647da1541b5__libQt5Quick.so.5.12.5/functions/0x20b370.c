@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphInvalidated。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphInvalidated
 // address: 0x20b370

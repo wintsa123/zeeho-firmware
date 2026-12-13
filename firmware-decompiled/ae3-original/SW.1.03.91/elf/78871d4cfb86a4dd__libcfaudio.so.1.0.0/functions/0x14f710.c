@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<bool,int>::pair<bool,int,true>
 // address: 0x14f710

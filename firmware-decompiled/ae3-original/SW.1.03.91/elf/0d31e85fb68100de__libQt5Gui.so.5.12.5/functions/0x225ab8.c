@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(*(long *)(this + 8) + 0x98) 的值。
 // rea decompile_all
 // name: QScreen::availableGeometry
 // address: 0x225ab8

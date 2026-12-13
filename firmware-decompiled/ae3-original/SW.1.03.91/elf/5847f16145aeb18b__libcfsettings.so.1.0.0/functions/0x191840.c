@@ -1,3 +1,4 @@
+// 功能：构造 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<unsigned_char>::CFFuture
 // address: 0x191840

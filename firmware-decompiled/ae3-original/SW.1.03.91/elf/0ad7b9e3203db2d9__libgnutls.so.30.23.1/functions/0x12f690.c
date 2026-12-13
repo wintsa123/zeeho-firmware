@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pubkey_get_pk_algorithm，不传入参数。
 // rea decompile_all
 // name: gnutls_pubkey_get_pk_algorithm
 // address: 0x12f690

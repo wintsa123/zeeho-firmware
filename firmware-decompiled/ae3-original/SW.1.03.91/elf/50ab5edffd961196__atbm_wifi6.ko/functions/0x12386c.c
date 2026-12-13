@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_add_pending_skbs_fn 的调用。
 // rea decompile_all
 // name: FUN_0012386c
 // address: 0x12386c

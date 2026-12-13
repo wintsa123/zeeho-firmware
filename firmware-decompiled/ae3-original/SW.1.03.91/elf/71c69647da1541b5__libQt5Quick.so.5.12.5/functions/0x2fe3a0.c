@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::documentLayout、QTextFormat::intProperty 的调用。
 // rea decompile_all
 // name: FUN_002fe3a0
 // address: 0x2fe3a0

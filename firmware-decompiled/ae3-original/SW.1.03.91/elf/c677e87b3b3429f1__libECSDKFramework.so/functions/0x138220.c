@@ -1,3 +1,4 @@
+// 功能：ECAudioDelay：设置 Interrupt。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDelay::setInterrupt
 // address: 0x138220

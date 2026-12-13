@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xb。
 // rea decompile_all
 // name: QQuickMenu::accessibleRole
 // address: 0x1aba3c

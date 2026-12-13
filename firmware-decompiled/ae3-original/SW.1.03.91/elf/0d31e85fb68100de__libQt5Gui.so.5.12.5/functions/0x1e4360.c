@@ -1,3 +1,4 @@
+// 功能：将调用转交给 self，不传入参数。
 // rea decompile_all
 // name: QDragManager::self
 // address: 0x1e4360

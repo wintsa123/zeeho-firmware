@@ -1,3 +1,4 @@
+// 功能：调用 QQuickOpenGLShaderEffectCommon::propertyChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::propertyChanged
 // address: 0x380904

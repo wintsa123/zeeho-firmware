@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_save_uint_16 的调用。
 // rea decompile_all
 // name: FUN_0011eb2c
 // address: 0x11eb2c

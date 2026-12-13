@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 typetostring、defaultPrintFunc 的调用。
 // rea decompile_all
 // name: android::printTypeCode
 // address: 0x113508

@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d 并返回其结果。
 // rea decompile_all
 // name: i2d_PBE2PARAM
 // address: 0x1872f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PerformConversion，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::TextEncoding::PerformConversion
 // address: 0x1ec7c0

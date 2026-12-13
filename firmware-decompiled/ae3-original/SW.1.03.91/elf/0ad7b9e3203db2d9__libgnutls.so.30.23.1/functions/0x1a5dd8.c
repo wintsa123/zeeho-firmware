@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、asn1_create_element 的调用。
 // rea decompile_all
 // name: FUN_001a5dd8
 // address: 0x1a5dd8

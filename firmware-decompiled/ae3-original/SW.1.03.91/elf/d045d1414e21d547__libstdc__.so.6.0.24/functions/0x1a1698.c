@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_2 与掩码 7 按位与的结果是否为零。
 // rea decompile_all
 // name: std::_Hash_bytes
 // address: 0x1a1698

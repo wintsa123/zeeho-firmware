@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmFlushStream 的调用。
 // rea decompile_all
 // name: Vc1DecSetSbmBuffer
 // address: 0x109724

@@ -1,3 +1,4 @@
+// 功能：按索引和 0x38 字节步长定位表项，读取 16 位字段并返回最低位。
 // rea decompile_all
 // name: FUN_1003c89c
 // address: 0x1003c89c

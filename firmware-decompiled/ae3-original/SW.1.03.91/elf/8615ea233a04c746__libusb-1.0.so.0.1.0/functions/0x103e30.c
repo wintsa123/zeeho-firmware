@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 timerfd_create。
 // rea decompile_all
 // name: <EXTERNAL>::timerfd_create
 // address: 0x103e30

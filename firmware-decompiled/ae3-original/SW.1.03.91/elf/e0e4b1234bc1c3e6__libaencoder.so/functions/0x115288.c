@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * param_2 + 0x80000000 >> 0x20 的值。
 // rea decompile_all
 // name: mulr
 // address: 0x115288

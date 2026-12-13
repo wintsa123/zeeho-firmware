@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qstrtod、QCoreApplication::translate 的调用。
 // rea decompile_all
 // name: QQmlJS::Lexer::scanNumber
 // address: 0x1cf784

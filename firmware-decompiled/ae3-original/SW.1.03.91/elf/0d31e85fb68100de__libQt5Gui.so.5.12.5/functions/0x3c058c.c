@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLFunctions_ES2 对象。
 // rea decompile_all
 // name: QOpenGLFunctions_ES2::~QOpenGLFunctions_ES2
 // address: 0x3c058c

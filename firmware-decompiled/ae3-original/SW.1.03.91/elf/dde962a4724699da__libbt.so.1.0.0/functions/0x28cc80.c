@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::__cxx11::string_const&)>,std::allocator<std::function<void(std::__cxx11::string_const&)>>>::_M_deallocate
 // address: 0x28cc80

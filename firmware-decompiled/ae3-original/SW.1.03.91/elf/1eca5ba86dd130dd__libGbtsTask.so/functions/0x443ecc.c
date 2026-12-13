@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeTestEndCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeTestEndCfmSer
 // address: 0x443ecc

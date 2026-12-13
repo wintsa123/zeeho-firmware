@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::out_of_range::~out_of_range。
 // rea decompile_all
 // name: <EXTERNAL>::std::out_of_range::~out_of_range
 // address: 0x1ebd20

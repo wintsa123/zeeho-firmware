@@ -1,3 +1,4 @@
+// 功能：将调用转交给 InsertAuthRecord，不传入参数。
 // rea decompile_all
 // name: InsertAuthRecord
 // address: 0x1ec0e0

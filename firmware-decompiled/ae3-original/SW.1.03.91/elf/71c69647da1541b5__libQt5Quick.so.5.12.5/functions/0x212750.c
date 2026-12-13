@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move。
 // rea decompile_all
 // name: QQuickBasePositioner::move
 // address: 0x212750

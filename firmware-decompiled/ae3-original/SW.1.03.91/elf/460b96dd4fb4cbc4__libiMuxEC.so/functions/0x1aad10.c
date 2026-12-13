@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、std::thread::join 的调用。
 // rea decompile_all
 // name: stopiMux
 // address: 0x1aad10

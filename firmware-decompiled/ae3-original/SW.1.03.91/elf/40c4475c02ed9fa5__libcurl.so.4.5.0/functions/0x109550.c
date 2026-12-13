@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_get_string_type。
 // rea decompile_all
 // name: <EXTERNAL>::UI_get_string_type
 // address: 0x109550

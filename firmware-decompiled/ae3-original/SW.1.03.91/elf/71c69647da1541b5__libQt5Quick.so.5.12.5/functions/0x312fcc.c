@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::selectionStart、QTextCursor 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::selectionStart
 // address: 0x312fcc

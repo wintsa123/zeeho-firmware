@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::realloc 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::persistentIndexList
 // address: 0x29bed8

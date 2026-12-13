@@ -1,3 +1,4 @@
+// 功能：析构 QSurface 对象。
 // rea decompile_all
 // name: QSurface::~QSurface
 // address: 0x215dc4

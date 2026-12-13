@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::istream::_M_extract<double>
 // address: 0x196a40

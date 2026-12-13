@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ulong。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ulong
 // address: 0x105464

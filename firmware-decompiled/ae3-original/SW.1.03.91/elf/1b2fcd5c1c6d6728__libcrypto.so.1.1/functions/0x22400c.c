@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、HMAC_CTX_new 的调用。
 // rea decompile_all
 // name: PKCS5_PBKDF2_HMAC
 // address: 0x22400c

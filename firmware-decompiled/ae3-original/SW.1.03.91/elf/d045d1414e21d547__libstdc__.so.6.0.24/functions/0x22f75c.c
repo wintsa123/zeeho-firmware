@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::num_put::_M_insert_int。
 // rea decompile_all
 // name: FUN_0022f75c
 // address: 0x22f75c

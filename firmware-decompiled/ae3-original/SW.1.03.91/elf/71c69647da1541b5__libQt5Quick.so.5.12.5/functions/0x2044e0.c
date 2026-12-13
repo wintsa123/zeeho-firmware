@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusInEvent。
 // rea decompile_all
 // name: QQuickItem::focusInEvent
 // address: 0x2044e0

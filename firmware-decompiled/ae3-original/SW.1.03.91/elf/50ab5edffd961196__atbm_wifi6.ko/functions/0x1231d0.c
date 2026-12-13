@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、___ratelimit 的调用。
 // rea decompile_all
 // name: ieee80211_ratelimit
 // address: 0x1231d0

@@ -1,3 +1,4 @@
+// 功能：QTimeZone：检查是否具有 DaylightTime。
 // rea decompile_all
 // name: QTimeZone::hasDaylightTime
 // address: 0x2186f8

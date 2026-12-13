@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：判断是否为 ContinuousPictureTime。
 // rea decompile_all
 // name: android::V4L2CameraDevice::isContinuousPictureTime
 // address: 0x128a58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_get_screen_size
 // address: 0x12f9b4

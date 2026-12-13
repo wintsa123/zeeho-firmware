@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_download，不传入参数。
 // rea decompile_all
 // name: pbap_download
 // address: 0x235f00

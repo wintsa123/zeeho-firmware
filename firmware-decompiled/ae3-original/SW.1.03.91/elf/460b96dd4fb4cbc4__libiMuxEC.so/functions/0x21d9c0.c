@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0035e8f0 是否为空。
 // rea decompile_all
 // name: CRYPTO_thread_id
 // address: 0x21d9c0

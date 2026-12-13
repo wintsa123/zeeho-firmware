@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decryptLicense。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::decryptLicense
 // address: 0x1ee740

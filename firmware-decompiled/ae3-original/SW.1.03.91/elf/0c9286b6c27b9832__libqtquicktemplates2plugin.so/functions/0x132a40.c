@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSlider::QQuickSlider。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSlider::QQuickSlider
 // address: 0x132a40

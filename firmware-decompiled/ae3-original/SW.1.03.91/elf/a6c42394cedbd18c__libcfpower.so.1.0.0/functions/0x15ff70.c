@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Optional_base<mmi::power::vehicle_power_state_t>::_M_destruct
 // address: 0x15ff70

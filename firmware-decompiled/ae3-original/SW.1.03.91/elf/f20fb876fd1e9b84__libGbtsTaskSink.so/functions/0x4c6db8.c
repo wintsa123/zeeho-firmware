@@ -1,3 +1,4 @@
+// 功能：发送 hci_set_pcm_config。
 // rea decompile_all
 // name: send_hci_set_pcm_config
 // address: 0x4c6db8

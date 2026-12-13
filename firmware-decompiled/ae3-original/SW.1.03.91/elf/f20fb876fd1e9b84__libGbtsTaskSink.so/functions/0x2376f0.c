@@ -1,3 +1,4 @@
+// 功能：将调用转交给 csrBtMapcRegisterMnsRecord，不传入参数。
 // rea decompile_all
 // name: csrBtMapcRegisterMnsRecord
 // address: 0x2376f0

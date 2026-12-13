@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_free_list。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_get_free_list
 // address: 0x18b5b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 packMessage 的调用。
 // rea decompile_all
 // name: RS485Device::getRequestBootMsg
 // address: 0x2a7070

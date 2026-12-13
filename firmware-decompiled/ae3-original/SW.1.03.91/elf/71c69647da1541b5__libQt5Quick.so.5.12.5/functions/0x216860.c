@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectionEnd。
 // rea decompile_all
 // name: QQuickTextInput::selectionEnd
 // address: 0x216860

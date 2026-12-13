@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_size、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002d877c
 // address: 0x2d877c

@@ -1,3 +1,4 @@
+// 功能：RValue：比较两个值是否相等。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::RValue::operator==
 // address: 0x1b01a0

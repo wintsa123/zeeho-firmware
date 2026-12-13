@@ -1,3 +1,4 @@
+// 功能：将调用转交给 afterRendering。
 // rea decompile_all
 // name: QQuickWindow::afterRendering
 // address: 0x216420

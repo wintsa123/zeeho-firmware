@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 CursorPosition。
 // rea decompile_all
 // name: QQuickTextEdit::setCursorPosition
 // address: 0x312f18

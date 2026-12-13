@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_nettle_poly1305_block 的调用。
 // rea decompile_all
 // name: nettle_poly1305_aes_update
 // address: 0x1175c4

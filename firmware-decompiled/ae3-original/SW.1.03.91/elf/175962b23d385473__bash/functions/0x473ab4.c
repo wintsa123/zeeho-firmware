@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: sh_getopt_dispose_istate
 // address: 0x473ab4

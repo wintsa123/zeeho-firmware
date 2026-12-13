@@ -1,3 +1,4 @@
+// 功能：构造 role_discovery 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_role_discovery
 // address: 0x4f9ba0

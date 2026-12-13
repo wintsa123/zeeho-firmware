@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _setjmp。
 // rea decompile_all
 // name: <EXTERNAL>::_setjmp
 // address: 0x1154c0

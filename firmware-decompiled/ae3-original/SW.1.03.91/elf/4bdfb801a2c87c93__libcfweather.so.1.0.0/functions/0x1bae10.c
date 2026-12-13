@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 assign 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::_S_copy_chars<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x1bae10

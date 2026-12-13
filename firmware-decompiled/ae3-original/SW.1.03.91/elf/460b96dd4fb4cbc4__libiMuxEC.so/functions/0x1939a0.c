@@ -1,3 +1,4 @@
+// 功能：调用 d2i_RSAPublicKey 并返回其结果。
 // rea decompile_all
 // name: d2i_RSAPublicKey
 // address: 0x1939a0

@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,mmi::boot_animation::BootAnimationService*>::_M_head
 // address: 0x145190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、nettle_base64_encode_raw 的调用。
 // rea decompile_all
 // name: FUN_0016c584
 // address: 0x16c584

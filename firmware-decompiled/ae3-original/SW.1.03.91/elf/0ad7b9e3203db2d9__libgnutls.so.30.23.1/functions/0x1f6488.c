@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_mpz_set_str_256_u、nettle_mpz_set_str_256_s 的调用。
 // rea decompile_all
 // name: FUN_001f6488
 // address: 0x1f6488

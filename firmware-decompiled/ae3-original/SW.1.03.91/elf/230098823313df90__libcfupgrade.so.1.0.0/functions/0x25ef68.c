@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<cfcp_adv_channel_t>>::deallocate
 // address: 0x25ef68

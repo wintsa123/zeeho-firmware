@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<mmi::bt::PlaybackState>>::~allocator
 // address: 0x2363d0

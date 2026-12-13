@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1DecPicLayerUnpackFieldPictureLayer 的调用。
 // rea decompile_all
 // name: vc1DEC_DecodeField
 // address: 0x10c7b8

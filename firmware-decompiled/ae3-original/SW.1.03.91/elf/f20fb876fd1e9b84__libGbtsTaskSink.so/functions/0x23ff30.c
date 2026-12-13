@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelServiceManagerMsg，不传入参数。
 // rea decompile_all
 // name: cancelServiceManagerMsg
 // address: 0x23ff30

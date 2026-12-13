@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00309304。
 // rea decompile_all
 // name: QCborMap::compare
 // address: 0x309408

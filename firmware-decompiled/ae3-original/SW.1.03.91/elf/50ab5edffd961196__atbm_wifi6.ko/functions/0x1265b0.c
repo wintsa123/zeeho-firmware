@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cfg80211_put_bss 的调用。
 // rea decompile_all
 // name: ieee80211_atbm_release_bss
 // address: 0x1265b0

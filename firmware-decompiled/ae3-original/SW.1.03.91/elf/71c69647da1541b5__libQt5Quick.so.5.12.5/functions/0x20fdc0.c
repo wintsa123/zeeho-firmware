@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDrag::setMimeData。
 // rea decompile_all
 // name: <EXTERNAL>::QDrag::setMimeData
 // address: 0x20fdc0

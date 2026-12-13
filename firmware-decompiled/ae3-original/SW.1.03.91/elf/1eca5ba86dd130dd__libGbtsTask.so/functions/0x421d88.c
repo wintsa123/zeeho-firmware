@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtPasCurrentReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasCurrentReqDes
 // address: 0x421d88

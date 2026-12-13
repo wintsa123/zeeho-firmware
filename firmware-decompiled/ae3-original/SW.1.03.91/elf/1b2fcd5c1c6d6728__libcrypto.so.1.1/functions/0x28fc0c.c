@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_new 的调用。
 // rea decompile_all
 // name: s2i_ASN1_INTEGER
 // address: 0x28fc0c

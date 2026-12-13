@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::_Rb_tree_rebalance_for_erase。
 // rea decompile_all
 // name: FUN_001be7a8
 // address: 0x1be7a8

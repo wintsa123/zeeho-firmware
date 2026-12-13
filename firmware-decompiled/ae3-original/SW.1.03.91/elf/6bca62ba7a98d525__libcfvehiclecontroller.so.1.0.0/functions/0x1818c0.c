@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 Arctencalstate。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleArctencalstate
 // address: 0x1818c0

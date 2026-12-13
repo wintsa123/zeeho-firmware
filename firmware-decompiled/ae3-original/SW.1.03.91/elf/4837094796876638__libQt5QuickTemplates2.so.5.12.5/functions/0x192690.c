@@ -1,3 +1,4 @@
+// 功能：调用 QQuickApplicationWindowAttached::activeFocusControlChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00192690
 // address: 0x192690

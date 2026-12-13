@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstring::_S_construct<__gnu_cxx::__normal_iterator<wchar_t*,std::wstring>>
 // address: 0x19adf0

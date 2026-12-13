@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPopupAnchors 对象。
 // rea decompile_all
 // name: QQuickPopupAnchors::QQuickPopupAnchors
 // address: 0x184290

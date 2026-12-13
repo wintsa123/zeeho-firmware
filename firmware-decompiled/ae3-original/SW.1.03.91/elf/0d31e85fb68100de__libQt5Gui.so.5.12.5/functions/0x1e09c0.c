@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glRenderbufferStorage。
 // rea decompile_all
 // name: QOpenGLFunctions::glRenderbufferStorage
 // address: 0x1e09c0

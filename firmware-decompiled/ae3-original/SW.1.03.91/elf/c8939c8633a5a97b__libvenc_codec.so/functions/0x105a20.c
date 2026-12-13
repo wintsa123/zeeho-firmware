@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PutVlcSE_sw，不传入参数。
 // rea decompile_all
 // name: PutVlcSE_sw
 // address: 0x105a20

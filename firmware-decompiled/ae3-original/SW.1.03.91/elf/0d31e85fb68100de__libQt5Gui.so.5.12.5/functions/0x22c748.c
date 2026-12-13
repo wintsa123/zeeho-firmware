@@ -1,3 +1,4 @@
+// 功能：QPlatformSessionManager：设置 RestartCommand。
 // rea decompile_all
 // name: QPlatformSessionManager::setRestartCommand
 // address: 0x22c748

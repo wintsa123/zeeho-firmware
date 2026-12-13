@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectDestroyed。
 // rea decompile_all
 // name: QObjectCleanupHandler::objectDestroyed
 // address: 0x18de30

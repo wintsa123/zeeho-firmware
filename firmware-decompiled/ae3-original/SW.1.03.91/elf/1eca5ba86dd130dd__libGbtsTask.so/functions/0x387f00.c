@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00387be4。
 // rea decompile_all
 // name: ObexUtilServPutResponse
 // address: 0x387f00

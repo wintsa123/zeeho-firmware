@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 Polygon。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawPolygon
 // address: 0x328450

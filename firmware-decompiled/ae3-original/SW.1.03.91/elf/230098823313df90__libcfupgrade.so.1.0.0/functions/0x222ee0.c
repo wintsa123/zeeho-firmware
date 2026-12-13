@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<unsigned_int&&>::tuple<unsigned_int,true>
 // address: 0x222ee0

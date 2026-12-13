@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0x3a980000 < iVar5。
 // rea decompile_all
 // name: test_err
 // address: 0x10a118

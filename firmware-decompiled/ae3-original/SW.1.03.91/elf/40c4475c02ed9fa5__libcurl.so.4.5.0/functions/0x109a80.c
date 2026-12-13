@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_PBE_add。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_PBE_add
 // address: 0x109a80

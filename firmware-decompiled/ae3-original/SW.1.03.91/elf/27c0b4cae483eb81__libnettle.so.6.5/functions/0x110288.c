@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_chacha_set_key
 // address: 0x110288

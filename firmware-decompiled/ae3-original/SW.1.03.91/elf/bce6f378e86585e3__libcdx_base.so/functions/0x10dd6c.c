@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwStrDup、strchr 的调用。
 // rea decompile_all
 // name: CdxStrAttributeOfKey
 // address: 0x10dd6c

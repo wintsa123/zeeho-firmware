@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattConnFsmPrivateCentralEnableScan，不传入参数。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralEnableScan
 // address: 0x239570

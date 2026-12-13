@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_beg_of_line、strlen 的调用。
 // rea decompile_all
 // name: rl_insert_comment
 // address: 0x1321bc

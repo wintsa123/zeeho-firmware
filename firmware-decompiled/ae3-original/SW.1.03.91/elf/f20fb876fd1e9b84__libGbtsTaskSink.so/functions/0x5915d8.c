@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_eq 的调用。
 // rea decompile_all
 // name: CsrBtGattFindConnectedConnInstFromAddress
 // address: 0x5915d8

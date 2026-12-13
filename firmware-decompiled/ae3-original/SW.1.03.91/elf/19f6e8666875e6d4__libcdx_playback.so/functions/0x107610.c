@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompCreate 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompCreate
 // address: 0x107610

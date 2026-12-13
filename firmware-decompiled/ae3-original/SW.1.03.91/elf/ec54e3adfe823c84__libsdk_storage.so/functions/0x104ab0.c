@@ -1,3 +1,4 @@
+// 功能：调用 start 并返回其结果。
 // rea decompile_all
 // name: NetlinkHandler::start
 // address: 0x104ab0

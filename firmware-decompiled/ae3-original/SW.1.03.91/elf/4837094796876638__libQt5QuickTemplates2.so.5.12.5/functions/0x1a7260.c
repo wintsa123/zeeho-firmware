@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickContainer::contentItemChange、QQuickItemPrivate::removeItemChangeListener 的调用。
 // rea decompile_all
 // name: QQuickDialogButtonBox::contentItemChange
 // address: 0x1a7260

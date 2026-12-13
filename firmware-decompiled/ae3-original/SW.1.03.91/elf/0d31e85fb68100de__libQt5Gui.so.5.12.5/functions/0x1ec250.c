@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canWrite。
 // rea decompile_all
 // name: QImageWriter::canWrite
 // address: 0x1ec250

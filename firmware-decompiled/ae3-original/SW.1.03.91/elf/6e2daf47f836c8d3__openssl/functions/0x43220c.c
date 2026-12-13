@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_unpack_authsafes、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_0043220c
 // address: 0x43220c

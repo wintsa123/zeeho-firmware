@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_sha256。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_sha256
 // address: 0x11dfa0

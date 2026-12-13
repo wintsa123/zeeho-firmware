@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_set_interlace_handling。
 // rea decompile_all
 // name: <EXTERNAL>::png_set_interlace_handling
 // address: 0x10c240

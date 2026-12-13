@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00115328、FUN_0016a20c。
 // rea decompile_all
 // name: gcry_mpi_ec_mul
 // address: 0x10c5c0

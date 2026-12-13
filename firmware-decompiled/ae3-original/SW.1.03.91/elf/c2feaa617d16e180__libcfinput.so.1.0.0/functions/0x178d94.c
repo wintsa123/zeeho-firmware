@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::function<void(mmi::mmi_error_t)>*,std::function<void(mmi::mmi_error_t)>*,std::allocator<std::function<void(mmi::mmi_error_t)>>>
 // address: 0x178d94

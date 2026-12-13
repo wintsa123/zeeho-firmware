@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<int,std::shared_ptr<void>,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,std::shared_ptr<void>>>>::~unordered_map
 // address: 0x225cf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_DigestInit_ex。
 // rea decompile_all
 // name: PEM_SignInit
 // address: 0x23e688

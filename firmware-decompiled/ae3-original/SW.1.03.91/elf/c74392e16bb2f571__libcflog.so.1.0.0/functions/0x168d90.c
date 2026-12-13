@@ -1,3 +1,4 @@
+// 功能：构造 ostreambuf_iterator 对象。
 // rea decompile_all
 // name: std::ostreambuf_iterator<char,std::char_traits<char>>::ostreambuf_iterator
 // address: 0x168d90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileDialogOptions::setAcceptMode。
 // rea decompile_all
 // name: <EXTERNAL>::QFileDialogOptions::setAcceptMode
 // address: 0x10af40

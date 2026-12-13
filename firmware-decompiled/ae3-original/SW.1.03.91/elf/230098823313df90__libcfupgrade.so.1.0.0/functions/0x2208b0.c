@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_result，不传入参数。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_set_result
 // address: 0x2208b0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x7a) 的值。
 // rea decompile_all
 // name: QQuickPopup::dim
 // address: 0x1b949c

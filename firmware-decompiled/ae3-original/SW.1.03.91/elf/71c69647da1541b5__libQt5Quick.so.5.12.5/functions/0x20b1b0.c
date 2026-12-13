@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeMatrixUpdated。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeMatrixUpdated
 // address: 0x20b1b0

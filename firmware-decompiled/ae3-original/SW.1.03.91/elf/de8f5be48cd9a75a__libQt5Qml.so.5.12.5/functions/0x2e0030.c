@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qmlClearTypeRegistrations。
 // rea decompile_all
 // name: FUN_002e0030
 // address: 0x2e0030

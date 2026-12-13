@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::addSignal。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::addSignal
 // address: 0x1b0b30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlObjectModel::get 的调用。
 // rea decompile_all
 // name: QQuickMenuPrivate::itemAt
 // address: 0x1ac1d0

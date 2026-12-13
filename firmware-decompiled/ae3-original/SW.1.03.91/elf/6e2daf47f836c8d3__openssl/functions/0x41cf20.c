@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_get1_ocsp。
 // rea decompile_all
 // name: <EXTERNAL>::X509_get1_ocsp
 // address: 0x41cf20

@@ -1,3 +1,4 @@
+// 功能：__shared_ptr_access：访问内部保存的值。
 // rea decompile_all
 // name: std::__shared_ptr_access<mmi::utils::CFPromise<mmi::mmi_error_t>,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get
 // address: 0x16f01c

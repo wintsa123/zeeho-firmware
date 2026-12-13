@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_set_retry_reason。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_set_retry_reason
 // address: 0x11dcf0

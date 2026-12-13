@@ -1,3 +1,4 @@
+// 功能：构造 ValueIterator 对象。
 // rea decompile_all
 // name: Json::ValueIterator::ValueIterator
 // address: 0x1e42e0

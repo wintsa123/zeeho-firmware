@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformDialogHelper::buttonRole。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformDialogHelper::buttonRole
 // address: 0x10a5f0

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 tcOpenChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::tcOpenChanged
 // address: 0x6c70b0

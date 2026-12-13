@@ -1,3 +1,4 @@
+// 功能：查找 emulator_transport_by_adb_port_locked。
 // rea decompile_all
 // name: find_emulator_transport_by_adb_port_locked
 // address: 0x2d2768

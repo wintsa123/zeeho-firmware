@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTimeZone::systemTimeZone、QDateTime::fromMSecsSinceEpoch 的调用。
 // rea decompile_all
 // name: FUN_00224cbc
 // address: 0x224cbc

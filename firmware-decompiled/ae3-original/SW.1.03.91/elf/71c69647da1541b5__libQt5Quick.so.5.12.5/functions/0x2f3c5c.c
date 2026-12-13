@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x180) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickPaintedItem::mipmap
 // address: 0x2f3c5c

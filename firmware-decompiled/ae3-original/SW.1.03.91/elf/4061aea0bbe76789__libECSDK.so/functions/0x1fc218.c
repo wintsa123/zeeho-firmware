@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：判断是否为 WifiConnected。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::isWifiConnected
 // address: 0x1fc218

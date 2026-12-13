@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScLeAddServiceChangedReq 消息。
 // rea decompile_all
 // name: CsrBtScLeAddServiceChangedReqSer
 // address: 0x4ab1b0

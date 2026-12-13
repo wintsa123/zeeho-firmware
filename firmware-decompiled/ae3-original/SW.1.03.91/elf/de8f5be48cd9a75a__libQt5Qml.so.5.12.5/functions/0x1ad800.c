@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginDeferred。
 // rea decompile_all
 // name: QQmlComponentPrivate::beginDeferred
 // address: 0x1ad800

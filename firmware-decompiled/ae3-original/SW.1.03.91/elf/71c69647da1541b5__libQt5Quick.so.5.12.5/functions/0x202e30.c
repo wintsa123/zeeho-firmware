@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::defaultFramebufferObject。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::defaultFramebufferObject
 // address: 0x202e30

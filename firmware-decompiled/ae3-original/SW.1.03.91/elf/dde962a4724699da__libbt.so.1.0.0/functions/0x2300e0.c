@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::bt::MusicInfo_const&)>,std::allocator<std::function<void(mmi::bt::MusicInfo_const&)>>>::_Vector_impl::_Vector_impl
 // address: 0x2300e0

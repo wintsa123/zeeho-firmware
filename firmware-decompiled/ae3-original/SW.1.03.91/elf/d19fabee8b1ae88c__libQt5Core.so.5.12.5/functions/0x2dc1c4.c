@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Constructor。
 // rea decompile_all
 // name: QMetaObjectBuilder::addConstructor
 // address: 0x2dc1c4

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 FrameRate。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setFrameRate
 // address: 0x11e370

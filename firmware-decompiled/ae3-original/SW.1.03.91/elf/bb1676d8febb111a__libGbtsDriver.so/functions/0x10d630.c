@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_serial_com_fd，不传入参数。
 // rea decompile_all
 // name: get_serial_com_fd
 // address: 0x10d630

@@ -1,3 +1,4 @@
+// 功能：QQuickStylePrivate：读取 字体。
 // rea decompile_all
 // name: QQuickStylePrivate::readFont
 // address: 0x11f4c8

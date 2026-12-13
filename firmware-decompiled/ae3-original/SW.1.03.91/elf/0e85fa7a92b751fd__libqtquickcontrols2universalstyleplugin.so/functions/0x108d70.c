@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmapCache::insert。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmapCache::insert
 // address: 0x108d70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_idna_map，不传入参数。
 // rea decompile_all
 // name: gnutls_idna_map
 // address: 0x131380

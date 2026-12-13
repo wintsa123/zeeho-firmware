@@ -1,3 +1,4 @@
+// 功能：OTAManager：加载 OTAFileLists。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::loadOTAFileLists
 // address: 0x2684a0

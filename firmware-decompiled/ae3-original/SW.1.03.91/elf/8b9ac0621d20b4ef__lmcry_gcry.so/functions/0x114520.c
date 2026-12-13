@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moduleClassExit，不传入参数。
 // rea decompile_all
 // name: moduleClassExit
 // address: 0x114520

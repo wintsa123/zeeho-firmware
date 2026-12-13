@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmove、wprintw 的调用。
 // rea decompile_all
 // name: FUN_00406c90
 // address: 0x406c90

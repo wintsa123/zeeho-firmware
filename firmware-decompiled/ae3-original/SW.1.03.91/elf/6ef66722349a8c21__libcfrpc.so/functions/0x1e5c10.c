@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>
 // address: 0x1e5c10

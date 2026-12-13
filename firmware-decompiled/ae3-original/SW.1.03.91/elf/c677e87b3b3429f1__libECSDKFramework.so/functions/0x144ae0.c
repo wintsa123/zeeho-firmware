@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneControlCarRequest 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneControlCarRequest
 // address: 0x144ae0

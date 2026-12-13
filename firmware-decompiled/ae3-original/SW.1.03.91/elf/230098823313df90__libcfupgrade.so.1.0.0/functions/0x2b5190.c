@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::reserve
 // address: 0x2b5190

@@ -1,3 +1,4 @@
+// 功能：QObject：设置 UserData。
 // rea decompile_all
 // name: QObject::setUserData
 // address: 0x2e4948

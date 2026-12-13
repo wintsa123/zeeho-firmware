@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001275cc。
 // rea decompile_all
 // name: _rl_strip_prompt
 // address: 0x127b4c

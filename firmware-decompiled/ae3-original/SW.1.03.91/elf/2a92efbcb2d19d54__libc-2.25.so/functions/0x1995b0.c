@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgetpos64、fgetgrent_r 的调用。
 // rea decompile_all
 // name: fgetgrent
 // address: 0x1995b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDelayButton::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDelayButton::qt_metacast
 // address: 0x130730

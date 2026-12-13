@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 synchronousDragChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::synchronousDragChanged
 // address: 0x323a58

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 AlertAntiTheft。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleAlertAntiTheft
 // address: 0x19c698

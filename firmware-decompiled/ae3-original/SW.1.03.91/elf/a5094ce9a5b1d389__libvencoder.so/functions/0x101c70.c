@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncSetParameter 并返回其结果。
 // rea decompile_all
 // name: VideoEncSetParameter
 // address: 0x101c70

@@ -1,3 +1,4 @@
+// 功能：构造 EasyConnectRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::easy::EasyConnectRpcClientListener::EasyConnectRpcClientListener
 // address: 0x12681c

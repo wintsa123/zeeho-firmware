@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_acl_closed 的调用。
 // rea decompile_all
 // name: dm_sm_acl_opened
 // address: 0x4d274c

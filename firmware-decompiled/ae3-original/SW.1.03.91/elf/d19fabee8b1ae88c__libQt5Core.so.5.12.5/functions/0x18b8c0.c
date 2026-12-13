@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_safe_poll。
 // rea decompile_all
 // name: qt_safe_poll
 // address: 0x18b8c0

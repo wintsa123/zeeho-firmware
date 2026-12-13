@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetShockAbsorberSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetShockAbsorberSetting
 // address: 0x1f9f98

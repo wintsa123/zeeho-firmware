@@ -1,3 +1,4 @@
+// 功能：QTextCursorPrivate：设置 X。
 // rea decompile_all
 // name: QTextCursorPrivate::setX
 // address: 0x1e39f0

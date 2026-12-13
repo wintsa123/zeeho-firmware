@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowIntersectsSelection。
 // rea decompile_all
 // name: QItemSelectionModel::rowIntersectsSelection
 // address: 0x18d5a0

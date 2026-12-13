@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sqr 的调用。
 // rea decompile_all
 // name: _nettle_ecc_mod_sqr
 // address: 0x1116f4

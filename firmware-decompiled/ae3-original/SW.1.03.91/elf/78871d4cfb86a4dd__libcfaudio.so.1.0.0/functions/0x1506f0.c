@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::audio::AudioRpcRequestHandler,std::allocator<mmi::audio::AudioRpcRequestHandler>,mmi::audio::AudioManagerService*>
 // address: 0x1506f0

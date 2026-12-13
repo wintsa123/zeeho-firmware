@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>::begin
 // address: 0x25c0a8

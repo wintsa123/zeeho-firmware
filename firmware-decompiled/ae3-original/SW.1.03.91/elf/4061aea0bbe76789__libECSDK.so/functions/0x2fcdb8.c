@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 writeValue、std::__throw_length_error 的调用。
 // rea decompile_all
 // name: Json::FastWriter::write[abi:cxx11]
 // address: 0x2fcdb8

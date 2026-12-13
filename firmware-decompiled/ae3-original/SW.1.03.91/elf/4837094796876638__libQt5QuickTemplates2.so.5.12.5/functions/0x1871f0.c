@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextCheckState。
 // rea decompile_all
 // name: QQuickAbstractButton::nextCheckState
 // address: 0x1871f0

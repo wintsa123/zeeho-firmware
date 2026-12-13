@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_string 的调用。
 // rea decompile_all
 // name: xdr_netnamestr
 // address: 0x1ee5d0

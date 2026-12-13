@@ -1,3 +1,4 @@
+// 功能：调用 iniparser_find_entry 并返回其结果。
 // rea decompile_all
 // name: iniparser_find_entry
 // address: 0x102400

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callConstructor。
 // rea decompile_all
 // name: QV4::QMetaObjectWrapper::callConstructor
 // address: 0x1accd0

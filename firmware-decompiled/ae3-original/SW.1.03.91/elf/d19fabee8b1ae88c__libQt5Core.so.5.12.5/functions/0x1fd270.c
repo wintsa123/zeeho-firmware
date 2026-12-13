@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::reallocateUnaligned、qBadAlloc 的调用。
 // rea decompile_all
 // name: QString::reallocData
 // address: 0x1fd270

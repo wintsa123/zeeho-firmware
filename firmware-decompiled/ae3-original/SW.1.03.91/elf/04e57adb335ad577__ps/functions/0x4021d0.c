@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_pid_digits。
 // rea decompile_all
 // name: <EXTERNAL>::get_pid_digits
 // address: 0x4021d0

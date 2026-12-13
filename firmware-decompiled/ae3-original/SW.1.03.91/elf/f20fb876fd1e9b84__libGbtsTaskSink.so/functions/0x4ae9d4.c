@@ -1,3 +1,4 @@
+// 功能：按字段序列化 SDC_SERVICE_SEARCH_CFM_T 消息。
 // rea decompile_all
 // name: SDC_SERVICE_SEARCH_CFM_TSer
 // address: 0x4ae9d4

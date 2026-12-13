@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::MusicInfo>::~CFPromise
 // address: 0x259a2c

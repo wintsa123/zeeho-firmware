@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::*&&std::forward<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>(std::remove_reference<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>::type&))
 // address: 0x297324

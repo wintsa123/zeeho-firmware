@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 字体。
 // rea decompile_all
 // name: QQuickControlPrivate::updateFont
 // address: 0x19f740

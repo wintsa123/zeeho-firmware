@@ -1,3 +1,4 @@
+// 功能：imuxClient：停止 Action。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::stopAction
 // address: 0x1a1080

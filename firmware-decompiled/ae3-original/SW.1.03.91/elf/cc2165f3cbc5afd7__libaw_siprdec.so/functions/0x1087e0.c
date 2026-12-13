@@ -1,3 +1,4 @@
+// 功能：初始化 decod_wb。
 // rea decompile_all
 // name: init_decod_wb
 // address: 0x1087e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThreadPool::globalInstance、QThreadPool::releaseThread 的调用。
 // rea decompile_all
 // name: QFutureInterfaceBase::waitForResume
 // address: 0x1aad94

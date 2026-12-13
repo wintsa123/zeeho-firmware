@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_chacha_set_nonce96、_nettle_chacha_core 的调用。
 // rea decompile_all
 // name: nettle_chacha_poly1305_set_nonce
 // address: 0x10ffc0

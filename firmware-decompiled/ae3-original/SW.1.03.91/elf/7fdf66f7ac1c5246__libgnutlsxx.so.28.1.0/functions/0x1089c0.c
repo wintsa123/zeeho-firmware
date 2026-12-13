@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_get_ours。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_get_ours
 // address: 0x1089c0

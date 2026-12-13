@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：启动 SystemResize。
 // rea decompile_all
 // name: QPlatformWindow::startSystemResize
 // address: 0x2023a0

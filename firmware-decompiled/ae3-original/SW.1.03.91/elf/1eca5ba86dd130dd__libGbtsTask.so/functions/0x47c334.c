@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfUpdateSupportedCodecCfm 消息。
 // rea decompile_all
 // name: CsrBtHfUpdateSupportedCodecCfmSer
 // address: 0x47c334

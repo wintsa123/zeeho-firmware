@@ -1,3 +1,4 @@
+// 功能：构造 QSGAbstractRendererPrivate 对象。
 // rea decompile_all
 // name: QSGAbstractRendererPrivate::QSGAbstractRendererPrivate
 // address: 0x25e510

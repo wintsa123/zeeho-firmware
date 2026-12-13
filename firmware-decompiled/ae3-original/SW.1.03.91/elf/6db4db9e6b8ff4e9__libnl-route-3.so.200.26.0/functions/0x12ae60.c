@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump_line、rtnl_link_inet_devconf2str 的调用。
 // rea decompile_all
 // name: FUN_0012ae60
 // address: 0x12ae60

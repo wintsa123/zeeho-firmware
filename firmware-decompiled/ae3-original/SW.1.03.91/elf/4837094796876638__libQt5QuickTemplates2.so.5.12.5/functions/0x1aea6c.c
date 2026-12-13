@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPopup::contentItemChange、QQuickItemPrivate::removeItemChangeListener 的调用。
 // rea decompile_all
 // name: QQuickMenu::contentItemChange
 // address: 0x1aea6c

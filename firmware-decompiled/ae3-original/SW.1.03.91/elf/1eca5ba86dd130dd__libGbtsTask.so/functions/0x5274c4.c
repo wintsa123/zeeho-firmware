@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTlsConnectionBindReq 消息。
 // rea decompile_all
 // name: CsrTlsConnectionBindReqDes
 // address: 0x5274c4

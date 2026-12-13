@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_0012c734
 // address: 0x12c734

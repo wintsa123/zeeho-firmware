@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 4GUpgrade 日志“ABOOT_TINY_EVENT_STOP: finish”。
 // rea decompile_all
 // name: FUN_002a7b28
 // address: 0x2a7b28

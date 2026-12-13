@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 NinePatchNode。
 // rea decompile_all
 // name: QSGEngine::createNinePatchNode
 // address: 0x270298

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTmpPath。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::getTmpPath
 // address: 0x1e4ea0

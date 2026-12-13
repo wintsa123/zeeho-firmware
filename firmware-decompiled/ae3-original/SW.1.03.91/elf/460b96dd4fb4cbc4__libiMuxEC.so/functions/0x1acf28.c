@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::have_wifi_device
 // address: 0x1acf28

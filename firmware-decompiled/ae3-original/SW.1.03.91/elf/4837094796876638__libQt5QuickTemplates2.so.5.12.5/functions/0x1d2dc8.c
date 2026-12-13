@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTextAreaAttached 对象。
 // rea decompile_all
 // name: QQuickTextAreaAttached::QQuickTextAreaAttached
 // address: 0x1d2dc8

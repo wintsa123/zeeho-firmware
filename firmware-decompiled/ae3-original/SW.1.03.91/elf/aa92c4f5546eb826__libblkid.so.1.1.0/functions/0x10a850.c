@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_evaluate_tag，不传入参数。
 // rea decompile_all
 // name: blkid_evaluate_tag
 // address: 0x10a850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lt_dlloader_next
 // address: 0x102c0c

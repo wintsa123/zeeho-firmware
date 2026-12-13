@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_local_name、ap_get_default_local_name 的调用。
 // rea decompile_all
 // name: gap_get_local_name
 // address: 0x33475c

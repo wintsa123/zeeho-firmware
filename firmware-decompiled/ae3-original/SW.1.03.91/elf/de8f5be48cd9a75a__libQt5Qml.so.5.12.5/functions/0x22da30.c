@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::CompiledData::CompilationUnit::linkToEngine、QV4::FunctionObject::createScriptFunction 的调用。
 // rea decompile_all
 // name: FUN_0022da30
 // address: 0x22da30

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0047eb88。
 // rea decompile_all
 // name: uart_get_fd
 // address: 0x18f4f4

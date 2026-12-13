@@ -1,3 +1,4 @@
+// 功能：查找 special_builtin。
 // rea decompile_all
 // name: find_special_builtin
 // address: 0x464b2c

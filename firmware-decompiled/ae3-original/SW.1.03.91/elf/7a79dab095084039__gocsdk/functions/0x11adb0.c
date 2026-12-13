@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CsrPmemAlloc，用于分配内存。
 // rea decompile_all
 // name: <EXTERNAL>::CsrPmemAlloc
 // address: 0x11adb0

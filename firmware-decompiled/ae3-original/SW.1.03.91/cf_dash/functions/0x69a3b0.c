@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 DurationText。
 // rea decompile_all
 // name: BTMusicPage::setDurationText
 // address: 0x69a3b0

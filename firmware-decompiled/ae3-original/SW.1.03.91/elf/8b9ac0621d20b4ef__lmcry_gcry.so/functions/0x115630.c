@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsgcryInit，不传入参数。
 // rea decompile_all
 // name: rsgcryInit
 // address: 0x115630

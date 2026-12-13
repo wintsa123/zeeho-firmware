@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 llDestroy、llInit 的调用。
 // rea decompile_all
 // name: FUN_00432144
 // address: 0x432144

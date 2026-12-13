@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPageIndicator 对象。
 // rea decompile_all
 // name: QQuickPageIndicator::QQuickPageIndicator
 // address: 0x1b4d2c

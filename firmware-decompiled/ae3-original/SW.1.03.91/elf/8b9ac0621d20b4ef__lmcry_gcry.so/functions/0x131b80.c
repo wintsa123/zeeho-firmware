@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见通知条件变量的等待者、等待条件变量的操作。
 // rea decompile_all
 // name: FUN_00131b80
 // address: 0x131b80

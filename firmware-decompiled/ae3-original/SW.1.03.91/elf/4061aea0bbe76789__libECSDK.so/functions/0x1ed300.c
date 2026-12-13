@@ -1,3 +1,4 @@
+// 功能：设置 LogEncryptEnabled。
 // rea decompile_all
 // name: setLogEncryptEnabled
 // address: 0x1ed300

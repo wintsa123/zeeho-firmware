@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_probe_get_wholedisk_devno，不传入参数。
 // rea decompile_all
 // name: blkid_probe_get_wholedisk_devno
 // address: 0x109c70

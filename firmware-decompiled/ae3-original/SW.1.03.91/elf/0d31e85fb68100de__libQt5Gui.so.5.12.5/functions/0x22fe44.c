@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::isNull、QPixmap::devicePixelRatio 的调用。
 // rea decompile_all
 // name: FUN_0022fe44
 // address: 0x22fe44

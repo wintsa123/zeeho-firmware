@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::_M_safe_bool_dummy
 // address: 0x108acd8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、device_remove_file 的调用。
 // rea decompile_all
 // name: mmc_latency_hist_sysfs_exit
 // address: 0x1055d0

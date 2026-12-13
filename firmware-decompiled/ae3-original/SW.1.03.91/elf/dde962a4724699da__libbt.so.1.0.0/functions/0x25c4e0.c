@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“getCallState”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::getCallState
 // address: 0x25c4e0

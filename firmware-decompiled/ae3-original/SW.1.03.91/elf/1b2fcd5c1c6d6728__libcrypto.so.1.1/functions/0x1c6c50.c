@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001c58f0 并返回其结果。
 // rea decompile_all
 // name: DHparams_print
 // address: 0x1c6c50

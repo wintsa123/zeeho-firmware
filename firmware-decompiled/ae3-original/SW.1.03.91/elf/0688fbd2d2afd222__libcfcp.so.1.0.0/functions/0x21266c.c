@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<std::vector<unsigned_int,std::allocator<unsigned_int>>,std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>,(__gnu_cxx::_Lock_policy)2>>>::_S_raw_ptr
 // address: 0x21266c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant、QPlatformIntegration::styleHint 的调用。
 // rea decompile_all
 // name: FUN_00119a3c
 // address: 0x119a3c

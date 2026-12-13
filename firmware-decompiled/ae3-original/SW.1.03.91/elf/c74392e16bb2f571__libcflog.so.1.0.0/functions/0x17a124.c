@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__iter_less_iter
 // address: 0x17a124

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cacheItemCount。
 // rea decompile_all
 // name: QQuickPathView::cacheItemCount
 // address: 0x20ecd0

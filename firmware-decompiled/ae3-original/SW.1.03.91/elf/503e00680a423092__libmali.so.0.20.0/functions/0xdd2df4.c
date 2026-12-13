@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点的操作。
 // rea decompile_all
 // name: FUN_00dd2df4
 // address: 0xdd2df4

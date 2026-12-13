@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_mux_new，不传入参数。
 // rea decompile_all
 // name: rfc_mux_new
 // address: 0x2405f0

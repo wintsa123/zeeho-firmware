@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickDesignerSupportProperties::allPropertyNames。
 // rea decompile_all
 // name: FUN_00241a70
 // address: 0x241a70

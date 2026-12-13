@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decreaseCache。
 // rea decompile_all
 // name: QFontCache::decreaseCache
 // address: 0x1e1d70

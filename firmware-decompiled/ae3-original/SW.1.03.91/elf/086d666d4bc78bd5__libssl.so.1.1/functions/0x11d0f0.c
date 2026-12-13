@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASYNC_WAIT_CTX_new。
 // rea decompile_all
 // name: <EXTERNAL>::ASYNC_WAIT_CTX_new
 // address: 0x11d0f0

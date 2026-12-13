@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(bool_const&)>>::construct<std::function<void(bool_const&)>,std::function<void(bool_const&)>>
 // address: 0x17a35c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__facet_shims::__moneypunct_fill_cache<char,false>
 // address: 0x1ef7c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RequestReleasePicture 的调用。
 // rea decompile_all
 // name: VideoDecCompRequestReleasePicture
 // address: 0x10fbfc

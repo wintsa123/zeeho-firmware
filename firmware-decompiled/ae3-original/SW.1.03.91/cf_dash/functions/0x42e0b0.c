@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::bt::getClassicBtMusicManagerInstance。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::bt::getClassicBtMusicManagerInstance
 // address: 0x42e0b0

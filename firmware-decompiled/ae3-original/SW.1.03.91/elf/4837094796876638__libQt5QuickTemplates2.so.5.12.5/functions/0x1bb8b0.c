@@ -1,3 +1,4 @@
+// 功能：QQuickPopupAnchors：设置 CenterIn。
 // rea decompile_all
 // name: QQuickPopupAnchors::setCenterIn
 // address: 0x1bb8b0

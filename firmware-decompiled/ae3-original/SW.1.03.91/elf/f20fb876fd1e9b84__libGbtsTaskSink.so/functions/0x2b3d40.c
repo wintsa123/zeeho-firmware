@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: connectionSlotLocateAvrcp
 // address: 0x2b3d40

@@ -1,3 +1,4 @@
+// 功能：SimpleMixer：判断是否为 Opened。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::isOpened
 // address: 0x1e5a18

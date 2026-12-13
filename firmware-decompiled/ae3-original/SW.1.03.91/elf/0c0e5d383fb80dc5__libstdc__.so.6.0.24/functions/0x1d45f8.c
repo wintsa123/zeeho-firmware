@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_out_of_range_fmt、assign 的调用。
 // rea decompile_all
 // name: std::string::assign
 // address: 0x1d45f8

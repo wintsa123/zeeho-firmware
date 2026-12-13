@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 ScreenBrightness。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setScreenBrightness
 // address: 0x1990f8

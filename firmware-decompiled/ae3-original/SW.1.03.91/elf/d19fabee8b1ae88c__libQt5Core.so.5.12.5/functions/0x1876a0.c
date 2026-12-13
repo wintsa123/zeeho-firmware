@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionPos。
 // rea decompile_all
 // name: QDateTimeParser::sectionPos
 // address: 0x1876a0

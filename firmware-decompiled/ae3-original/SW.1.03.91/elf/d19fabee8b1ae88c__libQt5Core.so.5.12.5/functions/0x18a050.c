@@ -1,3 +1,4 @@
+// 功能：将调用转交给 string，不传入参数。
 // rea decompile_all
 // name: QSystemError::string
 // address: 0x18a050

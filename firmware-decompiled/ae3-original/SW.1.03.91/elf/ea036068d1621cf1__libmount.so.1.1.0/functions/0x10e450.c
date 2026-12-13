@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mnt_copy_fs。
 // rea decompile_all
 // name: FUN_0010e450
 // address: 0x10e450

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInput::componentComplete、QQuickControlPrivate::calcHoverEnabled 的调用。
 // rea decompile_all
 // name: QQuickTextField::componentComplete
 // address: 0x1d581c

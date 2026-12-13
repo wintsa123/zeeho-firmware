@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Value::toQString。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Value::toQString
 // address: 0x206890

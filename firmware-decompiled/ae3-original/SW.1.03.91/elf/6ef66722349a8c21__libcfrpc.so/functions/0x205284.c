@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::operator_cast_to_bool、do_throw_error 的调用。
 // rea decompile_all
 // name: asio::detail::throw_error
 // address: 0x205284

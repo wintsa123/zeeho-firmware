@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompGetStatus 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompGetStatus
 // address: 0x107170

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00443d60。
 // rea decompile_all
 // name: do_word_assignment
 // address: 0x4441a4

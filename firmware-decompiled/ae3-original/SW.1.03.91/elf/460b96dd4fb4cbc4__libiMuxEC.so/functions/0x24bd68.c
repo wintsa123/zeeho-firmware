@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、OPENSSL_gmtime 的调用。
 // rea decompile_all
 // name: ASN1_TIME_diff
 // address: 0x24bd68

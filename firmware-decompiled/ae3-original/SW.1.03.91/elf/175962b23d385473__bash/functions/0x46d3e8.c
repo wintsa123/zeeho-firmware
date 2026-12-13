@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、find_flag 的调用。
 // rea decompile_all
 // name: minus_o_option_value
 // address: 0x46d3e8

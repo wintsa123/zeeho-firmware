@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_set_promisc，不传入参数。
 // rea decompile_all
 // name: pcap_set_promisc
 // address: 0x105f90

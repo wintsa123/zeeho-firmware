@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_start。
 // rea decompile_all
 // name: snd1_pcm_generic_start
 // address: 0x169e64

@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Path。
 // rea decompile_all
 // name: QPdfEngine::drawPath
 // address: 0x355a78

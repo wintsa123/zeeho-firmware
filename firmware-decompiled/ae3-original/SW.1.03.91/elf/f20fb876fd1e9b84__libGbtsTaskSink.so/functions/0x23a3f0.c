@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_send_error_rsp，不传入参数。
 // rea decompile_all
 // name: att_send_error_rsp
 // address: 0x23a3f0

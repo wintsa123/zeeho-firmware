@@ -1,3 +1,4 @@
+// 功能：调用 ebml_read_element_length 并返回其结果。
 // rea decompile_all
 // name: ebml_read_element_length
 // address: 0x10ee60

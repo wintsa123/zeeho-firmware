@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QByteArray::count
 // address: 0x18a2d0

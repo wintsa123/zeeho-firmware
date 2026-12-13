@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickPathAngleArc::centerX
 // address: 0x259518

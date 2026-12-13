@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerCheckCacheUseup 并返回其结果。
 // rea decompile_all
 // name: CacheManagerCheckCacheUseup
 // address: 0x103e90

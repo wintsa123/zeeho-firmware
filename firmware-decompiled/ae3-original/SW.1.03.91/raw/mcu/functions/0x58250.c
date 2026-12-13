@@ -1,3 +1,4 @@
+// 功能：将 *(byte *)(DAT_00058260 + 0x106) & 0xf 写入 *param_1。
 // rea decompile_all
 // name: FUN_00058250
 // address: 0x58250

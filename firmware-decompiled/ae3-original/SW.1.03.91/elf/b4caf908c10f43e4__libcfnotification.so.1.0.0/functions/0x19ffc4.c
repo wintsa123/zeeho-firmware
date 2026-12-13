@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>::setValue
 // address: 0x19ffc4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDrag::setHotSpot。
 // rea decompile_all
 // name: <EXTERNAL>::QDrag::setHotSpot
 // address: 0x203d70

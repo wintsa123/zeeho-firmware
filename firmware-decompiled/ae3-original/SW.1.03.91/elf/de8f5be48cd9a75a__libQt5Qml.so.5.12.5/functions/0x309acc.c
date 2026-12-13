@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlImports::completeQmldirPaths。
 // rea decompile_all
 // name: FUN_00309acc
 // address: 0x309acc

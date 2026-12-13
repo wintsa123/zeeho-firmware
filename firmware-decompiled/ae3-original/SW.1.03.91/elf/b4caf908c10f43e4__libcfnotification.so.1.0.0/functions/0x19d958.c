@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>::setError
 // address: 0x19d958

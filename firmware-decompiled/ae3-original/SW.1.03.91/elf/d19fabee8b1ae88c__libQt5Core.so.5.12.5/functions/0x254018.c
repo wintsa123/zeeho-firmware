@@ -1,3 +1,4 @@
+// 功能：QDir：设置 SearchPaths。
 // rea decompile_all
 // name: QDir::setSearchPaths
 // address: 0x254018

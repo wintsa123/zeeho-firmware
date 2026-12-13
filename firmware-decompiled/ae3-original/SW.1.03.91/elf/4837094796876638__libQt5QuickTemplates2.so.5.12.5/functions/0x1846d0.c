@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Light。
 // rea decompile_all
 // name: QQuickPalette::setLight
 // address: 0x1846d0

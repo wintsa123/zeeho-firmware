@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、QV4::Value::sameValueZero 的调用。
 // rea decompile_all
 // name: FUN_00269848
 // address: 0x269848

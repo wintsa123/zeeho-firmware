@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ADDMUpgrade 日志“Initializing addm upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::initialize
 // address: 0x2a97ec

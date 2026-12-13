@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_inet_hook2str，不传入参数。
 // rea decompile_all
 // name: nfnl_inet_hook2str
 // address: 0x108c20

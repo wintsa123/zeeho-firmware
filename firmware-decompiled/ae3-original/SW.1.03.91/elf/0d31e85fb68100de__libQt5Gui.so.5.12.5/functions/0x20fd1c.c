@@ -1,3 +1,4 @@
+// 功能：QWindowPrivate：更新 SiblingPosition。
 // rea decompile_all
 // name: QWindowPrivate::updateSiblingPosition
 // address: 0x20fd1c

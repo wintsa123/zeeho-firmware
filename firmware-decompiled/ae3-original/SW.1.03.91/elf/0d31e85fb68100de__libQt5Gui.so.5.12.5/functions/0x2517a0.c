@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QGuiApplication::primaryScreen 的调用。
 // rea decompile_all
 // name: QPixmap::grabWindow
 // address: 0x2517a0

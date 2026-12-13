@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::utils::CFThreadPool,std::default_delete<mmi::utils::CFThreadPool>>::_M_ptr
 // address: 0x14e2d0

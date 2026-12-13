@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickGradient::QQuickGradient。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGradient::QQuickGradient
 // address: 0x111060

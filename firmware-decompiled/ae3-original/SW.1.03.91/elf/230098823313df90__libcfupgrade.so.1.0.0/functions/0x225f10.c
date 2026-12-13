@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_store_code。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::__detail::_Select1st,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_store_code
 // address: 0x225f10

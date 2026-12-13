@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_generic_close 的调用。
 // rea decompile_all
 // name: FUN_00186094
 // address: 0x186094

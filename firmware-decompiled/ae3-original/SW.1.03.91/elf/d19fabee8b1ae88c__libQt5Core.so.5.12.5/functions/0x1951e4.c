@@ -1,3 +1,4 @@
+// 功能：QVariantAnimationPrivate：读取 Interpolator。
 // rea decompile_all
 // name: QVariantAnimationPrivate::getInterpolator
 // address: 0x1951e4

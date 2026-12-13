@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::power::PowerRpcListener,std::allocator<mmi::power::PowerRpcListener>,std::weak_ptr<mmi::power::PowerManager>&>
 // address: 0x15aaa4

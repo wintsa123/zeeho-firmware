@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QUrl::isLocalFile，不传入参数。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::isSupportedUrl
 // address: 0x229fec

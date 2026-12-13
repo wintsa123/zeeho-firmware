@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSearchValidateNormalResult，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSearchValidateNormalResult
 // address: 0x2421d0

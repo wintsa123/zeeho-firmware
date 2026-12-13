@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::_M_realloc_insert<S19Segment>
 // address: 0x224c70

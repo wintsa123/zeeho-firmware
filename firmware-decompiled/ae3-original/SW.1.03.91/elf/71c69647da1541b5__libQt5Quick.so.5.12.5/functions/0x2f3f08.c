@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 PerformanceHint。
 // rea decompile_all
 // name: QQuickPaintedItem::setPerformanceHint
 // address: 0x2f3f08

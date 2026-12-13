@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_make、strdup 的调用。
 // rea decompile_all
 // name: snd_config_imake_string
 // address: 0x13b434

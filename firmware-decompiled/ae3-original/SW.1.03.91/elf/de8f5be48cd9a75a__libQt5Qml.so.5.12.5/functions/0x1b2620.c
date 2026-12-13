@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modelIndex。
 // rea decompile_all
 // name: QQmlDelegateModel::modelIndex
 // address: 0x1b2620

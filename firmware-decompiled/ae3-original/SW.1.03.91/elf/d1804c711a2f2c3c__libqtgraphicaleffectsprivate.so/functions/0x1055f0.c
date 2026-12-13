@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toBool。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toBool
 // address: 0x1055f0

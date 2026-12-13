@@ -1,3 +1,4 @@
+// 功能：BufferListManager：判断是否为 ListEmpty。
 // rea decompile_all
 // name: android::BufferListManager::isListEmpty
 // address: 0x11f6c0

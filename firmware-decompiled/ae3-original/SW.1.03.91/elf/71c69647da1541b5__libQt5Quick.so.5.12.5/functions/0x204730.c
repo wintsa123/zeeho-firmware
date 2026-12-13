@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 FiltersChildMouseEvents。
 // rea decompile_all
 // name: QQuickItem::setFiltersChildMouseEvents
 // address: 0x204730

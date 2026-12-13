@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QResource::isValid 的调用。
 // rea decompile_all
 // name: FUN_00267a60
 // address: 0x267a60

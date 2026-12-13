@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ffi_raw_size
 // address: 0x101e3c

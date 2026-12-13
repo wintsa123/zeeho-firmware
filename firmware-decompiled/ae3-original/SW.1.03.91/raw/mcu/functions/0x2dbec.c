@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 *DAT_0002dbf4。
 // rea decompile_all
 // name: FUN_0002dbec
 // address: 0x2dbec

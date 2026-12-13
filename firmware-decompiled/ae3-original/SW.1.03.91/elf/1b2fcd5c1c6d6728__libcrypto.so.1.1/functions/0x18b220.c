@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0018afa8 并返回其结果。
 // rea decompile_all
 // name: ASN1_item_ex_new
 // address: 0x18b220

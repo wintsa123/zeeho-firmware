@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00119f88、FUN_00118050。
 // rea decompile_all
 // name: tanl
 // address: 0x11db90

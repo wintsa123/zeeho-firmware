@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdateFrameWqMatrix。
 // rea decompile_all
 // name: Avs2UpdateFrameWqMatrix
 // address: 0x101ee0

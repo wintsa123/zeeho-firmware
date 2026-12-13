@@ -1,3 +1,4 @@
+// 功能：调用 VP9FraBuf2MapBuf 并返回其结果。
 // rea decompile_all
 // name: VP9FraBuf2MapBuf
 // address: 0x104a30

@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_deleter：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
 // address: 0x19cf98

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECFTPDownLoadFileStatus 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECFTPDownLoadFileStatus
 // address: 0x141508

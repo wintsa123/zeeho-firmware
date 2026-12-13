@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBccmdReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBccmdReq_struct
 // address: 0x239830

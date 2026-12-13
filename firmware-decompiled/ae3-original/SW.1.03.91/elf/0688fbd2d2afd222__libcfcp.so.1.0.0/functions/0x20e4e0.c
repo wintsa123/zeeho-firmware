@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__detail::_Node_iterator<std::__cxx11::string,true,true>,bool>::pair<std::__detail::_Node_iterator<std::__cxx11::string,true,true>,bool,true>
 // address: 0x20e4e0

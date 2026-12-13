@@ -1,3 +1,4 @@
+// 功能：ECHIDTransfer：注册 Hid。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTransfer::registerHid
 // address: 0x2bf870

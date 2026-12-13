@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddSecurityInReq 消息。
 // rea decompile_all
 // name: CsrBtHiddSecurityInReqSer
 // address: 0x484fb8

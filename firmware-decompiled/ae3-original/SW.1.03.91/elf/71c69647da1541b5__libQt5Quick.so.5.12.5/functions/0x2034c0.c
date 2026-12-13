@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 字体。
 // rea decompile_all
 // name: QQuickTextEdit::setFont
 // address: 0x2034c0

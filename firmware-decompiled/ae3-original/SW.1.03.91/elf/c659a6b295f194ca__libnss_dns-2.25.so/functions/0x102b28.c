@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dn_skipname、__dn_expand 的调用。
 // rea decompile_all
 // name: FUN_00102b28
 // address: 0x102b28

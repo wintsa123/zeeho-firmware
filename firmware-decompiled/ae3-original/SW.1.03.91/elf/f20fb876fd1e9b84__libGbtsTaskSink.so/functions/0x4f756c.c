@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_unregister_cfm、CsrPmemFree 的调用。
 // rea decompile_all
 // name: rfc_handle_unregister_req
 // address: 0x4f756c

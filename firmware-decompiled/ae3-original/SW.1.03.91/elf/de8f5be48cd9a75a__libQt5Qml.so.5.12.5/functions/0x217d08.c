@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Object::virtualResolveLookupGetter。
 // rea decompile_all
 // name: FUN_00217d08
 // address: 0x217d08

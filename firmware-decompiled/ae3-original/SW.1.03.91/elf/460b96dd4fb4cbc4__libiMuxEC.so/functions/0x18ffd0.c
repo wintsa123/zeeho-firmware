@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thread_free，不传入参数。
 // rea decompile_all
 // name: thread_free
 // address: 0x18ffd0

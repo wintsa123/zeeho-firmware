@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、L2CA_FreePrimitive 的调用。
 // rea decompile_all
 // name: sdp_l2cap_deinit
 // address: 0x4b6d00

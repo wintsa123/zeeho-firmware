@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_List_Iterate，不传入参数。
 // rea decompile_all
 // name: FT_List_Iterate
 // address: 0x10c0a0

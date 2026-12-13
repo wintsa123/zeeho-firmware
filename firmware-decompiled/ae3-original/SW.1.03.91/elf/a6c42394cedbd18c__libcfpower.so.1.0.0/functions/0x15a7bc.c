@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::power::IPowerObserver>,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>::_Vector_base
 // address: 0x15a7bc

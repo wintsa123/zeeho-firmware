@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Object。
 // rea decompile_all
 // name: QJSValue::isObject
 // address: 0x214050

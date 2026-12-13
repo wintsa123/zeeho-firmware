@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：注册 Observer。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::registerObserver
 // address: 0x166bd0

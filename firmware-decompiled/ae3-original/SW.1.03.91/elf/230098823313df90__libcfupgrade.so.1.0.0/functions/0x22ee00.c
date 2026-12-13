@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_v。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<unsigned_int_const,std::vector<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::allocator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>>>::_M_v
 // address: 0x22ee00

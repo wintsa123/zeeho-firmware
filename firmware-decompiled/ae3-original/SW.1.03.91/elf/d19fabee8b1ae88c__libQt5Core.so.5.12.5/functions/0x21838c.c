@@ -1,3 +1,4 @@
+// 功能：QTimeZone：比较两个值是否相等。
 // rea decompile_all
 // name: QTimeZone::operator==
 // address: 0x21838c

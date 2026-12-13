@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::boot_animation::BootAnimationRpcRequestHandler>::shared_ptr<std::allocator<mmi::boot_animation::BootAnimationRpcRequestHandler>,mmi::boot_animation::BootAnimationService*>
 // address: 0x16583c

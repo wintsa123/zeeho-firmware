@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：设置 MouseEventCapsAndVelocity。
 // rea decompile_all
 // name: QGuiApplicationPrivate::setMouseEventCapsAndVelocity
 // address: 0x206c4c

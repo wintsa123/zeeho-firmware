@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BccmdHeaderInterpretation、read_handle 的调用。
 // rea decompile_all
 // name: bccmd_handle
 // address: 0x17769c

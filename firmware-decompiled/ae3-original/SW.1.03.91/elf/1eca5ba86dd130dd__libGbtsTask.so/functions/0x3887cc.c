@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrIsSpace 的调用。
 // rea decompile_all
 // name: FUN_003887cc
 // address: 0x3887cc

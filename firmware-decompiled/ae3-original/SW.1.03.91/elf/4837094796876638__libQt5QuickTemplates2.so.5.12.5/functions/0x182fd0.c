@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 From。
 // rea decompile_all
 // name: QQuickSpinBox::setFrom
 // address: 0x182fd0

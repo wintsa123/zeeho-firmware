@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GetGnuTLSLoglevel。
 // rea decompile_all
 // name: <EXTERNAL>::GetGnuTLSLoglevel
 // address: 0x1021d0

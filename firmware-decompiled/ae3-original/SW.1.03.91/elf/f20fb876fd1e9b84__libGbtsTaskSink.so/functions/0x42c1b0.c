@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvDelayReportInd 消息。
 // rea decompile_all
 // name: CsrBtAvDelayReportIndSer
 // address: 0x42c1b0

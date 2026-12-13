@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_multistream_decoder_ctl、opus_decoder_get_size 的调用。
 // rea decompile_all
 // name: FUN_00117550
 // address: 0x117550

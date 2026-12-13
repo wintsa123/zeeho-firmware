@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postRequestGetRegion。
 // rea decompile_all
 // name: mmi::log::LogService::postRequestGetRegion
 // address: 0x168bd0

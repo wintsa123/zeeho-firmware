@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtRespondCmPortNegInd，不传入参数。
 // rea decompile_all
 // name: CsrBtRespondCmPortNegInd
 // address: 0x242a80

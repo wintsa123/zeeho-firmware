@@ -1,3 +1,4 @@
+// 功能：构造 QSystemLocale 对象。
 // rea decompile_all
 // name: QSystemLocale::QSystemLocale
 // address: 0x190030

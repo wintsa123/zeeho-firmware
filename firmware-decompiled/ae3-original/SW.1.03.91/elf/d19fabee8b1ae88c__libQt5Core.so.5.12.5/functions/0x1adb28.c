@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 updateInsertIndex、insertResultItemIfValid 的调用。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::insertResultItem
 // address: 0x1adb28

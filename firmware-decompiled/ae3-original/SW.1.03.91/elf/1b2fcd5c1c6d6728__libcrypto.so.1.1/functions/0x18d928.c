@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_local、OPENSSL_sk_free 的调用。
 // rea decompile_all
 // name: FUN_0018d928
 // address: 0x18d928

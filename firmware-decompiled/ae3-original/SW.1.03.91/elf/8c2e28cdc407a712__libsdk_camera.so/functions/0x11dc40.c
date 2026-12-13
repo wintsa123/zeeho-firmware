@@ -1,3 +1,4 @@
+// 功能：调用 generatepicFile 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::generatepicFile
 // address: 0x11dc40

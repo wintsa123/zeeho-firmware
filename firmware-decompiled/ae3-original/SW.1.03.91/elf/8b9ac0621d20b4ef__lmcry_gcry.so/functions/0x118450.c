@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0016d998。
 // rea decompile_all
 // name: rsrtIsInit
 // address: 0x118450

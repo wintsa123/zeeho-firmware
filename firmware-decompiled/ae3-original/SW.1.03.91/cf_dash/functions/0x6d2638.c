@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 wifiJsonReady 信号。
 // rea decompile_all
 // name: StateBarPage::wifiJsonReady
 // address: 0x6d2638

@@ -1,3 +1,4 @@
+// 功能：构造 numpunct 对象。
 // rea decompile_all
 // name: std::numpunct<wchar_t>::numpunct
 // address: 0x2471f8

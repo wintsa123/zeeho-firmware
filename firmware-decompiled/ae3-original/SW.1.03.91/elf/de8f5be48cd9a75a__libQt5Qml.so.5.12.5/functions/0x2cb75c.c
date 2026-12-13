@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：检查是否具有 NotifySignal。
 // rea decompile_all
 // name: QQmlProperty::hasNotifySignal
 // address: 0x2cb75c

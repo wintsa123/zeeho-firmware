@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4CheckVEBusy。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4CheckVEBusy
 // address: 0x103270

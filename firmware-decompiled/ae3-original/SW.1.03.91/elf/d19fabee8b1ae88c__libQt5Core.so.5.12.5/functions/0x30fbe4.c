@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QString::arg 的调用。
 // rea decompile_all
 // name: FUN_0030fbe4
 // address: 0x30fbe4

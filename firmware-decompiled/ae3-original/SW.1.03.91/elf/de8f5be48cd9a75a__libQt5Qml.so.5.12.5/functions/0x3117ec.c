@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJavaScriptExpression::function、QString::asprintf 的调用。
 // rea decompile_all
 // name: QQmlBinding::expressionIdentifier
 // address: 0x3117ec

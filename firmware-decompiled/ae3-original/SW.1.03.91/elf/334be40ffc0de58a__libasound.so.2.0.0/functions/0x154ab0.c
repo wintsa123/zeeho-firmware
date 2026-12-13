@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_1[2] 与掩码 1 按位与的结果是否为零。
 // rea decompile_all
 // name: snd1_interval_add
 // address: 0x154ab0

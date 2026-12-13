@@ -1,3 +1,4 @@
+// 功能：写入 Longitude。
 // rea decompile_all
 // name: writeLongitude
 // address: 0x10b594

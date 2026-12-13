@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: h264InitRcParam
 // address: 0x12be64

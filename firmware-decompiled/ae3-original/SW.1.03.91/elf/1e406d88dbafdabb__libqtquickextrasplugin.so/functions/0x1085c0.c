@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPropertyAnimation::QPropertyAnimation。
 // rea decompile_all
 // name: <EXTERNAL>::QPropertyAnimation::QPropertyAnimation
 // address: 0x1085c0

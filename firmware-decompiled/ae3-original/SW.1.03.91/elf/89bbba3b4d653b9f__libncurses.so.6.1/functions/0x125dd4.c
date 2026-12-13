@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
 // rea decompile_all
 // name: _nc_set_source
 // address: 0x125dd4

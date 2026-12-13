@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 where_history、previous_history 的调用。
 // rea decompile_all
 // name: FUN_0012d17c
 // address: 0x12d17c

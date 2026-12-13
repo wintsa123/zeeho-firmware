@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 implicitWidthChanged 信号。
 // rea decompile_all
 // name: QQuickItem::implicitWidthChanged
 // address: 0x2aeeb0

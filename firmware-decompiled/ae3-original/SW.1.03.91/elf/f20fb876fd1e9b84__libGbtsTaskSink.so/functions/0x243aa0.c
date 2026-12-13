@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUtf82Ucs2ByteString，不传入参数。
 // rea decompile_all
 // name: CsrUtf82Ucs2ByteString
 // address: 0x243aa0

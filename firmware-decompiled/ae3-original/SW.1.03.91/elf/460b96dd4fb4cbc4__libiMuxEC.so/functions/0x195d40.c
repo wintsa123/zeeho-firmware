@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_CTX_get1_chain 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_CTX_get1_chain
 // address: 0x195d40

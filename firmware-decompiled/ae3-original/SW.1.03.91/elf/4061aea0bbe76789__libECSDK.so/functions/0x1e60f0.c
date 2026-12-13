@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPhoneAppVersionCode。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneAppVersionCode
 // address: 0x1e60f0

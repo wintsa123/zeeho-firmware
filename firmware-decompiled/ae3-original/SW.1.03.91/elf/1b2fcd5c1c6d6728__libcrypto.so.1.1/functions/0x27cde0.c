@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_policies
 // address: 0x27cde0

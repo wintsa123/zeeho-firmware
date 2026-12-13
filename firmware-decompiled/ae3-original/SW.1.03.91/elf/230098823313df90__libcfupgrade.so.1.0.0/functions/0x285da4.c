@@ -1,3 +1,4 @@
+// 功能：function：交换对象内容。
 // rea decompile_all
 // name: std::function<void(unsigned_long,unsigned_long)>::swap
 // address: 0x285da4

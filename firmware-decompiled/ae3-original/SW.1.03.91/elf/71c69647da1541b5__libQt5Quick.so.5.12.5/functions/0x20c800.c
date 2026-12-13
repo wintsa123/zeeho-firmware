@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterClipNode。
 // rea decompile_all
 // name: QSGNodeUpdater::enterClipNode
 // address: 0x20c800

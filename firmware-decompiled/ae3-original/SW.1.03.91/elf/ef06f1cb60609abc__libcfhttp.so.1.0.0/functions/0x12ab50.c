@@ -1,3 +1,4 @@
+// 功能：解引用 _Node_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>,false,true>::operator*
 // address: 0x12ab50

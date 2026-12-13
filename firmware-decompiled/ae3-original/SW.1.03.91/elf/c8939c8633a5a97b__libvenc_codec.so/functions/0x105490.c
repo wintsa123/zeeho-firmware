@@ -1,3 +1,4 @@
+// 功能：初始化 dynamicMe。
 // rea decompile_all
 // name: init_dynamicMe
 // address: 0x105490

@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 8 处的字段。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::first
 // address: 0x20eb7c

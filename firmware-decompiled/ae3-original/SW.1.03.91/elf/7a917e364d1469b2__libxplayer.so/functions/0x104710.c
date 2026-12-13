@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetSubtitleStreamInfo。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetSubtitleStreamInfo
 // address: 0x104710

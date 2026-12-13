@@ -1,3 +1,4 @@
+// 功能：返回表达式 ABS(param_1) + ABS(param_2) 的值。
 // rea decompile_all
 // name: FUN_001ba9d0
 // address: 0x1ba9d0

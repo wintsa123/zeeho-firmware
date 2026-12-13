@@ -1,3 +1,4 @@
+// 功能：处理 AvGetCapabilitiesCfm。
 // rea decompile_all
 // name: handleAvGetCapabilitiesCfm
 // address: 0x2d6b38

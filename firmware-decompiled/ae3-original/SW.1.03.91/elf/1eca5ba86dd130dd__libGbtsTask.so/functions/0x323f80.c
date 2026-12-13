@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: callGetStringStatus
 // address: 0x323f80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlError::setUrl。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlError::setUrl
 // address: 0x20be00

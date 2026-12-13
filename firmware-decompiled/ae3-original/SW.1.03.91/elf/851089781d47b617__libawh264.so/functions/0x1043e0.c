@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264InitFuncCtrlRegister。
 // rea decompile_all
 // name: H264InitFuncCtrlRegister
 // address: 0x1043e0

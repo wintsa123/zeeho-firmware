@@ -1,3 +1,4 @@
+// 功能：调用 X509_verify_cert_error_string 并返回其结果。
 // rea decompile_all
 // name: X509_verify_cert_error_string
 // address: 0x193a40

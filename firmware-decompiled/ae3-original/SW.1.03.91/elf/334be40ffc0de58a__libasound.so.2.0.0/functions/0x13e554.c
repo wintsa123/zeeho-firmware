@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: snd1_config_set_hop
 // address: 0x13e554

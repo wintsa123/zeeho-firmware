@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_cast_to_float 的调用。
 // rea decompile_all
 // name: libconfig::Setting::lookupValue
 // address: 0x10ee5c

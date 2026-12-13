@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyValueInterceptorCast。
 // rea decompile_all
 // name: QQmlType::propertyValueInterceptorCast
 // address: 0x1af100

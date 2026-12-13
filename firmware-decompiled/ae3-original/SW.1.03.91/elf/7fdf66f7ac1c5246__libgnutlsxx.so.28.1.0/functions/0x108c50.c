@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_auth_server_get_type。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_auth_server_get_type
 // address: 0x108c50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 specificity。
 // rea decompile_all
 // name: QCss::Selector::specificity
 // address: 0x1ec180

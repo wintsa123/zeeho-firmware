@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 sourceItemChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceItemChanged
 // address: 0x3786e0

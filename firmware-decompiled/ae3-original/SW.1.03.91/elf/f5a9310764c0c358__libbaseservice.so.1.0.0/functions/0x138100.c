@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _mmi_vlog。
 // rea decompile_all
 // name: <EXTERNAL>::_mmi_vlog
 // address: 0x138100

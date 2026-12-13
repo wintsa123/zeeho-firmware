@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、BIO_set_init 的调用。
 // rea decompile_all
 // name: FUN_0021592c
 // address: 0x21592c

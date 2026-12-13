@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTransportName。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::getTransportName
 // address: 0x1e6c50

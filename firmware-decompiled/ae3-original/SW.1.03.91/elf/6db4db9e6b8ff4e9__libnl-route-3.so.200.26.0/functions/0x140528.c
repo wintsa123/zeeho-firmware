@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data_check 的调用。
 // rea decompile_all
 // name: rtnl_htb_set_rate2quantum
 // address: 0x140528

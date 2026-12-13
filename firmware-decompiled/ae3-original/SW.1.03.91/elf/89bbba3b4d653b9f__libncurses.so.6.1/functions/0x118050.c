@@ -1,3 +1,4 @@
+// 功能：判断是否为 notimeout。
 // rea decompile_all
 // name: is_notimeout
 // address: 0x118050

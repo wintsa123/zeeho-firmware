@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlData::createPropertyCache。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlData::createPropertyCache
 // address: 0x20a220

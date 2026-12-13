@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_free_default，不传入参数。
 // rea decompile_all
 // name: png_free_default
 // address: 0x105430

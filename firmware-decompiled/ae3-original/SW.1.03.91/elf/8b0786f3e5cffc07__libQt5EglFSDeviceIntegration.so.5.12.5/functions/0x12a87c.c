@@ -1,3 +1,4 @@
+// 功能：析构 QEglFSWindow 对象。
 // rea decompile_all
 // name: QEglFSWindow::~QEglFSWindow
 // address: 0x12a87c

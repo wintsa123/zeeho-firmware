@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_trust_list_add_system_trust。
 // rea decompile_all
 // name: gnutls_certificate_set_x509_system_trust
 // address: 0x161dfc

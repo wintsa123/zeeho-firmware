@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、memcpy 的调用。
 // rea decompile_all
 // name: __libc_dynarray_emplace_enlarge
 // address: 0x177688

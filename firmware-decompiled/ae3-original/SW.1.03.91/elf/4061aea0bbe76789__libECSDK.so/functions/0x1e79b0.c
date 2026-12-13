@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 EncryptedHUID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setEncryptedHUID
 // address: 0x1e79b0

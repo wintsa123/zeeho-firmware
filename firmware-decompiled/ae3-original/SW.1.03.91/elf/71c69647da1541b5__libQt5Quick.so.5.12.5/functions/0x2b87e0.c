@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 Left。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setLeft
 // address: 0x2b87e0

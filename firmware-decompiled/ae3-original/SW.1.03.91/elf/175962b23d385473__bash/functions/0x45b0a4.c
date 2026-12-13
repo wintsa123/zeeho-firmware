@@ -1,3 +1,4 @@
+// 功能：初始化 readline。
 // rea decompile_all
 // name: initialize_readline
 // address: 0x45b0a4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 derwin，不传入参数。
 // rea decompile_all
 // name: derwin
 // address: 0x114010

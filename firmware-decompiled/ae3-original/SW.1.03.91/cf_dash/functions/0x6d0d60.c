@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicPage 的 isVolumeShowChanged 信号。
 // rea decompile_all
 // name: BTMusicPage::isVolumeShowChanged
 // address: 0x6d0d60

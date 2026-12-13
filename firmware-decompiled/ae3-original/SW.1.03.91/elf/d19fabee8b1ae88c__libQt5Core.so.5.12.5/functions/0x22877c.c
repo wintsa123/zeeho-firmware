@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x2c) 的值。
 // rea decompile_all
 // name: QRegularExpressionMatch::matchOptions
 // address: 0x22877c

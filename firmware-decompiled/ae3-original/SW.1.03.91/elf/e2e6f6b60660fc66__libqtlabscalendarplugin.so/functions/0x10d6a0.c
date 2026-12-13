@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::itemGeometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::itemGeometryChanged
 // address: 0x10d6a0

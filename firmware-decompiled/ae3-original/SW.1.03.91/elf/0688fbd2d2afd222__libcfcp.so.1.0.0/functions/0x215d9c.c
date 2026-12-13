@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::default_delete<mmi::cp::CpRpcRequestHandler>>
 // address: 0x215d9c

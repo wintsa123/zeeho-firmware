@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<unsigned_char>>::_S_select_on_copy
 // address: 0x192498

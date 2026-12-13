@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_set_passkey。
 // rea decompile_all
 // name: <EXTERNAL>::gap_set_passkey
 // address: 0x11a2f0

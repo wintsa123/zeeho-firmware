@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTmBlueCoreTransportMsgTx，不传入参数。
 // rea decompile_all
 // name: CsrTmBlueCoreTransportMsgTx
 // address: 0x235bc0

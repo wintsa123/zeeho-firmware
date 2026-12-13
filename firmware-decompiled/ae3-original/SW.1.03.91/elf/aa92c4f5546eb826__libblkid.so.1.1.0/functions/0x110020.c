@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_probe_reset_buffers、getpid 的调用。
 // rea decompile_all
 // name: blkid_probe_step_back
 // address: 0x110020

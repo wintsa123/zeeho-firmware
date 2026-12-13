@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _hs_history_patsearch，不传入参数。
 // rea decompile_all
 // name: _hs_history_patsearch
 // address: 0x115410

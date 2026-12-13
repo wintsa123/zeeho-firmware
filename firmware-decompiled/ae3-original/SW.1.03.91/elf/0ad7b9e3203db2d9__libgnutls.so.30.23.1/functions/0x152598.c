@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_pubkey_export_gost_raw2。
 // rea decompile_all
 // name: FUN_00152598
 // address: 0x152598

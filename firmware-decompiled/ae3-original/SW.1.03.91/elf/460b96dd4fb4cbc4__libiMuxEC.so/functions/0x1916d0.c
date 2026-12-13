@@ -1,3 +1,4 @@
+// 功能：调用 RSA_sign_ASN1_OCTET_STRING 并返回其结果。
 // rea decompile_all
 // name: RSA_sign_ASN1_OCTET_STRING
 // address: 0x1916d0

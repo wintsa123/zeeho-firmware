@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::upgrade::PackageFileInfo,mmi::upgrade::PackageFileInfo&>
 // address: 0x223ea0

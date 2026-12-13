@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_af_data，不传入参数。
 // rea decompile_all
 // name: rtnl_link_af_data
 // address: 0x11bb10

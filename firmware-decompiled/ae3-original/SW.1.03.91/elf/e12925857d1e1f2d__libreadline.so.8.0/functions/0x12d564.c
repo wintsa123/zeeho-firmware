@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_backward_kill_line、rl_end_of_line 的调用。
 // rea decompile_all
 // name: rl_kill_line
 // address: 0x12d564

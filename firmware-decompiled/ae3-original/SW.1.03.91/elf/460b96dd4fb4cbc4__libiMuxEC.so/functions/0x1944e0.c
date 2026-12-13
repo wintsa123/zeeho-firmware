@@ -1,3 +1,4 @@
+// 功能：调用 BIO_snprintf 并返回其结果。
 // rea decompile_all
 // name: BIO_snprintf
 // address: 0x1944e0

@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：设置 Mirror。
 // rea decompile_all
 // name: QQuickImageBase::setMirror
 // address: 0x31a2dc

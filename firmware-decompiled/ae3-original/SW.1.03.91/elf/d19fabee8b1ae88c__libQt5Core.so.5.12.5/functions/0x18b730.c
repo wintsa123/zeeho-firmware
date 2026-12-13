@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nullDevice。
 // rea decompile_all
 // name: QProcess::nullDevice
 // address: 0x18b730

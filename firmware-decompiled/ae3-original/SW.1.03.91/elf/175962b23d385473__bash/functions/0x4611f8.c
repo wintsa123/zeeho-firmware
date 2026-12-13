@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_create、glob_filename 的调用。
 // rea decompile_all
 // name: gen_compspec_completions
 // address: 0x4611f8

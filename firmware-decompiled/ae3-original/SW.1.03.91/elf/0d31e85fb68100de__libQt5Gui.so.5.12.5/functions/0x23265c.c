@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：检查是否具有 Extension。
 // rea decompile_all
 // name: QOpenGLContext::hasExtension
 // address: 0x23265c

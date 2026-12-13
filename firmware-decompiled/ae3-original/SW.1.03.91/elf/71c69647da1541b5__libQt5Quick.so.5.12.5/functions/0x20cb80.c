@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：添加 Child。
 // rea decompile_all
 // name: QQuickItemPrivate::addChild
 // address: 0x20cb80

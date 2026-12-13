@@ -1,3 +1,4 @@
+// 功能：将调用转交给 failed。
 // rea decompile_all
 // name: std::ostreambuf_iterator<char,std::char_traits<char>>::failed
 // address: 0x1660b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::QQuickSpriteEngine。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::QQuickSpriteEngine
 // address: 0x11ce80

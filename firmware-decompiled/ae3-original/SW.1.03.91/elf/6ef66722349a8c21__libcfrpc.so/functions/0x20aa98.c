@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、error::get_system_category 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::get_last_error
 // address: 0x20aa98

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 VehicleControllerInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendVehicleControllerInfoData
 // address: 0x1aec20

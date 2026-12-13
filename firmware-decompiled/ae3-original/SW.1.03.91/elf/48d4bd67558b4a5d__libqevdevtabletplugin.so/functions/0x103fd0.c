@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageLogger::warning。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageLogger::warning
 // address: 0x103fd0

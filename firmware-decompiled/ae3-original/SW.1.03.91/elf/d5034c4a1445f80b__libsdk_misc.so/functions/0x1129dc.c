@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setpriority、prctl 的调用。
 // rea decompile_all
 // name: thread_data_t::trampoline
 // address: 0x1129dc

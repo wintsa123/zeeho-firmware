@@ -1,3 +1,4 @@
+// 功能：调用 Ate::screenColorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005c17c8
 // address: 0x5c17c8

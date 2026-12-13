@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：解析 AndTransferS19FileStream。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::parseAndTransferS19FileStream
 // address: 0x229140

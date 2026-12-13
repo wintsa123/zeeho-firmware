@@ -1,3 +1,4 @@
+// 功能：ThemeManager：重置 Theme。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::resetTheme
 // address: 0x150d50

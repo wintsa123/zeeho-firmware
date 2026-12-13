@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_strnequal 的调用。
 // rea decompile_all
 // name: FUN_00134c68
 // address: 0x134c68

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasDefaultAlphaBuffer，不传入参数。
 // rea decompile_all
 // name: QQuickWindow::hasDefaultAlphaBuffer
 // address: 0x2083a0

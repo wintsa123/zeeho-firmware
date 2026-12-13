@@ -1,3 +1,4 @@
+// 功能：读取 QQuickSwitch 的位置。
 // rea decompile_all
 // name: QQuickSwitch::position
 // address: 0x1cf3d0

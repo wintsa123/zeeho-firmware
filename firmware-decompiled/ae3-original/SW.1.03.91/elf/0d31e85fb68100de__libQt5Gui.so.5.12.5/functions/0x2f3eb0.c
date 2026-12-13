@@ -1,3 +1,4 @@
+// 功能：QColor：执行赋值操作。
 // rea decompile_all
 // name: QColor::operator=
 // address: 0x2f3eb0

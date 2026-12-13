@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_CTX_set_purpose 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_CTX_set_purpose
 // address: 0x190b70

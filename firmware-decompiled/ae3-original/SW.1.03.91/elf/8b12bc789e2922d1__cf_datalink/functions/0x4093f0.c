@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::streambuf::overflow。
 // rea decompile_all
 // name: <EXTERNAL>::std::streambuf::overflow
 // address: 0x4093f0

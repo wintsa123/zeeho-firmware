@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 number_of_args、valid_array_reference 的调用。
 // rea decompile_all
 // name: FUN_00444400
 // address: 0x444400

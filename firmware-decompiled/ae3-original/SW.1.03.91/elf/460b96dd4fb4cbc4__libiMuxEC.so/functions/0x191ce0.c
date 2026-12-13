@@ -1,3 +1,4 @@
+// 功能：调用 CONF_get1_default_config_file 并返回其结果。
 // rea decompile_all
 // name: CONF_get1_default_config_file
 // address: 0x191ce0

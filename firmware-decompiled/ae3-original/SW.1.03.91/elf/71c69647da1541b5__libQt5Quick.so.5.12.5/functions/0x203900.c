@@ -1,3 +1,4 @@
+// 功能：析构 QSGPlainTexture 对象。
 // rea decompile_all
 // name: QSGPlainTexture::~QSGPlainTexture
 // address: 0x203900

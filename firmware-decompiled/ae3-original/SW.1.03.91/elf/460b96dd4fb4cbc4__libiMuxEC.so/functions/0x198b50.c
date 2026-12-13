@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RSA_OAEP_PARAMS_new，不传入参数。
 // rea decompile_all
 // name: RSA_OAEP_PARAMS_new
 // address: 0x198b50

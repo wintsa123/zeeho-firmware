@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_session_next_chan，不传入参数。
 // rea decompile_all
 // name: fuse_session_next_chan
 // address: 0x1081c0

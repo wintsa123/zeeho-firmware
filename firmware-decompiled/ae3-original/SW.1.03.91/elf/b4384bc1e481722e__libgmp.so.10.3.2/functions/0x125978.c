@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、__gmpn_mul_1 的调用。
 // rea decompile_all
 // name: __gmpn_sqr_basecase
 // address: 0x125978

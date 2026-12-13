@@ -1,3 +1,4 @@
+// 功能：调用 ConfigNewAudioAviReadContextIndexMode 并返回其结果。
 // rea decompile_all
 // name: ConfigNewAudioAviReadContextIndexMode
 // address: 0x10d910

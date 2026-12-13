@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QVariant::toHash。
 // rea decompile_all
 // name: FUN_002fac70
 // address: 0x2fac70

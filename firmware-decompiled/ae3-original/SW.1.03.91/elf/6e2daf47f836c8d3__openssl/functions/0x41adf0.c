@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_check_nonce。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_check_nonce
 // address: 0x41adf0

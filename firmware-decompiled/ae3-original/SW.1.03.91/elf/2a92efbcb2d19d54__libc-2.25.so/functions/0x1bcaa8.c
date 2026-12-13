@@ -1,3 +1,4 @@
+// 功能：打开文件并返回描述符。
 // rea decompile_all
 // name: open
 // address: 0x1bcaa8

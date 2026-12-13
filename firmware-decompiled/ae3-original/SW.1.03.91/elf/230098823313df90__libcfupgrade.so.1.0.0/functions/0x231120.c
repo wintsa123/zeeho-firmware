@@ -1,3 +1,4 @@
+// 功能：将调用转交给 serializeFirmInfo。
 // rea decompile_all
 // name: mmi::upgrade::serializeFirmInfo
 // address: 0x231120

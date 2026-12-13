@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_get_default_digest_nid。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_get_default_digest_nid
 // address: 0x41e870

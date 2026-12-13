@@ -1,3 +1,4 @@
+// 功能：将调用转交给 globalMatch，不传入参数。
 // rea decompile_all
 // name: QRegularExpression::globalMatch
 // address: 0x18b470

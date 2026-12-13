@@ -1,3 +1,4 @@
+// 功能：调用 SwFlushBits 并返回其结果。
 // rea decompile_all
 // name: SwFlushBits
 // address: 0x1050e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdx_codec_get_id、bytestream_get_buffer 的调用。
 // rea decompile_all
 // name: ogm_header
 // address: 0x19c584

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stringProperty。
 // rea decompile_all
 // name: QTextFormat::stringProperty
 // address: 0x1eb030

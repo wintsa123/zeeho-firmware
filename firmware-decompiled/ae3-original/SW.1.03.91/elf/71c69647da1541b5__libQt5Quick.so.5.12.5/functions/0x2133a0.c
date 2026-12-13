@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileData::logName。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileData::logName
 // address: 0x2133a0

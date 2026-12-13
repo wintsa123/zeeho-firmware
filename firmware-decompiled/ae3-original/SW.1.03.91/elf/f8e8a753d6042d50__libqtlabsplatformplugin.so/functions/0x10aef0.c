@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickPixmap::~QQuickPixmap。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPixmap::~QQuickPixmap
 // address: 0x10aef0

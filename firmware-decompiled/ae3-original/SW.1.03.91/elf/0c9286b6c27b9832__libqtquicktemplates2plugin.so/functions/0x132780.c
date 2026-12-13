@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDialog::QQuickDialog。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDialog::QQuickDialog
 // address: 0x132780

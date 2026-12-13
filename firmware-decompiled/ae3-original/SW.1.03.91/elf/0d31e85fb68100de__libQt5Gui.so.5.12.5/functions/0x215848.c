@@ -1,3 +1,4 @@
+// 功能：析构 QOffscreenSurface 对象。
 // rea decompile_all
 // name: QOffscreenSurface::~QOffscreenSurface
 // address: 0x215848

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNull。
 // rea decompile_all
 // name: QIconEngine::isNull
 // address: 0x1e0fd0

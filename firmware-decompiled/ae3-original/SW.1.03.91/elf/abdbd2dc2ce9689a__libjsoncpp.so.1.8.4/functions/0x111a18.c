@@ -1,3 +1,4 @@
+// 功能：OurReader：读取 String。
 // rea decompile_all
 // name: Json::OurReader::readString
 // address: 0x111a18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、LZCOUNT 的调用。
 // rea decompile_all
 // name: kbase_mmu_hw_do_operation
 // address: 0x135b20

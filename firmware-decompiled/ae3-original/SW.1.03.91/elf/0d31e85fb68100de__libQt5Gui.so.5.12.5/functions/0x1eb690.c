@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isIdentity。
 // rea decompile_all
 // name: QTransform::isIdentity
 // address: 0x1eb690

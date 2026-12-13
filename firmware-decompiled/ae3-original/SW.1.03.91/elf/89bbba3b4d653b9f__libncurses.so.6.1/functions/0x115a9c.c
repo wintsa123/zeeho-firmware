@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_nc_doalloc 的调用。
 // rea decompile_all
 // name: _nc_reserve_pairs
 // address: 0x115a9c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::setCapStyle。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::setCapStyle
 // address: 0x209fa0

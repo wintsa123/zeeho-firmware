@@ -1,3 +1,4 @@
+// 功能：将调用转交给 klogFacilIntMsg，不传入参数。
 // rea decompile_all
 // name: klogFacilIntMsg
 // address: 0x1015c0

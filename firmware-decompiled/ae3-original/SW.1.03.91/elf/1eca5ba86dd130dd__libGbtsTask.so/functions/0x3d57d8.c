@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdGattDbAddSubscriber 的调用。
 // rea decompile_all
 // name: CsrBtSdDiscoverGattDatabaseReqIdleState
 // address: 0x3d57d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtls1_buffer_message，不传入参数。
 // rea decompile_all
 // name: dtls1_buffer_message
 // address: 0x199010

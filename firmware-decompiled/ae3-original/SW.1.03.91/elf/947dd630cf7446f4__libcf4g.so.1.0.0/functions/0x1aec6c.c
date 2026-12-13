@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：处理 GetBasicSuccess 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::onGetBasicSuccess
 // address: 0x1aec6c

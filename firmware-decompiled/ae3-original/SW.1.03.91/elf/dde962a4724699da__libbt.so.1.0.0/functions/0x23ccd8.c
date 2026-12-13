@@ -1,3 +1,4 @@
+// 功能：析构 MusicInfo 对象。
 // rea decompile_all
 // name: mmi::bt::MusicInfo::~MusicInfo
 // address: 0x23ccd8

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathAttribute::nameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002586a8
 // address: 0x2586a8

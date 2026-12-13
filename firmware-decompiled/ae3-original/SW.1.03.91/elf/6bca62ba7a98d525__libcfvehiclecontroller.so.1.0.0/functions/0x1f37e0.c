@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetSetting<mmi::vehicle_controller::EasyRideSetting>
 // address: 0x1f37e0

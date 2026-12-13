@@ -1,3 +1,4 @@
+// 功能：读取 QQmlFile 的尺寸。
 // rea decompile_all
 // name: QQmlFile::size
 // address: 0x310630

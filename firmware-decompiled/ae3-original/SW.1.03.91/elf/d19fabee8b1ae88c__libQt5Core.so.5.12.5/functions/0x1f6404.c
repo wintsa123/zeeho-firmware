@@ -1,3 +1,4 @@
+// 功能：QRingBuffer：读取 Line。
 // rea decompile_all
 // name: QRingBuffer::readLine
 // address: 0x1f6404

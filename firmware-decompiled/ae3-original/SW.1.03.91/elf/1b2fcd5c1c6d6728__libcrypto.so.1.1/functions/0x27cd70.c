@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x2c 处的字段。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set_auth_level
 // address: 0x27cd70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prePositioning。
 // rea decompile_all
 // name: QQuickBasePositioner::prePositioning
 // address: 0x20e650

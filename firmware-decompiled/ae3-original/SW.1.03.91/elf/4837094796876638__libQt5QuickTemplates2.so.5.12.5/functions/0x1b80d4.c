@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b8028。
 // rea decompile_all
 // name: QQuickPopup::marginsChange
 // address: 0x1b80d4

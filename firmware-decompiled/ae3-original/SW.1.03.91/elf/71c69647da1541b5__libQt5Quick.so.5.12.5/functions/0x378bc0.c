@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x78] & 1 的值。
 // rea decompile_all
 // name: QQuickShaderEffectSource::live
 // address: 0x378bc0

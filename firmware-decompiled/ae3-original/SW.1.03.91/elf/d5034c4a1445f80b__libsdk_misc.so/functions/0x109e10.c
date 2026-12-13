@@ -1,3 +1,4 @@
+// 功能：调用 bytesPerLine 并返回其结果。
 // rea decompile_all
 // name: android::HexDump::bytesPerLine
 // address: 0x109e10

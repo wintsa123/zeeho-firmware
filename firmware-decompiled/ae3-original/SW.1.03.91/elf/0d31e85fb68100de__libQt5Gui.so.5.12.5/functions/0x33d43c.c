@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Image。
 // rea decompile_all
 // name: QPainter::drawImage
 // address: 0x33d43c

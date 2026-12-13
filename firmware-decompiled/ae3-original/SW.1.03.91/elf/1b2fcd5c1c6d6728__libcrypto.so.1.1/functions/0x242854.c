@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_SIG_get0、PKCS12_item_decrypt_d2i 的调用。
 // rea decompile_all
 // name: PKCS8_decrypt
 // address: 0x242854

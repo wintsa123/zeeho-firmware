@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPage::footer。
 // rea decompile_all
 // name: QQuickDialog::footer
 // address: 0x1a4b60

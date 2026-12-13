@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 NormalizedTypedef。
 // rea decompile_all
 // name: QMetaType::registerNormalizedTypedef
 // address: 0x2d6860

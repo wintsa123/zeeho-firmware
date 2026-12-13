@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、gettimeofday 的调用。
 // rea decompile_all
 // name: gap_set_local_name
 // address: 0x339270

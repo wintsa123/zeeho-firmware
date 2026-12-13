@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 Typedef。
 // rea decompile_all
 // name: QMetaType::registerTypedef
 // address: 0x2d6a24

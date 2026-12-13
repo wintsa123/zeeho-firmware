@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、strrchr 的调用。
 // rea decompile_all
 // name: FUN_002cec60
 // address: 0x2cec60

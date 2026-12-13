@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_new_lock，不传入参数。
 // rea decompile_all
 // name: mnt_new_lock
 // address: 0x10bf80

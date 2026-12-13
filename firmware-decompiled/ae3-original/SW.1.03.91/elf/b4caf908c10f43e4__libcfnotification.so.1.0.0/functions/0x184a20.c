@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<void(mmi::mmi_error_t)>::operator()
 // address: 0x184a20

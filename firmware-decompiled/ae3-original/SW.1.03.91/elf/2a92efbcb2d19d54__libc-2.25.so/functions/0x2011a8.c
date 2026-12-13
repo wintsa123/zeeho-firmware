@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __nss_passwd_lookup2。
 // rea decompile_all
 // name: __nss_passwd_lookup
 // address: 0x2011a8

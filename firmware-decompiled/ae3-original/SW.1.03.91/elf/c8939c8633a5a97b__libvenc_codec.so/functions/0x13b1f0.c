@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 3000 处的操作。
 // rea decompile_all
 // name: rc_init_gop_params
 // address: 0x13b1f0

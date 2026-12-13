@@ -1,3 +1,4 @@
+// 功能：构造 __shared_mutex_pthread 对象。
 // rea decompile_all
 // name: std::__shared_mutex_pthread::__shared_mutex_pthread
 // address: 0x187a98

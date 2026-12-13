@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::IRpcListenHandler>::shared_ptr<mmi::utils::BaseServiceListenHandler,void>
 // address: 0x13a420

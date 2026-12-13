@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clone。
 // rea decompile_all
 // name: std::string::_Rep::_M_clone
 // address: 0x1ea500

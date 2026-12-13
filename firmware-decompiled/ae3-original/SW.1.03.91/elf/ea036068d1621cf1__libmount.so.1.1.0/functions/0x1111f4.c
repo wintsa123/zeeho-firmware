@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: mnt_free_iter
 // address: 0x1111f4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIODevice::ungetChar。
 // rea decompile_all
 // name: <EXTERNAL>::QIODevice::ungetChar
 // address: 0x102ae0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::functions、QImage::width 的调用。
 // rea decompile_all
 // name: FUN_003b1f28
 // address: 0x3b1f28

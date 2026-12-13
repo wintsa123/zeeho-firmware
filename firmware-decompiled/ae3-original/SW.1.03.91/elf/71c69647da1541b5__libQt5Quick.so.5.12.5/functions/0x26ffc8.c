@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 Renderer。
 // rea decompile_all
 // name: QSGEngine::createRenderer
 // address: 0x26ffc8

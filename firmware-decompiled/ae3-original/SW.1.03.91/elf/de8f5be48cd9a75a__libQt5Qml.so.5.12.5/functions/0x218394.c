@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::RuntimeHelpers::convertToObject。
 // rea decompile_all
 // name: FUN_00218394
 // address: 0x218394

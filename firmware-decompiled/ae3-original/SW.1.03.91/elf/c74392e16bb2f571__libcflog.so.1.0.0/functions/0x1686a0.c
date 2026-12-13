@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>::operator()
 // address: 0x1686a0

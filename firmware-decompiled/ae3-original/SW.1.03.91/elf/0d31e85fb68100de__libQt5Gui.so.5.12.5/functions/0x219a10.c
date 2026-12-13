@@ -1,3 +1,4 @@
+// 功能：析构 QKeyEvent 对象。
 // rea decompile_all
 // name: QKeyEvent::~QKeyEvent
 // address: 0x219a10

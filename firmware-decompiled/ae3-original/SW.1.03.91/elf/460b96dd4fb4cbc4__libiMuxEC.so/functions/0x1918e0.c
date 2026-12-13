@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_dict_new_iter，不传入参数。
 // rea decompile_all
 // name: plist_dict_new_iter
 // address: 0x1918e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_subject_name、X509_get_issuer_name 的调用。
 // rea decompile_all
 // name: X509_check_issued
 // address: 0x28e174

@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 CameraFlipStatus。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setCameraFlipStatus
 // address: 0x125388

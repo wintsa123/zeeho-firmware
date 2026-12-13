@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __duplocale、__throw_runtime_error 的调用。
 // rea decompile_all
 // name: std::locale::facet::_S_lc_ctype_c_locale
 // address: 0x353110

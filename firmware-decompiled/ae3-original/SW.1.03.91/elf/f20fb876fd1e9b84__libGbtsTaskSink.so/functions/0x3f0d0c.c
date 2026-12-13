@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_inquiry_cancel、CsrBtCmPropgateEvent 的调用。
 // rea decompile_all
 // name: FUN_003f0d0c
 // address: 0x3f0d0c

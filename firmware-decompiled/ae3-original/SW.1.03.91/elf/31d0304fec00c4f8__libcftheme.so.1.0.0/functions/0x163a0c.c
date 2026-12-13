@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>&>
 // address: 0x163a0c

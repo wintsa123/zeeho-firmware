@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpgrt_fopenmem、strcmp 的调用。
 // rea decompile_all
 // name: gcry_get_config
 // address: 0x10d9bc

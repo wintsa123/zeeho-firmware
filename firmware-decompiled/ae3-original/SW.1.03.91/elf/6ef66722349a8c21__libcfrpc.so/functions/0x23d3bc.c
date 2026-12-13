@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>,true>>>::_M_deallocate_buckets
 // address: 0x23d3bc

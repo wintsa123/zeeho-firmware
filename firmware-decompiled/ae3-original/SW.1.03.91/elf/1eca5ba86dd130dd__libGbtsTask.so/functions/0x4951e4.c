@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: CsrBtMapsGetMessageListingHeaderResSerFree
 // address: 0x4951e4

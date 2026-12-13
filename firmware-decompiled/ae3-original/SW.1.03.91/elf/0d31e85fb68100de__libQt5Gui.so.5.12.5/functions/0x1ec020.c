@@ -1,3 +1,4 @@
+// 功能：将调用转交给 child。
 // rea decompile_all
 // name: QStandardItem::child
 // address: 0x1ec020

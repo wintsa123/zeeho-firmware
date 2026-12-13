@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 WrapMode。
 // rea decompile_all
 // name: QQuickText::setWrapMode
 // address: 0x2fa1cc

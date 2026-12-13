@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_clear_flags、BUF_MEM_grow_clean 的调用。
 // rea decompile_all
 // name: FUN_001983e0
 // address: 0x1983e0

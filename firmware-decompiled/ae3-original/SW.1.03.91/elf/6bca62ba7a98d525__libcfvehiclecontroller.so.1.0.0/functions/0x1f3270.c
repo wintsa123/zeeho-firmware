@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 EtcsSet。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleEtcsSet
 // address: 0x1f3270

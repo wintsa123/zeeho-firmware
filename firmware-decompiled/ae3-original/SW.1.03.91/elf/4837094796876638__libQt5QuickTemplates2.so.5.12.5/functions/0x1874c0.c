@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTheme 对象。
 // rea decompile_all
 // name: QQuickTheme::~QQuickTheme
 // address: 0x1874c0

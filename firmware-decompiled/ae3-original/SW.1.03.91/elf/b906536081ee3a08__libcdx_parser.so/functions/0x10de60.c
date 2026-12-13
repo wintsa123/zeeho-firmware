@@ -1,3 +1,4 @@
+// 功能：调用 AviBuildIdxForIndexMode 并返回其结果。
 // rea decompile_all
 // name: AviBuildIdxForIndexMode
 // address: 0x10de60

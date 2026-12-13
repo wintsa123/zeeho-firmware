@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isStored。
 // rea decompile_all
 // name: QMetaProperty::isStored
 // address: 0x186b60

@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Page。
 // rea decompile_all
 // name: QCss::Parser::parsePage
 // address: 0x2db4a8

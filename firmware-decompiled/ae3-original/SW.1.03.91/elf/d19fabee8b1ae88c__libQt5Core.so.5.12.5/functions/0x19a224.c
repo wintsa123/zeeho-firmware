@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroup：更新 状态。
 // rea decompile_all
 // name: QSequentialAnimationGroup::updateState
 // address: 0x19a224

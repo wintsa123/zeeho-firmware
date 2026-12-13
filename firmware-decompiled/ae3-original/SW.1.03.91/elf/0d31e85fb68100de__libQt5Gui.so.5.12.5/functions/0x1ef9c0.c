@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detach_helper。
 // rea decompile_all
 // name: QPainterPath::detach_helper
 // address: 0x1ef9c0

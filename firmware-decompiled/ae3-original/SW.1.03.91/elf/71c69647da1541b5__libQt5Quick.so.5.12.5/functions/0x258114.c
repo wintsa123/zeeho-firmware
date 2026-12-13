@@ -1,3 +1,4 @@
+// 功能：QQuickPath：启动 Y。
 // rea decompile_all
 // name: QQuickPath::startY
 // address: 0x258114

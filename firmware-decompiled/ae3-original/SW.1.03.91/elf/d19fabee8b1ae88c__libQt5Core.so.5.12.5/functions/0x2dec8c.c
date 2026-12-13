@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::deserialize。
 // rea decompile_all
 // name: FUN_002dec8c
 // address: 0x2dec8c

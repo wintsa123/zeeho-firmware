@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、SMIME_write_ASN1 的调用。
 // rea decompile_all
 // name: SMIME_write_PKCS7
 // address: 0x2463e0

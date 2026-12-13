@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xa4) 的值。
 // rea decompile_all
 // name: QThreadPool::maxThreadCount
 // address: 0x1a76e8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmL2caGetChannelInfoCfm 消息。
 // rea decompile_all
 // name: CsrBtCmL2caGetChannelInfoCfmSer
 // address: 0x43ac60

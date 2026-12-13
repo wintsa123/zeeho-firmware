@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_free、ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_set0_pkey
 // address: 0x1b279c

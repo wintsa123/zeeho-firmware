@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 currentIndexChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::currentIndexChanged
 // address: 0x369f28

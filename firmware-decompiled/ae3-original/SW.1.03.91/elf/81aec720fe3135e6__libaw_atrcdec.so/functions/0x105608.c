@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0xff00ff00) >> 8 | (param_1 & 0xff00ff) << 8 的值。
 // rea decompile_all
 // name: AudioATRCbswap_16
 // address: 0x105608

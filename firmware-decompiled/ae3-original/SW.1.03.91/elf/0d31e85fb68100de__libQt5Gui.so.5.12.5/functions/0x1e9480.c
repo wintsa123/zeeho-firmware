@@ -1,3 +1,4 @@
+// 功能：QCursor：设置 Shape。
 // rea decompile_all
 // name: QCursor::setShape
 // address: 0x1e9480

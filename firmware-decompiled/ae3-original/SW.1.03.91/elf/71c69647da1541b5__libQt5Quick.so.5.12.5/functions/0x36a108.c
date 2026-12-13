@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 movementDirectionChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::movementDirectionChanged
 // address: 0x36a108

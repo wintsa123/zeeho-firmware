@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QImage::convertToFormat。
 // rea decompile_all
 // name: FUN_0023f688
 // address: 0x23f688

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSync。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::isSync
 // address: 0x1e9c40

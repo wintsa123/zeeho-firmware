@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qtVectorPathForPath。
 // rea decompile_all
 // name: qtVectorPathForPath
 // address: 0x1e0420

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::qt_metacall
 // address: 0x110370

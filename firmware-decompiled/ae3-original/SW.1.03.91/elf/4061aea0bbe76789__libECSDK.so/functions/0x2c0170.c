@@ -1,3 +1,4 @@
+// 功能：处理 signal。
 // rea decompile_all
 // name: handle_signal
 // address: 0x2c0170

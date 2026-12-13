@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_newStrFromBuf。
 // rea decompile_all
 // name: <EXTERNAL>::es_newStrFromBuf
 // address: 0x40dd50

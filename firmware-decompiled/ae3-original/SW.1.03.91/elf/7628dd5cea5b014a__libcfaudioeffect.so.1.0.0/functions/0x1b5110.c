@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::chrono::__duration_cast_impl<std::chrono::duration<long,std::ratio<1l,1l>>,std::ratio<1l,1000l>,long,true,false>::__cast<long,std::ratio<1l,1000l>>
 // address: 0x1b5110

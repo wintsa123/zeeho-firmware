@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::methodOffset、QMetaObject::metacall 的调用。
 // rea decompile_all
 // name: QMetaCallEvent::placeMetaCall
 // address: 0x2e1bc4

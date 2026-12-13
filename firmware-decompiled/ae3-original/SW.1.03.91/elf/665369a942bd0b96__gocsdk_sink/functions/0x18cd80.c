@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、std::string::_Rep::_M_dispose 的调用。
 // rea decompile_all
 // name: FUN_0018cd80
 // address: 0x18cd80

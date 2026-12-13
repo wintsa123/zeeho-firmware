@@ -1,3 +1,4 @@
+// 功能：将调用转交给 liGetStreamInfo。
 // rea decompile_all
 // name: liGetStreamInfo
 // address: 0x1022e0

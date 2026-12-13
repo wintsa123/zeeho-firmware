@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overshootDistance。
 // rea decompile_all
 // name: QScrollEvent::overshootDistance
 // address: 0x1e1130

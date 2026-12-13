@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::isOpenGLES。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::isOpenGLES
 // address: 0x20a0f0

@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：查找 CachedCompilationUnit。
 // rea decompile_all
 // name: QQmlMetaType::findCachedCompilationUnit
 // address: 0x1aea40

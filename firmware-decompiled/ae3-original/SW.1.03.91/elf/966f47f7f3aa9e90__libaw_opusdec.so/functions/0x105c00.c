@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_Get_Decoder_Size，不传入参数。
 // rea decompile_all
 // name: silk_Get_Decoder_Size
 // address: 0x105c00

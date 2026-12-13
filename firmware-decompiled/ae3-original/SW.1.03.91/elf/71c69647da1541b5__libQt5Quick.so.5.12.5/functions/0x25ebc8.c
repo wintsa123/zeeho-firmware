@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Attribute::createWithAttributeType 的调用。
 // rea decompile_all
 // name: QSGGeometry::defaultAttributes_Point2D
 // address: 0x25ebc8

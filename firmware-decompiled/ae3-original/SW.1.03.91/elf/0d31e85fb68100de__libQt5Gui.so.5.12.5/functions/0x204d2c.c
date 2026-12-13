@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 Profile。
 // rea decompile_all
 // name: QSurfaceFormat::setProfile
 // address: 0x204d2c

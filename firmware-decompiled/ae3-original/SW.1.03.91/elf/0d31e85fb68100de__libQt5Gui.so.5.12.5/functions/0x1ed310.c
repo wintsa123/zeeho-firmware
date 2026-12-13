@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blitFramebuffer，不传入参数。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::blitFramebuffer
 // address: 0x1ed310

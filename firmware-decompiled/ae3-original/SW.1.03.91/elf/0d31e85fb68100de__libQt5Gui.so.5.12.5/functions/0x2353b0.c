@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObject::handle、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: QOpenGLWindow::defaultFramebufferObject
 // address: 0x2353b0

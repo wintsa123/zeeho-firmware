@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleArea。
 // rea decompile_all
 // name: QQuickFlickable::visibleArea
 // address: 0x208d10

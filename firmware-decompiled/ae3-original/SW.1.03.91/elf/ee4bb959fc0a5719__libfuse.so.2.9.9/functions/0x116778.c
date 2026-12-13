@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_buf_size、memmove 的调用。
 // rea decompile_all
 // name: fuse_buf_copy
 // address: 0x116778

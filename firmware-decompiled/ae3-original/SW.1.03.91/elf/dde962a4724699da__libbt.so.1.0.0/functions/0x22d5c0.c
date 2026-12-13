@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFFuture<bool>,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::utils::CFFuture<bool>>,std::shared_ptr<mmi::utils::CFSharedState<bool>>&>
 // address: 0x22d5c0

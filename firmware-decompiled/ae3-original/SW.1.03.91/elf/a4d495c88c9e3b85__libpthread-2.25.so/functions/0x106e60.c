@@ -1,3 +1,4 @@
+// 功能：启动 thread。
 // rea decompile_all
 // name: start_thread
 // address: 0x106e60

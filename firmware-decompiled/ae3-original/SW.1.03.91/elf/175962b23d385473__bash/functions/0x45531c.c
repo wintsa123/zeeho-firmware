@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_copy、sh_modcase 的调用。
 // rea decompile_all
 // name: assoc_modcase
 // address: 0x45531c

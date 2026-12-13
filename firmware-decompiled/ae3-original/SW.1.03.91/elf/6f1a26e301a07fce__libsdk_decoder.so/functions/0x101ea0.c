@@ -1,3 +1,4 @@
+// 功能：AWVideoDecoderImpl：读取 InputBuf。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::readInputBuf
 // address: 0x101ea0

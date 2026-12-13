@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_zero、_nettle_ecc_dup_eh 的调用。
 // rea decompile_all
 // name: _nettle_ecc_mul_g_eh
 // address: 0x113a64

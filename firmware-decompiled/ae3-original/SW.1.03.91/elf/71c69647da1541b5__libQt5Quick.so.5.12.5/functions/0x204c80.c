@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QT_DISTANCEFIELD_BASEFONTSIZE。
 // rea decompile_all
 // name: <EXTERNAL>::QT_DISTANCEFIELD_BASEFONTSIZE
 // address: 0x204c80

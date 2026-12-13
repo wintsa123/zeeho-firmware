@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_is_word。
 // rea decompile_all
 // name: <EXTERNAL>::BN_is_word
 // address: 0x404ee0

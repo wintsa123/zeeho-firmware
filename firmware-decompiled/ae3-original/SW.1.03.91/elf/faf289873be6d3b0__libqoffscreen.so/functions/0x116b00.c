@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::lower。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::lower
 // address: 0x116b00

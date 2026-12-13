@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QCoreApplication::compressEvent。
 // rea decompile_all
 // name: QGuiApplication::compressEvent
 // address: 0x20a6e0

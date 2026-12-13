@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAssociativeIterable::end。
 // rea decompile_all
 // name: <EXTERNAL>::QAssociativeIterable::end
 // address: 0x1b2720

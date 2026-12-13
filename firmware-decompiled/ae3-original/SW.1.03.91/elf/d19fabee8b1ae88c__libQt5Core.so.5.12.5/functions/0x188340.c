@@ -1,3 +1,4 @@
+// 功能：将调用转交给 info。
 // rea decompile_all
 // name: QMessageLogger::info
 // address: 0x188340

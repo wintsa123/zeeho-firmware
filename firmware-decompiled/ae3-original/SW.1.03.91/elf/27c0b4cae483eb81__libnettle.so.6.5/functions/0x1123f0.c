@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_memxor、nettle_des_encrypt 的调用。
 // rea decompile_all
 // name: nettle_openssl_des_cbc_cksum
 // address: 0x1123f0

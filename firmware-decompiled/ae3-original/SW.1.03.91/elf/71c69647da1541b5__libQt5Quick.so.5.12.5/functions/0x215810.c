@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFrameFormat::topMargin。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFrameFormat::topMargin
 // address: 0x215810

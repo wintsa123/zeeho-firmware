@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::construct<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::weak_ptr<mmi::upgrade::IOtaObserver>>
 // address: 0x21b6c0

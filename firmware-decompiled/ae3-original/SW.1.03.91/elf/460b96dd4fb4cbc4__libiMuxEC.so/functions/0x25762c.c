@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、ENGINE_pkey_asn1_find_str 的调用。
 // rea decompile_all
 // name: FUN_0025762c
 // address: 0x25762c

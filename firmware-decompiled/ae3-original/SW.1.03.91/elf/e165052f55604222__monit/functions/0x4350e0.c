@@ -1,3 +1,4 @@
+// 功能：设置 header。
 // rea decompile_all
 // name: set_header
 // address: 0x4350e0

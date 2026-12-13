@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00126758。
 // rea decompile_all
 // name: llFind
 // address: 0x126988

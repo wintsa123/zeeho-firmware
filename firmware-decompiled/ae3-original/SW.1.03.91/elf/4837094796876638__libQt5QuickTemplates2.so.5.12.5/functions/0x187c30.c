@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 Hovered。
 // rea decompile_all
 // name: QQuickTextArea::setHovered
 // address: 0x187c30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_imake_safe_string，不传入参数。
 // rea decompile_all
 // name: snd_config_imake_safe_string
 // address: 0x134020

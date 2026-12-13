@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_bind_key 的调用。
 // rea decompile_all
 // name: rl_bind_key_in_map
 // address: 0x123478

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 TiledPixmap。
 // rea decompile_all
 // name: QPainter::drawTiledPixmap
 // address: 0x33c3b0

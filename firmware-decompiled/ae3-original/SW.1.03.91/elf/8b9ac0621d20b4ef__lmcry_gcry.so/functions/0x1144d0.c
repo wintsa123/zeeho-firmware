@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetiHighWtrMrk，不传入参数。
 // rea decompile_all
 // name: qqueueSetiHighWtrMrk
 // address: 0x1144d0

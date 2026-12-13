@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_peek_id、ebml_read_binary_part 的调用。
 // rea decompile_all
 // name: matroska_parse_blockgroup
 // address: 0x18a8a8

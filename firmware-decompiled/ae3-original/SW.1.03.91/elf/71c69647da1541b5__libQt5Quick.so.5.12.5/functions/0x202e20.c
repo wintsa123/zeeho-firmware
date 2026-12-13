@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reverseChanged。
 // rea decompile_all
 // name: QQuickSprite::reverseChanged
 // address: 0x202e20

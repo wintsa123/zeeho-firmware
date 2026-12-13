@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OPENSSL_sk_pop 的调用。
 // rea decompile_all
 // name: o2i_SCT_LIST
 // address: 0x1bd8dc

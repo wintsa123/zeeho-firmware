@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、QPainterPath::pointAtPercent 的调用。
 // rea decompile_all
 // name: QQuickPath::forwardsPointAt
 // address: 0x259b6c

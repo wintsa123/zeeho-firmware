@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：设置 TopPadding。
 // rea decompile_all
 // name: QQuickControlPrivate::setTopPadding
 // address: 0x18a500

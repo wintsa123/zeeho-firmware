@@ -1,3 +1,4 @@
+// 功能：将调用转交给 primaryScreenChanged。
 // rea decompile_all
 // name: QGuiApplication::primaryScreenChanged
 // address: 0x1e6cf0

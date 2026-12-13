@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_disjoint_state_down 的调用。
 // rea decompile_all
 // name: kbase_job_check_leave_disjoint
 // address: 0x131e50

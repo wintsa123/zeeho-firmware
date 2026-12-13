@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 PainterNode。
 // rea decompile_all
 // name: QSGDefaultContext::createPainterNode
 // address: 0x28abfc

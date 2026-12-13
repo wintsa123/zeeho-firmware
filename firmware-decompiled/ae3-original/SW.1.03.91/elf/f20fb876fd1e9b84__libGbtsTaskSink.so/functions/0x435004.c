@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmReadDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmReadDeviceReqSer
 // address: 0x435004

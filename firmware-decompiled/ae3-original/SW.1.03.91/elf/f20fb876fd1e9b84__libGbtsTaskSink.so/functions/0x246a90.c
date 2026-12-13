@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_Store_Local_Supported_Features，不传入参数。
 // rea decompile_all
 // name: LYM_Store_Local_Supported_Features
 // address: 0x246a90

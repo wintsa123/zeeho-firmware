@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、__fxstat 的调用。
 // rea decompile_all
 // name: _dl_sysdep_read_whole_file
 // address: 0x10e390

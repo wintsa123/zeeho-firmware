@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_new、EVP_PKEY_new 的调用。
 // rea decompile_all
 // name: FUN_0023ed6c
 // address: 0x23ed6c

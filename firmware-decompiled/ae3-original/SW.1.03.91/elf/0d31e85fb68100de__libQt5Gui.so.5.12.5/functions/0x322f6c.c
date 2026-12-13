@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0xc 处的字段。
 // rea decompile_all
 // name: QTextItem::renderFlags
 // address: 0x322f6c

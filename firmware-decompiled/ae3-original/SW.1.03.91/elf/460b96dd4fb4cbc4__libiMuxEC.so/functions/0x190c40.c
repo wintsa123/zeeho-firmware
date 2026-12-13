@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_new_by_curve_name 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_new_by_curve_name
 // address: 0x190c40

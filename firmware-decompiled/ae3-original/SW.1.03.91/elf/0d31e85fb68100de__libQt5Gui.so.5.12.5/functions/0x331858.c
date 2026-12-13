@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：更新 Brush。
 // rea decompile_all
 // name: QRasterPaintEngine::updateBrush
 // address: 0x331858

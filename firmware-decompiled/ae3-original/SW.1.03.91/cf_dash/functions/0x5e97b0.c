@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QtMetaTypePrivate::QMetaTypeFunctionHelper<VehicleControllerData*,true>::Construct
 // address: 0x5e97b0

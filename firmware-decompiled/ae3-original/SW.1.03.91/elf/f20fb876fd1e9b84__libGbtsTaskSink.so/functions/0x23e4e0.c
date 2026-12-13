@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtGetFolderItemsCfm。
 // rea decompile_all
 // name: handleAvrcpCtGetFolderItemsCfm
 // address: 0x23e4e0

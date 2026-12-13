@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rowCount、columnCount 的调用。
 // rea decompile_all
 // name: QQmlAdaptorModel::count
 // address: 0x1bed54

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::moveTo。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::moveTo
 // address: 0x107c50

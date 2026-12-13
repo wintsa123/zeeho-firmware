@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::isWritable。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::isWritable
 // address: 0x1e48e0

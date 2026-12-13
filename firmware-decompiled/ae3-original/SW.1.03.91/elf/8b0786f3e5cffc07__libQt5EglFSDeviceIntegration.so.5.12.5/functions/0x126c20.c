@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setStereo。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setStereo
 // address: 0x126c20

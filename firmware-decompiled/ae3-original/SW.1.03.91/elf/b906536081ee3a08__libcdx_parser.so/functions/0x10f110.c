@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decode_scaling_list。
 // rea decompile_all
 // name: decode_scaling_list
 // address: 0x10f110

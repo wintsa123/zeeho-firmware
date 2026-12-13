@@ -1,3 +1,4 @@
+// 功能：构造 QClipboard 对象。
 // rea decompile_all
 // name: QClipboard::QClipboard
 // address: 0x215e44

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 BsdLedSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyBsdLedSettingChanged
 // address: 0x182a90

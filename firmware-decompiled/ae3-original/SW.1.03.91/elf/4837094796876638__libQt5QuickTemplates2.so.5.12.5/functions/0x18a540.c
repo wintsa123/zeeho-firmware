@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::inputMethod。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::inputMethod
 // address: 0x18a540

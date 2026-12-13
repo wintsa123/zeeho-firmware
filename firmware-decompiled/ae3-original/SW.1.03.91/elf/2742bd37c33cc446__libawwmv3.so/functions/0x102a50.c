@@ -1,3 +1,4 @@
+// 功能：调用 Vc1VeInterruptResult 并返回其结果。
 // rea decompile_all
 // name: Vc1VeInterruptResult
 // address: 0x102a50

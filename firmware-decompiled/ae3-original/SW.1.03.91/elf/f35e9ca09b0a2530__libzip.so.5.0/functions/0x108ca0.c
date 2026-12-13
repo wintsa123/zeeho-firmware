@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_name_locate、zip_fopen_index_encrypted 的调用。
 // rea decompile_all
 // name: zip_fopen
 // address: 0x108ca0

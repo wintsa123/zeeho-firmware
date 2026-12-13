@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::left、QString::QString 的调用。
 // rea decompile_all
 // name: FUN_00278270
 // address: 0x278270

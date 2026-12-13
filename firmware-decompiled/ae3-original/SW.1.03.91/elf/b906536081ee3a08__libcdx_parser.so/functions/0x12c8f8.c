@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 moovGetBe16、memcpy 的调用。
 // rea decompile_all
 // name: movParseUdtaString2
 // address: 0x12c8f8

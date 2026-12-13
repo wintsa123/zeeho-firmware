@@ -1,3 +1,4 @@
+// 功能：处理 A2dpReconfigureCfm。
 // rea decompile_all
 // name: handleA2dpReconfigureCfm
 // address: 0x2f6638

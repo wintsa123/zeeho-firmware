@@ -1,3 +1,4 @@
+// 功能：更新 local_ip。
 // rea decompile_all
 // name: update_local_ip
 // address: 0x238780

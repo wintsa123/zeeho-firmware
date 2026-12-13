@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a7da4、FUN_001b7da4。
 // rea decompile_all
 // name: QQuickDrawer::childMouseEventFilter
 // address: 0x1a89e8

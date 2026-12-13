@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtold_l、__gttf2 的调用。
 // rea decompile_all
 // name: std::__convert_to_v<long_double>
 // address: 0x104a8b0

@@ -1,3 +1,4 @@
+// 功能：处理 HfDisconnectInd。
 // rea decompile_all
 // name: handleHfDisconnectInd
 // address: 0x2406d0

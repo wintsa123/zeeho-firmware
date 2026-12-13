@@ -1,3 +1,4 @@
+// 功能：input_stream_adapter：读取 character。
 // rea decompile_all
 // name: nlohmann::detail::input_stream_adapter::get_character
 // address: 0x2d4e40

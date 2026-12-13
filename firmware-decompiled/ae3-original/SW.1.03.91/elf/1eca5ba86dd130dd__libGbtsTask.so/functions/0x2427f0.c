@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetShort，不传入参数。
 // rea decompile_all
 // name: GetShort
 // address: 0x2427f0

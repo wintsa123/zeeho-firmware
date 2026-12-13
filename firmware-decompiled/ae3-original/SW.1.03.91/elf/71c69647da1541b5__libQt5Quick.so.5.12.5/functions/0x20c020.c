@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 Recursive。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setRecursive
 // address: 0x20c020

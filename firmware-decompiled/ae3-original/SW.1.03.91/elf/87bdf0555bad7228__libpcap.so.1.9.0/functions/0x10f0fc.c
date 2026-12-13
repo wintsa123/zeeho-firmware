@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x238 处的函数指针转发调用。
 // rea decompile_all
 // name: pcap_inject
 // address: 0x10f0fc

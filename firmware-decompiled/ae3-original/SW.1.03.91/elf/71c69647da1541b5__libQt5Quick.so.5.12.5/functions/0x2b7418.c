@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 可见性。
 // rea decompile_all
 // name: QQuickItemPrivate::setVisible
 // address: 0x2b7418

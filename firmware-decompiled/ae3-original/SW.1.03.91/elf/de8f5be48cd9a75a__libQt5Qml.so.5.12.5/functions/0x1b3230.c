@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegateChanged。
 // rea decompile_all
 // name: QQmlAbstractDelegateComponent::delegateChanged
 // address: 0x1b3230

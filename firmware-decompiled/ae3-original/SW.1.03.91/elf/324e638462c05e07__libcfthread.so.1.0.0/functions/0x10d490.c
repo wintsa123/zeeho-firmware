@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::thread,std::allocator<std::thread>>::end
 // address: 0x10d490

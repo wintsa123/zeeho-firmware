@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_execute_next，不传入参数。
 // rea decompile_all
 // name: rl_execute_next
 // address: 0x115c90

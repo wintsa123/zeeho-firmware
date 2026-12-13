@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 FooterPositioning。
 // rea decompile_all
 // name: QQuickListView::setFooterPositioning
 // address: 0x20c110

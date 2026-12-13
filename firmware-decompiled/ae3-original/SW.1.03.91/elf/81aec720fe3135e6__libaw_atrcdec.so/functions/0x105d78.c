@@ -1,3 +1,4 @@
+// 功能：显示 bits1。
 // rea decompile_all
 // name: show_bits1
 // address: 0x105d78

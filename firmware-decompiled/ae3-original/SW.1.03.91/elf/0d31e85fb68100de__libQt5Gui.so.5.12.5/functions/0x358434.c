@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 Creator。
 // rea decompile_all
 // name: QPdfWriter::setCreator
 // address: 0x358434

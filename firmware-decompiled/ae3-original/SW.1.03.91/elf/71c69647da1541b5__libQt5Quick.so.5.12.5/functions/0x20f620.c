@@ -1,3 +1,4 @@
+// 功能：将调用转交给 geometryChanged。
 // rea decompile_all
 // name: QQuickShaderEffectMesh::geometryChanged
 // address: 0x20f620

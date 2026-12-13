@@ -1,3 +1,4 @@
+// 功能：读取 PhyAddr。
 // rea decompile_all
 // name: getPhyAddr
 // address: 0x101918

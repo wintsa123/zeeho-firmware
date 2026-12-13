@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Object::initSparseArray、Object::arraySet 的调用。
 // rea decompile_all
 // name: QV4::ArrayData::append
 // address: 0x21dc60

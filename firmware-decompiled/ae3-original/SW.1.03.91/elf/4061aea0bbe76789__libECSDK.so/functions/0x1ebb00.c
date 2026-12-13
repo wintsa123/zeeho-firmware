@@ -1,3 +1,4 @@
+// 功能：销毁 ECFuncHandle。
 // rea decompile_all
 // name: destroyECFuncHandle
 // address: 0x1ebb00

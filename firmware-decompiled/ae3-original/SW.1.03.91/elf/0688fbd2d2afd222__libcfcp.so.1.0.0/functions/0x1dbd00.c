@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<unsigned_int&&,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,cfcp_adv_channel_t&&>::tuple<unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t,true>
 // address: 0x1dbd00

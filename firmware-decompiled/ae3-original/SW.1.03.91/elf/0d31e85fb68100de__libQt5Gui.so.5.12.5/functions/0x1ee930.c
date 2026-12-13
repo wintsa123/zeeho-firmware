@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 BackgroundMode。
 // rea decompile_all
 // name: QPainter::setBackgroundMode
 // address: 0x1ee930

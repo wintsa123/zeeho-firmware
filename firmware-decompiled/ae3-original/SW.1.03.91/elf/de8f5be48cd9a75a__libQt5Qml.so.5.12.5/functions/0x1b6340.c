@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeModule。
 // rea decompile_all
 // name: QQmlMetaType::typeModule
 // address: 0x1b6340

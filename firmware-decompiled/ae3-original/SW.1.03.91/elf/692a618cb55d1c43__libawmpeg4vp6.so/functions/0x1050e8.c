@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits、CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: vp6_parse_check_header_for_img_resizing
 // address: 0x1050e8

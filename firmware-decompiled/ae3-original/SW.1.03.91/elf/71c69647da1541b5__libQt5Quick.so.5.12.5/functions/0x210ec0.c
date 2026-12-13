@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::formats。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::formats
 // address: 0x210ec0

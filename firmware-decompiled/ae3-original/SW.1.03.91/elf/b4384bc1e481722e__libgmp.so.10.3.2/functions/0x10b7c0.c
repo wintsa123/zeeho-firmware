@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_toom_eval_dgr3_pm2，不传入参数。
 // rea decompile_all
 // name: __gmpn_toom_eval_dgr3_pm2
 // address: 0x10b7c0

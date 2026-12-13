@@ -1,3 +1,4 @@
+// 功能：QSGEngine：创建 TextureFromImage。
 // rea decompile_all
 // name: QSGEngine::createTextureFromImage
 // address: 0x270088

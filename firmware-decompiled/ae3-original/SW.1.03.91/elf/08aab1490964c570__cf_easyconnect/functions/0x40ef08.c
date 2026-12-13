@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“Registered system event observer in initSDK”。
 // rea decompile_all
 // name: FUN_0040ef08
 // address: 0x40ef08

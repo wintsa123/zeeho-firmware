@@ -1,3 +1,4 @@
+// 功能：QSGDefaultDistanceFieldGlyphCache：创建 Texture。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::createTexture
 // address: 0x209290

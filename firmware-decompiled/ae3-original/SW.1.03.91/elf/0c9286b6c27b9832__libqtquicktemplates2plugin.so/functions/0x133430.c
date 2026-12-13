@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::setVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::setVisible
 // address: 0x133430

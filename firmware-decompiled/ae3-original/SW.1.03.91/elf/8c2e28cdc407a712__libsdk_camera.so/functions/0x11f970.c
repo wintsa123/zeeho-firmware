@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::VectorImpl::push。
 // rea decompile_all
 // name: <EXTERNAL>::android::VectorImpl::push
 // address: 0x11f970

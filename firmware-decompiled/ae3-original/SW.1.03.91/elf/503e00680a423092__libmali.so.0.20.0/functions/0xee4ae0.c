@@ -1,3 +1,4 @@
+// 功能：返回表达式 2 < DAT_013f9998 的值。
 // rea decompile_all
 // name: FUN_00ee4ae0
 // address: 0xee4ae0

@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_client_CA_list 并返回其结果。
 // rea decompile_all
 // name: SSL_get_client_CA_list
 // address: 0x195ca0

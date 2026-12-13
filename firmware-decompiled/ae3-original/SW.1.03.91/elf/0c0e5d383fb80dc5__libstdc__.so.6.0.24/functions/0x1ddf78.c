@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)param_1 的值。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::_M_convert_to_char
 // address: 0x1ddf78

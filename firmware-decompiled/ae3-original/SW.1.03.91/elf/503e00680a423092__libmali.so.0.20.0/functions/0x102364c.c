@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、memmove 的调用。
 // rea decompile_all
 // name: FUN_0102364c
 // address: 0x102364c

@@ -1,3 +1,4 @@
+// 功能：Mirror：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::getName
 // address: 0x204a90

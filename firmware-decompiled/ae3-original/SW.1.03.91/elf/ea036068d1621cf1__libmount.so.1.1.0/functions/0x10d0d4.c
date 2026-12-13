@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime 的调用。
 // rea decompile_all
 // name: FUN_0010d0d4
 // address: 0x10d0d4

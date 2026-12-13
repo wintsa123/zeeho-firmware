@@ -1,3 +1,4 @@
+// 功能：调用 Vp9DecodeBool 并返回其结果。
 // rea decompile_all
 // name: Vp9DecodeBool
 // address: 0x104b40

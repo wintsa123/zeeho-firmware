@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::imu::IMUManager>::shared_ptr<std::allocator<mmi::imu::IMUManager>>
 // address: 0x12bae0

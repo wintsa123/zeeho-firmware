@@ -1,3 +1,4 @@
+// 功能：检查 UbootSum。
 // rea decompile_all
 // name: checkUbootSum
 // address: 0x1015c0

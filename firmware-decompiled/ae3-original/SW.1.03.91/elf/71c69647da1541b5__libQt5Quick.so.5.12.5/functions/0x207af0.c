@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmap::width。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmap::width
 // address: 0x207af0

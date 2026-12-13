@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::boot_animation::BootAnimationClient,std::allocator<mmi::boot_animation::BootAnimationClient>>
 // address: 0x1434d0

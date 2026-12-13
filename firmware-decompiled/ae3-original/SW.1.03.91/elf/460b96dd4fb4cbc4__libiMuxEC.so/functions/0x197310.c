@@ -1,3 +1,4 @@
+// 功能：imuxClient：读取 数据。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::readData
 // address: 0x197310

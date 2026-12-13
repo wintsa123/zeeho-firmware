@@ -1,3 +1,4 @@
+// 功能：调用 ftell 并返回其结果。
 // rea decompile_all
 // name: pcap_dump_ftell
 // address: 0x11c324

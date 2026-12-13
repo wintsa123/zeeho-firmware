@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::event。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::event
 // address: 0x20e6c0

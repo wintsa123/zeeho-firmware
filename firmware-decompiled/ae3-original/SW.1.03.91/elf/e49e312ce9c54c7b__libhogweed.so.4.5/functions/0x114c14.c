@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_ecc_ecdsa_verify_itch
 // address: 0x114c14

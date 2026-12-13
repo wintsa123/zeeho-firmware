@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tplg_copy_data、tplg_elem_lookup 的调用。
 // rea decompile_all
 // name: tplg_build_widgets
 // address: 0x1aaf44

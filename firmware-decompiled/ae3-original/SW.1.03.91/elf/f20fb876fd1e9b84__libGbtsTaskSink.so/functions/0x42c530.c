@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvReconfigureCfm 消息。
 // rea decompile_all
 // name: CsrBtAvReconfigureCfmDes
 // address: 0x42c530

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AppendLabelSuffix，不传入参数。
 // rea decompile_all
 // name: AppendLabelSuffix
 // address: 0x1eb330

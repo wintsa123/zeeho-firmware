@@ -1,3 +1,4 @@
+// 功能：将调用转交给 margins。
 // rea decompile_all
 // name: QPageLayout::margins
 // address: 0x1e3230

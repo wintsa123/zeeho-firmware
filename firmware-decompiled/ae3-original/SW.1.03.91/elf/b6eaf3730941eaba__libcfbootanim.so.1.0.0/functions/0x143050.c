@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::boot_animation::BootAnimationLooperHandler,std::allocator<mmi::boot_animation::BootAnimationLooperHandler>,mmi::boot_animation::BootAnimationService*>
 // address: 0x143050

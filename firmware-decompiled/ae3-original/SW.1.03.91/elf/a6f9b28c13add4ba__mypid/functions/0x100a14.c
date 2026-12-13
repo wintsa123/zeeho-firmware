@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、itos 的调用。
 // rea decompile_all
 // name: FUN_00100a14
 // address: 0x100a14

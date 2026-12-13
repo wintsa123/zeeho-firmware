@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collection_count，不传入参数。
 // rea decompile_all
 // name: collection_count
 // address: 0x1927d0

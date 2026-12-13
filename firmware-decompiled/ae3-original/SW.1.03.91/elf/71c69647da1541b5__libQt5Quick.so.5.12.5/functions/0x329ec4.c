@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlIncubator::status、QUrl::isEmpty 的调用。
 // rea decompile_all
 // name: FUN_00329ec4
 // address: 0x329ec4

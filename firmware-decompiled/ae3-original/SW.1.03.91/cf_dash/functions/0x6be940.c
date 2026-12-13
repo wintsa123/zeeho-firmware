@@ -1,3 +1,4 @@
+// 功能：调用 DebugMessageController::signal4GIsConnectedChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006be940
 // address: 0x6be940

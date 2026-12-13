@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uptime，不传入参数。
 // rea decompile_all
 // name: uptime
 // address: 0x104390

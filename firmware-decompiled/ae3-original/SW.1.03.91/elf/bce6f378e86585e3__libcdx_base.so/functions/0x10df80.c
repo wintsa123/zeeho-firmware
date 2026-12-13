@@ -1,3 +1,4 @@
+// 功能：读取 NodeValue。
 // rea decompile_all
 // name: readNodeValue
 // address: 0x10df80

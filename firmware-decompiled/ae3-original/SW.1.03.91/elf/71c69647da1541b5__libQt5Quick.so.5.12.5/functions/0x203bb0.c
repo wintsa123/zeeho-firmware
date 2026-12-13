@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlProperty::propertyType。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlProperty::propertyType
 // address: 0x203bb0

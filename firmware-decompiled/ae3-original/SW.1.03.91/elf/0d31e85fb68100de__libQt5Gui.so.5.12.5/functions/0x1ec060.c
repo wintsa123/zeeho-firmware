@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_draw_tile。
 // rea decompile_all
 // name: qt_draw_tile
 // address: 0x1ec060

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 CursorVisible。
 // rea decompile_all
 // name: QQuickTextInput::setCursorVisible
 // address: 0x212c60

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 EcuDrvInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleEcuDrvInfo
 // address: 0x182c50

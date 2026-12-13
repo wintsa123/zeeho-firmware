@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、VP9Align 的调用。
 // rea decompile_all
 // name: vp9_update_segment_id
 // address: 0x10c70c

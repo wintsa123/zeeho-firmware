@@ -1,3 +1,4 @@
+// 功能：将调用转交给 device_status，不传入参数。
 // rea decompile_all
 // name: device_status
 // address: 0x135b90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delay_output_sp。
 // rea decompile_all
 // name: delay_output
 // address: 0x12a718

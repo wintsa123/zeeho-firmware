@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_free_ca_names。
 // rea decompile_all
 // name: gnutls::certificate_credentials::free_ca_names
 // address: 0x109718

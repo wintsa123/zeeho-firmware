@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_GENCB_set。
 // rea decompile_all
 // name: FUN_00227100
 // address: 0x227100

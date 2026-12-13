@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_new 并返回其结果。
 // rea decompile_all
 // name: pqueue_new
 // address: 0x197d40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LYM_InterrogateController 的调用。
 // rea decompile_all
 // name: dm_handle_controller_ready_ntf
 // address: 0x4c3fe4

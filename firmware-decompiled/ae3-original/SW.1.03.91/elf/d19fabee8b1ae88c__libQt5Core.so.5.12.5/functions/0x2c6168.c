@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractEventDispatcher 的 awake 信号。
 // rea decompile_all
 // name: QAbstractEventDispatcher::awake
 // address: 0x2c6168

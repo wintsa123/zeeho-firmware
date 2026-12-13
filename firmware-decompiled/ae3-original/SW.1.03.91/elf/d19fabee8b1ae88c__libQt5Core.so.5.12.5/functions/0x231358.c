@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[1] != 0。
 // rea decompile_all
 // name: FUN_00231358
 // address: 0x231358

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_opt_add_arg、fuse_kern_chan_new 的调用。
 // rea decompile_all
 // name: FUN_001108c8
 // address: 0x1108c8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_camellia_256_cbc。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_camellia_256_cbc
 // address: 0x11d440

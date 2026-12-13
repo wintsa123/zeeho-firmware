@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：解析 CancelUpgradeJsonData。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::parseCancelUpgradeJsonData
 // address: 0x21f990

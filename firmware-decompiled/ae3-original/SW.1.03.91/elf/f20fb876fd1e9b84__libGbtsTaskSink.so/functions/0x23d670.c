@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattFreeAppScanFilters，不传入参数。
 // rea decompile_all
 // name: CsrBtGattFreeAppScanFilters
 // address: 0x23d670

@@ -1,3 +1,4 @@
+// 功能：PowerManager：注销 Observer。
 // rea decompile_all
 // name: mmi::power::PowerManager::unregisterObserver
 // address: 0x1556dc

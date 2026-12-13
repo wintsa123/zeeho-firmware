@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pthread_attr_setscope
 // address: 0x108848

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: mmi::audio::EffectStrategy::clear
 // address: 0x1b2c10

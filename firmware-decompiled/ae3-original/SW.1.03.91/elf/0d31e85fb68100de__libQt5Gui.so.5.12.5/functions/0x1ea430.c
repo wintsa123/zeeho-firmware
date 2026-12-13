@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFile::remove。
 // rea decompile_all
 // name: <EXTERNAL>::QFile::remove
 // address: 0x1ea430

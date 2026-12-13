@@ -1,3 +1,4 @@
+// 功能：构造 QSequentialAnimationGroupJob 对象。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::QSequentialAnimationGroupJob
 // address: 0x3310b8

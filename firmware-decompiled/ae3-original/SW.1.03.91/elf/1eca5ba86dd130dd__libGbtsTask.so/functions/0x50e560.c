@@ -1,3 +1,4 @@
+// 功能：将 param_5 写入 *param_3。
 // rea decompile_all
 // name: CsrAmChangeState
 // address: 0x50e560

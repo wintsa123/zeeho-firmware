@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamCacheFlushAll。
 // rea decompile_all
 // name: StreamCacheFlushAll
 // address: 0x104370

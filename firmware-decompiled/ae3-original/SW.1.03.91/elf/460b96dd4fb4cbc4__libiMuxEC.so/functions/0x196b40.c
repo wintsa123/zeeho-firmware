@@ -1,3 +1,4 @@
+// 功能：调用 ECDH_get_default_method 并返回其结果。
 // rea decompile_all
 // name: ECDH_get_default_method
 // address: 0x196b40

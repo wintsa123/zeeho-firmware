@@ -1,3 +1,4 @@
+// 功能：析构 AppError 对象。
 // rea decompile_all
 // name: App::AppError::~AppError
 // address: 0x5c1fd0

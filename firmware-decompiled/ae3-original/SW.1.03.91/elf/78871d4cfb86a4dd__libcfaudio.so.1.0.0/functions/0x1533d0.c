@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::audio::AlsaVolumeController,mmi::audio::AudioManagerService::AlsaVolumeClean>::__uniq_ptr_impl<mmi::audio::AudioManagerService::AlsaVolumeClean>
 // address: 0x1533d0

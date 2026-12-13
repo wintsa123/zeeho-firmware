@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、std::__throw_bad_weak_ptr 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::kill
 // address: 0x1a6ca8

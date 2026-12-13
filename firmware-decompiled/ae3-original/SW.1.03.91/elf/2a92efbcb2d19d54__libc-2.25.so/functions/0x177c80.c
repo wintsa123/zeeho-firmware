@@ -1,3 +1,4 @@
+// 功能：比较两个字符串。
 // rea decompile_all
 // name: strcmp
 // address: 0x177c80

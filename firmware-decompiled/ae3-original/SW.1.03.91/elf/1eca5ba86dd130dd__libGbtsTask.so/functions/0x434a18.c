@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmL2caConnectionlessDataReq 消息。
 // rea decompile_all
 // name: CsrBtCmL2caConnectionlessDataReqSer
 // address: 0x434a18

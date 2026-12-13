@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“Notified ECSDK about P2P state change”。
 // rea decompile_all
 // name: FUN_0040ec44
 // address: 0x40ec44

@@ -1,3 +1,4 @@
+// 功能：调用 DIST_POINT_set_dpname 并返回其结果。
 // rea decompile_all
 // name: DIST_POINT_set_dpname
 // address: 0x1928a0

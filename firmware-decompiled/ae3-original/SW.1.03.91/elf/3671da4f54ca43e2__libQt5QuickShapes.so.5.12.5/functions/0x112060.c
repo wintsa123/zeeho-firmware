@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGVertexColorMaterial::QSGVertexColorMaterial。
 // rea decompile_all
 // name: <EXTERNAL>::QSGVertexColorMaterial::QSGVertexColorMaterial
 // address: 0x112060

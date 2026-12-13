@@ -1,3 +1,4 @@
+// 功能：ECAsyncEventBase：发送 ECSDKEvent。
 // rea decompile_all
 // name: ECAsyncEventBase::sendECSDKEvent
 // address: 0x139e60

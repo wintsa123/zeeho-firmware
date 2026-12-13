@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、usbi_log 的调用。
 // rea decompile_all
 // name: usbi_clear_event
 // address: 0x105c98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、CRYPTO_THREAD_lock_free 的调用。
 // rea decompile_all
 // name: EVP_PKEY_free
 // address: 0x225308

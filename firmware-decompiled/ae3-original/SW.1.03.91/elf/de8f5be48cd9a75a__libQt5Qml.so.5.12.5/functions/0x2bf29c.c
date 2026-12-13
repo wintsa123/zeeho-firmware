@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：读取 WorkerScriptEngine。
 // rea decompile_all
 // name: QQmlEnginePrivate::getWorkerScriptEngine
 // address: 0x2bf29c

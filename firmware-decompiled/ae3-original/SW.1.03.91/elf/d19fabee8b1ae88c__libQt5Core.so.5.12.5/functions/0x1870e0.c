@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dayOfYear。
 // rea decompile_all
 // name: QDate::dayOfYear
 // address: 0x1870e0

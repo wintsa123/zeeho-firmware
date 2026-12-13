@@ -1,3 +1,4 @@
+// 功能：QQuickOpacityAnimator：创建 Job。
 // rea decompile_all
 // name: QQuickOpacityAnimator::createJob
 // address: 0x24f9d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toFloat。
 // rea decompile_all
 // name: QString::toFloat
 // address: 0x187240

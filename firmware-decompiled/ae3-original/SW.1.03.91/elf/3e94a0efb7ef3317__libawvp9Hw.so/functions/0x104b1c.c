@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、cdc_malloc 的调用。
 // rea decompile_all
 // name: Vp9HwDecoderInit
 // address: 0x104b1c

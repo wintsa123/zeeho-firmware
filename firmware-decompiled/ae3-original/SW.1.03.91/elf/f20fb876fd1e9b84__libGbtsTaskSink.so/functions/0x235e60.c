@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zlink_phonelink_state，不传入参数。
 // rea decompile_all
 // name: zlink_phonelink_state
 // address: 0x235e60

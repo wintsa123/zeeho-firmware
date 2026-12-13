@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlMetaType::isList。
 // rea decompile_all
 // name: QQmlEnginePrivate::isList
 // address: 0x2bff90

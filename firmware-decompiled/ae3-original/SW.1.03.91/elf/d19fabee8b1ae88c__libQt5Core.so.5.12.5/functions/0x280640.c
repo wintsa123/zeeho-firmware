@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002847d8。
 // rea decompile_all
 // name: QProcess::terminate
 // address: 0x280640

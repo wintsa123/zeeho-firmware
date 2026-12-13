@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: Processor_setHttpPostLimit
 // address: 0x434ff0

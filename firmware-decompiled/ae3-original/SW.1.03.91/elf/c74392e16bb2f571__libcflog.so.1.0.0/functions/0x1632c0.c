@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<bool>,std::__future_base::_Result_base::_Deleter>::unique_ptr
 // address: 0x1632c0

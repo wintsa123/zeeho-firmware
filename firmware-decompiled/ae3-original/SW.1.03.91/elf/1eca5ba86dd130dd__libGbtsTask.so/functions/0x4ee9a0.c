@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSchedMessagePut。
 // rea decompile_all
 // name: rfc_send_upstream_prim
 // address: 0x4ee9a0

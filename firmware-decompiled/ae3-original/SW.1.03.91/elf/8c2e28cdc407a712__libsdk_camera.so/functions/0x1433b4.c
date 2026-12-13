@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocClose 的调用。
 // rea decompile_all
 // name: RecordCamera::enc_parm_destory
 // address: 0x1433b4

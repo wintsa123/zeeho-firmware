@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、syscall 的调用。
 // rea decompile_all
 // name: std::__atomic_futex_unsigned_base::_M_futex_wait_until
 // address: 0x1d7e98

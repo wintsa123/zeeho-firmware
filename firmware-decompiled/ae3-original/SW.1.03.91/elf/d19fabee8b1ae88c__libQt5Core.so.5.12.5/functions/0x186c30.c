@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentThread，不传入参数。
 // rea decompile_all
 // name: QThread::currentThread
 // address: 0x186c30

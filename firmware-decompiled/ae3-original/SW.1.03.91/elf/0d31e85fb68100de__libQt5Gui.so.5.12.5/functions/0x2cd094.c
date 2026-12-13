@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：判断是否为 RightToLeft。
 // rea decompile_all
 // name: QGlyphRun::isRightToLeft
 // address: 0x2cd094

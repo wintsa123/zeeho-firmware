@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 _dlfcn_hook + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: dlsym
 // address: 0x1010a0

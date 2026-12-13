@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnl_attr_get_payload_len、mnl_attr_get_payload 的调用。
 // rea decompile_all
 // name: FUN_00102690
 // address: 0x102690

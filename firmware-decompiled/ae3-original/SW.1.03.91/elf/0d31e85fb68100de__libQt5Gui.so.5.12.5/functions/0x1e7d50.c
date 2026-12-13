@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateImageParameters。
 // rea decompile_all
 // name: QImageData::calculateImageParameters
 // address: 0x1e7d50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFrame::iterator::iterator、QTextFrame::iterator::currentFrame 的调用。
 // rea decompile_all
 // name: FUN_002a79a4
 // address: 0x2a79a4

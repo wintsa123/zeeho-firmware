@@ -1,3 +1,4 @@
+// 功能：返回表达式 (X509_STORE *)param_1->sessions 的值。
 // rea decompile_all
 // name: SSL_CTX_get_cert_store
 // address: 0x1340a4

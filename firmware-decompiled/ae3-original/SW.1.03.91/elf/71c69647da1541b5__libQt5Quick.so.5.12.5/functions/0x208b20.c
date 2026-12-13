@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContextData::findObjectId。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContextData::findObjectId
 // address: 0x208b20

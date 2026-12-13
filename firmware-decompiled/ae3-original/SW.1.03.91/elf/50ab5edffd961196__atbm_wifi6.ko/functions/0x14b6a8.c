@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cancel_work_sync 的调用。
 // rea decompile_all
 // name: atbm_send_private_mgmt_uninit
 // address: 0x14b6a8

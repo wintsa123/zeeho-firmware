@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getExitTransDataMsg。
 // rea decompile_all
 // name: UDSDevice::getExitTransDataMsg
 // address: 0x21e350

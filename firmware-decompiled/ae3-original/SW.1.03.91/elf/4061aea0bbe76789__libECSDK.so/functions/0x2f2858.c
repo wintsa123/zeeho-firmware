@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OurReader::parse、OurReader::getFormattedErrorMessages_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: Json::OurCharReader::parse
 // address: 0x2f2858

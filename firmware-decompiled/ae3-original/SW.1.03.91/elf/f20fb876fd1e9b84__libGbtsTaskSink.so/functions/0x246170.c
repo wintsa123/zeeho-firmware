@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_RetryCidFifoPop，不传入参数。
 // rea decompile_all
 // name: MCB_RetryCidFifoPop
 // address: 0x246170

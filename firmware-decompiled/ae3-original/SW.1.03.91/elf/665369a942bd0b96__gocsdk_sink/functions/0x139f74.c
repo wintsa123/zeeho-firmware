@@ -1,3 +1,4 @@
+// 功能：发送 hfg_disconnected。
 // rea decompile_all
 // name: send_hfg_disconnected
 // address: 0x139f74

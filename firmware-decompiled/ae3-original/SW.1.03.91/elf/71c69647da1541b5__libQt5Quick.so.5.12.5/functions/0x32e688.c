@@ -1,3 +1,4 @@
+// 功能：QQuickView：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickView::mouseReleaseEvent
 // address: 0x32e688

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00107208。
 // rea decompile_all
 // name: _gpgrt_putc_overflow
 // address: 0x10c5c8

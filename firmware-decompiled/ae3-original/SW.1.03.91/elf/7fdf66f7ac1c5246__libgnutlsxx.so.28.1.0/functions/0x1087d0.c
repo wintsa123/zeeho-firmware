@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_client_get_request_status。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_client_get_request_status
 // address: 0x1087d0

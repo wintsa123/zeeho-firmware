@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<mmi::input::KeyCode>>>::destroy<mmi::input::KeyCode>
 // address: 0x175b98

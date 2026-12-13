@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reboundChanged。
 // rea decompile_all
 // name: QQuickFlickable::reboundChanged
 // address: 0x20a1f0

@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickWindow::metaObject
 // address: 0x2c37b0

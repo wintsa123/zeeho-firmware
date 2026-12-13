@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::suspModeStsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e278
 // address: 0x63e278

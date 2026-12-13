@@ -1,3 +1,4 @@
+// 功能：忽略大小写比较字符串。
 // rea decompile_all
 // name: strcasecmp
 // address: 0x179ef0

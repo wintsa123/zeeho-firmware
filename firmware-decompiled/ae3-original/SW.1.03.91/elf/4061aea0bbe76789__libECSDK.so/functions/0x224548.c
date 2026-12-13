@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CheckSNResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCheckSNResult
 // address: 0x224548

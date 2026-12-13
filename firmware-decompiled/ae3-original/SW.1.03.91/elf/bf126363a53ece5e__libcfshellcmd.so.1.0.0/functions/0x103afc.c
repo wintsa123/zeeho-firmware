@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 MmiShellCmd 日志“Empty command provided”。
 // rea decompile_all
 // name: mmi::utils::MmiShellCmd::executeShellCommand
 // address: 0x103afc

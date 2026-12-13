@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xsum4，不传入参数。
 // rea decompile_all
 // name: xsum4
 // address: 0x1032c0

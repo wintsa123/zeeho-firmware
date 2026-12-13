@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data。
 // rea decompile_all
 // name: QResource::data
 // address: 0x18a8f0

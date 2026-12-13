@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetMap。
 // rea decompile_all
 // name: ECSDK_MARKUP::SavedPosMapArray::GetMap
 // address: 0x1ed730

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ortho。
 // rea decompile_all
 // name: QMatrix4x4::ortho
 // address: 0x395610

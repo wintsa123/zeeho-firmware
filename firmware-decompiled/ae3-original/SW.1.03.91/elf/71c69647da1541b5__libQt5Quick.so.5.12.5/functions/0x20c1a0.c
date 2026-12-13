@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabberPointerHandler。
 // rea decompile_all
 // name: QQuickEventPoint::grabberPointerHandler
 // address: 0x20c1a0

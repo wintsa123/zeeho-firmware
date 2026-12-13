@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ECSDKConfigPrivate::getKeyValue。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::getCommonConfig
 // address: 0x1680d0

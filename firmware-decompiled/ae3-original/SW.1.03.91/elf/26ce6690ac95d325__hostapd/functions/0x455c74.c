@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、realpath 的调用。
 // rea decompile_all
 // name: FUN_00455c74
 // address: 0x455c74

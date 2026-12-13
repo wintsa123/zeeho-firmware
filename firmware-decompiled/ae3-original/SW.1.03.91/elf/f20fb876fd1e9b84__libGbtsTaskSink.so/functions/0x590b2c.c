@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtGattPrepareInstFindCidPendingState
 // address: 0x590b2c

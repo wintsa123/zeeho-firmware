@@ -1,3 +1,4 @@
+// 功能：读取 QQuickGradientStop 的位置。
 // rea decompile_all
 // name: QQuickGradientStop::position
 // address: 0x2c1a58

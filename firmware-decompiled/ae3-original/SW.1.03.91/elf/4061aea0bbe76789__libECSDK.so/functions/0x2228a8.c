@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 EnableOrDisableAOAHid。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleEnableOrDisableAOAHid
 // address: 0x2228a8

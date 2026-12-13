@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_clntudp_bufcreate。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_clntudp_bufcreate
 // address: 0x103d40

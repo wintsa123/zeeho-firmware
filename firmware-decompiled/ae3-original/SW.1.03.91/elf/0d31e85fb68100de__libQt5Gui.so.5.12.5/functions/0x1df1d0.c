@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRightToLeft。
 // rea decompile_all
 // name: QTextEngine::isRightToLeft
 // address: 0x1df1d0

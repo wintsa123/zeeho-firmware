@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001292bc。
 // rea decompile_all
 // name: FT_Vector_Unit
 // address: 0x12d2d8

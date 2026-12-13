@@ -1,3 +1,4 @@
+// 功能：调用 execvpe 并返回其结果。
 // rea decompile_all
 // name: execvp
 // address: 0x19e108

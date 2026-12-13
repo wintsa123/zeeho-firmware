@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 InitiallySelectedNameFilter。
 // rea decompile_all
 // name: QFileDialogOptions::setInitiallySelectedNameFilter
 // address: 0x229fc8

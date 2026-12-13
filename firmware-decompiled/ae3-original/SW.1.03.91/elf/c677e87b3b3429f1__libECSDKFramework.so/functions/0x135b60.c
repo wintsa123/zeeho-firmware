@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayManage：处理 PhoneAudioInterrupt 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::onPhoneAudioInterrupt
 // address: 0x135b60

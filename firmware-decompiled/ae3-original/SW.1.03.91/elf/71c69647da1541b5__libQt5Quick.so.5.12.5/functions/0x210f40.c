@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::qt_metacast
 // address: 0x210f40

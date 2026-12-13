@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImage 的 autoTransformChanged 信号。
 // rea decompile_all
 // name: QQuickImage::autoTransformChanged
 // address: 0x31b504

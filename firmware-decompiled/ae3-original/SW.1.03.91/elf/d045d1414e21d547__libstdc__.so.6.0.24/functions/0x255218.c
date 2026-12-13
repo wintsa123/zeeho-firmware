@@ -1,3 +1,4 @@
+// 功能：wstring：返回尾后迭代器。
 // rea decompile_all
 // name: std::__cxx11::wstring::end
 // address: 0x255218

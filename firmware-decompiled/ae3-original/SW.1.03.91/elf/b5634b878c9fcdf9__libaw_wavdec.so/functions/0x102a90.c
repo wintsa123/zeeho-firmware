@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVinit_get_bits，不传入参数。
 // rea decompile_all
 // name: AudioWAVinit_get_bits
 // address: 0x102a90

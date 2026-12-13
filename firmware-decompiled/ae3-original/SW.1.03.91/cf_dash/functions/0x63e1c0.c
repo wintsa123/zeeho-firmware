@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::rpmEngTypChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e1c0
 // address: 0x63e1c0

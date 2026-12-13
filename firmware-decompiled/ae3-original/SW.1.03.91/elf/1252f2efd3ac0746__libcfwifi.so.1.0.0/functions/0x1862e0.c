@@ -1,3 +1,4 @@
+// 功能：thread：交换对象内容。
 // rea decompile_all
 // name: std::thread::swap
 // address: 0x1862e0

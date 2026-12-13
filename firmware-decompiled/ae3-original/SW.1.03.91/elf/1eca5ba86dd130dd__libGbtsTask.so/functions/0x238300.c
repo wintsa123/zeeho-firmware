@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciWriteClassOfDeviceCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteClassOfDeviceCompleteHandler
 // address: 0x238300

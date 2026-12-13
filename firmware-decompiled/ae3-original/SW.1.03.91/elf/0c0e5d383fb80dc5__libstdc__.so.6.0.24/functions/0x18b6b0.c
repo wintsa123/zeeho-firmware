@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_terminate，不传入参数。
 // rea decompile_all
 // name: std::get_terminate
 // address: 0x18b6b0

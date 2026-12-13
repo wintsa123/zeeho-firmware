@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::fatal、QObject::thread 的调用。
 // rea decompile_all
 // name: FUN_0025113c
 // address: 0x25113c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_beg_of_line 的调用。
 // rea decompile_all
 // name: rl_vi_back_to_indent
 // address: 0x11b698

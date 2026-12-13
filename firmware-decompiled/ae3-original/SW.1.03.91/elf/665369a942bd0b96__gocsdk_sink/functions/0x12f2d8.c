@@ -1,3 +1,4 @@
+// 功能：发送 voice_r_state。
 // rea decompile_all
 // name: send_voice_r_state
 // address: 0x12f2d8

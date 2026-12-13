@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASN1_ENUMERATED_get
 // address: 0x2baff8

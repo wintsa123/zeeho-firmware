@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleChanged。
 // rea decompile_all
 // name: QQuickStackViewAttached::visibleChanged
 // address: 0x182730

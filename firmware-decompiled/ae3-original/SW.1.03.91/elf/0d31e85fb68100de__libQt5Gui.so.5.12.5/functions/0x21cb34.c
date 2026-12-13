@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 cursorRectangleChanged 信号。
 // rea decompile_all
 // name: QInputMethod::cursorRectangleChanged
 // address: 0x21cb34

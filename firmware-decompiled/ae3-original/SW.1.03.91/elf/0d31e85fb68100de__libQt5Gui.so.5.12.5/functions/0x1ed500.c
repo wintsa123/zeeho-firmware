@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 Options。
 // rea decompile_all
 // name: QFileDialogOptions::setOptions
 // address: 0x1ed500

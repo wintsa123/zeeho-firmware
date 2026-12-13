@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getProgress。
 // rea decompile_all
 // name: DownloadTask::getProgress
 // address: 0x14f640

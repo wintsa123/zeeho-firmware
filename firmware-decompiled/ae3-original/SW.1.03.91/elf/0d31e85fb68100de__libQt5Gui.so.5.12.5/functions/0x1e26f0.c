@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear，不传入参数。
 // rea decompile_all
 // name: QPixmapCache::clear
 // address: 0x1e26f0

@@ -1,3 +1,4 @@
+// 功能：FourGManager：移除 Listener。
 // rea decompile_all
 // name: mmi::four_g::FourGManager::removeListener
 // address: 0x199388

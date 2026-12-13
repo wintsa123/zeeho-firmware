@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：打开 CameraDev。
 // rea decompile_all
 // name: android::V4L2CameraDevice::openCameraDev
 // address: 0x11d850

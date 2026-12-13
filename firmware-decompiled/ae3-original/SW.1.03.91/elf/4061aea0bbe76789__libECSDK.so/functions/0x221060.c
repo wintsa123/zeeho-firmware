@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CarRecordStop。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCarRecordStop
 // address: 0x221060

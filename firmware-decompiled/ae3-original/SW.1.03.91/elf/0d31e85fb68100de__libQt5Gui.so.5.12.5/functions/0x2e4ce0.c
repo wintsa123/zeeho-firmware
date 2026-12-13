@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion、QRegion::begin 的调用。
 // rea decompile_all
 // name: FUN_002e4ce0
 // address: 0x2e4ce0

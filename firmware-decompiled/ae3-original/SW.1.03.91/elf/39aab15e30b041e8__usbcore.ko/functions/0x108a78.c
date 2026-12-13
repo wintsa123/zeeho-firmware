@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、hcd_buffer_free 的调用。
 // rea decompile_all
 // name: usb_hcd_unmap_urb_setup_for_dma
 // address: 0x108a78

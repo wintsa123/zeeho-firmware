@@ -1,3 +1,4 @@
+// 功能：判断是否为 InputPort。
 // rea decompile_all
 // name: isInputPort
 // address: 0x10bc8c

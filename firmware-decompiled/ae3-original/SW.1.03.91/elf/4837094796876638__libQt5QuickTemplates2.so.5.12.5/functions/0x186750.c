@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeightChanged3。
 // rea decompile_all
 // name: QQuickTextArea::implicitHeightChanged3
 // address: 0x186750

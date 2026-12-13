@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、sscanf 的调用。
 // rea decompile_all
 // name: ogm_chapter
 // address: 0x19d950

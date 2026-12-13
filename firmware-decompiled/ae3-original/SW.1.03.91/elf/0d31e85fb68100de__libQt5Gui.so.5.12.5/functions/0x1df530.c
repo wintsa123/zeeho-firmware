@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusObjectChanged。
 // rea decompile_all
 // name: QGuiApplication::focusObjectChanged
 // address: 0x1df530

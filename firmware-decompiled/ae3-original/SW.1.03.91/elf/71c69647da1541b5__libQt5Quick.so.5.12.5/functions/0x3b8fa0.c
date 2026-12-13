@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::window、QWindow::mapToGlobal 的调用。
 // rea decompile_all
 // name: FUN_003b8fa0
 // address: 0x3b8fa0

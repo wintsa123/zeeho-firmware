@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stbi_load_from_file_16、fclose 的调用。
 // rea decompile_all
 // name: stbi_load_16
 // address: 0x149740

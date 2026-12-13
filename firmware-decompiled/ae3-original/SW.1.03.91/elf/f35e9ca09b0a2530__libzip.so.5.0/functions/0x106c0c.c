@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_code_zip、zip_error_code_system 的调用。
 // rea decompile_all
 // name: zip_error_to_data
 // address: 0x106c0c

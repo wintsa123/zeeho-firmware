@@ -1,3 +1,4 @@
+// 功能：构造 QTextCharFormat 对象。
 // rea decompile_all
 // name: QTextCharFormat::QTextCharFormat
 // address: 0x1e5a40

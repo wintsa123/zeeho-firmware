@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 LayoutDirection。
 // rea decompile_all
 // name: QGuiApplication::setLayoutDirection
 // address: 0x1e89f0

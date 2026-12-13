@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::QImage、QWindow::handle 的调用。
 // rea decompile_all
 // name: QEglFSScreen::grabWindow
 // address: 0x12b854

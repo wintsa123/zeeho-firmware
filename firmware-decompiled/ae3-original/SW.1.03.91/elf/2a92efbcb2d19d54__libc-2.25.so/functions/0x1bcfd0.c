@@ -1,3 +1,4 @@
+// 功能：向文件描述符写入数据。
 // rea decompile_all
 // name: write
 // address: 0x1bcfd0

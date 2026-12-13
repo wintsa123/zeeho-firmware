@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0027c9ac。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_email
 // address: 0x27cf4c

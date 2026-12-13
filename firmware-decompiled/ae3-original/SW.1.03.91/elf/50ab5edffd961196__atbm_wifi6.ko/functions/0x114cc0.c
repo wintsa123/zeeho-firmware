@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ether_setup 的调用。
 // rea decompile_all
 // name: FUN_00114cc0
 // address: 0x114cc0

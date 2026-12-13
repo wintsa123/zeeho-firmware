@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spriteY。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteY
 // address: 0x20db70

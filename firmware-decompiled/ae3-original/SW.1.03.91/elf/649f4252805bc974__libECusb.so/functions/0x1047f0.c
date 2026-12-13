@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_remove_pollfd，不传入参数。
 // rea decompile_all
 // name: usbi_remove_pollfd
 // address: 0x1047f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isOpen。
 // rea decompile_all
 // name: QIODevice::isOpen
 // address: 0x187ea0

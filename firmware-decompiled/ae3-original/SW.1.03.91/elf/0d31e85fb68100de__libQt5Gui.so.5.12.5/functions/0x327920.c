@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::compositionModeChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::compositionModeChanged
 // address: 0x327920

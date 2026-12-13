@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_replace_aux。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_replace_aux
 // address: 0x1993e0

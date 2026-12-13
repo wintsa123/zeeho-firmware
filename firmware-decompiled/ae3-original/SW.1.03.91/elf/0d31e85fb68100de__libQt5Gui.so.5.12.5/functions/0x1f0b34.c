@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: QAccessibleInterface::~QAccessibleInterface
 // address: 0x1f0b34

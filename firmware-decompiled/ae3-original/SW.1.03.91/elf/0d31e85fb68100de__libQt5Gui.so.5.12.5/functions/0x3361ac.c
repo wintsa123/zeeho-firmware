@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Redirected。
 // rea decompile_all
 // name: QPainter::setRedirected
 // address: 0x3361ac

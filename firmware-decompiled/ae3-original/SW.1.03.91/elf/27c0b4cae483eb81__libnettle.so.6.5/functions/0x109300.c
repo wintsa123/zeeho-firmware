@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_memeql_sec，不传入参数。
 // rea decompile_all
 // name: nettle_memeql_sec
 // address: 0x109300

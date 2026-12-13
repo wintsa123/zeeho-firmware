@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wheelScrollLinesChanged。
 // rea decompile_all
 // name: QStyleHints::wheelScrollLinesChanged
 // address: 0x1e8bb0

@@ -1,3 +1,4 @@
+// 功能：构造 QUuid 对象。
 // rea decompile_all
 // name: QUuid::QUuid
 // address: 0x2c274c

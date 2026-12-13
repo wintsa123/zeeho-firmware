@@ -1,3 +1,4 @@
+// 功能：将调用转交给 font，不传入参数。
 // rea decompile_all
 // name: QTextCharFormat::font
 // address: 0x1e5a60

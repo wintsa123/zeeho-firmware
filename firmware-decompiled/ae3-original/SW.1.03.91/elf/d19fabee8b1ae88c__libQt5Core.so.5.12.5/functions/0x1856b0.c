@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bytearrayToLongLong。
 // rea decompile_all
 // name: QLocaleData::bytearrayToLongLong
 // address: 0x1856b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a64_TBL、memcpy 的调用。
 // rea decompile_all
 // name: i2c_ASN1_INTEGER
 // address: 0x24bf00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264SetVbvParams。
 // rea decompile_all
 // name: H264SetVbvParams
 // address: 0x1043b0

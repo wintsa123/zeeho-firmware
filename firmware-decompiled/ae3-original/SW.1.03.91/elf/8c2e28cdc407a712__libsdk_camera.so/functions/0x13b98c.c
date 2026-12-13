@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getCallingProcessName、CallbackNotifier::setCallingProcess 的调用。
 // rea decompile_all
 // name: android::CameraHardware::Initialize
 // address: 0x13b98c

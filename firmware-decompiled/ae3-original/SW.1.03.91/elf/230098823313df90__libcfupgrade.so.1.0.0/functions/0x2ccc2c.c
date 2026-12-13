@@ -1,3 +1,4 @@
+// 功能：UpgradeManager：注销 Observer。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::unregisterObserver
 // address: 0x2ccc2c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetupSegmentationDequant。
 // rea decompile_all
 // name: SetupSegmentationDequant
 // address: 0x104eb0

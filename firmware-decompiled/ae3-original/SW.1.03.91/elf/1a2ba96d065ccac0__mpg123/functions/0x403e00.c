@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_continue。
 // rea decompile_all
 // name: <EXTERNAL>::out123_continue
 // address: 0x403e00

@@ -1,3 +1,4 @@
+// 功能：读取 decorr_terms。
 // rea decompile_all
 // name: read_decorr_terms
 // address: 0x102c00

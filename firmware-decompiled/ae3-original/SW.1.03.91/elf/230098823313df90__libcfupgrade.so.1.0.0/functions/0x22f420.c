@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::upgrade::UpgradeCPListener,std::allocator<mmi::upgrade::UpgradeCPListener>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::upgrade::UpgradeCPListener>
 // address: 0x22f420

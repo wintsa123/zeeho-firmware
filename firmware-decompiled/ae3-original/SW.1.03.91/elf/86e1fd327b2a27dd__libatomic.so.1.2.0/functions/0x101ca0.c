@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __atomic_load_16、memcpy 的调用。
 // rea decompile_all
 // name: __atomic_load
 // address: 0x101ca0

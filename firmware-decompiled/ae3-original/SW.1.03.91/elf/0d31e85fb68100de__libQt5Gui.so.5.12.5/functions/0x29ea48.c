@@ -1,3 +1,4 @@
+// 功能：QTextBlock：设置 Revision。
 // rea decompile_all
 // name: QTextBlock::setRevision
 // address: 0x29ea48

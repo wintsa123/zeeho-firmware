@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_fork。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_fork
 // address: 0x1051c0

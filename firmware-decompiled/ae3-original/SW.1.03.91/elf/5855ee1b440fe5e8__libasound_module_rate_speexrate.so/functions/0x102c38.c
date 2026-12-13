@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、alsa_lib_resampler_set_quality 的调用。
 // rea decompile_all
 // name: alsa_lib_resampler_init_frac
 // address: 0x102c38

@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::onCPProperty
 // address: 0x1660c0

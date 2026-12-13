@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_configure_rx_credits、rfc_timer_start 的调用。
 // rea decompile_all
 // name: rfc_af_client_par_neg_cmd
 // address: 0x4f0764

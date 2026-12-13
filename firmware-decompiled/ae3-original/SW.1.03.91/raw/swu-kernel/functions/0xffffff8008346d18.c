@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 (ulong)((*(byte *)(param_1 + 500) & 1) == 0) << 0xf。
 // rea decompile_all
 // name: FUN_ffffff8008346d18
 // address: 0xffffff8008346d18

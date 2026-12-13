@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fjson_tokener_free。
 // rea decompile_all
 // name: FUN_00106a5c
 // address: 0x106a5c

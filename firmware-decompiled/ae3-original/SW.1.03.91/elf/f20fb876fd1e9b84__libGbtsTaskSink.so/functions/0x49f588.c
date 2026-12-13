@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcAbortReq 消息。
 // rea decompile_all
 // name: CsrBtOpcAbortReqSer
 // address: 0x49f588

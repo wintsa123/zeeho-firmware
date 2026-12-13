@@ -1,3 +1,4 @@
+// 功能：_Optional_base：访问内部保存的值。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::_M_get
 // address: 0x232f90

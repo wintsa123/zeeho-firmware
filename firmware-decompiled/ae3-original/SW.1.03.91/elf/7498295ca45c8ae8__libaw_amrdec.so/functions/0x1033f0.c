@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_GAIN_pitch_sharpening，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_GAIN_pitch_sharpening
 // address: 0x1033f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBslFindIdIndex、CsrBtBslSendBslStatusInd 的调用。
 // rea decompile_all
 // name: CsrBtBslXStateCmBnepModeChangeIndHandler
 // address: 0x40e4a0

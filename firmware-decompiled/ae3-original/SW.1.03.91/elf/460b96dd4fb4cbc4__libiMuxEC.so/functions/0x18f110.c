@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free_locked。
 // rea decompile_all
 // name: CRYPTO_free_locked
 // address: 0x18f110

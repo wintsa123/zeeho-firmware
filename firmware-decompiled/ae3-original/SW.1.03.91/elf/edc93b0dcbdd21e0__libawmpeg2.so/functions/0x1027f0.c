@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2SearchStartcode 的调用。
 // rea decompile_all
 // name: Mpeg2SearchStartcode
 // address: 0x1027f0

@@ -1,3 +1,4 @@
+// 功能：调用 totalSize 并返回其结果。
 // rea decompile_all
 // name: totalSize
 // address: 0x104ba0

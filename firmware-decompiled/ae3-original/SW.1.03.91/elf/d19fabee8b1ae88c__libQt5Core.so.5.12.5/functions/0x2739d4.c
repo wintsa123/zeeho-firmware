@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：检查是否具有 QueryItem。
 // rea decompile_all
 // name: QUrlQuery::hasQueryItem
 // address: 0x2739d4

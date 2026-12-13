@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：添加 CurrentTextNodeToRoot。
 // rea decompile_all
 // name: QQuickTextEditPrivate::addCurrentTextNodeToRoot
 // address: 0x315cd0

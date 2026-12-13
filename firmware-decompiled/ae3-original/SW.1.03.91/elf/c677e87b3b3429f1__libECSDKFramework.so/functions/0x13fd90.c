@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAudioInterrupt 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAudioInterrupt
 // address: 0x13fd90

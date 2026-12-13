@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_ECParameters、EVP_PKEY_assign 的调用。
 // rea decompile_all
 // name: FUN_001d8034
 // address: 0x1d8034

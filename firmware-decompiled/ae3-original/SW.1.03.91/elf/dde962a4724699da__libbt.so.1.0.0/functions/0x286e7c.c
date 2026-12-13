@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>::setValue
 // address: 0x286e7c

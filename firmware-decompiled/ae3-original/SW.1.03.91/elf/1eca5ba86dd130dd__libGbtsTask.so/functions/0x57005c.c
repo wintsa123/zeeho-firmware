@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattAppDbFindNextCharacWithProperty、CsrBtGattDiscoverCharacDescriptorsReq_struct 的调用。
 // rea decompile_all
 // name: FUN_0057005c
 // address: 0x57005c

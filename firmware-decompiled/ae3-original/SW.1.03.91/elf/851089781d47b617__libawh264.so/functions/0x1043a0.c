@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ComputeMVParameters。
 // rea decompile_all
 // name: H264ComputeMVParameters
 // address: 0x1043a0

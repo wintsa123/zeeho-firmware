@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickContainer::componentComplete 的调用。
 // rea decompile_all
 // name: QQuickDialogButtonBox::componentComplete
 // address: 0x1a7210

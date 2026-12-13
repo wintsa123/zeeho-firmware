@@ -1,3 +1,4 @@
+// 功能：设置 LogOutputType。
 // rea decompile_all
 // name: setLogOutputType
 // address: 0x1e7080

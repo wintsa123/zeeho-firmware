@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h264IspUpdateRoi，不传入参数。
 // rea decompile_all
 // name: h264IspUpdateRoi
 // address: 0x105f90

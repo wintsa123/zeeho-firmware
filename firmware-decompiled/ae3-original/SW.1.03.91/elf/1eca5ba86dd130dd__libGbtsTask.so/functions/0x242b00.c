@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendCmControlReq，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendCmControlReq
 // address: 0x242b00

@@ -1,3 +1,4 @@
+// 功能：QFontEngine：清除 GlyphCache。
 // rea decompile_all
 // name: QFontEngine::clearGlyphCache
 // address: 0x2751c8

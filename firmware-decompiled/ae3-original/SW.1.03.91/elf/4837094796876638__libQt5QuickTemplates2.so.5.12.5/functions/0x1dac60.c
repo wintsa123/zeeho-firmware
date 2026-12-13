@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 currentIndexChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::currentIndexChanged
 // address: 0x1dac60

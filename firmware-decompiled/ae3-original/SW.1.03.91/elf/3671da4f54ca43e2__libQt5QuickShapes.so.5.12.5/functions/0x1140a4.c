@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001165ec，不传入参数。
 // rea decompile_all
 // name: QQuickShapePath::dashPattern
 // address: 0x1140a4

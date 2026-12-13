@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DownhillAssistSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDownhillAssistSettingChanged
 // address: 0x1f8ad0

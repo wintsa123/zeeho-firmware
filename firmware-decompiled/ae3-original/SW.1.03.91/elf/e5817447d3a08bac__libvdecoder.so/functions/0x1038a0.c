@@ -1,3 +1,4 @@
+// 功能：调用 ValidPictureNum 并返回其结果。
 // rea decompile_all
 // name: ValidPictureNum
 // address: 0x1038a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 serializeNotificationList。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerService2::serializeNotificationList
 // address: 0x183910

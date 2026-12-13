@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RC4_set_key。
 // rea decompile_all
 // name: <EXTERNAL>::RC4_set_key
 // address: 0x41d900

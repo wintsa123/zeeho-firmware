@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 高度。
 // rea decompile_all
 // name: QQuickItem::setHeight
 // address: 0x2b1f8c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgAtCmdInd 消息。
 // rea decompile_all
 // name: CsrBtHfgAtCmdIndSer
 // address: 0x47cb38

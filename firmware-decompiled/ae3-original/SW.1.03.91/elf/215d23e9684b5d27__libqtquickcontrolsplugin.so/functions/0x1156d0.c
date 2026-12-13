@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::canFetchMore。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::canFetchMore
 // address: 0x1156d0

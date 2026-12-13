@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtGattConnFsmAttConnectCfmSuccessCancelling
 // address: 0x57cb24

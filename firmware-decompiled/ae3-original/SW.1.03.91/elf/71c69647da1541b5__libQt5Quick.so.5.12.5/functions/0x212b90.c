@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：设置 NextTransition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::setNextTransition
 // address: 0x212b90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding、rl_kill_text 的调用。
 // rea decompile_all
 // name: rl_unix_line_discard
 // address: 0x12d7fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupViewData。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setupViewData
 // address: 0x181c80

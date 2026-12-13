@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShapePath 对象。
 // rea decompile_all
 // name: QQuickShapePath::QQuickShapePath
 // address: 0x114e98

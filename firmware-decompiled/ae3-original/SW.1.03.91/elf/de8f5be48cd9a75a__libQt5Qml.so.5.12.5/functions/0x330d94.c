@@ -1,3 +1,4 @@
+// 功能：析构 QAnimationGroupJob 对象。
 // rea decompile_all
 // name: QAnimationGroupJob::~QAnimationGroupJob
 // address: 0x330d94

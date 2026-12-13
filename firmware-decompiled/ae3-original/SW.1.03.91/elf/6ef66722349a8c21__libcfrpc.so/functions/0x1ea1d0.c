@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_add_service。
 // rea decompile_all
 // name: asio::detail::service_registry::do_add_service
 // address: 0x1ea1d0

@@ -1,3 +1,4 @@
+// 功能：调用 X509_verify_cert 并返回其结果。
 // rea decompile_all
 // name: X509_verify_cert
 // address: 0x1933c0

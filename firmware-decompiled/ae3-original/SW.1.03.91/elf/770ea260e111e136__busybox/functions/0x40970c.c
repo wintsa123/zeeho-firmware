@@ -1,3 +1,4 @@
+// 功能：将调用转交给 realpath。
 // rea decompile_all
 // name: FUN_0040970c
 // address: 0x40970c

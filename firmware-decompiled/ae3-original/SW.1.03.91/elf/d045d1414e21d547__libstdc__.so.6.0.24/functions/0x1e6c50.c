@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __uselocale、wctob 的调用。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_narrow
 // address: 0x1e6c50

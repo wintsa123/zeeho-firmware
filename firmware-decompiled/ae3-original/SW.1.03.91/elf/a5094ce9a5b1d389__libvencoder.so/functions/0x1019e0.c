@@ -1,3 +1,4 @@
+// 功能：调用 AllocInputBuffer 并返回其结果。
 // rea decompile_all
 // name: AllocInputBuffer
 // address: 0x1019e0

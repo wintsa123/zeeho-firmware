@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrCharStringL 消息。
 // rea decompile_all
 // name: CsrCharStringLSer
 // address: 0x245210

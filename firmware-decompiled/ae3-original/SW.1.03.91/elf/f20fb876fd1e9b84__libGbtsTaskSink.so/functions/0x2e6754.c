@@ -1,3 +1,4 @@
+// 功能：读取 MaxFrameSize。
 // rea decompile_all
 // name: getMaxFrameSize
 // address: 0x2e6754

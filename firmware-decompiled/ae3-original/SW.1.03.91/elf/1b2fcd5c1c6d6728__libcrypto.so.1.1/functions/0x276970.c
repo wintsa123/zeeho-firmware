@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_up_ref、X509_CRL_up_ref 的调用。
 // rea decompile_all
 // name: X509_OBJECT_up_ref_count
 // address: 0x276970

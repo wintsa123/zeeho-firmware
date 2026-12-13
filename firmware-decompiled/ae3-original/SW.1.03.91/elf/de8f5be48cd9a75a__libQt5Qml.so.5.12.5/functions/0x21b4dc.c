@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::ArrayData::append。
 // rea decompile_all
 // name: FUN_0021b4dc
 // address: 0x21b4dc

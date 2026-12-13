@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CRYPTO_clear_free 的调用。
 // rea decompile_all
 // name: ECDH_compute_key
 // address: 0x1db660

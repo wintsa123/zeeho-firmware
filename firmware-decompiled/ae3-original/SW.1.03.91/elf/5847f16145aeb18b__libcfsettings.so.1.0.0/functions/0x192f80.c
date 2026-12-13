@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reset。
 // rea decompile_all
 // name: std::_Optional_base<unsigned_int>::_M_reset
 // address: 0x192f80

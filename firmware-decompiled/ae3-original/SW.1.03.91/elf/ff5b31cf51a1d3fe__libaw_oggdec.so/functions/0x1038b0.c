@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGov_pcm_total，不传入参数。
 // rea decompile_all
 // name: AudioOGGov_pcm_total
 // address: 0x1038b0

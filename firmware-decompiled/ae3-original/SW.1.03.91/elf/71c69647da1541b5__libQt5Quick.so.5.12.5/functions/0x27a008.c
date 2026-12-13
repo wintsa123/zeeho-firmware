@@ -1,3 +1,4 @@
+// 功能：QSGContext：设置 Backend。
 // rea decompile_all
 // name: QSGContext::setBackend
 // address: 0x27a008

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_Get_MCS_LUT_Offset_Index 的调用。
 // rea decompile_all
 // name: atbm_cronus_set_power_by_mode
 // address: 0x170000

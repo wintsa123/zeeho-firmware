@@ -1,3 +1,4 @@
+// 功能：调用 blockIntra_v1v2 并返回其结果。
 // rea decompile_all
 // name: blockIntra_v1v2
 // address: 0x1048b0

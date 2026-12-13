@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00103b04。
 // rea decompile_all
 // name: _ULaarch64_init_local
 // address: 0x1040f4

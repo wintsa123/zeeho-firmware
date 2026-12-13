@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_attr_setstacksize。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_attr_setstacksize
 // address: 0x114340

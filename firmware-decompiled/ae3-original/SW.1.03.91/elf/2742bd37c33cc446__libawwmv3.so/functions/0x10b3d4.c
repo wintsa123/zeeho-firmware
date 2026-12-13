@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1SetDecoderBitsBuffer、Vc1SetDecoderBitsInfo 的调用。
 // rea decompile_all
 // name: Vc1DecScHeaderNon3
 // address: 0x10b3d4

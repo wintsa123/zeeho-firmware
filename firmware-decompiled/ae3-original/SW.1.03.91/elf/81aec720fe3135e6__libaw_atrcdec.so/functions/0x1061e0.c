@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCput_bits_count 的调用。
 // rea decompile_all
 // name: AudioATRCskip_put_bytes
 // address: 0x1061e0

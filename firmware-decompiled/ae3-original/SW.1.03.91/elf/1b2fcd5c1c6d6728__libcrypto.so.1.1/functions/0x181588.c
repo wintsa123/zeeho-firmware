@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_asn1_new、EVP_PKEY_asn1_add0 的调用。
 // rea decompile_all
 // name: EVP_PKEY_asn1_add_alias
 // address: 0x181588

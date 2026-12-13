@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_LPC_isf_isp_conversion
 // address: 0x10d348

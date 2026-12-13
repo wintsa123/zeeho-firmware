@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_gcm128_finish，不传入参数。
 // rea decompile_all
 // name: CRYPTO_gcm128_finish
 // address: 0x199730

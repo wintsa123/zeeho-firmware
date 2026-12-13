@@ -1,3 +1,4 @@
+// 功能：注册 acl_state_callback。
 // rea decompile_all
 // name: register_acl_state_callback
 // address: 0x3c63e4

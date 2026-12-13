@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SubInternalReset。
 // rea decompile_all
 // name: SubInternalReset
 // address: 0x1034e0

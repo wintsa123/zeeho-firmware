@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_bss_info_change_notify 的调用。
 // rea decompile_all
 // name: ieee80211_set_wmm_default
 // address: 0x1244b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSO_pathbyaddr、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: DSO_dsobyaddr
 // address: 0x1cde64

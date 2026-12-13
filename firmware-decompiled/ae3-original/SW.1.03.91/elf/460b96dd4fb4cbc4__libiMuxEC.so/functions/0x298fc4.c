@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_words、bn_mul_add_words 的调用。
 // rea decompile_all
 // name: FUN_00298fc4
 // address: 0x298fc4

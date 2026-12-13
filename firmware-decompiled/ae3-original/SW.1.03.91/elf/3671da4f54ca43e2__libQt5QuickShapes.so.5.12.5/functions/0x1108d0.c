@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::setDashOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::setDashOffset
 // address: 0x1108d0

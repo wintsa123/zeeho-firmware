@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint16、CsrCmnListElementAddLast 的调用。
 // rea decompile_all
 // name: FUN_003e7384
 // address: 0x3e7384

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isOpen、QByteArray::indexOf 的调用。
 // rea decompile_all
 // name: QBuffer::canReadLine
 // address: 0x24f310

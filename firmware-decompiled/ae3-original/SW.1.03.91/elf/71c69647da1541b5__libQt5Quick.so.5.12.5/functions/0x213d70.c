@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineWidth。
 // rea decompile_all
 // name: QSGGeometry::lineWidth
 // address: 0x213d70

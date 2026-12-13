@@ -1,3 +1,4 @@
+// 功能：QQmlImports：添加 ImplicitImport。
 // rea decompile_all
 // name: QQmlImports::addImplicitImport
 // address: 0x309460

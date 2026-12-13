@@ -1,3 +1,4 @@
+// 功能：创建 gocaec_auth_server。
 // rea decompile_all
 // name: create_gocaec_auth_server
 // address: 0x182908

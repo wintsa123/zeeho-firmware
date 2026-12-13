@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、BN_new 的调用。
 // rea decompile_all
 // name: SRP_Verify_A_mod_N
 // address: 0x265cdc

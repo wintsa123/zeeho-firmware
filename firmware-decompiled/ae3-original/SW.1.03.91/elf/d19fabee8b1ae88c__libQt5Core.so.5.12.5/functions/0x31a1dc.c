@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCodec::codecForLocale、QString::toLatin1_helper 的调用。
 // rea decompile_all
 // name: FUN_0031a1dc
 // address: 0x31a1dc

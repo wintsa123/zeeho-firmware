@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseSelectionMode。
 // rea decompile_all
 // name: QQuickTextInput::mouseSelectionMode
 // address: 0x211900

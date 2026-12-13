@@ -1,3 +1,4 @@
+// 功能：构造 QReadWriteLock 对象。
 // rea decompile_all
 // name: QReadWriteLock::QReadWriteLock
 // address: 0x1881f0

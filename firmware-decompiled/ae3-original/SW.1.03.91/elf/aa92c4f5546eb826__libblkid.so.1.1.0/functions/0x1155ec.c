@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、blkid_partition_get_type 的调用。
 // rea decompile_all
 // name: FUN_001155ec
 // address: 0x1155ec

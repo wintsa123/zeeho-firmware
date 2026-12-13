@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sync_hci_disconnect_failure，不传入参数。
 // rea decompile_all
 // name: dm_sync_hci_disconnect_failure
 // address: 0x23c0c0

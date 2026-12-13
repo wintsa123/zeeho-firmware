@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_pkey_meth_engine、EVP_PKEY_meth_find 的调用。
 // rea decompile_all
 // name: EVP_PKEY_CTX_new_id
 // address: 0x249298

@@ -1,3 +1,4 @@
+// 功能：StatCollector：设置 AppendMode。
 // rea decompile_all
 // name: mmi::log::StatCollector::setAppendMode
 // address: 0x17affc

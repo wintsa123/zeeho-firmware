@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_i2d_bio 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS8_PRIV_KEY_INFO_bio
 // address: 0x263c20

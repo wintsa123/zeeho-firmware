@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlProperty::object、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: QQmlAbstractBinding::printBindingLoopError
 // address: 0x30e6c0

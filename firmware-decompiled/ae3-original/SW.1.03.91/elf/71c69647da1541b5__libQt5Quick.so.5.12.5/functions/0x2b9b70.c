@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：检查是否具有 HoverHandlers。
 // rea decompile_all
 // name: QQuickItemPrivate::hasHoverHandlers
 // address: 0x2b9b70

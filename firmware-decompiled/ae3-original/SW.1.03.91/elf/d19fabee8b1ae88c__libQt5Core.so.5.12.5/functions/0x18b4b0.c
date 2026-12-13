@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tempPath。
 // rea decompile_all
 // name: QDir::tempPath
 // address: 0x18b4b0

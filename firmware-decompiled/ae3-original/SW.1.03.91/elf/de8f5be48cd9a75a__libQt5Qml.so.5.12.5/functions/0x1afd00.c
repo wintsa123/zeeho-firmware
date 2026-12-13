@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPropertyAndBase。
 // rea decompile_all
 // name: QV4::ExecutionContext::getPropertyAndBase
 // address: 0x1afd00

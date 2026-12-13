@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromLocalFile。
 // rea decompile_all
 // name: QUrl::fromLocalFile
 // address: 0x18e420

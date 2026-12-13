@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 pressedChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::pressedChanged
 // address: 0x1e27bc

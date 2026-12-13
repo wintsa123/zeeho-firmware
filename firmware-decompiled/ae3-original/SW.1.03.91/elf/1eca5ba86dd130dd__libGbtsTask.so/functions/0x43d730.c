@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeReadLocalSupportedFeaturesReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeReadLocalSupportedFeaturesReqSer
 // address: 0x43d730

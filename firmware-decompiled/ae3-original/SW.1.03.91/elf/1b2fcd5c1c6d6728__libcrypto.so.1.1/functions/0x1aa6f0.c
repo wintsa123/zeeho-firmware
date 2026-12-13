@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001aa4e8。
 // rea decompile_all
 // name: BN_priv_rand_range
 // address: 0x1aa6f0

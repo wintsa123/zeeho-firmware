@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_setup_buffers、ssl23_read_bytes 的调用。
 // rea decompile_all
 // name: FUN_0021565c
 // address: 0x21565c

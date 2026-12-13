@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：设置 PhysicalDeviceIndex。
 // rea decompile_all
 // name: QVulkanWindow::setPhysicalDeviceIndex
 // address: 0x3cc498

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::_q_createJSWrapper
 // address: 0x2b9188

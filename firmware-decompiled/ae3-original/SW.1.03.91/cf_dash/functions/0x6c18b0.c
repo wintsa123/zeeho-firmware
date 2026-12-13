@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 recordListChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::recordListChanged
 // address: 0x6c18b0

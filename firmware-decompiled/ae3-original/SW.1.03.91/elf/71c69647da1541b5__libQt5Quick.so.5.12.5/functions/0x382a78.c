@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickOpenGLShaderEffectCommon::updateShader。
 // rea decompile_all
 // name: FUN_00382a78
 // address: 0x382a78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDir::exists、QString::arg 的调用。
 // rea decompile_all
 // name: FUN_001134dc
 // address: 0x1134dc

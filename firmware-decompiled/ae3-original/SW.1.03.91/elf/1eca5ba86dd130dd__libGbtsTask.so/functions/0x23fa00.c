@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhConnectCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhConnectCfmSend
 // address: 0x23fa00

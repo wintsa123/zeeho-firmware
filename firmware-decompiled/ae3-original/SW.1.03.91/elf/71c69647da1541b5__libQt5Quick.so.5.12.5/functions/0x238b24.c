@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStateGroup::stateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00238b24
 // address: 0x238b24

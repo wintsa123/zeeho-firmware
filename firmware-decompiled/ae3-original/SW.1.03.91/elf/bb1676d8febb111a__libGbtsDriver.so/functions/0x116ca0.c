@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_0047f480 的操作。
 // rea decompile_all
 // name: driver_set_watch_time
 // address: 0x116ca0

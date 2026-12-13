@@ -1,3 +1,4 @@
+// 功能：判断是否为 apple_device。
 // rea decompile_all
 // name: is_apple_device
 // address: 0x2d2d88

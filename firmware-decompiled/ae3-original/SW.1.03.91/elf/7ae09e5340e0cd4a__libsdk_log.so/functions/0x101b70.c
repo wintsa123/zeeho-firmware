@@ -1,3 +1,4 @@
+// 功能：调用 android_log_addFilterRule 并返回其结果。
 // rea decompile_all
 // name: android_log_addFilterRule
 // address: 0x101b70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 started。
 // rea decompile_all
 // name: QFutureWatcherBase::started
 // address: 0x186f20

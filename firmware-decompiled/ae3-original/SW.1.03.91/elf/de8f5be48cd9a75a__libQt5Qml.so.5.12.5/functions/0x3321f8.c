@@ -1,3 +1,4 @@
+// 功能：QContinuingAnimationGroupJob：更新 CurrentTime。
 // rea decompile_all
 // name: QContinuingAnimationGroupJob::updateCurrentTime
 // address: 0x3321f8

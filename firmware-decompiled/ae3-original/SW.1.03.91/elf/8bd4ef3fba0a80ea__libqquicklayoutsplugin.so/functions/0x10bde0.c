@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutItem::QGridLayoutItem。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutItem::QGridLayoutItem
 // address: 0x10bde0

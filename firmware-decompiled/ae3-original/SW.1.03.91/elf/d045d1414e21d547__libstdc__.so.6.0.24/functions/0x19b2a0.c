@@ -1,3 +1,4 @@
+// 功能：析构 wstreambuf 对象。
 // rea decompile_all
 // name: std::wstreambuf::~wstreambuf
 // address: 0x19b2a0

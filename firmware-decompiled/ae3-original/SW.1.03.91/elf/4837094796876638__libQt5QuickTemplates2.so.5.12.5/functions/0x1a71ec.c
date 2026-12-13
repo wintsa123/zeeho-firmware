@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：更新 Polish。
 // rea decompile_all
 // name: QQuickDialogButtonBox::updatePolish
 // address: 0x1a71ec

@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: CsrFsalFileSeekCfmSerFree
 // address: 0x5245ec

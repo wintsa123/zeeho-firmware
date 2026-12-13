@@ -1,3 +1,4 @@
+// 功能：调用 CheckSecScaleValid 并返回其结果。
 // rea decompile_all
 // name: CheckSecScaleValid
 // address: 0x105020

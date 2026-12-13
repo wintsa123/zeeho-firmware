@@ -1,3 +1,4 @@
+// 功能：移除 suffix。
 // rea decompile_all
 // name: remove_suffix
 // address: 0x10c7a8

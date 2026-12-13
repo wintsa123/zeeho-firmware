@@ -1,3 +1,4 @@
+// 功能：构造 epoll_reactor 对象。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::epoll_reactor
 // address: 0x1f0470

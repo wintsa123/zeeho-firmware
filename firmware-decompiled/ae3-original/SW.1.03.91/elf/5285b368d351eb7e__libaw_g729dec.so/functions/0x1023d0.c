@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Weight_Az，不传入参数。
 // rea decompile_all
 // name: Weight_Az
 // address: 0x1023d0

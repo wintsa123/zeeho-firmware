@@ -1,3 +1,4 @@
+// 功能：QItemSelectionRange：判断是否为 Empty。
 // rea decompile_all
 // name: QItemSelectionRange::isEmpty
 // address: 0x2a394c

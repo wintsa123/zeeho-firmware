@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<mmi::wifi::WiFiRpcRequestHandler,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>>::release
 // address: 0x189ec0

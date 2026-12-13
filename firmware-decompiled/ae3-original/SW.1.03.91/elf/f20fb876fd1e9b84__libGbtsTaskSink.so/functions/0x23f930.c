@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendAtSpeakerGain，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendAtSpeakerGain
 // address: 0x23f930

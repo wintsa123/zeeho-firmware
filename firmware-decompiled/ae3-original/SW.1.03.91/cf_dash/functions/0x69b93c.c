@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mmi_vlog 的调用。
 // rea decompile_all
 // name: FUN_0069b93c
 // address: 0x69b93c

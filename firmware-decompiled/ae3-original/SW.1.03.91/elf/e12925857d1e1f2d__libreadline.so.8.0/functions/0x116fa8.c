@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_enable_meta_key、rl_vi_insertion_mode 的调用。
 // rea decompile_all
 // name: readline_internal_setup
 // address: 0x116fa8

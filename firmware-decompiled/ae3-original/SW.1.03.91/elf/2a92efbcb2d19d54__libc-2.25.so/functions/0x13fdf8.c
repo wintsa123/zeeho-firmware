@@ -1,3 +1,4 @@
+// 功能：调用 __strtoul_internal 并返回其结果。
 // rea decompile_all
 // name: strtoumax
 // address: 0x13fdf8

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickDialog 对象。
 // rea decompile_all
 // name: QQuickDialog::QQuickDialog
 // address: 0x1a4cb0

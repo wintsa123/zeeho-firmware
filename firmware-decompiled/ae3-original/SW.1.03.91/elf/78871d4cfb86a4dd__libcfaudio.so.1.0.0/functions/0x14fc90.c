@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVolume。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::getVolume
 // address: 0x14fc90

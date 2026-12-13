@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<std::vector<S19Segment,std::allocator<S19Segment>>*>::base
 // address: 0x22b680

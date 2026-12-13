@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetDefaultsActionQueue，不传入参数。
 // rea decompile_all
 // name: qqueueSetDefaultsActionQueue
 // address: 0x115bb0

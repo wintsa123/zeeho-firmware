@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_nettle_umac_poly64 的调用。
 // rea decompile_all
 // name: _nettle_umac_l2
 // address: 0x1206c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 posix_tss_ptr_create。
 // rea decompile_all
 // name: asio::detail::posix_tss_ptr_create
 // address: 0x1e41f0

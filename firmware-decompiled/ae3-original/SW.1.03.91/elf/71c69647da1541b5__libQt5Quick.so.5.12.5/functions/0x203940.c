@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populateChanged。
 // rea decompile_all
 // name: QQuickBasePositioner::populateChanged
 // address: 0x203940

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::event。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::event
 // address: 0x185d20

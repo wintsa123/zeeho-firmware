@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get4GUsbStatus，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::get4GUsbStatus
 // address: 0x232520

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeFlags。
 // rea decompile_all
 // name: QMetaType::typeFlags
 // address: 0x18cc30

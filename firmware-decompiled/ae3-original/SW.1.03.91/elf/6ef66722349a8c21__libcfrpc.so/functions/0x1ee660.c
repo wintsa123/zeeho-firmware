@@ -1,3 +1,4 @@
+// 功能：将调用转交给 join。
 // rea decompile_all
 // name: asio::detail::thread_group<std::allocator<void>>::join
 // address: 0x1ee660

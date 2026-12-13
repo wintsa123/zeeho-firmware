@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QmlIR::IRBuilder::isSignalPropertyName。
 // rea decompile_all
 // name: FUN_001f59b4
 // address: 0x1f59b4

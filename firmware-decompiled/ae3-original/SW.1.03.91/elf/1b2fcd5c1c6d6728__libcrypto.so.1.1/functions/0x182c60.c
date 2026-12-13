@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存的操作。
 // rea decompile_all
 // name: ASN1_STRING_cmp
 // address: 0x182c60

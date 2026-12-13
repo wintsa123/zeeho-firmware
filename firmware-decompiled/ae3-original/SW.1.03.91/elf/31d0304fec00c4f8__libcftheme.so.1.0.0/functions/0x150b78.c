@@ -1,3 +1,4 @@
+// 功能：ThemeManager：注销 Observer。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::unregisterObserver
 // address: 0x150b78

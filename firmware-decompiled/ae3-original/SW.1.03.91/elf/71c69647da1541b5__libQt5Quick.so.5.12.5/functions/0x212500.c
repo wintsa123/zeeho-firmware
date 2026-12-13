@@ -1,3 +1,4 @@
+// 功能：将调用转交给 anchorAt。
 // rea decompile_all
 // name: QQuickTextPrivate::anchorAt
 // address: 0x212500

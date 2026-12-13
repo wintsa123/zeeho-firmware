@@ -1,3 +1,4 @@
+// 功能：将调用转交给 create。
 // rea decompile_all
 // name: QV4::QmlListWrapper::create
 // address: 0x1b3eb0

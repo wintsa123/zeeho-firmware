@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentChildrenChange。
 // rea decompile_all
 // name: QQuickPanePrivate::contentChildrenChange
 // address: 0x180eb0

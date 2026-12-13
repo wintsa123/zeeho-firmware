@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgetpos64、fgetsgent_r 的调用。
 // rea decompile_all
 // name: fgetsgent
 // address: 0x1cf130

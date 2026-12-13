@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_allocate_and_copy<__gnu_cxx::__normal_iterator<unsigned_int_const*,std::vector<unsigned_int,std::allocator<unsigned_int>>>>
 // address: 0x1d8080

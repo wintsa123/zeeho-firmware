@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_time_ms。
 // rea decompile_all
 // name: <EXTERNAL>::get_time_ms
 // address: 0x11aa90

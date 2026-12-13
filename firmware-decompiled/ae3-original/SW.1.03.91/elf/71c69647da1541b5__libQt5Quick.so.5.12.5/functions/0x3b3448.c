@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：更新 DirtyNode。
 // rea decompile_all
 // name: QQuickDesignerSupport::updateDirtyNode
 // address: 0x3b3448

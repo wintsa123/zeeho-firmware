@@ -1,3 +1,4 @@
+// 功能：调用 QFutureWatcherBase::progressRangeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001ac8d4
 // address: 0x1ac8d4

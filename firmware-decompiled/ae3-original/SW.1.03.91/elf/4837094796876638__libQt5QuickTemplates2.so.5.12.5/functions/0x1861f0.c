@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 AutoRepeatInterval。
 // rea decompile_all
 // name: QQuickAbstractButton::setAutoRepeatInterval
 // address: 0x1861f0

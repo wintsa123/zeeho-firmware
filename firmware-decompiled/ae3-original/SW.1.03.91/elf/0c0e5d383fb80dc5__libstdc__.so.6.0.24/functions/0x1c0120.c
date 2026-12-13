@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、std::string::copy 的调用。
 // rea decompile_all
 // name: FUN_001c0120
 // address: 0x1c0120

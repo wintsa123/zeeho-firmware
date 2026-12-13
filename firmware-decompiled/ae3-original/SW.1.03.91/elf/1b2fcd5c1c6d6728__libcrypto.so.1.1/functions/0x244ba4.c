@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: PKCS7_get_issuer_and_serial
 // address: 0x244ba4

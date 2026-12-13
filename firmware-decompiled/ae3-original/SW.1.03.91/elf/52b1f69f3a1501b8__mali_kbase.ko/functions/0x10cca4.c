@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_job_slot_ctx_priority_check_locked 的调用。
 // rea decompile_all
 // name: FUN_0010cca4
 // address: 0x10cca4

@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：更新 Polish。
 // rea decompile_all
 // name: QQuickItemView::updatePolish
 // address: 0x356a64

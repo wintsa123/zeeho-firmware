@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addToPolygon 的调用。
 // rea decompile_all
 // name: QBezier::toPolygon
 // address: 0x2e6578

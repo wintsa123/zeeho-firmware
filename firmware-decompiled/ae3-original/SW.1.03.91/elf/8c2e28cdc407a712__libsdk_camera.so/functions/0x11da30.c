@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AutAudioEnc::__audioenc_data_src。
 // rea decompile_all
 // name: <EXTERNAL>::AutAudioEnc::__audioenc_data_src
 // address: 0x11da30

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtSetVolumeCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetVolumeCfmSer
 // address: 0x41ac78

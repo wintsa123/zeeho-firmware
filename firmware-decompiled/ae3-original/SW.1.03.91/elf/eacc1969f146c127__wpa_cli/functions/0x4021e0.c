@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 where_history。
 // rea decompile_all
 // name: <EXTERNAL>::where_history
 // address: 0x4021e0

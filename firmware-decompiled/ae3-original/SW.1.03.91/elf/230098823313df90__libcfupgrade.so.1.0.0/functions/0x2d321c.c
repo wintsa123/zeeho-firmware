@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：读取 VendorInfo。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::getVendorInfo
 // address: 0x2d321c

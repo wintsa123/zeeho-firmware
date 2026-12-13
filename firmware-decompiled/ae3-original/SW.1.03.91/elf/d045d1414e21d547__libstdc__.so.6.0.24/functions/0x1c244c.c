@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c2478。
 // rea decompile_all
 // name: std::wstring::_S_construct<wchar_t*>
 // address: 0x1c244c

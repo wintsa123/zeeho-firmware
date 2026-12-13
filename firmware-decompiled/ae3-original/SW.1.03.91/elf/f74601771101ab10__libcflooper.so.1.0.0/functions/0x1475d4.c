@@ -1,3 +1,4 @@
+// 功能：LooperRoster：注销 Handler。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::unregisterHandler
 // address: 0x1475d4

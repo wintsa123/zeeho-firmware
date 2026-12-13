@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 4 的值。
 // rea decompile_all
 // name: std::complex<float>::imag
 // address: 0x1b1acc

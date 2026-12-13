@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_poly1305_block，不传入参数。
 // rea decompile_all
 // name: _nettle_poly1305_block
 // address: 0x108bf0

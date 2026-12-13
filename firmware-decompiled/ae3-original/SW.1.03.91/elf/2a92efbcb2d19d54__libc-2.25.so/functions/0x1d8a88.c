@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vfwprintf、CallSupervisor 的调用。
 // rea decompile_all
 // name: __vfwprintf_chk
 // address: 0x1d8a88

@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalUnitUpdated 信号。
 // rea decompile_all
 // name: VehichleData::signalUnitUpdated
 // address: 0x6c5ed8

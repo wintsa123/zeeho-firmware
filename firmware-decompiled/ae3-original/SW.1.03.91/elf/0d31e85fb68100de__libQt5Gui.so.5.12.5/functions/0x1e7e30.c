@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock，不传入参数。
 // rea decompile_all
 // name: QPlatformGraphicsBuffer::lock
 // address: 0x1e7e30

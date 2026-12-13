@@ -1,3 +1,4 @@
+// 功能：将调用转交给 angle。
 // rea decompile_all
 // name: QQuickDial::angle
 // address: 0x1868a0

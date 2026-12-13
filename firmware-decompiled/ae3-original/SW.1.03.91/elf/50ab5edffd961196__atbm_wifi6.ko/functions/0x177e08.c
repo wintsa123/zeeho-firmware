@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_process_wsm_cmd_frame 的调用。
 // rea decompile_all
 // name: FUN_00177e08
 // address: 0x177e08

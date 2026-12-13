@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCspectral_coeff_tabfree，不传入参数。
 // rea decompile_all
 // name: AudioATRCspectral_coeff_tabfree
 // address: 0x103330

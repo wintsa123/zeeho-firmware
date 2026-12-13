@@ -1,3 +1,4 @@
+// 功能：设置 SampleBufferSize。
 // rea decompile_all
 // name: setSampleBufferSize
 // address: 0x2e6730

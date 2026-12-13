@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actionChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::actionChanged
 // address: 0x188a00

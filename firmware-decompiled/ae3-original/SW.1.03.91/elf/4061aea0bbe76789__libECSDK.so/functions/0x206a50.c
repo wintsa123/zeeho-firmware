@@ -1,3 +1,4 @@
+// 功能：RVMirror：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::getName
 // address: 0x206a50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、length 的调用。
 // rea decompile_all
 // name: std::__cxx11::string::compare
 // address: 0x105750

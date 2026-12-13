@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACGetDuration，不传入参数。
 // rea decompile_all
 // name: AACGetDuration
 // address: 0x242b30

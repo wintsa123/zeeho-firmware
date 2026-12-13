@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromScene、QQuickItemPrivate::paintOrderChildItems 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::pointerTargets
 // address: 0x2c76c4

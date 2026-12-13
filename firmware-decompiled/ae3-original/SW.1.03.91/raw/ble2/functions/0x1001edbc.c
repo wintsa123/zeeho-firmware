@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xffffffff 写入 *DAT_1001eeb8 的操作。
 // rea decompile_all
 // name: FUN_1001edbc
 // address: 0x1001edbc

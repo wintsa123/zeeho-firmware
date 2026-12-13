@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacAbortCfm 消息。
 // rea decompile_all
 // name: CsrBtPacAbortCfmSer
 // address: 0x4a407c

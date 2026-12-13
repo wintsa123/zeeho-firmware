@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::mutex::lock、sendKeyEnvent 的调用。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::keyRelease
 // address: 0x167920

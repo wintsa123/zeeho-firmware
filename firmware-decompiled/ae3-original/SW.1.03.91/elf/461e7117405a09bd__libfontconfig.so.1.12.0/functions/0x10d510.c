@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcConfigGetFonts、FcFontSetCreate 的调用。
 // rea decompile_all
 // name: FcConfigAppFontAddFile
 // address: 0x10d510

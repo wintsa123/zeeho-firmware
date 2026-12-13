@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 Mask。
 // rea decompile_all
 // name: QPlatformWindow::setMask
 // address: 0x2025c8

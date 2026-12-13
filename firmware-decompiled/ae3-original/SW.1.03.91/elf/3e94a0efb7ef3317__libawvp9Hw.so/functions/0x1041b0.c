@@ -1,3 +1,4 @@
+// 功能：调用 DWLmemset 并返回其结果。
 // rea decompile_all
 // name: DWLmemset
 // address: 0x1041b0

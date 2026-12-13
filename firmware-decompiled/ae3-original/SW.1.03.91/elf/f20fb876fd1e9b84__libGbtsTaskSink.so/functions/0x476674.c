@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 namePartFree、CsrPmemFree 的调用。
 // rea decompile_all
 // name: DM_HCI_READ_LOCAL_NAME_CFM_TSerFree
 // address: 0x476674

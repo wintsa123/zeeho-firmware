@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: pcap_free_datalinks
 // address: 0x10e880

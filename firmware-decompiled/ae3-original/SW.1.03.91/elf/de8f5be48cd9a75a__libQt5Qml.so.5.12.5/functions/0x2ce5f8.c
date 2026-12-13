@@ -1,3 +1,4 @@
+// 功能：发出 QQmlComponent 的 statusChanged 信号。
 // rea decompile_all
 // name: QQmlComponent::statusChanged
 // address: 0x2ce5f8

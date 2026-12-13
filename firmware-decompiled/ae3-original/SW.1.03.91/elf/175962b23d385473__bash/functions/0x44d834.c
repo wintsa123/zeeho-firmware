@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fd_to_buffered_stream、init_yy_io 的调用。
 // rea decompile_all
 // name: with_input_from_buffered_stream
 // address: 0x44d834

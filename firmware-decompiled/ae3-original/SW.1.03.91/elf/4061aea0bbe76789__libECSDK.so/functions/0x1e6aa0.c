@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBatchCheckUpdateUrl_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getBatchCheckUpdateUrl[abi:cxx11]
 // address: 0x1e6aa0

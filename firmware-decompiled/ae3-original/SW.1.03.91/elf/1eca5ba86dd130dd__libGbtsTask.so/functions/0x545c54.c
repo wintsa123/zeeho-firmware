@@ -1,3 +1,4 @@
+// 功能：设置 defBellPath。
 // rea decompile_all
 // name: set_defBellPath
 // address: 0x545c54

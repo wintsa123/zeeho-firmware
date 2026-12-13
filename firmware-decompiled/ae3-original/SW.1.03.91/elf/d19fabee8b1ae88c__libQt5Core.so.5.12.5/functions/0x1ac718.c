@@ -1,3 +1,4 @@
+// 功能：发出 QFutureWatcherBase 的 progressValueChanged 信号。
 // rea decompile_all
 // name: QFutureWatcherBase::progressValueChanged
 // address: 0x1ac718

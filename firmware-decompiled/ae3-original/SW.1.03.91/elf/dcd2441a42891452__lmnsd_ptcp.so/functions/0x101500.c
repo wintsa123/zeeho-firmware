@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 epoll_wait。
 // rea decompile_all
 // name: <EXTERNAL>::epoll_wait
 // address: 0x101500

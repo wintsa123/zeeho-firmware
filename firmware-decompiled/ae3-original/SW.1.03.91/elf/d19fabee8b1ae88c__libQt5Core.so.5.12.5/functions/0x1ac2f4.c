@@ -1,3 +1,4 @@
+// 功能：构造 QFutureInterfaceBase 对象。
 // rea decompile_all
 // name: QFutureInterfaceBase::QFutureInterfaceBase
 // address: 0x1ac2f4

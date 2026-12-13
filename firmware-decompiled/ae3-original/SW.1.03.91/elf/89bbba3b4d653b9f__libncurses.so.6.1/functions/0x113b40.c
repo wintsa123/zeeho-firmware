@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wgetch，不传入参数。
 // rea decompile_all
 // name: wgetch
 // address: 0x113b40

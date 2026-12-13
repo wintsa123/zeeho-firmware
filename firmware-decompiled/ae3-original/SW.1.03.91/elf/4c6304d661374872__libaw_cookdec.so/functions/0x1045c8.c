@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioCOOKrm_unpack8、AudioCOOKrm_unpack32 的调用。
 // rea decompile_all
 // name: AudioCOOKrm_unpack32_from_byte_string
 // address: 0x1045c8

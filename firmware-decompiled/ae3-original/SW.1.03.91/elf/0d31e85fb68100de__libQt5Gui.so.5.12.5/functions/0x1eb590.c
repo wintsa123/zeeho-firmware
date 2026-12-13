@@ -1,3 +1,4 @@
+// 功能：QImageData：转换 InPlace。
 // rea decompile_all
 // name: QImageData::convertInPlace
 // address: 0x1eb590

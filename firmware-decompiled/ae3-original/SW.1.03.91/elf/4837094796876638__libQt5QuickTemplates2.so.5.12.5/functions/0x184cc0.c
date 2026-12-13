@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Heap::String::simplifyString。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Heap::String::simplifyString
 // address: 0x184cc0

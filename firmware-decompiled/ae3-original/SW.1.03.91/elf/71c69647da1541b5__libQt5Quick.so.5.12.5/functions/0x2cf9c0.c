@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickWindowPrivate::mergePointerTargets。
 // rea decompile_all
 // name: FUN_002cf9c0
 // address: 0x2cf9c0

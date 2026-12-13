@@ -1,3 +1,4 @@
+// 功能：PXCService：处理 Recv 事件。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::onRecv
 // address: 0x233558

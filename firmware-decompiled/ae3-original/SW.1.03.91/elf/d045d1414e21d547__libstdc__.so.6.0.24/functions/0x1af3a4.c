@@ -1,3 +1,4 @@
+// 功能：调用 pthread_key_delete 并返回其结果。
 // rea decompile_all
 // name: FUN_001af3a4
 // address: 0x1af3a4

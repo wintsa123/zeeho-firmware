@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_rsa_public_key_from_der_iterator。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_rsa_public_key_from_der_iterator
 // address: 0x401640

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::fontChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::fontChange
 // address: 0x10c9e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_kill_text。
 // rea decompile_all
 // name: <EXTERNAL>::rl_kill_text
 // address: 0x417d40

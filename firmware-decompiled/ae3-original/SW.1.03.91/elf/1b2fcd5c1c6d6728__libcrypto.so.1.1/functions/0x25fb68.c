@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SHA384_Init、SHA512_Update 的调用。
 // rea decompile_all
 // name: SHA384
 // address: 0x25fb68

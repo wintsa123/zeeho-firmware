@@ -1,3 +1,4 @@
+// 功能：将调用转交给 debugChildren，不传入参数。
 // rea decompile_all
 // name: QAnimationGroupJob::debugChildren
 // address: 0x1b48d0

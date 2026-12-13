@@ -1,3 +1,4 @@
+// 功能：QPluginLoader：加载 Hints。
 // rea decompile_all
 // name: QPluginLoader::loadHints
 // address: 0x2bdb58

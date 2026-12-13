@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::focusObject、cursorRectangleChanged 的调用。
 // rea decompile_all
 // name: QInputMethod::update
 // address: 0x21d1e4

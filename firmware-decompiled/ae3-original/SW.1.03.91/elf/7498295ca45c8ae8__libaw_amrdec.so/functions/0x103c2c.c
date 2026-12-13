@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRFfshowByte、strncmp 的调用。
 // rea decompile_all
 // name: FUN_00103c2c
 // address: 0x103c2c

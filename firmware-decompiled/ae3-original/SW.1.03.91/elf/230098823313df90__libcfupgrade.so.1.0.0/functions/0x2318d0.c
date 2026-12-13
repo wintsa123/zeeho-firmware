@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUpgradeFileInfo。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::getUpgradeFileInfo
 // address: 0x2318d0

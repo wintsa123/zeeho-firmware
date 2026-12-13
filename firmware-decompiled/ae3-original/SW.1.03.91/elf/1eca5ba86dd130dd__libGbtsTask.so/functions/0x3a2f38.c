@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpTgLibPasAttribGet 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasValueCount
 // address: 0x3a2f38

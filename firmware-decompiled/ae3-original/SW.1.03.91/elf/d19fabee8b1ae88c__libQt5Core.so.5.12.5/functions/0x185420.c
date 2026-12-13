@@ -1,3 +1,4 @@
+// 功能：将调用转交给 error，不传入参数。
 // rea decompile_all
 // name: QProcess::error
 // address: 0x185420

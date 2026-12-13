@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_handle_completed_packets、pdestroy_array 的调用。
 // rea decompile_all
 // name: FUN_004c4934
 // address: 0x4c4934

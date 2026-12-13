@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickNumberAnimation::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_0022d3b4
 // address: 0x22d3b4

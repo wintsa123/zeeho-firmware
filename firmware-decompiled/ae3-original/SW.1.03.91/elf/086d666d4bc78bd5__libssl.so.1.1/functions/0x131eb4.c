@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00131d28。
 // rea decompile_all
 // name: SSL_write_ex
 // address: 0x131eb4

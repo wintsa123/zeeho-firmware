@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 UsbmuxdExisted。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setUsbmuxdExisted
 // address: 0x23aee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 crc16。
 // rea decompile_all
 // name: mmi::mcp::crc16
 // address: 0x106810

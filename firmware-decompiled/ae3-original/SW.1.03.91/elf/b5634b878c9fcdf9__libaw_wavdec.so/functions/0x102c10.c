@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVget_sbits，不传入参数。
 // rea decompile_all
 // name: AudioWAVget_sbits
 // address: 0x102c10

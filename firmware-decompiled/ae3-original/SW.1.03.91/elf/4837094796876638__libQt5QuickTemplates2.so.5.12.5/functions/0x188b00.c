@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displacement。
 // rea decompile_all
 // name: QQuickTumblerAttached::displacement
 // address: 0x188b00

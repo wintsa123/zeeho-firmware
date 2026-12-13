@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subtracted。
 // rea decompile_all
 // name: QRegion::subtracted
 // address: 0x1e24d0

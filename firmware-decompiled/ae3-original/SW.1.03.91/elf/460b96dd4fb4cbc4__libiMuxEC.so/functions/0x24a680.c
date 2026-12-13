@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_get_default_digest_nid 的调用。
 // rea decompile_all
 // name: EVP_DigestSignInit
 // address: 0x24a680

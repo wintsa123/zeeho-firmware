@@ -1,3 +1,4 @@
+// 功能：将调用转交给 restart。
 // rea decompile_all
 // name: QQuickAbstractAnimation::restart
 // address: 0x20b3f0

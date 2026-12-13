@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 IPhoneNotifyed。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isIPhoneNotifyed
 // address: 0x2395d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_unhook。
 // rea decompile_all
 // name: std::__detail::_List_node_base::_M_unhook
 // address: 0x1e5f00

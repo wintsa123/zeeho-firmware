@@ -1,3 +1,4 @@
+// 功能：读取 log_level。
 // rea decompile_all
 // name: get_log_level
 // address: 0x5427dc

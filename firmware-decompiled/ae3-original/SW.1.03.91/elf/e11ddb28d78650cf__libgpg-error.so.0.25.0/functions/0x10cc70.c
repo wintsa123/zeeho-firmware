@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: gpgrt_b64enc_write
 // address: 0x10cc70

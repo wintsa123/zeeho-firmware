@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarPrivate：读取 ContentHeight。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::getContentHeight
 // address: 0x1af4c0

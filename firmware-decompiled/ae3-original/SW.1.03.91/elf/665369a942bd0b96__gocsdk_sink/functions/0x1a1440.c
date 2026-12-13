@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 lVar2 偏移 0x40 处的操作。
 // rea decompile_all
 // name: FUN_001a1440
 // address: 0x1a1440

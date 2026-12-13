@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a5e38、FUN_001a5950。
 // rea decompile_all
 // name: BN_mod_add_quick
 // address: 0x1a5fc4

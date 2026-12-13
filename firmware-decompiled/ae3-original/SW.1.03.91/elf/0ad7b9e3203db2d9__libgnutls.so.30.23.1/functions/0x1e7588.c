@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x200cU < 2 的值。
 // rea decompile_all
 // name: FUN_001e7588
 // address: 0x1e7588

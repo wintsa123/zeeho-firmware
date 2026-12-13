@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SetTopSecReg。
 // rea decompile_all
 // name: Avs2SetTopSecReg
 // address: 0x1020c0

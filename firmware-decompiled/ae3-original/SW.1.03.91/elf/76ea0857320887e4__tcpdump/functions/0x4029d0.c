@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_tstamp_type_name_to_val。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_tstamp_type_name_to_val
 // address: 0x4029d0

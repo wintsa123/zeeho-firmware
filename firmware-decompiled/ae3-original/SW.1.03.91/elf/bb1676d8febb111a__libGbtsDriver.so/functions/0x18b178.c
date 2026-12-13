@@ -1,3 +1,4 @@
+// 功能：设置 change_bandrate_flag。
 // rea decompile_all
 // name: set_change_bandrate_flag
 // address: 0x18b178

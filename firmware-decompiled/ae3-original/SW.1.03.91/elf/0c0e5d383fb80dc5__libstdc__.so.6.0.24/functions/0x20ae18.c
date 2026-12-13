@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、std::string::push_back 的调用。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_int<long_long>
 // address: 0x20ae18

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_probab_prime_p。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_probab_prime_p
 // address: 0x107e60

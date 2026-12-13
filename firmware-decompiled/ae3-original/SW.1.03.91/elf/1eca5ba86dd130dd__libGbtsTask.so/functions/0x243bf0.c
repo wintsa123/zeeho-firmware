@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_set_module，不传入参数。
 // rea decompile_all
 // name: ap_set_module
 // address: 0x243bf0

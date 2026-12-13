@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowSpacing。
 // rea decompile_all
 // name: QQuickTableView::rowSpacing
 // address: 0x20cc60

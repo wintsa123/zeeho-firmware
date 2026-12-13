@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_sizeinbase、nettle_pgp_put_uint16 的调用。
 // rea decompile_all
 // name: nettle_pgp_put_mpi
 // address: 0x10ee1c

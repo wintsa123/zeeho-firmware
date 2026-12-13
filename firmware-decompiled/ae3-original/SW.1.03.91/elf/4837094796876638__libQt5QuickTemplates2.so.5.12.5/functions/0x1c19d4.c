@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickScrollBar::mousePressEvent
 // address: 0x1c19d4

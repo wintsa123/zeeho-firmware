@@ -1,3 +1,4 @@
+// 功能：将调用转交给 type。
 // rea decompile_all
 // name: QJsonValue::type
 // address: 0x1879a0

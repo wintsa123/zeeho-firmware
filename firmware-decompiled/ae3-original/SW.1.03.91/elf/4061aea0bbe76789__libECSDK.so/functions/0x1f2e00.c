@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启动 UploadFile。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::startUploadFile
 // address: 0x1f2e00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 what。
 // rea decompile_all
 // name: std::logic_error::what
 // address: 0x188ed0

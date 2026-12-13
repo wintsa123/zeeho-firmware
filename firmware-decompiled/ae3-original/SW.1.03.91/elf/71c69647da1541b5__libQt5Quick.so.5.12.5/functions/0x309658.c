@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：处理 FocusEvent。
 // rea decompile_all
 // name: QQuickTextInputPrivate::handleFocusEvent
 // address: 0x309658

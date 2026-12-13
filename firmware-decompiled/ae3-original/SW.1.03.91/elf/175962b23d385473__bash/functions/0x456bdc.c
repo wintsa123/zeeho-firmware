@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 where_history、__errno_location 的调用。
 // rea decompile_all
 // name: maybe_append_history
 // address: 0x456bdc

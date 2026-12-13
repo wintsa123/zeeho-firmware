@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::isNull、QImage::scaled 的调用。
 // rea decompile_all
 // name: FUN_00125d8c
 // address: 0x125d8c

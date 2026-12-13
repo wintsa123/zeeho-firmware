@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：重置 Alignment。
 // rea decompile_all
 // name: QQuickDialogButtonBox::resetAlignment
 // address: 0x1a5d34

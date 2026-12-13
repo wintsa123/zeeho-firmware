@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x14 的值。
 // rea decompile_all
 // name: nlmsg_get_dst
 // address: 0x110724

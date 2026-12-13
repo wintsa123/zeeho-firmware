@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLTextureCache::invalidate。
 // rea decompile_all
 // name: FUN_003a8230
 // address: 0x3a8230

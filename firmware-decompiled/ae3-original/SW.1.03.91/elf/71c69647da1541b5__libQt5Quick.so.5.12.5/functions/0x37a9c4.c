@@ -1,3 +1,4 @@
+// 功能：QQuickGridMesh：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickGridMesh::qt_metacall
 // address: 0x37a9c4

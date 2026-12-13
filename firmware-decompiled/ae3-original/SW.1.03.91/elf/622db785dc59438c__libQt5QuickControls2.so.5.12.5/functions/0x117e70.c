@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIcon::width。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIcon::width
 // address: 0x117e70

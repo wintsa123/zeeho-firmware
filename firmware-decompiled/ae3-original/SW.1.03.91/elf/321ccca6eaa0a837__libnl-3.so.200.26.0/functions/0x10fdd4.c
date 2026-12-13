@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_datalen 的调用。
 // rea decompile_all
 // name: nlmsg_attrlen
 // address: 0x10fdd4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::begin。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::begin
 // address: 0x2158d0

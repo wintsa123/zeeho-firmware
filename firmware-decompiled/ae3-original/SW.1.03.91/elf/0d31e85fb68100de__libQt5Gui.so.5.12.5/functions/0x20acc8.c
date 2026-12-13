@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindowStateChangeEvent::QWindowStateChangeEvent、QCoreApplication::sendSpontaneousEvent 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processWindowStateChangedEvent
 // address: 0x20acc8

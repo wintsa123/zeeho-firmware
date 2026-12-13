@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_portneg_req，不传入参数。
 // rea decompile_all
 // name: RfcPortnegReqSend
 // address: 0x4f8880

@@ -1,3 +1,4 @@
+// 功能：OTAManager：检查 Config。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::checkConfig
 // address: 0x1ecd90

@@ -1,3 +1,4 @@
+// 功能：调用 SearchIndxEntry 并返回其结果。
 // rea decompile_all
 // name: SearchIndxEntry
 // address: 0x10dc60

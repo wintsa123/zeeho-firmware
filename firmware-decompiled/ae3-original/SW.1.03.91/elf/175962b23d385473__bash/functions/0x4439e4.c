@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_words 的调用。
 // rea decompile_all
 // name: invalidate_cached_quoted_dollar_at
 // address: 0x4439e4

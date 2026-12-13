@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ecc_bit_size、__gmpz_sizeinbase 的调用。
 // rea decompile_all
 // name: FUN_001fe748
 // address: 0x1fe748

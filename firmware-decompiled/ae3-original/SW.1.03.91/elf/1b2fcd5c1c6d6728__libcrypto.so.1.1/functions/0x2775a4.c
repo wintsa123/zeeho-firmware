@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x48 处的字段。
 // rea decompile_all
 // name: X509_LOOKUP_meth_get_get_by_alias
 // address: 0x2775a4

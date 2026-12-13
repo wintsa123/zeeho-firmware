@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::AppMirror::AppMirror、CarbitECSDK::Mirror::initialize 的调用。
 // rea decompile_all
 // name: FUN_00203e84
 // address: 0x203e84

@@ -1,3 +1,4 @@
+// 功能：basic_socket：判断是否为 open。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::is_open
 // address: 0x2104c8

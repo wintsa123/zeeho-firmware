@@ -1,3 +1,4 @@
+// 功能：读取 名称。
 // rea decompile_all
 // name: getName
 // address: 0x2b7838

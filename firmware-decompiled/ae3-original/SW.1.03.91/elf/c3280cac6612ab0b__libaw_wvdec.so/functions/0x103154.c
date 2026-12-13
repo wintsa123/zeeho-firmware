@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_words、float_values 的调用。
 // rea decompile_all
 // name: FUN_00103154
 // address: 0x103154

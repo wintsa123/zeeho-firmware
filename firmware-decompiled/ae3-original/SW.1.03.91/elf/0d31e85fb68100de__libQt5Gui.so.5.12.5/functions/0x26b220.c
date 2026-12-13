@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)this + 0x32) 的值。
 // rea decompile_all
 // name: QFont::styleHint
 // address: 0x26b220

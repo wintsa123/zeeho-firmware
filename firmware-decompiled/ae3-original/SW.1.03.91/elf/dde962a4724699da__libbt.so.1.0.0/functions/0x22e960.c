@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::bt::SoundChannel,true,true>::_Optional_payload<mmi::bt::SoundChannel>
 // address: 0x22e960

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flush。
 // rea decompile_all
 // name: QFileDevice::flush
 // address: 0x18e8c0

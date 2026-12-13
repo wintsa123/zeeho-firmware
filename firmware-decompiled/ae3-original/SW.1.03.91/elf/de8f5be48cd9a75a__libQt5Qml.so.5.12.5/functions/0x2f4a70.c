@@ -1,3 +1,4 @@
+// 功能：QQmlError：判断是否为 Valid。
 // rea decompile_all
 // name: QQmlError::isValid
 // address: 0x2f4a70

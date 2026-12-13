@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_name_for_error、yy_input_name 的调用。
 // rea decompile_all
 // name: parser_error
 // address: 0x436854

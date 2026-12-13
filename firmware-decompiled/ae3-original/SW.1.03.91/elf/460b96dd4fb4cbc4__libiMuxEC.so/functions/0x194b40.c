@@ -1,3 +1,4 @@
+// 功能：调用 X509_EXTENSION_set_object 并返回其结果。
 // rea decompile_all
 // name: X509_EXTENSION_set_object
 // address: 0x194b40

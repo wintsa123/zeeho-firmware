@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_get_chip_crystal_type 的调用。
 // rea decompile_all
 // name: atbm_default_driver_configuration
 // address: 0x171f20

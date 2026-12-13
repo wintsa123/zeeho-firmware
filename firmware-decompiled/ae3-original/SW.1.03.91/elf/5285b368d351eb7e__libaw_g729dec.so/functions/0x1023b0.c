@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioG729funtion，不传入参数。
 // rea decompile_all
 // name: AudioG729funtion
 // address: 0x1023b0

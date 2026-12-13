@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：绘制 Image。
 // rea decompile_all
 // name: QPaintEngine::drawImage
 // address: 0x323aac

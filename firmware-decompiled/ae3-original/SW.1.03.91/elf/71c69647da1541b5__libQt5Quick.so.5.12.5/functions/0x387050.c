@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStochasticEngine::globalGoalChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00387050
 // address: 0x387050

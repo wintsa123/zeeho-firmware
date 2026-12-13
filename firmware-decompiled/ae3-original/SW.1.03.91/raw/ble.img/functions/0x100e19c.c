@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*DAT_0100e1b0 & 1 << (param_1 & 0xff)) != 0 的值。
 // rea decompile_all
 // name: FUN_0100e19c
 // address: 0x100e19c

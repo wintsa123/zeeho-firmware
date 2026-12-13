@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtSdSendReadDeviceInfoCfm 的调用。
 // rea decompile_all
 // name: CsrBtSdReadDeviceInfoReqAllState
 // address: 0x3d32bc

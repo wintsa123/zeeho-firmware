@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 visibleChanged 信号。
 // rea decompile_all
 // name: QInputMethod::visibleChanged
 // address: 0x21cb84

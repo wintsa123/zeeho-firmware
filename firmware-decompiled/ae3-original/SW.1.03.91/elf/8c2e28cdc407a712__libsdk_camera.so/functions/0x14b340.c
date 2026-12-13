@@ -1,3 +1,4 @@
+// 功能：DoSavePictureThread：读取 ThreadStatus。
 // rea decompile_all
 // name: android::CallbackNotifier::DoSavePictureThread::getThreadStatus
 // address: 0x14b340

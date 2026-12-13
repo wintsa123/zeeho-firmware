@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 zip_close。
 // rea decompile_all
 // name: FUN_001046ec
 // address: 0x1046ec

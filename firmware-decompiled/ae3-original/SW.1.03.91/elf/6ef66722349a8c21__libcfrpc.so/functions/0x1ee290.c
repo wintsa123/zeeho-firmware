@@ -1,3 +1,4 @@
+// 功能：将调用转交给 handler。
 // rea decompile_all
 // name: asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>::handler
 // address: 0x1ee290

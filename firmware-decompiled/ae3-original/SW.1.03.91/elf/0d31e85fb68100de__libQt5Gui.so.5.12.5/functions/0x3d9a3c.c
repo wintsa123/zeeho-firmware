@@ -1,3 +1,4 @@
+// 功能：调用 QDoubleValidator::bottomChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d9a3c
 // address: 0x3d9a3c

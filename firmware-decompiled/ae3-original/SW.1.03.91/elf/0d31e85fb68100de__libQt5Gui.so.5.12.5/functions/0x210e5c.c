@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 高度。
 // rea decompile_all
 // name: QWindow::setHeight
 // address: 0x210e5c

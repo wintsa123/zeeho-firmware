@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGNodeVisitor::visitChildren 的调用。
 // rea decompile_all
 // name: QSGNodeDumper::visitChildren
 // address: 0x26198c

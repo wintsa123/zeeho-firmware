@@ -1,3 +1,4 @@
+// 功能：DeviceManager：添加 WifiDevice。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::addWifiDevice
 // address: 0x2354e0

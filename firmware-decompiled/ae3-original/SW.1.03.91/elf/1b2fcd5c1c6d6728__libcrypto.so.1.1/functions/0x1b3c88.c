@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_get1_ReceiptRequest、OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: FUN_001b3c88
 // address: 0x1b3c88

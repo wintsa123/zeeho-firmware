@@ -1,3 +1,4 @@
+// 功能：读取 hybrid_profile。
 // rea decompile_all
 // name: read_hybrid_profile
 // address: 0x101600

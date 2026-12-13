@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x38) 的值。
 // rea decompile_all
 // name: QImageReader::scaledSize
 // address: 0x245384

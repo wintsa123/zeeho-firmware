@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattReadDeviceInfoReq 消息。
 // rea decompile_all
 // name: CsrBtGattReadDeviceInfoReqSer
 // address: 0x46afa0

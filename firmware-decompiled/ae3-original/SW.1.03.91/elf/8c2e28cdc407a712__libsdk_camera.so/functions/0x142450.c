@@ -1,3 +1,4 @@
+// 功能：CameraParameters：执行赋值操作。
 // rea decompile_all
 // name: android::CameraParameters::operator=
 // address: 0x142450

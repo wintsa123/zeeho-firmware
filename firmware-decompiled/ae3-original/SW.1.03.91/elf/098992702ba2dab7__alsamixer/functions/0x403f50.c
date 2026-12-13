@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_selem_id_malloc。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_selem_id_malloc
 // address: 0x403f50

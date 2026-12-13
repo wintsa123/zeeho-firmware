@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0049de10。
 // rea decompile_all
 // name: qt_gl_set_global_share_context
 // address: 0x231968

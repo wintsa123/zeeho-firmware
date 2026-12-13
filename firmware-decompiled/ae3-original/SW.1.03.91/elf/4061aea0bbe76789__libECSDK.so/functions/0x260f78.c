@@ -1,3 +1,4 @@
+// 功能：OTAManager：写入 File。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::writeFile
 // address: 0x260f78

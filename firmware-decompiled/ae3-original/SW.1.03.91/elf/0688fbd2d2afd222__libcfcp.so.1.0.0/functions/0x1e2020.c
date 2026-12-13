@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::CpManager>::shared_ptr<mmi::cp::ICpManager>
 // address: 0x1e2020

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)this + 9) 的值。
 // rea decompile_all
 // name: QQuickImageProviderOptions::preserveAspectRatioFit
 // address: 0x248088

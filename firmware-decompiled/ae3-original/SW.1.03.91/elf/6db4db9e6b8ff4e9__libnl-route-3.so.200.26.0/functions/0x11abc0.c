@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tsearch。
 // rea decompile_all
 // name: <EXTERNAL>::tsearch
 // address: 0x11abc0

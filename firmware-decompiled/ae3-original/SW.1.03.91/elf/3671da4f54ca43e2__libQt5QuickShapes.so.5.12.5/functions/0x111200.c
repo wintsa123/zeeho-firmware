@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 StrokeColor。
 // rea decompile_all
 // name: QQuickShapePath::setStrokeColor
 // address: 0x111200

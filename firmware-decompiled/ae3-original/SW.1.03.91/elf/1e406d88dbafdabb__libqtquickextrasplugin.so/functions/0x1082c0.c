@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QBrush::~QBrush。
 // rea decompile_all
 // name: <EXTERNAL>::QBrush::~QBrush
 // address: 0x1082c0

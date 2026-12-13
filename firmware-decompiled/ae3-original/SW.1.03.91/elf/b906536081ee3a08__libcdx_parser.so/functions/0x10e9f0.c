@@ -1,3 +1,4 @@
+// 功能：调用 AviReadByIndex 并返回其结果。
 // rea decompile_all
 // name: AviReadByIndex
 // address: 0x10e9f0

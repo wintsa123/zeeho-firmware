@@ -1,3 +1,4 @@
+// 功能：调用 BN_pseudo_rand_range 并返回其结果。
 // rea decompile_all
 // name: BN_pseudo_rand_range
 // address: 0x196110

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::accessibilityActiveChanged
 // address: 0x1315f0

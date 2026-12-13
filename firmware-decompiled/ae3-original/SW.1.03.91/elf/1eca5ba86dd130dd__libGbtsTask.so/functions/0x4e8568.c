@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004e84d4。
 // rea decompile_all
 // name: att_attr_isgroup
 // address: 0x4e8568

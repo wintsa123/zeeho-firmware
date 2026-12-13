@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：隐藏 Picture_DE。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::hidePicture_DE
 // address: 0x10a9d4

@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::audio::PlayState,mmi::audio::PlayState)>::function
 // address: 0x1abf10

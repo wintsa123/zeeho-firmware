@@ -1,3 +1,4 @@
+// 功能：读取 索引。
 // rea decompile_all
 // name: getIndex
 // address: 0x3292a8

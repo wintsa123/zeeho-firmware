@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 AddmInfoToSystem。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyAddmInfoToSystem
 // address: 0x2343d4

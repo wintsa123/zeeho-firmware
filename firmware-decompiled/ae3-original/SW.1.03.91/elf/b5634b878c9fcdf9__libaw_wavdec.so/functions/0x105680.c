@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00105540。
 // rea decompile_all
 // name: AudioWAVpredictor_zero
 // address: 0x105680

@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：处理 VehicleConfigEvent。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::handleVehicleConfigEvent
 // address: 0x1841c0

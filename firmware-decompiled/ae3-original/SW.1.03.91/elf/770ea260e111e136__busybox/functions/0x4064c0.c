@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strptime。
 // rea decompile_all
 // name: <EXTERNAL>::strptime
 // address: 0x4064c0

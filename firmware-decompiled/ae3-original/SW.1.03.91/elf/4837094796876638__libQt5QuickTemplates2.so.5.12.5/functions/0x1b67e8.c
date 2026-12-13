@@ -1,3 +1,4 @@
+// 功能：QQuickPane：重置 ContentHeight。
 // rea decompile_all
 // name: QQuickPane::resetContentHeight
 // address: 0x1b67e8

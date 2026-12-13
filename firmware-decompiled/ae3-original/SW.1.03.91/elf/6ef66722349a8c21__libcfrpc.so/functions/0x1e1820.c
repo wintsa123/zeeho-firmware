@@ -1,3 +1,4 @@
+// 功能：eventfd_select_interrupter：打开 descriptors。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::open_descriptors
 // address: 0x1e1820

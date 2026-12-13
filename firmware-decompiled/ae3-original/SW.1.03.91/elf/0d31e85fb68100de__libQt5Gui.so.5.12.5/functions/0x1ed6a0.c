@@ -1,3 +1,4 @@
+// 功能：QSupportedWritingSystems：执行赋值操作。
 // rea decompile_all
 // name: QSupportedWritingSystems::operator=
 // address: 0x1ed6a0

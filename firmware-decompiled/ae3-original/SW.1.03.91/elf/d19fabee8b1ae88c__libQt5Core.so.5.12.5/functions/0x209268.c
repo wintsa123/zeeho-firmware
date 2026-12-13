@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve::valueForProgress 的调用。
 // rea decompile_all
 // name: QTimeLine::valueForTime
 // address: 0x209268

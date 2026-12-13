@@ -1,3 +1,4 @@
+// 功能：new_allocator：释放已分配的存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::deallocate
 // address: 0x1ea0c0

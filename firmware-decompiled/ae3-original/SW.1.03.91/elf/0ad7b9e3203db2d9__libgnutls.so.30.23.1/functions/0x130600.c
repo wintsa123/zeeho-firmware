@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_utf8_to_ucs2，不传入参数。
 // rea decompile_all
 // name: _gnutls_utf8_to_ucs2
 // address: 0x130600

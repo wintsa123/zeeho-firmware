@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_ctl_elem_info_set_item
 // address: 0x10b498

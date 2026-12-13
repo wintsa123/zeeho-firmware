@@ -1,3 +1,4 @@
+// 功能：QLockFile：判断是否为 Locked。
 // rea decompile_all
 // name: QLockFile::isLocked
 // address: 0x2615c0

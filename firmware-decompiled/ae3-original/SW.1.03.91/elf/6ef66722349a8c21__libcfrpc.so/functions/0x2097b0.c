@@ -1,3 +1,4 @@
+// 功能：thread_function：执行函数调用运算。
 // rea decompile_all
 // name: asio::detail::scheduler::thread_function::operator()
 // address: 0x2097b0

@@ -1,3 +1,4 @@
+// 功能：LogService：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::log::LogService::onSystemPowerStatus
 // address: 0x16c654

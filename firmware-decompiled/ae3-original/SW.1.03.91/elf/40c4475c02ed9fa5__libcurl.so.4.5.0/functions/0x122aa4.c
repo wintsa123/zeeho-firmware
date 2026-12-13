@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012884c、FUN_001221d4。
 // rea decompile_all
 // name: curl_easy_send
 // address: 0x122aa4

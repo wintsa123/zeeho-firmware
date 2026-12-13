@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentItem。
 // rea decompile_all
 // name: QQuickItemView::currentItem
 // address: 0x20dc60

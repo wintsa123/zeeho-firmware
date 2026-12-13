@@ -1,3 +1,4 @@
+// 功能：析构 DoPictureThread 对象。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoPictureThread::~DoPictureThread
 // address: 0x11e4b0

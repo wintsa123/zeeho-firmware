@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_use_certificate_chain_file。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_use_certificate_chain_file
 // address: 0x109920

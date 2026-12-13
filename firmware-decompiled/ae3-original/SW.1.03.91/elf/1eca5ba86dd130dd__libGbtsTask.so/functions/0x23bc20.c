@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_debug_config，不传入参数。
 // rea decompile_all
 // name: sbc_debug_config
 // address: 0x23bc20

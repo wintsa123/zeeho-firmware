@@ -1,3 +1,4 @@
+// 功能：QTextCursor：比较两个值是否不同。
 // rea decompile_all
 // name: QTextCursor::operator!=
 // address: 0x2bdcd4

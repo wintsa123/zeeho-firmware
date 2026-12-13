@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *pbVar2 与掩码 8 按位与的结果是否为零。
 // rea decompile_all
 // name: ogm_packet
 // address: 0x19ce2c

@@ -1,3 +1,4 @@
+// 功能：调用 PKCS5_pbe_set0_algor 并返回其结果。
 // rea decompile_all
 // name: PKCS5_pbe_set0_algor
 // address: 0x1966d0

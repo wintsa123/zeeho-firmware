@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 * param_2 >> ((ulong)(0x2d - param_3) & 0x3f) 的值。
 // rea decompile_all
 // name: muls5
 // address: 0x115240

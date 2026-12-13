@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc1dc。
 // rea decompile_all
 // name: QQuickText::lineHeightMode
 // address: 0x2f5e44

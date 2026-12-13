@@ -1,3 +1,4 @@
+// 功能：读取 QCborMap 的尺寸。
 // rea decompile_all
 // name: QCborMap::size
 // address: 0x30841c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idea_set_encrypt_key。
 // rea decompile_all
 // name: idea_set_encrypt_key
 // address: 0x18eb80

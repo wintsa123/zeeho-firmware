@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::dotsPerMeterX。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::dotsPerMeterX
 // address: 0x1052d0

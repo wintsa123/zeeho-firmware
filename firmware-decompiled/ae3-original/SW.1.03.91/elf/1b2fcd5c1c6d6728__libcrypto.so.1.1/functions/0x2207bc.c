@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CONF_module_add。
 // rea decompile_all
 // name: EVP_add_alg_module
 // address: 0x2207bc

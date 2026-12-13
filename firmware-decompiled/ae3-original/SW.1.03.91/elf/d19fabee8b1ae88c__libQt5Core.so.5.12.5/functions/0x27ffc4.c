@@ -1,3 +1,4 @@
+// 功能：QProcess：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QProcess::metaObject
 // address: 0x27ffc4

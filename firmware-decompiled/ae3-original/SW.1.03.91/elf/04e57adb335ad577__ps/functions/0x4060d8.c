@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 escape_command、escaped_copy 的调用。
 // rea decompile_all
 // name: FUN_004060d8
 // address: 0x4060d8

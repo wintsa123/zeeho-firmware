@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、CdxStreamSkip 的调用。
 // rea decompile_all
 // name: __CdxMovParserRead
 // address: 0x123c30

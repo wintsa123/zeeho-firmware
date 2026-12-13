@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::mmi_error_t>::setError
 // address: 0x1a7658

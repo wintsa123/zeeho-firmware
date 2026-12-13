@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copy。
 // rea decompile_all
 // name: QImage::copy
 // address: 0x1e5de0

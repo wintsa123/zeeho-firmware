@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9InitMbmodeProbs。
 // rea decompile_all
 // name: Vp9InitMbmodeProbs
 // address: 0x104f20

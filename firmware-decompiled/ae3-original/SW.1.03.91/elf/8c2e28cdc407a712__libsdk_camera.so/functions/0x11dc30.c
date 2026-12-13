@@ -1,3 +1,4 @@
+// 功能：初始化 WaterMarkMultiple。
 // rea decompile_all
 // name: initWaterMarkMultiple
 // address: 0x11dc30

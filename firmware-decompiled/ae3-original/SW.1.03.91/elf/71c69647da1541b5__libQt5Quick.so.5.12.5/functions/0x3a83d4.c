@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QImage::copy 的调用。
 // rea decompile_all
 // name: FUN_003a83d4
 // address: 0x3a83d4

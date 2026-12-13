@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::coverPathChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0060f620
 // address: 0x60f620

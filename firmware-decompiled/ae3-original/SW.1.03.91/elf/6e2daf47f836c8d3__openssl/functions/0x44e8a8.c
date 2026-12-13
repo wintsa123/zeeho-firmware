@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_STORE_CTX_get_error、X509_STORE_CTX_get_current_cert 的调用。
 // rea decompile_all
 // name: FUN_0044e8a8
 // address: 0x44e8a8

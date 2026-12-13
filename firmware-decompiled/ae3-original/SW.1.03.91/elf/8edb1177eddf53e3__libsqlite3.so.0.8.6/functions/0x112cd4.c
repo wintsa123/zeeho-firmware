@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_cancel_auto_extension。
 // rea decompile_all
 // name: FUN_00112cd4
 // address: 0x112cd4

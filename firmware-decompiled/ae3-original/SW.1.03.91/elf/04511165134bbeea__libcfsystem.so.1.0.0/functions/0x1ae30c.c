@@ -1,3 +1,4 @@
+// 功能：SystemCPListener：处理 ChannelStatusUpdate 事件。
 // rea decompile_all
 // name: mmi::system::SystemCPListener::onChannelStatusUpdate
 // address: 0x1ae30c

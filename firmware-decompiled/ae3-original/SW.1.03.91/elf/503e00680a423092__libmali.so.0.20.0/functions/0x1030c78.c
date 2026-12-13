@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_DeleteException、std::terminate 的调用。
 // rea decompile_all
 // name: __cxa_end_catch
 // address: 0x1030c78

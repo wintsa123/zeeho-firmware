@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::width。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::width
 // address: 0x213780

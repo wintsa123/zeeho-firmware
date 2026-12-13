@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_read、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: b2i_PVK_bio
 // address: 0x23fdec

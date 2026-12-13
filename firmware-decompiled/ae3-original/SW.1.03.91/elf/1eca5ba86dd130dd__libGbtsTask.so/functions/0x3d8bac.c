@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllCreateNewEntry、CsrBtSdInitDiServiceRecordV13Struct 的调用。
 // rea decompile_all
 // name: CsrBtSdExtractDiServiceRecordV13Data
 // address: 0x3d8bac

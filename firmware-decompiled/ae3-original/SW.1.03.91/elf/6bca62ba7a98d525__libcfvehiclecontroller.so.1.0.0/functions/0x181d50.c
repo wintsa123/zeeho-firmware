@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 ObjInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleObjInfo
 // address: 0x181d50

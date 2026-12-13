@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 inputMethodComposingChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::inputMethodComposingChanged
 // address: 0x31202c

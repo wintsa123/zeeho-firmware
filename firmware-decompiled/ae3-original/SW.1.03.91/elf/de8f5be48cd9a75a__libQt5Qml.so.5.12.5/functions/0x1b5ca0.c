@@ -1,3 +1,4 @@
+// 功能：IRBuilder：设置 Id。
 // rea decompile_all
 // name: QmlIR::IRBuilder::setId
 // address: 0x1b5ca0

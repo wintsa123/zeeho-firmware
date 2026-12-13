@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：判断是否为 AncestorOf。
 // rea decompile_all
 // name: QPlatformWindow::isAncestorOf
 // address: 0x2028f4

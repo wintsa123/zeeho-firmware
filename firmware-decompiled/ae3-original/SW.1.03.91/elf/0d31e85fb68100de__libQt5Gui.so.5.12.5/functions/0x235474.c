@@ -1,3 +1,4 @@
+// 功能：将调用转交给 redirected。
 // rea decompile_all
 // name: QOpenGLWindow::redirected
 // address: 0x235474

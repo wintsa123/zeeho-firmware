@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_register_progress_callback_with_state。
 // rea decompile_all
 // name: <EXTERNAL>::zip_register_progress_callback_with_state
 // address: 0x401b20

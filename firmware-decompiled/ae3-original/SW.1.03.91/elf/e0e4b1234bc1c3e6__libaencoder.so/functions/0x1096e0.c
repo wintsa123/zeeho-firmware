@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAACENCAllocMemory、AudioAACENCFreeMemory 的调用。
 // rea decompile_all
 // name: AudioAACENCfft_initialize
 // address: 0x1096e0

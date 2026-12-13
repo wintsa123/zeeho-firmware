@@ -1,3 +1,4 @@
+// 功能：将调用转交给 name。
 // rea decompile_all
 // name: QV4::FunctionObject::name
 // address: 0x1b55d0

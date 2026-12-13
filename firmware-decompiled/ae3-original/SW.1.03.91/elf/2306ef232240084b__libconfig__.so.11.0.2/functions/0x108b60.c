@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRoot。
 // rea decompile_all
 // name: libconfig::Setting::isRoot
 // address: 0x108b60

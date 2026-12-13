@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwError 的调用。
 // rea decompile_all
 // name: FUN_00146f7c
 // address: 0x146f7c

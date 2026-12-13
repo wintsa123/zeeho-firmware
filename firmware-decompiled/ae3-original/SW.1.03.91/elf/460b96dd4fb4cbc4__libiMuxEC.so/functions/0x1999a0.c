@@ -1,3 +1,4 @@
+// 功能：Reader：添加 Error。
 // rea decompile_all
 // name: Json::Reader::addError
 // address: 0x1999a0

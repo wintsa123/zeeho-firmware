@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 BsdFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseBsdFeedback
 // address: 0x191400

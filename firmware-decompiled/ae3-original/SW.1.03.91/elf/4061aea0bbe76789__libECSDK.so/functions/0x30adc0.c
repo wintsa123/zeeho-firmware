@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 String。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::findString
 // address: 0x30adc0

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickDrawer 对象。
 // rea decompile_all
 // name: QQuickDrawer::QQuickDrawer
 // address: 0x1a8010

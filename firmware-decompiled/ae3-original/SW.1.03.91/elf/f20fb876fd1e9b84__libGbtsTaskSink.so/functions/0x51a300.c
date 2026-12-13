@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrAppRegisterCfm 消息。
 // rea decompile_all
 // name: CsrAppRegisterCfmDes
 // address: 0x51a300

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 to。
 // rea decompile_all
 // name: QQuickRotationAnimation::to
 // address: 0x215350

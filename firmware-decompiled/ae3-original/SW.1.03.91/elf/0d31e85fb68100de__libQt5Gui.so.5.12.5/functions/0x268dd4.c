@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImageIOHandler::device、QByteArray::QByteArray 的调用。
 // rea decompile_all
 // name: FUN_00268dd4
 // address: 0x268dd4

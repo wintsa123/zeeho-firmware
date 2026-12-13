@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002988f8，不传入参数。
 // rea decompile_all
 // name: QStorageInfo::mountedVolumes
 // address: 0x2636c8

@@ -1,3 +1,4 @@
+// 功能：QPluginLoader：判断是否为 Loaded。
 // rea decompile_all
 // name: QPluginLoader::isLoaded
 // address: 0x2bd768

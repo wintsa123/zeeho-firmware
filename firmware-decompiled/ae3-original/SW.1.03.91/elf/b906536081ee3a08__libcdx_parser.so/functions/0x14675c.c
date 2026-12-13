@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ReconfigAviReadContextReadMode0、ReconfigAviReadContextReadMode1 的调用。
 // rea decompile_all
 // name: ReconfigAviReadContext
 // address: 0x14675c

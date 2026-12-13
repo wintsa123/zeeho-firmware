@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenuItem 的 arrowChanged 信号。
 // rea decompile_all
 // name: QQuickMenuItem::arrowChanged
 // address: 0x1df994

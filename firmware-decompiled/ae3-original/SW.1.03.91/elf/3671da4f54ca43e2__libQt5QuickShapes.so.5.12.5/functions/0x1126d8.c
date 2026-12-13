@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeConicalGradient 的 centerXChanged 信号。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::centerXChanged
 // address: 0x1126d8

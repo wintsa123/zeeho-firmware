@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00243b7c 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add_attribute
 // address: 0x245658

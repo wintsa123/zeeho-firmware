@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: ASN1_SCTX_get_template
 // address: 0x18bd54

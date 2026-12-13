@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_set_dst，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_set_dst
 // address: 0x1087b0

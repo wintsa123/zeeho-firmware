@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PositionedItem::PositionedItem、removePositionedItem 的调用。
 // rea decompile_all
 // name: QQuickBasePositioner::itemChange
 // address: 0x3720c8

@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 UniqueId。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setUniqueId
 // address: 0x1e4000

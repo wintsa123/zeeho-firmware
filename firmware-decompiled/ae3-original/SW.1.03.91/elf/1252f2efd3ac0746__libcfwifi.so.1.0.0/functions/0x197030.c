@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_deleter<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>>::allocate
 // address: 0x197030

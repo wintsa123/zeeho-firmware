@@ -1,3 +1,4 @@
+// 功能：构造 SystemRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::system::SystemRpcRequestHandler::SystemRpcRequestHandler
 // address: 0x184940

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: dm_send_primitive
 // address: 0x4fee60

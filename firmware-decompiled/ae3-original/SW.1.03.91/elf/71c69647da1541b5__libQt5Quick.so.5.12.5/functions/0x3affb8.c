@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::setActive、QQuickHandlerPoint::reset 的调用。
 // rea decompile_all
 // name: QQuickSinglePointHandler::reset
 // address: 0x3affb8

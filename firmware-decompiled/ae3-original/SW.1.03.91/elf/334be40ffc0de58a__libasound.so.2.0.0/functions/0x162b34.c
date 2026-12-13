@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_param_refine 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_params_refine
 // address: 0x162b34

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mipBaseLevel。
 // rea decompile_all
 // name: QOpenGLTexture::mipBaseLevel
 // address: 0x1ef130

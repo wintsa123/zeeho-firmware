@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveQmlContextPropertyLookupGetter。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::resolveQmlContextPropertyLookupGetter
 // address: 0x1ad890

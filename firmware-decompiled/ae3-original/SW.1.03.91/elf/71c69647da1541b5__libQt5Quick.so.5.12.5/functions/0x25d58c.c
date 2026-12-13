@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::append 的调用。
 // rea decompile_all
 // name: FUN_0025d58c
 // address: 0x25d58c

@@ -1,3 +1,4 @@
+// 功能：设置 timer。
 // rea decompile_all
 // name: set_timer
 // address: 0x40107c

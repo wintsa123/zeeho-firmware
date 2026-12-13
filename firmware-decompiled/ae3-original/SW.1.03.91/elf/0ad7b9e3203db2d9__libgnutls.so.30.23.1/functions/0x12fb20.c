@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_add_ui。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_add_ui
 // address: 0x12fb20

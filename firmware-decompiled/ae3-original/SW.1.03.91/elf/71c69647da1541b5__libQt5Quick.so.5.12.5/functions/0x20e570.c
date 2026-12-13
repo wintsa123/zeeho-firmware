@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectedTextColorChanged。
 // rea decompile_all
 // name: QQuickTextInput::selectedTextColorChanged
 // address: 0x20e570

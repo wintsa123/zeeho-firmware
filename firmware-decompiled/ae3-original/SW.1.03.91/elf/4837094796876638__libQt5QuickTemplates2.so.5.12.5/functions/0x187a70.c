@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::passwordMaskCharacter。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::passwordMaskCharacter
 // address: 0x187a70

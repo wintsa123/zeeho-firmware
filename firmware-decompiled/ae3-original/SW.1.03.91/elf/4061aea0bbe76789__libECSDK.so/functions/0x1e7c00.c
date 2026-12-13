@@ -1,3 +1,4 @@
+// 功能：LicenseManager：写入 ClientSet。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::writeClientSet
 // address: 0x1e7c00

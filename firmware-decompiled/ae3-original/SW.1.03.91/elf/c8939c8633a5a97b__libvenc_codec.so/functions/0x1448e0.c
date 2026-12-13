@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __EncAdapterMemFlushCache 的调用。
 // rea decompile_all
 // name: h265Init3dFilter
 // address: 0x1448e0

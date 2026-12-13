@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *in_x0 + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: std::numpunct<char>::grouping
 // address: 0x2236c8

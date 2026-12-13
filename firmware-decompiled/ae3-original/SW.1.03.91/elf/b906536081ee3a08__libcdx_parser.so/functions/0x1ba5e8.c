@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、memcpy 的调用。
 // rea decompile_all
 // name: Resync
 // address: 0x1ba5e8

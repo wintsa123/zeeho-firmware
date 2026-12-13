@@ -1,3 +1,4 @@
+// 功能：写入 LinkSupervisionTimerValue。
 // rea decompile_all
 // name: writeLinkSupervisionTimerValue
 // address: 0x239840

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextArea::bottomInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d30c4
 // address: 0x1d30c4

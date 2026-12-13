@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、memcpy 的调用。
 // rea decompile_all
 // name: FUN_001ab6ac
 // address: 0x1ab6ac

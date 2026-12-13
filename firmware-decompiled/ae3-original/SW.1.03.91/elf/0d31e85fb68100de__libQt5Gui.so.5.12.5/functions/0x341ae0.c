@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStroker::capForJoinMode。
 // rea decompile_all
 // name: QPainterPathStroker::capStyle
 // address: 0x341ae0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_oddfac_1，不传入参数。
 // rea decompile_all
 // name: __gmpz_oddfac_1
 // address: 0x10af10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_fcntl，不传入参数。
 // rea decompile_all
 // name: __fcntl_nocancel
 // address: 0x110698

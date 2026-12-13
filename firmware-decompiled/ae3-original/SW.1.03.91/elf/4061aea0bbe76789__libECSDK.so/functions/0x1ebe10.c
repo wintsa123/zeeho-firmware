@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sleep。
 // rea decompile_all
 // name: CarbitECSDK::Util::sleep
 // address: 0x1ebe10

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0xe0 的值。
 // rea decompile_all
 // name: pcap_geterr
 // address: 0x10ec1c

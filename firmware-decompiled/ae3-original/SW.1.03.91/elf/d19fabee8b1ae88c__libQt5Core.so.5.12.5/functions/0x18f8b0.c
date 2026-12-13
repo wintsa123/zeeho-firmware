@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentDateTimeUtc。
 // rea decompile_all
 // name: QDateTime::currentDateTimeUtc
 // address: 0x18f8b0

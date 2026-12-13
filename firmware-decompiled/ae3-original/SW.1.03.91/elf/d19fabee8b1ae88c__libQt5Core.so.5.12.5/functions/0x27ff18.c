@@ -1,3 +1,4 @@
+// 功能：QProcess：判断是否为 Sequential。
 // rea decompile_all
 // name: QProcess::isSequential
 // address: 0x27ff18

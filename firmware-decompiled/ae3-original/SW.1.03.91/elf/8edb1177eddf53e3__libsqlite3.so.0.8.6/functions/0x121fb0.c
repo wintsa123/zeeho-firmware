@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_uri_int64。
 // rea decompile_all
 // name: FUN_00121fb0
 // address: 0x121fb0

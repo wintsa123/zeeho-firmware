@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_set。
 // rea decompile_all
 // name: fdevent_set
 // address: 0x1eb000

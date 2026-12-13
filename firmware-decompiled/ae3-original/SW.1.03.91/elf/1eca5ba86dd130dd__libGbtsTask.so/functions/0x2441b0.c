@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghWriteControlPoint，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghWriteControlPoint
 // address: 0x2441b0

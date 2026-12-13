@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromHsv。
 // rea decompile_all
 // name: QColor::fromHsv
 // address: 0x1eb6a0

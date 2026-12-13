@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_add_c 的调用。
 // rea decompile_all
 // name: L_sub_c
 // address: 0x10a6f0

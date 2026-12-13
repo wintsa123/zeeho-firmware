@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: re_set_syntax
 // address: 0x1b2b68

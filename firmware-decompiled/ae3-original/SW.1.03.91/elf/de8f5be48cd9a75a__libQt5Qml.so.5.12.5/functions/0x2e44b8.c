@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDirParser::parse 的调用。
 // rea decompile_all
 // name: FUN_002e44b8
 // address: 0x2e44b8

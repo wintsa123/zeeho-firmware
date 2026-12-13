@@ -1,3 +1,4 @@
+// 功能：构造 QQmlDelegateModelItemMetaType 对象。
 // rea decompile_all
 // name: QQmlDelegateModelItemMetaType::QQmlDelegateModelItemMetaType
 // address: 0x34a55c

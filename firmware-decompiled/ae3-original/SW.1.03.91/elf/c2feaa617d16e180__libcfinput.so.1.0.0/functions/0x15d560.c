@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_int>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_int>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::_M_erase
 // address: 0x15d560

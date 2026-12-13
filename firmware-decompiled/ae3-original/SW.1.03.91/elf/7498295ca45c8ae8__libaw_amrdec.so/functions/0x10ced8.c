@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_IF_mms_conversion、AudioAMRD_IF_homing_frame_test_first 的调用。
 // rea decompile_all
 // name: AudioAMRD_IF_decode
 // address: 0x10ced8

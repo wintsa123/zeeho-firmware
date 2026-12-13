@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_partition_is_logical，不传入参数。
 // rea decompile_all
 // name: blkid_partition_is_logical
 // address: 0x109d40

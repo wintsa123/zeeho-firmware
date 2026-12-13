@@ -1,3 +1,4 @@
+// 功能：IMUManager：注销 Observer。
 // rea decompile_all
 // name: mmi::imu::IMUManager::unregisterObserver
 // address: 0x132088

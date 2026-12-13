@@ -1,3 +1,4 @@
+// 功能：QQuickPath：判断是否为 Closed。
 // rea decompile_all
 // name: QQuickPath::isClosed
 // address: 0x258140

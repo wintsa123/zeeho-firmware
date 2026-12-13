@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
 // rea decompile_all
 // name: CRYPTO_get_ex_new_index
 // address: 0x21fe00

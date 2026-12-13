@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 plVar6 分派处理分支。
 // rea decompile_all
 // name: FUN_0092cbe4
 // address: 0x92cbe4

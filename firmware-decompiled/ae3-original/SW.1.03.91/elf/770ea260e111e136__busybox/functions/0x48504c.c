@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf。
 // rea decompile_all
 // name: FUN_0048504c
 // address: 0x48504c

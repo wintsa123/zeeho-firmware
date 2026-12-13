@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupBindings。
 // rea decompile_all
 // name: QQmlObjectCreator::setupBindings
 // address: 0x1b4e80

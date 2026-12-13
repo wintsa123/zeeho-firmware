@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::setBool。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::setBool
 // address: 0x42e030

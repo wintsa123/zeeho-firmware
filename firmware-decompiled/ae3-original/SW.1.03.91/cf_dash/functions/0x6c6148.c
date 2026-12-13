@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalUpkeepMilesChanged 信号。
 // rea decompile_all
 // name: VehichleData::signalUpkeepMilesChanged
 // address: 0x6c6148

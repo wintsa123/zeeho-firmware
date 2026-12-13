@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calc_affine_transforms_2point。
 // rea decompile_all
 // name: calc_affine_transforms_2point
 // address: 0x102f00

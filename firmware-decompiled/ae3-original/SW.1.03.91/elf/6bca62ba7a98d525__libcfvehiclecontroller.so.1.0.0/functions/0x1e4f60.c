@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 EbaSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setEbaSetting
 // address: 0x1e4f60

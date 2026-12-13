@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnimatedNode::start。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnimatedNode::start
 // address: 0x109180

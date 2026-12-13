@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: ASN1_primitive_new
 // address: 0x24fb70

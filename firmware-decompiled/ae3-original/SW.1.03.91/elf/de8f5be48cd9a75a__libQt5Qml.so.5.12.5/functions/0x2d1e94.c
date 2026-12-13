@@ -1,3 +1,4 @@
+// 功能：QQmlIncubator：判断是否为 Error。
 // rea decompile_all
 // name: QQmlIncubator::isError
 // address: 0x2d1e94

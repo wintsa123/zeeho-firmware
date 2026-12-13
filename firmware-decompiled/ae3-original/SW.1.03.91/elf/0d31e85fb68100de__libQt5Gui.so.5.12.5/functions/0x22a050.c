@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 StandardButtons。
 // rea decompile_all
 // name: QMessageDialogOptions::setStandardButtons
 // address: 0x22a050

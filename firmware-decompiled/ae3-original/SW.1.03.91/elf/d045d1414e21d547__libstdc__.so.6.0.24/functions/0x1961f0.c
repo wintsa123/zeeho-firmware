@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__copy_streambufs<wchar_t,std::char_traits<wchar_t>>
 // address: 0x1961f0

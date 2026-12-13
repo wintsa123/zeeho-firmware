@@ -1,3 +1,4 @@
+// 功能：析构 AfterSaleFileHandler 对象。
 // rea decompile_all
 // name: mmi::upgrade::AfterSaleFileHandler::~AfterSaleFileHandler
 // address: 0x270db8

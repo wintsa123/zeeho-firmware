@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scriptApi。
 // rea decompile_all
 // name: QQmlType::SingletonInstanceInfo::scriptApi
 // address: 0x1b0900

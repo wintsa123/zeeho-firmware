@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ecc_curve_get_size，不传入参数。
 // rea decompile_all
 // name: gnutls_ecc_curve_get_size
 // address: 0x130580

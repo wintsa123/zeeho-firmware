@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_sk_pop_free。
 // rea decompile_all
 // name: SCT_LIST_free
 // address: 0x1be2e4

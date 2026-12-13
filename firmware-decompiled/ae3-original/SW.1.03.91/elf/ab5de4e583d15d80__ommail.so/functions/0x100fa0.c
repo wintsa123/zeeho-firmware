@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 parser_errmsg。
 // rea decompile_all
 // name: <EXTERNAL>::parser_errmsg
 // address: 0x100fa0

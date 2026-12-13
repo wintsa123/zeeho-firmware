@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar7 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::AudioUnit>,std::allocator<std::shared_ptr<CarbitECSDK::AudioUnit>>>::_M_pop_front_aux
 // address: 0x232b10

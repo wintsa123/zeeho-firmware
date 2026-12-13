@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 zip_error_clear。
 // rea decompile_all
 // name: FUN_00106b6c
 // address: 0x106b6c

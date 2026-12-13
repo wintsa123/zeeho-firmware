@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_glyph_cache_lookup。
 // rea decompile_all
 // name: FUN_00137828
 // address: 0x137828

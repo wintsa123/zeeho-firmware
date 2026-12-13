@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Checkable。
 // rea decompile_all
 // name: QStandardItem::setCheckable
 // address: 0x3c1340

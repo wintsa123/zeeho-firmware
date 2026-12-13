@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerCanSupportAudioStream。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerCanSupportAudioStream
 // address: 0x1045d0

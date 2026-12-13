@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTextureProvider。
 // rea decompile_all
 // name: QQuickItem::isTextureProvider
 // address: 0x214050

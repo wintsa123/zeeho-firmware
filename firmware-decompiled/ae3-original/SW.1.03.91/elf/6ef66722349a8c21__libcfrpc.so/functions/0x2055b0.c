@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__exception_ptr::exception_ptr::exception_ptr、std::rethrow_exception 的调用。
 // rea decompile_all
 // name: asio::detail::thread_info_base::rethrow_pending_exception
 // address: 0x2055b0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 8 的值。
 // rea decompile_all
 // name: zip_file_get_error
 // address: 0x106c74

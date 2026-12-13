@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__throw_concurrence_lock_error
 // address: 0x10307a8

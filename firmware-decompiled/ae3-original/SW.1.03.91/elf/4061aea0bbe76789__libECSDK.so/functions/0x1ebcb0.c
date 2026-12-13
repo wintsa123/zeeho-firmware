@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AudioVolume。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAudioVolume
 // address: 0x1ebcb0

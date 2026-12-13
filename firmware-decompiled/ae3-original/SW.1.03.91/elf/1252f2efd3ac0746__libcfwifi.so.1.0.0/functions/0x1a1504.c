@@ -1,3 +1,4 @@
+// 功能：析构 IWiFiManager 对象。
 // rea decompile_all
 // name: mmi::wifi::IWiFiManager::~IWiFiManager
 // address: 0x1a1504

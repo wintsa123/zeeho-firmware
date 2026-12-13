@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence::isEmpty、QShortcutMap::addShortcut 的调用。
 // rea decompile_all
 // name: FUN_0018d120
 // address: 0x18d120

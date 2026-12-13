@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 transformOriginChanged 信号。
 // rea decompile_all
 // name: QQuickItem::transformOriginChanged
 // address: 0x2aecb8

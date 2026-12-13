@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::thread::_M_start_thread 的调用。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimer::launchTimer
 // address: 0x2711d0

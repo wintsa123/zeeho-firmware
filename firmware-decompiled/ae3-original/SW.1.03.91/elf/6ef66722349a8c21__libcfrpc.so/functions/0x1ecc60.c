@@ -1,3 +1,4 @@
+// 功能：将调用转交给 listen。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::listen
 // address: 0x1ecc60

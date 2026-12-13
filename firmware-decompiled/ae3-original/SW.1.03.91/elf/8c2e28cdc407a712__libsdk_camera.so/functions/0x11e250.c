@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 GPSLatitude。
 // rea decompile_all
 // name: android::CallbackNotifier::setGPSLatitude
 // address: 0x11e250

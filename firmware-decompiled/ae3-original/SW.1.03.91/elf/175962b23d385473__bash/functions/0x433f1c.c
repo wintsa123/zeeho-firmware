@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_flush、dispose_var_context 的调用。
 // rea decompile_all
 // name: pop_var_context
 // address: 0x433f1c

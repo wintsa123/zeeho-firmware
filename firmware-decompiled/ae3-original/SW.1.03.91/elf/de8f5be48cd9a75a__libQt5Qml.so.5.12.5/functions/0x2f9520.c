@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：追加 Method。
 // rea decompile_all
 // name: QQmlPropertyCache::appendMethod
 // address: 0x2f9520

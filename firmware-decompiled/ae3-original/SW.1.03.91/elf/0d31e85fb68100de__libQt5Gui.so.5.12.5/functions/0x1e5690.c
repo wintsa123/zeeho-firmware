@@ -1,3 +1,4 @@
+// 功能：构造 QPixmap 对象。
 // rea decompile_all
 // name: QPixmap::QPixmap
 // address: 0x1e5690

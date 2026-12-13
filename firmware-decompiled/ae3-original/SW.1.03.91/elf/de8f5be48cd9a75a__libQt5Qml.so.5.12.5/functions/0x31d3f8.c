@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlVMEMetaObject::QQmlVMEMetaObject、registerObjectWithContextById 的调用。
 // rea decompile_all
 // name: QQmlObjectCreator::populateInstance
 // address: 0x31d3f8

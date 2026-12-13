@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMF_Analysis。
 // rea decompile_all
 // name: FUN_00112730
 // address: 0x112730

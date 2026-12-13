@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _IO_getc。
 // rea decompile_all
 // name: <EXTERNAL>::_IO_getc
 // address: 0x4008b0

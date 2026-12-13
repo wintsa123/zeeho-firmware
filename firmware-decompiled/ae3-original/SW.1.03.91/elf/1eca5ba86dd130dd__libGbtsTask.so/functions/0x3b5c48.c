@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint16、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtHfSendUpdatedHfIndValue
 // address: 0x3b5c48

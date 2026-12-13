@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bpf_image，不传入参数。
 // rea decompile_all
 // name: bpf_image
 // address: 0x105c40

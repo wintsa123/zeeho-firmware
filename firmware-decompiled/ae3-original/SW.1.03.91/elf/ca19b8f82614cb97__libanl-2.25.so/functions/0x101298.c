@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gai_cancel。
 // rea decompile_all
 // name: FUN_00101298
 // address: 0x101298

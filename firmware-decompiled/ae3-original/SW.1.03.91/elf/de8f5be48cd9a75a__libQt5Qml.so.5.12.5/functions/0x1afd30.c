@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qobjectApi。
 // rea decompile_all
 // name: QQmlType::SingletonInstanceInfo::qobjectApi
 // address: 0x1afd30

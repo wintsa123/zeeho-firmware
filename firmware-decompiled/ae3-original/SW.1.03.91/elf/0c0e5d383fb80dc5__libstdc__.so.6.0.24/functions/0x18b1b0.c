@@ -1,3 +1,4 @@
+// 功能：wstreambuf：执行赋值操作。
 // rea decompile_all
 // name: std::wstreambuf::operator=
 // address: 0x18b1b0

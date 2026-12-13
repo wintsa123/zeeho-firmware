@@ -1,3 +1,4 @@
+// 功能：调用 QQuickDialog::titleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001dd308
 // address: 0x1dd308

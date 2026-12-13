@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<mmi::upgrade::SubFileInfo*>
 // address: 0x229e30

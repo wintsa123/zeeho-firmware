@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_DecodeEnvelope，不传入参数。
 // rea decompile_all
 // name: cook_DecodeEnvelope
 // address: 0x102d20

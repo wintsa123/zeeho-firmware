@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 toggleAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::toggleAction
 // address: 0x3363c8

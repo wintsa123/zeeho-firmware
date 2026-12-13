@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2
 // address: 0x2425a0

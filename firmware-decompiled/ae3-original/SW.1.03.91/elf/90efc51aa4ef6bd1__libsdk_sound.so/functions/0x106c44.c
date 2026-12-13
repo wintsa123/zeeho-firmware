@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_format_to_bits、pcm_prepare 的调用。
 // rea decompile_all
 // name: pcm_write
 // address: 0x106c44

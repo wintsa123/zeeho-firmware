@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 Active。
 // rea decompile_all
 // name: QWindow::isActive
 // address: 0x212090

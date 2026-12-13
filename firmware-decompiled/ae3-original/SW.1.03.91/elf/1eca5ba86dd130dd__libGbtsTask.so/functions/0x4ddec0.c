@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、L2CA_FreeConfigPtrs 的调用。
 // rea decompile_all
 // name: FUN_004ddec0
 // address: 0x4ddec0

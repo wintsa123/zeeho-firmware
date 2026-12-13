@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：重置 ContentWidth。
 // rea decompile_all
 // name: QQuickContainer::resetContentWidth
 // address: 0x181fd0

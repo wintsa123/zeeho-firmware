@@ -1,3 +1,4 @@
+// 功能：将调用转交给 writingSystemsFromTrueTypeBits。
 // rea decompile_all
 // name: QPlatformFontDatabase::writingSystemsFromTrueTypeBits
 // address: 0x1ed090

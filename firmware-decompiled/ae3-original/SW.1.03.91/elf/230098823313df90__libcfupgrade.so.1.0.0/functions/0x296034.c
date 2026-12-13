@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::_Vector_impl::~_Vector_impl
 // address: 0x296034

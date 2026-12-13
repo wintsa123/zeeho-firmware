@@ -1,3 +1,4 @@
+// 功能：处理 Write 事件。
 // rea decompile_all
 // name: onWrite
 // address: 0x107000

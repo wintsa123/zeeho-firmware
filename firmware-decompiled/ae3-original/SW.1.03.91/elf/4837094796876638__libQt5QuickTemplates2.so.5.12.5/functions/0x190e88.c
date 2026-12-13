@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 headerChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::headerChanged
 // address: 0x190e88

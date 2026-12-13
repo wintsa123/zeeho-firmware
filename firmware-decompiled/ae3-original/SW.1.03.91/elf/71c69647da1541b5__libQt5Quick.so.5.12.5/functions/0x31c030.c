@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickImage::paintedHeight
 // address: 0x31c030

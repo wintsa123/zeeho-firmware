@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerAlignedChanged。
 // rea decompile_all
 // name: QQuickAnchors::centerAlignedChanged
 // address: 0x20a5a0

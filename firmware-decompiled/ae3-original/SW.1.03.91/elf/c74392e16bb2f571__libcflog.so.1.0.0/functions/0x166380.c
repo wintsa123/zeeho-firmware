@@ -1,3 +1,4 @@
+// 功能：构造 _Iter_less_val 对象。
 // rea decompile_all
 // name: __gnu_cxx::__ops::_Iter_less_val::_Iter_less_val
 // address: 0x166380

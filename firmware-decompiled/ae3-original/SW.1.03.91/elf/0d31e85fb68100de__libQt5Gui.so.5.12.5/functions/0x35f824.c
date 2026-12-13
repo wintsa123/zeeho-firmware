@@ -1,3 +1,4 @@
+// 功能：QRegion：判断是否为 Empty。
 // rea decompile_all
 // name: QRegion::isEmpty
 // address: 0x35f824

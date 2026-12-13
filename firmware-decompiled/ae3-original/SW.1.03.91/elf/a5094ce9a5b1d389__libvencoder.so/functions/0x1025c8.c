@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoEncUnInit、VencoderDeviceDestroy 的调用。
 // rea decompile_all
 // name: VideoEncDestroy
 // address: 0x1025c8

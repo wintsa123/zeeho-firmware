@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x60] 的值。
 // rea decompile_all
 // name: QQuickPathArc::useLargeArc
 // address: 0x259288

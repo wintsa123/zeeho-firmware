@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 InputAction。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendInputAction
 // address: 0x1e7000

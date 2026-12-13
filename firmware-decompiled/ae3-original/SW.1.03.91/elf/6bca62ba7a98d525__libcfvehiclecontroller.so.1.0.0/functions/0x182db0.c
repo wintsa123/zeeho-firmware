@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：初始化 VehicleLowPowerWarnValue。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::initVehicleLowPowerWarnValue
 // address: 0x182db0

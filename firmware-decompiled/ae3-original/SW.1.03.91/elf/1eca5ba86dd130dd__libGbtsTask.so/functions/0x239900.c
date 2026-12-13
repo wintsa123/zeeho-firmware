@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSdpQueueHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSdpQueueHandler
 // address: 0x239900

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<std::__cxx11::string_const,std::shared_ptr<void>>>::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<void>>,true>>
 // address: 0x14a840

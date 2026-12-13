@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>,std::allocator<mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>>>
 // address: 0x14d9e0

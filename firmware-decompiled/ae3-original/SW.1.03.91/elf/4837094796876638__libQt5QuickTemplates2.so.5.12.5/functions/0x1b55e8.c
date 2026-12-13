@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 ButtonText。
 // rea decompile_all
 // name: QQuickPalette::resetButtonText
 // address: 0x1b55e8

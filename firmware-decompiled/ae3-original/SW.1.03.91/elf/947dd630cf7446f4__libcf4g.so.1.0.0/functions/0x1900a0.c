@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMaintainHttps。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::getMaintainHttps
 // address: 0x1900a0

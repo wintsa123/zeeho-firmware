@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_diff。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_diff
 // address: 0x419d80

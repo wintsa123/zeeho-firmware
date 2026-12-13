@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_OBJECT_up_ref_count 的调用。
 // rea decompile_all
 // name: FUN_00277018
 // address: 0x277018

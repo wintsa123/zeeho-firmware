@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、pthread_mutex_init 的调用。
 // rea decompile_all
 // name: FUN_002ba860
 // address: 0x2ba860

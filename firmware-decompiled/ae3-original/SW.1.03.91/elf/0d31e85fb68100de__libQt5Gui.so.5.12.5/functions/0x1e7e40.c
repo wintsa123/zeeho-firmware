@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Expr。
 // rea decompile_all
 // name: QCss::Parser::parseExpr
 // address: 0x1e7e40

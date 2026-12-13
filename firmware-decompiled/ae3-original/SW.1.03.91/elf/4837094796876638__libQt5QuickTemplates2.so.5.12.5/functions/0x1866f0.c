@@ -1,3 +1,4 @@
+// 功能：将调用转交给 to。
 // rea decompile_all
 // name: QQuickSpinBox::to
 // address: 0x1866f0

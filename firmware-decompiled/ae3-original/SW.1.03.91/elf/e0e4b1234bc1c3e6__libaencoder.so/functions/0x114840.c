@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioMP3ENCmuls6、quantize_xrpow_ISO 的调用。
 // rea decompile_all
 // name: AudioMP3ENCcount_bits
 // address: 0x114840

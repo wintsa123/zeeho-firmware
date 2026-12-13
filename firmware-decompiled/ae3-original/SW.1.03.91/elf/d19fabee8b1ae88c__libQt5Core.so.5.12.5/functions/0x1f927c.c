@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Letter_helper。
 // rea decompile_all
 // name: QChar::isLetter_helper
 // address: 0x1f927c

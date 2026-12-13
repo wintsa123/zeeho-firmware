@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 Interactive。
 // rea decompile_all
 // name: QQuickScrollBar::setInteractive
 // address: 0x182780

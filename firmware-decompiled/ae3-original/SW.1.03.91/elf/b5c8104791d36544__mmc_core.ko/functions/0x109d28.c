@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_set_chip_select 的调用。
 // rea decompile_all
 // name: mmc_go_idle
 // address: 0x109d28

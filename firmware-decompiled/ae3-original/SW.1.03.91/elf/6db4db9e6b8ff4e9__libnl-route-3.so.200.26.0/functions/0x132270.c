@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_macvlan_mode2str、nl_dump 的调用。
 // rea decompile_all
 // name: FUN_00132270
 // address: 0x132270

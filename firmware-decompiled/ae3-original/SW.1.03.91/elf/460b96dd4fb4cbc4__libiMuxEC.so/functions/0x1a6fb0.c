@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：启动 connect。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::start_connect
 // address: 0x1a6fb0

@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 StaticTextItem。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawStaticTextItem
 // address: 0x3afd00

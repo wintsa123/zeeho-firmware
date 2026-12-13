@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、vmalloc 的调用。
 // rea decompile_all
 // name: kbase_io_history_resize
 // address: 0x12edd8

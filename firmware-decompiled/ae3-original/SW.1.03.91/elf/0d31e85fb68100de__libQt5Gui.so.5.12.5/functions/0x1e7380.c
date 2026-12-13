@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateDevice。
 // rea decompile_all
 // name: QVulkanFunctions::vkCreateDevice
 // address: 0x1e7380

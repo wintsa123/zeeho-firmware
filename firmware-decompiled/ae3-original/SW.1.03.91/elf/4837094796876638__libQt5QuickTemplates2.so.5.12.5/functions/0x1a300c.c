@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButton::setChecked 的调用。
 // rea decompile_all
 // name: QQuickDelayButton::nextCheckState
 // address: 0x1a300c

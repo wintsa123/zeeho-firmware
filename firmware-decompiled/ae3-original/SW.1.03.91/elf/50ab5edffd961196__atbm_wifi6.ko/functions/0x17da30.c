@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_bh_read_ctrl_reg_unlock 的调用。
 // rea decompile_all
 // name: FUN_0017da30
 // address: 0x17da30

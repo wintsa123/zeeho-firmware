@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_set_buffer、wstreambuf::gptr 的调用。
 // rea decompile_all
 // name: std::wfilebuf::xsgetn
 // address: 0x21118c

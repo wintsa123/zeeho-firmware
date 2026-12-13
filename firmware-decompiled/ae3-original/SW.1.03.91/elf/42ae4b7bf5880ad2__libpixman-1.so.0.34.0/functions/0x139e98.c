@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 entry。
 // rea decompile_all
 // name: FUN_00139e98
 // address: 0x139e98

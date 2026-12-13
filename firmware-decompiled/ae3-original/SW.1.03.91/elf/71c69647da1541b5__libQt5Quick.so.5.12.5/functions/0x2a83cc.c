@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *in_x0 + 0xe8 处的函数指针间接调用。
 // rea decompile_all
 // name: QQuickPointerEvent::unacceptedPressedPointScenePositions
 // address: 0x2a83cc

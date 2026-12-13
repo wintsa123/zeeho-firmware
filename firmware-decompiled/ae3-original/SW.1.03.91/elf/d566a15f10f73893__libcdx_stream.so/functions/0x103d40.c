@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DestroyBandwidthEst。
 // rea decompile_all
 // name: DestroyBandwidthEst
 // address: 0x103d40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::indexOfEnumerator、QMetaObject::enumerator 的调用。
 // rea decompile_all
 // name: QMetaEnum::fromType<QQuickMaterialStyle::Color>
 // address: 0x10de5c

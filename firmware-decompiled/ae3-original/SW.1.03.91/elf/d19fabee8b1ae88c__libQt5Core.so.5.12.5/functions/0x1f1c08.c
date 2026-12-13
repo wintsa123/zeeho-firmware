@@ -1,3 +1,4 @@
+// 功能：QRegExp：设置 PatternSyntax。
 // rea decompile_all
 // name: QRegExp::setPatternSyntax
 // address: 0x1f1c08

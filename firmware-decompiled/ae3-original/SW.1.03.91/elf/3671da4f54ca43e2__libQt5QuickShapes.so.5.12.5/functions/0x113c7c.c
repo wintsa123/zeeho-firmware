@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShapeRadialGradient::centerXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00113c7c
 // address: 0x113c7c

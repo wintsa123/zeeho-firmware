@@ -1,3 +1,4 @@
+// 功能：构造 QSGNodeUpdater 对象。
 // rea decompile_all
 // name: QSGNodeUpdater::QSGNodeUpdater
 // address: 0x2146f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_AddItemToArray 的调用。
 // rea decompile_all
 // name: cJSON_InsertItemInArray
 // address: 0x53e274

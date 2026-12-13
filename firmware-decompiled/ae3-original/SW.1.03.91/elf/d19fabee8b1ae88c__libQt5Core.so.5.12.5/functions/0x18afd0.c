@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progressRangeChanged。
 // rea decompile_all
 // name: QFutureWatcherBase::progressRangeChanged
 // address: 0x18afd0

@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：加载 WithStaticData。
 // rea decompile_all
 // name: QQmlTypeLoader::loadWithStaticData
 // address: 0x2e8044

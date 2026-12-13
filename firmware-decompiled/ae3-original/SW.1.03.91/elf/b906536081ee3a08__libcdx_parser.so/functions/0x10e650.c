@@ -1,3 +1,4 @@
+// 功能：调用 AviReaderGetStreamInfo 并返回其结果。
 // rea decompile_all
 // name: AviReaderGetStreamInfo
 // address: 0x10e650

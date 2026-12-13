@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtReturnSizeDescriptorValue，不传入参数。
 // rea decompile_all
 // name: CsrBtReturnSizeDescriptorValue
 // address: 0x23fab0

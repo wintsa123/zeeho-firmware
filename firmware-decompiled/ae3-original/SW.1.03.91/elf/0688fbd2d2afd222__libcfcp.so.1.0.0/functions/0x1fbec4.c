@@ -1,3 +1,4 @@
+// 功能：unordered_map：按下标访问元素。
 // rea decompile_all
 // name: std::unordered_map<cfcp_adv_channel_t,unsigned_long,std::hash<cfcp_adv_channel_t>,std::equal_to<cfcp_adv_channel_t>,std::allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>>::operator[]
 // address: 0x1fbec4

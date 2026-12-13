@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFileDialogOptions::options，不传入参数。
 // rea decompile_all
 // name: FUN_00113b24
 // address: 0x113b24

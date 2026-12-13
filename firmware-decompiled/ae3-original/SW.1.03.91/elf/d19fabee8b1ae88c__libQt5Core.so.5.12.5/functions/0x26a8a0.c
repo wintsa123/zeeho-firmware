@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
 // rea decompile_all
 // name: QStandardPaths::displayName
 // address: 0x26a8a0

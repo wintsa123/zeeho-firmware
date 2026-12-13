@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fwrite，用于向文件流写入数据。
 // rea decompile_all
 // name: <EXTERNAL>::fwrite
 // address: 0x406070

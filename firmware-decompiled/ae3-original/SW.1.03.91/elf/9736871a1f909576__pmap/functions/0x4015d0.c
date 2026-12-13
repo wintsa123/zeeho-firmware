@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 closeproc。
 // rea decompile_all
 // name: <EXTERNAL>::closeproc
 // address: 0x4015d0

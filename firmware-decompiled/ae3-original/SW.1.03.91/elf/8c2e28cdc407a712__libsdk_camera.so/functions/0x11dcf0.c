@@ -1,3 +1,4 @@
+// 功能：CameraParameters：读取 PreviewFrameRate。
 // rea decompile_all
 // name: android::CameraParameters::getPreviewFrameRate
 // address: 0x11dcf0

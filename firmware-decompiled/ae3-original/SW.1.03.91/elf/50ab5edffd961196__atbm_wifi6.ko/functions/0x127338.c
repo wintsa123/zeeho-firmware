@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_data_to_8023_exthdr 的调用。
 // rea decompile_all
 // name: ieee80211_atbm_amsdu_to_8023s
 // address: 0x127338

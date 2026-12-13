@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_DataTxPending，不传入参数。
 // rea decompile_all
 // name: CH_DataTxPending
 // address: 0x235810

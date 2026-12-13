@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Lsp_decw_reset 的调用。
 // rea decompile_all
 // name: Init_Decod_ld8a
 // address: 0x105010

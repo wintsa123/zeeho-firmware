@@ -1,3 +1,4 @@
+// 功能：构造 VehicleControllerSettingManagerService 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::VehicleControllerSettingManagerService
 // address: 0x1f29e8

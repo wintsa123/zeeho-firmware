@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerGetReqDataPos 并返回其结果。
 // rea decompile_all
 // name: CacheManagerGetReqDataPos
 // address: 0x103700

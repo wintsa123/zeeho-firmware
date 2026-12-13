@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VideoDecCompSetFlag。
 // rea decompile_all
 // name: VideoDecCompSetFlag
 // address: 0x1079f0

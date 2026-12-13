@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::wifi::WiFiMode>::getFuturePtr
 // address: 0x1a2ed0

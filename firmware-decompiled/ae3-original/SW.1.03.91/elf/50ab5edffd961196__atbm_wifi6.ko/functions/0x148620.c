@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、CARRY8 的调用。
 // rea decompile_all
 // name: ieee8021_ble_operations_default_read
 // address: 0x148620

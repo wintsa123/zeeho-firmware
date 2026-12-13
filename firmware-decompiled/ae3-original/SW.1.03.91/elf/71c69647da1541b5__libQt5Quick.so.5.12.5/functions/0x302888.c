@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 canUndoChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::canUndoChanged
 // address: 0x302888

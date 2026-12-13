@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00102038。
 // rea decompile_all
 // name: ogg_stream_flush_fill
 // address: 0x1024c4

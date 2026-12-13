@@ -1,3 +1,4 @@
+// 功能：将调用转交给 construct。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::construct
 // address: 0x1ec0e0

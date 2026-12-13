@@ -1,3 +1,4 @@
+// 功能：初始化 PrefixNAL_sw。
 // rea decompile_all
 // name: initPrefixNAL_sw
 // address: 0x137710

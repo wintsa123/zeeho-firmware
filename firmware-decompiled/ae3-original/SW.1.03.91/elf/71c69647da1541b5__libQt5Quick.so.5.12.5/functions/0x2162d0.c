@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnToBounds。
 // rea decompile_all
 // name: QQuickFlickable::returnToBounds
 // address: 0x2162d0

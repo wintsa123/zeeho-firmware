@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::codecvt<char32_t,char,__mbstate_t>::do_unshift
 // address: 0x1d0100

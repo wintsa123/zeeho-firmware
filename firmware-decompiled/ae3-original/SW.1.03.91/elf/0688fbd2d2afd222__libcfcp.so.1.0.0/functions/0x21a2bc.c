@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::cp::CpManager>::~weak_ptr
 // address: 0x21a2bc

@@ -1,3 +1,4 @@
+// 功能：QImage：设置 DotsPerMeterY。
 // rea decompile_all
 // name: QImage::setDotsPerMeterY
 // address: 0x1ef610

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connect。
 // rea decompile_all
 // name: QQmlPropertyPrivate::connect
 // address: 0x1ae7d0

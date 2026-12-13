@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_Update 的调用。
 // rea decompile_all
 // name: FUN_0010f524
 // address: 0x10f524

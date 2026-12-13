@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 Statistics。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendStatistics
 // address: 0x217340

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: att_find_by_type_value_cfm
 // address: 0x4eb1b0

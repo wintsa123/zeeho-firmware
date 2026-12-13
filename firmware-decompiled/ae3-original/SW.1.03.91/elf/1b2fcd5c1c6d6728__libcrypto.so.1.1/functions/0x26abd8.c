@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TS_TST_INFO_free、ASN1_INTEGER_get 的调用。
 // rea decompile_all
 // name: FUN_0026abd8
 // address: 0x26abd8

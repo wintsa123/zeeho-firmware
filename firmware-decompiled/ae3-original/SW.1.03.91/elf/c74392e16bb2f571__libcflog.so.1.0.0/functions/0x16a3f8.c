@@ -1,3 +1,4 @@
+// 功能：LogService：读取 VinNumber。
 // rea decompile_all
 // name: mmi::log::LogService::getVinNumber
 // address: 0x16a3f8

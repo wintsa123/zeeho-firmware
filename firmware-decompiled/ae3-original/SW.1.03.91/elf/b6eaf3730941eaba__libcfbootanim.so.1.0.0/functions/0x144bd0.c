@@ -1,3 +1,4 @@
+// 功能：_Mod_range_hashing：执行函数调用运算。
 // rea decompile_all
 // name: std::__detail::_Mod_range_hashing::operator()
 // address: 0x144bd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getValueAccessor，不传入参数。
 // rea decompile_all
 // name: QV4::Object::getValueAccessor
 // address: 0x1b6560

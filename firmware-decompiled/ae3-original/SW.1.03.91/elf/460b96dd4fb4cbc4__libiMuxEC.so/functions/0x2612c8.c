@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_STRING_set_by_NID 的调用。
 // rea decompile_all
 // name: X509_NAME_ENTRY_set_data
 // address: 0x2612c8

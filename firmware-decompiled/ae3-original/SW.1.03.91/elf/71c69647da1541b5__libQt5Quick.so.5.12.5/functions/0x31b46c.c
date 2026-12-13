@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImage 的 horizontalAlignmentChanged 信号。
 // rea decompile_all
 // name: QQuickImage::horizontalAlignmentChanged
 // address: 0x31b46c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lockdownd_client_new_with_handshake、lockdownd_start_service 的调用。
 // rea decompile_all
 // name: service_client_factory_start_service
 // address: 0x1d0c90

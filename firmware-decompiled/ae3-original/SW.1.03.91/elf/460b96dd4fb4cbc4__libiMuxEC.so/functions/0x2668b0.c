@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509V3_EXT_get_nid 的调用。
 // rea decompile_all
 // name: FUN_002668b0
 // address: 0x2668b0

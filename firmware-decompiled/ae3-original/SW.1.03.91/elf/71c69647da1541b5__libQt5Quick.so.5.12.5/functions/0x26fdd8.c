@@ -1,3 +1,4 @@
+// 功能：QSGEngine：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGEngine::metaObject
 // address: 0x26fdd8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_set_tcp_name。
 // rea decompile_all
 // name: adb_set_tcp_name
 // address: 0x1edc90

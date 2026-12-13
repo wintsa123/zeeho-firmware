@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 highlightChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::highlightChanged
 // address: 0x34f3f4

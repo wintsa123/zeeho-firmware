@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 1。
 // rea decompile_all
 // name: std::string::_M_assign
 // address: 0x10713dc

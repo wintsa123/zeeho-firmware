@@ -1,3 +1,4 @@
+// 功能：构造 Comments 对象。
 // rea decompile_all
 // name: Json::Value::Comments::Comments
 // address: 0x18a9c0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[2] 的值。
 // rea decompile_all
 // name: std::_Optional_base<mmi::settings::DepartureShutdownSetting>::_M_is_engaged
 // address: 0x1aecc4

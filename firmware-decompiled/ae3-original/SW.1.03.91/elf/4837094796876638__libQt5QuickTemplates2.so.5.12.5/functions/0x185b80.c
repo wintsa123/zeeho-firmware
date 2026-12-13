@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessible::removeActivationObserver。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessible::removeActivationObserver
 // address: 0x185b80

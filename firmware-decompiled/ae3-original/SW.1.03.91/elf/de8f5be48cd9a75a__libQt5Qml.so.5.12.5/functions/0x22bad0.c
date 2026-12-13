@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0021655c。
 // rea decompile_all
 // name: QV4::FunctionObject::name
 // address: 0x22bad0

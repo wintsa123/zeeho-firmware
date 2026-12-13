@@ -1,3 +1,4 @@
+// 功能：调用 RotatePicture180Degree 并返回其结果。
 // rea decompile_all
 // name: RotatePicture180Degree
 // address: 0x103830

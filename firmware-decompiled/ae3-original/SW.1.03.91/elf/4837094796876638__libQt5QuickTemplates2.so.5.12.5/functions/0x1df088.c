@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 fontChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::fontChanged
 // address: 0x1df088

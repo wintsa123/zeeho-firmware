@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: SRP_VBASE_new
 // address: 0x2664d8

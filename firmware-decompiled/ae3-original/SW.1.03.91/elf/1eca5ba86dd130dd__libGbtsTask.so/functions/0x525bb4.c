@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpNewReq 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpNewReqSer
 // address: 0x525bb4

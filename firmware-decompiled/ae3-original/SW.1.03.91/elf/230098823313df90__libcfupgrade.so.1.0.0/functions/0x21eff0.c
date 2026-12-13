@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateFileMd5。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::calculateFileMd5
 // address: 0x21eff0

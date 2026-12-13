@@ -1,3 +1,4 @@
+// 功能：析构 reactor_op 对象。
 // rea decompile_all
 // name: asio::detail::reactor_op::~reactor_op
 // address: 0x1eb110

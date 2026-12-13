@@ -1,3 +1,4 @@
+// 功能：QDir：设置 Sorting。
 // rea decompile_all
 // name: QDir::setSorting
 // address: 0x25315c

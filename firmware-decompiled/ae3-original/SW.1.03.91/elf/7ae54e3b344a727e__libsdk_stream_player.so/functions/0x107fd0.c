@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：读取 DecodeState。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::getDecodeState
 // address: 0x107fd0

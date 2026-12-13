@@ -1,3 +1,4 @@
+// 功能：调用 MD5_Update 并返回其结果。
 // rea decompile_all
 // name: MD5_Update
 // address: 0x195d80

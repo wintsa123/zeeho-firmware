@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pointer_to、deallocate 的调用。
 // rea decompile_all
 // name: FUN_0042069c
 // address: 0x42069c

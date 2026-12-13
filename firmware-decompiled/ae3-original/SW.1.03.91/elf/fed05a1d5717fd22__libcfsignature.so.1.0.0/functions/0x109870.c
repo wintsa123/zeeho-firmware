@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::eof。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::eof
 // address: 0x109870

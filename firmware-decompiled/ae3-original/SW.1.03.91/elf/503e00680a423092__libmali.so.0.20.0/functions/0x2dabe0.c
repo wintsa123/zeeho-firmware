@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glColor4x。
 // rea decompile_all
 // name: FUN_002dabe0
 // address: 0x2dabe0

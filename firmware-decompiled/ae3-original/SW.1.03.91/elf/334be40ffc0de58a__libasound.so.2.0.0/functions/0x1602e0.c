@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: _snd_pcm_copy_chmap
 // address: 0x1602e0

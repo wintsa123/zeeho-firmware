@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<awstreamplayer::AWStreamPlayerImpl::videoData_**,awstreamplayer::AWStreamPlayerImpl::videoData_**>
 // address: 0x10bde4

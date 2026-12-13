@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<0ul,mmi::system::VcdmInternalModuleEnum&&,false>::_Head_base<mmi::system::VcdmInternalModuleEnum>
 // address: 0x19ed78

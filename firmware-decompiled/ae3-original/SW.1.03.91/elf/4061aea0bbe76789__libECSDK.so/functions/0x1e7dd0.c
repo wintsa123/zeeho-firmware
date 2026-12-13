@@ -1,3 +1,4 @@
+// 功能：将调用转交给 InterfaceNameForID，不传入参数。
 // rea decompile_all
 // name: InterfaceNameForID
 // address: 0x1e7dd0

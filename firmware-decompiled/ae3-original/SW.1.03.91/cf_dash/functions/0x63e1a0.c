@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::rpmValidChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e1a0
 // address: 0x63e1a0

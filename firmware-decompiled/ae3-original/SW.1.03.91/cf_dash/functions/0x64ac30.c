@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::MmiStorage::getInt32 的调用。
 // rea decompile_all
 // name: FUN_0064ac30
 // address: 0x64ac30

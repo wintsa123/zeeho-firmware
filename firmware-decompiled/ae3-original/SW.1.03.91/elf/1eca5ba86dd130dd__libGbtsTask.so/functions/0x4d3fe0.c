@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_is_ulp_link_authenticated、dm_sm_is_ulp_keys_secure_connection 的调用。
 // rea decompile_all
 // name: FUN_004d3fe0
 // address: 0x4d3fe0

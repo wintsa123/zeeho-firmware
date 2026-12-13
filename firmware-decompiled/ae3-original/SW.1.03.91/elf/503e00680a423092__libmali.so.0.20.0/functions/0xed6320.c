@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 1U < 7 的值。
 // rea decompile_all
 // name: FUN_00ed6320
 // address: 0xed6320

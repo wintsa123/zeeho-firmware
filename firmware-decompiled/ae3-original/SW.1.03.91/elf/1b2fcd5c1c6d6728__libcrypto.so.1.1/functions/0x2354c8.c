@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_NAME_init、CRYPTO_THREAD_write_lock 的调用。
 // rea decompile_all
 // name: OBJ_NAME_remove
 // address: 0x2354c8

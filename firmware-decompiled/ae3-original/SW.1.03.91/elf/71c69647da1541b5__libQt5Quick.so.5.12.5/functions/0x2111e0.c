@@ -1,3 +1,4 @@
+// 功能：QSGClipNode：设置 IsRectangular。
 // rea decompile_all
 // name: QSGClipNode::setIsRectangular
 // address: 0x2111e0

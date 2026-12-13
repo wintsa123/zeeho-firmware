@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Bit_iterator_base::_M_incr
 // address: 0x408244

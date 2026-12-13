@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::isObject、Json::Value::isMember 的调用。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::getStringFromJson[abi:cxx11]
 // address: 0x12c198

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecdsa_check、ENGINE_finish 的调用。
 // rea decompile_all
 // name: ECDSA_set_method
 // address: 0x2b01a0

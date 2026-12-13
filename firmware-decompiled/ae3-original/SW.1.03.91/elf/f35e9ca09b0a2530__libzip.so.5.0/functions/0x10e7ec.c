@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_get_name、zip_source_stat 的调用。
 // rea decompile_all
 // name: zip_stat_index
 // address: 0x10e7ec

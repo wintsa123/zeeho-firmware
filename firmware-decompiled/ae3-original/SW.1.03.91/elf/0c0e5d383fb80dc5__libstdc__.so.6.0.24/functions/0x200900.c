@@ -1,3 +1,4 @@
+// 功能：构造 __timepunct 对象。
 // rea decompile_all
 // name: std::__timepunct<char>::__timepunct
 // address: 0x200900

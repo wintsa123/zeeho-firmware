@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmap::transformed。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmap::transformed
 // address: 0x214560

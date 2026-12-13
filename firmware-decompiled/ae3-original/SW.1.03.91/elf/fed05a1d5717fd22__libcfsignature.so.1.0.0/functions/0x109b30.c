@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hmaSha1Base64。
 // rea decompile_all
 // name: mmi::utils::SignatureUtil::hmaSha1Base64
 // address: 0x109b30

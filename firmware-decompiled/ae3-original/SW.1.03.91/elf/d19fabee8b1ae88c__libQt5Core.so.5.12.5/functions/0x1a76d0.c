@@ -1,3 +1,4 @@
+// 功能：QThreadPool：设置 ExpiryTimeout。
 // rea decompile_all
 // name: QThreadPool::setExpiryTimeout
 // address: 0x1a76d0

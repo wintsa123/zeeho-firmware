@@ -1,3 +1,4 @@
+// 功能：判断是否为 idlok。
 // rea decompile_all
 // name: is_idlok
 // address: 0x117fe4

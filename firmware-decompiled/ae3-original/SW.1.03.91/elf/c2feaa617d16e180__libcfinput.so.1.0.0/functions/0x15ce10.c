@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::mmi_error_t>::wait
 // address: 0x15ce10

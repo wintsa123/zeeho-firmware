@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeMaterial。
 // rea decompile_all
 // name: QSGGeometryNode::activeMaterial
 // address: 0x207f50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 null_event::null_event、null_event 的调用。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::wait_for_usec
 // address: 0x206e50

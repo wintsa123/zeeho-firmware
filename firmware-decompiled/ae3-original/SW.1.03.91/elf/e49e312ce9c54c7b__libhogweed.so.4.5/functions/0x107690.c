@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ecc_size，不传入参数。
 // rea decompile_all
 // name: nettle_ecc_size
 // address: 0x107690

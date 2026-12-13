@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mergeNodeWithNeighbors。
 // rea decompile_all
 // name: QSGAreaAllocator::mergeNodeWithNeighbors
 // address: 0x20ce10

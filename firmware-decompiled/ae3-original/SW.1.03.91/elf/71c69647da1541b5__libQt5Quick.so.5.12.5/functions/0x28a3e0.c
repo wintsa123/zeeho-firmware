@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::firstNode、QHashData::nextNode 的调用。
 // rea decompile_all
 // name: QSGDefaultRenderContext::invalidate
 // address: 0x28a3e0

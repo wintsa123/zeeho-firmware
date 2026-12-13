@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStackViewAttached 对象。
 // rea decompile_all
 // name: QQuickStackViewAttached::QQuickStackViewAttached
 // address: 0x1875b0

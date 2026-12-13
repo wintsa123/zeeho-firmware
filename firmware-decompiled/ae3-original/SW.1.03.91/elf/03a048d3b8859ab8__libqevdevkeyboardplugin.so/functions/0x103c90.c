@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDataStream::~QDataStream。
 // rea decompile_all
 // name: <EXTERNAL>::QDataStream::~QDataStream
 // address: 0x103c90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mapc_get_message。
 // rea decompile_all
 // name: <EXTERNAL>::mapc_get_message
 // address: 0x11b7d0

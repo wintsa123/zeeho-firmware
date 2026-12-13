@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replace。
 // rea decompile_all
 // name: QByteArray::replace
 // address: 0x18c240

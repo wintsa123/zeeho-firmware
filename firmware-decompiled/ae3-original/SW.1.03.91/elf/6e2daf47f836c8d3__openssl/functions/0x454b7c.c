@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、PEM_X509_INFO_read_bio 的调用。
 // rea decompile_all
 // name: FUN_00454b7c
 // address: 0x454b7c

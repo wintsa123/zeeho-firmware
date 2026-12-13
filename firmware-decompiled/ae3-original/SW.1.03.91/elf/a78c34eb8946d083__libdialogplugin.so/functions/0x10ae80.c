@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::isDir。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::isDir
 // address: 0x10ae80

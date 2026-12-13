@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0043fa78。
 // rea decompile_all
 // name: extract_arithmetic_subst
 // address: 0x4400ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::ios_base::Init::~Init。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios_base::Init::~Init
 // address: 0x40a090

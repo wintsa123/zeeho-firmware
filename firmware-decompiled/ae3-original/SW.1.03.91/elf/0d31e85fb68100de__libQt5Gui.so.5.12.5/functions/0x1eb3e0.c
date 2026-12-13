@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topLevelAt。
 // rea decompile_all
 // name: QGuiApplication::topLevelAt
 // address: 0x1eb3e0

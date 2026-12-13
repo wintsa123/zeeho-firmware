@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processWindowScreenChangedEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processWindowScreenChangedEvent
 // address: 0x1ecff0

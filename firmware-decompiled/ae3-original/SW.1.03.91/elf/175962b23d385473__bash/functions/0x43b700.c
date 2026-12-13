@@ -1,3 +1,4 @@
+// 功能：初始化 job_signals。
 // rea decompile_all
 // name: initialize_job_signals
 // address: 0x43b700

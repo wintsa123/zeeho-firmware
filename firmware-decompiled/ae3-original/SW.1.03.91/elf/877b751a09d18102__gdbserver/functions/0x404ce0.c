@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 canonicalize_file_name。
 // rea decompile_all
 // name: <EXTERNAL>::canonicalize_file_name
 // address: 0x404ce0

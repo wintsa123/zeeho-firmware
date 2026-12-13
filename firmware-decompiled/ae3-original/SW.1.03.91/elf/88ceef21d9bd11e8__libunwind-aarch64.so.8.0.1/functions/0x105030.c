@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _Uaarch64_apply_reg_state。
 // rea decompile_all
 // name: FUN_00105030
 // address: 0x105030

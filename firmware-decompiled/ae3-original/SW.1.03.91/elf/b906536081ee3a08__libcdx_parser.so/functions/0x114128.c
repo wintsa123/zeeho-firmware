@@ -1,3 +1,4 @@
+// 功能：读取 NextChunkSize。
 // rea decompile_all
 // name: getNextChunkSize
 // address: 0x114128

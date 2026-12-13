@@ -1,3 +1,4 @@
+// 功能：QQuickCheckBox：判断是否为 Tristate。
 // rea decompile_all
 // name: QQuickCheckBox::isTristate
 // address: 0x1965ec

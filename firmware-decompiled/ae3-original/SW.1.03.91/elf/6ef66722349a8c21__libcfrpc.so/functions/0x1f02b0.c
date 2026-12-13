@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::~new_allocator
 // address: 0x1f02b0

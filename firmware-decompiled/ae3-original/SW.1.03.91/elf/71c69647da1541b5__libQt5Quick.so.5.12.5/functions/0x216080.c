@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeMaterialUpdated。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeMaterialUpdated
 // address: 0x216080

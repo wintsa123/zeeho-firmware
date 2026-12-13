@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeHttpRequest，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::decodeHttpRequest
 // address: 0x1ebc80

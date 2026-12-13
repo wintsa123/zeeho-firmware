@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handleUngrab、QQuickSlider::setPressed 的调用。
 // rea decompile_all
 // name: FUN_001c4e7c
 // address: 0x1c4e7c

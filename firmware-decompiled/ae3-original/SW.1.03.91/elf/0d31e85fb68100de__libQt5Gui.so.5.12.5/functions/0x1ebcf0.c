@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDestroySemaphore。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDestroySemaphore
 // address: 0x1ebcf0

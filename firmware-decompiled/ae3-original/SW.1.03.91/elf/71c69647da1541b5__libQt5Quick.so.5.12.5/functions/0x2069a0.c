@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markVertexDataDirty。
 // rea decompile_all
 // name: QSGGeometry::markVertexDataDirty
 // address: 0x2069a0

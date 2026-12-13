@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_dup、ASN1_OCTET_STRING_dup 的调用。
 // rea decompile_all
 // name: OCSP_resp_get1_id
 // address: 0x237260

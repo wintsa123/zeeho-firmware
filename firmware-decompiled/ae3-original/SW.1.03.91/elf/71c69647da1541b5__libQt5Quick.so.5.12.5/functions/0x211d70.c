@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalCenterOffsetChanged。
 // rea decompile_all
 // name: QQuickAnchors::verticalCenterOffsetChanged
 // address: 0x211d70

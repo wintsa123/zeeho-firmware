@@ -1,3 +1,4 @@
+// 功能：调用 H264DecodeSps 并返回其结果。
 // rea decompile_all
 // name: H264DecodeSps
 // address: 0x104140

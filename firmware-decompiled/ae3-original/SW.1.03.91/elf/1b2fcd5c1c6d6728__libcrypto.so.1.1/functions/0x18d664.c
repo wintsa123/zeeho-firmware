@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: ASYNC_start_job
 // address: 0x18d664

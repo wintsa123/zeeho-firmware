@@ -1,3 +1,4 @@
+// 功能：QFileSelector：设置 ExtraSelectors。
 // rea decompile_all
 // name: QFileSelector::setExtraSelectors
 // address: 0x2792b4

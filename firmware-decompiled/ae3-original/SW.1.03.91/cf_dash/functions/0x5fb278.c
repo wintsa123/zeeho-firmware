@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“getseatInfo end”。
 // rea decompile_all
 // name: FUN_005fb278
 // address: 0x5fb278

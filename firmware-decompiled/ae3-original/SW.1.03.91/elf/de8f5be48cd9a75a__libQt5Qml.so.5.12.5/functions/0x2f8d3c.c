@@ -1,3 +1,4 @@
+// 功能：析构 QQmlPropertyCache 对象。
 // rea decompile_all
 // name: QQmlPropertyCache::~QQmlPropertyCache
 // address: 0x2f8d3c

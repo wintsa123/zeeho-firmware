@@ -1,3 +1,4 @@
+// 功能：调用 CdxWriterCreat 并返回其结果。
 // rea decompile_all
 // name: CdxWriterCreat
 // address: 0x11e9e0

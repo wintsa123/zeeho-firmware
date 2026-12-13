@@ -1,3 +1,4 @@
+// 功能：发出 QFutureWatcherBase 的 resumed 信号。
 // rea decompile_all
 // name: QFutureWatcherBase::resumed
 // address: 0x1ac658

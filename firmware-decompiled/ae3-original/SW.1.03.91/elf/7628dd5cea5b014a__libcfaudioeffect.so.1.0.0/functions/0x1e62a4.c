@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::empty
 // address: 0x1e62a4

@@ -1,3 +1,4 @@
+// 功能：QSGClipNode：设置 ClipRect。
 // rea decompile_all
 // name: QSGClipNode::setClipRect
 // address: 0x25ff04

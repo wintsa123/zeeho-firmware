@@ -1,3 +1,4 @@
+// 功能：构造 Setting 对象。
 // rea decompile_all
 // name: libconfig::Setting::Setting
 // address: 0x10da54

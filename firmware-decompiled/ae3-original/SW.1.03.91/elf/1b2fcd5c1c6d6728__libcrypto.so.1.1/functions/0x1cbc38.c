@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: DSA_get0_priv_key
 // address: 0x1cbc38

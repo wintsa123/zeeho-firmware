@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0023d334，不传入参数。
 // rea decompile_all
 // name: PEM_bytes_read_bio_secmem
 // address: 0x23d704

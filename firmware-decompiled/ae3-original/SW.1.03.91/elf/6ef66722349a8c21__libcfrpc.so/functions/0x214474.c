@@ -1,3 +1,4 @@
+// 功能：__shared_ptr：将对象转换为布尔值。
 // rea decompile_all
 // name: std::__shared_ptr::operator.cast.to.bool
 // address: 0x214474

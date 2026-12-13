@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_sha3_update 的调用。
 // rea decompile_all
 // name: nettle_sha3_256_update
 // address: 0x11cff0

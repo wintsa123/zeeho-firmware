@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSmAuthenticateCfmAuthenticateS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSmAuthenticateCfmAuthenticateS
 // address: 0x240c90

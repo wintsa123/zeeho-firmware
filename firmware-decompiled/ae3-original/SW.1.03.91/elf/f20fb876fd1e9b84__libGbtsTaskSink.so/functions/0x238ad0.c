@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtSppConverterInit
 // address: 0x238ad0

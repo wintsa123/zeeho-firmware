@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_lmap_id2name。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_lmap_id2name
 // address: 0x100a80

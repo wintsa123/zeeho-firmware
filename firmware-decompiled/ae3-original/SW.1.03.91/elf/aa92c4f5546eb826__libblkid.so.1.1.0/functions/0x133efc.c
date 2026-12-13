@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 blkid_probe_all_removable。
 // rea decompile_all
 // name: FUN_00133efc
 // address: 0x133efc

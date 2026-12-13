@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：查找 ExclusiveButtons。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::findExclusiveButtons
 // address: 0x18b990

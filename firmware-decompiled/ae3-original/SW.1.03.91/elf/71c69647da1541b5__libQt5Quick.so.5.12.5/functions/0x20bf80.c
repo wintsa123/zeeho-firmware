@@ -1,3 +1,4 @@
+// 功能：将调用转交给 effectiveDevicePixelRatio。
 // rea decompile_all
 // name: QQuickWindow::effectiveDevicePixelRatio
 // address: 0x20bf80

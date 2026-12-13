@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlUnregisterType。
 // rea decompile_all
 // name: qmlUnregisterType
 // address: 0x1af0e0

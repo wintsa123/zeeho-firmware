@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、lh_doall_arg 的调用。
 // rea decompile_all
 // name: SSL_CTX_flush_sessions
 // address: 0x1fb2d8

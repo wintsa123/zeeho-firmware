@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowQmlImpl::QQuickWindowQmlImpl。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowQmlImpl::QQuickWindowQmlImpl
 // address: 0x132a20

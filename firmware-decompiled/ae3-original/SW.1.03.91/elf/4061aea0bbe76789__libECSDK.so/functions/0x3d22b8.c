@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _txnal_logic_error_get_msg、_txnal_cow_string_c_str 的调用。
 // rea decompile_all
 // name: std::logic_error::what
 // address: 0x3d22b8

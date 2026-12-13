@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AutAudioEnc::setAudioEncDataCb。
 // rea decompile_all
 // name: <EXTERNAL>::AutAudioEnc::setAudioEncDataCb
 // address: 0x11f9f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextPrivate::processHoverEvent。
 // rea decompile_all
 // name: QQuickText::hoverLeaveEvent
 // address: 0x2f715c

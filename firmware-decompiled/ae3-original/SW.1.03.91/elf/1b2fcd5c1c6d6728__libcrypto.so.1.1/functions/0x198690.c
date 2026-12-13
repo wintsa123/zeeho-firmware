@@ -1,3 +1,4 @@
+// 功能：返回表达式 (BIO_METHOD *)&DAT_00303bf8 的值。
 // rea decompile_all
 // name: BIO_s_mem
 // address: 0x198690

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::focusOutEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::focusOutEvent
 // address: 0x1314d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、gnutls_x509_crt_init 的调用。
 // rea decompile_all
 // name: FUN_00103ef4
 // address: 0x103ef4

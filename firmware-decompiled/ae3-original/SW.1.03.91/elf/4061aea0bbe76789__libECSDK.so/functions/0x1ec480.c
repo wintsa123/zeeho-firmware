@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_hook。
 // rea decompile_all
 // name: std::__detail::_List_node_base::_M_hook
 // address: 0x1ec480

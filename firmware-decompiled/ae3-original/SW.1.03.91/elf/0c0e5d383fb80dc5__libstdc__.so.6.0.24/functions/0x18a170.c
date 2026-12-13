@@ -1,3 +1,4 @@
+// 功能：析构 __xfer_bufptrs 对象。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::__xfer_bufptrs::~__xfer_bufptrs
 // address: 0x18a170

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_send_streaming_by_sbc。
 // rea decompile_all
 // name: <EXTERNAL>::set_send_streaming_by_sbc
 // address: 0x11a280

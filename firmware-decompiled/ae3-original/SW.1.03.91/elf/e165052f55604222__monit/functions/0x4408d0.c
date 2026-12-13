@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、Mem_alloc 的调用。
 // rea decompile_all
 // name: Mem_resize
 // address: 0x4408d0

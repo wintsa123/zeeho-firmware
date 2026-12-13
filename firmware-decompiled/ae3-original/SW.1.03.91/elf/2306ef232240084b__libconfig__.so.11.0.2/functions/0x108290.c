@@ -1,3 +1,4 @@
+// 功能：Setting：按下标访问元素。
 // rea decompile_all
 // name: libconfig::Setting::operator[]
 // address: 0x108290

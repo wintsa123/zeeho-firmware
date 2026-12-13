@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::keyReleaseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::keyReleaseEvent
 // address: 0x131320

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathCubic 的 control1YChanged 信号。
 // rea decompile_all
 // name: QQuickPathCubic::control1YChanged
 // address: 0x257a6c

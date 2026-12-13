@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：设置 位置。
 // rea decompile_all
 // name: QQuickDialogButtonBox::setPosition
 // address: 0x1a5ca8

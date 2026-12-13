@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlChangeSet、QObjectPrivate 的调用。
 // rea decompile_all
 // name: FUN_00354ab4
 // address: 0x354ab4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、BUF_strlcpy 的调用。
 // rea decompile_all
 // name: RAND_query_egd_bytes
 // address: 0x2db680

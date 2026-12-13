@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::alphaF、QColor::redF 的调用。
 // rea decompile_all
 // name: FUN_0011c6c0
 // address: 0x11c6c0

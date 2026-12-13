@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlContextData::refreshExpressions。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlContextData::refreshExpressions
 // address: 0x20c080

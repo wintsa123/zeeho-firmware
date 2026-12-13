@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_deleter<mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::allocator
 // address: 0x20b0d0

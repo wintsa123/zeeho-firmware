@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_privkey_init、gnutls_x509_privkey_generate2 的调用。
 // rea decompile_all
 // name: gnutls_privkey_generate2
 // address: 0x1657f8

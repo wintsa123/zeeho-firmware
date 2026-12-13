@@ -1,3 +1,4 @@
+// 功能：将调用转交给 repairTimersIfNeeded。
 // rea decompile_all
 // name: QTimerInfoList::repairTimersIfNeeded
 // address: 0x18da30

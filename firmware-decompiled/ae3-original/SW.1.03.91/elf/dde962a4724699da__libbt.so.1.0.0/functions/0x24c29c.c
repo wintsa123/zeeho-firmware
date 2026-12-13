@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::bt::ClassicBtMusicManagerClient>::allocator
 // address: 0x24c29c

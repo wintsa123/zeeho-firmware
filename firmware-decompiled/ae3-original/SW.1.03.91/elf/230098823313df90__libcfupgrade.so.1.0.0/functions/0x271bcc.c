@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_deleter：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x271bcc

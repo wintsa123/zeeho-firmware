@@ -1,3 +1,4 @@
+// 功能：调用 CMS_get0_eContentType 并返回其结果。
 // rea decompile_all
 // name: CMS_get0_eContentType
 // address: 0x1931c0

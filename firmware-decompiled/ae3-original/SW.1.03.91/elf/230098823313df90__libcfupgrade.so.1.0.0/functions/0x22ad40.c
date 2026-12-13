@@ -1,3 +1,4 @@
+// 功能：deque：在末尾就地构造元素。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::emplace_back<mmi::upgrade::DownloadProgressAggregator::Sample>
 // address: 0x22ad40

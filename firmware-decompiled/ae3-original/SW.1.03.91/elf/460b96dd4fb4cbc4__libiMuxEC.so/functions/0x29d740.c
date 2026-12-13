@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy 的调用。
 // rea decompile_all
 // name: BN_MONT_CTX_copy
 // address: 0x29d740

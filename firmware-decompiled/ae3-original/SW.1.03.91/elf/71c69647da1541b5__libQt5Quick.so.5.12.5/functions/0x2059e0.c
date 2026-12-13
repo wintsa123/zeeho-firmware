@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::leading。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::leading
 // address: 0x2059e0

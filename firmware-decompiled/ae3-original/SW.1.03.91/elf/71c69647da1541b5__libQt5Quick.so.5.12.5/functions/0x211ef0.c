@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPointerHandler 对象。
 // rea decompile_all
 // name: QQuickPointerHandler::~QQuickPointerHandler
 // address: 0x211ef0

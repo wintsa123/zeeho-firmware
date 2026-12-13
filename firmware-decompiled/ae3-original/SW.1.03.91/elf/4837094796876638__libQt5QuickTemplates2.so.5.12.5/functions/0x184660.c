@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 Locale。
 // rea decompile_all
 // name: QQuickControlPrivate::updateLocale
 // address: 0x184660

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushQueue。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::pushQueue
 // address: 0x1af800

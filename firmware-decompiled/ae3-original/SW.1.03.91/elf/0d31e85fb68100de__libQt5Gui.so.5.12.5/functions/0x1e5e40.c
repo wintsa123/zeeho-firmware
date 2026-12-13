@@ -1,3 +1,4 @@
+// 功能：将调用转交给 style。
 // rea decompile_all
 // name: QFontInfo::style
 // address: 0x1e5e40

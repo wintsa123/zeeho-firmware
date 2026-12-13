@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_addr_from_random，不传入参数。
 // rea decompile_all
 // name: get_addr_from_random
 // address: 0x10d460

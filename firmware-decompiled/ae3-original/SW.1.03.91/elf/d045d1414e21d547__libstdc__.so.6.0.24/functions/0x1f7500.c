@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_check、_M_limit 的调用。
 // rea decompile_all
 // name: std::wstring::compare
 // address: 0x1f7500

@@ -1,3 +1,4 @@
+// 功能：析构 _Invoker 对象。
 // rea decompile_all
 // name: std::thread::_Invoker<std::tuple<std::function<void()>>>::~_Invoker
 // address: 0x1ba0d8

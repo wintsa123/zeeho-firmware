@@ -1,3 +1,4 @@
+// 功能：处理 AvActivateCfm。
 // rea decompile_all
 // name: handleAvActivateCfm
 // address: 0x243a20

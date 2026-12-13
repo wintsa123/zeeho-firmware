@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：处理 PointerEvent。
 // rea decompile_all
 // name: QQuickItemPrivate::handlePointerEvent
 // address: 0x2b9f04

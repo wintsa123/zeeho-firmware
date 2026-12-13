@@ -1,3 +1,4 @@
+// 功能：删除 FakeFd。
 // rea decompile_all
 // name: deleteFakeFd
 // address: 0x103cac

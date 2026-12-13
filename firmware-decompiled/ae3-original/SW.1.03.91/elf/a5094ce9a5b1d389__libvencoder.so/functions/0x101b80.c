@@ -1,3 +1,4 @@
+// 功能：调用 GetOneBitstreamFrame 并返回其结果。
 // rea decompile_all
 // name: GetOneBitstreamFrame
 // address: 0x101b80

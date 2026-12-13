@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_put_u32、nlmsg_free 的调用。
 // rea decompile_all
 // name: FUN_004b4d58
 // address: 0x4b4d58

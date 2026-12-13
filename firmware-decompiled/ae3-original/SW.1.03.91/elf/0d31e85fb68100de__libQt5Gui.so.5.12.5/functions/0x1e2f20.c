@@ -1,3 +1,4 @@
+// 功能：构造 QPolygonF 对象。
 // rea decompile_all
 // name: QPolygonF::QPolygonF
 // address: 0x1e2f20

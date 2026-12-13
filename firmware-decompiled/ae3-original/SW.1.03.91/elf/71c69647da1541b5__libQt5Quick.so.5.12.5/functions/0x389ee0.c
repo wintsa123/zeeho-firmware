@@ -1,3 +1,4 @@
+// 功能：QQuickSprite：启动 ImageLoading。
 // rea decompile_all
 // name: QQuickSprite::startImageLoading
 // address: 0x389ee0

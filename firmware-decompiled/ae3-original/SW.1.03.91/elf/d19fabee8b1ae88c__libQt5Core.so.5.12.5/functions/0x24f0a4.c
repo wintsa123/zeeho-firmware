@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xd8) 的值。
 // rea decompile_all
 // name: QBuffer::data
 // address: 0x24f0a4

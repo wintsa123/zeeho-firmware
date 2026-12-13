@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::detach_helper、QHashData::free_helper 的调用。
 // rea decompile_all
 // name: FUN_0014c6c4
 // address: 0x14c6c4

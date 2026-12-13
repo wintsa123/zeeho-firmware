@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 LineData。
 // rea decompile_all
 // name: QIODevice::readLineData
 // address: 0x18bba0

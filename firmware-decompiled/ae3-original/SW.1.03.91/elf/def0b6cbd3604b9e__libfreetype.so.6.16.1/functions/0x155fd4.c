@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FTC_Manager_LookupFace 的调用。
 // rea decompile_all
 // name: FUN_00155fd4
 // address: 0x155fd4

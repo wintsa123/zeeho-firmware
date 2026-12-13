@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 removeTransitionChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::removeTransitionChanged
 // address: 0x34f3b8

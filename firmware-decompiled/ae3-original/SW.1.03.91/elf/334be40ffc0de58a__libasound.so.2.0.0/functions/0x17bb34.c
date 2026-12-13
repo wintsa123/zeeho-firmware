@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_rewindable、snd_pcm_bytes_to_frames 的调用。
 // rea decompile_all
 // name: FUN_0017bb34
 // address: 0x17bb34

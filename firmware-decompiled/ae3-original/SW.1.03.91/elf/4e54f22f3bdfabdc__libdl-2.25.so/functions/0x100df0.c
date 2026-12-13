@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _dl_sym。
 // rea decompile_all
 // name: <EXTERNAL>::_dl_sym
 // address: 0x100df0

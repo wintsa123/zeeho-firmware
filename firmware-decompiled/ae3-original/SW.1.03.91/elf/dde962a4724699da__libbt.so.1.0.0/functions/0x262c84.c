@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::setValue
 // address: 0x262c84

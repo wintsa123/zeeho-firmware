@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEditable。
 // rea decompile_all
 // name: QQuickComboBox::isEditable
 // address: 0x1828d0

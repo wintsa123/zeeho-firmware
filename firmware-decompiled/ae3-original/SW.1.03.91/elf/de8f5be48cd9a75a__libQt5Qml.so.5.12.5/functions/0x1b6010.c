@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSelector::setExtraSelectors。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelector::setExtraSelectors
 // address: 0x1b6010

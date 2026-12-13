@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(undefined8 *)(&DAT_ffffff8008accc10 + (ulong)param_1 * 8)。
 // rea decompile_all
 // name: FUN_ffffff8008307c54
 // address: 0xffffff8008307c54

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::killTimer、QObject::startTimer 的调用。
 // rea decompile_all
 // name: QFontCache::increaseCost
 // address: 0x26b898

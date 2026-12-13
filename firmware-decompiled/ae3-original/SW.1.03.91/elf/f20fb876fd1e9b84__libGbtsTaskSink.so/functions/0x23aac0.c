@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciUnregisterAllHandles，不传入参数。
 // rea decompile_all
 // name: CsrHciUnregisterAllHandles
 // address: 0x23aac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 text，不传入参数。
 // rea decompile_all
 // name: QQuickIconLabel::text
 // address: 0x118d50

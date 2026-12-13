@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QThreadPoolPrivate::clear。
 // rea decompile_all
 // name: QThreadPool::clear
 // address: 0x1a806c

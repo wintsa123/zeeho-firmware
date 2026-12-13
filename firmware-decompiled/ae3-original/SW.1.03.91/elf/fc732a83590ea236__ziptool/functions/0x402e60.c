@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoull、zip_file_extra_fields_count_by_id 的调用。
 // rea decompile_all
 // name: FUN_00402e60
 // address: 0x402e60

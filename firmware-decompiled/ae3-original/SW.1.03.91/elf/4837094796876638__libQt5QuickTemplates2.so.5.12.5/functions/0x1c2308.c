@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：设置 Orientation。
 // rea decompile_all
 // name: QQuickScrollIndicator::setOrientation
 // address: 0x1c2308

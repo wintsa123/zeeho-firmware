@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_get_parent、plist_get_node_type 的调用。
 // rea decompile_all
 // name: plist_dict_get_item_key
 // address: 0x1b23e0

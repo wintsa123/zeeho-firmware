@@ -1,3 +1,4 @@
+// 功能：BaseService：设置 Property。
 // rea decompile_all
 // name: mmi::utils::BaseService::setProperty
 // address: 0x13c484

@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(int *)(param_1 + 0xa9c) - 2U < 2。
 // rea decompile_all
 // name: FUN_ffffff80085f1d08
 // address: 0xffffff80085f1d08

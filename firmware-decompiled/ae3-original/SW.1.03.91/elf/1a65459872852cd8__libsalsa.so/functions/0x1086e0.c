@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hw_is_mask、hw_param_interval_c 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_param_empty
 // address: 0x1086e0

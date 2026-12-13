@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlock::textList。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlock::textList
 // address: 0x215780

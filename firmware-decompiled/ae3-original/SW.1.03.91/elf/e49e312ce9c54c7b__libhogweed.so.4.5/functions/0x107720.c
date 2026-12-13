@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_sub_ui。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_sub_ui
 // address: 0x107720

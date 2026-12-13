@@ -1,3 +1,4 @@
+// 功能：将调用转交给 url，不传入参数。
 // rea decompile_all
 // name: QQuickItemGrabResult::url
 // address: 0x20f5f0

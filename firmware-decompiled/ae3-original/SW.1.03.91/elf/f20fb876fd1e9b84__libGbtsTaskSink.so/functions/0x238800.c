@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_free_primitive，不传入参数。
 // rea decompile_all
 // name: rfc_free_primitive
 // address: 0x238800

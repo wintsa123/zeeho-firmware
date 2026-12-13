@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((*(ushort *)(param_1 + 8) ^ 0xffff) & 0x4001) == 0 的值。
 // rea decompile_all
 // name: sqlite3_value_nochange
 // address: 0x114efc

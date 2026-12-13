@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qsort、strlen 的调用。
 // rea decompile_all
 // name: FUN_00fe7a78
 // address: 0xfe7a78

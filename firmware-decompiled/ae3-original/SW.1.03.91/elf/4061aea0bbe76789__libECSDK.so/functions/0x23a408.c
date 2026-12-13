@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 Os。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setOs
 // address: 0x23a408

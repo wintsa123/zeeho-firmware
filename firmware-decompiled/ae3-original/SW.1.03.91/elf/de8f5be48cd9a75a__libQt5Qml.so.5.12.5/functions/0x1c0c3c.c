@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlData::signalEmitted。
 // rea decompile_all
 // name: FUN_001c0c3c
 // address: 0x1c0c3c

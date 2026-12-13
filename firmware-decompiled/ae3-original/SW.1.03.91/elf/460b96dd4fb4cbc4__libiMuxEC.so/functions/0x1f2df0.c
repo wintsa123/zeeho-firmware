@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_get_algorithm2、ssl_get_handshake_digest 的调用。
 // rea decompile_all
 // name: tls1_generate_master_secret
 // address: 0x1f2df0

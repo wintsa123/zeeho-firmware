@@ -1,3 +1,4 @@
+// 功能：处理 GapSspPasskeyInd。
 // rea decompile_all
 // name: handleGapSspPasskeyInd
 // address: 0x33957c

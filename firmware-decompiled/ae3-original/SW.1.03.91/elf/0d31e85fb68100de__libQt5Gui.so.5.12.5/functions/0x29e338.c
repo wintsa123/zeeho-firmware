@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x78) 的值。
 // rea decompile_all
 // name: QTextObject::objectIndex
 // address: 0x29e338

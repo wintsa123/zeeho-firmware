@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 node_iterator_bind 的调用。
 // rea decompile_all
 // name: FUN_001b0e6c
 // address: 0x1b0e6c

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_013dd350。
 // rea decompile_all
 // name: osup_thread_callback_set
 // address: 0x538720

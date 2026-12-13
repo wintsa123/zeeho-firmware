@@ -1,3 +1,4 @@
+// 功能：析构 Event 对象。
 // rea decompile_all
 // name: tihmstar::Event::~Event
 // address: 0x19a098

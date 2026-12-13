@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqrt。
 // rea decompile_all
 // name: FUN_001da6ac
 // address: 0x1da6ac

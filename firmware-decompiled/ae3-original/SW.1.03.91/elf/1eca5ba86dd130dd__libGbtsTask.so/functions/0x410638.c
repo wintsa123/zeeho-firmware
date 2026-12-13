@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CsrBtBnepHandler。
 // rea decompile_all
 // name: FUN_00410638
 // address: 0x410638

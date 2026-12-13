@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRasterPaintEngine::drawTiledPixmap。
 // rea decompile_all
 // name: FUN_0035c598
 // address: 0x35c598

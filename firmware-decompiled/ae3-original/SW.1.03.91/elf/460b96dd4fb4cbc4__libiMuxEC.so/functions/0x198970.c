@@ -1,3 +1,4 @@
+// 功能：调用 ECDSA_get_default_method 并返回其结果。
 // rea decompile_all
 // name: ECDSA_get_default_method
 // address: 0x198970

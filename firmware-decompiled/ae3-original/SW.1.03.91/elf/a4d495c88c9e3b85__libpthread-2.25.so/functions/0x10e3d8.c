@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __getpid、CallSupervisor 的调用。
 // rea decompile_all
 // name: pthread_kill
 // address: 0x10e3d8

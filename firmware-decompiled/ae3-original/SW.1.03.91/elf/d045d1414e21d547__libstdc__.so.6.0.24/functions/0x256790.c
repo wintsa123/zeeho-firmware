@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 begin、replace 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::replace
 // address: 0x256790

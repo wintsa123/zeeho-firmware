@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 TransformOriginPoint。
 // rea decompile_all
 // name: QQuickItem::setTransformOriginPoint
 // address: 0x2b338c

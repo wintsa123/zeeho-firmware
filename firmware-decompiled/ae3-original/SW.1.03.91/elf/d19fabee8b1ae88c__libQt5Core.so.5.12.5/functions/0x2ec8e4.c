@@ -1,3 +1,4 @@
+// 功能：QTimer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTimer::metaObject
 // address: 0x2ec8e4

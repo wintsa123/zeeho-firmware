@@ -1,3 +1,4 @@
+// 功能：析构 QFontMetricsF 对象。
 // rea decompile_all
 // name: QFontMetricsF::~QFontMetricsF
 // address: 0x1e41a0

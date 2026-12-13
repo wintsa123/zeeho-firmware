@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_const_iterator：比较两个值是否不同。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::shared_ptr<mmi::cp::ICPPropertyListener>>::operator!=
 // address: 0x1dd830

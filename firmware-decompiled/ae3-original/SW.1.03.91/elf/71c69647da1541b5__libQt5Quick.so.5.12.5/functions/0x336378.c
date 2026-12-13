@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 nameChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::nameChanged
 // address: 0x336378

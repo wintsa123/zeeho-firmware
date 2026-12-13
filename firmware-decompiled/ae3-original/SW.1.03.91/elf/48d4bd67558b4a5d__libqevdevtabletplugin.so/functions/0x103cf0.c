@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::handleTabletEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleTabletEvent
 // address: 0x103cf0

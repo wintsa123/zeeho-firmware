@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getFIOPName。
 // rea decompile_all
 // name: <EXTERNAL>::getFIOPName
 // address: 0x1141e0

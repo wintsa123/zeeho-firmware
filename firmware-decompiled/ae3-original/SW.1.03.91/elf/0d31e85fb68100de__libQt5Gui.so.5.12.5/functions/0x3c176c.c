@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003c16f8。
 // rea decompile_all
 // name: QStandardItem::row
 // address: 0x3c176c

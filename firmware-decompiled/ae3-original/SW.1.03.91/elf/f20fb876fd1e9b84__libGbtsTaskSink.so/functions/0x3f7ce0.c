@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_unregister_req、CsrBtCmDmLocalQueueHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmSmUnRegisterReqHandler
 // address: 0x3f7ce0

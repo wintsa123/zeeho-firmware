@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::state。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::state
 // address: 0x20fb40

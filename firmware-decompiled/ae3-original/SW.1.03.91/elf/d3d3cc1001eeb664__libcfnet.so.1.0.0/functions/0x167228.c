@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<UpgradeFailedCode_const,std::__cxx11::string>::pair<UpgradeFailedCode,char_const(&)[29],true>
 // address: 0x167228

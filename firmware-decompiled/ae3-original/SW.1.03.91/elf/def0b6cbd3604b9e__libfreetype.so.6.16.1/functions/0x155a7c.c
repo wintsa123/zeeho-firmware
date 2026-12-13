@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00153dc4、FUN_00153f68。
 // rea decompile_all
 // name: FTC_SBitCache_LookupScaler
 // address: 0x155a7c

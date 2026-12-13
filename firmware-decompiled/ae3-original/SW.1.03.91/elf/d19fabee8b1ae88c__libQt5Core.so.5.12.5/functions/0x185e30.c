@@ -1,3 +1,4 @@
+// 功能：将调用转交给 searchPaths。
 // rea decompile_all
 // name: QDir::searchPaths
 // address: 0x185e30

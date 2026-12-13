@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaPropertyBuilder::name。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaPropertyBuilder::name
 // address: 0x1b0580

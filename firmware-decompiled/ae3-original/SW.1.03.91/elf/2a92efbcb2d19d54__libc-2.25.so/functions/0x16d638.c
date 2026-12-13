@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar3 + 0x18 处的函数指针间接调用。
 // rea decompile_all
 // name: _IO_switch_to_get_mode
 // address: 0x16d638

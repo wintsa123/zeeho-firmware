@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmProvider，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmProvider
 // address: 0x23eb40

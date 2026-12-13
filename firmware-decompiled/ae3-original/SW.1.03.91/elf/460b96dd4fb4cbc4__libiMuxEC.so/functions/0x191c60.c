@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_generate_server_master_secret，不传入参数。
 // rea decompile_all
 // name: SRP_generate_server_master_secret
 // address: 0x191c60

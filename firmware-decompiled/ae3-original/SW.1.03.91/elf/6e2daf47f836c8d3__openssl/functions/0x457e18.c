@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_alert_type_string_long、SSL_alert_desc_string_long 的调用。
 // rea decompile_all
 // name: FUN_00457e18
 // address: 0x457e18

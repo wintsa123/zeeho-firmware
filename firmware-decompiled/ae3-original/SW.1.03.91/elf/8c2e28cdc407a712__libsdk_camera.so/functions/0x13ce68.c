@@ -1,3 +1,4 @@
+// 功能：CameraHardware：判断是否为 CameraIdle。
 // rea decompile_all
 // name: android::CameraHardware::isCameraIdle
 // address: 0x13ce68

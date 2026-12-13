@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::isDouble。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::isDouble
 // address: 0x127fb0

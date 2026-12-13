@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits1、Mp4Getbits 的调用。
 // rea decompile_all
 // name: decode_brightness_change_factor
 // address: 0x1088cc

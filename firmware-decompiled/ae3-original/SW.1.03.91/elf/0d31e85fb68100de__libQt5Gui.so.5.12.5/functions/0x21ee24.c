@@ -1,3 +1,4 @@
+// 功能：QKeySequence：判断是否为 Detached。
 // rea decompile_all
 // name: QKeySequence::isDetached
 // address: 0x21ee24

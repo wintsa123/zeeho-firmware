@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<int_const,std::shared_ptr<void>>
 // address: 0x194c1c

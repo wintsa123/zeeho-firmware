@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sec_tabselect、__gmpn_sqr_basecase 的调用。
 // rea decompile_all
 // name: __gmpn_sec_powm
 // address: 0x143d98

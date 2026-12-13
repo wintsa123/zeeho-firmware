@@ -1,3 +1,4 @@
+// 功能：构造 QIcon 对象。
 // rea decompile_all
 // name: QIcon::QIcon
 // address: 0x258ae8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_aa_or_cp_uuid、CsrBtCmEirExtractServicesFromRecord 的调用。
 // rea decompile_all
 // name: CsrBtCmSdsRegisterReqHandler
 // address: 0x409908

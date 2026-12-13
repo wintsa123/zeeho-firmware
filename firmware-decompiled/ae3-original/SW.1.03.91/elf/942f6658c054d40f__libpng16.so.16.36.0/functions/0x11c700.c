@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: png_set_filter_heuristics_fixed
 // address: 0x11c700

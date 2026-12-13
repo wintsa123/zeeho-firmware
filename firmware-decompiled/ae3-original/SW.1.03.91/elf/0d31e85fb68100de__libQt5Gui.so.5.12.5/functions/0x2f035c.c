@@ -1,3 +1,4 @@
+// 功能：QRadialGradient：设置 Radius。
 // rea decompile_all
 // name: QRadialGradient::setRadius
 // address: 0x2f035c

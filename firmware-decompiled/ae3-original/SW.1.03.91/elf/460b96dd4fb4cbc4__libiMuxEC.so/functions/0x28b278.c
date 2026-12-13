@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idea_encrypt 的调用。
 // rea decompile_all
 // name: idea_cfb64_encrypt
 // address: 0x28b278

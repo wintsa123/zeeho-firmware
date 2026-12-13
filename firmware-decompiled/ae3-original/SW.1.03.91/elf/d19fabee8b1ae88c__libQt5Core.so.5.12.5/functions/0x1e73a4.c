@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toCurrencyString 的调用。
 // rea decompile_all
 // name: QLocale::toCurrencyString
 // address: 0x1e73a4

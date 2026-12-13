@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKFrameworkImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::ECSDKFrameworkImpl
 // address: 0x135d00

@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 InnerSourceRect。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setInnerSourceRect
 // address: 0x27d3a0

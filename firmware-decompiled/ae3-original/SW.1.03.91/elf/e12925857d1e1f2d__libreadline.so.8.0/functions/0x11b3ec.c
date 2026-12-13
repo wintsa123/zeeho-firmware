@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy、rl_begin_undo_group 的调用。
 // rea decompile_all
 // name: FUN_0011b3ec
 // address: 0x11b3ec

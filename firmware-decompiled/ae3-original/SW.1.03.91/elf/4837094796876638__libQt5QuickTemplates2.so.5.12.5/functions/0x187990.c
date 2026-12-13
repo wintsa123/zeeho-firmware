@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flatChanged。
 // rea decompile_all
 // name: QQuickButton::flatChanged
 // address: 0x187990

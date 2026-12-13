@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject 的调用。
 // rea decompile_all
 // name: FUN_00319e3c
 // address: 0x319e3c

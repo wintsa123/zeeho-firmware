@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_die、AES_encrypt 的调用。
 // rea decompile_all
 // name: AES_ige_encrypt
 // address: 0x1781ec

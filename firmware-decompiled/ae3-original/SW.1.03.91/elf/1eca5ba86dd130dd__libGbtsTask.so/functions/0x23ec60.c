@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSyncConnectCompleteRfcHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSyncConnectCompleteRfcHandler
 // address: 0x23ec60

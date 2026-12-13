@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPanePrivate::getContentItem、QQuickContentItem::QQuickContentItem 的调用。
 // rea decompile_all
 // name: FUN_001bb978
 // address: 0x1bb978

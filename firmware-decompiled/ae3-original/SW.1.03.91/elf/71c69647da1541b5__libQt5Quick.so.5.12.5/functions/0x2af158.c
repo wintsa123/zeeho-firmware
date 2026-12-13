@@ -1,3 +1,4 @@
+// 功能：发出 QQuickKeyNavigationAttached 的 backtabChanged 信号。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::backtabChanged
 // address: 0x2af158

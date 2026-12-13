@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar1 + 0x70 处的函数指针间接调用。
 // rea decompile_all
 // name: QFontDatabase::isPrivateFamily
 // address: 0x27e9a4

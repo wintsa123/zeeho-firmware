@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_main_serial_no，不传入参数。
 // rea decompile_all
 // name: get_main_serial_no
 // address: 0x10dd00

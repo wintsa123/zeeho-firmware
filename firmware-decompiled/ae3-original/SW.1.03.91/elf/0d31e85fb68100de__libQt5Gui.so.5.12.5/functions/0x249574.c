@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 FileName。
 // rea decompile_all
 // name: QImageWriter::setFileName
 // address: 0x249574

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Inv_RNormalized
 // address: 0x1124c0

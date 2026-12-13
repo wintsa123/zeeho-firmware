@@ -1,3 +1,4 @@
+// 功能：调用 vc1DEC_DecodeFrame 并返回其结果。
 // rea decompile_all
 // name: vc1DEC_DecodeFrame
 // address: 0x1029b0

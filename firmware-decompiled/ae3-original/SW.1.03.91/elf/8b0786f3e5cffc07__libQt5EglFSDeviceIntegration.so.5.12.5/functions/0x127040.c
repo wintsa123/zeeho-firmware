@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTextureList::clear。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTextureList::clear
 // address: 0x127040

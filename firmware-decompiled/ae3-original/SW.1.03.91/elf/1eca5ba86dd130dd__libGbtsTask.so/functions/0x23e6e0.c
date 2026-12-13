@@ -1,3 +1,4 @@
+// 功能：设置 host_advertising_parameters。
 // rea decompile_all
 // name: set_host_advertising_parameters
 // address: 0x23e6e0

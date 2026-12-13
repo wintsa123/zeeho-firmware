@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ftello。
 // rea decompile_all
 // name: <EXTERNAL>::ftello
 // address: 0x1e7630

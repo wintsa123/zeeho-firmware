@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS7_print_ctx。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS7_print_ctx
 // address: 0x41e530

@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::_Mem_fn<void(std::thread::*)()>,std::reference_wrapper<std::thread>>::tuple<std::_Mem_fn<void(std::thread::*)()>,std::reference_wrapper<std::thread>,true>
 // address: 0x19ee58

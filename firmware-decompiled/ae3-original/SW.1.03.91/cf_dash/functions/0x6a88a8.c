@@ -1,3 +1,4 @@
+// 功能：调用 DashboardPage::isShowCodeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a88a8
 // address: 0x6a88a8

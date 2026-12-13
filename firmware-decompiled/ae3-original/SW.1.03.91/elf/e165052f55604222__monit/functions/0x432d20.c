@@ -1,3 +1,4 @@
+// 功能：初始化 service。
 // rea decompile_all
 // name: init_service
 // address: 0x432d20

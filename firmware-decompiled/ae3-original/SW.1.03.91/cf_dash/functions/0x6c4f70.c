@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<QList<int>>
 // address: 0x6c4f70

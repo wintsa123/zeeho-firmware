@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSbcMemMove、gettimeofday 的调用。
 // rea decompile_all
 // name: polyPhaseSynthesisSB8
 // address: 0x59c8c8

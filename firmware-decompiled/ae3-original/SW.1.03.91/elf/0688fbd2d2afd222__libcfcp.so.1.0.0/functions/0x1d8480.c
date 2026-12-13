@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__find_if<__gnu_cxx::__normal_iterator<cfcp_adv_channel_t*,std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>,__gnu_cxx::__ops::_Iter_equals_val<cfcp_adv_channel_t_const>>
 // address: 0x1d8480

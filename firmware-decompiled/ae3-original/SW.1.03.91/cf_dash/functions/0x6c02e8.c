@@ -1,3 +1,4 @@
+// 功能：调用 BtConnectData::dashboardNameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006c02e8
 // address: 0x6c02e8

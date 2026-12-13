@@ -1,3 +1,4 @@
+// 功能：返回表达式 0x43 < param_1 的值。
 // rea decompile_all
 // name: FUN_0044e730
 // address: 0x44e730

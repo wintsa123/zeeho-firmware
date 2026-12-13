@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GrowElemPosTree。
 // rea decompile_all
 // name: ECSDK_MARKUP::ElemPosTree::GrowElemPosTree
 // address: 0x1e4120

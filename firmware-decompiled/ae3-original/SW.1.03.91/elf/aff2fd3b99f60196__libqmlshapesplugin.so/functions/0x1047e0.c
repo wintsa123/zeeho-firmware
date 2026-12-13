@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::focusOutEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::focusOutEvent
 // address: 0x1047e0

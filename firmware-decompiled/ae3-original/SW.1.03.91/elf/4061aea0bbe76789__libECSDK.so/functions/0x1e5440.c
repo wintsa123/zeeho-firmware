@@ -1,3 +1,4 @@
+// 功能：WifiManager：写入 FdExactly。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::writeFdExactly
 // address: 0x1e5440

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_queue_msg_build_verdict_batch、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: nfnl_queue_msg_send_verdict_batch
 // address: 0x10d2e0

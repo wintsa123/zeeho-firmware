@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyPrivate::removeBinding。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyPrivate::removeBinding
 // address: 0x205c30

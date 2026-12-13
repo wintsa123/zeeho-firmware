@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwSyntaxError。
 // rea decompile_all
 // name: QV4::ExecutionEngine::throwSyntaxError
 // address: 0x1b0be0

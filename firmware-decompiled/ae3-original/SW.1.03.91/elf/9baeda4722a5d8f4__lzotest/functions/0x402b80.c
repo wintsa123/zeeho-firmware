@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo_memcpy。
 // rea decompile_all
 // name: <EXTERNAL>::lzo_memcpy
 // address: 0x402b80

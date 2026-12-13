@@ -1,3 +1,4 @@
+// 功能：创建 check_supper_database。
 // rea decompile_all
 // name: create_check_supper_database
 // address: 0x16c4d4

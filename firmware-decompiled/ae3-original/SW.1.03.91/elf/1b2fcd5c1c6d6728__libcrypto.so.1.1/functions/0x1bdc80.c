@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2o_SCT_LIST、i2d_ASN1_OCTET_STRING 的调用。
 // rea decompile_all
 // name: i2d_SCT_LIST
 // address: 0x1bdc80

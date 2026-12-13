@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdcRfcDeinit，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdcRfcDeinit
 // address: 0x241a60

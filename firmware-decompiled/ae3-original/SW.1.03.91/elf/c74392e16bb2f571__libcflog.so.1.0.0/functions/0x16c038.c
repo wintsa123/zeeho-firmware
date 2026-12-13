@@ -1,3 +1,4 @@
+// 功能：LogService：设置 RegionToUploadInfo。
 // rea decompile_all
 // name: mmi::log::LogService::setRegionToUploadInfo
 // address: 0x16c038

@@ -1,3 +1,4 @@
+// 功能：调用 WeightedProb 并返回其结果。
 // rea decompile_all
 // name: WeightedProb
 // address: 0x105170

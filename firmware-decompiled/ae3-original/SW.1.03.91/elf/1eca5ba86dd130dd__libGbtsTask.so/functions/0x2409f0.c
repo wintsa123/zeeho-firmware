@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_role_discovery，不传入参数。
 // rea decompile_all
 // name: dm_hci_role_discovery
 // address: 0x2409f0

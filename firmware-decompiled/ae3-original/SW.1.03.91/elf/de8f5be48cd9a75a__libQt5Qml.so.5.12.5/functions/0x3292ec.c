@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlValueTypeProvider::createValueType、QV4::ExecutionEngine::fromVariant 的调用。
 // rea decompile_all
 // name: FUN_003292ec
 // address: 0x3292ec

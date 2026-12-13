@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::devicePixelRatio。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::devicePixelRatio
 // address: 0x20d5c0

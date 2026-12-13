@@ -1,3 +1,4 @@
+// 功能：构造 param_type 对象。
 // rea decompile_all
 // name: std::uniform_int_distribution<int>::param_type::param_type
 // address: 0x166d10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightItem。
 // rea decompile_all
 // name: QQuickSwipe::rightItem
 // address: 0x182cf0

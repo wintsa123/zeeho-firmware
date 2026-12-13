@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_next_macro_key、_rl_signal_handler 的调用。
 // rea decompile_all
 // name: rl_read_key
 // address: 0x12ee2c

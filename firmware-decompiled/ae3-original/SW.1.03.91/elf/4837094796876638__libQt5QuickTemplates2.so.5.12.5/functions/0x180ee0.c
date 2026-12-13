@@ -1,3 +1,4 @@
+// 功能：将调用转交给 left。
 // rea decompile_all
 // name: QQuickSwipe::left
 // address: 0x180ee0

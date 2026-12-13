@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004cc898 的操作。
 // rea decompile_all
 // name: CsrAbcspTxSlipInit
 // address: 0x1af8ac

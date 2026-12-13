@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJavaScriptExpression::QQmlJavaScriptExpression、QQmlAbstractBinding::QQmlAbstractBinding 的调用。
 // rea decompile_all
 // name: FUN_00313530
 // address: 0x313530

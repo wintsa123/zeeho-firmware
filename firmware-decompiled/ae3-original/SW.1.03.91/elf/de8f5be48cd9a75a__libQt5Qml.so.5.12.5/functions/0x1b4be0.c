@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwError。
 // rea decompile_all
 // name: QV4::ExecutionEngine::throwError
 // address: 0x1b4be0

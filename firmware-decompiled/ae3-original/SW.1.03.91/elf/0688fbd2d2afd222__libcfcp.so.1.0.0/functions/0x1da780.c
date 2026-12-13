@@ -1,3 +1,4 @@
+// 功能：CpManager：通知 ChannelStatusUpdate。
 // rea decompile_all
 // name: mmi::cp::CpManager::notifyChannelStatusUpdate
 // address: 0x1da780

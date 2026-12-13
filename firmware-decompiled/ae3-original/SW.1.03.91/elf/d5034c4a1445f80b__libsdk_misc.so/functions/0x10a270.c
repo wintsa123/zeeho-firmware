@@ -1,3 +1,4 @@
+// 功能：调用 editResize 并返回其结果。
 // rea decompile_all
 // name: android::SharedBuffer::editResize
 // address: 0x10a270

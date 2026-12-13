@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::upgrade::UpgradeService>::weak_ptr<mmi::upgrade::UpgradeService,void>
 // address: 0x21cb20

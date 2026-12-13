@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 thread_context::top_of_thread_call_stack 的调用。
 // rea decompile_all
 // name: asio::detail::recycling_allocator<asio::detail::executor_op<asio::detail::executor_function_view,std::allocator<void>,asio::detail::scheduler_operation>,asio::detail::thread_info_base::default_tag>::allocate
 // address: 0x22a95c

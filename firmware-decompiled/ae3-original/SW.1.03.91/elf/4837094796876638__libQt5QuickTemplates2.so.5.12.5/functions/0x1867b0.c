@@ -1,3 +1,4 @@
+// 功能：将调用转交给 marginsChanged。
 // rea decompile_all
 // name: QQuickPopup::marginsChanged
 // address: 0x1867b0

@@ -1,3 +1,4 @@
+// 功能：设置 callLogSaveLocal。
 // rea decompile_all
 // name: set_callLogSaveLocal
 // address: 0x545c00

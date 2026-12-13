@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmInitReq 消息。
 // rea decompile_all
 // name: CsrAmInitReqSer
 // address: 0x519dec

@@ -1,3 +1,4 @@
+// 功能：构造 CpManagerListenHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpManagerListenHandler::CpManagerListenHandler
 // address: 0x1f7238

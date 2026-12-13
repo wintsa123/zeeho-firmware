@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(DAT_00082d18 + 4) & 0x2fff 的值。
 // rea decompile_all
 // name: FUN_00082d08
 // address: 0x82d08

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDate。
 // rea decompile_all
 // name: QVariant::toDate
 // address: 0x18ad00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::isEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::isEnabled
 // address: 0x1096f0

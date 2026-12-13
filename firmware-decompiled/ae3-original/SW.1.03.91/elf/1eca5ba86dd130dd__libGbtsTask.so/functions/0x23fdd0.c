@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_callback_opened，不传入参数。
 // rea decompile_all
 // name: dm_acl_callback_opened
 // address: 0x23fdd0

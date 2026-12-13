@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00120664。
 // rea decompile_all
 // name: rtnl_cls_build_change_request
 // address: 0x1207e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、mnt_fs_get_source 的调用。
 // rea decompile_all
 // name: FUN_0011db44
 // address: 0x11db44

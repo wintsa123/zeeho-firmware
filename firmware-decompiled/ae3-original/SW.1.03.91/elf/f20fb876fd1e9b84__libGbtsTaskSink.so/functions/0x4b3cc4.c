@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppAudioRenegotiateReq 消息。
 // rea decompile_all
 // name: CsrBtSppAudioRenegotiateReqSer
 // address: 0x4b3cc4

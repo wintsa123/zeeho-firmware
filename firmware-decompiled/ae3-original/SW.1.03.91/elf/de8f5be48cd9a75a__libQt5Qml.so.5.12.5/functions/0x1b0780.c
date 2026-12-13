@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：创建 Object。
 // rea decompile_all
 // name: QQmlComponent::createObject
 // address: 0x1b0780

@@ -1,3 +1,4 @@
+// 功能：处理 GapScModeInd。
 // rea decompile_all
 // name: handleGapScModeInd
 // address: 0x33a9ac

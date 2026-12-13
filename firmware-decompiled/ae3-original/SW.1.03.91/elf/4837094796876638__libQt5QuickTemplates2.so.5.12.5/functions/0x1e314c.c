@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollIndicator 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickScrollIndicator::orientationChanged
 // address: 0x1e314c

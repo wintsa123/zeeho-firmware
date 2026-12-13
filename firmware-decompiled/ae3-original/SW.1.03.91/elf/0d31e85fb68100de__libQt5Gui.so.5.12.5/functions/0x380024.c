@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：设置 Range。
 // rea decompile_all
 // name: QDoubleValidator::setRange
 // address: 0x380024

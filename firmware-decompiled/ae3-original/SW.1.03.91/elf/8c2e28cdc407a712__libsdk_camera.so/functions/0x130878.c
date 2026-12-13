@@ -1,3 +1,4 @@
+// 功能：构造 DiProcess 对象。
 // rea decompile_all
 // name: DiProcess::DiProcess
 // address: 0x130878

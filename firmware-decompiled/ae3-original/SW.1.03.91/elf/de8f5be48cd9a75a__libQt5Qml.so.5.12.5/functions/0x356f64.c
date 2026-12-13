@@ -1,3 +1,4 @@
+// 功能：发出 QQmlTimer 的 repeatChanged 信号。
 // rea decompile_all
 // name: QQmlTimer::repeatChanged
 // address: 0x356f64

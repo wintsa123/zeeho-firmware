@@ -1,3 +1,4 @@
+// 功能：将调用转交给 default_setting_get_btDiscoverableEnable，不传入参数。
 // rea decompile_all
 // name: default_setting_get_btDiscoverableEnable
 // address: 0x23f900

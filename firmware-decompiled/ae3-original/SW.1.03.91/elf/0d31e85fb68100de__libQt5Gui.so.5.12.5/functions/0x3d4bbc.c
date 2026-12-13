@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContextPlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformInputContextPlugin::metaObject
 // address: 0x3d4bbc

@@ -1,3 +1,4 @@
+// 功能：构造 ECHIDTouchDevice 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::ECHIDTouchDevice
 // address: 0x1eb1a0

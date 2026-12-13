@@ -1,3 +1,4 @@
+// 功能：构造 Manager 对象。
 // rea decompile_all
 // name: tihmstar::Manager::Manager
 // address: 0x1996d0

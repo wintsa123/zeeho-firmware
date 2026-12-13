@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::facet::_S_get_c_locale 的调用。
 // rea decompile_all
 // name: std::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_get
 // address: 0x1068d64

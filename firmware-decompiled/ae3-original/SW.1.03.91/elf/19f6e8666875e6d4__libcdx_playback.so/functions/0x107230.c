@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BitrateEstimaterUpdate。
 // rea decompile_all
 // name: BitrateEstimaterUpdate
 // address: 0x107230

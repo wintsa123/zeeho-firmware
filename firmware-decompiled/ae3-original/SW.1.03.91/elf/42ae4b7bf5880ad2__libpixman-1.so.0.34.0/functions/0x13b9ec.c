@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_f_transform_init_identity
 // address: 0x13b9ec

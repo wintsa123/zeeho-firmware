@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 Loading。
 // rea decompile_all
 // name: QQmlFile::isLoading
 // address: 0x3105a4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OCSP_REQ_CTX_i2d，不传入参数。
 // rea decompile_all
 // name: OCSP_REQ_CTX_i2d
 // address: 0x195e50

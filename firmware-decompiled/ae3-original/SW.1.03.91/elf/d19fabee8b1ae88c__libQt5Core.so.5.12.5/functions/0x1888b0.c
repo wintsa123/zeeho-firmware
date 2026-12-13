@@ -1,3 +1,4 @@
+// 功能：将调用转交给 id，不传入参数。
 // rea decompile_all
 // name: QTimeZone::id
 // address: 0x1888b0

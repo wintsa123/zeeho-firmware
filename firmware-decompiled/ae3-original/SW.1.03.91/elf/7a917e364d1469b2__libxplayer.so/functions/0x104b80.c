@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetPlayer 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetPlayer
 // address: 0x104b80

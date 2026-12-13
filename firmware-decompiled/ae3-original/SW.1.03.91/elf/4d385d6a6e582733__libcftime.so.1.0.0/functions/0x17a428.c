@@ -1,3 +1,4 @@
+// 功能：构造 IRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::utils::IRpcRequestHandler::IRpcRequestHandler
 // address: 0x17a428

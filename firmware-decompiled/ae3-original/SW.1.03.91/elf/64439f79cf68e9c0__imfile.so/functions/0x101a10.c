@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 msgAddMetadata。
 // rea decompile_all
 // name: <EXTERNAL>::msgAddMetadata
 // address: 0x101a10

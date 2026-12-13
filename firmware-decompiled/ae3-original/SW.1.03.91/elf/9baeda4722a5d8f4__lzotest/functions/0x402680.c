@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo2a_decompress_safe。
 // rea decompile_all
 // name: <EXTERNAL>::lzo2a_decompress_safe
 // address: 0x402680

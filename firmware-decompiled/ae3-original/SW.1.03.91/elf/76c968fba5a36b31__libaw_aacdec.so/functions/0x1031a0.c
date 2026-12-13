@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DCT4，不传入参数。
 // rea decompile_all
 // name: DCT4
 // address: 0x1031a0

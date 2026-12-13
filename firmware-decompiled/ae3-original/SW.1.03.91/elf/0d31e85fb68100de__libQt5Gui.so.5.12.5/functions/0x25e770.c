@@ -1,3 +1,4 @@
+// 功能：QIconLoader：加载 Icon。
 // rea decompile_all
 // name: QIconLoader::loadIcon
 // address: 0x25e770

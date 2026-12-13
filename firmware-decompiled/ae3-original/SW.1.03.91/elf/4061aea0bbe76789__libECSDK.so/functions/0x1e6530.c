@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fd。
 // rea decompile_all
 // name: std::__basic_file<char>::fd
 // address: 0x1e6530

@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：禁用 Interface。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::disableInterface
 // address: 0x1b6904

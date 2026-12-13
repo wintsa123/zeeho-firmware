@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDirIterator::fileInfo。
 // rea decompile_all
 // name: <EXTERNAL>::QDirIterator::fileInfo
 // address: 0x42eb70

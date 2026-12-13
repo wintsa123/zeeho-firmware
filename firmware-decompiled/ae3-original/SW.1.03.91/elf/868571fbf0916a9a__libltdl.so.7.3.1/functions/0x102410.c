@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt__slist_unbox，不传入参数。
 // rea decompile_all
 // name: lt__slist_unbox
 // address: 0x102410

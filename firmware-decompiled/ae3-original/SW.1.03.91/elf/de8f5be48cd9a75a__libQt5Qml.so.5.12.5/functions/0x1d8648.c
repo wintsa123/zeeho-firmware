@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::StringTableGenerator::registerString 的调用。
 // rea decompile_all
 // name: FUN_001d8648
 // address: 0x1d8648

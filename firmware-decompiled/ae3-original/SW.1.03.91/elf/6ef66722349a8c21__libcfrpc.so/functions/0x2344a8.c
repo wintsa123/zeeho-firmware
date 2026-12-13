@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 non_const_lvalue 的调用。
 // rea decompile_all
 // name: FUN_002344a8
 // address: 0x2344a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadPacketToPreSingnedUrl。
 // rea decompile_all
 // name: mmi::log::LogUpload::uploadPacketToPreSingnedUrl
 // address: 0x161b60

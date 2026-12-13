@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qIsFinite、qQNaN 的调用。
 // rea decompile_all
 // name: FUN_0022582c
 // address: 0x22582c

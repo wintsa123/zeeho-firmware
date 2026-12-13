@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 StartCarMicRecord 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onStartCarMicRecord
 // address: 0x156b20

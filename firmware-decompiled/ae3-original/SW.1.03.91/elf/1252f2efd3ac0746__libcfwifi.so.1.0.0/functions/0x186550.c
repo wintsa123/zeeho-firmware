@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::operator<<。
 // rea decompile_all
 // name: <EXTERNAL>::std::operator<<
 // address: 0x186550

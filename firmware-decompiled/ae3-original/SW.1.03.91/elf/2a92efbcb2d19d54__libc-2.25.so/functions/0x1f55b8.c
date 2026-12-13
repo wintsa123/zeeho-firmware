@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rpc_dtablesize、LZCOUNT 的调用。
 // rea decompile_all
 // name: svc_getreqset
 // address: 0x1f55b8

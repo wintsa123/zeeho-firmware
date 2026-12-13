@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointEvent：清除 Grabbers。
 // rea decompile_all
 // name: QQuickSinglePointEvent::clearGrabbers
 // address: 0x2a80bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__j0f_finite 的调用。
 // rea decompile_all
 // name: j0f
 // address: 0x10ba80

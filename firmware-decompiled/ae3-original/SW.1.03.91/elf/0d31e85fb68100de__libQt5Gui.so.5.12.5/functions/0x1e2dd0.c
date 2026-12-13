@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputItemClipRectangleChanged。
 // rea decompile_all
 // name: QInputMethod::inputItemClipRectangleChanged
 // address: 0x1e2dd0

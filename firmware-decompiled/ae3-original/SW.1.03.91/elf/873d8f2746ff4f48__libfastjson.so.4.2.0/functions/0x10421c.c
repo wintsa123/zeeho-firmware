@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_iter_next 的调用。
 // rea decompile_all
 // name: fjson_object_iter_begin
 // address: 0x10421c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x21c) 的值。
 // rea decompile_all
 // name: QQuickTextEdit::renderType
 // address: 0x3125f4

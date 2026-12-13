@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>
 // address: 0x222ebc

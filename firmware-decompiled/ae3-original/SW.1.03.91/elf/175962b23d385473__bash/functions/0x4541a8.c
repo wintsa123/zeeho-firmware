@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_variable_name、err_badarraysub 的调用。
 // rea decompile_all
 // name: assign_array_element
 // address: 0x4541a8

@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x734 处的字段。
 // rea decompile_all
 // name: gnutls_record_set_timeout
 // address: 0x13555c

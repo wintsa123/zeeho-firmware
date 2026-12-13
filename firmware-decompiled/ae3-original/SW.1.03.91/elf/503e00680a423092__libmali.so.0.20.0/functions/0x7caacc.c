@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 switchD_007c5b20::caseD_1、switchD_007c5730::caseD_1 的调用。
 // rea decompile_all
 // name: FUN_007caacc
 // address: 0x7caacc

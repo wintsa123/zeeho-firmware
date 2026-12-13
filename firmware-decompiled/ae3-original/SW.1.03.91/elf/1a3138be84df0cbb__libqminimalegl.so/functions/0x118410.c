@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::subPixelPositionForX。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::subPixelPositionForX
 // address: 0x118410

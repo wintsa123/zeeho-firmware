@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CdxStreamRead 的调用。
 // rea decompile_all
 // name: __WvParserRead
 // address: 0x1caec8

@@ -1,3 +1,4 @@
+// 功能：调用 asn1_GetSequence 并返回其结果。
 // rea decompile_all
 // name: asn1_GetSequence
 // address: 0x198560

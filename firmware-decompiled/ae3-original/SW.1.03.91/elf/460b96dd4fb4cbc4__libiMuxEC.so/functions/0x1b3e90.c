@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0035e614。
 // rea decompile_all
 // name: socket_set_verbose
 // address: 0x1b3e90

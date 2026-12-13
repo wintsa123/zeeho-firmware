@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeAnimation。
 // rea decompile_all
 // name: QAnimationGroup::takeAnimation
 // address: 0x187890

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FcValueEqual。
 // rea decompile_all
 // name: FUN_0011d2b0
 // address: 0x11d2b0

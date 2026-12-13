@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlBoundSignalExpressionPointer::take。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlBoundSignalExpressionPointer::take
 // address: 0x2113a0

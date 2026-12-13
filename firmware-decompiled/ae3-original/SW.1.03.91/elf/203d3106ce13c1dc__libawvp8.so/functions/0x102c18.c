@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_flush_pictures、CdcVeReset 的调用。
 // rea decompile_all
 // name: Vp8DecoderReset
 // address: 0x102c18

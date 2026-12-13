@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 NoSigpipe。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setNoSigpipe
 // address: 0x1e7cf0

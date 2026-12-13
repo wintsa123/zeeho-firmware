@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002edb30 的值。
 // rea decompile_all
 // name: EVP_aes_256_ocb
 // address: 0x219e6c

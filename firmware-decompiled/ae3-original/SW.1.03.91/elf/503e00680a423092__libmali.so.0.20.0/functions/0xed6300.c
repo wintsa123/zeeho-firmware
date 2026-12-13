@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x22U < 4 的值。
 // rea decompile_all
 // name: FUN_00ed6300
 // address: 0xed6300

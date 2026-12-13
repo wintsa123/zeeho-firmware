@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：注册 InternalCompositeType。
 // rea decompile_all
 // name: QQmlEnginePrivate::registerInternalCompositeType
 // address: 0x1ad260

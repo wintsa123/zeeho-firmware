@@ -1,3 +1,4 @@
+// 功能：构造 exit_park_mode 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_exit_park_mode
 // address: 0x4fc924

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dbgSetThrdName，不传入参数。
 // rea decompile_all
 // name: dbgSetThrdName
 // address: 0x1158d0

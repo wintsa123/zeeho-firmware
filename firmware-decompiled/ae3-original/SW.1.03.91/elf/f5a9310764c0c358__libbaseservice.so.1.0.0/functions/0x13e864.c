@@ -1,3 +1,4 @@
+// 功能：BaseServiceInputEventListener：处理 InputEvent 事件。
 // rea decompile_all
 // name: mmi::utils::BaseServiceInputEventListener::onInputEvent
 // address: 0x13e864

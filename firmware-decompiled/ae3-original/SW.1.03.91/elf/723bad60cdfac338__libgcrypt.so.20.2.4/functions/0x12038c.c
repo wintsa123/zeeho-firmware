@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mac_setiv。
 // rea decompile_all
 // name: FUN_0012038c
 // address: 0x12038c

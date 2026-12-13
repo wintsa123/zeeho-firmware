@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MCB_GetPhandleFromFixedCid、MCB_FindProtocol 的调用。
 // rea decompile_all
 // name: MCB_MapFixedCidInd
 // address: 0x4e1200

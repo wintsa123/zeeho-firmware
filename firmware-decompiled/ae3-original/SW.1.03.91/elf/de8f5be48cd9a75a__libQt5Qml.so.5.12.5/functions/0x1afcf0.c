@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalize。
 // rea decompile_all
 // name: QQmlTypeLoader::normalize
 // address: 0x1afcf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、ABS 的调用。
 // rea decompile_all
 // name: FUN_00234b94
 // address: 0x234b94

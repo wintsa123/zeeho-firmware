@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resize。
 // rea decompile_all
 // name: asio::local::detail::endpoint::resize
 // address: 0x1e4220

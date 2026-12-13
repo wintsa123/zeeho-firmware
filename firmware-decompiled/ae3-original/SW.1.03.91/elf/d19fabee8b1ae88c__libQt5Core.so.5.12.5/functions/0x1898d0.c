@@ -1,3 +1,4 @@
+// 功能：QJsonObject：比较两个值是否相等。
 // rea decompile_all
 // name: QJsonObject::operator==
 // address: 0x1898d0

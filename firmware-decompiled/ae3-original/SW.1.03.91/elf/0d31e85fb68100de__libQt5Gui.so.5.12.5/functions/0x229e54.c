@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 AcceptMode。
 // rea decompile_all
 // name: QFileDialogOptions::setAcceptMode
 // address: 0x229e54

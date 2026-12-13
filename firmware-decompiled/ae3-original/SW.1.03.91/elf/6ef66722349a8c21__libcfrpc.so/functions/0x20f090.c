@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this == 0 的值。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::empty
 // address: 0x20f090

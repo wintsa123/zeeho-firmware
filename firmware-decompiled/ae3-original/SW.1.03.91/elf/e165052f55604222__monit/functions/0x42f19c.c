@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Box_setColumn、Box_printRow 的调用。
 // rea decompile_all
 // name: FUN_0042f19c
 // address: 0x42f19c

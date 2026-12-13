@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_protocol_get_name。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_protocol_get_name
 // address: 0x103040

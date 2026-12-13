@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_strerror。
 // rea decompile_all
 // name: <EXTERNAL>::snd_strerror
 // address: 0x4041b0

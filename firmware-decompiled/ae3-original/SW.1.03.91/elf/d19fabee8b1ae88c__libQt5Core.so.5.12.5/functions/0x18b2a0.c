@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnsAboutToBeRemoved。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::columnsAboutToBeRemoved
 // address: 0x18b2a0

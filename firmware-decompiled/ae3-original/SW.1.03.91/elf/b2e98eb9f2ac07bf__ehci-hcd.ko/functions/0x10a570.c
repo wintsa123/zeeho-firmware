@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 platform_driver_unregister、clear_bit 的调用。
 // rea decompile_all
 // name: cleanup_module
 // address: 0x10a570

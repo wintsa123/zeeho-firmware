@@ -1,3 +1,4 @@
+// 功能：NetLinkManager：打开 NetLinkService。
 // rea decompile_all
 // name: CarbitECSDK::NetLinkManager::openNetLinkService
 // address: 0x1edc40

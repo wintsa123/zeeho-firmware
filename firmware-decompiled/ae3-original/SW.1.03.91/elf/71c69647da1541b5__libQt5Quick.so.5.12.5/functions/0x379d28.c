@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGTexture::setMipmapFiltering、QSGTexture::setFiltering 的调用。
 // rea decompile_all
 // name: FUN_00379d28
 // address: 0x379d28

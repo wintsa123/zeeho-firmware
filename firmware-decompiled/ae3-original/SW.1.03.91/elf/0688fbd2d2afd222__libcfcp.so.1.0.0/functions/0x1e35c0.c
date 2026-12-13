@@ -1,3 +1,4 @@
+// 功能：Message：查找 Object。
 // rea decompile_all
 // name: mmi::utils::Message::findObject<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x1e35c0

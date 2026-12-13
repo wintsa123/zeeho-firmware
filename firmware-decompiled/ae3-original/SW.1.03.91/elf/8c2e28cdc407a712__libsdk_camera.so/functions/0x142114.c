@@ -1,3 +1,4 @@
+// 功能：DoCommandThread：停止 Thread。
 // rea decompile_all
 // name: android::CameraHardware::DoCommandThread::stopThread
 // address: 0x142114

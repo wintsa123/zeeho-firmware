@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAppTransportDeinit，不传入参数。
 // rea decompile_all
 // name: CsrBtAppTransportDeinit
 // address: 0x2449a0

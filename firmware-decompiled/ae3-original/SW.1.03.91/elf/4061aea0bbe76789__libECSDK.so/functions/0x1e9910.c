@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_init。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_init
 // address: 0x1e9910

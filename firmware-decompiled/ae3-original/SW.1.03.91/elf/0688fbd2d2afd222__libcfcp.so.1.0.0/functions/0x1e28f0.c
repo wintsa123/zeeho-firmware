@@ -1,3 +1,4 @@
+// 功能：CpManagerService：更新 ChannelConnectionStatus。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::updateChannelConnectionStatus
 // address: 0x1e28f0

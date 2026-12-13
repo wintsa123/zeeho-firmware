@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FreeOneBitStreamFrame。
 // rea decompile_all
 // name: <EXTERNAL>::FreeOneBitStreamFrame
 // address: 0x102ad0

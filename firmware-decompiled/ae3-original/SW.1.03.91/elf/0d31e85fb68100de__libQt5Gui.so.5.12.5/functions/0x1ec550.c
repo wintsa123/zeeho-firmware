@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultFramebufferObject。
 // rea decompile_all
 // name: QOpenGLContext::defaultFramebufferObject
 // address: 0x1ec550

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::QImage、QColor::QColor 的调用。
 // rea decompile_all
 // name: FUN_00136f74
 // address: 0x136f74

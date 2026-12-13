@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectNode：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::qt_metacall
 // address: 0x384504

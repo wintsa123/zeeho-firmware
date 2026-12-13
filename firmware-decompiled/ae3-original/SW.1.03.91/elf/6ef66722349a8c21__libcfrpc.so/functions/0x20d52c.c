@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 posix_tss_ptr::operator_cast_to_context_ 的调用。
 // rea decompile_all
 // name: asio::detail::call_stack<asio::detail::thread_context,asio::detail::thread_info_base>::top
 // address: 0x20d52c

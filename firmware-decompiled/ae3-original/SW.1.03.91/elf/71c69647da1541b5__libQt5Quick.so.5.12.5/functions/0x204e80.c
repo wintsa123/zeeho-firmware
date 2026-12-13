@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerXChanged。
 // rea decompile_all
 // name: QQuickPathAngleArc::centerXChanged
 // address: 0x204e80

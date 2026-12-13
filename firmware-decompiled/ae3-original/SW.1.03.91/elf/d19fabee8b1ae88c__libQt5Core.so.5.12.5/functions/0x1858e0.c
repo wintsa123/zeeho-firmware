@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maybeQuit。
 // rea decompile_all
 // name: QCoreApplicationPrivate::maybeQuit
 // address: 0x1858e0

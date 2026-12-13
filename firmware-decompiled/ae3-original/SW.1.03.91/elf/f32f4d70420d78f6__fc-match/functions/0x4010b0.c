@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcFontSetDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::FcFontSetDestroy
 // address: 0x4010b0

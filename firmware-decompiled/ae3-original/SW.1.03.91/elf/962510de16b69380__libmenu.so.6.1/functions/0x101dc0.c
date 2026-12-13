@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wattr_on。
 // rea decompile_all
 // name: <EXTERNAL>::wattr_on
 // address: 0x101dc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdateWqmToEntryPointBuf。
 // rea decompile_all
 // name: Avs2UpdateWqmToEntryPointBuf
 // address: 0x101e80

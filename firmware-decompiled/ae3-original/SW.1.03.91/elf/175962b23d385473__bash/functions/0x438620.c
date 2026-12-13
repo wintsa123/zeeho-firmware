@@ -1,3 +1,4 @@
+// 功能：重置 shell_flags。
 // rea decompile_all
 // name: reset_shell_flags
 // address: 0x438620

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciRegisterAclHandlerReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrHciRegisterAclHandlerReq_struct
 // address: 0x2394e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _rl_reset_argument
 // address: 0x133f0c

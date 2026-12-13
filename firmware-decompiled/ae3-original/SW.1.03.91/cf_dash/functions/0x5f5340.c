@@ -1,3 +1,4 @@
+// 功能：析构 FontPreloader 对象。
 // rea decompile_all
 // name: FontPreloader::~FontPreloader
 // address: 0x5f5340

@@ -1,3 +1,4 @@
+// 功能：检查 net。
 // rea decompile_all
 // name: check_net
 // address: 0x42a234

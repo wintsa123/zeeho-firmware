@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_VERIFY_PARAM_lookup。
 // rea decompile_all
 // name: <EXTERNAL>::X509_VERIFY_PARAM_lookup
 // address: 0x41ad10

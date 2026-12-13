@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_pktloc_put、__errno_location 的调用。
 // rea decompile_all
 // name: rtnl_pktloc_add
 // address: 0x13e124

@@ -1,3 +1,4 @@
+// 功能：调用 rresvport_af 并返回其结果。
 // rea decompile_all
 // name: rresvport
 // address: 0x1df7d0

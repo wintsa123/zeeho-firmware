@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
 // address: 0x1652a0

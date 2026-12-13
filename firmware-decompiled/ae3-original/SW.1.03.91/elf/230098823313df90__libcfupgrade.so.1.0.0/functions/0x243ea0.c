@@ -1,3 +1,4 @@
+// 功能：char_traits：查找指定内容。
 // rea decompile_all
 // name: std::char_traits<char>::find
 // address: 0x243ea0

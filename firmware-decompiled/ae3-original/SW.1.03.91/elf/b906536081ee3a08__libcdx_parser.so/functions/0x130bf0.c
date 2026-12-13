@@ -1,3 +1,4 @@
+// 功能：读取 Stco。
 // rea decompile_all
 // name: readStco
 // address: 0x130bf0

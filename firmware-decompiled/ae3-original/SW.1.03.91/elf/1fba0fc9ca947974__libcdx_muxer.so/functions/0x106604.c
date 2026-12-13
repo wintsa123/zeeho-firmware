@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwMuxerRegister 的调用。
 // rea decompile_all
 // name: AwMuxerInit
 // address: 0x106604

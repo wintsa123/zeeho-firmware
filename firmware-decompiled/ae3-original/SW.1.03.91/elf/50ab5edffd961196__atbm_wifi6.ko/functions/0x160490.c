@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_unregister_common 的调用。
 // rea decompile_all
 // name: atbm_core_release
 // address: 0x160490

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strnum。
 // rea decompile_all
 // name: <EXTERNAL>::strnum
 // address: 0x102f20

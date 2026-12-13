@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setbuf。
 // rea decompile_all
 // name: FUN_004541d0
 // address: 0x4541d0

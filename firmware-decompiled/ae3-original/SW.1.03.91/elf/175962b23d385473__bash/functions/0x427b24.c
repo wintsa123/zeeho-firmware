@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00426878。
 // rea decompile_all
 // name: group_member
 // address: 0x427b24

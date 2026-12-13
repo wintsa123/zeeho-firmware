@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、gettimeofday 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caTimeoutIndHandler
 // address: 0x404b20

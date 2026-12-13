@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glMemoryBarrierByRegion。
 // rea decompile_all
 // name: FUN_00275e00
 // address: 0x275e00

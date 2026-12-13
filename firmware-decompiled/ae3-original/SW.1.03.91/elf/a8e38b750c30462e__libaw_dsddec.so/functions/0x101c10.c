@@ -1,3 +1,4 @@
+// 功能：将调用转交给 load64，不传入参数。
 // rea decompile_all
 // name: load64
 // address: 0x101c10

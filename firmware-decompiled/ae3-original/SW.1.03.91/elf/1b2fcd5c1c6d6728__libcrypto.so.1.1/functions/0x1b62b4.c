@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001b6124 并返回其结果。
 // rea decompile_all
 // name: CMS_SignerInfo_get0_signer_id
 // address: 0x1b62b4

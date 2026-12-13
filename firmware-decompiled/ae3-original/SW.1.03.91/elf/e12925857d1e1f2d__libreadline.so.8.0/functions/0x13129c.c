@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_clear_screen、rl_forced_update_display 的调用。
 // rea decompile_all
 // name: rl_clear_screen
 // address: 0x13129c

@@ -1,3 +1,4 @@
+// 功能：调用 InitJpegHw 并返回其结果。
 // rea decompile_all
 // name: InitJpegHw
 // address: 0x101400

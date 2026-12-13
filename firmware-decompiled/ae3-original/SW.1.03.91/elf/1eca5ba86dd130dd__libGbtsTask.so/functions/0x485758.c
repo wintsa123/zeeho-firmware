@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIpShutdownReq 消息。
 // rea decompile_all
 // name: CsrBtIpShutdownReqSer
 // address: 0x485758

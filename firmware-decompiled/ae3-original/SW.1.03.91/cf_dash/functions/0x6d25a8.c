@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 signalVolmeHideTimer 信号。
 // rea decompile_all
 // name: StateBarPage::signalVolmeHideTimer
 // address: 0x6d25a8

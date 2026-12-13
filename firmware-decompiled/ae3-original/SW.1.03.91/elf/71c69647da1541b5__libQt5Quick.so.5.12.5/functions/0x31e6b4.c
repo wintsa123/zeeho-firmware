@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 hoveredChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::hoveredChanged
 // address: 0x31e6b4

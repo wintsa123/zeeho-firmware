@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_info_set_id、snd_ctl_elem_info 的调用。
 // rea decompile_all
 // name: FUN_001426fc
 // address: 0x1426fc

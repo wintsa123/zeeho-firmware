@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolution。
 // rea decompile_all
 // name: QPdfEngine::resolution
 // address: 0x1ee0b0

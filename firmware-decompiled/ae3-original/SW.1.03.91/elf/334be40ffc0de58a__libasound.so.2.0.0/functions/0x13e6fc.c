@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_config_evaluate 的调用。
 // rea decompile_all
 // name: FUN_0013e6fc
 // address: 0x13e6fc

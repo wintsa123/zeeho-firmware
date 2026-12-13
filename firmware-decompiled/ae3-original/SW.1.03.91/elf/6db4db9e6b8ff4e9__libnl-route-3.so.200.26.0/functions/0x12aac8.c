@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_data 的调用。
 // rea decompile_all
 // name: rtnl_link_inet6_get_flags
 // address: 0x12aac8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcPatternIterIsValid 的调用。
 // rea decompile_all
 // name: FcPatternIterEqual
 // address: 0x11cc68

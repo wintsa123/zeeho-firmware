@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_record_sequence_update，不传入参数。
 // rea decompile_all
 // name: ssl3_record_sequence_update
 // address: 0x192160

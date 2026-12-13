@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_wait_nocheck 的调用。
 // rea decompile_all
 // name: __snd_pcm_wait_in_lock
 // address: 0x15a84c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idevice_disconnect 的调用。
 // rea decompile_all
 // name: service_client_free
 // address: 0x1d0950

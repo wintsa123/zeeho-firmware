@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childrenRect。
 // rea decompile_all
 // name: QQuickItem::childrenRect
 // address: 0x2134a0

@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：判断是否为 NativePaintingActive。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::isNativePaintingActive
 // address: 0x3ab778

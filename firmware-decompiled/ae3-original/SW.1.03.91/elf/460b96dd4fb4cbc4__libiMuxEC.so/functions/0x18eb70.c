@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_gmtime_adj，不传入参数。
 // rea decompile_all
 // name: OPENSSL_gmtime_adj
 // address: 0x18eb70

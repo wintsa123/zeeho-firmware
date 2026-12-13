@@ -1,3 +1,4 @@
+// 功能：QIcon：设置 ThemeName。
 // rea decompile_all
 // name: QIcon::setThemeName
 // address: 0x258344

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickContainerPrivate::itemAt、QQuickMenuBarItem::menu 的调用。
 // rea decompile_all
 // name: QQuickMenuBar::menuAt
 // address: 0x1afa34

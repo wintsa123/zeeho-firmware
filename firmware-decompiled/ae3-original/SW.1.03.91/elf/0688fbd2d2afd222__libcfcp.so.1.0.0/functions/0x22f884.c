@@ -1,3 +1,4 @@
+// 功能：CpUartHandler：检查 AndRestDevice。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::checkAndRestDevice
 // address: 0x22f884

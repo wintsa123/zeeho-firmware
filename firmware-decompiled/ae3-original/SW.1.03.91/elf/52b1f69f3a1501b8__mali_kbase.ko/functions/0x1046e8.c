@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mem_umm_unmap 的调用。
 // rea decompile_all
 // name: kbase_unmap_external_resource
 // address: 0x1046e8

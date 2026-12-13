@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *piVar10 分派处理分支。
 // rea decompile_all
 // name: FUN_003df760
 // address: 0x3df760

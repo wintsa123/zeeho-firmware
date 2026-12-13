@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 caseD_37 的调用。
 // rea decompile_all
 // name: switchD_00fcf39c::caseD_37
 // address: 0xfcf2a0

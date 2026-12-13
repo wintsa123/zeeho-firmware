@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 OrganizationName。
 // rea decompile_all
 // name: QCoreApplication::setOrganizationName
 // address: 0x18e2c0

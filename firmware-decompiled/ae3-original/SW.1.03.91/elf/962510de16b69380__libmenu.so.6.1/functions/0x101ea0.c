@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wenclose。
 // rea decompile_all
 // name: <EXTERNAL>::wenclose
 // address: 0x101ea0

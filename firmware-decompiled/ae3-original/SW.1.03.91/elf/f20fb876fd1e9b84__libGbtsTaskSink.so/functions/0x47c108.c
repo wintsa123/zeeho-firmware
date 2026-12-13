@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgGenerateDtmfInd 消息。
 // rea decompile_all
 // name: CsrBtHfgGenerateDtmfIndSer
 // address: 0x47c108

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentLayout：设置 CursorWidth。
 // rea decompile_all
 // name: QTextDocumentLayout::setCursorWidth
 // address: 0x2b2860

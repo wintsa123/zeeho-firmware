@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_addr_fill_sockaddr，不传入参数。
 // rea decompile_all
 // name: nl_addr_fill_sockaddr
 // address: 0x108320

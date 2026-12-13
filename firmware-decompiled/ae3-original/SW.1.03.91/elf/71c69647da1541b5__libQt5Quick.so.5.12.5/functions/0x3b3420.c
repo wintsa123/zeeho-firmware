@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：设置 RootItem。
 // rea decompile_all
 // name: QQuickDesignerSupport::setRootItem
 // address: 0x3b3420

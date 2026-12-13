@@ -1,3 +1,4 @@
+// 功能：析构 num_put 对象。
 // rea decompile_all
 // name: std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::~num_put
 // address: 0x2283cc

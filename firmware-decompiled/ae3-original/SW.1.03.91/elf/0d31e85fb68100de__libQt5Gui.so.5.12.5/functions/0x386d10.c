@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、QVersionNumber::compare 的调用。
 // rea decompile_all
 // name: QShaderFormat::supports
 // address: 0x386d10

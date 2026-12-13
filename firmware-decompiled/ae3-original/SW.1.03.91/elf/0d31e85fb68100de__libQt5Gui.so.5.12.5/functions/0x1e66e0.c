@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabPositions，不传入参数。
 // rea decompile_all
 // name: QTextBlockFormat::tabPositions
 // address: 0x1e66e0

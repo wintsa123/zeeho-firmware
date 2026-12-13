@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: ec_GFp_simple_group_check_discriminant
 // address: 0x2e1760

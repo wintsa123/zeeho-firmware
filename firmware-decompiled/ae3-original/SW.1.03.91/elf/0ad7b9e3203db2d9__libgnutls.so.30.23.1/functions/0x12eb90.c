@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_ext_export_proxy，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_ext_export_proxy
 // address: 0x12eb90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UDSDevice::udsCalcKey
 // address: 0x2bdb8c

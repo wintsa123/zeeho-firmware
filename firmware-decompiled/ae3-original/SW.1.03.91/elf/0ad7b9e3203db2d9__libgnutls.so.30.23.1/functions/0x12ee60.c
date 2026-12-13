@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_subject_alt_names_deinit，不传入参数。
 // rea decompile_all
 // name: gnutls_subject_alt_names_deinit
 // address: 0x12ee60

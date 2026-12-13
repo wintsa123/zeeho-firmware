@@ -1,3 +1,4 @@
+// 功能：将调用转交给 margins。
 // rea decompile_all
 // name: QPagedPaintDevice::margins
 // address: 0x1e39c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setHovered 的调用。
 // rea decompile_all
 // name: QQuickControl::hoverMoveEvent
 // address: 0x19f434

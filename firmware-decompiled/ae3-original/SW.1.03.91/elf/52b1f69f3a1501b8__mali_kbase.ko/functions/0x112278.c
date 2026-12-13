@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_instr_hwcnt_wait_for_dump 的调用。
 // rea decompile_all
 // name: FUN_00112278
 // address: 0x112278

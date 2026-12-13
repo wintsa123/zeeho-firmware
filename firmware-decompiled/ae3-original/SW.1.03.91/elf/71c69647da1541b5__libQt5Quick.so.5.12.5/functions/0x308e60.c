@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 文本。
 // rea decompile_all
 // name: QQuickTextInput::setText
 // address: 0x308e60

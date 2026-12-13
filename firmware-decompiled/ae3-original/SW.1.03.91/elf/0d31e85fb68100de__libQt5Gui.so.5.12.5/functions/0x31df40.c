@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QPageLayout::QPageLayout 的调用。
 // rea decompile_all
 // name: QPagedPaintDevice::devicePageLayout
 // address: 0x31df40

@@ -1,3 +1,4 @@
+// 功能：QDateTime：判断是否为 Null。
 // rea decompile_all
 // name: QDateTime::isNull
 // address: 0x1d5064

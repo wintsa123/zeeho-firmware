@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::scoped_lock::lock
 // address: 0x1e6b60

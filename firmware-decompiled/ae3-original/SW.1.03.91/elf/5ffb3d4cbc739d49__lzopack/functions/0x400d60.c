@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo_adler32。
 // rea decompile_all
 // name: <EXTERNAL>::lzo_adler32
 // address: 0x400d60

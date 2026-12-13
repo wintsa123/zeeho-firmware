@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStylePrivate::isDarkSystemTheme。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePrivate::isDarkSystemTheme
 // address: 0x1082e0

@@ -1,3 +1,4 @@
+// 功能：QVectorPath：判断是否为 Rect。
 // rea decompile_all
 // name: QVectorPath::isRect<double>
 // address: 0x332d78

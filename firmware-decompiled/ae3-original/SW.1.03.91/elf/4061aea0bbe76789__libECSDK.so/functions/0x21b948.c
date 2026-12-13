@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 EnableEnc。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendEnableEnc
 // address: 0x21b948

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_open_offline。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_open_offline
 // address: 0x4029e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 popen。
 // rea decompile_all
 // name: <EXTERNAL>::popen
 // address: 0x134ea0

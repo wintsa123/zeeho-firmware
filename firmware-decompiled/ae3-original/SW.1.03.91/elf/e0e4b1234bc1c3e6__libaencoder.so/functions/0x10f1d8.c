@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MP_INT_ABS、NEON_smax 的调用。
 // rea decompile_all
 // name: AudioAACENCMSEncode
 // address: 0x10f1d8

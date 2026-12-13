@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecQueue_lock、ecQueue_unlock 的调用。
 // rea decompile_all
 // name: FUN_002b628c
 // address: 0x2b628c

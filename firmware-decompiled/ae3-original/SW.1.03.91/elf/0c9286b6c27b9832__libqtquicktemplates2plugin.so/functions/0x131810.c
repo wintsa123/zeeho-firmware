@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::defaultPalette
 // address: 0x131810

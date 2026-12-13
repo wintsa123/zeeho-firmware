@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_read_local_bd_address，不传入参数。
 // rea decompile_all
 // name: gap_read_local_bd_address
 // address: 0x242f50

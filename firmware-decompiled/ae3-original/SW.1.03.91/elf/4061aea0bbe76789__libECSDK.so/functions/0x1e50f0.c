@@ -1,3 +1,4 @@
+// 功能：构造 DeviceManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::DeviceManager
 // address: 0x1e50f0

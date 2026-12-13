@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 keyNavigationEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::keyNavigationEnabledChanged
 // address: 0x34f278

@@ -1,3 +1,4 @@
+// 功能：xHttp：判断是否为 LicenseSiteAvaliable。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::isLicenseSiteAvaliable
 // address: 0x27b2f8

@@ -1,3 +1,4 @@
+// 功能：NotificationRpcRequestHandler2：处理 Request。
 // rea decompile_all
 // name: mmi::notification::NotificationRpcRequestHandler2::handleRequest
 // address: 0x1c666c

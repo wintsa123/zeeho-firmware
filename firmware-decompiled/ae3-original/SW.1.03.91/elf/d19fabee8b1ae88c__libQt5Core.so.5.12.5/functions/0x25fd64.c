@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRingBuffer::reserveFront 的调用。
 // rea decompile_all
 // name: QIODevice::ungetChar
 // address: 0x25fd64

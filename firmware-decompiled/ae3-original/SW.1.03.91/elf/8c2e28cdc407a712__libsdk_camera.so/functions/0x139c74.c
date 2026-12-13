@@ -1,3 +1,4 @@
+// 功能：SortedVector：按下标访问元素。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::operator[]
 // address: 0x139c74

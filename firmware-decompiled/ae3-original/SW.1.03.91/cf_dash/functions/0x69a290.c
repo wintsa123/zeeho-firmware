@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 DeviceName。
 // rea decompile_all
 // name: BTMusicPage::setDeviceName
 // address: 0x69a290

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 PageSize。
 // rea decompile_all
 // name: QTextDocument::setPageSize
 // address: 0x2a2338

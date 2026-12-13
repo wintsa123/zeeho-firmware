@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickApplicationWindow::setPalette。
 // rea decompile_all
 // name: FUN_0019479c
 // address: 0x19479c

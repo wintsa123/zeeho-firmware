@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mulmod_bnm1_next_size、__gmpn_binvert_itch 的调用。
 // rea decompile_all
 // name: __gmpn_mu_bdiv_qr_itch
 // address: 0x14201c

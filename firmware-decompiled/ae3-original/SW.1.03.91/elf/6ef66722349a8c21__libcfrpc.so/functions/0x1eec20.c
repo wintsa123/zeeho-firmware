@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recv1。
 // rea decompile_all
 // name: asio::detail::socket_ops::recv1
 // address: 0x1eec20

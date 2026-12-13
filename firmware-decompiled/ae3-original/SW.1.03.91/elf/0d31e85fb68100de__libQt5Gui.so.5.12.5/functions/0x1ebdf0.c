@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 格式。
 // rea decompile_all
 // name: QOpenGLTexture::setFormat
 // address: 0x1ebdf0

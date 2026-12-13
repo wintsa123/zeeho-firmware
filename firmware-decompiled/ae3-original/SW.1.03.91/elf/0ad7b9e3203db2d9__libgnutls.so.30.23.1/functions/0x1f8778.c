@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_aes256_set_encrypt_key 的调用。
 // rea decompile_all
 // name: FUN_001f8778
 // address: 0x1f8778

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AVRCP_PlayStates_Cb，不传入参数。
 // rea decompile_all
 // name: AVRCP_PlayStates_Cb
 // address: 0x102650

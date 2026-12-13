@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::insertText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::insertText
 // address: 0x205d10

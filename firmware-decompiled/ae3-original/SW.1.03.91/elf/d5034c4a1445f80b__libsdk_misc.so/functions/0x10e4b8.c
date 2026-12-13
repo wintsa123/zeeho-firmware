@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf8_codepoint_len、utf8_to_utf32_codepoint 的调用。
 // rea decompile_all
 // name: utf8_to_utf16_no_null_terminator
 // address: 0x10e4b8

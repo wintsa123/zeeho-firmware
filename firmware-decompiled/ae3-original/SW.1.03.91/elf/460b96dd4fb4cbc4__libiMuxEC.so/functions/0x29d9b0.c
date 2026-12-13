@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GF2m_simple_method、EC_GROUP_new 的调用。
 // rea decompile_all
 // name: EC_GROUP_new_curve_GF2m
 // address: 0x29d9b0

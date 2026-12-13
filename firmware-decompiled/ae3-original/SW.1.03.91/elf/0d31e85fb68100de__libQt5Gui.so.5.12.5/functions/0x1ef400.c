@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boolProperty。
 // rea decompile_all
 // name: QTextFormat::boolProperty
 // address: 0x1ef400

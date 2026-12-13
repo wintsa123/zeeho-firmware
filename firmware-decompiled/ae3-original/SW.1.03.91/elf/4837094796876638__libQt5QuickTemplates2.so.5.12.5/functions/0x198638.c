@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Validator。
 // rea decompile_all
 // name: QQuickComboBox::setValidator
 // address: 0x198638

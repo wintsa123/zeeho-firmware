@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::geometry。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::geometry
 // address: 0x189c70

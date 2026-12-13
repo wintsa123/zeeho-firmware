@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdGetBuildIdReq 消息。
 // rea decompile_all
 // name: CsrBccmdGetBuildIdReqSer
 // address: 0x51abd4

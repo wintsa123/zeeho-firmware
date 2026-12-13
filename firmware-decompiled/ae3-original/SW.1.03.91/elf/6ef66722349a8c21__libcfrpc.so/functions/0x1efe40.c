@@ -1,3 +1,4 @@
+// 功能：将调用转交给 can_dispatch。
 // rea decompile_all
 // name: asio::detail::scheduler::can_dispatch
 // address: 0x1efe40

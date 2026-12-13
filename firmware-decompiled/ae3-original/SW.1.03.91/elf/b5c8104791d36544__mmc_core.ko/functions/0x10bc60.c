@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_send_csd 的调用。
 // rea decompile_all
 // name: mmc_sd_get_csd
 // address: 0x10bc60

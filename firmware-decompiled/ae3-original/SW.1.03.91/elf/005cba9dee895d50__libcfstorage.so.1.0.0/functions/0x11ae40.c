@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delSystemSettings。
 // rea decompile_all
 // name: mmi::utils::delSystemSettings
 // address: 0x11ae40

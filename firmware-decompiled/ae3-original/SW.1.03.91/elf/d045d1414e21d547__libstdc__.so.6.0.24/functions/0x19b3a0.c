@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize_moneypunct。
 // rea decompile_all
 // name: std::moneypunct<char,true>::_M_initialize_moneypunct
 // address: 0x19b3a0

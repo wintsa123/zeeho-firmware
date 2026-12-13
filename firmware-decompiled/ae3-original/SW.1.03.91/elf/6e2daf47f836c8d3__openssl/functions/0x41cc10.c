@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_set1_eContentType。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_set1_eContentType
 // address: 0x41cc10

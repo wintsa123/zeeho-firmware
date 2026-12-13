@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_puts。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_puts
 // address: 0x109390

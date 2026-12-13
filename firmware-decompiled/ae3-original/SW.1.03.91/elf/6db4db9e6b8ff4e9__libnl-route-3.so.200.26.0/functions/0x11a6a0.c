@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_ipgre_get_pmtudisc，不传入参数。
 // rea decompile_all
 // name: rtnl_link_ipgre_get_pmtudisc
 // address: 0x11a6a0

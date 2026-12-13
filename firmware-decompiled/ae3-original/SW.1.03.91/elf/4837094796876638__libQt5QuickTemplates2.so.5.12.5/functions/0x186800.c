@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textFromValue，不传入参数。
 // rea decompile_all
 // name: QQuickSpinBox::textFromValue
 // address: 0x186800

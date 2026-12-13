@@ -1,3 +1,4 @@
+// 功能：初始化 exc_filter。
 // rea decompile_all
 // name: init_exc_filter
 // address: 0x1077b0

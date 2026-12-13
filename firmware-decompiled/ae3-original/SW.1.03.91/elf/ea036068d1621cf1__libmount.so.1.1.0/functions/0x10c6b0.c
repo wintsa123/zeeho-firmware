@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_update_is_ready，不传入参数。
 // rea decompile_all
 // name: mnt_update_is_ready
 // address: 0x10c6b0

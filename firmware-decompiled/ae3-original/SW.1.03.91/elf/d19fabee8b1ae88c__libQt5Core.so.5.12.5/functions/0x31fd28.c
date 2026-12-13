@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：判断是否为 StandaloneDocument。
 // rea decompile_all
 // name: QXmlStreamReader::isStandaloneDocument
 // address: 0x31fd28

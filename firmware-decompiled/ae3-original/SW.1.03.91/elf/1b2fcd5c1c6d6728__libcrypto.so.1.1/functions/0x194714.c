@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_test_flags、BIO_set_flags 的调用。
 // rea decompile_all
 // name: BIO_copy_next_retry
 // address: 0x194714

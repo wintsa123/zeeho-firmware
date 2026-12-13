@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new、OPENSSL_sk_push 的调用。
 // rea decompile_all
 // name: X509_CRL_add0_revoked
 // address: 0x27f370

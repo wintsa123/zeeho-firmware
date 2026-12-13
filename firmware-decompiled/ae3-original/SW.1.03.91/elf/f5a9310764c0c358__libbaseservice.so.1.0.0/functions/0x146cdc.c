@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::BaseServiceListenHandler,std::allocator<mmi::utils::BaseServiceListenHandler>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::BaseServiceListenHandler>
 // address: 0x146cdc

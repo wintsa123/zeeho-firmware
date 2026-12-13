@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_ble_update_connection_update_req，不传入参数。
 // rea decompile_all
 // name: dm_ble_update_connection_update_req
 // address: 0x246100

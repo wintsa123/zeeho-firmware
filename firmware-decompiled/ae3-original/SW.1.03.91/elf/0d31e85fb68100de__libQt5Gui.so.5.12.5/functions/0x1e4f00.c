@@ -1,3 +1,4 @@
+// 功能：QBasicDrag：更新 Cursor。
 // rea decompile_all
 // name: QBasicDrag::updateCursor
 // address: 0x1e4f00

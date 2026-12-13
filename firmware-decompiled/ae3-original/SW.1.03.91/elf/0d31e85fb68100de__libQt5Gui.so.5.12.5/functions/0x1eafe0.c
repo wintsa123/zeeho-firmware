@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glFormat。
 // rea decompile_all
 // name: QTextureFileData::glFormat
 // address: 0x1eafe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x23a 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glTexStorage3DEXT
 // address: 0x270740

@@ -1,3 +1,4 @@
+// 功能：QDataStream：读取 Block。
 // rea decompile_all
 // name: QDataStream::readBlock
 // address: 0x30dedc

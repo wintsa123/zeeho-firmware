@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fjson_object_to_json_string_ext。
 // rea decompile_all
 // name: fjson_object_to_json_string
 // address: 0x102c18

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticState 的 durationChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticState::durationChanged
 // address: 0x385304

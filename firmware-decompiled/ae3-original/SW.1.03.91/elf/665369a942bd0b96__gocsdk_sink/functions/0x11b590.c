@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcsetattr。
 // rea decompile_all
 // name: <EXTERNAL>::tcsetattr
 // address: 0x11b590

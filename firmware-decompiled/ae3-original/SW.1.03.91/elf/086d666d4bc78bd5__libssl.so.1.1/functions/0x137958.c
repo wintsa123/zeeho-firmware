@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_clear_error、BIO_s_file 的调用。
 // rea decompile_all
 // name: FUN_00137958
 // address: 0x137958

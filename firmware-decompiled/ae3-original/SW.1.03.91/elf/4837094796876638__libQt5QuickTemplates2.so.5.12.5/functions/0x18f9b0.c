@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：判断是否为 Exclusive。
 // rea decompile_all
 // name: QQuickActionGroup::isExclusive
 // address: 0x18f9b0

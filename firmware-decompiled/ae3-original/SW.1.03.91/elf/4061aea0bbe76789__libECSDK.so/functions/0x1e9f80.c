@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_sync。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::_M_sync
 // address: 0x1e9f80

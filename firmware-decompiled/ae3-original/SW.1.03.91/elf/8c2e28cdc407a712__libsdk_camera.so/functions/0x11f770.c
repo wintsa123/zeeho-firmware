@@ -1,3 +1,4 @@
+// 功能：调用 defaultFlashModeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultFlashModeValue
 // address: 0x11f770

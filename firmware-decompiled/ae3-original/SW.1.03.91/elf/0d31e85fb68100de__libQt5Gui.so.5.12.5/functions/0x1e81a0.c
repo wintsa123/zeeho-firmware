@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Style。
 // rea decompile_all
 // name: QFont::setStyle
 // address: 0x1e81a0

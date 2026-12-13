@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_get1_certs。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_get1_certs
 // address: 0x41aba0

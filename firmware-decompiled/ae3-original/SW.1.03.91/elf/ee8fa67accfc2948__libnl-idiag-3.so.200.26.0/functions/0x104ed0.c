@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idiagnl_vegasinfo_put、idiagnl_vegasinfo_get 的调用。
 // rea decompile_all
 // name: idiagnl_msg_set_vegasinfo
 // address: 0x104ed0

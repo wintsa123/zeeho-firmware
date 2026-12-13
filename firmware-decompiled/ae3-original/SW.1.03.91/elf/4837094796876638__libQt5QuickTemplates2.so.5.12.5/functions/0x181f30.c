@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：设置 Indicator。
 // rea decompile_all
 // name: QQuickSpinButton::setIndicator
 // address: 0x181f30

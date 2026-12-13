@@ -1,3 +1,4 @@
+// 功能：将调用转交给 control1XChanged。
 // rea decompile_all
 // name: QQuickPathCubic::control1XChanged
 // address: 0x20aa50

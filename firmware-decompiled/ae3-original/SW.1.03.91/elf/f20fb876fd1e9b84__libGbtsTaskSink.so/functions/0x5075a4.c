@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdcGetAttribute、CsrBtReturnSizeDescriptorValue 的调用。
 // rea decompile_all
 // name: CsrBtGetNumOfLanguageBaseAttributeId
 // address: 0x5075a4

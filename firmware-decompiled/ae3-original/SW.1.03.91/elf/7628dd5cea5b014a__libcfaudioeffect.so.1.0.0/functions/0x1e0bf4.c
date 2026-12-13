@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>>::_M_v
 // address: 0x1e0bf4

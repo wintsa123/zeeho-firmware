@@ -1,3 +1,4 @@
+// 功能：QAbstractOpenGLFunctions：设置 OwningContext。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::setOwningContext
 // address: 0x1ee670

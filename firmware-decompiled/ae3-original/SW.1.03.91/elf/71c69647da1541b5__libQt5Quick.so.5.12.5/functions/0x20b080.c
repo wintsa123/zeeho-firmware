@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseResources。
 // rea decompile_all
 // name: QQuickWindow::releaseResources
 // address: 0x20b080

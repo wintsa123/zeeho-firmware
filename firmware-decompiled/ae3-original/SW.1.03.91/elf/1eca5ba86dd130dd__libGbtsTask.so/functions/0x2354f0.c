@@ -1,3 +1,4 @@
+// 功能：处理 HfSubscriber_numinfo_Ind。
 // rea decompile_all
 // name: handleHfSubscriber_numinfo_Ind
 // address: 0x2354f0

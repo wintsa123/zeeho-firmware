@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_der_decoding2 的调用。
 // rea decompile_all
 // name: FUN_001bfe34
 // address: 0x1bfe34

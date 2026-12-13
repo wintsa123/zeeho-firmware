@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmSetEncryptionKeySizeReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmSetEncryptionKeySizeReqSer
 // address: 0x432d24

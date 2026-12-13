@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QEglFSCursor::cursorRect
 // address: 0x12f1fc

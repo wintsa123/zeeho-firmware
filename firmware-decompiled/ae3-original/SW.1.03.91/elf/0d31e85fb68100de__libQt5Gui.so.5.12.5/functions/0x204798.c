@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x3c) 的值。
 // rea decompile_all
 // name: QSurfaceFormat::colorSpace
 // address: 0x204798

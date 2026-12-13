@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Bytealigned、Mp4Showbits 的调用。
 // rea decompile_all
 // name: Mp4NextbitsBytealigned
 // address: 0x10497c

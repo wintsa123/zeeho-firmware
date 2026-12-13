@@ -1,3 +1,4 @@
+// 功能：将 *param_1 >> 8 | *param_1 << 8 写入 *param_1。
 // rea decompile_all
 // name: AudioALACSwap16
 // address: 0x1040b0

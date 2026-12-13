@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cnfparamvalsIsSet。
 // rea decompile_all
 // name: <EXTERNAL>::cnfparamvalsIsSet
 // address: 0x116220

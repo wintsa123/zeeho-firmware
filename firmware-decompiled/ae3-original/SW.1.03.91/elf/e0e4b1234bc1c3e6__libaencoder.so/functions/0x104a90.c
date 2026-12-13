@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCfaacEncOpen，不传入参数。
 // rea decompile_all
 // name: AudioAACENCfaacEncOpen
 // address: 0x104a90

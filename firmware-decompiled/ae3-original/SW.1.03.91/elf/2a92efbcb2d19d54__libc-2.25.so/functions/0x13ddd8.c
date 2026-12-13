@@ -1,3 +1,4 @@
+// 功能：调用 realpath 并返回其结果。
 // rea decompile_all
 // name: canonicalize_file_name
 // address: 0x13ddd8

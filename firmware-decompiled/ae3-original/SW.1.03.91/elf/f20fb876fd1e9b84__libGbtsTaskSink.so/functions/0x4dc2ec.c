@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sm_send_csrk_div_request
 // address: 0x4dc2ec

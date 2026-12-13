@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_complete_internal，不传入参数。
 // rea decompile_all
 // name: rl_complete_internal
 // address: 0x115680

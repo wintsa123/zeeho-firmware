@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_EncryptFinal_ex、ERR_get_error 的调用。
 // rea decompile_all
 // name: FUN_0048627c
 // address: 0x48627c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightInset。
 // rea decompile_all
 // name: QQuickTextArea::rightInset
 // address: 0x186c20

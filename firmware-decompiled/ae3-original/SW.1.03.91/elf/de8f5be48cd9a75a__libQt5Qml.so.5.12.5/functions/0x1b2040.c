@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeModel。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::makeModel
 // address: 0x1b2040

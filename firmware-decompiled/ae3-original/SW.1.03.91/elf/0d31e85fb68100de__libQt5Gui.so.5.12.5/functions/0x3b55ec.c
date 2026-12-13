@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QOpenGLDebugLogger::qt_metacall
 // address: 0x3b55ec

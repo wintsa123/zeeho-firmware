@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_default_models_init。
 // rea decompile_all
 // name: vp6_default_models_init
 // address: 0x1024b0

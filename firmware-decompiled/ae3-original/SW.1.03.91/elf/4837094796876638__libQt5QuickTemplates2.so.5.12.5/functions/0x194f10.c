@@ -1,3 +1,4 @@
+// 功能：调用 QQuickButtonGroup::checkStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00194f10
 // address: 0x194f10

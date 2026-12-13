@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<std::back_insert_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x220070

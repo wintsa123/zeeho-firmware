@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::function<void(mmi::utils::HttpResponseBinary_const&)>,std::function<void(mmi::utils::HttpResponseBinary_const&)>>
 // address: 0x1dd79c

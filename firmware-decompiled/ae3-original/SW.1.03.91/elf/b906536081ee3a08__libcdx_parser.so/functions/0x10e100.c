@@ -1,3 +1,4 @@
+// 功能：调用 SeekToTime 并返回其结果。
 // rea decompile_all
 // name: SeekToTime
 // address: 0x10e100

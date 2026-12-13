@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemViewTransitionableItem::setNextTransition。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::transitionNextReposition
 // address: 0x358550

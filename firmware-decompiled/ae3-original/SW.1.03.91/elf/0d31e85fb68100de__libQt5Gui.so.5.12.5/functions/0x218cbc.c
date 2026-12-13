@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined4 **)(this + 0x78) 的值。
 // rea decompile_all
 // name: QTabletEvent::button
 // address: 0x218cbc

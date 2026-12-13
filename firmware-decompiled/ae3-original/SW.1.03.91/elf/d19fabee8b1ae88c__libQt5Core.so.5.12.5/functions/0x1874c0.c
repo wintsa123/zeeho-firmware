@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：解析 Section。
 // rea decompile_all
 // name: QDateTimeParser::parseSection
 // address: 0x1874c0

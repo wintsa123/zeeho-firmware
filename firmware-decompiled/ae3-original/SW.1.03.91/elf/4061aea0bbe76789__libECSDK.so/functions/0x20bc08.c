@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GetBulkData。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGetBulkData
 // address: 0x20bc08

@@ -1,3 +1,4 @@
+// 功能：读取 variable_value。
 // rea decompile_all
 // name: get_variable_value
 // address: 0x431790

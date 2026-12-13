@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00481ef8 的值。
 // rea decompile_all
 // name: driver_get_firmware_path
 // address: 0x176090

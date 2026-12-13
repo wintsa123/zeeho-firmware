@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 snapPositionChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::snapPositionChanged
 // address: 0x369ff0

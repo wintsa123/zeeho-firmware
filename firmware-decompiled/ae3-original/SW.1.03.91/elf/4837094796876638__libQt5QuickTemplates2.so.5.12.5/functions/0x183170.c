@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowChanged。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::windowChanged
 // address: 0x183170

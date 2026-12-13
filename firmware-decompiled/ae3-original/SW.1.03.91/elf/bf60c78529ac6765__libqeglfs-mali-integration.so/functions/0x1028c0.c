@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtSharedPointer::ExternalRefCountData::getAndRef。
 // rea decompile_all
 // name: <EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
 // address: 0x1028c0

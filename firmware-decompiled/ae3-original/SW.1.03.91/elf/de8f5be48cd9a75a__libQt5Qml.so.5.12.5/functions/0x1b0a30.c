@@ -1,3 +1,4 @@
+// 功能：析构 Engine 对象。
 // rea decompile_all
 // name: QQmlJS::Engine::~Engine
 // address: 0x1b0a30

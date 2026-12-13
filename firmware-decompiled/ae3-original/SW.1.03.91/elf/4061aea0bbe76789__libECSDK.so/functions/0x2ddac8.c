@@ -1,3 +1,4 @@
+// 功能：lexer：读取 codepoint。
 // rea decompile_all
 // name: nlohmann::detail::lexer<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::get_codepoint
 // address: 0x2ddac8

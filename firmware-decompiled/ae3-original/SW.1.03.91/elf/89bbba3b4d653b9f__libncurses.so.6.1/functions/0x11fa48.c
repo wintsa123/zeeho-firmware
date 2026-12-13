@@ -1,3 +1,4 @@
+// 功能：判断是否为 linetouched。
 // rea decompile_all
 // name: is_linetouched
 // address: 0x11fa48

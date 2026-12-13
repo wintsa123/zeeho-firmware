@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alterCharForCapitalization。
 // rea decompile_all
 // name: QFontPrivate::alterCharForCapitalization
 // address: 0x1e0c80

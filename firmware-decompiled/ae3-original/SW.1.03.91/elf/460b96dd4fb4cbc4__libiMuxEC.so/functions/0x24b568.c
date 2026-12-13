@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、i2t_ASN1_OBJECT 的调用。
 // rea decompile_all
 // name: i2a_ASN1_OBJECT
 // address: 0x24b568

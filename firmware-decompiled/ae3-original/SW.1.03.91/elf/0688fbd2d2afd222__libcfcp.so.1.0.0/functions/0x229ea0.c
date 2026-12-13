@@ -1,3 +1,4 @@
+// 功能：move_iterator：执行递增操作。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(mmi::mmi_error_t)>*>::operator++
 // address: 0x229ea0

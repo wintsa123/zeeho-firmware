@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_lowlevel_is_lib_option、fuse_opt_match 的调用。
 // rea decompile_all
 // name: fuse_is_lib_option
 // address: 0x10fff4

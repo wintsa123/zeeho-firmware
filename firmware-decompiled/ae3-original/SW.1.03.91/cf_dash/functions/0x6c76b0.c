@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 accFCDisLevelChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::accFCDisLevelChanged
 // address: 0x6c76b0

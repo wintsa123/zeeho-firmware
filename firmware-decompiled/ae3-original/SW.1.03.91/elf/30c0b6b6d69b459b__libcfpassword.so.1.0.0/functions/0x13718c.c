@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
 // rea decompile_all
 // name: FUN_0013718c
 // address: 0x13718c

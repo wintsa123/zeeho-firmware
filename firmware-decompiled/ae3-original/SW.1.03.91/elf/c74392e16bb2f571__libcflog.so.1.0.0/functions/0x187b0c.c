@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>::_Vector_base
 // address: 0x187b0c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BKV_Scan32Single，不传入参数。
 // rea decompile_all
 // name: BKV_Scan32Single
 // address: 0x2368d0

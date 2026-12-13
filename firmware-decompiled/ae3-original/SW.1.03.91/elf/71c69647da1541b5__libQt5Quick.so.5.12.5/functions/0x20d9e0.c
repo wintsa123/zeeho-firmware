@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 Paused。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setPaused
 // address: 0x20d9e0

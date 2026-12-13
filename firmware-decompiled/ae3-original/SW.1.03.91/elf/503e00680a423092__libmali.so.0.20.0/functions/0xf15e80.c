@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::insert、std::string::append 的调用。
 // rea decompile_all
 // name: FUN_00f15e80
 // address: 0xf15e80

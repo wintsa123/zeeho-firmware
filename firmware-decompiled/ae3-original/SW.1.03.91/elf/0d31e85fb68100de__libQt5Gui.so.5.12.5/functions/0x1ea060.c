@@ -1,3 +1,4 @@
+// 功能：将调用转交给 documentChange。
 // rea decompile_all
 // name: QTextDocumentPrivate::documentChange
 // address: 0x1ea060

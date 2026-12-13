@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signalOffset。
 // rea decompile_all
 // name: QMetaObjectPrivate::signalOffset
 // address: 0x1859a0

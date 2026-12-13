@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 engine_table_select 的调用。
 // rea decompile_all
 // name: ENGINE_get_default_RSA
 // address: 0x237290

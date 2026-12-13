@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、sprintf 的调用。
 // rea decompile_all
 // name: FUN_0022f5bc
 // address: 0x22f5bc

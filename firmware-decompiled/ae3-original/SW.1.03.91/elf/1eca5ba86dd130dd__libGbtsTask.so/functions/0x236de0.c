@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_client_deinit_sm，不传入参数。
 // rea decompile_all
 // name: dm_acl_client_deinit_sm
 // address: 0x236de0

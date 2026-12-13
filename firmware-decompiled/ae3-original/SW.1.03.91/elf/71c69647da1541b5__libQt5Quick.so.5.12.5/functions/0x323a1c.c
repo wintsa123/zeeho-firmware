@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 dragStarted 信号。
 // rea decompile_all
 // name: QQuickFlickable::dragStarted
 // address: 0x323a1c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickWindow::maybeUpdate。
 // rea decompile_all
 // name: QQuickWindowPrivate::dirtyItem
 // address: 0x2c4d50

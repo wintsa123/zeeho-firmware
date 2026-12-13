@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、qEnvironmentVariableIsSet 的调用。
 // rea decompile_all
 // name: QSGDefaultContext::renderContextInitialized
 // address: 0x28b248

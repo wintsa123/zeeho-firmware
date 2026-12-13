@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“Bluetooth re-enabled after OTA upgrade”。
 // rea decompile_all
 // name: FUN_00602e20
 // address: 0x602e20

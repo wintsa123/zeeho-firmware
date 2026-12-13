@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_setup_token_decoder。
 // rea decompile_all
 // name: vp8_setup_token_decoder
 // address: 0x102460

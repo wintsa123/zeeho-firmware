@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_add1_host。
 // rea decompile_all
 // name: SSL_add1_host
 // address: 0x130bec

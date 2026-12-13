@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：设置 Delegate。
 // rea decompile_all
 // name: QQmlDelegateModel::setDelegate
 // address: 0x1ad3c0

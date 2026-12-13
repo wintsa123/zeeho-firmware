@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_ipparse_multiple。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_ipparse_multiple
 // address: 0x403360

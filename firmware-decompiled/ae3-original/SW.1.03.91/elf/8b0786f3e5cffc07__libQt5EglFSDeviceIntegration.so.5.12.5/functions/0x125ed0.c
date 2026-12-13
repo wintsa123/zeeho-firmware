@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Get_PS_Font_Info，不传入参数。
 // rea decompile_all
 // name: FT_Get_PS_Font_Info
 // address: 0x125ed0

@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>::pair<std::__cxx11::string_const&,0ul>
 // address: 0x1374f0

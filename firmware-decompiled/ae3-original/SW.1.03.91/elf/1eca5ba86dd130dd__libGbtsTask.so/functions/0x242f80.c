@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexGetConnectionId，不传入参数。
 // rea decompile_all
 // name: CsrBtObexGetConnectionId
 // address: 0x242f80

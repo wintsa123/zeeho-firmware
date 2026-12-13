@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghDeviceInfoIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghDeviceInfoIndSend
 // address: 0x23e9d0

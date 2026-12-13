@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wsetscrreg。
 // rea decompile_all
 // name: setscrreg
 // address: 0x117cd4

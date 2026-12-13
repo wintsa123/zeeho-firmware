@@ -1,3 +1,4 @@
+// 功能：构造 Data 对象。
 // rea decompile_all
 // name: QDateTime::Data::Data
 // address: 0x1d9aa4

@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 PreviewParam。
 // rea decompile_all
 // name: android::CameraHardware::setPreviewParam
 // address: 0x11e600

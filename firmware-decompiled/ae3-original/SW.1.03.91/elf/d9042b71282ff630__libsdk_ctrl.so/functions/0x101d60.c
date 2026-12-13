@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 closedir。
 // rea decompile_all
 // name: <EXTERNAL>::closedir
 // address: 0x101d60

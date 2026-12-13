@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<bool(*&)(std::_Any_data&,std::_Any_data_const&,std::_Manager_operation)>
 // address: 0x18d8a0

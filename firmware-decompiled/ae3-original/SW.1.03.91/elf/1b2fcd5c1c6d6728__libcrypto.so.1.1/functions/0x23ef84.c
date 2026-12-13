@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_read、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0023ef84
 // address: 0x23ef84

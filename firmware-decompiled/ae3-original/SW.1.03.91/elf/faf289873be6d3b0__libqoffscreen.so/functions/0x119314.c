@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformWindow::window、QWindow::flags 的调用。
 // rea decompile_all
 // name: FUN_00119314
 // address: 0x119314

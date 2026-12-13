@@ -1,3 +1,4 @@
+// 功能：将调用转交给 boundingRect。
 // rea decompile_all
 // name: QPolygonF::boundingRect
 // address: 0x1dfda0

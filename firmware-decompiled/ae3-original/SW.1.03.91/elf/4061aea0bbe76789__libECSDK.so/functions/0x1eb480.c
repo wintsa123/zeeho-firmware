@@ -1,3 +1,4 @@
+// 功能：将调用转交给 outsig_send，不传入参数。
 // rea decompile_all
 // name: outsig_send
 // address: 0x1eb480

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_seq_open_lconf，不传入参数。
 // rea decompile_all
 // name: _snd_seq_open_lconf
 // address: 0x136cd0

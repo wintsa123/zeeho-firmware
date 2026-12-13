@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_free、ASN1_INTEGER_new 的调用。
 // rea decompile_all
 // name: TS_RESP_CTX_set_accuracy
 // address: 0x26cadc

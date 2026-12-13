@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHandleWidth。
 // rea decompile_all
 // name: QQuickSlider::implicitHandleWidth
 // address: 0x181670

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvStartReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvStartReqHandler
 // address: 0x23a4c0

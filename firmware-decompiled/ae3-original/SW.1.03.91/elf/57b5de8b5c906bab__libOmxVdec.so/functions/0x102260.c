@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doFlushPortBuffer。
 // rea decompile_all
 // name: doFlushPortBuffer
 // address: 0x102260

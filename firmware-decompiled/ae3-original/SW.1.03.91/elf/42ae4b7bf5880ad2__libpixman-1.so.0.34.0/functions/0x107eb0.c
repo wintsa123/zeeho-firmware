@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_add_trapezoids，不传入参数。
 // rea decompile_all
 // name: pixman_add_trapezoids
 // address: 0x107eb0

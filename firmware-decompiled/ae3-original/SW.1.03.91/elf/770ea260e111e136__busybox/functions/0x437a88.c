@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fork、setpgid 的调用。
 // rea decompile_all
 // name: FUN_00437a88
 // address: 0x437a88

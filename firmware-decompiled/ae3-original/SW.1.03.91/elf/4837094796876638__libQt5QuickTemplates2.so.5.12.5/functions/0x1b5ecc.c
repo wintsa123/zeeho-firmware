@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPalette、QPalette::operator_cast_to_QVariant 的调用。
 // rea decompile_all
 // name: QQuickPaletteProvider::write
 // address: 0x1b5ecc

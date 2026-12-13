@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QJsonObject::fromVariantMap。
 // rea decompile_all
 // name: FUN_00315104
 // address: 0x315104

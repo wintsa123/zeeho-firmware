@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_a2dp_over_socket，不传入参数。
 // rea decompile_all
 // name: ap_is_a2dp_over_socket
 // address: 0x23c550

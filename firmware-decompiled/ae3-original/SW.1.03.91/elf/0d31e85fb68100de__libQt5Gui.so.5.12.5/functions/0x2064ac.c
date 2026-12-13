@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 Palette。
 // rea decompile_all
 // name: QGuiApplication::setPalette
 // address: 0x2064ac

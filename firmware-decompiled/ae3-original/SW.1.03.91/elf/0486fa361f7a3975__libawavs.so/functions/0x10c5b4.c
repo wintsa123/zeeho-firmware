@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AVS_Get_Cur_MB_num
 // address: 0x10c5b4

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：查询 UpgradeInfoV2ForUserConfirm。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::queryUpgradeInfoV2ForUserConfirm
 // address: 0x2752f8

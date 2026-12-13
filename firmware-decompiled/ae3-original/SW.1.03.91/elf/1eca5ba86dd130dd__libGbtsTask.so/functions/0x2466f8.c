@@ -1,3 +1,4 @@
+// 功能：设置 watch_dog_enable。
 // rea decompile_all
 // name: set_watch_dog_enable
 // address: 0x2466f8

@@ -1,3 +1,4 @@
+// 功能：将 mask 写入 DAT_0030d430。
 // rea decompile_all
 // name: ASN1_STRING_set_default_mask
 // address: 0x17f3a0

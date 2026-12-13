@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_pcert_import_rawpk_raw 的调用。
 // rea decompile_all
 // name: FUN_001d8fc8
 // address: 0x1d8fc8

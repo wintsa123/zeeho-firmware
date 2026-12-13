@@ -1,3 +1,4 @@
+// 功能：将调用转交给 statusChanged。
 // rea decompile_all
 // name: QQuickShape::statusChanged
 // address: 0x111180

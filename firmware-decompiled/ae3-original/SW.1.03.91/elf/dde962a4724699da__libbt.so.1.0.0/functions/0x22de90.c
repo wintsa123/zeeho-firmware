@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::Contact_const*,std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::base
 // address: 0x22de90

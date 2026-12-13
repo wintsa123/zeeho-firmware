@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScLeSecurityReq 消息。
 // rea decompile_all
 // name: CsrBtScLeSecurityReqSer
 // address: 0x4aa8e8

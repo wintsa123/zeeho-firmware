@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1dc) 的值。
 // rea decompile_all
 // name: QQuickSpinBox::from
 // address: 0x1c5704

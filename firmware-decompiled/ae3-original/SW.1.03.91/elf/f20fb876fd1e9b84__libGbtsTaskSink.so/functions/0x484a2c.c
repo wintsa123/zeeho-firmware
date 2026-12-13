@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHiddActivateReq 消息。
 // rea decompile_all
 // name: CsrBtHiddActivateReqDes
 // address: 0x484a2c

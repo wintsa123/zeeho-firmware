@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentWidth。
 // rea decompile_all
 // name: QQuickPane::contentWidth
 // address: 0x189f90

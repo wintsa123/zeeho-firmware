@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEncoderFreeVeIommuAddr。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEncoderFreeVeIommuAddr
 // address: 0x102ba0

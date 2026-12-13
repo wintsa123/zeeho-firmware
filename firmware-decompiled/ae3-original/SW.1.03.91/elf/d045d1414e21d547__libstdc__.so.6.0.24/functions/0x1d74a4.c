@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::type_info::name 的调用。
 // rea decompile_all
 // name: FUN_001d74a4
 // address: 0x1d74a4

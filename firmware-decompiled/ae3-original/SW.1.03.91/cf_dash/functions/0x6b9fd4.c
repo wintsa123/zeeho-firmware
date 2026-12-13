@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 App::AppEaseAnimator::value_changed、App::AppEaseAnimator::finished 的调用。
 // rea decompile_all
 // name: FUN_006b9fd4
 // address: 0x6b9fd4

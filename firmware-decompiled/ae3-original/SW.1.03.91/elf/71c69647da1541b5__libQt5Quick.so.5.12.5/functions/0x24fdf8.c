@@ -1,3 +1,4 @@
+// 功能：QQuickAnimator：设置 Easing。
 // rea decompile_all
 // name: QQuickAnimator::setEasing
 // address: 0x24fdf8

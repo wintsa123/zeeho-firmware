@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)this 的值。
 // rea decompile_all
 // name: asio::detail::socket_holder::get
 // address: 0x20b7e8

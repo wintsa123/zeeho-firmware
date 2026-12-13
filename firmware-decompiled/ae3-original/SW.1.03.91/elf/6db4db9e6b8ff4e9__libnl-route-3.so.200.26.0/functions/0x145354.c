@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_route_alloc、nlmsg_parse 的调用。
 // rea decompile_all
 // name: rtnl_route_parse
 // address: 0x145354

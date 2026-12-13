@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_check_email，不传入参数。
 // rea decompile_all
 // name: X509_check_email
 // address: 0x1975d0

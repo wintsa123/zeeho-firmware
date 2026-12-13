@@ -1,3 +1,4 @@
+// 功能：QQuickColorAnimation：设置 From。
 // rea decompile_all
 // name: QQuickColorAnimation::setFrom
 // address: 0x225dc8

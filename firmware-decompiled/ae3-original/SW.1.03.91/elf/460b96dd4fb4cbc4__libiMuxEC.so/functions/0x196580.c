@@ -1,3 +1,4 @@
+// 功能：调用 asn1_do_lock 并返回其结果。
 // rea decompile_all
 // name: asn1_do_lock
 // address: 0x196580

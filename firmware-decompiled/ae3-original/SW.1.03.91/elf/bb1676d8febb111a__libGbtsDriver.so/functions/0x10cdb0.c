@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fd_clear，不传入参数。
 // rea decompile_all
 // name: fd_clear
 // address: 0x10cdb0

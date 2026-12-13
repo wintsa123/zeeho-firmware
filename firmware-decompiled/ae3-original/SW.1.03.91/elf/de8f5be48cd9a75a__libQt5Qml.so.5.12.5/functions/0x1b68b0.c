@@ -1,3 +1,4 @@
+// 功能：将调用转交给 version。
 // rea decompile_all
 // name: QQmlApplication::version
 // address: 0x1b68b0

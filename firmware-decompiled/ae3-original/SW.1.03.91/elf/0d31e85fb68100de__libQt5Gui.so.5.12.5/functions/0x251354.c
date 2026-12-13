@@ -1,3 +1,4 @@
+// 功能：读取 QPixmap 的宽度。
 // rea decompile_all
 // name: QPixmap::width
 // address: 0x251354

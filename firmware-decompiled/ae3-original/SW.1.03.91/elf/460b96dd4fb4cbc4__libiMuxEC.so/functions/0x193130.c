@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_set_accept_state。
 // rea decompile_all
 // name: SSL_set_accept_state
 // address: 0x193130

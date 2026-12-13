@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 Padding。
 // rea decompile_all
 // name: QQuickControl::resetPadding
 // address: 0x187570

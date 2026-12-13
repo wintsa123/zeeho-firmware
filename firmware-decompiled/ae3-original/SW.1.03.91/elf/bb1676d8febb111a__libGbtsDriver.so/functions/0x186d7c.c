@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0047eae0。
 // rea decompile_all
 // name: bk_get_serial_fd
 // address: 0x186d7c

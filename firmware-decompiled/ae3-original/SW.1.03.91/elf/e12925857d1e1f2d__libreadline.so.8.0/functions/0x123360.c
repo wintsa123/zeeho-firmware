@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_bind_keyseq 的调用。
 // rea decompile_all
 // name: rl_bind_key
 // address: 0x123360

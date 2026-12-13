@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCursor::pos。
 // rea decompile_all
 // name: <EXTERNAL>::QCursor::pos
 // address: 0x2081c0

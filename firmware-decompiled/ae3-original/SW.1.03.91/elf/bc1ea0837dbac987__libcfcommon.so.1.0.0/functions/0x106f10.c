@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: std::unique_ptr<_IO_FILE,int(*)(_IO_FILE*)>::reset
 // address: 0x106f10

@@ -1,3 +1,4 @@
+// 功能：QMetaType：检查是否具有 RegisteredConverterFunction。
 // rea decompile_all
 // name: QMetaType::hasRegisteredConverterFunction
 // address: 0x2d6b38

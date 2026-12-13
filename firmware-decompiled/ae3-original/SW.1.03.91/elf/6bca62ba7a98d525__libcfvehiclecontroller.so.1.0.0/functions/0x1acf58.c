@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 DashcamSnapshot。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleDashcamSnapshot
 // address: 0x1acf58

@@ -1,3 +1,4 @@
+// 功能：析构 __ios_failure 对象。
 // rea decompile_all
 // name: std::__ios_failure::~__ios_failure
 // address: 0x3aebb8

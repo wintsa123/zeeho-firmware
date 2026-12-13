@@ -1,3 +1,4 @@
+// 功能：HttpClient：写入 Callback。
 // rea decompile_all
 // name: mmi::log::HttpClient::writeCallback
 // address: 0x1873c4

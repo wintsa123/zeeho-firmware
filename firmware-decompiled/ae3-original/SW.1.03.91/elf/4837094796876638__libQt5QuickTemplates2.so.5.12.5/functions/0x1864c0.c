@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginSetModel。
 // rea decompile_all
 // name: QQuickTumblerPrivate::beginSetModel
 // address: 0x1864c0

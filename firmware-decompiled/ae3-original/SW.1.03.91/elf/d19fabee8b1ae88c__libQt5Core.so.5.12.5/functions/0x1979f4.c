@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00198614。
 // rea decompile_all
 // name: QPropertyAnimation::targetObject
 // address: 0x1979f4

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：处理 NextFrameAvailable 事件。
 // rea decompile_all
 // name: android::CallbackNotifier::onNextFrameAvailable
 // address: 0x149fc4

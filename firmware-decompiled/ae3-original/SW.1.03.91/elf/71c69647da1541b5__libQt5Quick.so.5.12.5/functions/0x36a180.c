@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 cacheItemCountChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::cacheItemCountChanged
 // address: 0x36a180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCav_realloc，不传入参数。
 // rea decompile_all
 // name: AudioATRCav_realloc
 // address: 0x103340

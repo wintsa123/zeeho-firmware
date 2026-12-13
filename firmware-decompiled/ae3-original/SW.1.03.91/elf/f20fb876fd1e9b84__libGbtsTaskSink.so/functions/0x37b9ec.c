@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
 // rea decompile_all
 // name: FUN_0037b9ec
 // address: 0x37b9ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_doprnt_mpf2，不传入参数。
 // rea decompile_all
 // name: __gmp_doprnt_mpf2
 // address: 0x10bc90

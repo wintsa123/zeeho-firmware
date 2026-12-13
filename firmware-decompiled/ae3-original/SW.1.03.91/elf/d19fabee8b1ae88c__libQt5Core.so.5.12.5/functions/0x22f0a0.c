@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCommandLineParser::addOption。
 // rea decompile_all
 // name: FUN_0022f0a0
 // address: 0x22f0a0

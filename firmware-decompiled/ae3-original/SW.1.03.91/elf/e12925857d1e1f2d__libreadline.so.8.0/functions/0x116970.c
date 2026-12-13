@@ -1,3 +1,4 @@
+// 功能：将调用转交给 history_tokenize，不传入参数。
 // rea decompile_all
 // name: history_tokenize
 // address: 0x116970

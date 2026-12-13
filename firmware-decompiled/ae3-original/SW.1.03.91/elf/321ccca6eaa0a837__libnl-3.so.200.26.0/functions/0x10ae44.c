@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long *)*param_1 == param_1 的值。
 // rea decompile_all
 // name: nl_cache_is_empty
 // address: 0x10ae44

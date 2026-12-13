@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a36bc。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::refreshRate
 // address: 0x12c984

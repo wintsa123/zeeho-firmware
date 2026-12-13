@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 != 0。
 // rea decompile_all
 // name: FT_Get_CID_Is_Internally_CID_Keyed
 // address: 0x1179dc

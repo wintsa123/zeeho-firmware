@@ -1,3 +1,4 @@
+// 功能：析构 QRegExpValidator 对象。
 // rea decompile_all
 // name: QRegExpValidator::~QRegExpValidator
 // address: 0x380200

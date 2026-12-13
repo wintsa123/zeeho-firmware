@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：设置 当前索引。
 // rea decompile_all
 // name: QQuickPageIndicator::setCurrentIndex
 // address: 0x1b4df0

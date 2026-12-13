@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_own_addrt_add_random_addrt，不传入参数。
 // rea decompile_all
 // name: dm_own_addrt_add_random_addrt
 // address: 0x23bb90

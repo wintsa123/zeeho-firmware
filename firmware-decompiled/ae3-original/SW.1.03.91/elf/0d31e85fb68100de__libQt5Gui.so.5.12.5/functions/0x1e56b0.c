@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::sendSpontaneousEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::sendSpontaneousEvent
 // address: 0x1e56b0

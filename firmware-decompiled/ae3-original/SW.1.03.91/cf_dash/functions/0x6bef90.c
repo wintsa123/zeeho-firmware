@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalRefreshStateBar 信号。
 // rea decompile_all
 // name: StackController::signalRefreshStateBar
 // address: 0x6bef90

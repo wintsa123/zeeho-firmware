@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：发送 ThroughObjectEventFilters。
 // rea decompile_all
 // name: QCoreApplicationPrivate::sendThroughObjectEventFilters
 // address: 0x2c918c

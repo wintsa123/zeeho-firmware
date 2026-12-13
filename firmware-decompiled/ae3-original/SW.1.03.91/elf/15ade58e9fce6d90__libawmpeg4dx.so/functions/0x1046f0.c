@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4VERegWriteD。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4VERegWriteD
 // address: 0x1046f0

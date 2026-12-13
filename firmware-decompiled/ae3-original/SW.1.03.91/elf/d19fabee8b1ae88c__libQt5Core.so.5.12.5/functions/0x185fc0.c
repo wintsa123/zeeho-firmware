@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remove。
 // rea decompile_all
 // name: QString::remove
 // address: 0x185fc0

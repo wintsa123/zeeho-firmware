@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::referenceForName。
 // rea decompile_all
 // name: FUN_001dfb00
 // address: 0x1dfb00

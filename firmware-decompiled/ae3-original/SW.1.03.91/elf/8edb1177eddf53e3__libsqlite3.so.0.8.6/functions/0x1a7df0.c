@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_str_vappendf。
 // rea decompile_all
 // name: FUN_001a7df0
 // address: 0x1a7df0

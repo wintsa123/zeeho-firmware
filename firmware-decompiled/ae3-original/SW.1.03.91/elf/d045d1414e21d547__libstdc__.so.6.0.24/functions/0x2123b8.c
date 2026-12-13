@@ -1,3 +1,4 @@
+// 功能：析构 wifstream 对象。
 // rea decompile_all
 // name: std::wifstream::~wifstream
 // address: 0x2123b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VP9Align 的调用。
 // rea decompile_all
 // name: VP9Set10BitReg
 // address: 0x1160f0

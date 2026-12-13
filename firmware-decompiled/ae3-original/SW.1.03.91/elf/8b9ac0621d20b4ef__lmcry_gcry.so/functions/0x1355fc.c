@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_key_delete 的调用。
 // rea decompile_all
 // name: wtiClassExit
 // address: 0x1355fc

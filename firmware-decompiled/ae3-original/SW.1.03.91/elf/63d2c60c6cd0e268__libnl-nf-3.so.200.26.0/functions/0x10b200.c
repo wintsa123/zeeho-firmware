@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump、nl_af2str 的调用。
 // rea decompile_all
 // name: FUN_0010b200
 // address: 0x10b200

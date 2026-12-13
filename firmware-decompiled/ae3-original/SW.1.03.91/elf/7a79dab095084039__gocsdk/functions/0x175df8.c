@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 register_app_setting_callback、register_app_callback 的调用。
 // rea decompile_all
 // name: FUN_00175df8
 // address: 0x175df8

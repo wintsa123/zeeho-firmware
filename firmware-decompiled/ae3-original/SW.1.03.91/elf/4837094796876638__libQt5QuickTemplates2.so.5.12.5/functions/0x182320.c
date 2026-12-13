@@ -1,3 +1,4 @@
+// 功能：QQuickItemDelegate：设置 Highlighted。
 // rea decompile_all
 // name: QQuickItemDelegate::setHighlighted
 // address: 0x182320

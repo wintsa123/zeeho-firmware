@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x78) 的值。
 // rea decompile_all
 // name: QMovie::speed
 // address: 0x2616f8

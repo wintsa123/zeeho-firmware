@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0xa1) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickItem::acceptHoverEvents
 // address: 0x2b24cc

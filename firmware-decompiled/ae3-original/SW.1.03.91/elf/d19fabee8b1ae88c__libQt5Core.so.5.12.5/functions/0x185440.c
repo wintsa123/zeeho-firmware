@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationName。
 // rea decompile_all
 // name: QCoreApplication::applicationName
 // address: 0x185440

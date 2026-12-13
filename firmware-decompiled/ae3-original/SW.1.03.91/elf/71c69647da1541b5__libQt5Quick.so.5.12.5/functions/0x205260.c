@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Object::defineDefaultProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Object::defineDefaultProperty
 // address: 0x205260

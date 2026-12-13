@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::mmi_error_t_const&)>,std::allocator<std::function<void(mmi::mmi_error_t_const&)>>>::_M_deallocate
 // address: 0x18fcec

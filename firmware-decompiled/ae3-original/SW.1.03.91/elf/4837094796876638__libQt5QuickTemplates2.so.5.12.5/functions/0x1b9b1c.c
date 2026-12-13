@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Enter。
 // rea decompile_all
 // name: QQuickPopup::setEnter
 // address: 0x1b9b1c

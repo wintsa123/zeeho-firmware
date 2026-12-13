@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtQml::qmlWarning。
 // rea decompile_all
 // name: <EXTERNAL>::QtQml::qmlWarning
 // address: 0x11d6f0

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::charge::ChargeListenHandler>::construct<mmi::charge::ChargeListenHandler,mmi::charge::ChargeManagerService*>
 // address: 0x187d00

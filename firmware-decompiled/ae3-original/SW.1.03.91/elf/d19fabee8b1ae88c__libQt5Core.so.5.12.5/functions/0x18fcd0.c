@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 truncate64。
 // rea decompile_all
 // name: <EXTERNAL>::truncate64
 // address: 0x18fcd0

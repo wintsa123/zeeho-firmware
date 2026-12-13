@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_test_flags、EVP_CIPHER_CTX_get_cipher_data 的调用。
 // rea decompile_all
 // name: FUN_0021dd1c
 // address: 0x21dd1c

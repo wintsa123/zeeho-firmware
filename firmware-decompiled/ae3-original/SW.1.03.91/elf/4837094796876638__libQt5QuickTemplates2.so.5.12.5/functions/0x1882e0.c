@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHorizontal。
 // rea decompile_all
 // name: QQuickSlider::isHorizontal
 // address: 0x1882e0

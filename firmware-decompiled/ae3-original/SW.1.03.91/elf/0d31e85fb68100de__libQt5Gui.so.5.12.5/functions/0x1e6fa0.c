@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scrollState。
 // rea decompile_all
 // name: QScrollEvent::scrollState
 // address: 0x1e6fa0

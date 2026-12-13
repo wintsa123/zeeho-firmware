@@ -1,3 +1,4 @@
+// 功能：Renderer：移除 BatchRootFromParent。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::removeBatchRootFromParent
 // address: 0x268464

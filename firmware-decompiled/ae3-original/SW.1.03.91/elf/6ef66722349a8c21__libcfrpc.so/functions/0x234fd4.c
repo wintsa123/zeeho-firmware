@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base_from_completion_cond、consuming_buffers 的调用。
 // rea decompile_all
 // name: FUN_00234fd4
 // address: 0x234fd4

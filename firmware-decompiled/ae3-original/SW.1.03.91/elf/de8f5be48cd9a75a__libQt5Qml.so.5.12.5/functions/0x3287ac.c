@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MemoryManager::runGC 的调用。
 // rea decompile_all
 // name: QV4::GlobalExtensions::method_gc
 // address: 0x3287ac

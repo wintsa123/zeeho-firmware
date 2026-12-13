@@ -1,3 +1,4 @@
+// 功能：调用 COMP_compress_block 并返回其结果。
 // rea decompile_all
 // name: COMP_compress_block
 // address: 0x193530

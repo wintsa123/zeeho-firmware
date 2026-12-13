@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skip。
 // rea decompile_all
 // name: QIODevice::skip
 // address: 0x18f750

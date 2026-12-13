@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 easyRideSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::easyRideSettingChanged
 // address: 0x6c9e88

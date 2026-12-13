@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h265SetFlmFlag、h265InitSmart 的调用。
 // rea decompile_all
 // name: h265WriteAddr
 // address: 0x151f98

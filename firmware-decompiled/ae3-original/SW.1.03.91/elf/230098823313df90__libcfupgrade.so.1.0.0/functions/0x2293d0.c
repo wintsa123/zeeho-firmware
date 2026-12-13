@@ -1,3 +1,4 @@
+// 功能：构造 once_flag 对象。
 // rea decompile_all
 // name: std::once_flag::once_flag
 // address: 0x2293d0

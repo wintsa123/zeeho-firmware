@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::touchEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::touchEvent
 // address: 0x1317a0

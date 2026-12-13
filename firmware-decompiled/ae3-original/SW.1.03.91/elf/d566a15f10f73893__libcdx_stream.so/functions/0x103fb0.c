@@ -1,3 +1,4 @@
+// 功能：调用 ReadChunkedData 并返回其结果。
 // rea decompile_all
 // name: ReadChunkedData
 // address: 0x103fb0

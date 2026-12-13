@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qstrnicmp。
 // rea decompile_all
 // name: qstrnicmp
 // address: 0x188230

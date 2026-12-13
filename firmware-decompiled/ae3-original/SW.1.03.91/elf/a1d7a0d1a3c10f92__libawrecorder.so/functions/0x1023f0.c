@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DestroyAudioEncoder。
 // rea decompile_all
 // name: <EXTERNAL>::DestroyAudioEncoder
 // address: 0x1023f0

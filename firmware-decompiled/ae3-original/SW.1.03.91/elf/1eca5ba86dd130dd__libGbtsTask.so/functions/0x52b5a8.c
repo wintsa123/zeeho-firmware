@@ -1,3 +1,4 @@
+// 功能：在给定长度内比较字符串 并返回调用结果。
 // rea decompile_all
 // name: CsrUtf8StrNCmp
 // address: 0x52b5a8

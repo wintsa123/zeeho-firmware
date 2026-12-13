@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pkcs7_get_embedded_data_oid，不传入参数。
 // rea decompile_all
 // name: gnutls_pkcs7_get_embedded_data_oid
 // address: 0x12fb30

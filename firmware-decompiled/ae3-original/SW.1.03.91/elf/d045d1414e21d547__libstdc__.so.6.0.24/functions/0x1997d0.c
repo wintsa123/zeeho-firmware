@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snextc。
 // rea decompile_all
 // name: std::streambuf::snextc
 // address: 0x1997d0

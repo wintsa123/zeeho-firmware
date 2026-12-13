@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::pair<unsigned_long,unsigned_long>>,std::_Select1st<std::pair<unsigned_int_const,std::pair<unsigned_long,unsigned_long>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::pair<unsigned_long,unsigned_long>>>>::_M_erase
 // address: 0xf69870

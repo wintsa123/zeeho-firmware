@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cb_clone、nl_cb_set 的调用。
 // rea decompile_all
 // name: nl_wait_for_ack
 // address: 0x1122c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_get_node_type，不传入参数。
 // rea decompile_all
 // name: plist_get_node_type
 // address: 0x193330

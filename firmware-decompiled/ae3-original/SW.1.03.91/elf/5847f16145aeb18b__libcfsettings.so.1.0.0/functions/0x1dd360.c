@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<mmi::notification::NotificationID2,std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,std::__detail::_Select1st,std::equal_to<mmi::notification::NotificationID2>,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_Hashtable_base
 // address: 0x1dd360

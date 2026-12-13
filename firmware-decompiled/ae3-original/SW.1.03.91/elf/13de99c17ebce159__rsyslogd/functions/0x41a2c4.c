@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MsgSetRcvFrom 的调用。
 // rea decompile_all
 // name: MsgSetRcvFromStr
 // address: 0x41a2c4

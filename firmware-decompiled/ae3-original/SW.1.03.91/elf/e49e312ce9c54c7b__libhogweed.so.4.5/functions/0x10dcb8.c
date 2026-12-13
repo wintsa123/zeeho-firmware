@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_mul、__gmpz_fdiv_r 的调用。
 // rea decompile_all
 // name: _nettle_rsa_unblind
 // address: 0x10dcb8

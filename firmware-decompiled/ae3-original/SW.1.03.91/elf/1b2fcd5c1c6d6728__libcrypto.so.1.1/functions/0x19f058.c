@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_BLINDING_new、BN_new 的调用。
 // rea decompile_all
 // name: BN_BLINDING_create_param
 // address: 0x19f058

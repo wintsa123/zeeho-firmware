@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_check_purpose。
 // rea decompile_all
 // name: <EXTERNAL>::X509_check_purpose
 // address: 0x419f90

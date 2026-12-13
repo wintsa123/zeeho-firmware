@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<int_const,std::shared_ptr<void>>>>::destroy<std::pair<int_const,std::shared_ptr<void>>>
 // address: 0x180210

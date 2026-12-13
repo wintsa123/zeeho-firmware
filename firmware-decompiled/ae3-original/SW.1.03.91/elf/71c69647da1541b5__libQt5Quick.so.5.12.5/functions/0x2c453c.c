@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 PersistentSceneGraph。
 // rea decompile_all
 // name: QQuickWindow::setPersistentSceneGraph
 // address: 0x2c453c

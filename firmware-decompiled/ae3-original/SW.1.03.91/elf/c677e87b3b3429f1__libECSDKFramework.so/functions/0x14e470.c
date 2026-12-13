@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 QueryWeather。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryWeather
 // address: 0x14e470

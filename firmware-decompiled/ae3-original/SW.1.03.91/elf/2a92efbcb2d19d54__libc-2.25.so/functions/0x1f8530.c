@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __rpc_thread_svc_max_pollfd、__rpc_thread_svc_pollfd 的调用。
 // rea decompile_all
 // name: svc_run
 // address: 0x1f8530

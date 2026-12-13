@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickEventPoint::setAccepted 的调用。
 // rea decompile_all
 // name: FUN_003ac294
 // address: 0x3ac294

@@ -1,3 +1,4 @@
+// 功能：析构 __allocated_ptr 对象。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<mmi::audio::AudioEffectHandler,std::allocator<mmi::audio::AudioEffectHandler>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr
 // address: 0x1b2360

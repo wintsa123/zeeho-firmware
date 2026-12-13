@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_hotplug_notification，不传入参数。
 // rea decompile_all
 // name: usbi_hotplug_notification
 // address: 0x104b50

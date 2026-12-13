@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 OtaConditionStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setOtaConditionStatus
 // address: 0x2901cc

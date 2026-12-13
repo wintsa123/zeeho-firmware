@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGenRenderbuffers。
 // rea decompile_all
 // name: QOpenGLFunctions::glGenRenderbuffers
 // address: 0x20cee0

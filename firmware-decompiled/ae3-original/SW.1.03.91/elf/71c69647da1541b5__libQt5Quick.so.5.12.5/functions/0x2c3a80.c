@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::pos、QTouchEvent::TouchPoint::scenePos 的调用。
 // rea decompile_all
 // name: FUN_002c3a80
 // address: 0x2c3a80

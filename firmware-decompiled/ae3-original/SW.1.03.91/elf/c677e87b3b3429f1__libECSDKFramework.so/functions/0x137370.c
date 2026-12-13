@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CarbitECSDK::ECSDK::getInstance。
 // rea decompile_all
 // name: <EXTERNAL>::CarbitECSDK::ECSDK::getInstance
 // address: 0x137370

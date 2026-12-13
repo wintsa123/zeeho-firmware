@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_do_write 的调用。
 // rea decompile_all
 // name: ssl3_send_change_cipher_spec
 // address: 0x2132c0

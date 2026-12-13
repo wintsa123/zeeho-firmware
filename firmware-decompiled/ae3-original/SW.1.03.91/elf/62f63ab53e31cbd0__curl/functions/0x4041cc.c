@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_slist_free_all、curl_mime_free 的调用。
 // rea decompile_all
 // name: FUN_004041cc
 // address: 0x4041cc

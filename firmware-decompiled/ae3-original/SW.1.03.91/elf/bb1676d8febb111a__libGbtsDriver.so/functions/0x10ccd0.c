@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetMcuLocalBtAddr_inter，不传入参数。
 // rea decompile_all
 // name: GetMcuLocalBtAddr_inter
 // address: 0x10ccd0

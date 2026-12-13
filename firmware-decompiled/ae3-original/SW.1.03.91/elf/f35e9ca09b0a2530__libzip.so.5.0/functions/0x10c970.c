@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fseeko64、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0010c970
 // address: 0x10c970

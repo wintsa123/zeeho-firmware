@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicSetTileInfo。
 // rea decompile_all
 // name: Vp9AsicSetTileInfo
 // address: 0x105060

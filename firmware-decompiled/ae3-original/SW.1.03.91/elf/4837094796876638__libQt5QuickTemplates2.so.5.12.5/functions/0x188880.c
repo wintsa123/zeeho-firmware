@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 LeftInset。
 // rea decompile_all
 // name: QQuickControl::setLeftInset
 // address: 0x188880

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmLogicalChannelTypeReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmLogicalChannelTypeReq_struct
 // address: 0x23d5e0

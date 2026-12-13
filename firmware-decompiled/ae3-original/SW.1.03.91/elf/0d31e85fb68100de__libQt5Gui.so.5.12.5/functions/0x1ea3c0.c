@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shapeTextWithHarfbuzz。
 // rea decompile_all
 // name: QTextEngine::shapeTextWithHarfbuzz
 // address: 0x1ea3c0

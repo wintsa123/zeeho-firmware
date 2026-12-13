@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont、QPlatformThemePrivate 的调用。
 // rea decompile_all
 // name: FUN_0013500c
 // address: 0x13500c

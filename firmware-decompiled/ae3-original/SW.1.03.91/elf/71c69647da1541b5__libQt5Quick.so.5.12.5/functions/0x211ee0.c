@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goalSeek。
 // rea decompile_all
 // name: QQuickStochasticEngine::goalSeek
 // address: 0x211ee0

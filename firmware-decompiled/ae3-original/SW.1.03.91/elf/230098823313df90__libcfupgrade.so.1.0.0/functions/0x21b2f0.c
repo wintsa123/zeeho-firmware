@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::construct<std::pair<UpgradeFailedCode_const,std::__cxx11::string>,std::pair<UpgradeFailedCode_const,std::__cxx11::string>const&>
 // address: 0x21b2f0

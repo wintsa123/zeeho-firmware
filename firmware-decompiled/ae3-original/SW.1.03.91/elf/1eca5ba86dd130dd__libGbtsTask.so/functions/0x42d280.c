@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSetAfhChannelClassReq 消息。
 // rea decompile_all
 // name: CsrBtCmSetAfhChannelClassReqSer
 // address: 0x42d280

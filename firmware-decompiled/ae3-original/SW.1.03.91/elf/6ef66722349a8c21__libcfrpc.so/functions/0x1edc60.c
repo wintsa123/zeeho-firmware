@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::execution_context::allocator_impl<std::allocator<void>>,std::allocator<void>,std::allocator<void>>
 // address: 0x1edc60

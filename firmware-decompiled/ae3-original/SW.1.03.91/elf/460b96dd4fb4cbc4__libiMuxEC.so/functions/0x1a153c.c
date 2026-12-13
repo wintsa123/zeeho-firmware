@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、CarbitECSDK::imuxClient::kill 的调用。
 // rea decompile_all
 // name: FUN_001a153c
 // address: 0x1a153c

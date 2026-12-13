@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetiNumWorkerThreads，不传入参数。
 // rea decompile_all
 // name: qqueueSetiNumWorkerThreads
 // address: 0x115420

@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：设置 Delegate。
 // rea decompile_all
 // name: QQuickDialogButtonBox::setDelegate
 // address: 0x1a5d54

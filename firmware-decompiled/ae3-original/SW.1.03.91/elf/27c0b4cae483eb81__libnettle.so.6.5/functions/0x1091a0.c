@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_buffer_init_realloc，不传入参数。
 // rea decompile_all
 // name: nettle_buffer_init_realloc
 // address: 0x1091a0

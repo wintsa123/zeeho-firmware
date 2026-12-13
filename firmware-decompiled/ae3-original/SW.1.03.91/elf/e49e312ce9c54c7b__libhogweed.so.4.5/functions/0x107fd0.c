@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_ecc_mod_addmul_1，不传入参数。
 // rea decompile_all
 // name: _nettle_ecc_mod_addmul_1
 // address: 0x107fd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerService 日志“bcmInfoExt is null”。
 // rea decompile_all
 // name: FUN_00410f78
 // address: 0x410f78

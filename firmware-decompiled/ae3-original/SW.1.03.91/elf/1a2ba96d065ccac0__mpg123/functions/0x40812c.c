@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_reset_eq、fopen64 的调用。
 // rea decompile_all
 // name: FUN_0040812c
 // address: 0x40812c

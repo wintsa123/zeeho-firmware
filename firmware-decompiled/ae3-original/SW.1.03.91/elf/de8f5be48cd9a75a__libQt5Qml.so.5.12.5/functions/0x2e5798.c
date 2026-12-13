@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0020f97c。
 // rea decompile_all
 // name: QQmlDataBlob::progress
 // address: 0x2e5798

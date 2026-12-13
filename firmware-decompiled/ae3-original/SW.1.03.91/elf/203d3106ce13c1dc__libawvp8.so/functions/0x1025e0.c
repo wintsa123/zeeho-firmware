@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_process_pic_finish。
 // rea decompile_all
 // name: vp8_process_pic_finish
 // address: 0x1025e0

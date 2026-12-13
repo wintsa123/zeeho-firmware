@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_bytes_read_bio_secmem、strcmp 的调用。
 // rea decompile_all
 // name: PEM_read_bio_PrivateKey
 // address: 0x23deec

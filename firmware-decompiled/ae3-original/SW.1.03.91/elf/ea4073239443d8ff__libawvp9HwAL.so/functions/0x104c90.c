@@ -1,3 +1,4 @@
+// 功能：调用 GetBinaryProb 并返回其结果。
 // rea decompile_all
 // name: GetBinaryProb
 // address: 0x104c90

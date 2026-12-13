@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 value 的调用。
 // rea decompile_all
 // name: asio::traits::static_query<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,asio::execution::detail::outstanding_work::untracked_t<0>,void>::value
 // address: 0x2176fc

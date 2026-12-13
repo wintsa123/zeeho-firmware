@@ -1,3 +1,4 @@
+// 功能：析构 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>,false>>,true>::~_Hashtable_ebo_helper
 // address: 0x1e4b90

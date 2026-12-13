@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabletDevicePoint。
 // rea decompile_all
 // name: QGuiApplicationPrivate::tabletDevicePoint
 // address: 0x1e77f0

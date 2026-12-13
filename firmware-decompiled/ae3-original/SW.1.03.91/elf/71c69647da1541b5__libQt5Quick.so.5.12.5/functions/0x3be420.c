@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSinglePointHandler 的 pointChanged 信号。
 // rea decompile_all
 // name: QQuickSinglePointHandler::pointChanged
 // address: 0x3be420

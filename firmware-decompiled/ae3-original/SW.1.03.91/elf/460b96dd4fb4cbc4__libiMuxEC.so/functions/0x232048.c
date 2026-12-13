@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_PKCS1_SSLeay 的调用。
 // rea decompile_all
 // name: RSA_get_default_method
 // address: 0x232048

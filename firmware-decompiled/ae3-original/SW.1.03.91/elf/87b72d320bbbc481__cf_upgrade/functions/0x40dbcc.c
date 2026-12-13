@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_base：获取共享引用计数。
 // rea decompile_all
 // name: std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_get_use_count
 // address: 0x40dbcc

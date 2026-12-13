@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：设置 PaintDevice。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::setPaintDevice
 // address: 0x2b0afc

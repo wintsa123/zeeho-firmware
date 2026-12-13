@@ -1,3 +1,4 @@
+// 功能：调用 VehichleData::signalSingleDrivingHourTimeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063a7b0
 // address: 0x63a7b0

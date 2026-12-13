@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtol、strcasecmp 的调用。
 // rea decompile_all
 // name: nl_size2int
 // address: 0x114638

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 DownhillAssistSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setDownhillAssistSetting
 // address: 0x1e1460

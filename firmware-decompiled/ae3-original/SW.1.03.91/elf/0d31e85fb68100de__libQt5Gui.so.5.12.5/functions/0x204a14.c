@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 Samples。
 // rea decompile_all
 // name: QSurfaceFormat::setSamples
 // address: 0x204a14

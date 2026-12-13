@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 StyleColor。
 // rea decompile_all
 // name: QQuickText::setStyleColor
 // address: 0x2f5b38

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inotify_rm_watch。
 // rea decompile_all
 // name: <EXTERNAL>::inotify_rm_watch
 // address: 0x18bc70

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 linkColorChanged 信号。
 // rea decompile_all
 // name: QQuickText::linkColorChanged
 // address: 0x2f4ba8

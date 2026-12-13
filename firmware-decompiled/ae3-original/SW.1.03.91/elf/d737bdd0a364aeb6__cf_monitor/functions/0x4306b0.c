@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、function 的调用。
 // rea decompile_all
 // name: FUN_004306b0
 // address: 0x4306b0

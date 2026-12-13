@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Viewport。
 // rea decompile_all
 // name: QPainter::setViewport
 // address: 0x1ecb30

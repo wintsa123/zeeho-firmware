@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMSG，不传入参数。
 // rea decompile_all
 // name: getMSG
 // address: 0x115cc0

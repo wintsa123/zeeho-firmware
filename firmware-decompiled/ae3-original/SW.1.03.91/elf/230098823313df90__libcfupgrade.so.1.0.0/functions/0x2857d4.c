@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::__setter<bool,bool>
 // address: 0x2857d4

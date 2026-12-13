@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wvline。
 // rea decompile_all
 // name: vline
 // address: 0x117d94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLinearGradient::start、QLinearGradient::finalStop 的调用。
 // rea decompile_all
 // name: QPdfEnginePrivate::generateLinearGradientShader
 // address: 0x354054

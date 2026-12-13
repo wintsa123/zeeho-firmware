@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInputPrivate::determineHorizontalAlignment、QQuickTextInputPrivate::updateLayout 的调用。
 // rea decompile_all
 // name: QQuickTextInput::q_updateAlignment
 // address: 0x306c88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrStateEventExceptionWithInfo，不传入参数。
 // rea decompile_all
 // name: CsrStateEventExceptionWithInfo
 // address: 0x244c00

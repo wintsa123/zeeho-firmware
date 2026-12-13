@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_make_prompt_for_search，不传入参数。
 // rea decompile_all
 // name: _rl_make_prompt_for_search
 // address: 0x115aa0

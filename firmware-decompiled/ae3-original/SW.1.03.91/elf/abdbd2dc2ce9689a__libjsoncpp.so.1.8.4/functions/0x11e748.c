@@ -1,3 +1,4 @@
+// 功能：StyledStreamWriter：检查是否具有 CommentForValue。
 // rea decompile_all
 // name: Json::StyledStreamWriter::hasCommentForValue
 // address: 0x11e748

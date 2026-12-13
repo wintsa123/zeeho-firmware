@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：发送 CustomData。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::sendCustomData
 // address: 0x243778

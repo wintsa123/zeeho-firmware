@@ -1,3 +1,4 @@
+// 功能：调用 CheckPsrIdx1Reader 并返回其结果。
 // rea decompile_all
 // name: CheckPsrIdx1Reader
 // address: 0x10dd00

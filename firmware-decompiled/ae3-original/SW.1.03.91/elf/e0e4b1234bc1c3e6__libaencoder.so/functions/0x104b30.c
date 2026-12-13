@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lame_encode_mp3_frame，不传入参数。
 // rea decompile_all
 // name: lame_encode_mp3_frame
 // address: 0x104b30

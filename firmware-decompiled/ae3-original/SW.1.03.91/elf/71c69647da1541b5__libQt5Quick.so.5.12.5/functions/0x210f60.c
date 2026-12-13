@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：设置 FromState。
 // rea decompile_all
 // name: QQuickTransition::setFromState
 // address: 0x210f60

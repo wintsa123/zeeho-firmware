@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_time_adj、ASN1_TIME_diff 的调用。
 // rea decompile_all
 // name: X509_cmp_time
 // address: 0x279e68

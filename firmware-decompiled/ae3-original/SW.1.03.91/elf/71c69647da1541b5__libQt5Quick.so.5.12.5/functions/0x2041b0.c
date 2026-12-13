@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneChanged。
 // rea decompile_all
 // name: QQuickRenderControl::sceneChanged
 // address: 0x2041b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_options。
 // rea decompile_all
 // name: <EXTERNAL>::BN_options
 // address: 0x41b5a0

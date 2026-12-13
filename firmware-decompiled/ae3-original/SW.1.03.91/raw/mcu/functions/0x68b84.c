@@ -1,3 +1,4 @@
+// 功能：将 *DAT_00068b90 & 0xdf | (param_1 & 1) << 5 写入 *DAT_00068b90。
 // rea decompile_all
 // name: FUN_00068b84
 // address: 0x68b84

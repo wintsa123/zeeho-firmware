@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_get_length_der、asn1_delete_structure 的调用。
 // rea decompile_all
 // name: asn1_der_decoding2
 // address: 0x1068c4

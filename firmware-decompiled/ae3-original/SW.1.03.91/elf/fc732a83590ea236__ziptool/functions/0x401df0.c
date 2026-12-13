@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_file_set_encryption。
 // rea decompile_all
 // name: <EXTERNAL>::zip_file_set_encryption
 // address: 0x401df0

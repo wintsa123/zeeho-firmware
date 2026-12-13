@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pow。
 // rea decompile_all
 // name: std::pow
 // address: 0x1446d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 findDevice。
 // rea decompile_all
 // name: iMuxFindDevice
 // address: 0x1b8f00

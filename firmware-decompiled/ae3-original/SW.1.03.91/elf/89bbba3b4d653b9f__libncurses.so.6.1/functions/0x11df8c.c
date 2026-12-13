@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scr_init_sp。
 // rea decompile_all
 // name: scr_init
 // address: 0x11df8c

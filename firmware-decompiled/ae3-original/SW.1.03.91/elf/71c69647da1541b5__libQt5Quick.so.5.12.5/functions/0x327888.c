@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::contentWidthChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00327888
 // address: 0x327888

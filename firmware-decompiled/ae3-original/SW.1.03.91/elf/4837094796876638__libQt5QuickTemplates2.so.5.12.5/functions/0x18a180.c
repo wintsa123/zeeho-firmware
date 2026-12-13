@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStateAction::QQuickStateAction。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStateAction::QQuickStateAction
 // address: 0x18a180

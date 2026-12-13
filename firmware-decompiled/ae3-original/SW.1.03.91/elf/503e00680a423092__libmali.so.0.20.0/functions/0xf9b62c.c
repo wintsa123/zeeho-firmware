@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(param_1 + 0xc) >> 10 & 1 的值。
 // rea decompile_all
 // name: FUN_00f9b62c
 // address: 0xf9b62c

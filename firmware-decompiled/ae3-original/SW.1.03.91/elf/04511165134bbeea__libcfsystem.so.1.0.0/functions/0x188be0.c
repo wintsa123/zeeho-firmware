@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_hash_code。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::system::VcdmInternalModuleEnum,std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>,std::__detail::_Select1st,std::hash<mmi::system::VcdmInternalModuleEnum>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_hash_code
 // address: 0x188be0

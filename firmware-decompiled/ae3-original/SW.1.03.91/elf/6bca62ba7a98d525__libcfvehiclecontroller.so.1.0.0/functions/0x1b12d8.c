@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 ObjInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendObjInfoData
 // address: 0x1b12d8

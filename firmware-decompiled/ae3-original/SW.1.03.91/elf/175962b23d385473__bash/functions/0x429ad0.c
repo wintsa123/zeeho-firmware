@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_validfd、internal_error 的调用。
 // rea decompile_all
 // name: xtrace_set
 // address: 0x429ad0

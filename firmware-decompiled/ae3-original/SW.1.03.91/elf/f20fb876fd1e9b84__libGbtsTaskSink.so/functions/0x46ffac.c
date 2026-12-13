@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattSdsReq 消息。
 // rea decompile_all
 // name: CsrBtGattSdsReqSer
 // address: 0x46ffac

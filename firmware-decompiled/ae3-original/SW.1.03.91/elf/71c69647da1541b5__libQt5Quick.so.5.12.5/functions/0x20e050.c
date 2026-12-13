@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureActiveFocus。
 // rea decompile_all
 // name: QQuickTextInput::ensureActiveFocus
 // address: 0x20e050

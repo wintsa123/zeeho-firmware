@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffffe。
 // rea decompile_all
 // name: mmi::audio::AudioManager::requestAudioFocus
 // address: 0x154bd4

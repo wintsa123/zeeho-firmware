@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mbrlen。
 // rea decompile_all
 // name: <EXTERNAL>::mbrlen
 // address: 0x1167e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_qdisc_build_update_request、nl_send_sync 的调用。
 // rea decompile_all
 // name: rtnl_qdisc_update
 // address: 0x13e5f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<true>::__uninit_copy<unsigned_int_const*,unsigned_int*>
 // address: 0x120c90

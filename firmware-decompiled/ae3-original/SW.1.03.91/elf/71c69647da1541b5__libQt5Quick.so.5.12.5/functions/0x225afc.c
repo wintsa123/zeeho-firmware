@@ -1,3 +1,4 @@
+// 功能：构造 QQuickColorAnimation 对象。
 // rea decompile_all
 // name: QQuickColorAnimation::QQuickColorAnimation
 // address: 0x225afc

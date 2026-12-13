@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_EXTENSION_get_object、OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: X509V3_EXT_get
 // address: 0x28adf4

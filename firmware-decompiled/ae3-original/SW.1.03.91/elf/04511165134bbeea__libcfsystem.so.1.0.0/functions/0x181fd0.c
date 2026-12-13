@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：处理 VcdmInternalVersion。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::handleVcdmInternalVersion
 // address: 0x181fd0

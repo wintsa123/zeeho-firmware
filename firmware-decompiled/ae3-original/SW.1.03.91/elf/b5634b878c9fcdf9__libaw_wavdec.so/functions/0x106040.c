@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 bVar4 ^ 0x7f。
 // rea decompile_all
 // name: AudioWAVlinear2alaw
 // address: 0x106040

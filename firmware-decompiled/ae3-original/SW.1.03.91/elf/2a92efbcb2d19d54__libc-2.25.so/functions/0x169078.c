@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sched_yield、_IO_wsetb 的调用。
 // rea decompile_all
 // name: fcloseall
 // address: 0x169078

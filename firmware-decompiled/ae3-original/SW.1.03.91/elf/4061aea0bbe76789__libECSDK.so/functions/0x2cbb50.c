@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、snprintf 的调用。
 // rea decompile_all
 // name: get_my_path
 // address: 0x2cbb50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setsockopt、System_getLastError 的调用。
 // rea decompile_all
 // name: Net_abort
 // address: 0x440cd4

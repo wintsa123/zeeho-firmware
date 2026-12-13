@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012619c。
 // rea decompile_all
 // name: curl_multi_init
 // address: 0x1262e0

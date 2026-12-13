@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTextureList::lock。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTextureList::lock
 // address: 0x1275e0

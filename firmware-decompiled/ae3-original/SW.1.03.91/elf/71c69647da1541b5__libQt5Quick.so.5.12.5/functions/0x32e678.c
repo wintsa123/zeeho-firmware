@@ -1,3 +1,4 @@
+// 功能：QQuickView：处理按键按下事件。
 // rea decompile_all
 // name: QQuickView::keyPressEvent
 // address: 0x32e678

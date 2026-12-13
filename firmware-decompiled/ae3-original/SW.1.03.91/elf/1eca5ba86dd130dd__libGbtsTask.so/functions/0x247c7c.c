@@ -1,3 +1,4 @@
+// 功能：调用 tcsetattr 并返回其结果。
 // rea decompile_all
 // name: my_atexit
 // address: 0x247c7c

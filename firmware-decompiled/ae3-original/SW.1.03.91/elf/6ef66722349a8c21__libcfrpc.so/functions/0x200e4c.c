@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::cancellation_slot::is_connected、all_empty 的调用。
 // rea decompile_all
 // name: FUN_00200e4c
 // address: 0x200e4c

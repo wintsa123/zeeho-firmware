@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pthread_getspecific。
 // rea decompile_all
 // name: FUN_00125448
 // address: 0x125448

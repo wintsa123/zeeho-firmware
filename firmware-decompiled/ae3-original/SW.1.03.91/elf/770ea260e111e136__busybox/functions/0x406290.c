@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sendfile64。
 // rea decompile_all
 // name: <EXTERNAL>::sendfile64
 // address: 0x406290

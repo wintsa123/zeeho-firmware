@@ -1,3 +1,4 @@
+// 功能：发出 QQuickToolTipAttached 的 delayChanged 信号。
 // rea decompile_all
 // name: QQuickToolTipAttached::delayChanged
 // address: 0x1e9320

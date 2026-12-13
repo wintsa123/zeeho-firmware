@@ -1,3 +1,4 @@
+// 功能：调用 libconfig_yyrealloc 并返回其结果。
 // rea decompile_all
 // name: libconfig_yyrealloc
 // address: 0x108b80

@@ -1,3 +1,4 @@
+// 功能：RS485DeviceUpgrade：发送 DataRequest。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::sendDataRequest
 // address: 0x29fc04

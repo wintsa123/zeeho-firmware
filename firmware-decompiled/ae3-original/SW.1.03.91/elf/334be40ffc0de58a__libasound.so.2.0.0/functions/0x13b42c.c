@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0013b20c。
 // rea decompile_all
 // name: snd_config_load_override
 // address: 0x13b42c

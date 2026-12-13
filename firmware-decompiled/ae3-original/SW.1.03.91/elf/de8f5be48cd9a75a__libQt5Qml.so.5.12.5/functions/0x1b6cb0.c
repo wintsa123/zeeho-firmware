@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：发出 Destruction。
 // rea decompile_all
 // name: QQmlContextData::emitDestruction
 // address: 0x1b6cb0

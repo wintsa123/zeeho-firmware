@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、engine_table_doall 的调用。
 // rea decompile_all
 // name: ENGINE_pkey_asn1_find_str
 // address: 0x2b5cd8

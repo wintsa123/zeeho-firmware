@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 PlatformBackingStore。
 // rea decompile_all
 // name: QEglFSIntegration::createPlatformBackingStore
 // address: 0x12db58

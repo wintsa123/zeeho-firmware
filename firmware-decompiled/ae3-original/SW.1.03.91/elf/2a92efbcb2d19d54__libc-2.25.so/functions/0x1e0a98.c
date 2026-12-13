@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nss_lookup_function、_dl_mcount_wrapper_check 的调用。
 // rea decompile_all
 // name: __internal_getnetgrent_r
 // address: 0x1e0a98

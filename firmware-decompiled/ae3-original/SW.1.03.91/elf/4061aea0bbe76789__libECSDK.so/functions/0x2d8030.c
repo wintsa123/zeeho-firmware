@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error、memmove 的调用。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::_M_insert_aux
 // address: 0x2d8030

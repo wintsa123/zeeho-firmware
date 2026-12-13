@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemAt、QQuickMenuPrivate::removeItem 的调用。
 // rea decompile_all
 // name: QQuickMenu::takeItem
 // address: 0x1ae0a8

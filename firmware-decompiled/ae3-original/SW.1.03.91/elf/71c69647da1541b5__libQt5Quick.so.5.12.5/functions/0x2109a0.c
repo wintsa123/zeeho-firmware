@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverPointerEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverPointerEvent
 // address: 0x2109a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thunk_FUN_001f6da4。
 // rea decompile_all
 // name: FUN_001f6db4
 // address: 0x1f6db4

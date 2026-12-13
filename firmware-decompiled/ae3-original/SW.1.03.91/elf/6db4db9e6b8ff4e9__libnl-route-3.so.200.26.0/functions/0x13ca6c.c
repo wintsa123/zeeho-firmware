@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_get 的调用。
 // rea decompile_all
 // name: rtnl_netconf_get_by_idx
 // address: 0x13ca6c

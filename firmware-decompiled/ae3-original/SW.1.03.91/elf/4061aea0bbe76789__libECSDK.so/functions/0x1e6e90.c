@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CustomData。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCustomData
 // address: 0x1e6e90

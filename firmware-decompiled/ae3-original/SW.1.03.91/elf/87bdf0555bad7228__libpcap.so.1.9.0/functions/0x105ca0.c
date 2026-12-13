@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genl_ctrl_search_by_name。
 // rea decompile_all
 // name: <EXTERNAL>::genl_ctrl_search_by_name
 // address: 0x105ca0

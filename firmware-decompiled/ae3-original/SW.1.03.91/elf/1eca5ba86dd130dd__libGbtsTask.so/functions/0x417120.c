@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingClientAbortReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientAbortReqSer
 // address: 0x417120

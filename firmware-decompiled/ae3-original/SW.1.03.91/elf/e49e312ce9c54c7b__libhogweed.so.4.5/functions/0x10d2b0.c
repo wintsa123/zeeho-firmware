@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、__gmpz_sizeinbase 的调用。
 // rea decompile_all
 // name: nettle_rsa_pss_sha384_sign_digest_tr
 // address: 0x10d2b0

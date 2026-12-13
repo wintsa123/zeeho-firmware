@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 particlesPerSecondChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::particlesPerSecondChanged
 // address: 0x1308cc

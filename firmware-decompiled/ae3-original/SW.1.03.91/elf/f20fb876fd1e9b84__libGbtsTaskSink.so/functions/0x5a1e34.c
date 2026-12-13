@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(param_1 + 0x20) + 4) 的值。
 // rea decompile_all
 // name: CsrSbcGetSampleFreq
 // address: 0x5a1e34

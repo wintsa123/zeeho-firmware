@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_stereo_find_predictor、LZCOUNT 的调用。
 // rea decompile_all
 // name: silk_stereo_LR_to_MS
 // address: 0x124a28

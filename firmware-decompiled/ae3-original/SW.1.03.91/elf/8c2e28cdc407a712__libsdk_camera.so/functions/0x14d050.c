@@ -1,3 +1,4 @@
+// 功能：dvr_factory：初始化 Dev。
 // rea decompile_all
 // name: dvr_factory::initializeDev
 // address: 0x14d050

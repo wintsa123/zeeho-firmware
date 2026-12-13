@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x148) 的值。
 // rea decompile_all
 // name: QQuickFlickable::contentItem
 // address: 0x324bbc

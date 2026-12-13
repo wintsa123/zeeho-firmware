@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompRequestSubtitleItem 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompRequestSubtitleItem
 // address: 0x1075e0

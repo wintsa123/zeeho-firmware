@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00706f7c。
 // rea decompile_all
 // name: default_setting_get_pagescanWindow
 // address: 0x54647c

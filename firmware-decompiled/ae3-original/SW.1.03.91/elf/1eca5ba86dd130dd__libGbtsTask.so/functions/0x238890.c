@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_l2cap_pairing_rand，不传入参数。
 // rea decompile_all
 // name: sm_l2cap_pairing_rand
 // address: 0x238890

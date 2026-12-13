@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_cmp_words、bn_sub_words 的调用。
 // rea decompile_all
 // name: bn_mul_high
 // address: 0x298258

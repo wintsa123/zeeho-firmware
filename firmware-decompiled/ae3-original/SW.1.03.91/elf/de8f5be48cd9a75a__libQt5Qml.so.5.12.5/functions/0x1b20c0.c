@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeId。
 // rea decompile_all
 // name: QQmlType::typeId
 // address: 0x1b20c0

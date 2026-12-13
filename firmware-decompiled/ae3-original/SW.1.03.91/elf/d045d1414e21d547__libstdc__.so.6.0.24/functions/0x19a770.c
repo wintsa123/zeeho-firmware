@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wmemset。
 // rea decompile_all
 // name: <EXTERNAL>::wmemset
 // address: 0x19a770

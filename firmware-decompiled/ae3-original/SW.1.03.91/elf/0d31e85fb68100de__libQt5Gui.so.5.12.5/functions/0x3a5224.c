@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：添加 ShaderFromSourceFile。
 // rea decompile_all
 // name: QOpenGLShaderProgram::addShaderFromSourceFile
 // address: 0x3a5224

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、get_last_error 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::socket
 // address: 0x20b414

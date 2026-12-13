@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::audio::AudioManager>::_M_weak_assign<mmi::audio::AudioManager>
 // address: 0x14d960

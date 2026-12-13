@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasAlphaChannel。
 // rea decompile_all
 // name: QPixmap::hasAlphaChannel
 // address: 0x1eec90

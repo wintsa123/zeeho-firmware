@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tbdaddr_is_private_resolvable，不传入参数。
 // rea decompile_all
 // name: tbdaddr_is_private_resolvable
 // address: 0x2401d0

@@ -1,3 +1,4 @@
+// 功能：Muxer：删除 client。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::delete_client
 // address: 0x1acb68

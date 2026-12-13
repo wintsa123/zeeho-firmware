@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currencySymbol，不传入参数。
 // rea decompile_all
 // name: QLocale::currencySymbol
 // address: 0x1864b0

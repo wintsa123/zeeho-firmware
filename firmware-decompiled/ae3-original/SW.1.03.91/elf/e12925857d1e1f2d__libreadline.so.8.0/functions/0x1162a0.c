@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_strindex，不传入参数。
 // rea decompile_all
 // name: _rl_strindex
 // address: 0x1162a0

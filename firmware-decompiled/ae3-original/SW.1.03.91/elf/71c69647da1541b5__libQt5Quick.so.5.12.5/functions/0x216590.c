@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFocusScope。
 // rea decompile_all
 // name: QQuickItem::isFocusScope
 // address: 0x216590

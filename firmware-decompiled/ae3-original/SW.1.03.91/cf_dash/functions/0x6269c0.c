@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::frontcarStartChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006269c0
 // address: 0x6269c0

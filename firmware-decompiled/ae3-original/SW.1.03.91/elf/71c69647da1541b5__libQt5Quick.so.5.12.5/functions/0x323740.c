@@ -1,3 +1,4 @@
+// 功能：调用 QQuickFlickable::contentXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00323740
 // address: 0x323740

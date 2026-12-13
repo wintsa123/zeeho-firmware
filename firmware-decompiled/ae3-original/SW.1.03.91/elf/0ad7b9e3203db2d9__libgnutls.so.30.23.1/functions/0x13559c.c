@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_001ff2f4 的值。
 // rea decompile_all
 // name: gnutls_compression_list
 // address: 0x13559c

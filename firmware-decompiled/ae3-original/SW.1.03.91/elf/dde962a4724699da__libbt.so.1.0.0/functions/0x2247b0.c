@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::bt::PlayMode>::optional<mmi::bt::PlayMode,true>
 // address: 0x2247b0

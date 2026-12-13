@@ -1,3 +1,4 @@
+// 功能：QPixmap：加载 FromData。
 // rea decompile_all
 // name: QPixmap::loadFromData
 // address: 0x2528c8

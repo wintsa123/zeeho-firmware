@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_privacy_aes_hci，不传入参数。
 // rea decompile_all
 // name: sm_privacy_aes_hci
 // address: 0x240ac0

@@ -1,3 +1,4 @@
+// 功能：QQuickStackViewAttached：重置 可见性。
 // rea decompile_all
 // name: QQuickStackViewAttached::resetVisible
 // address: 0x1c9148

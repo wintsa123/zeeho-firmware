@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_add_integer64_elem_set，不传入参数。
 // rea decompile_all
 // name: snd_ctl_add_integer64_elem_set
 // address: 0x136540

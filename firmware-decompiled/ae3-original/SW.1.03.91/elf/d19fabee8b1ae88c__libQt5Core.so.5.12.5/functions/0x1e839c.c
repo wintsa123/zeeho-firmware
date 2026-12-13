@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QString::insert。
 // rea decompile_all
 // name: FUN_001e839c
 // address: 0x1e839c

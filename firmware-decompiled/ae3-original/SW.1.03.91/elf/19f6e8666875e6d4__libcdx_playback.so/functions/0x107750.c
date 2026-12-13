@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompStart 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompStart
 // address: 0x107750

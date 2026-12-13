@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、_Vector_base 的调用。
 // rea decompile_all
 // name: FUN_0036d5ac
 // address: 0x36d5ac

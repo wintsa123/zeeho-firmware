@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Avs2ResetDpb、Avs2ResetFrmBuf 的调用。
 // rea decompile_all
 // name: Avs2DecoderRest
 // address: 0x1029c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _currentStringChunkSize、QByteArray::resize 的调用。
 // rea decompile_all
 // name: QCborStreamReader::_readByteArray_helper
 // address: 0x305afc

@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：注册 CarCmds。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::registerCarCmds
 // address: 0x153ad0

@@ -1,3 +1,4 @@
+// 功能：调用 IdxsubParseIdxFile 并返回其结果。
 // rea decompile_all
 // name: IdxsubParseIdxFile
 // address: 0x103a80

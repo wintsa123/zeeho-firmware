@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SRP_Verify_A_mod_N、SRP_Calc_u 的调用。
 // rea decompile_all
 // name: SRP_generate_server_master_secret
 // address: 0x202810

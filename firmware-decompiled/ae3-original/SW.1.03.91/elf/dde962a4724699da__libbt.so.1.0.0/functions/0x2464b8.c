@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::bt::MusicInfo>,std::allocator<mmi::utils::CFFuture<mmi::bt::MusicInfo>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::MusicInfo>>&>
 // address: 0x2464b8

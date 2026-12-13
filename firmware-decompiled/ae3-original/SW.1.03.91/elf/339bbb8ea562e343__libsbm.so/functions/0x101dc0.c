@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FIFOEnqueue。
 // rea decompile_all
 // name: FIFOEnqueue
 // address: 0x101dc0

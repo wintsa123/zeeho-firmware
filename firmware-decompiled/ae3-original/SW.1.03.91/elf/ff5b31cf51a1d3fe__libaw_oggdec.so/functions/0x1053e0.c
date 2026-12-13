@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001052a8、FUN_001048c0。
 // rea decompile_all
 // name: AudioOGGov_open_callbacks
 // address: 0x1053e0

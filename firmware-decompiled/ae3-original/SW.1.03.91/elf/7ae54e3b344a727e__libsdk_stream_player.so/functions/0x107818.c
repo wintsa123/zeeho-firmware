@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：启动 Display。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::startDisplay
 // address: 0x107818

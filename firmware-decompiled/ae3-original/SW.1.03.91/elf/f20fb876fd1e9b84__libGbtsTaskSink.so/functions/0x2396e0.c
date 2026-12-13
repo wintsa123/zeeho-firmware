@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScLookupPairedType，不传入参数。
 // rea decompile_all
 // name: CsrBtScLookupPairedType
 // address: 0x2396e0

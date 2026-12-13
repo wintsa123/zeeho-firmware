@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketUdpMulticastInterfaceReq 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpMulticastInterfaceReqDes
 // address: 0x5299a8

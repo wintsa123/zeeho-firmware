@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、getaddrinfo 的调用。
 // rea decompile_all
 // name: rexec_af
 // address: 0x1df9a0

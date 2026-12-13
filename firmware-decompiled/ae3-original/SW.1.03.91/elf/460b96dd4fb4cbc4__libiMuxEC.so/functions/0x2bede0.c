@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null 的调用。
 // rea decompile_all
 // name: FUN_002bede0
 // address: 0x2bede0

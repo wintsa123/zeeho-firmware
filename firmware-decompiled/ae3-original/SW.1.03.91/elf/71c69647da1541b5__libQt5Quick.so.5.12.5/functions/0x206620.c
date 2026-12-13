@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObjectType::createProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObjectType::createProperty
 // address: 0x206620

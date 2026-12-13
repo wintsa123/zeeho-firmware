@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __rpc_thread_createerr、dcgettext 的调用。
 // rea decompile_all
 // name: clnttcp_create
 // address: 0x1f2ea8

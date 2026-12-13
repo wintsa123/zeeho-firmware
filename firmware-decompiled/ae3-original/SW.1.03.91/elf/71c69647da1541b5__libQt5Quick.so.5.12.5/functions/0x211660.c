@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 atan。
 // rea decompile_all
 // name: <EXTERNAL>::atan
 // address: 0x211660

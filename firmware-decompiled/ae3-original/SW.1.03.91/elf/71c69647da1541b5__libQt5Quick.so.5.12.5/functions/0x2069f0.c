@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::endLayout。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::endLayout
 // address: 0x2069f0

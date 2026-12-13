@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcAddNotiReq 消息。
 // rea decompile_all
 // name: CsrBtMapcAddNotiReqSer
 // address: 0x4989f4

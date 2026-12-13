@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_dict_set_item，不传入参数。
 // rea decompile_all
 // name: plist_dict_set_item
 // address: 0x18f5d0

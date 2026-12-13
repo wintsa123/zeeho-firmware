@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_read_bits、get_delta_q 的调用。
 // rea decompile_all
 // name: vp8_read_default_quantizers
 // address: 0x106dec

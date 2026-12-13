@@ -1,3 +1,4 @@
+// 功能：QPauseAnimation：更新 CurrentTime。
 // rea decompile_all
 // name: QPauseAnimation::updateCurrentTime
 // address: 0x19b70c

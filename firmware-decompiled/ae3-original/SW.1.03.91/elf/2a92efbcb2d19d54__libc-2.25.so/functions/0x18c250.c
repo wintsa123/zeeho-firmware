@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、_dl_mcount_wrapper_check 的调用。
 // rea decompile_all
 // name: FUN_0018c250
 // address: 0x18c250

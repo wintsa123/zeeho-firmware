@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_is_leaked、_M_clone 的调用。
 // rea decompile_all
 // name: std::string::_Rep::_M_grab
 // address: 0x1f2258

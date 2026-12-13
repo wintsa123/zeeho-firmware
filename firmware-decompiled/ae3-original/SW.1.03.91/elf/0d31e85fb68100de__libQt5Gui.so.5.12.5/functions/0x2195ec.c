@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: QPointingDeviceUniqueId::numericId
 // address: 0x2195ec

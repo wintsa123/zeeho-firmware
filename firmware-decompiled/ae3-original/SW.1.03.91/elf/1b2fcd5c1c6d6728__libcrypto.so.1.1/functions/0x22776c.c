@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_init、ENGINE_get_pkey_meth 的调用。
 // rea decompile_all
 // name: FUN_0022776c
 // address: 0x22776c

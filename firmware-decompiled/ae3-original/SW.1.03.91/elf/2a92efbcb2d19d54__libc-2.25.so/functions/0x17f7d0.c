@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __strtok_r_1c
 // address: 0x17f7d0

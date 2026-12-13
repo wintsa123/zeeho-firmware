@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: noise_shape_get
 // address: 0x1035e8

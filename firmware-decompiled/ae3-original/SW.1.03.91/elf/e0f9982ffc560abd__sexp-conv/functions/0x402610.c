@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_clear 的调用。
 // rea decompile_all
 // name: FUN_00402610
 // address: 0x402610

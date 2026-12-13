@@ -1,3 +1,4 @@
+// 功能：调用 ERR_set_mark 并返回其结果。
 // rea decompile_all
 // name: ERR_set_mark
 // address: 0x197860

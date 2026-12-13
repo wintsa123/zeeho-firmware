@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、rindex 的调用。
 // rea decompile_all
 // name: argp_parse
 // address: 0x1d44f8

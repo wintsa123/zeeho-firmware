@@ -1,3 +1,4 @@
+// 功能：析构 QXmlStreamEntityDeclaration 对象。
 // rea decompile_all
 // name: QXmlStreamEntityDeclaration::~QXmlStreamEntityDeclaration
 // address: 0x189ab0

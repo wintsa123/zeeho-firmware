@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnWidthProvider，不传入参数。
 // rea decompile_all
 // name: QQuickTableView::columnWidthProvider
 // address: 0x20cb60

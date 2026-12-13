@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Showbits、Mp4Getbits 的调用。
 // rea decompile_all
 // name: mp4_rv_depacki_read_14_or_30
 // address: 0x1088a4

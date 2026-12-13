@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QListData::remove 的调用。
 // rea decompile_all
 // name: FUN_0022bb18
 // address: 0x22bb18

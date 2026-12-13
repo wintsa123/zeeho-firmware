@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_rethrow。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_rethrow
 // address: 0x40d7a0

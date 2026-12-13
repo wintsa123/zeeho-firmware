@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompCacheTimeUs 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompCacheTimeUs
 // address: 0x107e90

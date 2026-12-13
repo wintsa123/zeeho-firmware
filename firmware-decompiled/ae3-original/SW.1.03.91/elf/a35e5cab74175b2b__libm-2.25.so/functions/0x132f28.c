@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __log_finite、ABS 的调用。
 // rea decompile_all
 // name: asinh
 // address: 0x132f28

@@ -1,3 +1,4 @@
+// 功能：调用 AmrGetFrameSizeByOffset 并返回其结果。
 // rea decompile_all
 // name: AmrGetFrameSizeByOffset
 // address: 0x10e5f0

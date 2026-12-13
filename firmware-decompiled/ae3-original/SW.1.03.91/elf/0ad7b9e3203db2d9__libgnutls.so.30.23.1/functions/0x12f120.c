@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_check_version。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_check_version
 // address: 0x12f120

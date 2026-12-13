@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 pressAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::pressAction
 // address: 0x3363b4

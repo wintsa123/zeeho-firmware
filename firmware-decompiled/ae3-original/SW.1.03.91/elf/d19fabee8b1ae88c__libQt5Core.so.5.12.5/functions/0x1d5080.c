@@ -1,3 +1,4 @@
+// 功能：QDateTime：判断是否为 Valid。
 // rea decompile_all
 // name: QDateTime::isValid
 // address: 0x1d5080

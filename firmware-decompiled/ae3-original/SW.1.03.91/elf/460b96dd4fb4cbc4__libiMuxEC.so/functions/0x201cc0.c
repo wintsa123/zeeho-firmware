@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_des_cbc、EVP_add_cipher 的调用。
 // rea decompile_all
 // name: SSL_library_init
 // address: 0x201cc0

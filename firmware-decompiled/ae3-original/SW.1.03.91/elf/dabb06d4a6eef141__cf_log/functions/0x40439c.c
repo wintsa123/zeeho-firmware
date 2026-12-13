@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_main 日志“MMI Log main service started...”。
 // rea decompile_all
 // name: FUN_0040439c
 // address: 0x40439c

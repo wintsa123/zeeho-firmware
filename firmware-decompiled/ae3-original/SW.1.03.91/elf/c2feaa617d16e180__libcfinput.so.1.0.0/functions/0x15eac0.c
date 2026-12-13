@@ -1,3 +1,4 @@
+// 功能：获取与当前对象共享所有权的指针。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::input::InputManagerClient>::shared_from_this
 // address: 0x15eac0

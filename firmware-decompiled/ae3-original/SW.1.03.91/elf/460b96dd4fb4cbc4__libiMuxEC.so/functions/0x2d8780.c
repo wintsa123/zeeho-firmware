@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_size、ERR_put_error 的调用。
 // rea decompile_all
 // name: RSA_verify_ASN1_OCTET_STRING
 // address: 0x2d8780

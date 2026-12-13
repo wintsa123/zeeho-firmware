@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previousNode。
 // rea decompile_all
 // name: QMapNodeBase::previousNode
 // address: 0x18b570

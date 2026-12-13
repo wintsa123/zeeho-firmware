@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMutex::lock。
 // rea decompile_all
 // name: <EXTERNAL>::QMutex::lock
 // address: 0x11d850

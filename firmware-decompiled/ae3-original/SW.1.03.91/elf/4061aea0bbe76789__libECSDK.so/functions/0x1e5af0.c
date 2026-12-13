@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GrantCacheExtensions，不传入参数。
 // rea decompile_all
 // name: GrantCacheExtensions
 // address: 0x1e5af0

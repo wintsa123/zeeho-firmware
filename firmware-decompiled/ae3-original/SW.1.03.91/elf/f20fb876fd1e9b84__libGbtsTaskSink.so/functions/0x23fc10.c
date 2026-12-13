@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_is_ulp_link_authenticated，不传入参数。
 // rea decompile_all
 // name: dm_sm_is_ulp_link_authenticated
 // address: 0x23fc10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkDataCreate，不传入参数。
 // rea decompile_all
 // name: CsrMblkDataCreate
 // address: 0x245ba0

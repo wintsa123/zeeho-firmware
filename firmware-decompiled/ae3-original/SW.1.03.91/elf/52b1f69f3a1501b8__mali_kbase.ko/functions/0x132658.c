@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_backend_nr_atoms_on_slot 的调用。
 // rea decompile_all
 // name: kbase_job_slot_hardstop
 // address: 0x132658

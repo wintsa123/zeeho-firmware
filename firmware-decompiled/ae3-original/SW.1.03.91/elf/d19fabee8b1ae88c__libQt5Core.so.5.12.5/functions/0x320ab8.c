@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：添加 ExtraNamespaceDeclaration。
 // rea decompile_all
 // name: QXmlStreamReader::addExtraNamespaceDeclaration
 // address: 0x320ab8

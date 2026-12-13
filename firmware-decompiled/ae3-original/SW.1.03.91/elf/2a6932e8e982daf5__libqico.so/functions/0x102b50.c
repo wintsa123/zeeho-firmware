@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::setPixel。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::setPixel
 // address: 0x102b50

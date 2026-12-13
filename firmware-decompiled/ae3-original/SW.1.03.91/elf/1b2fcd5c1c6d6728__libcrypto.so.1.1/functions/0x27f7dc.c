@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_0027f7dc
 // address: 0x27f7dc

@@ -1,3 +1,4 @@
+// 功能：调用 sw_SearchStartcode 并返回其结果。
 // rea decompile_all
 // name: sw_SearchStartcode
 // address: 0x103de0

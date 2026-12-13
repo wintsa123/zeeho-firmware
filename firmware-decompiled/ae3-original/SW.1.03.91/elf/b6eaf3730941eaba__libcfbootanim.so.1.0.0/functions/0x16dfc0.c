@@ -1,3 +1,4 @@
+// 功能：构造 BootAnimationManagerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationManagerRpcClientListener::BootAnimationManagerRpcClientListener
 // address: 0x16dfc0

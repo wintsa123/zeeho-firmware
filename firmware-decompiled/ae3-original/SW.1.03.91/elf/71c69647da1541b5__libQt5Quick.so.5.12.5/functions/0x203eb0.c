@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegExp::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QRegExp::isEmpty
 // address: 0x203eb0

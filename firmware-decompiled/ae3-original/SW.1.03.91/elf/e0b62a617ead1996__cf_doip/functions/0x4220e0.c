@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、allocator 的调用。
 // rea decompile_all
 // name: FUN_004220e0
 // address: 0x4220e0

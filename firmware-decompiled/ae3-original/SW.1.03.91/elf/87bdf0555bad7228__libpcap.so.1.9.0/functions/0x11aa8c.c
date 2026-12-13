@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __isoc99_sscanf、strdup 的调用。
 // rea decompile_all
 // name: pcap_nametoportrange
 // address: 0x11aa8c

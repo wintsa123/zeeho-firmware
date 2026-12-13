@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::bad_alloc::~bad_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::std::bad_alloc::~bad_alloc
 // address: 0x1e5730

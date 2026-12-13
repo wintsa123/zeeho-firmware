@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 aboot_tiny_init。
 // rea decompile_all
 // name: <EXTERNAL>::aboot_tiny_init
 // address: 0x231a30

@@ -1,3 +1,4 @@
+// 功能：读取 ring_path。
 // rea decompile_all
 // name: read_ring_path
 // address: 0x23f600

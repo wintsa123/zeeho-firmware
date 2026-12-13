@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_read。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_read
 // address: 0x11d9e0

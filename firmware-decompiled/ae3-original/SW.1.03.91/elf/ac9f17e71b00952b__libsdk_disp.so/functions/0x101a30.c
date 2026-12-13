@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hwd_screen1_init。
 // rea decompile_all
 // name: android::HwDisplay::hwd_screen1_init
 // address: 0x101a30

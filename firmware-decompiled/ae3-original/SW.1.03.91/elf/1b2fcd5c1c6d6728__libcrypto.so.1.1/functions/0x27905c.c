@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_EXTENSION_get_critical
 // address: 0x27905c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumblerView 的 modelChanged 信号。
 // rea decompile_all
 // name: QQuickTumblerView::modelChanged
 // address: 0x124618

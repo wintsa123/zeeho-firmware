@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001062f0。
 // rea decompile_all
 // name: fjson_object_array_get_idx
 // address: 0x1034fc

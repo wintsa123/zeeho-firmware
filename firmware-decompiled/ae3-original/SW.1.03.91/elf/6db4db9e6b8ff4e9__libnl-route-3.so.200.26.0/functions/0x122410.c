@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001220dc。
 // rea decompile_all
 // name: rtnl_meta_value_alloc_int
 // address: 0x122410

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCustomKey1。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getCustomKey1
 // address: 0x1948d0

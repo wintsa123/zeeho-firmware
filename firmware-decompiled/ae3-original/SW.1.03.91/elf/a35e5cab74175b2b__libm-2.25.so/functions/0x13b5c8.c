@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS 的调用。
 // rea decompile_all
 // name: __exp2_finite
 // address: 0x13b5c8

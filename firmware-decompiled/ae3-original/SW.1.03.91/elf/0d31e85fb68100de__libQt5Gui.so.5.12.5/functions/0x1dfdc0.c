@@ -1,3 +1,4 @@
+// 功能：将调用转交给 primaryScreen，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::primaryScreen
 // address: 0x1dfdc0

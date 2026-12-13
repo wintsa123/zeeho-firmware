@@ -1,3 +1,4 @@
+// 功能：Object：设置 ArrayLength。
 // rea decompile_all
 // name: QV4::Object::setArrayLength
 // address: 0x237438

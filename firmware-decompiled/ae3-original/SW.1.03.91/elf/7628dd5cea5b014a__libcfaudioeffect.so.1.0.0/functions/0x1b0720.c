@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::size
 // address: 0x1b0720

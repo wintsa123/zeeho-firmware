@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 AntiTheftInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendAntiTheftInfo
 // address: 0x181590

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 preeditTextChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::preeditTextChanged
 // address: 0x311b38

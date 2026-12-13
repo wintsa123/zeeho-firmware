@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumblerView::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumblerView::componentComplete
 // address: 0x110280

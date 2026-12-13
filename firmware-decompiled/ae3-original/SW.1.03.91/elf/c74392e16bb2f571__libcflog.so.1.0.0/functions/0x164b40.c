@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__invoke_impl<void,void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>
 // address: 0x164b40
