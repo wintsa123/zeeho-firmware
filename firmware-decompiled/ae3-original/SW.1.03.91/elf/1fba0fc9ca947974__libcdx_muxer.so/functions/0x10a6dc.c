@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: stblGetStcoTagSize
 // address: 0x10a6dc

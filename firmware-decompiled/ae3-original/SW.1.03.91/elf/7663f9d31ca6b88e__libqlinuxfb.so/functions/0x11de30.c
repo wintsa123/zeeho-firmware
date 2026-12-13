@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Set_Default_Properties，不传入参数。
 // rea decompile_all
 // name: FT_Set_Default_Properties
 // address: 0x11de30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0012819c、FUN_001260e8。
 // rea decompile_all
 // name: curl_multi_socket_action
 // address: 0x12845c

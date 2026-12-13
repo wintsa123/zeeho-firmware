@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getCrsTakeOverReqInfo request”。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::getCrsTakeOverReqInfo
 // address: 0x1a6da0

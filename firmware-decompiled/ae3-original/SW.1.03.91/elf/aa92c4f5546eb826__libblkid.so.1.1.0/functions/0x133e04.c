@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 blkid_partlist_devno_to_partition。
 // rea decompile_all
 // name: FUN_00133e04
 // address: 0x133e04

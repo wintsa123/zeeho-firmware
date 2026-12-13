@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::~vector
 // address: 0x16133c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListIterate、CsrBtGattUnsetPrivateAdvParams 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivatePeripheralReq
 // address: 0x57e9e4

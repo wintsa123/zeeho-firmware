@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::empty
 // address: 0x2a55e0

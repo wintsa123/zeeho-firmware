@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dsd_over_pcm
 // address: 0x1046a8

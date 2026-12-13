@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Camellia_encrypt、Camellia_decrypt 的调用。
 // rea decompile_all
 // name: Camellia_ecb_encrypt
 // address: 0x1adbdc

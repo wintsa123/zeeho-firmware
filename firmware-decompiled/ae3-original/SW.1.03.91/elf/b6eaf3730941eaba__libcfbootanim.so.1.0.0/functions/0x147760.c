@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stbi_is_hdr_from_file，不传入参数。
 // rea decompile_all
 // name: stbi_is_hdr_from_file
 // address: 0x147760

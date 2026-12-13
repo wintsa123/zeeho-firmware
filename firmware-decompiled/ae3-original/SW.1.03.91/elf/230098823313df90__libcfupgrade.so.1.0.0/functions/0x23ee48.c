@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 LocalUpgradeAWhenStartup。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkLocalUpgradeAWhenStartup
 // address: 0x23ee48

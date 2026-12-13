@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>>::destroy<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>
 // address: 0x146f60

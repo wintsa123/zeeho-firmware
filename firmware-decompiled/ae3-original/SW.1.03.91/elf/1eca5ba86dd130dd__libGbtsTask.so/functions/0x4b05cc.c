@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppDataCfm 消息。
 // rea decompile_all
 // name: CsrBtSppDataCfmSer
 // address: 0x4b05cc

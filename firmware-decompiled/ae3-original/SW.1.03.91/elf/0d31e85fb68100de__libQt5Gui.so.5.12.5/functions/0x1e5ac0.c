@@ -1,3 +1,4 @@
+// 功能：QImageIOHandler：设置 Device。
 // rea decompile_all
 // name: QImageIOHandler::setDevice
 // address: 0x1e5ac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_PurgeCacheResourceRecord，不传入参数。
 // rea decompile_all
 // name: mDNS_PurgeCacheResourceRecord
 // address: 0x1e8530

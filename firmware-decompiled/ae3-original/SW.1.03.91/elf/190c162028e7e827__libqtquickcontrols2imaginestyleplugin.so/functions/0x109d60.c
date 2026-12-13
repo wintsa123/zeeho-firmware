@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAttachedObject::QQuickAttachedObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAttachedObject::QQuickAttachedObject
 // address: 0x109d60

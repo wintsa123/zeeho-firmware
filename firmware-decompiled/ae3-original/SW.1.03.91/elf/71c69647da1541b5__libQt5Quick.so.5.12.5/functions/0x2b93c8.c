@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemPrivate::siblingOrderChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickItem::stackAfter
 // address: 0x2b93c8

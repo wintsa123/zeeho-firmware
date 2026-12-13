@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 quote_string_for_globbing、glob_filename 的调用。
 // rea decompile_all
 // name: shell_glob_filename
 // address: 0x44e740

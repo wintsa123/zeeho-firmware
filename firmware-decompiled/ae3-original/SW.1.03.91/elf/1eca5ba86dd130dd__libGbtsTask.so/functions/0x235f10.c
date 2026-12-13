@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetServiceUuidType，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetServiceUuidType
 // address: 0x235f10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 epoll_ctl。
 // rea decompile_all
 // name: <EXTERNAL>::epoll_ctl
 // address: 0x10d930

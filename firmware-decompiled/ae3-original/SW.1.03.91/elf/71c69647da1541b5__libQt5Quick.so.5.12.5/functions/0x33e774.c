@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::setPos、QTouchEvent::TouchPoint::setScenePos 的调用。
 // rea decompile_all
 // name: FUN_0033e774
 // address: 0x33e774

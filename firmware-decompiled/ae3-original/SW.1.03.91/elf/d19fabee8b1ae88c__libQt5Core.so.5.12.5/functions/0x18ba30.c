@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupThreadData。
 // rea decompile_all
 // name: QCoreApplicationPrivate::cleanupThreadData
 // address: 0x18ba30

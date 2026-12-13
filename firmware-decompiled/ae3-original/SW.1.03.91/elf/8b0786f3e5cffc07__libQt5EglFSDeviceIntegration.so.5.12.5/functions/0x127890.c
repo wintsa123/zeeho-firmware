@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLTextureBlitter::blit。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLTextureBlitter::blit
 // address: 0x127890

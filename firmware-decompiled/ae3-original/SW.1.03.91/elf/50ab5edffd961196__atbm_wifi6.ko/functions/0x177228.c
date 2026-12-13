@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sdio_release_host 的调用。
 // rea decompile_all
 // name: FUN_00177228
 // address: 0x177228

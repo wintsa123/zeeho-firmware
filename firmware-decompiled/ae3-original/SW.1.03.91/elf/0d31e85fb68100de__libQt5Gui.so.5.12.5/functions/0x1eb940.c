@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateRadialGradientShader。
 // rea decompile_all
 // name: QPdfEnginePrivate::generateRadialGradientShader
 // address: 0x1eb940

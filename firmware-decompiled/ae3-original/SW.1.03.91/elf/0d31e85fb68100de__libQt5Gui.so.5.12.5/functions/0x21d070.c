@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0021cfa0。
 // rea decompile_all
 // name: QInputMethod::cursorRectangle
 // address: 0x21d070

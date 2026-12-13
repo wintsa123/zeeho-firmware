@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQStringNoThrow、QV8Engine::startTimer 的调用。
 // rea decompile_all
 // name: FUN_00329cc0
 // address: 0x329cc0

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CheckSN。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCheckSN
 // address: 0x217048

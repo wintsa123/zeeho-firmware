@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::wifi::P2pGoProfile>::_M_construct<mmi::wifi::P2pGoProfile>
 // address: 0x1a7a5c

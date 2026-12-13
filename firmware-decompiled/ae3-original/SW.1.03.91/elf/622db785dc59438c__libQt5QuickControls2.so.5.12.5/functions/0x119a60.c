@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pathChanged。
 // rea decompile_all
 // name: QQuickTumblerView::pathChanged
 // address: 0x119a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__int_to_char<wchar_t,unsigned_long_long>
 // address: 0x1e9880

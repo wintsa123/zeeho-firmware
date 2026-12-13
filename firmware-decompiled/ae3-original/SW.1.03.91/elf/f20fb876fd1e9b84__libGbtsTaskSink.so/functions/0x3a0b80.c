@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtGetTotalNumberOfItemsCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetTotalNumberOfItemsReqHandler
 // address: 0x3a0b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 worldMatrixEnabled。
 // rea decompile_all
 // name: QPainter::worldMatrixEnabled
 // address: 0x1e0d10

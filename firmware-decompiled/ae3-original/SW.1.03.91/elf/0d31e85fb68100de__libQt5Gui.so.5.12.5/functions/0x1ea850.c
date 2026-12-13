@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closestAcceptableGeometry。
 // rea decompile_all
 // name: QPlatformWindow::closestAcceptableGeometry
 // address: 0x1ea850

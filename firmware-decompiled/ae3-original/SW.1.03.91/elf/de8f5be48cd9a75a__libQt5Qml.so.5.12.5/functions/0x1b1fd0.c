@@ -1,3 +1,4 @@
+// 功能：将调用转交给 line。
 // rea decompile_all
 // name: QQmlError::line
 // address: 0x1b1fd0

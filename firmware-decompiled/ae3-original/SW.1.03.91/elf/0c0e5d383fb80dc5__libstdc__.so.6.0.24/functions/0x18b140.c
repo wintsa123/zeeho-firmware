@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_delete__，不传入参数。
 // rea decompile_all
 // name: operator.delete[]
 // address: 0x18b140

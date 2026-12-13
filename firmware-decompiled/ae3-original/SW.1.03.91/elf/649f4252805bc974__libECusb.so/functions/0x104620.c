@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_handle_transfer_cancellation，不传入参数。
 // rea decompile_all
 // name: usbi_handle_transfer_cancellation
 // address: 0x104620

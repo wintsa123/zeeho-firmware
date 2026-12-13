@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 time4GChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::time4GChanged
 // address: 0x6cb4b8

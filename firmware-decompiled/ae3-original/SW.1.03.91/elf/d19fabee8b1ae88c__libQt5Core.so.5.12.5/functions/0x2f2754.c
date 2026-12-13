@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002fa6f4。
 // rea decompile_all
 // name: QAssociativeIterable::const_iterator::operator+=
 // address: 0x2f2754

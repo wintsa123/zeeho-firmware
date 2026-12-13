@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPopup::metaObject
 // address: 0x1b72e4

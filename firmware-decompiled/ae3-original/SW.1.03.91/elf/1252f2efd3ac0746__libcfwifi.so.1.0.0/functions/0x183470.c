@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::remove<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,char>
 // address: 0x183470

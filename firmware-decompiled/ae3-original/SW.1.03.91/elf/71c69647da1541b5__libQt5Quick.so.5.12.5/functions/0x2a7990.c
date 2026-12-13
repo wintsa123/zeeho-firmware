@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：检查是否具有 ExclusiveGrabber。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::hasExclusiveGrabber
 // address: 0x2a7990

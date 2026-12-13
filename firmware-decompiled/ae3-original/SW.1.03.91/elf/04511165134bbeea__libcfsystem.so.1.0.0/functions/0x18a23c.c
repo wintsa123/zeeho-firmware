@@ -1,3 +1,4 @@
+// 功能：SystemManager：加载 SystemInfoFromFile。
 // rea decompile_all
 // name: mmi::system::SystemManager::loadSystemInfoFromFile
 // address: 0x18a23c

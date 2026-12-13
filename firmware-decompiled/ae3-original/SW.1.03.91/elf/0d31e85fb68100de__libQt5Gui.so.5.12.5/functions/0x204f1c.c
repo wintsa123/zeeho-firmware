@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 DefaultFormat。
 // rea decompile_all
 // name: QSurfaceFormat::setDefaultFormat
 // address: 0x204f1c

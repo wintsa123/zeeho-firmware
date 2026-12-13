@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isChecked。
 // rea decompile_all
 // name: QQuickAbstractButton::isChecked
 // address: 0x1844d0

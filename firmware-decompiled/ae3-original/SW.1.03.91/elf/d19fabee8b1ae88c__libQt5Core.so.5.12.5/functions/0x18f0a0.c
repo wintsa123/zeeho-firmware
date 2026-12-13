@@ -1,3 +1,4 @@
+// 功能：将调用转交给 begin。
 // rea decompile_all
 // name: QAssociativeIterable::const_iterator::begin
 // address: 0x18f0a0

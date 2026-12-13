@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::backgroundChanged
 // address: 0x1e845c

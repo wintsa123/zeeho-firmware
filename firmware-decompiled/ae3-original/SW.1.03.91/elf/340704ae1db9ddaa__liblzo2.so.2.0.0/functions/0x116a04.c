@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00117628 的值。
 // rea decompile_all
 // name: lzo_get_crc32_table
 // address: 0x116a04

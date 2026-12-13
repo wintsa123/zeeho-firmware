@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_bwexpander_32、silk_LPC_inverse_pred_gain 的调用。
 // rea decompile_all
 // name: silk_NLSF2A
 // address: 0x11d440

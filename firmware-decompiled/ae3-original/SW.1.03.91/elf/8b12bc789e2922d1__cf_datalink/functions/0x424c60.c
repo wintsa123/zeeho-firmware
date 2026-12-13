@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::__cxx11::string::_M_append 的调用。
 // rea decompile_all
 // name: FUN_00424c60
 // address: 0x424c60

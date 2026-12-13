@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_read_png。
 // rea decompile_all
 // name: <EXTERNAL>::png_read_png
 // address: 0x4061a0

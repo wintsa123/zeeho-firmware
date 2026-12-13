@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2flags。
 // rea decompile_all
 // name: rtnl_link_can_str2ctrlmode
 // address: 0x12a17c

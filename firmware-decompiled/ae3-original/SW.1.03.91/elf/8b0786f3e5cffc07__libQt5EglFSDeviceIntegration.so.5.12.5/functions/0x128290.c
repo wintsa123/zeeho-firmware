@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createPlatformSystemTrayIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createPlatformSystemTrayIcon
 // address: 0x128290

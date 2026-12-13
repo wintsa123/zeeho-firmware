@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DoIpService 日志“RPC initialized.”。
 // rea decompile_all
 // name: FUN_00413690
 // address: 0x413690

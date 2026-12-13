@@ -1,3 +1,4 @@
+// 功能：QThread：设置 StackSize。
 // rea decompile_all
 // name: QThread::setStackSize
 // address: 0x18dff0

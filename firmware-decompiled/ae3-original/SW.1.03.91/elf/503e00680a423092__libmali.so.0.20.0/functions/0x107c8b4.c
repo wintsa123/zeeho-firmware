@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string、out_of_range::out_of_range 的调用。
 // rea decompile_all
 // name: std::__throw_out_of_range
 // address: 0x107c8b4

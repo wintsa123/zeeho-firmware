@@ -1,3 +1,4 @@
+// 功能：调用 set3ALock 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::set3ALock
 // address: 0x11fbb0

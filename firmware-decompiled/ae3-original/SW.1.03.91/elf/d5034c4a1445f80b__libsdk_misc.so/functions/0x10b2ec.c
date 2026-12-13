@@ -1,3 +1,4 @@
+// 功能：析构 VectorImpl 对象。
 // rea decompile_all
 // name: android::VectorImpl::~VectorImpl
 // address: 0x10b2ec

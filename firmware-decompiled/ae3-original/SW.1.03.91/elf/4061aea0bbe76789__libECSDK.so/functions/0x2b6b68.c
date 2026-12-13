@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access 的调用。
 // rea decompile_all
 // name: EC_FileExists
 // address: 0x2b6b68

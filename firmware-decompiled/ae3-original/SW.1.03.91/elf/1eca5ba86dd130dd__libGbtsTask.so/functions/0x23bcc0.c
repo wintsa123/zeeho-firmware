@@ -1,3 +1,4 @@
+// 功能：处理 AvGetConfigurationInd。
 // rea decompile_all
 // name: handleAvGetConfigurationInd
 // address: 0x23bcc0

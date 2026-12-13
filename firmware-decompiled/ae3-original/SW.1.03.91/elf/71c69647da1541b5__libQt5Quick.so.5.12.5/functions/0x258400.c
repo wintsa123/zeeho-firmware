@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：设置 RelativeY。
 // rea decompile_all
 // name: QQuickCurve::setRelativeY
 // address: 0x258400

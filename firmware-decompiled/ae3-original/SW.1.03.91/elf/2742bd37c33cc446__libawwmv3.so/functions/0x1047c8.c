@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPfree、Vc1DecCtxExit 的调用。
 // rea decompile_all
 // name: Destroy
 // address: 0x1047c8

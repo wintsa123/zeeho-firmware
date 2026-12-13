@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：设置 SourceSize。
 // rea decompile_all
 // name: QQuickImageBase::setSourceSize
 // address: 0x31a3c0

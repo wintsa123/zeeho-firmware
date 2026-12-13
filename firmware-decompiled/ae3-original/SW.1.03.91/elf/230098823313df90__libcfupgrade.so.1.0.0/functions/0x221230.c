@@ -1,3 +1,4 @@
+// 功能：构造 ComponentInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::ComponentInfo::ComponentInfo
 // address: 0x221230

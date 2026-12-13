@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：读取 WindowSystemEvent。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::getWindowSystemEvent
 // address: 0x1f70d4

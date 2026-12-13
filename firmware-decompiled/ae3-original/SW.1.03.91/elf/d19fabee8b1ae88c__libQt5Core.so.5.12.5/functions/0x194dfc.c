@@ -1,3 +1,4 @@
+// 功能：读取 QVariantAnimation 的时长。
 // rea decompile_all
 // name: QVariantAnimation::duration
 // address: 0x194dfc

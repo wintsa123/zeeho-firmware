@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509V3_section_free。
 // rea decompile_all
 // name: X509V3_section_free
 // address: 0x196260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sha1_digest、nettle_dsa_sign 的调用。
 // rea decompile_all
 // name: nettle_dsa_sha1_sign
 // address: 0x10e7a8

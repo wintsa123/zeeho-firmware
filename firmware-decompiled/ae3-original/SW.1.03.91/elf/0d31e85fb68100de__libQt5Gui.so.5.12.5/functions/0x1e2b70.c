@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Y。
 // rea decompile_all
 // name: QWindow::setY
 // address: 0x1e2b70

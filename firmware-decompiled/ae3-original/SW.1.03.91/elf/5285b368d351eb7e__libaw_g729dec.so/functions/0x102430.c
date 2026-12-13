@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Residu，不传入参数。
 // rea decompile_all
 // name: Residu
 // address: 0x102430

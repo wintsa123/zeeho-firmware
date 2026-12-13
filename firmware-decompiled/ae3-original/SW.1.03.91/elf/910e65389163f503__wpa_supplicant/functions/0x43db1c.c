@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (int)lVar10 分派处理分支。
 // rea decompile_all
 // name: FUN_0043db1c
 // address: 0x43db1c

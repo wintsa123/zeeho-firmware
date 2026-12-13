@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_str2num。
 // rea decompile_all
 // name: <EXTERNAL>::es_str2num
 // address: 0x40dd60

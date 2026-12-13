@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Function::sourceLocation，不传入参数。
 // rea decompile_all
 // name: QV4::FunctionObject::sourceLocation
 // address: 0x22bb7c

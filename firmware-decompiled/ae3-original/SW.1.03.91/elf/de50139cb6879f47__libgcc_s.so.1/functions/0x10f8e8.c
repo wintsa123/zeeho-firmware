@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_001233f0 的操作。
 // rea decompile_all
 // name: __register_frame_info_bases
 // address: 0x10f8e8

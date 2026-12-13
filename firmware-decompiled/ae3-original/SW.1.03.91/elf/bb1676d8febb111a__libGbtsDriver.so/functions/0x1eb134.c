@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_goc_dir、sprintf 的调用。
 // rea decompile_all
 // name: config_init_bcm
 // address: 0x1eb134

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerSet、gettimeofday 的调用。
 // rea decompile_all
 // name: Start_WatchDog_Thread
 // address: 0x246b94

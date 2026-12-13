@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSniffSubRatingInd 消息。
 // rea decompile_all
 // name: CsrBtCmSniffSubRatingIndSer
 // address: 0x442aac

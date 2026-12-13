@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLocationLineAndColumn。
 // rea decompile_all
 // name: Json::OurReader::getLocationLineAndColumn
 // address: 0x18ec60

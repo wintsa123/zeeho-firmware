@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 clipChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::clipChanged
 // address: 0x1b75e4

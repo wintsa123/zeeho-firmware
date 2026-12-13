@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_copy<std::allocator<unsigned_int>>
 // address: 0x1e6dc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“getSystemPowerStatus”。
 // rea decompile_all
 // name: mmi::power::PowerManager::getSystemPowerStatus
 // address: 0x154ba0

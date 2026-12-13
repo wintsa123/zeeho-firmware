@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _nettle_sha512_compress
 // address: 0x11be58

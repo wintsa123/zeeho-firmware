@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_bits_left、show_bits 的调用。
 // rea decompile_all
 // name: HevcMoreRbspData
 // address: 0x114b3c

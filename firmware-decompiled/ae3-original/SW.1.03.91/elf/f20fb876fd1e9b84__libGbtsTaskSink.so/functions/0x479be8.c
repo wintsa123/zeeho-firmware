@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgAudioDisconnectInd 消息。
 // rea decompile_all
 // name: CsrBtHfgAudioDisconnectIndSer
 // address: 0x479be8

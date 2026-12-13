@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fgets_unlocked。
 // rea decompile_all
 // name: <EXTERNAL>::fgets_unlocked
 // address: 0x1020e0

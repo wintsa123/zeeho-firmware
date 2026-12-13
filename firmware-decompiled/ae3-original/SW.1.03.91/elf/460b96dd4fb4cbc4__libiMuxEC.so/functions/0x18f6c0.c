@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DES_decrypt3。
 // rea decompile_all
 // name: DES_decrypt3
 // address: 0x18f6c0

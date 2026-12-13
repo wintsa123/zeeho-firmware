@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HMAC_CTX_cleanup。
 // rea decompile_all
 // name: HMAC_CTX_cleanup
 // address: 0x194560

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 mirrorChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::mirrorChanged
 // address: 0x31a2c8

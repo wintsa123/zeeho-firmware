@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickingChanged。
 // rea decompile_all
 // name: QQuickPathView::flickingChanged
 // address: 0x205170

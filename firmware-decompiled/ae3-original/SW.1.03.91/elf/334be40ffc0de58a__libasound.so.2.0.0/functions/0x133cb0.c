@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_interval_refine_first，不传入参数。
 // rea decompile_all
 // name: snd1_interval_refine_first
 // address: 0x133cb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plc_rx，不传入参数。
 // rea decompile_all
 // name: plc_rx
 // address: 0x243750

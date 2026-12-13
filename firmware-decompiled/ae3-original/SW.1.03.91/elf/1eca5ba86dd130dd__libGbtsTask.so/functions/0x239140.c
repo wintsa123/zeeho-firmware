@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpImagingServerGetImagePropertiesHeaderResHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerGetImagePropertiesHeaderResHandler
 // address: 0x239140

@@ -1,3 +1,4 @@
+// 功能：写入 passkey。
 // rea decompile_all
 // name: write_passkey
 // address: 0x248fd4

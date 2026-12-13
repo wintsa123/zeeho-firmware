@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：设置 LoopCount。
 // rea decompile_all
 // name: QQuickAnimatedNode::setLoopCount
 // address: 0x119d1c

@@ -1,3 +1,4 @@
+// 功能：构造 SearchVehicleStrategy 对象。
 // rea decompile_all
 // name: mmi::audio::SearchVehicleStrategy::SearchVehicleStrategy
 // address: 0x1f78b4

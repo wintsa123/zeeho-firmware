@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_DeleteException 的调用。
 // rea decompile_all
 // name: __cxa_tm_cleanup
 // address: 0x18fc88

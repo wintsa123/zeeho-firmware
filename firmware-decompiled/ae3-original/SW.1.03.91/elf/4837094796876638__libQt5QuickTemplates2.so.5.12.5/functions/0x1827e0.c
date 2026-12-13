@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 Spacing。
 // rea decompile_all
 // name: QQuickControl::resetSpacing
 // address: 0x1827e0

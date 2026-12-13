@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enabledChanged。
 // rea decompile_all
 // name: QQuickBehavior::enabledChanged
 // address: 0x210a00

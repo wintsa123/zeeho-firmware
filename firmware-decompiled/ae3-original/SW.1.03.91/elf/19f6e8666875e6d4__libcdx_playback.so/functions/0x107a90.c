@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderSetShowTimeAdjustment 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderSetShowTimeAdjustment
 // address: 0x107a90

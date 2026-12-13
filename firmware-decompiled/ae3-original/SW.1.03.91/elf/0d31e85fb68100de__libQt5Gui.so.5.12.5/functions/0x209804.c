@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：隐藏 ModalWindow。
 // rea decompile_all
 // name: QGuiApplicationPrivate::hideModalWindow
 // address: 0x209804

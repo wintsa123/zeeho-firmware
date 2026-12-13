@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::currentFrame。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::currentFrame
 // address: 0x209b30

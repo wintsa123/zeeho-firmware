@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualPosition。
 // rea decompile_all
 // name: QQuickRangeSliderNode::visualPosition
 // address: 0x185100

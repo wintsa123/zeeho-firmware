@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::wheelEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::wheelEvent
 // address: 0x1311d0

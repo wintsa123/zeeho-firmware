@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::detail::thread_group<std::allocator<void>>::item>>::deallocate
 // address: 0x1f4d14

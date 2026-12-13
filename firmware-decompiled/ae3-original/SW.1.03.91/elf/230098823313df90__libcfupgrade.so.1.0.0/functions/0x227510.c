@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryGetDownloadResult。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::tryGetDownloadResult
 // address: 0x227510

@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_backward<false,false,std::random_access_iterator_tag>::__copy_move_b<std::_Bit_iterator,std::_Bit_iterator>
 // address: 0x1b64d0

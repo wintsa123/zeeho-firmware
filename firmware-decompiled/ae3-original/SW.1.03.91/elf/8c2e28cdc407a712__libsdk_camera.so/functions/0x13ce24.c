@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 CameraManager。
 // rea decompile_all
 // name: android::CameraHardware::setCameraManager
 // address: 0x13ce24

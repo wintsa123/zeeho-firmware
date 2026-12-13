@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimation::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimation::qt_metacall
 // address: 0x11dc10

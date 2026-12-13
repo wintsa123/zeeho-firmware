@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrLogTechInfoRegister，不传入参数。
 // rea decompile_all
 // name: CsrBtAppLogApply
 // address: 0x354ff4

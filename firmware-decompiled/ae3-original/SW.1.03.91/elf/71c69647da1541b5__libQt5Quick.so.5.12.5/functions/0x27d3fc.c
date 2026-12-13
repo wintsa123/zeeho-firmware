@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 SubSourceRect。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setSubSourceRect
 // address: 0x27d3fc

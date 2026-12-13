@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJS::Lexer::Lexer、QQmlJS::Lexer::setCode 的调用。
 // rea decompile_all
 // name: QmlIR::IRBuilder::generateFromQml
 // address: 0x1f4584

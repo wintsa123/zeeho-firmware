@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::clear
 // address: 0x161dac

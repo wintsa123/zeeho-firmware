@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_from_this、LooperRoster::postMessage 的调用。
 // rea decompile_all
 // name: mmi::utils::Message::post
 // address: 0x13bbbc

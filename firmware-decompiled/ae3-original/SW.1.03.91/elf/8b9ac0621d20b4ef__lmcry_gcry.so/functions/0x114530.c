@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetiPersistUpdCnt，不传入参数。
 // rea decompile_all
 // name: qqueueSetiPersistUpdCnt
 // address: 0x114530

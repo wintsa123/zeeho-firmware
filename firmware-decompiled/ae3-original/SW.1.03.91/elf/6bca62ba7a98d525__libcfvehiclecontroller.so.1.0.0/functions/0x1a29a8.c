@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSeatInfo error, rpcClient request error”。
 // rea decompile_all
 // name: FUN_001a29a8
 // address: 0x1a29a8

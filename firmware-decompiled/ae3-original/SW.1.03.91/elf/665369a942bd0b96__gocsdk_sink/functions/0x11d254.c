@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_log_level 的调用。
 // rea decompile_all
 // name: FUN_0011d254
 // address: 0x11d254

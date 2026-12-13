@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SHA1Update。
 // rea decompile_all
 // name: SHA1Update
 // address: 0x103300

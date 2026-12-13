@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2JudgeStartcode 并返回其结果。
 // rea decompile_all
 // name: Mpeg2JudgeStartcode
 // address: 0x1029b0

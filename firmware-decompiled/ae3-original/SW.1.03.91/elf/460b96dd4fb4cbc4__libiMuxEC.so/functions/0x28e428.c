@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_ofb128_encrypt，不传入参数。
 // rea decompile_all
 // name: SEED_ofb128_encrypt
 // address: 0x28e428

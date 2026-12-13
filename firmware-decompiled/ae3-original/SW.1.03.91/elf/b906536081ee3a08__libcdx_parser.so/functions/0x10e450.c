@@ -1,3 +1,4 @@
+// 功能：查找 Int32。
 // rea decompile_all
 // name: findInt32
 // address: 0x10e450

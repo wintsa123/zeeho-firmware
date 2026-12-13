@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_release_memory，不传入参数。
 // rea decompile_all
 // name: sqlite3_release_memory
 // address: 0x10e510

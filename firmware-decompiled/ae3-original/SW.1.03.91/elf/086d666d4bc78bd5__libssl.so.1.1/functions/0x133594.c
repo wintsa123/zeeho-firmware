@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_add_session、SSL_SESSION_up_ref 的调用。
 // rea decompile_all
 // name: FUN_00133594
 // address: 0x133594

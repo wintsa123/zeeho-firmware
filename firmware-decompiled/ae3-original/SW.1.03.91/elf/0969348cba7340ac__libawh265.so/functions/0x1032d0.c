@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcDecRequestOneFrameStreamDebug。
 // rea decompile_all
 // name: HevcDecRequestOneFrameStreamDebug
 // address: 0x1032d0

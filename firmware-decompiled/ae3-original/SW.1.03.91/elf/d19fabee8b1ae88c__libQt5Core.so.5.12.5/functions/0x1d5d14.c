@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 msecsTo 的调用。
 // rea decompile_all
 // name: QDateTime::secsTo
 // address: 0x1d5d14

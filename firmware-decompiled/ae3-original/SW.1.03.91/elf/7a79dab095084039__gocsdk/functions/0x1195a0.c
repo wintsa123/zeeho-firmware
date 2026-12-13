@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_autoconnect。
 // rea decompile_all
 // name: <EXTERNAL>::read_autoconnect
 // address: 0x1195a0

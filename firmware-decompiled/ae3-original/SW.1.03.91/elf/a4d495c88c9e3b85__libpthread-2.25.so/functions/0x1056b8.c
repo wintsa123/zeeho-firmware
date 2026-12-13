@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __getpid、CallSupervisor 的调用。
 // rea decompile_all
 // name: sighandler_setxid
 // address: 0x1056b8

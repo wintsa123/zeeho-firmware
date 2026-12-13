@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendAtRing，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendAtRing
 // address: 0x23c490

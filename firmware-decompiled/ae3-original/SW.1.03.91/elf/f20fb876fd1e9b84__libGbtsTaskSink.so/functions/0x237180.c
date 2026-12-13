@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciQosSetupCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciQosSetupCompleteHandler
 // address: 0x237180

@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：设置 Asynchronous。
 // rea decompile_all
 // name: QQuickImageBase::setAsynchronous
 // address: 0x31a6d4

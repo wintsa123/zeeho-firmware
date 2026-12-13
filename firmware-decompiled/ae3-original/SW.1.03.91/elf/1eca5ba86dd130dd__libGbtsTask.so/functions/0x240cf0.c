@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_l2ca_dataread_ind，不传入参数。
 // rea decompile_all
 // name: att_l2ca_dataread_ind
 // address: 0x240cf0

@@ -1,3 +1,4 @@
+// 功能：WiFiManagerClient：设置 模式。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerClient::setMode
 // address: 0x19dce0

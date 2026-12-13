@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 defaultNameFilterString、QListData::append 的调用。
 // rea decompile_all
 // name: QFileDialogOptions::nameFilters
 // address: 0x22b0f0

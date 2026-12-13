@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_grow 的调用。
 // rea decompile_all
 // name: nettle_buffer_space
 // address: 0x10bdec

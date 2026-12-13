@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDispatchSc，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDispatchSc
 // address: 0x242540

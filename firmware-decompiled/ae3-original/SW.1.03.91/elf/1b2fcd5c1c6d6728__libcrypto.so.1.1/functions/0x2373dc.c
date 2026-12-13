@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_resp_find、OCSP_resp_get0 的调用。
 // rea decompile_all
 // name: OCSP_resp_find_status
 // address: 0x2373dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSDeviceIntegration::chooseConfig。
 // rea decompile_all
 // name: FUN_0012ca9c
 // address: 0x12ca9c

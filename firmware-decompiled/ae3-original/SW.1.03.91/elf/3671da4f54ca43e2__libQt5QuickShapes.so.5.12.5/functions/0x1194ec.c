@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::isEmpty、qAddPostRoutine 的调用。
 // rea decompile_all
 // name: FUN_001194ec
 // address: 0x1194ec

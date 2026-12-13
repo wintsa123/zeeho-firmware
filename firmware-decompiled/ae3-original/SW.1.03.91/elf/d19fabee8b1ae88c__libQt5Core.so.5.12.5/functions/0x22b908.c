@@ -1,3 +1,4 @@
+// 功能：QCommandLineOption：判断是否为 Hidden。
 // rea decompile_all
 // name: QCommandLineOption::isHidden
 // address: 0x22b908

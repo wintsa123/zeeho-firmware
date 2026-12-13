@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_client_new，不传入参数。
 // rea decompile_all
 // name: service_client_new
 // address: 0x192ff0

@@ -1,3 +1,4 @@
+// 功能：处理 PacPullPbInd。
 // rea decompile_all
 // name: handlePacPullPbInd
 // address: 0x23f690

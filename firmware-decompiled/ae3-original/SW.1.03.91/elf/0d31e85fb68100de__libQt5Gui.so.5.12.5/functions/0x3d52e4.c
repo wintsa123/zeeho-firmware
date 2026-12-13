@@ -1,3 +1,4 @@
+// 功能：调用 QOffscreenSurface::screenChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d52e4
 // address: 0x3d52e4

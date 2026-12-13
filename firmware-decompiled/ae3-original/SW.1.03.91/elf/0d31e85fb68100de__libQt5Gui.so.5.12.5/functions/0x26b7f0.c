@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QFontInfo::rawMode
 // address: 0x26b7f0

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0048aa60。
 // rea decompile_all
 // name: glblGetWorkDirRaw
 // address: 0x410660

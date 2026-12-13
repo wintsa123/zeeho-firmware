@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::buffer_sequence_begin<asio::mutable_buffer>
 // address: 0x21f6f8

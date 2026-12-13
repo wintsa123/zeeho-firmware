@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_REQ_get_pubkey、EVP_PKEY_cmp 的调用。
 // rea decompile_all
 // name: X509_REQ_check_private_key
 // address: 0x2c7e18

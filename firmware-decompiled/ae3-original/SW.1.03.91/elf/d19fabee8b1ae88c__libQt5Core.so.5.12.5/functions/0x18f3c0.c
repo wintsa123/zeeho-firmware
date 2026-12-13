@@ -1,3 +1,4 @@
+// 功能：将调用转交给 locate，不传入参数。
 // rea decompile_all
 // name: QStandardPaths::locate
 // address: 0x18f3c0

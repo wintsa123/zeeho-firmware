@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 BsdAlarm。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleBsdAlarm
 // address: 0x1ab748

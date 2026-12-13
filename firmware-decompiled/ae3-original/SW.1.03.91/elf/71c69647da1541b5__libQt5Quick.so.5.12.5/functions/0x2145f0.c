@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mipmapFiltering。
 // rea decompile_all
 // name: QSGTexture::mipmapFiltering
 // address: 0x2145f0

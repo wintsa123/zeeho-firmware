@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DigestInit_ex 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestInit_ex
 // address: 0x198100

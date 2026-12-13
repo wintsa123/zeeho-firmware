@@ -1,3 +1,4 @@
+// 功能：调用 SHA384_Init 并返回其结果。
 // rea decompile_all
 // name: SHA384_Init
 // address: 0x197e50

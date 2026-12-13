@@ -1,3 +1,4 @@
+// 功能：调用 AviReaderCloseFile 并返回其结果。
 // rea decompile_all
 // name: AviReaderCloseFile
 // address: 0x10eb10

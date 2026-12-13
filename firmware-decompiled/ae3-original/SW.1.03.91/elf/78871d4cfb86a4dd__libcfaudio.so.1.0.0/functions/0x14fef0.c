@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggleMute。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::toggleMute
 // address: 0x14fef0

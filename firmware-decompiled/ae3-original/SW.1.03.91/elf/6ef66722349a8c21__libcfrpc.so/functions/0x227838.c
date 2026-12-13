@@ -1,3 +1,4 @@
+// 功能：构造 handler_work_base 对象。
 // rea decompile_all
 // name: asio::detail::handler_work_base<asio::any_io_executor,void,asio::io_context,asio::executor,void>::handler_work_base
 // address: 0x227838

@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxComponentInit 并返回其结果。
 // rea decompile_all
 // name: AwOmxComponentInit
 // address: 0x1016e0

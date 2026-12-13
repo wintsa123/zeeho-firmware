@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 LevelConfig。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getLevelConfig
 // address: 0x1b9cfc

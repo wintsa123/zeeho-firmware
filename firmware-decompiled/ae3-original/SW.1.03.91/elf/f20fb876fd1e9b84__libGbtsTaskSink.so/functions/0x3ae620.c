@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtHfStoreChldInfo
 // address: 0x3ae620

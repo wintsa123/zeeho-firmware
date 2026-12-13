@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalCenter。
 // rea decompile_all
 // name: QQuickItemPrivate::verticalCenter
 // address: 0x20a4f0

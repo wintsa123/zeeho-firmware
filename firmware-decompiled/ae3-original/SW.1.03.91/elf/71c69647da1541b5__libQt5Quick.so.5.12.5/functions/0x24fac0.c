@@ -1,3 +1,4 @@
+// 功能：QQuickRotationAnimator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickRotationAnimator::metaObject
 // address: 0x24fac0

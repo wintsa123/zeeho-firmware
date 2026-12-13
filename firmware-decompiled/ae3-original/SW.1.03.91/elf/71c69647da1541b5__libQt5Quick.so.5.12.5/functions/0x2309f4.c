@@ -1,3 +1,4 @@
+// 功能：QQuickState：判断是否为 StateActive。
 // rea decompile_all
 // name: QQuickState::isStateActive
 // address: 0x2309f4

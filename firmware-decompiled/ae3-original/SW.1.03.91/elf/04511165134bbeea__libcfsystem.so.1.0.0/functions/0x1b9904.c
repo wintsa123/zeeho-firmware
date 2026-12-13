@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 TirePressureAndTemperature。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getTirePressureAndTemperature
 // address: 0x1b9904

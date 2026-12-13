@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_set_buffer、wstreambuf::eback 的调用。
 // rea decompile_all
 // name: std::wfilebuf::pbackfail
 // address: 0x21012c

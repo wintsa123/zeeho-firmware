@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yy_delete_buffer，不传入参数。
 // rea decompile_all
 // name: libconfig_yy_delete_buffer
 // address: 0x1031f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcWeightToOpenTypeDouble 的调用。
 // rea decompile_all
 // name: FcWeightToOpenType
 // address: 0x11f5e4

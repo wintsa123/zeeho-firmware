@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ObexUtilSetPathRequestEx 的调用。
 // rea decompile_all
 // name: CsrBtPacSetRootFolderReqHandler
 // address: 0x3754d0

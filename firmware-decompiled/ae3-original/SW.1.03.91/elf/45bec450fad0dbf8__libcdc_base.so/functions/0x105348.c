@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、CdcIniParserGetString 的调用。
 // rea decompile_all
 // name: CdcGetConfigParamterString
 // address: 0x105348

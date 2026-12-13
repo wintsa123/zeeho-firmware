@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bcmp、memchr 的调用。
 // rea decompile_all
 // name: FUN_00178ef8
 // address: 0x178ef8

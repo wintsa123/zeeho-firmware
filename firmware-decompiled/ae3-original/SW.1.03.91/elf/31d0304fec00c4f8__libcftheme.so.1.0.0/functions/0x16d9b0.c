@@ -1,3 +1,4 @@
+// 功能：将 2 写入 this 偏移 0x120 处的字段。
 // rea decompile_all
 // name: DownloadTask::targetOver
 // address: 0x16d9b0

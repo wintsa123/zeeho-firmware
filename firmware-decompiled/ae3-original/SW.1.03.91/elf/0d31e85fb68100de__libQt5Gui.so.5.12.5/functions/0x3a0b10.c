@@ -1,3 +1,4 @@
+// 功能：QOpenGLBuffer：判断是否为 Created。
 // rea decompile_all
 // name: QOpenGLBuffer::isCreated
 // address: 0x3a0b10

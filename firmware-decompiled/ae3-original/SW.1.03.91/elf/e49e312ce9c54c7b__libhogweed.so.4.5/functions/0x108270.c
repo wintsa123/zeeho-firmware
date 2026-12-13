@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_limbs_write。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_limbs_write
 // address: 0x108270

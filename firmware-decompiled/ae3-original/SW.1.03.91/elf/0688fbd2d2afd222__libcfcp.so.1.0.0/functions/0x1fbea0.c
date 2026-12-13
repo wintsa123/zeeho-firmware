@@ -1,3 +1,4 @@
+// 功能：unordered_map：移除指定元素。
 // rea decompile_all
 // name: std::unordered_map<cfcp_adv_channel_t,unsigned_long,std::hash<cfcp_adv_channel_t>,std::equal_to<cfcp_adv_channel_t>,std::allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>>::erase
 // address: 0x1fbea0

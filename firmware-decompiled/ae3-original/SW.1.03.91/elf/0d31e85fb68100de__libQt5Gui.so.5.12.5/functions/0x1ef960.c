@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultAction。
 // rea decompile_all
 // name: QDrag::defaultAction
 // address: 0x1ef960

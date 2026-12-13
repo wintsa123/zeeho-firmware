@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdPanicArgsCfm 消息。
 // rea decompile_all
 // name: CsrBccmdPanicArgsCfmSer
 // address: 0x515f08

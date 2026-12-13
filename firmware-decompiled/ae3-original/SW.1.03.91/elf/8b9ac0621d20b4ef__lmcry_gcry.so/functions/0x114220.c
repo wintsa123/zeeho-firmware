@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgSetRcvFrom，不传入参数。
 // rea decompile_all
 // name: MsgSetRcvFrom
 // address: 0x114220

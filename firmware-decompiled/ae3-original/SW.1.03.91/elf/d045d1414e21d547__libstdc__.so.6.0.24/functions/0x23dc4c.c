@@ -1,3 +1,4 @@
+// 功能：wstreambuf：交换对象内容。
 // rea decompile_all
 // name: std::wstreambuf::swap
 // address: 0x23dc4c

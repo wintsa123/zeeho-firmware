@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__exp_finite 的调用。
 // rea decompile_all
 // name: erf
 // address: 0x1341f0

@@ -1,3 +1,4 @@
+// 功能：FunctionObject：创建 MemberFunction。
 // rea decompile_all
 // name: QV4::FunctionObject::createMemberFunction
 // address: 0x22cd48

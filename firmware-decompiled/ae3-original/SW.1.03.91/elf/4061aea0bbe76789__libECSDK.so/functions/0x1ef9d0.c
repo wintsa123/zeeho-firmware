@@ -1,3 +1,4 @@
+// 功能：CharReaderBuilder：设置 Defaults。
 // rea decompile_all
 // name: Json::CharReaderBuilder::setDefaults
 // address: 0x1ef9d0

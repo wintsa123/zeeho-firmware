@@ -1,3 +1,4 @@
+// 功能：QGradient：设置 Stops。
 // rea decompile_all
 // name: QGradient::setStops
 // address: 0x1ebf50

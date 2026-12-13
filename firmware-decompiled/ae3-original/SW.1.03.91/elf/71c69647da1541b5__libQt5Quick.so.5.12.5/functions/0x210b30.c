@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::blockFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::blockFormat
 // address: 0x210b30

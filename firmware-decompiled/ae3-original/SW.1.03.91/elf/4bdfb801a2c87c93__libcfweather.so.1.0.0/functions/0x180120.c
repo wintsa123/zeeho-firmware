@@ -1,3 +1,4 @@
+// 功能：Message：查找 Object。
 // rea decompile_all
 // name: mmi::utils::Message::findObject<mmi::weather::WeatherInfo>
 // address: 0x180120

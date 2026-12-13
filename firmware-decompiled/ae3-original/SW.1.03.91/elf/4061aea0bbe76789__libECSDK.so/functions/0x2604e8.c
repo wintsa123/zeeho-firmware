@@ -1,3 +1,4 @@
+// 功能：OTAManager：清除 ByCompare。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::clearByCompare
 // address: 0x2604e8

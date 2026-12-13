@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QT_DISTANCEFIELD_RADIUS、QT_DISTANCEFIELD_SCALE 的调用。
 // rea decompile_all
 // name: FUN_002884a0
 // address: 0x2884a0

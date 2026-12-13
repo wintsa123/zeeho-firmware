@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_end_undo_group，不传入参数。
 // rea decompile_all
 // name: rl_end_undo_group
 // address: 0x116a60

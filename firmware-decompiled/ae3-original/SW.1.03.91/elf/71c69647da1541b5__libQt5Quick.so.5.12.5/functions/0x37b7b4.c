@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffect：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickShaderEffect::qt_metacall
 // address: 0x37b7b4

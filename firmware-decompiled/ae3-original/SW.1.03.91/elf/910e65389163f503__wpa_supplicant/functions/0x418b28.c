@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存；调用 memset 按字节填充内存。
 // rea decompile_all
 // name: FUN_00418b28
 // address: 0x418b28

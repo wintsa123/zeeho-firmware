@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 if_nameindex、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0049e0b0
 // address: 0x49e0b0

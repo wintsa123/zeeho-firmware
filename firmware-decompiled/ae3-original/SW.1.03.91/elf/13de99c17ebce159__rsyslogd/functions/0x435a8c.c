@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 skipWhiteSpace、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_00435a8c
 // address: 0x435a8c

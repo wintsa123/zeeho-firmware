@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_socket_alloc、genl_connect 的调用。
 // rea decompile_all
 // name: genl_resolve_id
 // address: 0x103c68

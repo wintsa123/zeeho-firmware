@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 drvier_init。
 // rea decompile_all
 // name: <EXTERNAL>::drvier_init
 // address: 0x11b580

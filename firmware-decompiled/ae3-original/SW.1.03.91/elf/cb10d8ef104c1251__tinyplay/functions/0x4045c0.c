@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param 分派处理分支。
 // rea decompile_all
 // name: pcm_param_to_alsa
 // address: 0x4045c0

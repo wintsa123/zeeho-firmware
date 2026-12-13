@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseinterval_sp。
 // rea decompile_all
 // name: mouseinterval
 // address: 0x119f2c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS7_RECIP_INFO_get0_alg。
 // rea decompile_all
 // name: PKCS7_RECIP_INFO_get0_alg
 // address: 0x195e20

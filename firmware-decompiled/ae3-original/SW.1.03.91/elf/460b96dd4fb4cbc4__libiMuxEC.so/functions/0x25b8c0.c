@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_read_bio 并返回其结果。
 // rea decompile_all
 // name: PEM_read_bio_ECPKParameters
 // address: 0x25b8c0

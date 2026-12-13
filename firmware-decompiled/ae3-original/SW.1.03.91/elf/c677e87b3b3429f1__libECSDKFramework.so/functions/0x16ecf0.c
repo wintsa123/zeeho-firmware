@@ -1,3 +1,4 @@
+// 功能：析构 ECMirrorConfig 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECMirrorConfig::~ECMirrorConfig
 // address: 0x16ecf0

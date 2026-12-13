@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resume。
 // rea decompile_all
 // name: QFutureWatcherBase::resume
 // address: 0x187e10

@@ -1,3 +1,4 @@
+// 功能：PowerManager：注销 WakeUpLock。
 // rea decompile_all
 // name: mmi::power::PowerManager::unregisterWakeUpLock
 // address: 0x155954

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tparm。
 // rea decompile_all
 // name: <EXTERNAL>::tparm
 // address: 0x4029e0

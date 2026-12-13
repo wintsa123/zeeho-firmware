@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::system::SystemConfig,std::allocator<mmi::system::SystemConfig>,std::vector<unsigned_char,std::allocator<unsigned_char>>&>
 // address: 0x186410

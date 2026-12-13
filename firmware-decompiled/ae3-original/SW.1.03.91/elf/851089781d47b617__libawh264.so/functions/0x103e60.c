@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FIFODequeue。
 // rea decompile_all
 // name: <EXTERNAL>::FIFODequeue
 // address: 0x103e60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc 的调用。
 // rea decompile_all
 // name: CreateVc1Decoder
 // address: 0x102ce4

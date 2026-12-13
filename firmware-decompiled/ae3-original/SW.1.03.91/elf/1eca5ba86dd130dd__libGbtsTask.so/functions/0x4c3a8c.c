@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、Send_DM_Mode_Change_Event 的调用。
 // rea decompile_all
 // name: FUN_004c3a8c
 // address: 0x4c3a8c

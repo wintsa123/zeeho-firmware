@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_retune_disable 的调用。
 // rea decompile_all
 // name: mmc_set_initial_state
 // address: 0x103ea0

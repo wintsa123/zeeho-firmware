@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QMetaObject::property 的调用。
 // rea decompile_all
 // name: QQmlPropertyPrivate::write
 // address: 0x2ccb98

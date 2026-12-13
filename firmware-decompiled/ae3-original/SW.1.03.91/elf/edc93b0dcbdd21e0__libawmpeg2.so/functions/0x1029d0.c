@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2GetErrorCaseValue 并返回其结果。
 // rea decompile_all
 // name: Mpeg2GetErrorCaseValue
 // address: 0x1029d0

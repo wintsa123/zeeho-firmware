@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_mbstring_ncopy 并返回其结果。
 // rea decompile_all
 // name: ASN1_mbstring_ncopy
 // address: 0x191370

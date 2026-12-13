@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OCSP_request_is_signed
 // address: 0x2392b8

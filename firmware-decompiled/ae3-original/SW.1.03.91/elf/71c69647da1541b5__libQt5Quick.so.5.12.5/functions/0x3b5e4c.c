@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::indexOfClassInfo、QMetaObject::classInfo 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::allPropertyNames
 // address: 0x3b5e4c

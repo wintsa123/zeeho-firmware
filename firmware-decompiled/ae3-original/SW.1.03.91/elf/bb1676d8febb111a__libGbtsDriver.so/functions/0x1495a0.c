@@ -1,3 +1,4 @@
+// 功能：读取 day_of_month。
 // rea decompile_all
 // name: get_day_of_month
 // address: 0x1495a0

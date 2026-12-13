@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 ApplicationDisplayName。
 // rea decompile_all
 // name: QGuiApplication::setApplicationDisplayName
 // address: 0x207098

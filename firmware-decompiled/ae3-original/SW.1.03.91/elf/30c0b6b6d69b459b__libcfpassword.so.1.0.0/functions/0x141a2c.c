@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__detail::_Hash_node<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false>>::allocate
 // address: 0x141a2c

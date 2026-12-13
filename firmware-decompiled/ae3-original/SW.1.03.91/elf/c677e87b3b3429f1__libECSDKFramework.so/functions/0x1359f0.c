@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 TransportStopedByApp。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleTransportStopedByApp
 // address: 0x1359f0

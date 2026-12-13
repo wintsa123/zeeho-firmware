@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recursiveChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::recursiveChanged
 // address: 0x2137d0

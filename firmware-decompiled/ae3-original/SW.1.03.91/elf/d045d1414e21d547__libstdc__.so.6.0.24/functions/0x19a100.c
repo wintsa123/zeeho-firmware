@@ -1,3 +1,4 @@
+// 功能：将调用转交给 date_order。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::date_order
 // address: 0x19a100

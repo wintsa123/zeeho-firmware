@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word、BN_set_bit 的调用。
 // rea decompile_all
 // name: BN_GF2m_arr2poly
 // address: 0x1a42f4

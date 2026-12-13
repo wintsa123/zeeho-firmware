@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_next_etherent。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_next_etherent
 // address: 0x402af0

@@ -1,3 +1,4 @@
+// 功能：QNonContiguousByteDevice：读取 Progress。
 // rea decompile_all
 // name: QNonContiguousByteDevice::readProgress
 // address: 0x262610

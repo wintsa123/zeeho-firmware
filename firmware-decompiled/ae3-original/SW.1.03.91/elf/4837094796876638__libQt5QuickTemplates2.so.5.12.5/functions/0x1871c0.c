@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitIndicatorHeightChanged。
 // rea decompile_all
 // name: QQuickSpinButton::implicitIndicatorHeightChanged
 // address: 0x1871c0

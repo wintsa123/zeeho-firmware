@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_socket_get_fd。
 // rea decompile_all
 // name: nl_cache_mngr_get_fd
 // address: 0x10cfe8

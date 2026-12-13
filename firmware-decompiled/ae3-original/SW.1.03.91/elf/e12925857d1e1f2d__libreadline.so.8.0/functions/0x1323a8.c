@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_begin_undo_group、__ctype_get_mb_cur_max 的调用。
 // rea decompile_all
 // name: rl_transpose_chars
 // address: 0x1323a8

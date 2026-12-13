@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_copy_string。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_copy_string
 // address: 0x403c50

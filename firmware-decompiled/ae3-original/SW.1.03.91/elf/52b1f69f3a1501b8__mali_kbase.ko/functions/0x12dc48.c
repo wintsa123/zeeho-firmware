@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: kbase_ipa_sum_all_memsys_blocks
 // address: 0x12dc48

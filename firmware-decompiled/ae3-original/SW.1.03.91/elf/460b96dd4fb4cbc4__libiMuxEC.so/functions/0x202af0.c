@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_ucmp、BN_num_bits 的调用。
 // rea decompile_all
 // name: srp_verify_server_param
 // address: 0x202af0

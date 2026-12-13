@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_get_ifindex、rtnl_link_enslave_ifindex 的调用。
 // rea decompile_all
 // name: rtnl_link_enslave
 // address: 0x1286d4

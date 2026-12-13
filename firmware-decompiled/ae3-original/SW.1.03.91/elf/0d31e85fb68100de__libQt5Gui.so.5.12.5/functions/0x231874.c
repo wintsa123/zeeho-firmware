@@ -1,3 +1,4 @@
+// 功能：QOpenGLVersionProfile：执行赋值操作。
 // rea decompile_all
 // name: QOpenGLVersionProfile::operator=
 // address: 0x231874

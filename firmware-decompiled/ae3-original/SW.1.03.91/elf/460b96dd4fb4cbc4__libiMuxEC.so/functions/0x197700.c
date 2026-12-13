@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_error_string_n。
 // rea decompile_all
 // name: ERR_error_string_n
 // address: 0x197700

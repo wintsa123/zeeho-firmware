@@ -1,3 +1,4 @@
+// 功能：检查 mode_change。
 // rea decompile_all
 // name: check_mode_change
 // address: 0x241810

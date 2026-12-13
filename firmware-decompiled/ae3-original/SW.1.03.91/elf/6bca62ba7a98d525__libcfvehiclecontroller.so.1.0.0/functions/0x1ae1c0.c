@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 RpmInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleRpmInfo
 // address: 0x1ae1c0

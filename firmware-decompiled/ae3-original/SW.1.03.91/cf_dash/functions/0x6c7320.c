@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 rdwWarningChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::rdwWarningChanged
 // address: 0x6c7320

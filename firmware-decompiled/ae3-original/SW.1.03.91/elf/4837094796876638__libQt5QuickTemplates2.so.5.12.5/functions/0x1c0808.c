@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setActive、setPosition 的调用。
 // rea decompile_all
 // name: QQuickScrollBar::decrease
 // address: 0x1c0808

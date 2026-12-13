@@ -1,3 +1,4 @@
+// 功能：CfSqliteStorage：判断是否为 Initialized。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::isInitialized
 // address: 0x1284e0

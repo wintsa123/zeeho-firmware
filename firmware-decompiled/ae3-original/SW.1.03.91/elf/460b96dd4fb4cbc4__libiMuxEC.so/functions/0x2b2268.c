@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00360550。
 // rea decompile_all
 // name: ECDH_set_default_method
 // address: 0x2b2268

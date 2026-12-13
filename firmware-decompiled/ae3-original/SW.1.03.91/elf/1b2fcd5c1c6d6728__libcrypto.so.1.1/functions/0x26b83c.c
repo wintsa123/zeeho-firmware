@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0026ad44。
 // rea decompile_all
 // name: TS_CONF_set_ordering
 // address: 0x26b83c

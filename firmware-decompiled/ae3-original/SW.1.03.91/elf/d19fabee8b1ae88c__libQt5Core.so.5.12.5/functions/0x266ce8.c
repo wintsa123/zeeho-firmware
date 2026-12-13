@@ -1,3 +1,4 @@
+// 功能：QResource：设置 FileName。
 // rea decompile_all
 // name: QResource::setFileName
 // address: 0x266ce8

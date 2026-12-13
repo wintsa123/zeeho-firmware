@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: gnutls_openpgp_privkey_get_pk_algorithm
 // address: 0x16fea4

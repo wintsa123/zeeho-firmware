@@ -1,3 +1,4 @@
+// 功能：构造 QTextBlockFormat 对象。
 // rea decompile_all
 // name: QTextBlockFormat::QTextBlockFormat
 // address: 0x299240

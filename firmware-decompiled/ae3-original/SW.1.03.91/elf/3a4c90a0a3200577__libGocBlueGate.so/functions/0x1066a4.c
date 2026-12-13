@@ -1,3 +1,4 @@
+// 功能：清除 connection。
 // rea decompile_all
 // name: clear_connection
 // address: 0x1066a4

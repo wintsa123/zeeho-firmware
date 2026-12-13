@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blue。
 // rea decompile_all
 // name: QColor::blue
 // address: 0x1e6dc0

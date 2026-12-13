@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtouchln，不传入参数。
 // rea decompile_all
 // name: wtouchln
 // address: 0x112bb0

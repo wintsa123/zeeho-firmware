@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECFTPUploadFileStatus 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECFTPUploadFileStatus
 // address: 0x141300

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_heartbeat_allowed、memcmp 的调用。
 // rea decompile_all
 // name: FUN_001d12bc
 // address: 0x1d12bc

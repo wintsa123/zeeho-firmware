@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：启动 UploadFile。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::startUploadFile
 // address: 0x178398

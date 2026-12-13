@@ -1,3 +1,4 @@
+// 功能：NetManagerService：移除 DirRecursive。
 // rea decompile_all
 // name: mmi::net::NetManagerService::removeDirRecursive
 // address: 0x1662a0

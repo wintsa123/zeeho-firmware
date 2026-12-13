@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x100。
 // rea decompile_all
 // name: bicubic
 // address: 0x106c00

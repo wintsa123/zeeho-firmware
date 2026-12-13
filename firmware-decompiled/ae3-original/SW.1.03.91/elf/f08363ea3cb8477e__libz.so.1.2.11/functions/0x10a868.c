@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xa9。
 // rea decompile_all
 // name: zlibCompileFlags
 // address: 0x10a868

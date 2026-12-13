@@ -1,3 +1,4 @@
+// 功能：发送 player_all_attribute_callback。
 // rea decompile_all
 // name: send_player_all_attribute_callback
 // address: 0x14e900

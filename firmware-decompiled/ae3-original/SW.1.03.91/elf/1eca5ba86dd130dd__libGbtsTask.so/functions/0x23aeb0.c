@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slip_delete_photo_image，不传入参数。
 // rea decompile_all
 // name: slip_delete_photo_image
 // address: 0x23aeb0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPaintedItem 的 textureSizeChanged 信号。
 // rea decompile_all
 // name: QQuickPaintedItem::textureSizeChanged
 // address: 0x2f3a18

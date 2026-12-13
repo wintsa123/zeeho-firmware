@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConfigCipherReq 消息。
 // rea decompile_all
 // name: CsrTlsConfigCipherReqSer
 // address: 0x5287c0

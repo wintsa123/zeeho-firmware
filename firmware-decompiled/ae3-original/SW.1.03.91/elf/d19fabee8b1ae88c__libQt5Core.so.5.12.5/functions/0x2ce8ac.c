@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaProperty::notifySignalIndex。
 // rea decompile_all
 // name: FUN_002ce8ac
 // address: 0x2ce8ac

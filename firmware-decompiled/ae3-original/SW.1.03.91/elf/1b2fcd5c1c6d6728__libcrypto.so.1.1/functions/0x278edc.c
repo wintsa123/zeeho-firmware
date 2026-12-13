@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_EXTENSION_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: X509_EXTENSION_create_by_OBJ
 // address: 0x278edc

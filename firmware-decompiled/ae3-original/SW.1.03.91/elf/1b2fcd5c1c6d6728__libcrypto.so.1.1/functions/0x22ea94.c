@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CRYPTO_secure_malloc。
 // rea decompile_all
 // name: FUN_0022ea94
 // address: 0x22ea94

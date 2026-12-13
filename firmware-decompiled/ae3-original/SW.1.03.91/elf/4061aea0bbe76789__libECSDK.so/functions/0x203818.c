@@ -1,3 +1,4 @@
+// 功能：Mirror：处理 MirrorDisconnected 事件。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::onMirrorDisconnected
 // address: 0x203818

@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateChoice 的 columnChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateChoice::columnChanged
 // address: 0x381308

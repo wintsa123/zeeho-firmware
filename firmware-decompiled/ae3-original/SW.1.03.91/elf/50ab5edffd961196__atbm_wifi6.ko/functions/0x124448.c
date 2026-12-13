@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee802_11_parse_elems_crc 的调用。
 // rea decompile_all
 // name: ieee802_11_parse_elems
 // address: 0x124448

@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::easy::EasyConnectRpcClientListener,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::easy::EasyConnectRpcClientListener>,mmi::easy::EasyConnectManagerClient*>
 // address: 0x12a8b8

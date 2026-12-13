@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、BSWAP16 的调用。
 // rea decompile_all
 // name: ParsePgciTable
 // address: 0x1a4cb4

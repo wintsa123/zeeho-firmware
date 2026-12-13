@@ -1,3 +1,4 @@
+// 功能：读取 QIODevice 的尺寸。
 // rea decompile_all
 // name: QIODevice::size
 // address: 0x25e790

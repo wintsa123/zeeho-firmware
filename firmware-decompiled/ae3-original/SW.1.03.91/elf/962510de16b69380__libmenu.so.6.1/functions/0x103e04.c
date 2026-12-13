@@ -1,3 +1,4 @@
+// 功能：设置 menu_items。
 // rea decompile_all
 // name: set_menu_items
 // address: 0x103e04

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toBool。
 // rea decompile_all
 // name: QJsonValue::toBool
 // address: 0x185970

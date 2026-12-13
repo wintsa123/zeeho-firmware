@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::countChanged
 // address: 0x34f228

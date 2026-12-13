@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DecodeUpdate 并返回其结果。
 // rea decompile_all
 // name: EVP_DecodeUpdate
 // address: 0x1965d0

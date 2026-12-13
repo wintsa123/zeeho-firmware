@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSmCancelSppRepairInd，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSmCancelSppRepairInd
 // address: 0x23ceb0

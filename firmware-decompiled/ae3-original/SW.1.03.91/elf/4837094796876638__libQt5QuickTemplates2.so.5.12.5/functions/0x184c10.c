@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delay。
 // rea decompile_all
 // name: QQuickDelayButton::delay
 // address: 0x184c10

@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Rgba64。
 // rea decompile_all
 // name: QColor::setRgba64
 // address: 0x2f3b78

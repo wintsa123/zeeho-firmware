@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PXC。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPXC
 // address: 0x1eaf80

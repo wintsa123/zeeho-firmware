@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long *)*param_1 == param_1 的值。
 // rea decompile_all
 // name: FUN_00425b38
 // address: 0x425b38

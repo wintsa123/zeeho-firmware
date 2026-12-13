@@ -1,3 +1,4 @@
+// 功能：查找 StartCodePrefix。
 // rea decompile_all
 // name: findStartCodePrefix
 // address: 0x15f288

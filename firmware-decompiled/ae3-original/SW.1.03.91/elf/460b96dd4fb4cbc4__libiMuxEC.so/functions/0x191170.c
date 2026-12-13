@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PBE_find 并返回其结果。
 // rea decompile_all
 // name: EVP_PBE_find
 // address: 0x191170

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaProperty::isConstant、QMetaProperty::isWritable 的调用。
 // rea decompile_all
 // name: FUN_002f7510
 // address: 0x2f7510

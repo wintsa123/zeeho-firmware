@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_delete、sk_num 的调用。
 // rea decompile_all
 // name: OBJ_NAME_remove
 // address: 0x220e78

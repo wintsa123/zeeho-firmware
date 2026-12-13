@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setSwapBehavior。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setSwapBehavior
 // address: 0x213870

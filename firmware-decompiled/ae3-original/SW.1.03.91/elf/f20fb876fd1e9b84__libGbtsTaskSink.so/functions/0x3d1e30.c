@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、tbdaddr_copy_to_bd_addr 的调用。
 // rea decompile_all
 // name: CsrBtScSmLeKeysIndHandler
 // address: 0x3d1e30

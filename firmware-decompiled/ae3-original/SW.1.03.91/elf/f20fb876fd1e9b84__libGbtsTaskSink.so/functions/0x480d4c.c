@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHfGetCurrentOperatorSelectionReq 消息。
 // rea decompile_all
 // name: CsrBtHfGetCurrentOperatorSelectionReqDes
 // address: 0x480d4c

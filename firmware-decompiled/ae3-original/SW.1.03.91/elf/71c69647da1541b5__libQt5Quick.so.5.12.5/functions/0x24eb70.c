@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::alpha、QColor::alphaF 的调用。
 // rea decompile_all
 // name: FUN_0024eb70
 // address: 0x24eb70

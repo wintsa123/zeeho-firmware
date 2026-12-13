@@ -1,3 +1,4 @@
+// 功能：QBasicDrag：启动 Drag。
 // rea decompile_all
 // name: QBasicDrag::startDrag
 // address: 0x230c90

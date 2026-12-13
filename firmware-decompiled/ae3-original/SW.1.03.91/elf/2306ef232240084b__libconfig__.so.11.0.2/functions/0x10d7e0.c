@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_clear。
 // rea decompile_all
 // name: libconfig::Config::clear
 // address: 0x10d7e0

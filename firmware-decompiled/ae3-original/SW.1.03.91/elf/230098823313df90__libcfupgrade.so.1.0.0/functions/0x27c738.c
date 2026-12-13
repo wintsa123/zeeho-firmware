@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mmi::upgrade::DownloadProgressAggregator::onProgress。
 // rea decompile_all
 // name: FUN_0027c738
 // address: 0x27c738

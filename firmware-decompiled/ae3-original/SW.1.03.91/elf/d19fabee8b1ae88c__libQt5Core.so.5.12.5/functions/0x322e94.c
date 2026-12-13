@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::clear、QTextCodec::codecForMib 的调用。
 // rea decompile_all
 // name: FUN_00322e94
 // address: 0x322e94

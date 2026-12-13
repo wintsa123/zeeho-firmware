@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_value_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>>::_Hash_node_value_base
 // address: 0x180b90

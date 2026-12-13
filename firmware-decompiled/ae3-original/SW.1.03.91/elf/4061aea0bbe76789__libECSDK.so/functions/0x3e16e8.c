@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __strxfrm_l。
 // rea decompile_all
 // name: std::collate<char>::_M_transform
 // address: 0x3e16e8

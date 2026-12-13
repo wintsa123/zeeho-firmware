@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlContext。
 // rea decompile_all
 // name: QV4::ExecutionEngine::qmlContext
 // address: 0x1b47e0

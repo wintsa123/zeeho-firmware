@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 0x10。
 // rea decompile_all
 // name: CRYPTO_cbc128_decrypt
 // address: 0x28e688

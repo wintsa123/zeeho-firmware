@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、stbi_zlib_decode_malloc_guesssize_headerflag 的调用。
 // rea decompile_all
 // name: FUN_00155b5c
 // address: 0x155b5c

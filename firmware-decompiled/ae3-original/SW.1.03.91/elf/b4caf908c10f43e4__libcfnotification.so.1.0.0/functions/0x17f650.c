@@ -1,3 +1,4 @@
+// 功能：NotificationInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::notification::NotificationInfo::operator=
 // address: 0x17f650

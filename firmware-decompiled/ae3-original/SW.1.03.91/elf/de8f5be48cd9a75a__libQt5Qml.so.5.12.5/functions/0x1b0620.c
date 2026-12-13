@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::timeFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::timeFormat
 // address: 0x1b0620

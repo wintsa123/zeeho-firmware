@@ -1,3 +1,4 @@
+// 功能：FunctionObject：创建 ScriptFunction。
 // rea decompile_all
 // name: QV4::FunctionObject::createScriptFunction
 // address: 0x22cbe4

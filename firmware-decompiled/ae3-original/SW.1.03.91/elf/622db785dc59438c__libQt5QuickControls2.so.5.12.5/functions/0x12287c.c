@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerView：创建 View。
 // rea decompile_all
 // name: QQuickTumblerView::createView
 // address: 0x12287c

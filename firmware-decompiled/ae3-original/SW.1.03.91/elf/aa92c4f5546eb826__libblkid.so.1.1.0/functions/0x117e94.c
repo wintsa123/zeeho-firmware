@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_partition_get_table、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00117e94
 // address: 0x117e94

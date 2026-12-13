@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QWindow::~QWindow。
 // rea decompile_all
 // name: FUN_00215148
 // address: 0x215148

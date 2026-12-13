@@ -1,3 +1,4 @@
+// 功能：转换 to_rgb。
 // rea decompile_all
 // name: convert_to_rgb
 // address: 0x105644

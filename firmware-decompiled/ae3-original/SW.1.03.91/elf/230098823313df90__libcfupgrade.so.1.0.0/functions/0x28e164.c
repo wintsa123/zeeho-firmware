@@ -1,3 +1,4 @@
+// 功能：map：查找指定内容。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::find
 // address: 0x28e164

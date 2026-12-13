@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_add_serverhello_tlsext，不传入参数。
 // rea decompile_all
 // name: ssl_add_serverhello_tlsext
 // address: 0x199030

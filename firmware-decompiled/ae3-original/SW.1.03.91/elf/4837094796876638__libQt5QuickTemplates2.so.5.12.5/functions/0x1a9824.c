@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTheme::palette。
 // rea decompile_all
 // name: QQuickGroupBox::defaultPalette
 // address: 0x1a9824

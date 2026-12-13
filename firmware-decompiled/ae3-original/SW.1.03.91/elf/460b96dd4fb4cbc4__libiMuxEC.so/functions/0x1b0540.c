@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<std::shared_ptr<CarbitECSDK::imuxDevice>,std::allocator<std::shared_ptr<CarbitECSDK::imuxDevice>>>::_M_realloc_insert<std::shared_ptr<CarbitECSDK::imuxDevice>const&>
 // address: 0x1b0540

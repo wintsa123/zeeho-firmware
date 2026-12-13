@@ -1,3 +1,4 @@
+// 功能：QWindow：处理鼠标释放事件。
 // rea decompile_all
 // name: QWindow::mouseReleaseEvent
 // address: 0x20f7bc

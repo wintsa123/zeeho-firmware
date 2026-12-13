@@ -1,3 +1,4 @@
+// 功能：调用 PlayerStart 并返回其结果。
 // rea decompile_all
 // name: PlayerStart
 // address: 0x1070c0

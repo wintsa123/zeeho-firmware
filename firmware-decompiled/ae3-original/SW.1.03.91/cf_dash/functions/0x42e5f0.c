@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::cfmonitor::MonitorManager::reportException。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::cfmonitor::MonitorManager::reportException
 // address: 0x42e5f0

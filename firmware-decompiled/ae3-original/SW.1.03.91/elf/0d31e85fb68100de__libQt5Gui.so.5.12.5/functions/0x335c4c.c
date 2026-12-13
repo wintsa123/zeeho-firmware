@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Background。
 // rea decompile_all
 // name: QPainter::setBackground
 // address: 0x335c4c

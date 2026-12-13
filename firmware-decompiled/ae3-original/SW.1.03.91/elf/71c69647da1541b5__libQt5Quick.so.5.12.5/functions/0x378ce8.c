@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x78] >> 3 & 1 的值。
 // rea decompile_all
 // name: QQuickShaderEffectSource::recursive
 // address: 0x378ce8

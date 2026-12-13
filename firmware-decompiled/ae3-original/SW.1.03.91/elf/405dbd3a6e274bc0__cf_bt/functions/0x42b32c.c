@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回尾后迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::end
 // address: 0x42b32c

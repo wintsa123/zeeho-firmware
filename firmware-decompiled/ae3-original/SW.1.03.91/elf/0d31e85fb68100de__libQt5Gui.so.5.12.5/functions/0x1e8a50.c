@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extractHeaderField，不传入参数。
 // rea decompile_all
 // name: QFontEngineQPF2::extractHeaderField
 // address: 0x1e8a50

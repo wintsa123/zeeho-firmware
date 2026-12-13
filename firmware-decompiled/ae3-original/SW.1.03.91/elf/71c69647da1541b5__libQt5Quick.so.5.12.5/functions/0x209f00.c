@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentContains。
 // rea decompile_all
 // name: QQuickPointerHandler::parentContains
 // address: 0x209f00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _dl_tlsdesc_undefweak
 // address: 0x113dd8

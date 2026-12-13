@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStochasticEngine::updateSprites。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStochasticEngine::updateSprites
 // address: 0x11d040

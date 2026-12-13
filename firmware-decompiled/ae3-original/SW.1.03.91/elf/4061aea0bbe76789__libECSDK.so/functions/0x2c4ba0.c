@@ -1,3 +1,4 @@
+// 功能：调用 fwrite 向文件流写入数据。
 // rea decompile_all
 // name: help
 // address: 0x2c4ba0

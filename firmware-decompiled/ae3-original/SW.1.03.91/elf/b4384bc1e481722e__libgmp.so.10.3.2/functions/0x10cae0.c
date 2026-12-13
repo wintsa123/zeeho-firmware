@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_langinfo、strlen 的调用。
 // rea decompile_all
 // name: __gmpf_set_str
 // address: 0x10cae0

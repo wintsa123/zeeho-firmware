@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_file_set_comment。
 // rea decompile_all
 // name: <EXTERNAL>::zip_file_set_comment
 // address: 0x401c20

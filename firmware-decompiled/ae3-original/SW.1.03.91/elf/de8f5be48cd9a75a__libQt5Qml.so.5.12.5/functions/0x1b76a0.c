@@ -1,3 +1,4 @@
+// 功能：析构 QQmlChangeSet 对象。
 // rea decompile_all
 // name: QQmlChangeSet::~QQmlChangeSet
 // address: 0x1b76a0

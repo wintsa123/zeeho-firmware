@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 8 的值。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::_M_end
 // address: 0x2b7f54

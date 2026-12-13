@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThreadPool 的调用。
 // rea decompile_all
 // name: QThreadPool::globalInstance
 // address: 0x1a7b28

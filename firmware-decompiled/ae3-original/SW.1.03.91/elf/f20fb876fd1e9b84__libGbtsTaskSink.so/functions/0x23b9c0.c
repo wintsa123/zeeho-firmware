@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgAtCmdInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendHfgAtCmdInd
 // address: 0x23b9c0

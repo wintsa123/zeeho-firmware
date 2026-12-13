@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbmuxd_delete_pair_record 的调用。
 // rea decompile_all
 // name: userpref_delete_pair_record
 // address: 0x1d1478

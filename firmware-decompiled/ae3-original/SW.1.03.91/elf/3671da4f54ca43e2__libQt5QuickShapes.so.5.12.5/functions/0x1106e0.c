@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathSvg::path。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathSvg::path
 // address: 0x1106e0

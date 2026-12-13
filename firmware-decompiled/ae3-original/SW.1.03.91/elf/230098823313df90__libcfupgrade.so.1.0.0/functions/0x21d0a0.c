@@ -1,3 +1,4 @@
+// 功能：构造 IUpgradeService 对象。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeService::IUpgradeService
 // address: 0x21d0a0

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 RequestPhoneNotification。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendRequestPhoneNotification
 // address: 0x1e8360

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4Divx311CalPicturePts。
 // rea decompile_all
 // name: mp4Divx311CalPicturePts
 // address: 0x1047e0

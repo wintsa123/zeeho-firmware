@@ -1,3 +1,4 @@
+// 功能：调用 BIO_sock_should_retry 并返回其结果。
 // rea decompile_all
 // name: BIO_sock_should_retry
 // address: 0x1992a0

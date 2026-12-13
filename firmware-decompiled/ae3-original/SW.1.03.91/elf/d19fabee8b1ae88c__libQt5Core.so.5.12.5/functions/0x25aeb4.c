@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isOpen、flush 的调用。
 // rea decompile_all
 // name: QFileDevice::close
 // address: 0x25aeb4

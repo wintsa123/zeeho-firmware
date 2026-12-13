@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 不透明度。
 // rea decompile_all
 // name: QWindow::setOpacity
 // address: 0x2101ec

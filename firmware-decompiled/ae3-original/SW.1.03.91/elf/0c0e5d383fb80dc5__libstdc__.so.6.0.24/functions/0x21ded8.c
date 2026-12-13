@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffff。
 // rea decompile_all
 // name: std::wstreambuf::pbackfail
 // address: 0x21ded8

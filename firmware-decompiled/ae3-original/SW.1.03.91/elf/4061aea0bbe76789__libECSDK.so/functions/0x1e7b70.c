@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_SetPos。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_SetPos
 // address: 0x1e7b70

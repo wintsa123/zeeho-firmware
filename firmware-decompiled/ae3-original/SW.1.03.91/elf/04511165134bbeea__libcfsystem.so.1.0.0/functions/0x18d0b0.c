@@ -1,3 +1,4 @@
+// 功能：SystemManager：注册 SystemListener。
 // rea decompile_all
 // name: mmi::system::SystemManager::registerSystemListener
 // address: 0x18d0b0

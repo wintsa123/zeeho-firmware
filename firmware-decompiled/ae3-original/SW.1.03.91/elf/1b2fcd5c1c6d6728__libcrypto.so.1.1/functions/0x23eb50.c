@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_lebin2bn 的调用。
 // rea decompile_all
 // name: FUN_0023eb50
 // address: 0x23eb50

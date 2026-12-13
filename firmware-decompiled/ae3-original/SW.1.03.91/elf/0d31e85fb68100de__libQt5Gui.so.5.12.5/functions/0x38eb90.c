@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderGraphLoader::setDevice。
 // rea decompile_all
 // name: FUN_0038eb90
 // address: 0x38eb90

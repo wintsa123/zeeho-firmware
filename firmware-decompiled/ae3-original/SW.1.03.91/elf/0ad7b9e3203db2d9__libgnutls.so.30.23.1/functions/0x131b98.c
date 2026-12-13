@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_write_value、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_00131b98
 // address: 0x131b98

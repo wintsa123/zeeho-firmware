@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OBJ_create。
 // rea decompile_all
 // name: <EXTERNAL>::OBJ_create
 // address: 0x41bd40

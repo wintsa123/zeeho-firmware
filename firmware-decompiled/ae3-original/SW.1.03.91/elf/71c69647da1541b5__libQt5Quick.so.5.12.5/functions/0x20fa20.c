@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlProperty::isResettable。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlProperty::isResettable
 // address: 0x20fa20

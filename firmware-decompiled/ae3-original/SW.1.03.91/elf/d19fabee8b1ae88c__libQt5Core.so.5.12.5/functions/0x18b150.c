@@ -1,3 +1,4 @@
+// 功能：QDataStream：设置 状态。
 // rea decompile_all
 // name: QDataStream::setStatus
 // address: 0x18b150

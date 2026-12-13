@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnect、QQuickItemPrivate::data_clear 的调用。
 // rea decompile_all
 // name: FUN_00114440
 // address: 0x114440

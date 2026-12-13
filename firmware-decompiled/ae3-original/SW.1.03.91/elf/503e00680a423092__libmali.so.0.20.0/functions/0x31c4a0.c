@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_cobj_surface_format_create、egl_color_buffer_new 的调用。
 // rea decompile_all
 // name: FUN_0031c4a0
 // address: 0x31c4a0

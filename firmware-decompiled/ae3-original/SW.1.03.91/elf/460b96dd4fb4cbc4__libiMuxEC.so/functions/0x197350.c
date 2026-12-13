@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SEED_cbc_encrypt。
 // rea decompile_all
 // name: SEED_cbc_encrypt
 // address: 0x197350

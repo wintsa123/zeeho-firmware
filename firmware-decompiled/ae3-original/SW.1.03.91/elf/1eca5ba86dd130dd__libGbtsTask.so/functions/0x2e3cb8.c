@@ -1,3 +1,4 @@
+// 功能：判断是否为 AnyStreaming。
 // rea decompile_all
 // name: isAnyStreaming
 // address: 0x2e3cb8

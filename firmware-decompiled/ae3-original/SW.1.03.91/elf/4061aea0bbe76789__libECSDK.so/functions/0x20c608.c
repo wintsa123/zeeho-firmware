@@ -1,3 +1,4 @@
+// 功能：PXC：发送 QueryWeather。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendQueryWeather
 // address: 0x20c608

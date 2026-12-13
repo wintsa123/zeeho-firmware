@@ -1,3 +1,4 @@
+// 功能：调用 pcm_is_ready 并返回其结果。
 // rea decompile_all
 // name: pcm_is_ready
 // address: 0x1042b0

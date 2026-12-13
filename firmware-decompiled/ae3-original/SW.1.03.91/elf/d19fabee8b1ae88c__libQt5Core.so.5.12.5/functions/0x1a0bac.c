@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__、QString::append 的调用。
 // rea decompile_all
 // name: FUN_001a0bac
 // address: 0x1a0bac

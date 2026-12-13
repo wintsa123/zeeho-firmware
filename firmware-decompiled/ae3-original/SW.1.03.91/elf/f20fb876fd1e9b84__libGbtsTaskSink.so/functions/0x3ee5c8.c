@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmWriteScanEnableCompleteSwitch、dm_hci_enable_device_ut_mode 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteScanEnableCompleteHandler
 // address: 0x3ee5c8

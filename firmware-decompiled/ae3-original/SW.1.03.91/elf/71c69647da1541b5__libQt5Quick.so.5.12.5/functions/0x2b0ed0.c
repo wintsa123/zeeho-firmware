@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002be270。
 // rea decompile_all
 // name: QQuickItem::rotation
 // address: 0x2b0ed0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、TS_CONF_set_default_engine 的调用。
 // rea decompile_all
 // name: TS_CONF_set_crypto_device
 // address: 0x26b12c

@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetMasInstanceInformationCfm。
 // rea decompile_all
 // name: handleMapcGetMasInstanceInformationCfm
 // address: 0x23ea80

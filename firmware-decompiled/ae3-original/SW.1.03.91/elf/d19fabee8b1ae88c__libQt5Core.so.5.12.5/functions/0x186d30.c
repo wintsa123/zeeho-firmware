@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refresh。
 // rea decompile_all
 // name: QFileInfo::refresh
 // address: 0x186d30

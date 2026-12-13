@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_00153da4 != DAT_00153da0 的值。
 // rea decompile_all
 // name: _rl_pushed_input_available
 // address: 0x12e9c4

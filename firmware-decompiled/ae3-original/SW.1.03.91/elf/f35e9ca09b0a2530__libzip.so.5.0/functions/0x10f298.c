@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_bytes 的调用。
 // rea decompile_all
 // name: zip_random
 // address: 0x10f298

@@ -1,3 +1,4 @@
+// 功能：加载 file。
 // rea decompile_all
 // name: load_file
 // address: 0x2cbc00

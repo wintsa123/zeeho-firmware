@@ -1,3 +1,4 @@
+// 功能：处理 HfAtCmdCfm。
 // rea decompile_all
 // name: handleHfAtCmdCfm
 // address: 0x2457a0

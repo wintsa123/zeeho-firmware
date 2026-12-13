@@ -1,3 +1,4 @@
+// 功能：将调用转交给 baseUrlChanged。
 // rea decompile_all
 // name: QQuickText::baseUrlChanged
 // address: 0x20ed80

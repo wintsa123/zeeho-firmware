@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、std::__throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: FUN_00412a30
 // address: 0x412a30

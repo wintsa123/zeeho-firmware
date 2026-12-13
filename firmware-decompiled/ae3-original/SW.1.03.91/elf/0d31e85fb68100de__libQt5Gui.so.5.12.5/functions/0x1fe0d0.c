@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：判断是否为 Valid。
 // rea decompile_all
 // name: QPlatformInputContext::isValid
 // address: 0x1fe0d0

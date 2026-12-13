@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPageIndicator::QQuickPageIndicator。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPageIndicator::QQuickPageIndicator
 // address: 0x131390

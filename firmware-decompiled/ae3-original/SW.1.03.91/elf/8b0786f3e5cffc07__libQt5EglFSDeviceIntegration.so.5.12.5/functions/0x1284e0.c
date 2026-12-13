@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::cacheKey。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::cacheKey
 // address: 0x1284e0

@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 AoaInterface。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAoaInterface
 // address: 0x2714c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 system。
 // rea decompile_all
 // name: <EXTERNAL>::system
 // address: 0x401ae0

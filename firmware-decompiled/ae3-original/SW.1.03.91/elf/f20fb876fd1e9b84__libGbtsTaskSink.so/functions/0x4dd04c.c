@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy_unpack128 的调用。
 // rea decompile_all
 // name: FUN_004dd04c
 // address: 0x4dd04c

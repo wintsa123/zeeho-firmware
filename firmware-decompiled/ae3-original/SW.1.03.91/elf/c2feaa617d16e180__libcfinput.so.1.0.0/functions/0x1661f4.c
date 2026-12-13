@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<1,std::allocator<void>,true>::_S_get
 // address: 0x1661f4

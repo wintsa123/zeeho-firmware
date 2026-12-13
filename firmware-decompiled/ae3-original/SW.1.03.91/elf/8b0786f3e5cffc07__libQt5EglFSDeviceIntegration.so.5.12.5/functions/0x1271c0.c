@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchDevice::setType。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchDevice::setType
 // address: 0x1271c0

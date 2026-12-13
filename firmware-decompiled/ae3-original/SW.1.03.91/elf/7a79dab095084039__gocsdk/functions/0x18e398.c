@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_logic_error、_Rep::_S_create 的调用。
 // rea decompile_all
 // name: std::string::_S_construct<char_const*>
 // address: 0x18e398

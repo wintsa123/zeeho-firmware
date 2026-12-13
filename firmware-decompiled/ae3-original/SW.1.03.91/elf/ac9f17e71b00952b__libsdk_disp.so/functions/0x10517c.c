@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl 的调用。
 // rea decompile_all
 // name: android::HwDisplay::aut_hwd_vsync_enable
 // address: 0x10517c

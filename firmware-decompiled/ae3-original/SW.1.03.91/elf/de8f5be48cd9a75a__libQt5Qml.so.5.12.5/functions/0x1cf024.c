@@ -1,3 +1,4 @@
+// 功能：Lexer：判断是否为 LineTerminatorSequence。
 // rea decompile_all
 // name: QQmlJS::Lexer::isLineTerminatorSequence
 // address: 0x1cf024

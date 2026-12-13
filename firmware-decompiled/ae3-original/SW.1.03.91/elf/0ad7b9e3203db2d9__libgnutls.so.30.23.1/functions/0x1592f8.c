@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、_gnutls_record_overhead 的调用。
 // rea decompile_all
 // name: FUN_001592f8
 // address: 0x1592f8

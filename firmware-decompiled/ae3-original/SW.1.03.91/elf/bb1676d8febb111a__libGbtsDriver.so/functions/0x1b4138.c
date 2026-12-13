@@ -1,3 +1,4 @@
+// 功能：读取 cur_firmware_index。
 // rea decompile_all
 // name: get_cur_firmware_index
 // address: 0x1b4138

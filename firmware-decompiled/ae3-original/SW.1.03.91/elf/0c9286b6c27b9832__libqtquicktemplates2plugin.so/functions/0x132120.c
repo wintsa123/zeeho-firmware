@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwitchDelegate::QQuickSwitchDelegate。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwitchDelegate::QQuickSwitchDelegate
 // address: 0x132120

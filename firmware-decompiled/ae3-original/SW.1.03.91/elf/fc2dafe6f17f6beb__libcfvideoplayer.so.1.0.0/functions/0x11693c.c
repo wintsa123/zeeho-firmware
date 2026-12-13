@@ -1,3 +1,4 @@
+// 功能：构造 IVideoPlayer 对象。
 // rea decompile_all
 // name: mmi::player::IVideoPlayer::IVideoPlayer
 // address: 0x11693c

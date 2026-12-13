@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS5_v2_PBKDF2_keyivgen，不传入参数。
 // rea decompile_all
 // name: PKCS5_v2_PBKDF2_keyivgen
 // address: 0x190d20

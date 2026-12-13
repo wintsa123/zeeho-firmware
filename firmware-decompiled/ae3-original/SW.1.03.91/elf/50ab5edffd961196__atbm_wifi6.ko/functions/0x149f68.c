@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、platform_driver_unregister 的调用。
 // rea decompile_all
 // name: ieee80211_ble_platform_exit
 // address: 0x149f68

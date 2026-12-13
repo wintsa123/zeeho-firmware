@@ -1,3 +1,4 @@
+// 功能：QSGTexture：设置 HorizontalWrapMode。
 // rea decompile_all
 // name: QSGTexture::setHorizontalWrapMode
 // address: 0x206520

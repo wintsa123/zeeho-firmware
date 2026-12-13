@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStackViewAttached::statusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001c7d3c
 // address: 0x1c7d3c

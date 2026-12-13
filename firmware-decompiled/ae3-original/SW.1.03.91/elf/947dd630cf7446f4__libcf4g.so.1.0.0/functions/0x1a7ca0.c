@@ -1,3 +1,4 @@
+// 功能：构造 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::four_g::FourGInfo>::CFPromise
 // address: 0x1a7ca0

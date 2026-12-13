@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constraintOrientation。
 // rea decompile_all
 // name: QGridLayoutEngine::constraintOrientation
 // address: 0x1e3980

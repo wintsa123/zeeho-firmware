@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_doalloc、_nc_hash_map_sp 的调用。
 // rea decompile_all
 // name: _nc_scroll_optimize_sp
 // address: 0x11427c

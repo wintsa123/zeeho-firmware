@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x73 处的操作。
 // rea decompile_all
 // name: xfrmnl_sp_set_share
 // address: 0x10cda8

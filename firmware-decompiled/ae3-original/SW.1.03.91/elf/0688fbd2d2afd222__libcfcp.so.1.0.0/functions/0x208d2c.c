@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::cp::CpWaitItem>::destroy<mmi::cp::CpWaitItem>
 // address: 0x208d2c

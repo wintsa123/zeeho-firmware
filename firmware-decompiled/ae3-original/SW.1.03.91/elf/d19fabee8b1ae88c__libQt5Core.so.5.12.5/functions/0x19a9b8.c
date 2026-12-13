@@ -1,3 +1,4 @@
+// 功能：构造 QParallelAnimationGroup 对象。
 // rea decompile_all
 // name: QParallelAnimationGroup::QParallelAnimationGroup
 // address: 0x19a9b8

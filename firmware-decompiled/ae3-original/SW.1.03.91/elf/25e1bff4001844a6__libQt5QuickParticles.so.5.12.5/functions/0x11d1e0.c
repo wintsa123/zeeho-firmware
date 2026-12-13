@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::spriteFrames。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::spriteFrames
 // address: 0x11d1e0

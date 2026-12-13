@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::UpgradeLooperHandler,std::allocator<mmi::upgrade::UpgradeLooperHandler>,mmi::upgrade::UpgradeService*>
 // address: 0x252d20

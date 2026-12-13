@@ -1,3 +1,4 @@
+// 功能：QSGDefaultRenderContext：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QSGDefaultRenderContext::qt_metacall
 // address: 0x28a6f0

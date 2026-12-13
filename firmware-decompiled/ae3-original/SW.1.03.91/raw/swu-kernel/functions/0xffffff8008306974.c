@@ -1,3 +1,4 @@
+// 功能：按第一个参数索引掩码表，返回表项与第二个参数按位与的结果。
 // rea decompile_all
 // name: FUN_ffffff8008306974
 // address: 0xffffff8008306974

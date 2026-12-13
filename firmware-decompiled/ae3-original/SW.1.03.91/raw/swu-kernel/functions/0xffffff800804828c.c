@@ -1,3 +1,4 @@
+// 功能：调用 FUN_ffffff8008683c10 后递减偏移 0x1c 处的计数，并按结果是否为零分支。
 // rea decompile_all
 // name: FUN_ffffff800804828c
 // address: 0xffffff800804828c

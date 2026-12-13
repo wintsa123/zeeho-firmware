@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::itemize、QPainterPath::QPainterPath 的调用。
 // rea decompile_all
 // name: QTextLayout::draw
 // address: 0x293f1c

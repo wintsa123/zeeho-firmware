@@ -1,3 +1,4 @@
+// 功能：写入 terminating_bit。
 // rea decompile_all
 // name: write_terminating_bit
 // address: 0x1056c0

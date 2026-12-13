@@ -1,3 +1,4 @@
+// 功能：调用 DIST_POINT_new 并返回其结果。
 // rea decompile_all
 // name: DIST_POINT_new
 // address: 0x194060

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 NotifyFunctionState。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleNotifyFunctionState
 // address: 0x1ec2d0

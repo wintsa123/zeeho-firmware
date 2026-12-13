@@ -1,3 +1,4 @@
+// 功能：注销 transport。
 // rea decompile_all
 // name: unregister_transport
 // address: 0x1e4fe0

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 BottomMargin。
 // rea decompile_all
 // name: QQuickFlickable::setBottomMargin
 // address: 0x3254ec

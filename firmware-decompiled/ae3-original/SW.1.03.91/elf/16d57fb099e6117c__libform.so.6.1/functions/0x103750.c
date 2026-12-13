@@ -1,3 +1,4 @@
+// 功能：设置 field_fore。
 // rea decompile_all
 // name: set_field_fore
 // address: 0x103750

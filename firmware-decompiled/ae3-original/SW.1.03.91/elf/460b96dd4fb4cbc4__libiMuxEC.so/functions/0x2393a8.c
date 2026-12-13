@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_002393a8
 // address: 0x2393a8

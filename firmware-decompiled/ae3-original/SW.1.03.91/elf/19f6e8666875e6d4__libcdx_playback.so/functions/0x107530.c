@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetDecodeComp 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetDecodeComp
 // address: 0x107530

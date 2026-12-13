@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCAllocMemory，不传入参数。
 // rea decompile_all
 // name: AudioAACENCAllocMemory
 // address: 0x104c40

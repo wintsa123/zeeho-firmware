@@ -1,3 +1,4 @@
+// 功能：DoCaptureThread：停止 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoCaptureThread::stopThread
 // address: 0x11f810

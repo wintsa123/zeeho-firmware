@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_digest_get_oid，不传入参数。
 // rea decompile_all
 // name: gnutls_digest_get_oid
 // address: 0x12ff00

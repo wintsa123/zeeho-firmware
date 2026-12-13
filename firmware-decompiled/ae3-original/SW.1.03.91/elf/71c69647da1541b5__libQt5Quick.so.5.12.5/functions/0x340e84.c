@@ -1,3 +1,4 @@
+// 功能：构造 QQuickWindowQmlImpl 对象。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::QQuickWindowQmlImpl
 // address: 0x340e84

@@ -1,3 +1,4 @@
+// 功能：调用 RAND_bytes 并返回其结果。
 // rea decompile_all
 // name: RAND_bytes
 // address: 0x193600

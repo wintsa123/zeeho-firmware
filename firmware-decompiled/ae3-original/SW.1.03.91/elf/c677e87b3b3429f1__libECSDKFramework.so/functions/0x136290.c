@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notify。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::notify
 // address: 0x136290

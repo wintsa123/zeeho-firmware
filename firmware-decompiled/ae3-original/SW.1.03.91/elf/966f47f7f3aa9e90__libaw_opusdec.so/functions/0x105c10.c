@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_stereo_decode_mid_only，不传入参数。
 // rea decompile_all
 // name: silk_stereo_decode_mid_only
 // address: 0x105c10

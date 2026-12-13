@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTextField 对象。
 // rea decompile_all
 // name: QQuickTextField::~QQuickTextField
 // address: 0x1d4a64

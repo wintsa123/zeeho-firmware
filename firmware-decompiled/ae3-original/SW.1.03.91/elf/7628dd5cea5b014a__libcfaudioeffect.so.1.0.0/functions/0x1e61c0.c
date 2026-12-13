@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::end
 // address: 0x1e61c0

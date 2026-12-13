@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_param_to_alsa、param_set_min 的调用。
 // rea decompile_all
 // name: pcm_params_set_min
 // address: 0x4046f4

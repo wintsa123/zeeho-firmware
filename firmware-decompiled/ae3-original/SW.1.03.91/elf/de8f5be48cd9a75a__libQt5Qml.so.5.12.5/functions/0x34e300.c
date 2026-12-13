@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0034e26c。
 // rea decompile_all
 // name: QQmlDelegateModel::release
 // address: 0x34e300

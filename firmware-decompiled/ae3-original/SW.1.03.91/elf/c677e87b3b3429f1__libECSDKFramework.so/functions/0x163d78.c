@@ -1,3 +1,4 @@
+// 功能：ECSDKConfigPrivate：读取 KeyValue。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfigPrivate::getKeyValue
 // address: 0x163d78

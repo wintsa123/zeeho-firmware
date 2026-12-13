@@ -1,3 +1,4 @@
+// 功能：将调用转交给 termattrs_sp。
 // rea decompile_all
 // name: termattrs
 // address: 0x120814

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put。
 // rea decompile_all
 // name: std::wostream::put
 // address: 0x199940

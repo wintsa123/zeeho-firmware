@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 eglCreateContext。
 // rea decompile_all
 // name: FUN_002616e0
 // address: 0x2616e0

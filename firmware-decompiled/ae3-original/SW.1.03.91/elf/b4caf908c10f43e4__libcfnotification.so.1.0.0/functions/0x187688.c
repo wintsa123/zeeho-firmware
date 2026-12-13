@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：添加 Listener。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::addListener
 // address: 0x187688

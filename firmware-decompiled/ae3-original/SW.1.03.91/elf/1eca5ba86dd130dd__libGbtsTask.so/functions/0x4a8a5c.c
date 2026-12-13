@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScAuthoriseExtInd 消息。
 // rea decompile_all
 // name: CsrBtScAuthoriseExtIndDes
 // address: 0x4a8a5c

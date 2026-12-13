@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTypeLoaded。
 // rea decompile_all
 // name: QQmlTypeLoader::isTypeLoaded
 // address: 0x1ade40

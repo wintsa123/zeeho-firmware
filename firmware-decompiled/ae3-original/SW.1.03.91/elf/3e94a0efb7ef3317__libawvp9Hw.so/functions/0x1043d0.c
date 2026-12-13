@@ -1,3 +1,4 @@
+// 功能：调用 Vp9AsicRun 并返回其结果。
 // rea decompile_all
 // name: Vp9AsicRun
 // address: 0x1043d0

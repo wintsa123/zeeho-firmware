@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpression::match。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpression::match
 // address: 0x1e0480

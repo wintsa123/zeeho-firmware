@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_buffer_dup 的调用。
 // rea decompile_all
 // name: AudioOGG_page_dup
 // address: 0x110d68

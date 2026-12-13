@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thunk_FUN_10013836。
 // rea decompile_all
 // name: FUN_1000a890
 // address: 0x1000a890

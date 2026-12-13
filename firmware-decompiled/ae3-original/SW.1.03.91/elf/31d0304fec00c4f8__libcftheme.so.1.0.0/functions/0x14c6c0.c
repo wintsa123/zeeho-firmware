@@ -1,3 +1,4 @@
+// 功能：调用 const 并返回其结果。
 // rea decompile_all
 // name: const
 // address: 0x14c6c0

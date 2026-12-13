@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aacframe_latm，不传入参数。
 // rea decompile_all
 // name: aacframe_latm
 // address: 0x102ce0

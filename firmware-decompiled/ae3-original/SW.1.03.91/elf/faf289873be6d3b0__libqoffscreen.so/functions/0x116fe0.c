@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createPlatformMenu。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createPlatformMenu
 // address: 0x116fe0

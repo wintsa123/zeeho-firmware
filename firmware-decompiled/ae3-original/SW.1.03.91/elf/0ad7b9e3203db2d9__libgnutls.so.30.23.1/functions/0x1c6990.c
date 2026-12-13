@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_ext_export_tlsfeatures、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crt_set_tlsfeatures
 // address: 0x1c6990

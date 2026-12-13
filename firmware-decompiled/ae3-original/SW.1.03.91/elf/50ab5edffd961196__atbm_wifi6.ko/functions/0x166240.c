@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_internal_cmd_scan_triger 的调用。
 // rea decompile_all
 // name: atbm_internal_channel_auto_select
 // address: 0x166240

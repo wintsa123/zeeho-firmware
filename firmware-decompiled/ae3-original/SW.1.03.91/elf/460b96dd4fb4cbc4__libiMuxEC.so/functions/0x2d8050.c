@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_hex2bn、EC_POINT_bn2point 的调用。
 // rea decompile_all
 // name: EC_POINT_hex2point
 // address: 0x2d8050

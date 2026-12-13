@@ -1,3 +1,4 @@
+// 功能：QQuickAnimator：设置 From。
 // rea decompile_all
 // name: QQuickAnimator::setFrom
 // address: 0x24fee4

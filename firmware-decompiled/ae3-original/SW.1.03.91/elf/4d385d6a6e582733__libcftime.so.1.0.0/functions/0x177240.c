@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::time::TimeRpcClientListener,std::allocator<mmi::time::TimeRpcClientListener>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x177240

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 my_memstr，不传入参数。
 // rea decompile_all
 // name: my_memstr
 // address: 0x10df30

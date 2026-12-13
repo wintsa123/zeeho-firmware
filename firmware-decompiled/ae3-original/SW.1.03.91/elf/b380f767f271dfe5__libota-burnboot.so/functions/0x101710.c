@@ -1,3 +1,4 @@
+// 功能：将调用转交给 burnSdBoot0，不传入参数。
 // rea decompile_all
 // name: burnSdBoot0
 // address: 0x101710

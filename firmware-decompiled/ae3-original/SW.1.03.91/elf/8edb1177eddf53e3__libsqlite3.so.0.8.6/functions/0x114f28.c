@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(param_1 + 8) + 8) 的值。
 // rea decompile_all
 // name: sqlite3_user_data
 // address: 0x114f28

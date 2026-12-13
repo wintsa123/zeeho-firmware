@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 type、QMetaObject::property 的调用。
 // rea decompile_all
 // name: QQmlProperty::connectNotifySignal
 // address: 0x2cb7d4

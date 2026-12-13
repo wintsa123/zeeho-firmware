@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmCommonScoConnectPrepare，不传入参数。
 // rea decompile_all
 // name: CsrBtCmCommonScoConnectPrepare
 // address: 0x23c870

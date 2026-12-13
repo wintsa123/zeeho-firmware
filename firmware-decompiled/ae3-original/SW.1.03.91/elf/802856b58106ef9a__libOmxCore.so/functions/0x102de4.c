@@ -1,3 +1,4 @@
+// 功能：清除 CompHandle。
 // rea decompile_all
 // name: clearCompHandle
 // address: 0x102de4

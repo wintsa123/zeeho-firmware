@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitrateEstimaterUpdate、abort 的调用。
 // rea decompile_all
 // name: PlayerSubmitStreamData
 // address: 0x11b110

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：停止 SessionKeepAlive。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::stopSessionKeepAlive
 // address: 0x2c5dd4

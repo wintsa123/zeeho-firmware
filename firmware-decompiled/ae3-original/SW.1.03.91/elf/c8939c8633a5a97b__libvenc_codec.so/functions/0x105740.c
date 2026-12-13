@@ -1,3 +1,4 @@
+// 功能：将调用转交给 switch_T_SVC_bitrateRatio，不传入参数。
 // rea decompile_all
 // name: switch_T_SVC_bitrateRatio
 // address: 0x105740

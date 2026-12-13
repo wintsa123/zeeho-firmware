@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QClipboard::supportsSelection。
 // rea decompile_all
 // name: <EXTERNAL>::QClipboard::supportsSelection
 // address: 0x204b80

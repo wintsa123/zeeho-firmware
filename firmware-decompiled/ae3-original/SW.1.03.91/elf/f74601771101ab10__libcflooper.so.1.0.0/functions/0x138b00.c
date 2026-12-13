@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_id。
 // rea decompile_all
 // name: std::thread::get_id
 // address: 0x138b00

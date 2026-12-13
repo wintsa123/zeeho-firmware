@@ -1,3 +1,4 @@
+// 功能：将调用转交给 digitValue。
 // rea decompile_all
 // name: QChar::digitValue
 // address: 0x18cf20

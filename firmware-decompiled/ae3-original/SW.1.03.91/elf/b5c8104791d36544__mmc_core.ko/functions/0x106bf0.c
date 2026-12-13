@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、del_timer_sync 的调用。
 // rea decompile_all
 // name: mmc_retune_disable
 // address: 0x106bf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、EVP_EncryptInit_ex 的调用。
 // rea decompile_all
 // name: FUN_0045a308
 // address: 0x45a308

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlType::qmlTypeName。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlType::qmlTypeName
 // address: 0x207cd0

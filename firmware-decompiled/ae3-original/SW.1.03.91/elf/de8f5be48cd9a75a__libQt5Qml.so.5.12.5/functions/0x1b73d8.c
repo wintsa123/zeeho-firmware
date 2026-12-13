@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEvent::registerEventType 的调用。
 // rea decompile_all
 // name: _INIT_8
 // address: 0x1b73d8

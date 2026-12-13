@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::ChannelReadHandler>>::destroy<mmi::cp::ChannelReadHandler>
 // address: 0x1f1d20

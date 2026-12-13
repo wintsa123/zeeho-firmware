@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Readable。
 // rea decompile_all
 // name: QMetaProperty::isReadable
 // address: 0x2d08b4

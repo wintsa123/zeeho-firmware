@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isMessageEnabled、SUB14 的调用。
 // rea decompile_all
 // name: android::CallbackNotifier::autoFocusContinuousMsg
 // address: 0x14a248

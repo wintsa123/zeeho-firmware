@@ -1,3 +1,4 @@
+// 功能：构造 future 对象。
 // rea decompile_all
 // name: std::future<bool>::future
 // address: 0x17e2f4

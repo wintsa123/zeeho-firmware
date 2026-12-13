@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::utils::ICFRpcClientListener>*,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>>
 // address: 0x1ea0b0

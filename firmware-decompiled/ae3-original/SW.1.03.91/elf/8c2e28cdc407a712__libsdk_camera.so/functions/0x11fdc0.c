@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 PictureMode。
 // rea decompile_all
 // name: android::CallbackNotifier::setPictureMode
 // address: 0x11fdc0

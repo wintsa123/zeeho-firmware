@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_hfp_reconnect。
 // rea decompile_all
 // name: <EXTERNAL>::set_hfp_reconnect
 // address: 0x11a620

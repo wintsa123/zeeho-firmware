@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：判断是否为 DataValid。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::isDataValid
 // address: 0x1a847c

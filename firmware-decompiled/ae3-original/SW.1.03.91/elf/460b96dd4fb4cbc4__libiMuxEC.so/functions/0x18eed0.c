@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS7_RECIP_INFO_free。
 // rea decompile_all
 // name: PKCS7_RECIP_INFO_free
 // address: 0x18eed0

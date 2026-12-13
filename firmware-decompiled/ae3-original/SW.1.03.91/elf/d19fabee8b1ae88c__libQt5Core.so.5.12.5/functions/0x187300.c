@@ -1,3 +1,4 @@
+// 功能：析构 QRegExp 对象。
 // rea decompile_all
 // name: QRegExp::~QRegExp
 // address: 0x187300

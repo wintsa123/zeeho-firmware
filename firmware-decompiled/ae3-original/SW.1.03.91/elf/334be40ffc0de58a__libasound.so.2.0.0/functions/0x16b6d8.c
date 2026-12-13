@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_format_signed、snd_pcm_format_big_endian 的调用。
 // rea decompile_all
 // name: snd1_pcm_linear_get_index
 // address: 0x16b6d8

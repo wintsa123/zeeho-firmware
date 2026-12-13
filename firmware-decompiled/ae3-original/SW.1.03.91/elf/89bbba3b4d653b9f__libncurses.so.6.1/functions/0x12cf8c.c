@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keybound_sp。
 // rea decompile_all
 // name: keybound
 // address: 0x12cf8c

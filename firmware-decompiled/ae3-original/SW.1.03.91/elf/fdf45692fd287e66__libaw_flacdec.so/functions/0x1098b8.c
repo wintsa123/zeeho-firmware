@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存的操作。
 // rea decompile_all
 // name: AudioFLAC_format_entropy_coding_method_partitioned_rice_contents_ensure_size
 // address: 0x1098b8

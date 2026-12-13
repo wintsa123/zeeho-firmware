@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (*(uint *)(iVar1 + 0xc) & 0x3f) >> 4 分派处理分支。
 // rea decompile_all
 // name: FUN_0002316a
 // address: 0x2316a

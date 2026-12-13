@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::asio_handler_is_continuation 的调用。
 // rea decompile_all
 // name: FUN_00236e6c
 // address: 0x236e6c

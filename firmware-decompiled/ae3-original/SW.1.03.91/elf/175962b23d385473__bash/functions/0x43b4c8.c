@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 delete_job、discard_pipeline 的调用。
 // rea decompile_all
 // name: FUN_0043b4c8
 // address: 0x43b4c8

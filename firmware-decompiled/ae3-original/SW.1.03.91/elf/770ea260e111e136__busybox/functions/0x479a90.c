@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qsort。
 // rea decompile_all
 // name: FUN_00479a90
 // address: 0x479a90

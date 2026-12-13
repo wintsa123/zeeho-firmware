@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263InitDecodeParams。
 // rea decompile_all
 // name: Mp4H263InitDecodeParams
 // address: 0x1036c0

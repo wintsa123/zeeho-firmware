@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 SwapInterval。
 // rea decompile_all
 // name: QSurfaceFormat::setSwapInterval
 // address: 0x204e44

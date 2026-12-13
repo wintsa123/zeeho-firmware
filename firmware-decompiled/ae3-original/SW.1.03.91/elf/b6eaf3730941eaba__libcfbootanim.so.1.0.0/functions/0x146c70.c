@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<1ul,mmi::boot_animation::BootAnimationService*,false>::_Head_base<mmi::boot_animation::BootAnimationService*>
 // address: 0x146c70

@@ -1,3 +1,4 @@
+// 功能：UDSDevice：解析 NegativeResponse。
 // rea decompile_all
 // name: UDSDevice::parseNegativeResponse
 // address: 0x22e230

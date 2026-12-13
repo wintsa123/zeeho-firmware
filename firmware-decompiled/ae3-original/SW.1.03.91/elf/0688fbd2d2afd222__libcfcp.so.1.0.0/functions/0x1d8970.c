@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doStartRead。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::doStartRead
 // address: 0x1d8970

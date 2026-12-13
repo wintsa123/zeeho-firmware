@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 print_array_assignment、print_assoc_assignment 的调用。
 // rea decompile_all
 // name: print_assignment
 // address: 0x430b40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decimalsChanged。
 // rea decompile_all
 // name: QDoubleValidator::decimalsChanged
 // address: 0x1e8640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preventStealing。
 // rea decompile_all
 // name: QQuickMouseArea::preventStealing
 // address: 0x208e00

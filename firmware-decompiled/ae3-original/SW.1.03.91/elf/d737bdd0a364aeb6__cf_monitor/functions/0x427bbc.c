@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Condition::notify_all、std::thread::joinable 的调用。
 // rea decompile_all
 // name: FUN_00427bbc
 // address: 0x427bbc

@@ -1,3 +1,4 @@
+// 功能：QRegExp：判断是否为 Minimal。
 // rea decompile_all
 // name: QRegExp::isMinimal
 // address: 0x1ed550

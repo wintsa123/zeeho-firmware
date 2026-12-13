@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_aes_check_hash 的调用。
 // rea decompile_all
 // name: sm_privacy_check_hash
 // address: 0x4d8920

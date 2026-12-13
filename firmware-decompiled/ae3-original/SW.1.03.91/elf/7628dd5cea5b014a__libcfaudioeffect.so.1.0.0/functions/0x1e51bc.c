@@ -1,3 +1,4 @@
+// 功能：构造 AutoPlayStatus 对象。
 // rea decompile_all
 // name: mmi::audio::AutoPlayStatus::AutoPlayStatus
 // address: 0x1e51bc

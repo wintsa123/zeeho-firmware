@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asynchronousChanged。
 // rea decompile_all
 // name: QQmlInstantiator::asynchronousChanged
 // address: 0x1af3f0

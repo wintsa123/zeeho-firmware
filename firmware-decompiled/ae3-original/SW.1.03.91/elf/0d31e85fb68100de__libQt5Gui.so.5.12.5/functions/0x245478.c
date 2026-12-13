@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002483e8。
 // rea decompile_all
 // name: QImageReader::imageFormatsForMimeType
 // address: 0x245478

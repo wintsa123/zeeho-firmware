@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_signal_up_scale，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_signal_up_scale
 // address: 0x1033d0

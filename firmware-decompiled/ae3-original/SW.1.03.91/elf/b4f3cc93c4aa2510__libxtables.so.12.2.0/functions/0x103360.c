@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fclose，用于关闭文件流。
 // rea decompile_all
 // name: <EXTERNAL>::fclose
 // address: 0x103360

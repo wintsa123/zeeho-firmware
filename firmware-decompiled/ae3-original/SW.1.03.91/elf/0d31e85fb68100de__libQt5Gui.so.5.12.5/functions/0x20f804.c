@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSurfaceFormat::QSurfaceFormat 的调用。
 // rea decompile_all
 // name: QWindow::format
 // address: 0x20f804

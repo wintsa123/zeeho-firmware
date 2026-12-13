@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exit、readeither 的调用。
 // rea decompile_all
 // name: readproctab3
 // address: 0x1088fc

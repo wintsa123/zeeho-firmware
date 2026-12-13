@@ -1,3 +1,4 @@
+// 功能：QPen：判断是否为 Detached。
 // rea decompile_all
 // name: QPen::isDetached
 // address: 0x3593f4

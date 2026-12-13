@@ -1,3 +1,4 @@
+// 功能：调用 __lxstat 并返回其结果。
 // rea decompile_all
 // name: FUN_0047f900
 // address: 0x47f900

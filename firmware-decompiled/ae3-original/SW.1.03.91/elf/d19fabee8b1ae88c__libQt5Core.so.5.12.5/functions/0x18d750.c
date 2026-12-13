@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__rotate_adaptive<int*,int*,long>
 // address: 0x18d750

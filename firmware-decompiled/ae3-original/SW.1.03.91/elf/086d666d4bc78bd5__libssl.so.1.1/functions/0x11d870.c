@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_get_1024_160。
 // rea decompile_all
 // name: <EXTERNAL>::DH_get_1024_160
 // address: 0x11d870

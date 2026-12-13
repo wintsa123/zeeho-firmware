@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_set0_pqg。
 // rea decompile_all
 // name: <EXTERNAL>::DH_set0_pqg
 // address: 0x11d0c0

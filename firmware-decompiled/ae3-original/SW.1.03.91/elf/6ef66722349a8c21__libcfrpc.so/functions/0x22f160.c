@@ -1,3 +1,4 @@
+// 功能：析构 cancellation_handler 对象。
 // rea decompile_all
 // name: asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>::~cancellation_handler
 // address: 0x22f160

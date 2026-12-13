@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：重置 BottomInset。
 // rea decompile_all
 // name: QQuickLabel::resetBottomInset
 // address: 0x1ab2ac

@@ -1,3 +1,4 @@
+// 功能：更新 get_addr。
 // rea decompile_all
 // name: update_get_addr
 // address: 0x110740

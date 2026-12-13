@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAtYBeginning。
 // rea decompile_all
 // name: QQuickFlickable::isAtYBeginning
 // address: 0x20cf00

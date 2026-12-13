@@ -1,3 +1,4 @@
+// 功能：调用 vc1_decode_file_format 并返回其结果。
 // rea decompile_all
 // name: vc1_decode_file_format
 // address: 0x102890

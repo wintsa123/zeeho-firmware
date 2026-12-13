@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd1_pcm_generic_may_wait_for_avail_min
 // address: 0x16a0b4

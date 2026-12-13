@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultStyleHint，不传入参数。
 // rea decompile_all
 // name: QPlatformDialogHelper::defaultStyleHint
 // address: 0x1ee170

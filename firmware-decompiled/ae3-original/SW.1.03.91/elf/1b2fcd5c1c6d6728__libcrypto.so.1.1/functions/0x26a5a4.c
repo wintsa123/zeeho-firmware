@@ -1,3 +1,4 @@
+// 功能：调用 pthread_self 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_THREAD_get_current_id
 // address: 0x26a5a4

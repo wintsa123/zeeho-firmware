@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fail。
 // rea decompile_all
 // name: std::ios::fail
 // address: 0x194a20

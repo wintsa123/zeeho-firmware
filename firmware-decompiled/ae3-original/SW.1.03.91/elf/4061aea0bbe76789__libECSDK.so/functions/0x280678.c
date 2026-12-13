@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformSourceAddrForDest、mDNSv4AddrIsRFC1918 的调用。
 // rea decompile_all
 // name: FUN_00280678
 // address: 0x280678

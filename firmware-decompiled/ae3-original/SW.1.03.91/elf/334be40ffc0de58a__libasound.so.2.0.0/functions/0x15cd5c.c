@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_set_min。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_buffer_time_min
 // address: 0x15cd5c

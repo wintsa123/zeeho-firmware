@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsPresent。
 // rea decompile_all
 // name: QVulkanInstance::supportsPresent
 // address: 0x1e7180

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QFontCache::decreaseCost
 // address: 0x26b918

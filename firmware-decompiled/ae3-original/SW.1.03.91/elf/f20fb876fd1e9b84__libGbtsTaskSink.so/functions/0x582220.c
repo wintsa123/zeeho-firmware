@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、CsrBtGattStdBtConnIdCfmSend 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmBredrConnectReq
 // address: 0x582220

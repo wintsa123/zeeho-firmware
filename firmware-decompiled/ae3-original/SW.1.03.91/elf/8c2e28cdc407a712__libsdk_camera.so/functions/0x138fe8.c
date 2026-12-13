@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 PreviewFormat。
 // rea decompile_all
 // name: android::CameraParameters::setPreviewFormat
 // address: 0x138fe8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcPushMessageCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcPushMessageCfmSer
 // address: 0x49435c

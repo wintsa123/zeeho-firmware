@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00718db0。
 // rea decompile_all
 // name: CsrHciInstanceRegister
 // address: 0x509fb0

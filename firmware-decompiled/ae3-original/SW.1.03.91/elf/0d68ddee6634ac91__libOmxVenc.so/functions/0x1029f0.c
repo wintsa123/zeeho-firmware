@@ -1,3 +1,4 @@
+// 功能：将调用转交给 omx_sem_down。
 // rea decompile_all
 // name: omx_sem_down
 // address: 0x1029f0

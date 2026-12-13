@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupNodesOnShutdown。
 // rea decompile_all
 // name: QQuickWindowPrivate::cleanupNodesOnShutdown
 // address: 0x20f440

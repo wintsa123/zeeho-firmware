@@ -1,3 +1,4 @@
+// 功能：析构 AudioPieceManager 对象。
 // rea decompile_all
 // name: mmi::audio::AudioPieceManager::~AudioPieceManager
 // address: 0x1de67c

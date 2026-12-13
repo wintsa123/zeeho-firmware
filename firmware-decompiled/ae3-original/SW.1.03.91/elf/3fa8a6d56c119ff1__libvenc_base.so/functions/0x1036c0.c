@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __EncAdapterMemClose 的调用。
 // rea decompile_all
 // name: EncAdpaterRelease
 // address: 0x1036c0

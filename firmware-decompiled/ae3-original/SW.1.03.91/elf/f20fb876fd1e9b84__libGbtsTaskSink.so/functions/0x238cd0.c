@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPcmSettings，不传入参数。
 // rea decompile_all
 // name: getPcmSettings
 // address: 0x238cd0

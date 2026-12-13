@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::data_append。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::data_append
 // address: 0x181cb0

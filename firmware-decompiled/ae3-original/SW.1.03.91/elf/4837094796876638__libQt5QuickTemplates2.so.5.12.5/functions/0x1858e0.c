@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::positionViewAtIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::positionViewAtIndex
 // address: 0x1858e0

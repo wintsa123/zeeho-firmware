@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 KeepPositionOnInsert。
 // rea decompile_all
 // name: QTextCursor::setKeepPositionOnInsert
 // address: 0x2c078c

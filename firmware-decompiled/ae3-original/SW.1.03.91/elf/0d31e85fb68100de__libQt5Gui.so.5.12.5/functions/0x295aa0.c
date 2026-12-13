@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 formats 的调用。
 // rea decompile_all
 // name: QTextLayout::additionalFormats
 // address: 0x295aa0

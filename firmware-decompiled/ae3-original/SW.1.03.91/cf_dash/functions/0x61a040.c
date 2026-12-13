@@ -1,3 +1,4 @@
+// 功能：调用 BtPhoneData::inPhoneSectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0061a040
 // address: 0x61a040

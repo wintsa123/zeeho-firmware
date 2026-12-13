@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __CdxListDel 的调用。
 // rea decompile_all
 // name: CdxListDel
 // address: 0x108e38

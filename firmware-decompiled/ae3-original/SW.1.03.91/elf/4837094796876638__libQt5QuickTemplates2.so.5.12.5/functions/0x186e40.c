@@ -1,3 +1,4 @@
+// 功能：将调用转交给 placeholderText，不传入参数。
 // rea decompile_all
 // name: QQuickTextArea::placeholderText
 // address: 0x186e40

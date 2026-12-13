@@ -1,3 +1,4 @@
+// 功能：QPlatformSystemTrayIcon：创建 Menu。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::createMenu
 // address: 0x22c2ec

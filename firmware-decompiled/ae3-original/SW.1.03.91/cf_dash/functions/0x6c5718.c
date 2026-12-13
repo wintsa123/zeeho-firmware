@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 pressureUnitChanged 信号。
 // rea decompile_all
 // name: SettingData::pressureUnitChanged
 // address: 0x6c5718

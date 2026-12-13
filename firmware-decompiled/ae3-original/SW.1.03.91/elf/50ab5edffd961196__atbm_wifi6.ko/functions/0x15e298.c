@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、msleep 的调用。
 // rea decompile_all
 // name: atbm_notify_noa
 // address: 0x15e298

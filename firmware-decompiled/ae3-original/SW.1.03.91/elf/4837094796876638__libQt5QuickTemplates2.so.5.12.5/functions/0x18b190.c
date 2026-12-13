@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButtonPrivate::executeIndicator 的调用。
 // rea decompile_all
 // name: QQuickAbstractButton::indicator
 // address: 0x18b190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001fa308。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::windowSystemEventsQueued
 // address: 0x1f6638

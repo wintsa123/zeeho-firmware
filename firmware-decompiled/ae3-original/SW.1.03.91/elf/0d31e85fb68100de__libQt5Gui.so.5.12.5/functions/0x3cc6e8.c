@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：设置 SampleCount。
 // rea decompile_all
 // name: QVulkanWindow::setSampleCount
 // address: 0x3cc6e8

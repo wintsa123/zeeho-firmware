@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、config_set 的调用。
 // rea decompile_all
 // name: config_set_lcd_brightness
 // address: 0x12fe48

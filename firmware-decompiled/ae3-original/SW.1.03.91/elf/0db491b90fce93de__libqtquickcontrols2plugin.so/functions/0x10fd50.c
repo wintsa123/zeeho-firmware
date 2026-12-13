@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStyle::name。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStyle::name
 // address: 0x10fd50

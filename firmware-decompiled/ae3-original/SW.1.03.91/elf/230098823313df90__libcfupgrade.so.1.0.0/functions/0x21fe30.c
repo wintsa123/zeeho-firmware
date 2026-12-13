@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::vehicle_controller::ControllerInfo>::wait
 // address: 0x21fe30

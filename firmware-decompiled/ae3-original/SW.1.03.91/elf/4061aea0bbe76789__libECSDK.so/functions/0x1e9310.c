@@ -1,3 +1,4 @@
+// 功能：PXC：发送 HardwareAuthState。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendHardwareAuthState
 // address: 0x1e9310

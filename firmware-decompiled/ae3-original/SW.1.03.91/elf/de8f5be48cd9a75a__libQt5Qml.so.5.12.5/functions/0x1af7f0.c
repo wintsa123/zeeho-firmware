@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defineQMLObject。
 // rea decompile_all
 // name: QmlIR::IRBuilder::defineQMLObject
 // address: 0x1af7f0

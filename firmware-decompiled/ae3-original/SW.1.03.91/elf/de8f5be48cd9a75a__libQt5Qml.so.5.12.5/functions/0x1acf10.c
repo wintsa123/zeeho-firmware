@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectRoots。
 // rea decompile_all
 // name: QV4::MemoryManager::collectRoots
 // address: 0x1acf10

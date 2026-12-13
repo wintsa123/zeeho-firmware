@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtUtilBllCompareDataUint16FuncType
 // address: 0x504728

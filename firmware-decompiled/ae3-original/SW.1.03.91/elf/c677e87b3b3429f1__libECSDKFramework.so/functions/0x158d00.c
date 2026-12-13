@@ -1,3 +1,4 @@
+// 功能：_State_impl：执行关联的任务。
 // rea decompile_all
 // name: std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(ECSDKFrameWork::ECSDKAudioManagerImpl::*)(),ECSDKFrameWork::ECSDKAudioManagerImpl*>>>::_M_run
 // address: 0x158d00

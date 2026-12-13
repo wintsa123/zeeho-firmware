@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strcasecmp。
 // rea decompile_all
 // name: <EXTERNAL>::strcasecmp
 // address: 0x10f1e0

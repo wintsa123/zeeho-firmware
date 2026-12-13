@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoTransform。
 // rea decompile_all
 // name: QQuickImageBase::autoTransform
 // address: 0x210350

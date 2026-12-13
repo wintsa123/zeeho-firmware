@@ -1,3 +1,4 @@
+// 功能：调用 PowerController::autoPowerstatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005f9698
 // address: 0x5f9698

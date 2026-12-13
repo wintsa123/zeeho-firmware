@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_set1_tls_encodedpoint。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_set1_tls_encodedpoint
 // address: 0x11d130

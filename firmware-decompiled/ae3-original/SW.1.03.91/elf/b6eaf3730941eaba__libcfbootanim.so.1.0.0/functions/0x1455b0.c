@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: (mmi::boot_animation::BootAnimationService::*&&std::forward<void(mmi::boot_animation::BootAnimationService::*&&)()>(std::remove_reference<void(mmi::boot_animation::BootAnimationService::*&&)()>::type&))
 // address: 0x1455b0

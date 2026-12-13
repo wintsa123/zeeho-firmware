@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_pattern_to_host_byte_order。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_pattern_to_host_byte_order
 // address: 0x401a60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckNATMappings，不传入参数。
 // rea decompile_all
 // name: CheckNATMappings
 // address: 0x1eab50

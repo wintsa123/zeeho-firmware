@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertFrame。
 // rea decompile_all
 // name: QTextDocumentPrivate::insertFrame
 // address: 0x1ee250

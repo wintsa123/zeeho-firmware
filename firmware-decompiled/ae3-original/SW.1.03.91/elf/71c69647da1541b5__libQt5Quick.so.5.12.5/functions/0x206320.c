@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::elidedText。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::elidedText
 // address: 0x206320

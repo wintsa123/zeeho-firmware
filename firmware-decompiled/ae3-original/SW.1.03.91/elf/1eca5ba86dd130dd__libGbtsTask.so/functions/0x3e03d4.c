@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdInfoGetTag、CsrUtf8StrNCpy 的调用。
 // rea decompile_all
 // name: CsrBtSdUtilInfoConvertToDeviceProperties
 // address: 0x3e03d4

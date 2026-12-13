@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::GetSystemUptimeMs。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::GetSystemUptimeMs
 // address: 0x1edb50

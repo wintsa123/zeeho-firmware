@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、sk_find 的调用。
 // rea decompile_all
 // name: FUN_001fc16c
 // address: 0x1fc16c

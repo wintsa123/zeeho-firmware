@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizePixels。
 // rea decompile_all
 // name: QPageSize::sizePixels
 // address: 0x1e8110

@@ -1,3 +1,4 @@
+// 功能：构造 QPauseAnimationJob 对象。
 // rea decompile_all
 // name: QPauseAnimationJob::QPauseAnimationJob
 // address: 0x1acc60

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x268) 的值。
 // rea decompile_all
 // name: QQuickWindow::renderTargetId
 // address: 0x2c4eb0

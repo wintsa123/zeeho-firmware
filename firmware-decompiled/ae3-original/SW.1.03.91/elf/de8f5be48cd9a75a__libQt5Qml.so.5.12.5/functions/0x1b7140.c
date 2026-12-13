@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QItemSelectionModel::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QItemSelectionModel::qt_metacall
 // address: 0x1b7140

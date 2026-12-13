@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAudioData 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAudioData
 // address: 0x13fce0

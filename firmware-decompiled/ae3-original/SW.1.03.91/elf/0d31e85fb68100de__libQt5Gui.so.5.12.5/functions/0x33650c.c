@@ -1,3 +1,4 @@
+// 功能：QPaintEngineState：判断是否为 ClipEnabled。
 // rea decompile_all
 // name: QPaintEngineState::isClipEnabled
 // address: 0x33650c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_003a102c
 // address: 0x3a102c

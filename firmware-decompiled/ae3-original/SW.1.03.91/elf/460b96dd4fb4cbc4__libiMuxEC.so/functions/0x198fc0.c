@@ -1,3 +1,4 @@
+// 功能：调用 lh_delete 并返回其结果。
 // rea decompile_all
 // name: lh_delete
 // address: 0x198fc0

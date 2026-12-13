@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filter。
 // rea decompile_all
 // name: QDir::filter
 // address: 0x18a980

@@ -1,3 +1,4 @@
+// 功能：QQuickStateOperation：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickStateOperation::metaObject
 // address: 0x230128

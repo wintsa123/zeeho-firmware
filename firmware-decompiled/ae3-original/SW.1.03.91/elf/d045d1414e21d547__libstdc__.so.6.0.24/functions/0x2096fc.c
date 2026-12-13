@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001edf44。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::seekpos
 // address: 0x2096fc

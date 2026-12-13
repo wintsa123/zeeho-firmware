@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginPaint。
 // rea decompile_all
 // name: QBackingStore::beginPaint
 // address: 0x1df520

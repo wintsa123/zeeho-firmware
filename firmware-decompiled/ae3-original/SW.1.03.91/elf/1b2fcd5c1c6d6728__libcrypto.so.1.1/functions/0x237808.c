@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509v3_get_ext_by_critical 的调用。
 // rea decompile_all
 // name: OCSP_BASICRESP_get_ext_by_critical
 // address: 0x237808

@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAbstractItemModel::metaObject
 // address: 0x299564

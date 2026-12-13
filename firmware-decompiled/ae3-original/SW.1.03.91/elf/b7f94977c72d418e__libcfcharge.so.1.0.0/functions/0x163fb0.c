@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<std::thread::_State,std::default_delete<std::thread::_State>>::get_deleter
 // address: 0x163fb0

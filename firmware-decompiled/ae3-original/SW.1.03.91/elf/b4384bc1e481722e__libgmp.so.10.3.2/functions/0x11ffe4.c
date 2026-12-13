@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_realloc、__gmpn_copyi 的调用。
 // rea decompile_all
 // name: __gmpq_set_den
 // address: 0x11ffe4

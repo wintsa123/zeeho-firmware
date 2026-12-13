@@ -1,3 +1,4 @@
+// 功能：mcp：构建 frame。
 // rea decompile_all
 // name: mmi::mcp::build_frame
 // address: 0x10e208

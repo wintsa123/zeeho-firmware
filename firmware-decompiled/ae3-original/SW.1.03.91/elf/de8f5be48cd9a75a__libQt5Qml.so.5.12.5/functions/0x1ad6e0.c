@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocateStack。
 // rea decompile_all
 // name: QQmlJS::Parser::reallocateStack
 // address: 0x1ad6e0

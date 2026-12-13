@@ -1,3 +1,4 @@
+// 功能：ECUtil：判断是否为 ValidUUID。
 // rea decompile_all
 // name: ECSDKFrameWork::ECUtil::isValidUUID
 // address: 0x17af18

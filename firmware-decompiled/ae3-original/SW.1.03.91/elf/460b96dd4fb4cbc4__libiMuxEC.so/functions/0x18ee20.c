@@ -1,3 +1,4 @@
+// 功能：将调用转交给 int_rsa_verify，不传入参数。
 // rea decompile_all
 // name: int_rsa_verify
 // address: 0x18ee20

@@ -1,3 +1,4 @@
+// 功能：list：访问末尾元素。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::back
 // address: 0x1e80e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 le_browser_get_unused_connection，不传入参数。
 // rea decompile_all
 // name: le_browser_get_unused_connection
 // address: 0x23ecb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_set_proto，不传入参数。
 // rea decompile_all
 // name: nlmsg_set_proto
 // address: 0x108390

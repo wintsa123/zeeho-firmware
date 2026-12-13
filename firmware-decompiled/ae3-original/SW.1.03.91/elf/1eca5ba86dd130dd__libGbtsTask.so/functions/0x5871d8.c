@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtGattEventSendReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtGattServiceChangedIndicationSend
 // address: 0x5871d8

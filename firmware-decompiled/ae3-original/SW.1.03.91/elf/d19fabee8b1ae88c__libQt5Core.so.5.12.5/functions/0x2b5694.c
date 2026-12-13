@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateFilter。
 // rea decompile_all
 // name: QSortFilterProxyModel::filterChanged
 // address: 0x2b5694

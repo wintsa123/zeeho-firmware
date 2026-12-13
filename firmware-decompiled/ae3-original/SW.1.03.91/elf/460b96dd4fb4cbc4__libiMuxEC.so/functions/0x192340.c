@@ -1,3 +1,4 @@
+// 功能：调用 X509_REQ_set_pubkey 并返回其结果。
 // rea decompile_all
 // name: X509_REQ_set_pubkey
 // address: 0x192340

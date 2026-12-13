@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<mmi::wifi::WiFiNetwork,std::allocator<mmi::wifi::WiFiNetwork>>::~vector
 // address: 0x1a3868

@@ -1,3 +1,4 @@
+// 功能：处理 A2dpConnectInd。
 // rea decompile_all
 // name: handleA2dpConnectInd
 // address: 0x236cc0

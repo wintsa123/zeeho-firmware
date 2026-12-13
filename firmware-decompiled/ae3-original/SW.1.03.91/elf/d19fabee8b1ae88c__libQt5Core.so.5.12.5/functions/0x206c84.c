@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::exactMatch 的调用。
 // rea decompile_all
 // name: FUN_00206c84
 // address: 0x206c84

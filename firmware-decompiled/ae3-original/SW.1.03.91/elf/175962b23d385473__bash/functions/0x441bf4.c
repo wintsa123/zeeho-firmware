@@ -1,3 +1,4 @@
+// 功能：读取 dollar_var_value。
 // rea decompile_all
 // name: get_dollar_var_value
 // address: 0x441bf4

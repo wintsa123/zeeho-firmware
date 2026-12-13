@@ -1,3 +1,4 @@
+// 功能：析构 wistream 对象。
 // rea decompile_all
 // name: std::wistream::~wistream
 // address: 0x395a98

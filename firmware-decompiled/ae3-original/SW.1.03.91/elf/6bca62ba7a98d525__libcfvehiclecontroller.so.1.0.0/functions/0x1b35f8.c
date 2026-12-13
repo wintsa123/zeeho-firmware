@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 AntiTheftInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleAntiTheftInfo
 // address: 0x1b35f8

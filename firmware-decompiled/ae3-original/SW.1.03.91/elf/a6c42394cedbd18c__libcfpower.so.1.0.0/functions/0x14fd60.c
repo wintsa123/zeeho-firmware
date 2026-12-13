@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(mmi::power::vehicle_power_state_t_const&)>>::allocator
 // address: 0x14fd60

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00310a90。
 // rea decompile_all
 // name: CRYPTO_secure_used
 // address: 0x22fad0

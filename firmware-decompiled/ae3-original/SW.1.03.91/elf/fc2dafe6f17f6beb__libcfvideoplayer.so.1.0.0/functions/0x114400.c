@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_insert_rval，不传入参数。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_insert_rval
 // address: 0x114400

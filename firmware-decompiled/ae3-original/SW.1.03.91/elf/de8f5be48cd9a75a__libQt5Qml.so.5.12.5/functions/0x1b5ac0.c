@@ -1,3 +1,4 @@
+// 功能：将调用转交给 warning。
 // rea decompile_all
 // name: QQmlEnginePrivate::warning
 // address: 0x1b5ac0

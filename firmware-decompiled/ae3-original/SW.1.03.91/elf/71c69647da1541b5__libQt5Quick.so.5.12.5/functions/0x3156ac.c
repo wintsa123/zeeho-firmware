@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：重置 RightPadding。
 // rea decompile_all
 // name: QQuickTextEdit::resetRightPadding
 // address: 0x3156ac

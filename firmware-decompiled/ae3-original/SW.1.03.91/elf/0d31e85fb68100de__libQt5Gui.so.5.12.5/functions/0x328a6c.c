@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::handle、QPixmap::hasAlphaChannel 的调用。
 // rea decompile_all
 // name: FUN_00328a6c
 // address: 0x328a6c

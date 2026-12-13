@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteMin。
 // rea decompile_all
 // name: QDateTimeParser::absoluteMin
 // address: 0x18b090

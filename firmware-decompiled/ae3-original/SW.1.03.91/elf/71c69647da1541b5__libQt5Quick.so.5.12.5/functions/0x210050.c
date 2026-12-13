@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepareAlphaBatches。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::prepareAlphaBatches
 // address: 0x210050

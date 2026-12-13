@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、strncpy 的调用。
 // rea decompile_all
 // name: netname2host
 // address: 0x1f4910

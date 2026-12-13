@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_StrInsertReplace。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_StrInsertReplace
 // address: 0x1eab40

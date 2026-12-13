@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 Margin。
 // rea decompile_all
 // name: QQuickPointerHandler::setMargin
 // address: 0x3ae7e0

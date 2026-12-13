@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 HasHoverInChild。
 // rea decompile_all
 // name: QQuickItemPrivate::setHasHoverInChild
 // address: 0x2b9c1c

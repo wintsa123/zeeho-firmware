@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attributeLocation。
 // rea decompile_all
 // name: QOpenGLShaderProgram::attributeLocation
 // address: 0x3a1cd4

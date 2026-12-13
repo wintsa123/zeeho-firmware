@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseThread。
 // rea decompile_all
 // name: QThreadPool::releaseThread
 // address: 0x18ed90

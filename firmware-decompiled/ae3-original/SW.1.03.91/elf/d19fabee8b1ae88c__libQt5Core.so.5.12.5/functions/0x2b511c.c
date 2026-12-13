@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterRegExp。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterRegExp
 // address: 0x2b511c

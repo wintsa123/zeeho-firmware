@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<QV4::Heap::String_const*,std::allocator<QV4::Heap::String_const*>>::emplace_back<QV4::Heap::String_const*>
 // address: 0x1ae6d0

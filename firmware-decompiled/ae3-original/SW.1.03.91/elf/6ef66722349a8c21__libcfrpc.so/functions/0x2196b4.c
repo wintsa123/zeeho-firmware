@@ -1,3 +1,4 @@
+// 功能：_Vector_base：返回容器使用的分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>::get_allocator
 // address: 0x2196b4

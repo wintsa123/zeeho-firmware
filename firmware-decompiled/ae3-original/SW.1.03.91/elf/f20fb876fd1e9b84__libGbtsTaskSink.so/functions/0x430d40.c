@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmWriteAfhChannelAssessmentModeReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteAfhChannelAssessmentModeReqDes
 // address: 0x430d40

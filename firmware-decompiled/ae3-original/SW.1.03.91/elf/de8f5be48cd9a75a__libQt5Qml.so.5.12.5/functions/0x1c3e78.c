@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::vector::_M_realloc_insert。
 // rea decompile_all
 // name: FUN_001c3e78
 // address: 0x1c3e78

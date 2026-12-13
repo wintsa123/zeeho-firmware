@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glEnable。
 // rea decompile_all
 // name: <EXTERNAL>::glEnable
 // address: 0x126eb0

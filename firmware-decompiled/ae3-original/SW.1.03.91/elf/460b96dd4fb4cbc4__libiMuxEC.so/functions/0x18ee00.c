@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data。
 // rea decompile_all
 // name: Json::Value::CZString::data
 // address: 0x18ee00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf 的调用。
 // rea decompile_all
 // name: vp8_vbv_update_read_pointer
 // address: 0x104234

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013f964。
 // rea decompile_all
 // name: QQuickParticleDataHeap::grow
 // address: 0x13b3e8

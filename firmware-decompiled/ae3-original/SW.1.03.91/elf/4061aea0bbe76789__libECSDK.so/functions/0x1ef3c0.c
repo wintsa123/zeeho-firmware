@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generatePairId。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::generatePairId
 // address: 0x1ef3c0

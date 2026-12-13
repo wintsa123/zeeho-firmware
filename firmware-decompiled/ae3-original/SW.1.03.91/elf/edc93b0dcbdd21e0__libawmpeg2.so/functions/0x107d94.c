@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2RequestBitstreamData、Mpeg2SearchStartcode 的调用。
 // rea decompile_all
 // name: Mpeg2SwSearchStartcode
 // address: 0x107d94

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlProperty::propertyTypeCategory。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlProperty::propertyTypeCategory
 // address: 0x206fb0

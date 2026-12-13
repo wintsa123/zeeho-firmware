@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 separateSelection、QTextLayout::nextCursorPosition 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::del
 // address: 0x308948

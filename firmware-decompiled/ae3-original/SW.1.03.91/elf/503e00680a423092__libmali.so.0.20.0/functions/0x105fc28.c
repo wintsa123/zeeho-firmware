@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x18 处的函数指针转发调用。
 // rea decompile_all
 // name: std::messages<wchar_t>::get
 // address: 0x105fc28

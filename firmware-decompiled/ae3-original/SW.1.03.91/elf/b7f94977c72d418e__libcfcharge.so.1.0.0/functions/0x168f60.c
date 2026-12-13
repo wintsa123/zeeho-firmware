@@ -1,3 +1,4 @@
+// 功能：ChargeManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeManager::onRpcNotify
 // address: 0x168f60

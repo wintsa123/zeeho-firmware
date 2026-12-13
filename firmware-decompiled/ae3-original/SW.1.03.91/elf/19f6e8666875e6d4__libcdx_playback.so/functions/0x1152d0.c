@@ -1,3 +1,4 @@
+// 功能：处理 SetSubRender。
 // rea decompile_all
 // name: handleSetSubRender
 // address: 0x1152d0

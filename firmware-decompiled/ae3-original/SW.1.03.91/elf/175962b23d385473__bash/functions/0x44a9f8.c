@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_search、strlen 的调用。
 // rea decompile_all
 // name: phash_search
 // address: 0x44a9f8

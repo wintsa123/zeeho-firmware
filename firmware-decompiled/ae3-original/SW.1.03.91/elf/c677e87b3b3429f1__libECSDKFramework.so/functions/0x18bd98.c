@@ -1,3 +1,4 @@
+// 功能：Value：读取 OffsetStart。
 // rea decompile_all
 // name: Json::Value::getOffsetStart
 // address: 0x18bd98

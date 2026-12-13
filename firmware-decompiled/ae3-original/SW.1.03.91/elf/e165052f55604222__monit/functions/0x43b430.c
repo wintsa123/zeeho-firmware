@@ -1,3 +1,4 @@
+// 功能：检查 imap。
 // rea decompile_all
 // name: check_imap
 // address: 0x43b430

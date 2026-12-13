@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattReadMultiReq 消息。
 // rea decompile_all
 // name: CsrBtGattReadMultiReqSer
 // address: 0x46b77c

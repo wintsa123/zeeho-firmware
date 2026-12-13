@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：设置 Edge。
 // rea decompile_all
 // name: QQuickDrawer::setEdge
 // address: 0x1869d0

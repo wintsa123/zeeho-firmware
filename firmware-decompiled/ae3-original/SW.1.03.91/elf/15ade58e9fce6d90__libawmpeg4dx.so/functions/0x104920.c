@@ -1,3 +1,4 @@
+// 功能：将调用转交给 v1v2PredictDC。
 // rea decompile_all
 // name: v1v2PredictDC
 // address: 0x104920

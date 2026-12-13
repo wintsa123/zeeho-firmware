@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、QtPrivate::compareStrings 的调用。
 // rea decompile_all
 // name: FUN_00308fac
 // address: 0x308fac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar2 + 0x158 处的函数指针间接调用。
 // rea decompile_all
 // name: QWindowPrivate::_q_clearAlert
 // address: 0x210b50

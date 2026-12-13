@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<char,std::allocator<char>>::_M_range_initialize<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // address: 0x2cac94

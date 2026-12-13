@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::input::InputManagerClient,std::allocator<mmi::input::InputManagerClient>>
 // address: 0x16ee24

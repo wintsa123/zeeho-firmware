@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentLoopChanged。
 // rea decompile_all
 // name: QAbstractAnimationJob::currentLoopChanged
 // address: 0x1b4790

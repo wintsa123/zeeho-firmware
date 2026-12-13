@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>::move_iterator
 // address: 0x21ff50

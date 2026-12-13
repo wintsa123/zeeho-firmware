@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_copy_chmap_query、snd_pcm_query_chmaps_from_hw 的调用。
 // rea decompile_all
 // name: FUN_00166db0
 // address: 0x166db0

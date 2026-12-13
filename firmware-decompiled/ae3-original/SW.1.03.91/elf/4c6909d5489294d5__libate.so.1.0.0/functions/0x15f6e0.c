@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<mmi::ate::AteInputEventListener,std::allocator<mmi::ate::AteInputEventListener>,(__gnu_cxx::_Lock_policy)2>>>::allocate
 // address: 0x15f6e0

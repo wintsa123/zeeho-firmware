@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_dec_icdf、silk_shell_decoder 的调用。
 // rea decompile_all
 // name: FUN_0011c1f4
 // address: 0x11c1f4

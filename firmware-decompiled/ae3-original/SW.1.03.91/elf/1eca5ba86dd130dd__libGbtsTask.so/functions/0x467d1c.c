@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattEventSendCfm 消息。
 // rea decompile_all
 // name: CsrBtGattEventSendCfmSer
 // address: 0x467d1c

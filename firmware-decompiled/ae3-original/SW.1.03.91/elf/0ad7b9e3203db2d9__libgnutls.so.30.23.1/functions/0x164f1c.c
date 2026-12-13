@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_privkey_get_pk_algorithm、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_00164f1c
 // address: 0x164f1c

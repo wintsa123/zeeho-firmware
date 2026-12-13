@@ -1,3 +1,4 @@
+// 功能：析构 Parser 对象。
 // rea decompile_all
 // name: QQmlJS::Parser::~Parser
 // address: 0x1b5560

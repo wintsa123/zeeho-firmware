@@ -1,3 +1,4 @@
+// 功能：将调用转交给 initialized。
 // rea decompile_all
 // name: QSGRenderContext::initialized
 // address: 0x20f5e0

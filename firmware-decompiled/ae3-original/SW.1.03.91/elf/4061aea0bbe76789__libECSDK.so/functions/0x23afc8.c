@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 SupportAOAHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isSupportAOAHID
 // address: 0x23afc8

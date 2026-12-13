@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_construct。
 // rea decompile_all
 // name: std::wstring::_S_construct
 // address: 0x1987c0

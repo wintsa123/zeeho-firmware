@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：判断是否为 Valid。
 // rea decompile_all
 // name: QOpenGLContext::isValid
 // address: 0x231cfc

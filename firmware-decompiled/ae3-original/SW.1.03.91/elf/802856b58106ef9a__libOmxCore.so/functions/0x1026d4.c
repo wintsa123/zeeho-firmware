@@ -1,3 +1,4 @@
+// 功能：加载 ComponentLib。
 // rea decompile_all
 // name: loadComponentLib
 // address: 0x1026d4

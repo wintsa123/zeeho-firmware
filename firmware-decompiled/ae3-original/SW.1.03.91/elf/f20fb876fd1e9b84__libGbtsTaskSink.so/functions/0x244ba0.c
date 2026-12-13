@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCliSetL2capPsm，不传入参数。
 // rea decompile_all
 // name: ObexUtilCliSetL2capPsm
 // address: 0x244ba0

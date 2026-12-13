@@ -1,3 +1,4 @@
+// 功能：发送 hci_write_auth_enable。
 // rea decompile_all
 // name: send_hci_write_auth_enable
 // address: 0x23f810

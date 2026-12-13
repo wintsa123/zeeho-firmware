@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::leftPadding。
 // rea decompile_all
 // name: QQuickPopup::leftPadding
 // address: 0x1b8df0

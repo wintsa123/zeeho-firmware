@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rand_r、hashtable_search 的调用。
 // rea decompile_all
 // name: FUN_00101948
 // address: 0x101948

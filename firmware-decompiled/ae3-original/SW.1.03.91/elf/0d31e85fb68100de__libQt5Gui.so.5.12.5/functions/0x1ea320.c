@@ -1,3 +1,4 @@
+// 功能：QAccessible：设置 RootObject。
 // rea decompile_all
 // name: QAccessible::setRootObject
 // address: 0x1ea320

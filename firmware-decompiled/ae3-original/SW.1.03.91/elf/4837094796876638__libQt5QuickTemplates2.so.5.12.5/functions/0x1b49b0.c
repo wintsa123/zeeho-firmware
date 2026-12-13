@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isVisible、QQuickItem::implicitWidth 的调用。
 // rea decompile_all
 // name: QQuickPage::implicitHeaderWidth
 // address: 0x1b49b0

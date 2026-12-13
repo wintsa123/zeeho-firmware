@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_cond_destroy。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_cond_destroy
 // address: 0x1020b0

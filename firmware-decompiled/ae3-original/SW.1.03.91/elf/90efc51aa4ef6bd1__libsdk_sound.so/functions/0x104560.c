@@ -1,3 +1,4 @@
+// 功能：调用 pcm_wait 并返回其结果。
 // rea decompile_all
 // name: pcm_wait
 // address: 0x104560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gpgrt_log_get_prefix
 // address: 0x10cc9c

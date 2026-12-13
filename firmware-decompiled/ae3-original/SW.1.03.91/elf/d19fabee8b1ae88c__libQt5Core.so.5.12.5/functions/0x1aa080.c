@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: QWaitCondition::wakeAll
 // address: 0x1aa080

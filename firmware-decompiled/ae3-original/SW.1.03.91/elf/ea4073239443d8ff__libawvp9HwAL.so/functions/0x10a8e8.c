@@ -1,3 +1,4 @@
+// 功能：更新 mode_ct2。
 // rea decompile_all
 // name: update_mode_ct2
 // address: 0x10a8e8

@@ -1,3 +1,4 @@
+// 功能：调用 strcmp 比较两个字符串。
 // rea decompile_all
 // name: android::String8::compare
 // address: 0x139684

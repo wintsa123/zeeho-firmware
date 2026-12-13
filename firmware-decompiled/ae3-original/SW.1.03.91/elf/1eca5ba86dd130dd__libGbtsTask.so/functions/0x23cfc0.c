@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aosp_socket_on_spp_data，不传入参数。
 // rea decompile_all
 // name: aosp_socket_on_spp_data
 // address: 0x23cfc0

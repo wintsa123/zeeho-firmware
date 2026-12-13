@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTransition 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickTransition::enabledChanged
 // address: 0x239be0

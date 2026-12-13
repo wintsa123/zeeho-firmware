@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x34) - 0xcU < 2 的值。
 // rea decompile_all
 // name: FUN_00342780
 // address: 0x342780

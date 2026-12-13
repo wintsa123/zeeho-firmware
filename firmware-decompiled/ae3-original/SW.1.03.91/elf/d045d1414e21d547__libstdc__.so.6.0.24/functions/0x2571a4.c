@@ -1,3 +1,4 @@
+// 功能：wstring：返回以空字符结尾的字符串指针。
 // rea decompile_all
 // name: std::__cxx11::wstring::c_str
 // address: 0x2571a4

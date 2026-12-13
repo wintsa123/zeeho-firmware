@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012b314。
 // rea decompile_all
 // name: SSL_add1_to_CA_list
 // address: 0x12c058

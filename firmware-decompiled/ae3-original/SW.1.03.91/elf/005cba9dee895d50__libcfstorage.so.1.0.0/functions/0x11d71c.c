@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmiStorage 日志“Failed to initialize MMI Storage”。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::init
 // address: 0x11d71c

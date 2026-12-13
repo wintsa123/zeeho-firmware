@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 ChannelCount。
 // rea decompile_all
 // name: QIODevice::readChannelCount
 // address: 0x25eb6c

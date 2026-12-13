@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 SkipImages。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setSkipImages
 // address: 0x3beb40

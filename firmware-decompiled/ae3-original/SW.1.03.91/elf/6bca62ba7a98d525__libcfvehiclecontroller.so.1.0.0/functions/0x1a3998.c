@@ -1,3 +1,4 @@
+// 功能：构造 VehicleControllerManager 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::VehicleControllerManager
 // address: 0x1a3998

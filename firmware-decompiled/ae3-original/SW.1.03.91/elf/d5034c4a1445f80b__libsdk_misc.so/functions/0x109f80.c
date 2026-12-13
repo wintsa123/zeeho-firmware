@@ -1,3 +1,4 @@
+// 功能：析构 SortedVectorImpl 对象。
 // rea decompile_all
 // name: android::SortedVectorImpl::~SortedVectorImpl
 // address: 0x109f80

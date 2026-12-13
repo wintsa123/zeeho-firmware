@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：保存 状态。
 // rea decompile_all
 // name: QGuiApplicationPrivate::saveState
 // address: 0x1eef60

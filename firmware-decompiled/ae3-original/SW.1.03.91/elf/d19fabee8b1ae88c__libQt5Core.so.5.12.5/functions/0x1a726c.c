@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syscall。
 // rea decompile_all
 // name: FUN_001a726c
 // address: 0x1a726c

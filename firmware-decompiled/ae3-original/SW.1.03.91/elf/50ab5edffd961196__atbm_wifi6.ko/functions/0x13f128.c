@@ -1,3 +1,4 @@
+// 功能：注册 wext_common。
 // rea decompile_all
 // name: register_wext_common
 // address: 0x13f128

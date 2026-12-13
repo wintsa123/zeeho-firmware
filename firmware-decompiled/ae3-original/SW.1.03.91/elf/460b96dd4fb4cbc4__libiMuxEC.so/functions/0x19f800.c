@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、create_socket 的调用。
 // rea decompile_all
 // name: imux_manage
 // address: 0x19f800

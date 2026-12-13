@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 d2i_PKCS12_bio。
 // rea decompile_all
 // name: <EXTERNAL>::d2i_PKCS12_bio
 // address: 0x10a310

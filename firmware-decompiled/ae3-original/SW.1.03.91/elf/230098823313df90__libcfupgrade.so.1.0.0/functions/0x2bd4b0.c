@@ -1,3 +1,4 @@
+// 功能：构造 OneProgramData 对象。
 // rea decompile_all
 // name: UDSDevice::OneProgramData::OneProgramData
 // address: 0x2bd4b0

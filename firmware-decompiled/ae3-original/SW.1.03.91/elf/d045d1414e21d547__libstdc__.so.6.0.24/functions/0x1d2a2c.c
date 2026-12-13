@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 1 < uVar1。
 // rea decompile_all
 // name: FUN_001d2a2c
 // address: 0x1d2a2c

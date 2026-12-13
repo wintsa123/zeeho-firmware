@@ -1,3 +1,4 @@
+// 功能：调用 memmove 移动可重叠的内存区间。
 // rea decompile_all
 // name: FUN_001098c0
 // address: 0x1098c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ps_get_thread_area。
 // rea decompile_all
 // name: <EXTERNAL>::ps_get_thread_area
 // address: 0x101810

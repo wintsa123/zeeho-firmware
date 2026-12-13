@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlObjectModel::clear，不传入参数。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::menus_clear
 // address: 0x1af5d8

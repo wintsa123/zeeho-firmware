@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 格式。
 // rea decompile_all
 // name: QMimeData::hasFormat
 // address: 0x2dfcc4

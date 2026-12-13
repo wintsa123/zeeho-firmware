@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_flush_complete。
 // rea decompile_all
 // name: ecQueue_flush
 // address: 0x2b6138

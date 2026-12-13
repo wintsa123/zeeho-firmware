@@ -1,3 +1,4 @@
+// 功能：将调用转交给 red。
 // rea decompile_all
 // name: QColor::red
 // address: 0x1ea4b0

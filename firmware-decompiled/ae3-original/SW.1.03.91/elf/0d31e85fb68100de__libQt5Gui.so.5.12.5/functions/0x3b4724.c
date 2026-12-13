@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLDebugLogger 对象。
 // rea decompile_all
 // name: QOpenGLDebugLogger::QOpenGLDebugLogger
 // address: 0x3b4724

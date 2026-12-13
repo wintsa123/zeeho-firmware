@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put、nl_addr_get 的调用。
 // rea decompile_all
 // name: idiagnl_msg_set_src
 // address: 0x104ca0

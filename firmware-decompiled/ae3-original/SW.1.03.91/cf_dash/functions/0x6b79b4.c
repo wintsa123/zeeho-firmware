@@ -1,3 +1,4 @@
+// 功能：调用 OtaData::subOtaPagetSwitchChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006b79b4
 // address: 0x6b79b4

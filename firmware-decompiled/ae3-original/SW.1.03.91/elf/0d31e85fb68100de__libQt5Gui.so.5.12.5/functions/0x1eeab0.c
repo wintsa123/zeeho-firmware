@@ -1,3 +1,4 @@
+// 功能：将调用转交给 styleHint。
 // rea decompile_all
 // name: QFont::styleHint
 // address: 0x1eeab0

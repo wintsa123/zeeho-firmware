@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDir::separator、QString::replace 的调用。
 // rea decompile_all
 // name: FUN_0025171c
 // address: 0x25171c

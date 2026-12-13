@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_access、fopen64 的调用。
 // rea decompile_all
 // name: scr_dump
 // address: 0x11de70

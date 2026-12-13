@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QShaderNode::uuid 的调用。
 // rea decompile_all
 // name: FUN_0038ab80
 // address: 0x38ab80

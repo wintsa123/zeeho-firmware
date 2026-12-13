@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processWheelEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processWheelEvent
 // address: 0x1ed5b0

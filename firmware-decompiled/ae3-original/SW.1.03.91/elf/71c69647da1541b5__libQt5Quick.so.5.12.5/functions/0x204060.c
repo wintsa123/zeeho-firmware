@@ -1,3 +1,4 @@
+// 功能：将调用转交给 heightChanged。
 // rea decompile_all
 // name: QQuickItem::heightChanged
 // address: 0x204060

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 generateCRC32、memcpy 的调用。
 // rea decompile_all
 // name: tsWriteSection
 // address: 0x110570

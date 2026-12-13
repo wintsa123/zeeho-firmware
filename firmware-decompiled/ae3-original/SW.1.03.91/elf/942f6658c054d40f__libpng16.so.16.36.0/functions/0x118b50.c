@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00108104、FUN_001069d4。
 // rea decompile_all
 // name: png_set_cHRM_XYZ_fixed
 // address: 0x118b50

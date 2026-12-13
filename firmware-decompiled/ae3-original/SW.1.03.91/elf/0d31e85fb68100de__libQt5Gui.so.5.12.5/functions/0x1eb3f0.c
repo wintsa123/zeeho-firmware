@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uniqueId。
 // rea decompile_all
 // name: QAccessibleEvent::uniqueId
 // address: 0x1eb3f0

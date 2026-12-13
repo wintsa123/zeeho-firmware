@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtScCancelBondReqHandler
 // address: 0x3cbb34

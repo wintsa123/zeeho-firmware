@@ -1,3 +1,4 @@
+// 功能：查找 in_path。
 // rea decompile_all
 // name: find_in_path
 // address: 0x45e5ec

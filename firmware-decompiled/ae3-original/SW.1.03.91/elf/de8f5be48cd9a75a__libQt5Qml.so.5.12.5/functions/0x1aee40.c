@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmldirContent。
 // rea decompile_all
 // name: QQmlTypeLoader::qmldirContent
 // address: 0x1aee40

@@ -1,3 +1,4 @@
+// 功能：CameraHardware：启动 Preview。
 // rea decompile_all
 // name: android::CameraHardware::startPreview
 // address: 0x13d100

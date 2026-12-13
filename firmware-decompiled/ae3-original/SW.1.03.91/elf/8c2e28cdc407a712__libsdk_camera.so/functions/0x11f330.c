@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCallingProcessName。
 // rea decompile_all
 // name: android::getCallingProcessName
 // address: 0x11f330

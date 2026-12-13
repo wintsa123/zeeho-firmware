@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QAbstractAnimationJob::QAbstractAnimationJob 的调用。
 // rea decompile_all
 // name: FUN_0023ab5c
 // address: 0x23ab5c

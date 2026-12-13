@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：清除 ActiveGuards。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::clearActiveGuards
 // address: 0x30d6ac

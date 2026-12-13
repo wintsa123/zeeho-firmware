@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 GradientStops。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setGradientStops
 // address: 0x27cdf0

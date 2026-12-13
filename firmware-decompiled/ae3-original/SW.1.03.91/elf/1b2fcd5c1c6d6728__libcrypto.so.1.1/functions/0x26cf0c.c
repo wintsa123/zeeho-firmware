@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xa0 处的字段。
 // rea decompile_all
 // name: TS_RESP_CTX_get_tst_info
 // address: 0x26cf0c

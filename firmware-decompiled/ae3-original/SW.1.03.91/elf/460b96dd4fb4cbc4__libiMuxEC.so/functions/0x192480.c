@@ -1,3 +1,4 @@
+// 功能：Muxer：发送 listenerList。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::send_listenerList
 // address: 0x192480

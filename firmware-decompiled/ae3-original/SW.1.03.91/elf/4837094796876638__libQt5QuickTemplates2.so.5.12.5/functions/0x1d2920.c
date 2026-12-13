@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：更新 PaintNode。
 // rea decompile_all
 // name: QQuickTextArea::updatePaintNode
 // address: 0x1d2920

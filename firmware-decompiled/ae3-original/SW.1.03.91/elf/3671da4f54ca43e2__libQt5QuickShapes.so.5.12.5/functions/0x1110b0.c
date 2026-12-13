@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 FillGradient。
 // rea decompile_all
 // name: QQuickShapePath::setFillGradient
 // address: 0x1110b0

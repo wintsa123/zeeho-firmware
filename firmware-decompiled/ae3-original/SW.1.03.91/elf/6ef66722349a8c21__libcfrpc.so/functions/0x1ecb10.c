@@ -1,3 +1,4 @@
+// 功能：将调用转交给 complete。
 // rea decompile_all
 // name: asio::detail::scheduler_operation::complete
 // address: 0x1ecb10

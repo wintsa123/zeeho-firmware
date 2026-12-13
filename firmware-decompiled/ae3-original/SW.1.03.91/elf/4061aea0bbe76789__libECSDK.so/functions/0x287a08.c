@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CompleteDeregistration、GetRRDisplayString_rdb 的调用。
 // rea decompile_all
 // name: uDNS_DeregisterRecord
 // address: 0x287a08

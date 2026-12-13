@@ -1,3 +1,4 @@
+// 功能：调用 SearchAudioChunkIndxEntryOdmlSequence 并返回其结果。
 // rea decompile_all
 // name: SearchAudioChunkIndxEntryOdmlSequence
 // address: 0x10d850

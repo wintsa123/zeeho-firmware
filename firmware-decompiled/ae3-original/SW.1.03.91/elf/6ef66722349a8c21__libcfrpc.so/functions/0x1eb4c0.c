@@ -1,3 +1,4 @@
+// 功能：构造 mutable_buffer 对象。
 // rea decompile_all
 // name: asio::mutable_buffer::mutable_buffer
 // address: 0x1eb4c0

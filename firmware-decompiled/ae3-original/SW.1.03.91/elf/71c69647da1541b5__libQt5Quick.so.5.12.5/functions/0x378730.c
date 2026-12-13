@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffectSource 的 liveChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffectSource::liveChanged
 // address: 0x378730

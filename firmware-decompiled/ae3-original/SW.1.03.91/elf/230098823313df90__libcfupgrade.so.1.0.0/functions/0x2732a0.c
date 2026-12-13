@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 HttpUpgradeInfoValid。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isHttpUpgradeInfoValid
 // address: 0x2732a0

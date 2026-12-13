@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_set_word、bn_mul_words 的调用。
 // rea decompile_all
 // name: BN_mul_word
 // address: 0x22b6b8

@@ -1,3 +1,4 @@
+// 功能：TimeManager：注册 Observer。
 // rea decompile_all
 // name: mmi::time::TimeManager::registerObserver
 // address: 0x167598

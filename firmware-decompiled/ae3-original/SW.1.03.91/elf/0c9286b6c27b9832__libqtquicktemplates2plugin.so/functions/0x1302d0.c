@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowQmlImpl::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowQmlImpl::componentComplete
 // address: 0x1302d0

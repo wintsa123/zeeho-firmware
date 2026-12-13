@@ -1,3 +1,4 @@
+// 功能：调用 alsa_pcm_read 并返回其结果。
 // rea decompile_all
 // name: AudioCapThread::alsa_pcm_read
 // address: 0x104580

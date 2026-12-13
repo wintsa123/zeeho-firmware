@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalSessionDestroyReq 消息。
 // rea decompile_all
 // name: CsrFsalSessionDestroyReqSer
 // address: 0x51dc70

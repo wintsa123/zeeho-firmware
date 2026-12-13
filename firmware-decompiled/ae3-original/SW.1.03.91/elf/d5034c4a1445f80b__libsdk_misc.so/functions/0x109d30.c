@@ -1,3 +1,4 @@
+// 功能：weakref_impl：添加 WeakRef。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::addWeakRef
 // address: 0x109d30

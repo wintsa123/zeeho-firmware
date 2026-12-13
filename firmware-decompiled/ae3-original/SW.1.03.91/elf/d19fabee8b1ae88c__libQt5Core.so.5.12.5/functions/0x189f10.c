@@ -1,3 +1,4 @@
+// 功能：构造 QItemSelection 对象。
 // rea decompile_all
 // name: QItemSelection::QItemSelection
 // address: 0x189f10

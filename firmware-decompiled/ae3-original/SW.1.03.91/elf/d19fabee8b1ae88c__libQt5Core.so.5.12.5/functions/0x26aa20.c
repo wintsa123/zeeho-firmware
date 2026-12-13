@@ -1,3 +1,4 @@
+// 功能：QStandardPaths：启用 TestMode。
 // rea decompile_all
 // name: QStandardPaths::enableTestMode
 // address: 0x26aa20

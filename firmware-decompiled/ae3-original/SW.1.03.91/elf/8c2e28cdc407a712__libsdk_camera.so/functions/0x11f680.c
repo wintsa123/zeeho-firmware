@@ -1,3 +1,4 @@
+// 功能：调用 doTakePictureEnd 并返回其结果。
 // rea decompile_all
 // name: android::CameraHardware::doTakePictureEnd
 // address: 0x11f680

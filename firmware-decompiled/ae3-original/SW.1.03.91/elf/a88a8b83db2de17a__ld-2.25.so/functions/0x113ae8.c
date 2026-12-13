@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_lookup_symbol_x、_dl_make_tlsdesc_dynamic 的调用。
 // rea decompile_all
 // name: _dl_tlsdesc_resolve_rela_fixup
 // address: 0x113ae8

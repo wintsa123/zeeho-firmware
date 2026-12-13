@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockdownd_service_descriptor_free，不传入参数。
 // rea decompile_all
 // name: lockdownd_service_descriptor_free
 // address: 0x198450

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Message::setPriority。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Message::setPriority
 // address: 0x1de6d0

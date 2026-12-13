@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRectangle 的 colorChanged 信号。
 // rea decompile_all
 // name: QQuickRectangle::colorChanged
 // address: 0x2c16a0

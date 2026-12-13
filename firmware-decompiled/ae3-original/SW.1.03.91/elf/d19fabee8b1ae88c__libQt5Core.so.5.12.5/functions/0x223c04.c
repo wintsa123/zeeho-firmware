@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SectionNode::name、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QDateTimeParser::sectionPos
 // address: 0x223c04

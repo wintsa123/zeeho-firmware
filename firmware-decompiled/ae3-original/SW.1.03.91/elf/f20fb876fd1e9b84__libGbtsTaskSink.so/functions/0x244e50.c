@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmAddNewSinkToStreamSinkList，不传入参数。
 // rea decompile_all
 // name: CsrAmAddNewSinkToStreamSinkList
 // address: 0x244e50

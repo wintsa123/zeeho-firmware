@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGLayer::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_002a0ee0
 // address: 0x2a0ee0

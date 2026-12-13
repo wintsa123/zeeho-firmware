@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCheckable。
 // rea decompile_all
 // name: QQuickAbstractButton::isCheckable
 // address: 0x187630

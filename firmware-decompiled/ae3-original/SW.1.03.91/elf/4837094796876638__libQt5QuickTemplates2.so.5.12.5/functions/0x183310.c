@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getContentHeight。
 // rea decompile_all
 // name: QQuickPanePrivate::getContentHeight
 // address: 0x183310

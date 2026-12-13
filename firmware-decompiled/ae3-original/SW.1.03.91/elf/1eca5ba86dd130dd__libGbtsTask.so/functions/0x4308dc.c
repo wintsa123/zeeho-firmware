@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmPinRequestRes 消息。
 // rea decompile_all
 // name: CsrBtCmSmPinRequestResSer
 // address: 0x4308dc

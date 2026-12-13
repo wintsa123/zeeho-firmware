@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfMulticastAddrRemoveInd 消息。
 // rea decompile_all
 // name: CsrIpEtherIfMulticastAddrRemoveIndSer
 // address: 0x521e14

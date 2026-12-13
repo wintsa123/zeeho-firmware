@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“Download canceled”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::cancelDownload
 // address: 0x27e378

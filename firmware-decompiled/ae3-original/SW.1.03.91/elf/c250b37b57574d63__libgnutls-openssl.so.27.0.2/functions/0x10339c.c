@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_global_init 的调用。
 // rea decompile_all
 // name: SSL_library_init
 // address: 0x10339c

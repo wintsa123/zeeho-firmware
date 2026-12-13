@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<std::array<unsigned_char,4096ul>,std::allocator<std::array<unsigned_char,4096ul>>>
 // address: 0x214be0

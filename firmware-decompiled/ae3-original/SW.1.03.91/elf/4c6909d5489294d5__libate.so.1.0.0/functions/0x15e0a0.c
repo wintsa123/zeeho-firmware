@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::ate::AteHandler>::~allocator
 // address: 0x15e0a0

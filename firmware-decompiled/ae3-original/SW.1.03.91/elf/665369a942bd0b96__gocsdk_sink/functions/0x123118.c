@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 main。
 // rea decompile_all
 // name: FUN_00123118
 // address: 0x123118

@@ -1,3 +1,4 @@
+// 功能：析构 system_category 对象。
 // rea decompile_all
 // name: asio::detail::system_category::~system_category
 // address: 0x1f7c44

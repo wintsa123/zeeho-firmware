@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::getFcwSetting
 // address: 0x1ee4e8

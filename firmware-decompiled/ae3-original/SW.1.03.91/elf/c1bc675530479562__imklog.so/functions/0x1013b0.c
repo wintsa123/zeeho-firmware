@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Syslog，不传入参数。
 // rea decompile_all
 // name: Syslog
 // address: 0x1013b0

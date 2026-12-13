@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmModeChangeReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmWriteLpSettingsCompletel2capHandler
 // address: 0x3fccc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 + 8。
 // rea decompile_all
 // name: FUN_10011dfc
 // address: 0x10011dfc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_attrs2str。
 // rea decompile_all
 // name: nl_object_attr_list
 // address: 0x112c44

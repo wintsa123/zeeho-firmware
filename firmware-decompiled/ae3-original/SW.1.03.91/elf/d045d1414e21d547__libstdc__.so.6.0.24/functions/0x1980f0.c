@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: std::messages<wchar_t>::get
 // address: 0x1980f0

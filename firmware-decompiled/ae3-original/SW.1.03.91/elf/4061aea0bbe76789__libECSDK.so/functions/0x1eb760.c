@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_need_rehash。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_need_rehash
 // address: 0x1eb760

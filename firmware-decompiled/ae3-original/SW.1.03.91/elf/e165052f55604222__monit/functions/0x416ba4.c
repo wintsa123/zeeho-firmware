@@ -1,3 +1,4 @@
+// 功能：处理 alert。
 // rea decompile_all
 // name: handle_alert
 // address: 0x416ba4

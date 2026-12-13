@@ -1,3 +1,4 @@
+// 功能：Arg：解析 double。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_double
 // address: 0x1035e0

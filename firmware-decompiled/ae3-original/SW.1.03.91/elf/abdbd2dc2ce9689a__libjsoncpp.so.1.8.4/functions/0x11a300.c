@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Array。
 // rea decompile_all
 // name: Json::Value::isArray
 // address: 0x11a300

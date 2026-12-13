@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0xff) << 8 的值。
 // rea decompile_all
 // name: COLOR_PAIR
 // address: 0x116df4

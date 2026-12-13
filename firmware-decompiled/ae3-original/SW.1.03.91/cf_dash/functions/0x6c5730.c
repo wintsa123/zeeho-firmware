@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 customKey1Changed 信号。
 // rea decompile_all
 // name: SettingData::customKey1Changed
 // address: 0x6c5730

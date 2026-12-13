@@ -1,3 +1,4 @@
+// 功能：将调用转交给 select。
 // rea decompile_all
 // name: QFileSelectorPrivate::select
 // address: 0x1856d0

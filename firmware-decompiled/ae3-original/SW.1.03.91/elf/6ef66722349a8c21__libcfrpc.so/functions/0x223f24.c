@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>*>,std::weak_ptr<mmi::utils::ICFRpcClientEventListener>*>
 // address: 0x223f24

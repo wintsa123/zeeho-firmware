@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 4 处的字段。
 // rea decompile_all
 // name: latm_getinfo
 // address: 0x10b720

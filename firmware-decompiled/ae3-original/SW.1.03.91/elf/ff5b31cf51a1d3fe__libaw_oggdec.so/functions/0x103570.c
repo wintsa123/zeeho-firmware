@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _v_readstring，不传入参数。
 // rea decompile_all
 // name: _v_readstring
 // address: 0x103570

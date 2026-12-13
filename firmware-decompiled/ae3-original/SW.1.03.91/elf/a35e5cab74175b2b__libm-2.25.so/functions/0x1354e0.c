@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 scalbln。
 // rea decompile_all
 // name: FUN_001354e0
 // address: 0x1354e0

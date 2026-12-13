@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::iter_swap<__gnu_cxx::__normal_iterator<QUrl*,std::vector<QUrl,std::allocator<QUrl>>>,__gnu_cxx::__normal_iterator<QUrl*,std::vector<QUrl,std::allocator<QUrl>>>>
 // address: 0x1adbc0

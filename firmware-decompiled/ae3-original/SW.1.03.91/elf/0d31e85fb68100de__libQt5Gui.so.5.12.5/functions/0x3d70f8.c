@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformFileDialogHelper 的 currentChanged 信号。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::currentChanged
 // address: 0x3d70f8

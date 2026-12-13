@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcscat。
 // rea decompile_all
 // name: <EXTERNAL>::wcscat
 // address: 0x404fb0

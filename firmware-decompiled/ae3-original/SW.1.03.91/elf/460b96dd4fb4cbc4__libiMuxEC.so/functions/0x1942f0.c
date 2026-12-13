@@ -1,3 +1,4 @@
+// 功能：调用 _CONF_add_string 并返回其结果。
 // rea decompile_all
 // name: _CONF_add_string
 // address: 0x1942f0

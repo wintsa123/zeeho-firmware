@@ -1,3 +1,4 @@
+// 功能：将调用转交给 start。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::start
 // address: 0x135b90

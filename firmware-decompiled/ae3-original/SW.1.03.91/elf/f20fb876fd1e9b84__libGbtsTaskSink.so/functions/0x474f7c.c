@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: DM_SM_READ_LOCAL_OOB_DATA_CFM_TSerFree
 // address: 0x474f7c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_put 的调用。
 // rea decompile_all
 // name: rtnl_tc_set_ifindex
 // address: 0x1470e4

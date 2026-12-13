@@ -1,3 +1,4 @@
+// 功能：析构 QIntValidator 对象。
 // rea decompile_all
 // name: QIntValidator::~QIntValidator
 // address: 0x37fd94

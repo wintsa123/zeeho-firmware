@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: ieee80211_ap_update_special_probe_request
 // address: 0x1254e8

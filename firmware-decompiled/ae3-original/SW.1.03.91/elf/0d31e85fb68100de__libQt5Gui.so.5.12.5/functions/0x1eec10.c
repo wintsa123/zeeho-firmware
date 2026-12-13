@@ -1,3 +1,4 @@
+// 功能：构造 WheelEvent 对象。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::WheelEvent::WheelEvent
 // address: 0x1eec10

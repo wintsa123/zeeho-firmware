@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BTMusicPage 日志“cleanMusicPage”。
 // rea decompile_all
 // name: FUN_0069aae0
 // address: 0x69aae0

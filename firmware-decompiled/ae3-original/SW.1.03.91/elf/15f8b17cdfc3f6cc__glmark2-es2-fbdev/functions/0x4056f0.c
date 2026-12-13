@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glFramebufferRenderbuffer。
 // rea decompile_all
 // name: <EXTERNAL>::glFramebufferRenderbuffer
 // address: 0x4056f0

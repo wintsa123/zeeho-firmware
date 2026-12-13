@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::startsWith。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::startsWith
 // address: 0x116a70

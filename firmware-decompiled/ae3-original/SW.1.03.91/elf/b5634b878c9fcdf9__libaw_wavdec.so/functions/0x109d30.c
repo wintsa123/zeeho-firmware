@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put_bits。
 // rea decompile_all
 // name: AudioWAValign_put_bits
 // address: 0x109d30

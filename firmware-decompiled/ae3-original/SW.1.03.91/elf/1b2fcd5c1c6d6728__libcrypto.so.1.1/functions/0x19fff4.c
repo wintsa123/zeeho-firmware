@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 BN_mod_exp_mont_consttime。
 // rea decompile_all
 // name: FUN_0019fff4
 // address: 0x19fff4

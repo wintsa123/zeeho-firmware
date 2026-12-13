@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get_privatekey。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get_privatekey
 // address: 0x109220

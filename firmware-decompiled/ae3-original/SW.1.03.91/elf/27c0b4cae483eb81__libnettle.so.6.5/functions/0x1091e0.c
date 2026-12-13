@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_umac_nh，不传入参数。
 // rea decompile_all
 // name: _nettle_umac_nh
 // address: 0x1091e0

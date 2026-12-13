@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4Bytealign。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4Bytealign
 // address: 0x1030d0

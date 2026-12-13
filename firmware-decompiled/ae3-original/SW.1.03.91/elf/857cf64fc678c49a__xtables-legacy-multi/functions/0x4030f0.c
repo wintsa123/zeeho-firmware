@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_create_chain。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_create_chain
 // address: 0x4030f0

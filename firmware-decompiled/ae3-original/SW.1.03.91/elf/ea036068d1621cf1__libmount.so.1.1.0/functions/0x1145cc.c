@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mnt_table_first_fs
 // address: 0x1145cc

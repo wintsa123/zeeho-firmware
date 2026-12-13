@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlTableInstanceModel::setDelegate。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlTableInstanceModel::setDelegate
 // address: 0x205fb0

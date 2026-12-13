@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pthread_self，不传入参数。
 // rea decompile_all
 // name: FUN_001e8070
 // address: 0x1e8070

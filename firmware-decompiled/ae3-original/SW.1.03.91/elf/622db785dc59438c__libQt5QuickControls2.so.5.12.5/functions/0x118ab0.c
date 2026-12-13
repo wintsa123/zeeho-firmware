@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 Display。
 // rea decompile_all
 // name: QQuickIconLabel::setDisplay
 // address: 0x118ab0

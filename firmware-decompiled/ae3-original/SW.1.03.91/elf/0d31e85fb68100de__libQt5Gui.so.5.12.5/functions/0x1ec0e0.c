@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNull。
 // rea decompile_all
 // name: QTextCursor::isNull
 // address: 0x1ec0e0

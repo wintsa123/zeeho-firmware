@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHiddControlIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHiddControlIndSend
 // address: 0x236540

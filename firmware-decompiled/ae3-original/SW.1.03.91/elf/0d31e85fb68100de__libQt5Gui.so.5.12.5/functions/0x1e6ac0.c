@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hide。
 // rea decompile_all
 // name: QWindow::hide
 // address: 0x1e6ac0

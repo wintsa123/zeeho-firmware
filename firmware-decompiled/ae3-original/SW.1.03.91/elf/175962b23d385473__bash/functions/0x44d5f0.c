@@ -1,3 +1,4 @@
+// 功能：关闭 buffered_fd。
 // rea decompile_all
 // name: close_buffered_fd
 // address: 0x44d5f0

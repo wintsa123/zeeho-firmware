@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_send_clcc，不传入参数。
 // rea decompile_all
 // name: hfp_send_clcc
 // address: 0x242d30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9DecodeBool、Vp9ReadBits 的调用。
 // rea decompile_all
 // name: UpdateNmv
 // address: 0x10dccc

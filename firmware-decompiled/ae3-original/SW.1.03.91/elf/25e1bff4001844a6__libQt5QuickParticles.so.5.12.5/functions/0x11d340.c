@@ -1,3 +1,4 @@
+// 功能：QQuickParticleAffector：更新 Offsets。
 // rea decompile_all
 // name: QQuickParticleAffector::updateOffsets
 // address: 0x11d340

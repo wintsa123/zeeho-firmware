@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0035e908 是否为空。
 // rea decompile_all
 // name: CRYPTO_malloc
 // address: 0x21e558

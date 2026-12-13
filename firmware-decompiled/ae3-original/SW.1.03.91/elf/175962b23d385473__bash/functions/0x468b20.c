@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、sh_nojobs 的调用。
 // rea decompile_all
 // name: fg_builtin
 // address: 0x468b20

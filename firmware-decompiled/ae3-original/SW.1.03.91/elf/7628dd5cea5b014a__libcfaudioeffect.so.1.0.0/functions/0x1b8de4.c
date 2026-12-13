@@ -1,3 +1,4 @@
+// 功能：AudioEffectManager：设置 SystemStatus。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::setSystemStatus
 // address: 0x1b8de4

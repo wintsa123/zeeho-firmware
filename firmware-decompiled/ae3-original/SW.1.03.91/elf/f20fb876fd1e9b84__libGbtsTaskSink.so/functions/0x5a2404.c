@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bitAllocate、calcLevels 的调用。
 // rea decompile_all
 // name: CsrSbcDecode
 // address: 0x5a2404

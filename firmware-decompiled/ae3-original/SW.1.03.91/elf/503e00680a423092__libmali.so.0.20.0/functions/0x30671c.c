@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_retain、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_0030671c
 // address: 0x30671c

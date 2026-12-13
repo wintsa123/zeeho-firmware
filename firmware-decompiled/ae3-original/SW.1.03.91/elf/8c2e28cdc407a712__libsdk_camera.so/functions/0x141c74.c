@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 FrameHeight。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getFrameHeight
 // address: 0x141c74

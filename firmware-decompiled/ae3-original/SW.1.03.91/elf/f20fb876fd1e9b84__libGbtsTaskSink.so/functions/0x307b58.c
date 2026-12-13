@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfp_call_by_addr。
 // rea decompile_all
 // name: is_hfp_call_by_addr
 // address: 0x307b58

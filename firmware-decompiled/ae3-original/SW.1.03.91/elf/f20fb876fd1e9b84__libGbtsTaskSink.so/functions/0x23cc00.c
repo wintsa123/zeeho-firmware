@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacCmSdsRegisterReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtPacCmSdsRegisterReqHandler
 // address: 0x23cc00

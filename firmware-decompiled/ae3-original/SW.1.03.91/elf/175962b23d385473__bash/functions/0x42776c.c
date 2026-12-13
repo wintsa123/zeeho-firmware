@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、substring 的调用。
 // rea decompile_all
 // name: extract_colon_unit
 // address: 0x42776c

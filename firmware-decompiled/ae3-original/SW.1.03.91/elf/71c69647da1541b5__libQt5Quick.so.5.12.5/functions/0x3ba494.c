@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQml_removeValueTypeProvider、QQml_setColorProvider 的调用。
 // rea decompile_all
 // name: QQmlQtQuick2Module::undefineModule
 // address: 0x3ba494

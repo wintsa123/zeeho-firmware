@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>::destroy<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>
 // address: 0x1e2000

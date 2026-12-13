@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tcpcltClassExit，不传入参数。
 // rea decompile_all
 // name: tcpcltClassExit
 // address: 0x100bc0

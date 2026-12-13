@@ -1,3 +1,4 @@
+// 功能：析构 QTemporaryFile 对象。
 // rea decompile_all
 // name: QTemporaryFile::~QTemporaryFile
 // address: 0x2649b4

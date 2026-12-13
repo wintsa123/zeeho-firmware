@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggled。
 // rea decompile_all
 // name: QQuickAbstractButton::toggled
 // address: 0x1831a0

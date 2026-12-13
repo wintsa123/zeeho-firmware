@@ -1,3 +1,4 @@
+// 功能：QTextCursor：判断是否为 Null。
 // rea decompile_all
 // name: QTextCursor::isNull
 // address: 0x2bda84

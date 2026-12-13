@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrFsalFileCloseCfm 消息。
 // rea decompile_all
 // name: CsrFsalFileCloseCfmDes
 // address: 0x51e5a8

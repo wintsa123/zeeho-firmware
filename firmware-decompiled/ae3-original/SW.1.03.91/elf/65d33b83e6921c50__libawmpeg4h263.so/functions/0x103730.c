@@ -1,3 +1,4 @@
+// 功能：调用 GetSSC 并返回其结果。
 // rea decompile_all
 // name: GetSSC
 // address: 0x103730

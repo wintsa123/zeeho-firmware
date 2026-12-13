@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fcntl、CallSupervisor 的调用。
 // rea decompile_all
 // name: __alloc_dir
 // address: 0x115910

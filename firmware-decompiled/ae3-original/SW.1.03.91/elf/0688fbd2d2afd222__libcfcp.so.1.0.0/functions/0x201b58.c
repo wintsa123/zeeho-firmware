@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__do_alloc_on_copy<std::allocator<cfcp_adv_channel_t>>
 // address: 0x201b58

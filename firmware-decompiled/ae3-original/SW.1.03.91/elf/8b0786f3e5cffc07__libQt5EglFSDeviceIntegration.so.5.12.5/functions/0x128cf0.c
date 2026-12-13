@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformCursor::QPlatformCursor。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformCursor::QPlatformCursor
 // address: 0x128cf0

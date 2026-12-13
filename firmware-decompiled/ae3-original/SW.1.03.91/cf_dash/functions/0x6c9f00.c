@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 energyRecuperationSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::energyRecuperationSettingChanged
 // address: 0x6c9f00

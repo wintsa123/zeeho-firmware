@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 宽度。
 // rea decompile_all
 // name: QQuickPopup::resetWidth
 // address: 0x184690

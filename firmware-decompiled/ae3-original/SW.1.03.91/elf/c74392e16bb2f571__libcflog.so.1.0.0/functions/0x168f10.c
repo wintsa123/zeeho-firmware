@@ -1,3 +1,4 @@
+// 功能：构造 StatCollector 对象。
 // rea decompile_all
 // name: mmi::log::StatCollector::StatCollector
 // address: 0x168f10

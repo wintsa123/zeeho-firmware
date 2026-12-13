@@ -1,3 +1,4 @@
+// 功能：调用 region_bright_or_dark 并返回其结果。
 // rea decompile_all
 // name: region_bright_or_dark
 // address: 0x11db70

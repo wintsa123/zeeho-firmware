@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 switchD_006fa4b8::default。
 // rea decompile_all
 // name: FUN_006f4abc
 // address: 0x6f4abc

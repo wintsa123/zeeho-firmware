@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattParamAdvertiseReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattParamAdvertiseReq_struct
 // address: 0x23a7f0

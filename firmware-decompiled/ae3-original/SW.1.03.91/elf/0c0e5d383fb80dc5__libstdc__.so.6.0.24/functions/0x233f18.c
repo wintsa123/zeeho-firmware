@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcslen、__cxx11::wstring::reserve 的调用。
 // rea decompile_all
 // name: std::operator+
 // address: 0x233f18

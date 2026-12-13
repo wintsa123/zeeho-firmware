@@ -1,3 +1,4 @@
+// 功能：_Optional_base：执行赋值操作。
 // rea decompile_all
 // name: std::_Optional_base<unsigned_int>::operator=
 // address: 0x1968e0

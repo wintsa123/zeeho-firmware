@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ccoshf 的调用。
 // rea decompile_all
 // name: ccosf
 // address: 0x14b370

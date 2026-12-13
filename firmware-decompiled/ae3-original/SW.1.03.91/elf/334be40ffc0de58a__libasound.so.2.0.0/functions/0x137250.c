@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_elem_new_route，不传入参数。
 // rea decompile_all
 // name: tplg_elem_new_route
 // address: 0x137250

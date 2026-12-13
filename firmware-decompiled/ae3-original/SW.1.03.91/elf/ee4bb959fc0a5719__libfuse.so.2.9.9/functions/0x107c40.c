@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_reply_xattr，不传入参数。
 // rea decompile_all
 // name: fuse_reply_xattr
 // address: 0x107c40

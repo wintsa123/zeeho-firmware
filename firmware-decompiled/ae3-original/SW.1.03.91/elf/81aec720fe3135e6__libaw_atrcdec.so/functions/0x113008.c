@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_3 分派处理分支。
 // rea decompile_all
 // name: AudioATRCff_set_cmp
 // address: 0x113008

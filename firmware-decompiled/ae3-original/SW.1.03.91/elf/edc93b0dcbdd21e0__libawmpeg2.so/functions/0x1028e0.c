@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2GetEmptyFrameBuf 并返回其结果。
 // rea decompile_all
 // name: Mpeg2GetEmptyFrameBuf
 // address: 0x1028e0

@@ -1,3 +1,4 @@
+// 功能：Object：判断是否为 ConcatSpreadable。
 // rea decompile_all
 // name: QV4::Object::isConcatSpreadable
 // address: 0x23794c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_buffer_release 的调用。
 // rea decompile_all
 // name: AudioOGG_page_release
 // address: 0x110810

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
 // rea decompile_all
 // name: FUN_00242c70
 // address: 0x242c70

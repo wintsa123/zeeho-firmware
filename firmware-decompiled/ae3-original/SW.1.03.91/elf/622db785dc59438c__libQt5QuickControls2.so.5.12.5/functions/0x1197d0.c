@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::forceLayout。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::forceLayout
 // address: 0x1197d0

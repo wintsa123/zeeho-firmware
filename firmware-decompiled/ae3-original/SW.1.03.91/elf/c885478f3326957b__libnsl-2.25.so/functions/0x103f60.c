@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svcerr_decode。
 // rea decompile_all
 // name: <EXTERNAL>::svcerr_decode
 // address: 0x103f60

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 opened 信号。
 // rea decompile_all
 // name: QQuickSwipe::opened
 // address: 0x1e59e0

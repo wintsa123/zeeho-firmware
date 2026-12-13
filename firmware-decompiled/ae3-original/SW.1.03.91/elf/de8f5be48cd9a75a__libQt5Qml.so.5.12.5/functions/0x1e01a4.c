@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::visit
 // address: 0x1e01a4

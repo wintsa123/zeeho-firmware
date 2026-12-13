@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：移除 ImplicitSizeListener。
 // rea decompile_all
 // name: QQuickControlPrivate::removeImplicitSizeListener
 // address: 0x19e674

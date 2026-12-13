@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_check_validity。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_check_validity
 // address: 0x41cc40

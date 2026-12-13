@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：添加 ToHash。
 // rea decompile_all
 // name: QQmlPropertyCache::addToHash
 // address: 0x1b2890

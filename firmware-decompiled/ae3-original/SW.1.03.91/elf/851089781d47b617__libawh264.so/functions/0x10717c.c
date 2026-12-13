@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmGetBufferOffset、CdcVeGetGroupRegAddr 的调用。
 // rea decompile_all
 // name: H264ConfigureScaleRotateRegister
 // address: 0x10717c

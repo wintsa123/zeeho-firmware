@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_GROUP_set_asn1_flag。
 // rea decompile_all
 // name: <EXTERNAL>::EC_GROUP_set_asn1_flag
 // address: 0x41d630

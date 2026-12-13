@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Lines。
 // rea decompile_all
 // name: QRasterPaintEngine::drawLines
 // address: 0x331434

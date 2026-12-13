@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImageIOHandler::device 的调用。
 // rea decompile_all
 // name: FUN_00102708
 // address: 0x102708

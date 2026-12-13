@@ -1,3 +1,4 @@
+// 功能：将一块字节数据编码为 Base64 文本。
 // rea decompile_all
 // name: EVP_EncodeBlock
 // address: 0x220400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_readi、snd_pcm_wait 的调用。
 // rea decompile_all
 // name: AudioCapThread::alsa_pcm_read
 // address: 0x109170

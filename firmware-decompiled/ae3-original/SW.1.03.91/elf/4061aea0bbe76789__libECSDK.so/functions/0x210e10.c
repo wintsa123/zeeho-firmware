@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 AccelerometerStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendAccelerometerStatus
 // address: 0x210e10

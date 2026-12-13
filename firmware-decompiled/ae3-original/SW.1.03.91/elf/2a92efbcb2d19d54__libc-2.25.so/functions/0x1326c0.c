@@ -1,3 +1,4 @@
+// 功能：在有序数组中二分查找。
 // rea decompile_all
 // name: bsearch
 // address: 0x1326c0

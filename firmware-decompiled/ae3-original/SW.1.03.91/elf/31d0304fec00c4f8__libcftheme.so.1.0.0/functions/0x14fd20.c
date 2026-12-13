@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extractTar。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::extractTar
 // address: 0x14fd20

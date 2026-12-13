@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint16、CsrBtHfgSendAtBindStatus 的调用。
 // rea decompile_all
 // name: CsrBtHfgSendAllAtBindStatus
 // address: 0x3b8874

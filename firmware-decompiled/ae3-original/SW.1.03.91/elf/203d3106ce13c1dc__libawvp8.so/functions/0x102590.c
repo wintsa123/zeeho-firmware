@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_process_segmentation_info。
 // rea decompile_all
 // name: vp8_process_segmentation_info
 // address: 0x102590

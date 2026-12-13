@@ -1,3 +1,4 @@
+// 功能：将调用转交给 encryptData。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::encryptData
 // address: 0x1e8b50

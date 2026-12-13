@@ -1,3 +1,4 @@
+// 功能：处理 HidhConnectAcceptInd。
 // rea decompile_all
 // name: handleHidhConnectAcceptInd
 // address: 0x23ec10

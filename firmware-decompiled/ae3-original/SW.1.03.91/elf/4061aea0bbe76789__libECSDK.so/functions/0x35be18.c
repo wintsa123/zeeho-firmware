@@ -1,3 +1,4 @@
+// 功能：wofstream：交换对象内容。
 // rea decompile_all
 // name: std::wofstream::swap
 // address: 0x35be18

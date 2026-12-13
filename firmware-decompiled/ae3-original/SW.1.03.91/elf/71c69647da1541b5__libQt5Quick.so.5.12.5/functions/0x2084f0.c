@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textFormatChanged，不传入参数。
 // rea decompile_all
 // name: QQuickText::textFormatChanged
 // address: 0x2084f0

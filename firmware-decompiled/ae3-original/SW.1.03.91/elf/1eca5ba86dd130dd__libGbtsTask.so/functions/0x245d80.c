@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgRegisterNotificationPasRspSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgRegisterNotificationPasRspSend
 // address: 0x245d80

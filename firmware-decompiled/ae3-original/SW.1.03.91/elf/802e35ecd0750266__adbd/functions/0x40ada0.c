@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_verify 的调用。
 // rea decompile_all
 // name: FUN_0040ada0
 // address: 0x40ada0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage 的调用。
 // rea decompile_all
 // name: FUN_003a60dc
 // address: 0x3a60dc

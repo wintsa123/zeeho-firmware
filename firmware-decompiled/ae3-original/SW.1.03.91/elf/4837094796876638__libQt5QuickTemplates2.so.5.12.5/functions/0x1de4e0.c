@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDrawer 的 dragMarginChanged 信号。
 // rea decompile_all
 // name: QQuickDrawer::dragMarginChanged
 // address: 0x1de4e0

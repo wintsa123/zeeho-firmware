@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_find_chan_by_id、rfc_send_msc_cfm 的调用。
 // rea decompile_all
 // name: rfc_handle_modem_status_req
 // address: 0x4f7af0

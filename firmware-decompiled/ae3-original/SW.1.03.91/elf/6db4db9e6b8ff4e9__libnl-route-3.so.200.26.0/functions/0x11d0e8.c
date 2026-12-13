@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011d028。
 // rea decompile_all
 // name: rtnl_act_build_add_request
 // address: 0x11d0e8

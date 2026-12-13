@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asinf、atan2f 的调用。
 // rea decompile_all
 // name: QQuaternion::getEulerAngles
 // address: 0x397868

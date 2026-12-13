@@ -1,3 +1,4 @@
+// 功能：调用 X509_CRL_verify 并返回其结果。
 // rea decompile_all
 // name: X509_CRL_verify
 // address: 0x1946c0

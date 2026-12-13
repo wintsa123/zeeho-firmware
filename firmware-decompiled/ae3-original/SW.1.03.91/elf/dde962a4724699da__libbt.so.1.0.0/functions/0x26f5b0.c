@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::move_iterator<mmi::bt::CallRecord*>::base
 // address: 0x26f5b0

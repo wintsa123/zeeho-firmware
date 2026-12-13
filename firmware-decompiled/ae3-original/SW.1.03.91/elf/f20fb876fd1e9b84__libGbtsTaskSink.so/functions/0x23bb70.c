@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslFreeUpstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtBslFreeUpstreamMessageContents
 // address: 0x23bb70

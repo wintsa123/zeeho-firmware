@@ -1,3 +1,4 @@
+// 功能：调用 AvsProcessErrorFrame 并返回其结果。
 // rea decompile_all
 // name: AvsProcessErrorFrame
 // address: 0x102370

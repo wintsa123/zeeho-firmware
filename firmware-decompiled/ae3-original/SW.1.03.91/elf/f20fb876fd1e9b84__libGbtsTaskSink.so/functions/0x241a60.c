@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvGetConfigurationCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvGetConfigurationCfmSend
 // address: 0x241a60

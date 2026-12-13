@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCFreeMemory，不传入参数。
 // rea decompile_all
 // name: AudioAACENCFreeMemory
 // address: 0x104cc0

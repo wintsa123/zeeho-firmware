@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwipeDelegate::mousePressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwipeDelegate::mousePressEvent
 // address: 0x131fb0

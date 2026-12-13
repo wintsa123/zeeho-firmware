@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 CarUuidChecked。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isCarUuidChecked
 // address: 0x23f638

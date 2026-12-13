@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_exp_mont_word 并返回其结果。
 // rea decompile_all
 // name: BN_mod_exp_mont_word
 // address: 0x198240

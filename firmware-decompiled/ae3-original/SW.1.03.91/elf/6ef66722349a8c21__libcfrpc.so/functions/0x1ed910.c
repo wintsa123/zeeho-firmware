@@ -1,3 +1,4 @@
+// 功能：析构 task_operation 对象。
 // rea decompile_all
 // name: asio::detail::scheduler::task_operation::~task_operation
 // address: 0x1ed910

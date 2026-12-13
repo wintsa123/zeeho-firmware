@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontDatabaseChanged。
 // rea decompile_all
 // name: QGuiApplication::fontDatabaseChanged
 // address: 0x1eb420

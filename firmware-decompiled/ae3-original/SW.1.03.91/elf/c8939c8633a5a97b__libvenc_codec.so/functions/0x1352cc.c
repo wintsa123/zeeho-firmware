@@ -1,3 +1,4 @@
+// 功能：调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: e843419@000b_0000006b_11730
 // address: 0x1352cc

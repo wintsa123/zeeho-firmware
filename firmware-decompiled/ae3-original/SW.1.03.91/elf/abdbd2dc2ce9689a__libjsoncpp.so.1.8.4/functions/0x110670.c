@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeDouble。
 // rea decompile_all
 // name: Json::Reader::decodeDouble
 // address: 0x110670

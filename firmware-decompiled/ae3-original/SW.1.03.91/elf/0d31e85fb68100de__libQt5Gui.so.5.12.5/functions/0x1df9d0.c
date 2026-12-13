@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pageCountChanged。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::pageCountChanged
 // address: 0x1df9d0

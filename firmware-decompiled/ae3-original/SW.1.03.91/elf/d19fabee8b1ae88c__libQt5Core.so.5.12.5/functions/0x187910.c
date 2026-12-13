@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEncName，不传入参数。
 // rea decompile_all
 // name: QXmlUtils::isEncName
 // address: 0x187910

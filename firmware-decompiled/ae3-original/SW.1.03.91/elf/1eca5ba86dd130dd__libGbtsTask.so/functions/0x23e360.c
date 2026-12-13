@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgNormalRejectBrowsingSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgNormalRejectBrowsingSend
 // address: 0x23e360

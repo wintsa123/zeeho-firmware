@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729L_mult、AudioG729L_add 的调用。
 // rea decompile_all
 // name: Random
 // address: 0x10a2c0

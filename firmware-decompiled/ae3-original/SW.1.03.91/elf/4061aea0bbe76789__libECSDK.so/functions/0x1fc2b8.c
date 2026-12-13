@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::isUsbmuxdExisted 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::isUsbmuxdExisted
 // address: 0x1fc2b8

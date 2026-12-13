@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：设置 SignalExpression。
 // rea decompile_all
 // name: QQmlPropertyPrivate::setSignalExpression
 // address: 0x2cb3b4

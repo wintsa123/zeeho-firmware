@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base 的调用。
 // rea decompile_all
 // name: std::__niter_base<mmi::upgrade::PackageBucketFileInfo*,std::vector<mmi::upgrade::PackageBucketFileInfo,std::allocator<mmi::upgrade::PackageBucketFileInfo>>>
 // address: 0x26fa6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fileno、dup 的调用。
 // rea decompile_all
 // name: perror
 // address: 0x15c928

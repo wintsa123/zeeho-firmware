@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OmxVdecoderSetCallback
 // address: 0x1026b0

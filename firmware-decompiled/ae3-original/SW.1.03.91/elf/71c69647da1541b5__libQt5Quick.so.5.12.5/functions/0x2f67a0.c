@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickText::leftPadding、QQuickText::topPadding 的调用。
 // rea decompile_all
 // name: QQuickTextPrivate::anchorAt
 // address: 0x2f67a0

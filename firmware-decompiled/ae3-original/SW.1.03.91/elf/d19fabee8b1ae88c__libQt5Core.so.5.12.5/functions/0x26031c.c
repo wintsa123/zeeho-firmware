@@ -1,3 +1,4 @@
+// 功能：QIODevice：设置 CurrentWriteChannel。
 // rea decompile_all
 // name: QIODevice::setCurrentWriteChannel
 // address: 0x26031c

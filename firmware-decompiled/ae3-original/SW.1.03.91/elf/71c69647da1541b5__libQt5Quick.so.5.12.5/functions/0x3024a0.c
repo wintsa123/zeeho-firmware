@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 selectedTextChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::selectedTextChanged
 // address: 0x3024a0

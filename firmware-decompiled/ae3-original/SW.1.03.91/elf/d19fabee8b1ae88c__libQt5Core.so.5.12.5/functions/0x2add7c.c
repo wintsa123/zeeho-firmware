@@ -1,3 +1,4 @@
+// 功能：QIdentityProxyModel：移除 Rows。
 // rea decompile_all
 // name: QIdentityProxyModel::removeRows
 // address: 0x2add7c

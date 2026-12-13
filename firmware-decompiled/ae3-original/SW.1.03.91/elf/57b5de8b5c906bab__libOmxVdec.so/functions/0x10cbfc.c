@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxAcquireMutex、ReopenVideoEngine 的调用。
 // rea decompile_all
 // name: liReopenVideoEngine
 // address: 0x10cbfc

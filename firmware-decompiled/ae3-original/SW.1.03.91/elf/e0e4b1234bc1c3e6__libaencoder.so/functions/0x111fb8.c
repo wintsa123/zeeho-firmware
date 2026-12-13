@@ -1,3 +1,4 @@
+// 功能：返回表达式 0x1800 - (int)(((double)param_1 / (double)param_2) * 1024.0) 的值。
 // rea decompile_all
 // name: AudioAACENCMaxBitresSize
 // address: 0x111fb8

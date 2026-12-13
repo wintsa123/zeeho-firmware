@@ -1,3 +1,4 @@
+// 功能：QTDeviceTimerManager：设置 SwitchQT。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::setSwitchQT
 // address: 0x1ebed0

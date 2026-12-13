@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[5] 的值。
 // rea decompile_all
 // name: QColor::alpha
 // address: 0x2f3be4

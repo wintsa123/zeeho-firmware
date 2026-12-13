@@ -1,3 +1,4 @@
+// 功能：设置 tabsize。
 // rea decompile_all
 // name: set_tabsize
 // address: 0x12817c

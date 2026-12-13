@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreCommand，不传入参数。
 // rea decompile_all
 // name: sdkCoreCommand
 // address: 0x1ef140

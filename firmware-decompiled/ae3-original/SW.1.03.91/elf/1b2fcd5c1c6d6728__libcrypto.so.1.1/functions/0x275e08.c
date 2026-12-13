@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_value、X509_get0_pubkey 的调用。
 // rea decompile_all
 // name: X509_chain_check_suiteb
 // address: 0x275e08

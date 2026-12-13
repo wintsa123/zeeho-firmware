@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：判断是否为 Running。
 // rea decompile_all
 // name: QQmlTimer::isRunning
 // address: 0x357078

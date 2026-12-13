@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RSA_padding_check_PKCS1_OAEP_mgf1，不传入参数。
 // rea decompile_all
 // name: RSA_padding_check_PKCS1_OAEP_mgf1
 // address: 0x18f420

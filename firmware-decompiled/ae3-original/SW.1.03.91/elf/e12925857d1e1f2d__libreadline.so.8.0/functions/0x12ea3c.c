@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_set_keyboard_input_timeout、_rl_input_available 的调用。
 // rea decompile_all
 // name: _rl_input_queued
 // address: 0x12ea3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_ref_table、mnt_unref_table 的调用。
 // rea decompile_all
 // name: mnt_context_set_fstab
 // address: 0x11e128

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_gcm128_setiv。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_gcm128_setiv
 // address: 0x41b780

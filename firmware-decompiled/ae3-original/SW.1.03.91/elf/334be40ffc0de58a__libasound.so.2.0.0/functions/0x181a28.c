@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x18 处的字段。
 // rea decompile_all
 // name: snd_pcm_scope_set_callback_private
 // address: 0x181a28

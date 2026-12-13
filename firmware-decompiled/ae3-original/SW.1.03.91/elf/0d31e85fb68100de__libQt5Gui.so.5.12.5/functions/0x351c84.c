@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：绘制 TextItem。
 // rea decompile_all
 // name: QPdfEnginePrivate::drawTextItem
 // address: 0x351c84

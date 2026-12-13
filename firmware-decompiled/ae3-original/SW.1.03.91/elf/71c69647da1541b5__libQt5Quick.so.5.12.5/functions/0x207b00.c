@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationDriver::QAnimationDriver。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationDriver::QAnimationDriver
 // address: 0x207b00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlEngine::retranslate，不传入参数。
 // rea decompile_all
 // name: FUN_005ff000
 // address: 0x5ff000

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonObject::QJsonObject、QMetaObject::tr 的调用。
 // rea decompile_all
 // name: FUN_002c2c18
 // address: 0x2c2c18

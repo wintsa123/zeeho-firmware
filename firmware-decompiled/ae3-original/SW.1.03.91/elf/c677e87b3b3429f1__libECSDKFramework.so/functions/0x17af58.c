@@ -1,3 +1,4 @@
+// 功能：ECUtil：读取 TickCount。
 // rea decompile_all
 // name: ECSDKFrameWork::ECUtil::getTickCount
 // address: 0x17af58

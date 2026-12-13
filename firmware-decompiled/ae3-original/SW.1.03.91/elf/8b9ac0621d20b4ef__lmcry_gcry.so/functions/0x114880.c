@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpAdviseMaxWorkers，不传入参数。
 // rea decompile_all
 // name: wtpAdviseMaxWorkers
 // address: 0x114880

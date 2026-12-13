@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancel、QQmlPropertyPrivate::removeBinding 的调用。
 // rea decompile_all
 // name: QQuickTransitionManager::transition
 // address: 0x2337a0

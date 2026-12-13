@@ -1,3 +1,4 @@
+// 功能：调用 CMS_RecipientInfo_ktri_get0_algs 并返回其结果。
 // rea decompile_all
 // name: CMS_RecipientInfo_ktri_get0_algs
 // address: 0x197ac0

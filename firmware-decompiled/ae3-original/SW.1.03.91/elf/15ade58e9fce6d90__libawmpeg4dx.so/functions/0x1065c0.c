@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetIcVeVersion、Mp4InitMSMPEGV1V2Table 的调用。
 // rea decompile_all
 // name: Mp4Divx311InitDecodeParams
 // address: 0x1065c0

@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::~new_allocator
 // address: 0x14ee10

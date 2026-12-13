@@ -1,3 +1,4 @@
+// 功能：WiFiManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerClient::onRpcNotify
 // address: 0x19eee4

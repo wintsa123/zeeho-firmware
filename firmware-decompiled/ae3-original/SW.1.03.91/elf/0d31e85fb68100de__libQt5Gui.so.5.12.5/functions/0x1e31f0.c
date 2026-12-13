@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformVulkanInstance 对象。
 // rea decompile_all
 // name: QPlatformVulkanInstance::~QPlatformVulkanInstance
 // address: 0x1e31f0

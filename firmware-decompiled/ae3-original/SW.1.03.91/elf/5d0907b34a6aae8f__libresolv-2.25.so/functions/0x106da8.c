@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __libc_res_nsearch，不传入参数。
 // rea decompile_all
 // name: __res_nsearch
 // address: 0x106da8

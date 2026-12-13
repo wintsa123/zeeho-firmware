@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLicenseSiteAvaliable。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::isLicenseSiteAvaliable
 // address: 0x1ec810

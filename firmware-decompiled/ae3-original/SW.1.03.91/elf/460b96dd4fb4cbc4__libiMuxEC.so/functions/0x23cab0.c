@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new、CRYPTO_realloc 的调用。
 // rea decompile_all
 // name: sk_dup
 // address: 0x23cab0

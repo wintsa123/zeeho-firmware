@@ -1,3 +1,4 @@
+// 功能：发出 QAnimationDriver 的 stopped 信号。
 // rea decompile_all
 // name: QAnimationDriver::stopped
 // address: 0x191af0

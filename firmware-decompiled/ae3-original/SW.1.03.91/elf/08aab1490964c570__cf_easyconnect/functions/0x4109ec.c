@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“EC_STATUS_MESSAGE_MIRROR_START”。
 // rea decompile_all
 // name: FUN_004109ec
 // address: 0x4109ec

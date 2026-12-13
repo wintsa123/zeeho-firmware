@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connect_to_smartsocket。
 // rea decompile_all
 // name: connect_to_smartsocket
 // address: 0x1e8f20

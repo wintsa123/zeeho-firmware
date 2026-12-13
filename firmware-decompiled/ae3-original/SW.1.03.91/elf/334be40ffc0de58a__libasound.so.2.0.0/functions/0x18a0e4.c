@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hwsync、snd_timer_start 的调用。
 // rea decompile_all
 // name: FUN_0018a0e4
 // address: 0x18a0e4

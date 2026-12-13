@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Weight_Az、Residu 的调用。
 // rea decompile_all
 // name: Post_Filter
 // address: 0x1083f8

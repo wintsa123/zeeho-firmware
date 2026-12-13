@@ -1,3 +1,4 @@
+// 功能：Util：判断是否为 ValidUUID。
 // rea decompile_all
 // name: CarbitECSDK::Util::isValidUUID
 // address: 0x277ca0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGNode 的调用。
 // rea decompile_all
 // name: FUN_00115dbc
 // address: 0x115dbc

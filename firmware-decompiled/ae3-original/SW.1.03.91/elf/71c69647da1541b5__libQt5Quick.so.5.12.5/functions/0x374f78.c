@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickBasePositioner::padding。
 // rea decompile_all
 // name: FUN_00374f78
 // address: 0x374f78

@@ -1,3 +1,4 @@
+// 功能：调用 i2o_ECPublicKey 并返回其结果。
 // rea decompile_all
 // name: i2o_ECPublicKey
 // address: 0x196a10

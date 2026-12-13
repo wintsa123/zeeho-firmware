@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::bad_typeid::what
 // address: 0x19f4b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_is_log_enable、get_log_level 的调用。
 // rea decompile_all
 // name: defaultsetting_set_max_phonebook
 // address: 0x54b380

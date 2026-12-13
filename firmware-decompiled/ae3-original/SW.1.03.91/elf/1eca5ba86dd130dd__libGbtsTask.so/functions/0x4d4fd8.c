@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_drop_link、sm_pdu_from_air_p2 的调用。
 // rea decompile_all
 // name: sm_pdu_from_air
 // address: 0x4d4fd8

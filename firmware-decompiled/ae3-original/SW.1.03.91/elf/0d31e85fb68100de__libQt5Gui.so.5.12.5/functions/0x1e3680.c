@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：设置 MouseEventSource。
 // rea decompile_all
 // name: QGuiApplicationPrivate::setMouseEventSource
 // address: 0x1e3680

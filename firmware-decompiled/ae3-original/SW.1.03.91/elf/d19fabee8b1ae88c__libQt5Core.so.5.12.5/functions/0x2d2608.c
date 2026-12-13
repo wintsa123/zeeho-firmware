@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：读取 OnGadget。
 // rea decompile_all
 // name: QMetaProperty::readOnGadget
 // address: 0x2d2608

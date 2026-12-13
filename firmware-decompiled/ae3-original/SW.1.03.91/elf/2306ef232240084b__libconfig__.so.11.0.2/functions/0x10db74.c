@@ -1,3 +1,4 @@
+// 功能：Setting：读取 名称。
 // rea decompile_all
 // name: libconfig::Setting::getName
 // address: 0x10db74

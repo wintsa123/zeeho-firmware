@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureFactoryDestroyed。
 // rea decompile_all
 // name: QSGRenderContext::textureFactoryDestroyed
 // address: 0x203080

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *param_1 分派处理分支。
 // rea decompile_all
 // name: CsrBtAvValidateServiceCap
 // address: 0x38bc8c

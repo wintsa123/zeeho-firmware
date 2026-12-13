@@ -1,3 +1,4 @@
+// 功能：QJSValueIterator：检查是否具有 Next。
 // rea decompile_all
 // name: QJSValueIterator::hasNext
 // address: 0x215160

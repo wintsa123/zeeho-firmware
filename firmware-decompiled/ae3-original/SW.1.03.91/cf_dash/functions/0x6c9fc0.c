@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 abpBrakePulseBrakingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::abpBrakePulseBrakingChanged
 // address: 0x6c9fc0

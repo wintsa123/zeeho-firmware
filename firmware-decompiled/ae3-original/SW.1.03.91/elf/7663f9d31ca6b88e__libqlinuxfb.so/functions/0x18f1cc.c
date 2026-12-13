@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion、QRegion::isEmpty 的调用。
 // rea decompile_all
 // name: FUN_0018f1cc
 // address: 0x18f1cc

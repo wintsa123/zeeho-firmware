@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureSize。
 // rea decompile_all
 // name: QQuickShaderEffectSource::textureSize
 // address: 0x20ad60

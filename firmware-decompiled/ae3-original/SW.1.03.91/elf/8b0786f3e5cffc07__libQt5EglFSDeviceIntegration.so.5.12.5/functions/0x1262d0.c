@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRect::operator|。
 // rea decompile_all
 // name: <EXTERNAL>::QRect::operator|
 // address: 0x1262d0

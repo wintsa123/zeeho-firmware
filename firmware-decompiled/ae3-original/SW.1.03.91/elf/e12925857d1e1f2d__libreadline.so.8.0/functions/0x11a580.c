@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_end_of_line、_rl_forward_char_internal 的调用。
 // rea decompile_all
 // name: rl_vi_column
 // address: 0x11a580

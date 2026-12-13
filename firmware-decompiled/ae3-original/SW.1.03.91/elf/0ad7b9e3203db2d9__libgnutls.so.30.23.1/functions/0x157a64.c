@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001574c8。
 // rea decompile_all
 // name: gnutls_global_deinit
 // address: 0x157a64

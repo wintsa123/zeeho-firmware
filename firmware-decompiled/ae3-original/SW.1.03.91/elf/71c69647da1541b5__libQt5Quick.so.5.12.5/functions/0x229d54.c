@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickState::apply。
 // rea decompile_all
 // name: FUN_00229d54
 // address: 0x229d54

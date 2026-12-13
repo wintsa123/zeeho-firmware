@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、PKCS12_pack_p7data 的调用。
 // rea decompile_all
 // name: PKCS12_add_safe
 // address: 0x240b18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mem_calloc、snprintf 的调用。
 // rea decompile_all
 // name: file_findControlFile
 // address: 0x4193d4

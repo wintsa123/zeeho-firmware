@@ -1,3 +1,4 @@
+// 功能：发出 PopupPage 的 nfcBackClicked 信号。
 // rea decompile_all
 // name: PopupPage::nfcBackClicked
 // address: 0x6d39a8

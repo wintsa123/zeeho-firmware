@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 screenBrightnessChanged 信号。
 // rea decompile_all
 // name: SettingData::screenBrightnessChanged
 // address: 0x6c5760

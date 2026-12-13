@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::cp::ChannelWriteHandler,std::allocator<mmi::cp::ChannelWriteHandler>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<mmi::cp::AbsCpChannelHandler*>
 // address: 0x1ef2e8

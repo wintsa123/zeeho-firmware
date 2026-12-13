@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDatabase：判断是否为 PrivateFontFamily。
 // rea decompile_all
 // name: QPlatformFontDatabase::isPrivateFontFamily
 // address: 0x2d3568

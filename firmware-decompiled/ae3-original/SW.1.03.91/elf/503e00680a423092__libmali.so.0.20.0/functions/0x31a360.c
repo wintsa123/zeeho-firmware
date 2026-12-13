@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dup 的调用。
 // rea decompile_all
 // name: mali_egl_image_get_buffer_ext_phandle
 // address: 0x31a360

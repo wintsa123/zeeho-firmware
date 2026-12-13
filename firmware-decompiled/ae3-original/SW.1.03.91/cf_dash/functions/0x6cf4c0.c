@@ -1,3 +1,4 @@
+// 功能：发出 BaseSettingsPage 的 currentItemIndexChanged 信号。
 // rea decompile_all
 // name: BaseSettingsPage::currentItemIndexChanged
 // address: 0x6cf4c0

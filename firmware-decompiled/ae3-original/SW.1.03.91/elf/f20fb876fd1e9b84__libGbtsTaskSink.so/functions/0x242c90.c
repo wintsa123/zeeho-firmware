@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmBnepConnectCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmBnepConnectCfmHandler
 // address: 0x242c90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002c22dc、FUN_002c4a70。
 // rea decompile_all
 // name: QTextCursor::insertTable
 // address: 0x2c004c

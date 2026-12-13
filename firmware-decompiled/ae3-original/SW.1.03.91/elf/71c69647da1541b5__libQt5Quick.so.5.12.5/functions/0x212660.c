@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 Move。
 // rea decompile_all
 // name: QQuickBasePositioner::setMove
 // address: 0x212660

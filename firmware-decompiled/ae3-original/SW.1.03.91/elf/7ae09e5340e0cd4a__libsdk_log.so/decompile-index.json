@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x101a70.c",
-      "sha256": "0bba9b43da54f30317fac919dbd5646b10c91ed3c2cf30212015b8880e748a36",
+      "sha256": "37dd3228431d24218cbfe14d3788d0ad8b2417c961c64ff9f1fc3be3ee6f6652",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00101a90",
       "status": "written",
       "relative_path": "functions/0x101a90.c",
-      "sha256": "1c427e5de27022b9884aae4e08fc79dad48afbbf089fd8352692f9e4bc094e52",
+      "sha256": "662ff0f80c95a29650c2f23d7a68f585ffe9dbbb8659c58425bcfd1203b62b06",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x101ab0.c",
-      "sha256": "67339001041ed8e8b2f38a30e7c1afc6a9840fc7eeef4bdb472fbea1fba49952",
+      "sha256": "d9992adfabe831da3f8bea24dec987a570f9d58717eaa67b90d3d045e6b90a4a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "android_closeEventTagMap",
       "status": "written",
       "relative_path": "functions/0x101ac0.c",
-      "sha256": "e79e88d6df8af6fc7a473a7854099722c9e566a75879e108e252577a855b860e",
+      "sha256": "065879ff3fb9d21706853b6a855b9514658a459789b25d5b4080a453cd7dbf5f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "<EXTERNAL>::tolower",
       "status": "written",
       "relative_path": "functions/0x101ad0.c",
-      "sha256": "d9feb253d6e1fc9ba747ec5f14a96fc89ff0badad29c686319cd599091a3bb4c",
+      "sha256": "4379787e827e6aee11c39a0739e52568310104f7ddf0bdbbd55e34d117b2ee1b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "android_log_addFilterString",
       "status": "written",
       "relative_path": "functions/0x101ae0.c",
-      "sha256": "ba75f3dcbb63dba1a0924d6c8baa22d92b75ac3f62fbfc575fcdd97fc8009cb9",
+      "sha256": "d144d71e6873b610ed3ce1e5fea5f5eebf904d01eed376dc8ccc739786ef8ec6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x101af0.c",
-      "sha256": "d019562841d8446cf01fd3b4b25eac0697be370af8624ff6f34ed9f2d084f992",
+      "sha256": "749be5c6d0795033308f4f5715aff6b43a92d474ff5c8621950a19d4fdb559fa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "<EXTERNAL>::pthread_mutex_lock",
       "status": "written",
       "relative_path": "functions/0x101b00.c",
-      "sha256": "6acc11b3451277099f69a13cf5f7e35ec7d0c8327cf69aa5eeddaefaecd47cb7",
+      "sha256": "fdba94ed870fb65587b0202f2cb0afb3726992461d8c7d45f55b1ba8746c2098",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x101b10.c",
-      "sha256": "21ed0f0c76b79566631b40906525d79ec4a449b3d22c3d83ea350ae6ad1e037e",
+      "sha256": "4086b9943173009e01ac1539eb7af7f5ea67c2dbb1cd3314ae42f2abdb05213f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x101b20.c",
-      "sha256": "e0ca6b0c1eb9d6e0cd5bccf83de5a1f6d135e73c66c2d125a69badf578812461",
+      "sha256": "c2c0baf15dc3a398123709cf701822953cccad2d035d4bf6988111f1b1cffc2a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "sdk_log_print",
       "status": "written",
       "relative_path": "functions/0x101b30.c",
-      "sha256": "39c8915e3ba69b1c7dab3d9a9092ea0318acf3578a4106fc97fda5f0b3e1b671",
+      "sha256": "2213494fe89e8071c5d6ee822fcc8f9b54d574af5b4a0389ec3cd7f17887dd4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::fileno",
       "status": "written",
       "relative_path": "functions/0x101b40.c",
-      "sha256": "353ec385be8cac9fad1725a1e8ef2ea03415a469277e25b77ffa64b009925f75",
+      "sha256": "8251eb30b7da85829d3b08080fc6160614c1910550784b5cd5acf74bb9b364d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "<EXTERNAL>::open",
       "status": "written",
       "relative_path": "functions/0x101b50.c",
-      "sha256": "9f348df1e67b8a5c6a67b5a9cc4f8770aa8c8b75183a7bc3ef308ae4dfe144a9",
+      "sha256": "5c3fe1ee4482872520e17baf52fd52cdc74ea663a942bdb72294301206c0e47a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "<EXTERNAL>::strncat",
       "status": "written",
       "relative_path": "functions/0x101b60.c",
-      "sha256": "f0e08516e2b868c2e589e1a8b6c807c7818c77a400da36dd81d36669028b89a5",
+      "sha256": "17aeeb06225556dd8f28893ddf51f1557c851c5e6bc5b633459c2fc660bd94ad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "android_log_addFilterRule",
       "status": "written",
       "relative_path": "functions/0x101b70.c",
-      "sha256": "f41bba59cf86ff1064143f525d3e9a6e1ed82c4732dedaa97ef625bf499c77b1",
+      "sha256": "1a11899ab39d95e25dfdcdca9c5da1dd2266b0f71256673120bc0204a0ef9dcb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "<EXTERNAL>::writev",
       "status": "written",
       "relative_path": "functions/0x101b80.c",
-      "sha256": "c99e07d1af82750b7cdeb2261ffae059b9833aa29cb8dc4ceb06469037bcc01b",
+      "sha256": "13b9c9169ed2a9950b230d93fb8b401dcc58aff5322358935b02569a6e346418",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "__android_log_print",
       "status": "written",
       "relative_path": "functions/0x101b90.c",
-      "sha256": "14a0e40448825d0f4b9bd234941a41de89ae233359fa6c5ca13edbf87584869a",
+      "sha256": "cd14bbe7e50fa6a13f6070a3bb411293e1fc58ea1aae1147db16dd6752229ae1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "<EXTERNAL>::__assert_fail",
       "status": "written",
       "relative_path": "functions/0x101ba0.c",
-      "sha256": "22e6b4781bc74f0e386cb0c116a9f2db11e03b3ebd5e13917920d5dbe6364587",
+      "sha256": "c3887821fa97861621e72c7f1b2bda376be0b1a547002b3fd6523593ee3b3f15",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x101bb0.c",
-      "sha256": "3d1484fa634fdf1dbdcd84a776b2e9a73886e809bf3b975915349e20474c1588",
+      "sha256": "17637155b91c461df14bce1d0a75234c30f53f78025ef4bfa44599d62df5b1b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::strdup",
       "status": "written",
       "relative_path": "functions/0x101bc0.c",
-      "sha256": "70ff1900a99d66c1450b4f93d804a2e6ee2e97f643ffc5c3a77b513ae74062ac",
+      "sha256": "428b2170b40d6279ce8cefcc33c388a9ffc43b17185a0a0bb6318b673816d804",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "<EXTERNAL>::pthread_mutex_unlock",
       "status": "written",
       "relative_path": "functions/0x101bd0.c",
-      "sha256": "6eb06c4fdadaba057dfb09739a806ddc62347f255633f2becb13030a75a095ef",
+      "sha256": "9e57debf806d56d1b0a734aca7728f4531b90f2dd167524634f96af72cb0de09",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "<EXTERNAL>::qsort",
       "status": "written",
       "relative_path": "functions/0x101be0.c",
-      "sha256": "3ecfd35456c0c299d6da8cdbc3181d774d0c2b3e08e0289cd5fb80d627f238fe",
+      "sha256": "46c93993c501a079537b1eddc09f910cd587d66851b467df1519af80eaeb0da0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x101bf0.c",
-      "sha256": "70567787a4b98f97c7d0909cbb8e15d9261042950b83ab88e299d777936a0683",
+      "sha256": "d1903fb8aac0a9c3b27a6740760d20d1f02cf18ebf4a395b9670a21959ad391f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "<EXTERNAL>::access",
       "status": "written",
       "relative_path": "functions/0x101c00.c",
-      "sha256": "e1142f4cc12b59266bf76e8d4678d657baba2a8ae7f8f623db20e7224e09e15a",
+      "sha256": "f8dd97e3aaa41883d728ad551a68f9c301e4f05e4d4b740313f0fba13e16f282",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x101c10.c",
-      "sha256": "e332703c033f30efb2229268c781ee4c2fe5928bfddfd362bb587abdaab15f50",
+      "sha256": "70dcb0abd8fc31eb578c5ddd30c9d34c04bc2a9260565e43a20b1c9abbe1425e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "<EXTERNAL>::strcpy",
       "status": "written",
       "relative_path": "functions/0x101c20.c",
-      "sha256": "c6fa183b837e5da29a240c1d5b2c80b529858b0b5c1c856fd970233755516055",
+      "sha256": "ce8493d302e8419d23f49e8531e9ebafcbc9ea1a59bf149af7c651b1f7821421",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "android_log_format_new",
       "status": "written",
       "relative_path": "functions/0x101c30.c",
-      "sha256": "6afd5ce9ca23aae68bdbd720329e8351675d52b07aaa9f33c2155caf9b762592",
+      "sha256": "ab0bb33bb6c2338a610f760b3dfef5af90b98473cea12c590bd3e9cce939f17c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "<EXTERNAL>::gettimeofday",
       "status": "written",
       "relative_path": "functions/0x101c40.c",
-      "sha256": "677389a9a732885ee41b8f6271886be92e1508d180fe6a04d8a3acf1224182fa",
+      "sha256": "5bccca0743ac72aa94f882525350f3ca4823141c2f49a0de939219fae06f766b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "<EXTERNAL>::strcspn",
       "status": "written",
       "relative_path": "functions/0x101c50.c",
-      "sha256": "0c3596f8ea31a6470c30d10f132cb563d0ff6d7a016fda5caf3a0b948f72a9d8",
+      "sha256": "12c7bc2ee879a87b5b9a6384fc7017c05ca4ae834da53bdf9ae6b54cfdb79949",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "<EXTERNAL>::localtime",
       "status": "written",
       "relative_path": "functions/0x101c60.c",
-      "sha256": "e3608619600c7022d09c5df5d1f0423fbd87a5de59db86cf71cd80cbea7f3539",
+      "sha256": "5ccb8ce3017dc2538234ec6532e9913477ac8d9b5b5f190ed128e5451879ecaa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::atoi",
       "status": "written",
       "relative_path": "functions/0x101c70.c",
-      "sha256": "99d6c9b9ca1ab88eca977fc1fd3cb207d6b325d753ebca026e0a2f776be4cdf4",
+      "sha256": "af1d2220a730dba30c3b82646729e19e85be2ea0c434ebf880716890868c8da9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "android_log_shouldPrintLine",
       "status": "written",
       "relative_path": "functions/0x101c80.c",
-      "sha256": "c6fced73611c175407b4ca10e68f20c02a1dacf850598e3ec31fe168cfcaed6f",
+      "sha256": "78d0c2236f82a927162a698e21cc8ab2f19cf1a5e017f57877c0b945f03bff7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::getpid",
       "status": "written",
       "relative_path": "functions/0x101c90.c",
-      "sha256": "0b6e14a10295cc27dd653076cc62a6910d2b01242ad0aaea2442769e930a8e73",
+      "sha256": "e66756408ffb05a8c94ce37b843b0fa854f0835264ef7b1237d3807622c9512c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "<EXTERNAL>::backtrace",
       "status": "written",
       "relative_path": "functions/0x101ca0.c",
-      "sha256": "fbe6155c168e35bc782314b5c782bac4220cdca5cc305059f2530c227c62f0b8",
+      "sha256": "3cdd639f1178c5656c3106c3631bf24fab6f700a706dc0ffd41ca2ab85230acd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "__android_log_buf_write",
       "status": "written",
       "relative_path": "functions/0x101cb0.c",
-      "sha256": "22e5e062b1eda77dc5c58c20fb71bfeb1513a27e6cf07c6981200c4a4192f487",
+      "sha256": "b7c216f0462ef517087d2fca0536536f5202a407a384a4ad6248c96ac7659381",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "<EXTERNAL>::mmap",
       "status": "written",
       "relative_path": "functions/0x101cc0.c",
-      "sha256": "73fa1b59526161ad00d33d1ab28cfe6593b87605bb246ca8dae88853b074d723",
+      "sha256": "2262b36e0d5d580a4977c1fe60ebc39d8892bdf4669038a1f0dd69c5dee4f0d1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "<EXTERNAL>::strncmp",
       "status": "written",
       "relative_path": "functions/0x101cd0.c",
-      "sha256": "b0375ffe8c1853866afb45e8fe363877c15ff95ec4040ad794dc3ee83787d1af",
+      "sha256": "63c7d66f6ce8bab7cede19ec24a894e6fada15234fbb6e70b8b5f0b60b64c582",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::munmap",
       "status": "written",
       "relative_path": "functions/0x101ce0.c",
-      "sha256": "fca0f94e5391f4af558ba48f52374fd4d75a200616f51d534afda1299a4fe682",
+      "sha256": "e563c5e93783c5bfd6b5f46b8f8b5cd6fb2b9be80635d59bbea150a48949c178",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "__android_log_write",
       "status": "written",
       "relative_path": "functions/0x101cf0.c",
-      "sha256": "234f2113ffcfb7565d7166135388d07fd0f98568d1a78fa2af14cc8a863f60e3",
+      "sha256": "8d3932c338461e77f9f7549e63c555f19544eb1c6a25dedb2a3b8e9953e08f9d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "<EXTERNAL>::__ctype_b_loc",
       "status": "written",
       "relative_path": "functions/0x101d00.c",
-      "sha256": "7e2067c7b5177763f777c3264b436a80a37f81377e9230822e572a9d659e6ee7",
+      "sha256": "649e1efd35a28fa008faf7d1a2d25fae2aa5c4cb776dfe0e20db2e6d615d2f8e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "<EXTERNAL>::localtime_r",
       "status": "written",
       "relative_path": "functions/0x101d10.c",
-      "sha256": "78090f38c5739463816af0590a9900a50cfe62bd1a182d03077b28cfb14dc4f4",
+      "sha256": "c314fff844c0b398ac1bbec1c5f8bd8d64b91813b0cd13bab03c4969beda4515",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "<EXTERNAL>::snprintf",
       "status": "written",
       "relative_path": "functions/0x101d20.c",
-      "sha256": "f0fce631c278a1befd3bffd50a4cf8cf65f4ad2b2e8e3515bc0b74a577149678",
+      "sha256": "310f7d8933a1232192eb952cc605e12866e667335f4525a6181266ad90e1a50e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x101d30.c",
-      "sha256": "0e04594d106165198933eb2bbba83070fa925e6a04860d1233241f96b6e70842",
+      "sha256": "2237eded6567b51bf492f52e717cf83b2e3facf674c771aa4d97610bb1da3591",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x101d40.c",
-      "sha256": "ec1d3dce6266612b6b3d743339b48db504d95da51932bf58b6b723abc978231f",
+      "sha256": "88a0b5e3881d3cd10e694e98160846a0c097f535045da806451ceb6680634f73",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "<EXTERNAL>::strtoul",
       "status": "written",
       "relative_path": "functions/0x101d50.c",
-      "sha256": "ee83994b2809dc73e820033f10e0aa654adde9f1007d6df9276e7ed070f74891",
+      "sha256": "bc7089707f679a26baea671530a903b9613e617bc4f0750b6565bcaae68a4c7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::vsnprintf",
       "status": "written",
       "relative_path": "functions/0x101d60.c",
-      "sha256": "3aed96b4d1fd56e471f3433d692b7b1c1862f4e2663e27ee7f21a2cd9a2e690b",
+      "sha256": "e17bf1692fb14fab2e9c8fc00044e98f21deb9ec2deaff149561ad7c72c54561",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x101d70.c",
-      "sha256": "8b19711b15d69c178d186f96e3cc92a70ba8ec3c604a9ceaa5f681c0fea10e71",
+      "sha256": "36d84cab5c6a5155a321093ef33170f6aa8d6c877509e2e7f255bac4b4703e3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "<EXTERNAL>::backtrace_symbols",
       "status": "written",
       "relative_path": "functions/0x101d80.c",
-      "sha256": "23af03070af3e75b7c54087fda405e4e1a7494ee51128630d30417b1b0fab3e1",
+      "sha256": "9631591ecc69261ee633fd4302904408b162a5437fe67a2c6364e82ef5fdd757",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x101d90.c",
-      "sha256": "39c262ffc0022b9268c5de80d889741fb0c7518427863d7ed1f14806dcba38ef",
+      "sha256": "f4ae6ef792089040f107ce2f525e40be417d2652163b8790297d52497100415a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "<EXTERNAL>::strsep",
       "status": "written",
       "relative_path": "functions/0x101da0.c",
-      "sha256": "745338328e5e8a70f467c783aacd9f19b8d90db945f431180dc77606d853f900",
+      "sha256": "799f4b0d192b4a298adeab45304c716e999321317f8da14f9cb6b2aeae380830",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x101db0.c",
-      "sha256": "6bbb75456d27d3704930adcf5900b884b90bbcf7e4642a3ef3cfcec94f8893f8",
+      "sha256": "10f4613c5fecb1f8d20808a2d5f45e719413a7cd7a23ff981d39fe82fb772416",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x101dc0.c",
-      "sha256": "b1343d03c3cd6f2c5d08b50e19daabe8ab5e0701b5fb262db838b85baf22673c",
+      "sha256": "aa6ce1aea4818de488d2bb49bc46c50afcbbdcba22894e742b45d8c5bed52605",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "<EXTERNAL>::strftime",
       "status": "written",
       "relative_path": "functions/0x101dd0.c",
-      "sha256": "8815487051002608cda675ad3f4ab6c16c4896b060b3978de3e741f1ce1f532f",
+      "sha256": "fee1850a3d14e3bec24343c7e760e212abd7b62eea6243d588e49cd6a5b73088",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "android_lookupEventTag",
       "status": "written",
       "relative_path": "functions/0x101de0.c",
-      "sha256": "847c0325fee9c8c9106e4a0c621a244bdbbb76170fef2bf411db273260eb286e",
+      "sha256": "8c41fed9442307a0d8c490df141cebf6110e2abb9ec74192a43826cd3c7abb46",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "<EXTERNAL>::getenv",
       "status": "written",
       "relative_path": "functions/0x101df0.c",
-      "sha256": "95f8bb69601a20bb1e5f0880e3bae80dbaf495cd65623c38e2aebceb439fc636",
+      "sha256": "661783b57baf0bbf592cca17f5129fe482f5f72a303dee216c11dedd6eadfd58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "android_log_formatLogLine",
       "status": "written",
       "relative_path": "functions/0x101e00.c",
-      "sha256": "42ffa7022f0ec4ca98bf86017ac1a5920fad664500de25085de8a4e4dc1093c5",
+      "sha256": "df524fcc1c7021b767a39d9d46ea84272a7a5b97dc617eefb38cfbfba7b54820",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x101e10.c",
-      "sha256": "5e00b9283d17cef562a2f9cd7410b0b48656f9855115d06f1abf74a58465784b",
+      "sha256": "2574723ceecf8e5dd5aa334e36dae4b8b7965885fedd726f0c0c477d34079e3f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "<EXTERNAL>::lseek",
       "status": "written",
       "relative_path": "functions/0x101e20.c",
-      "sha256": "345d71e6b4d76afbe13584dd145b8796aa0099e85e3be841d79a4cf7d4c478b4",
+      "sha256": "79c2acee5f2bd1538f0c8650bc72ea2cd7e251e35fe582f2f5963ae40081dbd2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x101e30.c",
-      "sha256": "f36ca2685cd31a725e977798cdb51edb66115d23d8ca8c06f4d1802d0680fcab",
+      "sha256": "bde3a0e05bc75fa12a939d5dfaed5766b993c51f017ecdd2e679adf8ac523ce9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::strcat",
       "status": "written",
       "relative_path": "functions/0x101e40.c",
-      "sha256": "72528a35248b0168e24a8fb254ad6fc97ae7eb1dc20029bef9ce26dc71d55a23",
+      "sha256": "e5c8601a8782fff5be332ce4443a1869e544df8e4a7f35276068340ec6844433",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x101e50.c",
-      "sha256": "c3a0ceadab950e6629196ac656b47277c34b62c0ef81ca336884170f762288a9",
+      "sha256": "92ee6842ae213987d1d9d0f8b7ac696089fc15b748b6cd1453f6d83096f72756",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "call_weak_fn",
       "status": "written",
       "relative_path": "functions/0x101e60.c",
-      "sha256": "c9d6311fcb9e321a3b37203e7efaa8bccfe11d948495f0ff52c93c98f290ad15",
+      "sha256": "12dbcf6ed3ce5a95a28fff39b07cf576615f483487e29bbcd31e898eebe9dce9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "deregister_tm_clones",
       "status": "written",
       "relative_path": "functions/0x101e78.c",
-      "sha256": "2fecb68738dd471e481d82690861e244e8592e07228509dcacf6c615df3335f5",
+      "sha256": "2f4241ad1a6f920e6fd961bea3d2d3984c9bee8c8e91772c813418d4050b6a29",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "register_tm_clones",
       "status": "written",
       "relative_path": "functions/0x101ea8.c",
-      "sha256": "c28212ac13a14426abd66244914eadf5fceea2740fe37fa3b02a34b4d1650323",
+      "sha256": "b6f961d7c80122fc19f31c2aac66ad1129eb36b8b0e2c2092e83cdd034ba1b4a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "__do_global_dtors_aux",
       "status": "written",
       "relative_path": "functions/0x101ee0.c",
-      "sha256": "4263d3260c744f6338ef224f7c6e1666b7bfe6b23094d3b0b558f502baf86f33",
+      "sha256": "8c978ec23e3e59e9ae96c7342899a08f52bee648cab1ffa8340a66db6a9763d8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2116,7 +2116,7 @@
       "name": "frame_dummy",
       "status": "written",
       "relative_path": "functions/0x101f28.c",
-      "sha256": "ef37e9cf96bff7bf944c62230f719ec662eddd1f1ac4489ea4ec3bf574396579",
+      "sha256": "fc0b70a600e22d5497bb566b27b7626b4efbbb531eeea6afaeba7651b76adb8c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2147,7 +2147,7 @@
       "name": "android_openEventTagMap",
       "status": "written",
       "relative_path": "functions/0x101f2c.c",
-      "sha256": "745965cc582de013fd61fa805743f57cf1321e9dabcb5a9ecda4bbad012be5f4",
+      "sha256": "bdbff1d7f872dde07bfd32b83d311a0187038e0f41c4f57126df84fc0bc4ad0c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2178,7 +2178,7 @@
       "name": "android_closeEventTagMap",
       "status": "written",
       "relative_path": "functions/0x102108.c",
-      "sha256": "9a175e211cd4399baa16ab7c88594d6d9f3a1391d6b5c43c8522f2f0975c99d6",
+      "sha256": "d0c3a7d35b940df1a3ff0a670aeab532b91fcf9d832e6f3affed810aa6bc500a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2209,7 +2209,7 @@
       "name": "android_lookupEventTag",
       "status": "written",
       "relative_path": "functions/0x102154.c",
-      "sha256": "051b4cbe7025e53509c2bc36d1a688864b2f8a1496633e1a856a2e661c9611eb",
+      "sha256": "9569f3dda8f1e1f528fc2a7920991e29a44d7c4688965de217f011a247df1036",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2240,7 +2240,7 @@
       "name": "isCharWhitespace",
       "status": "written",
       "relative_path": "functions/0x102228.c",
-      "sha256": "4ad0510ca10c9c8838a981d76cbfdc688f261c4fd948848421c115784a776d9b",
+      "sha256": "2f3e8b2c2b55744f055debcc31c86bd19da2bf2029f9c8ce49b8364e505dd887",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2271,7 +2271,7 @@
       "name": "isCharValidTag",
       "status": "written",
       "relative_path": "functions/0x102274.c",
-      "sha256": "68b2742c0630d67cfad7f381feb639932aa429d07fd65d6e8b5b21c1b29134a2",
+      "sha256": "d4a91d5ff43c849105f925a465a76fc0a77df330bd5d2fbbdae3052593258a7c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2302,7 +2302,7 @@
       "name": "isCharDigit",
       "status": "written",
       "relative_path": "functions/0x1022e4.c",
-      "sha256": "21b36a2dbe3ffcb4713e0c9c4bdbb4d2252afa217eb0be220587811f4dfc875a",
+      "sha256": "a71763152eb5eb05545e6ee8f16119a1c45fbfd2322aeaa64965171a8ba84bb1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2333,7 +2333,7 @@
       "name": "processFile",
       "status": "written",
       "relative_path": "functions/0x102318.c",
-      "sha256": "6950c7850c2dd834249f7ba7093527ba35a2e112600f42d2f707fce1e29c6814",
+      "sha256": "6e1303a5d6e8d4095cc9e1849f86348049aadb2baafa3a132759c5d2242627c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2364,7 +2364,7 @@
       "name": "countMapLines",
       "status": "written",
       "relative_path": "functions/0x1023fc.c",
-      "sha256": "615d894eb779ea7c94c94dcba47e5eb1a138befb7eb97818ae0ef60c530ceaca",
+      "sha256": "202d7ec15f51b0baa32402344784a374441a1d33a2df57b68ebc922cc6ff96c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2395,7 +2395,7 @@
       "name": "parseMapLines",
       "status": "written",
       "relative_path": "functions/0x1024c8.c",
-      "sha256": "03d8760dc7fe682a63902bf95d4a9000bbcc7e81072acf1b858af4557fa41237",
+      "sha256": "c3ea9ceaf4d890e57467ba718fd606ccc579ed398e7caf7da89b58b93ba9315c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2426,7 +2426,7 @@
       "name": "scanTagLine",
       "status": "written",
       "relative_path": "functions/0x102728.c",
-      "sha256": "2e75bd7640056471119de22f2c020b976e800da46b1ca53305df54d84f63256b",
+      "sha256": "17de36d5728e23701bab2405a31ed7d7b3be9915152dedb13b6754e01c21e09f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2458,7 +2458,7 @@
       "name": "compareEventTags",
       "status": "written",
       "relative_path": "functions/0x102954.c",
-      "sha256": "782056b5c824100a2f9d6770d421eb28ecad1e9ce9cd6bd1a00f03d8008e645d",
+      "sha256": "7eaec6e7a32f868e20f6a9332a73cd7089886f38ca0f76d4567b3b8b54bebbd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2489,7 +2489,7 @@
       "name": "sortTags",
       "status": "written",
       "relative_path": "functions/0x10298c.c",
-      "sha256": "e1f51b5744a81a6b114f4b2bb547b7ffafbc9961a5e462a470c73679753e956c",
+      "sha256": "24fd1f5377754fae9d5f8907fb2c41417d74a5ebb39737096c74da9d1d4962e7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2520,7 +2520,7 @@
       "name": "dumpTags",
       "status": "written",
       "relative_path": "functions/0x102ae4.c",
-      "sha256": "c31b84404b4d22fcb0ac18d82a119b7859246702b032aaa6ac6b58c65919f30c",
+      "sha256": "a1b811ade4be68bdbe658c7bf9698b4f6c325356d163999ef6b03a09d3d5e923",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2551,7 +2551,7 @@
       "name": "e843419@0004_00000038_d8",
       "status": "written",
       "relative_path": "functions/0x102b74.c",
-      "sha256": "2b6b81d90c7ae192795a08f1483813468210ff9ce6db29b2619c92986bd7f57b",
+      "sha256": "ec7143fe6ced0253f6093005afed92da6cccd898b6b13549f82686a1201c0f31",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2582,7 +2582,7 @@
       "name": "lock",
       "status": "written",
       "relative_path": "functions/0x103b70.c",
-      "sha256": "3ed6b17bd2bb36cbf7b8713c8a97a533e217b043bdd5d69274e90eeea663805f",
+      "sha256": "74e029b74cbbdcb3c89e24f5b2d94e2576ef64d959c4700f1d3b57558dcd84d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2613,7 +2613,7 @@
       "name": "unlock",
       "status": "written",
       "relative_path": "functions/0x103b90.c",
-      "sha256": "4004ee32db5e75b29daf9212c633c89f1f2f87b5eb568f1f96cbe3beaf0d1500",
+      "sha256": "dc9721e94c7a4c2e5af018d362ef9f3427a4cb3d02d409c462c1d9d085e34d3e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2644,7 +2644,7 @@
       "name": "createLogState",
       "status": "written",
       "relative_path": "functions/0x103bb0.c",
-      "sha256": "ed094d5a68e388b842942a7070e554f5c8d69e7463a594ebb3b64f45fb272938",
+      "sha256": "6879f940eb0d479ba2dbce3ae9e9165898c6067f3b177e50d1883a8d9fb3ba43",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2675,7 +2675,7 @@
       "name": "fdToLogState",
       "status": "written",
       "relative_path": "functions/0x103c58.c",
-      "sha256": "cae82ccb38a07a934e498ab5c03236ae79ae598facfe390a38517132085fc3f5",
+      "sha256": "3fe83c7a86430261a48c4374355eadb9b928febf4dfab7e042957459814712ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2706,7 +2706,7 @@
       "name": "deleteFakeFd",
       "status": "written",
       "relative_path": "functions/0x103cac.c",
-      "sha256": "ae9c83f3cf72b5942815a466ced0fb0e1adc734435a026a2b18e1c9d9255d817",
+      "sha256": "f6bbd4cc48aa65954b34dfdc1aa90b005000c1c4a941fbe0727bd7b2162d2bd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2737,7 +2737,7 @@
       "name": "configureInitialState",
       "status": "written",
       "relative_path": "functions/0x103d14.c",
-      "sha256": "1edeae61e5dbcb8eb3e102e28b19091799428284618aea3e13c2645d70439c88",
+      "sha256": "c32c619a3a643705ef24800429c9576cffb7463473aa9140088117b2ac4eea64",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2768,7 +2768,7 @@
       "name": "getPriorityString",
       "status": "written",
       "relative_path": "functions/0x1041f4.c",
-      "sha256": "e419efaf7d4797c9debff55786d1d52abb099b4cdce9ed27f1e5a21f69f27538",
+      "sha256": "a905b3e8bf32426f39bd4d0594435faf6be462b9fc434fe81691450c19706b40",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2799,7 +2799,7 @@
       "name": "fake_writev",
       "status": "written",
       "relative_path": "functions/0x104244.c",
-      "sha256": "2447fa58d1cf7290e3ecb9b9f48abdea0a85d5409a1656c6efca0239af9a2bd3",
+      "sha256": "eb0d08ce89dc92f3cfeb8bd1532b132606474f2f24d1b6bb0b0b31d133702e32",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2830,7 +2830,7 @@
       "name": "showLog",
       "status": "written",
       "relative_path": "functions/0x104308.c",
-      "sha256": "73d51eb1ba695da9f7abc0bc72ca205be2876b940ebb30814f68c191e84ae843",
+      "sha256": "f5ca3feb00745fd5094f0fac6d642a54ea540773b715f09694a0eb4adca7a863",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2861,7 +2861,7 @@
       "name": "logWritev",
       "status": "written",
       "relative_path": "functions/0x104a7c.c",
-      "sha256": "012d570249c05de99ec61e808e8ff156400cbda4591f12a959f377e00244baeb",
+      "sha256": "636b466fe3b938479143d0bfb1fcdf73efb8a62f18ff15b456316f63ce3c0f78",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2892,7 +2892,7 @@
       "name": "logClose",
       "status": "written",
       "relative_path": "functions/0x104c24.c",
-      "sha256": "a87cb70a9664b0e43f27d2bf2d7f80aa3d1a816321e91861c89f153cad488567",
+      "sha256": "dcb0d576a26511e1186592f4985bbc79c56ee6f565f674abf6ff770a264741e0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2923,7 +2923,7 @@
       "name": "logOpen",
       "status": "written",
       "relative_path": "functions/0x104c44.c",
-      "sha256": "cebb8642bbbb83f121930d66421e4f472e15df3cd1ef5107b111c32882c8f712",
+      "sha256": "7fcf64fe4b15a02c804c15821f35f4618e5923d2e8423fadb827af1f6edab07d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2954,7 +2954,7 @@
       "name": "setRedirects",
       "status": "written",
       "relative_path": "functions/0x104cb0.c",
-      "sha256": "f0a05e85e3727d54501c08cf5f4737afe6a31008236b3688a332bc4d713ad4f3",
+      "sha256": "de46ac8816e513f3003c44b0655bec11c18f1f07df32b974d08c2143724bdb3e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2985,7 +2985,7 @@
       "name": "fakeLogOpen",
       "status": "written",
       "relative_path": "functions/0x104d78.c",
-      "sha256": "fa383dcaf3b944d72c260e52fd59f5f445aa2751b2ef679588877613a0698cf2",
+      "sha256": "fcc16df6ee8e36483fd63e8ba149fcc526776ac11a704d6f4ab03d3d845eba0c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3016,7 +3016,7 @@
       "name": "fakeLogClose",
       "status": "written",
       "relative_path": "functions/0x104dc0.c",
-      "sha256": "4afc485597095daa4ca492bb13b59008cf9181973c32ff180881b134d0169f7a",
+      "sha256": "41f5591038e1117d0f07e4cb567bf7fb21b17c264756fe70c8ee2aead2010c8b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3047,7 +3047,7 @@
       "name": "fakeLogWritev",
       "status": "written",
       "relative_path": "functions/0x104de8.c",
-      "sha256": "0bec452acddbf2aaadaf3c957331c938365384dcb3356a73fe7516a9f8208b00",
+      "sha256": "a7ecc5186decd5b46c97d1733f3d61164ec0c4f12bcf54bbe613d8587f10572c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3078,7 +3078,7 @@
       "name": "__android_log_dev_available",
       "status": "written",
       "relative_path": "functions/0x104e20.c",
-      "sha256": "571916233f3f72555f711f8929a9dc0624019d2e53953baee4b3c40d5d338de7",
+      "sha256": "efbbc0a41a4f0a3e21f192bfd49466b1c9ea92965fa2587495ad4a5944c36429",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3109,7 +3109,7 @@
       "name": "__write_to_log_null",
       "status": "written",
       "relative_path": "functions/0x104e98.c",
-      "sha256": "e453dbae9f6a6e177c437dae39090ca8593ffd49a60045120fd26f6ff3c44bb9",
+      "sha256": "a4231fb74b654ec71907768e9364e1dab724c9d60d807b74405841faa1448eea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3140,7 +3140,7 @@
       "name": "__write_to_log_kernel",
       "status": "written",
       "relative_path": "functions/0x104eb4.c",
-      "sha256": "16bfa8ee77f367127ca9dcf2798deb1b219069784c5c77fc51b41d1ec1e6b01e",
+      "sha256": "6866afcfa9476b57e73b99ff81c2502c6c9e328ec07eadc3635f464e045b855f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3171,7 +3171,7 @@
       "name": "__write_to_log_init",
       "status": "written",
       "relative_path": "functions/0x104f38.c",
-      "sha256": "62d8dbbcfd3d2b908f1d9794bda6b39c141335cc2e2e707ce461c8c0b8ad0fe2",
+      "sha256": "d08bf78fce74fbe22237f8f0b7ea48dab4dc98d88a14f06d80780e1af342a65e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3202,7 +3202,7 @@
       "name": "__android_log_write",
       "status": "written",
       "relative_path": "functions/0x105124.c",
-      "sha256": "3bc7ee602b2a859efe5481127bec0491bd52f05769054283c25dc625519bf4ea",
+      "sha256": "2531a56c1ccd37148217eb23f500a9e6b71320be8ad28fd04f7647e1d7e733ef",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3233,7 +3233,7 @@
       "name": "__android_log_buf_write",
       "status": "written",
       "relative_path": "functions/0x1052ec.c",
-      "sha256": "a21f17f8e92ccc1c509d31be7eb77d10b33e042f1c0fd21417dddd2aa9869060",
+      "sha256": "e484246230279cde0e3ed83a5290e770fb75a402b5d62a3cfce6818e427c3757",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3264,7 +3264,7 @@
       "name": "__android_log_vprint",
       "status": "written",
       "relative_path": "functions/0x1054bc.c",
-      "sha256": "7e5411f81bd1daf057a2f34bb349d13eb9f1982e5181e2925adbf952f5928592",
+      "sha256": "787f019fedb588bc6bc2bed931df7bfef9dd5a774873eba9d674f333ef049067",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3295,7 +3295,7 @@
       "name": "__android_log_print",
       "status": "written",
       "relative_path": "functions/0x105530.c",
-      "sha256": "bc91307649024ac543e57b02a952d301ae5421148b475c53d3fd29f9f663e973",
+      "sha256": "0c4d2ea0bc910f98486e121b11ade5792d800f598625842995e5c1318e4c129b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3326,7 +3326,7 @@
       "name": "__android_log_buf_print",
       "status": "written",
       "relative_path": "functions/0x105614.c",
-      "sha256": "32257c0bcfdb52c88830c543d36a8ec80583340cc04acdf0c212d6393f749d7a",
+      "sha256": "727ca33e150f0c2247bc88d8c91f59174e17cd01d0d38e6febd7ca4d17f71f58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3357,7 +3357,7 @@
       "name": "__android_log_assert",
       "status": "written",
       "relative_path": "functions/0x1056fc.c",
-      "sha256": "0a20444bb7a25c18c7d3a1ffa68ca7c2fdbdcd5fc31d827e11c9e32b2ab4f1ef",
+      "sha256": "cfe25444d5031d5c653562ac2dd9b9221fe50bc96ee9253b1a0e7be1230c5496",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3388,7 +3388,7 @@
       "name": "__android_log_bwrite",
       "status": "written",
       "relative_path": "functions/0x10583c.c",
-      "sha256": "35eac0541dfaa9954e16cb5b4adfcc149e9aa90ed9c744ea2b4217fec1a5d820",
+      "sha256": "2ca872b5c9306991e55391dd52ad0c41372d611ae2a46ff7adf517670200e71f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3419,7 +3419,7 @@
       "name": "__android_log_btwrite",
       "status": "written",
       "relative_path": "functions/0x105898.c",
-      "sha256": "bce2ff109ea86eb1194ac5479ad882fed1a402138e93e3e16a63a464d44b62ad",
+      "sha256": "0872276235d1b36be6233ca5d935da38330222f94896220020bc9031ce6fdc97",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3450,7 +3450,7 @@
       "name": "filterinfo_new",
       "status": "written",
       "relative_path": "functions/0x105908.c",
-      "sha256": "ae20ebb2dc05dd353889ddb85e3038886019a097ad65f4d17ab7e6e9577d1f6c",
+      "sha256": "79b699206039324ab358be30d87ab39d7559589d7e35d36e491c337d4ed3dd99",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3481,7 +3481,7 @@
       "name": "filterinfo_free",
       "status": "written",
       "relative_path": "functions/0x105954.c",
-      "sha256": "dc7b80aa9cd4e7baab37006c68561486cfb68ef1d3229c3c1944a3c9418318ec",
+      "sha256": "17bab3b278841ab387332c74e0cc604700fba4ce38c2fe714c6ccbca1da32e90",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3512,7 +3512,7 @@
       "name": "filterCharToPri",
       "status": "written",
       "relative_path": "functions/0x105990.c",
-      "sha256": "45f23323463a417a0d854d0824c105f1711d9a79f6ea537e746abf82263f7eca",
+      "sha256": "7a8c75010cd6c515e92245ddc21851848893dcc66320d31098da97efc37fbc40",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3543,7 +3543,7 @@
       "name": "filterPriToChar",
       "status": "written",
       "relative_path": "functions/0x105ab8.c",
-      "sha256": "6c498b5c61bb86fe03f82e4bc5ad38af2678705c1334c897020b1e67018f94fd",
+      "sha256": "19a826ea3c9c7c252af6f0471e988a0f531f8ae774118f37f66d4e6b72406ff5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3574,7 +3574,7 @@
       "name": "filterPriForTag",
       "status": "written",
       "relative_path": "functions/0x105b50.c",
-      "sha256": "5a8ef18cfd469c5ffa8aac02587632d126ff2d876e8f97cef93aa988a66162c2",
+      "sha256": "a2735d54a61c6c178a1c3798cd862f8b3e73024b5d54a739e6a85a36e6d7c68e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3605,7 +3605,7 @@
       "name": "dumpFilters",
       "status": "written",
       "relative_path": "functions/0x105bdc.c",
-      "sha256": "6f9b4ddeb93853ed9d8a5b1cc1624330762d85115495b3f4b81a302bedf824e8",
+      "sha256": "b4aaacaeb6a386880a41d1ff2720a56a22e91c714e7d77778906c81597a1479f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3636,7 +3636,7 @@
       "name": "android_log_shouldPrintLine",
       "status": "written",
       "relative_path": "functions/0x105cc0.c",
-      "sha256": "22ae9b2fac312f501b3e38d7a5d762b054215c95663a89998138dd37cbd8c152",
+      "sha256": "6f72444ceab06da977362306fb6f3e5193d9a3dac74890d3cf43907ae135bc7f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3667,7 +3667,7 @@
       "name": "android_log_format_new",
       "status": "written",
       "relative_path": "functions/0x105cfc.c",
-      "sha256": "8846c2cf08550bbe25b6d4876e0ea8749e387d5c7e62167ac01e1352f3f54e04",
+      "sha256": "73a0052583cb7cf950936bd161e170241590f14c0f1f72b3aa277f338edfed13",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3698,7 +3698,7 @@
       "name": "android_log_format_free",
       "status": "written",
       "relative_path": "functions/0x105d38.c",
-      "sha256": "e1b8cf175ddf72f6ed734e670e0e8de5e2c52c9d149a9e49486caefdcfce050c",
+      "sha256": "a2d5b446f90af0534729b6e7a5294d7b29bc3c5bd5e128aa8105095e6a2d069a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3729,7 +3729,7 @@
       "name": "android_log_setPrintFormat",
       "status": "written",
       "relative_path": "functions/0x105d90.c",
-      "sha256": "a71568f7e48dab50b3c78853667698210d4c925ab733fdebccb99e9263fcffca",
+      "sha256": "1f396ad7b3730e3f106add05341af7af0c835a156895701aad1b7e46ccda1c86",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3760,7 +3760,7 @@
       "name": "android_log_formatFromString",
       "status": "written",
       "relative_path": "functions/0x105db4.c",
-      "sha256": "58d0a536d8881b90b8c822f4269cf54fc278a81bf36e04416af9b141aa277e65",
+      "sha256": "6454b512f8d4ec7d61488f285032c2094a692606d093f90026a56e53bf10870b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3791,7 +3791,7 @@
       "name": "android_log_addFilterRule",
       "status": "written",
       "relative_path": "functions/0x105f60.c",
-      "sha256": "dfcd7212bea9c4b397dbd0d9ebf12a0ca102a5fb8fde0220a98cd21dfc2d25f8",
+      "sha256": "af8f3892d8c791534adaf021b40aca53ae8373b94f570e6298de176ad512fb4d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3822,7 +3822,7 @@
       "name": "android_log_addFilterString",
       "status": "written",
       "relative_path": "functions/0x1060a0.c",
-      "sha256": "037c93037c338637b24d1f2e2060df2fe94b3a816e4ead16a6896966cad2eb6a",
+      "sha256": "7a62bae7a63a6ef3564fd4484daf6d20a075b6ed2cd0dd8f177e298092ace5d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3853,7 +3853,7 @@
       "name": "android_log_processLogBuffer",
       "status": "written",
       "relative_path": "functions/0x10613c.c",
-      "sha256": "30d91619896c0bf5bfd2df2d8d1e2c19576863bcfe4529f2adec91cdeb73564a",
+      "sha256": "5711c3bbdbb98a902417c29ba35503f1eb5104c4b8389ae9128369bfa69d8464",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3884,7 +3884,7 @@
       "name": "get4LE",
       "status": "written",
       "relative_path": "functions/0x106318.c",
-      "sha256": "956913121c14ae43b455eb0f425cdd809e67ccb5e8d5ffda0053b375c585ba64",
+      "sha256": "52cc3d19993f80daac75cad2b0fe0cfc81fa38237600f7df9f1516be403f59f8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3915,7 +3915,7 @@
       "name": "get8LE",
       "status": "written",
       "relative_path": "functions/0x106370.c",
-      "sha256": "c4bbe49dced13863524f6d31936e8f2b3574bb5a2c87f99844119f50d425ab64",
+      "sha256": "c321b27340668a6b5e01187cfce9776dc591675d4c32cbce70fb37ce10358b63",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3946,7 +3946,7 @@
       "name": "android_log_printBinaryEvent",
       "status": "written",
       "relative_path": "functions/0x10642c.c",
-      "sha256": "26bf99bb1fca5ac8a8428613b320509aff798e7e1460985d9feb45010cd46dfc",
+      "sha256": "95438c02bd15bf39c3fce1ada9050320f978912698aae2c47eed88ad11e4abd5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3977,7 +3977,7 @@
       "name": "android_log_processBinaryLogBuffer",
       "status": "written",
       "relative_path": "functions/0x1068b0.c",
-      "sha256": "054c01913e060dc8cf220a98d22097a095241b7669fdd0688e86983765e178d0",
+      "sha256": "64908608790dcab66e0851aeeebbbc187b22ebc9fd8467bf9f342385a405d55e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4009,7 +4009,7 @@
       "name": "android_log_formatLogLine",
       "status": "written",
       "relative_path": "functions/0x106bb4.c",
-      "sha256": "dca2c514c5734c60afd977dbf94c197d12b521bd5c4de44d881f98f39eab4ead",
+      "sha256": "b248b207ab53873dc463bb38143e986f9962e73a1f99b64a3c94e3e5a997e9a4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4040,7 +4040,7 @@
       "name": "android_log_printLogLine",
       "status": "written",
       "relative_path": "functions/0x1072e8.c",
-      "sha256": "124d2b3692a3973988dd28da2ad9686b66e2075af8846951b86524fd57200e84",
+      "sha256": "1ec4d9d9cadbc31c9abed257af48ba43c1036925e1dc0fcc5bab644e48de8101",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4071,7 +4071,7 @@
       "name": "logprint_run_tests",
       "status": "written",
       "relative_path": "functions/0x107428.c",
-      "sha256": "7b0f2ba334645ed53fc301fc9ed2067565416f9bae906736d8400d62d1dc4d8d",
+      "sha256": "8781f77546136f3e1aae741e0b3e74d67a0dc31c8956a30920cd65b90bcd5b4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4128,7 +4128,7 @@
       "name": "sdk__android_log_print",
       "status": "written",
       "relative_path": "functions/0x107bcc.c",
-      "sha256": "af7c4222e290719aca8492ac8d137486e6f6c340a42c904ab9c2ecd9f2f2f825",
+      "sha256": "f0b63561a3bcbf6a119a899d676463d8b96e152e384694af3cb27291bb925a1b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4159,7 +4159,7 @@
       "name": "sdk_log_setlevel",
       "status": "written",
       "relative_path": "functions/0x107cb0.c",
-      "sha256": "de622215d0b22fea3c4f89766e63b0405521ca6dce8485a1814a3125971985f9",
+      "sha256": "5aec5c9e93080d0fc419dd9cc4a29a9dac18627ade153e1f2cf08bc3b1993f0a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4190,7 +4190,7 @@
       "name": "sdk_log_print",
       "status": "written",
       "relative_path": "functions/0x107d08.c",
-      "sha256": "b7c7b841d09dc7ce40909716b13e767c096a7bd5703351cae923281a8ca707b5",
+      "sha256": "2cd6bb5b48e108cbef605a0073f6c58b29cf5b711f6e8b6e9c7ac14302053c2a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4221,7 +4221,7 @@
       "name": "sdk_log_tag_print",
       "status": "written",
       "relative_path": "functions/0x107edc.c",
-      "sha256": "fbe9cde255f628ef768b77d36c6a8a3d1907c4acf1d56fcedc2724ace9e23c33",
+      "sha256": "e5fb1297353514c0f680c269fc9ba0f4430cf99d6ba391f1001aadd6fd3e33f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4252,7 +4252,7 @@
       "name": "print_stacktrace",
       "status": "written",
       "relative_path": "functions/0x1080b4.c",
-      "sha256": "7a428859daaf9a280548930228ef73f1fe92a59ed4bba36285a5566588f020cc",
+      "sha256": "b698c52fdd1e0257f48a1307e8c67a2d8e80f754b9f8762ee804d9a2fc59dd01",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4283,7 +4283,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x10814c.c",
-      "sha256": "0bfa119cc15fcea9df762d30765d84897f40ed6a39aeaf9ef41acad2a7326992",
+      "sha256": "efa27d361884b376262650ea737f7e915c2d9f33d989c3be7faa97dd7da08ec9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4314,7 +4314,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x11a000.c",
-      "sha256": "94dee3498b2c080454e254b95854d0f6d9d1318c7d76ed5ec9ae9dbfbce16e52",
+      "sha256": "16d77fda693199bece7f3494b0cfd945d98d8fc5ec9637576cd1bbd59e51fd8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4345,7 +4345,7 @@
       "name": "<EXTERNAL>::tolower",
       "status": "written",
       "relative_path": "functions/0x11a008.c",
-      "sha256": "1142023bf71bbfc91b7fbed30bcac94be8b5d4f7b4a5324aa474bd1ada02a645",
+      "sha256": "844d861cd21e6f709be06b67777311dc33808e22f424c9c0a3df48cdad903642",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4376,7 +4376,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x11a010.c",
-      "sha256": "41f5906b6b7851b1aae1a181b48c9cb7e297d98e0eea1c6017db9eadc08741ab",
+      "sha256": "b5d1bd501a6be7c7dfce883e59dcd0d509fd5dfebf2662c416f4d65254282b2b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4407,7 +4407,7 @@
       "name": "<EXTERNAL>::pthread_mutex_lock",
       "status": "written",
       "relative_path": "functions/0x11a018.c",
-      "sha256": "d4419744f6eea047af131d07775404a7bf5a45ee7d674f2c60b8b8d01d1add20",
+      "sha256": "828aa830c811a5626a3204f7fbc86cb0e3d8b781fdd09aeb5f6cf662cf4f5281",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4438,7 +4438,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x11a020.c",
-      "sha256": "d700c8793054b28c5a54f0a70af06581ce91539a73b7d47f73ad18f654c7ad6a",
+      "sha256": "9da1eb4d74e1c1f685477b1a91da46d73b0a2754693ad3d212b90e1d4a18282a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4469,7 +4469,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x11a028.c",
-      "sha256": "7fc2f1473f1ad8baa69ba413b8f170c32039fd6c5ce663dcc5845039f02d6cae",
+      "sha256": "fada97fb8a7a3aa9e963a3d8ad4597c4c77519e1520273a0e442ec4ff377428c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4500,7 +4500,7 @@
       "name": "<EXTERNAL>::fileno",
       "status": "written",
       "relative_path": "functions/0x11a030.c",
-      "sha256": "ef4ee9733b09fe408525775b17bbb7e829b0fc1144933173df5ab417a47e5475",
+      "sha256": "757a8eceb4d4cbef00836c47aece23d9e0955b0511bfc72b7195ac72cf0fed2c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4531,7 +4531,7 @@
       "name": "<EXTERNAL>::open",
       "status": "written",
       "relative_path": "functions/0x11a038.c",
-      "sha256": "79c0085e6a9019856deb2515fb815060bdb41ff08839039b31c3a5f43e81d4f4",
+      "sha256": "6fb04dd9bf551a85b9fae9dfe173b68240463d02dcb28320aabe11e14f66fba2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4562,7 +4562,7 @@
       "name": "<EXTERNAL>::strncat",
       "status": "written",
       "relative_path": "functions/0x11a040.c",
-      "sha256": "1a5d60ad3197cb6a274ffc921ff4f64e253825827d1261cb98baccaa5a614062",
+      "sha256": "059db6f1ce05bbe8eab3f001ad7c00f76578913da6b32e699c4e16835bda093f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4593,7 +4593,7 @@
       "name": "<EXTERNAL>::writev",
       "status": "written",
       "relative_path": "functions/0x11a048.c",
-      "sha256": "9c6ebf11464f9e0ace6f71a721daad4908f77875cc01b7e6fa82c7e75748c591",
+      "sha256": "36406a50e9b669aeb82e10377d2a8fb01a1ddfe6b113b60cf312fe258ec1cbbe",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4624,7 +4624,7 @@
       "name": "<EXTERNAL>::__assert_fail",
       "status": "written",
       "relative_path": "functions/0x11a050.c",
-      "sha256": "9bd9142e867fa5d8d414e2ae13ba7f37a94fcc162c4739986d211fb22ad90236",
+      "sha256": "a6929ebdf71c41c819e02453569fe141813ee98e3771e5c78491bb6a9c745238",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4655,7 +4655,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x11a058.c",
-      "sha256": "82679674552129a03950b7dcfe2206334f7790f65d14a987d8448cd66755ba60",
+      "sha256": "11e7811f0ba1af630e7677bcc40cf55bbc840f2a47ba3ad124917cf4c89bf001",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4686,7 +4686,7 @@
       "name": "<EXTERNAL>::strdup",
       "status": "written",
       "relative_path": "functions/0x11a060.c",
-      "sha256": "f16d28c0e46fe1a1cb33d8c5c3cc78e563b26419b28379e68a0edf3c92b454ce",
+      "sha256": "d8db2dde1cbf0b543b1f5e03955a023564302f05e3b25e4341528e839152e177",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4717,7 +4717,7 @@
       "name": "<EXTERNAL>::pthread_mutex_unlock",
       "status": "written",
       "relative_path": "functions/0x11a068.c",
-      "sha256": "8caaf1e2eae60b916319eb1f50f66e037df32401d9208159c4ca4286ba8bb9df",
+      "sha256": "312a4b134bf8adf0e0976fa23a3b8b7e799146e3c37836bef2126aa0dc94f918",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4748,7 +4748,7 @@
       "name": "<EXTERNAL>::qsort",
       "status": "written",
       "relative_path": "functions/0x11a070.c",
-      "sha256": "a77863698e2ef00f66c01e887b73c790a4c039bdda89302ab559d7065b16b165",
+      "sha256": "83cf54b09c8dd615a858de25b38bff7cf6b183bf15a521dee98af22641ac725b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4779,7 +4779,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x11a078.c",
-      "sha256": "f38cdd3ccfa20fb24344f9b3bb31cf55e9b0fb702ece57af3ca394b9d2a2b28b",
+      "sha256": "6cb1a19b03eb35903543efdfca335a4c665e7e158f3de9885177fd7249e22a8c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4810,7 +4810,7 @@
       "name": "<EXTERNAL>::access",
       "status": "written",
       "relative_path": "functions/0x11a080.c",
-      "sha256": "ef34f8ff4d48fa13c3e6ee22ea18b6ce0cf5bcc60d5ba7051a43c31b8b3c74af",
+      "sha256": "4bf9818723c1b95de95305a44c6f7608b9a886788812c8debc9e414224fc250f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4841,7 +4841,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x11a088.c",
-      "sha256": "6f23835db5eea015fcb7953b19746cfc6ab6bf150546176c6e99211d0f44fb9a",
+      "sha256": "3fc7cca665a912be06fe2b287843bc4d242b9f8cd54da49ad7b23cfdc241234d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4872,7 +4872,7 @@
       "name": "<EXTERNAL>::strcpy",
       "status": "written",
       "relative_path": "functions/0x11a090.c",
-      "sha256": "599932fa2b809b5ed4468d0e6c24cea5c51c141003f5848039416958cfda8991",
+      "sha256": "84b10caf74072ad5cdeb0fce1ee88c040e61ccd162d61d6fcf6faa4ce2e2a379",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4903,7 +4903,7 @@
       "name": "<EXTERNAL>::gettimeofday",
       "status": "written",
       "relative_path": "functions/0x11a098.c",
-      "sha256": "a42ecc67c9620597ce63b372f5fe0dde35c5ed836a8872c834c0ac379c92a1d0",
+      "sha256": "bbf6b500d60ca138ea310af40b7aa493892562a7803a905a70bfc46427f35295",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4934,7 +4934,7 @@
       "name": "<EXTERNAL>::strcspn",
       "status": "written",
       "relative_path": "functions/0x11a0a0.c",
-      "sha256": "29aab20bd02b5882831340c55460d607ab84175320c695bb8963d68d80deeb2b",
+      "sha256": "c8c71321b7d8936b0e22f5da94ddd70135c80239c535e4b4b6bcb2ac52b50e45",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4965,7 +4965,7 @@
       "name": "<EXTERNAL>::localtime",
       "status": "written",
       "relative_path": "functions/0x11a0a8.c",
-      "sha256": "f52b95455a2681b6d1f6d5d557fbaab6e8ccdbc5c5a083b91cee93b7c05985ff",
+      "sha256": "0e4ff1b21a76618cfbe813e78d918797e065cc249c982bc30bb30095980ea1c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4996,7 +4996,7 @@
       "name": "<EXTERNAL>::atoi",
       "status": "written",
       "relative_path": "functions/0x11a0b0.c",
-      "sha256": "71bf3fe69d103214bc264c1e1b333e1b999eb23984beb7bf8839e08f6f3eb997",
+      "sha256": "2ab1cd98cc627dfa93bc4d29d33d1b8c503882e06931583767b0595cec8518ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5027,7 +5027,7 @@
       "name": "<EXTERNAL>::getpid",
       "status": "written",
       "relative_path": "functions/0x11a0b8.c",
-      "sha256": "3d9160417ce5bae3662f22fce9baba3c8a301d2cc01e0b806245dc888b2a942f",
+      "sha256": "7f87c1980f69656ae8d3cb5209fc42d9a420bdbf89e8b52b090477dd39033399",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5058,7 +5058,7 @@
       "name": "<EXTERNAL>::backtrace",
       "status": "written",
       "relative_path": "functions/0x11a0c0.c",
-      "sha256": "2fa42211f0ab090f895da18aad60b3c6cd9eb841166d0c86e484c961e5d5f002",
+      "sha256": "e4b875d19993a1e54f112c741f07054021e931ec1490a58aacceca888898b831",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5089,7 +5089,7 @@
       "name": "<EXTERNAL>::mmap",
       "status": "written",
       "relative_path": "functions/0x11a0c8.c",
-      "sha256": "be9984afe4d66aedc72c5f3faf24bb7ac356af557b9565e00883021deea7b073",
+      "sha256": "96162f1043089c82cecc6066f1939db2f1bfc2651b59e7247ec8ba8a1a488ccc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5120,7 +5120,7 @@
       "name": "<EXTERNAL>::strncmp",
       "status": "written",
       "relative_path": "functions/0x11a0d0.c",
-      "sha256": "b69d798f2a7fda5c8a675cd5aa16114eb4e662f1a50e17150b6c449b8cbcf6bf",
+      "sha256": "d241f679c9f858de508f28ef45c1d288857e2583e17fb27a3846b0367164ff38",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5151,7 +5151,7 @@
       "name": "<EXTERNAL>::munmap",
       "status": "written",
       "relative_path": "functions/0x11a0d8.c",
-      "sha256": "eb04c4221b5c51cfb26b62393de38bdab0df27e9434db77d7b3bc77e204563ec",
+      "sha256": "c81fc626d8c8273942472a7fda09d21533c78b60206af2666c008b877bf7cc08",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5182,7 +5182,7 @@
       "name": "<EXTERNAL>::__ctype_b_loc",
       "status": "written",
       "relative_path": "functions/0x11a0e0.c",
-      "sha256": "a3612ca2f465de3d861cd0a0b5a970f71a376eaff8cbda0cc04651246db86505",
+      "sha256": "3a2b3aba4fa64e47b3b86eeb763bc4b742baab81fe6f13eb2059f5ccf8c194d2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5213,7 +5213,7 @@
       "name": "<EXTERNAL>::localtime_r",
       "status": "written",
       "relative_path": "functions/0x11a0e8.c",
-      "sha256": "8d8404157c363d8c98b074c8017fc6f3bb24dfa5d612954d16f3f27261448c85",
+      "sha256": "81c33ae194b1411aa605260a6f471ee77560470618ff5977106a740ac2a7c0a9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5244,7 +5244,7 @@
       "name": "<EXTERNAL>::snprintf",
       "status": "written",
       "relative_path": "functions/0x11a0f0.c",
-      "sha256": "efb6c24df2429ef735d2888d66837f0d27dd81b7871dd6f335eed8b9938b1505",
+      "sha256": "418386c43c877a43ac2427ee2590d7389f82c32d14da358041dace9365f20ed9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5275,7 +5275,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x11a0f8.c",
-      "sha256": "9a0aa6bb571814e2a1c1c0675e8cf11672b74c1f55adcd8aeacb337699682bf4",
+      "sha256": "e9a76e136e5f9eb678fa79efbfc2a3ddb54112597947fb11590571e6dc78dbda",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5306,7 +5306,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x11a100.c",
-      "sha256": "2c33533b011f999d73fad248fdc99737340a488b8e21c1f75400ddf9c6f0ca14",
+      "sha256": "379c6543ad4395733c1f3fd26bc153dffded2f9e229c3c29f9e2b3db1e6e5051",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5337,7 +5337,7 @@
       "name": "<EXTERNAL>::strtoul",
       "status": "written",
       "relative_path": "functions/0x11a108.c",
-      "sha256": "b80c3374f45fa1a18762996995c8399bf61cc3868309d64f8681e262cde85034",
+      "sha256": "090e5448c843edb89940f064c5b5c5bc34b0dd70fbac27d5fe7b5514d3022d35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5368,7 +5368,7 @@
       "name": "<EXTERNAL>::vsnprintf",
       "status": "written",
       "relative_path": "functions/0x11a110.c",
-      "sha256": "4ed7bdad29c1cbb8a9e1be70cb25b358d76c39ee5d464502c4e08b55395d9619",
+      "sha256": "43ca2f06f2b0eb5bfddba0aaf3ad2e6aab1cc619b7e77efc41f079173de0f70d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5399,7 +5399,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x11a118.c",
-      "sha256": "f97305e442b162aba227c1e93b5910543bd17325d1c555ed1189fbae6087e884",
+      "sha256": "46bfcd2cf159e48519a7218d5a962ace074ab18d94f3ae46a01bbfccf599655e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5430,7 +5430,7 @@
       "name": "<EXTERNAL>::backtrace_symbols",
       "status": "written",
       "relative_path": "functions/0x11a120.c",
-      "sha256": "30d7392504220a70d71e6258cdcdb73dd388de691673fec1d16c1e761d0ed293",
+      "sha256": "7f3ade530b8f81f295e311bff2369983cb1f47db0bc3d172ceffb89458f3d8dc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5461,7 +5461,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x11a128.c",
-      "sha256": "0424aeae89fb0a9489d9559563c806bc1add7823b224d6e8cb8bbb938650cab2",
+      "sha256": "13616b05560e3ecc2a4921e1070b7cbab8c882f6f7a418da4ec92e263ec687d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5492,7 +5492,7 @@
       "name": "<EXTERNAL>::strsep",
       "status": "written",
       "relative_path": "functions/0x11a130.c",
-      "sha256": "f54b6595dfc502e746477ebcc5874af2c5b9c21dc33732dc398c78686a1f15b4",
+      "sha256": "fbd5ba83a02ba64e69cad39cd91ddd156e61acba39abd4909e24336bd9a69af8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5523,7 +5523,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x11a138.c",
-      "sha256": "00b98c98ae3cbeafea584b477ae7621e9ddec33adc1723d23b1629801c3d660b",
+      "sha256": "b28770c51251896e2079f2629cb33bbb52c636fe9695a212aad1ab8d80e3ed2b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5554,7 +5554,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x11a140.c",
-      "sha256": "3386d8438d72f18de99ddad5e5989cf923a3845c494549cdffb3ae46cb8bfa80",
+      "sha256": "3a73fd898c805c3c2e1ce5abe294d0063e9cbd0e2db224151ed314513c1e4af6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5585,7 +5585,7 @@
       "name": "<EXTERNAL>::strftime",
       "status": "written",
       "relative_path": "functions/0x11a148.c",
-      "sha256": "97cd89e5346914726c4f43d21abde0d72adefd7775857cc7a6fb8efa6d0ce156",
+      "sha256": "688b59545e3fbe6cbfefb05d4a8206a68d4bdfeedcc4121347a22602ceaf9606",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5616,7 +5616,7 @@
       "name": "<EXTERNAL>::getenv",
       "status": "written",
       "relative_path": "functions/0x11a150.c",
-      "sha256": "4ce9806fa1e1a93b7b71afe66fcccf0ee2f5961763a90c5b018934ea623fd45d",
+      "sha256": "a450e3791f4e453f029b910d475e8b65bd68415830e2eed35f7ef0b7b3dcd6b2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5647,7 +5647,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11a158.c",
-      "sha256": "691d23a2486ccb616942c3447dadaed0d56ccbce41b6caf0cad64337debc6615",
+      "sha256": "d60f2524d4a72dc51284b3afa859284aec82fc9fbe4d244ca12d154ea31b9865",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5678,7 +5678,7 @@
       "name": "<EXTERNAL>::fwrite",
       "status": "written",
       "relative_path": "functions/0x11a160.c",
-      "sha256": "001700c3b8b7427759b8bb8c89e2500c5257667c4d8775bf21a6d9a1d295b175",
+      "sha256": "92dfef44aeb1e58a95673de1964fa2665dd4e0ceef8d76d129dd84c730bdeed5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5709,7 +5709,7 @@
       "name": "<EXTERNAL>::lseek",
       "status": "written",
       "relative_path": "functions/0x11a168.c",
-      "sha256": "a275840b1c30876ca36fdfb70ddf0fd57ce46f823d36c0fd9bf539003ed14d56",
+      "sha256": "39620b3c076807c744fa6eb8be0c852c2abcd10bed3dd5ebdb6c457a5e250bc2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5740,7 +5740,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x11a170.c",
-      "sha256": "d9b1217f1c2555194f976b9d8f9f36f1cc28481762ce66f31987eb538be7490a",
+      "sha256": "389a00d79d6c26f6f43fd264409e7ba5674742eb80497f38cc45463750495610",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5771,7 +5771,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11a180.c",
-      "sha256": "c7bb9b713111ef9a44883e3b80170c81d0f9279d548dff7780208e6ec8801032",
+      "sha256": "f42e172cf4b48069811550d7beb40c78438377d89db1246da41d494d7d026fe2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5802,7 +5802,7 @@
       "name": "<EXTERNAL>::strcat",
       "status": "written",
       "relative_path": "functions/0x11a188.c",
-      "sha256": "cfb7d5121168d13f170fa2389526be47b3037b238571f6984d6908a3140643ee",
+      "sha256": "a642096491939631e76debc15d595c19bf2b509afd7655b3613fac48df341279",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5833,7 +5833,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x11a190.c",
-      "sha256": "93373a1d8e2b97df4ac4f8132fa30623510b0306adbe0e81255ad89b58515e9f",
+      "sha256": "18cc9ceba5977c826c86675c21a39254dd417295d2a87809b230197db565d368",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

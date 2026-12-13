@@ -1,3 +1,4 @@
+// 功能：SystemManager：通知 SystemSettingsUpdated。
 // rea decompile_all
 // name: mmi::system::SystemManager::notifySystemSettingsUpdated
 // address: 0x189ffc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemize 的调用。
 // rea decompile_all
 // name: QTextEngine::lineNumberForTextPosition
 // address: 0x2901b8

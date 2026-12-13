@@ -1,3 +1,4 @@
+// 功能：构造 regex_error 对象。
 // rea decompile_all
 // name: std::regex_error::regex_error
 // address: 0x1081b60

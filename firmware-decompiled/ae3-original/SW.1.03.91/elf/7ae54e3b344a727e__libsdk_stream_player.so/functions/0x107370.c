@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_node。
 // rea decompile_all
 // name: std::_Deque_iterator<awstreamplayer::AWStreamPlayerImpl::videoData_,awstreamplayer::AWStreamPlayerImpl::videoData_&,awstreamplayer::AWStreamPlayerImpl::videoData_*>::_M_set_node
 // address: 0x107370

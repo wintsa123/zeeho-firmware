@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__do_alloc_on_copy<std::allocator<mmi::upgrade::PackageFileInfo>>
 // address: 0x22ae10

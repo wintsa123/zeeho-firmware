@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_New_Library、FT_Add_Default_Modules 的调用。
 // rea decompile_all
 // name: FT_Init_FreeType
 // address: 0x12a3b8

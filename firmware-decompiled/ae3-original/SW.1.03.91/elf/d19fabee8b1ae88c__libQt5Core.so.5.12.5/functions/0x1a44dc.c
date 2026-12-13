@@ -1,3 +1,4 @@
+// 功能：构造 QDaemonThread 对象。
 // rea decompile_all
 // name: QDaemonThread::QDaemonThread
 // address: 0x1a44dc

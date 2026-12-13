@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_get_keymap_by_name、rl_set_keymap 的调用。
 // rea decompile_all
 // name: FUN_00124e04
 // address: 0x124e04

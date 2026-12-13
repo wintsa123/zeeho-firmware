@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interruptConnect。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::interruptConnect
 // address: 0x136390

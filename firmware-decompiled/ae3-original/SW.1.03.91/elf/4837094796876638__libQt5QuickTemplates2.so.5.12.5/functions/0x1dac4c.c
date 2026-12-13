@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 highlightedIndexChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::highlightedIndexChanged
 // address: 0x1dac4c

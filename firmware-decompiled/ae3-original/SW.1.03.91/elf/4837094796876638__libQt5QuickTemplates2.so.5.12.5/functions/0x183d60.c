@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkedAction。
 // rea decompile_all
 // name: QQuickActionGroup::checkedAction
 // address: 0x183d60

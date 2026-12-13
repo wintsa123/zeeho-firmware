@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bubbleUp。
 // rea decompile_all
 // name: QQuickParticleDataHeap::bubbleUp
 // address: 0x11cf40

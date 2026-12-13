@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgStatusLpInd 消息。
 // rea decompile_all
 // name: CsrBtHfgStatusLpIndSer
 // address: 0x479260

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_read_bd_addr，不传入参数。
 // rea decompile_all
 // name: dm_hci_read_bd_addr
 // address: 0x246000

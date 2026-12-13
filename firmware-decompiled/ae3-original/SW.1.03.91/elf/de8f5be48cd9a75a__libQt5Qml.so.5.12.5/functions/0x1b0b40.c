@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseDeferredData。
 // rea decompile_all
 // name: QQmlData::releaseDeferredData
 // address: 0x1b0b40

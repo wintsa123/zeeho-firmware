@@ -1,3 +1,4 @@
+// 功能：构造 descriptor_state 对象。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::descriptor_state::descriptor_state
 // address: 0x1e98f0

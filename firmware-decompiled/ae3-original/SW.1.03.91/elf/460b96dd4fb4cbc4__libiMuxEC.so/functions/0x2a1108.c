@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0034c8b8 的值。
 // rea decompile_all
 // name: EC_GF2m_simple_method
 // address: 0x2a1108

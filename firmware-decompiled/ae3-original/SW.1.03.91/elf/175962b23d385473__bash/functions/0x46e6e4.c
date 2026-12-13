@@ -1,3 +1,4 @@
+// 功能：设置 or_show_attributes。
 // rea decompile_all
 // name: set_or_show_attributes
 // address: 0x46e6e4

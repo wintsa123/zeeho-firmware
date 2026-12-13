@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 current_item、item_userptr 的调用。
 // rea decompile_all
 // name: FUN_00404b40
 // address: 0x404b40

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 if_freenameindex。
 // rea decompile_all
 // name: <EXTERNAL>::if_freenameindex
 // address: 0x404f70

@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onCPProperty
 // address: 0x19a970

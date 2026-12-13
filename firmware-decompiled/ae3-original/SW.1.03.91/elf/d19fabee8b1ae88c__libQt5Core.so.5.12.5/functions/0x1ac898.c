@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFutureInterfaceBase::setPaused 的调用。
 // rea decompile_all
 // name: QFutureWatcherBase::resume
 // address: 0x1ac898

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEditPrivate::isLinkHoveredConnected、QQuickItem::window 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::hoveredLink
 // address: 0x313fac

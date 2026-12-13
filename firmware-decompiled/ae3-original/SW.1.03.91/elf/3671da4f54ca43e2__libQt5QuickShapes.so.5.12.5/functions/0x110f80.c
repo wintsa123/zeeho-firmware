@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::QPen。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::QPen
 // address: 0x110f80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_own_addrt_reset_random，不传入参数。
 // rea decompile_all
 // name: dm_own_addrt_reset_random
 // address: 0x238d20

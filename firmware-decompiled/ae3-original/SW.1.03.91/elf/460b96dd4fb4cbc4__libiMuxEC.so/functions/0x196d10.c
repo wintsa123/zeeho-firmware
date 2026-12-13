@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DES_cfb_encrypt。
 // rea decompile_all
 // name: DES_cfb_encrypt
 // address: 0x196d10

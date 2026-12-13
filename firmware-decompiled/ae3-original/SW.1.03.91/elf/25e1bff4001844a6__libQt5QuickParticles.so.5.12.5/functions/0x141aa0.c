@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleAffector::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_00141aa0
 // address: 0x141aa0

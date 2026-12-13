@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::upgrade::SubFileInfo*,mmi::upgrade::SubFileInfo*,std::allocator<mmi::upgrade::SubFileInfo>>
 // address: 0x25a850

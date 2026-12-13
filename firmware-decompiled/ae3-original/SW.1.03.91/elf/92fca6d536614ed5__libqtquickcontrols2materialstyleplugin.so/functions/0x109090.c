@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::QSGNode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::QSGNode
 // address: 0x109090

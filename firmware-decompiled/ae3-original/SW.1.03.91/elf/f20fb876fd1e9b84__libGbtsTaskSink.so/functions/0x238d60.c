@@ -1,3 +1,4 @@
+// 功能：将调用转交给 legacy_security_ok，不传入参数。
 // rea decompile_all
 // name: legacy_security_ok
 // address: 0x238d60

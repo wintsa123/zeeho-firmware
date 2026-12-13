@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 validCacheNum 的调用。
 // rea decompile_all
 // name: cacheFifoTooFull
 // address: 0x111da8

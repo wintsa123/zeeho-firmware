@@ -1,3 +1,4 @@
+// 功能：BaseServicePowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::utils::BaseServicePowerObserver::onVehiclePowerStatus
 // address: 0x13f088

@@ -1,3 +1,4 @@
+// 功能：保存 pipestatus_array。
 // rea decompile_all
 // name: save_pipestatus_array
 // address: 0x435ac4

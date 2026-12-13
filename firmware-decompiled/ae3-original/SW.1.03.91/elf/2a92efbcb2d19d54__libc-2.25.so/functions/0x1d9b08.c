@@ -1,3 +1,4 @@
+// 功能：调用 snprintf 向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: inet_ntoa
 // address: 0x1d9b08

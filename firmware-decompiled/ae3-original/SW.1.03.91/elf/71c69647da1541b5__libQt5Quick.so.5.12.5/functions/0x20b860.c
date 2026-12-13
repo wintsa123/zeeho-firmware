@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textFormat。
 // rea decompile_all
 // name: QQuickText::textFormat
 // address: 0x20b860

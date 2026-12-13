@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ba004，不传入参数。
 // rea decompile_all
 // name: QQmlPropertyMap::keys
 // address: 0x1be3b0

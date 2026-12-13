@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: GENERAL_NAME_get0_otherName
 // address: 0x28a734

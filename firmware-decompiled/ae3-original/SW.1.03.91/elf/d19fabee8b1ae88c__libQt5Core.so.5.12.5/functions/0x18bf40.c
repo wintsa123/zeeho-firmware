@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dispose。
 // rea decompile_all
 // name: QListData::dispose
 // address: 0x18bf40

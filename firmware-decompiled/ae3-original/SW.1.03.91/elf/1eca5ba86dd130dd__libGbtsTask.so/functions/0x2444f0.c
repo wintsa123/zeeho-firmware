@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 shutdown。
 // rea decompile_all
 // name: <EXTERNAL>::shutdown
 // address: 0x2444f0

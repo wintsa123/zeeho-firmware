@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_recvmsgs。
 // rea decompile_all
 // name: nl_recvmsgs_default
 // address: 0x1122c0

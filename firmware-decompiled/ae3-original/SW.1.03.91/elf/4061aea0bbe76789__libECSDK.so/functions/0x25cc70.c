@@ -1,3 +1,4 @@
+// 功能：NetworkOTA：处理 Listener 事件。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::onListener
 // address: 0x25cc70

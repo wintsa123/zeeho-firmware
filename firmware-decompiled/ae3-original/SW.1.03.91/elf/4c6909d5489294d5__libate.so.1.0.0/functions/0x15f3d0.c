@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<bool>::wait
 // address: 0x15f3d0

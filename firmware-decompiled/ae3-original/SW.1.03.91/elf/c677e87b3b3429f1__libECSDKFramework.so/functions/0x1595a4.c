@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、AEvent::findInt32 的调用。
 // rea decompile_all
 // name: FUN_001595a4
 // address: 0x1595a4

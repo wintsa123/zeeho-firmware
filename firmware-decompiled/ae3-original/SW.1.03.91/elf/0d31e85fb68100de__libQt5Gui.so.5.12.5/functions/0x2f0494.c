@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBrush::gradient、QRadialGradient::focalRadius 的调用。
 // rea decompile_all
 // name: qt_isExtendedRadialGradient
 // address: 0x2f0494

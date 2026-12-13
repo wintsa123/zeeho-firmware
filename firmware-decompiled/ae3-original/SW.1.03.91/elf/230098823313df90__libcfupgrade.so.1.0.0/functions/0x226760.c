@@ -1,3 +1,4 @@
+// 功能：构造 VehicleControllerObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::VehicleControllerObserver::VehicleControllerObserver
 // address: 0x226760

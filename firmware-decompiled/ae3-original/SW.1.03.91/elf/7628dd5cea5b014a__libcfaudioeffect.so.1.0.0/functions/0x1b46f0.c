@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateHex，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::generateHex
 // address: 0x1b46f0

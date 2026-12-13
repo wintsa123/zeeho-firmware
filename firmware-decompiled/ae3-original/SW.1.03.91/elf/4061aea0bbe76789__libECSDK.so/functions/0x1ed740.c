@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAoaDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAoaDevice
 // address: 0x1ed740

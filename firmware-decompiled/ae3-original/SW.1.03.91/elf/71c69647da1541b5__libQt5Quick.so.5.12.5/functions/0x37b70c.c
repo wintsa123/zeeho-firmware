@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickGenericShaderEffect::handleItemChange、QQuickOpenGLShaderEffect::handleItemChange 的调用。
 // rea decompile_all
 // name: QQuickShaderEffect::itemChange
 // address: 0x37b70c

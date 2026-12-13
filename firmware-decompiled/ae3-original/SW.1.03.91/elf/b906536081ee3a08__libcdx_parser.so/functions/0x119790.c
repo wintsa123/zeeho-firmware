@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxUtf32toUtf8Length、CdxUtf32toUtf8 的调用。
 // rea decompile_all
 // name: CdxAllocFromUTF32
 // address: 0x119790

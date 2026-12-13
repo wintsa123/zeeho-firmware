@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: blkid_topology_get_physical_sector_size
 // address: 0x1229a0

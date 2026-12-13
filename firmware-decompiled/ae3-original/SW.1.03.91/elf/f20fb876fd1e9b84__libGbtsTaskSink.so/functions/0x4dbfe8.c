@@ -1,3 +1,4 @@
+// 功能：发送 dm_sm_io_capability_response_ind。
 // rea decompile_all
 // name: send_dm_sm_io_capability_response_ind
 // address: 0x4dbfe8

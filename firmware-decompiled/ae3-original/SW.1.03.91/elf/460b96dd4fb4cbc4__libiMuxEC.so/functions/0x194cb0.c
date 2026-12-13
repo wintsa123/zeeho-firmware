@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thread_new，不传入参数。
 // rea decompile_all
 // name: thread_new
 // address: 0x194cb0

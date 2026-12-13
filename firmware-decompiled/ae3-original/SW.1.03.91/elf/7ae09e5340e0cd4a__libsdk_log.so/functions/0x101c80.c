@@ -1,3 +1,4 @@
+// 功能：调用 android_log_shouldPrintLine 并返回其结果。
 // rea decompile_all
 // name: android_log_shouldPrintLine
 // address: 0x101c80

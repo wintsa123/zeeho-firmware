@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：注销 RunningAnimation。
 // rea decompile_all
 // name: QQmlAnimationTimer::unregisterRunningAnimation
 // address: 0x1b3430

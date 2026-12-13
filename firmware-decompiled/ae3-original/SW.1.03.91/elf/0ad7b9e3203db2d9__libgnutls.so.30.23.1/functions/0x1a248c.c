@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_pbkdf2_hmac_sha1、nettle_pbkdf2_hmac_sha256 的调用。
 // rea decompile_all
 // name: FUN_001a248c
 // address: 0x1a248c

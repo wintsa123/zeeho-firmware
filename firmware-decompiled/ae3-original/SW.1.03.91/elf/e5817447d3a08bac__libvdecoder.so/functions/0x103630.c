@@ -1,3 +1,4 @@
+// 功能：调用 FbmSetFbmBufAddress 并返回其结果。
 // rea decompile_all
 // name: FbmSetFbmBufAddress
 // address: 0x103630

@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetVopHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4GetVopHdr
 // address: 0x103350

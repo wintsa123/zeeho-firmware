@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_unlock 的调用。
 // rea decompile_all
 // name: FUN_0022f2dc
 // address: 0x22f2dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_maybe_init、strlen 的调用。
 // rea decompile_all
 // name: __nss_hostname_digits_dots
 // address: 0x1e9618

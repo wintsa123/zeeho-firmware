@@ -1,3 +1,4 @@
+// 功能：将调用转交给 settingOn，不传入参数。
 // rea decompile_all
 // name: settingOn
 // address: 0x2432f0

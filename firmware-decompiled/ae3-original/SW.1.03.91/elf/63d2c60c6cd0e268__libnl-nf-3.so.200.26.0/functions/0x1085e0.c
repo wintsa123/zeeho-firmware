@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_log_msg_set_uid，不传入参数。
 // rea decompile_all
 // name: nfnl_log_msg_set_uid
 // address: 0x1085e0

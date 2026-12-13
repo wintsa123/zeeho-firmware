@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initialize_job_signals、set_signal_handler 的调用。
 // rea decompile_all
 // name: FUN_0043b7ac
 // address: 0x43b7ac

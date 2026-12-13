@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：清除 颜色。
 // rea decompile_all
 // name: QSGAbstractRenderer::clearColor
 // address: 0x206750

@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：添加 RectangleNode。
 // rea decompile_all
 // name: QQuickTextNode::addRectangleNode
 // address: 0x2fc820

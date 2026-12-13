@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DTLS_client_method，不传入参数。
 // rea decompile_all
 // name: DTLS_client_method
 // address: 0x18fe20

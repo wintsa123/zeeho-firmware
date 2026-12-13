@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：停止 Connect。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::stopConnect
 // address: 0x135b80

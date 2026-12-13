@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattWriteClientConfigurationReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtSdGattEnableCharacNotification
 // address: 0x3dece0

@@ -1,3 +1,4 @@
+// 功能：QCollator：设置 IgnorePunctuation。
 // rea decompile_all
 // name: QCollator::setIgnorePunctuation
 // address: 0x1b4888

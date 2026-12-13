@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentPath。
 // rea decompile_all
 // name: QDir::currentPath
 // address: 0x189ea0

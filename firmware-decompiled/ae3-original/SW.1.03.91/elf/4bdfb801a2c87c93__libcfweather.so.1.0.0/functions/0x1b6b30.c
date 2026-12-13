@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::weather::LocationInfo>::shared_ptr<void>
 // address: 0x1b6b30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_space、memcpy 的调用。
 // rea decompile_all
 // name: nettle_buffer_write
 // address: 0x10be30

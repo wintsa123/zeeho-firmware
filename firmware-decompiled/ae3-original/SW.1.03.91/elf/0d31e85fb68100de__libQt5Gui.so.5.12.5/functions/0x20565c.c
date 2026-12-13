@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 paletteChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::paletteChanged
 // address: 0x20565c

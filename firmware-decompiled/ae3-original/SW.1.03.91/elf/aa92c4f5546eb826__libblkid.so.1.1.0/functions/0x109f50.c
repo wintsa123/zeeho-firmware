@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_tag_iterate_begin，不传入参数。
 // rea decompile_all
 // name: blkid_tag_iterate_begin
 // address: 0x109f50

@@ -1,3 +1,4 @@
+// 功能：QOpenGLShader：检查是否具有 OpenGLShaders。
 // rea decompile_all
 // name: QOpenGLShader::hasOpenGLShaders
 // address: 0x3a38d0

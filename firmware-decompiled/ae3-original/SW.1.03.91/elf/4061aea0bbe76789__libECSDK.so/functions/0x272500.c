@@ -1,3 +1,4 @@
+// 功能：QTDeviceTimerManager：清除 Timer。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::clearTimer
 // address: 0x272500

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00446f18
 // address: 0x446f18

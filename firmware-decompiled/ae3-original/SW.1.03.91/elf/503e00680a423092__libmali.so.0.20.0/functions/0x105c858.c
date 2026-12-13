@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sentry::sentry、__throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::wistream::operator>>
 // address: 0x105c858

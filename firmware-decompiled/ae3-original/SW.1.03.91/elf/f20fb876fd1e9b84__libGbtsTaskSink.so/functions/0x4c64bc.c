@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、gettimeofday 的调用。
 // rea decompile_all
 // name: Bcm_Send_HCI_dut_enable
 // address: 0x4c64bc

@@ -1,3 +1,4 @@
+// 功能：调用 BIO_push 并返回其结果。
 // rea decompile_all
 // name: BIO_push
 // address: 0x193e30

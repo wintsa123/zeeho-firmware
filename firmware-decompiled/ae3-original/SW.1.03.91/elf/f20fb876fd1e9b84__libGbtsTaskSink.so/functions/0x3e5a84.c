@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtSdUtilInfoConvertToDeviceProperties 的调用。
 // rea decompile_all
 // name: CsrBtSdUtilUpdateTrustedDeviceList
 // address: 0x3e5a84

@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：启动 SystemMove。
 // rea decompile_all
 // name: QPlatformWindow::startSystemMove
 // address: 0x2023a8

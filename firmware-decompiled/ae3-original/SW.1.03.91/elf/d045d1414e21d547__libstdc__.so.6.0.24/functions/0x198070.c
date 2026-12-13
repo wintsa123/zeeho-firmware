@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imag。
 // rea decompile_all
 // name: std::complex<long_double>::imag
 // address: 0x198070

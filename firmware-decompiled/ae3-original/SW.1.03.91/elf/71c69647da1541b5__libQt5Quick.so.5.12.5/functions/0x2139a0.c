@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimationJob::stop。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimationJob::stop
 // address: 0x2139a0

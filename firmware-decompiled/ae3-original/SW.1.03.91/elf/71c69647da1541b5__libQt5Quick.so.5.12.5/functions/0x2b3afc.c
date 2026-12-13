@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：判断是否为 TransparentForPositioner。
 // rea decompile_all
 // name: QQuickItemPrivate::isTransparentForPositioner
 // address: 0x2b3afc

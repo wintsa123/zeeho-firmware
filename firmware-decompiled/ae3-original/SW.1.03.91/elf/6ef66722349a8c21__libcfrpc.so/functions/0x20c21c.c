@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 0x70) + 2 的值。
 // rea decompile_all
 // name: asio::local::detail::endpoint::size
 // address: 0x20c21c

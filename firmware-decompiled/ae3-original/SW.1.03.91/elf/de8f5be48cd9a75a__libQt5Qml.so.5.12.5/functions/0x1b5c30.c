@@ -1,3 +1,4 @@
+// 功能：析构 QQmlListReference 对象。
 // rea decompile_all
 // name: QQmlListReference::~QQmlListReference
 // address: 0x1b5c30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseCanUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::releaseCanUpgrade
 // address: 0x222820

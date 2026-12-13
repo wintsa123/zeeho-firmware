@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：读取 FirmwareVersion。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::getFirmwareVersion
 // address: 0x2c2e1c

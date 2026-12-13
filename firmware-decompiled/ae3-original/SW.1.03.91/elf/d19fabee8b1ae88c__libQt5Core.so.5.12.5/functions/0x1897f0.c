@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUrl，不传入参数。
 // rea decompile_all
 // name: QVariant::toUrl
 // address: 0x1897f0

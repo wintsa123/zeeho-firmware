@@ -1,3 +1,4 @@
+// 功能：构造 QSyntaxHighlighter 对象。
 // rea decompile_all
 // name: QSyntaxHighlighter::QSyntaxHighlighter
 // address: 0x2c9348

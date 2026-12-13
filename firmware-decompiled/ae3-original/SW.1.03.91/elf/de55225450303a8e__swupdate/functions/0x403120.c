@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setlogmask。
 // rea decompile_all
 // name: <EXTERNAL>::setlogmask
 // address: 0x403120

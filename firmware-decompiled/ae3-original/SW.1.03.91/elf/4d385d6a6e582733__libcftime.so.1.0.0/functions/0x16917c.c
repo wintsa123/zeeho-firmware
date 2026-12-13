@@ -1,3 +1,4 @@
+// 功能：TimeRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::time::TimeRpcClientListener::onNotify
 // address: 0x16917c

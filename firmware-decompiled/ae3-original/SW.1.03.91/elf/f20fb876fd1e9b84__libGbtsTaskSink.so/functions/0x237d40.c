@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrIpSocketConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrIpSocketConverterInit
 // address: 0x237d40

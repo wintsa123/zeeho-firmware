@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x1028f8.c",
-      "sha256": "ca0a594cdbd0dcce41f5e5126cb229bde11dd0ba6a4108fd5bb35c9601af8fb5",
+      "sha256": "ba2a112aff60e1edca6b4331777490fb4668c24e519c35cc20568ccb1bfde442",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00102910",
       "status": "written",
       "relative_path": "functions/0x102910.c",
-      "sha256": "d5de2807678a00351693eb88d29a44c69dab138dfdc285e1bde52123656c41a6",
+      "sha256": "59f560ec8d87a3a5957aa547eef3bd6c27818585196169964374bc0ad603045a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::QImage::setColorCount",
       "status": "written",
       "relative_path": "functions/0x102930.c",
-      "sha256": "72efcdf5550568bd3516c91c8cade5a1a920a80c445905beac2817d3230bec10",
+      "sha256": "b4dcbaff5481011e6d0f3403c3d5ea3b7a0efbd727ad71c4d6811896fe33fd55",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "<EXTERNAL>::QImage::height",
       "status": "written",
       "relative_path": "functions/0x102940.c",
-      "sha256": "5410331c22427f82bfdb7349725d7d70a1bd2d72076f93ac942035a396717f3a",
+      "sha256": "b073c4a82b3ffd20b80e59b2fd06c7b45e1655b16695741c30119a74564a19cb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::currentImageNumber",
       "status": "written",
       "relative_path": "functions/0x102950.c",
-      "sha256": "af941f00f0f45dd1c37e6b6519546d428beaecc5a76272d13f192ea1f7bf7f5c",
+      "sha256": "6e386c70a5999a3187b995e99ae225c1dbd68a3bb84b8494d9c8e83cf6465754",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "<EXTERNAL>::QIODevice::read",
       "status": "written",
       "relative_path": "functions/0x102960.c",
-      "sha256": "45fc469b01438f84435e7ccb753079599fd0646a1da4251755757370364ea7ae",
+      "sha256": "591e8585aef2e23f80b7d14cae03bdf577fa2fe11d5af29a11c802e5ee7cbbfc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "<EXTERNAL>::QObject::timerEvent",
       "status": "written",
       "relative_path": "functions/0x102970.c",
-      "sha256": "4e93f08e819cb408f5dbf1d115e3191e75c5379a97672476d45fa7f6606c321a",
+      "sha256": "483231b41d100bb2a06520c79b01e1fc5147ab797ff915af6ea8db4b73c52550",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "<EXTERNAL>::QImage::createAlphaMask",
       "status": "written",
       "relative_path": "functions/0x102980.c",
-      "sha256": "790503919dd37390ddb050d87ee0e3d08f6ef0732f087a85af7748b44274a69c",
+      "sha256": "96de77504f8ec345920f421ec0620f110b75aa8ceddffd72c9dd55c150ecbe58",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::QImageIOPlugin",
       "status": "written",
       "relative_path": "functions/0x102990.c",
-      "sha256": "e65eadb1c3e1139d35a48c207b59ef1bc0b36faba49b2da24e03de5c5ff2db4c",
+      "sha256": "5d71414f837ae7bea6353e3f15a05452449c77b4aa76d5e69a7a942ecc92b70c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "<EXTERNAL>::QString::number",
       "status": "written",
       "relative_path": "functions/0x1029a0.c",
-      "sha256": "53fa3b79a1096263c1387360faae1595da9b25063e284c16df4ac2f2844a9a74",
+      "sha256": "526a7d7873eca7aa5f63e3e681a6f46c78d5b62104a99b3605d7ef50059a1fc8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "<EXTERNAL>::QImage::scaled",
       "status": "written",
       "relative_path": "functions/0x1029b0.c",
-      "sha256": "e265ca87b944eb80e774be1861c31ee11defc84334ad826e39d85be1cf5a22bb",
+      "sha256": "76356c7683da1bbd487052e56b7e7f832393cd7eaec53bdc439b8feff068030b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::QBuffer::QBuffer",
       "status": "written",
       "relative_path": "functions/0x1029c0.c",
-      "sha256": "633b9f968058acd7c663ac282f42f52059eb7344e90154462ee911dc19df91bc",
+      "sha256": "368fe38388c628160a8947c39e9fe4d386e9849ff1a815728703b79d8b89d08f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "<EXTERNAL>::QObject::disconnectNotify",
       "status": "written",
       "relative_path": "functions/0x1029d0.c",
-      "sha256": "0ec89a7cab45f32b1f2cea54a1ca013554208fbaf723bace16a58c1ee34f94f1",
+      "sha256": "8eaa9469c5074a3a3a56047983382bcfe294cc8077654089572d10b82795c288",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "<EXTERNAL>::QImage::setText",
       "status": "written",
       "relative_path": "functions/0x1029e0.c",
-      "sha256": "062ab09a0317a63b720bea4375f6a6ef93bee718713f2171c48a53813b02e106",
+      "sha256": "570812a7be467f13f561c42e0b2b9389079df32d5bddc4b0a983e9f22531fc34",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "<EXTERNAL>::QImage::setAlphaChannel",
       "status": "written",
       "relative_path": "functions/0x1029f0.c",
-      "sha256": "dee354eb916e6c05b72c4d31b3110a82900779060ab156a3cb7454b57be91b18",
+      "sha256": "1b380fe3a324f4bd1dd2dc230fb220f54645fe13ae50667887780342f5b31da1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "<EXTERNAL>::QObject::childEvent",
       "status": "written",
       "relative_path": "functions/0x102a00.c",
-      "sha256": "a35e9d781f78330ebd15952b4cd10a88aae587f3cebec1b5380f95c1d053f412",
+      "sha256": "6bfa9a9faa3c0aa7a6c32ccd74ba436651aff43e21331e23d23ab2cc27768132",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "<EXTERNAL>::QIODevice::isWritable",
       "status": "written",
       "relative_path": "functions/0x102a10.c",
-      "sha256": "27c3d3ad03672c2da001748bfb606173f9eedb5141c397e511e68e4a5d8ffc87",
+      "sha256": "a6096ed7511f9f5921928e4be113bc91b1a2e4532ab032903066d753f15e30a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "<EXTERNAL>::QImage::convertToFormat_helper",
       "status": "written",
       "relative_path": "functions/0x102a20.c",
-      "sha256": "a3d155350e07f60843f1dc1026d4dc94cb341b8040f8e1ee4f294b66fe0dc419",
+      "sha256": "5a8fb89f1c6368fae37fdbd9a3386f201905ba1a406853d7941f38ffc4ef39d8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x102a30.c",
-      "sha256": "62ed18256dccf813a7d169f0bb65ddee3ee4e430c9b472dc164060b234081813",
+      "sha256": "7c7b538246bd8b2f468f2c63bfc05a7e5767c2d0b624daaeef22f83db0909c73",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::QArrayData::allocate",
       "status": "written",
       "relative_path": "functions/0x102a40.c",
-      "sha256": "d5326117b37f04cc83125fcb7ba93c25deb4d178719b2da01fb445e04c4f186c",
+      "sha256": "66adfce7ac864fb2732bdc03368c30a773dfda2c57d4e8ebe0f697768c799a19",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x102a50.c",
-      "sha256": "5be4c160e780a67c047918898a0ae073a84e734740ec0b6be9579e5c48ba9705",
+      "sha256": "fdcabb1cbe2e7644914e93e4c89b2e80224932a161af7d53b6596c9b05c92a8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "<EXTERNAL>::QImage::fromData",
       "status": "written",
       "relative_path": "functions/0x102a60.c",
-      "sha256": "5a6453619b6bb975300e085d5815f83bc10b7340bc17e9eaf8fca8d6610130cc",
+      "sha256": "a9f4ec4024a9cd2fd8e8d738cdb50922c46518d2b9f8d3d7e366861cbb32f249",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin",
       "status": "written",
       "relative_path": "functions/0x102a70.c",
-      "sha256": "7f39638ccd1ca5e87f886b58bc88d8918e3fe17f49eed770320102e6eef0a34c",
+      "sha256": "942d691c1b1e5fd144a421efc37c2d2482b1c585cd822dd74e7c3e4da9454eec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x102a80.c",
-      "sha256": "33734ba90387fb9be6b9a2849191c816e7b50922477d610ace5ed1f192ea60c8",
+      "sha256": "316e2d3943958b32c7c220067e5f0ed5db968744fe051607b56bb51893d50174",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "<EXTERNAL>::QImage::fill",
       "status": "written",
       "relative_path": "functions/0x102a90.c",
-      "sha256": "c044918c9101b1fd308fd28b49e85981e46fb57f017ca2d8313c525422e7ee60",
+      "sha256": "6210e141de252d20e0891b30a886b09ae8d8ad4270ce92ccb650e0f3fa44f2ff",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "<EXTERNAL>::QArrayData::deallocate",
       "status": "written",
       "relative_path": "functions/0x102aa0.c",
-      "sha256": "9ec82fcce24f6e1560c2a67e155706498208ffcf6d34f66c78ab3730b4d5e697",
+      "sha256": "5a4358ca2643b97d457753f3fac67355d5478ea3683def235462b67d205c8a1c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x102ab0.c",
-      "sha256": "89d914df1455d50478556466d23b9984deb2a5e94b7ea6fa50d84922deabba10",
+      "sha256": "c367f535cd90e3a5526f5284386bc11b007f2c6fa480694e3e6235251541efaf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setFormat",
       "status": "written",
       "relative_path": "functions/0x102ac0.c",
-      "sha256": "9a0a8d67c15dcfe2bc5133d5d65e8ace2f3cfb0bc8b9ab35e746d1e8a11a6f8b",
+      "sha256": "2923e9d4b1f3aac0a09ba598f0739afaebb89f69a334613dcea769eb88097838",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::QImageIOHandler",
       "status": "written",
       "relative_path": "functions/0x102ad0.c",
-      "sha256": "2b5f335fbeb4dfe3a8d98a87e9fa676a0c44146f0e545e0c37bcdbd3562757d4",
+      "sha256": "4bb9660d02182ce0ef7ebc9144071abca6c8e85eb60cad8a870b8c56fae5be2e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "<EXTERNAL>::QIODevice::ungetChar",
       "status": "written",
       "relative_path": "functions/0x102ae0.c",
-      "sha256": "067c5aba2e271d0222203374252f455ca3aa4be8e93904b10835738128356ee0",
+      "sha256": "7866dbefa7dbf7151f593175f5c9b35d468a8ebee9554306e80e4f7e0a7ea107",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
       "status": "written",
       "relative_path": "functions/0x102af0.c",
-      "sha256": "87df56b263af8885b13f47f720ce8117df414d12ae538d8499574f7febe70d18",
+      "sha256": "f5355894f0b328dad5da44d48aa1a84df5c22ddbe9919bfa62ea6c29ffe8934b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "<EXTERNAL>::QBuffer::~QBuffer",
       "status": "written",
       "relative_path": "functions/0x102b00.c",
-      "sha256": "863162d04003db36784e2bd2964ff0167e0eb23d489b201edb3fe880318006ea",
+      "sha256": "8cc49565519687b57774387779d3800aa91ef158951fd39b7fa73cd4d930e1ec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::QObject::customEvent",
       "status": "written",
       "relative_path": "functions/0x102b10.c",
-      "sha256": "9e5c73772f45b8d7abff20a91e184f277c92f89c01e0ccd7e692e27d5186cf8f",
+      "sha256": "9317fd66c1d5a508bba5816ebaea9e8b0cfca0a8cf7ad108c1945da52a6335a1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setDevice",
       "status": "written",
       "relative_path": "functions/0x102b20.c",
-      "sha256": "48aeee4118825569d82eb875ecb3bfc3ef17a07143518278c0944bc553d453f6",
+      "sha256": "9bab248b427efe1deb05149a137b1c6402c2a5ba95a7eb2d4528a5fdd728cfc9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::nextImageDelay",
       "status": "written",
       "relative_path": "functions/0x102b30.c",
-      "sha256": "3d9d40486f750bb6855e7eec6689e24cd5cdb2af76ba1b61f3b5621f16783a22",
+      "sha256": "728a577dc414c7870d2ca6d8eb53af42f2644a256ae59b7c5183d210a101e36b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "<EXTERNAL>::QImage::isNull",
       "status": "written",
       "relative_path": "functions/0x102b40.c",
-      "sha256": "88ffeda27044d1c0da6651ee89f7913f73e059dce085e3cddbd5c7baebd67faf",
+      "sha256": "c61ba9e919d8c109505f16c1250b800f507b28ca8e915facee029d6d5da31bdb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "<EXTERNAL>::QImage::setPixel",
       "status": "written",
       "relative_path": "functions/0x102b50.c",
-      "sha256": "a6a67da99478957eaa7e5c116eae6a855a5dd5d1594dd7793dfdcb819e77e020",
+      "sha256": "1a7bb6f4d8e0439a917bd0514781e654bf9b7b3d4d1a4129fd4a3c6f35f03e5e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::QObject::eventFilter",
       "status": "written",
       "relative_path": "functions/0x102b60.c",
-      "sha256": "91cd27f1835ec1ef25e2a7cb5488c72b871de866e2a44a79dda8fef4948c341b",
+      "sha256": "e814ca42127f71242b335316a8e17846c606f8e37f7ccb61b57c8cf7d4ceee27",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "<EXTERNAL>::operator.new",
       "status": "written",
       "relative_path": "functions/0x102b70.c",
-      "sha256": "e0e2c6e77bb09435dff70162527398b0f5e534b7d5016d21e2392faaf847ad04",
+      "sha256": "a57741098c729fe48e7c8b8be1c3072d14ca3fd5b8c3693a803f99f32e138b96",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "<EXTERNAL>::QObject::event",
       "status": "written",
       "relative_path": "functions/0x102b80.c",
-      "sha256": "94109d964c6b009a52a26848dd03bb425e70fe626d621f8afbea22d1572a8d37",
+      "sha256": "3a5a0608b3ab1efa406e21774a1774e9d0412e714c5edfd6a8eb809b01249031",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::qt_metacast",
       "status": "written",
       "relative_path": "functions/0x102b90.c",
-      "sha256": "d5d0b4a97802f8f4460fe6ed00c97a61517d52f8a4a64ce0295aef04b7e9d1c6",
+      "sha256": "3a0b8e80a06ba050874f87e01c85c4dcbfece84e5278397efc356c0529232e3c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "<EXTERNAL>::QByteArray::QByteArray",
       "status": "written",
       "relative_path": "functions/0x102ba0.c",
-      "sha256": "ac4a904aecc6784db164cbe02f5725453d1c6b70a6c39d15d5c78bc78c482a5e",
+      "sha256": "5f456ebd6b7f6a86ee6bf474b8a28698dc684e05d7913d205d8b29abdaffeef2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x102bb0.c",
-      "sha256": "7d99e83b8ce7023af649943329739c856d9cb6997b36a4e54411b742acae3bcd",
+      "sha256": "207334194ac58a4c2f09f69111b3341a34c941f03afff8d6e61d7e1d3e054b96",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "<EXTERNAL>::QIODevice::isOpen",
       "status": "written",
       "relative_path": "functions/0x102bc0.c",
-      "sha256": "377d74a24050c608a121350af8a43c5b27896e4e98d816722e100fd5daf28b9d",
+      "sha256": "8aceaa3b313e621451187335ab07cc44c3ec009445fa1e68f3b92fc5a7f380d1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "<EXTERNAL>::operator.delete",
       "status": "written",
       "relative_path": "functions/0x102bd0.c",
-      "sha256": "5ed631c6044b3972b2768af31224f44f0cb0c670234d6577b3b307f4b81b106a",
+      "sha256": "9847c60893a6ac111a0478fe0eeb530e0a42e694993e48333e937a297935fdf6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::QVariant::QVariant",
       "status": "written",
       "relative_path": "functions/0x102be0.c",
-      "sha256": "04301e4f369865187c4d9021497623cb7c86ee867ab7103c11cc317fb720cdaf",
+      "sha256": "098baa0f4b284552553138bee5a75f422a2be0a65921ce497136fbccdba0dc27",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::__cxa_guard_acquire",
       "status": "written",
       "relative_path": "functions/0x102bf0.c",
-      "sha256": "af270adf94e298ba6e9d8f06e4467c2485db4e05aea73bdc7fa23ce65481badc",
+      "sha256": "9b054f1adf08c6a96520991d7dd7d6ae69d2412a8b26447430fcf50ab7305218",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "<EXTERNAL>::QImage::operator=",
       "status": "written",
       "relative_path": "functions/0x102c00.c",
-      "sha256": "d62a964b8f01a94c89bde8c375c65187438cb89724a4a12cf6da0832ec2ee768",
+      "sha256": "be1d4d51acb7419683d8596d723e8a7de639e99565c5fb4d7c2a91fbe4abcff2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "<EXTERNAL>::QString::fromLatin1_helper",
       "status": "written",
       "relative_path": "functions/0x102c10.c",
-      "sha256": "3c56e4f8f6fe452b1928dcac60fd895ff996345a15d503419c28dcc4b802f1fe",
+      "sha256": "0b573944ce372af27104094c7005fdea3a70177b80c88b737ae08089a2d165c2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "<EXTERNAL>::QImage::hasAlphaChannel",
       "status": "written",
       "relative_path": "functions/0x102c20.c",
-      "sha256": "a7452e9689e0fb4c826ec366dcbf125504009fa604ba37ed80d6e561046f3b45",
+      "sha256": "d05fff5bd796e70af591b8b8df1c887ad35ed361d9e9ce1b0e789620cd05cce4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "<EXTERNAL>::QByteArray::fromRawData",
       "status": "written",
       "relative_path": "functions/0x102c30.c",
-      "sha256": "040accf80870da2b870ab697853fefe3bcf916c9624bb30a91c14a679f554b3a",
+      "sha256": "980c100ccb6324ff6bdd713bd0d82a30e06b2252cfffaa5ed306c20804fa2173",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::QImage::bytesPerLine",
       "status": "written",
       "relative_path": "functions/0x102c40.c",
-      "sha256": "21036da761bb7cd0d931f3a6fbdf36f2deaf45d61c8b55cde16f07bb3d5ec7f6",
+      "sha256": "f60efe4f020f677486b8596fcb276c2e377badc76fe5f99d82c8f4f049be42f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "<EXTERNAL>::__cxa_atexit",
       "status": "written",
       "relative_path": "functions/0x102c50.c",
-      "sha256": "4408f08ed14f0965d5dd86dbd682a48f5bd67052f0bd10878d4135fa4f3dfe6d",
+      "sha256": "59d2d5cea4ddeda554cae63e6616cdbe46f8ac84bf0cfcea2547e8eec4f5d250",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x102c60.c",
-      "sha256": "7c0795d41a869d26efdc216b83d919976ef1228a51be4a87ab7dc185a6e99ff9",
+      "sha256": "e25e5c50bd55c45e4532cde962dd9c7dcd31a183ca76870bd1610368161f3e86",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x102c70.c",
-      "sha256": "b5b8a06e5613719fb2cae255e1c327bc002cc119d56bbc85a4690d22b77dfebb",
+      "sha256": "c271636d4dba59076130194c6cf155847690409e7344c137bed4032b1c55b2de",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "<EXTERNAL>::QMessageLogger::warning",
       "status": "written",
       "relative_path": "functions/0x102c80.c",
-      "sha256": "6e8d99575feaf879f7b1b47cffa1d096f367aba32c125784396bca8a5e9db470",
+      "sha256": "f2e6240b25e4f6ec711f564e9975fcfb06f01d5261fadf4afb9f90e3eb519bbc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "<EXTERNAL>::QImage::~QImage",
       "status": "written",
       "relative_path": "functions/0x102c90.c",
-      "sha256": "5b0c7d969068436d955b669a8598918aff043e536ae53483730fbb1198bc85d8",
+      "sha256": "5e546d61d163268c44e81ec0985e93a6f25e7a216a0544e0fc9149097f9b8a86",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::~QImageIOHandler",
       "status": "written",
       "relative_path": "functions/0x102ca0.c",
-      "sha256": "1820662471ba2594683b7aaf1f231ee777c24cb2b9fe127c941439aa45c13a19",
+      "sha256": "ac419a88ed53f989396190bc2207595ea443c8a535a48350c99bf47afe95a985",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::currentImageRect",
       "status": "written",
       "relative_path": "functions/0x102cb0.c",
-      "sha256": "975a94561965b9d7f386ee58821a7c18cb098e9922aa3494f0c27b38483e15d1",
+      "sha256": "6bcd878bad24ef9472d9828326adddbc3bc64201596f7bb65bab9e8f6ec9d618",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::QImage::setColor",
       "status": "written",
       "relative_path": "functions/0x102cc0.c",
-      "sha256": "fa82d6c5aae024211cb433813bacac7ea7af84e5ce78372384cb5e8eaf8b228d",
+      "sha256": "737b7bb8d94f5dbddd2ee24a61aef040a32e5780fbbfd5f885fc5b3a611bd092",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "<EXTERNAL>::QBuffer::open",
       "status": "written",
       "relative_path": "functions/0x102cd0.c",
-      "sha256": "7a88cd685fd79d09eaed4bec9419662d0092f80b0633fdeac6d8298acd0761f6",
+      "sha256": "179b9369d83405f65cedb5d4d61c40b3703d1b79806a321868c849c6791e9232",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "<EXTERNAL>::QImage::invertPixels",
       "status": "written",
       "relative_path": "functions/0x102ce0.c",
-      "sha256": "2a1d7703e733d89c276dc2760dd62f50734ae16c31c7e8cdd7d8b4962d3cccd1",
+      "sha256": "2d0a70a7476ef967029aeeb16f9cf7c7615cf45a7f8d6c4a890ac80ef45ed318",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "<EXTERNAL>::QIODevice::isReadable",
       "status": "written",
       "relative_path": "functions/0x102cf0.c",
-      "sha256": "114e99cd32535b5f83858cc22195b76728e6fddd9dc6bce78427634416eeeefd",
+      "sha256": "99bcba6f330a789117392d859558fad305b950a8f7934e37fea1fffe3c28c090",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::loopCount",
       "status": "written",
       "relative_path": "functions/0x102d00.c",
-      "sha256": "1a0a0c77578a3085c5d8246ceaee29c43444a794f39dd7a38223f6d76c055db8",
+      "sha256": "e28e93847448b4bea7b1b2e8ef8210a7dab66e8e60f0a118d011c6972f608294",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "<EXTERNAL>::QObject::connectNotify",
       "status": "written",
       "relative_path": "functions/0x102d10.c",
-      "sha256": "713204fda3b4dabde64cec370905d1ecae70a6f8d4e3554a764820d666666245",
+      "sha256": "5bd0796e7290a750c20f22401a1a3c8282e9a198a250c00eaa8d6705df158677",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "<EXTERNAL>::operator.new[]",
       "status": "written",
       "relative_path": "functions/0x102d20.c",
-      "sha256": "2839e332591a778368380d7c5594ea1d01d3290557fc6b6843818b4906472e07",
+      "sha256": "fb547d08802ba4bb179f43833a0133252b74cb432e7dc31bfcfe07923d1e1ae9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setFormat",
       "status": "written",
       "relative_path": "functions/0x102d30.c",
-      "sha256": "6976c1f21ca3ad576d35c565e46f2aa9d160866a8296af73c447842296fcd4e9",
+      "sha256": "e32949bbb2ac7d412c5cacfa964f3080fc3f3aa007e655b6e605d200b1d0d092",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "<EXTERNAL>::QIODevice::write",
       "status": "written",
       "relative_path": "functions/0x102d40.c",
-      "sha256": "ed1c0bdccb59f524ba369b53e092de01f4f12f7e1665bc6b62953fb9fd0c7e16",
+      "sha256": "0c41f00022ad73bc9c2b4adace251690393df649168f83e94bc96f52d0dbc736",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
       "status": "written",
       "relative_path": "functions/0x102d50.c",
-      "sha256": "fed926a810b1b0b725423ccc68c683782afcb60cebead3dec242904619818451",
+      "sha256": "982035ba673b3728b6a03fdd7de05c049dd8e7d28ead0b66cadf5bc7182ffb86",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "<EXTERNAL>::QPaintDevice::QPaintDevice",
       "status": "written",
       "relative_path": "functions/0x102d60.c",
-      "sha256": "bbb13850ecd75286bab8b6f965db5ab7fd1313dd4512fe1ba84b7a176282a054",
+      "sha256": "d48af6519de1d6392608e0aedfbb709be387239751a1de20549dc910f738aefb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "<EXTERNAL>::QImage::width",
       "status": "written",
       "relative_path": "functions/0x102d70.c",
-      "sha256": "ac902232294a7871495d62381e9049ef047db3e9230e916dfc3072c91a3a74f8",
+      "sha256": "df68b65b8e56bb0f777ec8287254d4279f79821f4d592b7794b13fca1f5d978e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "<EXTERNAL>::QIODevice::read",
       "status": "written",
       "relative_path": "functions/0x102d80.c",
-      "sha256": "5e76e8c502ff089cb982e69cb251cbd26e95374245dff8fcfb05b670473632f1",
+      "sha256": "f72e35716b20e838a714c8a933ab00ba4fb16f687731003c8d700067e5065d47",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x102d90.c",
-      "sha256": "a2ac88461ae6314da4461b62df8168bb15bc3f5f6b355e1485d5a124af2994a5",
+      "sha256": "d3592d849bfe5b11ca7ea8532f7ca62ccf57558bec654b49f9401f3314144c21",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "<EXTERNAL>::qstrcmp",
       "status": "written",
       "relative_path": "functions/0x102da0.c",
-      "sha256": "e93ca61e8ca8a92d456fea43b30f1104b010f2c411aaaab3ce371af4d0a2c508",
+      "sha256": "a829348d3737b99b6124a33eee2e8eb4ea4073274b620f020b7ca1cc50ed58d1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x102db0.c",
-      "sha256": "2ad36051a156d5cbdaf69bd01e3a96c7ac695a5589366afc86ab693589fe0728",
+      "sha256": "bf474a208b9fa93e5a66bb702362f2ae2a7174916954d0adbae68bd5483b8fd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "<EXTERNAL>::__cxa_guard_release",
       "status": "written",
       "relative_path": "functions/0x102dc0.c",
-      "sha256": "ab3f4a4c26b5a7fbb74cdcb22c0d923fb52930016853691f9d5c4afe2213fc60",
+      "sha256": "93d17fb0ec23dbeec28e16ab9eb361e584c724b649d4b677d68089cb211fbda2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::device",
       "status": "written",
       "relative_path": "functions/0x102dd0.c",
-      "sha256": "842f4fa68c55c84945c7422f745994202e1b141e9de8b8abb57c5543c26be438",
+      "sha256": "393d5218e3499f407ef05e3cf5a059ca75efa95b78b129e9ecaa95ee38ee44c2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "<EXTERNAL>::QVariant::QVariant",
       "status": "written",
       "relative_path": "functions/0x102de0.c",
-      "sha256": "5d951df6ae68fab1f87118c0fd8d42c9057820386ef07080f6a4650853584dc6",
+      "sha256": "95ad0de9111ad7e323242380b3306ed0aadb6f41e95ddf7f63aba2b8b5436452",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2533,7 +2533,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::qt_metacall",
       "status": "written",
       "relative_path": "functions/0x102df0.c",
-      "sha256": "a8a1a527b1f8fad053c4d8931985b355c835e3d86c9477066713edb0520c3d52",
+      "sha256": "6c91dc34649484bc7eee17919766143225e170027a1f64f3ecd0a2ecae1ab658",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2565,7 +2565,7 @@
       "name": "<EXTERNAL>::operator.delete[]",
       "status": "written",
       "relative_path": "functions/0x102e00.c",
-      "sha256": "5355086b78bfa6955581542f3ba4cf67dbae0955214d40dcb5a025ca80f98355",
+      "sha256": "3c1d8df8e003fffa670c20ce73bd7ff47fac1bc4f457014b1c0f8e557215ec0b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2597,7 +2597,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setOption",
       "status": "written",
       "relative_path": "functions/0x102e10.c",
-      "sha256": "6456ed2c980dda1c88f722d9fb59a63e3e4f41b3992beee7c42f963cb11c8bb8",
+      "sha256": "9299cd351db7c1b12c951a01d657120f1106b588e26f1643b034d241e428e83a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2629,7 +2629,7 @@
       "name": "<EXTERNAL>::QImage::convertToFormat_inplace",
       "status": "written",
       "relative_path": "functions/0x102e20.c",
-      "sha256": "bd42344126957322772bf3f1c17f7ad2a1f8eb5b2256a93287eb58b446df5644",
+      "sha256": "be9ded194667bda24408c53155087917c9bb97f2d24c7173f02bc5f1a613c9d7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2661,7 +2661,7 @@
       "name": "<EXTERNAL>::QImage::scanLine",
       "status": "written",
       "relative_path": "functions/0x102e30.c",
-      "sha256": "45924fec5487f74a1d8f423f2f4c7a9a3578e77540835a49707e2cd92d2544cd",
+      "sha256": "e601980d28e7f6b8aca15102bcb6f8b570789912cc678875c30f837729139c41",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2693,7 +2693,7 @@
       "name": "entry",
       "status": "written",
       "relative_path": "functions/0x102e40.c",
-      "sha256": "dd13ff63443ba638e4cad3ea810d49cbc2bdccbd9319d81da4508cc9f46f79e6",
+      "sha256": "6b9fd95a91ffcb26349e80019617d9508810ccebf54e291af9d34463d981d3da",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2725,7 +2725,7 @@
       "name": "FUN_00102e58",
       "status": "written",
       "relative_path": "functions/0x102e58.c",
-      "sha256": "98580bd05066481ab35401a7a600b46beaae289e219b65e4238d41b9a918d28f",
+      "sha256": "6cf3890b50fdab141d6250a631701e132667d1a56e5cfadc5b4b2b9ea6aed238",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2757,7 +2757,7 @@
       "name": "FUN_00102e88",
       "status": "written",
       "relative_path": "functions/0x102e88.c",
-      "sha256": "63be6808a141d1369abd533a2e11375a2d12a07b207053a9c6a3f9ef9db8978b",
+      "sha256": "b733272f94068d4ffcfdf6df4ee168ca2c2b8c4e7b8d0b8e0303bef991e96011",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2789,7 +2789,7 @@
       "name": "_FINI_0",
       "status": "written",
       "relative_path": "functions/0x102ec0.c",
-      "sha256": "b3a3b78ca9f2c437849433ea6526c6982e72cb3b47242a82e668e6f204a81b58",
+      "sha256": "c4dc242185618c8a5e1643c762e67148b19ae13aa2327cd60b3574940b0da386",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2820,7 +2820,7 @@
       "name": "_INIT_0",
       "status": "written",
       "relative_path": "functions/0x102f08.c",
-      "sha256": "7c017a5109ef0804751e070b8be805ad001155936a41d02b878796c7697bf843",
+      "sha256": "0a715c2695671b80725d368ba786f827168ea9a25b6ccfd68d73b91588efe47f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2851,7 +2851,7 @@
       "name": "FUN_00102f0c",
       "status": "written",
       "relative_path": "functions/0x102f0c.c",
-      "sha256": "b2b2bcf0fd9211ef0425afd56fd1dd839c6d9684df7c0bc1ffa2005179538684",
+      "sha256": "acd966a9bb6933d7406d2f4c164b2924448f1ec051bfaab537e6185caeaea93c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2882,7 +2882,7 @@
       "name": "FUN_00102fbc",
       "status": "written",
       "relative_path": "functions/0x102fbc.c",
-      "sha256": "e29a0ef3fd792a41000f090d5db49a46b9dc16ad984f6dfd2070bba7e1737769",
+      "sha256": "381123ff03f25ff73bd6e5c82127e3fe7d0e856b9969ee7c58840a3791bf0725",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2913,7 +2913,7 @@
       "name": "FUN_00103018",
       "status": "written",
       "relative_path": "functions/0x103018.c",
-      "sha256": "c2cdf73029c69c72da1c94e2843c314945bd137f3dd8698754ee33769f03c3df",
+      "sha256": "4049df6b222c08b3d3f05446ababd6aa010e16e19ff5d885bb33fc540168b64c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2944,7 +2944,7 @@
       "name": "FUN_00103070",
       "status": "written",
       "relative_path": "functions/0x103070.c",
-      "sha256": "b8296ca06e5153b1ccac0459e22ff9a3139e80da4f436140008c89af45ac74ea",
+      "sha256": "d534a9b904ba442f48ce86fd382698915717626e7929f66a62190ce859b301f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2976,7 +2976,7 @@
       "name": "FUN_001030a4",
       "status": "written",
       "relative_path": "functions/0x1030a4.c",
-      "sha256": "54a540db0221ec306f058587f62600bbd3e6ff16b9fe60449958be9ea753172d",
+      "sha256": "d9a5ff986094e3eece14d17836f5fee933d8383c473dde22be4b60c92b09729e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3008,7 +3008,7 @@
       "name": "FUN_001030c8",
       "status": "written",
       "relative_path": "functions/0x1030c8.c",
-      "sha256": "3790dac3f65f3d6c79d21a738140979575f8b776533f916feb651c18634ca85f",
+      "sha256": "241fe2decd5925e5703a115af3be4ca1d2b9e0943dbdfd4e267a8b778799459a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3039,7 +3039,7 @@
       "name": "FUN_001030fc",
       "status": "written",
       "relative_path": "functions/0x1030fc.c",
-      "sha256": "deacd3fb736f52f1cca3749e6a0046a47ed69bea4aa2910fd6ed51d581bb4ed0",
+      "sha256": "a8b3aadad63040ec95b621ed34ad8f6d2bc5f0de5d09fc5f9ad1932bceb5b45b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3070,7 +3070,7 @@
       "name": "FUN_0010313c",
       "status": "written",
       "relative_path": "functions/0x10313c.c",
-      "sha256": "3de21c7fac3d0db0483fc683140f8cc510373a0b4c769c904482b90b0c57298c",
+      "sha256": "d44598789e9f39647810309fe898430374aec34218ee875c28377b8673dbd893",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3101,7 +3101,7 @@
       "name": "FUN_00103178",
       "status": "written",
       "relative_path": "functions/0x103178.c",
-      "sha256": "d3b36c188ddb47b0641fd26f69d2af5fa6649cce1f715b57400d6ba277cb3a1e",
+      "sha256": "5781b3528c46a369659235c3db97b206935b46f722d4221a6a303f85639f8eca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3132,7 +3132,7 @@
       "name": "FUN_0010318c",
       "status": "written",
       "relative_path": "functions/0x10318c.c",
-      "sha256": "a7bb507e5928e7eab04f8782bc8e26d43fdeb7a50d2ae89fbf91b46a0df78f13",
+      "sha256": "c22299f423cb887fedbabf39b7925ef31e5863f3f1a2f3baef8ff2dd6df60501",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3164,7 +3164,7 @@
       "name": "FUN_001031d8",
       "status": "written",
       "relative_path": "functions/0x1031d8.c",
-      "sha256": "5e3bf98e7b9105ff388c5204fcc699e723580596304fee19d1a7e1032501355f",
+      "sha256": "e8caa02d8a6b75396c9681a4672273caac8bf3050c158acf470b5ac524da2dfb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3195,7 +3195,7 @@
       "name": "FUN_00103440",
       "status": "written",
       "relative_path": "functions/0x103440.c",
-      "sha256": "0cdb201ae7968f5675733364375e167933ca6dabb0ce67c814bf43f93736a291",
+      "sha256": "82099186b04361ce30c89d313639195060fe6e549606b9ab1c01cad4ae94c51b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3226,7 +3226,7 @@
       "name": "FUN_001034d8",
       "status": "written",
       "relative_path": "functions/0x1034d8.c",
-      "sha256": "ad9ddf12748d5bb8c777886aed1063f8ad1e2653b8b6f2a6acae14b8f6845666",
+      "sha256": "7b40eba2d3813609138c0eb8b27113a3d1426922d144a27faafb1c108d1082f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3257,7 +3257,7 @@
       "name": "FUN_00103558",
       "status": "written",
       "relative_path": "functions/0x103558.c",
-      "sha256": "459340b4d70984efca844c4e97f20cb4022cf3f8a21ab6a7ea16e15a73be050d",
+      "sha256": "3422132c3d4c9827760403275e7d41eb25093a17e20ba4eeb9c34a066d933e78",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3288,7 +3288,7 @@
       "name": "FUN_00103594",
       "status": "written",
       "relative_path": "functions/0x103594.c",
-      "sha256": "a3c66ee85a12940e86f7ae29fcaf31d8b8fae4716b24f7d10cc2ab022703eafb",
+      "sha256": "b04a18f697d43c8d131e9c0b866685149191796558b9c7f0628fbd98f907724c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3319,7 +3319,7 @@
       "name": "FUN_00103614",
       "status": "written",
       "relative_path": "functions/0x103614.c",
-      "sha256": "9d0b02171313d07e5399ec112adffb4f68814e24ba51f02f785cad34979ad5ec",
+      "sha256": "b6717f14b7701b6e94a7a44a18df91a2ea1cef5d592398bf681ae93f586ac88f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3350,7 +3350,7 @@
       "name": "FUN_001036e8",
       "status": "written",
       "relative_path": "functions/0x1036e8.c",
-      "sha256": "02f430fbeb8aaa6deaf0be54fc591b05198aff25d90467f1217b161cd313d35c",
+      "sha256": "d45a8f182433b704c921f20490a6b3ff620fd2f0551eebb495c75fe1b1cee402",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3381,7 +3381,7 @@
       "name": "FUN_00103750",
       "status": "written",
       "relative_path": "functions/0x103750.c",
-      "sha256": "0c6a8f93cc233f52f6ef3b61cb4df7e1278f8e82732397cd041e4c8381515784",
+      "sha256": "9c87cca2f7126b70163590f5fcd152f40faa7a07ab9e84c7a571d901576bd05e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3412,7 +3412,7 @@
       "name": "FUN_0010380c",
       "status": "written",
       "relative_path": "functions/0x10380c.c",
-      "sha256": "16c0dbf6b1aa0ab39845e2fa7d0b304d87b286e90351b72bf76127f4907daacf",
+      "sha256": "6944bcaccd217dcb02b6e8e267d38dac98f76bf9f890bb41af7a68137a3709ca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3445,7 +3445,7 @@
       "name": "FUN_00103834",
       "status": "written",
       "relative_path": "functions/0x103834.c",
-      "sha256": "82ca3880838ae6c01f9bc6b5b9b53289c42769c542aae91d2fcddf8309a3d8cc",
+      "sha256": "c095146091e024f942dacebc072e8324387700c46b49aa4e2771b67512b73a8b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3476,7 +3476,7 @@
       "name": "FUN_001038e4",
       "status": "written",
       "relative_path": "functions/0x1038e4.c",
-      "sha256": "12d7dd029eb31fa9f36b5341ab5bf22fb2b3ee92e7e31e3a1ef7c8d363406685",
+      "sha256": "a7473868df0b109357b2d74833b42b1792af7aed59b17cc27ce890926536ef84",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3507,7 +3507,7 @@
       "name": "FUN_00103a0c",
       "status": "written",
       "relative_path": "functions/0x103a0c.c",
-      "sha256": "afff8d33546c8f60e7a019f6e93eb8a278223ea6d75d0e48bac828c28057fb56",
+      "sha256": "51eb69da1806be178964a38014b34d42d13d0a335edacde23e7e73ee59e77adf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3538,7 +3538,7 @@
       "name": "FUN_00103ab4",
       "status": "written",
       "relative_path": "functions/0x103ab4.c",
-      "sha256": "192b899c6b32aa3eebef9b0708da1920a0bf58afbb5c43e006f1871fd88238bd",
+      "sha256": "2ab99b5dfd9dfaee599c52239f8a774478a480cf5cdb02588b0f933febe68e08",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3569,7 +3569,7 @@
       "name": "FUN_00103c18",
       "status": "written",
       "relative_path": "functions/0x103c18.c",
-      "sha256": "44c283a3a4c8181d09473bf1661723f7d44dc74d98ed8aa3e0496ca27ca85995",
+      "sha256": "2c163d0928c33fb2a26921f509897e54081d8e6fe31c78b3fc4b0751bf457cf5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3604,7 +3604,7 @@
       "name": "FUN_00103c6c",
       "status": "written",
       "relative_path": "functions/0x103c6c.c",
-      "sha256": "828b0d08606418c8fa92a97ffb6fd935de942cf7bddfb28a4f48c0f3796902dc",
+      "sha256": "c293786558fa93532a9db1fa6257bb24f7d4208420f6ddfb874debff320cd3de",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3635,7 +3635,7 @@
       "name": "FUN_00104128",
       "status": "written",
       "relative_path": "functions/0x104128.c",
-      "sha256": "685ade617cdff2fe970e3a6954d6c620f598562713d4c1d85c88b9bbfdd04ed7",
+      "sha256": "8ee005837ddaa1a9fe9d999830cf097a565db382757a086981d9a7ac2dc4225c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3666,7 +3666,7 @@
       "name": "FUN_0010418c",
       "status": "written",
       "relative_path": "functions/0x10418c.c",
-      "sha256": "3ff00fab41ce3416953a0ade192d085106085825a60ea92ea60ae1fc216946a8",
+      "sha256": "97d1d21036ce19aeb9dd3f7603d7ffb5fcffff7fe7d55fd3b4c5c52565cf66af",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3697,7 +3697,7 @@
       "name": "thunk_FUN_001031d8",
       "status": "written",
       "relative_path": "functions/0x1041e0.c",
-      "sha256": "20da4bdfc05acd5d5b6a2df46292af2bc66ba7d36e79d332e3f16a5ba0254ea2",
+      "sha256": "d96b8b06c1e85726a509b846963245a9fd1acd79709d81a3e4018873553d1d12",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3728,7 +3728,7 @@
       "name": "FUN_001041e4",
       "status": "written",
       "relative_path": "functions/0x1041e4.c",
-      "sha256": "d8e5edd201a8bb2ed000d7861307c401b7e57b7acf35dd10090fdf0c3defec63",
+      "sha256": "bfe96d2268af6535692cb6643c2746908c79c9e7871863208d359a465d17d406",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3759,7 +3759,7 @@
       "name": "FUN_00104364",
       "status": "written",
       "relative_path": "functions/0x104364.c",
-      "sha256": "c0ce3c4e43a9b218af0a858b451eb10aac65f7747bac83fc8d7ec7e6b0cefc65",
+      "sha256": "4ac1c7086ccdc3360dd7608408a89215f19e397716c07895769cf246ce57cc41",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3790,7 +3790,7 @@
       "name": "FUN_0010497c",
       "status": "written",
       "relative_path": "functions/0x10497c.c",
-      "sha256": "84e406493d4d396a67af9838ab5b80d8f22ebaf654add998d9650bff2adf8a9b",
+      "sha256": "c78f2d7c49cc2d55797928e1d841f25f6a932957658ec070808715d779e4f213",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3821,7 +3821,7 @@
       "name": "FUN_001049f0",
       "status": "written",
       "relative_path": "functions/0x1049f0.c",
-      "sha256": "924f46e59e3acec631a45819ab55831dfc59c31eae618d059e06e9a47134e89b",
+      "sha256": "9f78d9e4fc6bf28a85cbe739c6c417779b57417c95b41bfba70fd19b3be7a384",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3852,7 +3852,7 @@
       "name": "FUN_00104a2c",
       "status": "written",
       "relative_path": "functions/0x104a2c.c",
-      "sha256": "26b47d16d2d33bae99203648a29bd48880c97a465f3d5bee8d363b276eace23b",
+      "sha256": "8e703ea397424fbf55c5c7a5fa70bd1cec382cf325a701d0faf6d3187de4f587",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3884,7 +3884,7 @@
       "name": "FUN_00104a70",
       "status": "written",
       "relative_path": "functions/0x104a70.c",
-      "sha256": "f04c81295aca1598533cf650858d4a28569bfa354601030bdb66492ea708d8fe",
+      "sha256": "51d3a299c9ff7b4033bfa14142440a259564b4901575cb20bab62f822cbba309",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3916,7 +3916,7 @@
       "name": "FUN_00104ab4",
       "status": "written",
       "relative_path": "functions/0x104ab4.c",
-      "sha256": "914d4643570646f12be288244041735c1e55af3f2c30dd0ee711d9303e5527bd",
+      "sha256": "cdcf6fc51bd7f4a2b4b693cfa7a143b9ef63bd60f627fea2d935d5a90e1b0035",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3947,7 +3947,7 @@
       "name": "FUN_00104af8",
       "status": "written",
       "relative_path": "functions/0x104af8.c",
-      "sha256": "7283aefdb38ecfaa83bd6532bb9e265f5f83144b387532ae63812e5814c25e8b",
+      "sha256": "f10035f68407df5680da7bc5aae63a2563b524c2b7973afd01e0958057962248",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3978,7 +3978,7 @@
       "name": "FUN_00104d28",
       "status": "written",
       "relative_path": "functions/0x104d28.c",
-      "sha256": "c89c4e500d35c6cd703091e0566717e4cc74e071b53b7add97f66741b7767ca1",
+      "sha256": "052800e8c7646c052070f5496f8fd69c81c4fb00d2181f06b9f579a9d033c3aa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4009,7 +4009,7 @@
       "name": "FUN_00104d3c",
       "status": "written",
       "relative_path": "functions/0x104d3c.c",
-      "sha256": "3d71cbe2b0affae2db3567e98e560d25f525e7d0ef5ada34a71a92eb11f64fdc",
+      "sha256": "97fcd332c48c48000f1dc4b08b948919acf4c541ba8d4832fe71625b0193fa54",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4040,7 +4040,7 @@
       "name": "qt_plugin_query_metadata",
       "status": "written",
       "relative_path": "functions/0x104e38.c",
-      "sha256": "af371af52ed2221607bae2d2db76fce9b05aae7ec543211e9466dbfdff5f6700",
+      "sha256": "9d7bb170d4e73b9feeb4dab0751cd22c773b7e407d364aaf10f6b3f944aa83c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4071,7 +4071,7 @@
       "name": "qt_plugin_instance",
       "status": "written",
       "relative_path": "functions/0x104e44.c",
-      "sha256": "86f1172d4c3bcd1305aa170e0c45f6fcd2d3059e69738d71f838e2f9e18a43c4",
+      "sha256": "af5c9e702d2981f43db8d122f524898def10209d1d7d0eeb48507b5d380e33a7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4102,7 +4102,7 @@
       "name": "FUN_00104f18",
       "status": "written",
       "relative_path": "functions/0x104f18.c",
-      "sha256": "0007afcc4bee8cacd302df0a45b6e0929a9070956b5b52cf790919697cfeb96e",
+      "sha256": "6f483e76f9989ac1c606eeb09a60d798fbc39074d15c552520b4ca854326920c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4134,7 +4134,7 @@
       "name": "FUN_00104f74",
       "status": "written",
       "relative_path": "functions/0x104f74.c",
-      "sha256": "37c7f25a965d7a71527fc32dd321a2f16cc6046cbefdaa51557efccd5000a239",
+      "sha256": "a24a9f79cf7f8f850fe54d62efa3e52bfcb10a4a457f0c1d07ceb9d8f4c75ad4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4166,7 +4166,7 @@
       "name": "FUN_00104f84",
       "status": "written",
       "relative_path": "functions/0x104f84.c",
-      "sha256": "aabb626a49836a8b78c90fbfb45203a751d97fdb8a2e5d683e701641cfc6475a",
+      "sha256": "60caebb7591d0e5f7538f558e6ac6cb2d044c18a90d952034d3069dd4f0e6ff7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4198,7 +4198,7 @@
       "name": "FUN_00104fa8",
       "status": "written",
       "relative_path": "functions/0x104fa8.c",
-      "sha256": "a9c2ee4555450479c4be6e3b2baa1f363687bf0739603b45dc5a38b22ab32416",
+      "sha256": "2be0484595103401b522af51f920bf288d066b547a75f7e8ff195ea00757677e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4230,7 +4230,7 @@
       "name": "FUN_00104fd8",
       "status": "written",
       "relative_path": "functions/0x104fd8.c",
-      "sha256": "3dea1b3902d8ea2fef02fd2b532a914666d862af8afab5e371e4a13b23f988fa",
+      "sha256": "c9f3c371e0cb5fd856551af9630608cc2398ed606214306d98224a5bb7e6a5dd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4261,7 +4261,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x104ffc.c",
-      "sha256": "a139680de9b9e6e0cdc48b992791bfdc815b706309b13c6d1ab9bb90af98f53d",
+      "sha256": "543eff48cc1f4c74f818e1c73b64d5c26abc240e2972a05398c388d07f8eee05",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4292,7 +4292,7 @@
       "name": "<EXTERNAL>::QImage::setColorCount",
       "status": "written",
       "relative_path": "functions/0x117000.c",
-      "sha256": "31ede007fa873e424b2d09233ab1bf6371d6668c3c631b0f8627b3f7961714d0",
+      "sha256": "f3fc562fe1469a5ce8150ed111f5b8f4d136f84558168712d728bac04eb19fc9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4323,7 +4323,7 @@
       "name": "<EXTERNAL>::QImage::height",
       "status": "written",
       "relative_path": "functions/0x117008.c",
-      "sha256": "135fb6d531f75223de24dcc765ca40b60c6843aced04483bc49cfaebcd230d35",
+      "sha256": "edba6b59ada88628c4cb56b8b09555704d7b91778bed2732bfa50f4e922b8f41",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4354,7 +4354,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::currentImageNumber",
       "status": "written",
       "relative_path": "functions/0x117010.c",
-      "sha256": "9e4fca1f69fc1d8c81baac8c359b0ec26b63c174828e89563339492d5d4afe65",
+      "sha256": "e7e7737e2eceabc2f0592c940093eb7db76cd45091a53aff0d2f31fff98e6f93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4385,7 +4385,7 @@
       "name": "<EXTERNAL>::QIODevice::read",
       "status": "written",
       "relative_path": "functions/0x117018.c",
-      "sha256": "fd4c1d0d4f51ddcde1fafc7e01b91ccdaef8f4893c7306abc3c512ce75fb4c25",
+      "sha256": "76e264940b8c121cc8de03368bcd90b1c3b518d23b7786d4d56649e1f33163e7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4416,7 +4416,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x117020.c",
-      "sha256": "f1ed3c39a1677f3a4b3856bb2a17e91341b6d0716f4b730d2f6f72d1ce566921",
+      "sha256": "ba9e4babeeee20d4f7817054276f891e0d80cbd97d54f151f6d28188b4f26105",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4447,7 +4447,7 @@
       "name": "<EXTERNAL>::QObject::timerEvent",
       "status": "written",
       "relative_path": "functions/0x117028.c",
-      "sha256": "63ef58b7f7bc180923b57d020ff56723d36d4e29519737e74f5c5c6f7fb257c5",
+      "sha256": "b05382f5b626b729b3ad3e600f83f65762444a586d73118574d4fe1777fe1f57",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4478,7 +4478,7 @@
       "name": "<EXTERNAL>::QImage::createAlphaMask",
       "status": "written",
       "relative_path": "functions/0x117030.c",
-      "sha256": "d8e3ed796011f925fe533c5702d9de1ef4faeccb7d23386386d706583256967b",
+      "sha256": "6c5edb69a2161ec7070d31edf9cb664100d7998175fb50661d42c64ba03c7ae8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4509,7 +4509,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::QImageIOPlugin",
       "status": "written",
       "relative_path": "functions/0x117038.c",
-      "sha256": "d69b4f11e1cf2dcfa0f2d3e16da0a0697d3b888c9622237f1a5100e94d2a7fb2",
+      "sha256": "9f42477d5d3a8f3ace9667572685e1c2ff773ed2f0b5779a5c7867d3812eac7a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4540,7 +4540,7 @@
       "name": "<EXTERNAL>::QString::number",
       "status": "written",
       "relative_path": "functions/0x117040.c",
-      "sha256": "7c2f75396dc9dde4a385ea81acb2fdcf7935ec282b51ef4298ec0158703b0038",
+      "sha256": "6b782274c929af73c996b042029d5253d912cce451e06c103b74576360e0421b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4571,7 +4571,7 @@
       "name": "<EXTERNAL>::QImage::scaled",
       "status": "written",
       "relative_path": "functions/0x117050.c",
-      "sha256": "9e0098dc97f3963f0b6c57ee9e067ae14babc661b8625a00ef6bcd401c6015f4",
+      "sha256": "e9d6dd6f7d6670f4a0b110be76505d418333c7848e3da37a15f07a02725a7a1c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4602,7 +4602,7 @@
       "name": "<EXTERNAL>::QBuffer::QBuffer",
       "status": "written",
       "relative_path": "functions/0x117058.c",
-      "sha256": "268f94129db39ebc69dca7b43c0bab8f334d4d4de59831aec7890267afcd0505",
+      "sha256": "406af0c6e7db923e9c7e3ead1b47b9ffc28fc25a6294c1ae4dcb525a56c8a258",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4633,7 +4633,7 @@
       "name": "<EXTERNAL>::QObject::disconnectNotify",
       "status": "written",
       "relative_path": "functions/0x117060.c",
-      "sha256": "2db40c83aceb0952a9aa206c78d12ba6dea625b5c1467c48b9e5556f3da6ba49",
+      "sha256": "291481eb86f04f95ff494efc9b3b01740910184cb41bf349e13a1943b77a0630",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4664,7 +4664,7 @@
       "name": "<EXTERNAL>::QImage::setText",
       "status": "written",
       "relative_path": "functions/0x117068.c",
-      "sha256": "39f5de77746865fc00bb6823ec126d9e8e5ad6a9c8c5327edcf974de9b412093",
+      "sha256": "ccc6db3e2d009d1b073e52395b959d872a9ccb55dd77c300ce0b8d7f094de66f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4695,7 +4695,7 @@
       "name": "<EXTERNAL>::QImage::setAlphaChannel",
       "status": "written",
       "relative_path": "functions/0x117070.c",
-      "sha256": "6fb971dc2b970e6c252d510a74a0ee3cbdd5e6c1e43868d90ba04b8f4499adbb",
+      "sha256": "5f0f4884e99a452c0b5ea94cd2d037f891256f079dc42feb25b5146904dc4f38",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4726,7 +4726,7 @@
       "name": "<EXTERNAL>::QObject::childEvent",
       "status": "written",
       "relative_path": "functions/0x117078.c",
-      "sha256": "060ab85bd35b6dd944fa3f799d149241cf41b6645873220daf28eca8484de441",
+      "sha256": "c41accc1545825365530571c5717f04ee207e3e129d5b20abda37e0c657d60c7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4757,7 +4757,7 @@
       "name": "<EXTERNAL>::QIODevice::isWritable",
       "status": "written",
       "relative_path": "functions/0x117080.c",
-      "sha256": "cb930aaad40deb0975965d6c46cca91a0b4142831df779f792978f69e8adb508",
+      "sha256": "5ec329953ba3a738e43689faec4a54da70725e4537597393538fa5a24d28fe3c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4788,7 +4788,7 @@
       "name": "<EXTERNAL>::QImage::convertToFormat_helper",
       "status": "written",
       "relative_path": "functions/0x117088.c",
-      "sha256": "840774481b57395ba7d041c7f949c18b0640aa7da7b5b6bbe6b47955a7997518",
+      "sha256": "f3f073547c7567c46f85a12793dcca7c2f1ccc500bc344825d3ef319a2b383c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4819,7 +4819,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x117098.c",
-      "sha256": "8fec07817e9de6457d3872f66415cc89fda004756c538cd2ce894031363d2be7",
+      "sha256": "3989da277ffda23b4e6939c7f32a90a4420cdb57e41fef5457d293ea2289ffab",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4850,7 +4850,7 @@
       "name": "<EXTERNAL>::QArrayData::allocate",
       "status": "written",
       "relative_path": "functions/0x1170a0.c",
-      "sha256": "4494e0e67a44ca95b40e11ac12641e25caac73d6a78ebecfb1b70adb31056bdd",
+      "sha256": "12ca7a86fd29522c9a968e3343a8a5eacb005ee7dc16166a3839942407a3ff1f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4881,7 +4881,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x1170b0.c",
-      "sha256": "efb1b943807f6c4b937ef12de0ae0a6d07264063bde7296ebf14f7e3a59d173b",
+      "sha256": "849bf3c199f7be0630dbd3a2a7e23b40864329237ae43dd9a02a408cdc18e0ae",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4912,7 +4912,7 @@
       "name": "<EXTERNAL>::QImage::fromData",
       "status": "written",
       "relative_path": "functions/0x1170b8.c",
-      "sha256": "ca14af6155054ad48e9946f061ecc946c5be2457e73b1e1dd104efa1db9a54d1",
+      "sha256": "32c6f42badbc6dde779d9dd2788a0d51a4de00e8cf2f295287f441ee2d0fb1a0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4943,7 +4943,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin",
       "status": "written",
       "relative_path": "functions/0x1170c0.c",
-      "sha256": "39023347d8be9535d3fc7dde5362fda5a61446519981cdf5825599e8616740b6",
+      "sha256": "ac75b1aab39123fca3cc33f58fb8479bcc2bc6f6759eff708e72b5286aee062d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4974,7 +4974,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x1170c8.c",
-      "sha256": "212cbc3e7a6d94dfead58b5d624037e7d358c196441752f64e0f6f5a676ed9ff",
+      "sha256": "c49f34699052b08ce0b4d55d897f4a2408ef8c1313773b65f903697c9b8512cb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5005,7 +5005,7 @@
       "name": "<EXTERNAL>::QImage::fill",
       "status": "written",
       "relative_path": "functions/0x1170d0.c",
-      "sha256": "80af49756e52d0614612e711ec65d40aa607e5f7afadaf2c115cbd9d65f07a5a",
+      "sha256": "05ab2ae9186338870a41c9c1e49e626875e78e7a44d0c67d05817ff960d85f2d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5036,7 +5036,7 @@
       "name": "<EXTERNAL>::QArrayData::deallocate",
       "status": "written",
       "relative_path": "functions/0x1170d8.c",
-      "sha256": "6426e6436fa3e4bff7d1ad0b0e204ddf0f91f239ba3f29b280e824b46f7598f6",
+      "sha256": "914469ec868d876ea38dd35d3186edd88572dbb076c8f0e94f69dc1dbccf889f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5067,7 +5067,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x1170e0.c",
-      "sha256": "2c6d3742acb9d78ca53af1eabe29f6fcc0e7bc2e1c908bb0ac61341d2f15ccdc",
+      "sha256": "ad5e44c409435949b02c2e603426a6e62c7ee26cd65e464d30c5a4be293ca44e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5098,7 +5098,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setFormat",
       "status": "written",
       "relative_path": "functions/0x1170e8.c",
-      "sha256": "6c6751da575cb176e702fb93957781a168e35a5b823bb25b0fe60be0aa182c80",
+      "sha256": "59f248671b90681a6b0418f2c96f159a096c2c120d9733fe1bfbc815286d6d31",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5129,7 +5129,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::QImageIOHandler",
       "status": "written",
       "relative_path": "functions/0x1170f0.c",
-      "sha256": "2a4a0023dd26f9ecbaf28dc148d9bf1ec3e94291afa5f6bb0b099e2f6697530a",
+      "sha256": "9b62e4d1d859c618a4cd4d56359eda4a40fe70ba280a52bc9a7ef9ed4458d270",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5160,7 +5160,7 @@
       "name": "<EXTERNAL>::QIODevice::ungetChar",
       "status": "written",
       "relative_path": "functions/0x1170f8.c",
-      "sha256": "84a55c88ce7c2795f25e73028d90ae38ddf4cbbd3f862685ff875c867f48b1b0",
+      "sha256": "f6b74e9113b888600e61e3780591905aba3e6b8a7e50efb086d72ad865ff4808",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5191,7 +5191,7 @@
       "name": "<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef",
       "status": "written",
       "relative_path": "functions/0x117100.c",
-      "sha256": "00b510a1033ce346a75874d4a12d01519c81a5c3adb2832cb06e0b211be94fcf",
+      "sha256": "758d93c68dfaa138e7030d1eb06d35c3cfecef264f092f046e821fe883249fcf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5222,7 +5222,7 @@
       "name": "<EXTERNAL>::QBuffer::~QBuffer",
       "status": "written",
       "relative_path": "functions/0x117108.c",
-      "sha256": "9a7c8b5cc0bb4ad7e426ab2ebd1fe4d98036d921f84ca541f9d278a1f492d44e",
+      "sha256": "41c536b45b3627cefa9b87f7b2f50f07e6ad26b125e04e470bf0c411c3733e08",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5253,7 +5253,7 @@
       "name": "<EXTERNAL>::QObject::customEvent",
       "status": "written",
       "relative_path": "functions/0x117110.c",
-      "sha256": "0a48aa5cd16d2c4c7c82297e99b30aa348d7352d9468406b76ed5189df38b180",
+      "sha256": "2adbe8e2d22cc33902c5d279fc163a530cae0e3f08117957cb563118e03f8067",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5284,7 +5284,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setDevice",
       "status": "written",
       "relative_path": "functions/0x117118.c",
-      "sha256": "abaa83951dd9383620f2418f466eef0a1945f87d6aad6cbf2fa7e5649f2f7ad1",
+      "sha256": "e270bf78187a3b4ad6b1e1e74b5356153e22e00efa8a9cfb72c4ac6889ce0c88",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5315,7 +5315,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::nextImageDelay",
       "status": "written",
       "relative_path": "functions/0x117128.c",
-      "sha256": "9a076263fcb361a60ad51933185e24832f10c160915a2418a8a14fab8b6874a9",
+      "sha256": "bde51a9322ebaa5656a9893d2e26b4214312a36c656388fcd529922c7cabf8fd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5346,7 +5346,7 @@
       "name": "<EXTERNAL>::QImage::isNull",
       "status": "written",
       "relative_path": "functions/0x117130.c",
-      "sha256": "7ab199047f4406933d906055a581acb5831442cf5f1c8e82f68eb1da65dc2883",
+      "sha256": "f74004b84ef9fad54ec9d5f9721879870ae36b821fca22ef797a2c3d3b5b8890",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5377,7 +5377,7 @@
       "name": "<EXTERNAL>::QImage::setPixel",
       "status": "written",
       "relative_path": "functions/0x117138.c",
-      "sha256": "660c6f5813edb546e83cb4eb73aaf199dc8f211046bd6a6e73caa35f9aa44cbb",
+      "sha256": "25b2cb7fb824362a8ef7c72c89d3bbf4228755b2e8ce832003b60be5bb7a56c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5408,7 +5408,7 @@
       "name": "<EXTERNAL>::QObject::eventFilter",
       "status": "written",
       "relative_path": "functions/0x117140.c",
-      "sha256": "fe7c7ae4a4bc64ce899d0d7bb31fde317d073105395584582c2db030346b6541",
+      "sha256": "c31bfb730ecbd5a92730d986e7e87a7fa796d96f11cc838d36398d715830af5e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5439,7 +5439,7 @@
       "name": "<EXTERNAL>::operator.new",
       "status": "written",
       "relative_path": "functions/0x117148.c",
-      "sha256": "1a9a9d536d0e0e382ecfac29b1a03ea4d3c09b240b1feb08653bf8c946265921",
+      "sha256": "aa59cc9eed8f26734fc70792dd73a9f216580edc743f351116fbe6c4976bf39f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5470,7 +5470,7 @@
       "name": "<EXTERNAL>::QObject::event",
       "status": "written",
       "relative_path": "functions/0x117150.c",
-      "sha256": "c593a291e453b4bc1af9fbca9575f56aba16eae0f0d1bf4df551be013ea122ec",
+      "sha256": "3120bccd81b5ce758b9a25f23c7ff44ad1db25f3fba0f2fd8d121ef1ff9d91e9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5501,7 +5501,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::qt_metacast",
       "status": "written",
       "relative_path": "functions/0x117158.c",
-      "sha256": "e744ec3908bb500f726dfe645e95202f2e9f40a727bd78e90858283be9123a99",
+      "sha256": "bef15e994125452f36e0c42ed93e90cf3fd613dc13b07692b8842b573f47b9a5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5532,7 +5532,7 @@
       "name": "<EXTERNAL>::QByteArray::QByteArray",
       "status": "written",
       "relative_path": "functions/0x117160.c",
-      "sha256": "ca87469b512c6bdde764c412b5b721fc1bd001a1fd2225b7f8db584e31ae6570",
+      "sha256": "bf901c3c1e0d72ae43b629331eca4afbb4271463b1b1f80afe10a3d7bf49d84b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5563,7 +5563,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x117168.c",
-      "sha256": "38a933bd5de808f473f92cacf032d9bc41bf1576b17fee3ab96fb6e5c676c1eb",
+      "sha256": "9a7f09fc227b788ca373f2705689473970ee96c3717bcedc684d413c9bab4132",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5594,7 +5594,7 @@
       "name": "<EXTERNAL>::QIODevice::isOpen",
       "status": "written",
       "relative_path": "functions/0x117170.c",
-      "sha256": "0bc8fae6851ed8ca4b05d4925fc1a6493c689bf5e214b717763b3d228dedb401",
+      "sha256": "5a97b0886f59587e5079644f72e21d501358bc05c9a7a2327fb6e3e541c59032",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5625,7 +5625,7 @@
       "name": "<EXTERNAL>::operator.delete",
       "status": "written",
       "relative_path": "functions/0x117178.c",
-      "sha256": "81afc8ce811ee77b132f8263b3c603008845cdce5b17a36aea9b0328c59c287a",
+      "sha256": "fb209f20a6d2aa0089b380cfab8c22c1f94e25ec96d76c48ae5d22565bb1743a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5656,7 +5656,7 @@
       "name": "<EXTERNAL>::QVariant::QVariant",
       "status": "written",
       "relative_path": "functions/0x117180.c",
-      "sha256": "80774d04a86c181a4cebe1f3b790e4c9efd45556a69114b3984d2e6798536ac2",
+      "sha256": "83667f03a6622efe052b9f194d50bf25241c946fff890f8a5bf204613dd104d4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5687,7 +5687,7 @@
       "name": "<EXTERNAL>::__cxa_guard_acquire",
       "status": "written",
       "relative_path": "functions/0x117188.c",
-      "sha256": "b42a800f17ca00b58a9205ba3cf6b4d4c1bd278f480b8211a73b65d93f627375",
+      "sha256": "39027536924c6a7446b2b6f1cbea06c27dd95b168dab0cfd15d9040171925529",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5718,7 +5718,7 @@
       "name": "<EXTERNAL>::QImage::operator=",
       "status": "written",
       "relative_path": "functions/0x117190.c",
-      "sha256": "6d3fc178aa57549fe64b5fd71c25847ad3cdcdeb83fea35c3a5ce3419c6cb947",
+      "sha256": "a6b3bd44ab51361fbcdb646a7510c674024777193799b254ee8a78db0b3803c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5749,7 +5749,7 @@
       "name": "<EXTERNAL>::QString::fromLatin1_helper",
       "status": "written",
       "relative_path": "functions/0x117198.c",
-      "sha256": "8900fd78b0b92d73c4f33ea99c8e49d05562943620a00bb830c1fc0d40f781c3",
+      "sha256": "2fb5e763b25c6e25365fc066119d66a0b7bdc380d760d5d49f74dd24083be2b8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5780,7 +5780,7 @@
       "name": "<EXTERNAL>::QImage::hasAlphaChannel",
       "status": "written",
       "relative_path": "functions/0x1171a0.c",
-      "sha256": "d40085a16e3d82f059910ca23b4e29ad131f90ad96fb24c8bc4825c902378389",
+      "sha256": "49d33985129a77521f7c26c94b3262a568110188d23eb48024b820d65425a30b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5811,7 +5811,7 @@
       "name": "<EXTERNAL>::QByteArray::fromRawData",
       "status": "written",
       "relative_path": "functions/0x1171a8.c",
-      "sha256": "6e07eb1a7ebce5c55a9b5233ffb2df1c4b561501ddd23156f11e65f493fcf259",
+      "sha256": "a7bce296e713af6c8c98a1dede7967c720d32d8dcf2df4e7300720c326a788ba",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5842,7 +5842,7 @@
       "name": "<EXTERNAL>::QImage::bytesPerLine",
       "status": "written",
       "relative_path": "functions/0x1171b0.c",
-      "sha256": "5661cebbded8ebba1a90956b00ae45c79e7df4051f46794175699e9d14dce226",
+      "sha256": "680093f770d69c0825ea9d3d0ea8a84cd9fba1cc56a7bc6301c26dd42353bfe3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5873,7 +5873,7 @@
       "name": "<EXTERNAL>::__cxa_atexit",
       "status": "written",
       "relative_path": "functions/0x1171b8.c",
-      "sha256": "ae437aa6411f49706a75363702ff1931dce5b5ddf7599b157f1384e610749dbf",
+      "sha256": "cddd9159472a31a25907d42a9c71694adfd617e82e0f42dcfe9e86e826b26ab5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5904,7 +5904,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x1171c0.c",
-      "sha256": "0e4881e194275f49339388b6cb74b29d38648432e86ef472ee2b695ba89599a9",
+      "sha256": "ae173ba4fd9456e01db49c14c22a8559de43b52f7e37157c99675c917da7bc77",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5935,7 +5935,7 @@
       "name": "<EXTERNAL>::strcmp",
       "status": "written",
       "relative_path": "functions/0x1171d0.c",
-      "sha256": "addf388247cce57a729cc8a60c0b849145dcb753e743e96765717cfd0f6b0271",
+      "sha256": "bb3d1a3dac5d458926038cde4dd82c9a27f9af15b565b1217fcb3db0d659bb17",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5966,7 +5966,7 @@
       "name": "<EXTERNAL>::QMessageLogger::warning",
       "status": "written",
       "relative_path": "functions/0x1171d8.c",
-      "sha256": "8570c4b168000221212114611c768215ffca0ab7b3f3c180409f1898ce3acc78",
+      "sha256": "454e4d1efdabaa8c160e393be700ae2d83fae9941e33f5deded7499276d58fbf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5997,7 +5997,7 @@
       "name": "<EXTERNAL>::QImage::~QImage",
       "status": "written",
       "relative_path": "functions/0x1171e0.c",
-      "sha256": "23dd8e97b7a115a966d8ab642b301284810a727888dec6b998b0803987efd9d9",
+      "sha256": "b17a70d7377c065a6b9b9ded2789ae5eac71d93ea36dcaf83a74b8b5a5361f47",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6028,7 +6028,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::~QImageIOHandler",
       "status": "written",
       "relative_path": "functions/0x1171e8.c",
-      "sha256": "59fafccc270e3e9b61734d262f5ce5e9617386f99ea3afc5743d8123961db4c6",
+      "sha256": "1d1ccd35cbdc27a8355ecd69c5c4824a864780482885f9300bfcf9089f795b50",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6059,7 +6059,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::currentImageRect",
       "status": "written",
       "relative_path": "functions/0x1171f0.c",
-      "sha256": "04421eb2ba8407736302213d9b921d6d36e8d08dcdb59ff44cf173b1c800f7ab",
+      "sha256": "1c8a9160c1aa49d0f466bed99dab014b2d3890ac9189d253de0e1b45aae9df9b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6090,7 +6090,7 @@
       "name": "<EXTERNAL>::QImage::setColor",
       "status": "written",
       "relative_path": "functions/0x1171f8.c",
-      "sha256": "7b73f7b7d71f01717f239dee9e1b3a3975b03c6186dcfbfc2e20b2083e834ae4",
+      "sha256": "c2a562c10541bf3dddb2ff76d752b75994184e0eb3d7a1f1bc245e723065de4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6121,7 +6121,7 @@
       "name": "<EXTERNAL>::QBuffer::open",
       "status": "written",
       "relative_path": "functions/0x117200.c",
-      "sha256": "5ed4984e9a67354b53878a8c2179180195331c226ffc8c873c079c10eff740b9",
+      "sha256": "e9de64815651ae09652d504daa5a0d42c5c1c4c551772826f012238bfc56247b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6152,7 +6152,7 @@
       "name": "<EXTERNAL>::QImage::invertPixels",
       "status": "written",
       "relative_path": "functions/0x117208.c",
-      "sha256": "c4c285d4d8a2bcc730e78e7f34bbda9f808ce072a5fc37a2ee06446c23b4490c",
+      "sha256": "ef25d9d7eba2cb1440378db22d2649a8b6bbae2bbba022aa2b31d5fff363ba6f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6183,7 +6183,7 @@
       "name": "<EXTERNAL>::QIODevice::isReadable",
       "status": "written",
       "relative_path": "functions/0x117210.c",
-      "sha256": "16de68e5116d181be31e1a6d0762d96be1d398508644afcb5f9dd86715624482",
+      "sha256": "de216a376b02cbd1abaacfd98082d57a4b8f374bed0074c7576470b72bb2685c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6214,7 +6214,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::loopCount",
       "status": "written",
       "relative_path": "functions/0x117218.c",
-      "sha256": "d49cf48bde2e2e80bb8f6b4a0c5d6bbaec84c0d53f21c05849089797239851c7",
+      "sha256": "14d73ea52e5fb887d2f8eb0965b1c8755fb6b401704f0d6846e49f86ffade9de",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6245,7 +6245,7 @@
       "name": "<EXTERNAL>::QObject::connectNotify",
       "status": "written",
       "relative_path": "functions/0x117220.c",
-      "sha256": "825c490246411cd931d9c33af8b95173fb5b8375f12fca36e84a04892c60d4eb",
+      "sha256": "49df6e44e5b4e73de487d627e33b5f8ca34c2b5512282fe3ef6776291b1a1718",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6276,7 +6276,7 @@
       "name": "<EXTERNAL>::operator.new[]",
       "status": "written",
       "relative_path": "functions/0x117228.c",
-      "sha256": "fa157632f4db7da09c0e58610b0ad5812a891ef21c1baf8aa9b0b1829c9f577d",
+      "sha256": "a2c63a79330358205c67d1e072b69ff1919be46d3e7f9d91fd091835a305ef0f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6307,7 +6307,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x117230.c",
-      "sha256": "1b40bda4c7f0265c017bb7aaa6e3bae27cc57762a53db4e72f879dd00b8ac45e",
+      "sha256": "9e2664dbcc9654f7ed10912bd864f6595d091fe7be5f2b76f2a140b1d55698a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6338,7 +6338,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setFormat",
       "status": "written",
       "relative_path": "functions/0x117238.c",
-      "sha256": "0af2c46a68893d23ab0ed3f02ef62ee19f86a2a1ef91574bb90bd05d95c295bc",
+      "sha256": "1caee476146b6cb8ec716f988497ca22ff460824b4c608a85fa7857cd5006584",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6369,7 +6369,7 @@
       "name": "<EXTERNAL>::QIODevice::write",
       "status": "written",
       "relative_path": "functions/0x117240.c",
-      "sha256": "32b0d727a556844041a9b00eea2a9ec1d00f222a69447fa0ad738f83e7c70a8a",
+      "sha256": "05117eaa129e384c5430f0b6a89262d435493bf63fa66e2e8ffb0bce9d09bdb5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6400,7 +6400,7 @@
       "name": "<EXTERNAL>::QObjectData::dynamicMetaObject",
       "status": "written",
       "relative_path": "functions/0x117248.c",
-      "sha256": "786fadf55c549e81b4230d0d1cc2f08dd1984d72fedd1978bc481b35f2f84f2a",
+      "sha256": "ceb3d0e87ca303657c9e3f2f7a9a2e5422a2d5b57bd5046cac393d7901f63666",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6431,7 +6431,7 @@
       "name": "<EXTERNAL>::QPaintDevice::QPaintDevice",
       "status": "written",
       "relative_path": "functions/0x117250.c",
-      "sha256": "4a892a37a72089b008bb1703aac8507de5661da26ff34f4b457a84bbba3b2968",
+      "sha256": "d10ffce0ea6958f9d443f094b188946696e0b8d5ff9fc9e4bb5a6fcc19adf197",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6462,7 +6462,7 @@
       "name": "<EXTERNAL>::QImage::width",
       "status": "written",
       "relative_path": "functions/0x117258.c",
-      "sha256": "402c96c7bdc77f1200e7a2987917ca9fe94e75b937e5639585e3756669ab33a3",
+      "sha256": "49add3aad7d7945d790c3ca6ca00ebc6969cb87a889de5af497af6d07df08c7c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6493,7 +6493,7 @@
       "name": "<EXTERNAL>::QIODevice::read",
       "status": "written",
       "relative_path": "functions/0x117260.c",
-      "sha256": "a1c8c847efebd363b716690cbd6cee2eaf4578e5e8f08edddfa7479701c93c19",
+      "sha256": "cd3490a2bf37544a1b0f5d7154c1b5d69dbabd7e8cb79503135f37c875852fad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6524,7 +6524,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x117268.c",
-      "sha256": "fcbcd445dedbca1121c8aa4978542a3e40387dda5ec11032a6837ed077289e17",
+      "sha256": "3a49b592515770c572103190a407710252551821caf6efce54f3357d62cebb49",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6555,7 +6555,7 @@
       "name": "<EXTERNAL>::qstrcmp",
       "status": "written",
       "relative_path": "functions/0x117270.c",
-      "sha256": "40c0c84e4a0df079c73a59452406e5f06030d52abd4d13087012c93a2884922c",
+      "sha256": "f852928d071ebf61ea68a1fba07743ebd957b272458c965e095c91f23e478901",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6586,7 +6586,7 @@
       "name": "<EXTERNAL>::QImage::QImage",
       "status": "written",
       "relative_path": "functions/0x117278.c",
-      "sha256": "a55b202c6692a13ff27e81fa1dcf10ebf22374a64a627d5c5c59c29e41b65980",
+      "sha256": "b80cadc9475094ca86ad4a2c378115a64d8e09b764079e463b9444c48c450f48",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6617,7 +6617,7 @@
       "name": "<EXTERNAL>::__cxa_guard_release",
       "status": "written",
       "relative_path": "functions/0x117280.c",
-      "sha256": "45390ab8a5bddcd198b9c7f112b28ef590b063590308e2fcf7bf7b918fdc5b89",
+      "sha256": "fbef41fb3c32850f045b3c03999b77e699af2c89e3e34e0b8a5a21e691a88137",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6648,7 +6648,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::device",
       "status": "written",
       "relative_path": "functions/0x117288.c",
-      "sha256": "50c8f050309639fd8eeaccd5bd2df4a21bcb92d1db22fe8d274b1decde56b380",
+      "sha256": "bf28c28c23ba7add7661808130006f2be684a12d90f2f65a6c8c56e7a7d6f989",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6679,7 +6679,7 @@
       "name": "<EXTERNAL>::QVariant::QVariant",
       "status": "written",
       "relative_path": "functions/0x117290.c",
-      "sha256": "a29076ea62184df245fa0d8205986dc74901057e3cd23b6fa7ff4ab7517113e8",
+      "sha256": "d7cf952506cc7433d9f4bb019e068cd871451876462397680751557c2cad6894",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6710,7 +6710,7 @@
       "name": "<EXTERNAL>::QImageIOPlugin::qt_metacall",
       "status": "written",
       "relative_path": "functions/0x117298.c",
-      "sha256": "f934cf8e5dee1191c67f079a9b25e1bc01af776b6947aecbee6bd8682198de19",
+      "sha256": "f0ddbcf51122c122b87eee1b1d99ce5066d959995b1ca1e335d4b616c98255a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6741,7 +6741,7 @@
       "name": "<EXTERNAL>::operator.delete[]",
       "status": "written",
       "relative_path": "functions/0x1172a0.c",
-      "sha256": "27126d6aa54287718d7c38f6237fe93ab2d31c4ca573828aeb89de08e018cd0d",
+      "sha256": "c95e83e2116bf4621b20d784abceae9923c09af9cf0aadf06c0cd71e4f1c9e9e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6772,7 +6772,7 @@
       "name": "<EXTERNAL>::QImageIOHandler::setOption",
       "status": "written",
       "relative_path": "functions/0x1172a8.c",
-      "sha256": "e9b4c2481e1a0f02e7d5651f550ed5268673f009ea2c4eacdc8b6fbdef15b98b",
+      "sha256": "b1703ab00a5c631c2556a9c3e6aa7b0fc69a5fbb19650e49512a57c585249114",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6803,7 +6803,7 @@
       "name": "<EXTERNAL>::QImage::convertToFormat_inplace",
       "status": "written",
       "relative_path": "functions/0x1172b8.c",
-      "sha256": "b01d8ea053477b62777a5f1ce9d26a21df9da623551027c8ab056eb0151245b1",
+      "sha256": "8ae6a002241eed3f287700e30ea3a2f2544e26afd13fcb0788f5f21f38e07ab7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6834,7 +6834,7 @@
       "name": "<EXTERNAL>::QImage::scanLine",
       "status": "written",
       "relative_path": "functions/0x1172c0.c",
-      "sha256": "f0c8e64efa0feca166b7b2bdf5d303ed6f0d65cec087bbe9cb4fd3ee0696e336",
+      "sha256": "95687322fb7d3eea5f553097f58154e9b126f29d88579820acc960dd270dfdb9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

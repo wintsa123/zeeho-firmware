@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHandleWidthChanged。
 // rea decompile_all
 // name: QQuickRangeSliderNode::implicitHandleWidthChanged
 // address: 0x189380

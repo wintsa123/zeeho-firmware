@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Avs2DecoderGetFbmNum
 // address: 0x102c2c

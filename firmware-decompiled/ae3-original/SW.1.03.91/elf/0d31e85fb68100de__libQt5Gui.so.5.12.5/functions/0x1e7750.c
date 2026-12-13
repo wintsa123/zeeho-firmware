@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonArray::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonArray::isEmpty
 // address: 0x1e7750

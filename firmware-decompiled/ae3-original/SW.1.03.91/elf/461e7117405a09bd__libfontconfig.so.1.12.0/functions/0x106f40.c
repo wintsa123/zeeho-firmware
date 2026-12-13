@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uuid_generate_random。
 // rea decompile_all
 // name: <EXTERNAL>::uuid_generate_random
 // address: 0x106f40

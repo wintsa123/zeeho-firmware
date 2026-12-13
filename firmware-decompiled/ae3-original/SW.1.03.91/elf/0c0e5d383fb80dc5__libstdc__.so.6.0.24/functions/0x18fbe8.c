@@ -1,3 +1,4 @@
+// 功能：std：设置 unexpected。
 // rea decompile_all
 // name: std::set_unexpected
 // address: 0x18fbe8

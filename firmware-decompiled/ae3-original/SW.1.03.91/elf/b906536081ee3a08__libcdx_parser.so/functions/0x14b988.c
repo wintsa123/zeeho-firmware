@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AVIReaderOpenFile、AviReaderGetStreamInfo 的调用。
 // rea decompile_all
 // name: AviOpen
 // address: 0x14b988

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、single_open 的调用。
 // rea decompile_all
 // name: FUN_0010aa00
 // address: 0x10aa00

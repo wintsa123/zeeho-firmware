@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_find_by_tbdaddr、sm_pdu_from_air 的调用。
 // rea decompile_all
 // name: sm_handle_passkey_response
 // address: 0x4dc180

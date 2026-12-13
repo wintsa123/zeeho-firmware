@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_num_items、tls1_set_sigalgs_list 的调用。
 // rea decompile_all
 // name: SSL_CTX_ctrl
 // address: 0x1f4e90

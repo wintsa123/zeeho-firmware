@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftMargin。
 // rea decompile_all
 // name: QQuickAnchors::leftMargin
 // address: 0x205490

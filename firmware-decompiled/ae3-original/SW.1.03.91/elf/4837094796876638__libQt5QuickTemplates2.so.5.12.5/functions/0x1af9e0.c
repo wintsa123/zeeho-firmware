@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、createItem 的调用。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::contentData_append
 // address: 0x1af9e0

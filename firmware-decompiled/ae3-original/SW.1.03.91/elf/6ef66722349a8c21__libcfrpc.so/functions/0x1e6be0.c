@@ -1,3 +1,4 @@
+// 功能：析构 id 对象。
 // rea decompile_all
 // name: asio::execution_context::id::~id
 // address: 0x1e6be0

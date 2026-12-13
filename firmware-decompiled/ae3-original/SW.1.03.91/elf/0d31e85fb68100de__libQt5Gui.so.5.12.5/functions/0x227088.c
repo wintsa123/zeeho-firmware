@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 createNewSequences、QKeySequence::QKeySequence 的调用。
 // rea decompile_all
 // name: QShortcutMap::find
 // address: 0x227088

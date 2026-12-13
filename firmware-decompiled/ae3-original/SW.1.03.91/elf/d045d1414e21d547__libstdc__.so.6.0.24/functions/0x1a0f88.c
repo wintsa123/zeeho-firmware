@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_unexpected、get_terminate 的调用。
 // rea decompile_all
 // name: std::rethrow_exception
 // address: 0x1a0f88

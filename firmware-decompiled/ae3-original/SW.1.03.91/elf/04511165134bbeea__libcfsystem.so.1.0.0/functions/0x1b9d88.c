@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 LockType。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getLockType
 // address: 0x1b9d88

@@ -1,3 +1,4 @@
+// 功能：QQuickText：重置 BottomPadding。
 // rea decompile_all
 // name: QQuickText::resetBottomPadding
 // address: 0x203da0

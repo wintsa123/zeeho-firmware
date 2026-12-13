@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 Spacing。
 // rea decompile_all
 // name: QQuickListView::setSpacing
 // address: 0x213680

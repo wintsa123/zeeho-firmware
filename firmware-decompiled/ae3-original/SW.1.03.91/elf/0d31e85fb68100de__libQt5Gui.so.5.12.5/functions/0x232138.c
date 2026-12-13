@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_gl_global_share_context，不传入参数。
 // rea decompile_all
 // name: QOpenGLContext::globalShareContext
 // address: 0x232138

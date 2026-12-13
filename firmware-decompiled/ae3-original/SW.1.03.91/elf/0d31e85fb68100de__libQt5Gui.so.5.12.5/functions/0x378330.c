@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00379690。
 // rea decompile_all
 // name: QPlatformTextureList::clear
 // address: 0x378330

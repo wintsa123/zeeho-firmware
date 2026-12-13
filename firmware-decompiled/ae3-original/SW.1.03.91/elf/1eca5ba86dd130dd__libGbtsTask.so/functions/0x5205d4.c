@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: CsrHciVendorSpecificCommandReqSizeof
 // address: 0x5205d4

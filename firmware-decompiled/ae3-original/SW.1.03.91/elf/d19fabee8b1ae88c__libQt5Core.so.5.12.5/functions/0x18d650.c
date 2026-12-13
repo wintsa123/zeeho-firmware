@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asprintf。
 // rea decompile_all
 // name: QString::asprintf
 // address: 0x18d650

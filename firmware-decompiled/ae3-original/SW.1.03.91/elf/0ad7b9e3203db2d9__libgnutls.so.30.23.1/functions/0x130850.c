@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_record_can_use_length_hiding，不传入参数。
 // rea decompile_all
 // name: gnutls_record_can_use_length_hiding
 // address: 0x130850

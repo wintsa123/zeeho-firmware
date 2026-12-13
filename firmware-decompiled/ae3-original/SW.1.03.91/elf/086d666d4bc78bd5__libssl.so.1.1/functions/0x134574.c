@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_free 的调用。
 // rea decompile_all
 // name: FUN_00134574
 // address: 0x134574

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nxp_check_is_sync_cmd，不传入参数。
 // rea decompile_all
 // name: nxp_check_is_sync_cmd
 // address: 0x10cec0

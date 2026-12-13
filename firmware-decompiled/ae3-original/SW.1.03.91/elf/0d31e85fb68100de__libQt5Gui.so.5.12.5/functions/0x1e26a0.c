@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pathToRect。
 // rea decompile_all
 // name: QPathClipper::pathToRect
 // address: 0x1e26a0

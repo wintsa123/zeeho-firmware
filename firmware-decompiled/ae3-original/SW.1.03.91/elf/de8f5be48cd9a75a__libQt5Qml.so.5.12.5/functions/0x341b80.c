@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlWarning、QString::arg 的调用。
 // rea decompile_all
 // name: FUN_00341b80
 // address: 0x341b80

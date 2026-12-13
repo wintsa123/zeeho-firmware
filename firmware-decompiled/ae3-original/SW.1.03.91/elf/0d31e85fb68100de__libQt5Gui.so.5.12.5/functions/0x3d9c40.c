@@ -1,3 +1,4 @@
+// 功能：调用 QRegularExpressionValidator::regularExpressionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d9c40
 // address: 0x3d9c40

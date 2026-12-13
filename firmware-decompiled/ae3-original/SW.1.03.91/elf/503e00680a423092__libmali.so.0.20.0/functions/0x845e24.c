@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::assign、std::string::compare 的调用。
 // rea decompile_all
 // name: FUN_00845e24
 // address: 0x845e24

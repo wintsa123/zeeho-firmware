@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_realloc、__gmpn_mul_1 的调用。
 // rea decompile_all
 // name: FUN_0011202c
 // address: 0x11202c

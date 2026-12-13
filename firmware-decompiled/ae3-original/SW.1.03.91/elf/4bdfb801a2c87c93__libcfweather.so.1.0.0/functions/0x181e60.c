@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 GetWeatherError 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onGetWeatherError
 // address: 0x181e60

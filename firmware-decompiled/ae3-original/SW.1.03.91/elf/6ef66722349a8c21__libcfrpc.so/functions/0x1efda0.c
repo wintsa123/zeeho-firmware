@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::wait
 // address: 0x1efda0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unlink_fifo 的调用。
 // rea decompile_all
 // name: unlink_fifo_list
 // address: 0x442e20

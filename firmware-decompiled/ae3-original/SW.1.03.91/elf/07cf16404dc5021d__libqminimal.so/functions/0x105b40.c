@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::createPlatformOpenGLContext。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::createPlatformOpenGLContext
 // address: 0x105b40

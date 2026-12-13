@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 probe_dts、probe_ac3 的调用。
 // rea decompile_all
 // name: probe_input_format
 // address: 0x16db5c

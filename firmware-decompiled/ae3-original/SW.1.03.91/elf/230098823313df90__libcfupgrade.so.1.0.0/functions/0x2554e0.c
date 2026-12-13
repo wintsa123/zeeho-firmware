@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::capacity
 // address: 0x2554e0

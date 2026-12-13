@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_eddsa_decompress、_nettle_mpn_set_base256_le 的调用。
 // rea decompile_all
 // name: _nettle_eddsa_verify
 // address: 0x115e3c

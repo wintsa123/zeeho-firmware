@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 pbVar6[4] 与掩码 0xfc 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00456d88
 // address: 0x456d88

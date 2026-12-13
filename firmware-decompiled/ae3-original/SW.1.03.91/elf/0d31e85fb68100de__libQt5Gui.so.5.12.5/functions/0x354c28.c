@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Tail。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeTail
 // address: 0x354c28

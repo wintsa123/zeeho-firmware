@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 StartDragTime。
 // rea decompile_all
 // name: QStyleHints::setStartDragTime
 // address: 0x2289fc

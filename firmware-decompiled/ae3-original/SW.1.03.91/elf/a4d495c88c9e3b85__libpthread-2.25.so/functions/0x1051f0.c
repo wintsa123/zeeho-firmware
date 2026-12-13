@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _dl_deallocate_tls。
 // rea decompile_all
 // name: <EXTERNAL>::_dl_deallocate_tls
 // address: 0x1051f0

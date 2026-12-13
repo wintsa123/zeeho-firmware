@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4VeModeSelect。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4VeModeSelect
 // address: 0x104890

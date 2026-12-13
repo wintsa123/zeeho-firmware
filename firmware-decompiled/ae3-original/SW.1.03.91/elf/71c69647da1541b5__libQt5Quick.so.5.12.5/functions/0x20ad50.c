@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editableChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::editableChanged
 // address: 0x20ad50

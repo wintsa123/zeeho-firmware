@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unquant_coarse_energy，不传入参数。
 // rea decompile_all
 // name: unquant_coarse_energy
 // address: 0x105dc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recvSock。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::recvSock
 // address: 0x1ec590

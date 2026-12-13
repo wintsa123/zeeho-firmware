@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_hgcd2_jacobi，不传入参数。
 // rea decompile_all
 // name: __gmpn_hgcd2_jacobi
 // address: 0x10b5b0

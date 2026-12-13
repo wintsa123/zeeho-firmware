@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、memcmp 的调用。
 // rea decompile_all
 // name: FUN_006063b0
 // address: 0x6063b0

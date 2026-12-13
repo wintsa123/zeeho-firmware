@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、libusb_unref_device 的调用。
 // rea decompile_all
 // name: libusb_init
 // address: 0x105b74

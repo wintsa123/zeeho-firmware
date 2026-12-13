@@ -1,3 +1,4 @@
+// 功能：调用 EncDataCompSetAudioEncodeComp 并返回其结果。
 // rea decompile_all
 // name: EncDataCompSetAudioEncodeComp
 // address: 0x1025c0

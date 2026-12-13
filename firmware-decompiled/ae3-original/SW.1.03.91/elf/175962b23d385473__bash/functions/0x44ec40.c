@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 siglongjmp 的调用。
 // rea decompile_all
 // name: jump_to_top_level
 // address: 0x44ec40

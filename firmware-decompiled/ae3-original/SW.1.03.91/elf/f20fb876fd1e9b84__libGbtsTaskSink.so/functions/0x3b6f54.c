@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfAtClipSend、CsrBtHfSendHfGeneralCfmMsg 的调用。
 // rea decompile_all
 // name: CsrBtHfXStateHfSetClipHandler
 // address: 0x3b6f54

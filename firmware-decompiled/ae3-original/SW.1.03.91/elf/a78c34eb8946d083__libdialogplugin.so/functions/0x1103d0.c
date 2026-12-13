@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::geometry 的调用。
 // rea decompile_all
 // name: FUN_001103d0
 // address: 0x1103d0

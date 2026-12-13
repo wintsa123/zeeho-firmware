@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_pubkey_import_openpgp_raw
 // address: 0x16ffec

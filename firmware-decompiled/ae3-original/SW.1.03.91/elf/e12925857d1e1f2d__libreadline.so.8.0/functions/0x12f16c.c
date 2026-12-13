@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_set_prompt 的调用。
 // rea decompile_all
 // name: rl_callback_handler_install
 // address: 0x12f16c

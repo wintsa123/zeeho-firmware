@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_NAME_entry_count。
 // rea decompile_all
 // name: <EXTERNAL>::X509_NAME_entry_count
 // address: 0x41cf90

@@ -1,3 +1,4 @@
+// 功能：调用 process_external_sub_control_symbols 并返回其结果。
 // rea decompile_all
 // name: process_external_sub_control_symbols
 // address: 0x103920

@@ -1,3 +1,4 @@
+// 功能：AteManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::ate::AteManager::onRpcNotify
 // address: 0x1809a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 q_validatorChanged。
 // rea decompile_all
 // name: QQuickTextInput::q_validatorChanged
 // address: 0x207890

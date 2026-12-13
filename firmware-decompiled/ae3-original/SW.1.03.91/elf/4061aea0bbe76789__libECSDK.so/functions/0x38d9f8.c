@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x10 的值。
 // rea decompile_all
 // name: std::__cxx11::istringstream::rdbuf
 // address: 0x38d9f8

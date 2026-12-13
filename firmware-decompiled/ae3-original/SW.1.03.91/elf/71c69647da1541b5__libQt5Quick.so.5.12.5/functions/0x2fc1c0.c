@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickText::maximumLineCount。
 // rea decompile_all
 // name: FUN_002fc1c0
 // address: 0x2fc1c0

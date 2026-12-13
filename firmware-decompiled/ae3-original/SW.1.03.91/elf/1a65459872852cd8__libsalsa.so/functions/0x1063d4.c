@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_munmap、calloc 的调用。
 // rea decompile_all
 // name: _snd_pcm_mmap
 // address: 0x1063d4

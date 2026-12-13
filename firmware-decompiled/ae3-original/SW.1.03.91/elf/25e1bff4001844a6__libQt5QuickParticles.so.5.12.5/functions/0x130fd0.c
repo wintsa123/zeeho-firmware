@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：设置 MaxParticleCount。
 // rea decompile_all
 // name: QQuickParticleEmitter::setMaxParticleCount
 // address: 0x130fd0

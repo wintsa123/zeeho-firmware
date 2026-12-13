@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset、printf 的调用。
 // rea decompile_all
 // name: h264_update_filling_cbr
 // address: 0x11a420

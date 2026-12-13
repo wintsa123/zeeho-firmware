@@ -1,3 +1,4 @@
+// 功能：检查 radius。
 // rea decompile_all
 // name: check_radius
 // address: 0x43d5b8

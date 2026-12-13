@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_guard_acquire，用于检查局部静态对象是否需要初始化。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_guard_acquire
 // address: 0x143fb0

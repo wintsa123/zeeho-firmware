@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrQueueMsgAdd，不传入参数。
 // rea decompile_all
 // name: CsrQueueMsgAdd
 // address: 0x244d90

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 AccSts。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleAccSts
 // address: 0x1b0df0

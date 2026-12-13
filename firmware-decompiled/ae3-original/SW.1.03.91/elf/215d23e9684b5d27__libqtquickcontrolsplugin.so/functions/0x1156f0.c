@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QValidator::QValidator。
 // rea decompile_all
 // name: <EXTERNAL>::QValidator::QValidator
 // address: 0x1156f0

@@ -1,3 +1,4 @@
+// 功能：_Hashtable：移除指定元素。
 // rea decompile_all
 // name: std::_Hashtable<cfcp_adv_channel_t,std::pair<cfcp_adv_channel_t_const,unsigned_long>,std::allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>,std::__detail::_Select1st,std::equal_to<cfcp_adv_channel_t>,std::hash<cfcp_adv_channel_t>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::erase
 // address: 0x204b60

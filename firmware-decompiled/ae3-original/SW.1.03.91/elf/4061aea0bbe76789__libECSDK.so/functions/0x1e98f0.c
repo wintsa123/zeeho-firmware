@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reportLicenseAuthSuccess。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::reportLicenseAuthSuccess
 // address: 0x1e98f0

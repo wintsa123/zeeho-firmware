@@ -1,3 +1,4 @@
+// 功能：删除环境变量。
 // rea decompile_all
 // name: unsetenv
 // address: 0x133768

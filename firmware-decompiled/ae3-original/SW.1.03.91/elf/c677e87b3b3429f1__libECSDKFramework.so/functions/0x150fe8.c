@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：设置 ConnectedBTAddress。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::setConnectedBTAddress
 // address: 0x150fe8

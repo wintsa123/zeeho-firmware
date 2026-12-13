@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c2f98、FUN_001baa10。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::count
 // address: 0x34bfb4

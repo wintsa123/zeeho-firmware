@@ -1,3 +1,4 @@
+// 功能：QSGNodeUpdater：判断是否为 NodeBlocked。
 // rea decompile_all
 // name: QSGNodeUpdater::isNodeBlocked
 // address: 0x2611cc

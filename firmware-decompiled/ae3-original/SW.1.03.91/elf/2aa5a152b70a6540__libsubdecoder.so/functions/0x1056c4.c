@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 convert_to_rgb、conver_data_format 的调用。
 // rea decompile_all
 // name: sub_internal_pgs_dec
 // address: 0x1056c4

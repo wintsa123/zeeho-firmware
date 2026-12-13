@@ -1,3 +1,4 @@
+// 功能：CameraHardware：停止 Recording。
 // rea decompile_all
 // name: android::CameraHardware::stopRecording
 // address: 0x13d438

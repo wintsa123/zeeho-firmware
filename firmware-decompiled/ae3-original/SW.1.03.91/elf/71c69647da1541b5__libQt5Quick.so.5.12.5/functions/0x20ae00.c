@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paintedGeometryChanged。
 // rea decompile_all
 // name: QQuickImage::paintedGeometryChanged
 // address: 0x20ae00

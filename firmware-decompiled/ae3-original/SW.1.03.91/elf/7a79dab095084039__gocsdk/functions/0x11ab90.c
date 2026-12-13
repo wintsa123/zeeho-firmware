@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_reset_status。
 // rea decompile_all
 // name: <EXTERNAL>::read_reset_status
 // address: 0x11ab90

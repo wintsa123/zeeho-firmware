@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：移除 Screen。
 // rea decompile_all
 // name: QPlatformIntegration::removeScreen
 // address: 0x1ed430

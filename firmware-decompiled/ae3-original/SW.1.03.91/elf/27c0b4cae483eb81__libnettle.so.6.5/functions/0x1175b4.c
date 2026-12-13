@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_poly1305_aes_set_nonce
 // address: 0x1175b4

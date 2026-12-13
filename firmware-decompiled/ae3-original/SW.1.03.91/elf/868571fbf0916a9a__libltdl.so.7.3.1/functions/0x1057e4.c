@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lt__slist_nth
 // address: 0x1057e4

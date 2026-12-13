@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_ucmp 的调用。
 // rea decompile_all
 // name: BN_div
 // address: 0x295408

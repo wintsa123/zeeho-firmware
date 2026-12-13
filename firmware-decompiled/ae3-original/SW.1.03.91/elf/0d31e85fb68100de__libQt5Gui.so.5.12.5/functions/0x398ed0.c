@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVector4D::QVector4D、QVector4D::toVector3D 的调用。
 // rea decompile_all
 // name: QVector3D::project
 // address: 0x398ed0

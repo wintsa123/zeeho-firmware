@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Looper::unregisterHandler、mmi::utils::Looper::stop 的调用。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::stop
 // address: 0x12a0d0

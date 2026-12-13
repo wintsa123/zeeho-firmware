@@ -1,3 +1,4 @@
+// 功能：将调用转交给 siblingOrderChanged。
 // rea decompile_all
 // name: QQuickItemPrivate::siblingOrderChanged
 // address: 0x204d50

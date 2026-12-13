@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_len、strlist_create 的调用。
 // rea decompile_all
 // name: completions_to_stringlist
 // address: 0x460b48

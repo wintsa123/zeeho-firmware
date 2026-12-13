@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::QOpenGLShaderProgram、QOpenGLShaderProgram::addCacheableShaderFromSourceCode 的调用。
 // rea decompile_all
 // name: FUN_002857cc
 // address: 0x2857cc

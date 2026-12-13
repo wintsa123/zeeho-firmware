@@ -1,3 +1,4 @@
+// 功能：QQuickTextAreaAttached：设置 Flickable。
 // rea decompile_all
 // name: QQuickTextAreaAttached::setFlickable
 // address: 0x1d3774

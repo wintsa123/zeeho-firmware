@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtIcmpPingCfm 消息。
 // rea decompile_all
 // name: CsrBtIcmpPingCfmSer
 // address: 0x48a088

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::wifi::WiFiMode>::get
 // address: 0x1a378c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_ctl_get_elem_info 的调用。
 // rea decompile_all
 // name: mixer_get_ctl
 // address: 0x402214

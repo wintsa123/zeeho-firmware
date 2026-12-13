@@ -1,3 +1,4 @@
+// 功能：将调用转交给 U32LE_AT，不传入参数。
 // rea decompile_all
 // name: U32LE_AT
 // address: 0x1ea720

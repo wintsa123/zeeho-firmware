@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_file_replace，不传入参数。
 // rea decompile_all
 // name: zip_file_replace
 // address: 0x103b10

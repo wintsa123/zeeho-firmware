@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：检查 OTAUpdate。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::checkOTAUpdate
 // address: 0x172718

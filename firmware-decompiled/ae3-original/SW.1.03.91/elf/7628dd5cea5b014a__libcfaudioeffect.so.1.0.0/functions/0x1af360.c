@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>
 // address: 0x1af360

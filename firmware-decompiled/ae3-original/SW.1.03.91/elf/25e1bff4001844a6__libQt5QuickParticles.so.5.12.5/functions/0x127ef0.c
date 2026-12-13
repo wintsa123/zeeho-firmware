@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGMaterialShader::RenderState::combinedMatrix、QOpenGLShaderProgram::setUniformValue 的调用。
 // rea decompile_all
 // name: FUN_00127ef0
 // address: 0x127ef0

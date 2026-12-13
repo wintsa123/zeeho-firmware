@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a2598、FUN_0019f368。
 // rea decompile_all
 // name: QMessageLogger::debug
 // address: 0x19f38c

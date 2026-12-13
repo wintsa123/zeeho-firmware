@@ -1,3 +1,4 @@
+// 功能：析构 wstringstream 对象。
 // rea decompile_all
 // name: std::__cxx11::wstringstream::~wstringstream
 // address: 0x23b6fc

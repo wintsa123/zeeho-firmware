@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“Showing pending weather notification”。
 // rea decompile_all
 // name: FUN_00629338
 // address: 0x629338

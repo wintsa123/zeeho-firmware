@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_set_timeout，不传入参数。
 // rea decompile_all
 // name: pcap_set_timeout
 // address: 0x105d50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 call_weak_fn，不传入参数。
 // rea decompile_all
 // name: _init
 // address: 0x11d598

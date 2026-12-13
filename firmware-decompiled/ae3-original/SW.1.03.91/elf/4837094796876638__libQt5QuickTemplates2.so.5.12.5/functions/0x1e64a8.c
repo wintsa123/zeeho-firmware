@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipeView 的 interactiveChanged 信号。
 // rea decompile_all
 // name: QQuickSwipeView::interactiveChanged
 // address: 0x1e64a8

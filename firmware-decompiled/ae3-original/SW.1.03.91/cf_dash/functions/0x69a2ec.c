@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::coverColorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069a2ec
 // address: 0x69a2ec

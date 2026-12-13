@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canRead。
 // rea decompile_all
 // name: QTextureFileReader::canRead
 // address: 0x1e6640

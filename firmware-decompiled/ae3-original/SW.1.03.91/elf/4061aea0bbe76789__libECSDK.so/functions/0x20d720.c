@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 Heartbeat。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendHeartbeat
 // address: 0x20d720

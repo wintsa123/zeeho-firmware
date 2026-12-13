@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 currentOtaVersionChanged 信号。
 // rea decompile_all
 // name: OtaData::currentOtaVersionChanged
 // address: 0x6b7790

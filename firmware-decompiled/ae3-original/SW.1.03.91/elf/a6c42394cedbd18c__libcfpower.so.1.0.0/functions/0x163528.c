@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::utils::CFFuture<mmi::power::sys_power_state_t>,std::allocator<mmi::utils::CFFuture<mmi::power::sys_power_state_t>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::power::sys_power_state_t>>&>
 // address: 0x163528

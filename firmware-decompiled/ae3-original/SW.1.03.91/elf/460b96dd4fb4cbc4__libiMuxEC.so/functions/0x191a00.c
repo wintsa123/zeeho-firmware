@@ -1,3 +1,4 @@
+// 功能：调用 BN_BLINDING_create_param 并返回其结果。
 // rea decompile_all
 // name: BN_BLINDING_create_param
 // address: 0x191a00

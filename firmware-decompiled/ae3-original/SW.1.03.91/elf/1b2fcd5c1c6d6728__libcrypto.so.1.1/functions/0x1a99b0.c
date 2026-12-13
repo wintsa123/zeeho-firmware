@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_is_zero、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: BN_bn2hex
 // address: 0x1a99b0

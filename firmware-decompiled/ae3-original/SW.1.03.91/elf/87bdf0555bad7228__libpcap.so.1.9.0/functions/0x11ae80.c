@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_getc、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_0011ae80
 // address: 0x11ae80

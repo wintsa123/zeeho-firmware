@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021b29c、FUN_0021c128。
 // rea decompile_all
 // name: QTimeZone::availableTimeZoneIds
 // address: 0x219a18

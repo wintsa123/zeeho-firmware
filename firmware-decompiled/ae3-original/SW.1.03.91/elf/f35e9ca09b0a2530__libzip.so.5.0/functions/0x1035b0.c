@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_error_code_system，不传入参数。
 // rea decompile_all
 // name: zip_error_code_system
 // address: 0x1035b0

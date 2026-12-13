@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_step、sqlite3_column_text 的调用。
 // rea decompile_all
 // name: FUN_004122a8
 // address: 0x4122a8

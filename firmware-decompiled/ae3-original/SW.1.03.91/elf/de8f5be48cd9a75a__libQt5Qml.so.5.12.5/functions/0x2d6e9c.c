@@ -1,3 +1,4 @@
+// 功能：QQmlType：判断是否为 Interface。
 // rea decompile_all
 // name: QQmlType::isInterface
 // address: 0x2d6e9c

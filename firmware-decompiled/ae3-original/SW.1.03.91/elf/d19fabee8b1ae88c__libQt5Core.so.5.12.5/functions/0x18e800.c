@@ -1,3 +1,4 @@
+// 功能：QDataStream：写入 RawData。
 // rea decompile_all
 // name: QDataStream::writeRawData
 // address: 0x18e800

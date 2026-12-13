@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 DrivingProtectInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleDrivingProtectInfo
 // address: 0x181a60

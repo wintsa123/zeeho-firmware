@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPage 对象。
 // rea decompile_all
 // name: QQuickPage::~QQuickPage
 // address: 0x1b4678

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDmWriteCacheParamsReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmWriteCacheParamsReqSer
 // address: 0x42f228

@@ -1,3 +1,4 @@
+// 功能：在互斥锁保护下等待条件变量通知。
 // rea decompile_all
 // name: FUN_001a4b4c
 // address: 0x1a4b4c

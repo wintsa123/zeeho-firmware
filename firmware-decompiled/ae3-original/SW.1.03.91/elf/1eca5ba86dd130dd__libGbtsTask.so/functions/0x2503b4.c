@@ -1,3 +1,4 @@
+// 功能：读取 scoplace。
 // rea decompile_all
 // name: read_scoplace
 // address: 0x2503b4

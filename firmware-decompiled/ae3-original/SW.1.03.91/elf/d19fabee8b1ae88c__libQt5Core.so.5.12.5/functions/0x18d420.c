@@ -1,3 +1,4 @@
+// 功能：将调用转交给 namespaceUri，不传入参数。
 // rea decompile_all
 // name: QXmlStreamReader::namespaceUri
 // address: 0x18d420

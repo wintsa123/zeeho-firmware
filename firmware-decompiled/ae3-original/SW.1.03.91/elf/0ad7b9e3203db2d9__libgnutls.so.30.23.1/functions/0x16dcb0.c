@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_certificate_set_x509_key_file2。
 // rea decompile_all
 // name: FUN_0016dcb0
 // address: 0x16dcb0

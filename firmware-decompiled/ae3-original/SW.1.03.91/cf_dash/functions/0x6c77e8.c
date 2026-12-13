@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 vehicleConfigChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::vehicleConfigChanged
 // address: 0x6c77e8

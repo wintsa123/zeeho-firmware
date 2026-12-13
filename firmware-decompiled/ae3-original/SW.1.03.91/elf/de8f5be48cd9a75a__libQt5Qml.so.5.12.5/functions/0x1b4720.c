@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：发出 ItemsInserted。
 // rea decompile_all
 // name: QQmlListModel::emitItemsInserted
 // address: 0x1b4720

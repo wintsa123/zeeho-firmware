@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLInit、cdc_malloc 的调用。
 // rea decompile_all
 // name: Vp9MallocDecodeBuffer
 // address: 0x107444

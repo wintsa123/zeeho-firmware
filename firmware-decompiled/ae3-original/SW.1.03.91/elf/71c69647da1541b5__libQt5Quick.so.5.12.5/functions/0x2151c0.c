@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：处理 MouseEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::handleMouseEvent
 // address: 0x2151c0

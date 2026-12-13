@@ -1,3 +1,4 @@
+// 功能：发出 QCoreApplication 的 organizationDomainChanged 信号。
 // rea decompile_all
 // name: QCoreApplication::organizationDomainChanged
 // address: 0x2c8338

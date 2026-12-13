@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoRenderCompSetWindow 的调用。
 // rea decompile_all
 // name: PlayerSetWindow
 // address: 0x119694

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_service、get_implementation 的调用。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::assign
 // address: 0x242980

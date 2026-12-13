@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteMax。
 // rea decompile_all
 // name: QDateTimeParser::absoluteMax
 // address: 0x188d50

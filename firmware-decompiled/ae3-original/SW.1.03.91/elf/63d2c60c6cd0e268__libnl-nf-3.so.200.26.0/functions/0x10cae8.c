@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_put 的调用。
 // rea decompile_all
 // name: nfnlmsg_put
 // address: 0x10cae8

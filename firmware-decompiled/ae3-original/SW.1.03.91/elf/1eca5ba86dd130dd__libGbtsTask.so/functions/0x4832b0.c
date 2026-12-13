@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghAddDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtHoghAddDeviceReqSer
 // address: 0x4832b0

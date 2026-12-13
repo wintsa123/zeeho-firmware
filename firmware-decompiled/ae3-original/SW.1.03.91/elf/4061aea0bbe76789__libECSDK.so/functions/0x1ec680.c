@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 Sandbox。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setSandbox
 // address: 0x1ec680

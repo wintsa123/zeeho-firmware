@@ -1,3 +1,4 @@
+// 功能：处理 PacSetFolderBackCfm。
 // rea decompile_all
 // name: handlePacSetFolderBackCfm
 // address: 0x34863c

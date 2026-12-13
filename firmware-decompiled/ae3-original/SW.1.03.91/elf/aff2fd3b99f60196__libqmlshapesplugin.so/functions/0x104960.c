@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShape::updatePaintNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShape::updatePaintNode
 // address: 0x104960

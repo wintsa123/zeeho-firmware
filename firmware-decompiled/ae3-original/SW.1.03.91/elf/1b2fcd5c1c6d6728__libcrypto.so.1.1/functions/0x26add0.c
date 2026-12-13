@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、PEM_read_bio_X509_AUX 的调用。
 // rea decompile_all
 // name: TS_CONF_load_cert
 // address: 0x26add0

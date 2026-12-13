@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_crc32_z。
 // rea decompile_all
 // name: z_crc32
 // address: 0x20dbe8

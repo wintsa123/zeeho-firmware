@@ -1,3 +1,4 @@
+// 功能：析构 Accessors 对象。
 // rea decompile_all
 // name: QQmlAdaptorModel::Accessors::~Accessors
 // address: 0x1afb40

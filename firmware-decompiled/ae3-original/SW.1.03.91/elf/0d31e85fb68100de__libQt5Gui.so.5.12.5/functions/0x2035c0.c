@@ -1,3 +1,4 @@
+// 功能：QPlatformOffscreenSurface：判断是否为 Valid。
 // rea decompile_all
 // name: QPlatformOffscreenSurface::isValid
 // address: 0x2035c0

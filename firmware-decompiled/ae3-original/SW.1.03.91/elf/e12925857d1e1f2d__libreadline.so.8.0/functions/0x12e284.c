@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfree 的调用。
 // rea decompile_all
 // name: _rl_pop_executing_macro
 // address: 0x12e284

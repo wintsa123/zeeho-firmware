@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 selectionColorChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::selectionColorChanged
 // address: 0x311bec

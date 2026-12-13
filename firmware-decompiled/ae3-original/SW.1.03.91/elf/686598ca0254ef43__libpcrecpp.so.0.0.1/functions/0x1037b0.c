@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Rewrite。
 // rea decompile_all
 // name: pcrecpp::RE::Rewrite
 // address: 0x1037b0

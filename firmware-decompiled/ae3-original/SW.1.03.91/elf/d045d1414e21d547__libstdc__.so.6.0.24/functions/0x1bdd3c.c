@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001bdc60。
 // rea decompile_all
 // name: std::_Rb_tree_rotate_left
 // address: 0x1bdd3c

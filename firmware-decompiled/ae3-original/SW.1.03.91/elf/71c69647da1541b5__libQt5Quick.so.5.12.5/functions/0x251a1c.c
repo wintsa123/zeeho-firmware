@@ -1,3 +1,4 @@
+// 功能：构造 QQuickOpacityAnimatorJob 对象。
 // rea decompile_all
 // name: QQuickOpacityAnimatorJob::QQuickOpacityAnimatorJob
 // address: 0x251a1c

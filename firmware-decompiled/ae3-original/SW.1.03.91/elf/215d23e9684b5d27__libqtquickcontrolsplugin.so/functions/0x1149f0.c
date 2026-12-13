@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::erase。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::erase
 // address: 0x1149f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::wait。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::wait
 // address: 0x106640

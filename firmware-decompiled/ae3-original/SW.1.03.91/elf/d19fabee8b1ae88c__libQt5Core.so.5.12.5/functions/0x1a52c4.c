@@ -1,3 +1,4 @@
+// 功能：QThread：设置 TerminationEnabled。
 // rea decompile_all
 // name: QThread::setTerminationEnabled
 // address: 0x1a52c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、CRYPTO_free_ex_data 的调用。
 // rea decompile_all
 // name: FUN_00210674
 // address: 0x210674

@@ -1,3 +1,4 @@
+// 功能：QUrl：判断是否为 ParentOf。
 // rea decompile_all
 // name: QUrl::isParentOf
 // address: 0x26c2d0

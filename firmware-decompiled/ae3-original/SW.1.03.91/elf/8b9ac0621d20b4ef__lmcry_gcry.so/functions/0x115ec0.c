@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propDestruct，不传入参数。
 // rea decompile_all
 // name: propDestruct
 // address: 0x115ec0

@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Authority。
 // rea decompile_all
 // name: QUrl::setAuthority
 // address: 0x18a860

@@ -1,3 +1,4 @@
+// 功能：调用 CalcAviChunkAudioFrameNum 并返回其结果。
 // rea decompile_all
 // name: CalcAviChunkAudioFrameNum
 // address: 0x10dd40

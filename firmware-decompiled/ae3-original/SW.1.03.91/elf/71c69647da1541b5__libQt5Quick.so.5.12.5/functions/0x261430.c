@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometryNode::setInheritedOpacity 的调用。
 // rea decompile_all
 // name: QSGNodeUpdater::enterGeometryNode
 // address: 0x261430

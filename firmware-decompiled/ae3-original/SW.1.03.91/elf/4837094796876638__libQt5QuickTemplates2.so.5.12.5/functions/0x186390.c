@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: QQuickRangeSliderNode::value
 // address: 0x186390

@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回起始迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>>::begin
 // address: 0x162ef0

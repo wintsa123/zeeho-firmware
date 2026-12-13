@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_get_order 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_get_order
 // address: 0x199480

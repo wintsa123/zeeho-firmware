@@ -1,3 +1,4 @@
+// 功能：销毁 AEvent。
 // rea decompile_all
 // name: destroyAEvent
 // address: 0x2b4b08

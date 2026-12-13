@@ -1,3 +1,4 @@
+// 功能：deque：返回尾后迭代器。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::end
 // address: 0x2223a0

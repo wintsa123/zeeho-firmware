@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::audio::AudioEffectRpcRequestHandler>::shared_ptr<std::allocator<mmi::audio::AudioEffectRpcRequestHandler>,mmi::audio::AudioEffectService*>
 // address: 0x1b4c50

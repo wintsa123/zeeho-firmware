@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elideModeChanged，不传入参数。
 // rea decompile_all
 // name: QQuickText::elideModeChanged
 // address: 0x20f7f0

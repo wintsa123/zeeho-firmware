@@ -1,3 +1,4 @@
+// 功能：__aligned_membuf：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_membuf<std::pair<int_const,mmi::upgrade::PackageFileInfo>>::_M_ptr
 // address: 0x2b6dfc

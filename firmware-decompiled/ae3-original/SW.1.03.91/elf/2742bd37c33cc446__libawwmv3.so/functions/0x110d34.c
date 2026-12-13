@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1HwGetBits、Vc1HwLookBits 的调用。
 // rea decompile_all
 // name: Vc1DecBitPlaneNorm2Bits
 // address: 0x110d34

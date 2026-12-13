@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positions，不传入参数。
 // rea decompile_all
 // name: QGlyphRun::positions
 // address: 0x1dfcc0

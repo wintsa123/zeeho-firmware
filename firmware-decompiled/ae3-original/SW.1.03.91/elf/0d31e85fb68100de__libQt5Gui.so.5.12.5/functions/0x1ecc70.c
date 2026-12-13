@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_scrollRectInImage。
 // rea decompile_all
 // name: qt_scrollRectInImage
 // address: 0x1ecc70

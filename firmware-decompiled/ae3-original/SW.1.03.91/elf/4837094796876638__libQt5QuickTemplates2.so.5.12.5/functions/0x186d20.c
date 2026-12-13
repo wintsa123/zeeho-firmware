@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnchors::left。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnchors::left
 // address: 0x186d20

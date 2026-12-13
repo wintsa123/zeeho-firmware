@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00210d8c。
 // rea decompile_all
 // name: z_gzopen
 // address: 0x211060

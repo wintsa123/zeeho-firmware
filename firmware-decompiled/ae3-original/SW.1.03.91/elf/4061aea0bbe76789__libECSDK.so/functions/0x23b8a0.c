@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 SupportH264IFrame。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isSupportH264IFrame
 // address: 0x23b8a0

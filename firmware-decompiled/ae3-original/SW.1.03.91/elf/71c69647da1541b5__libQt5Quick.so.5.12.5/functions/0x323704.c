@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 contentHeightChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::contentHeightChanged
 // address: 0x323704

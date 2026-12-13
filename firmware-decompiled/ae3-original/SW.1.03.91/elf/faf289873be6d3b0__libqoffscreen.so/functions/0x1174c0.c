@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::standardButtonText。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::standardButtonText
 // address: 0x1174c0

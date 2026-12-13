@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::toTime。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::toTime
 // address: 0x1acdd0

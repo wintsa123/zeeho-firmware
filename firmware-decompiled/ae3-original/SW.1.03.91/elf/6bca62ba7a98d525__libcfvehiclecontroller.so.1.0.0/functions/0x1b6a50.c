@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::onCPProperty
 // address: 0x1b6a50

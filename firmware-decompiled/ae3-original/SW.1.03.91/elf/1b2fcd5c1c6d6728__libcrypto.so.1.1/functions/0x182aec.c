@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: ASN1_STRING_type_new
 // address: 0x182aec

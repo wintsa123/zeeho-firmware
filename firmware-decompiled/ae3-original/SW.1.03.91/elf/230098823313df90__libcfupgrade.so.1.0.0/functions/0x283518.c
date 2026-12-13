@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Reset::_Reset、_M_get_result 的调用。
 // rea decompile_all
 // name: std::future<void>::get
 // address: 0x283518

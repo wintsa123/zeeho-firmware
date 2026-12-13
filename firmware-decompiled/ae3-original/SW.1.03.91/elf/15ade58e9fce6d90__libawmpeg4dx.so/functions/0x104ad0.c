@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Divx311GetPicSize。
 // rea decompile_all
 // name: Mp4Divx311GetPicSize
 // address: 0x104ad0

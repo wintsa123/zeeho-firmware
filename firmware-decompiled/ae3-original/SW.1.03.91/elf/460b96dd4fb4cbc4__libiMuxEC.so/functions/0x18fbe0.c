@@ -1,3 +1,4 @@
+// 功能：将调用转交给 swapPayload。
 // rea decompile_all
 // name: Json::Value::swapPayload
 // address: 0x18fbe0

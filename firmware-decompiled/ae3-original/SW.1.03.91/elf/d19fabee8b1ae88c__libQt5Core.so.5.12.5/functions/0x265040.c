@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x100) 的值。
 // rea decompile_all
 // name: QTemporaryFile::autoRemove
 // address: 0x265040

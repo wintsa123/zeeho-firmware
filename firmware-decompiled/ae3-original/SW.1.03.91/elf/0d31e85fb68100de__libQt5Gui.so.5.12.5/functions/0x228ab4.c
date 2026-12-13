@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 KeyboardInputInterval。
 // rea decompile_all
 // name: QStyleHints::setKeyboardInputInterval
 // address: 0x228ab4

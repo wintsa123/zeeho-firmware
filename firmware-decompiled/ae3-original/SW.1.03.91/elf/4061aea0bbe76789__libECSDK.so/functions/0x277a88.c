@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf8uprcodepoint 的调用。
 // rea decompile_all
 // name: utf8islower
 // address: 0x277a88

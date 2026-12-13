@@ -1,3 +1,4 @@
+// 功能：调用 sdk_log_print 并返回其结果。
 // rea decompile_all
 // name: sdk_log_print
 // address: 0x101b30

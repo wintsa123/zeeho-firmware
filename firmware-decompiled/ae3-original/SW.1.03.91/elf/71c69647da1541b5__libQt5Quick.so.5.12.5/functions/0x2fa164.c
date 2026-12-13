@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 VAlign。
 // rea decompile_all
 // name: QQuickText::setVAlign
 // address: 0x2fa164

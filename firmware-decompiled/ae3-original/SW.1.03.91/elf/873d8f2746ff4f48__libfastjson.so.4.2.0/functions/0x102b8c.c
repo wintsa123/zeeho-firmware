@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: fjson_object_get_type
 // address: 0x102b8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_chinese_ch，不传入参数。
 // rea decompile_all
 // name: is_chinese_ch
 // address: 0x23a830

@@ -1,3 +1,4 @@
+// 功能：转换 ValueToElement。
 // rea decompile_all
 // name: convertValueToElement<bool>
 // address: 0x1b0480

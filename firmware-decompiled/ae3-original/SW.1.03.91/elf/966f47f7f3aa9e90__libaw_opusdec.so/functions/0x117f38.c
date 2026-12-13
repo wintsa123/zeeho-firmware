@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_repacketizer_init、memmove 的调用。
 // rea decompile_all
 // name: opus_packet_pad
 // address: 0x117f38

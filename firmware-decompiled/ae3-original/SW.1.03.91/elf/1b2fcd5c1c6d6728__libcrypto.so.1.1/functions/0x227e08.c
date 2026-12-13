@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0xf8 处的字段。
 // rea decompile_all
 // name: EVP_PKEY_meth_set_digest_custom
 // address: 0x227e08

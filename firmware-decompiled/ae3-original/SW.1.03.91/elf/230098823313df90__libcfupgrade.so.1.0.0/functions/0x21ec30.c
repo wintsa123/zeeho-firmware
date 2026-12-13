@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCommControlMsg。
 // rea decompile_all
 // name: UDSDevice::getCommControlMsg
 // address: 0x21ec30

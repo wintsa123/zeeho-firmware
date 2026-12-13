@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_memdup 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_alpn_protos
 // address: 0x132e10

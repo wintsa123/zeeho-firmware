@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockForRead。
 // rea decompile_all
 // name: QReadWriteLock::lockForRead
 // address: 0x18d030

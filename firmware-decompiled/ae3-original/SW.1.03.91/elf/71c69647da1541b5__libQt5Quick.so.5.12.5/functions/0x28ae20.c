@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 SpriteNode。
 // rea decompile_all
 // name: QSGDefaultContext::createSpriteNode
 // address: 0x28ae20

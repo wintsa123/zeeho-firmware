@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_init 并返回其结果。
 // rea decompile_all
 // name: ENGINE_init
 // address: 0x1995f0

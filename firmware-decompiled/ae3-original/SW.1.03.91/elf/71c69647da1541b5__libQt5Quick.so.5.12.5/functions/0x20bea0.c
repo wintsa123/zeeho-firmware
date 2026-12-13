@@ -1,3 +1,4 @@
+// 功能：QQuickSpriteEngine：启动 AssemblingImage。
 // rea decompile_all
 // name: QQuickSpriteEngine::startAssemblingImage
 // address: 0x20bea0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unique_lock、allocator 的调用。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::postAndAwaitResponse
 // address: 0x147df8

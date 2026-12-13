@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::weatherNotificationIdChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00628344
 // address: 0x628344

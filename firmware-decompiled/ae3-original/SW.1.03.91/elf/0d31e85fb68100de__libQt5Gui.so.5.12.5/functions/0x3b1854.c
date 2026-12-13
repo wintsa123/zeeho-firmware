@@ -1,3 +1,4 @@
+// 功能：QOpenGLCustomShaderStage：移除 FromPainter。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::removeFromPainter
 // address: 0x3b1854

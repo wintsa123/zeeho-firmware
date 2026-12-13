@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 this 偏移 0x88 处的字段。
 // rea decompile_all
 // name: QQuickAnimatorJob::initialize
 // address: 0x251328

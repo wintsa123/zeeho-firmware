@@ -1,3 +1,4 @@
+// 功能：QAbstractProxyModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QAbstractProxyModel::metaObject
 // address: 0x2acbb4

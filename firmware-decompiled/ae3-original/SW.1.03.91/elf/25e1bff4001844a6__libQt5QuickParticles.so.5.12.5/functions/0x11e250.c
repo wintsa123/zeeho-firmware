@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterial::compare。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterial::compare
 // address: 0x11e250

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_queue_msg_set_hook，不传入参数。
 // rea decompile_all
 // name: nfnl_queue_msg_set_hook
 // address: 0x1083d0

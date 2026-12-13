@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtPlayItemCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtPlayItemCmdSend
 // address: 0x23ba30

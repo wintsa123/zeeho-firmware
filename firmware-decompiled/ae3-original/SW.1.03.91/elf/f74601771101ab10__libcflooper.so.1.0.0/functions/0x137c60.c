@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>,false,false>::_Node_iterator
 // address: 0x137c60

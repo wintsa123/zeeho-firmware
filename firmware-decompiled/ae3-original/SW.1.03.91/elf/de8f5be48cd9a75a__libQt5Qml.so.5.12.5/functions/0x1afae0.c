@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finalize。
 // rea decompile_all
 // name: QQmlObjectCreator::finalize
 // address: 0x1afae0

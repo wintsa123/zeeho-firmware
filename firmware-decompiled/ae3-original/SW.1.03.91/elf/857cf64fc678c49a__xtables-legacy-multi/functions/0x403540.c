@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_set_policy。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_set_policy
 // address: 0x403540

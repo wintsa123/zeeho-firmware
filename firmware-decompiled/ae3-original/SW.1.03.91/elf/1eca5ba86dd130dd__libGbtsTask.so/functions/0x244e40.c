@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Start_WatchDog_Thread，不传入参数。
 // rea decompile_all
 // name: Start_WatchDog_Thread
 // address: 0x244e40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_pow2，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_pow2
 // address: 0x1034b0

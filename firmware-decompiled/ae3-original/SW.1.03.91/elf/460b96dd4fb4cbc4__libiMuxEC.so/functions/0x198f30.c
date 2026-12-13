@@ -1,3 +1,4 @@
+// 功能：调用 EVP_aes_128_gcm 并返回其结果。
 // rea decompile_all
 // name: EVP_aes_128_gcm
 // address: 0x198f30

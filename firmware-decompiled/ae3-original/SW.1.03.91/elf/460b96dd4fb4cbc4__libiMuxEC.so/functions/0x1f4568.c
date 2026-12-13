@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_rbio、BIO_find_type 的调用。
 // rea decompile_all
 // name: SSL_get_rfd
 // address: 0x1f4568

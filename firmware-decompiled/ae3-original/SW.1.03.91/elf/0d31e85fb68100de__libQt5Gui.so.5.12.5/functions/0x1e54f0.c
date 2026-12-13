@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：设置 Top。
 // rea decompile_all
 // name: QDoubleValidator::setTop
 // address: 0x1e54f0

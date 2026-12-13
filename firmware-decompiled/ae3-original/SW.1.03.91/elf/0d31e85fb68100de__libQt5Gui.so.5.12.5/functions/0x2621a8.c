@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0026219c。
 // rea decompile_all
 // name: QMovie::jumpToNextFrame
 // address: 0x2621a8

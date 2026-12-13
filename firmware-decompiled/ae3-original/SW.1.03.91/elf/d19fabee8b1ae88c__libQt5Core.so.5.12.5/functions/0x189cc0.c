@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dateTimeFormat，不传入参数。
 // rea decompile_all
 // name: QLocale::dateTimeFormat
 // address: 0x189cc0

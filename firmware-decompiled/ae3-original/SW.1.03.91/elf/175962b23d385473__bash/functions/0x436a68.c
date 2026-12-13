@@ -1,3 +1,4 @@
+// 功能：将调用转交给 report_error。
 // rea decompile_all
 // name: err_readonly
 // address: 0x436a68

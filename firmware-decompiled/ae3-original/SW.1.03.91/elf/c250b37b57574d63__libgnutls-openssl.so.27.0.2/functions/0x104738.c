@@ -1,3 +1,4 @@
+// 功能：读取 stat_atime_ns。
 // rea decompile_all
 // name: get_stat_atime_ns
 // address: 0x104738

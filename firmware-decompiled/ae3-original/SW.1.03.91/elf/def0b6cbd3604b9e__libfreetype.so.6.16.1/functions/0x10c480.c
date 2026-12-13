@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_get_error_ptr。
 // rea decompile_all
 // name: <EXTERNAL>::png_get_error_ptr
 // address: 0x10c480

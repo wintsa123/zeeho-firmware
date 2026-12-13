@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStandardItem::child。
 // rea decompile_all
 // name: QStandardItemModel::item
 // address: 0x3c1d4c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_finish。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_finish
 // address: 0x41c9e0

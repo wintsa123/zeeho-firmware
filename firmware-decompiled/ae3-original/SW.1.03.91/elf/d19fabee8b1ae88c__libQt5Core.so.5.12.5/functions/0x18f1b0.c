@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapped。
 // rea decompile_all
 // name: QSignalMapper::mapped
 // address: 0x18f1b0

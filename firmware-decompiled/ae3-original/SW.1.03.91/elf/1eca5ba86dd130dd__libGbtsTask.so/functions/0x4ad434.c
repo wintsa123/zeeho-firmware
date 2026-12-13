@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSdUpdateDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtSdUpdateDeviceReqDes
 // address: 0x4ad434

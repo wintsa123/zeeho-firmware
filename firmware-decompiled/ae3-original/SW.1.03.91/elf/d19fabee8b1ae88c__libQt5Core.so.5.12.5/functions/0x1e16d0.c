@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QByteArray::setNum。
 // rea decompile_all
 // name: FUN_001e16d0
 // address: 0x1e16d0

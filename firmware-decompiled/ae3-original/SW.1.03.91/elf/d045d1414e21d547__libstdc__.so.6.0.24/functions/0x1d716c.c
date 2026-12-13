@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<__gnu_debug::_Safe_iterator_base*>
 // address: 0x1d716c

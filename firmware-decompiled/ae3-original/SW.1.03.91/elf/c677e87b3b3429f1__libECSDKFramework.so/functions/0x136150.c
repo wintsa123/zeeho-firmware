@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::condition_variable::wait。
 // rea decompile_all
 // name: <EXTERNAL>::std::condition_variable::wait
 // address: 0x136150

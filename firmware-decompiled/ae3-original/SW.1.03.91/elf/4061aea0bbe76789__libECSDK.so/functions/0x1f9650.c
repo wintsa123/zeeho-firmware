@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 CarStatus。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendCarStatus
 // address: 0x1f9650

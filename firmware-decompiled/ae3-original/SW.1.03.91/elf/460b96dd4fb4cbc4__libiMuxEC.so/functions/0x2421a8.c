@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_DecryptFinal_ex、EVP_EncryptFinal_ex 的调用。
 // rea decompile_all
 // name: EVP_CipherFinal_ex
 // address: 0x2421a8

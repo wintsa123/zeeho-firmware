@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_phy_alloc_mapping_put 的调用。
 // rea decompile_all
 // name: FUN_00112370
 // address: 0x112370

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 H264DecoderDecodeSbmFrame、H264DecoderDecodeSbmStream 的调用。
 // rea decompile_all
 // name: H264DecoderDecode
 // address: 0x117674

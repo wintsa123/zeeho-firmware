@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessageAMphandle 的调用。
 // rea decompile_all
 // name: LYM_Set_BT_Version_CFM
 // address: 0x4cf7a4

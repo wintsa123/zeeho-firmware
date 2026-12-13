@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetSyncFirstPictureFlag 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetSyncFirstPictureFlag
 // address: 0x107810

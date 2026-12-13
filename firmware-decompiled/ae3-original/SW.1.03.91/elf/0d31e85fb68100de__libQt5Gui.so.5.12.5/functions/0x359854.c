@@ -1,3 +1,4 @@
+// 功能：QPen：设置 颜色。
 // rea decompile_all
 // name: QPen::setColor
 // address: 0x359854

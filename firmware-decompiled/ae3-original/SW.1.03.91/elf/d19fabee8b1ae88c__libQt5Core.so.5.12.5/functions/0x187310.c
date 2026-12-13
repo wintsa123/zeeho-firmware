@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Stored。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setStored
 // address: 0x187310

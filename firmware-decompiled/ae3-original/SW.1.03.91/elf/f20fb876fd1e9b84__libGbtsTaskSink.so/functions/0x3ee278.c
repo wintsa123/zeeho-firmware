@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmConnectAcceptCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmWriteScanEnableCompleteSwitch
 // address: 0x3ee278

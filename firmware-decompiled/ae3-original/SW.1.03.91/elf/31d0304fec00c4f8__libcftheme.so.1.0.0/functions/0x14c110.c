@@ -1,3 +1,4 @@
+// 功能：构造 IThemeManager 对象。
 // rea decompile_all
 // name: mmi::theme::IThemeManager::IThemeManager
 // address: 0x14c110

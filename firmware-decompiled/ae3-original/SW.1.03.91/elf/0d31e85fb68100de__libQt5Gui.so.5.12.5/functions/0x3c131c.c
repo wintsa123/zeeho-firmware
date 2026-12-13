@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 启用状态。
 // rea decompile_all
 // name: QStandardItem::setEnabled
 // address: 0x3c131c

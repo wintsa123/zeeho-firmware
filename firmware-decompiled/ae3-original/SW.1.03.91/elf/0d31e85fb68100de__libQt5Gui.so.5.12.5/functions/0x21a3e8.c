@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Pos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setPos
 // address: 0x21a3e8

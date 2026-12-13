@@ -1,3 +1,4 @@
+// 功能：显示 InterlacedPicture。
 // rea decompile_all
 // name: showInterlacedPicture
 // address: 0x123a94

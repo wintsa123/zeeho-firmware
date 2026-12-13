@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapFromGlobal。
 // rea decompile_all
 // name: QWindow::mapFromGlobal
 // address: 0x1e8cb0

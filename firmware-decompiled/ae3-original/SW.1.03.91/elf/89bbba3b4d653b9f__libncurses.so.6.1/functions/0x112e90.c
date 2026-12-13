@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_wintouched，不传入参数。
 // rea decompile_all
 // name: is_wintouched
 // address: 0x112e90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_NAME_ENTRY_get_data。
 // rea decompile_all
 // name: <EXTERNAL>::X509_NAME_ENTRY_get_data
 // address: 0x1094c0

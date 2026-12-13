@@ -1,3 +1,4 @@
+// 功能：调用 Vc1GetEmptyFrameBuffer 并返回其结果。
 // rea decompile_all
 // name: Vc1GetEmptyFrameBuffer
 // address: 0x102730

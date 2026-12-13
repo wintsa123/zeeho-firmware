@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpsAbortInd 消息。
 // rea decompile_all
 // name: CsrBtOpsAbortIndSer
 // address: 0x4a1528

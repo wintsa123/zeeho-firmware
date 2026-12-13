@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mixer_ctl_get_enum_string
 // address: 0x402f78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 history_list、history_get 的调用。
 // rea decompile_all
 // name: bash_delete_last_history
 // address: 0x456b58

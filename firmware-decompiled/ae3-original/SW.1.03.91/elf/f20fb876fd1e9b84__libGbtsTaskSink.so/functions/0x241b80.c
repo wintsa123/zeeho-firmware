@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciWritePageScanActivityCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWritePageScanActivityCompleteHandler
 // address: 0x241b80

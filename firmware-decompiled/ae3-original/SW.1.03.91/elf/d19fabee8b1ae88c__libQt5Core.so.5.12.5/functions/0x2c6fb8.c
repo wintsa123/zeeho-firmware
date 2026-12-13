@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDeadlineTimer::remainingTime。
 // rea decompile_all
 // name: FUN_002c6fb8
 // address: 0x2c6fb8

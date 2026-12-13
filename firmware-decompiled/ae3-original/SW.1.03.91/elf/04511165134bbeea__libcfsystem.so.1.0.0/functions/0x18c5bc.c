@@ -1,3 +1,4 @@
+// 功能：SystemManager：设置 SystemSettings。
 // rea decompile_all
 // name: mmi::system::SystemManager::setSystemSettings
 // address: 0x18c5bc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002be28c。
 // rea decompile_all
 // name: QQuickItem::transformOrigin
 // address: 0x2b0e30

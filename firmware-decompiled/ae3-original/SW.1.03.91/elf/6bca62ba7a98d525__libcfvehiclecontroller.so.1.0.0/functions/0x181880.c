@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DrivingRecordCardFormatSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDrivingRecordCardFormatSettingChanged
 // address: 0x181880

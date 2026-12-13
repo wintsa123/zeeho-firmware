@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::writingSystemsFromTrueTypeBits。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::writingSystemsFromTrueTypeBits
 // address: 0x11c650

@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Stretch。
 // rea decompile_all
 // name: QFont::setStretch
 // address: 0x26db18

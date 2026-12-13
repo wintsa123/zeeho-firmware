@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SIFDevice 日志“message length is too short”。
 // rea decompile_all
 // name: SIFDevice::unpackMessage
 // address: 0x2d71cc

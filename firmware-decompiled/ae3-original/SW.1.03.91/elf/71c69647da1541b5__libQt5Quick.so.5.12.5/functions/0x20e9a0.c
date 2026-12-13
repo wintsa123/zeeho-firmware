@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stopped。
 // rea decompile_all
 // name: QQuickAbstractAnimation::stopped
 // address: 0x20e9a0

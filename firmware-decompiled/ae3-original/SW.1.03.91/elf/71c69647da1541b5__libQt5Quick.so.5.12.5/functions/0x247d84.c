@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTextureFactory 对象。
 // rea decompile_all
 // name: QQuickTextureFactory::QQuickTextureFactory
 // address: 0x247d84

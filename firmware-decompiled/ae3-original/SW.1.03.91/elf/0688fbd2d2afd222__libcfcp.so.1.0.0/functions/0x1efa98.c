@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::_Tuple_impl<1ul,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>>&>
 // address: 0x1efa98

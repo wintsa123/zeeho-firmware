@@ -1,3 +1,4 @@
+// 功能：构造 NetRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::net::NetRpcRequestHandler::NetRpcRequestHandler
 // address: 0x167690

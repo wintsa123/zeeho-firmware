@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowQmlImpl::classBegin 的调用。
 // rea decompile_all
 // name: QQuickApplicationWindow::classBegin
 // address: 0x191f1c

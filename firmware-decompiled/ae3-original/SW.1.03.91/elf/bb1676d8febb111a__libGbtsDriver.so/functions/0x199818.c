@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、syscall 的调用。
 // rea decompile_all
 // name: CsrUartDrvRtsSet
 // address: 0x199818

@@ -1,3 +1,4 @@
+// 功能：QSGRenderer：添加 NodesToPreprocess。
 // rea decompile_all
 // name: QSGRenderer::addNodesToPreprocess
 // address: 0x206860

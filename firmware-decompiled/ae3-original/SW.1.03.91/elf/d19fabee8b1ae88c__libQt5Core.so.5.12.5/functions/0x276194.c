@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0029184c。
 // rea decompile_all
 // name: QFSFileEngine::handle
 // address: 0x276194

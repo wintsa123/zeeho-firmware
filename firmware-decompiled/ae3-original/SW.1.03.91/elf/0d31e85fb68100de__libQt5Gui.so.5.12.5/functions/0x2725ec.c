@@ -1,3 +1,4 @@
+// 功能：QFontEngine：读取 CMap。
 // rea decompile_all
 // name: QFontEngine::getCMap
 // address: 0x2725ec

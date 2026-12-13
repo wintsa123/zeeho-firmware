@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMatrix::QMatrix 的调用。
 // rea decompile_all
 // name: QMatrix4x4::toAffine
 // address: 0x395a4c

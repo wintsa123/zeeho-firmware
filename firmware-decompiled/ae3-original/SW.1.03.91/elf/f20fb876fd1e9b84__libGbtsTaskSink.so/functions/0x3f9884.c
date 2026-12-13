@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003f8a5c。
 // rea decompile_all
 // name: CsrBtCmDmSyncDisconnectIndHandler
 // address: 0x3f9884

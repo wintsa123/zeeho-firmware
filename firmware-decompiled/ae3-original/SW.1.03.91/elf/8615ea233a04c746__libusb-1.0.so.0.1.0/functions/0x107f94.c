@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_init 并返回其结果。
 // rea decompile_all
 // name: FUN_00107f94
 // address: 0x107f94

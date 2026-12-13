@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：显示 BlackMask。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::showBlackMask
 // address: 0x145820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、std::__throw_out_of_range 的调用。
 // rea decompile_all
 // name: FUN_005c0204
 // address: 0x5c0204

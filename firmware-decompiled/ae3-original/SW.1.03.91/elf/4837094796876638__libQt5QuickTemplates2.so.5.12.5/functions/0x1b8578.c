@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPopup 的x 坐标。
 // rea decompile_all
 // name: QQuickPopup::x
 // address: 0x1b8578

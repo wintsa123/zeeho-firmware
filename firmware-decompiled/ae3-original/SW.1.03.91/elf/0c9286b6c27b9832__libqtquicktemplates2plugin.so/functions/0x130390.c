@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::qt_metacall
 // address: 0x130390

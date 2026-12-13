@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 ListenerUpdate 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onListenerUpdate
 // address: 0x198fa0

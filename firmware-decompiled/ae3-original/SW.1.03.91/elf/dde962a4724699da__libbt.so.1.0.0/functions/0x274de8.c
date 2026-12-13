@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>>::destroy<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>
 // address: 0x274de8

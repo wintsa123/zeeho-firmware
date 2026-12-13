@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hwd_other_screen、ioctl 的调用。
 // rea decompile_all
 // name: android::HwDisplay::hwd_screen1_init
 // address: 0x102f7c

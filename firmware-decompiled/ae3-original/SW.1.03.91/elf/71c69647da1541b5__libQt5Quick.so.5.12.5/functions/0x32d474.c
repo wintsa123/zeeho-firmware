@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlEngine::rootContext 的调用。
 // rea decompile_all
 // name: QQuickView::rootContext
 // address: 0x32d474

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_get_bus_number。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_get_bus_number
 // address: 0x1e85a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IonPhy2vir、SunxiMemGetVirtualAddressCpu 的调用。
 // rea decompile_all
 // name: allocPhy2vir
 // address: 0x101808

@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：判断是否为 Vertical。
 // rea decompile_all
 // name: QQuickSlider::isVertical
 // address: 0x1c4980

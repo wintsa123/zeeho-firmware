@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x71) >> 3 & 7 的值。
 // rea decompile_all
 // name: QSGTexture::anisotropyLevel
 // address: 0x271054

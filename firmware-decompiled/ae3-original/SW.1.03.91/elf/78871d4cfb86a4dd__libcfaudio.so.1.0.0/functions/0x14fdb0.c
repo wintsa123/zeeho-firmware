@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<int_const,std::pair<bool,int>>
 // address: 0x14fdb0

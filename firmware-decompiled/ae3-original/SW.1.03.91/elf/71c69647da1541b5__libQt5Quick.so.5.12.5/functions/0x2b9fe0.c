@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：添加 PointerHandler。
 // rea decompile_all
 // name: QQuickItemPrivate::addPointerHandler
 // address: 0x2b9fe0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmEirUpdateManufacturerDataReq 消息。
 // rea decompile_all
 // name: CsrBtCmEirUpdateManufacturerDataReqSer
 // address: 0x4319cc

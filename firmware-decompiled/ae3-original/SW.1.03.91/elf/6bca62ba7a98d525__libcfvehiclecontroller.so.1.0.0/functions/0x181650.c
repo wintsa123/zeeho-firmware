@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 EmergeDrvState。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleEmergeDrvState
 // address: 0x181650

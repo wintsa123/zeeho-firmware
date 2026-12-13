@@ -1,3 +1,4 @@
+// 功能：创建线程。
 // rea decompile_all
 // name: pthread_create
 // address: 0x1071b8

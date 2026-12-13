@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toInt。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toInt
 // address: 0x103300

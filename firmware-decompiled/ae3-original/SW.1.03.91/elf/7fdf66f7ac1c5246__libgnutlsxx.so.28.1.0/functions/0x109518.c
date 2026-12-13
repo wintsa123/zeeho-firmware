@@ -1,3 +1,4 @@
+// 功能：session：设置 private_extensions。
 // rea decompile_all
 // name: gnutls::session::set_private_extensions
 // address: 0x109518

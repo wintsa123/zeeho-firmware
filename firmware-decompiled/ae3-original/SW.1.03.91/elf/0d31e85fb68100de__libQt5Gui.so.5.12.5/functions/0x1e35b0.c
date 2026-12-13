@@ -1,3 +1,4 @@
+// 功能：构造 QAccessibleApplication 对象。
 // rea decompile_all
 // name: QAccessibleApplication::QAccessibleApplication
 // address: 0x1e35b0

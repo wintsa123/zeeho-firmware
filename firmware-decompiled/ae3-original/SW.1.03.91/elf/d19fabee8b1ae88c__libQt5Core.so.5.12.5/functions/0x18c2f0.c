@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemsMoved，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::itemsMoved
 // address: 0x18c2f0

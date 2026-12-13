@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alarm 的调用。
 // rea decompile_all
 // name: FUN_0040abc4
 // address: 0x40abc4

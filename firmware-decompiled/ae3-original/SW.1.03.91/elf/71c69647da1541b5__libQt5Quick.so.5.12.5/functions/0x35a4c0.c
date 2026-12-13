@@ -1,3 +1,4 @@
+// 功能：QQuickViewSection：设置 LabelPositioning。
 // rea decompile_all
 // name: QQuickViewSection::setLabelPositioning
 // address: 0x35a4c0

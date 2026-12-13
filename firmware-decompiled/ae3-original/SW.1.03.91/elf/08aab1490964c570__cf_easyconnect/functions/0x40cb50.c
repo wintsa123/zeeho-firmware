@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECSDKFrameWork::ECSDKAPPManager::getInstance。
 // rea decompile_all
 // name: <EXTERNAL>::ECSDKFrameWork::ECSDKAPPManager::getInstance
 // address: 0x40cb50

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPageIndicator 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickPageIndicator::countChanged
 // address: 0x1e0a98

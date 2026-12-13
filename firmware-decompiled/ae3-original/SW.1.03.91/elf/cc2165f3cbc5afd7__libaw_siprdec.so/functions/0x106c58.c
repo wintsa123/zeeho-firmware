@@ -1,3 +1,4 @@
+// 功能：初始化 agc。
 // rea decompile_all
 // name: init_agc
 // address: 0x106c58

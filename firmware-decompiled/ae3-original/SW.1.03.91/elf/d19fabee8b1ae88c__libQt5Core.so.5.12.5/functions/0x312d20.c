@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：设置 Array。
 // rea decompile_all
 // name: QJsonDocument::setArray
 // address: 0x312d20

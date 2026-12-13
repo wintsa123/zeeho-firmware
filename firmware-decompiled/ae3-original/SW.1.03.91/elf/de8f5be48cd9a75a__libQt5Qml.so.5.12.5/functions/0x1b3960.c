@@ -1,3 +1,4 @@
+// 功能：将调用转交给 variableDeclarationList。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::variableDeclarationList
 // address: 0x1b3960

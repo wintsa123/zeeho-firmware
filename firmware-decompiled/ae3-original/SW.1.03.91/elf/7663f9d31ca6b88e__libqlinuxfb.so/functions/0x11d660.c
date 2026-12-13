@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHashData::nextNode。
 // rea decompile_all
 // name: <EXTERNAL>::QHashData::nextNode
 // address: 0x11d660

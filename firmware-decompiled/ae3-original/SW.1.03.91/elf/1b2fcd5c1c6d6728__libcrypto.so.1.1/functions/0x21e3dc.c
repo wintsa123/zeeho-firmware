@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002eebb0 的值。
 // rea decompile_all
 // name: EVP_des_ede3_wrap
 // address: 0x21e3dc

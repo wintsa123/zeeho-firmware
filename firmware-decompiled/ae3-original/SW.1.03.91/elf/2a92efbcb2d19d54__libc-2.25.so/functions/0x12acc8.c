@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2->__ctype_b[param_1] & 0x200 的值。
 // rea decompile_all
 // name: islower_l
 // address: 0x12acc8

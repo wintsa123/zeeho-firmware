@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::indexOfProperty、QMetaObject::property 的调用。
 // rea decompile_all
 // name: QObject::property
 // address: 0x2e3678

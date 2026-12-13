@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、nettle_pkcs1_rsa_sha512_encode 的调用。
 // rea decompile_all
 // name: nettle_rsa_sha512_sign_tr
 // address: 0x10cf18

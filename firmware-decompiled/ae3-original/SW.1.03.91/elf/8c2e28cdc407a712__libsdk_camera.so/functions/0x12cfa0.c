@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：启动 Preview_d。
 // rea decompile_all
 // name: android::V4L2CameraDevice::startPreview_d
 // address: 0x12cfa0

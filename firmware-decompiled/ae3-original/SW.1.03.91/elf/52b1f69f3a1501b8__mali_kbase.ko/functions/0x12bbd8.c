@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、regulator_set_voltage 的调用。
 // rea decompile_all
 // name: sunxi_chang_freq_safe
 // address: 0x12bbd8

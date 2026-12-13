@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 isShowOffChagePageChanged 信号。
 // rea decompile_all
 // name: ChargeData::isShowOffChagePageChanged
 // address: 0x6c26d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::createPlatformIntegration。
 // rea decompile_all
 // name: FUN_0020d8f0
 // address: 0x20d8f0

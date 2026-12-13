@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject 的调用。
 // rea decompile_all
 // name: FUN_00332f78
 // address: 0x332f78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AW_MULSHIFT32、AW_FASTABS 的调用。
 // rea decompile_all
 // name: IMDCT
 // address: 0x1076d0

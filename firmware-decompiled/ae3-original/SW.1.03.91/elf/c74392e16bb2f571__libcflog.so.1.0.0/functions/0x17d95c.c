@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::log::HttpClient*,std::default_delete<mmi::log::HttpClient>>::_Tuple_impl
 // address: 0x17d95c

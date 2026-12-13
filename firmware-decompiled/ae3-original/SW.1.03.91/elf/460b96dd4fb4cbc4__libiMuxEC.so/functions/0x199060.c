@@ -1,3 +1,4 @@
+// 功能：调用 X509_CRL_add_ext 并返回其结果。
 // rea decompile_all
 // name: X509_CRL_add_ext
 // address: 0x199060

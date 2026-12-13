@@ -1,3 +1,4 @@
+// 功能：构造 QSimpleDrag 对象。
 // rea decompile_all
 // name: QSimpleDrag::QSimpleDrag
 // address: 0x1eede0

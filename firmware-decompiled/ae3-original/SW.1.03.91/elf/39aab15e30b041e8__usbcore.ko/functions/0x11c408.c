@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、blocking_notifier_call_chain 的调用。
 // rea decompile_all
 // name: usb_notify_remove_bus
 // address: 0x11c408

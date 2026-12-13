@@ -1,3 +1,4 @@
+// 功能：构造 error_category 对象。
 // rea decompile_all
 // name: std::error_category::error_category
 // address: 0x19ddfc

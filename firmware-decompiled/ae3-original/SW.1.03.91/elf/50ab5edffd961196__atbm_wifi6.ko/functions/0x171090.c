@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcpy 的调用。
 // rea decompile_all
 // name: atbm_internat_cmd_get_cfg_txpower
 // address: 0x171090

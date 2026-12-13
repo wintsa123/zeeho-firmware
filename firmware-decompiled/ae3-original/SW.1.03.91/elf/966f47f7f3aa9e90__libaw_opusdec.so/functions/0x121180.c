@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x10000 写入 param_1 偏移 0x10a8 处的操作。
 // rea decompile_all
 // name: silk_PLC_Reset
 // address: 0x121180

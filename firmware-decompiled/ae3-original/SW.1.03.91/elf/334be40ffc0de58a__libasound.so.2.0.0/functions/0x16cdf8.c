@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_area_silence 的调用。
 // rea decompile_all
 // name: FUN_0016cdf8
 // address: 0x16cdf8

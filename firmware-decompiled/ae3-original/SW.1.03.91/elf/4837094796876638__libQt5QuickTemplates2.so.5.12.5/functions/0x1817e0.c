@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push。
 // rea decompile_all
 // name: QQuickStackView::push
 // address: 0x1817e0

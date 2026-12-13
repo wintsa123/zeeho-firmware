@@ -1,3 +1,4 @@
+// 功能：写入 device_cgmm_by_addr。
 // rea decompile_all
 // name: write_device_cgmm_by_addr
 // address: 0x2382d0

@@ -1,3 +1,4 @@
+// 功能：cancellation_slot：判断是否为 connected。
 // rea decompile_all
 // name: asio::cancellation_slot::is_connected
 // address: 0x2065ac

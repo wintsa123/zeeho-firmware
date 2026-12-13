@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_out_of_range_fmt 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_GetElemContent[abi:cxx11]
 // address: 0x3107b0

@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::twiceFaultTitleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00626d60
 // address: 0x626d60

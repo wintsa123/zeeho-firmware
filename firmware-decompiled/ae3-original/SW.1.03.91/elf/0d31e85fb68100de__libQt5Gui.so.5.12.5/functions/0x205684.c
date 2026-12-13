@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 applicationDisplayNameChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::applicationDisplayNameChanged
 // address: 0x205684

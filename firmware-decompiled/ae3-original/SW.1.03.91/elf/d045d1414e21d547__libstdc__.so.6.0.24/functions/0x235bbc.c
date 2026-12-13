@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::size、__cxx11::string::data 的调用。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::_M_stringbuf_init
 // address: 0x235bbc

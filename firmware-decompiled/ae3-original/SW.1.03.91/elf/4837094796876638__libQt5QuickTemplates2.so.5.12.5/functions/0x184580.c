@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：移除 Button。
 // rea decompile_all
 // name: QQuickButtonGroup::removeButton
 // address: 0x184580

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pseudoClass。
 // rea decompile_all
 // name: QCss::Selector::pseudoClass
 // address: 0x1ec2b0

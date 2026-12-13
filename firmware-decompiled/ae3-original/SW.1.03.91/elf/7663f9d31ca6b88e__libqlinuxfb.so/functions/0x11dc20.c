@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFile::exists。
 // rea decompile_all
 // name: <EXTERNAL>::QFile::exists
 // address: 0x11dc20

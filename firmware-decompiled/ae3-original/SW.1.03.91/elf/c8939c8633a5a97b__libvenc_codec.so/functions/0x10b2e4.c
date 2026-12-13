@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IspCreate、CdcGetConfigParamterInt 的调用。
 // rea decompile_all
 // name: EncIspCreate
 // address: 0x10b2e4

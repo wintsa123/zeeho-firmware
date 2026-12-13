@@ -1,3 +1,4 @@
+// 功能：_Setter：执行函数调用运算。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_Setter<bool,bool&&>::operator()
 // address: 0x2874b4

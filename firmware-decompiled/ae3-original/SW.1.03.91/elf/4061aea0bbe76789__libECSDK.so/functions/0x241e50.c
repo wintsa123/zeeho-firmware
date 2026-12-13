@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：处理 CustomDataCheckTimeout 事件。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::onCustomDataCheckTimeout
 // address: 0x241e50

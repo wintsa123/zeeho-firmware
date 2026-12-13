@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reset。
 // rea decompile_all
 // name: std::_Rb_tree_header::_M_reset
 // address: 0x14a530

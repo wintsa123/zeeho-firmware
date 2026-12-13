@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glCreateProgram。
 // rea decompile_all
 // name: <EXTERNAL>::glCreateProgram
 // address: 0x101f60

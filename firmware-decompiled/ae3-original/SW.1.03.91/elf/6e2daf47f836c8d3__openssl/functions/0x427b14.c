@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、PEM_read_bio_DHparams 的调用。
 // rea decompile_all
 // name: FUN_00427b14
 // address: 0x427b14

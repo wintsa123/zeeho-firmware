@@ -1,3 +1,4 @@
+// 功能：session：设置 transport_pull_function。
 // rea decompile_all
 // name: gnutls::session::set_transport_pull_function
 // address: 0x1096ac

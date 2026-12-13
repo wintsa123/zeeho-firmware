@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomChanged。
 // rea decompile_all
 // name: QDoubleValidator::bottomChanged
 // address: 0x1ed650

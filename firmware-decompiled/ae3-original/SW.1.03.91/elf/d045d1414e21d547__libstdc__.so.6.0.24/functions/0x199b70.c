@@ -1,3 +1,4 @@
+// 功能：wstring：设置字符串有效长度。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_set_length
 // address: 0x199b70

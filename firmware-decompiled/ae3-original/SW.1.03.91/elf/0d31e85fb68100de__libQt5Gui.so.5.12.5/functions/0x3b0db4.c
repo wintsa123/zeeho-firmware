@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x30 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glColorMask
 // address: 0x3b0db4

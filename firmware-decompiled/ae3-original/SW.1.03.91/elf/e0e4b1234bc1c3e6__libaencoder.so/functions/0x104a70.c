@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mdct_sub48，不传入参数。
 // rea decompile_all
 // name: mdct_sub48
 // address: 0x104a70

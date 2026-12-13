@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMatrix4x4::rotate。
 // rea decompile_all
 // name: FUN_00393f5c
 // address: 0x393f5c

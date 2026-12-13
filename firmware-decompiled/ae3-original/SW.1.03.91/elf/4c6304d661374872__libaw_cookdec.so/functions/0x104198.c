@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioCOOKrm_unpack32
 // address: 0x104198

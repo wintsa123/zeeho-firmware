@@ -1,3 +1,4 @@
+// 功能：dvr_factory：设置 WaterMarkMultiple。
 // rea decompile_all
 // name: dvr_factory::setWaterMarkMultiple
 // address: 0x14cf8c

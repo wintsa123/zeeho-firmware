@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、Send_SDP_Message 的调用。
 // rea decompile_all
 // name: SDS_Config_Request
 // address: 0x4b7e70

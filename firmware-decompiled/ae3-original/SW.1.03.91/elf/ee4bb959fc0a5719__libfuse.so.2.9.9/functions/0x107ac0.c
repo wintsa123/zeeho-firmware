@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_dirent_size，不传入参数。
 // rea decompile_all
 // name: fuse_dirent_size
 // address: 0x107ac0

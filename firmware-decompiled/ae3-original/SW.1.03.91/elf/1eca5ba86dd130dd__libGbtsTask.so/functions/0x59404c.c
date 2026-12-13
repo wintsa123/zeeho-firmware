@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint16、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtHoghProcessWriteConfirm
 // address: 0x59404c

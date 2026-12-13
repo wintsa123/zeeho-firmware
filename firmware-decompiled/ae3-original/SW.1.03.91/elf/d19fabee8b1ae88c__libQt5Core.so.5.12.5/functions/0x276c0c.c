@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 processOpenModeFlags、QAbstractFileEngine::setError 的调用。
 // rea decompile_all
 // name: QFSFileEngine::open
 // address: 0x276c0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_params_get、check_param 的调用。
 // rea decompile_all
 // name: sample_is_playable
 // address: 0x4017ec

@@ -1,3 +1,4 @@
+// 功能：构造 const_buffer 对象。
 // rea decompile_all
 // name: asio::const_buffer::const_buffer
 // address: 0x20a930

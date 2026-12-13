@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlContext::engine、QQmlAdaptorModel::rowCount 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::componentComplete
 // address: 0x34fa74

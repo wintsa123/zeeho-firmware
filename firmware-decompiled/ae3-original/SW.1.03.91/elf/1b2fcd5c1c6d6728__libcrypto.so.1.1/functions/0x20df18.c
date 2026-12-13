@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_ASN1_OCTET_STRING、OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: FUN_0020df18
 // address: 0x20df18

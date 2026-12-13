@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uDNS_SetupSearchDomains，不传入参数。
 // rea decompile_all
 // name: uDNS_SetupSearchDomains
 // address: 0x1e86c0

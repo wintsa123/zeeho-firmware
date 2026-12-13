@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、tcgetpgrp 的调用。
 // rea decompile_all
 // name: tcgetsid
 // address: 0x1c1c50

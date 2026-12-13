@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Dark。
 // rea decompile_all
 // name: QQuickPalette::resetDark
 // address: 0x183de0

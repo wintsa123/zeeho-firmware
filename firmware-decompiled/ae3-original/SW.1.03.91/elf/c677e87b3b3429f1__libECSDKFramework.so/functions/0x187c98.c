@@ -1,3 +1,4 @@
+// 功能：构造 ValueIteratorBase 对象。
 // rea decompile_all
 // name: Json::ValueIteratorBase::ValueIteratorBase
 // address: 0x187c98

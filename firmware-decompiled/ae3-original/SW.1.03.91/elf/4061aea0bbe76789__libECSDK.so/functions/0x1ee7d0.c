@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fatal。
 // rea decompile_all
 // name: fatal
 // address: 0x1ee7d0

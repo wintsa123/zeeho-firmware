@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)DAT_0035e8e0 的值。
 // rea decompile_all
 // name: CRYPTO_get_add_lock_callback
 // address: 0x21d8a8

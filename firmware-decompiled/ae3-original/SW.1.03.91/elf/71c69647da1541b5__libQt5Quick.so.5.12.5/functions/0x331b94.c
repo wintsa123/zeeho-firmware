@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve 的调用。
 // rea decompile_all
 // name: FUN_00331b94
 // address: 0x331b94

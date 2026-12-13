@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 invalid_service_owner::invalid_service_owner 的调用。
 // rea decompile_all
 // name: asio::detail::throw_exception<asio::invalid_service_owner>
 // address: 0x20da44

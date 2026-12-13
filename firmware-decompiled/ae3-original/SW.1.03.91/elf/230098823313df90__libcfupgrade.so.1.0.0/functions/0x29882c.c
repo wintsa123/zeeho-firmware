@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus、max_size 的调用。
 // rea decompile_all
 // name: std::vector<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>::_M_check_len
 // address: 0x29882c

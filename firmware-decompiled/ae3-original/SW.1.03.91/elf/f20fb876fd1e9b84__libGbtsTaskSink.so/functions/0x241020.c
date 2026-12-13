@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvSecurityReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvSecurityReqHandler
 // address: 0x241020

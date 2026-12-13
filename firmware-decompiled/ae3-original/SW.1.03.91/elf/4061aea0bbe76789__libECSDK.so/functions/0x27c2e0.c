@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mDNSInterface_setServiceType
 // address: 0x27c2e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::c_str、__nl_langinfo_l 的调用。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::do_open
 // address: 0x1c6458

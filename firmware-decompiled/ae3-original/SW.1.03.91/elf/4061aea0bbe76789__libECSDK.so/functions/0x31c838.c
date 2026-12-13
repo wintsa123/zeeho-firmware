@@ -1,3 +1,4 @@
+// 功能：构造 StatisticsManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::StatisticsManager
 // address: 0x31c838

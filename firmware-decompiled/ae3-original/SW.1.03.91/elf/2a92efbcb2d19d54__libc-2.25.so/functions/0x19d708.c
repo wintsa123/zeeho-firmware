@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setitimer 的调用。
 // rea decompile_all
 // name: alarm
 // address: 0x19d708

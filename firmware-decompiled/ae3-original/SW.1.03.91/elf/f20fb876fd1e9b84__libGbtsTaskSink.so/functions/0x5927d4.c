@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattUtilCreateDbEntryFromUuid16。
 // rea decompile_all
 // name: CsrBtGattUtilCreateSecondaryServiceWith128BitUuid
 // address: 0x5927d4

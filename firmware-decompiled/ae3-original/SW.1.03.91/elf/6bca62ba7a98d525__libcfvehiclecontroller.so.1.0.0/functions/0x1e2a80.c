@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 AbpSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setAbpSetting
 // address: 0x1e2a80

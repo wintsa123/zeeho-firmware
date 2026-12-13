@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_system_category，不传入参数。
 // rea decompile_all
 // name: asio::error::get_system_category
 // address: 0x1eddd0

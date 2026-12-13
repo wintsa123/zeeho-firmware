@@ -1,3 +1,4 @@
+// 功能：构造 QSGDistanceFieldOutlineTextMaterial 对象。
 // rea decompile_all
 // name: QSGDistanceFieldOutlineTextMaterial::QSGDistanceFieldOutlineTextMaterial
 // address: 0x211cf0

@@ -1,3 +1,4 @@
+// 功能：调用 getdelim 并返回其结果。
 // rea decompile_all
 // name: getline
 // address: 0x15d2e0

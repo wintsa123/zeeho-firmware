@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAccessibleAttached::passwordEditChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d3ee0
 // address: 0x1d3ee0

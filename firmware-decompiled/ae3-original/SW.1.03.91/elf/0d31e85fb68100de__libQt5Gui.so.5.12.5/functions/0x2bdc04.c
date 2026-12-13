@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentPrivate::frameAt 的调用。
 // rea decompile_all
 // name: QTextCursor::currentFrame
 // address: 0x2bdc04

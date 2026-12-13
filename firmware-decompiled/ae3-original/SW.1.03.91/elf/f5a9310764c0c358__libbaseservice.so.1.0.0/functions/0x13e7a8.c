@@ -1,3 +1,4 @@
+// 功能：构造 IInputEventListener 对象。
 // rea decompile_all
 // name: mmi::input::IInputEventListener::IInputEventListener
 // address: 0x13e7a8

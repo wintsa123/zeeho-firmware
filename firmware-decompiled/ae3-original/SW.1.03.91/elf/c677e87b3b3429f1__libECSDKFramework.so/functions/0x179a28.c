@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManager::getInstance
 // address: 0x179a28

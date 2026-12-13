@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::windowToItemTransform、QMatrix4x4::QMatrix4x4 的调用。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::touchEventForItem
 // address: 0x2a86f0

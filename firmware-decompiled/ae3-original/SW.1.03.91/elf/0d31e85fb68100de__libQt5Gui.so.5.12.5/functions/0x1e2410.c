@@ -1,3 +1,4 @@
+// 功能：QClipboard：查找 BufferChanged。
 // rea decompile_all
 // name: QClipboard::findBufferChanged
 // address: 0x1e2410

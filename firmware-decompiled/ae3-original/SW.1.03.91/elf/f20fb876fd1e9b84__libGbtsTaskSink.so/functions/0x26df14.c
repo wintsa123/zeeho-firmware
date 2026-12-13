@@ -1,3 +1,4 @@
+// 功能：注册 audio_a2dp_callback。
 // rea decompile_all
 // name: register_audio_a2dp_callback
 // address: 0x26df14

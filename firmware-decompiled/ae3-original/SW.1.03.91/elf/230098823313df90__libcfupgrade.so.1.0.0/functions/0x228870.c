@@ -1,3 +1,4 @@
+// 功能：构造 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<std::__cxx11::string,int,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::unordered_map
 // address: 0x228870

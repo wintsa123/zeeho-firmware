@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::_Rep::_S_create 的调用。
 // rea decompile_all
 // name: FUN_01072f08
 // address: 0x1072f08

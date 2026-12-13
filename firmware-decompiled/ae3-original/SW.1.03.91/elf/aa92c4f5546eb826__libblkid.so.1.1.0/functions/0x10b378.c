@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_free_probe 的调用。
 // rea decompile_all
 // name: blkid_put_cache
 // address: 0x10b378

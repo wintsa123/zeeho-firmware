@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFPromise<mmi::weather::LocationInfo>,std::allocator<mmi::utils::CFPromise<mmi::weather::LocationInfo>>>
 // address: 0x184b00

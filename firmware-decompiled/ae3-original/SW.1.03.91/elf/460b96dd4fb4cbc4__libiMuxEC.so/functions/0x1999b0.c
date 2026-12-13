@@ -1,3 +1,4 @@
+// 功能：调用 X509_EXTENSION_new 并返回其结果。
 // rea decompile_all
 // name: X509_EXTENSION_new
 // address: 0x1999b0

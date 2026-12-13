@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shaderDestroyed。
 // rea decompile_all
 // name: QOpenGLShaderProgram::shaderDestroyed
 // address: 0x1e4190

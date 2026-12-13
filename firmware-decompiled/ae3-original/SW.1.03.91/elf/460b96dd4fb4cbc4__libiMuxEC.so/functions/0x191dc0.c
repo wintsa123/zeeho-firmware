@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_get_cofactor 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_get_cofactor
 // address: 0x191dc0

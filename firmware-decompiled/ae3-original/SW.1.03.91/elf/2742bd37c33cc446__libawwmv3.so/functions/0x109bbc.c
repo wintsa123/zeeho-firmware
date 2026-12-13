@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vc1DEC_DecodeField、vc1DEC_DecodeFrame 的调用。
 // rea decompile_all
 // name: Vc1DecCtxDecode
 // address: 0x109bbc

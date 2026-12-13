@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::startsWith。
 // rea decompile_all
 // name: <EXTERNAL>::QString::startsWith
 // address: 0x11d3e0

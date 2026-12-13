@@ -1,3 +1,4 @@
+// 功能：LicenseManager：检查 SN。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::checkSN
 // address: 0x1eca90

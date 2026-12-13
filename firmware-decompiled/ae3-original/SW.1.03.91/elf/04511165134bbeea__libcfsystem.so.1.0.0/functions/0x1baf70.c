@@ -1,3 +1,4 @@
+// 功能：system：读取 RootFsVersion。
 // rea decompile_all
 // name: mmi::system::getRootFsVersion
 // address: 0x1baf70

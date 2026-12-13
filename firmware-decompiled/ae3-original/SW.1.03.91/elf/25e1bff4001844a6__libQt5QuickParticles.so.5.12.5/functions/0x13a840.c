@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleSystem 的 runningChanged 信号。
 // rea decompile_all
 // name: QQuickParticleSystem::runningChanged
 // address: 0x13a840

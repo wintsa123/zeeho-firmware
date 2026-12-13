@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSdpQueueHandler、CsrBtSdSendReadAvailableServicesCfmWithError 的调用。
 // rea decompile_all
 // name: CsrBtSdSaveReadAvailableServicesReqHandler
 // address: 0x3d4978

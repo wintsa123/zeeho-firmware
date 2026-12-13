@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sentry::sentry、sentry::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: std::ostream::_M_insert<unsigned_long_long>
 // address: 0x231e68

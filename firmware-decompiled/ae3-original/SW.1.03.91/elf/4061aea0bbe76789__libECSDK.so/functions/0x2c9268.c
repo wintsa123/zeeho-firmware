@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fdevent_install 的调用。
 // rea decompile_all
 // name: fdevent_create
 // address: 0x2c9268

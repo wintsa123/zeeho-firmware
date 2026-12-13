@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::charge::InputEventListener>::shared_ptr<std::allocator<mmi::charge::InputEventListener>,mmi::charge::ChargeManagerService*>
 // address: 0x166040

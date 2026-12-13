@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mmi_vlog，不传入参数。
 // rea decompile_all
 // name: _mmi_vlog
 // address: 0x106960

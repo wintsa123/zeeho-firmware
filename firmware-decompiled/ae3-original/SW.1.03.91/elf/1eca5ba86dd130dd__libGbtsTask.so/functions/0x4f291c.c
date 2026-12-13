@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_timer_start 的调用。
 // rea decompile_all
 // name: rfc_try_send_credit_only_frame
 // address: 0x4f291c

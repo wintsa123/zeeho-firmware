@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 Handle。
 // rea decompile_all
 // name: QQuickDial::setHandle
 // address: 0x1a3fa4

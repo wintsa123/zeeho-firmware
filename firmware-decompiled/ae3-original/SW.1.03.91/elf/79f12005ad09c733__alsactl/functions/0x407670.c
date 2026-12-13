@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_string、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_00407670
 // address: 0x407670

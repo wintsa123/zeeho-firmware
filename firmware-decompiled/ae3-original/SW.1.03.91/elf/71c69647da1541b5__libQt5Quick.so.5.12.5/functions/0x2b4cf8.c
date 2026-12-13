@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::indexOfSignal、QMetaObject::indexOfSlot 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::resources_clear
 // address: 0x2b4cf8

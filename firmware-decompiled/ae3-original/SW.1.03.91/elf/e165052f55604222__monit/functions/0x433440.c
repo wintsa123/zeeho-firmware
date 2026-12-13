@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StringBuffer_create、StringBuffer_free 的调用。
 // rea decompile_all
 // name: HttpClient_report
 // address: 0x433440

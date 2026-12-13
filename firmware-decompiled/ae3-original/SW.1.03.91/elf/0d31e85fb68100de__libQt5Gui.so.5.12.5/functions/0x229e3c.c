@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 FileMode。
 // rea decompile_all
 // name: QFileDialogOptions::setFileMode
 // address: 0x229e3c

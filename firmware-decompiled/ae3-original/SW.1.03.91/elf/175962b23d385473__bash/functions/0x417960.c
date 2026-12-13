@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pathconf。
 // rea decompile_all
 // name: <EXTERNAL>::pathconf
 // address: 0x417960

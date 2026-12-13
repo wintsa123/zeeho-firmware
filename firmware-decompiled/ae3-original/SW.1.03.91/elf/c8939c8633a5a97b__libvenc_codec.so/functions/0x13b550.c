@@ -1,3 +1,4 @@
+// 功能：重置 RemainingBits。
 // rea decompile_all
 // name: resetRemainingBits
 // address: 0x13b550

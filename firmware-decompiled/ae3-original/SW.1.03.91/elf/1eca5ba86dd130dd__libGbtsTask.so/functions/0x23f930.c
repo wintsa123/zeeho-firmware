@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plc_fillin，不传入参数。
 // rea decompile_all
 // name: plc_fillin
 // address: 0x23f930

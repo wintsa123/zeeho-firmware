@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncInit 并返回其结果。
 // rea decompile_all
 // name: VideoEncInit
 // address: 0x101af0

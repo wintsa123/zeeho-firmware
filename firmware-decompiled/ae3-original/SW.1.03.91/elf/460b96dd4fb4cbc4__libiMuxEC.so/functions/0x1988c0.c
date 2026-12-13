@@ -1,3 +1,4 @@
+// 功能：调用 SSL_use_PrivateKey 并返回其结果。
 // rea decompile_all
 // name: SSL_use_PrivateKey
 // address: 0x1988c0

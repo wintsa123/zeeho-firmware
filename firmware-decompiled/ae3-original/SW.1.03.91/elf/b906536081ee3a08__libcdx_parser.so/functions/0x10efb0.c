@@ -1,3 +1,4 @@
+// 功能：调用 CdxMatroskaExit 并返回其结果。
 // rea decompile_all
 // name: CdxMatroskaExit
 // address: 0x10efb0

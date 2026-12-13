@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemAt、QQuickItem::isEnabled 的调用。
 // rea decompile_all
 // name: QQuickMenuPrivate::firstEnabledMenuItem
 // address: 0x1ac438

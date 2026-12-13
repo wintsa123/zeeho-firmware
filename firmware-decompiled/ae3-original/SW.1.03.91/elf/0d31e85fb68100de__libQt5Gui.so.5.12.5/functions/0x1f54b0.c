@@ -1,3 +1,4 @@
+// 功能：构造 QAccessibleObject 对象。
 // rea decompile_all
 // name: QAccessibleObject::QAccessibleObject
 // address: 0x1f54b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFactoryLoader::metaData。
 // rea decompile_all
 // name: <EXTERNAL>::QFactoryLoader::metaData
 // address: 0x1e34e0

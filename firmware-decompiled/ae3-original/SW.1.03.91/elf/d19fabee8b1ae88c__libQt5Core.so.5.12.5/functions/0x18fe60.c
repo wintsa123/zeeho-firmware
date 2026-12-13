@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDateTime。
 // rea decompile_all
 // name: QLocale::toDateTime
 // address: 0x18fe60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime_r、BIO_snprintf 的调用。
 // rea decompile_all
 // name: FUN_0021e9d8
 // address: 0x21e9d8

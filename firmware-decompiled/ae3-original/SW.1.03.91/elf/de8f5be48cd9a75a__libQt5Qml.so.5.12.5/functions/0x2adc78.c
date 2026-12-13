@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error 的调用。
 // rea decompile_all
 // name: std::vector<QV4::Heap::String_const*,std::allocator<QV4::Heap::String_const*>>::_M_check_len
 // address: 0x2adc78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_ssa_ass_convert_control_tags。
 // rea decompile_all
 // name: sub_ssa_ass_convert_control_tags
 // address: 0x103830

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DataLinkTcp 日志“invalid SOF, drop 1 byte”。
 // rea decompile_all
 // name: FUN_00441050
 // address: 0x441050

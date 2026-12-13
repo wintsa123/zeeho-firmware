@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMatrix4x4::determinant。
 // rea decompile_all
 // name: <EXTERNAL>::QMatrix4x4::determinant
 // address: 0x204ef0

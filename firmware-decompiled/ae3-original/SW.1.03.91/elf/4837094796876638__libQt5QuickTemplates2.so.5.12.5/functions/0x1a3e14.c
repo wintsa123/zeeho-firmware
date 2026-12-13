@@ -1,3 +1,4 @@
+// 功能：读取 QQuickDial 的位置。
 // rea decompile_all
 // name: QQuickDial::position
 // address: 0x1a3e14

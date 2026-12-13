@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QShortcutMap::setShortcutAutoRepeat。
 // rea decompile_all
 // name: <EXTERNAL>::QShortcutMap::setShortcutAutoRepeat
 // address: 0x2033f0

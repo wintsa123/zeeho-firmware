@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SDS_Dataread_Indication。
 // rea decompile_all
 // name: FUN_004bc910
 // address: 0x4bc910

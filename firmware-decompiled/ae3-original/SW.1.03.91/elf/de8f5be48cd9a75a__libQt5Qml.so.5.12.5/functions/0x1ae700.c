@@ -1,3 +1,4 @@
+// 功能：构造 QQmlDelegateModel 对象。
 // rea decompile_all
 // name: QQmlDelegateModel::QQmlDelegateModel
 // address: 0x1ae700

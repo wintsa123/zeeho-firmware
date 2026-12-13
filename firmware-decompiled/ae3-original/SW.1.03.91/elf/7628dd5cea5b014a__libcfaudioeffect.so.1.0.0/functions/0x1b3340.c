@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seriousRequest，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectRpcRequestHandler::seriousRequest
 // address: 0x1b3340

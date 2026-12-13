@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_cleanup_key_block、ssl3_release_read_buffer 的调用。
 // rea decompile_all
 // name: ssl3_free
 // address: 0x20d390

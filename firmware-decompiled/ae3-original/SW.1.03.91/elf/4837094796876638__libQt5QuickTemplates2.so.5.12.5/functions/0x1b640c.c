@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPane 的 contentHeightChanged 信号。
 // rea decompile_all
 // name: QQuickPane::contentHeightChanged
 // address: 0x1b640c

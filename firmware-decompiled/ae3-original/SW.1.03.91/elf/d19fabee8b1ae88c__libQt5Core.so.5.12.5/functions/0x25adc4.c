@@ -1,3 +1,4 @@
+// 功能：QFileDevice：设置 FileTime。
 // rea decompile_all
 // name: QFileDevice::setFileTime
 // address: 0x25adc4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wattr_on。
 // rea decompile_all
 // name: wattron
 // address: 0x117e0c

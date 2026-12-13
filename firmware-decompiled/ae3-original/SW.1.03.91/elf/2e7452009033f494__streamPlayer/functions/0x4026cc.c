@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 awstreamplayer::AWStreamPlayer::destroy、system 的调用。
 // rea decompile_all
 // name: terminate
 // address: 0x4026cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0x7198 处的操作。
 // rea decompile_all
 // name: mpg123_volume
 // address: 0x107e98

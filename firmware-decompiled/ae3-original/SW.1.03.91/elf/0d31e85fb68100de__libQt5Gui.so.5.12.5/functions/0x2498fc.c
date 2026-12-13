@@ -1,3 +1,4 @@
+// 功能：构造 QImageWriter 对象。
 // rea decompile_all
 // name: QImageWriter::QImageWriter
 // address: 0x2498fc

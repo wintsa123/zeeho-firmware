@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_SSL_CTX、SSL_new 的调用。
 // rea decompile_all
 // name: FUN_001f7d9c
 // address: 0x1f7d9c

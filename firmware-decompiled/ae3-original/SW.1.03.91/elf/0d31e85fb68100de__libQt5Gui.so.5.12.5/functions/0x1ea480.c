@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Device。
 // rea decompile_all
 // name: QImageWriter::setDevice
 // address: 0x1ea480

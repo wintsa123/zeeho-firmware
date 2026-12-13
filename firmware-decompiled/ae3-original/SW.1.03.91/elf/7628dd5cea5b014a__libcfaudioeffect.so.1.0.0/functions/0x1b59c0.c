@@ -1,3 +1,4 @@
+// 功能：__shared_count：执行赋值操作。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::operator=
 // address: 0x1b59c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 goc_socket_control_write 的调用。
 // rea decompile_all
 // name: goc_socket_ring_stop
 // address: 0x53a05c

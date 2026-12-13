@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitrateEstimaterGetBitrate 的调用。
 // rea decompile_all
 // name: PlayerGetVideoBitrate
 // address: 0x11c084

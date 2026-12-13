@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ansic_shouldquote、ansic_quote 的调用。
 // rea decompile_all
 // name: sh_quote_reusable
 // address: 0x47c6c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 brushOrigin。
 // rea decompile_all
 // name: QPaintEngineState::brushOrigin
 // address: 0x1e3660

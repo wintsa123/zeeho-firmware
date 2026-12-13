@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_set_keyboard_input_timeout，不传入参数。
 // rea decompile_all
 // name: rl_set_keyboard_input_timeout
 // address: 0x1166a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveType。
 // rea decompile_all
 // name: QQmlCustomParser::resolveType
 // address: 0x1b6790

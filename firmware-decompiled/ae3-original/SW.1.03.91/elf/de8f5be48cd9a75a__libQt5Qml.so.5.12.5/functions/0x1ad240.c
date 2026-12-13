@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanUp。
 // rea decompile_all
 // name: QQmlApplicationEnginePrivate::cleanUp
 // address: 0x1ad240

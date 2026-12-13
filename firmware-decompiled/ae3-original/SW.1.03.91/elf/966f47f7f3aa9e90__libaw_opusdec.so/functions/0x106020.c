@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_encode，不传入参数。
 // rea decompile_all
 // name: ec_encode
 // address: 0x106020

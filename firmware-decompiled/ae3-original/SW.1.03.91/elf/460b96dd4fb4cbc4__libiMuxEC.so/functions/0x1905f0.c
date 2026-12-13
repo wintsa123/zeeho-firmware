@@ -1,3 +1,4 @@
+// 功能：调用 SMIME_write_ASN1 并返回其结果。
 // rea decompile_all
 // name: SMIME_write_ASN1
 // address: 0x1905f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AvsRequestBitstreamData、AvsSwSearchStartcode 的调用。
 // rea decompile_all
 // name: AvsParsePictureHeader
 // address: 0x1092f8

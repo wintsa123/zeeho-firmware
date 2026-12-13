@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recvmsg、__errno_location 的调用。
 // rea decompile_all
 // name: nfnl_listen
 // address: 0x10219c

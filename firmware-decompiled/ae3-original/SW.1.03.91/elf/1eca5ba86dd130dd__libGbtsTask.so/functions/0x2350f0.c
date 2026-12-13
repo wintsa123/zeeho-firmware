@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connect_rfcomm_by_cgmi，不传入参数。
 // rea decompile_all
 // name: connect_rfcomm_by_cgmi
 // address: 0x2350f0

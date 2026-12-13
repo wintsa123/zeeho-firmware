@@ -1,3 +1,4 @@
+// 功能：QtPrivate：判断是否为 Latin1。
 // rea decompile_all
 // name: QtPrivate::isLatin1
 // address: 0x1f9c74

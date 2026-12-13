@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrVsnprintf 的调用。
 // rea decompile_all
 // name: CsrSnprintf
 // address: 0x533b40

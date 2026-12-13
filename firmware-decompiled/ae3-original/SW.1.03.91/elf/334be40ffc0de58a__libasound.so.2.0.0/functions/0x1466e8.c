@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x2000003300000004 写入 param_2 偏移 0x40 处的操作。
 // rea decompile_all
 // name: snd_ctl_add_bytes_elem_set
 // address: 0x1466e8

@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 VcdmSoftwareVersion。
 // rea decompile_all
 // name: mmi::system::SystemManager::getVcdmSoftwareVersion
 // address: 0x189b60

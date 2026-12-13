@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_num_bits 的调用。
 // rea decompile_all
 // name: FUN_002adb60
 // address: 0x2adb60

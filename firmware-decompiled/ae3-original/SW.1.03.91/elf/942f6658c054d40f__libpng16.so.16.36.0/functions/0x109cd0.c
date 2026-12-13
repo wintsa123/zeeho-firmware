@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: png_get_image_width
 // address: 0x109cd0

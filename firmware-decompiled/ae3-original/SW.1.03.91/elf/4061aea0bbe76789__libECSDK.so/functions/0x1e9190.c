@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Rb_tree_insert_and_rebalance。
 // rea decompile_all
 // name: std::_Rb_tree_insert_and_rebalance
 // address: 0x1e9190

@@ -1,3 +1,4 @@
+// 功能：析构 psk_server_credentials 对象。
 // rea decompile_all
 // name: gnutls::psk_server_credentials::~psk_server_credentials
 // address: 0x10944c

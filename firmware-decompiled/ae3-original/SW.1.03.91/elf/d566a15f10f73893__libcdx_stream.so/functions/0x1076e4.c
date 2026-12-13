@@ -1,3 +1,4 @@
+// 功能：清除 HttpExtraDataContainer。
 // rea decompile_all
 // name: clearHttpExtraDataContainer
 // address: 0x1076e4

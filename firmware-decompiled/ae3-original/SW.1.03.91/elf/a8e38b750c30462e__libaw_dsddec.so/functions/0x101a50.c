@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsd2pcm_translate_asm，不传入参数。
 // rea decompile_all
 // name: dsd2pcm_translate_asm
 // address: 0x101a50

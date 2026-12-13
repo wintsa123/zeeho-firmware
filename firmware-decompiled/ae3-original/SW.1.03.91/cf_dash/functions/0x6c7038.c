@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 rightTurnLightChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::rightTurnLightChanged
 // address: 0x6c7038

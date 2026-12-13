@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、h264_get_ve_capability 的调用。
 // rea decompile_all
 // name: H264EncOpen
 // address: 0x11dd18

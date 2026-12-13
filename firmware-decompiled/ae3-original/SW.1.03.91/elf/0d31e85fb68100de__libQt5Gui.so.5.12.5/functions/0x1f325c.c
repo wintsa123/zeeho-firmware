@@ -1,3 +1,4 @@
+// 功能：QAccessible：移除 Factory。
 // rea decompile_all
 // name: QAccessible::removeFactory
 // address: 0x1f325c

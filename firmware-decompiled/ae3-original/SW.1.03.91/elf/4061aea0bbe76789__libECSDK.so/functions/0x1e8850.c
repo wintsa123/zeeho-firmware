@@ -1,3 +1,4 @@
+// 功能：NetworkOTA：设置 CurlTimeout。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::setCurlTimeout
 // address: 0x1e8850

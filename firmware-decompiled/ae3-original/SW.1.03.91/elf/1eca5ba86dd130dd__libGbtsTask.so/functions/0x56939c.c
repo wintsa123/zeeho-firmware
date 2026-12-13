@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattDiscoverServicesReq_struct、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: CsrBtRsccAppStartReadUuid
 // address: 0x56939c

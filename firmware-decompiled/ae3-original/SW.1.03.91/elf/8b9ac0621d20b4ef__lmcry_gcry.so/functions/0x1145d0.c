@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glblProcessCnf，不传入参数。
 // rea decompile_all
 // name: glblProcessCnf
 // address: 0x1145d0

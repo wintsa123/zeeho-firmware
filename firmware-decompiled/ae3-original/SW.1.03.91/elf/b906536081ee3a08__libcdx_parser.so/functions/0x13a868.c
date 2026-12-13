@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EndianConvertInt64
 // address: 0x13a868

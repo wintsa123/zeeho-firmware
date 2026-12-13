@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bytesWritten。
 // rea decompile_all
 // name: QIODevice::bytesWritten
 // address: 0x1886a0

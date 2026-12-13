@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x1032c8.c",
-      "sha256": "1187ecf6260c63236df2591f0be0b9383f097886a0a3289ccb855e343028d946",
+      "sha256": "732e7b76063a13febca941849164f4949687e9c830374e8470b554ecd903ea3f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_001032e0",
       "status": "written",
       "relative_path": "functions/0x1032e0.c",
-      "sha256": "2bf92af9e6a11372330c861b35f2e5571106001731a8308fe0d7691c5bc578c8",
+      "sha256": "cdb36614a1066cf7ebd9ef08d119abecc4b0f77c08433b2722065dce8105280e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "AudioAMRD_LPC_a_weight",
       "status": "written",
       "relative_path": "functions/0x103300.c",
-      "sha256": "946f22c8c472b01f81434293797ba4a08c8f650aa2491b42ec8533e553e9309f",
+      "sha256": "10ddf60ac2100a92c760710003fb982fed2f25efc9889badbb3815d9527f2d09",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x103310.c",
-      "sha256": "d45716c50eb94a8efee5b640db233a02886095dce9cf14404f9e40c37f7f2014",
+      "sha256": "4130b850418e0f2fec628d9819eec533859838155680261f5c16d6ffaf4b8c02",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "AudioAMRDecoderMMS",
       "status": "written",
       "relative_path": "functions/0x103320.c",
-      "sha256": "9a6e289a6785534893981c25d6c3aeb8da8f1d6dcd4ea5ee0d455c4b4e64ab1f",
+      "sha256": "278ad4504a74c9d5744295a77f42a276313ee9c359289dfedaca1c30be676eee",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "AudioAMRAMRDec_main",
       "status": "written",
       "relative_path": "functions/0x103330.c",
-      "sha256": "30e5f1ba3e2f21c52a2149683e12ef119f4ee80de21e51391d49e2249a4ada51",
+      "sha256": "bf4abd7377c67eb2e713d8b3e700c15ebd0e523b7240cc75ab0a7fa02598ac94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "AudioAMRD_UTIL_hp400_12k8",
       "status": "written",
       "relative_path": "functions/0x103340.c",
-      "sha256": "2a9f31dcfed4fae8da8f4646cc39d8727bc5adc73d86d36ea69179859dae85d0",
+      "sha256": "1ef84f34fc2936069d114c5140ba24278258ec56deccb45f49b3de82f2bcdbf2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "AudioAMRD_IF_homing_frame_test_first",
       "status": "written",
       "relative_path": "functions/0x103350.c",
-      "sha256": "012294d2d24740708f364b8ad4c1fe18693f2f0f479d1b0f7d36c5749f2ca88d",
+      "sha256": "200864604b1d8ea64a40bd8a039ade18192d2fa737055e24eb61dca2acd986f6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "AudioAMRD_UTIL_bp_6k_7k",
       "status": "written",
       "relative_path": "functions/0x103360.c",
-      "sha256": "1bf885f1a563bd8609598e7c16632b94b52f78849cd8f78b9d78a72e26ef4fef",
+      "sha256": "3600ef11a0f17abf518beb631ea08b223702e887505b02ec3b872dc3aec6d5ce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "AudioAMRD_UTIL_inverse_sqrt",
       "status": "written",
       "relative_path": "functions/0x103370.c",
-      "sha256": "aaba542585b5c347431518a7cd27fddfdcccfc25d14467fe5a35365e815fd4d2",
+      "sha256": "e73da47e3146ef947f7c83b6cec718872c3c17f979bd737e95f2709444254cbd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "AudioAMRD_DTX_exit",
       "status": "written",
       "relative_path": "functions/0x103380.c",
-      "sha256": "be8a94ba7745106d4c28990480f0a43bcc746f4dd8e93df016d4716e893d518a",
+      "sha256": "98aaf14226b0a1bfef92c2c64dbbf8de1f31398ad099d896d3be4288c26f4abc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x103390.c",
-      "sha256": "3f78787d0f69f8608567ac581e93728ff75f5d7c7a2c6b15110489d571373528",
+      "sha256": "6f2e7e5ae21dffa4f07964b6f6249f887ed52781bfb6698414a085f1dd919c27",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "AudioAMRD_UTIL_random",
       "status": "written",
       "relative_path": "functions/0x1033a0.c",
-      "sha256": "ca2497338ac707e8bf5c0fe19035831123e0fdf6105740983f06266204cb2c2d",
+      "sha256": "d5caf448425d4ee220dba2cbbc7935f9aee2b3b1cde30c86900976b2dfc726c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "AudioAMRD_LPC_isf_2s5s_decode",
       "status": "written",
       "relative_path": "functions/0x1033b0.c",
-      "sha256": "7702ddca1ecbec3e55a5204c357feea3a76162b66b9b5998d7ade7065a377eb3",
+      "sha256": "7abe0527083cca46f4995323ab7164e88a60419d5d12e85c064447ef2e49940e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "AudioAMRD_DTX_init",
       "status": "written",
       "relative_path": "functions/0x1033c0.c",
-      "sha256": "f5b93be05d946688e5bfa2700b4bb8b63f880d3bfc71dadac6aaa4ba71ba2ccc",
+      "sha256": "2c197569e80f4d49f563f9fc85882a22220e88098f1b9247c0f73633a086f669",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "AudioAMRD_UTIL_signal_up_scale",
       "status": "written",
       "relative_path": "functions/0x1033d0.c",
-      "sha256": "456a521d32fc8f03063c252b833d1cf1efe2ef36d4c9431e82904f8d1ebdd759",
+      "sha256": "907ee807e4b7491414bd66d1396a938556ad631d6e08246d136df5536009ee71",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "AudioAMRD_MAIN_init",
       "status": "written",
       "relative_path": "functions/0x1033e0.c",
-      "sha256": "0a7f6f0c8f7fba7322cca013dd8caac9b0106d82708326dac569f3cf9c84d741",
+      "sha256": "b99f2057413f365563d04b468a85e3255d9bf355ffde58dd1d28e802aa33ac85",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "AudioAMRD_GAIN_pitch_sharpening",
       "status": "written",
       "relative_path": "functions/0x1033f0.c",
-      "sha256": "3af7a161803726383b03059a7c0f3a13b9b6eacc4a1cbbcc8e16ab0071fa7d50",
+      "sha256": "8285f40c819fb3f6fcaa200ccf56eb3e2fbfe53f191c5e917baaeac540fe7caf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "AudioAMRD_DTX_rx_handler",
       "status": "written",
       "relative_path": "functions/0x103400.c",
-      "sha256": "b0aa5a3b32f73c2c344dbe0701179a2e4ae2eb6cb7a0efc195fc35bf72060f42",
+      "sha256": "f2ecf652d2789a4ae8939d314f1454367b8034b24deb04d795e7f31932df2d85",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "AudioAMRD_ACELP_phase_dispersion",
       "status": "written",
       "relative_path": "functions/0x103410.c",
-      "sha256": "ed917b8d5147c32cc523af9966ca47ed5f8b74e7feb6186d7dc47831844586e3",
+      "sha256": "4a56699d22c92ba6844e82a1c0a27c8a9a4b762e3bde2931d4900372684df6dc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "AudioAMRD_IF_init",
       "status": "written",
       "relative_path": "functions/0x103420.c",
-      "sha256": "eb745b0e5998fb690c447122ac8aa83a575095dc31c31d3b4da3910a364018b3",
+      "sha256": "24fb8940d788272d17e3b24b4c97ec6a528fd3ca561e23d32047d3385caf8436",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "AudioAMRD_UTIL_normalised_inverse_sqrt",
       "status": "written",
       "relative_path": "functions/0x103430.c",
-      "sha256": "bf342ccaaaf6bb744a6facc8b4222c816823ef7975d0992c2be738c513694a8b",
+      "sha256": "798a8a37a68c4ff806a87af7164fe3b6d53ce8902aa648864a543404440ed636",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "AudioAMRAMRWBDec_main",
       "status": "written",
       "relative_path": "functions/0x103440.c",
-      "sha256": "0cc9409cda6ac115d6a7b43cfb65f89bc7d2afa9a65343984522a104b2ab752e",
+      "sha256": "0354824d6b3382fdfb0ff3e5e6af5c59443cf730223ca28e30ed72500e3e99c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "AudioAMRDecoder_Interface_exit",
       "status": "written",
       "relative_path": "functions/0x103450.c",
-      "sha256": "d9a68c71401033aeb42d587c084a4cedf5472bcc96068a34a88bb92fdebf36ab",
+      "sha256": "3007090ab9b731b016a1168ad3a7fc3f78ab9fd8092585a8729f0b55e9ba098b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "AudioAMRD_UTIL_dot_product12",
       "status": "written",
       "relative_path": "functions/0x103460.c",
-      "sha256": "9b5cbbe9ed1323bcb2d5ef4b876f00a66960e7d29be692d24129b3ca96edd190",
+      "sha256": "ff56e03ddaeb9b5a3b6368161d81cba1d645b8fe43c7788186149633f89afcc1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "AudioAMRD_UTIL_l_extract",
       "status": "written",
       "relative_path": "functions/0x103470.c",
-      "sha256": "c03dba3adac00cff970c887f84ddba40d5db557c1a4785fc339770603cf9d7f1",
+      "sha256": "24a9b44b8502d96a0943465e62c988ee0d1ab0f9b2465cb88b71fe9f7828a3e6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "AudioAMRD_MAIN_close",
       "status": "written",
       "relative_path": "functions/0x103480.c",
-      "sha256": "eb14d31d352edd97e2a9234ab2821a68d720acfba065e4037ea6afc1eb9437a2",
+      "sha256": "3cde6977516fe4778b265c9b01a14da5b55f59b1c567cd4c28df086ef2f88131",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x103490.c",
-      "sha256": "32d00660993d0712b5f0b4d8505e832df60f0d843ae75b14a454e6c571d71105",
+      "sha256": "5e987f38222049c66c99b8f2813c0cb65f8eb56d6c829cb807dd67f63f51e320",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "AudioAMRD_LPC_int_isp_find",
       "status": "written",
       "relative_path": "functions/0x1034a0.c",
-      "sha256": "031468cc7236fa2cdfc74735f2514f022ae04e573966ef388779e32ae71b5c6e",
+      "sha256": "8ae3bd24d1f743521c941a42f63daa40ec98b6e40411fe044bb3ff1608735fe3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "AudioAMRD_UTIL_pow2",
       "status": "written",
       "relative_path": "functions/0x1034b0.c",
-      "sha256": "6a512bd9cb0de36451c0f167e2724949b7bfe76dcd23c76b6df66679959bbfe8",
+      "sha256": "66d8dcbc895b3a75d2eb94cb519bfc060b92772ad21822760f0a2c0c132f25d2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::strncmp",
       "status": "written",
       "relative_path": "functions/0x1034c0.c",
-      "sha256": "7d49c83ae93a6b6b26ffe97a5f1c4253ef2d5940bfcb10387a6a3268a2f819c3",
+      "sha256": "0709366f1f9f2047dda4bd47707f4c3766163c683b87c8ddcd3b7ab1de30731a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "AudioAMRD_IF_exit",
       "status": "written",
       "relative_path": "functions/0x1034d0.c",
-      "sha256": "cab7719de8ef77082428b9f10a8f0ee0031e8ebe4e0fc296ddd69ddd820d6520",
+      "sha256": "c6101c9bb79c97d4c4f3367b28539a3b3ee54630b0830ae869716c7736f4a2ee",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "AudioAMRFfread",
       "status": "written",
       "relative_path": "functions/0x1034e0.c",
-      "sha256": "988fa304bed56a08247edd4ea2cc74a38dfa0f694ebbee062a881c18a5b02ca1",
+      "sha256": "9b1e5dba8fa26bb3ef540223f0ca62afd027aa53ee2bdf70d13709f0d841b294",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x1034f0.c",
-      "sha256": "9ff310b83a3f52223a9ebc79cbf0a2ab108e08de67db03a26fb4c26da7ffcfe3",
+      "sha256": "5fee038ec728b21b844516718bfb93022276c36a3aa9fe6948910f4298ca048c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_init",
       "status": "written",
       "relative_path": "functions/0x103500.c",
-      "sha256": "f61cf86cbfdfe675c40602d5340819820aa6af3e3321c810d321433269d414b2",
+      "sha256": "ea9200ee3b1e25baeed64ccbdc4b1f58564b261c6e96b20b00cd9d50302fca05",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "AudioAMRfuntion",
       "status": "written",
       "relative_path": "functions/0x103510.c",
-      "sha256": "e828b0646dd2902389315880d09bd85974c6aa4982957ba42b3b2c1c306b2606",
+      "sha256": "817a21db79985aeaf4cb211880e3fde8a1bbdce08738d83babb6c5b79e9b67ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "AudioAMRDecoder_Interface_Decode",
       "status": "written",
       "relative_path": "functions/0x103520.c",
-      "sha256": "e1a8b8c9b276ced750a4edc4b58bead1644d498317c8b151e1602581b6a0daae",
+      "sha256": "7b1678cad04e80f1f42d2c5146fe26e1768b0bb5c9b725329da06fdede419005",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x103530.c",
-      "sha256": "ce12ac853e8dfed9215f4271bdb919d992be4d0377aa47ea073941dd21e8cd1a",
+      "sha256": "527444e56d5e247980a5796d139ea2f20067a9502a6bd2b9e948a6a0e2553f5e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "AudioAMRSpeech_Decode_Frame",
       "status": "written",
       "relative_path": "functions/0x103540.c",
-      "sha256": "7fbadb08cef8be055b4d4feefd55fb0a25a26eb0543a1cd66e0864cb1426e148",
+      "sha256": "99ef21368edabcf544aa8816d319fb0b4a60f258d9ce922aac539df0d962b756",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "AudioAMRD_DTX_activity_update",
       "status": "written",
       "relative_path": "functions/0x103550.c",
-      "sha256": "96d5d9f0f0c6260536cd3b48a1cc49e8555a16aa0f261fd94096cfdde09728ad",
+      "sha256": "d796efbfae37065296ffc6acbde7b2ae443e05f1aaca40fb5cb5d7737c774bec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "AudioAMRD_ACELP_decode_2t",
       "status": "written",
       "relative_path": "functions/0x103560.c",
-      "sha256": "dd9c4cd1663c72615f2608174e09de6c8a54610b993a031db8ed523a1cee2068",
+      "sha256": "b9b506b2a057489046d5dd45f956598fb2c6f825421b904b19ef854d799d3410",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "AudioAMRD_LPC_isp_a_conversion",
       "status": "written",
       "relative_path": "functions/0x103570.c",
-      "sha256": "2b739895984cdac9495ff147c96b0d35631c77e58e99afc383094dd9b457c575",
+      "sha256": "9ff516eeeb905035997979cfb1ba1a4f455d835510d4ca3415f09ee09d5137f3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "AudioAMRD_GAIN_adaptive_control",
       "status": "written",
       "relative_path": "functions/0x103580.c",
-      "sha256": "b7745c5e4e829f61226c1ffcd8cc60d47b8ad7b0587729863892c3029f979281",
+      "sha256": "7d07918100fa9965075424e0c0f95198be16ac731433351c50140670c10fde25",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_reset",
       "status": "written",
       "relative_path": "functions/0x103590.c",
-      "sha256": "b9e89b7bd1b7d07b4236de3845ad806b18749b53414046ce476536bc2ee9f2e0",
+      "sha256": "f7398f96c80c15547e87411b2665e1db5f789fe54758812090fe50d5e0eb1bc2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "AudioAMRD_UTIL_norm_l",
       "status": "written",
       "relative_path": "functions/0x1035a0.c",
-      "sha256": "94464dd388e0242832143a4efc90a1e07c65c1f00398ddb976c3be2015f8d905",
+      "sha256": "08759ae9df4182b225aee460cbff066ebb455f3181268f06c68e340286b2ecb3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x1035b0.c",
-      "sha256": "f0965a39c508231f7feec7e76195ab261ab1b58c5a4248d9783067c62de290c9",
+      "sha256": "8656189120a2d4abc8f4807b639786365b8f69cd5905a0fcb9f1f8fb1950d1f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "AudioAMRD_IF_decode",
       "status": "written",
       "relative_path": "functions/0x1035c0.c",
-      "sha256": "7ba25e9e96200116b530be6ba86312d997d01389e30de50b45308879d606abe0",
+      "sha256": "28351dc3822f501e3309937bd8822f702695995219cce66155a54ccbb10d2865",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "AudioAMRD_UTIL_log2",
       "status": "written",
       "relative_path": "functions/0x1035d0.c",
-      "sha256": "904dd6301e770d7ba8dbca730178df33f9110b4eaf5f7cff8268a3a8bd1a6ed4",
+      "sha256": "c4bbe3e86bbdc397aa5de76f431e800cc38bc396a92ed2c4720d3adb0b6f0e93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "AudioAMRD_UTIL_preemph",
       "status": "written",
       "relative_path": "functions/0x1035e0.c",
-      "sha256": "3fc79a7fd08c88d32a847ef226d65cde0e44153e51005a0fb48a22d66d347ac3",
+      "sha256": "21931bac9444434c73cf308400a285d4c872ced7ba851dd6f8522fa47ed4ef09",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "AudioAMRFfshowByte",
       "status": "written",
       "relative_path": "functions/0x1035f0.c",
-      "sha256": "3ee3c3e1feada8cbf9aa9bce55eb53fcd56e580ae0e9976665b97ae2053e7e75",
+      "sha256": "f6d9d551c7891f96bd6baca1c0862e4049cc8d7f57d5e8a31c585f7a6e8b9bb8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "AudioAMRD_IF_homing_frame_test",
       "status": "written",
       "relative_path": "functions/0x103600.c",
-      "sha256": "df7b93308dced781c0305b356045b5bb18884fb7a87184d5675d1a6235459c0e",
+      "sha256": "9dce0bd09eb3601915ae266a2130f43342432536d23c8358bde8c3ca6d79964e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x103610.c",
-      "sha256": "aff247e26152efe4bc875948ca98cec99c33c79a3490aaffdbb8b930f5ee995a",
+      "sha256": "bc1b3316bf7c9e8541adf5d79d74587c8d5d6c49b49e204f02dd12663428cbae",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "AudioAMRD_GAIN_init",
       "status": "written",
       "relative_path": "functions/0x103620.c",
-      "sha256": "80240e0a1d96e9b2e2ff1323202f4bfa1e46e7cd95a5ddbccca0cc321b8e3868",
+      "sha256": "67544586927b8bc92b3995f7cb3b82148673276aa42de49afc2769519adf62bf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "AudioAMRD_UTIL_interpol",
       "status": "written",
       "relative_path": "functions/0x103630.c",
-      "sha256": "715865d831e832a11756e8392450612a5149bd22a68290ccb169d74d85f1a3b9",
+      "sha256": "7fe9a6adadf5934095545413f3847868751c34284723e1cfd5639dfa98ca43fc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "AudioAMRD_MAIN_reset",
       "status": "written",
       "relative_path": "functions/0x103640.c",
-      "sha256": "cd470098357325cff022848f162a18e2200da8683485348d885e0cfff9b755fd",
+      "sha256": "f51bde55ca4a4180d12510fd13d7f7996e53e1eaf070db7ab321b21c4a509ef1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "AudioAMRD_UTIL_mpy_32_16",
       "status": "written",
       "relative_path": "functions/0x103650.c",
-      "sha256": "f8e4a002017eea8e17a05942eeba4c355cca6f45fb23a5993d840477e8e5e073",
+      "sha256": "4713528db103dd9d6b133775374ca09b04e52f90d7cda54056b37fcc33f7d04d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x103660.c",
-      "sha256": "eef945ab64e8c7f7fe490dbe2570b116ff0921949b65dd55a862b19a2b87d45a",
+      "sha256": "d31ccf5b61622c8285ca49e9aaf02f8ff9639654d8ad096f2b8fb3c52415fb33",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "AudioAMRD_UTIL_signal_down_scale",
       "status": "written",
       "relative_path": "functions/0x103670.c",
-      "sha256": "02a05838eca68b1439a8fd1e8df5b5cd1d99a60015e6521f5015c4a25e95f7d8",
+      "sha256": "7b8bffdd77b729d2feef4454d75e192a7d19816031d876667c5ce92d13916707",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "AudioAMRD_LPC_isf_isp_conversion",
       "status": "written",
       "relative_path": "functions/0x103680.c",
-      "sha256": "ddf0863ffa04f540f5a43bc75bdfeb6a6eeafc5874a72f12185e40351cb0abe4",
+      "sha256": "f8c8cad4bf9e705dcc54580ca23e0d24a3349fd808c9a92a91b30642deb7dff8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "AudioAMRD_DTX_reset",
       "status": "written",
       "relative_path": "functions/0x103690.c",
-      "sha256": "a8b9c497f974b14b901ac1399667756dacab96c6e4408bfba33485d509fd9bbc",
+      "sha256": "c3c476419c4da4fbcd23a212769d47c6c7015b00583c392ad73dbba58bd1a90e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "AudioAMRD_IF_reset",
       "status": "written",
       "relative_path": "functions/0x1036a0.c",
-      "sha256": "8dfae17ea9b03867a7450c7fa47a13394d77d6eead4fe20fa4ca767ae9d02e34",
+      "sha256": "476ea261604e58d7bcfac452f8c34778ae1a68c6c586ce9efc25d03561983cda",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "AudioAMRD_GAIN_decode",
       "status": "written",
       "relative_path": "functions/0x1036b0.c",
-      "sha256": "e6b25eaf160e04d3574a2d0cca80a54c946a37aeadf2fd12d001bea36417800c",
+      "sha256": "2931f39a92a6482222b0ed6e1449bcc0551579f21365739061824222d16dac1b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "AudioAMRD_ACELP_decode_4t",
       "status": "written",
       "relative_path": "functions/0x1036c0.c",
-      "sha256": "a0ae65ee882e775ad49510aef4781e6ab6571ae018e2f43298282400d079b2b7",
+      "sha256": "3cc95e0431dbaf2f00dbcfcfa7d1b93236c54743b834a1f7ee25db7c6518103d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "AudioAMRD_GAIN_adaptive_codebook_excitation",
       "status": "written",
       "relative_path": "functions/0x1036d0.c",
-      "sha256": "3622996ad7e72d645cad12ff6df3a7acadfd0b94e0d980d3a9de92c963129ecd",
+      "sha256": "29c337c050c19b32b649665c930e065dc197398bb980ac95bec071825e737022",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "AudioAMRD_MAIN_decode",
       "status": "written",
       "relative_path": "functions/0x1036e0.c",
-      "sha256": "38d1cd5fd4264ed681d039ca5be92fc6f31831b26a19d42a3c6e64c71975aeae",
+      "sha256": "b6d53d19ec0996051476a58048d252b6bb0315cab0045106adfa6575d2890582",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "AudioAMRD_UTIL_saturate",
       "status": "written",
       "relative_path": "functions/0x1036f0.c",
-      "sha256": "fe10fe866d1e9322f0802e931c48b7e8f2902d3dcfad2a019113f83db6332ddb",
+      "sha256": "2f7efd6ba944f5e481a890e41dd2e8278bf468fd44cfc512d3703f12041abf16",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "AudioAMRD_LPC_isf_2s3s_decode",
       "status": "written",
       "relative_path": "functions/0x103700.c",
-      "sha256": "17713fffc1f1e244b0f8cdb9eaaa29a6d2188cddb1bf67c05f5e822b9e84d619",
+      "sha256": "ae41749f6a361a46bf04ad0cb1bf9fd126799438fb9cf1e9ca34277c3f7a099c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "AudioAMRD_UTIL_dec_synthesis",
       "status": "written",
       "relative_path": "functions/0x103710.c",
-      "sha256": "3d7f18ad23d66b7e6997587671db125b63b3f3852f792a1b116e49d8c6529fe5",
+      "sha256": "a70019852d8823e66cd03346143f3ef38b593662d61a6b7c0d8d102ee2b33ff1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "AudioAMRD_LPC_isf_noise_d",
       "status": "written",
       "relative_path": "functions/0x103720.c",
-      "sha256": "fa05726a95cead6affbadf8a408400aae8bb21982da4c989365c8e39ff0fc3d2",
+      "sha256": "f7c7c8f8e4147511e557685a7c46644ac63bf26874d4c8d356f3b7bd985e5f77",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_exit",
       "status": "written",
       "relative_path": "functions/0x103730.c",
-      "sha256": "5fbba31ffee161878f10f8611df7787f23f6e567b1a327ad648430d1dd6ad6fc",
+      "sha256": "54b75b8638e3303b33f877f449ad10d0c911a5c8cb7cfad6dc074307dcb1d9a4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "AudioAMRD_IF_mms_conversion",
       "status": "written",
       "relative_path": "functions/0x103740.c",
-      "sha256": "d5b86cc36283ee5750f04b67c7b13055d9faafca88b16cbafc2b8591f733ac01",
+      "sha256": "16b4e7cfb252cb4acca2c3f0ef7b5a78d1ae52ff58d1838e6f1eba2908c40120",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "AudioAMRD_LPC_isf_extrapolation",
       "status": "written",
       "relative_path": "functions/0x103750.c",
-      "sha256": "18711865e6b8fb6c6790271a26554bf260c50ec0322ca84cc2844d02990aa433",
+      "sha256": "c2f7733898e95dd573e1e4f48b845b52a314aabd5e7a94b4a331f70917d0a0e4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "AudioAMRD_GAIN_lag_concealment_init",
       "status": "written",
       "relative_path": "functions/0x103760.c",
-      "sha256": "6bbe580df050a90e8da27eaa6d792caa925e89a39740f37135bd41ebe54686b0",
+      "sha256": "9ea2fd166fcae995a32abe82019232a08dd4a98bbaf21b66b923bcb20ca732c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "AudioAMRDecoder_Interface_init",
       "status": "written",
       "relative_path": "functions/0x103770.c",
-      "sha256": "834ed16fdf76830c1274b9e571c76113234ec8349aa72855e5397b08a162141c",
+      "sha256": "b5e1428cf72e952b6d42e5a16b9141b83ae1447e84c957563cc2e84a900f32ed",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "AudioAMRD_UTIL_mpy_32",
       "status": "written",
       "relative_path": "functions/0x103780.c",
-      "sha256": "172a1ce98d4445792b759d0f6f243ee5edb7e601377882c08a376408032f469e",
+      "sha256": "bf6d2ab81c8116efc54a604ca007506fb02c46cd7ec0521d6a159102f994be22",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "AudioAMRDecoder_Interface_reset",
       "status": "written",
       "relative_path": "functions/0x103790.c",
-      "sha256": "80ae8abd62d6b8c7c309420dc843253a1bcd24cb0f63f0111675209f2b2eda37",
+      "sha256": "520534ec17f7d00d7c29604ee794084d9e6f28bf405ef9e09de47edb50737cef",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "AudioAMRD_GAIN_lag_concealment",
       "status": "written",
       "relative_path": "functions/0x1037a0.c",
-      "sha256": "57880b4a1a5c98df3703f32e3c46149f1b4899210e70a9811077a724913023d5",
+      "sha256": "27d89dff12138b1d3dc1e4840a55bad7c3fbf324a76e7eb00f24221312258aca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x1037b0.c",
-      "sha256": "7092311e69e67163ed42afa88b53f7af6af5433e9e14f8bfd7c5ebf892c64220",
+      "sha256": "ff4212a8fc2b1dffa86436a78a1a4194da496806d28426dbdc3ea9eb972e5206",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2533,7 +2533,7 @@
       "name": "AudioAMRD_UTIL_norm_s",
       "status": "written",
       "relative_path": "functions/0x1037c0.c",
-      "sha256": "c8f3e403b2078118d9e3131d61e25c65f7db157a01a8b02e777be4825ba9aa11",
+      "sha256": "3ff028eaff4842b8b424541d5530ea57ea04bf9806c6cf09851808ae568d54a5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2565,7 +2565,7 @@
       "name": "AudioAMRD_GAIN_find_voice_factor",
       "status": "written",
       "relative_path": "functions/0x1037d0.c",
-      "sha256": "e65776b38a6f739d45148aaf72b5b10a5575a79aee79d5df60a97feee3a47eb4",
+      "sha256": "6ba1bdb5f33b739f1b037183a199bcafff89d49971db3337e4f6eabb987a1a89",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2597,7 +2597,7 @@
       "name": "AudioAMRAMRWBCopyright",
       "status": "written",
       "relative_path": "functions/0x1037e0.c",
-      "sha256": "3542a5a9369e49f017c824880ccb45feee8629703a3daa446f844a154bc93d5d",
+      "sha256": "a7ffb5ce0c5e0e7ef7f4cde50680ec84321395ee696c904d28384e7b130d0bfc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2629,7 +2629,7 @@
       "name": "AudioAMRAMRCopyright",
       "status": "written",
       "relative_path": "functions/0x1037f0.c",
-      "sha256": "1f7226c511f12ec47fb9f70efb3ea3048246c7b3de9dcae4918f2bafa7b11a33",
+      "sha256": "73f0c4b6ebe355a3202c0566c973548b5ba9819497ea2666d165f57a1a47e17c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2661,7 +2661,7 @@
       "name": "AudioAMRD_DTX_exe",
       "status": "written",
       "relative_path": "functions/0x103800.c",
-      "sha256": "2de5515fb244c3dd712f3b7ece72116043e71d4a78a898a0f54b699c31822dac",
+      "sha256": "0c02b793207764e652c93b139f845f11bb52ab4306ff6b67cf77ec31ba52f743",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2693,7 +2693,7 @@
       "name": "entry",
       "status": "written",
       "relative_path": "functions/0x103810.c",
-      "sha256": "c7735d5e5afb6ec6e920719b85b920c5fee0f8b3234b95e419ff4fb09ad710e4",
+      "sha256": "acb145981dfedf4e411b26303d1cf523b304bdfae5fa8baf974b4a4f94808e0a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2725,7 +2725,7 @@
       "name": "FUN_00103828",
       "status": "written",
       "relative_path": "functions/0x103828.c",
-      "sha256": "2e1d5939aa3a21b13e25dbc5664ce1fb8b0a34aa222aab3ff9525a984ff51a57",
+      "sha256": "c0e574f124ec147c920287a23d94d231154fcd8941fbf9cf64d68f1362ed6781",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2757,7 +2757,7 @@
       "name": "FUN_00103860",
       "status": "written",
       "relative_path": "functions/0x103860.c",
-      "sha256": "4ed2b9f969f321d1ab9e80a7e8320ecdc1a46f361e681a3e404fcf5bf72847cd",
+      "sha256": "6c4d090aefa4194c82429da28cbd20398fc7815611bdd871f229ee84ea859060",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2793,7 +2793,7 @@
       "name": "FUN_0010389c",
       "status": "written",
       "relative_path": "functions/0x10389c.c",
-      "sha256": "b43da7540f8e6d7016f69a0db849c9b334f3de65c894bfd68f621541023fe076",
+      "sha256": "8f560e780a3cbbb28aff24c79a0399478c46efcd041ce3cc4b64c5bb23aac5bd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2824,7 +2824,7 @@
       "name": "_FINI_0",
       "status": "written",
       "relative_path": "functions/0x1038a0.c",
-      "sha256": "f96b2b00f52ab7536aed4e386026ddacbd299f4fa1f0bc843fc330824c6f8413",
+      "sha256": "a75cb62851adf7488e5610e7f2fe384032ba058fcfbda20d6cf022fd9cd069ce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2855,7 +2855,7 @@
       "name": "_INIT_0",
       "status": "written",
       "relative_path": "functions/0x1038e8.c",
-      "sha256": "c4aca02c52d7900afdf399041e664ac0f9165d4fe5694b4ee660b74845295c07",
+      "sha256": "aad006a7ac5c7299eb4d09016739152dcf5831bc324a58c2dc5fb2a5411a8a98",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2892,7 +2892,7 @@
       "name": "AudioAMRDecInit",
       "status": "written",
       "relative_path": "functions/0x103920.c",
-      "sha256": "fa5f617672a1c53df392cfc4ac1edb626a359881067e1cf755a9371008ce7435",
+      "sha256": "ecc9254824ef2ba57747f43fe1e57549cd4a668e4043531a61e1bbaf4e6b108a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2923,7 +2923,7 @@
       "name": "AudioAMRDecExit",
       "status": "written",
       "relative_path": "functions/0x103988.c",
-      "sha256": "ecedce1274392760d060af79cc79fdf0ac8397c2a4d3e89cf9e2c5366c185b8d",
+      "sha256": "d2df8f31ae62fcd9b9d49041d790c3e470e6f7c06cfc28969b72c506a1448f82",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2954,7 +2954,7 @@
       "name": "AMRDecInit",
       "status": "written",
       "relative_path": "functions/0x1039b8.c",
-      "sha256": "3fbeb15dac49127b542a8f987557f6d8fa9ad716a74da13a6d6ae1020376fc12",
+      "sha256": "67cd5a09b3a5a68ebfac46cdbd3d703044a5c767b954b53b2b7a9417840c11ce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2985,7 +2985,7 @@
       "name": "AMRDecExit",
       "status": "written",
       "relative_path": "functions/0x103a60.c",
-      "sha256": "0ca550bb603c10d90334a1720e2fc518985b778c7ae58d1acc0e307f6a95e117",
+      "sha256": "bec80cffcabf316320cc713daef34a17350d26dbd32d8e1a96c58081386d5135",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3024,7 +3024,7 @@
       "name": "AudioAMRFfread",
       "status": "written",
       "relative_path": "functions/0x103ae8.c",
-      "sha256": "f0febee599b379ddb70c139cbd475c4f472cceaf33e65e08a9a455639ac22666",
+      "sha256": "ec437d9f5abef619ee06deb2d1cdcf888f6e9243dffeabd1f2d318e3ba0ce61a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3055,7 +3055,7 @@
       "name": "Ffseek",
       "status": "written",
       "relative_path": "functions/0x103b08.c",
-      "sha256": "ae4c51a3466e38119c26e7ea6ca64c86ed65e6b6d730a2f2876a45e5101f0cd3",
+      "sha256": "eb4076497148f8f941656ccda0d090417393ac00eed8066d991c88ae7632b0d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3086,7 +3086,7 @@
       "name": "AudioAMRFfshowByte",
       "status": "written",
       "relative_path": "functions/0x103b20.c",
-      "sha256": "f13095ecf75c58b84ad828346beab5a538fdce698cac244dde9f7b14470f9507",
+      "sha256": "6b160c129efb1481ad23f09f4222d9eda86d3e6bed94aa5929b4efd027d42e95",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3117,7 +3117,7 @@
       "name": "FUN_00103b3c",
       "status": "written",
       "relative_path": "functions/0x103b3c.c",
-      "sha256": "3d8b3f4ebd543e8ac3108ab06a2ad84f43e64bf2b01c51dbf46f8e80775353f4",
+      "sha256": "b9cc7e5d0f72fc490ce4b5fcfadfa7c3fb9053e7884cd378d2758ee3829704b9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3148,7 +3148,7 @@
       "name": "AudioAMRAMRWBCopyright",
       "status": "written",
       "relative_path": "functions/0x103b40.c",
-      "sha256": "b1c9f4ef8c03ef88d5e50b4bdaf2d1e4381dc0e71dfefee91d719d83966df254",
+      "sha256": "2cad7d1177ef15a7911152bc6a2febf3ab275f3ab3bc450222ec2a98e3543a3f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3180,7 +3180,7 @@
       "name": "AudioAMRAMRCopyright",
       "status": "written",
       "relative_path": "functions/0x103b98.c",
-      "sha256": "fe2ef55689768d7e2ac61da9b3d42aabf49e0d7af2f6d6bb3c52c6117fa6ce75",
+      "sha256": "1aa85a7f4a5febaeb3046c93622a6aff9190a315901600100e6567e15d1beebd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3212,7 +3212,7 @@
       "name": "FUN_00103c2c",
       "status": "written",
       "relative_path": "functions/0x103c2c.c",
-      "sha256": "5244d99e0f3de21e0b568c329b3c715876528df8a5c5eebe445ef6abbe1170bd",
+      "sha256": "75058c31cd92cb6c899ea3ae9af8f1a72b60059fb8b4984a26d79790d589c591",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3243,7 +3243,7 @@
       "name": "AMRframeDec",
       "status": "written",
       "relative_path": "functions/0x103c30.c",
-      "sha256": "49724b417e73fe83ff8297f929583c8e9c99bbfa176290a1625f28c24a9a4985",
+      "sha256": "b84445a8f5b01903744859d36f7f5da3326b6cdff428426bc48f6f1d8b9416c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3290,7 +3290,7 @@
       "name": "FUN_00103f24",
       "status": "written",
       "relative_path": "functions/0x103f24.c",
-      "sha256": "355c87661a56c07b8b1707c6efe9bfc6b857de8839d62ff578ec602c6f7e9bb0",
+      "sha256": "76e87f8e93538ff25869249b4cd711f914d3d0d39d1c6b343d862180575cb6c6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3321,7 +3321,7 @@
       "name": "AudioAMRfuntion",
       "status": "written",
       "relative_path": "functions/0x103f28.c",
-      "sha256": "927343fa208f576df78969d80e952980582e61ee91bfb51a9b5f3b3b483eebbe",
+      "sha256": "eae9ffccd787aa796ee65b27d6463b347d1d2a091dc5df96aef3a05e8e5e1a5a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3356,7 +3356,7 @@
       "name": "AudioAMRAMRDec_main",
       "status": "written",
       "relative_path": "functions/0x1040d0.c",
-      "sha256": "4fc376902760fe5c8ce8e941035f57e33862daf50b6925079ad58a6074126ef1",
+      "sha256": "a90e2b780b1e75f5f3e35178fc96aeb2d0c6d990d41ba34c59da494f74aa7049",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3391,7 +3391,7 @@
       "name": "AudioAMRDecoderMMS",
       "status": "written",
       "relative_path": "functions/0x1041a8.c",
-      "sha256": "015acbde1905cb069d576acf5306142af61eb1dba46a3d006a7632e742297b14",
+      "sha256": "2fb75233f0de2daeca04d264f82e3bb215f34f978159f3a1c93dbff5fe5d746d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3482,7 +3482,7 @@
       "name": "AudioAMRDecoder_Interface_reset",
       "status": "written",
       "relative_path": "functions/0x104630.c",
-      "sha256": "102a07111a2ed5992b0e40d12ee021299b4c476db6a19ab9927882d3146470bb",
+      "sha256": "b344258d1bb318d1047b5904162378ddd1bb352dc6c28a1890c06ba995a495a9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3513,7 +3513,7 @@
       "name": "AudioAMRDecoder_Interface_init",
       "status": "written",
       "relative_path": "functions/0x104640.c",
-      "sha256": "c3cb14dfa4eb131f74a89711c8e407c1ac697a225b32b6b80064afc1f3fec689",
+      "sha256": "458ffa8d41c9a0e7d7b2e814dedd645fbe98565db9bde4c31a5b02a86acba28e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3544,7 +3544,7 @@
       "name": "AudioAMRDecoder_Interface_exit",
       "status": "written",
       "relative_path": "functions/0x1046b0.c",
-      "sha256": "fca4a00d9e7d9283674909e511c6ca61e3bdcb73f0685bbe528c5c32e9694523",
+      "sha256": "8cab877ebe3781d66f2b0e34dad638a24ee75d8d7eeb184f294378e60c128691",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3580,7 +3580,7 @@
       "name": "FUN_001046e4",
       "status": "written",
       "relative_path": "functions/0x1046e4.c",
-      "sha256": "2964d2c8515ec79c0871612e5a9a1e4950d8ecbad4f517e696a789cef2fce9ba",
+      "sha256": "06ad3318f64d54fc50e6e3f93771c40c7b3f1440ecf976e3ce2456db896fbf93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3611,7 +3611,7 @@
       "name": "AudioAMRDecoder_Interface_Decode",
       "status": "written",
       "relative_path": "functions/0x1046e8.c",
-      "sha256": "13a73d3b6bf5ecc7751a125cbc0e0a3fae474f99d8036f7ba26579c8e6523a19",
+      "sha256": "1790954719439710d547c295f9bb64054446370a73ef779111d63866819607c7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3646,7 +3646,7 @@
       "name": "FUN_00104aa0",
       "status": "written",
       "relative_path": "functions/0x104aa0.c",
-      "sha256": "48a36e3ceee466886dd090cfd1dce7aabfa8bd1f6df15ce9740314e29e10d4ea",
+      "sha256": "08d89a982ba348d658f2dc9c8e1c402f806c8a1476c52cc0421724df0c3bdda5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3677,7 +3677,7 @@
       "name": "FUN_00104ae8",
       "status": "written",
       "relative_path": "functions/0x104ae8.c",
-      "sha256": "b4a297d3cc80bdb43f28d6d4795fcfa263acdbb4e6033f59243ff173753d76f9",
+      "sha256": "e019bb6c77d3e80bd9f27789095afd95f1fcffb8933529bff0228b3b75d66a5b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3708,7 +3708,7 @@
       "name": "FUN_00104d8c",
       "status": "written",
       "relative_path": "functions/0x104d8c.c",
-      "sha256": "9812523373781c930e3e0fe4735d43f167284ba1a188b51b32a596573c2a6de5",
+      "sha256": "8954770a1f3a5dfb972ef1a91c364625b07c1016f846a393aad8edc445d1eca0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3739,7 +3739,7 @@
       "name": "FUN_00104d90",
       "status": "written",
       "relative_path": "functions/0x104d90.c",
-      "sha256": "36ba19e2585b15d577dedb1f9d0d0d0553ba4fbce5c7367032e769536407dd76",
+      "sha256": "af67eec0b9b6a0a0b9f2616eb83d1a2a45c203e6843e911a5533089895a4fecf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3770,7 +3770,7 @@
       "name": "FUN_00104e68",
       "status": "written",
       "relative_path": "functions/0x104e68.c",
-      "sha256": "8f26bc48b883c240af3b801bac44e93ea55c2b5bacd7f7af1e1a5d7048719edd",
+      "sha256": "1def1674785a992967176022819ca568b89c7b7d8df59f015714c6a71827b7f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3801,7 +3801,7 @@
       "name": "FUN_00104f08",
       "status": "written",
       "relative_path": "functions/0x104f08.c",
-      "sha256": "5565639ba4d59b335831e8661032f1aa410239efcf6d0bef7995e72df5fc1811",
+      "sha256": "e9349d159778109efbf14adedd3a4b6fbfc91f71228b85b17830fcde3ac2f6c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3836,7 +3836,7 @@
       "name": "FUN_00104f78",
       "status": "written",
       "relative_path": "functions/0x104f78.c",
-      "sha256": "870a3858c9567609de417c0739e26611eb79c658c4bb839260b92c1faa2ee749",
+      "sha256": "b66919b04c7dfca3278885b0ff27c50261ba00b873288f63136d5938e89f6ffb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3867,7 +3867,7 @@
       "name": "FUN_001050c0",
       "status": "written",
       "relative_path": "functions/0x1050c0.c",
-      "sha256": "c33a999f395f0b9681479b924bc2c19b307237399c649677c907cb3f9800fd29",
+      "sha256": "739dd7a4a11f1046ce1540e65ac2b671b06d8227c8d45f1fb121642ff225370e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3898,7 +3898,7 @@
       "name": "FUN_00105158",
       "status": "written",
       "relative_path": "functions/0x105158.c",
-      "sha256": "9e8f4f4302476ca40aec3eeccc0a5a64f996f6934e68eccc566788e76f19b1ed",
+      "sha256": "ae2ffcc72fcb0bcef142788f820300e6dfd3620db10037720a3666fd7b4102b4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3933,7 +3933,7 @@
       "name": "FUN_00105388",
       "status": "written",
       "relative_path": "functions/0x105388.c",
-      "sha256": "480d01756de1b2fee9fe8900df99803faed86ade9e563ac34fe5abc7e2f9acdf",
+      "sha256": "bf62b6ac16a0754d6bd98a3cc5c995d2ce5b6a12d6b987d8e8467896944ffa24",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3972,7 +3972,7 @@
       "name": "FUN_00105590",
       "status": "written",
       "relative_path": "functions/0x105590.c",
-      "sha256": "05fc7eac73b029ba7589dcf930754ecb732336cc696b6c53b20cecbdefeebf15",
+      "sha256": "0463306bcf926a0dda627df5206a825230907c0fe6e913ff5126a1b1481c6732",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4003,7 +4003,7 @@
       "name": "FUN_0010566c",
       "status": "written",
       "relative_path": "functions/0x10566c.c",
-      "sha256": "ceee171e57ec42de8d2ebaca256278ad729d832a18f43d603423bdbe58aaa77c",
+      "sha256": "1e2b1999a400a0eccdd0c8161392a820fbb24243379ba338f876bf5098d07aa3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4034,7 +4034,7 @@
       "name": "FUN_00105670",
       "status": "written",
       "relative_path": "functions/0x105670.c",
-      "sha256": "b37d78b81aec31462de5dfb8d55baf82f1f9ca9f76760ac9c1413ee181f29cbf",
+      "sha256": "bf951465023c1af8929ec8be788543eb3f9f3ce39284f8867c390c084e6b80f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4077,7 +4077,7 @@
       "name": "FUN_00105810",
       "status": "written",
       "relative_path": "functions/0x105810.c",
-      "sha256": "fb230f3be761771f83947c59bc2dd42c4bd240a1cde8fd071f5b7a6568255bb8",
+      "sha256": "77cdf83cebe127acc943d76afc1a4dbd022c9a610488b5d9ba8d5958d6564ee4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4108,7 +4108,7 @@
       "name": "FUN_001058c4",
       "status": "written",
       "relative_path": "functions/0x1058c4.c",
-      "sha256": "b7e4ad8be2a072b13871818dde7ed86cca66d89647f16deb6ae492ab9ed329f0",
+      "sha256": "9d3f79b4a32278cebb21a00c084567a6b9604609c16bf58e91c835a355fb476b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4139,7 +4139,7 @@
       "name": "FUN_001058c8",
       "status": "written",
       "relative_path": "functions/0x1058c8.c",
-      "sha256": "85ddfe55d941bcda509ea050dc0d2c5b08afd99150a8844d00538f05631af2b2",
+      "sha256": "ddd88fb89102beb8c82e7a71e8705fa81cf848821fe4ac9c78edef0723969a5e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4182,7 +4182,7 @@
       "name": "FUN_00105bb8",
       "status": "written",
       "relative_path": "functions/0x105bb8.c",
-      "sha256": "2dbe4fb5c5691c24e92eee12c9e3da891d4c3e9d709194535296736855b63862",
+      "sha256": "cee9028c8f033d9ab04dafa570e7799732d9d8c552c456cd13ed84fc0a1348ca",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4213,7 +4213,7 @@
       "name": "FUN_00105d44",
       "status": "written",
       "relative_path": "functions/0x105d44.c",
-      "sha256": "f0a1939278afa084fcbf370d0ca1f644fdd9efb216af0941470621148ded41e9",
+      "sha256": "4c4880c4cb5314ded1b7b6e47acec6e5b9cdae3b10af31b7801c0f039844c867",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4244,7 +4244,7 @@
       "name": "FUN_00105d48",
       "status": "written",
       "relative_path": "functions/0x105d48.c",
-      "sha256": "283d689dceac14d8f299b97e4fb571a2f771c8ecba951d03ca57a7fac5f08e75",
+      "sha256": "040ad3fbcb07774508ecf5ebca32356b072ff009803950920d4679721c575e2e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4283,7 +4283,7 @@
       "name": "FUN_00106158",
       "status": "written",
       "relative_path": "functions/0x106158.c",
-      "sha256": "66bc5e6d388c5d4c064e8beb5d6ace1eb0d93dca7890c389ee271c1c58e74d00",
+      "sha256": "411d8585ed4a085ebf46ffb6b7630ed9d4d7c28ef84a400d4bfdcac8344b7dcd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4318,7 +4318,7 @@
       "name": "FUN_001061e0",
       "status": "written",
       "relative_path": "functions/0x1061e0.c",
-      "sha256": "ae92d9a258035c704f0bc8f32853d8e2017d2d3e9bd4635349f37dd7eb8cb097",
+      "sha256": "335d4241142b0e6be2aeeb03bc0ec286d12adc4ae515629bc82c7bedf34764b6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4361,7 +4361,7 @@
       "name": "FUN_00106d74",
       "status": "written",
       "relative_path": "functions/0x106d74.c",
-      "sha256": "6bc85508a667d668c4c3579f2f60ee49b36b8a894b6c7f83af00ce00c5be33b6",
+      "sha256": "6d3a7a8099186e731fb3e6d5b670e01ae96582267ebe679aab662eada16ab8f4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4392,7 +4392,7 @@
       "name": "FUN_00106d78",
       "status": "written",
       "relative_path": "functions/0x106d78.c",
-      "sha256": "b4fca01fa459d1efed888aaf9244826f11b108b6b7b700ca9c7a210037da1ab9",
+      "sha256": "78c96952ec7d8d4c8a94a68db3379a37608bde59d820bae01400942c195221a8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4423,7 +4423,7 @@
       "name": "FUN_00106e08",
       "status": "written",
       "relative_path": "functions/0x106e08.c",
-      "sha256": "c430d1c3d8e18df43feb0ebee3d36418de7421212fb8e04646705c8df4014988",
+      "sha256": "83c9b34d699fb24273c9ce8fe597114ef50c66c1b8a43094d3fcdc92055f9a67",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4454,7 +4454,7 @@
       "name": "AudioAMRSpeech_Decode_Frame",
       "status": "written",
       "relative_path": "functions/0x106f18.c",
-      "sha256": "a1e46df46fac5466bb533b1dd9c0f9d18082ffc0109845582b00f1481bbff48f",
+      "sha256": "592134d1ae0c23206cfeb354152cb372c7390d949e8099696eea74e072a49917",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4541,7 +4541,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_exit",
       "status": "written",
       "relative_path": "functions/0x10a280.c",
-      "sha256": "7973860b694c1c5734e198fe3f5bd8492b979e8bcb82466a2207f2714efeaaee",
+      "sha256": "1b5087867bf901fdfabd3bdc46eef378bd8a61f5ba1f1b501298b61a2acfee27",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4573,7 +4573,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_reset",
       "status": "written",
       "relative_path": "functions/0x10a350.c",
-      "sha256": "7df5c01a8cb703bcb44633e3f8ad0a9d26cddbea832b73988a8ae07208adf669",
+      "sha256": "a9d7ed35499b60128ea7450931dd85b07653527923aae327548497753aab8d7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4608,7 +4608,7 @@
       "name": "AudioAMRSpeech_Decode_Frame_init",
       "status": "written",
       "relative_path": "functions/0x10a3d0.c",
-      "sha256": "17835891a608b66b8cd587d1b68b7bac174efceeb2aa159cf776035039f81941",
+      "sha256": "90e2ebd8baa28e087e2d734df82009f2cbe499aca4992702ae5db783bd2197bd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4643,7 +4643,7 @@
       "name": "FUN_0010a724",
       "status": "written",
       "relative_path": "functions/0x10a724.c",
-      "sha256": "093cd1dc82dc425f69500e1ef26b91e4b7aebe11247b916e5838fb4b46fe7552",
+      "sha256": "0f8a614ff4b2d047ade1a705cc959f2596c1a9c8c95f5615d27e939519224e4f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4674,7 +4674,7 @@
       "name": "AudioAMRAMRWBDec_main",
       "status": "written",
       "relative_path": "functions/0x10a728.c",
-      "sha256": "688ce88721c28bc41d99e1d7acec4e61b254cd1765befdceb098b1f2a66aa4fc",
+      "sha256": "622aa7de661c809eb6e9718cc83753b823004a5adb2bd258f33bb0eab0a6151e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4709,7 +4709,7 @@
       "name": "FUN_0010a7e0",
       "status": "written",
       "relative_path": "functions/0x10a7e0.c",
-      "sha256": "c5942d10c30517ebd7cb13b3da40c0e45d48ccaf21cd89d93aa7379887ca438d",
+      "sha256": "8246d234f009914b99528aaafce0d1d5cf5b6ef328247c5137c8a73106013255",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4740,7 +4740,7 @@
       "name": "FUN_0010a838",
       "status": "written",
       "relative_path": "functions/0x10a838.c",
-      "sha256": "d245ff7652f5aa6e41ab9a4e054bb9e6666b55d8b1a4613ec04face1cfdce129",
+      "sha256": "a1f154d7896f89bddd4e09e6102ca6799dcba225e1be9961a70db2d0f75b62a0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4771,7 +4771,7 @@
       "name": "FUN_0010a898",
       "status": "written",
       "relative_path": "functions/0x10a898.c",
-      "sha256": "00d30a83b26b66e904c3e97e13ffbdfd5996d17999528c3a4d3b1e1cded0e46d",
+      "sha256": "eed60fc899481719cfe3e02e50b7163e477da432ef3d63181e9a55cfa06ebed6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4802,7 +4802,7 @@
       "name": "FUN_0010a930",
       "status": "written",
       "relative_path": "functions/0x10a930.c",
-      "sha256": "9335f79ca6176cfc2e0b6d98c9b367641e362830015881c5b2ccddb7549ab063",
+      "sha256": "ef629f022abbb6b909829d9e1ca18449a93547d1357900ddd73fd7acbfe97802",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4834,7 +4834,7 @@
       "name": "FUN_0010a9b0",
       "status": "written",
       "relative_path": "functions/0x10a9b0.c",
-      "sha256": "2c934f744a6e5669ffb21f0824747d71ddb6f82b888a4a22510bc06fdffea81a",
+      "sha256": "2ba3ca7b3146bfb2a5acb3650e5c2259f64e6fff89da32a7ff1002b00cbf4c42",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4881,7 +4881,7 @@
       "name": "FUN_0010aad0",
       "status": "written",
       "relative_path": "functions/0x10aad0.c",
-      "sha256": "1312010eca40d5018a4c34ad556f4514c0738899722cb777241ab2f9c984cb39",
+      "sha256": "d342ce45bcfb7cda5b12425fb15224a2eb1ade30fc14e2311a1b99f19371e87f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4918,7 +4918,7 @@
       "name": "AudioAMRD_ACELP_decode_2t",
       "status": "written",
       "relative_path": "functions/0x10ab58.c",
-      "sha256": "6b7c725502fed35284c0ff898facc164dd4ba4a26770e57b0eba7d87b80d26aa",
+      "sha256": "6ebc8c47123eb35c13f4cdb3d703aa3c71c7d3a1b4457984ede45d798aee8003",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4953,7 +4953,7 @@
       "name": "AudioAMRD_ACELP_decode_4t",
       "status": "written",
       "relative_path": "functions/0x10abc8.c",
-      "sha256": "6b525db5d52018309ead7eaac0662164a6d83121d5939fc010154166c9a7d1f3",
+      "sha256": "cd3032f7f2e7e48136828a5fbc071ce7496edbe2a6d1d7abb0d6e15a4ad3b628",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5004,7 +5004,7 @@
       "name": "AudioAMRD_ACELP_phase_dispersion",
       "status": "written",
       "relative_path": "functions/0x10b0b0.c",
-      "sha256": "b963585feefda6d737d290254f4b7cae61b15bc2721bf481301821b4c949b4c2",
+      "sha256": "5e2fec8d6ca8c4ee5f2d794b3c66c1188a4cc4619c4915293a4ce83fa58197d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5039,7 +5039,7 @@
       "name": "AudioAMRD_DTX_reset",
       "status": "written",
       "relative_path": "functions/0x10b2d8.c",
-      "sha256": "ec853600ebe5c770af2231ca1ce7e04d3a0bd6e783eb7636a8cb92ad36566ff3",
+      "sha256": "0f51c4d8dc5ab7e162bbeb59c8d9e695ff7389f8bb21d30ed6c75d9e1b9051c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5070,7 +5070,7 @@
       "name": "AudioAMRD_DTX_init",
       "status": "written",
       "relative_path": "functions/0x10b398.c",
-      "sha256": "cbbd5d0e48773866aa0b094e62f9b7736806cfac6fa97536ddedab7020d36e88",
+      "sha256": "c56063a8a9e6f9db4fdbdea40c57207ce86108f5a98a6e0b48a18302b8aef4d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5101,7 +5101,7 @@
       "name": "AudioAMRD_DTX_exit",
       "status": "written",
       "relative_path": "functions/0x10b3f8.c",
-      "sha256": "c68ec600165aab2f522268d34bda71ba5f2818dfb2a3d2416864bfcc47eae3e9",
+      "sha256": "c72f907d803f80584367c30c107e3aa06f6ceae5aaa3964c8a602e96eb4ef524",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5136,7 +5136,7 @@
       "name": "FUN_0010b434",
       "status": "written",
       "relative_path": "functions/0x10b434.c",
-      "sha256": "c4492d0f85cbce627e5fc09903d72bb71d6bc7926bd974c5db955f12c818ebcc",
+      "sha256": "a7e0bda876797ac2ea58acb8222f52633467d3bb680c22e8fd1e423d329e72af",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5167,7 +5167,7 @@
       "name": "AudioAMRD_DTX_rx_handler",
       "status": "written",
       "relative_path": "functions/0x10b438.c",
-      "sha256": "5676ca85c760f3c4252fcb2fa53bd8e148a938cffd860df98c3c2ec9c58f4cbd",
+      "sha256": "7d3b4b8a914429edb622b8c44462cd97ce9f19f61d0a1fc10ecb0e76eedb3507",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5210,7 +5210,7 @@
       "name": "AudioAMRD_DTX_exe",
       "status": "written",
       "relative_path": "functions/0x10b5f8.c",
-      "sha256": "692bf54afd6672df1bf31d61358c4a7210e4acaac46e04893f401ef14ef18d1d",
+      "sha256": "ce79ae656acf70b77c8ab165d856d1918227c1f75dce1c518e3d103b82fa82da",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5249,7 +5249,7 @@
       "name": "AudioAMRD_DTX_activity_update",
       "status": "written",
       "relative_path": "functions/0x10bb88.c",
-      "sha256": "dbb2ac2ee89fb58df460279aa06a0e893582654d18321a85d2adf12070c9cbb5",
+      "sha256": "68c3e51d1d3a431c85c97ff2fb73aa093e21536b7f2ffe49a09b5af4196fcfa0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5284,7 +5284,7 @@
       "name": "FUN_0010bc40",
       "status": "written",
       "relative_path": "functions/0x10bc40.c",
-      "sha256": "707704df0f6cf658aac7aa5a0e8bbd2e231a19c6e69ccc3c0e1cda0f2ed099fd",
+      "sha256": "56f88d88ba9f31f85fc1e1d8335e047003ffa6ed6ea11a2622bb12ccf05d921c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5315,7 +5315,7 @@
       "name": "FUN_0010bce0",
       "status": "written",
       "relative_path": "functions/0x10bce0.c",
-      "sha256": "b488e8655b556e7c18499e14a649824c7995d32ccd1cc075a631a374ff799616",
+      "sha256": "7c80d0553ac123b724ccfe17aac90f5ac2d8c2bf0f341dbf8adfe717666dd7eb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5350,7 +5350,7 @@
       "name": "AudioAMRD_GAIN_init",
       "status": "written",
       "relative_path": "functions/0x10bd60.c",
-      "sha256": "04e6c01deaeb3eea171f8915429dff9fe7127b004d76cd0858a485f5a3bb9075",
+      "sha256": "6c1ea842d76277cd38e5b694819b44387c66522ef2d03aa3498bb73eaabf1fa3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5381,7 +5381,7 @@
       "name": "AudioAMRD_GAIN_decode",
       "status": "written",
       "relative_path": "functions/0x10bd90.c",
-      "sha256": "0b6a6f976d299b2f79b1c58eec86cda1e25e0cf9615a99019e23fb8046c309c6",
+      "sha256": "5ee491799178ff2f274ce16106dd818d0437c100b94e0c92ae1eaad4ff05ca3c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5432,7 +5432,7 @@
       "name": "AudioAMRD_GAIN_adaptive_control",
       "status": "written",
       "relative_path": "functions/0x10c218.c",
-      "sha256": "6ddd6e9a022c25da7e2ec06bb710545259ba5939a95e786733ca6fb2ee2a4bdc",
+      "sha256": "8443c6cb165c2fab48c82b934e5a77938b00610fb20008418e1d64cfb2ec72e9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5475,7 +5475,7 @@
       "name": "AudioAMRD_GAIN_lag_concealment_init",
       "status": "written",
       "relative_path": "functions/0x10c3a8.c",
-      "sha256": "72dcd06862cb212f6c8fe7d51238cbd1bd3766173de77abf0e06df7c57291134",
+      "sha256": "27ee0a9f97b58c2b7252fb53416046c82aa8120049a86aeb163759e81666ecd0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5506,7 +5506,7 @@
       "name": "AudioAMRD_GAIN_lag_concealment",
       "status": "written",
       "relative_path": "functions/0x10c3c0.c",
-      "sha256": "91e6bc967f281240f56a06ebb82daed5224107e28641329278767ea8ff578171",
+      "sha256": "5b334c2c8ce5f2720764ca2f911b45583e4ab84991dc2dc65d4bb5500848625c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5541,7 +5541,7 @@
       "name": "AudioAMRD_GAIN_adaptive_codebook_excitation",
       "status": "written",
       "relative_path": "functions/0x10c628.c",
-      "sha256": "4cd617767d7f0b164eee351c2a34e6fff128888414c49dce40c2242749c3529a",
+      "sha256": "1559d10ed83c9e360578dc6c8283aa866b653ab271c04666aa3bc90316ccbbd1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5572,7 +5572,7 @@
       "name": "AudioAMRD_GAIN_pitch_sharpening",
       "status": "written",
       "relative_path": "functions/0x10c6d0.c",
-      "sha256": "75c1cb95336e974620aa299122dc6fb9628582e857cbdd12088d110f3abd9eb5",
+      "sha256": "46e5971e6481494543bf33dfc472012ba6cfc96b896894746b7983fad8929638",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5603,7 +5603,7 @@
       "name": "FUN_0010c71c",
       "status": "written",
       "relative_path": "functions/0x10c71c.c",
-      "sha256": "30bb0e666e4d5e4a1dca2694ad7f7665efb2704353fa827e0086cec4da254352",
+      "sha256": "da0988604cb9e0947c2a16ec5b2e7b9e604eb1f5a16304eeeb77673244dfc260",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5634,7 +5634,7 @@
       "name": "AudioAMRD_GAIN_find_voice_factor",
       "status": "written",
       "relative_path": "functions/0x10c720.c",
-      "sha256": "187fba410edaa63a770576aa20621a81fd2d6649b9e7f8219409a91b614b7135",
+      "sha256": "fd3adfa2ee7fb890df820f7ec4fc0d52c941b6993843bc0e1e026ba69e552189",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5669,7 +5669,7 @@
       "name": "AudioAMRD_IF_homing_frame_test",
       "status": "written",
       "relative_path": "functions/0x10c850.c",
-      "sha256": "97e2317aeeda04b3d582ce93667d17223418a6899eb0293d18596887f2d8c7b9",
+      "sha256": "b6e2843b0170da4b78bcb86cf877afe94a8f884a6b772718d187acdb96b55d55",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5704,7 +5704,7 @@
       "name": "AudioAMRD_IF_homing_frame_test_first",
       "status": "written",
       "relative_path": "functions/0x10c930.c",
-      "sha256": "3b88c9d5c777973af7bd8c017e718fecef10753e85396dab7b71a94e746e183f",
+      "sha256": "4e7aec8e8ee5585dc4169b57b2c862d40c877399f8f4334b4595e34866585a03",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5735,7 +5735,7 @@
       "name": "AudioAMRD_IF_mms_conversion",
       "status": "written",
       "relative_path": "functions/0x10c970.c",
-      "sha256": "26952b40edf10abdb5f6a88f727e428201412cdc8d9870ca038be6e4855dbaed",
+      "sha256": "5e0331377240b639f0bf1050766e11fd77f1821ac74d99a29848e1f43401edd5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5850,7 +5850,7 @@
       "name": "FUN_0010ced4",
       "status": "written",
       "relative_path": "functions/0x10ced4.c",
-      "sha256": "139a4be488cbadb954af7e41cb0e403cdb5131c87e612a1abc9766509699786f",
+      "sha256": "19959ed3130885893f8ba9fcadb613500b3b34333cc663ea9c29008dc0588a45",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5881,7 +5881,7 @@
       "name": "AudioAMRD_IF_decode",
       "status": "written",
       "relative_path": "functions/0x10ced8.c",
-      "sha256": "5f1682d0a55ba491a0e6393d914e7deb79476492d81dae71b48b1d430398dc9c",
+      "sha256": "122afdc5364dd62eb18333543ad64f93396ce388167e001f92cad3e3cec01e2c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5912,7 +5912,7 @@
       "name": "AudioAMRD_IF_reset",
       "status": "written",
       "relative_path": "functions/0x10d058.c",
-      "sha256": "3beaad47d71efffaffafdd427633d4582e67161a2c322e7cf2888e6c3a7db3bc",
+      "sha256": "ca278bfb7e1a06f7ad5301817565015719c115614f960efda2f4da1b376e9824",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5943,7 +5943,7 @@
       "name": "FUN_0010d06c",
       "status": "written",
       "relative_path": "functions/0x10d06c.c",
-      "sha256": "8b130ae091a5f5ab075cdfd0d780e95350d9f77db6a23697043106e1c6ebadad",
+      "sha256": "975f640032f127812d46578053d4b914552428e291cf21eb8083bcf1811a51fc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5974,7 +5974,7 @@
       "name": "AudioAMRD_IF_init",
       "status": "written",
       "relative_path": "functions/0x10d070.c",
-      "sha256": "797b0f3fe9e39ad7724f6c5c75131c506eebddf53a49debe8374dee0059b3824",
+      "sha256": "f147ae4534a2ac52caa222bc0a9d000e91365c1008c79bcb4cb981a8e0183352",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6005,7 +6005,7 @@
       "name": "AudioAMRD_IF_exit",
       "status": "written",
       "relative_path": "functions/0x10d0c8.c",
-      "sha256": "3de69e9d2769ff8d69ae3f5f8e18a9f1ede76441b3a5281e49949a22e4751512",
+      "sha256": "4c8c3170c4bbedfd5ffa37d4a2a8622d26727718ab62e4c51eb2b223296b8864",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6037,7 +6037,7 @@
       "name": "FUN_0010d0f0",
       "status": "written",
       "relative_path": "functions/0x10d0f0.c",
-      "sha256": "f81492d98a19444b663bd4417a29e9c2af3a9131df8a21835799699577b04426",
+      "sha256": "c40a7446b56df44a6be085ab5744bc502edea5a67f79cedbf6cb536ff9bb849b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6068,7 +6068,7 @@
       "name": "AudioAMRD_LPC_isf_noise_d",
       "status": "written",
       "relative_path": "functions/0x10d208.c",
-      "sha256": "a32749476d5e713a45b1cb72e2c708fefdc945980f7a37f30e2d90de591b7379",
+      "sha256": "50ae8c1cb84f8205f5043f6126c520cbcb35e7ce3413e2af87917f966718a7f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6099,7 +6099,7 @@
       "name": "AudioAMRD_LPC_isf_isp_conversion",
       "status": "written",
       "relative_path": "functions/0x10d348.c",
-      "sha256": "aef0b847adc2ad099f8d989a9914cbddae33a226047f82ea578573887be06c0e",
+      "sha256": "da3df64cef6efc9430ca86df2da391e4b0bb69eafc048eab0b82180264900b18",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6130,7 +6130,7 @@
       "name": "FUN_0010d3d4",
       "status": "written",
       "relative_path": "functions/0x10d3d4.c",
-      "sha256": "82bb228fc92fc362a0af1c169182afb7194b4e79340f4ac3ba8b5bc73adfefb2",
+      "sha256": "0c01eb993003a12767969d5ae30f7111150387d467e52c572fc131bea2cf40df",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6161,7 +6161,7 @@
       "name": "AudioAMRD_LPC_isp_a_conversion",
       "status": "written",
       "relative_path": "functions/0x10d3d8.c",
-      "sha256": "e8d74f09fc2d410da60b178e4d838a19695a3b8ff0be886673ee0af6da102e36",
+      "sha256": "047aa5c72107a3c1b828a44776aae297034f497c43f213752da9964af0573004",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6192,7 +6192,7 @@
       "name": "AudioAMRD_LPC_a_weight",
       "status": "written",
       "relative_path": "functions/0x10d768.c",
-      "sha256": "6857488957564638cc257d6b7bc260b967ea69e7c6b3312cc024feac1850b2ce",
+      "sha256": "dc45f20da308c6dfd5dd81a4fff3d035484c955b9410d01609d829f09d5176c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6223,7 +6223,7 @@
       "name": "AudioAMRD_LPC_isf_2s3s_decode",
       "status": "written",
       "relative_path": "functions/0x10d7e0.c",
-      "sha256": "f434b971d31dd9c8f143537d658edd93aef1a1795e49946d8f2091e94060df65",
+      "sha256": "11a66415347044ba78f37837ad4a4860ddd5ada6374ffc70270e29ea3737123b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6258,7 +6258,7 @@
       "name": "AudioAMRD_LPC_isf_2s5s_decode",
       "status": "written",
       "relative_path": "functions/0x10da48.c",
-      "sha256": "bcdf53186c543b30f5a5e686f9a5204dbba2c02d9f91bf9ed1649b09abd1cf10",
+      "sha256": "6ce41bb6efb84b9f11f4bd2affaa138583fce10b0d7ed96fd719d7003dca656a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6289,7 +6289,7 @@
       "name": "AudioAMRD_LPC_int_isp_find",
       "status": "written",
       "relative_path": "functions/0x10dd18.c",
-      "sha256": "036e1146b38c397bd54d97f19419387a66bfa57df70e465f6ac0dd6ed1248937",
+      "sha256": "f5615f273269a92601bf78f5e764133b31c4195fd73d94018f143f722d77b1ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6320,7 +6320,7 @@
       "name": "FUN_0010ddd4",
       "status": "written",
       "relative_path": "functions/0x10ddd4.c",
-      "sha256": "1b6882c80e77f51a54a0ab9bcb4eaa229cfbff7741a0b227a63e567b0f367c58",
+      "sha256": "32ae82007154919a806630689ff0e2b8c5d98d27bdad5344233183735333a646",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6351,7 +6351,7 @@
       "name": "AudioAMRD_LPC_isf_extrapolation",
       "status": "written",
       "relative_path": "functions/0x10ddd8.c",
-      "sha256": "da73a24c8bab7447a6802bac0bbb6e08f9403fefca4edb3b9fc3e0c1d0280d62",
+      "sha256": "9614c1060a79074daabc52fabaea36c6fa0717a6d4280718f1c7d71656de3524",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6386,7 +6386,7 @@
       "name": "AudioAMRD_MAIN_reset",
       "status": "written",
       "relative_path": "functions/0x10e1a8.c",
-      "sha256": "bac927b2295e803a749ef0a5c667e05fb98cbf5b7c06e4e4f89e8189a0cb800b",
+      "sha256": "7fd1b0f42d6ef68c3d76a734000fb6aeea7819c5fa66159223b3da1c1c5f1da7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6417,7 +6417,7 @@
       "name": "AudioAMRD_MAIN_init",
       "status": "written",
       "relative_path": "functions/0x10e338.c",
-      "sha256": "c695c5d4d7e9b534402585446effd8360a5e4e333bba2271e3813e542db06634",
+      "sha256": "a4384291026517d15faaf660e2eb2a369ce887834010dcbcac0ebcdc9b5201be",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6448,7 +6448,7 @@
       "name": "AudioAMRD_MAIN_close",
       "status": "written",
       "relative_path": "functions/0x10e398.c",
-      "sha256": "f601e02f3a6718eb078d0f210ccf2eb2b9bce41d60c28ebd9d53d44e77e38052",
+      "sha256": "bb46c03e00c2adfa5ba650842db19823dc471729c8b423bf9b023b8a2ac1f0d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6480,7 +6480,7 @@
       "name": "AudioAMRD_MAIN_decode",
       "status": "written",
       "relative_path": "functions/0x10e3c8.c",
-      "sha256": "db1477d12bf5ea74a67fbc53ca078aba6191415477004b4cc4e3aee51cfee338",
+      "sha256": "bbf83277730e1cf385aada02e67f202217a532c9e4b75eca11dd6855a13f36f8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6523,7 +6523,7 @@
       "name": "AudioAMRD_UTIL_random",
       "status": "written",
       "relative_path": "functions/0x10f498.c",
-      "sha256": "4e2796fbae22ea5377984cca76627b8eb486d83c58b429bae4cc19e3236204d5",
+      "sha256": "f9e7528b313905acc99ddfcedfe02c3969c550c717c335b3a24d11d6c4ba0962",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6554,7 +6554,7 @@
       "name": "AudioAMRD_UTIL_pow2",
       "status": "written",
       "relative_path": "functions/0x10f4b8.c",
-      "sha256": "cf3295e6d3baffe6dab8bad04f96a576b50030505686e01d8179da49abea240a",
+      "sha256": "cbc66590b77bd7cac8e879f6958c8fce9906248386cf08f9996a221a13b4f4a9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6589,7 +6589,7 @@
       "name": "AudioAMRD_UTIL_norm_l",
       "status": "written",
       "relative_path": "functions/0x10f528.c",
-      "sha256": "92acae84de8a5f91b26c7ac7cba5a78139a68c05fcf2655d501cabd448f2da6a",
+      "sha256": "21b8fcbb18b50a33956a015a13be70201b34051e0f952e57a7534a646286dd44",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6620,7 +6620,7 @@
       "name": "AudioAMRD_UTIL_norm_s",
       "status": "written",
       "relative_path": "functions/0x10f570.c",
-      "sha256": "69950e34e3994aa37bd172c72463c28aba1ae67c3e51505eb4e301132b8df319",
+      "sha256": "4d0d40b3d62e9e4d03ffea7330e6c4959b288de9fa2bda37c4ae3c8847447179",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6655,7 +6655,7 @@
       "name": "FUN_0010f5c8",
       "status": "written",
       "relative_path": "functions/0x10f5c8.c",
-      "sha256": "461c8e8940e9fa3d48038f540b70612ea9f8f01bd56e35768c14c744ccba9b8b",
+      "sha256": "8d1332efdc96410e7fc8230c5be028cda406d82a611ba632a1bd91a989a42356",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6686,7 +6686,7 @@
       "name": "AudioAMRD_UTIL_dot_product12",
       "status": "written",
       "relative_path": "functions/0x10f6c0.c",
-      "sha256": "6e5e6809784a8209743fbb73ff197a99dcca51a8605a350ed0356dc2c6a7c0b1",
+      "sha256": "22eca7c6a0599bfe90f74c6b89b3a9cb9de3c0323f6764ff4cf47369b34ee2da",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6717,7 +6717,7 @@
       "name": "AudioAMRD_UTIL_normalised_inverse_sqrt",
       "status": "written",
       "relative_path": "functions/0x10f730.c",
-      "sha256": "95745108e637a4d394ffa28ca90741264f61d063f8070debdf45e3d7f1efaf4c",
+      "sha256": "f29a2d9703b5a768cfc683a8eddaca523bc7d326b59a8a3dc68f5ea02af54f22",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6748,7 +6748,7 @@
       "name": "AudioAMRD_UTIL_inverse_sqrt",
       "status": "written",
       "relative_path": "functions/0x10f7a0.c",
-      "sha256": "0b0497e423bdf0ca41de3ce9f30732c1e83e8d607a37e65978dabac5de72e7e4",
+      "sha256": "1d00ef87c26cf50ca8933caf739d6109fbfabbe6f7ccfef542ab735ecb269e93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6779,7 +6779,7 @@
       "name": "FUN_0010f804",
       "status": "written",
       "relative_path": "functions/0x10f804.c",
-      "sha256": "10938d565902e6a73e1fce8180570902cf95bd80c893ad938a46436a9c6ae10b",
+      "sha256": "1dad473c47d0af676a045f36499e33e6d844bb071d9a1cae819aab0943308f72",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6810,7 +6810,7 @@
       "name": "AudioAMRD_UTIL_log2",
       "status": "written",
       "relative_path": "functions/0x10f808.c",
-      "sha256": "c1ddc7f4bb92d212c0584c972217740da14c619f930293b870f0c994782f5972",
+      "sha256": "7d0602f883563e9322599397d87f81c324acaaf1ec7e32f71e40a0192671205a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6841,7 +6841,7 @@
       "name": "AudioAMRD_UTIL_l_extract",
       "status": "written",
       "relative_path": "functions/0x10f8a0.c",
-      "sha256": "5316a2681a579b1305be8b93f31c7b7a50ca0d598559e0080393b653d9d8cdef",
+      "sha256": "52b74b3d45b9b70430679ec6424f88359abee3a8e016f7f9ad6288280183a7fe",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6872,7 +6872,7 @@
       "name": "AudioAMRD_UTIL_mpy_32_16",
       "status": "written",
       "relative_path": "functions/0x10f8b8.c",
-      "sha256": "01d646ec150b2b919ec81db534780d26106599135660b2a11ca7313f740bdf3d",
+      "sha256": "e174157e95024cdd7696a35aa450d492c4fff3be3b9b0ed024520fe9b2d83731",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6903,7 +6903,7 @@
       "name": "AudioAMRD_UTIL_mpy_32",
       "status": "written",
       "relative_path": "functions/0x10f8d8.c",
-      "sha256": "c5598321d046f7acf49e413f773ade7ef4e73adf3c459f7cb33174f181c3d292",
+      "sha256": "d10eb08245fdd02e5a7e19c7e5da9e0aa18361da5da9153636fbaf2b371b6360",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6934,7 +6934,7 @@
       "name": "AudioAMRD_UTIL_saturate",
       "status": "written",
       "relative_path": "functions/0x10f908.c",
-      "sha256": "e376a111e8e2e7d607caeca2fb6b5929f0fbdb43fc081f9b615fbb71bf50360e",
+      "sha256": "53e3894bcb6870e3a1e551e2bba9d7cf037382dca2e391e26b7a8b577ea05d7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6969,7 +6969,7 @@
       "name": "AudioAMRD_UTIL_signal_up_scale",
       "status": "written",
       "relative_path": "functions/0x10f938.c",
-      "sha256": "ba90e837dc52b9f4d73c7b064c141fac5f0e24089cd39055307f2f467607f443",
+      "sha256": "861a53068c34e9f7cdceb525cd687f74dc7c09415565da284e053c385e38cfe9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7000,7 +7000,7 @@
       "name": "AudioAMRD_UTIL_signal_down_scale",
       "status": "written",
       "relative_path": "functions/0x10f990.c",
-      "sha256": "6cdc9e7c958e3a1ede87af02ae558ace6da589423b93aa85dd732025e1ad6591",
+      "sha256": "3e7f57ba4e14b073830a0558eef01692aafb76825a3719236477ce89a96db705",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7031,7 +7031,7 @@
       "name": "AudioAMRD_UTIL_interpol",
       "status": "written",
       "relative_path": "functions/0x10f9d0.c",
-      "sha256": "03cd2df45519e22e9b7cc4faa535ce923668c55609b890484da29cd3fc004dee",
+      "sha256": "7f153ca2cb9f3c3aae4e303775b7901934900586a65d44288f58f6187a70a02f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7066,7 +7066,7 @@
       "name": "FUN_0010fa7c",
       "status": "written",
       "relative_path": "functions/0x10fa7c.c",
-      "sha256": "bc75957866d17fa2e8af78fde6f5474b9d9a6d1c4c5cd5eda194c679860a748a",
+      "sha256": "818a214d9cb22a4cebc6f95f2e725cd70cdf3428ebef3b4180799922a0f65069",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7097,7 +7097,7 @@
       "name": "AudioAMRD_UTIL_hp400_12k8",
       "status": "written",
       "relative_path": "functions/0x10fa80.c",
-      "sha256": "b829b5befff6569bd7f1f7d03061381ea43ae4979c2624048f9b5db23ba448a5",
+      "sha256": "695fe69cfc25150d2593059e30e795402d499266ab574e9f6fc8b6cd1cad3446",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7132,7 +7132,7 @@
       "name": "AudioAMRD_UTIL_bp_6k_7k",
       "status": "written",
       "relative_path": "functions/0x10fbd0.c",
-      "sha256": "3af6637f1e8c3aa5790b94d40332e2c8daf02829a57d34e2ef8750593f05ce58",
+      "sha256": "fca487e70f35f99bf6a9ae72c045463f0497ff2f97d2bbcbb9cc7d370b8ff566",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7163,7 +7163,7 @@
       "name": "AudioAMRD_UTIL_dec_synthesis",
       "status": "written",
       "relative_path": "functions/0x10fcb0.c",
-      "sha256": "2c51aa0aea1cbd8ef6fc51d54bd0866d78e11fa14f662e74dd53640195eeea44",
+      "sha256": "4bf933023ea9ada3f26e5ec55266279db258fd47828bc87510ab0ae04ede8583",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7194,7 +7194,7 @@
       "name": "AudioAMRD_UTIL_preemph",
       "status": "written",
       "relative_path": "functions/0x110558.c",
-      "sha256": "293708e3086afa8bb8c74ea69ec71cda3e9098077a50578f91ce88c90bce49f2",
+      "sha256": "da2e5ace41c8f494cfe6fe04bc66aff2497511582eeed8113f6cdd1096a7d4bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7225,7 +7225,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x1105e8.c",
-      "sha256": "400a2ba60f32a4dc595a4166baae7f9f4be141d0e7319317d94e3df9d99c5e8e",
+      "sha256": "5c0bf6f7d68c9d46705f6558bbca81844b030c225c224df53e4237989946d5e6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7256,7 +7256,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x138000.c",
-      "sha256": "697de8ad05ea3a7dc1a3a4b2753a24cd65d2e1b119e74df0176e7622cca24ea4",
+      "sha256": "18ba07071d4641aa268cb31714ce4b8d460adc9de70656298cebeeea751cd495",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7287,7 +7287,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x138008.c",
-      "sha256": "499a283e6a4a256c600e682a3e7721d51191a5fada8a9b29cf03f7fcc97172af",
+      "sha256": "e18e5869d91131fdc5a71ac00ed015499d2bf8aac83bd679a40336833390041e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7318,7 +7318,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x138010.c",
-      "sha256": "d5c5cf2446c381dd875eeeb5e1ba064427be47fd5bd4a108f8c0e4bd8d115239",
+      "sha256": "7a03db931320b900294aa40e463937a668561a8b112b98db3e638ae042ab259a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7349,7 +7349,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x138018.c",
-      "sha256": "1340ed8db71de156d0ae333dc22f561c2f0c766991b8a4c4ef4c7ade2bacb4c2",
+      "sha256": "bb57c6d00ba2bfb550bbf6d98925283dd3cd7e20aba91f309e507e42f44eaff2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7380,7 +7380,7 @@
       "name": "<EXTERNAL>::strncmp",
       "status": "written",
       "relative_path": "functions/0x138020.c",
-      "sha256": "46d214a75df291fd12a37966453031be99ac0b353898b533f105b90d05951e56",
+      "sha256": "5ef1016ad236fb85461ea7055fb599350d6c65760e07f81feb317a18e36a4552",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7411,7 +7411,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x138028.c",
-      "sha256": "d41c377895318f858b07869bb11e381f0c52fda61ec11d41c4fe326089d4190c",
+      "sha256": "eceb28b8ad2d14afc5a9f4174e2e8db53520bea066d3ed10c03202e68a826b01",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7442,7 +7442,7 @@
       "name": "<EXTERNAL>::calloc",
       "status": "written",
       "relative_path": "functions/0x138030.c",
-      "sha256": "e130e51a855a1fe06fa3514c67544748af09c081bd239d26d7eb54b89a30161c",
+      "sha256": "ee653262d481738834c2af1f46ab846d5015dffacb6e5e43254960dc1786a155",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7473,7 +7473,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x138038.c",
-      "sha256": "72ef7105e57797a1059918daae742a1ec42fe4eeaf00bfdb2a094d6557e2c7cb",
+      "sha256": "adc35094a0c5e64873ef00d255471442162592b0319deca236834d0f837d3a31",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7504,7 +7504,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x138040.c",
-      "sha256": "2672902ed1dccad913afd04e8a6e6e9f7710ea66f17551a74ae84731c7350205",
+      "sha256": "c227c06a959a1a804c58b612e49c9b0e244ca35411d7dcaae8d9b920cd7aaa5b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7535,7 +7535,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x138048.c",
-      "sha256": "a519002ff3d2c314966a37c268b38b9ea911c2efc564016418beeb67a01ed4ef",
+      "sha256": "614e2bc600ce7359dc1ebc5cd678d3f00747bfa0425062aa226bca7adae0a0a1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7566,7 +7566,7 @@
       "name": "<EXTERNAL>::_Jv_RegisterClasses",
       "status": "written",
       "relative_path": "functions/0x138050.c",
-      "sha256": "0cef09e890d300cc1394033fe9322eeb5639e129f11807cb6ca555e5ba4b6676",
+      "sha256": "8d94906b763bccac36f3f9d1da5d0e369ec0ceb0478954d5407cfd1501fc6527",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7597,7 +7597,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x138058.c",
-      "sha256": "7a2f8943c07a6ab71923e3c3ce68cf11c1641c8d93e5aad2f6fe57f927cad0cb",
+      "sha256": "d731ac67a93c2e15daf25def6030a60360e7fb3fa95e1bc993447c3550f0dd36",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -7628,7 +7628,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x138060.c",
-      "sha256": "acb546308c131684c2acb443c5534e8e57f704efb97ff8e5d2368400cda9d581",
+      "sha256": "8d320af7dcc8caeeb62c0cab089cb4d98fc79aab9f8de3e53be3a6e186629752",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

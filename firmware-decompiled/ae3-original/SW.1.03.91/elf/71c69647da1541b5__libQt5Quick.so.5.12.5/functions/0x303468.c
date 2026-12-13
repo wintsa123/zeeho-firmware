@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextLayout::text、QTextLayout::preeditAreaPosition 的调用。
 // rea decompile_all
 // name: QQuickTextInput::displayText
 // address: 0x303468

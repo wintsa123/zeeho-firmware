@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ready。
 // rea decompile_all
 // name: QQuickItemGrabResult::ready
 // address: 0x203df0

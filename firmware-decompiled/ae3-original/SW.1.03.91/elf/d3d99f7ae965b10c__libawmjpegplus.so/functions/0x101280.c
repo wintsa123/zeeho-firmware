@@ -1,3 +1,4 @@
+// 功能：调用 SetJpegFormatPlus 并返回其结果。
 // rea decompile_all
 // name: SetJpegFormatPlus
 // address: 0x101280

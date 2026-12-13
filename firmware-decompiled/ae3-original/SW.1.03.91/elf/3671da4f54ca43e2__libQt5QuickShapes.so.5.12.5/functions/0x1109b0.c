@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::isEmpty。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::isEmpty
 // address: 0x1109b0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmSetDefaultSecLevelReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmSetDefaultSecLevelReqSer
 // address: 0x444564

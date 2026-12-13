@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_hex2bn、BN_dec2bn 的调用。
 // rea decompile_all
 // name: BN_asc2bn
 // address: 0x22a760

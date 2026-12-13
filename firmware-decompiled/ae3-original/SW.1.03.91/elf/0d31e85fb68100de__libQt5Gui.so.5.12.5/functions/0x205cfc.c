@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：通知 ThemeChanged。
 // rea decompile_all
 // name: QGuiApplicationPrivate::notifyThemeChanged
 // address: 0x205cfc

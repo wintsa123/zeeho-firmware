@@ -1,3 +1,4 @@
+// 功能：检查局部静态对象是否需要初始化。
 // rea decompile_all
 // name: __cxa_guard_acquire
 // address: 0x190000

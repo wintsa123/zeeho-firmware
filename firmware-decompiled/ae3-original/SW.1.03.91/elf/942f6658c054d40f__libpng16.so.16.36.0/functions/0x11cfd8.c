@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、__errno_location 的调用。
 // rea decompile_all
 // name: png_image_write_to_file
 // address: 0x11cfd8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxUtf32CodepointUtf8Length、CdxUtf32Codepoint2Utf8 的调用。
 // rea decompile_all
 // name: CdxUtf16toUtf8
 // address: 0x1193a8

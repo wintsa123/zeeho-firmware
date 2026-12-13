@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathArc::radiusXChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0025934c
 // address: 0x25934c

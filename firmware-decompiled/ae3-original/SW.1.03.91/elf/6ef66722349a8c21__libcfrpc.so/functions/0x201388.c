@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 total_consumed、check_for_completion 的调用。
 // rea decompile_all
 // name: FUN_00201388
 // address: 0x201388

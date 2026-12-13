@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5c 处的字段。
 // rea decompile_all
 // name: idiagnl_msg_get_wqueue
 // address: 0x104d8c

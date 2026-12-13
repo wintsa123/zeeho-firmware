@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableActions。
 // rea decompile_all
 // name: QQuickAccessibleAttached::availableActions
 // address: 0x2033b0

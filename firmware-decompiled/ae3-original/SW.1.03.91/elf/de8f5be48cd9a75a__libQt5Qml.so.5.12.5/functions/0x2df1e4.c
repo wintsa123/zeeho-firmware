@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Heap::StringOrSymbol::createHashValue 的调用。
 // rea decompile_all
 // name: FUN_002df1e4
 // address: 0x2df1e4

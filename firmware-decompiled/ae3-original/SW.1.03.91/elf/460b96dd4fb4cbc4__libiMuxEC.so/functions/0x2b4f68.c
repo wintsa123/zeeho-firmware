@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_doall_arg 的调用。
 // rea decompile_all
 // name: engine_table_doall
 // address: 0x2b4f68

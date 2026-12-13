@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfIndicatorValueInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendHfIndicatorValueInd
 // address: 0x235850

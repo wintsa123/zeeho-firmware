@@ -1,3 +1,4 @@
+// 功能：将调用转交给 height，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::height
 // address: 0x189b40

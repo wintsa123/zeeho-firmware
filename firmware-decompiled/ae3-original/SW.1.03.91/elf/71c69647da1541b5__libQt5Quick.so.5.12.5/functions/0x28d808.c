@@ -1,3 +1,4 @@
+// 功能：QSGDefaultNinePatchNode：设置 Texture。
 // rea decompile_all
 // name: QSGDefaultNinePatchNode::setTexture
 // address: 0x28d808

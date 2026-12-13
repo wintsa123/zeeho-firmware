@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 isRearTireValidChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::isRearTireValidChanged
 // address: 0x6c7758

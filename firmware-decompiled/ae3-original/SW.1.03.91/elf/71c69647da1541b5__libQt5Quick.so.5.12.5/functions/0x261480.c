@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QSGNodeUpdater::enterRenderNode
 // address: 0x261480

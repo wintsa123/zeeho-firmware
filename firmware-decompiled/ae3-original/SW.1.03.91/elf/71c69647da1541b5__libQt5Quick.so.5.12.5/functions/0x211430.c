@@ -1,3 +1,4 @@
+// 功能：将调用转交给 color，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::color
 // address: 0x211430

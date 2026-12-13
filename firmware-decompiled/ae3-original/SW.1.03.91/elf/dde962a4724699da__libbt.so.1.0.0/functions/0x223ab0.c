@@ -1,3 +1,4 @@
+// 功能：构造 ClassicBtManagerClient 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::ClassicBtManagerClient
 // address: 0x223ab0

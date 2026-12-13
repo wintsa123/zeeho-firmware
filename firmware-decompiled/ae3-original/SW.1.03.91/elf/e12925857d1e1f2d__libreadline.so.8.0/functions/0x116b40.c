@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replace_history_entry，不传入参数。
 // rea decompile_all
 // name: replace_history_entry
 // address: 0x116b40

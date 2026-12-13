@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 engine_table_register 的调用。
 // rea decompile_all
 // name: ENGINE_set_default_pkey_meths
 // address: 0x2b5720

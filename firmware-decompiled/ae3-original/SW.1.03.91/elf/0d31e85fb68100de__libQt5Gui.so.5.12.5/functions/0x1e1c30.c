@@ -1,3 +1,4 @@
+// 功能：将调用转交给 document。
 // rea decompile_all
 // name: QTextObject::document
 // address: 0x1e1c30

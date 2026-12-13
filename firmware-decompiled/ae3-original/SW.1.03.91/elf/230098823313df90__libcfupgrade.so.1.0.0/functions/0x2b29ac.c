@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stoul、CRC32::calculateFile 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::verifyFileCrc
 // address: 0x2b29ac

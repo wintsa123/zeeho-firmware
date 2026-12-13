@@ -1,3 +1,4 @@
+// 功能：析构 QVulkanWindow 对象。
 // rea decompile_all
 // name: QVulkanWindow::~QVulkanWindow
 // address: 0x3cb0c0

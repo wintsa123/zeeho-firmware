@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x40 处的函数指针转发调用。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<char,false>::frac_digits
 // address: 0x1f8d2c

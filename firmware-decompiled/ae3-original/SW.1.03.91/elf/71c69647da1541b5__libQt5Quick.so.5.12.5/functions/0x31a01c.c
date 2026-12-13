@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlEngine、QQuickItem::isComponentComplete 的调用。
 // rea decompile_all
 // name: QQuickImageBase::itemChange
 // address: 0x31a01c

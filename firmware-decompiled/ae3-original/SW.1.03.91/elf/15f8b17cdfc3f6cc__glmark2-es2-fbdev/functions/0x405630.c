@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 jpeg_resync_to_restart。
 // rea decompile_all
 // name: <EXTERNAL>::jpeg_resync_to_restart
 // address: 0x405630

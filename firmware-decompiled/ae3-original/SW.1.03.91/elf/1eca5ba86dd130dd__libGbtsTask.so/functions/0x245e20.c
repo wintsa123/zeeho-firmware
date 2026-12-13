@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_get_local_address，不传入参数。
 // rea decompile_all
 // name: gap_get_local_address
 // address: 0x245e20

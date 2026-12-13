@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::makeCurrent、QElapsedTimer::start 的调用。
 // rea decompile_all
 // name: FUN_001b18e0
 // address: 0x1b18e0

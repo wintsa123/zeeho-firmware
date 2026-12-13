@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_norm::_List_node_base::unhook
 // address: 0x19d520

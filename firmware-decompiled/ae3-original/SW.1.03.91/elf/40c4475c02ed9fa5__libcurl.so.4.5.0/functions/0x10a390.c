@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RSA_get0_key。
 // rea decompile_all
 // name: <EXTERNAL>::RSA_get0_key
 // address: 0x10a390

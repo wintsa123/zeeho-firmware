@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_CRL_get0_by_serial
 // address: 0x27f400

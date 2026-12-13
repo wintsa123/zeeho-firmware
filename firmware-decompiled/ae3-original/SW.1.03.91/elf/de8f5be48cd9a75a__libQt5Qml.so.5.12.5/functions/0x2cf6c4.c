@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isError、QQmlError::url 的调用。
 // rea decompile_all
 // name: QQmlComponent::errorString
 // address: 0x2cf6c4

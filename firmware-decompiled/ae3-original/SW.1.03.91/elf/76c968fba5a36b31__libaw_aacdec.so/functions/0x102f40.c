@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_ecodeNextElement，不传入参数。
 // rea decompile_all
 // name: aw_ecodeNextElement
 // address: 0x102f40

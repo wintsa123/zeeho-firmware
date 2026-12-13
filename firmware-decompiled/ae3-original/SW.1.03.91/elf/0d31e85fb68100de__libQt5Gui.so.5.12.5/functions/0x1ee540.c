@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkFreeCommandBuffers。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkFreeCommandBuffers
 // address: 0x1ee540

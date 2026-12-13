@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractEventDispatcher 的 aboutToBlock 信号。
 // rea decompile_all
 // name: QAbstractEventDispatcher::aboutToBlock
 // address: 0x2c6154

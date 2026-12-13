@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 auStack_20[(ulong)param_3 * 2] 分派处理分支。
 // rea decompile_all
 // name: FUN_002c0420
 // address: 0x2c0420

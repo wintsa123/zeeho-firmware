@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __CdxBufferSeekRange
 // address: 0x1072b4

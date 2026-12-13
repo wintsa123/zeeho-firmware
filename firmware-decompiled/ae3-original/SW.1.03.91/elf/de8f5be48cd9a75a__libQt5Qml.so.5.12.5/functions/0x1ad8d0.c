@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：添加 Object。
 // rea decompile_all
 // name: QQmlContextData::addObject
 // address: 0x1ad8d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTextureView。
 // rea decompile_all
 // name: QOpenGLTexture::isTextureView
 // address: 0x1e9710

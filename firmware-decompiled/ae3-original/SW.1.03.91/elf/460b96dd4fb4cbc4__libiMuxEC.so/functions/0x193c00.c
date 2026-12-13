@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_copy_deep，不传入参数。
 // rea decompile_all
 // name: node_copy_deep
 // address: 0x193c00

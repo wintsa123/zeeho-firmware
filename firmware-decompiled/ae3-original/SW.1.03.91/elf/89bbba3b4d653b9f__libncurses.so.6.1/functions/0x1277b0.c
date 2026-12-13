@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、has_il_sp 的调用。
 // rea decompile_all
 // name: idlok
 // address: 0x1277b0

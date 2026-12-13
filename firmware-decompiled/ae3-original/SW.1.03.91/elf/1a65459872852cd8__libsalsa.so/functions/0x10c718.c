@@ -1,3 +1,4 @@
+// 功能：检查 elem_alias。
 // rea decompile_all
 // name: check_elem_alias
 // address: 0x10c718

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAnimatedNode 对象。
 // rea decompile_all
 // name: QQuickAnimatedNode::QQuickAnimatedNode
 // address: 0x119c50

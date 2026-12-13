@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_flush_prim_queue，不传入参数。
 // rea decompile_all
 // name: rfc_flush_prim_queue
 // address: 0x238a60

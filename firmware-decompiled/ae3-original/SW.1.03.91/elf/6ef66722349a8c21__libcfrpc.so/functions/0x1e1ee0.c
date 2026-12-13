@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_open。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::is_open
 // address: 0x1e1ee0

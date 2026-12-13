@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f30c。
 // rea decompile_all
 // name: blkid_probe_get_topology
 // address: 0x122920

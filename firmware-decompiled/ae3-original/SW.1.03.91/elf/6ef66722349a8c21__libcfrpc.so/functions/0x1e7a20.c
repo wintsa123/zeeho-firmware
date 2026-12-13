@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: asio::execution_context::allocator<void>::allocator
 // address: 0x1e7a20

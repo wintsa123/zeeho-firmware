@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDbRead，不传入参数。
 // rea decompile_all
 // name: CsrBtScDbRead
 // address: 0x244e70

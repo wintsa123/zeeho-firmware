@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: MCB_Init
 // address: 0x4e0674

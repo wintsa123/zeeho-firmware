@@ -1,3 +1,4 @@
+// 功能：将调用转交给 del_curterm，不传入参数。
 // rea decompile_all
 // name: del_curterm
 // address: 0x1139d0

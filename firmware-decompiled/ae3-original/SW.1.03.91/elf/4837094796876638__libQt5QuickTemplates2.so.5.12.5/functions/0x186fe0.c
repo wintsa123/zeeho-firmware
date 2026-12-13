@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodHintsChanged。
 // rea decompile_all
 // name: QQuickSpinBox::inputMethodHintsChanged
 // address: 0x186fe0

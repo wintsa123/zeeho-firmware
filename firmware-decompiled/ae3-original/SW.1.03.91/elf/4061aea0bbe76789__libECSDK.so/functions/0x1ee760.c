@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CarStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCarStatus
 // address: 0x1ee760

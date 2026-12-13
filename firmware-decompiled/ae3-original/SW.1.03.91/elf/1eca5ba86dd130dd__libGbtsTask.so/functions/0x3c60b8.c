@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmPinRequestNegRes。
 // rea decompile_all
 // name: CsrBtScRejectDmSmPinRequestInd
 // address: 0x3c60b8

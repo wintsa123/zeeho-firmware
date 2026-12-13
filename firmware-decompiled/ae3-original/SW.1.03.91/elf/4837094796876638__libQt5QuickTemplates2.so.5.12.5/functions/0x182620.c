@@ -1,3 +1,4 @@
+// 功能：将调用转交给 down。
 // rea decompile_all
 // name: QQuickSpinBox::down
 // address: 0x182620

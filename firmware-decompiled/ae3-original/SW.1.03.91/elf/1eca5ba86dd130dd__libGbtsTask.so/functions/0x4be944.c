@@ -1,3 +1,4 @@
+// 功能：发送 rnr_to_hci_with_conn_params。
 // rea decompile_all
 // name: send_rnr_to_hci_with_conn_params
 // address: 0x4be944

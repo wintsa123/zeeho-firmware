@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RuntimeHelpers::convertToString。
 // rea decompile_all
 // name: QV4::Value::toString
 // address: 0x2ae610

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_add0_RevocationInfoChoice 的调用。
 // rea decompile_all
 // name: CMS_add0_crl
 // address: 0x1b52d4

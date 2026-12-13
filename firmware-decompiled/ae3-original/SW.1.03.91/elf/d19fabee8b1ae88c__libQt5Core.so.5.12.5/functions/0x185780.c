@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stealAndRunRunnable。
 // rea decompile_all
 // name: QThreadPoolPrivate::stealAndRunRunnable
 // address: 0x185780

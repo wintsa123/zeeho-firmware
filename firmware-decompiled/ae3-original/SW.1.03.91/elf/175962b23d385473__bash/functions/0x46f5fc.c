@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_alias、sh_single_quote 的调用。
 // rea decompile_all
 // name: describe_command
 // address: 0x46f5fc

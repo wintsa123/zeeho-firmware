@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 freeaddrinfo。
 // rea decompile_all
 // name: <EXTERNAL>::freeaddrinfo
 // address: 0x409480

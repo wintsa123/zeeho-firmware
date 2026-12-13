@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_dev_info 的调用。
 // rea decompile_all
 // name: kbase_debug_job_fault_process
 // address: 0x124180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cellAt。
 // rea decompile_all
 // name: QTextTable::cellAt
 // address: 0x1ed750

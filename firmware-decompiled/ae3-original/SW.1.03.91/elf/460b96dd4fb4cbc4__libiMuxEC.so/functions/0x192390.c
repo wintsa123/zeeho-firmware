@@ -1,3 +1,4 @@
+// 功能：调用 o2i_ECPublicKey 并返回其结果。
 // rea decompile_all
 // name: o2i_ECPublicKey
 // address: 0x192390

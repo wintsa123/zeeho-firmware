@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(short *)(param_1 + 6) == 9 的值。
 // rea decompile_all
 // name: FUN_001f5860
 // address: 0x1f5860

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcDecDestroy。
 // rea decompile_all
 // name: HevcDecDestroy
 // address: 0x102f00

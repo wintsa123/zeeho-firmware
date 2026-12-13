@@ -1,3 +1,4 @@
+// 功能：std：读取 terminate。
 // rea decompile_all
 // name: std::get_terminate
 // address: 0x1031268

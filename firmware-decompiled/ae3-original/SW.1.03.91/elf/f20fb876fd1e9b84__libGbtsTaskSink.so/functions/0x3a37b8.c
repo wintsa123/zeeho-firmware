@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrBtAvrcpCtPendingMsgUpdateResult 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtUtilMsgQueueRemoveCB
 // address: 0x3a37b8

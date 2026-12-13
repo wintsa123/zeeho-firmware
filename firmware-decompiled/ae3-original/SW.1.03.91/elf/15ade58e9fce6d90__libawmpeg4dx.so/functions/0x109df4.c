@@ -1,3 +1,4 @@
+// 功能：判断是否为 edge。
 // rea decompile_all
 // name: is_edge
 // address: 0x109df4

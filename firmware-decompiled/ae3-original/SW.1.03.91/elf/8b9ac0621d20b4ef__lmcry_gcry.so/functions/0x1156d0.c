@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getJSONPropVal，不传入参数。
 // rea decompile_all
 // name: getJSONPropVal
 // address: 0x1156d0

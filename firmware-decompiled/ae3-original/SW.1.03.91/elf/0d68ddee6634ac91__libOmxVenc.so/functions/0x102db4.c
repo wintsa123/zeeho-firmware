@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMessageQueuePostMessage、omx_sem_down 的调用。
 // rea decompile_all
 // name: post_message_to_venc_and_wait
 // address: 0x102db4

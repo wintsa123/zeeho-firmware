@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CMS_RecipientEncryptedKey_get0_id
 // address: 0x27f2c0

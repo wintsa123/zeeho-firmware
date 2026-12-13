@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionChanged。
 // rea decompile_all
 // name: QQuickSwitchDelegate::positionChanged
 // address: 0x18a3f0

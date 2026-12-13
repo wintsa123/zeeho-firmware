@@ -1,3 +1,4 @@
+// 功能：调用 QQuickBasePositioner::topPaddingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003730bc
 // address: 0x3730bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_elem_remove 的调用。
 // rea decompile_all
 // name: snd_hctl_free
 // address: 0x10ae98

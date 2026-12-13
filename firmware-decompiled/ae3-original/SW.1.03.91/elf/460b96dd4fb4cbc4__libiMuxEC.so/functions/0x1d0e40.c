@@ -1,3 +1,4 @@
+// 功能：创建线程 并返回调用结果。
 // rea decompile_all
 // name: thread_new
 // address: 0x1d0e40

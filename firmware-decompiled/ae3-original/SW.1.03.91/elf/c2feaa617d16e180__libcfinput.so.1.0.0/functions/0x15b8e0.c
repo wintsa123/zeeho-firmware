@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::input::InputRpcRequestHandler,std::default_delete<mmi::input::InputRpcRequestHandler>>::__uniq_ptr_impl
 // address: 0x15b8e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectAt。
 // rea decompile_all
 // name: QQmlInstantiator::objectAt
 // address: 0x1b3490

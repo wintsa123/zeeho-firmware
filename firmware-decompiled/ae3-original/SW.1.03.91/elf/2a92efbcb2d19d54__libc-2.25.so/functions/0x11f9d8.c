@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 DAT_00248720 ^ ___pointer_chk_guard 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_0011f9d8
 // address: 0x11f9d8

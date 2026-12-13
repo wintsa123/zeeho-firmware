@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 Fd。
 // rea decompile_all
 // name: android::CameraHardware::setFd
 // address: 0x1409c4

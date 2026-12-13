@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid 的调用。
 // rea decompile_all
 // name: get_random_number
 // address: 0x430c14

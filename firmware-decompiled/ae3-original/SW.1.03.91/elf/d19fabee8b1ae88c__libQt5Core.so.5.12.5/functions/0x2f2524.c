@@ -1,3 +1,4 @@
+// 功能：构造 QSequentialIterable 对象。
 // rea decompile_all
 // name: QSequentialIterable::QSequentialIterable
 // address: 0x2f2524

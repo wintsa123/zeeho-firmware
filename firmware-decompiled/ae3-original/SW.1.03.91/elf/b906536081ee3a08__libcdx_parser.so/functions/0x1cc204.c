@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Sync2FirstFrame、GenerateId3 的调用。
 // rea decompile_all
 // name: Id3v2Init
 // address: 0x1cc204

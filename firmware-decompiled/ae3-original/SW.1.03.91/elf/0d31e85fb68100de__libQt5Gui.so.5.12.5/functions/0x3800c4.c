@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：设置 Bottom。
 // rea decompile_all
 // name: QDoubleValidator::setBottom
 // address: 0x3800c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movementEnded。
 // rea decompile_all
 // name: QQuickFlickable::movementEnded
 // address: 0x20b8f0

@@ -1,3 +1,4 @@
+// 功能：析构 basic_executor_type 对象。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,4ul>::~basic_executor_type
 // address: 0x1ed8f0

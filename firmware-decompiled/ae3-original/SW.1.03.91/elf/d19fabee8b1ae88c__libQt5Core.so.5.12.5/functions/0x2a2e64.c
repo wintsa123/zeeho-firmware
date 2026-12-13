@@ -1,3 +1,4 @@
+// 功能：发出 QItemSelectionModel 的 currentColumnChanged 信号。
 // rea decompile_all
 // name: QItemSelectionModel::currentColumnChanged
 // address: 0x2a2e64

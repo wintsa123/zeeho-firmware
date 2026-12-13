@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“onScanFinished”。
 // rea decompile_all
 // name: FUN_006027c4
 // address: 0x6027c4

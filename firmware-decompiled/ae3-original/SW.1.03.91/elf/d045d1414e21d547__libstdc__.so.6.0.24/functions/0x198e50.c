@@ -1,3 +1,4 @@
+// 功能：将调用转交给 precision。
 // rea decompile_all
 // name: std::ios_base::precision
 // address: 0x198e50

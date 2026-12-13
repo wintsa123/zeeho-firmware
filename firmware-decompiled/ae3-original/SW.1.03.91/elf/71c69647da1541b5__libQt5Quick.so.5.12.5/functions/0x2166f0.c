@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelPassiveGrab。
 // rea decompile_all
 // name: QQuickEventPoint::cancelPassiveGrab
 // address: 0x2166f0

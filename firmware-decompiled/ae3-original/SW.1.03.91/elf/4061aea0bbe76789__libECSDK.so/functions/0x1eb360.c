@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subUtf8String，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::Util::subUtf8String
 // address: 0x1eb360

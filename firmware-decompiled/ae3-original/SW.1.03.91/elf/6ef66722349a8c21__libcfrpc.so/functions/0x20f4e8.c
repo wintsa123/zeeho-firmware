@@ -1,3 +1,4 @@
+// 功能：调用 ::setsockopt 并返回其结果。
 // rea decompile_all
 // name: asio::detail::socket_ops::call_setsockopt<unsigned_int>
 // address: 0x20f4e8

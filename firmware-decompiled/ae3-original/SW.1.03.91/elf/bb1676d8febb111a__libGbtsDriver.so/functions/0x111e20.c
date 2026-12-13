@@ -1,3 +1,4 @@
+// 功能：读取 addr_from_file。
 // rea decompile_all
 // name: get_addr_from_file
 // address: 0x111e20

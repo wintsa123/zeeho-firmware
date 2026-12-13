@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、QImage::QImage 的调用。
 // rea decompile_all
 // name: QDistanceField::toImage
 // address: 0x2ce128

@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::easy::EasyConnectManagerClient,std::allocator<mmi::easy::EasyConnectManagerClient>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<>
 // address: 0x120be0

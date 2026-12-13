@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 windowChanged 信号。
 // rea decompile_all
 // name: QQuickItem::windowChanged
 // address: 0x2aed7c

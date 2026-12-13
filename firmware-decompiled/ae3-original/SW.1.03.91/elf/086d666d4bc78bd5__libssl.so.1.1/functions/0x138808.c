@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_1 + 0x180。
 // rea decompile_all
 // name: SSL_SESSION_get0_id_context
 // address: 0x138808

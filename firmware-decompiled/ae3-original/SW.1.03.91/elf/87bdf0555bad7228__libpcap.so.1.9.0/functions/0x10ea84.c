@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010e884。
 // rea decompile_all
 // name: pcap_tstamp_type_name_to_val
 // address: 0x10ea84

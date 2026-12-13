@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_reference、xdr_u_long 的调用。
 // rea decompile_all
 // name: xdr_rmtcallres
 // address: 0x1eb530

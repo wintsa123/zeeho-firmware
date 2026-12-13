@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、CRYPTO_128_wrap 的调用。
 // rea decompile_all
 // name: CRYPTO_128_wrap_pad
 // address: 0x234168

@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 MouseDoubleClickInterval。
 // rea decompile_all
 // name: QStyleHints::setMouseDoubleClickInterval
 // address: 0x2288ac

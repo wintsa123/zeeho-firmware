@@ -1,3 +1,4 @@
+// 功能：调用 COMP_expand_block 并返回其结果。
 // rea decompile_all
 // name: COMP_expand_block
 // address: 0x193ec0

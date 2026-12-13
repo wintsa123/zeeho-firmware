@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: ECDSA_METHOD_set_sign
 // address: 0x2b03d0

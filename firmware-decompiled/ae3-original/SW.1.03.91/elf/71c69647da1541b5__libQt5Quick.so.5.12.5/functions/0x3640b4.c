@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTableView::rowsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003640b4
 // address: 0x3640b4

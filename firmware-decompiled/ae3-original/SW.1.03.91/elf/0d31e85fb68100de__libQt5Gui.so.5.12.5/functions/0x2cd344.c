@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 RawFont。
 // rea decompile_all
 // name: QGlyphRun::setRawFont
 // address: 0x2cd344

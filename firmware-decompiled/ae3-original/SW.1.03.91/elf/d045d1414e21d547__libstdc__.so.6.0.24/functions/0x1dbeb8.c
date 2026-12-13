@@ -1,3 +1,4 @@
+// 功能：调用 pthread_detach 并返回其结果。
 // rea decompile_all
 // name: FUN_001dbeb8
 // address: 0x1dbeb8

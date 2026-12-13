@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0019f0e0。
 // rea decompile_all
 // name: std::chrono::duration_cast<std::chrono::duration<long,std::ratio<1l,1000000l>>,long,std::ratio<1l,1l>>
 // address: 0x19f120

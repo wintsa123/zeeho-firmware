@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Blue。
 // rea decompile_all
 // name: QColor::setBlue
 // address: 0x2f6ce4

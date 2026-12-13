@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：设置 MirrorDataStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::setMirrorDataStatus
 // address: 0x16fa08

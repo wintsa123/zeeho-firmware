@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：注册 EventListener。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::registerEventListener
 // address: 0x1fefec

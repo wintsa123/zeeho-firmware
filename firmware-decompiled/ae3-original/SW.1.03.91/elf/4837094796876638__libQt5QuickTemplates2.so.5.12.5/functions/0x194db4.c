@@ -1,3 +1,4 @@
+// 功能：发出 QQuickButtonGroup 的 buttonsChanged 信号。
 // rea decompile_all
 // name: QQuickButtonGroup::buttonsChanged
 // address: 0x194db4

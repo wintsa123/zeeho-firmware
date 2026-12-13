@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: QPdfEngine::setupGraphicsState
 // address: 0x355e78

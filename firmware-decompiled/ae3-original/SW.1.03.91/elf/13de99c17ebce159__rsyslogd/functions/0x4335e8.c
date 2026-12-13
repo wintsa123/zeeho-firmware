@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 msgDestruct、MsgAddRef 的调用。
 // rea decompile_all
 // name: ratelimitMsg
 // address: 0x4335e8

@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：设置 VMEProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::setVMEProperty
 // address: 0x1af2a0

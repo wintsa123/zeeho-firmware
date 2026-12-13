@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::clear
 // address: 0x1b4400

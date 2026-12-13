@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<nlohmann::detail::output_string_adapter<char,std::__cxx11::string>,std::allocator<nlohmann::detail::output_string_adapter<char,std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
 // address: 0x2d4d00

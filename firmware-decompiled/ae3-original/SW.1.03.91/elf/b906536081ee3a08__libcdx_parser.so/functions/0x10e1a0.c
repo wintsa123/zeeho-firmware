@@ -1,3 +1,4 @@
+// 功能：调用 moovGetBe16 并返回其结果。
 // rea decompile_all
 // name: moovGetBe16
 // address: 0x10e1a0

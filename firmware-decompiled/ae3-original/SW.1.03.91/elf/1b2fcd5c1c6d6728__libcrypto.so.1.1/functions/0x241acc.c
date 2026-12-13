@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、PKCS12_verify_mac 的调用。
 // rea decompile_all
 // name: PKCS12_parse
 // address: 0x241acc

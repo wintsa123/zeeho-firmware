@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 OTAUpdateError 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onOTAUpdateError
 // address: 0x143fa0

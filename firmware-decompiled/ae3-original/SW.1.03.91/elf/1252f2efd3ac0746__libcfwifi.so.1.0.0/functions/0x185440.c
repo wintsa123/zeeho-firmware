@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：发送 Command。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::sendCommand
 // address: 0x185440

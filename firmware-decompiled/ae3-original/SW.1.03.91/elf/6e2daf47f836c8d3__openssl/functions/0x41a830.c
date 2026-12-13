@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2b_PublicKey_bio。
 // rea decompile_all
 // name: <EXTERNAL>::i2b_PublicKey_bio
 // address: 0x41a830

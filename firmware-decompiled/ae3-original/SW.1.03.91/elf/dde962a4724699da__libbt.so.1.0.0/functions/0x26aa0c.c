@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::CallRecord_const*,std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::operator++
 // address: 0x26aa0c

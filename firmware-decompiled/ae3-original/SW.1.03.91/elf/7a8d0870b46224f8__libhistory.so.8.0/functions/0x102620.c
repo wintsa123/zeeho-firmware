@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _hs_append_history_line，不传入参数。
 // rea decompile_all
 // name: _hs_append_history_line
 // address: 0x102620

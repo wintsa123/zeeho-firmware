@@ -1,3 +1,4 @@
+// 功能：QAnimationGroupJob：追加 Animation。
 // rea decompile_all
 // name: QAnimationGroupJob::appendAnimation
 // address: 0x330c94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CameraManager::isOviewEnable 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::releaseCamera_d
 // address: 0x12d038

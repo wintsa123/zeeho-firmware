@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlAnimationTimer::unregisterAnimation。
 // rea decompile_all
 // name: FUN_00330668
 // address: 0x330668

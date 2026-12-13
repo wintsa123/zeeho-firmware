@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_software_hci_reset，不传入参数。
 // rea decompile_all
 // name: snd_software_hci_reset
 // address: 0x10caa0

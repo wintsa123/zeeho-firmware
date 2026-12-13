@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actionChanged，不传入参数。
 // rea decompile_all
 // name: QDrag::actionChanged
 // address: 0x1e69d0

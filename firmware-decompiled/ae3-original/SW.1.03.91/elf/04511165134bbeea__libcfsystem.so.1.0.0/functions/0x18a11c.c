@@ -1,3 +1,4 @@
+// 功能：SystemManager：通知 SystemPersistSettingsUpdated。
 // rea decompile_all
 // name: mmi::system::SystemManager::notifySystemPersistSettingsUpdated
 // address: 0x18a11c

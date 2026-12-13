@@ -1,3 +1,4 @@
+// 功能：析构 ECAsyncEventBase 对象。
 // rea decompile_all
 // name: ECAsyncEventBase::~ECAsyncEventBase
 // address: 0x135cb0

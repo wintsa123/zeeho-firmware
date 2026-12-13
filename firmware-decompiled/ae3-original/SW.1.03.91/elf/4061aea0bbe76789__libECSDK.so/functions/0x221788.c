@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 BluetoothSetting。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleBluetoothSetting
 // address: 0x221788

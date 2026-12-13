@@ -1,3 +1,4 @@
+// 功能：调用 QQuickDialogButtonBoxAttached::buttonBoxChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001a5dcc
 // address: 0x1a5dcc

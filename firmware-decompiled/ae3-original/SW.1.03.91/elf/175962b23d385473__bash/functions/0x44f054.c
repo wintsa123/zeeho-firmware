@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 termsig_handler、bashline_set_event_hook 的调用。
 // rea decompile_all
 // name: termsig_sighandler
 // address: 0x44f054

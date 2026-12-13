@@ -1,3 +1,4 @@
+// 功能：逐字节比较两段内存。
 // rea decompile_all
 // name: memcmp
 // address: 0x116d80

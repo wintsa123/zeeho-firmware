@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_service 日志“LogService::start”。
 // rea decompile_all
 // name: mmi::log::LogService::start
 // address: 0x16bb14

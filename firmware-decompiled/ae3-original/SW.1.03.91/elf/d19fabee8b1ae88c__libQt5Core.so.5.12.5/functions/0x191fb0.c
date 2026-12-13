@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 elapsed、updateAnimationTimers 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::maybeUpdateAnimationsToCurrentTime
 // address: 0x191fb0

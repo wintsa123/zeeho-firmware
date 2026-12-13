@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::fill。
 // rea decompile_all
 // name: <EXTERNAL>::QString::fill
 // address: 0x215fd0

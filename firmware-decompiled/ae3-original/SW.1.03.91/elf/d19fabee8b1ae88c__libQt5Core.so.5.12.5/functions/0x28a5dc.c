@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、remove 的调用。
 // rea decompile_all
 // name: QSettings::beginWriteArray
 // address: 0x28a5dc

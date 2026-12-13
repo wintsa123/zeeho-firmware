@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 SwitchToSystemMainPage。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleSwitchToSystemMainPage
 // address: 0x1e6bb0

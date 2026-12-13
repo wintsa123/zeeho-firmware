@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_pkey_meths_free，不传入参数。
 // rea decompile_all
 // name: engine_pkey_meths_free
 // address: 0x194790

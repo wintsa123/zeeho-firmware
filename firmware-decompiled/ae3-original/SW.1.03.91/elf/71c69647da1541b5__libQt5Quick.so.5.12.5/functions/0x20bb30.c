@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectMaterial：设置 ProgramSource。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::setProgramSource
 // address: 0x20bb30

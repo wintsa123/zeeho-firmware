@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::_Hash_bytes。
 // rea decompile_all
 // name: <EXTERNAL>::std::_Hash_bytes
 // address: 0x42e4b0

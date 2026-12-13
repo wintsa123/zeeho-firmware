@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Time_toDateTime、timegm 的调用。
 // rea decompile_all
 // name: Time_toTimestamp
 // address: 0x4412dc

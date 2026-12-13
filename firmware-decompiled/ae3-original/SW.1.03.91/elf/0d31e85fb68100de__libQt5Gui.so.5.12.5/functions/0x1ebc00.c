@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastWindowClosed。
 // rea decompile_all
 // name: QGuiApplication::lastWindowClosed
 // address: 0x1ebc00

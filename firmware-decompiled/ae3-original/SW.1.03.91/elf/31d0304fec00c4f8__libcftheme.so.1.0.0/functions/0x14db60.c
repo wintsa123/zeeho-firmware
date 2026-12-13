@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::theme::FileInfo>>::destroy<mmi::theme::FileInfo>
 // address: 0x14db60

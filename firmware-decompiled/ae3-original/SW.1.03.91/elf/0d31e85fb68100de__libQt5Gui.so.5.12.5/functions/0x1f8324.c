@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 TabletLeaveProximityEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleTabletLeaveProximityEvent
 // address: 0x1f8324

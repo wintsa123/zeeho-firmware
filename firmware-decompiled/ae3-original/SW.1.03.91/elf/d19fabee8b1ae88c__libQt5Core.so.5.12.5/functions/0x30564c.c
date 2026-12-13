@@ -1,3 +1,4 @@
+// 功能：QCborStreamReader：添加 数据。
 // rea decompile_all
 // name: QCborStreamReader::addData
 // address: 0x30564c

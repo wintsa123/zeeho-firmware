@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_new、BIO_new_file 的调用。
 // rea decompile_all
 // name: FUN_00452d94
 // address: 0x452d94

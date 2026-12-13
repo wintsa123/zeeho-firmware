@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::setModel。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::setModel
 // address: 0x1194a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_set_flags、EVP_MD_CTX_set_update_fn 的调用。
 // rea decompile_all
 // name: FUN_0024826c
 // address: 0x24826c

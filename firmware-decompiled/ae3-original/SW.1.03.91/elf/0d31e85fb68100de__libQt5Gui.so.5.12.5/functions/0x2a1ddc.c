@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x141) >> 4 & 1 的值。
 // rea decompile_all
 // name: QTextDocument::useDesignMetrics
 // address: 0x2a1ddc

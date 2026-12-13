@@ -1,3 +1,4 @@
+// 功能：CpManagerService：处理 ChannelWriteError 事件。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::onChannelWriteError
 // address: 0x1e49d0

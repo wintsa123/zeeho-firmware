@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toHex。
 // rea decompile_all
 // name: QByteArray::toHex
 // address: 0x18ee00

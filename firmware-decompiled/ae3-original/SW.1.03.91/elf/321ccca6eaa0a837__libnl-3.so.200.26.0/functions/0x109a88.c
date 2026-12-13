@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(param_1 + 2) & 0x3fff 的值。
 // rea decompile_all
 // name: nla_type
 // address: 0x109a88

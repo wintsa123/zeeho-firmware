@@ -1,3 +1,4 @@
+// 功能：调用 CONF_get_string 并返回其结果。
 // rea decompile_all
 // name: CONF_get_string
 // address: 0x192bb0

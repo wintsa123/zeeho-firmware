@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSelected。
 // rea decompile_all
 // name: QItemSelectionModel::isSelected
 // address: 0x1889b0

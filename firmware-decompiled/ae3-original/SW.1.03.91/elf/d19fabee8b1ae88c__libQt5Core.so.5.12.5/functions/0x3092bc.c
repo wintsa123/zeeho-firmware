@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0030c794、FUN_00308fac。
 // rea decompile_all
 // name: QCborValue::compare
 // address: 0x3092bc

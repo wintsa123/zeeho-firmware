@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUnicode。
 // rea decompile_all
 // name: QTextDecoder::toUnicode
 // address: 0x18bef0

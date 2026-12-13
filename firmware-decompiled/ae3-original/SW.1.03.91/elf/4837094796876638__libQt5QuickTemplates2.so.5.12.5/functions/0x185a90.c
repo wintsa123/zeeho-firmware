@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::errorString。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::errorString
 // address: 0x185a90

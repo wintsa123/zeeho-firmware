@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_chacha_poly1305_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_chacha_poly1305_encrypt
 // address: 0x12f2c0

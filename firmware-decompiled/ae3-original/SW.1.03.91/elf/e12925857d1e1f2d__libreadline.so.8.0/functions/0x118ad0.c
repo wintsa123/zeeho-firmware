@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、_rl_backward_char_internal 的调用。
 // rea decompile_all
 // name: FUN_00118ad0
 // address: 0x118ad0

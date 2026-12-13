@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: alsa_lib_resampler_destroy
 // address: 0x102798

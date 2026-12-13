@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::_M_allocate_and_copy<__gnu_cxx::__normal_iterator<FirmInfo_const*,std::vector<FirmInfo,std::allocator<FirmInfo>>>>
 // address: 0x255580

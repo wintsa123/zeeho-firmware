@@ -1,3 +1,4 @@
+// 功能：QTDeviceTimerManager：添加 Timer。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimerManager::addTimer
 // address: 0x273e50

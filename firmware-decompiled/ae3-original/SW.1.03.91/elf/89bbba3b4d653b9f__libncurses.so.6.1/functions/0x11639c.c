@@ -1,3 +1,4 @@
+// 功能：检查是否具有 colors_sp。
 // rea decompile_all
 // name: has_colors_sp
 // address: 0x11639c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __getdents64 的调用。
 // rea decompile_all
 // name: readdir64
 // address: 0x115c98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 handler_work_base 的调用。
 // rea decompile_all
 // name: FUN_002035a4
 // address: 0x2035a4

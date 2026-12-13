@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__rcu_read_lock 的调用。
 // rea decompile_all
 // name: kbasep_os_process_page_usage_update
 // address: 0x11c3c0

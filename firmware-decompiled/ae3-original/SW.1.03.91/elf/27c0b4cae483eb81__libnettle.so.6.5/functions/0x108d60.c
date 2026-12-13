@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_memxor，不传入参数。
 // rea decompile_all
 // name: nettle_memxor
 // address: 0x108d60

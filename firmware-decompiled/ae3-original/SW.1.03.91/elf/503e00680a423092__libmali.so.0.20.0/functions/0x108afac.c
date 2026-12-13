@@ -1,3 +1,4 @@
+// 功能：登记退出时的清理函数（__cxa_atexit）。
 // rea decompile_all
 // name: FUN_0108afac
 // address: 0x108afac

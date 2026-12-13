@@ -1,3 +1,4 @@
+// 功能：upgrade：写入 Basic。
 // rea decompile_all
 // name: mmi::upgrade::writeBasic<int>
 // address: 0x22eea0

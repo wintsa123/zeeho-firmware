@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_vtab_on_conflict。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_vtab_on_conflict
 // address: 0x4042c0

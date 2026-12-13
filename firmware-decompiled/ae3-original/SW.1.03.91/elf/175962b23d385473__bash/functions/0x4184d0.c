@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strsignal。
 // rea decompile_all
 // name: <EXTERNAL>::strsignal
 // address: 0x4184d0

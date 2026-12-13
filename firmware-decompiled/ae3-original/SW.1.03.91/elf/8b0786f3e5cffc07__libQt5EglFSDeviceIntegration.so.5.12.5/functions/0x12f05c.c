@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：创建 CursorTexture。
 // rea decompile_all
 // name: QEglFSCursor::createCursorTexture
 // address: 0x12f05c

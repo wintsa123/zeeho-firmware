@@ -1,3 +1,4 @@
+// 功能：将 1 写入 *DAT_0005a1e0。
 // rea decompile_all
 // name: FUN_0005a1d8
 // address: 0x5a1d8

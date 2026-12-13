@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thread。
 // rea decompile_all
 // name: QObject::thread
 // address: 0x186d70

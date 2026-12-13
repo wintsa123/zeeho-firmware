@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9UpdateRefs。
 // rea decompile_all
 // name: Vp9UpdateRefs
 // address: 0x1041a0

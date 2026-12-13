@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、nettle_rsa_pkcs1_sign_tr 的调用。
 // rea decompile_all
 // name: FUN_001f5664
 // address: 0x1f5664

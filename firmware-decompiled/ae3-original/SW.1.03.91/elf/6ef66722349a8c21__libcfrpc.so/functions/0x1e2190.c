@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__cxx11::string>::~allocator
 // address: 0x1e2190

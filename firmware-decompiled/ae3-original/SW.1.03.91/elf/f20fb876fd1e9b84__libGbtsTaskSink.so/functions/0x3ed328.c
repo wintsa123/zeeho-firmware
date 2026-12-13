@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_clear_param_cache_req 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciReadClockOffsetCompleteHandler
 // address: 0x3ed328

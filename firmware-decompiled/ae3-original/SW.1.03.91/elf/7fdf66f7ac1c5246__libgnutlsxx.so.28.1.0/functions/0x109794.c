@@ -1,3 +1,4 @@
+// 功能：credentials：设置 ptr。
 // rea decompile_all
 // name: gnutls::credentials::set_ptr
 // address: 0x109794

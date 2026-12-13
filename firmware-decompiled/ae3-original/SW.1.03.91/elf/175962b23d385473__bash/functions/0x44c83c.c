@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 save_pipeline、stop_making_children 的调用。
 // rea decompile_all
 // name: run_debug_trap
 // address: 0x44c83c

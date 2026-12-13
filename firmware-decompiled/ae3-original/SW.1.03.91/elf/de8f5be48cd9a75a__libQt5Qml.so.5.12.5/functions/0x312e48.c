@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlBinding::getPropertyData、QQmlBinding::slowWrite 的调用。
 // rea decompile_all
 // name: FUN_00312e48
 // address: 0x312e48

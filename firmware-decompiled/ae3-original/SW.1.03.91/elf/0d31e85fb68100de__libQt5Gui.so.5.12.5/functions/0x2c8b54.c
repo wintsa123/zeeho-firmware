@@ -1,3 +1,4 @@
+// 功能：QSyntaxHighlighter：设置 CurrentBlockUserData。
 // rea decompile_all
 // name: QSyntaxHighlighter::setCurrentBlockUserData
 // address: 0x2c8b54

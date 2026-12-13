@@ -1,3 +1,4 @@
+// 功能：析构 QPaintEngine 对象。
 // rea decompile_all
 // name: QPaintEngine::~QPaintEngine
 // address: 0x323364

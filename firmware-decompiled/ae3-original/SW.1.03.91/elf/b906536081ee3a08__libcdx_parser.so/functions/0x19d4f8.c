@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_metadata_get、av_mallocz 的调用。
 // rea decompile_all
 // name: aw_metadata_set2
 // address: 0x19d4f8

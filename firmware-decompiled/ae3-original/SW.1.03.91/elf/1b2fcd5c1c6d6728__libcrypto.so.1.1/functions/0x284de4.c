@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_d2i。
 // rea decompile_all
 // name: d2i_ADMISSIONS
 // address: 0x284de4

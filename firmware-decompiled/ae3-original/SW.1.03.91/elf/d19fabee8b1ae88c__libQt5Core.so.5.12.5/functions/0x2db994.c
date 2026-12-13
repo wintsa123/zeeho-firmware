@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 RelatedMetaObject。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeRelatedMetaObject
 // address: 0x2db994

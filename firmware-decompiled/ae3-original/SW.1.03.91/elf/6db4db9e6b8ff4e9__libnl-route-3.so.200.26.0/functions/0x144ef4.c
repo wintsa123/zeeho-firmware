@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put、rtnl_route_remove_nexthop 的调用。
 // rea decompile_all
 // name: FUN_00144ef4
 // address: 0x144ef4

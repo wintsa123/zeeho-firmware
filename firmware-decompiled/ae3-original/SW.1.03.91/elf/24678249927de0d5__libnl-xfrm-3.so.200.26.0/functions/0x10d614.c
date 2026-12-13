@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_sp_usertemplate_n
 // address: 0x10d614

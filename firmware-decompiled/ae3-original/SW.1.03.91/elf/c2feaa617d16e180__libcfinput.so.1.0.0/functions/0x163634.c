@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::IRpcRequestHandler,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::input::InputRpcRequestHandler,mmi::input::InputRpcRequestHandler>
 // address: 0x163634

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zeros，不传入参数。
 // rea decompile_all
 // name: zeros
 // address: 0x242cb0

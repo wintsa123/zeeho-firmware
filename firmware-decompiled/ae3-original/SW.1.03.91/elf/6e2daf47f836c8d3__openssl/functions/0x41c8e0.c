@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_new_method。
 // rea decompile_all
 // name: <EXTERNAL>::UI_new_method
 // address: 0x41c8e0

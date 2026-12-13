@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFlagType。
 // rea decompile_all
 // name: QMetaProperty::isFlagType
 // address: 0x187560

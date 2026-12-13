@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free_ex_data。
 // rea decompile_all
 // name: CRYPTO_free_ex_data
 // address: 0x199b30

@@ -1,3 +1,4 @@
+// 功能：psk_server_credentials：设置 dh_params。
 // rea decompile_all
 // name: gnutls::psk_server_credentials::set_dh_params
 // address: 0x10a0d0

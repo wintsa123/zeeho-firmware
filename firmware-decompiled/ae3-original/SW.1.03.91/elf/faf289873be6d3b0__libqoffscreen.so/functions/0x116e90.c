@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::handleEnterLeaveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleEnterLeaveEvent
 // address: 0x116e90

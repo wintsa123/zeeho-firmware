@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 ReadOnly。
 // rea decompile_all
 // name: QQuickTextInput::setReadOnly
 // address: 0x214530

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertIntoReusableItemsPool。
 // rea decompile_all
 // name: QQmlTableInstanceModel::insertIntoReusableItemsPool
 // address: 0x1b4630

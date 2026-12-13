@@ -1,3 +1,4 @@
+// 功能：读取 HOSTNAME。
 // rea decompile_all
 // name: getHOSTNAME
 // address: 0x1229cc

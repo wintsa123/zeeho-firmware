@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginGroup。
 // rea decompile_all
 // name: QSettings::beginGroup
 // address: 0x185c10

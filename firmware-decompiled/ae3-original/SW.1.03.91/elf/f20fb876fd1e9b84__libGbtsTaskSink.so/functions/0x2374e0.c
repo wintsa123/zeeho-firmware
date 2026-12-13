@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_generate_rand_confirm，不传入参数。
 // rea decompile_all
 // name: sm_aes_generate_rand_confirm
 // address: 0x2374e0

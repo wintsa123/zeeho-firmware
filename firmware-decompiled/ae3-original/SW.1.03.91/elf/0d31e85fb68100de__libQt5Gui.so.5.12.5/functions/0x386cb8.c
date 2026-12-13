@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：设置 Vendor。
 // rea decompile_all
 // name: QShaderFormat::setVendor
 // address: 0x386cb8

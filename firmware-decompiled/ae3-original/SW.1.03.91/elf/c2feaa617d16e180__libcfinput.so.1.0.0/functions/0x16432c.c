@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_deleter<mmi::input::InputRpcRequestHandler*,std::default_delete<mmi::input::InputRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>::~allocator
 // address: 0x16432c

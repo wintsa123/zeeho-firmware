@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime 的调用。
 // rea decompile_all
 // name: std::chrono::_V2::system_clock::now
 // address: 0x1cec2c

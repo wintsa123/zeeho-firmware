@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxAtomicDec、CdxMetaClear 的调用。
 // rea decompile_all
 // name: __CdxMetaDecRef
 // address: 0x1091c0

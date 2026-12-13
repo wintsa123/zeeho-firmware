@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::Value::toQString 的调用。
 // rea decompile_all
 // name: FUN_0024ae28
 // address: 0x24ae28

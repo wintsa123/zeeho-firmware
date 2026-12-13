@@ -1,3 +1,4 @@
+// 功能：初始化 flags。
 // rea decompile_all
 // name: initialize_flags
 // address: 0x438674

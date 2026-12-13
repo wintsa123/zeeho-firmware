@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 probeWmv3SpecificData、probeMpeg2SpecificData 的调用。
 // rea decompile_all
 // name: ProbeVideoSpecificData
 // address: 0x114de8

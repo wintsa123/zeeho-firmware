@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：处理 MaintainDaysFuture。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::handleMaintainDaysFuture
 // address: 0x1ad080

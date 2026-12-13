@@ -1,3 +1,4 @@
+// 功能：将调用转交给 switchToExtendedSession。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::switchToExtendedSession
 // address: 0x224530

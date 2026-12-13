@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_arrayLiteral。
 // rea decompile_all
 // name: QV4::Runtime::method_arrayLiteral
 // address: 0x1ad870

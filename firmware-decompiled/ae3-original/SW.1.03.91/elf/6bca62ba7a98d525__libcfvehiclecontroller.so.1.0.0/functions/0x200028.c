@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 AllSettingsChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyAllSettingsChanged
 // address: 0x200028

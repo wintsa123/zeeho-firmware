@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_WRITE_LINK_SUPERV_TIMEOUT_REQ_T 消息。
 // rea decompile_all
 // name: DM_HCI_WRITE_LINK_SUPERV_TIMEOUT_REQ_TSer
 // address: 0x466b88

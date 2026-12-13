@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_List_node<mmi::utils::PendingData>>::allocate
 // address: 0x1ea5c0

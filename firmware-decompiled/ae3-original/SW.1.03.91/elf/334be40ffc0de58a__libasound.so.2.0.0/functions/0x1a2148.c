@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_seq_client_id、snd_seq_unsubscribe_port 的调用。
 // rea decompile_all
 // name: snd_seq_disconnect_from
 // address: 0x1a2148

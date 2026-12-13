@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：启动 TransDataRequest。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::startTransDataRequest
 // address: 0x2d44bc

@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortGetProfileLevel 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortGetProfileLevel
 // address: 0x1023e0

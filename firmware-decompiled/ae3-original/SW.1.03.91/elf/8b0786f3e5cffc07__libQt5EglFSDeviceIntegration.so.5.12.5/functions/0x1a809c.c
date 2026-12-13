@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::nextNode、QObject 的调用。
 // rea decompile_all
 // name: FUN_001a809c
 // address: 0x1a809c

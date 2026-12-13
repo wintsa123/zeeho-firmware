@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、cdc_free 的调用。
 // rea decompile_all
 // name: h265MorphologyFilter
 // address: 0x15eedc

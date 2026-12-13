@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getdtablesize、fcntl 的调用。
 // rea decompile_all
 // name: move_to_high_fd
 // address: 0x4270e0

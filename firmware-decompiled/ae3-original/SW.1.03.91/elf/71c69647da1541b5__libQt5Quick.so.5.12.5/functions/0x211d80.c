@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gradient，不传入参数。
 // rea decompile_all
 // name: QQuickRectangle::gradient
 // address: 0x211d80

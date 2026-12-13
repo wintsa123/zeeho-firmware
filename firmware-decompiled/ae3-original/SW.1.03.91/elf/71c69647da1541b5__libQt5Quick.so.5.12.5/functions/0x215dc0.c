@@ -1,3 +1,4 @@
+// 功能：将调用转交给 instance，不传入参数。
 // rea decompile_all
 // name: QSGRenderLoop::instance
 // address: 0x215dc0

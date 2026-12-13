@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<mmi::bt::BluetoothDevice*>,mmi::bt::BluetoothDevice*>
 // address: 0x28d834

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、BIO_s_mem 的调用。
 // rea decompile_all
 // name: OCSP_REQ_CTX_new
 // address: 0x237d10

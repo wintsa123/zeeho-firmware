@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004506a9 的值。
 // rea decompile_all
 // name: QSGFlatColorMaterial::type
 // address: 0x271de0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItemView::destroyRemoved。
 // rea decompile_all
 // name: FUN_0034e9e0
 // address: 0x34e9e0

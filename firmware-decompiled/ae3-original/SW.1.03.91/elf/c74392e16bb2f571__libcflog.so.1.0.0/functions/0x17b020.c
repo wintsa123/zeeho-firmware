@@ -1,3 +1,4 @@
+// 功能：StatCollector：设置 Verbose。
 // rea decompile_all
 // name: mmi::log::StatCollector::setVerbose
 // address: 0x17b020

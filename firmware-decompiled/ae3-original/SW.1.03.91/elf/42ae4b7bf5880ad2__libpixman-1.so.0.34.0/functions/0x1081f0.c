@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_f_transform_from_pixman_transform，不传入参数。
 // rea decompile_all
 // name: pixman_f_transform_from_pixman_transform
 // address: 0x1081f0

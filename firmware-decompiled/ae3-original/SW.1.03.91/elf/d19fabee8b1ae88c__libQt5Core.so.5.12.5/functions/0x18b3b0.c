@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errorString，不传入参数。
 // rea decompile_all
 // name: QIODevice::errorString
 // address: 0x18b3b0

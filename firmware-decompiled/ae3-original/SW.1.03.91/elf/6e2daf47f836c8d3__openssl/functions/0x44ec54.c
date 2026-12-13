@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_new、X509_STORE_set_verify_cb 的调用。
 // rea decompile_all
 // name: FUN_0044ec54
 // address: 0x44ec54

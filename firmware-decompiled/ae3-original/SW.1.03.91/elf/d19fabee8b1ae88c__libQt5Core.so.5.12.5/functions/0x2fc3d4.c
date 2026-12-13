@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：检查是否具有 PendingEvents。
 // rea decompile_all
 // name: QEventDispatcherUNIX::hasPendingEvents
 // address: 0x2fc3d4

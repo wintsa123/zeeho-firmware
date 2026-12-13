@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 SortCaseSensitivity。
 // rea decompile_all
 // name: QSortFilterProxyModel::setSortCaseSensitivity
 // address: 0x2b3f48

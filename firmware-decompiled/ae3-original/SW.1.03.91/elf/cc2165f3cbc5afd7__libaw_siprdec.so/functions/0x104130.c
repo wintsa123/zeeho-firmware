@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioSIPRrm_unpack_rule_map，不传入参数。
 // rea decompile_all
 // name: AudioSIPRrm_unpack_rule_map
 // address: 0x104130

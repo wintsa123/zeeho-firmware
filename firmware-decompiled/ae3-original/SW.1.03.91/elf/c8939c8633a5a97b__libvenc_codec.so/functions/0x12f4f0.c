@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitStreamWriteOffset、BitStreamFreeBufferSize 的调用。
 // rea decompile_all
 // name: h264EncFrame
 // address: 0x12f4f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QtMetaTypePrivate::QMetaTypeFunctionHelper::Construct。
 // rea decompile_all
 // name: FUN_005c2010
 // address: 0x5c2010

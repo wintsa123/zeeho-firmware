@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSRandom、GetRRDisplayString_rdb 的调用。
 // rea decompile_all
 // name: FUN_002995a8
 // address: 0x2995a8

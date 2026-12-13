@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001f8bf4。
 // rea decompile_all
 // name: QString::compare_helper
 // address: 0x1fab94

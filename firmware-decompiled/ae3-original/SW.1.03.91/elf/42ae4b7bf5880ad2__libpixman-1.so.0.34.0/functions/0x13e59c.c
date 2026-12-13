@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region_union、pixman_region_copy 的调用。
 // rea decompile_all
 // name: pixman_region_union_rect
 // address: 0x13e59c

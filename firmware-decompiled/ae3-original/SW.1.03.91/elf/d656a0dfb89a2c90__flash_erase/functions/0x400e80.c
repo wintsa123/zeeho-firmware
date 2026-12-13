@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lseek64。
 // rea decompile_all
 // name: <EXTERNAL>::lseek64
 // address: 0x400e80

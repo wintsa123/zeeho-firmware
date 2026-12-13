@@ -1,3 +1,4 @@
+// 功能：读取 bt_enable。
 // rea decompile_all
 // name: read_bt_enable
 // address: 0x122b0c

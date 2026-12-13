@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFormatCollection::objectFormatIndex、QTextFormatCollection::format 的调用。
 // rea decompile_all
 // name: QTextObject::format
 // address: 0x29e2a4

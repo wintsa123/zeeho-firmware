@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 500) 的值。
 // rea decompile_all
 // name: QQuickText::renderType
 // address: 0x2f602c

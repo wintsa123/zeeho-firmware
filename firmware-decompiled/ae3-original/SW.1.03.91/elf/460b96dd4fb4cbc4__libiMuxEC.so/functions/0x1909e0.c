@@ -1,3 +1,4 @@
+// 功能：调用 RSA_size 并返回其结果。
 // rea decompile_all
 // name: RSA_size
 // address: 0x1909e0

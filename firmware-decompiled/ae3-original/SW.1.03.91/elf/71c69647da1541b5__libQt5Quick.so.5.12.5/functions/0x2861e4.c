@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGlyphRun::rawFont、QRawFont::ascent 的调用。
 // rea decompile_all
 // name: FUN_002861e4
 // address: 0x2861e4

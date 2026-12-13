@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：设置 Interactive。
 // rea decompile_all
 // name: QQuickDrawer::setInteractive
 // address: 0x184310

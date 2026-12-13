@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::fill。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::fill
 // address: 0x109ab0

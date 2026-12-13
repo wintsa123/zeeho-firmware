@@ -1,3 +1,4 @@
+// 功能：QQuickToolBar：设置 位置。
 // rea decompile_all
 // name: QQuickToolBar::setPosition
 // address: 0x1d6830

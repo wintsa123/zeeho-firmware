@@ -1,3 +1,4 @@
+// 功能：QStorageInfo：执行赋值操作。
 // rea decompile_all
 // name: QStorageInfo::operator=
 // address: 0x263b8c

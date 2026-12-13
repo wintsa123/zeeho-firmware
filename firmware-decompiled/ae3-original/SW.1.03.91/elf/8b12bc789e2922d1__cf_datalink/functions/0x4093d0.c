@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_guard_release，用于标记局部静态对象初始化完成。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_guard_release
 // address: 0x4093d0

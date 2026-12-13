@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRasterPaintEngine::fillPath 的调用。
 // rea decompile_all
 // name: QBlitterPaintEngine::fillPath
 // address: 0x328498

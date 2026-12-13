@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pause。
 // rea decompile_all
 // name: QAbstractAnimationJob::pause
 // address: 0x1b1b50

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_detach。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_detach
 // address: 0x4042b0

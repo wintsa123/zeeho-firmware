@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelAllGrabs。
 // rea decompile_all
 // name: QQuickEventPoint::cancelAllGrabs
 // address: 0x213a80

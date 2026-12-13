@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1d 处的操作。
 // rea decompile_all
 // name: qqueueSetbSaveOnShutdown
 // address: 0x430adc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_mod_sub_quick、BN_mod_add_quick 的调用。
 // rea decompile_all
 // name: FUN_0020b958
 // address: 0x20b958

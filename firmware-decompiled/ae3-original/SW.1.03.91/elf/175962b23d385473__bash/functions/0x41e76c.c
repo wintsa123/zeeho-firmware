@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_here_document 的调用。
 // rea decompile_all
 // name: gather_here_documents
 // address: 0x41e76c

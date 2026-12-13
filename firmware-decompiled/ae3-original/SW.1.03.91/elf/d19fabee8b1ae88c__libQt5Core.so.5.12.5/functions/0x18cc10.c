@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constData。
 // rea decompile_all
 // name: QVariant::constData
 // address: 0x18cc10

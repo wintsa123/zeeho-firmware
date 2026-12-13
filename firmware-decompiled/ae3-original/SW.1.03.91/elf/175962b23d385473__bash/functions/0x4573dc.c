@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 using_history、where_history 的调用。
 // rea decompile_all
 // name: history_number
 // address: 0x4573dc

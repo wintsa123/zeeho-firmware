@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
 // rea decompile_all
 // name: nl_data_alloc_attr
 // address: 0x10ef50

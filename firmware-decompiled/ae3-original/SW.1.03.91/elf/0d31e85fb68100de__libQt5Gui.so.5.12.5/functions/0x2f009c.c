@@ -1,3 +1,4 @@
+// 功能：QGradient：设置 CoordinateMode。
 // rea decompile_all
 // name: QGradient::setCoordinateMode
 // address: 0x2f009c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、returnToBounds 的调用。
 // rea decompile_all
 // name: QQuickFlickable::wheelEvent
 // address: 0x328e58

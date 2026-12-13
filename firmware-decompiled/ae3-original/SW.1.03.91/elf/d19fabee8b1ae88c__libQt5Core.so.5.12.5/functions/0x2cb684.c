@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：移除 LibraryPath。
 // rea decompile_all
 // name: QCoreApplication::removeLibraryPath
 // address: 0x2cb684

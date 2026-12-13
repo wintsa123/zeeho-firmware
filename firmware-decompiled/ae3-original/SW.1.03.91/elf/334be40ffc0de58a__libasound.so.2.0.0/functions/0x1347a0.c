@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_id_get_numid，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_id_get_numid
 // address: 0x1347a0

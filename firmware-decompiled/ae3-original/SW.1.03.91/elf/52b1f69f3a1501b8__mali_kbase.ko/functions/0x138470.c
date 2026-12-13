@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_reset_gpu_is_active 的调用。
 // rea decompile_all
 // name: kbase_pm_reset_complete
 // address: 0x138470

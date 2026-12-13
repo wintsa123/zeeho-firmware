@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x78 处的字段。
 // rea decompile_all
 // name: X509_STORE_set_cleanup
 // address: 0x277404

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BootAni 日志“start”。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::start
 // address: 0x15ede0

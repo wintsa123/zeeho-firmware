@@ -1,3 +1,4 @@
+// 功能：查询文件流当前位置。
 // rea decompile_all
 // name: ftell
 // address: 0x160628

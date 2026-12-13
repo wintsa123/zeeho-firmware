@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 isPowerFaultChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::isPowerFaultChanged
 // address: 0x6c7128

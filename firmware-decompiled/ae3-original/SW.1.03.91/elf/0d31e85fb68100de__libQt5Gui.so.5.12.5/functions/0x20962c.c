@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 tabletDevicePoints + lVar1。
 // rea decompile_all
 // name: QGuiApplicationPrivate::tabletDevicePoint
 // address: 0x20962c

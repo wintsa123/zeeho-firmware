@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_ASN1_SEQUENCE_ANY、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: d2i_AutoPrivateKey
 // address: 0x186204

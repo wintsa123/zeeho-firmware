@@ -1,3 +1,4 @@
+// 功能：OTAManager：发送 FtpCommand。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::sendFtpCommand
 // address: 0x1eb630

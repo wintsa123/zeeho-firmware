@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>>
 // address: 0x1b4940

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_total_size、nlmsg_size 的调用。
 // rea decompile_all
 // name: nlmsg_padlen
 // address: 0x10fd50

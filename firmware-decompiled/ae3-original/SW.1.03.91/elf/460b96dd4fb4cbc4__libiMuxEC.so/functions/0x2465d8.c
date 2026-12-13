@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RC2_ecb_encrypt 的调用。
 // rea decompile_all
 // name: FUN_002465d8
 // address: 0x2465d8

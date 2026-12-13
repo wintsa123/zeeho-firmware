@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mem_shrink_cpu_mapping 的调用。
 // rea decompile_all
 // name: kbase_mem_evictable_make
 // address: 0x11c670

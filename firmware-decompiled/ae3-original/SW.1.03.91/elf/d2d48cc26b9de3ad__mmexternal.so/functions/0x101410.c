@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getRawMsg。
 // rea decompile_all
 // name: <EXTERNAL>::getRawMsg
 // address: 0x101410

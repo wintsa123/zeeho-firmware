@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QShortcutMap::setShortcutEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QShortcutMap::setShortcutEnabled
 // address: 0x20a7c0

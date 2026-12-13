@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_protocol_get_version。
 // rea decompile_all
 // name: gnutls::session::get_protocol_version
 // address: 0x109564

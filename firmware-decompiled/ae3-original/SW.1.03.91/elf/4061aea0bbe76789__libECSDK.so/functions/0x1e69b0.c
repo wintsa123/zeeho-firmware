@@ -1,3 +1,4 @@
+// 功能：构造 NetLinkManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::NetLinkManager::NetLinkManager
 // address: 0x1e69b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 invalidate、QGridLayoutItem::transpose 的调用。
 // rea decompile_all
 // name: QGridLayoutEngine::transpose
 // address: 0x3829f4

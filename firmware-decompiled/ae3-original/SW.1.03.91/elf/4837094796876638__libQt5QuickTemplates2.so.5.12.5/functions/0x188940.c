@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInputMethodComposing。
 // rea decompile_all
 // name: QQuickComboBox::isInputMethodComposing
 // address: 0x188940

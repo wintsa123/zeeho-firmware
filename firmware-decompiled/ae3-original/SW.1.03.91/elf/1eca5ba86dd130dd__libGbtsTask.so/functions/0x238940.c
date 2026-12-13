@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcDecAclRefCountTo，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcDecAclRefCountTo
 // address: 0x238940

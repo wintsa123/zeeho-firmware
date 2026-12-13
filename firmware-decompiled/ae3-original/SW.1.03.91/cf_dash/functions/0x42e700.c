@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qputenv。
 // rea decompile_all
 // name: <EXTERNAL>::qputenv
 // address: 0x42e700

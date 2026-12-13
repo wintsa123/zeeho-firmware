@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: adb_auth_nextkey
 // address: 0x2c3570

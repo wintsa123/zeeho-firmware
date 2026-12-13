@@ -1,3 +1,4 @@
+// 功能：处理 HidhDisconnectInd。
 // rea decompile_all
 // name: handleHidhDisconnectInd
 // address: 0x28f380

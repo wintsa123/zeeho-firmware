@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remove。
 // rea decompile_all
 // name: QTextList::remove
 // address: 0x1e9bb0

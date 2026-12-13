@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：设置 LineWidth。
 // rea decompile_all
 // name: QSGGeometry::setLineWidth
 // address: 0x25ed5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDragEnterEvent::~QDragEnterEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QDragEnterEvent::~QDragEnterEvent
 // address: 0x20f330

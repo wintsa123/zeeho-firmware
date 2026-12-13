@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickItem::window 的调用。
 // rea decompile_all
 // name: FUN_0010d278
 // address: 0x10d278

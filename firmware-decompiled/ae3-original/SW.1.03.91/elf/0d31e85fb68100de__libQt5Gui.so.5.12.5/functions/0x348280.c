@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 dVar7 < dVar5。
 // rea decompile_all
 // name: FUN_00348280
 // address: 0x348280

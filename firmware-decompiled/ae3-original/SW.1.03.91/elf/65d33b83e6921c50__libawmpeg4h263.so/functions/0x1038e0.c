@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263SetMbInfo。
 // rea decompile_all
 // name: Mp4H263SetMbInfo
 // address: 0x1038e0

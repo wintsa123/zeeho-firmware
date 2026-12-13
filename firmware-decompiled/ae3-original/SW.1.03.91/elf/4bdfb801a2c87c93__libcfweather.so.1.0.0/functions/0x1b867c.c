@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_cget 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::notification::NotificationID2,std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,std::__detail::_Select1st,std::hash<mmi::notification::NotificationID2>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_h1
 // address: 0x1b867c

@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::onRpcRequest
 // address: 0x1115d0

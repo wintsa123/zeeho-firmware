@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_cHRM_fixed 的调用。
 // rea decompile_all
 // name: png_set_cHRM
 // address: 0x118bd0

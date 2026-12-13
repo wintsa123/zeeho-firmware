@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00211f38。
 // rea decompile_all
 // name: ENGINE_get_default_RAND
 // address: 0x212e90

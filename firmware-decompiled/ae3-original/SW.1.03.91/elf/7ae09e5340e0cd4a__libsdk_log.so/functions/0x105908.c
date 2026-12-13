@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存；调用 strdup 复制字符串并分配存储空间。
 // rea decompile_all
 // name: filterinfo_new
 // address: 0x105908

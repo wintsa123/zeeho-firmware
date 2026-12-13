@@ -1,3 +1,4 @@
+// 功能：将调用转交给 number。
 // rea decompile_all
 // name: QByteArray::number
 // address: 0x1865e0

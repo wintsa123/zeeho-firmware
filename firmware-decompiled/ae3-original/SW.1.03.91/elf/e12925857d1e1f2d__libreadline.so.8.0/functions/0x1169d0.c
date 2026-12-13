@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_set_mark_at_pos，不传入参数。
 // rea decompile_all
 // name: _rl_set_mark_at_pos
 // address: 0x1169d0

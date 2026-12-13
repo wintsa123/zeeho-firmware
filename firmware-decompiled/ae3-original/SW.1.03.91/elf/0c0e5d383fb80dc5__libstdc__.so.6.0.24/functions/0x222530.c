@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x10) + 0x28) 的值。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,true>::do_thousands_sep
 // address: 0x222530

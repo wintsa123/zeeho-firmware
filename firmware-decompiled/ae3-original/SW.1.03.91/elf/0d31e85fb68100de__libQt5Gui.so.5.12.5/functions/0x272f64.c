@@ -1,3 +1,4 @@
+// 功能：QFontEngineMulti：添加 OutlineToPath。
 // rea decompile_all
 // name: QFontEngineMulti::addOutlineToPath
 // address: 0x272f64

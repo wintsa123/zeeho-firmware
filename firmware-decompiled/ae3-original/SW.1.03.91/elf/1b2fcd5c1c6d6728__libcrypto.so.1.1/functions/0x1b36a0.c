@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2obj、CMS_signed_get0_data_by_OBJ 的调用。
 // rea decompile_all
 // name: CMS_get1_ReceiptRequest
 // address: 0x1b36a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_decrypt_set1_password。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_decrypt_set1_password
 // address: 0x41c290

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __socket、__pthread_barrier_init 的调用。
 // rea decompile_all
 // name: FUN_001041a0
 // address: 0x1041a0

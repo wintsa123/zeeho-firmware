@@ -1,3 +1,4 @@
+// 功能：构造 QRasterPaintEngine 对象。
 // rea decompile_all
 // name: QRasterPaintEngine::QRasterPaintEngine
 // address: 0x32ee98

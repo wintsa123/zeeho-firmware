@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 InstrumentUnit。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setInstrumentUnit
 // address: 0x1995d4

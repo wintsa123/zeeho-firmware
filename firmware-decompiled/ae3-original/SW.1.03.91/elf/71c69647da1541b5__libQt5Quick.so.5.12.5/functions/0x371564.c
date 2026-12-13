@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemViewTransitionableItem::prepareTransition 的调用。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::prepareTransition
 // address: 0x371564

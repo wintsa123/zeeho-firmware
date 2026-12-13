@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getEmptyString、SharedBuffer::alloc 的调用。
 // rea decompile_all
 // name: android::allocFromUTF8
 // address: 0x10fd2c

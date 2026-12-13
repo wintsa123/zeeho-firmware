@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、strdup 的调用。
 // rea decompile_all
 // name: snd1_pcm_new
 // address: 0x15a358

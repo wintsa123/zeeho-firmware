@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __AwPoolCreate。
 // rea decompile_all
 // name: <EXTERNAL>::__AwPoolCreate
 // address: 0x1037e0

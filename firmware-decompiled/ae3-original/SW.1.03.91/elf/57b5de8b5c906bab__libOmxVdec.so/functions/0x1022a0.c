@@ -1,3 +1,4 @@
+// 功能：调用 OmxDestroyMutex 并返回其结果。
 // rea decompile_all
 // name: OmxDestroyMutex
 // address: 0x1022a0

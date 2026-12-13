@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::lineSpacing。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::lineSpacing
 // address: 0x2040f0

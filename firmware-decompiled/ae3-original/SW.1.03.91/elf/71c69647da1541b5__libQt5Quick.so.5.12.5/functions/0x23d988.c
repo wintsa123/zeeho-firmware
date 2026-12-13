@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPixmap 的宽度。
 // rea decompile_all
 // name: QQuickPixmap::width
 // address: 0x23d988

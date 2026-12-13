@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_get_ex_data。
 // rea decompile_all
 // name: RAND_DRBG_get_ex_data
 // address: 0x249ec0

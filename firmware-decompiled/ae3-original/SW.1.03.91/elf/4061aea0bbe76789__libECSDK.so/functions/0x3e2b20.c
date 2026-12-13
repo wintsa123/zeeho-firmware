@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wios::operator.cast.to.void*
 // address: 0x3e2b20

@@ -1,3 +1,4 @@
+// 功能：调用 SXNET_add_id_asc 并返回其结果。
 // rea decompile_all
 // name: SXNET_add_id_asc
 // address: 0x192850

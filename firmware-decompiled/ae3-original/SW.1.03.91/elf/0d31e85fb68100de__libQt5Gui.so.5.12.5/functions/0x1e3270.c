@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 DataLength。
 // rea decompile_all
 // name: QTextureFileData::setDataLength
 // address: 0x1e3270

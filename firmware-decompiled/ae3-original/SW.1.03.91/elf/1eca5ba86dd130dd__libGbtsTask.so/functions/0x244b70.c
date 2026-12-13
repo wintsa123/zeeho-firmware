@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciInstanceRegister，不传入参数。
 // rea decompile_all
 // name: CsrHciInstanceRegister
 // address: 0x244b70

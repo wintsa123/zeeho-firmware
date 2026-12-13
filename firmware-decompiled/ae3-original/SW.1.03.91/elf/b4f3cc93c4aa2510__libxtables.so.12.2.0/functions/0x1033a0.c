@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_realloc，不传入参数。
 // rea decompile_all
 // name: xtables_realloc
 // address: 0x1033a0

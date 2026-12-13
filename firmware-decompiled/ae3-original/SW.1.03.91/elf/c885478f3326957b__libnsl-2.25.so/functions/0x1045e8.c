@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_enum、xdr_ypbind_binding 的调用。
 // rea decompile_all
 // name: xdr_ypbind_resp
 // address: 0x1045e8

@@ -1,3 +1,4 @@
+// 功能：调用 Mp4x8GetBitoffset 并返回其结果。
 // rea decompile_all
 // name: Mp4x8GetBitoffset
 // address: 0x1049f0

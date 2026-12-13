@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wrpdu_struct、hcicmd_array_serialise_no_header 的调用。
 // rea decompile_all
 // name: hcicmd_array_serialise
 // address: 0x4b3500

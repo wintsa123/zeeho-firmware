@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、localtime 的调用。
 // rea decompile_all
 // name: GOCBT_HFP_Reject_ThrParty
 // address: 0x104a00

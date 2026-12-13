@@ -1,3 +1,4 @@
+// 功能：构造 __weak_ptr 对象。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::bt::IClassicBtMusicObserver,(__gnu_cxx::_Lock_policy)2>::__weak_ptr<mmi::bt::IClassicBtMusicObserver,void>
 // address: 0x240f44

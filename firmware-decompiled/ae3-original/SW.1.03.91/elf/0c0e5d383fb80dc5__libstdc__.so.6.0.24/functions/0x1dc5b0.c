@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::numpunct<char>::thousands_sep
 // address: 0x1dc5b0

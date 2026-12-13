@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 RootNode。
 // rea decompile_all
 // name: QSGAbstractRenderer::setRootNode
 // address: 0x2042f0

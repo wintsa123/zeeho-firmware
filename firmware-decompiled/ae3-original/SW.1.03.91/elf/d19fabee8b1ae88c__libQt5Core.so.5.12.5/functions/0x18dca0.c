@@ -1,3 +1,4 @@
+// 功能：将调用转交给 revision。
 // rea decompile_all
 // name: QMetaMethod::revision
 // address: 0x18dca0

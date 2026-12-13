@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStackView::childMouseEventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStackView::childMouseEventFilter
 // address: 0x1316c0

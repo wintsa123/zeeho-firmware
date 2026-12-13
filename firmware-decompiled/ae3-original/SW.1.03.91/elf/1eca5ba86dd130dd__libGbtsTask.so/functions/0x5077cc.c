@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_settime 的调用。
 // rea decompile_all
 // name: CsrTimerStart
 // address: 0x5077cc

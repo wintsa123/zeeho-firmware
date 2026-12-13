@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 piVar2 偏移 2 处的操作。
 // rea decompile_all
 // name: FUN_0013f498
 // address: 0x13f498

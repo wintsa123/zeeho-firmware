@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::theme::OtaObserver,std::allocator<mmi::theme::OtaObserver>,mmi::theme::ThemeManagerService*>
 // address: 0x14af20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a7d50。
 // rea decompile_all
 // name: CsrAbcspTconfTimedEvent
 // address: 0x1a93c0

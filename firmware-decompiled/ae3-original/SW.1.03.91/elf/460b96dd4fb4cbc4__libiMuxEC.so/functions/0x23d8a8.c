@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_get_rand_method、RAND_set_rand_method 的调用。
 // rea decompile_all
 // name: RAND_cleanup
 // address: 0x23d8a8

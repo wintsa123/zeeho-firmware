@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 TopPadding。
 // rea decompile_all
 // name: QQuickControl::setTopPadding
 // address: 0x1a0308

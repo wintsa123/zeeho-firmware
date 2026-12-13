@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<Json::PathArgument_const*,std::allocator<Json::PathArgument_const*>>::emplace_back<Json::PathArgument_const*>
 // address: 0x2f87a0

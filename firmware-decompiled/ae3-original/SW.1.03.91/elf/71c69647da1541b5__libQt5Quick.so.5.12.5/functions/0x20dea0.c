@@ -1,3 +1,4 @@
+// 功能：构造 Renderer 对象。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::Renderer
 // address: 0x20dea0

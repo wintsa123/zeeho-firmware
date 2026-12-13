@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Vehicle 日志“start”。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::start
 // address: 0x12ceb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmReadRemoteNameReqSend、CsrBtGattReadRemoteLeNameReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtScLeReadRemoteName
 // address: 0x3cc2b0

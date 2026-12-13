@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioSIPRrm_pack32_le
 // address: 0x105500

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)*(undefined8 *)(param_1 + 0x30) >> 0x1a & 1 的值。
 // rea decompile_all
 // name: xfrmnl_sa_is_expiry_reached
 // address: 0x10b4b4

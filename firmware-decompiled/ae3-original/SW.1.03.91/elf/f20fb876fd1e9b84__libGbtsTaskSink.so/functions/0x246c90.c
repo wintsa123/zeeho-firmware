@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calc_sbc_frame_len，不传入参数。
 // rea decompile_all
 // name: calc_sbc_frame_len
 // address: 0x246c90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDelegateModel::filterGroup 的调用。
 // rea decompile_all
 // name: FUN_0034a51c
 // address: 0x34a51c

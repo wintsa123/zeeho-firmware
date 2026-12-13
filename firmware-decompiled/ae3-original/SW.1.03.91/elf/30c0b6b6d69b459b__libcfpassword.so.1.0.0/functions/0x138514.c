@@ -1,3 +1,4 @@
+// 功能：构造 PasswordRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::password::PasswordRpcClientListener::PasswordRpcClientListener
 // address: 0x138514

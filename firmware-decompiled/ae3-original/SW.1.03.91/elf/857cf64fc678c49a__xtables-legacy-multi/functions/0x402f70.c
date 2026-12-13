@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_set_params。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_set_params
 // address: 0x402f70

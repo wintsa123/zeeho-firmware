@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_get_previous_history。
 // rea decompile_all
 // name: <EXTERNAL>::rl_get_previous_history
 // address: 0x417f10

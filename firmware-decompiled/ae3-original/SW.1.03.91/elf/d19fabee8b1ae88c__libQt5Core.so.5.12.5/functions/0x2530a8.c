@@ -1,3 +1,4 @@
+// 功能：QDir：设置 NameFilters。
 // rea decompile_all
 // name: QDir::setNameFilters
 // address: 0x2530a8

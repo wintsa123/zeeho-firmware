@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmFlushStream、Vp9HwFlushPictures 的调用。
 // rea decompile_all
 // name: Vp9HwDecoderReset
 // address: 0x104e94

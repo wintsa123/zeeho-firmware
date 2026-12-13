@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::installEventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::installEventFilter
 // address: 0x105630

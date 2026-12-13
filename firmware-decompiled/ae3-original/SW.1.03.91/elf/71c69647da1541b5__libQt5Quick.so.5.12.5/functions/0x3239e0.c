@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 movementEnded 信号。
 // rea decompile_all
 // name: QQuickFlickable::movementEnded
 // address: 0x3239e0

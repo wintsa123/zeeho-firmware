@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_dup、X509_CERT_AUX_new 的调用。
 // rea decompile_all
 // name: X509_add1_trust_object
 // address: 0x24f410

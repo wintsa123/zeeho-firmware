@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: snd_pcm_status_set_audio_htstamp_config
 // address: 0x15de8c

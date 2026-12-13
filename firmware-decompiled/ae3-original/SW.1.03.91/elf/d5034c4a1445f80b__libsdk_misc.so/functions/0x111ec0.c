@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::createThreadEtc 的调用。
 // rea decompile_all
 // name: androidCreateThreadGetID
 // address: 0x111ec0

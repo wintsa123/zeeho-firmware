@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEngineReopen。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEngineReopen
 // address: 0x103a40

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00706f6c。
 // rea decompile_all
 // name: default_setting_get_leAdvPower
 // address: 0x546488

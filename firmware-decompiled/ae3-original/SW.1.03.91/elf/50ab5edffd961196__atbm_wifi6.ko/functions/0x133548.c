@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_mem_zalloc 的调用。
 // rea decompile_all
 // name: FUN_00133548
 // address: 0x133548

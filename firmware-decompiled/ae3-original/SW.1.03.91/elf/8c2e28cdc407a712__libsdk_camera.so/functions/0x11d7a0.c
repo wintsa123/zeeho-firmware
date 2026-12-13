@@ -1,3 +1,4 @@
+// 功能：构造 key_value_pair_t 对象。
 // rea decompile_all
 // name: android::key_value_pair_t<android::String8,_android::String8>::key_value_pair_t
 // address: 0x11d7a0

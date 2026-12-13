@@ -1,3 +1,4 @@
+// 功能：构造 Iterator 对象。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::Iterator::Iterator
 // address: 0x1af190

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: pcmIsValidFormat
 // address: 0x10d728

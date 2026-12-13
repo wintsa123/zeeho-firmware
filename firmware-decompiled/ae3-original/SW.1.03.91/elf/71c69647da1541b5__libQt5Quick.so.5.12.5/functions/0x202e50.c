@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphChanged。
 // rea decompile_all
 // name: QSGAbstractRenderer::sceneGraphChanged
 // address: 0x202e50

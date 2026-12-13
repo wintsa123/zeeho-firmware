@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 PhoneAppVersionCode。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneAppVersionCode
 // address: 0x239478

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movementStarting。
 // rea decompile_all
 // name: QQuickFlickable::movementStarting
 // address: 0x20cab0

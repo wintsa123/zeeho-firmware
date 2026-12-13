@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::opacity，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::opacity
 // address: 0x1b99bc

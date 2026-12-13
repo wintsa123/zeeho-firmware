@@ -1,3 +1,4 @@
+// 功能：构造 istream 对象。
 // rea decompile_all
 // name: std::istream::istream
 // address: 0x217314

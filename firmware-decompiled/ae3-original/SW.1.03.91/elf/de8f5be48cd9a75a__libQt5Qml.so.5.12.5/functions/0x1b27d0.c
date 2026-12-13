@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::indexOf。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::indexOf
 // address: 0x1b27d0

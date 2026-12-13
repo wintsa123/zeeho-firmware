@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AVRCP_ListPlayerAppAttrValue，不传入参数。
 // rea decompile_all
 // name: AVRCP_ListPlayerAppAttrValue
 // address: 0x1029e0

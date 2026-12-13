@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x35。
 // rea decompile_all
 // name: __gmpf_set_default_prec
 // address: 0x110128

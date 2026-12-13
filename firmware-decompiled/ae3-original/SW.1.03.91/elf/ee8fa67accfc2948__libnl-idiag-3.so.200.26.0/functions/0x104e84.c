@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idiagnl_meminfo_put、idiagnl_meminfo_get 的调用。
 // rea decompile_all
 // name: idiagnl_msg_set_meminfo
 // address: 0x104e84

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::setNumberOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::setNumberOptions
 // address: 0x1147c0

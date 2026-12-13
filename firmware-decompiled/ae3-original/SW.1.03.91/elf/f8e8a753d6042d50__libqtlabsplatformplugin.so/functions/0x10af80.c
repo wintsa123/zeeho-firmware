@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageDialogOptions::setDetailedText。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageDialogOptions::setDetailedText
 // address: 0x10af80

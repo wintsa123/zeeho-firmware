@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::upgrade::UpgradeUtils::mkdir_p。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::upgrade::UpgradeUtils::mkdir_p
 // address: 0x15dfe0

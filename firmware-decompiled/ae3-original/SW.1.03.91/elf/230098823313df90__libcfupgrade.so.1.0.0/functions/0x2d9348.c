@@ -1,3 +1,4 @@
+// 功能：deque：返回起始迭代器。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::begin
 // address: 0x2d9348

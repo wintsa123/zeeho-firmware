@@ -1,3 +1,4 @@
+// 功能：QTextEngine：查找 Item。
 // rea decompile_all
 // name: QTextEngine::findItem
 // address: 0x1efcf0

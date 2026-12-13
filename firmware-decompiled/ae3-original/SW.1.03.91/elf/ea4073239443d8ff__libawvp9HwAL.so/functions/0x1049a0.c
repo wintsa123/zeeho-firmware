@@ -1,3 +1,4 @@
+// 功能：调用 VP9Align 并返回其结果。
 // rea decompile_all
 // name: VP9Align
 // address: 0x1049a0

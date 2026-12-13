@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl_cipher_get_cert_index
 // address: 0x1fde08

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 statusChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::statusChanged
 // address: 0x20c130

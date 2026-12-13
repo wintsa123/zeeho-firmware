@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_ASN1_SET、ERR_put_error 的调用。
 // rea decompile_all
 // name: ASN1_seq_pack
 // address: 0x2c6768

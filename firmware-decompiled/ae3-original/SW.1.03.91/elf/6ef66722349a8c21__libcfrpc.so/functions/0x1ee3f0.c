@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::_V2::error_category::~error_category。
 // rea decompile_all
 // name: <EXTERNAL>::std::_V2::error_category::~error_category
 // address: 0x1ee3f0

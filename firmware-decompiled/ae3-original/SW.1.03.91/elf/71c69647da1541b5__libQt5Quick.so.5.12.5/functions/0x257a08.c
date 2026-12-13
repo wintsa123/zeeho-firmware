@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathQuad 的 controlXChanged 信号。
 // rea decompile_all
 // name: QQuickPathQuad::controlXChanged
 // address: 0x257a08

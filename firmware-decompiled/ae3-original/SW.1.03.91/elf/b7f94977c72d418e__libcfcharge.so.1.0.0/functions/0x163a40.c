@@ -1,3 +1,4 @@
+// 功能：构造 move_iterator 对象。
 // rea decompile_all
 // name: std::move_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>::move_iterator
 // address: 0x163a40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_GetSequence、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002586ec
 // address: 0x2586ec

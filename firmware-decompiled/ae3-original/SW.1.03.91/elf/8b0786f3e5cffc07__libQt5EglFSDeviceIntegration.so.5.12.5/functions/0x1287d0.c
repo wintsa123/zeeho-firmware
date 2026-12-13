@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::requestActivate。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::requestActivate
 // address: 0x1287d0

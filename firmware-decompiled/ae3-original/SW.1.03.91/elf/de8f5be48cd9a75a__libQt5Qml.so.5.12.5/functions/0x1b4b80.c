@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizeFFromString。
 // rea decompile_all
 // name: QQmlStringConverters::sizeFFromString
 // address: 0x1b4b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightedIndex。
 // rea decompile_all
 // name: QQuickComboBox::highlightedIndex
 // address: 0x186970

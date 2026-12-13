@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Locale。
 // rea decompile_all
 // name: QQuickControl::setLocale
 // address: 0x19fd70

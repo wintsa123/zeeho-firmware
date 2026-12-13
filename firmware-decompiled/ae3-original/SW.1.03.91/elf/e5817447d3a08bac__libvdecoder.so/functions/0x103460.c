@@ -1,3 +1,4 @@
+// 功能：调用 GetSbmInterface 并返回其结果。
 // rea decompile_all
 // name: GetSbmInterface
 // address: 0x103460

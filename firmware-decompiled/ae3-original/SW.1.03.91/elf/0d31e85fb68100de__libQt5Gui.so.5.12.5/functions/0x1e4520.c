@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureMapForGlyph，不传入参数。
 // rea decompile_all
 // name: QTextureGlyphCache::textureMapForGlyph
 // address: 0x1e4520

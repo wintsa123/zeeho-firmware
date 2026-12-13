@@ -1,3 +1,4 @@
+// 功能：设置 current_options。
 // rea decompile_all
 // name: set_current_options
 // address: 0x46d630

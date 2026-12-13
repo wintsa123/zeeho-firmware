@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 History。
 // rea decompile_all
 // name: QFileDialogOptions::setHistory
 // address: 0x22aa9c

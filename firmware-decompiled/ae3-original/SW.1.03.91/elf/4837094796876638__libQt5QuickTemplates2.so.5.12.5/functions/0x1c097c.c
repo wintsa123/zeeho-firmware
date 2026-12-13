@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x20c) 的值。
 // rea decompile_all
 // name: QQuickScrollBar::snapMode
 // address: 0x1c097c

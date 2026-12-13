@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ratelimitDestruct。
 // rea decompile_all
 // name: <EXTERNAL>::ratelimitDestruct
 // address: 0x102030

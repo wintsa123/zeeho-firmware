@@ -1,3 +1,4 @@
+// 功能：关闭 buffered_stream。
 // rea decompile_all
 // name: close_buffered_stream
 // address: 0x44d5c0

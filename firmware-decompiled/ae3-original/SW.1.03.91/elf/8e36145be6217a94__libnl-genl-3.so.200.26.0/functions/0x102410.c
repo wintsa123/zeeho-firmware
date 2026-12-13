@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_get_src。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_get_src
 // address: 0x102410

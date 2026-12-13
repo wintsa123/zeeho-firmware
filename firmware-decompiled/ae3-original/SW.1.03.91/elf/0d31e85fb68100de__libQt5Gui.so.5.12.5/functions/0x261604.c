@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002611e0。
 // rea decompile_all
 // name: QMovie::frameCount
 // address: 0x261604

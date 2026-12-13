@@ -1,3 +1,4 @@
+// 功能：QTextLine：设置 LineWidth。
 // rea decompile_all
 // name: QTextLine::setLineWidth
 // address: 0x1e4cd0

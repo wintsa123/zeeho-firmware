@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>::shared_ptr<std::allocator<mmi::utils::CFPromise<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>>
 // address: 0x231b80

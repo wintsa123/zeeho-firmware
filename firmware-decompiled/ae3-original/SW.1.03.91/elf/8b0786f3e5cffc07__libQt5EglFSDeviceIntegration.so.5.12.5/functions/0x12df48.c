@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 PlatformOpenGLContext。
 // rea decompile_all
 // name: QEglFSIntegration::createPlatformOpenGLContext
 // address: 0x12df48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QUrl::scheme 的调用。
 // rea decompile_all
 // name: QQmlImports::urlFromLocalFileOrQrcOrUrl
 // address: 0x3032d4

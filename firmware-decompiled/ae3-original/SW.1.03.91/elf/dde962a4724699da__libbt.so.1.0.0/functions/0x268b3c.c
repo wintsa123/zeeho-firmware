@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy_aux<false>::__destroy<mmi::bt::Contact*>
 // address: 0x268b3c

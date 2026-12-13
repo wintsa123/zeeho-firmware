@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、gmtime_r 的调用。
 // rea decompile_all
 // name: FUN_0012d658
 // address: 0x12d658

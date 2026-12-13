@@ -1,3 +1,4 @@
+// 功能：将调用转交给 in_avail。
 // rea decompile_all
 // name: std::streambuf::in_avail
 // address: 0x19a9a0

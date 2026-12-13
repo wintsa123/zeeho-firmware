@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::greenF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::greenF
 // address: 0x206a70

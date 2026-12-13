@@ -1,3 +1,4 @@
+// 功能：删除 job。
 // rea decompile_all
 // name: delete_job
 // address: 0x43a15c

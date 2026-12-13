@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Designable。
 // rea decompile_all
 // name: QMetaProperty::isDesignable
 // address: 0x2d0b0c

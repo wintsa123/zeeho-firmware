@@ -1,3 +1,4 @@
+// 功能：imuxClient：写入 数据。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::writeData
 // address: 0x1a1810

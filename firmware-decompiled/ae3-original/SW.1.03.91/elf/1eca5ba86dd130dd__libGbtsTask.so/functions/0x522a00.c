@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigForwardCfm 消息。
 // rea decompile_all
 // name: CsrIpIfconfigForwardCfmSer
 // address: 0x522a00

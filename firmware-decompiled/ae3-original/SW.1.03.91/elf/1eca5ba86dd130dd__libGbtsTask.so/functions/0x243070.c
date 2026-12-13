@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_create_linestatus_cmdrsp，不传入参数。
 // rea decompile_all
 // name: rfc_create_linestatus_cmdrsp
 // address: 0x243070

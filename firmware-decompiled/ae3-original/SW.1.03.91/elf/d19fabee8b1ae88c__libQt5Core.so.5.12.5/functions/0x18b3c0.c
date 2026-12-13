@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：注册 PropertyType。
 // rea decompile_all
 // name: QMetaProperty::registerPropertyType
 // address: 0x18b3c0

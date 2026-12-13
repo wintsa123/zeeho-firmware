@@ -1,3 +1,4 @@
+// 功能：处理 NotifyData 的 ShutUp 槽调用。
 // rea decompile_all
 // name: NotifyData::slotsShutUp
 // address: 0x62eac0

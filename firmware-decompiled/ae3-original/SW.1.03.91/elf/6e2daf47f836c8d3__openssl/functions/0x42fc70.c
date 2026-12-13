@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_0042fc70
 // address: 0x42fc70

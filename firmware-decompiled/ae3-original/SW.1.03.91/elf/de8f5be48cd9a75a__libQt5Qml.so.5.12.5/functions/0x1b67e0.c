@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defineAccessorProperty。
 // rea decompile_all
 // name: QV4::Object::defineAccessorProperty
 // address: 0x1b67e0

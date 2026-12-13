@@ -1,3 +1,4 @@
+// 功能：析构 Ate 对象。
 // rea decompile_all
 // name: Ate::~Ate
 // address: 0x5c14d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strerror_l。
 // rea decompile_all
 // name: <EXTERNAL>::strerror_l
 // address: 0x1083f0

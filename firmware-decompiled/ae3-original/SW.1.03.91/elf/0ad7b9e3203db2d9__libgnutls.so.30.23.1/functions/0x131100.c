@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crq_get_signature_oid，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crq_get_signature_oid
 // address: 0x131100

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OBJ_ln2nid。
 // rea decompile_all
 // name: <EXTERNAL>::OBJ_ln2nid
 // address: 0x41d0a0

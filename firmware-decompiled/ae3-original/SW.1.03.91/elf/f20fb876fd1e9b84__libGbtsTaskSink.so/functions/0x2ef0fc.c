@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_a2dp_stream_mode、startDeactivateRole 的调用。
 // rea decompile_all
 // name: a2dp_get_stream_support
 // address: 0x2ef0fc

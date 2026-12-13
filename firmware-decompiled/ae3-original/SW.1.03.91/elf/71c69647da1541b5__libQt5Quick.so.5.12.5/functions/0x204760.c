@@ -1,3 +1,4 @@
+// 功能：构造 QSGDefaultRenderContext 对象。
 // rea decompile_all
 // name: QSGDefaultRenderContext::QSGDefaultRenderContext
 // address: 0x204760

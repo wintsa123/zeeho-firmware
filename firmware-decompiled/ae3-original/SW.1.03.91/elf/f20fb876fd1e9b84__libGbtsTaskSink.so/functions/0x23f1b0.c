@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtWriteUint8Val，不传入参数。
 // rea decompile_all
 // name: CsrBtWriteUint8Val
 // address: 0x23f1b0

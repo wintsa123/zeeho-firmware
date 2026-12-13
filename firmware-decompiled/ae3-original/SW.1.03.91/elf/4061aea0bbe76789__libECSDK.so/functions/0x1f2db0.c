@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 FileTransport。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeFileTransport
 // address: 0x1f2db0

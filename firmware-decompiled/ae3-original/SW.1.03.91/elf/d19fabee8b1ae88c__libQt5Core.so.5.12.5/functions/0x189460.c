@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryLock。
 // rea decompile_all
 // name: QMutex::tryLock
 // address: 0x189460

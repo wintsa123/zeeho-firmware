@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spreadChanged。
 // rea decompile_all
 // name: QQuickShapeGradient::spreadChanged
 // address: 0x1116f0

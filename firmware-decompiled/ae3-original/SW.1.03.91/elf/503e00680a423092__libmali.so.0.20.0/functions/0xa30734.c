@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_120。
 // rea decompile_all
 // name: FUN_00a30734
 // address: 0xa30734

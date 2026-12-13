@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、getenv 的调用。
 // rea decompile_all
 // name: __nis_default_ttl
 // address: 0x10dbd8

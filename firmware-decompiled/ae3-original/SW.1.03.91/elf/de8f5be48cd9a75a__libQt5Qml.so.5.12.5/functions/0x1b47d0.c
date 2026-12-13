@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shutdownThread。
 // rea decompile_all
 // name: QQmlTypeLoader::shutdownThread
 // address: 0x1b47d0

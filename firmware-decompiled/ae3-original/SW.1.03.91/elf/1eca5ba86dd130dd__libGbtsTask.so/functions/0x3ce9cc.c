@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScResetInstData，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmSetEventMaskCfmNullS
 // address: 0x3ce9cc

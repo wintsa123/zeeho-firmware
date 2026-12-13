@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setDown。
 // rea decompile_all
 // name: QQuickComboBox::setDown
 // address: 0x182290

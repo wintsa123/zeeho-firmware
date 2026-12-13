@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: VideoEngineGetFbmNum
 // address: 0x1033b8

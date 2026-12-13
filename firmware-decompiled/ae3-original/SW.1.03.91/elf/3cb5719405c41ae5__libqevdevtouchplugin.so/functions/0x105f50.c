@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGenericPlugin::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QGenericPlugin::qt_metacall
 // address: 0x105f50

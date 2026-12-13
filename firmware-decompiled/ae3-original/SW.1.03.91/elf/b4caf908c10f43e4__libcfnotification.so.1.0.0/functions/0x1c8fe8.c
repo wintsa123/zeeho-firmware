@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::notification::NotificationRpcListenHandler,std::allocator<mmi::notification::NotificationRpcListenHandler>,mmi::notification::NotificationManagerService2*>
 // address: 0x1c8fe8

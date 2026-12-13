@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 maximumLengthChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::maximumLengthChanged
 // address: 0x302688

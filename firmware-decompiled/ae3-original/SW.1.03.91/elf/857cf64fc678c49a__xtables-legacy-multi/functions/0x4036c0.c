@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_next_chain。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_next_chain
 // address: 0x4036c0

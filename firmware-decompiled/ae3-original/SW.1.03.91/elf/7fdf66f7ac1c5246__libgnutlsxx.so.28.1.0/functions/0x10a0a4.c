@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 dh_params。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_dh_params
 // address: 0x10a0a4

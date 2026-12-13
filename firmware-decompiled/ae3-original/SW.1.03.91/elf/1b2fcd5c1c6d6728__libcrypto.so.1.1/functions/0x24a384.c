@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once 的调用。
 // rea decompile_all
 // name: RAND_keep_random_devices_open
 // address: 0x24a384

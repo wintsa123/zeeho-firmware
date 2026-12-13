@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket_connect_unix_abstract，不传入参数。
 // rea decompile_all
 // name: socket_connect_unix_abstract
 // address: 0x18f650

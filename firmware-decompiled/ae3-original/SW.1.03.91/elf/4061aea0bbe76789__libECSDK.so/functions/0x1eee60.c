@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTransportInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getTransportInfo
 // address: 0x1eee60

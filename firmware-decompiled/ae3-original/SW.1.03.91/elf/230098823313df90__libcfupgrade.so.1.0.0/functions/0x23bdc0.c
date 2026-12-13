@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 VehicleExitOtaTo4G。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyVehicleExitOtaTo4G
 // address: 0x23bdc0

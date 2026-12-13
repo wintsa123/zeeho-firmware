@@ -1,3 +1,4 @@
+// 功能：QQmlObjectCreator：注册 ObjectWithContextById。
 // rea decompile_all
 // name: QQmlObjectCreator::registerObjectWithContextById
 // address: 0x1ae0e0

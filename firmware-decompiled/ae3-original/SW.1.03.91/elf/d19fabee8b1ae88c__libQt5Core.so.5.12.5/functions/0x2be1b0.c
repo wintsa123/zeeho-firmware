@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPluginLoader::fileName、QPluginLoader::loadHints 的调用。
 // rea decompile_all
 // name: FUN_002be1b0
 // address: 0x2be1b0

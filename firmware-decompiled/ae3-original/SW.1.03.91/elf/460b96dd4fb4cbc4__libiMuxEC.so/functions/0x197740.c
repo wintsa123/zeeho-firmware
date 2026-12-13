@@ -1,3 +1,4 @@
+// 功能：调用 SSL_set_ssl_method 并返回其结果。
 // rea decompile_all
 // name: SSL_set_ssl_method
 // address: 0x197740

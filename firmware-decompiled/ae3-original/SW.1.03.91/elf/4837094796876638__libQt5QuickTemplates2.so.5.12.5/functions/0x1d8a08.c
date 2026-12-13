@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 determineViewType、warnAboutIncorrectContentItem 的调用。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setupViewData
 // address: 0x1d8a08

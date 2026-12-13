@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_write_le32。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_write_le32
 // address: 0x12e780

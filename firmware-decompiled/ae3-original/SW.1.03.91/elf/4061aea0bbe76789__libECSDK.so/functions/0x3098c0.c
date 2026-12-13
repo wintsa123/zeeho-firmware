@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 Int32。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setInt32
 // address: 0x3098c0

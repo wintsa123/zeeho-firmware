@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFunctions::glBindBuffer 的调用。
 // rea decompile_all
 // name: QOpenGLBuffer::release
 // address: 0x3a0c98

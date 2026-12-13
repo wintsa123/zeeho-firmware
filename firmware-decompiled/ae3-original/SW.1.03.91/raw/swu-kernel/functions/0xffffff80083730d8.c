@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(undefined **)(param_2 + 0x28) == &DAT_ffffff8008a48f40。
 // rea decompile_all
 // name: FUN_ffffff80083730d8
 // address: 0xffffff80083730d8

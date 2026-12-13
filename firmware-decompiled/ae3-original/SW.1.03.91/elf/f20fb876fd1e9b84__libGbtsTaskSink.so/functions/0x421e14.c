@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgMpRegisterReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgMpRegisterReqSer
 // address: 0x421e14

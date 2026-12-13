@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 panel_below。
 // rea decompile_all
 // name: <EXTERNAL>::panel_below
 // address: 0x403b70

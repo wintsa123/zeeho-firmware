@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_fft 的调用。
 // rea decompile_all
 // name: clt_mdct_forward
 // address: 0x1106d0

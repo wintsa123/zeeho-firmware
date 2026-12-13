@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：设置 ParentMenu。
 // rea decompile_all
 // name: QQuickMenuPrivate::setParentMenu
 // address: 0x182c60

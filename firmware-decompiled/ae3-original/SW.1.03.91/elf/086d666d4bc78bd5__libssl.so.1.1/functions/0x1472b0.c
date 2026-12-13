@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、CRYPTO_free 的调用。
 // rea decompile_all
 // name: FUN_001472b0
 // address: 0x1472b0

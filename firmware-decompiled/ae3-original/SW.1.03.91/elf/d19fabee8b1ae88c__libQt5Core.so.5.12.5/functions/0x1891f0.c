@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionType。
 // rea decompile_all
 // name: QDateTimeParser::sectionType
 // address: 0x1891f0

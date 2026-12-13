@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1ComputeFilePts。
 // rea decompile_all
 // name: Vc1ComputeFilePts
 // address: 0x1027a0

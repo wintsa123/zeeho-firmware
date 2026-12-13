@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getContentItem。
 // rea decompile_all
 // name: QQuickPanePrivate::getContentItem
 // address: 0x1815b0

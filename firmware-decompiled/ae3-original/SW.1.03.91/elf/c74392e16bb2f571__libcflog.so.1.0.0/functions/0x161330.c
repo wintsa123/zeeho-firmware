@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>::_M_ptr
 // address: 0x161330

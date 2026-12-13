@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTextureList::count。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTextureList::count
 // address: 0x1284a0

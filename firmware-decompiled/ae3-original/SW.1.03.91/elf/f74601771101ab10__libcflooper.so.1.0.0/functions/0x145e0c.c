@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_List_node<mmi::utils::Looper::Event>>>::destroy<mmi::utils::Looper::Event>
 // address: 0x145e0c

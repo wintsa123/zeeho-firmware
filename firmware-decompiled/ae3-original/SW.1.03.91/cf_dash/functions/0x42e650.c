@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::time::defaultTimeManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::time::defaultTimeManager
 // address: 0x42e650

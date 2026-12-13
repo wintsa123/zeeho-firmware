@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::bytesWritten、QIODevice::readyRead 的调用。
 // rea decompile_all
 // name: FUN_0024ee68
 // address: 0x24ee68

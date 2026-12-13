@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glDeleteRenderbuffers。
 // rea decompile_all
 // name: QOpenGLFunctions::glDeleteRenderbuffers
 // address: 0x1e2520

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_free_table，不传入参数。
 // rea decompile_all
 // name: sqlite3_free_table
 // address: 0x10e500

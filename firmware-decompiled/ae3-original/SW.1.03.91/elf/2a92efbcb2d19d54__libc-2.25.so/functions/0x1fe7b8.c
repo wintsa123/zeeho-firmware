@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、ioctl 的调用。
 // rea decompile_all
 // name: FUN_001fe7b8
 // address: 0x1fe7b8

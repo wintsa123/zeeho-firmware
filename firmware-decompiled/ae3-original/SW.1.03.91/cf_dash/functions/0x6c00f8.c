@@ -1,3 +1,4 @@
+// 功能：发出 BtConnectData 的 connectStateChanged 信号。
 // rea decompile_all
 // name: BtConnectData::connectStateChanged
 // address: 0x6c00f8

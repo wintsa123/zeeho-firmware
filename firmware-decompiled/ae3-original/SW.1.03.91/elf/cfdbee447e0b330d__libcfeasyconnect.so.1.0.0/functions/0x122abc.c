@@ -1,3 +1,4 @@
+// 功能：构造 EasyConnectManagerClient 对象。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::EasyConnectManagerClient
 // address: 0x122abc

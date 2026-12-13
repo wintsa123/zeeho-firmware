@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<std::__cxx11::string>,std::allocator<mmi::utils::CFFuture<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>>::new_allocator
 // address: 0x292884

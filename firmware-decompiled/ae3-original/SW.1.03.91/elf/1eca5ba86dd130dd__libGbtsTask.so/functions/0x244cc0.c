@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hci_vendor_response，不传入参数。
 // rea decompile_all
 // name: hci_vendor_response
 // address: 0x244cc0

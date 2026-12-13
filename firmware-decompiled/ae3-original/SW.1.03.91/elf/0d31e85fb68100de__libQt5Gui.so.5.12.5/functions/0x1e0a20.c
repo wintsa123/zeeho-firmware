@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderableType。
 // rea decompile_all
 // name: QSurfaceFormat::renderableType
 // address: 0x1e0a20

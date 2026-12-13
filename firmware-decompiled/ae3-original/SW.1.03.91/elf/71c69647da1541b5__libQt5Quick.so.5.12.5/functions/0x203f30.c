@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canRedoChanged。
 // rea decompile_all
 // name: QQuickTextEdit::canRedoChanged
 // address: 0x203f30

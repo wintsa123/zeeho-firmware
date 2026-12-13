@@ -1,3 +1,4 @@
+// 功能：调用 Flac__bitreader_read_utf8_uint32 并返回其结果。
 // rea decompile_all
 // name: Flac__bitreader_read_utf8_uint32
 // address: 0x10e4e0

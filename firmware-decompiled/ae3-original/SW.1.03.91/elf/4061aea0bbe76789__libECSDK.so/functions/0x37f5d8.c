@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *param_2 + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: std::__facet_shims::__messages_open<char>
 // address: 0x37f5d8

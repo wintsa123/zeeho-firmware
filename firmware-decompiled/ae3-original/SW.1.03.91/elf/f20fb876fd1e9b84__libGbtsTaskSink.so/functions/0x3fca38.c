@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmConnectCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmWriteLpSettingsCompleteRfcHandler
 // address: 0x3fca38

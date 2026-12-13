@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint16、SIG_FlushToL2H 的调用。
 // rea decompile_all
 // name: SIG_ConfigParallelise
 // address: 0x4da7ac

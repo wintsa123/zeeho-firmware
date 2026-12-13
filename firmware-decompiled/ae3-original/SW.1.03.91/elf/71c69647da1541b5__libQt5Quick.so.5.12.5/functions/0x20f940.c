@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeBatchRoot。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::changeBatchRoot
 // address: 0x20f940

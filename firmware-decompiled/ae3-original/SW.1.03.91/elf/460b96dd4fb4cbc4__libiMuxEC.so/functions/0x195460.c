@@ -1,3 +1,4 @@
+// 功能：调用 sk_num 并返回其结果。
 // rea decompile_all
 // name: sk_num
 // address: 0x195460

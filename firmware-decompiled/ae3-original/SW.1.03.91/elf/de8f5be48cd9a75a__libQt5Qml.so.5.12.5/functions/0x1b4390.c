@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compositePropertyCache。
 // rea decompile_all
 // name: QQmlType::compositePropertyCache
 // address: 0x1b4390

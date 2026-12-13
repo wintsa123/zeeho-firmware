@@ -1,3 +1,4 @@
+// 功能：析构 ostrstream 对象。
 // rea decompile_all
 // name: std::ostrstream::~ostrstream
 // address: 0x1bd180

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_app_send_scr 的调用。
 // rea decompile_all
 // name: mmc_sd_setup_card
 // address: 0x10bec0

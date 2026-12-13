@@ -1,3 +1,4 @@
+// 功能：析构 QQuickItem 对象。
 // rea decompile_all
 // name: QQuickItem::~QQuickItem
 // address: 0x2bc288

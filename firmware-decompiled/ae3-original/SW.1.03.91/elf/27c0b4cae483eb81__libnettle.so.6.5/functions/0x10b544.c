@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_base16_decode_single 的调用。
 // rea decompile_all
 // name: nettle_base16_decode_update
 // address: 0x10b544

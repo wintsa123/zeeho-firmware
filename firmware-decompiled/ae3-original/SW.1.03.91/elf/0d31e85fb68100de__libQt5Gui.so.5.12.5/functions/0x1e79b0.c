@@ -1,3 +1,4 @@
+// 功能：将调用转交给 functions。
 // rea decompile_all
 // name: QOpenGLContext::functions
 // address: 0x1e79b0

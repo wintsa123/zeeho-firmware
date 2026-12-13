@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stripString。
 // rea decompile_all
 // name: QQuickTextInputPrivate::stripString
 // address: 0x214a40

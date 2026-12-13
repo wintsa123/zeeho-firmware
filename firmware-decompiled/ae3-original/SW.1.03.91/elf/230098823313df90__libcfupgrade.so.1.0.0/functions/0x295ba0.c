@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<UpgradeStatus,std::allocator<UpgradeStatus>>::emplace_back<UpgradeStatus>
 // address: 0x295ba0

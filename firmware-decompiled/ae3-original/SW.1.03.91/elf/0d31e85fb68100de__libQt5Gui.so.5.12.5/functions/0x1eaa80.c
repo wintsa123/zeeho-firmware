@@ -1,3 +1,4 @@
+// 功能：将调用转交给 black。
 // rea decompile_all
 // name: QColor::black
 // address: 0x1eaa80

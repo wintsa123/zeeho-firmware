@@ -1,3 +1,4 @@
+// 功能：发出 sos。
 // rea decompile_all
 // name: emit_sos
 // address: 0x110dd0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::accessibilityActiveChanged
 // address: 0x130000

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_generate_confirm_xor_p2，不传入参数。
 // rea decompile_all
 // name: sm_aes_generate_confirm_xor_p2
 // address: 0x23ba50

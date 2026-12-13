@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 invalidateAndRecycleBatch 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::cleanupBatches
 // address: 0x26a1c0

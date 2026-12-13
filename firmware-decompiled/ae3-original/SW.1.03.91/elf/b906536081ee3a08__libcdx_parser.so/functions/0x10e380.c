@@ -1,3 +1,4 @@
+// 功能：调用 AACFindSyncWord_LATM 并返回其结果。
 // rea decompile_all
 // name: AACFindSyncWord_LATM
 // address: 0x10e380

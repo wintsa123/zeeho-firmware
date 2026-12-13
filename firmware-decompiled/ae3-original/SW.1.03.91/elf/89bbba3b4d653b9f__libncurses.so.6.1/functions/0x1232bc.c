@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_scrolln_sp。
 // rea decompile_all
 // name: _nc_scrolln
 // address: 0x1232bc

@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x1c 处的字段。
 // rea decompile_all
 // name: std::wios::exceptions
 // address: 0x1f6bd0

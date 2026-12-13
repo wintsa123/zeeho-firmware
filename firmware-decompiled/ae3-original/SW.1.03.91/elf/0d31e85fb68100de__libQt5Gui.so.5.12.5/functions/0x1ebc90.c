@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestActivate。
 // rea decompile_all
 // name: QWindow::requestActivate
 // address: 0x1ebc90

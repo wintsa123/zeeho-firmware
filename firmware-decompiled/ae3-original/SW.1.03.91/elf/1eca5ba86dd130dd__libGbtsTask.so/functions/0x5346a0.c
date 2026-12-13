@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_socket_control_write。
 // rea decompile_all
 // name: goc_socket_pcm_stop
 // address: 0x5346a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determineHorizontalAlignment。
 // rea decompile_all
 // name: QQuickTextPrivate::determineHorizontalAlignment
 // address: 0x209c40

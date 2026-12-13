@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 ConnectedBTAddress。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleConnectedBTAddress
 // address: 0x1367f0

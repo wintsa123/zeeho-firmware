@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncSceneGraph。
 // rea decompile_all
 // name: QQuickWindowPrivate::syncSceneGraph
 // address: 0x216330

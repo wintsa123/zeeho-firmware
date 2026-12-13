@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::classBegin
 // address: 0x132710

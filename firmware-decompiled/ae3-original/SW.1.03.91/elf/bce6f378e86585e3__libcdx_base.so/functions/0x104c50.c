@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxQueueDestroy。
 // rea decompile_all
 // name: CdxQueueDestroy
 // address: 0x104c50

@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::mtcTractionControlChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644d80
 // address: 0x644d80

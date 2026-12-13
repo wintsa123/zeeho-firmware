@@ -1,3 +1,4 @@
+// 功能：解引用 _Deque_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Deque_iterator<awstreamplayer::AWStreamPlayerImpl::videoData_,awstreamplayer::AWStreamPlayerImpl::videoData_&,awstreamplayer::AWStreamPlayerImpl::videoData_*>::operator*
 // address: 0x10b3e8

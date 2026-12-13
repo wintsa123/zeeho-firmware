@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 LightValue。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getLightValue
 // address: 0x12c00c

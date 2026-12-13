@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_RecipientInfo_get0_pkey_ctx、EVP_PKEY_CTX_get0_pkey 的调用。
 // rea decompile_all
 // name: FUN_00235e14
 // address: 0x235e14

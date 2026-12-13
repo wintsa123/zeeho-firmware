@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e3c00。
 // rea decompile_all
 // name: inet6_option_find
 // address: 0x1e3dc0

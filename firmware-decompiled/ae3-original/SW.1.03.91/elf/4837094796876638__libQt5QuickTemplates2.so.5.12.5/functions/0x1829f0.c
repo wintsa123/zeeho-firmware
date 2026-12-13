@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::grabMouse。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::grabMouse
 // address: 0x1829f0

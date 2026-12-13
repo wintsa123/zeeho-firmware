@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_access_pathv，不传入参数。
 // rea decompile_all
 // name: plist_access_pathv
 // address: 0x1913e0

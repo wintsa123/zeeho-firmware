@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_lock、lock_guard 的调用。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::blockRead
 // address: 0x2308ec

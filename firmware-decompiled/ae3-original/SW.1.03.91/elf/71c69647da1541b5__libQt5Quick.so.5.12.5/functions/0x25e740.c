@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 ClearColor。
 // rea decompile_all
 // name: QSGAbstractRenderer::setClearColor
 // address: 0x25e740

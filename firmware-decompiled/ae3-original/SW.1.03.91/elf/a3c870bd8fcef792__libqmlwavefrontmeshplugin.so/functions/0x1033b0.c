@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::defaultAttributes_Point2D。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::defaultAttributes_Point2D
 // address: 0x1033b0

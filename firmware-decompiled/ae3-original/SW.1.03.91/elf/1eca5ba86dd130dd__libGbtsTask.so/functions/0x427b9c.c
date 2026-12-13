@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvStreamMtuSizeInd 消息。
 // rea decompile_all
 // name: CsrBtAvStreamMtuSizeIndSer
 // address: 0x427b9c

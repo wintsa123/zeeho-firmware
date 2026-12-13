@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::height、QPixmap::width 的调用。
 // rea decompile_all
 // name: qt_draw_tile
 // address: 0x323158

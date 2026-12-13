@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasComplexSelection。
 // rea decompile_all
 // name: QTextCursor::hasComplexSelection
 // address: 0x1eb490

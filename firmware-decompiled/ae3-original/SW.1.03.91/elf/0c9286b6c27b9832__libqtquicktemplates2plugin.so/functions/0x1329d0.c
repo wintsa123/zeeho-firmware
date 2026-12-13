@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSlider::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSlider::accessibilityActiveChanged
 // address: 0x1329d0

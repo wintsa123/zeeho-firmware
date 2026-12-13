@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __tls_get_addr。
 // rea decompile_all
 // name: <EXTERNAL>::__tls_get_addr
 // address: 0x11f1e0

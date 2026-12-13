@@ -1,3 +1,4 @@
+// 功能：调用 rawVideoStreamCalDuration 并返回其结果。
 // rea decompile_all
 // name: rawVideoStreamCalDuration
 // address: 0x10de50

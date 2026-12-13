@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_monitor_close_fd，不传入参数。
 // rea decompile_all
 // name: mnt_monitor_close_fd
 // address: 0x10be40

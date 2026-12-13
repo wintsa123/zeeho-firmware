@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::model、QPersistentModelIndex::parent 的调用。
 // rea decompile_all
 // name: QItemSelectionRange::intersected
 // address: 0x2a3650

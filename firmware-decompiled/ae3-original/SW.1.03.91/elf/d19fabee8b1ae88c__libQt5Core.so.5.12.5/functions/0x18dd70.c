@@ -1,3 +1,4 @@
+// 功能：QCborStreamReader：读取 StringChunk。
 // rea decompile_all
 // name: QCborStreamReader::readStringChunk
 // address: 0x18dd70

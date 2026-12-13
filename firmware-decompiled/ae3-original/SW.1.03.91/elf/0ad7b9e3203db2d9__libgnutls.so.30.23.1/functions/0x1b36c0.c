@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_basic_constraints 的调用。
 // rea decompile_all
 // name: gnutls_x509_crt_get_ca_status
 // address: 0x1b36c0

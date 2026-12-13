@@ -1,3 +1,4 @@
+// 功能：调用 umask 并返回其结果。
 // rea decompile_all
 // name: File_setUmask
 // address: 0x43ff14

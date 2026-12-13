@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPaintedItem::contentsBoundingRect。
 // rea decompile_all
 // name: FUN_002f4988
 // address: 0x2f4988

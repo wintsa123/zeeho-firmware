@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AppendLiteralLabelString，不传入参数。
 // rea decompile_all
 // name: AppendLiteralLabelString
 // address: 0x1ea9b0

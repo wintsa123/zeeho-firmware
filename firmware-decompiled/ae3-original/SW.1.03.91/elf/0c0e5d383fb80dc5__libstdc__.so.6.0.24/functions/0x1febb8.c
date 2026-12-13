@@ -1,3 +1,4 @@
+// 功能：析构 numpunct_byname 对象。
 // rea decompile_all
 // name: std::numpunct_byname<char>::~numpunct_byname
 // address: 0x1febb8

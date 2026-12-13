@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBezier::length。
 // rea decompile_all
 // name: <EXTERNAL>::QBezier::length
 // address: 0x211680

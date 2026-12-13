@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_new、BUF_MEM_grow 的调用。
 // rea decompile_all
 // name: X509_NAME_oneline
 // address: 0x25d3d8

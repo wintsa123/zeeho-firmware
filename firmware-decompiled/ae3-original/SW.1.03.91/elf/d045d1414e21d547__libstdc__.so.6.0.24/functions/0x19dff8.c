@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 system_category、_V2::generic_category 的调用。
 // rea decompile_all
 // name: std::error_category::default_error_condition
 // address: 0x19dff8

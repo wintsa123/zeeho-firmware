@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::audio::OperateID&&>::_Tuple_impl<mmi::audio::OperateID>
 // address: 0x1afbf0

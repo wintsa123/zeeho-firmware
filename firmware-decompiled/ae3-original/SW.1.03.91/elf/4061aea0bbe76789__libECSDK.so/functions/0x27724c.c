@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf8codepoint、utf8lwrcodepoint 的调用。
 // rea decompile_all
 // name: FUN_0027724c
 // address: 0x27724c

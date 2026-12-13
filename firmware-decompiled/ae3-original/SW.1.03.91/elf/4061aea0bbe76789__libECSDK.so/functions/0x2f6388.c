@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Member。
 // rea decompile_all
 // name: Json::Value::isMember
 // address: 0x2f6388

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 subInitGetBits、subGetBitsCount 的调用。
 // rea decompile_all
 // name: dvbsub_parse_pixel_data_block
 // address: 0x108754

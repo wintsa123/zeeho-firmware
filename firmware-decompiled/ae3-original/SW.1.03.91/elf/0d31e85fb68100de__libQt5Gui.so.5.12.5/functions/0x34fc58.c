@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：写入 Info。
 // rea decompile_all
 // name: QPdfEnginePrivate::writeInfo
 // address: 0x34fc58

@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2InitMafBuf 并返回其结果。
 // rea decompile_all
 // name: Mpeg2InitMafBuf
 // address: 0x1029a0

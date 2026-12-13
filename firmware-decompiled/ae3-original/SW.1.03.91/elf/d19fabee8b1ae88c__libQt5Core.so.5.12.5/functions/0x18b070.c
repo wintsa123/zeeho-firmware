@@ -1,3 +1,4 @@
+// 功能：QLocale：创建 SeparatedList。
 // rea decompile_all
 // name: QLocale::createSeparatedList
 // address: 0x18b070

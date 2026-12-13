@@ -1,3 +1,4 @@
+// 功能：调用 PKCS8_decrypt 并返回其结果。
 // rea decompile_all
 // name: PKCS12_decrypt_skey
 // address: 0x2cad80

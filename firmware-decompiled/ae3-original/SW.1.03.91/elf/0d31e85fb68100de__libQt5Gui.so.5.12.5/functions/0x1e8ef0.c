@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemChanged。
 // rea decompile_all
 // name: QStandardItemModel::itemChanged
 // address: 0x1e8ef0

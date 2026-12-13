@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitLabelHeightChanged。
 // rea decompile_all
 // name: QQuickGroupBox::implicitLabelHeightChanged
 // address: 0x184ee0

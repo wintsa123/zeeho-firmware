@@ -1,3 +1,4 @@
+// 功能：将调用转交给 crc32_z。
 // rea decompile_all
 // name: crc32
 // address: 0x102ba0

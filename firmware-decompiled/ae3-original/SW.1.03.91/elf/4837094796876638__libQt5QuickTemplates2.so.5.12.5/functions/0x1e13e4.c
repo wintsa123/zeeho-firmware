@@ -1,3 +1,4 @@
+// 功能：发出 QQuickProgressBar 的 valueChanged 信号。
 // rea decompile_all
 // name: QQuickProgressBar::valueChanged
 // address: 0x1e13e4

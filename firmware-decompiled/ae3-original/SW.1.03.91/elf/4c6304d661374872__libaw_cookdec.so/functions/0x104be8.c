@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: AudioCOOKrm_enforce_buffer_min_size
 // address: 0x104be8

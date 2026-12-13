@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：设置 SelectionOnFocusObject。
 // rea decompile_all
 // name: QPlatformInputContext::setSelectionOnFocusObject
 // address: 0x1fe1f8

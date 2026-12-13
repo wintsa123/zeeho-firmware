@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fclose、fopen64 的调用。
 // rea decompile_all
 // name: scanctx_next_include_file
 // address: 0x10b488

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuItem::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuItem::metaObject
 // address: 0x132b40

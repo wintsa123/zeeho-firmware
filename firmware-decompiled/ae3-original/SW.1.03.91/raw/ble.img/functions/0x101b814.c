@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *param_2 与掩码 0x10 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0101b814
 // address: 0x101b814

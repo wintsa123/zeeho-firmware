@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、tty_termios_baud_rate 的调用。
 // rea decompile_all
 // name: usb_wwan_ioctl
 // address: 0x1002a8

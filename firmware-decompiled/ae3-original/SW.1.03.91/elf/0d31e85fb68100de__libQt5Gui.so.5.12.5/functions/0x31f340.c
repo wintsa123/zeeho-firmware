@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 模式。
 // rea decompile_all
 // name: QPageLayout::setMode
 // address: 0x31f340

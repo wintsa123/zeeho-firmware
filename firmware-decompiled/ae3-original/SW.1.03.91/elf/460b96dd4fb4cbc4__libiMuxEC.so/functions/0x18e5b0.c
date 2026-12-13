@@ -1,3 +1,4 @@
+// 功能：调用 RSAPrivateKey_dup 并返回其结果。
 // rea decompile_all
 // name: RSAPrivateKey_dup
 // address: 0x18e5b0

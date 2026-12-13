@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x108) 的值。
 // rea decompile_all
 // name: QWindow::modality
 // address: 0x20fea4

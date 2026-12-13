@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPath::startX。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPath::startX
 // address: 0x112000

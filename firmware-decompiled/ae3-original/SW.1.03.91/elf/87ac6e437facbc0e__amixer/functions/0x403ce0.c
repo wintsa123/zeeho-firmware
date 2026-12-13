@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_value_get_integer。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_value_get_integer
 // address: 0x403ce0

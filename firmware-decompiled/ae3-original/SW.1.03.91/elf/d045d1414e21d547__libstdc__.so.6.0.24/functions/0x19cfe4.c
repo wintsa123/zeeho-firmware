@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_empty_rep、_M_set_sharable 的调用。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_set_length_and_sharable
 // address: 0x19cfe4

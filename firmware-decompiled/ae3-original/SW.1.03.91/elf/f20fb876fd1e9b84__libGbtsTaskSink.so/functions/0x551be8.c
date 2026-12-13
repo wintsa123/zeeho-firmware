@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattUtilCreatePrimaryServiceWith16BitUuid、CsrBtGattUtilCreateCharacDefinitionWith16BitUuid 的调用。
 // rea decompile_all
 // name: CsrBtHogdAppCreateDb
 // address: 0x551be8

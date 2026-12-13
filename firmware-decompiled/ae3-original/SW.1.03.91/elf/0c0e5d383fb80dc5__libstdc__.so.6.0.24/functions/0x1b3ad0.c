@@ -1,3 +1,4 @@
+// 功能：析构 __codecvt_utf8_utf16_base 对象。
 // rea decompile_all
 // name: std::__codecvt_utf8_utf16_base<wchar_t>::~__codecvt_utf8_utf16_base
 // address: 0x1b3ad0

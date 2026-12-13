@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 Json::StreamWriterBuilder::~StreamWriterBuilder。
 // rea decompile_all
 // name: <EXTERNAL>::Json::StreamWriterBuilder::~StreamWriterBuilder
 // address: 0x1618a0

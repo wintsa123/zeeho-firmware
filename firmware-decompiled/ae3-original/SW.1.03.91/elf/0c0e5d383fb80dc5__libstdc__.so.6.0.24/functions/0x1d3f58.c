@@ -1,3 +1,4 @@
+// 功能：string：返回起始迭代器。
 // rea decompile_all
 // name: std::string::begin
 // address: 0x1d3f58

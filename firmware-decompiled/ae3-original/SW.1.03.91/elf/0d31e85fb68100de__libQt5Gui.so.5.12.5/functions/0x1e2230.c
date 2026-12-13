@@ -1,3 +1,4 @@
+// 功能：构造 QTextLayout 对象。
 // rea decompile_all
 // name: QTextLayout::QTextLayout
 // address: 0x1e2230

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 int_rsa_verify 的调用。
 // rea decompile_all
 // name: RSA_verify
 // address: 0x232ce0

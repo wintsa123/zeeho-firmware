@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002ffaa0 的值。
 // rea decompile_all
 // name: EVP_sm3
 // address: 0x26280c

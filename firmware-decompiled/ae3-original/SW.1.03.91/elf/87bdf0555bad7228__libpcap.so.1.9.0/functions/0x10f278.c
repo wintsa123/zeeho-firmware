@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bpf_filter 的调用。
 // rea decompile_all
 // name: pcap_offline_filter
 // address: 0x10f278

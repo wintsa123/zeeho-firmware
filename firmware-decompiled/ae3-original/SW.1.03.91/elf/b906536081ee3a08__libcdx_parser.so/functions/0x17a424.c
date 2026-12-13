@@ -1,3 +1,4 @@
+// 功能：销毁 PlaylistItems。
 // rea decompile_all
 // name: destroyPlaylistItems
 // address: 0x17a424

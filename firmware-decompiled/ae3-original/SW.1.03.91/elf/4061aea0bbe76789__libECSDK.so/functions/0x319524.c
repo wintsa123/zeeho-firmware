@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDK_MARKUP::CMarkup::x_GetFreePos、ECSDK_MARKUP::CMarkup::x_ParseElem 的调用。
 // rea decompile_all
 // name: FUN_00319524
 // address: 0x319524

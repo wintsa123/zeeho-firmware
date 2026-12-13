@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::operator&=。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::operator&=
 // address: 0x115b20

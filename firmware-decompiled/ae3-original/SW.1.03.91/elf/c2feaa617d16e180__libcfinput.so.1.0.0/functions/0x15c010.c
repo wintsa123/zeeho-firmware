@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::onRpcNotify
 // address: 0x15c010

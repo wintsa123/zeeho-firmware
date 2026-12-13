@@ -1,3 +1,4 @@
+// 功能：将调用转交给 editText，不传入参数。
 // rea decompile_all
 // name: QQuickComboBox::editText
 // address: 0x189fe0

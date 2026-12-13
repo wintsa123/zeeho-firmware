@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 verr 的调用。
 // rea decompile_all
 // name: err
 // address: 0x1c7f00

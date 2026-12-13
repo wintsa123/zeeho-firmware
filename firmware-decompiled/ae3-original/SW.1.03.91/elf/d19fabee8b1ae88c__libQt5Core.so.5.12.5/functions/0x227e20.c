@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDateTimeParser::findMonth。
 // rea decompile_all
 // name: FUN_00227e20
 // address: 0x227e20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcmIsValidFormat，不传入参数。
 // rea decompile_all
 // name: pcmIsValidFormat
 // address: 0x102bf0

@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：添加 ImageProvider。
 // rea decompile_all
 // name: QQmlEngine::addImageProvider
 // address: 0x2c1394

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractTextDocumentLayout::handlerForObject。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractTextDocumentLayout::handlerForObject
 // address: 0x203110

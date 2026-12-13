@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qAddPreRoutine。
 // rea decompile_all
 // name: <EXTERNAL>::qAddPreRoutine
 // address: 0x20c1c0

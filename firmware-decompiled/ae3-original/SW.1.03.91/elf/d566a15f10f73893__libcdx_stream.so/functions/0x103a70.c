@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerCreate 并返回其结果。
 // rea decompile_all
 // name: CacheManagerCreate
 // address: 0x103a70

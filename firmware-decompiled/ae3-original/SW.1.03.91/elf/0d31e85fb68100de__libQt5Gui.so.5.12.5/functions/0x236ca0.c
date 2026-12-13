@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 auVar1 << 0x40。
 // rea decompile_all
 // name: QImage::rect
 // address: 0x236ca0

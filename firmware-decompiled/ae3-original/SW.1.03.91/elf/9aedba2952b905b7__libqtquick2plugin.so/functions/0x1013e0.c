@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlQtQuick2Module::undefineModule。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlQtQuick2Module::undefineModule
 // address: 0x1013e0

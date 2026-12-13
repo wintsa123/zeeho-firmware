@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“Cannot play in power on state”。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::shouldProcessPlayRequest
 // address: 0x1c8328

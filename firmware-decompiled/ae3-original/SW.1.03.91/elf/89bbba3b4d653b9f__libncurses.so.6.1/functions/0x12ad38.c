@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_set_tty_mode_sp。
 // rea decompile_all
 // name: _nc_set_tty_mode
 // address: 0x12ad38

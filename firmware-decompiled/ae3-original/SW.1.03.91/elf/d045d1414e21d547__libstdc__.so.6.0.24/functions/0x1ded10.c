@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、std::wstring::wstring 的调用。
 // rea decompile_all
 // name: FUN_001ded10
 // address: 0x1ded10

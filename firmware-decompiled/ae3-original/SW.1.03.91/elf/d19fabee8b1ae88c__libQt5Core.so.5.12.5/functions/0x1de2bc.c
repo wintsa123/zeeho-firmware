@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ddfec。
 // rea decompile_all
 // name: qHash
 // address: 0x1de2bc

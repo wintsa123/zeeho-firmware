@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextInputPrivate::checkIsValid。
 // rea decompile_all
 // name: QQuickTextInput::q_validatorChanged
 // address: 0x307e5c

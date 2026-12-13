@@ -1,3 +1,4 @@
+// 功能：构造 _Node_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<mmi::notification::NotificationID2,true,false>::_Node_iterator
 // address: 0x1a6ff8

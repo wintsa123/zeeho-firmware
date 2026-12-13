@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCinit_get_bits，不传入参数。
 // rea decompile_all
 // name: AudioATRCinit_get_bits
 // address: 0x103400

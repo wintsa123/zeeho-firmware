@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubInternalExit 的调用。
 // rea decompile_all
 // name: SubInternalFlushSubItem
 // address: 0x1123f0

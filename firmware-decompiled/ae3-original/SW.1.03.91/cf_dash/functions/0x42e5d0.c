@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDateTime::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::isValid
 // address: 0x42e5d0

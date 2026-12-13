@@ -1,3 +1,4 @@
+// 功能：析构 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::__cxx11::string,std::unordered_map<std::__cxx11::string,std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>,std::__cxx11::string>::~tuple
 // address: 0x1239ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancel_ancs_addprimary，不传入参数。
 // rea decompile_all
 // name: cancel_ancs_addprimary
 // address: 0x242710

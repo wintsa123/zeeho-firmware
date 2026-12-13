@@ -1,3 +1,4 @@
+// 功能：构造 PowerManager 对象。
 // rea decompile_all
 // name: mmi::power::PowerManager::PowerManager
 // address: 0x152540

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_createJSWrapper。
 // rea decompile_all
 // name: QQuickItemPrivate::_q_createJSWrapper
 // address: 0x214bf0

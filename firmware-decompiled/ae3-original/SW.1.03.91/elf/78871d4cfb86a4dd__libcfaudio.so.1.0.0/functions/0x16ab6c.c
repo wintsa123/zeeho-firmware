@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AlsaVolumeController 日志“toggle mute is not supported.”。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::toggleMute
 // address: 0x16ab6c

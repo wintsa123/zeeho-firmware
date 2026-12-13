@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptGetArgs。
 // rea decompile_all
 // name: <EXTERNAL>::poptGetArgs
 // address: 0x402b50

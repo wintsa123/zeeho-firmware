@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getQObjectGuardForProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getQObjectGuardForProperty
 // address: 0x1ad020

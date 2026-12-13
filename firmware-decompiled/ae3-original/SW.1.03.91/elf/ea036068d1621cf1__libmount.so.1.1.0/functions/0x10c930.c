@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 jrand48。
 // rea decompile_all
 // name: <EXTERNAL>::jrand48
 // address: 0x10c930

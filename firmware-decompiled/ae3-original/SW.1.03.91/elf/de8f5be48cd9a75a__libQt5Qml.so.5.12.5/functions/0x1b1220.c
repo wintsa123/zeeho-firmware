@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 ContextForObject。
 // rea decompile_all
 // name: QQmlEngine::setContextForObject
 // address: 0x1b1220

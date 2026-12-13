@@ -1,3 +1,4 @@
+// 功能：调用 Mp4WriteHeader 并返回其结果。
 // rea decompile_all
 // name: Mp4WriteHeader
 // address: 0x102090

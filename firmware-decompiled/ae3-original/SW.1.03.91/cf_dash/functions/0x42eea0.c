@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDirIterator::~QDirIterator。
 // rea decompile_all
 // name: <EXTERNAL>::QDirIterator::~QDirIterator
 // address: 0x42eea0

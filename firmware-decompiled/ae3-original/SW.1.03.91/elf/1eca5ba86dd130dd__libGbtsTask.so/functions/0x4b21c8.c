@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppRegisterQidReq 消息。
 // rea decompile_all
 // name: CsrBtSppRegisterQidReqSer
 // address: 0x4b21c8

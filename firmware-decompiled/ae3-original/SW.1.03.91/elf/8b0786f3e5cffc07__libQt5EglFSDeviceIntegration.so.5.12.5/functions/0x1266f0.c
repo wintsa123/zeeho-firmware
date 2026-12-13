@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::toNativeSeparators。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::toNativeSeparators
 // address: 0x1266f0

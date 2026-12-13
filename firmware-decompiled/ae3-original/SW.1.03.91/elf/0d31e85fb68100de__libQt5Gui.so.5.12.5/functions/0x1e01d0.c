@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenRemoved。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenRemoved
 // address: 0x1e01d0

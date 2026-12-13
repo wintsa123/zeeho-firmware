@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、enableDecoder 的调用。
 // rea decompile_all
 // name: VeEnableVe
 // address: 0x105828

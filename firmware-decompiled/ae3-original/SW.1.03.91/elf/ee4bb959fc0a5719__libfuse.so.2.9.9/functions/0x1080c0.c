@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_reply_bmap，不传入参数。
 // rea decompile_all
 // name: fuse_reply_bmap
 // address: 0x1080c0

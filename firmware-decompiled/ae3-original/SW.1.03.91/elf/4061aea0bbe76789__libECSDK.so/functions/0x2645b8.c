@@ -1,3 +1,4 @@
+// 功能：OTAManager：启动 OTAUpdate。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::startOTAUpdate
 // address: 0x2645b8

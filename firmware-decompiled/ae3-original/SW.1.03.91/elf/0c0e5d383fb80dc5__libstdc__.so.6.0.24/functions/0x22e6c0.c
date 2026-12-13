@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmemchr、std::string::push_back 的调用。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_int<long_long>
 // address: 0x22e6c0

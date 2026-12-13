@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：清除 FocusInScope。
 // rea decompile_all
 // name: QQuickWindowPrivate::clearFocusInScope
 // address: 0x20f180

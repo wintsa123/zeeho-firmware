@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 endutent。
 // rea decompile_all
 // name: <EXTERNAL>::endutent
 // address: 0x104540

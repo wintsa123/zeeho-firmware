@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalInsert。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalInsert
 // address: 0x208ef0

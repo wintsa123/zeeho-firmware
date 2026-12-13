@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QObject::QObject 的调用。
 // rea decompile_all
 // name: QQuickPointerDevice::genericMouseDevice
 // address: 0x2a707c

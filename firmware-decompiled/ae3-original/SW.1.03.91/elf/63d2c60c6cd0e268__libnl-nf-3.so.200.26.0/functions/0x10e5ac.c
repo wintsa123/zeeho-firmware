@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnlmsg_subtype 的调用。
 // rea decompile_all
 // name: nfnlmsg_exp_group
 // address: 0x10e5ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::inet_port
 // address: 0x31bab0

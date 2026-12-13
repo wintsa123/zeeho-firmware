@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_decode。
 // rea decompile_all
 // name: mpg123_read
 // address: 0x10e2e4

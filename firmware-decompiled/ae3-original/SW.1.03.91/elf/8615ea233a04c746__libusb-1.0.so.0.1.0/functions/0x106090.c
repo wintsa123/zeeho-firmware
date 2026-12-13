@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
 // rea decompile_all
 // name: libusb_error_name
 // address: 0x106090

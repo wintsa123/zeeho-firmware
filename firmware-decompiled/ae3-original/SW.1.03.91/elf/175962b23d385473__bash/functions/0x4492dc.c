@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 remove_quoted_nulls、dequote_list 的调用。
 // rea decompile_all
 // name: expand_string_unsplit
 // address: 0x4492dc

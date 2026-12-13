@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CMD。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCMD
 // address: 0x230068

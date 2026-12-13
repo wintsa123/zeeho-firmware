@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、OmxCreateMutex 的调用。
 // rea decompile_all
 // name: OmxCreateThread
 // address: 0x10ead4

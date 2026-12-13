@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmReadTxPowerLevelReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadTxPowerLevelReqDes
 // address: 0x4337ac

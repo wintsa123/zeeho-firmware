@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPen 对象。
 // rea decompile_all
 // name: QQuickPen::QQuickPen
 // address: 0x2c16c8

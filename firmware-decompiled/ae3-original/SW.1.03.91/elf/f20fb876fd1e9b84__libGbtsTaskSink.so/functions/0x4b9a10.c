@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtConvertHciEvent 的调用。
 // rea decompile_all
 // name: CsrBtDmHciHandler
 // address: 0x4b9a10

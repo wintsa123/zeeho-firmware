@@ -1,3 +1,4 @@
+// 功能：销毁 Playlist。
 // rea decompile_all
 // name: destroyPlaylist
 // address: 0x17a4dc

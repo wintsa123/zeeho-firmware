@@ -1,3 +1,4 @@
+// 功能：QQuickToolButton：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickToolButton::metaObject
 // address: 0x1e8f84

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patternSyntax。
 // rea decompile_all
 // name: QRegExp::patternSyntax
 // address: 0x188450

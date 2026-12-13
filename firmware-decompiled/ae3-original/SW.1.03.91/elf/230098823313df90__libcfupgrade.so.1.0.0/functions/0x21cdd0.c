@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNegativeResponse。
 // rea decompile_all
 // name: UDSDevice::isNegativeResponse
 // address: 0x21cdd0

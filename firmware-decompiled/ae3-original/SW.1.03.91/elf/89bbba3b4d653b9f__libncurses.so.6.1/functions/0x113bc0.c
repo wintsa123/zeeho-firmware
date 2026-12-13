@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mvwprintw，不传入参数。
 // rea decompile_all
 // name: mvwprintw
 // address: 0x113bc0

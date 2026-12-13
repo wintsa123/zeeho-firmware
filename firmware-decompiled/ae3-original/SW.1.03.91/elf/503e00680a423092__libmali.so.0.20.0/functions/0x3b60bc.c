@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、recv 的调用。
 // rea decompile_all
 // name: FUN_003b60bc
 // address: 0x3b60bc

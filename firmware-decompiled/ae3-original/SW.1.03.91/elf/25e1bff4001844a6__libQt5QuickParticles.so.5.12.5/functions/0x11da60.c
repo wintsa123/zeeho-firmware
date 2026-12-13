@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isColliding。
 // rea decompile_all
 // name: QQuickParticleAffector::isColliding
 // address: 0x11da60

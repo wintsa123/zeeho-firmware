@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::_Rb_tree::lower_bound。
 // rea decompile_all
 // name: FUN_00118ab0
 // address: 0x118ab0

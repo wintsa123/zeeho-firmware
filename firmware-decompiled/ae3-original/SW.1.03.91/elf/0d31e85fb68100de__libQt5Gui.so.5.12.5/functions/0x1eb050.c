@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_compress。
 // rea decompile_all
 // name: <EXTERNAL>::z_compress
 // address: 0x1eb050

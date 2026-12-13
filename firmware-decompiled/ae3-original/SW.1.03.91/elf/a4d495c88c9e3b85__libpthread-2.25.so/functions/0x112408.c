@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sched_get_priority_max、sched_get_priority_min 的调用。
 // rea decompile_all
 // name: __init_sched_fifo_prio
 // address: 0x112408

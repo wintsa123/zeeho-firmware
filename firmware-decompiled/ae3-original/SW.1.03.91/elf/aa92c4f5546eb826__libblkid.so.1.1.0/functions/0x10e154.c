@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、memcpy 的调用。
 // rea decompile_all
 // name: blkid_encode_string
 // address: 0x10e154

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStackView::depthChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001cb1c8
 // address: 0x1cb1c8

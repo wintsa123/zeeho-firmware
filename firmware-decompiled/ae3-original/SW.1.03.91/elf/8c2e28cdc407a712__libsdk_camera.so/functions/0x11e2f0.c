@@ -1,3 +1,4 @@
+// 功能：调用 supportPreviewSizeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportPreviewSizeValue
 // address: 0x11e2f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::Mutex::Autolock::Autolock、Autolock 的调用。
 // rea decompile_all
 // name: DvrRecordManagerInit
 // address: 0x14dc48

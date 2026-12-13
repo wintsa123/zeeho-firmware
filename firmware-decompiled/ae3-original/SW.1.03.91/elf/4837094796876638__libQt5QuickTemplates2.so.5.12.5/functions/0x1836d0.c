@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 RightItem。
 // rea decompile_all
 // name: QQuickSwipe::setRightItem
 // address: 0x1836d0

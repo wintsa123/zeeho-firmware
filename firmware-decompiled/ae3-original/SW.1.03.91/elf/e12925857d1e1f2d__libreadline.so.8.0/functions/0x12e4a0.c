@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、xmalloc 的调用。
 // rea decompile_all
 // name: rl_start_kbd_macro
 // address: 0x12e4a0

@@ -1,3 +1,4 @@
+// 功能：调用 v2i_GENERAL_NAME_ex 并返回其结果。
 // rea decompile_all
 // name: v2i_GENERAL_NAME_ex
 // address: 0x18f020

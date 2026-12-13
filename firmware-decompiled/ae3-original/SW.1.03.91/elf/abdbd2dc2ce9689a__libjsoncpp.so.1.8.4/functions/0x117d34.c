@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Deque_iterator 的调用。
 // rea decompile_all
 // name: std::deque<Json::OurReader::ErrorInfo,std::allocator<Json::OurReader::ErrorInfo>>::_M_erase_at_end
 // address: 0x117d34

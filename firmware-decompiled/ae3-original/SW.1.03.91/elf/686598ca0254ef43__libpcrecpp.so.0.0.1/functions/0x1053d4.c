@@ -1,3 +1,4 @@
+// 功能：Arg：解析 short_octal。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_short_octal
 // address: 0x1053d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、memcmp 的调用。
 // rea decompile_all
 // name: FUN_00d148e4
 // address: 0xd148e4

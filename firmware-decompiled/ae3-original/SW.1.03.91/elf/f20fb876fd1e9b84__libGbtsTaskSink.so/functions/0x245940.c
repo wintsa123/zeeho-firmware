@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_handle_controller_ready_ntf，不传入参数。
 // rea decompile_all
 // name: dm_handle_controller_ready_ntf
 // address: 0x245940

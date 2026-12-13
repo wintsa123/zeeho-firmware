@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Get_Advance，不传入参数。
 // rea decompile_all
 // name: FT_Get_Advance
 // address: 0x128d10

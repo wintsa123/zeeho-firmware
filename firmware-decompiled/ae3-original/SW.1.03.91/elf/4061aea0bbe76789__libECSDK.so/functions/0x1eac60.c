@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadUuidLicense。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::downloadUuidLicense
 // address: 0x1eac60

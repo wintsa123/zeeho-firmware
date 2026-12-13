@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddActivateCfm 消息。
 // rea decompile_all
 // name: CsrBtHiddActivateCfmSer
 // address: 0x4800c4

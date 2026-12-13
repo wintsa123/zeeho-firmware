@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalFileWriteCfm 消息。
 // rea decompile_all
 // name: CsrFsalFileWriteCfmSer
 // address: 0x522dfc

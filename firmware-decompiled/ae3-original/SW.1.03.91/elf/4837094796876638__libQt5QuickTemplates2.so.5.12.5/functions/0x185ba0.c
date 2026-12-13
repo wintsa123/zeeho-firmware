@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validator。
 // rea decompile_all
 // name: QQuickComboBox::validator
 // address: 0x185ba0

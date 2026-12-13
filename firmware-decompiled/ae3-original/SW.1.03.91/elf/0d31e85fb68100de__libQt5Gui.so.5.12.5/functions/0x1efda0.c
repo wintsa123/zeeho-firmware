@@ -1,3 +1,4 @@
+// 功能：将调用转交给 surface。
 // rea decompile_all
 // name: QOpenGLContext::surface
 // address: 0x1efda0

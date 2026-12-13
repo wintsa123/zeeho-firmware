@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 AppInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAppInfo
 // address: 0x239cf8

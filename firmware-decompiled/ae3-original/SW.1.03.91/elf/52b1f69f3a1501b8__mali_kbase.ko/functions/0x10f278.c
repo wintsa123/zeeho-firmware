@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: kbasep_js_ctx_attr_ctx_retain_atom
 // address: 0x10f278

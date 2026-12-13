@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 EnableDownloadPhoneAudio。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendEnableDownloadPhoneAudio
 // address: 0x20dc10

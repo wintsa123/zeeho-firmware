@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetCallback
 // address: 0x104380

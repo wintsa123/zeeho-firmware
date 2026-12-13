@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、strlen 的调用。
 // rea decompile_all
 // name: nis_lookup
 // address: 0x109590

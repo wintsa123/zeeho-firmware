@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_gcm128_aad，不传入参数。
 // rea decompile_all
 // name: CRYPTO_gcm128_aad
 // address: 0x194f00

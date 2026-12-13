@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::light 的调用。
 // rea decompile_all
 // name: FUN_0010817c
 // address: 0x10817c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 selectionEndChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::selectionEndChanged
 // address: 0x30248c

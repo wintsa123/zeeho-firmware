@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptBadOption。
 // rea decompile_all
 // name: <EXTERNAL>::poptBadOption
 // address: 0x4026e0

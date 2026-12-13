@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLFreeLinear 的调用。
 // rea decompile_all
 // name: DWLFreeRefFrm
 // address: 0x115440

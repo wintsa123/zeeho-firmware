@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_watch_goodocom_value、driver_CsrPmemFree 的调用。
 // rea decompile_all
 // name: bt_vendor_tx_mct
 // address: 0x1a1718

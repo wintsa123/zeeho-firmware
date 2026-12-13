@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_put_u64，不传入参数。
 // rea decompile_all
 // name: nla_put_msecs
 // address: 0x10a5d0

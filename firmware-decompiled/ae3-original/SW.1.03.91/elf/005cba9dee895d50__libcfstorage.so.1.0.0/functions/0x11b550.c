@@ -1,3 +1,4 @@
+// 功能：unordered_map：按下标访问元素。
 // rea decompile_all
 // name: std::unordered_map<std::__cxx11::string,mmi::utils::MmiStorageImpl::StorageValue,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,mmi::utils::MmiStorageImpl::StorageValue>>>::operator[]
 // address: 0x11b550

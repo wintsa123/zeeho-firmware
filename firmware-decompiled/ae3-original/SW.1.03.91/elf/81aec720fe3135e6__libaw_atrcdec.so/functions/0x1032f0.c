@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCff_check_alignment，不传入参数。
 // rea decompile_all
 // name: AudioATRCff_check_alignment
 // address: 0x1032f0

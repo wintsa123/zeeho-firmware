@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __deque_buf_size。
 // rea decompile_all
 // name: std::_Deque_iterator<std::function<void()>,std::function<void()>&,std::function<void()>*>::_S_buffer_size
 // address: 0x111568

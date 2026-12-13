@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QImage::QImage 的调用。
 // rea decompile_all
 // name: FUN_0027ecb0
 // address: 0x27ecb0

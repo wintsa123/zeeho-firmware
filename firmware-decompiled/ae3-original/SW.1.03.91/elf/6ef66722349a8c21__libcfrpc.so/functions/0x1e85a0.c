@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancel_ops。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::cancel_ops
 // address: 0x1e85a0

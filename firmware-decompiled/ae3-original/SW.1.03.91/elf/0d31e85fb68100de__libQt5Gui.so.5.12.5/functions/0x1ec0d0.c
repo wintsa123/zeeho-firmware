@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rehighlightBlock。
 // rea decompile_all
 // name: QSyntaxHighlighter::rehighlightBlock
 // address: 0x1ec0d0

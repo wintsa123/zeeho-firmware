@@ -1,3 +1,4 @@
+// 功能：设置 MV_311_V2。
 // rea decompile_all
 // name: setMV_311_V2
 // address: 0x109b64

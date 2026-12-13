@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPassWordState。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::getPassWordState
 // address: 0x1338f0

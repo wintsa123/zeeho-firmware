@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、std::__shared_ptr::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: FUN_0027ea0c
 // address: 0x27ea0c

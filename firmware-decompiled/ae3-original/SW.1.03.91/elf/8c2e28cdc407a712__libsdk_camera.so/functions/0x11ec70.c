@@ -1,3 +1,4 @@
+// 功能：CameraHardware：检查 FocusMode。
 // rea decompile_all
 // name: android::CameraHardware::checkFocusMode
 // address: 0x11ec70

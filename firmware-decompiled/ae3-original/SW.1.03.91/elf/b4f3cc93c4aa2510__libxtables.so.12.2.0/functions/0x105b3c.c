@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00104270。
 // rea decompile_all
 // name: xtables_numeric_to_ipmask
 // address: 0x105b3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mem_pool_free_pages 的调用。
 // rea decompile_all
 // name: kbase_free_phy_pages_helper
 // address: 0x102ae8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_wait，不传入参数。
 // rea decompile_all
 // name: asio::detail::null_event::do_wait
 // address: 0x1e95f0

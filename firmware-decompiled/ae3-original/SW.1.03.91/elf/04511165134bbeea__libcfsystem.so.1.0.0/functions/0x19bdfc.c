@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__detail::_Hash_node_base*>::allocator<std::__detail::_Hash_node<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>,false>>
 // address: 0x19bdfc

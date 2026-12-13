@@ -1,3 +1,4 @@
+// 功能：调用 __xstat64 并返回其结果。
 // rea decompile_all
 // name: FUN_00120f70
 // address: 0x120f70

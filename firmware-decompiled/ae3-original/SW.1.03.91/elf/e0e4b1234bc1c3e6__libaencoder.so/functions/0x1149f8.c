@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioMP3ENCcount_bits 的调用。
 // rea decompile_all
 // name: bin_search_StepSize
 // address: 0x1149f8

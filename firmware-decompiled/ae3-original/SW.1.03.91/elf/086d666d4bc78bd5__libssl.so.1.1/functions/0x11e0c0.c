@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_METHOD_get_field_type。
 // rea decompile_all
 // name: <EXTERNAL>::EC_METHOD_get_field_type
 // address: 0x11e0c0

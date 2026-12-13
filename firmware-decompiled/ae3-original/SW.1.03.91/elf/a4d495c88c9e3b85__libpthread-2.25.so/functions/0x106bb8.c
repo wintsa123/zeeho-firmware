@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lll_lock_wait_private、CallSupervisor 的调用。
 // rea decompile_all
 // name: __find_in_stack_list
 // address: 0x106bb8

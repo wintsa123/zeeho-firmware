@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、tty_insert_flip_string_fixed_flag 的调用。
 // rea decompile_all
 // name: usb_serial_generic_process_read_urb
 // address: 0x102bb0

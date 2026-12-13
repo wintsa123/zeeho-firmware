@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::itemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::itemChange
 // address: 0x10d7b0

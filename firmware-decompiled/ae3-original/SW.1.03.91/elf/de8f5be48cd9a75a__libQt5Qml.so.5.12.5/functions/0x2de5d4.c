@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isComposite、compositePropertyCache 的调用。
 // rea decompile_all
 // name: QQmlType::enumValue
 // address: 0x2de5d4

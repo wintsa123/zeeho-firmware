@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_copy_node。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_copy_node
 // address: 0x12f740

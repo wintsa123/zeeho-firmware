@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00201228、FUN_00202bc0。
 // rea decompile_all
 // name: frexpl
 // address: 0x130700

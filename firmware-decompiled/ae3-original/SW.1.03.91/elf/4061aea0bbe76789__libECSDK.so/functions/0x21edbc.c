@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::C2PService::stop、condition_variable 的调用。
 // rea decompile_all
 // name: FUN_0021edbc
 // address: 0x21edbc

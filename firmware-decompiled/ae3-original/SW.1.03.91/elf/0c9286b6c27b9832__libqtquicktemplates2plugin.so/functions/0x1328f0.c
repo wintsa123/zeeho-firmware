@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabButton::QQuickTabButton。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabButton::QQuickTabButton
 // address: 0x1328f0

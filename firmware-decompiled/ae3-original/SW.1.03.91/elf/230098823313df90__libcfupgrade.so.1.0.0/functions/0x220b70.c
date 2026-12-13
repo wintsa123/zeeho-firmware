@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::istream::seekg。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::seekg
 // address: 0x220b70

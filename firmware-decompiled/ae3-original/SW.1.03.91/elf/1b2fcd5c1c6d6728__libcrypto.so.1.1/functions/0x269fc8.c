@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free。
 // rea decompile_all
 // name: OSSL_STORE_LOADER_free
 // address: 0x269fc8

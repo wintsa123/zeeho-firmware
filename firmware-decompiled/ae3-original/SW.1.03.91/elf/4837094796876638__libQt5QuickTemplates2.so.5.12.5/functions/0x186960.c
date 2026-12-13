@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalChanged。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::verticalChanged
 // address: 0x186960

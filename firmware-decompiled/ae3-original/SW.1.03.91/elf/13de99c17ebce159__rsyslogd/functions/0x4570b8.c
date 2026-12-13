@@ -1,3 +1,4 @@
+// 功能：初始化 Rainerscript。
 // rea decompile_all
 // name: initRainerscript
 // address: 0x4570b8

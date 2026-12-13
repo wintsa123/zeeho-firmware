@@ -1,3 +1,4 @@
+// 功能：QPlatformOpenGLContext：设置 Context。
 // rea decompile_all
 // name: QPlatformOpenGLContext::setContext
 // address: 0x1ea950

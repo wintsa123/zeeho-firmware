@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSysInfo::machineHostName、QSysInfo::machineUniqueId 的调用。
 // rea decompile_all
 // name: FUN_00261a48
 // address: 0x261a48

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 preferredHighlightEndChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::preferredHighlightEndChanged
 // address: 0x34f4b0

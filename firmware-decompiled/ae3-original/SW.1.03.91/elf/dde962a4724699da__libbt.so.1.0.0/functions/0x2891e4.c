@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<mmi::utils::CFFuture<std::__cxx11::string>,std::shared_ptr<mmi::utils::CFSharedState<std::__cxx11::string>>&>
 // address: 0x2891e4

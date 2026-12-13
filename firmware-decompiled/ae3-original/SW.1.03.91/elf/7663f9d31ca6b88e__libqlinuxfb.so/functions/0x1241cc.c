@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、QTransform::setMatrix 的调用。
 // rea decompile_all
 // name: FUN_001241cc
 // address: 0x1241cc

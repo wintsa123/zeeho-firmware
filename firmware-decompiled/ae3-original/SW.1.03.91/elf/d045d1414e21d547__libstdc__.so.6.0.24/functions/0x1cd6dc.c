@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstreambuf::sputc 的调用。
 // rea decompile_all
 // name: FUN_001cd6dc
 // address: 0x1cd6dc

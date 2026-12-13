@@ -1,3 +1,4 @@
+// 功能：构造 messages 对象。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::messages
 // address: 0x3babd8

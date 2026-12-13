@@ -1,3 +1,4 @@
+// 功能：调用 DecideReadAvChunk 并返回其结果。
 // rea decompile_all
 // name: DecideReadAvChunk
 // address: 0x10e4b0

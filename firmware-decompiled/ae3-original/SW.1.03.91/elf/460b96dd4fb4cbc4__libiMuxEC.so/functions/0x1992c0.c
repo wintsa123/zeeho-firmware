@@ -1,3 +1,4 @@
+// 功能：调用 BN_to_ASN1_INTEGER 并返回其结果。
 // rea decompile_all
 // name: BN_to_ASN1_INTEGER
 // address: 0x1992c0

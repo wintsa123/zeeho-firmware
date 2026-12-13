@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0012b314 并返回其结果。
 // rea decompile_all
 // name: SSL_add_client_CA
 // address: 0x12c068

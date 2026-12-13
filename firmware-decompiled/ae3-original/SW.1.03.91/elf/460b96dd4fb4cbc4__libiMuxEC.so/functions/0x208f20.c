@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_digest_cached_records、X509_NAME_free 的调用。
 // rea decompile_all
 // name: ssl3_get_certificate_request
 // address: 0x208f20

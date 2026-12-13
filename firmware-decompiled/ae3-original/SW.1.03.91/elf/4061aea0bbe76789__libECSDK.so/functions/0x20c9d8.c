@@ -1,3 +1,4 @@
+// 功能：PXC：读取 TransportType。
 // rea decompile_all
 // name: CarbitECSDK::PXC::getTransportType
 // address: 0x20c9d8

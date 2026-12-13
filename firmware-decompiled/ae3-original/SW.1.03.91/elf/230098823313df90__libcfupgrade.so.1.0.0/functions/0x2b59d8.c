@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：返回尾后迭代器。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::end
 // address: 0x2b59d8

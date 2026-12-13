@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_add_lock 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_add_lock
 // address: 0x196a70

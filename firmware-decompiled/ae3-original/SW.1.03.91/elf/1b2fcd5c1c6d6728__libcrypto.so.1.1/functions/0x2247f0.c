@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_finish、EVP_PKEY_asn1_find 的调用。
 // rea decompile_all
 // name: FUN_002247f0
 // address: 0x2247f0

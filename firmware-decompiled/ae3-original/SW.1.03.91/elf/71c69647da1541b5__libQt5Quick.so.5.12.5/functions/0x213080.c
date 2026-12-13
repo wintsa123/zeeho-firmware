@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：清除 String。
 // rea decompile_all
 // name: QQuickTextInputPrivate::clearString
 // address: 0x213080

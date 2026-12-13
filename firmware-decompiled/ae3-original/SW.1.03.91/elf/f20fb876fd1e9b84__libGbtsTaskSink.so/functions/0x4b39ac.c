@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppDataPathStatusInd 消息。
 // rea decompile_all
 // name: CsrBtSppDataPathStatusIndSer
 // address: 0x4b39ac

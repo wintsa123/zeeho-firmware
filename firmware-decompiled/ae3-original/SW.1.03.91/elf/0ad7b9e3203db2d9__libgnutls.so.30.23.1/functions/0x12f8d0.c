@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_aead_cipher_decrypt，不传入参数。
 // rea decompile_all
 // name: gnutls_aead_cipher_decrypt
 // address: 0x12f8d0

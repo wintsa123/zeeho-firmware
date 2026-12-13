@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gpgrt_logv_prefix。
 // rea decompile_all
 // name: FUN_0010e8ec
 // address: 0x10e8ec

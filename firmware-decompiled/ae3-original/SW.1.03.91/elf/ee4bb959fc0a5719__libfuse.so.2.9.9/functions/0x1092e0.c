@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_req_userdata、pthread_self 的调用。
 // rea decompile_all
 // name: FUN_001092e0
 // address: 0x1092e0

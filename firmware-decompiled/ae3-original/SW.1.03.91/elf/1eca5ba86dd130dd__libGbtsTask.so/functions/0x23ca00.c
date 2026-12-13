@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgNotiSystemStatusRes，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgNotiSystemStatusRes
 // address: 0x23ca00

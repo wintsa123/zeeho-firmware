@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::widen、get 的调用。
 // rea decompile_all
 // name: std::istream::get
 // address: 0x2182fc

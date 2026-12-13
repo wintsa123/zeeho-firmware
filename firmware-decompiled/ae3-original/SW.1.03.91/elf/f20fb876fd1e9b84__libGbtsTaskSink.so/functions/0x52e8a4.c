@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTmBluecoreDeactivateTransportCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreDeactivateTransportCfmDes
 // address: 0x52e8a4

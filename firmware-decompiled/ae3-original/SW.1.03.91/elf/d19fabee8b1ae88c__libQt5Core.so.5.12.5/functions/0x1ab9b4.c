@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWaitCondition::wakeAll 的调用。
 // rea decompile_all
 // name: QFutureInterfaceBase::togglePaused
 // address: 0x1ab9b4

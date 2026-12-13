@@ -1,3 +1,4 @@
+// 功能：QSettings：注册 格式。
 // rea decompile_all
 // name: QSettings::registerFormat
 // address: 0x2898b4

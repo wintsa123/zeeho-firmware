@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Property。
 // rea decompile_all
 // name: QCss::Parser::parseProperty
 // address: 0x1ea870

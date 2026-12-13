@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::_M_construct<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>
 // address: 0x268d80

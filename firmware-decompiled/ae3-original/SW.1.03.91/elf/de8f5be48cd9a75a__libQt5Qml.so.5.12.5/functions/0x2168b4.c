@@ -1,3 +1,4 @@
+// 功能：PersistentValueStorage：读取 Engine。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::getEngine
 // address: 0x2168b4

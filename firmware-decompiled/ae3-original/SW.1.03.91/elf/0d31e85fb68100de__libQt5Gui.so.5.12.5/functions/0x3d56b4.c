@@ -1,3 +1,4 @@
+// 功能：QInternalMimeData：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QInternalMimeData::metaObject
 // address: 0x3d56b4

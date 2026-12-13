@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 basicSelectorMatches 的调用。
 // rea decompile_all
 // name: QCss::StyleSelector::selectorMatches
 // address: 0x2dc844

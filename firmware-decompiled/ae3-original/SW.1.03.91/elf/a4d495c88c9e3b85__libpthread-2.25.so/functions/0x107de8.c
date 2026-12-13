@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_unwind 的调用。
 // rea decompile_all
 // name: pthread_exit
 // address: 0x107de8

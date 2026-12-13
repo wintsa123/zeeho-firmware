@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::qt_metacast
 // address: 0x104470

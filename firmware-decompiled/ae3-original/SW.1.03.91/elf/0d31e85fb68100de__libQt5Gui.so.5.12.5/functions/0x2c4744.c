@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 firstPosition、QTextCursor::QTextCursor 的调用。
 // rea decompile_all
 // name: QTextTableCell::firstCursorPosition
 // address: 0x2c4744

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 200) 的值。
 // rea decompile_all
 // name: QQuickAnchors::centerIn
 // address: 0x2ac1a0

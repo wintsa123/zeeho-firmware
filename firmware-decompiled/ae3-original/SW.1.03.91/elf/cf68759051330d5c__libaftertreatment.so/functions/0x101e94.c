@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 InterEnqueue 的调用。
 // rea decompile_all
 // name: ATMReturnPicture
 // address: 0x101e94

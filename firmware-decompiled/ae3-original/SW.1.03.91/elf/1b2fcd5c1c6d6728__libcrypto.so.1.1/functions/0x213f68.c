@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_add_error_vdata 的调用。
 // rea decompile_all
 // name: ERR_add_error_data
 // address: 0x213f68

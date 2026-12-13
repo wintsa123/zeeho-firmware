@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 SnapMode。
 // rea decompile_all
 // name: QQuickPathView::setSnapMode
 // address: 0x36ac3c

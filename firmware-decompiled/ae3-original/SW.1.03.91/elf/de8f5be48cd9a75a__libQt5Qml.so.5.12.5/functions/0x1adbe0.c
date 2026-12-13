@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_rowsInserted。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_rowsInserted
 // address: 0x1adbe0

@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：读取 BigModuleDefaultUpgradeSec。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::getBigModuleDefaultUpgradeSec
 // address: 0x293e3c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_create_queue，不传入参数。
 // rea decompile_all
 // name: snd_seq_create_queue
 // address: 0x1368d0

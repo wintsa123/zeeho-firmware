@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslClearConnection，不传入参数。
 // rea decompile_all
 // name: CsrBtBslClearConnection
 // address: 0x238a70

@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickStochasticEngine::qt_metacall
 // address: 0x3884f0

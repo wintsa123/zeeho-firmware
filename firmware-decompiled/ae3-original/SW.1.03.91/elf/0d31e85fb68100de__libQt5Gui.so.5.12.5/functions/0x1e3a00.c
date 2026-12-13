@@ -1,3 +1,4 @@
+// 功能：QFontEngine：设置 GlyphCache。
 // rea decompile_all
 // name: QFontEngine::setGlyphCache
 // address: 0x1e3a00

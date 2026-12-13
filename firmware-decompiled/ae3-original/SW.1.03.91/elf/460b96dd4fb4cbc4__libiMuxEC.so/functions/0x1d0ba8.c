@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idevice_connection_enable_ssl 的调用。
 // rea decompile_all
 // name: service_enable_ssl
 // address: 0x1d0ba8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_roinit_n。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_roinit_n
 // address: 0x107e90

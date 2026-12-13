@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 ColumnWidthProvider。
 // rea decompile_all
 // name: QQuickTableView::setColumnWidthProvider
 // address: 0x20f710

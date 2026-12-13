@@ -1,3 +1,4 @@
+// 功能：调用 Avs2GetSev 并返回其结果。
 // rea decompile_all
 // name: Avs2GetSev
 // address: 0x102060

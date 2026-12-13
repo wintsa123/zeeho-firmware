@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 JoinStyle。
 // rea decompile_all
 // name: QQuickShapePath::setJoinStyle
 // address: 0x1119d0

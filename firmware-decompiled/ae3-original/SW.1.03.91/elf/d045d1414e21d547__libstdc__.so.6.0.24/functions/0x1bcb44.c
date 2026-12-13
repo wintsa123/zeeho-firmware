@@ -1,3 +1,4 @@
+// 功能：析构 istrstream 对象。
 // rea decompile_all
 // name: std::istrstream::~istrstream
 // address: 0x1bcb44

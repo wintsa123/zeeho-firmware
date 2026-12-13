@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetAudioPcmDataSize。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetAudioPcmDataSize
 // address: 0x104a20

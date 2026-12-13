@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new_file、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: TS_CONF_load_certs
 // address: 0x26ae44

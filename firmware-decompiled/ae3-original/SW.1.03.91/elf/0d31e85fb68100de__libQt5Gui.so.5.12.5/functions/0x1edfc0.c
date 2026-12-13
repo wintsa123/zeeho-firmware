@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightCursorPosition。
 // rea decompile_all
 // name: QTextLayout::rightCursorPosition
 // address: 0x1edfc0

@@ -1,3 +1,4 @@
+// 功能：string：返回容器使用的分配器。
 // rea decompile_all
 // name: std::__cxx11::string::get_allocator
 // address: 0x1963f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDiscoverCharacReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDiscoverCharacReq_struct
 // address: 0x23f1f0

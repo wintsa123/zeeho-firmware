@@ -1,3 +1,4 @@
+// 功能：析构 __basic_file 对象。
 // rea decompile_all
 // name: std::__basic_file<char>::~__basic_file
 // address: 0x1967a0

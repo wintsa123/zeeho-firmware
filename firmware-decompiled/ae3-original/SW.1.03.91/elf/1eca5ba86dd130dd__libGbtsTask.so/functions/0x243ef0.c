@@ -1,3 +1,4 @@
+// 功能：发送 number。
 // rea decompile_all
 // name: send_number
 // address: 0x243ef0

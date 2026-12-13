@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Module 的调用。
 // rea decompile_all
 // name: FUN_0014b4f8
 // address: 0x14b4f8

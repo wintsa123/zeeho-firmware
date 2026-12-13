@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_00379a7c
 // address: 0x379a7c

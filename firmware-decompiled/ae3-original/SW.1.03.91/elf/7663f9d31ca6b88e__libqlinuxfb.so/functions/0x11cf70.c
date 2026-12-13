@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformNativeInterface::nativeResourceFunctionForScreen。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformNativeInterface::nativeResourceFunctionForScreen
 // address: 0x11cf70

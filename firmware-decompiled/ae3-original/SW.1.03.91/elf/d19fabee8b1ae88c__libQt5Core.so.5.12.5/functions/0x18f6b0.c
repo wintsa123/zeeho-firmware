@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRecursiveFilteringEnabled。
 // rea decompile_all
 // name: QSortFilterProxyModel::isRecursiveFilteringEnabled
 // address: 0x18f6b0

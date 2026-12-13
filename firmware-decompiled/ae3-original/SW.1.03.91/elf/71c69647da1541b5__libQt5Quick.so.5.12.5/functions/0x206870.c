@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionViewAtEnd。
 // rea decompile_all
 // name: QQuickItemView::positionViewAtEnd
 // address: 0x206870

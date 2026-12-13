@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillModeChanged。
 // rea decompile_all
 // name: QQuickImage::fillModeChanged
 // address: 0x2142d0

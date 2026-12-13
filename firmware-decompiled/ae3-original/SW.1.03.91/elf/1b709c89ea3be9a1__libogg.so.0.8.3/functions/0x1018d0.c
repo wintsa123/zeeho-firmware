@@ -1,3 +1,4 @@
+// 功能：将调用转交给 oggpackB_write，不传入参数。
 // rea decompile_all
 // name: oggpackB_write
 // address: 0x1018d0

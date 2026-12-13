@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、send 的调用。
 // rea decompile_all
 // name: FUN_004a9be0
 // address: 0x4a9be0

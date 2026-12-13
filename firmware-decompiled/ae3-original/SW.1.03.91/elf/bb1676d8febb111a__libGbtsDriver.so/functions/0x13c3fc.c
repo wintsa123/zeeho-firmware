@@ -1,3 +1,4 @@
+// 功能：检查 database。
 // rea decompile_all
 // name: check_database
 // address: 0x13c3fc

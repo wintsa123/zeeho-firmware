@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scaledSize。
 // rea decompile_all
 // name: QImageReader::scaledSize
 // address: 0x1e11f0

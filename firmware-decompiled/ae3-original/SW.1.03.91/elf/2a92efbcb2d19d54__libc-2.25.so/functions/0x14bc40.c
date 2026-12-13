@@ -1,3 +1,4 @@
+// 功能：向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: snprintf
 // address: 0x14bc40

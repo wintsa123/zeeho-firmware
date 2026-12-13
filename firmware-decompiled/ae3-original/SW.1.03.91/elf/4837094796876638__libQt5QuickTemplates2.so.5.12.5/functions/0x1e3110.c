@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollIndicator 的 sizeChanged 信号。
 // rea decompile_all
 // name: QQuickScrollIndicator::sizeChanged
 // address: 0x1e3110

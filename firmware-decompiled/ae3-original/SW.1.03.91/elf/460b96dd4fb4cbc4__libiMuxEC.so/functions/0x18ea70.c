@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasCommentForValue。
 // rea decompile_all
 // name: Json::StyledWriter::hasCommentForValue
 // address: 0x18ea70

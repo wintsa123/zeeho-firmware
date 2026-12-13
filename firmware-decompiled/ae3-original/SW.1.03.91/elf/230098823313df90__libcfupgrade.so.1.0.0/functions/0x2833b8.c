@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 swap、unique_ptr 的调用。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_do_set
 // address: 0x2833b8

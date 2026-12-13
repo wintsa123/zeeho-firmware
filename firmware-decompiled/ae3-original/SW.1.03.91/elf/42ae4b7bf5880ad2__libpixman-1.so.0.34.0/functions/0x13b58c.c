@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_f_transform_point
 // address: 0x13b58c

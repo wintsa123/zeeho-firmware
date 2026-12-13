@@ -1,3 +1,4 @@
+// 功能：重置 mail_files。
 // rea decompile_all
 // name: reset_mail_files
 // address: 0x44b33c

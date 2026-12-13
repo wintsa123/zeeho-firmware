@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endMoveColumns。
 // rea decompile_all
 // name: QAbstractItemModel::endMoveColumns
 // address: 0x188780

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glob_pattern_p。
 // rea decompile_all
 // name: <EXTERNAL>::glob_pattern_p
 // address: 0x1020c0

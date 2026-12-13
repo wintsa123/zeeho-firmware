@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_input_getc、snd_input_close 的调用。
 // rea decompile_all
 // name: FUN_001389e0
 // address: 0x1389e0

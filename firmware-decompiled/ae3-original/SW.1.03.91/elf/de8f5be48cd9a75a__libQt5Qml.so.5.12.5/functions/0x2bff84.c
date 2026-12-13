@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 OfflineStoragePath。
 // rea decompile_all
 // name: QQmlEngine::setOfflineStoragePath
 // address: 0x2bff84

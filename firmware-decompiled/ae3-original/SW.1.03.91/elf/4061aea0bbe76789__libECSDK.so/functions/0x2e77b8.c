@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strtol 的调用。
 // rea decompile_all
 // name: service_to_fd
 // address: 0x2e77b8

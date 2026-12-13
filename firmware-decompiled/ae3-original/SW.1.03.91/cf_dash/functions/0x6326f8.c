@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::isMetricChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006326f8
 // address: 0x6326f8

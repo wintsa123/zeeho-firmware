@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBuffer::open。
 // rea decompile_all
 // name: <EXTERNAL>::QBuffer::open
 // address: 0x211940

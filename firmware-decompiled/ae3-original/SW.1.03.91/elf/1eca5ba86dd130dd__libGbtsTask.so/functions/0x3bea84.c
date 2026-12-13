@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgRecordRegisterConfirm、CsrBtHfgConnectionGoIdle 的调用。
 // rea decompile_all
 // name: CsrBtHfgMainDeactivateCmSdsRegisterCfmHandler
 // address: 0x3bea84

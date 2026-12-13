@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Icon。
 // rea decompile_all
 // name: QQuickAbstractButton::setIcon
 // address: 0x18b598

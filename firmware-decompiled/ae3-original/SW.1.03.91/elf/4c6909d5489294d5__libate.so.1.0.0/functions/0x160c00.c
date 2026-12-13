@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::vector
 // address: 0x160c00

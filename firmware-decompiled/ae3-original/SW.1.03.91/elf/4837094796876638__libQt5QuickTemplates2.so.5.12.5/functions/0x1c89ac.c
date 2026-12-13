@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickStackView::clear。
 // rea decompile_all
 // name: FUN_001c89ac
 // address: 0x1c89ac

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ps_lsetfpregs。
 // rea decompile_all
 // name: <EXTERNAL>::ps_lsetfpregs
 // address: 0x101780

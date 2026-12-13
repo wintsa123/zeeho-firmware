@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：判断是否为 BitmapScalable。
 // rea decompile_all
 // name: QFontDatabase::isBitmapScalable
 // address: 0x281dd8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBrush::QBrush 的调用。
 // rea decompile_all
 // name: QPaintEngineState::backgroundBrush
 // address: 0x3363a4

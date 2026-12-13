@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_query_chmaps。
 // rea decompile_all
 // name: snd1_pcm_direct_query_chmaps
 // address: 0x18db70

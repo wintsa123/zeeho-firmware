@@ -1,3 +1,4 @@
+// 功能：构造 ostringstream 对象。
 // rea decompile_all
 // name: std::ostringstream::ostringstream
 // address: 0x1e9e64

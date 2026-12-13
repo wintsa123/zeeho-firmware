@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __snd_pcm_mmap_commit，不传入参数。
 // rea decompile_all
 // name: __snd_pcm_mmap_commit
 // address: 0x136200

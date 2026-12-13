@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crq_get_extension_by_oid2，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crq_get_extension_by_oid2
 // address: 0x130d70

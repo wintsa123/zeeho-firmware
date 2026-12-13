@@ -1,3 +1,4 @@
+// 功能：析构 executor_function 对象。
 // rea decompile_all
 // name: asio::detail::executor_function::~executor_function
 // address: 0x1eeee0

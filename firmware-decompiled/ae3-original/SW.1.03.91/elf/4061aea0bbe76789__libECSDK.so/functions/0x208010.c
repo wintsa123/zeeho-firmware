@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 HeartBeat。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendHeartBeat
 // address: 0x208010

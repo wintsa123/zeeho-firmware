@@ -1,3 +1,4 @@
+// 功能：检查 websocket。
 // rea decompile_all
 // name: check_websocket
 // address: 0x43e954

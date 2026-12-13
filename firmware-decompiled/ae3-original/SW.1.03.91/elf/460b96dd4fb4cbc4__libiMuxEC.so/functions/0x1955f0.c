@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_NAME_from_section 并返回其结果。
 // rea decompile_all
 // name: X509V3_NAME_from_section
 // address: 0x1955f0

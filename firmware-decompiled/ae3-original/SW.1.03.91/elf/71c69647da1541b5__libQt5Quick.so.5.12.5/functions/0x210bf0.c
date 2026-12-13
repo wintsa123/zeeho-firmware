@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAnchors 对象。
 // rea decompile_all
 // name: QQuickAnchors::QQuickAnchors
 // address: 0x210bf0

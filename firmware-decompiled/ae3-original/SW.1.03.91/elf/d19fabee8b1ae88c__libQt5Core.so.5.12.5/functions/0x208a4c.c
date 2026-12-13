@@ -1,3 +1,4 @@
+// 功能：QTextBoundaryFinder：设置 位置。
 // rea decompile_all
 // name: QTextBoundaryFinder::setPosition
 // address: 0x208a4c

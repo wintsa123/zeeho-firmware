@@ -1,3 +1,4 @@
+// 功能：构造 SIFDeviceUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::SIFDeviceUpgrade
 // address: 0x21f240

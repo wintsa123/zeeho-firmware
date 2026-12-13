@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 key_value_pair_t、indexOf 的调用。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::indexOfKey
 // address: 0x139b80

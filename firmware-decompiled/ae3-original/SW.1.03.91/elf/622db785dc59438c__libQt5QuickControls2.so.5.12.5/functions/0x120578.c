@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlFile::urlToLocalFileOrQrc、QString::compare 的调用。
 // rea decompile_all
 // name: QQuickStylePrivate::init
 // address: 0x120578

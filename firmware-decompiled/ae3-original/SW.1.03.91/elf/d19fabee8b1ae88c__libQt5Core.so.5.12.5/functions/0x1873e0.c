@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endValue，不传入参数。
 // rea decompile_all
 // name: QVariantAnimation::endValue
 // address: 0x1873e0

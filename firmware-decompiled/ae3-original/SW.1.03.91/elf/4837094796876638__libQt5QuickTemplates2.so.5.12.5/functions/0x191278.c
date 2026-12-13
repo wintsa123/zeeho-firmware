@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x38) + 0x28) 的值。
 // rea decompile_all
 // name: QQuickApplicationWindow::header
 // address: 0x191278

@@ -1,3 +1,4 @@
+// 功能：析构 QRasterWindow 对象。
 // rea decompile_all
 // name: QRasterWindow::~QRasterWindow
 // address: 0x1e13e0

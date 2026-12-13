@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAbstractButton::buttonChange、setPosition 的调用。
 // rea decompile_all
 // name: QQuickSwitch::buttonChange
 // address: 0x1cf808

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 文本。
 // rea decompile_all
 // name: QQuickTextEdit::setText
 // address: 0x312438

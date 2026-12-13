@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layout。
 // rea decompile_all
 // name: QQmlData::NotifyList::layout
 // address: 0x1b7120

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<true>::__uninit_copy<unsigned_char_const*,unsigned_char*>
 // address: 0x168638

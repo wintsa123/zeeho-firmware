@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_DataRead，不传入参数。
 // rea decompile_all
 // name: FLOW_DataRead
 // address: 0x239590

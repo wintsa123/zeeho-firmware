@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、nettle_memxor 的调用。
 // rea decompile_all
 // name: nettle_ctr_crypt
 // address: 0x110314

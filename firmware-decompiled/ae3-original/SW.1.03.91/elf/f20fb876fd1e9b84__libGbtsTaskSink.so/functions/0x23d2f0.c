@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_Choke，不传入参数。
 // rea decompile_all
 // name: FLOW_Choke
 // address: 0x23d2f0

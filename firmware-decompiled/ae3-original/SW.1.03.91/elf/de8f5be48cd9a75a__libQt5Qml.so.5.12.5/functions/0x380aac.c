@@ -1,3 +1,4 @@
+// 功能：发出 QQmlComponentAttached 的 completed 信号。
 // rea decompile_all
 // name: QQmlComponentAttached::completed
 // address: 0x380aac

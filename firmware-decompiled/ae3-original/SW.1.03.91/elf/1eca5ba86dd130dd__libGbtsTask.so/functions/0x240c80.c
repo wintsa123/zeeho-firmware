@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattBredrConnectReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattBredrConnectReq_struct
 // address: 0x240c80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_has_mmc_cid，不传入参数。
 // rea decompile_all
 // name: is_has_mmc_cid
 // address: 0x10cb40

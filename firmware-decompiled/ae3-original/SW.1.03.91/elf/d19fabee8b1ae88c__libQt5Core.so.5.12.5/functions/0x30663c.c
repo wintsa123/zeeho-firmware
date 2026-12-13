@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lastError、QByteArray::clear 的调用。
 // rea decompile_all
 // name: QCborStreamReader::preparse
 // address: 0x30663c

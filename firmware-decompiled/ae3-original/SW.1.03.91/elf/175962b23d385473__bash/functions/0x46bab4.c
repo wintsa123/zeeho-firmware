@@ -1,3 +1,4 @@
+// 功能：设置 dirstack_element。
 // rea decompile_all
 // name: set_dirstack_element
 // address: 0x46bab4

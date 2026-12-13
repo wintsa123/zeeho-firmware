@@ -1,3 +1,4 @@
+// 功能：QCryptographicHash：添加 数据。
 // rea decompile_all
 // name: QCryptographicHash::addData
 // address: 0x18cce0

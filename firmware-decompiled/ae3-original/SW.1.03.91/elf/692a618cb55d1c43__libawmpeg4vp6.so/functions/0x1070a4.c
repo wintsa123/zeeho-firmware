@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_malloc、huff_build_tree 的调用。
 // rea decompile_all
 // name: vp6_build_huff_tree
 // address: 0x1070a4

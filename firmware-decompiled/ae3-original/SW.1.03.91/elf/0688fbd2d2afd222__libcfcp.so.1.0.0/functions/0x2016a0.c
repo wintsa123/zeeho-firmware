@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_next、_M_deallocate_node 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false>>>::_M_deallocate_nodes
 // address: 0x2016a0

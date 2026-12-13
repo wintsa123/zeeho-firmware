@@ -1,3 +1,4 @@
+// 功能：QEvent：注册 EventType。
 // rea decompile_all
 // name: QEvent::registerEventType
 // address: 0x2cdac8

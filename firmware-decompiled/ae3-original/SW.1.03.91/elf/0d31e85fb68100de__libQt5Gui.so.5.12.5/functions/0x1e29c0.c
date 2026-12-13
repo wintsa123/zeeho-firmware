@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toImageFormat，不传入参数。
 // rea decompile_all
 // name: QTextFormat::toImageFormat
 // address: 0x1e29c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pauseMirror，不传入参数。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::pauseMirror
 // address: 0x135870

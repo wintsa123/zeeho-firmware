@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maybeUpdateAnimationsToCurrentTime。
 // rea decompile_all
 // name: QUnifiedTimer::maybeUpdateAnimationsToCurrentTime
 // address: 0x18daf0

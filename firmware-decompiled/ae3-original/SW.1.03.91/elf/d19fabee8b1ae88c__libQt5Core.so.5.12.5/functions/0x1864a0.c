@@ -1,3 +1,4 @@
+// 功能：QAbstractConcatenable：追加 Latin1To。
 // rea decompile_all
 // name: QAbstractConcatenable::appendLatin1To
 // address: 0x1864a0

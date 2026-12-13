@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtSdGattDbServiceChanged 的调用。
 // rea decompile_all
 // name: CsrBtSdGattHandler
 // address: 0x3e177c

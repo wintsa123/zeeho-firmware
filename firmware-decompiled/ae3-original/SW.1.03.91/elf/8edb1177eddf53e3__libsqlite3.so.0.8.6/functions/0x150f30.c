@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_value_type、sqlite3_result_error 的调用。
 // rea decompile_all
 // name: FUN_00150f30
 // address: 0x150f30

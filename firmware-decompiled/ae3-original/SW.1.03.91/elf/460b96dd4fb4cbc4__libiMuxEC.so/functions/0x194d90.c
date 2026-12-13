@@ -1,3 +1,4 @@
+// 功能：imuxTcp：发送 ack。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::send_ack
 // address: 0x194d90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoDecCompSetEOS、AudioDecCompSetEOS 的调用。
 // rea decompile_all
 // name: PlayerSetEos
 // address: 0x11ac3c

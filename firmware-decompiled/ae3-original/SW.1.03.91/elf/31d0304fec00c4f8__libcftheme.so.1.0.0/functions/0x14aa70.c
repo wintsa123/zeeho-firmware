@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::theme::IThemeObserver>>::new_allocator
 // address: 0x14aa70

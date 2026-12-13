@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isqrt32，不传入参数。
 // rea decompile_all
 // name: isqrt32
 // address: 0x105c60

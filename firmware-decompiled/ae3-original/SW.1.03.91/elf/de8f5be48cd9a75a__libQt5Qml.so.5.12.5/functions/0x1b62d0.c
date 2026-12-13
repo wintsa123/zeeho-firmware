@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTemplateObject。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::getTemplateObject
 // address: 0x1b62d0

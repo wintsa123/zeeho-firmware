@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parser_errmsg，不传入参数。
 // rea decompile_all
 // name: parser_errmsg
 // address: 0x115b40

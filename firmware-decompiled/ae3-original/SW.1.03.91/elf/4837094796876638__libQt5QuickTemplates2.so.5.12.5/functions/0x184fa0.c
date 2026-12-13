@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 VerticalPadding。
 // rea decompile_all
 // name: QQuickControl::resetVerticalPadding
 // address: 0x184fa0

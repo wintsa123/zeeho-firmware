@@ -1,3 +1,4 @@
+// 功能：QThread：创建 ThreadImpl。
 // rea decompile_all
 // name: QThread::createThreadImpl
 // address: 0x1a4264

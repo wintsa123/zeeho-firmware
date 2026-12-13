@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：设置 高度。
 // rea decompile_all
 // name: QQuickIcon::setHeight
 // address: 0x188e00

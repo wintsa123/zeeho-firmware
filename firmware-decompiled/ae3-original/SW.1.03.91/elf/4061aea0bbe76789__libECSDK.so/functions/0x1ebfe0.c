@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_invalid_argument。
 // rea decompile_all
 // name: std::__throw_invalid_argument
 // address: 0x1ebfe0

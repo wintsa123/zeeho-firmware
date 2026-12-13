@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_wait，不传入参数。
 // rea decompile_all
 // name: asio::detail::null_event::wait<asio::detail::conditionally_enabled_mutex::scoped_lock>
 // address: 0x20e3f0

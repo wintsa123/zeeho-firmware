@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: AudioOGGaw_v_comment_query_count
 // address: 0x107a80

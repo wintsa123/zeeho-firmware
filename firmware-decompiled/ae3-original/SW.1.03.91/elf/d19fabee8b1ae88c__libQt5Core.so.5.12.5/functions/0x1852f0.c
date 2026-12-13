@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryTake。
 // rea decompile_all
 // name: QThreadPool::tryTake
 // address: 0x1852f0

@@ -1,3 +1,4 @@
+// 功能：QQuickItem：更新 PaintNode。
 // rea decompile_all
 // name: QQuickItem::updatePaintNode
 // address: 0x2afa4c

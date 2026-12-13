@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_imageTransform，不传入参数。
 // rea decompile_all
 // name: qt_imageTransform
 // address: 0x1e0ee0

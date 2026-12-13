@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggleCurrentMenu。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::toggleCurrentMenu
 // address: 0x185a00

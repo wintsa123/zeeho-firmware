@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_find_mux_by_bd_addr、rfc_is_timer_running 的调用。
 // rea decompile_all
 // name: rfc_handle_test_req
 // address: 0x4f22e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_complete_internal 的调用。
 // rea decompile_all
 // name: FUN_0045a610
 // address: 0x45a610

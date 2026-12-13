@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 QueryPageList。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleQueryPageList
 // address: 0x14e208

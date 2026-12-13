@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Attach_Stream，不传入参数。
 // rea decompile_all
 // name: FT_Attach_Stream
 // address: 0x10bed0

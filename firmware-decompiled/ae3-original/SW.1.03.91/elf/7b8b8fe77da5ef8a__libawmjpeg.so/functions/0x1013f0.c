@@ -1,3 +1,4 @@
+// 功能：调用 JpegMallocFrmBuffer 并返回其结果。
 // rea decompile_all
 // name: JpegMallocFrmBuffer
 // address: 0x1013f0

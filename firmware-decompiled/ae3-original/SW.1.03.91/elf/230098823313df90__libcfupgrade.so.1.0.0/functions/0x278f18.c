@@ -1,3 +1,4 @@
+// 功能：vector：执行赋值操作。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::operator=
 // address: 0x278f18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_asn1_der_iterator_first、nettle_dsa_openssl_private_key_from_der_iterator 的调用。
 // rea decompile_all
 // name: nettle_openssl_provate_key_from_der
 // address: 0x1105ac

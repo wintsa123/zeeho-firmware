@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 LicenseAuthFailed。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleLicenseAuthFailed
 // address: 0x135a80

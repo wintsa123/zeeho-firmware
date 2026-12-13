@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_hang_up_wait。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_hang_up_wait
 // address: 0x11b070

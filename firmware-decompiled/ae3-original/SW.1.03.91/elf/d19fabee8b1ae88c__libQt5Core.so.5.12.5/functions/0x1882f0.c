@@ -1,3 +1,4 @@
+// 功能：析构 QVariant 对象。
 // rea decompile_all
 // name: QVariant::~QVariant
 // address: 0x1882f0

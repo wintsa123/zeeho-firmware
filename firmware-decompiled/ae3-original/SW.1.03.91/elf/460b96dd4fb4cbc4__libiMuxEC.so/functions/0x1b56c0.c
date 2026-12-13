@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf_get_config_dir_abi_cxx11_、std::__cxx11::string::_M_mutate 的调用。
 // rea decompile_all
 // name: get_device_record_path[abi:cxx11]
 // address: 0x1b56c0

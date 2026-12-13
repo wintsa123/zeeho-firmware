@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgHouseCleaning，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendHfgHouseCleaning
 // address: 0x23c020

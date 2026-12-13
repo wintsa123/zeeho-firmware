@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crt_check_hostname2。
 // rea decompile_all
 // name: gnutls_x509_crt_check_hostname
 // address: 0x1ad654

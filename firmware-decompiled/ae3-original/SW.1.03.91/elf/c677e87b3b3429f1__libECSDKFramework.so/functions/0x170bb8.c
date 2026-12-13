@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：停止 Mirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::stopMirror
 // address: 0x170bb8

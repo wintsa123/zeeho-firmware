@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVersionNumber::SegmentStorage::setVector。
 // rea decompile_all
 // name: <EXTERNAL>::QVersionNumber::SegmentStorage::setVector
 // address: 0x1efcd0

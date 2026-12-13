@@ -1,3 +1,4 @@
+// 功能：调用 BUF_MEM_grow 并返回其结果。
 // rea decompile_all
 // name: BUF_MEM_grow
 // address: 0x192a10

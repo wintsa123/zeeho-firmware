@@ -1,3 +1,4 @@
+// 功能：构造 ECAudioPlayBuffer 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::ECAudioPlayBuffer
 // address: 0x1364a0

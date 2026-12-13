@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_context_db_handle，不传入参数。
 // rea decompile_all
 // name: sqlite3_context_db_handle
 // address: 0x10e6d0

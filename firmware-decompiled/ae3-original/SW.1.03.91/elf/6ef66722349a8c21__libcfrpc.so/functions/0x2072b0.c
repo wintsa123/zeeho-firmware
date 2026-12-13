@@ -1,3 +1,4 @@
+// 功能：config_from_concurrency_hint_service：读取 value。
 // rea decompile_all
 // name: asio::detail::config_from_concurrency_hint_service::get_value
 // address: 0x2072b0

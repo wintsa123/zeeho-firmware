@@ -1,3 +1,4 @@
+// 功能：析构 BuiltStyledStreamWriter 对象。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::~BuiltStyledStreamWriter
 // address: 0x2ff728

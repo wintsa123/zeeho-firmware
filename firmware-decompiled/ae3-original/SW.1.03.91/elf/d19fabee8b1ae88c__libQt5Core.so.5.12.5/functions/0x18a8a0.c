@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 RelatedMetaObject。
 // rea decompile_all
 // name: QMetaObjectBuilder::addRelatedMetaObject
 // address: 0x18a8a0

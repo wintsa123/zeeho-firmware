@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9BufferQueueAddBuffer。
 // rea decompile_all
 // name: Vp9BufferQueueAddBuffer
 // address: 0x104670

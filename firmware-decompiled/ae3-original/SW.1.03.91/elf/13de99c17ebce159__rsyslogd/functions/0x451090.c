@@ -1,3 +1,4 @@
+// 功能：读取 ConfFile。
 // rea decompile_all
 // name: readConfFile
 // address: 0x451090

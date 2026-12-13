@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_cleanup，不传入参数。
 // rea decompile_all
 // name: EVP_cleanup
 // address: 0x193760

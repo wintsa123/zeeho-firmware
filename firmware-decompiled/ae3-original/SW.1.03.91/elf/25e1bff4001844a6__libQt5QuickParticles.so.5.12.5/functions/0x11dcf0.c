@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveGroups。
 // rea decompile_all
 // name: QQuickParticleSystem::moveGroups
 // address: 0x11dcf0

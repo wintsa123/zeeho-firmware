@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTimeReported，不传入参数。
 // rea decompile_all
 // name: getTimeReported
 // address: 0x1152c0

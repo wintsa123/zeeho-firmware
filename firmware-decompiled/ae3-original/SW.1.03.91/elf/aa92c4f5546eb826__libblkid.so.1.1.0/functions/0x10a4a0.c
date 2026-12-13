@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_partition_is_extended，不传入参数。
 // rea decompile_all
 // name: blkid_partition_is_extended
 // address: 0x10a4a0

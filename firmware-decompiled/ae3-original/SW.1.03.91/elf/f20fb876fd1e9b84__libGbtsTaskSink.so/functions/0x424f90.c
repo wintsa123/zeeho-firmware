@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtSetBrowsedPlayerCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetBrowsedPlayerCfmSer
 // address: 0x424f90

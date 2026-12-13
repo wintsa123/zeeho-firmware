@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001f31ac，不传入参数。
 // rea decompile_all
 // name: QStringListModel::stringList
 // address: 0x2bbeb8

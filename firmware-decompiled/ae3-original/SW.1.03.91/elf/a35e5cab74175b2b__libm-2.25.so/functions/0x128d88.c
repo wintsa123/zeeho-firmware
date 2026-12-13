@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __hypotl_finite、__log10l_finite 的调用。
 // rea decompile_all
 // name: clog10l
 // address: 0x128d88

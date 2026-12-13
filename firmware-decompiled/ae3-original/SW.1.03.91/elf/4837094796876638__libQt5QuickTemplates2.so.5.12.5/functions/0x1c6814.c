@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：处理定时器事件。
 // rea decompile_all
 // name: QQuickSpinBox::timerEvent
 // address: 0x1c6814

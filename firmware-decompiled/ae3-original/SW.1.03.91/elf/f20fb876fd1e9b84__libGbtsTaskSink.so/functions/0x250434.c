@@ -1,3 +1,4 @@
+// 功能：读取 com_port_name。
 // rea decompile_all
 // name: read_com_port_name
 // address: 0x250434

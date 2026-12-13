@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_send_server_connect_ind 的调用。
 // rea decompile_all
 // name: rfc_af_server_request_cmd
 // address: 0x4f11a4

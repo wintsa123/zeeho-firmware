@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstanceModel 的 countChanged 信号。
 // rea decompile_all
 // name: QQmlInstanceModel::countChanged
 // address: 0x335fac

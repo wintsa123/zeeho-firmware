@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueDestruct，不传入参数。
 // rea decompile_all
 // name: qqueueDestruct
 // address: 0x114d50

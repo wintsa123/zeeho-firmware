@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreForward，不传入参数。
 // rea decompile_all
 // name: sdkCoreForward
 // address: 0x1eac10

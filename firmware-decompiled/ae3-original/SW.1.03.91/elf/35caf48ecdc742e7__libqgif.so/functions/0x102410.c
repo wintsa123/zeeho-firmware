@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOHandler::jumpToNextImage。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOHandler::jumpToNextImage
 // address: 0x102410

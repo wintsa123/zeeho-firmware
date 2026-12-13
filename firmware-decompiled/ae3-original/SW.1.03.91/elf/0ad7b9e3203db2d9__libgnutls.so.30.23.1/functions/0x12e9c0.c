@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_error_is_fatal，不传入参数。
 // rea decompile_all
 // name: gnutls_error_is_fatal
 // address: 0x12e9c0

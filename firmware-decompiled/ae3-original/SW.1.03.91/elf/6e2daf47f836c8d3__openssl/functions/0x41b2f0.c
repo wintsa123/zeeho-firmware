@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DES_ncbc_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::DES_ncbc_encrypt
 // address: 0x41b2f0

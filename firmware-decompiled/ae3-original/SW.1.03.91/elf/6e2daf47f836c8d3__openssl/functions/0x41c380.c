@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_get_pkey_meths。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_get_pkey_meths
 // address: 0x41c380

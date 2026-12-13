@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 ClassInfo。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeClassInfo
 // address: 0x2de200

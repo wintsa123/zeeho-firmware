@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::default_delete<mmi::wifi::WiFiRpcRequestHandler>>
 // address: 0x18a2c0

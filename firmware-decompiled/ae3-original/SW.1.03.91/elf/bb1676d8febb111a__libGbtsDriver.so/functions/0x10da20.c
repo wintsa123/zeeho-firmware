@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patch_set_check_value，不传入参数。
 // rea decompile_all
 // name: patch_set_check_value
 // address: 0x10da20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::getProcAddress 的调用。
 // rea decompile_all
 // name: FUN_0039bdec
 // address: 0x39bdec

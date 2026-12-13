@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSuccessCode。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getSuccessCode
 // address: 0x1e9420

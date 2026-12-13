@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 profile_ckfifo_len、profile_ckfifo_out 的调用。
 // rea decompile_all
 // name: spp_fifo_output
 // address: 0x367ca8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_219。
 // rea decompile_all
 // name: FUN_00fe4d24
 // address: 0xfe4d24

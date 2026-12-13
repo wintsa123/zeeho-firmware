@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::mmi_error_t)>,std::allocator<std::function<void(mmi::mmi_error_t)>>>::_Vector_impl::_M_swap_data
 // address: 0x188220

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_get_default_gN，不传入参数。
 // rea decompile_all
 // name: SRP_get_default_gN
 // address: 0x18ff00

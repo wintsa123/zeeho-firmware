@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::selectAll。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::selectAll
 // address: 0x181d10

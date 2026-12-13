@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calculateFrameTimeSpan 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::reduceCacheFrameCount
 // address: 0x13b998

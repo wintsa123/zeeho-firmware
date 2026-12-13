@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_GROUP_get_curve_name。
 // rea decompile_all
 // name: <EXTERNAL>::EC_GROUP_get_curve_name
 // address: 0x41c090

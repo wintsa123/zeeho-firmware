@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 puVar4 偏移 7 处的操作。
 // rea decompile_all
 // name: FUN_007d570c
 // address: 0x7d570c

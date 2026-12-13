@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b2908。
 // rea decompile_all
 // name: QQuickOverlay::touchEvent
 // address: 0x1b2a5c

@@ -1,3 +1,4 @@
+// 功能：调用 pthread_once 并返回其结果。
 // rea decompile_all
 // name: _INIT_5
 // address: 0x199d88

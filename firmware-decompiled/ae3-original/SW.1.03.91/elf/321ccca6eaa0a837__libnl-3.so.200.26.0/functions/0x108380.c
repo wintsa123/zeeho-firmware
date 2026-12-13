@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_syserr2nlerr，不传入参数。
 // rea decompile_all
 // name: nl_syserr2nlerr
 // address: 0x108380

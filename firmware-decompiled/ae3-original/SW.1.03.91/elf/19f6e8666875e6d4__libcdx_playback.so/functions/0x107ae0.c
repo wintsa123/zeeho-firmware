@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetAudioMute 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetAudioMute
 // address: 0x107ae0

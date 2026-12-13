@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_set1_nextUpdate。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_set1_nextUpdate
 // address: 0x41b6a0

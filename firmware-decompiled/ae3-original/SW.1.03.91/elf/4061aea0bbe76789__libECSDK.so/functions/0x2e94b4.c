@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::OurReader::skipSpaces、Json::OurReader::getNextChar 的调用。
 // rea decompile_all
 // name: FUN_002e94b4
 // address: 0x2e94b4

@@ -1,3 +1,4 @@
+// 功能：析构 QSGRenderer 对象。
 // rea decompile_all
 // name: QSGRenderer::~QSGRenderer
 // address: 0x214220

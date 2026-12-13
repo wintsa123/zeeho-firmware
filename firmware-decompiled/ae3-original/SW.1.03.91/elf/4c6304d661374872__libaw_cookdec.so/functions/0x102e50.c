@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_DecodeHuffmanScalar，不传入参数。
 // rea decompile_all
 // name: cook_DecodeHuffmanScalar
 // address: 0x102e50

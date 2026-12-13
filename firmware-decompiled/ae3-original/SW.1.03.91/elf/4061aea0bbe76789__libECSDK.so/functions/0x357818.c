@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00356060。
 // rea decompile_all
 // name: std::codecvt<char32_t,char,__mbstate_t>::do_out
 // address: 0x357818

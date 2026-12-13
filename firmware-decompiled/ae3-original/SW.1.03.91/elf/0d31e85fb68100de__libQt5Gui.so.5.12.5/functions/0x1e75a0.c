@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::trimmed。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::trimmed
 // address: 0x1e75a0

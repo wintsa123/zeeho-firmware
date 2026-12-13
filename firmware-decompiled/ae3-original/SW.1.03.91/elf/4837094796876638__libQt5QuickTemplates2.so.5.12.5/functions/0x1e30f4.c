@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicatorAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::metaObject
 // address: 0x1e30f4

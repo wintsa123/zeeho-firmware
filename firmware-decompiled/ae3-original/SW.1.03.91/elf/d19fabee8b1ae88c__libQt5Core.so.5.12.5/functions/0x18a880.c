@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromVariantList。
 // rea decompile_all
 // name: QJsonArray::fromVariantList
 // address: 0x18a880

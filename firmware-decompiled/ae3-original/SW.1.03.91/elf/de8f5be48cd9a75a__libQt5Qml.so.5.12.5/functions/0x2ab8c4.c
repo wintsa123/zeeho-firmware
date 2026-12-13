@@ -1,3 +1,4 @@
+// 功能：RuntimeHelpers：添加 Helper。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::addHelper
 // address: 0x2ab8c4

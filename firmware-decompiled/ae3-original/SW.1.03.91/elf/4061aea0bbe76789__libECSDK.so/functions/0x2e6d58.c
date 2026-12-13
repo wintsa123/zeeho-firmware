@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: service_bootstrap_func
 // address: 0x2e6d58

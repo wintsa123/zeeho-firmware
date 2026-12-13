@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new、BIO_s_file 的调用。
 // rea decompile_all
 // name: SSL_load_client_CA_file
 // address: 0x1f93f8

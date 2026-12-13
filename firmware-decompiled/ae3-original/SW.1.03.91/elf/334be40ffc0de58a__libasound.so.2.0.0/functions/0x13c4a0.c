@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_config_copy 的调用。
 // rea decompile_all
 // name: snd_config_expand
 // address: 0x13c4a0

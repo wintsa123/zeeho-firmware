@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：执行赋值操作。
 // rea decompile_all
 // name: QJsonDocument::operator=
 // address: 0x312998

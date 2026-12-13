@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hw_fast_tstamp 的调用。
 // rea decompile_all
 // name: FUN_00188658
 // address: 0x188658

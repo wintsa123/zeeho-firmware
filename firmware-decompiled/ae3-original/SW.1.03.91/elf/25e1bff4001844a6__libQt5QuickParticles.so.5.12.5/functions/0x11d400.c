@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemChanged。
 // rea decompile_all
 // name: QQuickParticleAffector::systemChanged
 // address: 0x11d400

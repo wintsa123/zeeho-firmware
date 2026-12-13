@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error、make_builtin_argv 的调用。
 // rea decompile_all
 // name: test_builtin
 // address: 0x46f098

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::assign、std::wstring::swap 的调用。
 // rea decompile_all
 // name: std::wstringbuf::str
 // address: 0x1cf1b0

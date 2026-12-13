@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hide。
 // rea decompile_all
 // name: QQuickToolTipAttached::hide
 // address: 0x188a50

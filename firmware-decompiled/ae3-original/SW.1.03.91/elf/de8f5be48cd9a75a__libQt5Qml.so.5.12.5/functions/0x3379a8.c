@@ -1,3 +1,4 @@
+// 功能：调用 QQmlObjectModel::childrenChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003379a8
 // address: 0x3379a8

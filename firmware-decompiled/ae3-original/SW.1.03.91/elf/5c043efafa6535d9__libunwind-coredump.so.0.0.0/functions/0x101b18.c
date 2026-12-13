@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _UCD_get_threadinfo。
 // rea decompile_all
 // name: FUN_00101b18
 // address: 0x101b18

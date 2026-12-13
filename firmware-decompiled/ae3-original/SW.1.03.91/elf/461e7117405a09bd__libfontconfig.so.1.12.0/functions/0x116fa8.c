@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 putchar、FcStrListCreate 的调用。
 // rea decompile_all
 // name: FcLangSetContains
 // address: 0x116fa8

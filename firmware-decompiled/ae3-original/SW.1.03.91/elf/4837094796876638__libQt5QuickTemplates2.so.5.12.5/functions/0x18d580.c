@@ -1,3 +1,4 @@
+// 功能：QQuickAction：判断是否为 启用状态。
 // rea decompile_all
 // name: QQuickAction::isEnabled
 // address: 0x18d580

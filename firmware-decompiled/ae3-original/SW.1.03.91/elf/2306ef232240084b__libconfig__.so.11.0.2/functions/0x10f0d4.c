@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SettingIterator::SettingIterator 的调用。
 // rea decompile_all
 // name: libconfig::Setting::end
 // address: 0x10f0d4

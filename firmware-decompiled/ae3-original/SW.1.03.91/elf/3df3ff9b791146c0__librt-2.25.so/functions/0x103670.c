@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_attr_init、pthread_attr_setdetachstate 的调用。
 // rea decompile_all
 // name: FUN_00103670
 // address: 0x103670

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinButton 的 implicitIndicatorHeightChanged 信号。
 // rea decompile_all
 // name: QQuickSpinButton::implicitIndicatorHeightChanged
 // address: 0x1e4230

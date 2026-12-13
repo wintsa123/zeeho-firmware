@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、_M_clone 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::audio::AudioEffectHandler::playInLooper(std::shared_ptr<mmi::utils::Message>)::{lambda()#1}>::_M_clone
 // address: 0x1d509c

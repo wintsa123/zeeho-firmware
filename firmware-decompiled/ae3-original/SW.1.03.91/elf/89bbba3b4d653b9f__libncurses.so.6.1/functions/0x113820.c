@@ -1,3 +1,4 @@
+// 功能：设置 escdelay_sp。
 // rea decompile_all
 // name: set_escdelay_sp
 // address: 0x113820

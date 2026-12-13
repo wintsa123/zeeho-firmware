@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStandardItem::takeColumn。
 // rea decompile_all
 // name: QStandardItemModel::takeColumn
 // address: 0x3c2e74

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 singalDisconnect。
 // rea decompile_all
 // name: android::V4L2CameraDevice::singalDisconnect
 // address: 0x11ec20

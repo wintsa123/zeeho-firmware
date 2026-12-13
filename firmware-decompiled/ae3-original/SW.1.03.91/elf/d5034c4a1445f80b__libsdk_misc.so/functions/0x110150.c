@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 formatV 的调用。
 // rea decompile_all
 // name: android::String8::format
 // address: 0x110150

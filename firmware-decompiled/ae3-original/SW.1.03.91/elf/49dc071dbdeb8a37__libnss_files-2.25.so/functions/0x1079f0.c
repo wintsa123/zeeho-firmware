@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00107818，不传入参数。
 // rea decompile_all
 // name: _nss_files_getpublickey
 // address: 0x1079f0

@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 StartValue。
 // rea decompile_all
 // name: QVariantAnimation::setStartValue
 // address: 0x195de0

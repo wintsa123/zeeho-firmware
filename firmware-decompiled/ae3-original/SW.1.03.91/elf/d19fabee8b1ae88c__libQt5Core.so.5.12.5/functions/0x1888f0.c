@@ -1,3 +1,4 @@
+// 功能：析构 QXmlStreamNamespaceDeclaration 对象。
 // rea decompile_all
 // name: QXmlStreamNamespaceDeclaration::~QXmlStreamNamespaceDeclaration
 // address: 0x1888f0

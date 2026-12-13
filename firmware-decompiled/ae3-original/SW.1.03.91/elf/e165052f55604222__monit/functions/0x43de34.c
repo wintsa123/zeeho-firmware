@@ -1,3 +1,4 @@
+// 功能：检查 sieve。
 // rea decompile_all
 // name: check_sieve
 // address: 0x43de34

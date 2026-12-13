@@ -1,3 +1,4 @@
+// 功能：构造 TimeRpcRequestHandler 对象。
 // rea decompile_all
 // name: mmi::time::TimeRpcRequestHandler::TimeRpcRequestHandler
 // address: 0x164ea0

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 StaticText。
 // rea decompile_all
 // name: QPainter::drawStaticText
 // address: 0x33e780

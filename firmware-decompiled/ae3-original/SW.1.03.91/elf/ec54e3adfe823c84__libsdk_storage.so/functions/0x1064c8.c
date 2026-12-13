@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SocketListener::startListener 的调用。
 // rea decompile_all
 // name: NetlinkHandler::start
 // address: 0x1064c8

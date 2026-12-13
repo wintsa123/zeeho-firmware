@@ -1,3 +1,4 @@
+// 功能：调用 Mp4H263MallocDecodeBuffer 并返回其结果。
 // rea decompile_all
 // name: Mp4H263MallocDecodeBuffer
 // address: 0x1033f0

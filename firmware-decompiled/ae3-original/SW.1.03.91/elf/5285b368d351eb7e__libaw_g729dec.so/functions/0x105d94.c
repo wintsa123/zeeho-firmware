@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Div_32、AudioG729norm_l 的调用。
 // rea decompile_all
 // name: FUN_00105d94
 // address: 0x105d94

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::BaseServiceRequestHandler>::shared_ptr<std::allocator<mmi::utils::BaseServiceRequestHandler>,mmi::utils::BaseService*>
 // address: 0x142b04

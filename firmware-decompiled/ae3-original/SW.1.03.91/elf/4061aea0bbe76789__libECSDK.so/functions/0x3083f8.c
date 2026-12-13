@@ -1,3 +1,4 @@
+// 功能：ECTimerManager：读取 MinTimeOut。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::getMinTimeOut
 // address: 0x3083f8

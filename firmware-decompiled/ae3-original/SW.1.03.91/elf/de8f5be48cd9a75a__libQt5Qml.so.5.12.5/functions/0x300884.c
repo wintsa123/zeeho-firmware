@@ -1,3 +1,4 @@
+// 功能：构造 QQmlExtensionPlugin 对象。
 // rea decompile_all
 // name: QQmlExtensionPlugin::QQmlExtensionPlugin
 // address: 0x300884

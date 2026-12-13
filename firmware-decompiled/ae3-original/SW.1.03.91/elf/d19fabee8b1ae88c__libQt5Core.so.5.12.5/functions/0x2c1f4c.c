@@ -1,3 +1,4 @@
+// 功能：QUuid：比较两个值的先后次序。
 // rea decompile_all
 // name: QUuid::operator<
 // address: 0x2c1f4c

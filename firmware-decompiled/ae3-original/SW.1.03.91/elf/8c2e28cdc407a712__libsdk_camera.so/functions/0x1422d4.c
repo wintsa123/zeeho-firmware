@@ -1,3 +1,4 @@
+// 功能：DoAutoFocusThread：判断是否为 ThreadStarted。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::isThreadStarted
 // address: 0x1422d4

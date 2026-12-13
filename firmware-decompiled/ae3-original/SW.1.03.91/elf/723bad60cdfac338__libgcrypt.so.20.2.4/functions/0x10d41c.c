@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011f530、FUN_0010c06c。
 // rea decompile_all
 // name: gcry_md_extract
 // address: 0x10d41c

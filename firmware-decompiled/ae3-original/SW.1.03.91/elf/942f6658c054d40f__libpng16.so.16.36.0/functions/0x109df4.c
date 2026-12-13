@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: png_get_pixels_per_meter
 // address: 0x109df4

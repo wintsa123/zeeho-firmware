@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::notification::NotificationInfo*,mmi::notification::NotificationInfo*,std::allocator<mmi::notification::NotificationInfo>>
 // address: 0x1a5f58

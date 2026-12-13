@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_pending 的调用。
 // rea decompile_all
 // name: FUN_00143bd0
 // address: 0x143bd0

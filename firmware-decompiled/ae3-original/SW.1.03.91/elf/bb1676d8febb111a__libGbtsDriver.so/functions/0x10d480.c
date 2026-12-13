@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MTK_GetChipID，不传入参数。
 // rea decompile_all
 // name: MTK_GetChipID
 // address: 0x10d480

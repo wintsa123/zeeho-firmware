@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemPrivate::anchors。
 // rea decompile_all
 // name: FUN_003b2e10
 // address: 0x3b2e10

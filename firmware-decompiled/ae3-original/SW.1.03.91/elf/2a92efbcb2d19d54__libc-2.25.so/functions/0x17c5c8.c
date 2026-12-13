@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 envz_entry 的调用。
 // rea decompile_all
 // name: envz_get
 // address: 0x17c5c8

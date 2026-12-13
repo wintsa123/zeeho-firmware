@@ -1,3 +1,4 @@
+// 功能：QObject：注册 UserData。
 // rea decompile_all
 // name: QObject::registerUserData
 // address: 0x2e24ec

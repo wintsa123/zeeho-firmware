@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_setfilter。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_setfilter
 // address: 0x402710

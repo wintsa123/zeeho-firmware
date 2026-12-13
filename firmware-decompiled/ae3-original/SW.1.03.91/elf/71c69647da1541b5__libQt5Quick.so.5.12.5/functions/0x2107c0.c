@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepareOpaqueBatches。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::prepareOpaqueBatches
 // address: 0x2107c0

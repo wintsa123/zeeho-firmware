@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Path。
 // rea decompile_all
 // name: QPainter::drawPath
 // address: 0x33b46c

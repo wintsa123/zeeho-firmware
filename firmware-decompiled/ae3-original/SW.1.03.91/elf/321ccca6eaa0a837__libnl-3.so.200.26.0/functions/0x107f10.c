@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_padlen，不传入参数。
 // rea decompile_all
 // name: nla_padlen
 // address: 0x107f10

@@ -1,3 +1,4 @@
+// 功能：VideoPlayer：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::player::VideoPlayer::onRpcNotify
 // address: 0x115830

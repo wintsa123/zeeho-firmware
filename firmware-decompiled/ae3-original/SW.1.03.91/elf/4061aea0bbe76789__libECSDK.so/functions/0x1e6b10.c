@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：发送 HIDTouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::sendHIDTouchEvent
 // address: 0x1e6b10

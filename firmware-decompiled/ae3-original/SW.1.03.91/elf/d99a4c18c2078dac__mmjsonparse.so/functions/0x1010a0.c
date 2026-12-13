@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MsgSetParseSuccess。
 // rea decompile_all
 // name: <EXTERNAL>::MsgSetParseSuccess
 // address: 0x1010a0

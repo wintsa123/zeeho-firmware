@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_service 日志“send ADV_PID_LOG_REQUEST_4G_REGION message.”。
 // rea decompile_all
 // name: mmi::log::LogService::getRegionFrom4G
 // address: 0x16a7d0

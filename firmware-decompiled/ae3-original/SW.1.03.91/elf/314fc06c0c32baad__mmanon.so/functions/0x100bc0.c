@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setMSGLen。
 // rea decompile_all
 // name: <EXTERNAL>::setMSGLen
 // address: 0x100bc0

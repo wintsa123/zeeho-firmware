@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 leftInsetChanged 信号。
 // rea decompile_all
 // name: QQuickControl::leftInsetChanged
 // address: 0x1dbc88

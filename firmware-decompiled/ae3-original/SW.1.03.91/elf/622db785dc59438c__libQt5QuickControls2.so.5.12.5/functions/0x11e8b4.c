@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickPaddedRectangle::rightPadding
 // address: 0x11e8b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::append、QString::fromUtf8_helper 的调用。
 // rea decompile_all
 // name: QFontDatabase::writingSystemSample
 // address: 0x27fecc

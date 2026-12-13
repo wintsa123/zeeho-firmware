@@ -1,3 +1,4 @@
+// 功能：QQuickEventPoint：设置 ExclusiveGrabber。
 // rea decompile_all
 // name: QQuickEventPoint::setExclusiveGrabber
 // address: 0x2a9aa8

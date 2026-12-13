@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromScale。
 // rea decompile_all
 // name: QTransform::fromScale
 // address: 0x1e01e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanup_descriptor_data。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::cleanup_descriptor_data
 // address: 0x1ec060

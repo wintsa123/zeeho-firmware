@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见使用内存屏障、检查独占访问条件的操作。
 // rea decompile_all
 // name: android::RefBase::extendObjectLifetime
 // address: 0x10f93c

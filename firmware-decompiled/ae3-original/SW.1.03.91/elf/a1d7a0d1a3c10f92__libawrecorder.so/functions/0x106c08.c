@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoEncGetParameter 的调用。
 // rea decompile_all
 // name: VideoEncodeCompGetExtradata
 // address: 0x106c08

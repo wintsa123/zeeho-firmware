@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupCustomLineGeometry。
 // rea decompile_all
 // name: QQuickTextPrivate::setupCustomLineGeometry
 // address: 0x208680

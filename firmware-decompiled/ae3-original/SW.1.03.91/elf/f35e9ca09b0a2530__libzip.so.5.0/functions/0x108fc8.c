@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_file_get_comment 的调用。
 // rea decompile_all
 // name: zip_get_file_comment
 // address: 0x108fc8

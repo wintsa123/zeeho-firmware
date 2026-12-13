@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGOpacityNode::QSGOpacityNode、QSGNode::reparentChildNodesTo 的调用。
 // rea decompile_all
 // name: QQuickOpacityAnimatorJob::postSync
 // address: 0x252018

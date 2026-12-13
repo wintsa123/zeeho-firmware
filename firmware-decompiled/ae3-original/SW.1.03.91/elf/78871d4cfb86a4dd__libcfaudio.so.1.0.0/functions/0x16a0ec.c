@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::audio::AudioRpcRequestHandler>>::destroy<mmi::audio::AudioRpcRequestHandler>
 // address: 0x16a0ec

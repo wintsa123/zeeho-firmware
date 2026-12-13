@@ -1,3 +1,4 @@
+// 功能：析构 QPainterPathStroker 对象。
 // rea decompile_all
 // name: QPainterPathStroker::~QPainterPathStroker
 // address: 0x1e90b0

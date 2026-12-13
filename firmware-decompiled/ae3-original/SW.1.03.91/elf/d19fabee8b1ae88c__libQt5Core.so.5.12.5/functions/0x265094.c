@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFile::rename、QFileDevice::unsetError 的调用。
 // rea decompile_all
 // name: QTemporaryFile::rename
 // address: 0x265094

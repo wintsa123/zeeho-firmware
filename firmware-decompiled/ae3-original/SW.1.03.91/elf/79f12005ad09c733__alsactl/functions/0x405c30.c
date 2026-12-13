@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_config_get_integer。
 // rea decompile_all
 // name: <EXTERNAL>::snd_config_get_integer
 // address: 0x405c30

@@ -1,3 +1,4 @@
+// 功能：system：读取 UiVersion。
 // rea decompile_all
 // name: mmi::system::getUiVersion
 // address: 0x1bb368

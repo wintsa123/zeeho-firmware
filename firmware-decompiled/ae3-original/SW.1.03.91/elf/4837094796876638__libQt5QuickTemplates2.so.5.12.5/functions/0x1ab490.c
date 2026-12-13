@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 Background。
 // rea decompile_all
 // name: QQuickLabel::setBackground
 // address: 0x1ab490

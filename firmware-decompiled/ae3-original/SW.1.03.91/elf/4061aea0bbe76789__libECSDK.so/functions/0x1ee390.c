@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetAoAString。
 // rea decompile_all
 // name: GetAoAString
 // address: 0x1ee390

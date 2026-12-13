@@ -1,3 +1,4 @@
+// 功能：CpChannelMessageHandler：处理 Property 事件。
 // rea decompile_all
 // name: mmi::cp::CpChannelMessageHandler::onProperty
 // address: 0x1f77cc

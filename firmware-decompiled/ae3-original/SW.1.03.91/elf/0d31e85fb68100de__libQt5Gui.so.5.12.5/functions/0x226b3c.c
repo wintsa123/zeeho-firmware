@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：检查是否具有 ShortcutForKeySequence。
 // rea decompile_all
 // name: QShortcutMap::hasShortcutForKeySequence
 // address: 0x226b3c

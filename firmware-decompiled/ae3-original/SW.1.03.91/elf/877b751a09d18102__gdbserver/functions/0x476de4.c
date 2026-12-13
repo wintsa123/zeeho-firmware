@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 local_18 + 0x48 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_00476de4
 // address: 0x476de4

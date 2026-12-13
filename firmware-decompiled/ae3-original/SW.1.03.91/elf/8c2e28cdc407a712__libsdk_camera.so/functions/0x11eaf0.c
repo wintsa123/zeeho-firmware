@@ -1,3 +1,4 @@
+// 功能：调用 takePicture 并返回其结果。
 // rea decompile_all
 // name: android::CallbackNotifier::takePicture
 // address: 0x11eaf0

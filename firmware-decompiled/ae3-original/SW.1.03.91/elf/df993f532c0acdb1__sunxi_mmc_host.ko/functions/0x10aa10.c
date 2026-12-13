@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、clk_disable 的调用。
 // rea decompile_all
 // name: FUN_0010aa10
 // address: 0x10aa10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001943e0、FUN_0019a460。
 // rea decompile_all
 // name: QTimerInfoList::registeredTimers
 // address: 0x2fe5d4

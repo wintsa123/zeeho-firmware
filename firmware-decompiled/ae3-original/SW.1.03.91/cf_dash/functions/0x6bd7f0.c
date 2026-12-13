@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 isStartedChanged 信号。
 // rea decompile_all
 // name: PowerController::isStartedChanged
 // address: 0x6bd7f0

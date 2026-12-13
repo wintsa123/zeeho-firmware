@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getFuturePtr、mmi::GetSystemUptimeMs 的调用。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::request2
 // address: 0x1fe4dc

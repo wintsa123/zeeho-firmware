@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressedChanged。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::pressedChanged
 // address: 0x182d20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageProvider::QQuickImageProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageProvider::QQuickImageProvider
 // address: 0x114590

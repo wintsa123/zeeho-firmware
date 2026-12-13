@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 AutoTransform。
 // rea decompile_all
 // name: QImageReader::setAutoTransform
 // address: 0x2453ac

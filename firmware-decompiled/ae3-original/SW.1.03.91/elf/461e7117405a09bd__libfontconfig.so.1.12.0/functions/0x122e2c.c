@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00120914。
 // rea decompile_all
 // name: FcConfigParseAndLoadFromMemory
 // address: 0x122e2c

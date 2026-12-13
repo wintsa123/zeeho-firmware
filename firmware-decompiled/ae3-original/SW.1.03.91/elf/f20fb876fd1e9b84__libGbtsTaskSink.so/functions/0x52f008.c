@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTmBluecoreCmStatusUnsubscribeCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusUnsubscribeCfmDes
 // address: 0x52f008

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strpbrk、strtoul 的调用。
 // rea decompile_all
 // name: _nss_files_parse_etherent
 // address: 0x105b98

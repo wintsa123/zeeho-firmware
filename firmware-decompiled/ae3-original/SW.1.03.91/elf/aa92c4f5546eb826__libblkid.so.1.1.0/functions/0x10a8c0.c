@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_probe_step_back，不传入参数。
 // rea decompile_all
 // name: blkid_probe_step_back
 // address: 0x10a8c0

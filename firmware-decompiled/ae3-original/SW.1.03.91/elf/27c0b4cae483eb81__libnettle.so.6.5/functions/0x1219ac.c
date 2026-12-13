@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_nettle_umac_nh_n 的调用。
 // rea decompile_all
 // name: nettle_umac96_update
 // address: 0x1219ac

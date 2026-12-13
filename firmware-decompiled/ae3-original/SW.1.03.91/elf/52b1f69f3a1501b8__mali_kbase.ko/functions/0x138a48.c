@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_invoke_smc_fid 的调用。
 // rea decompile_all
 // name: kbase_pm_cache_snoop_enable
 // address: 0x138a48

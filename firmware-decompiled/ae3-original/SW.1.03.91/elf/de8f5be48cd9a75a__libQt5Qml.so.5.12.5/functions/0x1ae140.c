@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rotateRight。
 // rea decompile_all
 // name: QV4::SparseArray::rotateRight
 // address: 0x1ae140

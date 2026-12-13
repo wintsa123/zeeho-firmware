@@ -1,3 +1,4 @@
+// 功能：析构 deque 对象。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::~deque
 // address: 0x2f1b30

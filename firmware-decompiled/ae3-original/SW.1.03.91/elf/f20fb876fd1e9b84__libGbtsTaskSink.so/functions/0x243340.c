@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_exchange_mtu_req，不传入参数。
 // rea decompile_all
 // name: att_exchange_mtu_req
 // address: 0x243340

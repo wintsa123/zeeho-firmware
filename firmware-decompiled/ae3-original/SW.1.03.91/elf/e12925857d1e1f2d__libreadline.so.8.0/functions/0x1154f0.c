@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_push_executing_macro，不传入参数。
 // rea decompile_all
 // name: _rl_push_executing_macro
 // address: 0x1154f0

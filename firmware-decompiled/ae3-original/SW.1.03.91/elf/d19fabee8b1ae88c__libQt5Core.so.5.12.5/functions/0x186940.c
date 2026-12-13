@@ -1,3 +1,4 @@
+// 功能：将调用转交给 equals。
 // rea decompile_all
 // name: QMetaType::equals
 // address: 0x186940

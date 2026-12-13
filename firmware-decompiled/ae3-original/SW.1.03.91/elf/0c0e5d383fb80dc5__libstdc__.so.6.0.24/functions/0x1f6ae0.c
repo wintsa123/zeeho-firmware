@@ -1,3 +1,4 @@
+// 功能：wios：将对象转换为布尔值。
 // rea decompile_all
 // name: std::wios::operator.cast.to.bool
 // address: 0x1f6ae0

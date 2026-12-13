@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reset。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_reset
 // address: 0x17bdc0

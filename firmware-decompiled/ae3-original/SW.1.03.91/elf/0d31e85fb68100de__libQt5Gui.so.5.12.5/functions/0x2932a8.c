@@ -1,3 +1,4 @@
+// 功能：QTextLine：设置 LeadingIncluded。
 // rea decompile_all
 // name: QTextLine::setLeadingIncluded
 // address: 0x2932a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 empty。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::empty
 // address: 0x1e6a90

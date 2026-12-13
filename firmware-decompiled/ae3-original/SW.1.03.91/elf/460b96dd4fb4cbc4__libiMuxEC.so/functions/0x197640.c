@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cipher_get_cert_index，不传入参数。
 // rea decompile_all
 // name: ssl_cipher_get_cert_index
 // address: 0x197640

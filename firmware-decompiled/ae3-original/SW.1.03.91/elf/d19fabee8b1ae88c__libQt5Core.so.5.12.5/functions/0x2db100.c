@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：移除 NotifySignal。
 // rea decompile_all
 // name: QMetaPropertyBuilder::removeNotifySignal
 // address: 0x2db100

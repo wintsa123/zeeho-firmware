@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 random_number、CsrMemDup 的调用。
 // rea decompile_all
 // name: sm_aes_generate_rand_confirm
 // address: 0x4d83f0

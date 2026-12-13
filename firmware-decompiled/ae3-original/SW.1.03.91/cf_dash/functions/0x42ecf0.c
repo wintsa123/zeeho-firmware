@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::input::IInputManager::getDefault。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::input::IInputManager::getDefault
 // address: 0x42ecf0

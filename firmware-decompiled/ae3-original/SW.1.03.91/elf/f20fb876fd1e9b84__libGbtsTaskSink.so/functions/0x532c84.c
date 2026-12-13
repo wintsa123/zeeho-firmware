@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMsgConvFind 的调用。
 // rea decompile_all
 // name: CsrMsgConvFindEntry
 // address: 0x532c84

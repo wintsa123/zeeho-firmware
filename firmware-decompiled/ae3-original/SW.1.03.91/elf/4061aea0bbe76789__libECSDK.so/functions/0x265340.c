@@ -1,3 +1,4 @@
+// 功能：OTAManager：打开 FtpService。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::openFtpService
 // address: 0x265340

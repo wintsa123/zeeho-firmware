@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 AccDisplayInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendAccDisplayInfoData
 // address: 0x182f40

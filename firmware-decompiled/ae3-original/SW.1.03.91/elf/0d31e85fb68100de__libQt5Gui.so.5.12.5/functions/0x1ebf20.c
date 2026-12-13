@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 PrimaryScreenChanged。
 // rea decompile_all
 // name: QWindowSystemInterface::handlePrimaryScreenChanged
 // address: 0x1ebf20

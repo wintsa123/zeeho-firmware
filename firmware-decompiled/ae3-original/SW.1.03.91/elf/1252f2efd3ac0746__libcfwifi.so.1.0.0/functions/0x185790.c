@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupP2PMode。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::setupP2PMode
 // address: 0x185790

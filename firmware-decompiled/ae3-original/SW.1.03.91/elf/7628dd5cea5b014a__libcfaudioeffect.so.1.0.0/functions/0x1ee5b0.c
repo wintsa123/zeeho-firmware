@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ee2e0。
 // rea decompile_all
 // name: ImaAdpcmEncode_EncodeChunk
 // address: 0x1ee5b0

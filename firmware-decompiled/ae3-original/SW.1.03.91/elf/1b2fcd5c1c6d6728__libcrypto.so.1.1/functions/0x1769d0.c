@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dladdr。
 // rea decompile_all
 // name: <EXTERNAL>::dladdr
 // address: 0x1769d0

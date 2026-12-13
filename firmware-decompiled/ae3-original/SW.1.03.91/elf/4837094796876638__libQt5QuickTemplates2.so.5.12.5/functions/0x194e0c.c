@@ -1,3 +1,4 @@
+// 功能：发出 QQuickButtonGroup 的 checkStateChanged 信号。
 // rea decompile_all
 // name: QQuickButtonGroup::checkStateChanged
 // address: 0x194e0c

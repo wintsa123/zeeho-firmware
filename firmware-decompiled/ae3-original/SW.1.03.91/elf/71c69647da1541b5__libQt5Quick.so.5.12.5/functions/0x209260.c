@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isImplicitResizeEnabled。
 // rea decompile_all
 // name: QQuickTextInputPrivate::isImplicitResizeEnabled
 // address: 0x209260

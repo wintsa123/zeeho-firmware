@@ -1,3 +1,4 @@
+// 功能：调用 QQmlBinding::setNotifyOnValueChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003b115c
 // address: 0x3b115c

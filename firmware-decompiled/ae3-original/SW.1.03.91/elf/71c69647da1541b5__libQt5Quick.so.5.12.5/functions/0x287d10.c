@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldTextMaterial：更新 TextureSize。
 // rea decompile_all
 // name: QSGDistanceFieldTextMaterial::updateTextureSize
 // address: 0x287d10

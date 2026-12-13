@@ -1,3 +1,4 @@
+// 功能：将调用转交给 top_of_thread_call_stack，不传入参数。
 // rea decompile_all
 // name: asio::detail::thread_context::top_of_thread_call_stack
 // address: 0x1e1d90

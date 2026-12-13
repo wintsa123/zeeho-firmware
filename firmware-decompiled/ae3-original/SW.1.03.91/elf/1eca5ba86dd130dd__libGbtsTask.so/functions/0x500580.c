@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrCreateServiceHandleEntryFromTemplate、CsrBtUtilSdrInsertServiceHandleAtUuid32 的调用。
 // rea decompile_all
 // name: FUN_00500580
 // address: 0x500580

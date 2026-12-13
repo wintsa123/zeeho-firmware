@@ -1,3 +1,4 @@
+// 功能：析构 SoftSoundDeviceInit 对象。
 // rea decompile_all
 // name: mmi::audio::SoftSoundDeviceInit::~SoftSoundDeviceInit
 // address: 0x16b690

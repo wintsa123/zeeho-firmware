@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uninstall。
 // rea decompile_all
 // name: QAnimationDriver::uninstall
 // address: 0x188e00

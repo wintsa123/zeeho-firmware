@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：检查是否具有 RelativeX。
 // rea decompile_all
 // name: QQuickCurve::hasRelativeX
 // address: 0x2583ec

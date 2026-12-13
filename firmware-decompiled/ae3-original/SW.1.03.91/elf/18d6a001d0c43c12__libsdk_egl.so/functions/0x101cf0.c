@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglDestroySyncKHR。
 // rea decompile_all
 // name: <EXTERNAL>::eglDestroySyncKHR
 // address: 0x101cf0

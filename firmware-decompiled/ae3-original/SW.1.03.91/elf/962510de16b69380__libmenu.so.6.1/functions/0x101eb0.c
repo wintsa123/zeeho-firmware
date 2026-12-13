@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Match_Next_Character_In_Item_Name，不传入参数。
 // rea decompile_all
 // name: _nc_Match_Next_Character_In_Item_Name
 // address: 0x101eb0

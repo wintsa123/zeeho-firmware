@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: mmi::audio::EffectStrategy::beforeComparePrioriy
 // address: 0x1f236c

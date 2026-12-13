@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeTestEndReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeTestEndReqSer
 // address: 0x434f48

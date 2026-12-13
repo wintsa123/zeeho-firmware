@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glGenerateMipmap。
 // rea decompile_all
 // name: <EXTERNAL>::glGenerateMipmap
 // address: 0x405950

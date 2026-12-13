@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodType。
 // rea decompile_all
 // name: QMetaMethod::methodType
 // address: 0x190010

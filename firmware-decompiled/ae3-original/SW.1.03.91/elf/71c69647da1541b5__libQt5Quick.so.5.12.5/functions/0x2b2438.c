@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 AncestorOf。
 // rea decompile_all
 // name: QQuickItem::isAncestorOf
 // address: 0x2b2438

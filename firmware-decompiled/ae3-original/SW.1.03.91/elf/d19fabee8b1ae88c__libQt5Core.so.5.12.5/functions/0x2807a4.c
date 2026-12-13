@@ -1,3 +1,4 @@
+// 功能：QProcessEnvironment：比较两个值是否相等。
 // rea decompile_all
 // name: QProcessEnvironment::operator==
 // address: 0x2807a4

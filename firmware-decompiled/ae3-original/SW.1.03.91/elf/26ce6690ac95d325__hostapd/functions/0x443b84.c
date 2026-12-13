@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_socket_alloc_cb、genl_connect 的调用。
 // rea decompile_all
 // name: FUN_00443b84
 // address: 0x443b84

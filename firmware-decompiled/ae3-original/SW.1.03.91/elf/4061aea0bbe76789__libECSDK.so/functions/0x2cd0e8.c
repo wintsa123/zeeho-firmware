@@ -1,3 +1,4 @@
+// 功能：查找 local_socket。
 // rea decompile_all
 // name: find_local_socket
 // address: 0x2cd0e8

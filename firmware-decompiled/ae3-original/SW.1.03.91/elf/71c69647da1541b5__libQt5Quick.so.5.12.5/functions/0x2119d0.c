@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverShortcutOverrideEvent。
 // rea decompile_all
 // name: QQuickItemPrivate::deliverShortcutOverrideEvent
 // address: 0x2119d0

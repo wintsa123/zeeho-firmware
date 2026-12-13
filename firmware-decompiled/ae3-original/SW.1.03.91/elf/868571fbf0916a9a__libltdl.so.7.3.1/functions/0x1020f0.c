@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt__strdup，不传入参数。
 // rea decompile_all
 // name: lt__strdup
 // address: 0x1020f0

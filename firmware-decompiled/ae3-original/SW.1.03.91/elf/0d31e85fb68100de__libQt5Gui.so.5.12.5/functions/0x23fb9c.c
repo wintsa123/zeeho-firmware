@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_getImageTextFromDescription。
 // rea decompile_all
 // name: FUN_0023fb9c
 // address: 0x23fb9c

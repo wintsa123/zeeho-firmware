@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_data、size 的调用。
 // rea decompile_all
 // name: std::wstring::_M_iend
 // address: 0x1f357c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找子串的操作。
 // rea decompile_all
 // name: history_delimiting_chars
 // address: 0x41ea48

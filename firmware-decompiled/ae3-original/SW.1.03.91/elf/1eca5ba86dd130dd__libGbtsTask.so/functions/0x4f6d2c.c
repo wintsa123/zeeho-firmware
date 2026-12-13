@@ -1,3 +1,4 @@
+// 功能：构造 ulp_transmitter_test_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_ulp_transmitter_test_req
 // address: 0x4f6d2c

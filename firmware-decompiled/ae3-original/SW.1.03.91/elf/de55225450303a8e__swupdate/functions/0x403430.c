@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 config_setting_get_elem。
 // rea decompile_all
 // name: <EXTERNAL>::config_setting_get_elem
 // address: 0x403430

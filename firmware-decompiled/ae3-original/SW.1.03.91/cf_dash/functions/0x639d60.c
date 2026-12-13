@@ -1,3 +1,4 @@
+// 功能：析构 QMap 对象。
 // rea decompile_all
 // name: QMap<unsigned_char,QString>::~QMap
 // address: 0x639d60

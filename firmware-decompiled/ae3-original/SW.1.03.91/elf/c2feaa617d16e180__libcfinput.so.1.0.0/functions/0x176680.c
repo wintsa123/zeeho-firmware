@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::input::InputManagerClient,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::input::InputManagerClient,mmi::input::InputManagerClient>
 // address: 0x176680

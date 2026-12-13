@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeReadRemoteUsedFeaturesCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeReadRemoteUsedFeaturesCfmSer
 // address: 0x4480c8

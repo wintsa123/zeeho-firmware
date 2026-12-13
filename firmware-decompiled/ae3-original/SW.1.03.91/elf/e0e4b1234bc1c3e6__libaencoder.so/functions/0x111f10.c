@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(AudioAACENCMaxPredSfb + (long)param_1 * 4) 的值。
 // rea decompile_all
 // name: AudioAACENCGetMaxPredSfb
 // address: 0x111f10

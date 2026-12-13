@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformPixmap。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformPixmap
 // address: 0x1fe7d0

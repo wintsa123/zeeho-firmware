@@ -1,3 +1,4 @@
+// 功能：QSGDefaultImageNode：设置 SourceRect。
 // rea decompile_all
 // name: QSGDefaultImageNode::setSourceRect
 // address: 0x28d570

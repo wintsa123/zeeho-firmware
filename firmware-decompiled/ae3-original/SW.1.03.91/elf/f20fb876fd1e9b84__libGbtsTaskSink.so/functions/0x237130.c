@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRoleDiscoveryReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRoleDiscoveryReqSend
 // address: 0x237130

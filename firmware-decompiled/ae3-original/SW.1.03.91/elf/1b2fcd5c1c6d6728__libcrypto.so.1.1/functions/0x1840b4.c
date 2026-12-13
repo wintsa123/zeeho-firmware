@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: SMIME_read_ASN1
 // address: 0x1840b4

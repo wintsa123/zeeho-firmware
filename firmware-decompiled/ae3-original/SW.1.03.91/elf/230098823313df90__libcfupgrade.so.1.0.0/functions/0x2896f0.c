@@ -1,3 +1,4 @@
+// 功能：unique_ptr：将对象转换为布尔值。
 // rea decompile_all
 // name: std::unique_ptr::operator.cast.to.bool
 // address: 0x2896f0

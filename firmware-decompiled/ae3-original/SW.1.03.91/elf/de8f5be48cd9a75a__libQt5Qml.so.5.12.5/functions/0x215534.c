@@ -1,3 +1,4 @@
+// 功能：QJSValueIterator：执行赋值操作。
 // rea decompile_all
 // name: QJSValueIterator::operator=
 // address: 0x215534

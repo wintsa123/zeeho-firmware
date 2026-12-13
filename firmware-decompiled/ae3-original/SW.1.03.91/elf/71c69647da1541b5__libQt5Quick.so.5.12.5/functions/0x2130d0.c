@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::createObject。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::createObject
 // address: 0x2130d0

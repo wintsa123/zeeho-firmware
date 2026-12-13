@@ -1,3 +1,4 @@
+// 功能：QInputMethod：设置 InputItemTransform。
 // rea decompile_all
 // name: QInputMethod::setInputItemTransform
 // address: 0x21ccac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: L2CA_CONNECTION_PAR_UPDATE_IND_TSizeof
 // address: 0x487884

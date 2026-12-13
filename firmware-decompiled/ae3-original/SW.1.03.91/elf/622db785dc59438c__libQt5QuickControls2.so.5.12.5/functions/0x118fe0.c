@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerView：设置 Delegate。
 // rea decompile_all
 // name: QQuickTumblerView::setDelegate
 // address: 0x118fe0

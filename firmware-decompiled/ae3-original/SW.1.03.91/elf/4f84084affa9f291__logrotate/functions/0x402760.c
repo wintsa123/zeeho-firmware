@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptPrintUsage。
 // rea decompile_all
 // name: <EXTERNAL>::poptPrintUsage
 // address: 0x402760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_vec_cleanup，不传入参数。
 // rea decompile_all
 // name: __cxa_vec_cleanup
 // address: 0x196180

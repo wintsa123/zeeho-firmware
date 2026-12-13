@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocateUnaligned，不传入参数。
 // rea decompile_all
 // name: QArrayData::reallocateUnaligned
 // address: 0x187500

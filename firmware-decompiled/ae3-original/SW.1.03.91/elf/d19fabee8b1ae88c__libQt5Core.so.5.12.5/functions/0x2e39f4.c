@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dumpObjectTree 的调用。
 // rea decompile_all
 // name: QObject::dumpObjectTree
 // address: 0x2e39f4

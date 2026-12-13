@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_sign_is_secure2。
 // rea decompile_all
 // name: gnutls_sign_is_secure
 // address: 0x1e6670

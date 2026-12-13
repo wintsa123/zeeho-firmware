@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x150 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glGetnUniformfvEXT
 // address: 0x26d020

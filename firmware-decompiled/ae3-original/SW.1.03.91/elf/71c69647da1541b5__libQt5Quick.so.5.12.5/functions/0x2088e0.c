@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDrag::setPixmap。
 // rea decompile_all
 // name: <EXTERNAL>::QDrag::setPixmap
 // address: 0x2088e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00147748。
 // rea decompile_all
 // name: __printf_fp
 // address: 0x1496a8

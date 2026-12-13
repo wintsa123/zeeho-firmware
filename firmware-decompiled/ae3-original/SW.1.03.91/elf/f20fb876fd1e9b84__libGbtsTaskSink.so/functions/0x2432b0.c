@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_start_encryption，不传入参数。
 // rea decompile_all
 // name: sm_start_encryption
 // address: 0x2432b0

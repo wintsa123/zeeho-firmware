@@ -1,3 +1,4 @@
+// 功能：将调用转交给 type，不传入参数。
 // rea decompile_all
 // name: asio::local::stream_protocol::type
 // address: 0x1e2a90

@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：追加 Row。
 // rea decompile_all
 // name: QStandardItemModel::appendRow
 // address: 0x3c3e6c

@@ -1,3 +1,4 @@
+// 功能：构造 create_connection_cancel 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_create_connection_cancel
 // address: 0x4f75f4

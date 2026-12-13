@@ -1,3 +1,4 @@
+// 功能：调用 MpgTimeMpeg2ReadPackSCR 并返回其结果。
 // rea decompile_all
 // name: MpgTimeMpeg2ReadPackSCR
 // address: 0x10e390

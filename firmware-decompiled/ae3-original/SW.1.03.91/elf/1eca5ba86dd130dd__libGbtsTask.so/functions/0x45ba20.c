@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_READ_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_T 消息。
 // rea decompile_all
 // name: DM_HCI_READ_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_TSer
 // address: 0x45ba20

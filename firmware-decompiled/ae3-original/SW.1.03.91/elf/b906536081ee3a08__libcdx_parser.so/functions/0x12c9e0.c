@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、MoovGetBe32 的调用。
 // rea decompile_all
 // name: _MovParseUdta
 // address: 0x12c9e0

@@ -1,3 +1,4 @@
+// 功能：构造 QDataStream 对象。
 // rea decompile_all
 // name: QDataStream::QDataStream
 // address: 0x30da2c

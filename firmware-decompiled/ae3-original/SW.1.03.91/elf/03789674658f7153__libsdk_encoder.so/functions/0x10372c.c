@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 JpegExif。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initJpegExif
 // address: 0x10372c

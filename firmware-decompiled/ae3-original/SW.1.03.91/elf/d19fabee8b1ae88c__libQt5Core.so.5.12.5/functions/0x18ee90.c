@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasExpired。
 // rea decompile_all
 // name: QDeadlineTimer::hasExpired
 // address: 0x18ee90

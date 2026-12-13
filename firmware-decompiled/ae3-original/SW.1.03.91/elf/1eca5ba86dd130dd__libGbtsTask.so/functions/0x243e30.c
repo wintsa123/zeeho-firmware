@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_send_register_cfm，不传入参数。
 // rea decompile_all
 // name: rfc_send_register_cfm
 // address: 0x243e30

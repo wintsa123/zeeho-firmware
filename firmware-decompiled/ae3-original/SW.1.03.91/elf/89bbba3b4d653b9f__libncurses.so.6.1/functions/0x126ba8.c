@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_add_to_try、key_defined_sp 的调用。
 // rea decompile_all
 // name: _nc_init_keytry
 // address: 0x126ba8

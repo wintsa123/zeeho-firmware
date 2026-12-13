@@ -1,3 +1,4 @@
+// 功能：调用 HMAC_Init 并返回其结果。
 // rea decompile_all
 // name: HMAC_Init
 // address: 0x196190

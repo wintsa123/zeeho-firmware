@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __create_ib_request、strlen 的调用。
 // rea decompile_all
 // name: nis_list
 // address: 0x109d08

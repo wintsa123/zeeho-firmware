@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPanic、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrSchedInit
 // address: 0x512d9c

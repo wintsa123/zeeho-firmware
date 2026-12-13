@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_user_passkey_request_neg_rsp，不传入参数。
 // rea decompile_all
 // name: dm_sm_user_passkey_request_neg_rsp
 // address: 0x23e5e0

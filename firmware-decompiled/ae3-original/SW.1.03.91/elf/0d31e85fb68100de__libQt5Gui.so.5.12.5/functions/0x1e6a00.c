@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Capitalization。
 // rea decompile_all
 // name: QFont::setCapitalization
 // address: 0x1e6a00

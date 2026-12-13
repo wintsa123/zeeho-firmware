@@ -1,3 +1,4 @@
+// 功能：发出 QCoreApplication 的 applicationNameChanged 信号。
 // rea decompile_all
 // name: QCoreApplication::applicationNameChanged
 // address: 0x2c834c

@@ -1,3 +1,4 @@
+// 功能：调用 strdup 复制字符串并分配存储空间。
 // rea decompile_all
 // name: nla_strdup
 // address: 0x10a5a4

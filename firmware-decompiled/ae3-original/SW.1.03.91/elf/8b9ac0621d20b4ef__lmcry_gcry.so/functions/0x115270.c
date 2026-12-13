@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_cipher_get_algo_blklen。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_cipher_get_algo_blklen
 // address: 0x115270

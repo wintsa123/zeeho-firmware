@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_006a2f20
 // address: 0x6a2f20

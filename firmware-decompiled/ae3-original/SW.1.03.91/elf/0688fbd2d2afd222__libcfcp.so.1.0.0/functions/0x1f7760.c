@@ -1,3 +1,4 @@
+// 功能：构造 ICpChannelMessageHandler 对象。
 // rea decompile_all
 // name: mmi::cp::ICpChannelMessageHandler::ICpChannelMessageHandler
 // address: 0x1f7760

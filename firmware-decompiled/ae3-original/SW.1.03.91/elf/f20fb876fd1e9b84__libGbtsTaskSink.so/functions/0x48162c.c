@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSetVoiceRecognitionCfm 消息。
 // rea decompile_all
 // name: CsrBtHfSetVoiceRecognitionCfmSer
 // address: 0x48162c

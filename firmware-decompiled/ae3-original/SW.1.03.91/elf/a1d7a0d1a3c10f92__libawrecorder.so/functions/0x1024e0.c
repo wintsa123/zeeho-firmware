@@ -1,3 +1,4 @@
+// 功能：调用 EncDataCompReset 并返回其结果。
 // rea decompile_all
 // name: EncDataCompReset
 // address: 0x1024e0

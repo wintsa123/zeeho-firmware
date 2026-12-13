@@ -1,3 +1,4 @@
+// 功能：析构 IInputEventListener 对象。
 // rea decompile_all
 // name: mmi::input::IInputEventListener::~IInputEventListener
 // address: 0x16cf54

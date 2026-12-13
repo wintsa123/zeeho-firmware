@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、sdk_log_tag_print 的调用。
 // rea decompile_all
 // name: android::BufferListManager::allocBuffer
 // address: 0x13704c

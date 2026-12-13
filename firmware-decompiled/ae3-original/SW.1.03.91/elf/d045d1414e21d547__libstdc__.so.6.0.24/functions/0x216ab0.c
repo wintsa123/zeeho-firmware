@@ -1,3 +1,4 @@
+// 功能：iostream：执行赋值操作。
 // rea decompile_all
 // name: std::iostream::operator=
 // address: 0x216ab0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00113dbc。
 // rea decompile_all
 // name: mnt_table_set_trailing_comment
 // address: 0x114078

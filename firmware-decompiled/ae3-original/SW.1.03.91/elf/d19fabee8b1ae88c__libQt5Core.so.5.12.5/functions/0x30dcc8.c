@@ -1,3 +1,4 @@
+// 功能：QDataStream：启动 Transaction。
 // rea decompile_all
 // name: QDataStream::startTransaction
 // address: 0x30dcc8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetInternalIntrEnableBits。
 // rea decompile_all
 // name: Mp4SetInternalIntrEnableBits
 // address: 0x102d00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4Flushbits。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4Flushbits
 // address: 0x103410

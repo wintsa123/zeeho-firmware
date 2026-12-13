@@ -1,3 +1,4 @@
+// 功能：调用 SwShowBits 并返回其结果。
 // rea decompile_all
 // name: SwShowBits
 // address: 0x104ae0

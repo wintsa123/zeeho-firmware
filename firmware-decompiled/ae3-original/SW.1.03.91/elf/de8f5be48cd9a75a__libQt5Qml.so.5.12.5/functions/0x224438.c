@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ArrayData::realloc、QV4::Object::initSparseArray 的调用。
 // rea decompile_all
 // name: FUN_00224438
 // address: 0x224438

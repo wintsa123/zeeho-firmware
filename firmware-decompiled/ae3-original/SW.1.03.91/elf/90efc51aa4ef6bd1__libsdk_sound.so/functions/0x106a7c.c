@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 oops、pcm_is_ready 的调用。
 // rea decompile_all
 // name: pcm_mmap_get_hw_ptr
 // address: 0x106a7c

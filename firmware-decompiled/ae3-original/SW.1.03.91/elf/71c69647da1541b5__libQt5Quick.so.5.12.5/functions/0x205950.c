@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectPropertySignals，不传入参数。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::disconnectPropertySignals
 // address: 0x205950

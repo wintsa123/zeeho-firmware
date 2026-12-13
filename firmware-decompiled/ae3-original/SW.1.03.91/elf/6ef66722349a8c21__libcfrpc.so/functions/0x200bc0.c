@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::cancellation_slot::is_connected、data 的调用。
 // rea decompile_all
 // name: FUN_00200bc0
 // address: 0x200bc0

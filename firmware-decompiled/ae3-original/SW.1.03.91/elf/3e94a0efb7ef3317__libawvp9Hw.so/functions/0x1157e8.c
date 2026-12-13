@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLWriteReg 的调用。
 // rea decompile_all
 // name: DWLDisableHw
 // address: 0x1157e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcMatrixMultiply 的调用。
 // rea decompile_all
 // name: FcMatrixRotate
 // address: 0x119d68

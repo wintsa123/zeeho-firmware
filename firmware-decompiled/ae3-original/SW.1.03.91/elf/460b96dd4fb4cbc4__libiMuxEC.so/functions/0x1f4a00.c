@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、X509_check_private_key 的调用。
 // rea decompile_all
 // name: SSL_CTX_check_private_key
 // address: 0x1f4a00

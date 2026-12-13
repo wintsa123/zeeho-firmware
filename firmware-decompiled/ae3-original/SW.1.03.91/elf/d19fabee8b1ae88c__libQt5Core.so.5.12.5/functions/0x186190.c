@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 TimeZone。
 // rea decompile_all
 // name: QDateTime::setTimeZone
 // address: 0x186190

@@ -1,3 +1,4 @@
+// 功能：PXC：检查 PhoneAppNetworkingCapability。
 // rea decompile_all
 // name: CarbitECSDK::PXC::checkPhoneAppNetworkingCapability
 // address: 0x20c8c8

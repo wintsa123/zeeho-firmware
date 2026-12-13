@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: h264RoiQpMap
 // address: 0x12701c

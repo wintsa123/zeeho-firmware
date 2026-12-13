@@ -1,3 +1,4 @@
+// 功能：QStaticText：设置 TextOption。
 // rea decompile_all
 // name: QStaticText::setTextOption
 // address: 0x2ca664

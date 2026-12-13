@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__exception_ptr::operator==。
 // rea decompile_all
 // name: <EXTERNAL>::std::__exception_ptr::operator==
 // address: 0x187b50

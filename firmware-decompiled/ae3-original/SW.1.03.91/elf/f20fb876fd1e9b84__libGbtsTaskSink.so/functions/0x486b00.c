@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHidhConnectAcceptCfm 消息。
 // rea decompile_all
 // name: CsrBtHidhConnectAcceptCfmDes
 // address: 0x486b00

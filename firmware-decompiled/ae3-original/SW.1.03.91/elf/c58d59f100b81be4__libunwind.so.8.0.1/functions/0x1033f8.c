@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010748c。
 // rea decompile_all
 // name: _ULaarch64_get_proc_info
 // address: 0x1033f8

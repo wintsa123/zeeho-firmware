@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformMenuItem 的 hovered 信号。
 // rea decompile_all
 // name: QPlatformMenuItem::hovered
 // address: 0x3d4f38

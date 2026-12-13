@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_nitSBR，不传入参数。
 // rea decompile_all
 // name: aw_nitSBR
 // address: 0x1030d0

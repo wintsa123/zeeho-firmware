@@ -1,3 +1,4 @@
+// 功能：读取 group_array。
 // rea decompile_all
 // name: get_group_array
 // address: 0x427c74

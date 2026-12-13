@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::notification::INotificationListener2>,std::weak_ptr<mmi::notification::INotificationListener2>>
 // address: 0x182400

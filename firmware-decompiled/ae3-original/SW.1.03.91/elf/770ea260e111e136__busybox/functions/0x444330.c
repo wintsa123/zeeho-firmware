@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 putchar_unlocked、snprintf 的调用。
 // rea decompile_all
 // name: FUN_00444330
 // address: 0x444330

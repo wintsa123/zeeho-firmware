@@ -1,3 +1,4 @@
+// 功能：设置 isAosp。
 // rea decompile_all
 // name: set_isAosp
 // address: 0x5456b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert。
 // rea decompile_all
 // name: QQuickParticleDataHeap::insert
 // address: 0x11e1a0

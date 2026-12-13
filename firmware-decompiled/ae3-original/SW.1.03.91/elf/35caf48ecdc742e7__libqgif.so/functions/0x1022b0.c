@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::sizeInBytes。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::sizeInBytes
 // address: 0x1022b0

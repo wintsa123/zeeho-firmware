@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fread、x_AddResult 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileRead
 // address: 0x312e88

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x141) 的值。
 // rea decompile_all
 // name: QQuickFramebufferObject::mirrorVertically
 // address: 0x38e4fc

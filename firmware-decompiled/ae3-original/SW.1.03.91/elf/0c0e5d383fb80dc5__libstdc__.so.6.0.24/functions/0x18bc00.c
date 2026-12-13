@@ -1,3 +1,4 @@
+// 功能：析构 bad_exception 对象。
 // rea decompile_all
 // name: std::bad_exception::~bad_exception
 // address: 0x18bc00

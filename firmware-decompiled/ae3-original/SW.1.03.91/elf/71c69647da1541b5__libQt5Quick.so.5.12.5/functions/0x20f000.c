@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSpriteEngine 对象。
 // rea decompile_all
 // name: QQuickSpriteEngine::QQuickSpriteEngine
 // address: 0x20f000

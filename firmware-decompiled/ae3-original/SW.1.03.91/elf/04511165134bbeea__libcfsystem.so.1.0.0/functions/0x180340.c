@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<cfcp_adv_channel_t&&>::tuple
 // address: 0x180340

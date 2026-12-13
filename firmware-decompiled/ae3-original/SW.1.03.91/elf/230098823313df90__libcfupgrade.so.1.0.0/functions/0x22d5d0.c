@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>>::destroy<std::pair<int_const,mmi::upgrade::PackageFileInfo>>
 // address: 0x22d5d0

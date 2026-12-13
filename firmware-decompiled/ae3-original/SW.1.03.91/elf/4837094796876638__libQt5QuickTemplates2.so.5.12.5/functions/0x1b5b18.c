@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 ToolTipText。
 // rea decompile_all
 // name: QQuickPalette::setToolTipText
 // address: 0x1b5b18

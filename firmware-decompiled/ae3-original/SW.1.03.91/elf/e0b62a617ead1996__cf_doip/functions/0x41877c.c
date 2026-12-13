@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、size 的调用。
 // rea decompile_all
 // name: FUN_0041877c
 // address: 0x41877c

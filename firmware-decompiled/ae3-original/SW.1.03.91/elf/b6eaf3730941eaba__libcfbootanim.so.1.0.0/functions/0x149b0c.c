@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001482b8、FUN_00149a08。
 // rea decompile_all
 // name: stbi_loadf_from_memory
 // address: 0x149b0c

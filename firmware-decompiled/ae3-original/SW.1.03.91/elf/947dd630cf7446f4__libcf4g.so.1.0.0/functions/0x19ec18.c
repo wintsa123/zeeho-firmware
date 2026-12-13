@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end 的调用。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::four_g::IFourGListener>,std::allocator<std::weak_ptr<mmi::four_g::IFourGListener>>>::_M_erase
 // address: 0x19ec18

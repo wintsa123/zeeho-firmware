@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_generate_static_address，不传入参数。
 // rea decompile_all
 // name: sm_generate_static_address
 // address: 0x238310

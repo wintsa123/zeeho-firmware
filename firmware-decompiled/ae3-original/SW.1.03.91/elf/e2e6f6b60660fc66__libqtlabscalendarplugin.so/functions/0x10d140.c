@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::componentComplete
 // address: 0x10d140

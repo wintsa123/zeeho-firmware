@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nl_langinfo_l、strlen 的调用。
 // rea decompile_all
 // name: std::moneypunct<char,true>::_M_initialize_moneypunct
 // address: 0x1ac140

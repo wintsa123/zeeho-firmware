@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Inv_RNormalized，不传入参数。
 // rea decompile_all
 // name: Inv_RNormalized
 // address: 0x102e60

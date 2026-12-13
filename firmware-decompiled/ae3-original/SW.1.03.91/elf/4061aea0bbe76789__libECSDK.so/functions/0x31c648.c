@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socketpair、__errno_location 的调用。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::socketPair
 // address: 0x31c648

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b31a0。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::destroy
 // address: 0x3b339c

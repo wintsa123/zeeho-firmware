@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTickCount，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::Util::getTickCount
 // address: 0x1e45e0

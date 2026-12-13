@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 Padding。
 // rea decompile_all
 // name: QQuickBasePositioner::setPadding
 // address: 0x20d350

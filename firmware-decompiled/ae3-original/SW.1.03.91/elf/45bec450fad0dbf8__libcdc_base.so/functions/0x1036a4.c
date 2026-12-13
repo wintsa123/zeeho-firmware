@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl 的调用。
 // rea decompile_all
 // name: CdcIonImport
 // address: 0x1036a4

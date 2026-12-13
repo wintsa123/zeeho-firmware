@@ -1,3 +1,4 @@
+// 功能：读取 dualcall。
 // rea decompile_all
 // name: read_dualcall
 // address: 0x2380a0

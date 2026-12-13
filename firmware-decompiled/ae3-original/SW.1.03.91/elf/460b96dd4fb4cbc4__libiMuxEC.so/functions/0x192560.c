@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_PKEY_meth_free。
 // rea decompile_all
 // name: EVP_PKEY_meth_free
 // address: 0x192560

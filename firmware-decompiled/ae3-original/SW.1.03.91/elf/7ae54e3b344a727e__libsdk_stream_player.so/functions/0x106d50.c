@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushVideoQueData。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::pushVideoQueData
 // address: 0x106d50

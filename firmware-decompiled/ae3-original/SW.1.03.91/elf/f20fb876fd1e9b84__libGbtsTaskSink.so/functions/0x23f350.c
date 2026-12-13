@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmDeleteStoredLinkKeyReq，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScDmDeleteStoredLinkKeyReq
 // address: 0x23f350

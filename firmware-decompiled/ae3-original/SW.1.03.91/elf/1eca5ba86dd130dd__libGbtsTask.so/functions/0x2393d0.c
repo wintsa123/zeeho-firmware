@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_send_modem_status_req，不传入参数。
 // rea decompile_all
 // name: rfc_send_modem_status_req
 // address: 0x2393d0

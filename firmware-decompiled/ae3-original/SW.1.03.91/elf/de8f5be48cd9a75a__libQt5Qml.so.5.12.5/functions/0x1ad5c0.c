@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_modelReset。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_modelReset
 // address: 0x1ad5c0

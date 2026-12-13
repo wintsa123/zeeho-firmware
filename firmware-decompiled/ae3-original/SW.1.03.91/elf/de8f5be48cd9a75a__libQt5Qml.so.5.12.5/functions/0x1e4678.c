@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::Codegen::Reference::storeOnStack、QStringRef::toString 的调用。
 // rea decompile_all
 // name: switchD_001e3d34::caseD_1
 // address: 0x1e4678

@@ -1,3 +1,4 @@
+// 功能：返回表达式 ZEXT416((uint)param_2) << 0x40 的值。
 // rea decompile_all
 // name: QPlatformPixmap::scroll
 // address: 0x255404

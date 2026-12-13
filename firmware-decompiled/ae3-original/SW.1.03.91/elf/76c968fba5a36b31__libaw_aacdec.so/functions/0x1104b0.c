@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Inv_RNormalized 的调用。
 // rea decompile_all
 // name: Generate_HighFreq
 // address: 0x1104b0

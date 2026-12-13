@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits_word、BN_lshift 的调用。
 // rea decompile_all
 // name: FUN_0022b3a4
 // address: 0x22b3a4

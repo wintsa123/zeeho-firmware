@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 nettle_gosthash94_digest。
 // rea decompile_all
 // name: FUN_00113970
 // address: 0x113970

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::charge::ChargeRpcClientListener,std::allocator<mmi::charge::ChargeRpcClientListener>,mmi::charge::ChargeManager*>
 // address: 0x16f8cc

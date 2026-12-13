@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：设置 ClipRectInDeviceCoords。
 // rea decompile_all
 // name: QRasterPaintEngine::setClipRectInDeviceCoords
 // address: 0x32c8f8

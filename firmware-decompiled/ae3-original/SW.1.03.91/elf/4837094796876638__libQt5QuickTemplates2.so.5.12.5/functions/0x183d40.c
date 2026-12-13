@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 ImplicitContentWidth。
 // rea decompile_all
 // name: QQuickControlPrivate::updateImplicitContentWidth
 // address: 0x183d40

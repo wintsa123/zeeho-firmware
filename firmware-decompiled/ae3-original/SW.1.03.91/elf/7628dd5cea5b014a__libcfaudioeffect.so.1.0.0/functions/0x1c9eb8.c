@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“Strong transform execute occur error.”。
 // rea decompile_all
 // name: FUN_001c9eb8
 // address: 0x1c9eb8

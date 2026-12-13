@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKOTAManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::ECSDKOTAManagerImpl
 // address: 0x137a30

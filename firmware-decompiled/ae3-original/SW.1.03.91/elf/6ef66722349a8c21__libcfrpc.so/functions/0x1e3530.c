@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::io_context>::destroy<asio::io_context>
 // address: 0x1e3530

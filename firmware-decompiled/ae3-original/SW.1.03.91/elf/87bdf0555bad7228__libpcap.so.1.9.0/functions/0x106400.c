@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genl_ctrl_alloc_cache。
 // rea decompile_all
 // name: <EXTERNAL>::genl_ctrl_alloc_cache
 // address: 0x106400

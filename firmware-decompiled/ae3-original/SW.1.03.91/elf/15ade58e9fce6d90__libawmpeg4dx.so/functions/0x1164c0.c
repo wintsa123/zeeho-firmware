@@ -1,3 +1,4 @@
+// 功能：读取 motionvector_311。
 // rea decompile_all
 // name: get_motionvector_311
 // address: 0x1164c0

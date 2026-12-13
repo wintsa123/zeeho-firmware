@@ -1,3 +1,4 @@
+// 功能：构造 default_delete 对象。
 // rea decompile_all
 // name: std::default_delete<mmi::upgrade::IUpgradeComponent>::default_delete<mmi::upgrade::RS485DeviceUpgrade,void>
 // address: 0x22e560

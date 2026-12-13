@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put，不传入参数。
 // rea decompile_all
 // name: std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::put
 // address: 0x19b130

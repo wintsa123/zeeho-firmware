@@ -1,3 +1,4 @@
+// 功能：将调用转交给 precompile，不传入参数。
 // rea decompile_all
 // name: QV4::Script::precompile
 // address: 0x1b6ee0

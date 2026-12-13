@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmAclReturnNextMarkedForMss，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmAclReturnNextMarkedForMss
 // address: 0x235ff0

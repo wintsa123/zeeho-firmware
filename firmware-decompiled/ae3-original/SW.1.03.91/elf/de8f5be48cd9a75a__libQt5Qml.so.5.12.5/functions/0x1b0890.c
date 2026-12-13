@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：设置 CurrentTime。
 // rea decompile_all
 // name: QAbstractAnimationJob::setCurrentTime
 // address: 0x1b0890

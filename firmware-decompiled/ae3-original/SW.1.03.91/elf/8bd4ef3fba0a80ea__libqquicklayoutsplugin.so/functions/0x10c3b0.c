@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::baselineOffset。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::baselineOffset
 // address: 0x10c3b0

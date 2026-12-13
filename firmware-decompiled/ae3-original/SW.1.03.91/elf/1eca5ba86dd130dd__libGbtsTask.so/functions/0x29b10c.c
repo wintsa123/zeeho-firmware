@@ -1,3 +1,4 @@
+// 功能：处理 BslDataInd。
 // rea decompile_all
 // name: handleBslDataInd
 // address: 0x29b10c

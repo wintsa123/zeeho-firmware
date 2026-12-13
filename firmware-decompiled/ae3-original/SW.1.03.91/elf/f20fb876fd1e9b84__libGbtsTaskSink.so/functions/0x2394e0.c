@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMapcInstanceNumber，不传入参数。
 // rea decompile_all
 // name: getMapcInstanceNumber
 // address: 0x2394e0

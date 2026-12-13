@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getmacaddr，不传入参数。
 // rea decompile_all
 // name: getmacaddr
 // address: 0x10d440

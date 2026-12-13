@@ -1,3 +1,4 @@
+// 功能：Renderer：注册 BatchRoot。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::registerBatchRoot
 // address: 0x2684a8

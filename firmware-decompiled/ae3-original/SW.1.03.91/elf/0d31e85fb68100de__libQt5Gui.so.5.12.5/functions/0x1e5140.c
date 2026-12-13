@@ -1,3 +1,4 @@
+// 功能：QColor：设置 ColorFromString。
 // rea decompile_all
 // name: QColor::setColorFromString<QLatin1String>
 // address: 0x1e5140

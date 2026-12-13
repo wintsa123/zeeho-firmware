@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 Comment。
 // rea decompile_all
 // name: QXmlStreamWriter::writeComment
 // address: 0x18f4c0

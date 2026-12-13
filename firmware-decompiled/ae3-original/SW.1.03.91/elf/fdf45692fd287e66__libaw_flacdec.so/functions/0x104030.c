@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_delete，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_delete
 // address: 0x104030

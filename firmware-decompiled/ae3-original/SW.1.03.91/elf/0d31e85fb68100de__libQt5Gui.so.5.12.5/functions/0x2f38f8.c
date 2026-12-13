@@ -1,3 +1,4 @@
+// 功能：QColor：设置 HsvF。
 // rea decompile_all
 // name: QColor::setHsvF
 // address: 0x2f38f8

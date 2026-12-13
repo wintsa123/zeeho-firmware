@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IsSlcEstablished、CsrBtHfSendHfCallHandlingInd 的调用。
 // rea decompile_all
 // name: CsrBtHfBtrhHandler
 // address: 0x3af4a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、statfs64 的调用。
 // rea decompile_all
 // name: posix_openpt
 // address: 0x1fe2f0

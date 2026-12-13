@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __chk_fail、c32rtomb 的调用。
 // rea decompile_all
 // name: __wctomb_chk
 // address: 0x1d8020

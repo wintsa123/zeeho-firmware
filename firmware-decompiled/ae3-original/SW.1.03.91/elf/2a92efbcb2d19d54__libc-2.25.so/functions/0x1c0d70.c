@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open、fchdir 的调用。
 // rea decompile_all
 // name: fts_children
 // address: 0x1c0d70

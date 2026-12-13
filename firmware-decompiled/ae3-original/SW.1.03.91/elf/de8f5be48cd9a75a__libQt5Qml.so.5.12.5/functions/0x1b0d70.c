@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegate。
 // rea decompile_all
 // name: QQmlDelegateModel::delegate
 // address: 0x1b0d70

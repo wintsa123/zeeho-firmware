@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gcry_mpi_test_bit
 // address: 0x10c63c

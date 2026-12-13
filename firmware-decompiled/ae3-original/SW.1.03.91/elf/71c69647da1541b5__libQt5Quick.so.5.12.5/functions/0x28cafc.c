@@ -1,3 +1,4 @@
+// 功能：析构 QSGDefaultPainterNode 对象。
 // rea decompile_all
 // name: QSGDefaultPainterNode::~QSGDefaultPainterNode
 // address: 0x28cafc

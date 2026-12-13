@@ -1,3 +1,4 @@
+// 功能：调用 ResetPSISection 并返回其结果。
 // rea decompile_all
 // name: ResetPSISection
 // address: 0x10e6f0

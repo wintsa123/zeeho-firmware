@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：停止 Scan。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::stopScan
 // address: 0x276a60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stackAfter。
 // rea decompile_all
 // name: QQuickItem::stackAfter
 // address: 0x215730

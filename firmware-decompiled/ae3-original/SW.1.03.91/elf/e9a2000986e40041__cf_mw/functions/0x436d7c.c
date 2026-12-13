@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
 // rea decompile_all
 // name: std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::Looper,std::allocator<mmi::utils::Looper>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x436d7c

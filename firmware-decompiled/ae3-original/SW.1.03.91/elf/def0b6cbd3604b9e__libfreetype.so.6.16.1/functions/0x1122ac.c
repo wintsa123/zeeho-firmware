@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_New_Library。
 // rea decompile_all
 // name: FUN_001122ac
 // address: 0x1122ac

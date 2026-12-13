@@ -1,3 +1,4 @@
+// 功能：将调用转交给 configTransportInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::configTransportInfo
 // address: 0x1e75b0

@@ -1,3 +1,4 @@
+// 功能：构造 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::list
 // address: 0x1ea470

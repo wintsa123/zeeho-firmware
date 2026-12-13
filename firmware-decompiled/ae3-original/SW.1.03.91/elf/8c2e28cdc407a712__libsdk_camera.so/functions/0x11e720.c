@@ -1,3 +1,4 @@
+// 功能：析构 Mutex 对象。
 // rea decompile_all
 // name: android::Mutex::~Mutex
 // address: 0x11e720

@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：判断是否为 Flat。
 // rea decompile_all
 // name: QQuickComboBox::isFlat
 // address: 0x197e90

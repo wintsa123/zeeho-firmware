@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFlat。
 // rea decompile_all
 // name: QQuickComboBox::isFlat
 // address: 0x1888c0

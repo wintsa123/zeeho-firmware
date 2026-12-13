@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingClientGetCoverartPropertiesInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientGetCoverartPropertiesIndSer
 // address: 0x41cd8c

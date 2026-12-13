@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHiddCleanUpToIdle，不传入参数。
 // rea decompile_all
 // name: CsrBtHiddCleanUpToIdle
 // address: 0x23be00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_ble_hid_name。
 // rea decompile_all
 // name: <EXTERNAL>::get_ble_hid_name
 // address: 0x11a940

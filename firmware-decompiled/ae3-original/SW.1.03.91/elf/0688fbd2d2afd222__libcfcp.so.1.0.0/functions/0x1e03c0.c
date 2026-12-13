@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_h1。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h1
 // address: 0x1e03c0

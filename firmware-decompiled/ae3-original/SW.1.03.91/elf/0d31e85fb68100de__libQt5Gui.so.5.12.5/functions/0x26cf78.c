@@ -1,3 +1,4 @@
+// 功能：QFont：设置 WordSpacing。
 // rea decompile_all
 // name: QFont::setWordSpacing
 // address: 0x26cf78

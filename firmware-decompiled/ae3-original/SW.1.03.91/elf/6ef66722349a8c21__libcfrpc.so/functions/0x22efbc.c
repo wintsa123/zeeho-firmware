@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 deallocate、allocator 的调用。
 // rea decompile_all
 // name: asio::execution_context::allocator_impl<std::allocator<void>>::deallocate
 // address: 0x22efbc

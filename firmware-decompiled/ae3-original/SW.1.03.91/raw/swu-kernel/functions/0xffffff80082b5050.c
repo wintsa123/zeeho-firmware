@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 s_dummy_device_ffffff80087aa120。
 // rea decompile_all
 // name: FUN_ffffff80082b5050
 // address: 0xffffff80082b5050

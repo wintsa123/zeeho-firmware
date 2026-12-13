@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x80) 的值。
 // rea decompile_all
 // name: QQuickScrollBarAttached::horizontal
 // address: 0x1c0da8

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (&PTR_s_hopopt_004710e8)[param_1 & 0xff] 的值。
 // rea decompile_all
 // name: FUN_00411b10
 // address: 0x411b10

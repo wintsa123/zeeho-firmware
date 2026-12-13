@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processCloseEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processCloseEvent
 // address: 0x1ef750

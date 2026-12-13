@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPaddedRectangle::paddingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00124124
 // address: 0x124124

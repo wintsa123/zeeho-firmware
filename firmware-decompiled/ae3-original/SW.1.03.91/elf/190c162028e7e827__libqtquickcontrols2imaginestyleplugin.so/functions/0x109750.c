@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAttachedObject::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAttachedObject::qt_metacall
 // address: 0x109750

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、connectToScreen 的调用。
 // rea decompile_all
 // name: QWindowPrivate::init
 // address: 0x21291c

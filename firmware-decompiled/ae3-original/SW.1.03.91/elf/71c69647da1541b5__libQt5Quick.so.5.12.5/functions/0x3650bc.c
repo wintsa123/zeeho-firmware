@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::implicitHeight 的调用。
 // rea decompile_all
 // name: FUN_003650bc
 // address: 0x3650bc

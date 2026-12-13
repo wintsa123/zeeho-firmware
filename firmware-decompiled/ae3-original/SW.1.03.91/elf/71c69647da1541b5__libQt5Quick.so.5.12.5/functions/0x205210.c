@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_gl_global_share_context。
 // rea decompile_all
 // name: <EXTERNAL>::qt_gl_global_share_context
 // address: 0x205210

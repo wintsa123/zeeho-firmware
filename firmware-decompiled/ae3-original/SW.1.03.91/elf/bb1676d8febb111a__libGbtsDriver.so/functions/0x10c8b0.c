@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_set_patch_done，不传入参数。
 // rea decompile_all
 // name: driver_set_patch_done
 // address: 0x10c8b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkUnmapMemory。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkUnmapMemory
 // address: 0x1e5b60

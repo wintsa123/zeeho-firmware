@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxBufferDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::CdxBufferDestroy
 // address: 0x10ebc0

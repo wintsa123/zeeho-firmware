@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：读取 值。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::getValue<bool>
 // address: 0x164270

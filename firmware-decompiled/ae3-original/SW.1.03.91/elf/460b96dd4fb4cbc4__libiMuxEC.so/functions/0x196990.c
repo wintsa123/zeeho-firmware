@@ -1,3 +1,4 @@
+// 功能：调用 a2i_ipadd 并返回其结果。
 // rea decompile_all
 // name: a2i_ipadd
 // address: 0x196990

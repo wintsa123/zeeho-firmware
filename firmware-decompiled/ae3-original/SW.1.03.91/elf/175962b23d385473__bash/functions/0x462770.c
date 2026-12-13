@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_warning、initialize_readline 的调用。
 // rea decompile_all
 // name: bind_builtin
 // address: 0x462770

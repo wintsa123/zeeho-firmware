@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeManager 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::UpgradeManager
 // address: 0x229760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_ready_timers。
 // rea decompile_all
 // name: asio::detail::timer_queue_set::get_ready_timers
 // address: 0x1e9060

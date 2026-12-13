@@ -1,3 +1,4 @@
+// 功能：调用 BN_CTX_new 并返回其结果。
 // rea decompile_all
 // name: BN_CTX_new
 // address: 0x194d60

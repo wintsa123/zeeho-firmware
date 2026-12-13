@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“get soundChannel error”。
 // rea decompile_all
 // name: FUN_0025bdb4
 // address: 0x25bdb4

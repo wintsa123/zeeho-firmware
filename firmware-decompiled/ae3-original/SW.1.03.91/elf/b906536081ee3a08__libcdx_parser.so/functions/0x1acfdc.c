@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ProcessVideoData 的调用。
 // rea decompile_all
 // name: MpgReadProcessVideoPacket
 // address: 0x1acfdc

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: DM_HCI_ULP_ADVERTISING_REPORT_IND_TSerFree
 // address: 0x472454

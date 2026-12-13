@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d2i_ECPKPARAMETERS，不传入参数。
 // rea decompile_all
 // name: d2i_ECPKPARAMETERS
 // address: 0x198f00

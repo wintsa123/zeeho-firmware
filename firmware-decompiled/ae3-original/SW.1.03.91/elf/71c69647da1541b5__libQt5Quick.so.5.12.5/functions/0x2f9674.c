@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：设置 RightPadding。
 // rea decompile_all
 // name: QQuickTextPrivate::setRightPadding
 // address: 0x2f9674

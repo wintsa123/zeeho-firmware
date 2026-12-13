@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_V2::error_category::equivalent
 // address: 0x3555d0

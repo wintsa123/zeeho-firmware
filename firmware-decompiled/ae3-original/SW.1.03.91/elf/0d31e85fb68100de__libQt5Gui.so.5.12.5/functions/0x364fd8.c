@@ -1,3 +1,4 @@
+// 功能：析构 QStroker 对象。
 // rea decompile_all
 // name: QStroker::~QStroker
 // address: 0x364fd8

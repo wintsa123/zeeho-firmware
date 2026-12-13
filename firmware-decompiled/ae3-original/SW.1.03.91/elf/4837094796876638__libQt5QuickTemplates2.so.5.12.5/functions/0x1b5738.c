@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 HighlightedText。
 // rea decompile_all
 // name: QQuickPalette::resetHighlightedText
 // address: 0x1b5738

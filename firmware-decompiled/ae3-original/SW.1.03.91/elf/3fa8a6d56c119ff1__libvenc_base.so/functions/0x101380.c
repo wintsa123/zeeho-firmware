@@ -1,3 +1,4 @@
+// 功能：调用 __EncAdapterMemGetPhysicAddress 并返回其结果。
 // rea decompile_all
 // name: __EncAdapterMemGetPhysicAddress
 // address: 0x101380

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2SbmUpdateReadPointer、Mpeg2ProcessActiveFormat 的调用。
 // rea decompile_all
 // name: Mpeg2ProcessStartCode
 // address: 0x107a78

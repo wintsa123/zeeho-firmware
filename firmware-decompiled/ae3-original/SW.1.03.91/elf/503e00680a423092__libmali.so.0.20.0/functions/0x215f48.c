@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 switchD_007c5b20::caseD_1、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_00215f48
 // address: 0x215f48

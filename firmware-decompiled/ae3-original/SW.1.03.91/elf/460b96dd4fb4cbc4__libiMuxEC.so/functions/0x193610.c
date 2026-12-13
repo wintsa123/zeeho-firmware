@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_bits 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_bits
 // address: 0x193610

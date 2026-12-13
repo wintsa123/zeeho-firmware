@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OBJ_NAME_do_all_sorted。
 // rea decompile_all
 // name: <EXTERNAL>::OBJ_NAME_do_all_sorted
 // address: 0x41a010

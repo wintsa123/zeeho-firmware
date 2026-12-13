@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_ulp_cleanup_on_adv_failures，不传入参数。
 // rea decompile_all
 // name: dm_acl_ulp_cleanup_on_adv_failures
 // address: 0x243880

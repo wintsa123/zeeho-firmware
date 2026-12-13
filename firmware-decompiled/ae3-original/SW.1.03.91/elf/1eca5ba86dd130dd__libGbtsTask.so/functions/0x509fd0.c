@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrHciSendRegisterAclHandlerCfm、CsrHciRegisterHandle 的调用。
 // rea decompile_all
 // name: CsrHciRegisterAclHandlerReqHandler
 // address: 0x509fd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::xsgetn、__throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::filebuf::xsgetn
 // address: 0x1075f00

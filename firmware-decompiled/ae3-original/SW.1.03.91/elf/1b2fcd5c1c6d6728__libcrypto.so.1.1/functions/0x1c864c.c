@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: DH_meth_get_compute_key
 // address: 0x1c864c

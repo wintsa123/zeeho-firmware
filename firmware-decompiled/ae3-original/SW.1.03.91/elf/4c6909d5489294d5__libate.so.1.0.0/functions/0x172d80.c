@@ -1,3 +1,4 @@
+// 功能：析构 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::wifi::P2pGoProfile,false,false>::~_Optional_payload
 // address: 0x172d80

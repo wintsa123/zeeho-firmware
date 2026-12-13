@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getProgramName，不传入参数。
 // rea decompile_all
 // name: getProgramName
 // address: 0x1150f0

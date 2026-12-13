@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 scanf。
 // rea decompile_all
 // name: <EXTERNAL>::scanf
 // address: 0x4062f0

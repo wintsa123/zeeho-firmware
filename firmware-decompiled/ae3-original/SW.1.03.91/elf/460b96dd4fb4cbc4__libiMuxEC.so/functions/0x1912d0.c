@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_destroy_dynlockid。
 // rea decompile_all
 // name: CRYPTO_destroy_dynlockid
 // address: 0x1912d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateChooser 的 roleChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateChooser::roleChanged
 // address: 0x381344

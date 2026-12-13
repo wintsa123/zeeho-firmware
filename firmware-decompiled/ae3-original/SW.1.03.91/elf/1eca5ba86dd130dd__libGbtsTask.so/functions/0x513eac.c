@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathReleaseCfm 消息。
 // rea decompile_all
 // name: CsrAmAudioPathReleaseCfmSer
 // address: 0x513eac

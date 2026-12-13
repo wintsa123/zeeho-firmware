@@ -1,3 +1,4 @@
+// 功能：QSyntaxHighlighter：设置 格式。
 // rea decompile_all
 // name: QSyntaxHighlighter::setFormat
 // address: 0x1e2c70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、mutable_buffer::mutable_buffer 的调用。
 // rea decompile_all
 // name: asio::buffer<unsigned_char,std::allocator<unsigned_char>>
 // address: 0x20f700

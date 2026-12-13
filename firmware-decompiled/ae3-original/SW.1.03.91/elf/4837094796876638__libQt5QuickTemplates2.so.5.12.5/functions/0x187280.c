@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 BottomInset。
 // rea decompile_all
 // name: QQuickPopup::resetBottomInset
 // address: 0x187280

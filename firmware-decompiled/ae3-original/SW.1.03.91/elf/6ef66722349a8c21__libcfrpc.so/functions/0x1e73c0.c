@@ -1,3 +1,4 @@
+// 功能：unordered_map：移除指定元素。
 // rea decompile_all
 // name: std::unordered_map<unsigned_int,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>,std::hash<unsigned_int>,std::equal_to<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>>::erase
 // address: 0x1e73c0

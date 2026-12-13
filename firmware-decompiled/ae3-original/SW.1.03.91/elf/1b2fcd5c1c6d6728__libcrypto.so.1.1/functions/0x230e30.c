@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00230de0。
 // rea decompile_all
 // name: CRYPTO_ctr128_encrypt
 // address: 0x230e30

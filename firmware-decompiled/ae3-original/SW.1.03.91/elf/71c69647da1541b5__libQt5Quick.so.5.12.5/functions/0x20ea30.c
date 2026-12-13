@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 SelectionColor。
 // rea decompile_all
 // name: QQuickTextInput::setSelectionColor
 // address: 0x20ea30

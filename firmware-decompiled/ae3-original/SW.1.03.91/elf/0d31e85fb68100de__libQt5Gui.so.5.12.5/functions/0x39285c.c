@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTextureFileData::glFormat
 // address: 0x39285c

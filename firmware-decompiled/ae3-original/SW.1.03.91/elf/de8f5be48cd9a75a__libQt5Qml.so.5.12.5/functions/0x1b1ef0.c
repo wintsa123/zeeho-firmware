@@ -1,3 +1,4 @@
+// 功能：QQmlError：执行赋值操作。
 // rea decompile_all
 // name: QQmlError::operator=
 // address: 0x1b1ef0

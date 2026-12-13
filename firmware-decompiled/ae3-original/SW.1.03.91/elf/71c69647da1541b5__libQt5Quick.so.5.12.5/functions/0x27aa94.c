@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 颜色。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setColor
 // address: 0x27aa94

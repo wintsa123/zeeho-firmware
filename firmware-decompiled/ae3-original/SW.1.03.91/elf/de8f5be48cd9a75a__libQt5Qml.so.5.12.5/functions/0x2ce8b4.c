@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：判断是否为 Ready。
 // rea decompile_all
 // name: QQmlComponent::isReady
 // address: 0x2ce8b4

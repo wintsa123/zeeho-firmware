@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CopyPredInfo，不传入参数。
 // rea decompile_all
 // name: CopyPredInfo
 // address: 0x1047b0

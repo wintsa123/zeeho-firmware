@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetAPP1Size，不传入参数。
 // rea decompile_all
 // name: SetAPP1Size
 // address: 0x105700

@@ -1,3 +1,4 @@
+// 功能：QDataStream：写入 RawData。
 // rea decompile_all
 // name: QDataStream::writeRawData
 // address: 0x30e6b0

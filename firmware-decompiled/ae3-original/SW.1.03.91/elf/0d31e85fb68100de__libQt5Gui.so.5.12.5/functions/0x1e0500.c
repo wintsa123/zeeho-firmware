@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getGlyphPositions，不传入参数。
 // rea decompile_all
 // name: QFontEngine::getGlyphPositions
 // address: 0x1e0500

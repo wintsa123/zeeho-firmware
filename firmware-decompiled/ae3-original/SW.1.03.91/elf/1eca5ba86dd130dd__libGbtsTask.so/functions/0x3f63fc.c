@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_role_discovery、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtCmDmRoleDiscoveryReqHandler
 // address: 0x3f63fc

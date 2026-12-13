@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __snprintf_lite，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__snprintf_lite
 // address: 0x1eaa30

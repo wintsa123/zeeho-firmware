@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x74 处的操作。
 // rea decompile_all
 // name: blkid_reset_probe
 // address: 0x110de8

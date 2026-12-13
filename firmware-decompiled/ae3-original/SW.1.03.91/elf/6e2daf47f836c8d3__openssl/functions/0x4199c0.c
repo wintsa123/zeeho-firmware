@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_MSG_IMPRINT_set_msg。
 // rea decompile_all
 // name: <EXTERNAL>::TS_MSG_IMPRINT_set_msg
 // address: 0x4199c0

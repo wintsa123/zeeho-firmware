@@ -1,3 +1,4 @@
+// 功能：Arg：解析 null。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_null
 // address: 0x103a6c

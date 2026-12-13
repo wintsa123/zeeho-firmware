@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_debug::_Safe_iterator_base::_M_singular
 // address: 0x1d5874

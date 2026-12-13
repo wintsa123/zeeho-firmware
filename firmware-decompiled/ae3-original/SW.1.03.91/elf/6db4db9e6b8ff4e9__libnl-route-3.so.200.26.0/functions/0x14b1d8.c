@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rtnl_ematch_parse_expr。
 // rea decompile_all
 // name: FUN_0014b1d8
 // address: 0x14b1d8

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 VehicleSpeed。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendVehicleSpeed
 // address: 0x1e71e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_sub。
 // rea decompile_all
 // name: <EXTERNAL>::BN_sub
 // address: 0x404a30

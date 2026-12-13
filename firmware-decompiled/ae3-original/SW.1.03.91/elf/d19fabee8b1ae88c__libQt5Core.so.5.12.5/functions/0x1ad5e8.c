@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::batchSize
 // address: 0x1ad5e8

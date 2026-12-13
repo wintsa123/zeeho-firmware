@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OCSP_REQ_CTX_nbio_d2i。
 // rea decompile_all
 // name: X509_http_nbio
 // address: 0x27e34c

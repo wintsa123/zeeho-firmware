@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_default_cert_file_env、ossl_safe_getenv 的调用。
 // rea decompile_all
 // name: FUN_00264db0
 // address: 0x264db0

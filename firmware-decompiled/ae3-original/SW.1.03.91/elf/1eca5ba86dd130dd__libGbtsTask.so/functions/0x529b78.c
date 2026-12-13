@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmStatusUnsubscribeReq 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusUnsubscribeReqSer
 // address: 0x529b78

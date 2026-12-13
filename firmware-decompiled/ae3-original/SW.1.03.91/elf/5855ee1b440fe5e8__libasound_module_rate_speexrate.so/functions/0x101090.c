@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alsa_lib_resampler_get_ratio，不传入参数。
 // rea decompile_all
 // name: alsa_lib_resampler_get_ratio
 // address: 0x101090

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00275e90，不传入参数。
 // rea decompile_all
 // name: QUrl::fromEncodedComponent_helper
 // address: 0x26b49c

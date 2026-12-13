@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeCanceld。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeCanceld
 // address: 0x22c1c0

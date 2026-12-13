@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_acl_find_physical_transport_by_flags 的调用。
 // rea decompile_all
 // name: sm_transport_from_pairing
 // address: 0x4dacd4

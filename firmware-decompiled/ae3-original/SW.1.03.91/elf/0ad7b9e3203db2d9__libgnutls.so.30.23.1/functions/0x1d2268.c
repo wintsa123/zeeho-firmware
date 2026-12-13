@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xe9 处的字段。
 // rea decompile_all
 // name: gnutls_session_etm_status
 // address: 0x1d2268

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、snprintf 的调用。
 // rea decompile_all
 // name: mnt_new_lock
 // address: 0x11136c

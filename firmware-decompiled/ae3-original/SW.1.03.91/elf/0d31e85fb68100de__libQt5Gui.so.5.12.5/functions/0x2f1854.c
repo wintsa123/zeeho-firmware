@@ -1,3 +1,4 @@
+// 功能：QBrush：比较两个值是否相等。
 // rea decompile_all
 // name: QBrush::operator==
 // address: 0x2f1854

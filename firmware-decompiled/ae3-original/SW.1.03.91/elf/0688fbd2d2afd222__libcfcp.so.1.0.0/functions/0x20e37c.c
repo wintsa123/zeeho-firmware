@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__cxx11::string>::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>
 // address: 0x20e37c

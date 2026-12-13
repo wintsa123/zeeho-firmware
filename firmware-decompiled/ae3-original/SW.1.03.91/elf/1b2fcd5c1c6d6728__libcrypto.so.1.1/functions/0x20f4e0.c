@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_ctrl、ERR_clear_error 的调用。
 // rea decompile_all
 // name: ENGINE_ctrl_cmd_string
 // address: 0x20f4e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_getImageText。
 // rea decompile_all
 // name: qt_getImageText
 // address: 0x1e4e90

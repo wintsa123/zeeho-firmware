@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_conn_rm，不传入参数。
 // rea decompile_all
 // name: att_conn_rm
 // address: 0x236ad0

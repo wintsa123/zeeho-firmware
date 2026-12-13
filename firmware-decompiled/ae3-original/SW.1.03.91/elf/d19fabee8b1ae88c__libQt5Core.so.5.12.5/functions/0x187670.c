@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynamicMetaObject。
 // rea decompile_all
 // name: QObjectData::dynamicMetaObject
 // address: 0x187670

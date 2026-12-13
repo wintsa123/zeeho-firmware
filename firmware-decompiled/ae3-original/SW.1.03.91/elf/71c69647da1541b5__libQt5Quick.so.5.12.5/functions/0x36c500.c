@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 当前索引。
 // rea decompile_all
 // name: QQuickPathView::setCurrentIndex
 // address: 0x36c500

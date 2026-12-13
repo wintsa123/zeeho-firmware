@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_PKEY_cmp_parameters
 // address: 0x224a08

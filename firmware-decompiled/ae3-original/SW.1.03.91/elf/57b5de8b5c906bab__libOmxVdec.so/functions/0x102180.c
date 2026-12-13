@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortGetFormat 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortGetFormat
 // address: 0x102180

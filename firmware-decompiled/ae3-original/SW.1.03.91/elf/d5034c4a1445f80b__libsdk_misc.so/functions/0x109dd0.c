@@ -1,3 +1,4 @@
+// 功能：调用 rtcSetTime 并返回其结果。
 // rea decompile_all
 // name: rtcSetTime
 // address: 0x109dd0

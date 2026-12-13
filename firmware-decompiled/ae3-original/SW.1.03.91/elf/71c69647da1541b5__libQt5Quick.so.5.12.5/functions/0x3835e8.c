@@ -1,3 +1,4 @@
+// 功能：构造 QQuickOpenGLShaderEffectNode 对象。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::QQuickOpenGLShaderEffectNode
 // address: 0x3835e8

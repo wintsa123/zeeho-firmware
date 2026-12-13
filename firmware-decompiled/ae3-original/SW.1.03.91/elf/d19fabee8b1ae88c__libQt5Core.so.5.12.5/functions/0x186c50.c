@@ -1,3 +1,4 @@
+// 功能：将调用转交给 time。
 // rea decompile_all
 // name: QDateTime::time
 // address: 0x186c50

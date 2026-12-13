@@ -1,3 +1,4 @@
+// 功能：ResultIteratorBase：比较两个值是否不同。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::operator!=
 // address: 0x18e410

@@ -1,3 +1,4 @@
+// 功能：发出 PasswordUnlockData 的 isStartUpByPasswordChanged 信号。
 // rea decompile_all
 // name: PasswordUnlockData::isStartUpByPasswordChanged
 // address: 0x6c4708

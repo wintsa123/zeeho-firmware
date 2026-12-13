@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUpgradeInfoFrom4G。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradeInfoFrom4G
 // address: 0x221ae0

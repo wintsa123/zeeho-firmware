@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf_get_system_buid、imux_log 的调用。
 // rea decompile_all
 // name: FUN_001b2c68
 // address: 0x1b2c68

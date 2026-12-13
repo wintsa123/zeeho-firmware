@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickAnimationGroup 的调用。
 // rea decompile_all
 // name: FUN_0032e9d8
 // address: 0x32e9d8

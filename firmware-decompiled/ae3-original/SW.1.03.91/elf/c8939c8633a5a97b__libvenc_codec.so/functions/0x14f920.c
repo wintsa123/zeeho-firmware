@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 H265UpdateSmartFuntion、h265IspUpdateRoi 的调用。
 // rea decompile_all
 // name: h265InitRc
 // address: 0x14f920

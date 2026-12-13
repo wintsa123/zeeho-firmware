@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5f 处的字段。
 // rea decompile_all
 // name: sqlite3_get_autocommit
 // address: 0x116bd0

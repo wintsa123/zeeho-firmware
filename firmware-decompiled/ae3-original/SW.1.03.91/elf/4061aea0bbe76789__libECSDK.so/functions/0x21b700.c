@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 ClipboardPlanText。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendClipboardPlanText
 // address: 0x21b700

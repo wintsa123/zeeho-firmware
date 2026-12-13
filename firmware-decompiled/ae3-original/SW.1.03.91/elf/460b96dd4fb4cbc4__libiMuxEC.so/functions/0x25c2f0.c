@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_write_bio_PKCS8PrivateKey、BIO_snprintf 的调用。
 // rea decompile_all
 // name: PEM_write_bio_PrivateKey
 // address: 0x25c2f0

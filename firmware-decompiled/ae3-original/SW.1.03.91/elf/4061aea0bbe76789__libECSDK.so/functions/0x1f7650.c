@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：检查 PhoneNetwork。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::checkPhoneNetwork
 // address: 0x1f7650

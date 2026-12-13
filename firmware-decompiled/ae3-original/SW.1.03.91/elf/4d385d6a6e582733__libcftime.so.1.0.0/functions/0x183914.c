@@ -1,3 +1,4 @@
+// 功能：析构 TimeHandler 对象。
 // rea decompile_all
 // name: mmi::time::TimeHandler::~TimeHandler
 // address: 0x183914

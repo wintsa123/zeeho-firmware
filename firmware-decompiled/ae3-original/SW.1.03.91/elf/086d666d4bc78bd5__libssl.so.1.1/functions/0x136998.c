@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get0_pubkey、EVP_PKEY_get0_EC_KEY 的调用。
 // rea decompile_all
 // name: FUN_00136998
 // address: 0x136998

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_class_put，不传入参数。
 // rea decompile_all
 // name: rtnl_class_put
 // address: 0x11a660

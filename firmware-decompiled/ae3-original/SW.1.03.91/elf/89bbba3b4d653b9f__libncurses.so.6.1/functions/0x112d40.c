@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_set_no_padding，不传入参数。
 // rea decompile_all
 // name: _nc_set_no_padding
 // address: 0x112d40

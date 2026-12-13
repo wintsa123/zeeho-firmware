@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Draw_Menu，不传入参数。
 // rea decompile_all
 // name: _nc_Draw_Menu
 // address: 0x101f00

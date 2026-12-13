@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：读取 VolumePrivate。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::getVolumePrivate
 // address: 0x16b260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>*,std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>*,std::allocator<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>>
 // address: 0x22fe30

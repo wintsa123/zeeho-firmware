@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enterGeometryNode。
 // rea decompile_all
 // name: QSGNodeUpdater::enterGeometryNode
 // address: 0x205630

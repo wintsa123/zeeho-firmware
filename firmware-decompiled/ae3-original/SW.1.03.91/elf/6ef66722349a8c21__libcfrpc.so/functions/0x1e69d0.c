@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::socket_ops::call_getsockopt<unsigned_int>
 // address: 0x1e69d0

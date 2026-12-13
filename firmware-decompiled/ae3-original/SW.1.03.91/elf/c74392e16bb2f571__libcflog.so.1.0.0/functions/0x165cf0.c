@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setprecision。
 // rea decompile_all
 // name: std::setprecision
 // address: 0x165cf0

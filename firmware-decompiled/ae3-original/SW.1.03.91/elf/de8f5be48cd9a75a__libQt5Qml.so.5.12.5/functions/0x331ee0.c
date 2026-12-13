@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroupJob：更新 CurrentTime。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::updateCurrentTime
 // address: 0x331ee0

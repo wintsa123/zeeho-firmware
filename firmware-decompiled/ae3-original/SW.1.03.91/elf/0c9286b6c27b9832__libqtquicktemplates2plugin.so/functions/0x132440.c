@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::defaultPalette
 // address: 0x132440

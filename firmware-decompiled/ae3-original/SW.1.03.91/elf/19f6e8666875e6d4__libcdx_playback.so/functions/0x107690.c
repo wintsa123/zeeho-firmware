@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompInit 并返回其结果。
 // rea decompile_all
 // name: BaseCompInit
 // address: 0x107690

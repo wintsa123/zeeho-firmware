@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 1。
 // rea decompile_all
 // name: QtPrivate::QSlotObject<void(PowerController::*)(std::__cxx11::string_const&),QtPrivate::List<std::__cxx11::string_const&>,void>::impl
 // address: 0x5fc6a8

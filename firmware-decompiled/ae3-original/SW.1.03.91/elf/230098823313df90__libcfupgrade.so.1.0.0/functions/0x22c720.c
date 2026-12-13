@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,UpgradeStatus>::pair<char_const(&)[4],UpgradeStatus,true>
 // address: 0x22c720

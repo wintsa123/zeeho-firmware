@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alsa_pcm_read 的调用。
 // rea decompile_all
 // name: AudioCapThread::alsa_audio_cap
 // address: 0x1097b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uart_data_destroy_msg，不传入参数。
 // rea decompile_all
 // name: goc_vendor_close
 // address: 0x1a4ab8

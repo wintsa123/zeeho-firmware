@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QGuiApplication::keyboardModifiers
 // address: 0x2061e0

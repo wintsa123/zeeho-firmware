@@ -1,3 +1,4 @@
+// 功能：QQuickCheckBox：检查 StateChanged。
 // rea decompile_all
 // name: QQuickCheckBox::checkStateChanged
 // address: 0x183b30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fsm_16bit_run 的调用。
 // rea decompile_all
 // name: sds_fn_register_service
 // address: 0x4b7eb8

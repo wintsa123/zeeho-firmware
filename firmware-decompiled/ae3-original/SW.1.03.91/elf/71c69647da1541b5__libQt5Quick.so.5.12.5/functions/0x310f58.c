@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::loadResource、QVariant::isNull 的调用。
 // rea decompile_all
 // name: FUN_00310f58
 // address: 0x310f58

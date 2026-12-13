@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_d2i_bio 并返回其结果。
 // rea decompile_all
 // name: d2i_DSA_PUBKEY_bio
 // address: 0x27e6f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_List_Remove，不传入参数。
 // rea decompile_all
 // name: FT_List_Remove
 // address: 0x10c4d0

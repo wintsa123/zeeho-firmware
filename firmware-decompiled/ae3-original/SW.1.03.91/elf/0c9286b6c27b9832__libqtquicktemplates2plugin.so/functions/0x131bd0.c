@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickSpinBox::~QQuickSpinBox。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::~QQuickSpinBox
 // address: 0x131bd0

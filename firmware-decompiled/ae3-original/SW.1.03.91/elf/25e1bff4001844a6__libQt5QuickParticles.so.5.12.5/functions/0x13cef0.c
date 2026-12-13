@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：注册 ParticlePainter。
 // rea decompile_all
 // name: QQuickParticleSystem::registerParticlePainter
 // address: 0x13cef0

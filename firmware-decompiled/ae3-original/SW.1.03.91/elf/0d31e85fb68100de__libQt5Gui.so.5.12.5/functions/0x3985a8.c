@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuaternion::rotatedVector。
 // rea decompile_all
 // name: FUN_003985a8
 // address: 0x3985a8

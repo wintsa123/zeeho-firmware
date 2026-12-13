@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
 // rea decompile_all
 // name: PEM_X509_INFO_read
 // address: 0x23b9e0

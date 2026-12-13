@@ -1,3 +1,4 @@
+// 功能：设置 logcat_to_file_enable。
 // rea decompile_all
 // name: set_logcat_to_file_enable
 // address: 0x239aa0

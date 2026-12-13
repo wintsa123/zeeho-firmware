@@ -1,3 +1,4 @@
+// 功能：调用 FindNewDevicePage::scanDeviceIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0065af40
 // address: 0x65af40

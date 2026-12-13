@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (int)uVar5 分派处理分支。
 // rea decompile_all
 // name: FUN_004931b4
 // address: 0x4931b4

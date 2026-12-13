@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_digest_cached_records，不传入参数。
 // rea decompile_all
 // name: ssl3_digest_cached_records
 // address: 0x195880

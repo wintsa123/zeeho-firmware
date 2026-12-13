@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、del_timer 的调用。
 // rea decompile_all
 // name: sta_info_stop
 // address: 0x104fa8

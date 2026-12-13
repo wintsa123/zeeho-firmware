@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Util_getUserCredentials、snprintf 的调用。
 // rea decompile_all
 // name: Util_checkCredentials
 // address: 0x423d44

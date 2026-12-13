@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qrcodegen_getSize、qrcodegen_getModule 的调用。
 // rea decompile_all
 // name: genQrCodeBmp
 // address: 0x2b0270

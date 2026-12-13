@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindowSystemInterface::handleScreenGeometryChange。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleScreenGeometryChange
 // address: 0x11bf40

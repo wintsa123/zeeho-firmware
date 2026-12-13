@@ -1,3 +1,4 @@
+// 功能：调用 JpegFirstMarkerPlus 并返回其结果。
 // rea decompile_all
 // name: JpegFirstMarkerPlus
 // address: 0x1013e0

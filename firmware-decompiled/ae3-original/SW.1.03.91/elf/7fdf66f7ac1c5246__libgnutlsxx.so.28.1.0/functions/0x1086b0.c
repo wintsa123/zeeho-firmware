@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_db_check_entry。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_db_check_entry
 // address: 0x1086b0

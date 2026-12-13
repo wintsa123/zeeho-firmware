@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wctomb、get_locale_var 的调用。
 // rea decompile_all
 // name: u32cconv
 // address: 0x47e800

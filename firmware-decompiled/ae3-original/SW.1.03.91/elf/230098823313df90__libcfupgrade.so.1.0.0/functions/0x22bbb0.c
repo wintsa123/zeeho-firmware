@@ -1,3 +1,4 @@
+// 功能：构造 PackageFileInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::PackageFileInfo::PackageFileInfo
 // address: 0x22bbb0

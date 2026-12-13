@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_serpent_set_key。
 // rea decompile_all
 // name: nettle_serpent192_set_key
 // address: 0x11d87c

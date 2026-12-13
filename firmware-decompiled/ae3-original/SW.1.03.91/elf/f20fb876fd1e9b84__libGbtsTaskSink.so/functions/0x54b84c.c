@@ -1,3 +1,4 @@
+// 功能：设置 simplePair。
 // rea decompile_all
 // name: set_simplePair
 // address: 0x54b84c

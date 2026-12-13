@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pooled。
 // rea decompile_all
 // name: QQuickTableViewAttached::pooled
 // address: 0x209df0

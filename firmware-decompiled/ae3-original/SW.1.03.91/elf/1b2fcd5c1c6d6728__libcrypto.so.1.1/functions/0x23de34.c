@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0023dd04 并返回其结果。
 // rea decompile_all
 // name: PEM_write_PKCS8PrivateKey_nid
 // address: 0x23de34

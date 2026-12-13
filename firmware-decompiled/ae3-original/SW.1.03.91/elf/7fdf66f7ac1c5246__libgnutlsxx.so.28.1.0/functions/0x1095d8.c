@@ -1,3 +1,4 @@
+// 功能：server_session：设置 db。
 // rea decompile_all
 // name: gnutls::server_session::set_db
 // address: 0x1095d8

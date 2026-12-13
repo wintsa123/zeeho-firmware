@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_log_debugsxp。
 // rea decompile_all
 // name: FUN_0010df58
 // address: 0x10df58

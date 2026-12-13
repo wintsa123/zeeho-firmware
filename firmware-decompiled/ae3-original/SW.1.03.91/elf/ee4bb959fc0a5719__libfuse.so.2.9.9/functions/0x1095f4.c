@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fuse_fs_read。
 // rea decompile_all
 // name: FUN_001095f4
 // address: 0x1095f4

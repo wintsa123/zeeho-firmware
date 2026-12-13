@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgMpRegisterCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgMpRegisterCfmSer
 // address: 0x426e54

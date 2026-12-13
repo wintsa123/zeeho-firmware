@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::audio::Mp3PlayerHandler>::shared_ptr<std::allocator<mmi::audio::Mp3PlayerHandler>,mmi::audio::Mp3Player*>
 // address: 0x1b2250

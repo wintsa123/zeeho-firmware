@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hsvHue。
 // rea decompile_all
 // name: QColor::hsvHue
 // address: 0x1e8af0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_RegisterFixedCidReq、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: sm_init
 // address: 0x4d4070

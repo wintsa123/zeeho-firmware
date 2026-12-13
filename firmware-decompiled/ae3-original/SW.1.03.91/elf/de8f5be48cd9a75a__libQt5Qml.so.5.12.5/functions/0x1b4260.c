@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableInVersion。
 // rea decompile_all
 // name: QQmlType::availableInVersion
 // address: 0x1b4260

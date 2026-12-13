@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc、_nettle_pkcs1_signature_prefix 的调用。
 // rea decompile_all
 // name: nettle_pkcs1_rsa_digest_encode
 // address: 0x10a950

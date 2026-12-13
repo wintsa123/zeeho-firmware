@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_handlerDestroyed。
 // rea decompile_all
 // name: QAbstractTextDocumentLayoutPrivate::_q_handlerDestroyed
 // address: 0x1df9b0

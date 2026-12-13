@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x68 处的字段。
 // rea decompile_all
 // name: pixman_image_get_component_alpha
 // address: 0x13963c

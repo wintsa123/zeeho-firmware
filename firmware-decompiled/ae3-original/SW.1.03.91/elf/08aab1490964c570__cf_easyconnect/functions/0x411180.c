@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“Failed to get fb info for resolution check”。
 // rea decompile_all
 // name: FUN_00411180
 // address: 0x411180

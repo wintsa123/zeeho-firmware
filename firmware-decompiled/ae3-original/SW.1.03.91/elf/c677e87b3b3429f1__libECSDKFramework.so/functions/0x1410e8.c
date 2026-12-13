@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 CarHardwarePermissionStateChanged 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onCarHardwarePermissionStateChanged
 // address: 0x1410e8

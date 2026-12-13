@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus、vector 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::upgradeComponent
 // address: 0x2937b0

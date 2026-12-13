@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __android_log_print、__errno_location 的调用。
 // rea decompile_all
 // name: initialwaterMark
 // address: 0x122658

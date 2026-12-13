@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStroker::joinPoints。
 // rea decompile_all
 // name: FUN_00364e40
 // address: 0x364e40

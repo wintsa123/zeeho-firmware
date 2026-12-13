@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_exit。
 // rea decompile_all
 // name: FUN_00107eb0
 // address: 0x107eb0

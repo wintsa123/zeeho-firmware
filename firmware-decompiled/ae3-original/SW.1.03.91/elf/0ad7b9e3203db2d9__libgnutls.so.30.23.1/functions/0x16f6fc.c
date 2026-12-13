@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_verify_peers。
 // rea decompile_all
 // name: gnutls_certificate_verify_peers2
 // address: 0x16f6fc

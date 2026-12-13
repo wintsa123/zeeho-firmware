@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：停止 ContinuousPicture。
 // rea decompile_all
 // name: android::V4L2CameraDevice::stopContinuousPicture
 // address: 0x11d940

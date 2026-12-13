@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_put_error。
 // rea decompile_all
 // name: ERR_put_error
 // address: 0x1994d0

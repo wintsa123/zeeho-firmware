@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003bc06c。
 // rea decompile_all
 // name: QOpenGLTexture::maximumMipLevels
 // address: 0x3b828c

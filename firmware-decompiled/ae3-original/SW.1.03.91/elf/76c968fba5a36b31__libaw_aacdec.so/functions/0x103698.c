@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AACFindSyncWord_before_LATM、AACFindSyncWord_before 的调用。
 // rea decompile_all
 // name: GetBeforeFrame
 // address: 0x103698

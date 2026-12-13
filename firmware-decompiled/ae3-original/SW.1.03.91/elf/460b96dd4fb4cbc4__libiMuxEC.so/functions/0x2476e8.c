@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_block_size
 // address: 0x2476e8

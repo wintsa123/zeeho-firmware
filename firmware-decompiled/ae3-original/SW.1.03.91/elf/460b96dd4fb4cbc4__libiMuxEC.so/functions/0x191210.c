@@ -1,3 +1,4 @@
+// 功能：调用 SHA1_Update 并返回其结果。
 // rea decompile_all
 // name: SHA1_Update
 // address: 0x191210

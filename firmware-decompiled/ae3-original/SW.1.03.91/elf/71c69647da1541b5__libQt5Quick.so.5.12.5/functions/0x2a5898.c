@@ -1,3 +1,4 @@
+// 功能：QSGCompressedTexture：检查是否具有 Mipmaps。
 // rea decompile_all
 // name: QSGCompressedTexture::hasMipmaps
 // address: 0x2a5898

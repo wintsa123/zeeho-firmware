@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::append、std::__cxx11::string::push_back 的调用。
 // rea decompile_all
 // name: pcrecpp::RE::Rewrite
 // address: 0x104074

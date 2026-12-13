@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aboutToClose、QIODevicePrivate::setReadChannelCount 的调用。
 // rea decompile_all
 // name: QIODevice::close
 // address: 0x260408

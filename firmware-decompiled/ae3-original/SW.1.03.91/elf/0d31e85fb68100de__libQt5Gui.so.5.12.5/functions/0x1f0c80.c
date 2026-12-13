@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAccessibleCache::instance、QAccessibleCache::interfaceForId 的调用。
 // rea decompile_all
 // name: QAccessible::accessibleInterface
 // address: 0x1f0c80

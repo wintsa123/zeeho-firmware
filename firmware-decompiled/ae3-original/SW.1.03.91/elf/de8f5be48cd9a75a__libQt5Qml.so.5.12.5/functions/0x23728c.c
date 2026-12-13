@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d5fb8、FUN_002235c4。
 // rea decompile_all
 // name: QV4::Object::defineReadonlyProperty
 // address: 0x23728c

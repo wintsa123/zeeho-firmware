@@ -1,3 +1,4 @@
+// 功能：将调用转交给 marginChanged。
 // rea decompile_all
 // name: QQuickPointerHandler::marginChanged
 // address: 0x211250

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、TokenPos::ParseNode 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ParseElem
 // address: 0x315398

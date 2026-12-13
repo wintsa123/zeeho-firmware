@@ -1,3 +1,4 @@
+// 功能：调用 X509_load_crl_file 并返回其结果。
 // rea decompile_all
 // name: X509_load_crl_file
 // address: 0x193260

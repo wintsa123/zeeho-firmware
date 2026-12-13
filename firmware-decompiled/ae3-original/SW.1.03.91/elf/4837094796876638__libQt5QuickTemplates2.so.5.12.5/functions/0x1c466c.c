@@ -1,3 +1,4 @@
+// 功能：析构 QQuickSlider 对象。
 // rea decompile_all
 // name: QQuickSlider::~QQuickSlider
 // address: 0x1c466c

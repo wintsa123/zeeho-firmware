@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unquant_energy_finalise，不传入参数。
 // rea decompile_all
 // name: unquant_energy_finalise
 // address: 0x1064a0

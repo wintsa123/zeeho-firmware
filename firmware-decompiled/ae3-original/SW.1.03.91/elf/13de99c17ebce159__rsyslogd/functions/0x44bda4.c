@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llInit。
 // rea decompile_all
 // name: modInitIminternal
 // address: 0x44bda4

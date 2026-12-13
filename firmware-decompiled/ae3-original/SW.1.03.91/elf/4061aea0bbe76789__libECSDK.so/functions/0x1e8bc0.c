@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _txnal_logic_error_get_msg。
 // rea decompile_all
 // name: _txnal_logic_error_get_msg
 // address: 0x1e8bc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_session_set_verify_function 的调用。
 // rea decompile_all
 // name: gnutls_session_set_verify_cert2
 // address: 0x16e340

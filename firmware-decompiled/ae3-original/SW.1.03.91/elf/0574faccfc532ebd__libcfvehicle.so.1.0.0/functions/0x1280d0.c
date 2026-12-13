@@ -1,3 +1,4 @@
+// 功能：析构 VehicleInfoCPListener 对象。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoCPListener::~VehicleInfoCPListener
 // address: 0x1280d0

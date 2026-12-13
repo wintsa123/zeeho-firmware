@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseTimerId。
 // rea decompile_all
 // name: QAbstractEventDispatcherPrivate::releaseTimerId
 // address: 0x185900

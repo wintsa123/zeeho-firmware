@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 is24HourFormatChanged 信号。
 // rea decompile_all
 // name: SettingData::is24HourFormatChanged
 // address: 0x6c56b8

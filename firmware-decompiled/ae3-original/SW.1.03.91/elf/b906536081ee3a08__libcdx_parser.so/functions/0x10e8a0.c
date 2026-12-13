@@ -1,3 +1,4 @@
+// 功能：调用 CdxMovSeek 并返回其结果。
 // rea decompile_all
 // name: CdxMovSeek
 // address: 0x10e8a0

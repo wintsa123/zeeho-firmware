@@ -1,3 +1,4 @@
+// 功能：QQuickItem：更新 Polish。
 // rea decompile_all
 // name: QQuickItem::updatePolish
 // address: 0x213850

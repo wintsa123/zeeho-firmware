@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeChangedBatchRoot。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeChangedBatchRoot
 // address: 0x213800

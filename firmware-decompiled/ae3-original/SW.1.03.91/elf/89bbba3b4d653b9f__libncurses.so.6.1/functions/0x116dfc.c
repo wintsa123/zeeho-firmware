@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wdelch。
 // rea decompile_all
 // name: delch
 // address: 0x116dfc

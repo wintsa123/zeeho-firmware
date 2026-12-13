@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_get_policy。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_get_policy
 // address: 0x403140

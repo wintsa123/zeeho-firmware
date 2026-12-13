@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sh_unset_nodelay_mode，不传入参数。
 // rea decompile_all
 // name: sh_unset_nodelay_mode
 // address: 0x116950

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcre_exec 的调用。
 // rea decompile_all
 // name: FUN_0040657c
 // address: 0x40657c

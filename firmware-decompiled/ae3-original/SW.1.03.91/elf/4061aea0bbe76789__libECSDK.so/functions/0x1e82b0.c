@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IncrementLabelSuffix，不传入参数。
 // rea decompile_all
 // name: IncrementLabelSuffix
 // address: 0x1e82b0

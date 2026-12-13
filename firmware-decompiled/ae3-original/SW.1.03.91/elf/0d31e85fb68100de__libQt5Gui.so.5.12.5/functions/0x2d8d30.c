@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002e0824。
 // rea decompile_all
 // name: QCss::Parser::until
 // address: 0x2d8d30

@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_004b1070。
 // rea decompile_all
 // name: unfreeze_jobs_list
 // address: 0x43d998

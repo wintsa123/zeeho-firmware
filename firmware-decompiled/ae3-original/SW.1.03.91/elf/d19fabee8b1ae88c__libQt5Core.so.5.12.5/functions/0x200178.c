@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001945ac、FUN_001ff7c4。
 // rea decompile_all
 // name: QString::normalized
 // address: 0x200178

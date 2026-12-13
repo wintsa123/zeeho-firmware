@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
 // rea decompile_all
 // name: ERR_get_err_state_table
 // address: 0x23ead8

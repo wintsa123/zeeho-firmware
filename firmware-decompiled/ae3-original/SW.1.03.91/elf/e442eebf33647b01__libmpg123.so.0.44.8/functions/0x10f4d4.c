@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_resize_string、memcpy 的调用。
 // rea decompile_all
 // name: mpg123_copy_string
 // address: 0x10f4d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrHciVendorSpecificEventIndSerFree
 // address: 0x51f6d8

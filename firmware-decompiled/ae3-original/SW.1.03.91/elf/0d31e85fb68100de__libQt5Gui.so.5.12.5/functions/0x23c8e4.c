@@ -1,3 +1,4 @@
+// 功能：QImage：设置 文本。
 // rea decompile_all
 // name: QImage::setText
 // address: 0x23c8e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exist_daemon、kill 的调用。
 // rea decompile_all
 // name: do_wakeupcall
 // address: 0x416034

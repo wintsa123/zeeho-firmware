@@ -1,3 +1,4 @@
+// 功能：发出 QFileSystemWatcher 的 directoryChanged 信号。
 // rea decompile_all
 // name: QFileSystemWatcher::directoryChanged
 // address: 0x27c658

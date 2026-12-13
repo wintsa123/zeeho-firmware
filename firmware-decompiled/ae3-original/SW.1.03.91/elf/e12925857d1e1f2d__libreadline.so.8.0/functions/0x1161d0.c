@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_overwrite_rubout，不传入参数。
 // rea decompile_all
 // name: _rl_overwrite_rubout
 // address: 0x1161d0

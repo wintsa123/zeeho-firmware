@@ -1,3 +1,4 @@
+// 功能：查找子串。
 // rea decompile_all
 // name: strstr
 // address: 0x1792a0

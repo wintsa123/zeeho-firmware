@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_cmp 并返回其结果。
 // rea decompile_all
 // name: OBJ_cmp
 // address: 0x198a50

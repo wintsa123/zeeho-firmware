@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_ct_set_use，不传入参数。
 // rea decompile_all
 // name: nfnl_ct_set_use
 // address: 0x107f10

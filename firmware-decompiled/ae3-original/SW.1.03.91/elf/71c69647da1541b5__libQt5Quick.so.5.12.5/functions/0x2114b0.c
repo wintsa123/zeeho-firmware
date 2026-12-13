@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocumentLayout::tableBoundingRect。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocumentLayout::tableBoundingRect
 // address: 0x2114b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 firstCppMetaObject。
 // rea decompile_all
 // name: QQmlPropertyCache::firstCppMetaObject
 // address: 0x1acdb0

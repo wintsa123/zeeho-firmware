@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>>::_M_ptr
 // address: 0x2146e0

@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointHandler：设置 PointId。
 // rea decompile_all
 // name: QQuickSinglePointHandler::setPointId
 // address: 0x2152a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportedSampleCounts，不传入参数。
 // rea decompile_all
 // name: QVulkanWindow::supportedSampleCounts
 // address: 0x1ec070

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hsvSaturationF 的调用。
 // rea decompile_all
 // name: QColor::saturationF
 // address: 0x2f4e6c

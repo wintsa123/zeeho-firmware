@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::isExposed。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::isExposed
 // address: 0x1175f0

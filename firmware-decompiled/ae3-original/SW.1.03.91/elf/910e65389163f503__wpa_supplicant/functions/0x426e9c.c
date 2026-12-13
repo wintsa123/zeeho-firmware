@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *puVar11 分派处理分支。
 // rea decompile_all
 // name: FUN_00426e9c
 // address: 0x426e9c

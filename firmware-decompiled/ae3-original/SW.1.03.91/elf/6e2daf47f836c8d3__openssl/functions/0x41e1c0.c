@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSSL_STORE_INFO_get_type。
 // rea decompile_all
 // name: <EXTERNAL>::OSSL_STORE_INFO_get_type
 // address: 0x41e1c0

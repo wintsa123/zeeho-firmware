@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelExclusiveGrabImpl。
 // rea decompile_all
 // name: QQuickEventPoint::cancelExclusiveGrabImpl
 // address: 0x204520

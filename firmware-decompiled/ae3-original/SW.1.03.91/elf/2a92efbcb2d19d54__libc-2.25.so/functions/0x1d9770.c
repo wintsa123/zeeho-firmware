@@ -1,3 +1,4 @@
+// 功能：处理栈检查失败。
 // rea decompile_all
 // name: __stack_chk_fail
 // address: 0x1d9770

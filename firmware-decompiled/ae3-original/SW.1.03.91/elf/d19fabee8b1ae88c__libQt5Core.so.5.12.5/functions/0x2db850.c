@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 ParameterNames。
 // rea decompile_all
 // name: QMetaMethodBuilder::setParameterNames
 // address: 0x2db850

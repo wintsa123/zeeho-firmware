@@ -1,3 +1,4 @@
+// 功能：调用 RSA_PKCS1_SSLeay 并返回其结果。
 // rea decompile_all
 // name: RSA_PKCS1_SSLeay
 // address: 0x192930

@@ -1,3 +1,4 @@
+// 功能：判断是否为 syncok。
 // rea decompile_all
 // name: is_syncok
 // address: 0x1180a8

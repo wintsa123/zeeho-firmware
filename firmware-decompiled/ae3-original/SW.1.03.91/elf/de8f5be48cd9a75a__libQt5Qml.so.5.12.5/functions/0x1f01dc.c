@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001df704。
 // rea decompile_all
 // name: QmlIR::IRBuilder::accept
 // address: 0x1f01dc

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Engine。
 // rea decompile_all
 // name: QPainter::paintEngine
 // address: 0x1ebcd0

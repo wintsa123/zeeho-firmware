@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 DetailedText。
 // rea decompile_all
 // name: QMessageDialogOptions::setDetailedText
 // address: 0x22a044

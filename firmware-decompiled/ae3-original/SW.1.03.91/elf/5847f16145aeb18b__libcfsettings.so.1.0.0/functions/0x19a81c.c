@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 CustomKey1。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setCustomKey1
 // address: 0x19a81c

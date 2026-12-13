@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>,false,false>::operator->
 // address: 0x2114d8

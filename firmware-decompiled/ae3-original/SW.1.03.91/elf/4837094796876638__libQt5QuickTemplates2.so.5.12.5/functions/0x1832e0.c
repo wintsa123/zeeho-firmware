@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::bottomPadding。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::bottomPadding
 // address: 0x1832e0

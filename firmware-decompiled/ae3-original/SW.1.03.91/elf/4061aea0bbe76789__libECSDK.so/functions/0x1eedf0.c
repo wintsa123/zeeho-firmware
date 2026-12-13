@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sendfailmsg。
 // rea decompile_all
 // name: sendfailmsg
 // address: 0x1eedf0

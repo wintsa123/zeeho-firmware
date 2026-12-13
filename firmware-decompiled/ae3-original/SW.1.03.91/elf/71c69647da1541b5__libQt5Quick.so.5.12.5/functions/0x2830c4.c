@@ -1,3 +1,4 @@
+// 功能：QSGDefaultDistanceFieldGlyphCache：创建 FullSizeTextures。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::createFullSizeTextures
 // address: 0x2830c4

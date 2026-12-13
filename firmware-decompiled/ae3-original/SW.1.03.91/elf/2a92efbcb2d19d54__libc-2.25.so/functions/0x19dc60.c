@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发起系统调用或异常请求、触发软件断点的操作。
 // rea decompile_all
 // name: _Exit
 // address: 0x19dc60

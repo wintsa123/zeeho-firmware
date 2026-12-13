@@ -1,3 +1,4 @@
+// 功能：调用 IniParserInit 并返回其结果。
 // rea decompile_all
 // name: IniParserInit
 // address: 0x101bd0

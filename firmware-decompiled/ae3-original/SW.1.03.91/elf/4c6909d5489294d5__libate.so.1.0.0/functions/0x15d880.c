@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::mmi_error_t)>::function<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2},void,void>
 // address: 0x15d880

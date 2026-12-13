@@ -1,3 +1,4 @@
+// 功能：构造 QApplicationStateChangeEvent 对象。
 // rea decompile_all
 // name: QApplicationStateChangeEvent::QApplicationStateChangeEvent
 // address: 0x2195a4

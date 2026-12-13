@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPropertyAnimation::updateState。
 // rea decompile_all
 // name: FUN_0019574c
 // address: 0x19574c

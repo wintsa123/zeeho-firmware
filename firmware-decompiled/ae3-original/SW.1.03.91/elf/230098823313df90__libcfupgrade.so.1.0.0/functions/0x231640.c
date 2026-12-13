@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_const_iterator 对象。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::_Rb_tree_const_iterator
 // address: 0x231640

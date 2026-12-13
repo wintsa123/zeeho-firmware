@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_ltime_cfg_alloc、memcpy 的调用。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_clone
 // address: 0x1081c0

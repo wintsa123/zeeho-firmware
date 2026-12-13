@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0019c258，不传入参数。
 // rea decompile_all
 // name: std::wstreambuf::pbackfail
 // address: 0x23d8a0

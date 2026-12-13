@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>,true>>>::_M_allocate_node<std::__cxx11::string_const&,mmi::upgrade::UpgradeExecutor::BigModuleAggregate&>
 // address: 0x21d260

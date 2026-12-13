@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 WindowStateChanged。
 // rea decompile_all
 // name: QWindowSystemInterface::handleWindowStateChanged<QWindowSystemInterface::AsynchronousDelivery>
 // address: 0x1fb3f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_0060fb30
 // address: 0x60fb30

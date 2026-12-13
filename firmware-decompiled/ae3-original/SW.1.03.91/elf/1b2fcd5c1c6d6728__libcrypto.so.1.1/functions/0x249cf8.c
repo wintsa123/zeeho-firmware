@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00249b6c。
 // rea decompile_all
 // name: RAND_DRBG_secure_new
 // address: 0x249cf8

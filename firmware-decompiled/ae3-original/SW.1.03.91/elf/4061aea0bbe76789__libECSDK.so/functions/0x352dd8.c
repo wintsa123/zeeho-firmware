@@ -1,3 +1,4 @@
+// 功能：析构 Catalogs 对象。
 // rea decompile_all
 // name: std::Catalogs::~Catalogs
 // address: 0x352dd8

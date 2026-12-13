@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_get_length_ber。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_get_length_ber
 // address: 0x1302a0

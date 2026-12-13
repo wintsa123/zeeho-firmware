@@ -1,3 +1,4 @@
+// 功能：QQuickToolTipAttached：设置 文本。
 // rea decompile_all
 // name: QQuickToolTipAttached::setText
 // address: 0x1d73b8

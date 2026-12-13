@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inheritPalette。
 // rea decompile_all
 // name: QQuickControlPrivate::inheritPalette
 // address: 0x1811c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264CongigureWeightTableRegisters。
 // rea decompile_all
 // name: H264CongigureWeightTableRegisters
 // address: 0x103e00

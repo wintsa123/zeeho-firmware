@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_get_dynlock_value 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_get_dynlock_value
 // address: 0x194eb0

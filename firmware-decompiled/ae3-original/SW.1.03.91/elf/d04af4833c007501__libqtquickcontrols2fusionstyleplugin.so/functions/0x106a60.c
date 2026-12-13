@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTheme::setPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTheme::setPalette
 // address: 0x106a60

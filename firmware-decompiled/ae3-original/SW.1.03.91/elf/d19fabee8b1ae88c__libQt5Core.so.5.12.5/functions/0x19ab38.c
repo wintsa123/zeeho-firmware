@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroup：更新 Direction。
 // rea decompile_all
 // name: QParallelAnimationGroup::updateDirection
 // address: 0x19ab38

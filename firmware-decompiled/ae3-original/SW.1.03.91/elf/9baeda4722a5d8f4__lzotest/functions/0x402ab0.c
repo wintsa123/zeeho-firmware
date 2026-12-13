@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo1y_999_compress_dict。
 // rea decompile_all
 // name: <EXTERNAL>::lzo1y_999_compress_dict
 // address: 0x402ab0

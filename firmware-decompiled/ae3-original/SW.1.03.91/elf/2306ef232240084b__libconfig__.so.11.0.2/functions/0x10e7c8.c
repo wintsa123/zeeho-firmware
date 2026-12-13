@@ -1,3 +1,4 @@
+// 功能：构造 SettingTypeException 对象。
 // rea decompile_all
 // name: libconfig::SettingTypeException::SettingTypeException
 // address: 0x10e7c8

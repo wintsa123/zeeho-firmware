@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ratelimitDestruct 的调用。
 // rea decompile_all
 // name: tcpsrvDestruct
 // address: 0x102c98

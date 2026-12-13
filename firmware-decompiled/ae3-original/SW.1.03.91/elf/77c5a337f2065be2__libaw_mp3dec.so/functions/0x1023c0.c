@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VBRFseek，不传入参数。
 // rea decompile_all
 // name: VBRFseek
 // address: 0x1023c0

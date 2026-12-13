@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_map_allocator、deallocate 的调用。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_deallocate_map
 // address: 0x110668

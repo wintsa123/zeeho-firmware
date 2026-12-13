@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 clnt_perror。
 // rea decompile_all
 // name: <EXTERNAL>::clnt_perror
 // address: 0x103c30

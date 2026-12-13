@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_crlf、_rl_move_vert 的调用。
 // rea decompile_all
 // name: _rl_redisplay_after_sigwinch
 // address: 0x12ba68

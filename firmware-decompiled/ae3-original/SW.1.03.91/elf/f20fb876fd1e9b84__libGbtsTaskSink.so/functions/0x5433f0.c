@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_ParseWithOpts。
 // rea decompile_all
 // name: cJSON_Parse
 // address: 0x5433f0

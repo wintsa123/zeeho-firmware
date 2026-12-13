@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<Json::Value::CZString_const,Json::Value>::pair
 // address: 0x10fba0

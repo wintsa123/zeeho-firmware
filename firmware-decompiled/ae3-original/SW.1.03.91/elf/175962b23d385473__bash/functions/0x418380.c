@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iswupper。
 // rea decompile_all
 // name: <EXTERNAL>::iswupper
 // address: 0x418380

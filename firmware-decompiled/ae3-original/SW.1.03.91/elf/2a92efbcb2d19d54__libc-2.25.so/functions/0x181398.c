@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0018c250。
 // rea decompile_all
 // name: mbsrtowcs
 // address: 0x181398

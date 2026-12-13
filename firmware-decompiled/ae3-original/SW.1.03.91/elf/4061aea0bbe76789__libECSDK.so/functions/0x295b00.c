@@ -1,3 +1,4 @@
+// 功能：调用 fprintf 向文件流写入格式化内容；调用 fflush 刷新流缓冲区。
 // rea decompile_all
 // name: mDNSPlatformWriteDebugMsg
 // address: 0x295b00

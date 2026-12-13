@@ -1,3 +1,4 @@
+// 功能：将调用转交给 released。
 // rea decompile_all
 // name: QQuickMouseArea::released
 // address: 0x210cc0

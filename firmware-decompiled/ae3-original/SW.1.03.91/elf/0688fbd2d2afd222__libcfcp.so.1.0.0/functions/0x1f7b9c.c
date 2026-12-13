@@ -1,3 +1,4 @@
+// 功能：CpChannelMessageHandler：处理 ChannelWriteError 事件。
 // rea decompile_all
 // name: mmi::cp::CpChannelMessageHandler::onChannelWriteError
 // address: 0x1f7b9c

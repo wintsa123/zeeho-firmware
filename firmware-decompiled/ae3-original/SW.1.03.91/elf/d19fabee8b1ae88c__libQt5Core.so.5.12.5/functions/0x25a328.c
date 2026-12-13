@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevicePrivate::QIODevicePrivate 的调用。
 // rea decompile_all
 // name: FUN_0025a328
 // address: 0x25a328

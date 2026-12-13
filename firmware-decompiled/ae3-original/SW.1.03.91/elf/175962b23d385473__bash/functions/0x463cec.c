@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_error、top_level_cleanup 的调用。
 // rea decompile_all
 // name: no_args
 // address: 0x463cec

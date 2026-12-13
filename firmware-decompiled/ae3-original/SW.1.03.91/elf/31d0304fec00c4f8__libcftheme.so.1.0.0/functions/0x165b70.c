@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<UpgradeFailedCode,std::pair<UpgradeFailedCode_const,std::__cxx11::string>,std::_Select1st<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::_M_drop_node
 // address: 0x165b70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDialogButtonBox::geometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDialogButtonBox::geometryChanged
 // address: 0x130bf0

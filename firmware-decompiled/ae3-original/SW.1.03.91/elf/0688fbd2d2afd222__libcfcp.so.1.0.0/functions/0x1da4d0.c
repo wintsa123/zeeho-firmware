@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>,false,false>::operator->
 // address: 0x1da4d0

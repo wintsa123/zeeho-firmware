@@ -1,3 +1,4 @@
+// 功能：构造 BtMacListener 对象。
 // rea decompile_all
 // name: mmi::ate::BtMacListener::BtMacListener
 // address: 0x16b7b4

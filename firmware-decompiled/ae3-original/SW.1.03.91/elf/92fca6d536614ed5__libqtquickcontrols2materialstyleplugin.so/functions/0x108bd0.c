@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::createImageNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::createImageNode
 // address: 0x108bd0

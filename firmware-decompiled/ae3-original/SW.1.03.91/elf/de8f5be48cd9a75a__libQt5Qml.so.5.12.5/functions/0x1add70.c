@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completeCreate。
 // rea decompile_all
 // name: QQmlComponentPrivate::completeCreate
 // address: 0x1add70

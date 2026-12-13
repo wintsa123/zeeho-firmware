@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、_gnutls_prf_raw 的调用。
 // rea decompile_all
 // name: FUN_0013c628
 // address: 0x13c628

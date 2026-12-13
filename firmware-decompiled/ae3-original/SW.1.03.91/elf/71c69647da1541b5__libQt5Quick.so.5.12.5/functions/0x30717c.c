@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 Padding。
 // rea decompile_all
 // name: QQuickTextInput::resetPadding
 // address: 0x30717c

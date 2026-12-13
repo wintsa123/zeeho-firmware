@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::array<unsigned_char,4096ul>>>::construct<std::array<unsigned_char,4096ul>>
 // address: 0x2255c0

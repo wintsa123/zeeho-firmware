@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonObject::toVariantMap。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonObject::toVariantMap
 // address: 0x11d1d0

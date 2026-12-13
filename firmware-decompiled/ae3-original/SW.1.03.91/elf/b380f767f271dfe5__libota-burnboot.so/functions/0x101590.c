@@ -1,3 +1,4 @@
+// 功能：检查 Boot0Sum。
 // rea decompile_all
 // name: checkBoot0Sum
 // address: 0x101590

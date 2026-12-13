@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ossl_safe_getenv、lh_retrieve 的调用。
 // rea decompile_all
 // name: _CONF_get_string
 // address: 0x275668

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 weight_a、syn_filt 的调用。
 // rea decompile_all
 // name: exc_filter
 // address: 0x1077f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count，不传入参数。
 // rea decompile_all
 // name: QString::count
 // address: 0x188430

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_socket_get_fd。
 // rea decompile_all
 // name: <EXTERNAL>::nl_socket_get_fd
 // address: 0x404a60

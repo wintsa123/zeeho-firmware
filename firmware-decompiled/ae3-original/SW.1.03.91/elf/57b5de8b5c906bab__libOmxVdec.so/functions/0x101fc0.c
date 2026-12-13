@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OmxDestroyThread。
 // rea decompile_all
 // name: OmxDestroyThread
 // address: 0x101fc0

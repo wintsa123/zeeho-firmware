@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 IncubationController。
 // rea decompile_all
 // name: QQmlEngine::setIncubationController
 // address: 0x2d1d2c

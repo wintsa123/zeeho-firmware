@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::property、QVariant::toReal 的调用。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_onViewContentYChanged
 // address: 0x1d89b4

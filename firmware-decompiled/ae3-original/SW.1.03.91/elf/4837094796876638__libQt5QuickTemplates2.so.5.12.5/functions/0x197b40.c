@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 DisplayText。
 // rea decompile_all
 // name: QQuickComboBox::setDisplayText
 // address: 0x197b40

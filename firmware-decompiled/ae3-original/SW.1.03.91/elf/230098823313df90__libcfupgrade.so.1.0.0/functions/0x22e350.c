@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>::function<std::__future_base::_State_baseV2::_Setter<bool,bool&&>,void,void>
 // address: 0x22e350

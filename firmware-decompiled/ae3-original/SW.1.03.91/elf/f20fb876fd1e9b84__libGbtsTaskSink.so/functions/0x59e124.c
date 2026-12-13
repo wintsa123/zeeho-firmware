@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_decode，不传入参数。
 // rea decompile_all
 // name: sbc_parse
 // address: 0x59e124

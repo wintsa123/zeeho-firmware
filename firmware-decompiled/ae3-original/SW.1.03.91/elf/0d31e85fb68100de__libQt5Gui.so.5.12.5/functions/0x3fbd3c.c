@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_003fbd3c
 // address: 0x3fbd3c

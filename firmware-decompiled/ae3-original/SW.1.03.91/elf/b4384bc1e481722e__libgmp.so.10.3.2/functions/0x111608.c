@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_aorsmul_1，不传入参数。
 // rea decompile_all
 // name: __gmpz_submul_ui
 // address: 0x111608

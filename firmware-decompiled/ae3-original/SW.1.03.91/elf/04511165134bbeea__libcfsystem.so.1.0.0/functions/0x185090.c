@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::system::VcdmInternalModuleEnum&&>::_Tuple_impl<mmi::system::VcdmInternalModuleEnum>
 // address: 0x185090

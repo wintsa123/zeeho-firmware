@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 focusPolicyChanged 信号。
 // rea decompile_all
 // name: QQuickControl::focusPolicyChanged
 // address: 0x1dbb34

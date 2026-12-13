@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::texture
 // address: 0x39da80

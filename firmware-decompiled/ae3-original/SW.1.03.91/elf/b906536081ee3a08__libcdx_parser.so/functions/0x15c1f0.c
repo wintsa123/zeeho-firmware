@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxBitReaderNumBitsLeft、CdxBitReaderSkipBits 的调用。
 // rea decompile_all
 // name: CdxBitReaderSkipBitsSafe
 // address: 0x15c1f0

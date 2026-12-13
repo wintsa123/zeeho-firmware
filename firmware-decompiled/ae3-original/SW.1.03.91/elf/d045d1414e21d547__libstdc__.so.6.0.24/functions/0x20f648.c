@@ -1,3 +1,4 @@
+// 功能：wfilebuf：判断是否为 open。
 // rea decompile_all
 // name: std::wfilebuf::is_open
 // address: 0x20f648

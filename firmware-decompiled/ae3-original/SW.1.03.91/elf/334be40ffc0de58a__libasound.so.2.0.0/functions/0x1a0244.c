@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_alloc_named_queue。
 // rea decompile_all
 // name: snd_seq_alloc_queue
 // address: 0x1a0244

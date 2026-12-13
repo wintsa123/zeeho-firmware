@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattPrivateUnregisterReq 消息。
 // rea decompile_all
 // name: CsrBtGattPrivateUnregisterReqSer
 // address: 0x46aafc

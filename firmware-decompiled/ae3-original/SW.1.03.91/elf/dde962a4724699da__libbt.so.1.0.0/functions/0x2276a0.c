@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::bt::MusicInfo,false,false>::_M_construct<mmi::bt::MusicInfo_const&>
 // address: 0x2276a0

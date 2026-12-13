@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsConfigureTriggerRegister。
 // rea decompile_all
 // name: AvsConfigureTriggerRegister
 // address: 0x102540

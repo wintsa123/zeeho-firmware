@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_dh_get_pubkey。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_dh_get_pubkey
 // address: 0x108c90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clnt_sperrno、strerror_r 的调用。
 // rea decompile_all
 // name: clnt_sperror
 // address: 0x1f2478

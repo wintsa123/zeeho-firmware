@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidated。
 // rea decompile_all
 // name: QSGRenderContext::invalidated
 // address: 0x210be0

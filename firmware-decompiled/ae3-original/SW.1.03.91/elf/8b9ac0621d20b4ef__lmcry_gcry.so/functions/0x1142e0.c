@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getNumberDigits，不传入参数。
 // rea decompile_all
 // name: getNumberDigits
 // address: 0x1142e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、pthread_cond_wait 的调用。
 // rea decompile_all
 // name: dbgCondWait
 // address: 0x12a9c4

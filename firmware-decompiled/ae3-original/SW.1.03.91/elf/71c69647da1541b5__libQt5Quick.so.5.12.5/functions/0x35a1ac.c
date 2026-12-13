@@ -1,3 +1,4 @@
+// 功能：发出 QQuickViewSection 的 labelPositioningChanged 信号。
 // rea decompile_all
 // name: QQuickViewSection::labelPositioningChanged
 // address: 0x35a1ac

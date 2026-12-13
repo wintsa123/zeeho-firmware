@@ -1,3 +1,4 @@
+// 功能：QPixmapIconEngine：添加 Pixmap。
 // rea decompile_all
 // name: QPixmapIconEngine::addPixmap
 // address: 0x259ae0

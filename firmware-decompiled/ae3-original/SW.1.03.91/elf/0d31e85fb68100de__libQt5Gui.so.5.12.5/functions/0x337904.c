@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Brush。
 // rea decompile_all
 // name: QPainter::setBrush
 // address: 0x337904

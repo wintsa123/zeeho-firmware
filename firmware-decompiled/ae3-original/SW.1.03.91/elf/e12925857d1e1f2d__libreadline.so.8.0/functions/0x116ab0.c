@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_display_match_list，不传入参数。
 // rea decompile_all
 // name: rl_display_match_list
 // address: 0x116ab0

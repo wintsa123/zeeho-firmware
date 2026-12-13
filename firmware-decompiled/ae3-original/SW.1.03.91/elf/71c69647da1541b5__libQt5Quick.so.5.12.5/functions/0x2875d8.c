@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldTextMaterial：设置 颜色。
 // rea decompile_all
 // name: QSGDistanceFieldTextMaterial::setColor
 // address: 0x2875d8

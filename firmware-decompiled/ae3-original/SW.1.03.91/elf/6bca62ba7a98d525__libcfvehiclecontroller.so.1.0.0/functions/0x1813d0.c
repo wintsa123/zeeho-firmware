@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Message::setWhat。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Message::setWhat
 // address: 0x1813d0

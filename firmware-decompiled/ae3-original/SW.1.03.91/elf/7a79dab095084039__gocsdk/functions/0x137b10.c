@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_hfp_connected、hfp_get_connection_addr_by_index 的调用。
 // rea decompile_all
 // name: FUN_00137b10
 // address: 0x137b10

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentLayout：处理定时器事件。
 // rea decompile_all
 // name: QTextDocumentLayout::timerEvent
 // address: 0x2bbc70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Stream_OpenGzip，不传入参数。
 // rea decompile_all
 // name: FT_Stream_OpenGzip
 // address: 0x10bdb0

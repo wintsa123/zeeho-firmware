@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_verify 并返回其结果。
 // rea decompile_all
 // name: X509_REQ_verify
 // address: 0x27e2c0

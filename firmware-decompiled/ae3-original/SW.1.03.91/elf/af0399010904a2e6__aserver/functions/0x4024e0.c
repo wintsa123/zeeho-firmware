@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _snd_pcm_poll_descriptor。
 // rea decompile_all
 // name: <EXTERNAL>::_snd_pcm_poll_descriptor
 // address: 0x4024e0

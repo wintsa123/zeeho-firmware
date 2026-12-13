@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_004a2988。
 // rea decompile_all
 // name: State_dirty
 // address: 0x421a6c

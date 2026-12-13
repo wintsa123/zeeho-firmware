@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_optstr_next_option、strchr 的调用。
 // rea decompile_all
 // name: mnt_optstr_get_options
 // address: 0x113010

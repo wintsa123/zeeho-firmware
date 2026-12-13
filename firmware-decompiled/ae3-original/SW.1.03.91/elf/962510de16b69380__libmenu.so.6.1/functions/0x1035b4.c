@@ -1,3 +1,4 @@
+// 功能：设置 menu_term。
 // rea decompile_all
 // name: set_menu_term
 // address: 0x1035b4

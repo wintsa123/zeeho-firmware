@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_tolower_loc 的调用。
 // rea decompile_all
 // name: FUN_0053c3d8
 // address: 0x53c3d8

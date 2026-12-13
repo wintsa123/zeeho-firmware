@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004b0ff0 的操作。
 // rea decompile_all
 // name: wait_sigint_cleanup
 // address: 0x43a9d4

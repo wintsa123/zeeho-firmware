@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::invoke。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::invoke
 // address: 0x1edcf0

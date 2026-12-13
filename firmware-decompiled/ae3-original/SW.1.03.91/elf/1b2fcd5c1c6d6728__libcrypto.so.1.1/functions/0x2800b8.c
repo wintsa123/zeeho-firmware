@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509_NAME 的调用。
 // rea decompile_all
 // name: X509_NAME_get0_der
 // address: 0x2800b8

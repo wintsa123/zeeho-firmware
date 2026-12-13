@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::parentItem、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: FUN_001112c4
 // address: 0x1112c4

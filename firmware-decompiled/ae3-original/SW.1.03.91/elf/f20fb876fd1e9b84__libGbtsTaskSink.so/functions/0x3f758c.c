@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_read_rssi 的调用。
 // rea decompile_all
 // name: CsrBtCmReadRssiReqHandler
 // address: 0x3f758c

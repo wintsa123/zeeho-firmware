@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：设置 FragmentShader。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::setFragmentShader
 // address: 0x38118c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 echo_sp。
 // rea decompile_all
 // name: echo
 // address: 0x116a18

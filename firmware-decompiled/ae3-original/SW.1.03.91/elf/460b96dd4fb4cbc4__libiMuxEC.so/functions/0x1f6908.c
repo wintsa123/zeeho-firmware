@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cipher_get_cert_index、ERR_put_error 的调用。
 // rea decompile_all
 // name: ssl_get_server_cert_serverinfo
 // address: 0x1f6908

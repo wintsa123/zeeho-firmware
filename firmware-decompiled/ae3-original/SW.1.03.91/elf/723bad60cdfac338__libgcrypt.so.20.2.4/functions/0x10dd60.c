@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_set_outofcore_handler。
 // rea decompile_all
 // name: FUN_0010dd60
 // address: 0x10dd60

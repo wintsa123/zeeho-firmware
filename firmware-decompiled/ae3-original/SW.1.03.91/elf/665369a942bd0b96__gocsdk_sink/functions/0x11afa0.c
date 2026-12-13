@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_sw_params_malloc。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_sw_params_malloc
 // address: 0x11afa0

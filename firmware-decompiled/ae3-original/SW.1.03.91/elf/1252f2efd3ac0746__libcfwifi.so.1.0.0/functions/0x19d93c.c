@@ -1,3 +1,4 @@
+// 功能：析构 WiFiManagerClient 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerClient::~WiFiManagerClient
 // address: 0x19d93c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00188bf4，不传入参数。
 // rea decompile_all
 // name: sqlite3_prepare16_v2
 // address: 0x188d80

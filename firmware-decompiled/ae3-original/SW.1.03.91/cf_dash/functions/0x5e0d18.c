@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapDataBase::freeNodeAndRebalance、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_005e0d18
 // address: 0x5e0d18

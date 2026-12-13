@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_tell_write、zip_error_set 的调用。
 // rea decompile_all
 // name: FUN_0010661c
 // address: 0x10661c

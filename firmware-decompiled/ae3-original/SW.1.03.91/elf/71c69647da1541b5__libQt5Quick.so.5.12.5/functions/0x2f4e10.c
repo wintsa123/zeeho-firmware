@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 minimumPixelSizeChanged 信号。
 // rea decompile_all
 // name: QQuickText::minimumPixelSizeChanged
 // address: 0x2f4e10

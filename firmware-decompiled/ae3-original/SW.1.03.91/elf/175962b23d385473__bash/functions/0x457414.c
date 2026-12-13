@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setup_ignore_patterns。
 // rea decompile_all
 // name: setup_history_ignore
 // address: 0x457414

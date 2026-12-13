@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtnxp 事件。
 // rea decompile_all
 // name: onHciEvtnxp
 // address: 0x10d4e0

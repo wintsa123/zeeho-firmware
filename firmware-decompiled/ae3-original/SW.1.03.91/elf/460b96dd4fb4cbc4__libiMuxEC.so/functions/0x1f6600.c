@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_pubkey、EVP_PKEY_bits 的调用。
 // rea decompile_all
 // name: ssl_check_srvr_ecc_cert_and_alg
 // address: 0x1f6600

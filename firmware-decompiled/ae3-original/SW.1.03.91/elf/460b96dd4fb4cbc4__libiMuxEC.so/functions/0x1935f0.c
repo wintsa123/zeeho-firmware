@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preflight_device。
 // rea decompile_all
 // name: preflight_device
 // address: 0x1935f0

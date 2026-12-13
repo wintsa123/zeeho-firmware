@@ -1,3 +1,4 @@
+// 功能：Looper：注册 Handler。
 // rea decompile_all
 // name: mmi::utils::Looper::registerHandler
 // address: 0x143328

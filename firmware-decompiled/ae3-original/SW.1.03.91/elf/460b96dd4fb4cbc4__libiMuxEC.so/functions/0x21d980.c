@@ -1,3 +1,4 @@
+// 功能：逐字节比较两段内存 并返回调用结果。
 // rea decompile_all
 // name: CRYPTO_THREADID_cmp
 // address: 0x21d980

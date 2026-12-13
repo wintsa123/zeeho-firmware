@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：发送 ChargeGunState。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::sendChargeGunState
 // address: 0x162cf0

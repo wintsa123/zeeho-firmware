@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00466624。
 // rea decompile_all
 // name: fc_execute_file
 // address: 0x466cb8

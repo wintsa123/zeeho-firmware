@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromUnicode，不传入参数。
 // rea decompile_all
 // name: QTextCodec::fromUnicode
 // address: 0x18b9a0

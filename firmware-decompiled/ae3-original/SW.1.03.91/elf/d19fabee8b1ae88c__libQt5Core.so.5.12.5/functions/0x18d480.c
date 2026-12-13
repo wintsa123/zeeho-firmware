@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasNextResult。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::hasNextResult
 // address: 0x18d480

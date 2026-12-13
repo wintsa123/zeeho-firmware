@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureFactoryForImage。
 // rea decompile_all
 // name: QQuickTextureFactory::textureFactoryForImage
 // address: 0x20fcd0

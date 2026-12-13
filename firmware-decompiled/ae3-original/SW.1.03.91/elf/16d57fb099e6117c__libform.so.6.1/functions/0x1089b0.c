@@ -1,3 +1,4 @@
+// 功能：设置 form_init。
 // rea decompile_all
 // name: set_form_init
 // address: 0x1089b0

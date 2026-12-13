@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gpuFeatures。
 // rea decompile_all
 // name: QOpenGLConfig::gpuFeatures
 // address: 0x1ef410

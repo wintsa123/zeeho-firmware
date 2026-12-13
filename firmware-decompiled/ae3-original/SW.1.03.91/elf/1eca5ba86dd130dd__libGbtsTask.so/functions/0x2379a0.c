@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdReadDeviceListIndPrimFree，不传入参数。
 // rea decompile_all
 // name: CsrBtSdReadDeviceListIndPrimFree
 // address: 0x2379a0

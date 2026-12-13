@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doLayout。
 // rea decompile_all
 // name: QTextDocumentLayout::doLayout
 // address: 0x1e3af0

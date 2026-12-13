@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRL_DIST_POINTS_free。
 // rea decompile_all
 // name: CRL_DIST_POINTS_free
 // address: 0x1926c0

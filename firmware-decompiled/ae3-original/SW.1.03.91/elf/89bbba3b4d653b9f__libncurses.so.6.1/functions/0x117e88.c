@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsdelln。
 // rea decompile_all
 // name: wdeleteln
 // address: 0x117e88

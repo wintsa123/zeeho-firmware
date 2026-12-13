@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setMatrix 的调用。
 // rea decompile_all
 // name: QTransform::squareToQuad
 // address: 0x368e44

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 checkBoot0Sum。
 // rea decompile_all
 // name: FUN_001030cc
 // address: 0x1030cc

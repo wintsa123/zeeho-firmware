@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、_M_get_insert_hint_unique_pos 的调用。
 // rea decompile_all
 // name: FUN_00e7a5f4
 // address: 0xe7a5f4

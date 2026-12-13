@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bn_sub_words
 // address: 0x22bac8

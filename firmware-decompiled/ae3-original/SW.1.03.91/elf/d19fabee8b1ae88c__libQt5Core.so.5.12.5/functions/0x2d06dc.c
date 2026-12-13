@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 EnumType。
 // rea decompile_all
 // name: QMetaProperty::isEnumType
 // address: 0x2d06dc

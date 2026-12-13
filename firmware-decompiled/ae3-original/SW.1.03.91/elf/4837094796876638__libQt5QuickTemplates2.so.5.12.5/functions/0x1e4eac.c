@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackViewAttached 的 deactivating 信号。
 // rea decompile_all
 // name: QQuickStackViewAttached::deactivating
 // address: 0x1e4eac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncProhibitAutomaticSemicolon。
 // rea decompile_all
 // name: QQmlJS::Lexer::syncProhibitAutomaticSemicolon
 // address: 0x1b4010

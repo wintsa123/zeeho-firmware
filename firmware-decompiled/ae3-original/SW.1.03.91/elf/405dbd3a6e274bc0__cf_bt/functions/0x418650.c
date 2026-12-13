@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::endl。
 // rea decompile_all
 // name: <EXTERNAL>::std::endl<char,std::char_traits<char>>
 // address: 0x418650

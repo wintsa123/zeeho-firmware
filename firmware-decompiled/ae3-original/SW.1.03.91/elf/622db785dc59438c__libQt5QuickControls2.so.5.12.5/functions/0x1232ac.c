@@ -1,3 +1,4 @@
+// 功能：QQuickColor：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickColor::metaObject
 // address: 0x1232ac

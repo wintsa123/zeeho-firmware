@@ -1,3 +1,4 @@
+// 功能：调用 searchGopHeaderTimeCode 并返回其结果。
 // rea decompile_all
 // name: searchGopHeaderTimeCode
 // address: 0x10da20

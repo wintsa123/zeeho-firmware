@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContext::currentContext、QOpenGLContext::shareGroup 的调用。
 // rea decompile_all
 // name: QOpenGLContextGroup::currentContextGroup
 // address: 0x2321f8

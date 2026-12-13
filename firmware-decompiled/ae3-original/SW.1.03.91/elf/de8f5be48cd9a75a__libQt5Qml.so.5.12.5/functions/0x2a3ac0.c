@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextStream::QTextStream、QV4::ExecutionEngine::stackTrace 的调用。
 // rea decompile_all
 // name: qt_v4StackTrace
 // address: 0x2a3ac0

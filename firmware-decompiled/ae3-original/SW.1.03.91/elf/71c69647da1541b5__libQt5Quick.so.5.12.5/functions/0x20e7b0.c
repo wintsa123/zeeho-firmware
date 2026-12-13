@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pathChanged。
 // rea decompile_all
 // name: QQuickPathSvg::pathChanged
 // address: 0x20e7b0

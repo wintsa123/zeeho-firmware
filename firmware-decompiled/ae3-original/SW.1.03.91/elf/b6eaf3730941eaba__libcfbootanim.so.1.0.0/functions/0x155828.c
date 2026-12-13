@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: stbi_convert_iphone_png_to_rgb_thread
 // address: 0x155828

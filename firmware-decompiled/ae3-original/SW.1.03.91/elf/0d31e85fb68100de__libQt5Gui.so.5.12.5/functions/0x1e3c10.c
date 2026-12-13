@@ -1,3 +1,4 @@
+// 功能：QShaderNode：移除 Rule。
 // rea decompile_all
 // name: QShaderNode::removeRule
 // address: 0x1e3c10

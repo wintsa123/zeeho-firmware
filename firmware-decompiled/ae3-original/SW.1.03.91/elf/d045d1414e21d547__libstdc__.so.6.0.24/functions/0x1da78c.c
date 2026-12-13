@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar1 + lVar3 处的函数指针间接调用。
 // rea decompile_all
 // name: __once_proxy
 // address: 0x1da78c

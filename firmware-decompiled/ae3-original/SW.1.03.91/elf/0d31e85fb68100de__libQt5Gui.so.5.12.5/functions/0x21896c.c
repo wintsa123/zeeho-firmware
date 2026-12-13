@@ -1,3 +1,4 @@
+// 功能：构造 QIconDragEvent 对象。
 // rea decompile_all
 // name: QIconDragEvent::QIconDragEvent
 // address: 0x21896c

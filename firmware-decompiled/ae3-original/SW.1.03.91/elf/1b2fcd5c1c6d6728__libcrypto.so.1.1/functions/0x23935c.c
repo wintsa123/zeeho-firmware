@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OCSP_SINGLERESP_new 的调用。
 // rea decompile_all
 // name: OCSP_basic_add1_status
 // address: 0x23935c

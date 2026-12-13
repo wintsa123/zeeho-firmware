@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConnectCancelCleanup，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConnectCancelCleanup
 // address: 0x243700

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_data_ptr<short>
 // address: 0x1e6b28

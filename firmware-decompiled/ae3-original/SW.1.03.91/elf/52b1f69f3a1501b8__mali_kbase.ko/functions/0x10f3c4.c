@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_tl_nret_atom_ctx 的调用。
 // rea decompile_all
 // name: FUN_0010f3c4
 // address: 0x10f3c4

@@ -1,3 +1,4 @@
+// 功能：QStaticText：设置 TextFormat。
 // rea decompile_all
 // name: QStaticText::setTextFormat
 // address: 0x2ca5c0

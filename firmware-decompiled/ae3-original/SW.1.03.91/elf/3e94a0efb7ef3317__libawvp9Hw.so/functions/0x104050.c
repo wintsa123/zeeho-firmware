@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DWLDisableHw。
 // rea decompile_all
 // name: DWLDisableHw
 // address: 0x104050

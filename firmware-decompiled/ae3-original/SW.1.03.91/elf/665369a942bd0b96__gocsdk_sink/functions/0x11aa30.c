@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 delete_pairlistall。
 // rea decompile_all
 // name: <EXTERNAL>::delete_pairlistall
 // address: 0x11aa30

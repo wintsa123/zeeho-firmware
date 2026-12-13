@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gn340_send_hci_ota_erase。
 // rea decompile_all
 // name: <EXTERNAL>::gn340_send_hci_ota_erase
 // address: 0x11aa00

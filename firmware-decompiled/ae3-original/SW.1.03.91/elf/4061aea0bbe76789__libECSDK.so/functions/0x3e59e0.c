@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string、ios_base::failure::failure 的调用。
 // rea decompile_all
 // name: std::__construct_ios_failure
 // address: 0x3e59e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_remain_on_channel_expired 的调用。
 // rea decompile_all
 // name: atbm_rem_chan_timeout
 // address: 0x15b280

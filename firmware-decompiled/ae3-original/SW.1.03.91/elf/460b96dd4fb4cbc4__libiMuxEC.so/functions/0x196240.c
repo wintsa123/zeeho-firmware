@@ -1,3 +1,4 @@
+// 功能：Manager：停止 Loop。
 // rea decompile_all
 // name: tihmstar::Manager::stopLoop
 // address: 0x196240

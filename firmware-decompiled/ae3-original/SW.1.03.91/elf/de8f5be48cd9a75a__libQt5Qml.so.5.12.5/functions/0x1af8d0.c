@@ -1,3 +1,4 @@
+// 功能：将调用转交给 templateObjectAt。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::templateObjectAt
 // address: 0x1af8d0

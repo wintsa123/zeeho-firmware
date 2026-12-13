@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::istream::gcount。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::gcount
 // address: 0x1b64c0

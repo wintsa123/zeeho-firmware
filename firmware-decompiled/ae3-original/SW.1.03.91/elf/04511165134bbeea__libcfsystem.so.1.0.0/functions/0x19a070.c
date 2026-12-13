@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::system::VcdmInternalModuleEnum&&>::tuple<mmi::system::VcdmInternalModuleEnum,true>
 // address: 0x19a070

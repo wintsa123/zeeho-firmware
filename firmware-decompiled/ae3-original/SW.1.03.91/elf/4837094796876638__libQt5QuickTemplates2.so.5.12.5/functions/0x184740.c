@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggle。
 // rea decompile_all
 // name: QQuickAbstractButton::toggle
 // address: 0x184740

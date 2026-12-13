@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 formatAt、QTextFormat::toImageFormat 的调用。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::imageAt
 // address: 0x2b0d24

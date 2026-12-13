@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*param_1 + 7) & 7 的值。
 // rea decompile_all
 // name: FUN_003ee520
 // address: 0x3ee520

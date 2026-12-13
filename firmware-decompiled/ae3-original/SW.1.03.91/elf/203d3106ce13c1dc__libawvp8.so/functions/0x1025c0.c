@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VDecoderRegister。
 // rea decompile_all
 // name: <EXTERNAL>::VDecoderRegister
 // address: 0x1025c0

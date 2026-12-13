@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：创建 状态。
 // rea decompile_all
 // name: QRasterPaintEngine::createState
 // address: 0x32e77c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvGetAllCapabilitiesRes 消息。
 // rea decompile_all
 // name: CsrBtAvGetAllCapabilitiesResSer
 // address: 0x427f30

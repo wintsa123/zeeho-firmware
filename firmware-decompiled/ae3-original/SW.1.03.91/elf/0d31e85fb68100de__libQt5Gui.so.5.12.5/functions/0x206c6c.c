@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1[0x5a] 的值。
 // rea decompile_all
 // name: QGuiApplicationPrivate::mouseEventFlags
 // address: 0x206c6c

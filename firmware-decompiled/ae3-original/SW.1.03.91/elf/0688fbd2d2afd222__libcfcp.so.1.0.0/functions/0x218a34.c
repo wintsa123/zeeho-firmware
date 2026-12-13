@@ -1,3 +1,4 @@
+// 功能：CpManager：启用 Channel。
 // rea decompile_all
 // name: mmi::cp::CpManager::enableChannel
 // address: 0x218a34

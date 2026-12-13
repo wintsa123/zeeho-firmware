@@ -1,3 +1,4 @@
+// 功能：QFontEngineMulti：设置 FallbackFamiliesList。
 // rea decompile_all
 // name: QFontEngineMulti::setFallbackFamiliesList
 // address: 0x2752b8

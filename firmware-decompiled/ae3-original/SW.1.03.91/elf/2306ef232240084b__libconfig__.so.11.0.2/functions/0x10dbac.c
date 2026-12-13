@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_setting_index。
 // rea decompile_all
 // name: libconfig::Setting::getIndex
 // address: 0x10dbac

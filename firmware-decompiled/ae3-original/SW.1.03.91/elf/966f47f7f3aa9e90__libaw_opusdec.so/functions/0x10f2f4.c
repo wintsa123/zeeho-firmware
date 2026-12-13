@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 iVar35 分派处理分支。
 // rea decompile_all
 // name: FUN_0010f2f4
 // address: 0x10f2f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 extractFont、lengthValue 的调用。
 // rea decompile_all
 // name: QCss::ValueExtractor::extractGeometry
 // address: 0x2dabd4

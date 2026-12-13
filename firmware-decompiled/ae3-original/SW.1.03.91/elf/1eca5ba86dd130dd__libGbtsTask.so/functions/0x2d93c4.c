@@ -1,3 +1,4 @@
+// 功能：处理 AvStartCfm。
 // rea decompile_all
 // name: handleAvStartCfm
 // address: 0x2d93c4

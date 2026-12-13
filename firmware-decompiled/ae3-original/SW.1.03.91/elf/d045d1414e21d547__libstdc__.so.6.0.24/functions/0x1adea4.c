@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gnu_cxx::__pool_alloc_base::_M_get_mutex。
 // rea decompile_all
 // name: FUN_001adea4
 // address: 0x1adea4

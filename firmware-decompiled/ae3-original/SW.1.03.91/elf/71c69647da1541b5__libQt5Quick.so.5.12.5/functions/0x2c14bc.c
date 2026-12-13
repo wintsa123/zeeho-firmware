@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItemPrivate::paintOrderChildItems。
 // rea decompile_all
 // name: FUN_002c14bc
 // address: 0x2c14bc

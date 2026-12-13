@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __towupper_l。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_toupper
 // address: 0x1e6754

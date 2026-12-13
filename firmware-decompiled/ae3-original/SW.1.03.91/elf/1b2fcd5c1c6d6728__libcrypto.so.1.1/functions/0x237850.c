@@ -1,3 +1,4 @@
+// 功能：调用 X509v3_get_ext_count 并返回其结果。
 // rea decompile_all
 // name: OCSP_SINGLERESP_get_ext_count
 // address: 0x237850

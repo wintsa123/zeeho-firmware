@@ -1,3 +1,4 @@
+// 功能：析构 psk_client_credentials 对象。
 // rea decompile_all
 // name: gnutls::psk_client_credentials::~psk_client_credentials
 // address: 0x108fb0

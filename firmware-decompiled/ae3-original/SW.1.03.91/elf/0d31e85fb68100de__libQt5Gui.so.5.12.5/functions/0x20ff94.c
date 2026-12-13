@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Flag。
 // rea decompile_all
 // name: QWindow::setFlag
 // address: 0x20ff94

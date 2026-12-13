@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::GlobalExtensions::init、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QJSEngine::installExtensions
 // address: 0x2123c8

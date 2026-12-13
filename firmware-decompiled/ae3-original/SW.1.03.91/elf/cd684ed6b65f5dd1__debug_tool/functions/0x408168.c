@@ -1,3 +1,4 @@
+// 功能：构造 _Bit_reference 对象。
 // rea decompile_all
 // name: std::_Bit_reference::_Bit_reference
 // address: 0x408168

@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sm_l2cap_pairing_failed
 // address: 0x4db0a8

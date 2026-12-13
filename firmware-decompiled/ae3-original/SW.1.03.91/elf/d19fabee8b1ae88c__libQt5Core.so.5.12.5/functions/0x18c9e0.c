@@ -1,3 +1,4 @@
+// 功能：QAnimationGroup：添加 Animation。
 // rea decompile_all
 // name: QAnimationGroup::addAnimation
 // address: 0x18c9e0

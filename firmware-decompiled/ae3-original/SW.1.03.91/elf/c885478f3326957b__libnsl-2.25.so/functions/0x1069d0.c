@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gethostname、rawmemchr 的调用。
 // rea decompile_all
 // name: nis_local_host
 // address: 0x1069d0

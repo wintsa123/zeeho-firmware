@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::_V2::error_category::equivalent。
 // rea decompile_all
 // name: <EXTERNAL>::std::_V2::error_category::equivalent
 // address: 0x1e3ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumMipLevels。
 // rea decompile_all
 // name: QOpenGLTexture::maximumMipLevels
 // address: 0x1ec400

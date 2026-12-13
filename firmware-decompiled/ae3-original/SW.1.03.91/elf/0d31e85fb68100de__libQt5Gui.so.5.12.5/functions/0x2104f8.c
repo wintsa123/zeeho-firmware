@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xe8) 的值。
 // rea decompile_all
 // name: QWindow::minimumSize
 // address: 0x2104f8

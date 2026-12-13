@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + *(long *)(*(long *)this + -0x18) 的值。
 // rea decompile_all
 // name: std::string::_M_iend
 // address: 0x1d29f0

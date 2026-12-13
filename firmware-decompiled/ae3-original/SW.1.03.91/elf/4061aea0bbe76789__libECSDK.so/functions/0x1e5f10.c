@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_cow_shim。
 // rea decompile_all
 // name: std::locale::facet::_M_cow_shim
 // address: 0x1e5f10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modifier_status，不传入参数。
 // rea decompile_all
 // name: modifier_status
 // address: 0x1356a0

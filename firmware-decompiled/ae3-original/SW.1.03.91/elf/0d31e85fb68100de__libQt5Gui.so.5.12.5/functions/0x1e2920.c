@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 forcesign。
 // rea decompile_all
 // name: <EXTERNAL>::forcesign
 // address: 0x1e2920

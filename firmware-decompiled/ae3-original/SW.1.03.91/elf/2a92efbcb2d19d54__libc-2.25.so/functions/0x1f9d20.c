@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gethostbyaddr_r。
 // rea decompile_all
 // name: FUN_001f9d20
 // address: 0x1f9d20

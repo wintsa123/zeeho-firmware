@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::screenFormat
 // address: 0x12c8a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 extraout_w9 == extraout_w8。
 // rea decompile_all
 // name: FUN_001180ec
 // address: 0x1180ec

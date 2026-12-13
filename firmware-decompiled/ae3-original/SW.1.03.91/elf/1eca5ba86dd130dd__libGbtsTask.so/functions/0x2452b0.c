@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciQosSetupDirect，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciQosSetupDirect
 // address: 0x2452b0

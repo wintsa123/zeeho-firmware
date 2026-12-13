@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 inputMethodHintsChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::inputMethodHintsChanged
 // address: 0x1e4190

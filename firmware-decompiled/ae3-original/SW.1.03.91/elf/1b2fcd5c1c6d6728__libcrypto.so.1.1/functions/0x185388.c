@@ -1,3 +1,4 @@
+// 功能：调用 CONF_module_add 并返回其结果。
 // rea decompile_all
 // name: ASN1_add_stable_module
 // address: 0x185388

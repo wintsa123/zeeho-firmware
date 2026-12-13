@@ -1,3 +1,4 @@
+// 功能：wstring：插入元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::insert
 // address: 0x3cf988

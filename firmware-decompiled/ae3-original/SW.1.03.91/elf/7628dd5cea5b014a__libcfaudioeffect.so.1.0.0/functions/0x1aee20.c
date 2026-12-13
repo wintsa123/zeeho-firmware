@@ -1,3 +1,4 @@
+// 功能：构造 Mp3PlayerHandler 对象。
 // rea decompile_all
 // name: mmi::audio::Mp3PlayerHandler::Mp3PlayerHandler
 // address: 0x1aee20

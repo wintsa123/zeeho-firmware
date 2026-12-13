@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObject::release。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObject::release
 // address: 0x20e5d0

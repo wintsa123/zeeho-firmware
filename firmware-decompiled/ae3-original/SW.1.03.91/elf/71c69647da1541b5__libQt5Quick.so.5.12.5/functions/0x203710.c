@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextTable::columns。
 // rea decompile_all
 // name: <EXTERNAL>::QTextTable::columns
 // address: 0x203710

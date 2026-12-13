@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSlotHandle，不传入参数。
 // rea decompile_all
 // name: getSlotHandle
 // address: 0x246a00

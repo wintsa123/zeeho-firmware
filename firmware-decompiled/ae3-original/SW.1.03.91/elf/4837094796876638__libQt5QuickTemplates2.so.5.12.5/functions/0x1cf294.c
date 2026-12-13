@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSwitch 对象。
 // rea decompile_all
 // name: QQuickSwitch::QQuickSwitch
 // address: 0x1cf294

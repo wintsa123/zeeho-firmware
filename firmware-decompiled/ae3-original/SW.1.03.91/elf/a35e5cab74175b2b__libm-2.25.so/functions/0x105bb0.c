@@ -1,3 +1,4 @@
+// 功能：调用 matherr 并返回其结果。
 // rea decompile_all
 // name: matherr
 // address: 0x105bb0

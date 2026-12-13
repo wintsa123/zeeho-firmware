@@ -1,3 +1,4 @@
+// 功能：将调用转交给 InitFilterList。
 // rea decompile_all
 // name: InitFilterList
 // address: 0x1e4820

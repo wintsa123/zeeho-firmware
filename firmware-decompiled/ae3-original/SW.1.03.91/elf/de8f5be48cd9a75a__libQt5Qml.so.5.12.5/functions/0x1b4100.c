@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remove。
 // rea decompile_all
 // name: QQmlListModel::remove
 // address: 0x1b4100

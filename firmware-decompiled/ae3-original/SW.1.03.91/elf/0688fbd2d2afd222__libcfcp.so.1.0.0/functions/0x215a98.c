@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<std::vector<unsigned_int,std::allocator<unsigned_int>>,std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x215a98

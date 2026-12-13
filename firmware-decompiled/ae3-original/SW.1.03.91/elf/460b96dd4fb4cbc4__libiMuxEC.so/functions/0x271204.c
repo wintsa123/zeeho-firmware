@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、i2a_ASN1_STRING 的调用。
 // rea decompile_all
 // name: FUN_00271204
 // address: 0x271204

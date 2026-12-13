@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genBoot0CheckSum，不传入参数。
 // rea decompile_all
 // name: genBoot0CheckSum
 // address: 0x101420

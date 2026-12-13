@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeDelegateAttached：设置 Pressed。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::setPressed
 // address: 0x182db0

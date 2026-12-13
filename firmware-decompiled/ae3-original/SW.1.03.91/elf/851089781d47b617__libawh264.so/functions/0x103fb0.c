@@ -1,3 +1,4 @@
+// 功能：调用 h264UpdateProcInfo 并返回其结果。
 // rea decompile_all
 // name: h264UpdateProcInfo
 // address: 0x103fb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 property_list_service_receive_plist 的调用。
 // rea decompile_all
 // name: lockdownd_receive
 // address: 0x1cd418

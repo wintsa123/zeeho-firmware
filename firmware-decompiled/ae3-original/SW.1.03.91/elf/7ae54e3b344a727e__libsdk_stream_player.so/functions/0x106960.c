@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeFrame。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::decodeFrame
 // address: 0x106960

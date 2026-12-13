@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contain，不传入参数。
 // rea decompile_all
 // name: mmi::audio::StrategyFactory::contain
 // address: 0x1aa9e0

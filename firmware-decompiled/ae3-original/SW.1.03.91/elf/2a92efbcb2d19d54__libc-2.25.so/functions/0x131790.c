@@ -1,3 +1,4 @@
+// 功能：调用 __sigpause 并返回其结果。
 // rea decompile_all
 // name: sigpause
 // address: 0x131790

@@ -1,3 +1,4 @@
+// 功能：构造 service_id 对象。
 // rea decompile_all
 // name: asio::detail::service_id<asio::detail::reactive_socket_service<asio::local::stream_protocol>>::service_id
 // address: 0x1e4f40

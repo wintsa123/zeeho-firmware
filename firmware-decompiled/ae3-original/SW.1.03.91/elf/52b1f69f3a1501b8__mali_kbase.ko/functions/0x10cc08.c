@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_backend_timeouts_changed 的调用。
 // rea decompile_all
 // name: kbase_js_set_timeouts
 // address: 0x10cc08

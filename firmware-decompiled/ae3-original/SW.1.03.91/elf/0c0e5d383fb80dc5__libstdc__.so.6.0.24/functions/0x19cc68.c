@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gnu_cxx::free_list::_M_clear。
 // rea decompile_all
 // name: FUN_0019cc68
 // address: 0x19cc68

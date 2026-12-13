@@ -1,3 +1,4 @@
+// 功能：构造 QQuickGradientStop 对象。
 // rea decompile_all
 // name: QQuickGradientStop::QQuickGradientStop
 // address: 0x2c1a24

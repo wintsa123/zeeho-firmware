@@ -1,3 +1,4 @@
+// 功能：QOperatingSystemVersion：判断是否为 AnyOfType。
 // rea decompile_all
 // name: QOperatingSystemVersion::isAnyOfType
 // address: 0x19ef30

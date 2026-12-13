@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_DM_Refresh_Encryption_Key_Ind，不传入参数。
 // rea decompile_all
 // name: Send_DM_Refresh_Encryption_Key_Ind
 // address: 0x238600

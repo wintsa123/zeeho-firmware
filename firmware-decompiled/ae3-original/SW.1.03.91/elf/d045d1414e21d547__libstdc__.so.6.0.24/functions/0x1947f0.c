@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_free_exception，不传入参数。
 // rea decompile_all
 // name: __cxa_free_exception
 // address: 0x1947f0

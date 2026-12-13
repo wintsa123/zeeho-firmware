@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x480 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::glReadBuffer
 // address: 0x39fc7c

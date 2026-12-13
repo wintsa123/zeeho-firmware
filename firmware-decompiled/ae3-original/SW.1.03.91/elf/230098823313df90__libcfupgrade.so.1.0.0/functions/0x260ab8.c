@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::FourGUpgrade,std::default_delete<mmi::upgrade::FourGUpgrade>>::_M_ptr
 // address: 0x260ab8

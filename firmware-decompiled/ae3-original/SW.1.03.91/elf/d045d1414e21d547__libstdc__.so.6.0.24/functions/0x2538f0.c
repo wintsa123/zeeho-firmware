@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0025882c。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_local_data
 // address: 0x2538f0

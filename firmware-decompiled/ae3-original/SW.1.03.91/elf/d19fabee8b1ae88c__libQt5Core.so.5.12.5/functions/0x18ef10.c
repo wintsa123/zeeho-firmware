@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canReadLine。
 // rea decompile_all
 // name: QIODevice::canReadLine
 // address: 0x18ef10

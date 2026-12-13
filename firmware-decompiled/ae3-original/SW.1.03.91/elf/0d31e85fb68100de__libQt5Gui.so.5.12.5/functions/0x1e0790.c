@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：保存 StateRequest。
 // rea decompile_all
 // name: QGuiApplication::saveStateRequest
 // address: 0x1e0790

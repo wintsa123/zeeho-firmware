@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 H264FindShort、H264RemoveShort_at_index 的调用。
 // rea decompile_all
 // name: H264RemoveShort
 // address: 0x10cd84

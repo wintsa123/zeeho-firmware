@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLContextGroupPrivate::deletePendingResources。
 // rea decompile_all
 // name: FUN_00234210
 // address: 0x234210

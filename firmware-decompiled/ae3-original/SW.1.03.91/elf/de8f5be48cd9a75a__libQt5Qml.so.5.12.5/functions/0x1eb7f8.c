@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::QStringList_removeDuplicates 的调用。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::generateFromModule
 // address: 0x1eb7f8

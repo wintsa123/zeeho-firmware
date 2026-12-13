@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hcievt_ulp_id_pdufmt、hcievt_id_pdufmt 的调用。
 // rea decompile_all
 // name: CsrBtConvertHciEvent
 // address: 0x4b8e18

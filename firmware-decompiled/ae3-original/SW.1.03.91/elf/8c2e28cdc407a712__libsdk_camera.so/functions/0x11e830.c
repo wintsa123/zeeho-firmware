@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_QueueSetElem 并返回其结果。
 // rea decompile_all
 // name: OSAL_QueueSetElem
 // address: 0x11e830

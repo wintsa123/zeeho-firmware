@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_strequal。
 // rea decompile_all
 // name: FUN_00121f3c
 // address: 0x121f3c

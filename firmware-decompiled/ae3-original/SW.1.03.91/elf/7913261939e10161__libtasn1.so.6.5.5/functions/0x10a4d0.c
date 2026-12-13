@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node、fputc 的调用。
 // rea decompile_all
 // name: asn1_print_structure
 // address: 0x10a4d0

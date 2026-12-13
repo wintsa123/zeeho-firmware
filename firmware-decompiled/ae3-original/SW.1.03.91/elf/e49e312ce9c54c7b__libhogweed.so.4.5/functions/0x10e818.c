@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_dsa_verify。
 // rea decompile_all
 // name: nettle_dsa_sha1_verify_digest
 // address: 0x10e818

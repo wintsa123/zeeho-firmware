@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fragmentShaderChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::fragmentShaderChanged
 // address: 0x2070a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 count 的调用。
 // rea decompile_all
 // name: std::unordered_map<std::__cxx11::string,mmi::upgrade::UpgradeExecutor::BigModuleAggregate,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>>>::count
 // address: 0x295808

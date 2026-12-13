@@ -1,3 +1,4 @@
+// 功能：将调用转交给 restore。
 // rea decompile_all
 // name: QQmlPropertyPrivate::restore
 // address: 0x1aea10

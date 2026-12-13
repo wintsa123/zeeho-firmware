@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SSL_set_SSL_CTX。
 // rea decompile_all
 // name: FUN_0013fc00
 // address: 0x13fc00

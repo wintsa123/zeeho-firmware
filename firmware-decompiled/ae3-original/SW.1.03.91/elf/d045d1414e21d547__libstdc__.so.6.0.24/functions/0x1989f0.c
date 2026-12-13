@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbump。
 // rea decompile_all
 // name: std::streambuf::pbump
 // address: 0x1989f0

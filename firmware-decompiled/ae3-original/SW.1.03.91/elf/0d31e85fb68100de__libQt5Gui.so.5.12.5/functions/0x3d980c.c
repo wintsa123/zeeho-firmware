@@ -1,3 +1,4 @@
+// 功能：发出 QDoubleValidator 的 bottomChanged 信号。
 // rea decompile_all
 // name: QDoubleValidator::bottomChanged
 // address: 0x3d980c

@@ -1,3 +1,4 @@
+// 功能：构造 Condition 对象。
 // rea decompile_all
 // name: mmi::utils::Condition::Condition
 // address: 0x14c464

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumFlickVelocity。
 // rea decompile_all
 // name: QQuickPathView::maximumFlickVelocity
 // address: 0x210d00

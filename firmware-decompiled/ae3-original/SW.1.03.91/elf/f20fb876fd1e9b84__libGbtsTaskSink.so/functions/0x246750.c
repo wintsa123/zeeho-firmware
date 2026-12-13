@@ -1,3 +1,4 @@
+// 功能：调用 CsrSbcMemMove 并返回其结果。
 // rea decompile_all
 // name: CsrSbcMemMove
 // address: 0x246750

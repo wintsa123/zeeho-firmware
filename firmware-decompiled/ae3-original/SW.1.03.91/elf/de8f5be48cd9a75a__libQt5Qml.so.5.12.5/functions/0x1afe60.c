@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_tailCall。
 // rea decompile_all
 // name: QV4::Runtime::method_tailCall
 // address: 0x1afe60

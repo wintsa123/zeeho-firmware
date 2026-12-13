@@ -1,3 +1,4 @@
+// 功能：构造 Lexer 对象。
 // rea decompile_all
 // name: QQmlJS::Lexer::Lexer
 // address: 0x1cedd0

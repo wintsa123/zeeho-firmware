@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + 0x38 的值。
 // rea decompile_all
 // name: QMessageDialogOptions::customButtons
 // address: 0x22a068

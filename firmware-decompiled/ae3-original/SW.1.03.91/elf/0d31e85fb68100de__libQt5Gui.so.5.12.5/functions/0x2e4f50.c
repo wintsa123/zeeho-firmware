@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::map、fromPoints 的调用。
 // rea decompile_all
 // name: QBezier::mapBy
 // address: 0x2e4f50

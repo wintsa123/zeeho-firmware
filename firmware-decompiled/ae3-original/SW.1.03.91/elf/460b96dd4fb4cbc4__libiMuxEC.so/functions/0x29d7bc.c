@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、BN_MONT_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_0029d7bc
 // address: 0x29d7bc

@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickPathView::mousePressEvent
 // address: 0x3700dc

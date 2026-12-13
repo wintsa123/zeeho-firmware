@@ -1,3 +1,4 @@
+// 功能：调用 vp8_init_decode 并返回其结果。
 // rea decompile_all
 // name: vp8_init_decode
 // address: 0x1023a0

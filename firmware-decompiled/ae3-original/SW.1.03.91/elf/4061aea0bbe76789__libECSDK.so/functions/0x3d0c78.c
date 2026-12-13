@@ -1,3 +1,4 @@
+// 功能：wstring：查找 last_of。
 // rea decompile_all
 // name: std::__cxx11::wstring::find_last_of
 // address: 0x3d0c78

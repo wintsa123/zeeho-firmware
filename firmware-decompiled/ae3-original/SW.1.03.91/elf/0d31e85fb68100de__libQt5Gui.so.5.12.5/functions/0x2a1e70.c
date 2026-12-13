@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)(this + 8) + 0x100) + 0xc) 的值。
 // rea decompile_all
 // name: QTextDocument::blockCount
 // address: 0x2a1e70

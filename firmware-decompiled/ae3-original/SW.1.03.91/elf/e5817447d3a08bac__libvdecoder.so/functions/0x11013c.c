@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoEngineGetFbm、FbmValidPictureNum 的调用。
 // rea decompile_all
 // name: ValidPictureNum
 // address: 0x11013c

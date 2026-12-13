@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::FutureHolder::cacheFuture<mmi::wifi::P2pGoProfile>
 // address: 0x161ae0

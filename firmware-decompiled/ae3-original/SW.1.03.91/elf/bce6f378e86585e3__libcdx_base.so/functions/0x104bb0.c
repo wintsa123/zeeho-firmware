@@ -1,3 +1,4 @@
+// 功能：调用 CdxQueueCreate 并返回其结果。
 // rea decompile_all
 // name: CdxQueueCreate
 // address: 0x104bb0

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<short,std::allocator<short>>>>::destroy<std::vector<short,std::allocator<short>>>
 // address: 0x1eb334

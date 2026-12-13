@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpDataInd 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpDataIndSer
 // address: 0x529ed0

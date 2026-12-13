@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::bt::IBtStatetObserver>::weak_ptr<mmi::bt::IBtStatetObserver,void>
 // address: 0x22e9e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABuffer 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DataService::releaseQueue
 // address: 0x209428

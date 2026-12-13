@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: FUN_0045b5e4
 // address: 0x45b5e4

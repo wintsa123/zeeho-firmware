@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 StartPhoneBluetooth。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendStartPhoneBluetooth
 // address: 0x211ca0

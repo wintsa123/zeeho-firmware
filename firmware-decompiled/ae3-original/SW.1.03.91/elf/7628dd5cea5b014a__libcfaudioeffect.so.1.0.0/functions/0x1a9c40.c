@@ -1,3 +1,4 @@
+// 功能：将调用转交给 init。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::init
 // address: 0x1a9c40

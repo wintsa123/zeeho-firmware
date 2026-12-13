@@ -1,3 +1,4 @@
+// 功能：构造 QXmlStreamWriter 对象。
 // rea decompile_all
 // name: QXmlStreamWriter::QXmlStreamWriter
 // address: 0x320d7c

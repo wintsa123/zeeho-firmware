@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::propertyCount、QMetaObject::methodCount 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::invalidate
 // address: 0x2fa544

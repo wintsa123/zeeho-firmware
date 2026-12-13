@@ -1,3 +1,4 @@
+// 功能：exception_ptr：释放一次共享引用。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::_M_release
 // address: 0x108ad8c

@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：更新 Geometry。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::updateGeometry
 // address: 0x27dfdc

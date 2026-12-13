@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_popScriptContext。
 // rea decompile_all
 // name: QV4::Runtime::method_popScriptContext
 // address: 0x1b3900

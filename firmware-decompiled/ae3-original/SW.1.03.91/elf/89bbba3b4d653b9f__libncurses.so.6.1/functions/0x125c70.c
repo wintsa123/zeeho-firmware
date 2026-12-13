@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _nc_get_hash_table
 // address: 0x125c70

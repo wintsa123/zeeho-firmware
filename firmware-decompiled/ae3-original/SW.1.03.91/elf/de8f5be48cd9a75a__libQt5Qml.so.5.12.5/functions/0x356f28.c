@@ -1,3 +1,4 @@
+// 功能：发出 QQmlTimer 的 triggered 信号。
 // rea decompile_all
 // name: QQmlTimer::triggered
 // address: 0x356f28

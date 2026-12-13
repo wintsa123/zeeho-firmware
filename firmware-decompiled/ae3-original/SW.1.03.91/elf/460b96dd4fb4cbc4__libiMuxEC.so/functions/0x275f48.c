@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _CONF_free_data 的调用。
 // rea decompile_all
 // name: FUN_00275f48
 // address: 0x275f48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_getenv_num，不传入参数。
 // rea decompile_all
 // name: _nc_getenv_num
 // address: 0x112d50

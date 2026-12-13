@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：清除 Cache。
 // rea decompile_all
 // name: QQmlTypeLoader::clearCache
 // address: 0x2e8f90

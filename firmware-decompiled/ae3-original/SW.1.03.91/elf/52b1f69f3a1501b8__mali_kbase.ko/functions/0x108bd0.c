@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、flush_workqueue 的调用。
 // rea decompile_all
 // name: kbase_flush_mmu_wqs
 // address: 0x108bd0

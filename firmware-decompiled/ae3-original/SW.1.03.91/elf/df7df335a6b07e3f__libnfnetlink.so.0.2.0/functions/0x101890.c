@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_open，不传入参数。
 // rea decompile_all
 // name: rtnl_open
 // address: 0x101890

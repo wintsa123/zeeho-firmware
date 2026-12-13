@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intProperty。
 // rea decompile_all
 // name: QTextFormat::intProperty
 // address: 0x1e0ef0

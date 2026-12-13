@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkCoalesceToPmalloc，不传入参数。
 // rea decompile_all
 // name: CsrMblkCoalesceToPmalloc
 // address: 0x23d800

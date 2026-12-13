@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toRotationMatrix，不传入参数。
 // rea decompile_all
 // name: QQuaternion::toRotationMatrix
 // address: 0x1e2190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_read_end，不传入参数。
 // rea decompile_all
 // name: png_read_end
 // address: 0x104e60

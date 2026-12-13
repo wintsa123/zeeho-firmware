@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_enc_pwdtype，不传入参数。
 // rea decompile_all
 // name: get_enc_pwdtype
 // address: 0x10d8c0

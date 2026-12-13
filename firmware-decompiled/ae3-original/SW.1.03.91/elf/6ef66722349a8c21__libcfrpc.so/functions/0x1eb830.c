@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>::construct<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::io_context&>
 // address: 0x1eb830

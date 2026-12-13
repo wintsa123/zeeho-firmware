@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_builtin。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_builtin
 // address: 0x403220

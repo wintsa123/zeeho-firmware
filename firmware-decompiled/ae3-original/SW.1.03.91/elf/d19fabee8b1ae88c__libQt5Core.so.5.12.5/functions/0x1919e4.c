@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractAnimation 的 finished 信号。
 // rea decompile_all
 // name: QAbstractAnimation::finished
 // address: 0x1919e4

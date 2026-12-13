@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::name。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::name
 // address: 0x11da20

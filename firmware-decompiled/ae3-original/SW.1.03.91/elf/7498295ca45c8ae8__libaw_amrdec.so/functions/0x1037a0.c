@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_GAIN_lag_concealment，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_GAIN_lag_concealment
 // address: 0x1037a0

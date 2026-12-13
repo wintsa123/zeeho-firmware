@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mid。
 // rea decompile_all
 // name: QtPrivate::QContainerImplHelper::mid
 // address: 0x186dd0

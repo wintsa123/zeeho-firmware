@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preferredHighlightEndChanged。
 // rea decompile_all
 // name: QQuickItemView::preferredHighlightEndChanged
 // address: 0x212530

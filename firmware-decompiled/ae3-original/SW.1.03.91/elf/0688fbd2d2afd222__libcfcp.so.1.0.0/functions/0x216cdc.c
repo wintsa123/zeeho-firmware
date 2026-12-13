@@ -1,3 +1,4 @@
+// 功能：CpManager：注销 Listener。
 // rea decompile_all
 // name: mmi::cp::CpManager::unregisterListener
 // address: 0x216cdc

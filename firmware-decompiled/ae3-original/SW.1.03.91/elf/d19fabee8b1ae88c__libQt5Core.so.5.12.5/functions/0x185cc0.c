@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryLock。
 // rea decompile_all
 // name: QLockFile::tryLock
 // address: 0x185cc0

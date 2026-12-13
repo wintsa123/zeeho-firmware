@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKToolKit 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKit::ECSDKToolKit
 // address: 0x173688

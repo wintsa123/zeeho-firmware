@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_get_first、nl_cache_get_next 的调用。
 // rea decompile_all
 // name: xfrmnl_sp_get
 // address: 0x10c6b4

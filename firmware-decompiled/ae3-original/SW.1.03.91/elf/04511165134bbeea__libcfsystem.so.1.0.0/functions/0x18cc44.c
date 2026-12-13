@@ -1,3 +1,4 @@
+// 功能：SystemManager：设置 SystemPersistSettings。
 // rea decompile_all
 // name: mmi::system::SystemManager::setSystemPersistSettings
 // address: 0x18cc44

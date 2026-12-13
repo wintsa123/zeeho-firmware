@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00409e64 并返回其结果。
 // rea decompile_all
 // name: FUN_00424ecc
 // address: 0x424ecc

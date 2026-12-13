@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemText。
 // rea decompile_all
 // name: QTextList::itemText
 // address: 0x1e41f0

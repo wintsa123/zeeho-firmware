@@ -1,3 +1,4 @@
+// 功能：调用 CMAC_Final 并返回其结果。
 // rea decompile_all
 // name: CMAC_Final
 // address: 0x1977a0

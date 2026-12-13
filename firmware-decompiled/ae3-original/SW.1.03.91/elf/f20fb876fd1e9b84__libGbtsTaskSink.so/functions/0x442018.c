@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmRoleDiscoveryCfm 消息。
 // rea decompile_all
 // name: CsrBtCmRoleDiscoveryCfmDes
 // address: 0x442018

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tt_setonechar、ttsetattr 的调用。
 // rea decompile_all
 // name: ttfd_onechar
 // address: 0x479f10

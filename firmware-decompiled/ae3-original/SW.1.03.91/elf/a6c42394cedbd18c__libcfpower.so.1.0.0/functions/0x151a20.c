@@ -1,3 +1,4 @@
+// 功能：构造 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::power::sys_power_state_t>::CFFuture
 // address: 0x151a20

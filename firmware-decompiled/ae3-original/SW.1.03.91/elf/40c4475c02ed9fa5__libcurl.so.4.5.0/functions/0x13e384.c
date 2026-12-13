@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_url_cleanup。
 // rea decompile_all
 // name: FUN_0013e384
 // address: 0x13e384

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_chunk_error、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00115ccc
 // address: 0x115ccc

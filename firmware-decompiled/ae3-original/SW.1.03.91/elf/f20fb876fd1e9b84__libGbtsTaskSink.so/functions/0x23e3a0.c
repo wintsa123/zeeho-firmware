@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtLibPasValueTxtGet，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtLibPasValueTxtGet
 // address: 0x23e3a0

@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：读取 ImplicitHeight。
 // rea decompile_all
 // name: QQuickItemPrivate::getImplicitHeight
 // address: 0x2ae95c

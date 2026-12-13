@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdImmediateSearchResultInd 消息。
 // rea decompile_all
 // name: CsrBtSdImmediateSearchResultIndSer
 // address: 0x4ab394

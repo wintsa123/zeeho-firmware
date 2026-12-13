@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportStates：重置 StateProperty。
 // rea decompile_all
 // name: QQuickDesignerSupportStates::resetStateProperty
 // address: 0x3b6928

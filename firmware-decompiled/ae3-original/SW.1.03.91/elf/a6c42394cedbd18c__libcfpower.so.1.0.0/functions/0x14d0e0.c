@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<int,std::pair<int_const,std::shared_ptr<void>>,std::__detail::_Select1st,std::equal_to<int>,unsigned_long,false>::_S_equals
 // address: 0x14d0e0

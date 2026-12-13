@@ -1,3 +1,4 @@
+// 功能：处理 Pause。
 // rea decompile_all
 // name: handlePause
 // address: 0x11521c

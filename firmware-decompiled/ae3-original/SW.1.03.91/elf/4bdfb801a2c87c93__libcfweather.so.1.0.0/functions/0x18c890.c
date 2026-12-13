@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<mmi::weather::WeatherInfo>>::shared_ptr<std::allocator<mmi::utils::CFPromise<mmi::weather::WeatherInfo>>>
 // address: 0x18c890

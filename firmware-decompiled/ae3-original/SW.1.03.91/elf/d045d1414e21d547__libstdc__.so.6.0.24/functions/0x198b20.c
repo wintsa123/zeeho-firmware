@@ -1,3 +1,4 @@
+// 功能：将调用转交给 negative_sign，不传入参数。
 // rea decompile_all
 // name: std::moneypunct<char,true>::negative_sign
 // address: 0x198b20

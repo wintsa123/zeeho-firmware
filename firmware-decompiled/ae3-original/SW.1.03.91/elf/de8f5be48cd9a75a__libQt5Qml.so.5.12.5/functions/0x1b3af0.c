@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defineReadonlyProperty。
 // rea decompile_all
 // name: QV4::Object::defineReadonlyProperty
 // address: 0x1b3af0

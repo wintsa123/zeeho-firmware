@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gattGetGattDb_By_Gattid，不传入参数。
 // rea decompile_all
 // name: gattGetGattDb_By_Gattid
 // address: 0x246db0

@@ -1,3 +1,4 @@
+// 功能：Arg：解析 char。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_char
 // address: 0x104ee4

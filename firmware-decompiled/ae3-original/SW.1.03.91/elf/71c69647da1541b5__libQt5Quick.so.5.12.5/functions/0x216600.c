@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeControl2X。
 // rea decompile_all
 // name: QQuickPathCubic::relativeControl2X
 // address: 0x216600

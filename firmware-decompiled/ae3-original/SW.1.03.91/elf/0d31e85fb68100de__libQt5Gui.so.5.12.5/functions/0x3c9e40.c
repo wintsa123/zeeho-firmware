@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：判断是否为 Valid。
 // rea decompile_all
 // name: QVulkanInstance::isValid
 // address: 0x3c9e40

@@ -1,3 +1,4 @@
+// 功能：调用 std::__shared_ptr::operator_cast_to_bool 并返回其结果。
 // rea decompile_all
 // name: FUN_00429710
 // address: 0x429710

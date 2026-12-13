@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::grabWindow。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::grabWindow
 // address: 0x11dcd0

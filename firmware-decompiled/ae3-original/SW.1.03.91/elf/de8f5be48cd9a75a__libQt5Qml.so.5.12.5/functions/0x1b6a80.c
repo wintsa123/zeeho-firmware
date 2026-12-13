@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsPointF。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsPointF
 // address: 0x1b6a80

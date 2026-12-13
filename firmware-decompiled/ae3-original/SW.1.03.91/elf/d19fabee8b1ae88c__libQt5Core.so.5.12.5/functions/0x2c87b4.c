@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::start、QElapsedTimer::elapsed 的调用。
 // rea decompile_all
 // name: QCoreApplication::processEvents
 // address: 0x2c87b4

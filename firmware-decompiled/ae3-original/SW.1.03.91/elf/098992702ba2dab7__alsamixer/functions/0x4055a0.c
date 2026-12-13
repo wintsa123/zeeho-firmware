@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 update_panels、doupdate 的调用。
 // rea decompile_all
 // name: FUN_004055a0
 // address: 0x4055a0

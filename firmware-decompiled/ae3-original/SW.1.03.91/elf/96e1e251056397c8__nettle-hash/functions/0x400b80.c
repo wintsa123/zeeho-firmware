@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_base16_encode_update。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_base16_encode_update
 // address: 0x400b80

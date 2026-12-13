@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_pgp_put_header、nettle_pgp_put_string 的调用。
 // rea decompile_all
 // name: nettle_pgp_put_userid
 // address: 0x10f140

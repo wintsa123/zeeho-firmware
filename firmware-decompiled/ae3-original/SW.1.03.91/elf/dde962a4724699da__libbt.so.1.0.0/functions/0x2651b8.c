@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get 的调用。
 // rea decompile_all
 // name: std::optional<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::operator*
 // address: 0x2651b8

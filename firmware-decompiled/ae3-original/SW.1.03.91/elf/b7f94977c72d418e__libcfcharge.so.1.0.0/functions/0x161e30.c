@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Looper::Looper。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Looper::Looper
 // address: 0x161e30

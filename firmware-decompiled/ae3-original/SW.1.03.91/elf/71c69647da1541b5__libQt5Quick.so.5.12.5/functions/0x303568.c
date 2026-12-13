@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 MouseSelectionMode。
 // rea decompile_all
 // name: QQuickTextInput::setMouseSelectionMode
 // address: 0x303568

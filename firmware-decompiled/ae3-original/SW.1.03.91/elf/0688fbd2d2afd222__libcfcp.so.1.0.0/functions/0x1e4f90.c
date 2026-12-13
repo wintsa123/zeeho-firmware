@@ -1,3 +1,4 @@
+// 功能：CpManagerService：处理 ChannelProperty 事件。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::onChannelProperty
 // address: 0x1e4f90

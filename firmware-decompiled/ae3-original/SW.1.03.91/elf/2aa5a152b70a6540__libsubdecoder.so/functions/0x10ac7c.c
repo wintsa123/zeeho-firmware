@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找子串的操作。
 // rea decompile_all
 // name: sub_ssa_ass_convert_control_tags
 // address: 0x10ac7c

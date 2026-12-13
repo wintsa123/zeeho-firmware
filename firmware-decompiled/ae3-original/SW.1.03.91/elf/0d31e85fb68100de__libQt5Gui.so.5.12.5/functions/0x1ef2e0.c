@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonDocument::fromBinaryData。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonDocument::fromBinaryData
 // address: 0x1ef2e0

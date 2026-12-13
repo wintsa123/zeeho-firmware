@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportedImageFormats。
 // rea decompile_all
 // name: QImageReader::supportedImageFormats
 // address: 0x1ebdd0

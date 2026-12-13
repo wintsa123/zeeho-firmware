@@ -1,3 +1,4 @@
+// 功能：将调用转交给 view。
 // rea decompile_all
 // name: QQuickTumblerView::view
 // address: 0x1179c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00451df8
 // address: 0x451df8

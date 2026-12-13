@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdateRefFrameToEntryPointBuf。
 // rea decompile_all
 // name: Avs2UpdateRefFrameToEntryPointBuf
 // address: 0x102220

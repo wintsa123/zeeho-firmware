@@ -1,3 +1,4 @@
+// 功能：构造 LastBatteryInfo 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::LastBatteryInfo::LastBatteryInfo
 // address: 0x284b00

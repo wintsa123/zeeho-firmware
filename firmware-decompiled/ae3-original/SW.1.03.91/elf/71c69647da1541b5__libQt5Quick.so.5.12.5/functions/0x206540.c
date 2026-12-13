@@ -1,3 +1,4 @@
+// 功能：将调用转交给 globalGoalChanged。
 // rea decompile_all
 // name: QQuickStochasticEngine::globalGoalChanged
 // address: 0x206540

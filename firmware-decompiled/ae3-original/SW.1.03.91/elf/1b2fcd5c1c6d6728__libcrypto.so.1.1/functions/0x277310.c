@@ -1,3 +1,4 @@
+// 功能：调用 X509_VERIFY_PARAM_set_flags 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_set_flags
 // address: 0x277310

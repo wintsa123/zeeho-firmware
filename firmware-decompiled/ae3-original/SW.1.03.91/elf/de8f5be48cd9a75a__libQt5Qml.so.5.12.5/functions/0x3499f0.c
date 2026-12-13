@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x1b0) 的值。
 // rea decompile_all
 // name: QQmlDelegateModel::delegate
 // address: 0x3499f0

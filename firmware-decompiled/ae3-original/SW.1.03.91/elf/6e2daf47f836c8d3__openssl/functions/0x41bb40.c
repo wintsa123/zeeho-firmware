@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_derive_set_peer。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_derive_set_peer
 // address: 0x41bb40

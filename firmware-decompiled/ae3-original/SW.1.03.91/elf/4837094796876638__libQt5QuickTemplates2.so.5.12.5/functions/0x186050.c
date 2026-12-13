@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：查找 CheckedButton。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::findCheckedButton
 // address: 0x186050

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_alloc。
 // rea decompile_all
 // name: nfnl_log_alloc
 // address: 0x10c794

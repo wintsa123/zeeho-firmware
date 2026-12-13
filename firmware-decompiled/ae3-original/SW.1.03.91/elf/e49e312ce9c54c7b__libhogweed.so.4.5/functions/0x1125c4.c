@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ecc_mod_sqr、_nettle_ecc_mod_mul 的调用。
 // rea decompile_all
 // name: FUN_001125c4
 // address: 0x1125c4

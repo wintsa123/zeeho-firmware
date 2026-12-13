@@ -1,3 +1,4 @@
+// 功能：显示 var_attributes。
 // rea decompile_all
 // name: show_var_attributes
 // address: 0x46e1f4

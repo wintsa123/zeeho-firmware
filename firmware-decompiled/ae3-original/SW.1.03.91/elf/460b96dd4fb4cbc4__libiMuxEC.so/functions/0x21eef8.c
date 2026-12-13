@@ -1,3 +1,4 @@
+// 功能：将 bits 写入 DAT_0035e930。
 // rea decompile_all
 // name: CRYPTO_dbg_set_options
 // address: 0x21eef8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::upgrade::IOtaObserver>,std::weak_ptr<mmi::upgrade::IOtaObserver>>
 // address: 0x22e8f0

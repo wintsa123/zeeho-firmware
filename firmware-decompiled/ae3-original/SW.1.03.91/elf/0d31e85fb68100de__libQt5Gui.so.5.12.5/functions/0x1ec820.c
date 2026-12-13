@@ -1,3 +1,4 @@
+// 功能：析构 QMessageDialogOptions 对象。
 // rea decompile_all
 // name: QMessageDialogOptions::~QMessageDialogOptions
 // address: 0x1ec820

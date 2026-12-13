@@ -1,3 +1,4 @@
+// 功能：QIdentityProxyModel：设置 SourceModel。
 // rea decompile_all
 // name: QIdentityProxyModel::setSourceModel
 // address: 0x2aefac

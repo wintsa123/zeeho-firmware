@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、tplPrintList 的调用。
 // rea decompile_all
 // name: rsconfDebugPrint
 // address: 0x412a3c

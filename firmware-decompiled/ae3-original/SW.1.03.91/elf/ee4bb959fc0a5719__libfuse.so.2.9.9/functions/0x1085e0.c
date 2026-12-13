@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_set_signal_handlers，不传入参数。
 // rea decompile_all
 // name: fuse_set_signal_handlers
 // address: 0x1085e0

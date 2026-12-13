@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGMaterialShader::QSGMaterialShader、QSGShaderSourceBuilder::QSGShaderSourceBuilder 的调用。
 // rea decompile_all
 // name: FUN_00129290
 // address: 0x129290

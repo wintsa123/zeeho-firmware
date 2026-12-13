@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::activate，用于触发 Qt 信号分发。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::activate
 // address: 0x11e500

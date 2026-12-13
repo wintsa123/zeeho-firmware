@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsRemoveNotiReq 消息。
 // rea decompile_all
 // name: CsrBtMapsRemoveNotiReqDes
 // address: 0x49daa0

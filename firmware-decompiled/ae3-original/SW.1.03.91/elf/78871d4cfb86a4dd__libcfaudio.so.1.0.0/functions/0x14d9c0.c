@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<std::weak_ptr<mmi::audio::IAudioListener>*,std::weak_ptr<mmi::audio::IAudioListener>*,std::allocator<std::weak_ptr<mmi::audio::IAudioListener>>>
 // address: 0x14d9c0

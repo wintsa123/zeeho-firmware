@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPane::contentHeight。
 // rea decompile_all
 // name: QQuickPopup::contentHeight
 // address: 0x1b882c

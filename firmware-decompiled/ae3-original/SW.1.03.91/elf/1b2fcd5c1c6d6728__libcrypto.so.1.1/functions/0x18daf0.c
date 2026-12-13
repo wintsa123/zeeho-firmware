@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_zalloc。
 // rea decompile_all
 // name: ASYNC_WAIT_CTX_new
 // address: 0x18daf0

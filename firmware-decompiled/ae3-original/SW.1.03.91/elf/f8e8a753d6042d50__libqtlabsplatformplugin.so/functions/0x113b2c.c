@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileDialogOptions::options、QFileDialogOptions::setOptions 的调用。
 // rea decompile_all
 // name: FUN_00113b2c
 // address: 0x113b2c

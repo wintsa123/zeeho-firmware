@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、read 的调用。
 // rea decompile_all
 // name: FUN_0012894c
 // address: 0x12894c

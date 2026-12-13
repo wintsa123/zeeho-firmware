@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_selem_set_capture_switch，不传入参数。
 // rea decompile_all
 // name: snd_mixer_selem_set_capture_switch
 // address: 0x1365e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_missing_parameters、sk_num 的调用。
 // rea decompile_all
 // name: X509_get_pubkey_parameters
 // address: 0x25ebf8

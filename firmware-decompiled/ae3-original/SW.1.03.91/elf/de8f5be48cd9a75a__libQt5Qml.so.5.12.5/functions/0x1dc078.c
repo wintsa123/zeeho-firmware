@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::Reference::loadInAccumulator。
 // rea decompile_all
 // name: FUN_001dc078
 // address: 0x1dc078

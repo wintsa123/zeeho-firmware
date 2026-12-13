@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errors。
 // rea decompile_all
 // name: QQmlDirParser::errors
 // address: 0x1b69f0

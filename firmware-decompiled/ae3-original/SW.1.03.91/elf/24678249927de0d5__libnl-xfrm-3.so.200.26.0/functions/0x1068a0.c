@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_addr_get_len。
 // rea decompile_all
 // name: <EXTERNAL>::nl_addr_get_len
 // address: 0x1068a0

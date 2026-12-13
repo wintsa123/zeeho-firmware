@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _obstack_allocated_p
 // address: 0x177308

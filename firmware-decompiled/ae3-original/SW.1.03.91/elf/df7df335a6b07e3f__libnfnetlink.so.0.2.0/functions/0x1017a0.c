@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_recv，不传入参数。
 // rea decompile_all
 // name: nfnl_recv
 // address: 0x1017a0

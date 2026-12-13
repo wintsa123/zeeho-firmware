@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 auVar3._8_8_ + auVar3._0_8_。
 // rea decompile_all
 // name: __cxa_get_globals_fast
 // address: 0x107d9b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、nla_parse_nested 的调用。
 // rea decompile_all
 // name: FUN_0012e66c
 // address: 0x12e66c

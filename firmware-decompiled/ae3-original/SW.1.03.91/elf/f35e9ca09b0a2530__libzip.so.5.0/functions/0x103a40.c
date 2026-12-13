@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_source_begin_write_cloning，不传入参数。
 // rea decompile_all
 // name: zip_source_begin_write_cloning
 // address: 0x103a40

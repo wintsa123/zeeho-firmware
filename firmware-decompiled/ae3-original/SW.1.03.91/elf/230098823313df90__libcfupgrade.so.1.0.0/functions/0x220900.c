@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientRequestRefreshData。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientRequestRefreshData
 // address: 0x220900

@@ -1,3 +1,4 @@
+// 功能：QObjectPrivate：设置 Parent_helper。
 // rea decompile_all
 // name: QObjectPrivate::setParent_helper
 // address: 0x189860

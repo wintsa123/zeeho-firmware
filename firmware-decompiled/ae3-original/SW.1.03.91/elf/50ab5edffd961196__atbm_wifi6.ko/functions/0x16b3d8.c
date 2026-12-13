@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_set_chantype_func 的调用。
 // rea decompile_all
 // name: atbm_set_channel
 // address: 0x16b3d8

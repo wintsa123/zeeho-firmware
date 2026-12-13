@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::defaultAttributes_ColoredPoint2D。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::defaultAttributes_ColoredPoint2D
 // address: 0x111c60

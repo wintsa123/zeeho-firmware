@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeaderHeight。
 // rea decompile_all
 // name: QQuickPage::implicitHeaderHeight
 // address: 0x187a00

@@ -1,3 +1,4 @@
+// 功能：Mp3Player：判断是否为 Idle。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::isIdle
 // address: 0x1e4d04

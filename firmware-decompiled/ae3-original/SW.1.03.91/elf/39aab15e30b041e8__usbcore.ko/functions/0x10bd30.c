@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hcd_unlink_urb 的调用。
 // rea decompile_all
 // name: usb_unlink_urb
 // address: 0x10bd30

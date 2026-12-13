@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_declare_vtab，不传入参数。
 // rea decompile_all
 // name: sqlite3_declare_vtab
 // address: 0x10e870

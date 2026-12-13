@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowQmlImpl::QQuickWindowQmlImpl 的调用。
 // rea decompile_all
 // name: FUN_003434f0
 // address: 0x3434f0

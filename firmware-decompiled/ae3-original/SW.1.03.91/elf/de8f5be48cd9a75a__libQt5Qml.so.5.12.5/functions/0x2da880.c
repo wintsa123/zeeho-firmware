@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：判断是否为 Module。
 // rea decompile_all
 // name: QQmlMetaType::isModule
 // address: 0x2da880

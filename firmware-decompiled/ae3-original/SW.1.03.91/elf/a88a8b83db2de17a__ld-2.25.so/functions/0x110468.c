@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_allocate_tls_storage、_dl_allocate_tls_init 的调用。
 // rea decompile_all
 // name: _dl_allocate_tls
 // address: 0x110468

@@ -1,3 +1,4 @@
+// 功能：添加 history。
 // rea decompile_all
 // name: add_history
 // address: 0x134bbc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030e23c。
 // rea decompile_all
 // name: QQuickTextEdit::paste
 // address: 0x313470

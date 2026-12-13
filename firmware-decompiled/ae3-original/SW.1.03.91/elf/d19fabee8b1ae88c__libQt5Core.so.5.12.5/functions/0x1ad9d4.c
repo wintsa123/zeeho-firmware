@@ -1,3 +1,4 @@
+// 功能：析构 ResultStoreBase 对象。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::~ResultStoreBase
 // address: 0x1ad9d4

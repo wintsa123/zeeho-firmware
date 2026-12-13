@@ -1,3 +1,4 @@
+// 功能：QQuickPointerMouseEvent：判断是否为 DoubleClickEvent。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::isDoubleClickEvent
 // address: 0x2a6298

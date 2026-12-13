@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：设置 ApplicationState。
 // rea decompile_all
 // name: QGuiApplicationPrivate::setApplicationState
 // address: 0x209c18

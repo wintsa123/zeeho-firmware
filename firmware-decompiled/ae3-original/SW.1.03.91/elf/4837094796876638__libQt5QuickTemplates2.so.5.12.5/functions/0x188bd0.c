@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_onViewCurrentIndexChanged。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_onViewCurrentIndexChanged
 // address: 0x188bd0

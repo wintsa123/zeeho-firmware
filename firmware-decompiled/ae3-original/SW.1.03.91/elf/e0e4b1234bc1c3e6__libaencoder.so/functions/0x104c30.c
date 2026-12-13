@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lame_errorf，不传入参数。
 // rea decompile_all
 // name: lame_errorf
 // address: 0x104c30

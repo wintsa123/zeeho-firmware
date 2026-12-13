@@ -1,3 +1,4 @@
+// 功能：将调用转交给 live。
 // rea decompile_all
 // name: QQuickDial::live
 // address: 0x185ca0

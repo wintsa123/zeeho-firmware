@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wstring::reserve、std::wstring::assign 的调用。
 // rea decompile_all
 // name: std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_insert<false>
 // address: 0x3c5340

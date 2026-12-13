@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate 的调用。
 // rea decompile_all
 // name: QAccessibleInterface::backgroundColor
 // address: 0x1f08c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FcPatternGetInteger。
 // rea decompile_all
 // name: FUN_0011c0d0
 // address: 0x11c0d0

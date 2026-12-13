@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：判断是否为 EnumOrFlag。
 // rea decompile_all
 // name: QMetaPropertyBuilder::isEnumOrFlag
 // address: 0x2db294

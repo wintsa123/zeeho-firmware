@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_mod_1s_2p，不传入参数。
 // rea decompile_all
 // name: __gmpn_mod_1s_2p
 // address: 0x10b8e0

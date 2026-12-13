@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_get_ctl_iface_ascii，不传入参数。
 // rea decompile_all
 // name: snd_config_get_ctl_iface_ascii
 // address: 0x137080

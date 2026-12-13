@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureFileReader::read。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureFileReader::read
 // address: 0x2135e0

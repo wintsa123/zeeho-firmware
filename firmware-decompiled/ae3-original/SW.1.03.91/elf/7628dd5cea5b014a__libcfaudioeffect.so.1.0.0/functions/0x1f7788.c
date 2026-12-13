@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::audio::EffectStrategy>>::construct<mmi::audio::EffectStrategy>
 // address: 0x1f7788

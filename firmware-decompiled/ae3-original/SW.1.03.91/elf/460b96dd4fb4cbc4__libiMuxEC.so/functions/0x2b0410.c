@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: ECDSA_METHOD_set_app_data
 // address: 0x2b0410

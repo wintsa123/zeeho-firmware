@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtMusicManagerClient 日志“Next music”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::next
 // address: 0x237894

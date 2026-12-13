@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattSdsRequestHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtGattSdsRequestHandler
 // address: 0x23d000

@@ -1,3 +1,4 @@
+// 功能：BaseServicePowerObserver：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::utils::BaseServicePowerObserver::onSystemPowerStatus
 // address: 0x13f208

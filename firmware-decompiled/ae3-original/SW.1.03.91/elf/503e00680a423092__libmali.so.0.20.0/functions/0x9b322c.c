@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qsort、memmove 的调用。
 // rea decompile_all
 // name: FUN_009b322c
 // address: 0x9b322c

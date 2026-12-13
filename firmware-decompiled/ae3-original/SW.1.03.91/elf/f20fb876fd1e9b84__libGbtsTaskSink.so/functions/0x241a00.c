@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_get_baudrate，不传入参数。
 // rea decompile_all
 // name: ap_get_baudrate
 // address: 0x241a00

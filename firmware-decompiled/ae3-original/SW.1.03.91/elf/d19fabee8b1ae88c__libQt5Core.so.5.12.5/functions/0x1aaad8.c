@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 Runnable。
 // rea decompile_all
 // name: QFutureInterfaceBase::setRunnable
 // address: 0x1aaad8

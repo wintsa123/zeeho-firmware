@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_MD_CTX_pkey_ctx 的调用。
 // rea decompile_all
 // name: ASN1_item_sign_ctx
 // address: 0x17e36c

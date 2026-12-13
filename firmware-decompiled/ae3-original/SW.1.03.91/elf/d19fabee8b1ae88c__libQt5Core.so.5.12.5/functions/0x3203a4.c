@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：设置 Codec。
 // rea decompile_all
 // name: QXmlStreamWriter::setCodec
 // address: 0x3203a4

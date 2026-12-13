@@ -1,3 +1,4 @@
+// 功能：将调用转交给 omx_sem_up。
 // rea decompile_all
 // name: omx_sem_up
 // address: 0x102a50

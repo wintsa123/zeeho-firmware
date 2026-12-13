@@ -1,3 +1,4 @@
+// 功能：析构 QPdfEnginePrivate 对象。
 // rea decompile_all
 // name: QPdfEnginePrivate::~QPdfEnginePrivate
 // address: 0x350738

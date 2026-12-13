@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processTabletLeaveProximityEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processTabletLeaveProximityEvent
 // address: 0x1e8f00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mode。
 // rea decompile_all
 // name: QPageLayout::mode
 // address: 0x1ec460

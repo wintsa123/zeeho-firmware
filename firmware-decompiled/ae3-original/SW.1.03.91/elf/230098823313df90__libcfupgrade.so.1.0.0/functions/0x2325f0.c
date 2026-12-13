@@ -1,3 +1,4 @@
+// 功能：_Vector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>::_M_allocate
 // address: 0x2325f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::heartLoop
 // address: 0x208168

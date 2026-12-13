@@ -1,3 +1,4 @@
+// 功能：ios_base：注册 callback。
 // rea decompile_all
 // name: std::ios_base::register_callback
 // address: 0x1d9a10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sexp_iterator_enter_list、strlen 的调用。
 // rea decompile_all
 // name: nettle_sexp_iterator_check_types
 // address: 0x1088d0

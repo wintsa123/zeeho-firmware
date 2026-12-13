@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SystemVcdmPage 日志“registerObserver m_systemVcdmObserver success”。
 // rea decompile_all
 // name: FUN_00672d6c
 // address: 0x672d6c

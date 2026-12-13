@@ -1,3 +1,4 @@
+// 功能：Codegen：处理 TryCatch。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::handleTryCatch
 // address: 0x1ea13c

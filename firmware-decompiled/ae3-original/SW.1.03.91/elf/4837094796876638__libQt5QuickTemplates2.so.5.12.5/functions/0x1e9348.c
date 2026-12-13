@@ -1,3 +1,4 @@
+// 功能：发出 QQuickToolTipAttached 的 visibleChanged 信号。
 // rea decompile_all
 // name: QQuickToolTipAttached::visibleChanged
 // address: 0x1e9348

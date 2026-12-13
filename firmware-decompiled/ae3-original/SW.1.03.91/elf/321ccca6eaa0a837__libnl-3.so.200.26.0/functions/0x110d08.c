@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_hdr、fputs 的调用。
 // rea decompile_all
 // name: nl_msg_dump
 // address: 0x110d08

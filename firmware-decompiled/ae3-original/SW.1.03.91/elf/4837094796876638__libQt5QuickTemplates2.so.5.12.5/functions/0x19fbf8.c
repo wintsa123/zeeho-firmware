@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 LocaleRecur。
 // rea decompile_all
 // name: QQuickControlPrivate::updateLocaleRecur
 // address: 0x19fbf8

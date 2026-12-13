@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qErrnoWarning。
 // rea decompile_all
 // name: qErrnoWarning
 // address: 0x18fd20

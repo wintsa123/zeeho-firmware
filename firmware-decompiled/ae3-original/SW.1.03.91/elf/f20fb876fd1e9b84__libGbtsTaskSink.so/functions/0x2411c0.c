@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtOpenDir，不传入参数。
 // rea decompile_all
 // name: CsrBtOpenDir
 // address: 0x2411c0

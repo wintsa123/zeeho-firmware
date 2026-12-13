@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::CFThreadPool::shutdown。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::CFThreadPool::shutdown
 // address: 0x15f1a0

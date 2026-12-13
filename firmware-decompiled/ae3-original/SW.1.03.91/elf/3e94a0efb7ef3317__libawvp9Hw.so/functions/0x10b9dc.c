@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9AsicSetOutput、Vp9AsicSetReferenceFrames 的调用。
 // rea decompile_all
 // name: Vp9AsicInitPicture
 // address: 0x10b9dc

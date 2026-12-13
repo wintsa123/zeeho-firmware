@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 DrvingRecordMemData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendDrvingRecordMemData
 // address: 0x1b0f60

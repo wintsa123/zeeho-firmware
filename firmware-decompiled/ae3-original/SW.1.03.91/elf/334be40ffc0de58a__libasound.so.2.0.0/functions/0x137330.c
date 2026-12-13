@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_channel_info_shm，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_channel_info_shm
 // address: 0x137330

@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2SwSearchStartcode 并返回其结果。
 // rea decompile_all
 // name: Mpeg2SwSearchStartcode
 // address: 0x1028b0

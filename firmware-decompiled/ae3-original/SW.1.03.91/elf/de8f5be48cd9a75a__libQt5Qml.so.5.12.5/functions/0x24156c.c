@@ -1,3 +1,4 @@
+// 功能：QQmlContextWrapper：读取 PropertyAndBase。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::getPropertyAndBase
 // address: 0x24156c

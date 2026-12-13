@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_left_channel，不传入参数。
 // rea decompile_all
 // name: get_left_channel
 // address: 0x105ca0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_free，不传入参数。
 // rea decompile_all
 // name: nlmsg_free
 // address: 0x108830

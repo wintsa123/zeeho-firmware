@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 FlickingVertically。
 // rea decompile_all
 // name: QQuickFlickable::isFlickingVertically
 // address: 0x325c14

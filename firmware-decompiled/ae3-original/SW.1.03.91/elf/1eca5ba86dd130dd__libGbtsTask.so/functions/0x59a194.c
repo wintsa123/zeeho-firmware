@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x448 处的操作。
 // rea decompile_all
 // name: Msbc_PLC_good_frame
 // address: 0x59a194

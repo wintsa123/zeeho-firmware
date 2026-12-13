@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h265InitRpsSingle、h265InitRpsDouble 的调用。
 // rea decompile_all
 // name: h265InitRps
 // address: 0x14ced8

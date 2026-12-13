@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControlPrivate::itemGeometryChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b4490
 // address: 0x1b4490

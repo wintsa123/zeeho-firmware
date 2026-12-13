@@ -1,3 +1,4 @@
+// 功能：set：插入元素。
 // rea decompile_all
 // name: std::set<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::insert
 // address: 0x21c4f8

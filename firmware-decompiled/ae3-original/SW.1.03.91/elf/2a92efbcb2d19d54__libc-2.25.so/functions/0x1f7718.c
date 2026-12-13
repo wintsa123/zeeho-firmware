@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、xdr_u_int 的调用。
 // rea decompile_all
 // name: xdr_string
 // address: 0x1f7718

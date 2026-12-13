@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilDataCheckAVC，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilDataCheckAVC
 // address: 0x23c410

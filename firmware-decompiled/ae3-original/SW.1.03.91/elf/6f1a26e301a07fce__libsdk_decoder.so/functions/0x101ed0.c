@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DestroyVideoDecoder。
 // rea decompile_all
 // name: <EXTERNAL>::DestroyVideoDecoder
 // address: 0x101ed0

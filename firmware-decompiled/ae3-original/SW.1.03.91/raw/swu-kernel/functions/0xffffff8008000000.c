@@ -1,3 +1,4 @@
+// 功能：在恢复内核入口依次调用六个子例程，首个为 FUN_ffffff8008850020。
 // rea decompile_all
 // name: thunk_FUN_ffffff8008850000
 // address: 0xffffff8008000000

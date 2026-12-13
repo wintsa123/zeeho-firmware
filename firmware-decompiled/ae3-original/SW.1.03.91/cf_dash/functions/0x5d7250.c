@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant、QThread::currentThread 的调用。
 // rea decompile_all
 // name: FUN_005d7250
 // address: 0x5d7250

@@ -1,3 +1,4 @@
+// 功能：通知 FirstPts。
 // rea decompile_all
 // name: notifyFirstPts
 // address: 0x12360c

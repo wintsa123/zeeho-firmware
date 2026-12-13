@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blendingChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::blendingChanged
 // address: 0x20af10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxWriterWrite 的调用。
 // rea decompile_all
 // name: __AacMuxerWritePacket
 // address: 0x106c30

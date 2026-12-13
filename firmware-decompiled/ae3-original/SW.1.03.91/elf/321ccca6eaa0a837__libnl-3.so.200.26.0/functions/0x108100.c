@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_send_iovec，不传入参数。
 // rea decompile_all
 // name: nl_send_iovec
 // address: 0x108100

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(param_1 + 8) + 0xa0) 的值。
 // rea decompile_all
 // name: FUN_00111440
 // address: 0x111440

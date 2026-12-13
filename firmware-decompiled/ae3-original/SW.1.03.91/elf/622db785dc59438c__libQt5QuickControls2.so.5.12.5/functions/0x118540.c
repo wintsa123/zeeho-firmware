@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：重置 LeftPadding。
 // rea decompile_all
 // name: QQuickIconLabel::resetLeftPadding
 // address: 0x118540

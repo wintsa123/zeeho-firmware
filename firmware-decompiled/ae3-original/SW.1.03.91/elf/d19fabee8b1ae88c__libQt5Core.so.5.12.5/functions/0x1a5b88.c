@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syscall。
 // rea decompile_all
 // name: FUN_001a5b88
 // address: 0x1a5b88

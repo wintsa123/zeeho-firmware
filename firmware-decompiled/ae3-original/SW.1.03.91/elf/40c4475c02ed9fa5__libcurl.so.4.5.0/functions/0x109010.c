@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RAND_load_file。
 // rea decompile_all
 // name: <EXTERNAL>::RAND_load_file
 // address: 0x109010

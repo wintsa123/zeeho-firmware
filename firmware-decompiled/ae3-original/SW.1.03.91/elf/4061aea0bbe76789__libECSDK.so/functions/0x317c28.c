@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_RemoveNode 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::RemoveNode
 // address: 0x317c28

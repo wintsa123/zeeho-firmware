@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_make_words、qsort 的调用。
 // rea decompile_all
 // name: AudioOGGaw_v_book_init_decode
 // address: 0x109168

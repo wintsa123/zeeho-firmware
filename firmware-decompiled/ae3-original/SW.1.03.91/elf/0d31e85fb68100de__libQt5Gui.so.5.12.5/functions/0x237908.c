@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)(*(long *)(this + 0x18) + 0x30) 分派处理分支。
 // rea decompile_all
 // name: QImage::bitPlaneCount
 // address: 0x237908

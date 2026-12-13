@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickFlickable::pressDelay 的调用。
 // rea decompile_all
 // name: FUN_00325e14
 // address: 0x325e14

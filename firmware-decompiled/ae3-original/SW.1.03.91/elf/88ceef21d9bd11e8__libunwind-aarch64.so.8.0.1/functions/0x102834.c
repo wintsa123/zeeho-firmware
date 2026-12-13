@@ -1,3 +1,4 @@
+// 功能：复制字符串（strcpy）。
 // rea decompile_all
 // name: _Uaarch64_get_exe_image_path
 // address: 0x102834

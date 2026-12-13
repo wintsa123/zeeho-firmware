@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 DebugStreamOperatorFunction。
 // rea decompile_all
 // name: QMetaType::registerDebugStreamOperatorFunction
 // address: 0x2d71b8

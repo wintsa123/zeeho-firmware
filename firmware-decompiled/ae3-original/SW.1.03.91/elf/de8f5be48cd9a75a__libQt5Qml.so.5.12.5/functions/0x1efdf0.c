@@ -1,3 +1,4 @@
+// 功能：Object：追加 Function。
 // rea decompile_all
 // name: QmlIR::Object::appendFunction
 // address: 0x1efdf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MjpegSetDispParamsPlus。
 // rea decompile_all
 // name: MjpegSetDispParamsPlus
 // address: 0x1012f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_fs_write_buf，不传入参数。
 // rea decompile_all
 // name: fuse_fs_write_buf
 // address: 0x108380

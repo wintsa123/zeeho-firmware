@@ -1,3 +1,4 @@
+// 功能：wstring：移动指定数量的元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::_S_move
 // address: 0x3cea78

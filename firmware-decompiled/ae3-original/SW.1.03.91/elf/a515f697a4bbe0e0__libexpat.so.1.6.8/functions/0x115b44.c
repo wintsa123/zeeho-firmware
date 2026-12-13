@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: XmlUtf8Encode
 // address: 0x115b44

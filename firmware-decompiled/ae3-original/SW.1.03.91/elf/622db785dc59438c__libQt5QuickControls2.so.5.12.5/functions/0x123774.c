@@ -1,3 +1,4 @@
+// 功能：发出 QQuickIconImage 的 colorChanged 信号。
 // rea decompile_all
 // name: QQuickIconImage::colorChanged
 // address: 0x123774

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
 // rea decompile_all
 // name: attlib_connect_req
 // address: 0x4f5cec

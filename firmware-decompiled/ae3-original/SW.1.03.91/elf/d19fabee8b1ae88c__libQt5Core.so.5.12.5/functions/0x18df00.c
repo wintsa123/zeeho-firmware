@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynamicSortFilter。
 // rea decompile_all
 // name: QSortFilterProxyModel::dynamicSortFilter
 // address: 0x18df00

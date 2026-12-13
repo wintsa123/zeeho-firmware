@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 Util_handleEscapes。
 // rea decompile_all
 // name: FUN_004221b8
 // address: 0x4221b8

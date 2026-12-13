@@ -1,3 +1,4 @@
+// 功能：调用 asn1_ex_c2i 并返回其结果。
 // rea decompile_all
 // name: asn1_ex_c2i
 // address: 0x1993a0

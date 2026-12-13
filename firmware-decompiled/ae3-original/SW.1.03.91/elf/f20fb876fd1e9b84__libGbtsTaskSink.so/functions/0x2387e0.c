@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFindStreamByAppConnId，不传入参数。
 // rea decompile_all
 // name: CsrAmFindStreamByAppConnId
 // address: 0x2387e0

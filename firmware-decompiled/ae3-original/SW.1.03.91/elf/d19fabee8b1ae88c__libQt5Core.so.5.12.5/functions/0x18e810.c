@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：停止 Timer。
 // rea decompile_all
 // name: QUnifiedTimer::stopTimer
 // address: 0x18e810

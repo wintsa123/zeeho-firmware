@@ -1,3 +1,4 @@
+// 功能：将调用转交给 file_mntsd_access，不传入参数。
 // rea decompile_all
 // name: file_mntsd_access
 // address: 0x10ceb0

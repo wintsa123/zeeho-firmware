@@ -1,3 +1,4 @@
+// 功能：调用 BN_asc2bn 并返回其结果。
 // rea decompile_all
 // name: BN_asc2bn
 // address: 0x193630

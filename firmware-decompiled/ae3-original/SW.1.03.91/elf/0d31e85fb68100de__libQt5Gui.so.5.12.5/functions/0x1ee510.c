@@ -1,3 +1,4 @@
+// 功能：构造 QTextureFileData 对象。
 // rea decompile_all
 // name: QTextureFileData::QTextureFileData
 // address: 0x1ee510

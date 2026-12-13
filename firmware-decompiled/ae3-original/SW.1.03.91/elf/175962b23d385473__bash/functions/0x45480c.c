@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hash_flush。
 // rea decompile_all
 // name: assoc_flush
 // address: 0x45480c

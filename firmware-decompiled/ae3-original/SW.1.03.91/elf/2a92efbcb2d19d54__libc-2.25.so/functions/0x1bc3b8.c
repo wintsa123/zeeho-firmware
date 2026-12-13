@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: posix_spawnattr_getschedpolicy
 // address: 0x1bc3b8

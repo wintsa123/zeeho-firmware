@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_connected_by_bd_addr、dm_sync_hci_connect_failed 的调用。
 // rea decompile_all
 // name: dm_sync_hci_connect_response_failed
 // address: 0x4c1240

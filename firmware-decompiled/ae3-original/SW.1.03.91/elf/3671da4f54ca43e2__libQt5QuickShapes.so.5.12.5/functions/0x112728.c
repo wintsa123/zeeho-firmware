@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 strokeColorChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::strokeColorChanged
 // address: 0x112728

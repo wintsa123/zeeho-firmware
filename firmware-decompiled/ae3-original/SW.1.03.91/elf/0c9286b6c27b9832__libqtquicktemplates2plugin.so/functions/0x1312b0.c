@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickCheckBox::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickCheckBox::defaultFont
 // address: 0x1312b0

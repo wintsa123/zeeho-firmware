@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromItem、QQuickPopup::setPosition 的调用。
 // rea decompile_all
 // name: QQuickMenu::popup
 // address: 0x1ad5f8

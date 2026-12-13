@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPopup 的位置。
 // rea decompile_all
 // name: QQuickPopup::position
 // address: 0x1b8590

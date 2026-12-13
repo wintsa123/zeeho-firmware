@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>,true>*>::pointer_to
 // address: 0x1f66ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecMap_set，不传入参数。
 // rea decompile_all
 // name: ecMap_set
 // address: 0x1e6fa0

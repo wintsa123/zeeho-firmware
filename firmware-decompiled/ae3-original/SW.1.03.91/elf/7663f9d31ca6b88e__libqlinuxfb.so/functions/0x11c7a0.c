@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 frexp。
 // rea decompile_all
 // name: <EXTERNAL>::frexp
 // address: 0x11c7a0

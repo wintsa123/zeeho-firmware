@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::screen、QWindow::parent 的调用。
 // rea decompile_all
 // name: QWindowPrivate::screenForGeometry
 // address: 0x211ad0

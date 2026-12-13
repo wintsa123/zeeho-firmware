@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyAndMethodStorageAsMemberData。
 // rea decompile_all
 // name: QQmlVMEMetaObject::propertyAndMethodStorageAsMemberData
 // address: 0x1b2440

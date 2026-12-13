@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VP9SetBasicReg、Vp9ConfigBitStreamRegister 的调用。
 // rea decompile_all
 // name: Vp9ConfigureFrameRegister
 // address: 0x112fb8

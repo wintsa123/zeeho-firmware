@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_hci_write_secure_connections_host_support_cc，不传入参数。
 // rea decompile_all
 // name: dm_sm_hci_write_secure_connections_host_support_cc
 // address: 0x244770

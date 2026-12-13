@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionMatch：执行赋值操作。
 // rea decompile_all
 // name: QRegularExpressionMatch::operator=
 // address: 0x22aa08

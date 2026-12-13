@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKMirrorManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::ECSDKMirrorManagerImpl
 // address: 0x1703c0

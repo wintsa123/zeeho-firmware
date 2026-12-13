@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>::construct<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>const&>
 // address: 0x230e10

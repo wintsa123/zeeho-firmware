@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error 的调用。
 // rea decompile_all
 // name: FUN_00d6a968
 // address: 0xd6a968

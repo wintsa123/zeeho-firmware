@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TsWriteTrailer 的调用。
 // rea decompile_all
 // name: __TsMuxerWriteTrailer
 // address: 0x10f044

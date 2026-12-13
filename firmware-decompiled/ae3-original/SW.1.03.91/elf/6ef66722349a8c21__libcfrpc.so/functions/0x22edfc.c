@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scheduler::thread_function::operator。
 // rea decompile_all
 // name: asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>::run
 // address: 0x22edfc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QImage::operator.cast.to.QVariant。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::operator.cast.to.QVariant
 // address: 0x205ef0

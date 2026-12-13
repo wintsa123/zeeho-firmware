@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPropertyAnimation::setTargetObject。
 // rea decompile_all
 // name: <EXTERNAL>::QPropertyAnimation::setTargetObject
 // address: 0x107d20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getName，不传入参数。
 // rea decompile_all
 // name: getName
 // address: 0x1ecdb0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::audio::defaultAudioEffectManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::audio::defaultAudioEffectManager
 // address: 0x135000

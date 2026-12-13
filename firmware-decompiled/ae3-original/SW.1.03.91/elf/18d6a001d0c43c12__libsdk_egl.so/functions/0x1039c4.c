@@ -1,3 +1,4 @@
+// 功能：创建 textture。
 // rea decompile_all
 // name: create_textture
 // address: 0x1039c4

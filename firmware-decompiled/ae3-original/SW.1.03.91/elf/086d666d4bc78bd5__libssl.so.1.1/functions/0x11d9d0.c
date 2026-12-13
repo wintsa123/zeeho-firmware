@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BUF_MEM_new。
 // rea decompile_all
 // name: <EXTERNAL>::BUF_MEM_new
 // address: 0x11d9d0

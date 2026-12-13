@@ -1,3 +1,4 @@
+// 功能：QQmlExpression：设置 Expression。
 // rea decompile_all
 // name: QQmlExpression::setExpression
 // address: 0x2c9604

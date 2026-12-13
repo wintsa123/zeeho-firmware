@@ -1,3 +1,4 @@
+// 功能：QSGLayer：更新 Requested。
 // rea decompile_all
 // name: QSGLayer::updateRequested
 // address: 0x20b6d0

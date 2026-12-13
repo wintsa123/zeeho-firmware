@@ -1,3 +1,4 @@
+// 功能：QQmlAdaptorModel：判断是否为 Valid。
 // rea decompile_all
 // name: QQmlAdaptorModel::isValid
 // address: 0x1bece4

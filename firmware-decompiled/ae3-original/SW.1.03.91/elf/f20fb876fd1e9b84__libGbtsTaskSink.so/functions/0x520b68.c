@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmConnectionDestroyCfm 消息。
 // rea decompile_all
 // name: CsrDspmConnectionDestroyCfmSer
 // address: 0x520b68

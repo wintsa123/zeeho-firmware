@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeFromString。
 // rea decompile_all
 // name: QQmlStringConverters::timeFromString
 // address: 0x1af1f0

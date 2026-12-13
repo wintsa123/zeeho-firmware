@@ -1,3 +1,4 @@
+// 功能：QFontEngineQPF2：查找 Glyph。
 // rea decompile_all
 // name: QFontEngineQPF2::findGlyph
 // address: 0x2d21e0

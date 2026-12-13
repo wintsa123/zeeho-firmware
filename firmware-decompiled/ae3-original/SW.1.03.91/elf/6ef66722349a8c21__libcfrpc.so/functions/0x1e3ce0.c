@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accept。
 // rea decompile_all
 // name: asio::detail::socket_ops::accept
 // address: 0x1e3ce0

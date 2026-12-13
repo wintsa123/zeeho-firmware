@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向文件流写入数据、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_00414d80
 // address: 0x414d80

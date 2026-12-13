@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>::operator++
 // address: 0x16ca2c

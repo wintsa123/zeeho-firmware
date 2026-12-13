@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
 // rea decompile_all
 // name: snd_config_get_type_ascii
 // address: 0x1395d8

@@ -1,3 +1,4 @@
+// 功能：ECSDKMirrorManagerImpl：读取 VideoInfo。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKMirrorManagerImpl::getVideoInfo
 // address: 0x16fa38

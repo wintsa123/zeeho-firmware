@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS5_PBKDF2_HMAC。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS5_PBKDF2_HMAC
 // address: 0x4197b0

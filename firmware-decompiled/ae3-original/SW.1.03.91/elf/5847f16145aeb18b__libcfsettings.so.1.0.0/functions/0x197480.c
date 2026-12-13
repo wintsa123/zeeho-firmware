@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>::shared_ptr<std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::settings::DepartureShutdownSetting>>&>
 // address: 0x197480

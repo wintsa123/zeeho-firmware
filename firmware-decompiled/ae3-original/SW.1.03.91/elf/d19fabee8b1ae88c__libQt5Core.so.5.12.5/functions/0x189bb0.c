@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaData，不传入参数。
 // rea decompile_all
 // name: QStaticPlugin::metaData
 // address: 0x189bb0

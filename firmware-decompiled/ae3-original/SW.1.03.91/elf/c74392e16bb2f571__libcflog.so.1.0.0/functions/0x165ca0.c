@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: std::error_code::value
 // address: 0x165ca0

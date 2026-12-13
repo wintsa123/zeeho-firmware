@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateChoice：设置 RoleValue。
 // rea decompile_all
 // name: QQmlDelegateChoice::setRoleValue
 // address: 0x356458

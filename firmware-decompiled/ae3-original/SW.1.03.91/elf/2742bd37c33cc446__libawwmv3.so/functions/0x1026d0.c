@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecSequenceLayer 并返回其结果。
 // rea decompile_all
 // name: Vc1DecSequenceLayer
 // address: 0x1026d0

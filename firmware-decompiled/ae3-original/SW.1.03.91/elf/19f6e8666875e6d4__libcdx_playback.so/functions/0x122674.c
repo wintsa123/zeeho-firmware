@@ -1,3 +1,4 @@
+// 功能：处理 SetWindow。
 // rea decompile_all
 // name: handleSetWindow
 // address: 0x122674

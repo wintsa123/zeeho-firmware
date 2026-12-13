@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 8 的值。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_Temporary_value::_M_val
 // address: 0x41c8a4

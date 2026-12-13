@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 Instance。
 // rea decompile_all
 // name: android::HwDisplay::getInstance
 // address: 0x1025cc

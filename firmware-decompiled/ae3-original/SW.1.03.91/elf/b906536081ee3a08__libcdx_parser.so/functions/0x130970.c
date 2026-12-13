@@ -1,3 +1,4 @@
+// 功能：读取 Stsc。
 // rea decompile_all
 // name: readStsc
 // address: 0x130970

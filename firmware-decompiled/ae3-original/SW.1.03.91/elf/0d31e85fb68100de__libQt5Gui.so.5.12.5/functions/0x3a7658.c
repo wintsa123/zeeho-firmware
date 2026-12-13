@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImagePixmapCleanupHooks::instance、QImagePixmapCleanupHooks::removeImageHook 的调用。
 // rea decompile_all
 // name: FUN_003a7658
 // address: 0x3a7658

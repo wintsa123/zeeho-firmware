@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: xfrmnl_ae_get_replay_state_esn
 // address: 0x108074

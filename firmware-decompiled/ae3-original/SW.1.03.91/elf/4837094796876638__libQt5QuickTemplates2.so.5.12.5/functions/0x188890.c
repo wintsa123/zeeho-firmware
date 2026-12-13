@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 WindowText。
 // rea decompile_all
 // name: QQuickPalette::resetWindowText
 // address: 0x188890

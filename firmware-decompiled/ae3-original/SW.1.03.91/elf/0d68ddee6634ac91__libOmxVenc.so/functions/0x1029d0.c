@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcIonClose。
 // rea decompile_all
 // name: <EXTERNAL>::CdcIonClose
 // address: 0x1029d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTextStream::operator<<
 // address: 0x18c0e0

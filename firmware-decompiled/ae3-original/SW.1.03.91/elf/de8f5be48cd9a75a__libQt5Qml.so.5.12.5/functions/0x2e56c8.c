@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 Null。
 // rea decompile_all
 // name: QQmlDataBlob::isNull
 // address: 0x2e56c8

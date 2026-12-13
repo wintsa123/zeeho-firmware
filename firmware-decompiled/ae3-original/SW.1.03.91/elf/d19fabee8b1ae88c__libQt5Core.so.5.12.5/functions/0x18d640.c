@@ -1,3 +1,4 @@
+// 功能：将调用转交给 row。
 // rea decompile_all
 // name: QPersistentModelIndex::row
 // address: 0x18d640

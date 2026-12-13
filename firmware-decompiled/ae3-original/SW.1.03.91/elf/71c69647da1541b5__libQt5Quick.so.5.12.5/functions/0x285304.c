@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGDefaultDistanceFieldGlyphCache::requestGlyphs。
 // rea decompile_all
 // name: FUN_00285304
 // address: 0x285304

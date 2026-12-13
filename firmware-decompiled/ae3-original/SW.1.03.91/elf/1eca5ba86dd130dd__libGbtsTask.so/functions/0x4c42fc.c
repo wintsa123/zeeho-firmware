@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_acl_send_to_hci_with_handle 的调用。
 // rea decompile_all
 // name: dm_acl_park_mode
 // address: 0x4c42fc

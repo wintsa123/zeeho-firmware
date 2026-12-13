@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_busy_handler 的调用。
 // rea decompile_all
 // name: sqlite3_busy_timeout
 // address: 0x11fa50

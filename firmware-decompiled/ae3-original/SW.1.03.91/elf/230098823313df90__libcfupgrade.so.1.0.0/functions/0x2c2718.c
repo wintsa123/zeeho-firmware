@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UDSDevice::getSessionControlMsg、vector 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::switchToDefaultSession
 // address: 0x2c2718

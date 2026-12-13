@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 DrivingRecordSetSettingOption。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleDrivingRecordSetSettingOption
 // address: 0x1819f0

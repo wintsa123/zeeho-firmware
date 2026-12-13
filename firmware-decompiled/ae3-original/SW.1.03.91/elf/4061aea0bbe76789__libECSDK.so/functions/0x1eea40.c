@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CheckCarUuid。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCheckCarUuid
 // address: 0x1eea40

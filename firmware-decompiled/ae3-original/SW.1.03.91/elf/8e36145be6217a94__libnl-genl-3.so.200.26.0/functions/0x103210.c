@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_alloc。
 // rea decompile_all
 // name: genl_family_alloc
 // address: 0x103210

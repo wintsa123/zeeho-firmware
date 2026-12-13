@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::weather::WeatherInfo_const&)>::~function
 // address: 0x17b8a0

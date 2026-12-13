@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_dec_uint 的调用。
 // rea decompile_all
 // name: decode_pulses
 // address: 0x10d678

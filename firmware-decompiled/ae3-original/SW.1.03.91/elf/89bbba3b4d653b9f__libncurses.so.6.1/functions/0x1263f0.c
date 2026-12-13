@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_tic_dir 的调用。
 // rea decompile_all
 // name: _nc_keep_tic_dir
 // address: 0x1263f0

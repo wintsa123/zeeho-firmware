@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_mallocz、ff_dynarray_add 的调用。
 // rea decompile_all
 // name: ff_new_chapter
 // address: 0x19d808

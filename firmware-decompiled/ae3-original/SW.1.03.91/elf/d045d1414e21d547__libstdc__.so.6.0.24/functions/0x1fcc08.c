@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_days_abbreviated、_M_days 的调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::do_get_weekday
 // address: 0x1fcc08

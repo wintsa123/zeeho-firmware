@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_0072e880 是否为空。
 // rea decompile_all
 // name: profile_set_driver_log_level
 // address: 0x5377e4

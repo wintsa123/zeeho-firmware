@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipeDelegateAttached 的 pressedChanged 信号。
 // rea decompile_all
 // name: QQuickSwipeDelegateAttached::pressedChanged
 // address: 0x1e6120

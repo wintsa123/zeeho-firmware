@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::QFileInfo 的调用。
 // rea decompile_all
 // name: FUN_00250a3c
 // address: 0x250a3c

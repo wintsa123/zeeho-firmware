@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStringList_join。
 // rea decompile_all
 // name: QtPrivate::QStringList_join
 // address: 0x18a380

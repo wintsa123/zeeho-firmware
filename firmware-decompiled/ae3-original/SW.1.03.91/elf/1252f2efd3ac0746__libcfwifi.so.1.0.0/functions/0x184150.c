@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,std::thread::_State*,std::default_delete<std::thread::_State>>::_Tuple_impl
 // address: 0x184150

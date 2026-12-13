@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::implicitHeight。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::implicitHeight
 // address: 0x108dc0

@@ -1,3 +1,4 @@
+// 功能：构造 ISystemManager 对象。
 // rea decompile_all
 // name: mmi::system::ISystemManager::ISystemManager
 // address: 0x1868b0

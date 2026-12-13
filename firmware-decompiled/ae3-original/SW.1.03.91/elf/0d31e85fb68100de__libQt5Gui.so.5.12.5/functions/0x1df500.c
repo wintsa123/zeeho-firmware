@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metric，不传入参数。
 // rea decompile_all
 // name: QPaintDevice::metric
 // address: 0x1df500

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ecc_size、gnutls_memset 的调用。
 // rea decompile_all
 // name: FUN_001f1cf4
 // address: 0x1f1cf4

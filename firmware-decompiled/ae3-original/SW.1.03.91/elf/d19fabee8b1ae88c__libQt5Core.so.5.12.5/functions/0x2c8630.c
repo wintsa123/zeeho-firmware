@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 Attribute。
 // rea decompile_all
 // name: QCoreApplication::setAttribute
 // address: 0x2c8630

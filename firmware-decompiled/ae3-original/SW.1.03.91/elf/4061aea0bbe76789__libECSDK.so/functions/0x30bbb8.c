@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__、operator_new__ 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::ElemPosTree::CopyElemPosTree
 // address: 0x30bbb8

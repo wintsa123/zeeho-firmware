@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_set_device_record。
 // rea decompile_all
 // name: sysconf_set_device_record
 // address: 0x192e90

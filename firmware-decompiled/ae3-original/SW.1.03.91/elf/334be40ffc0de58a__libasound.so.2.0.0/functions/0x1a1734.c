@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_seq_drop_input_buffer、snd_seq_drop_output_buffer 的调用。
 // rea decompile_all
 // name: snd_seq_remove_events
 // address: 0x1a1734

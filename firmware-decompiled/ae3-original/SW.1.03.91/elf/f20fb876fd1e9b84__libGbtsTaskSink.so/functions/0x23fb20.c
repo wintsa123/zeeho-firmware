@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtFread，不传入参数。
 // rea decompile_all
 // name: CsrBtFread
 // address: 0x23fb20

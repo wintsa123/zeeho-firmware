@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QDataStream::status 的调用。
 // rea decompile_all
 // name: FUN_002d99d8
 // address: 0x2d99d8

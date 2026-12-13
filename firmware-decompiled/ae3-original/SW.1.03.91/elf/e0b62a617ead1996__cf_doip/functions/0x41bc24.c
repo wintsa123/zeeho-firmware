@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 capacity、_M_get_Tp_allocator 的调用。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_assign_aux<unsigned_char_const*>
 // address: 0x41bc24

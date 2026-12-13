@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<QV4::Heap::String_const*,std::allocator<QV4::Heap::String_const*>>::_M_check_len
 // address: 0x1b17b0

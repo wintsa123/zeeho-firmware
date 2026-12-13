@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finish。
 // rea decompile_all
 // name: QQmlJS::AST::FormalParameterList::finish
 // address: 0x1b39e0

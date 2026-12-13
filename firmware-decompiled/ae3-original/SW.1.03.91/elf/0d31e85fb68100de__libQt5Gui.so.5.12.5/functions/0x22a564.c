@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDialogHelper：设置 Options。
 // rea decompile_all
 // name: QPlatformFontDialogHelper::setOptions
 // address: 0x22a564

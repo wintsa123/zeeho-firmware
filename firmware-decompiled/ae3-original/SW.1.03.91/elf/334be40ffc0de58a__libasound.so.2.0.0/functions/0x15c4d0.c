@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_set_last。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_subformat_last
 // address: 0x15c4d0

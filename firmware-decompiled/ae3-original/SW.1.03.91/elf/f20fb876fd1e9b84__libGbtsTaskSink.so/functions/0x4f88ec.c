@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDataCreate、rfc_test_req 的调用。
 // rea decompile_all
 // name: RfcTestReqSend
 // address: 0x4f88ec

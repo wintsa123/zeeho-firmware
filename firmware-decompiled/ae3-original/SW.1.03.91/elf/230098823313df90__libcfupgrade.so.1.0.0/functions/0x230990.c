@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::UDSDeviceUpgrade,std::default_delete<mmi::upgrade::UDSDeviceUpgrade>>::release
 // address: 0x230990

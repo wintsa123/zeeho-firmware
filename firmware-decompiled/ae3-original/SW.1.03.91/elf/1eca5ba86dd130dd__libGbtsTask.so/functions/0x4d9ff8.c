@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_SignalCreate、CsrMblkMap 的调用。
 // rea decompile_all
 // name: SIG_SignalCreateConfigSignal
 // address: 0x4d9ff8

@@ -1,3 +1,4 @@
+// 功能：QSGOpaqueTextureMaterialShader：更新 状态。
 // rea decompile_all
 // name: QSGOpaqueTextureMaterialShader::updateState
 // address: 0x272210

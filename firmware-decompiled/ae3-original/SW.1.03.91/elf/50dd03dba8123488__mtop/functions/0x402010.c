@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、fopen 的调用。
 // rea decompile_all
 // name: node_path
 // address: 0x402010

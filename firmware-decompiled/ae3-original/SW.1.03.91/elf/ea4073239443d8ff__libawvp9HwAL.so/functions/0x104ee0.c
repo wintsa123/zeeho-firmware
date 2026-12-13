@@ -1,3 +1,4 @@
+// 功能：调用 mi_cols_aligned_to_sb 并返回其结果。
 // rea decompile_all
 // name: mi_cols_aligned_to_sb
 // address: 0x104ee0

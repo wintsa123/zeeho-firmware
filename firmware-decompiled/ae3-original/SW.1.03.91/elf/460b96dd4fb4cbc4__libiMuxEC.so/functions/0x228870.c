@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、OPENSSL_cleanse 的调用。
 // rea decompile_all
 // name: bn_bn2binpad
 // address: 0x228870

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkableChanged。
 // rea decompile_all
 // name: QQuickAction::checkableChanged
 // address: 0x184f00

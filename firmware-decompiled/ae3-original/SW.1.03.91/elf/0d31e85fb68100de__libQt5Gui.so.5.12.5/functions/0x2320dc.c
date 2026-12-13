@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：判断是否为 OpenGLES。
 // rea decompile_all
 // name: QOpenGLContext::isOpenGLES
 // address: 0x2320dc

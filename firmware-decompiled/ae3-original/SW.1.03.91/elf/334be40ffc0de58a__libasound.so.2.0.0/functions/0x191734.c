@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_params_any、_snd_pcm_hw_param_set_mask 的调用。
 // rea decompile_all
 // name: FUN_00191734
 // address: 0x191734

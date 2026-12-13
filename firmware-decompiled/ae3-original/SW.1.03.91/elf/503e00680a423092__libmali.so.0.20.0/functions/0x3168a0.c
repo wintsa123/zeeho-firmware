@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_format 的调用。
 // rea decompile_all
 // name: mali_egl_surface_get_front_buffer_rendering_supported
 // address: 0x3168a0

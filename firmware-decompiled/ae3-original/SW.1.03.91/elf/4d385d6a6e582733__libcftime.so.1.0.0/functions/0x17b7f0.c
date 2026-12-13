@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__atomic_base::operator.cast.to.unsigned_char
 // address: 0x17b7f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 resetUncontrolledAnimationFinishTime、QAbstractAnimationJob::stop 的调用。
 // rea decompile_all
 // name: QAnimationGroupJob::animationRemoved
 // address: 0x330e54

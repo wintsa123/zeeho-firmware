@@ -1,3 +1,4 @@
+// 功能：构造 QStaticText 对象。
 // rea decompile_all
 // name: QStaticText::QStaticText
 // address: 0x2ca468

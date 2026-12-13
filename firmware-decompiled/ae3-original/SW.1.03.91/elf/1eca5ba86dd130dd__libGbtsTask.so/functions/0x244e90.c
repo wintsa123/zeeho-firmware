@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUuid16ToUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtUuid16ToUuid
 // address: 0x244e90

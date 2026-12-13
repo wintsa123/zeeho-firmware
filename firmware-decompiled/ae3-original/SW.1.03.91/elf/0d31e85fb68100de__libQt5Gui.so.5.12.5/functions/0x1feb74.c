@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：设置 PrimaryScreen。
 // rea decompile_all
 // name: QPlatformIntegration::setPrimaryScreen
 // address: 0x1feb74

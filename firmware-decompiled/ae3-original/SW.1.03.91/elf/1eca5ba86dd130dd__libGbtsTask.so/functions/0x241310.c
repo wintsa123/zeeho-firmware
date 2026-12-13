@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 log10f。
 // rea decompile_all
 // name: <EXTERNAL>::log10f
 // address: 0x241310

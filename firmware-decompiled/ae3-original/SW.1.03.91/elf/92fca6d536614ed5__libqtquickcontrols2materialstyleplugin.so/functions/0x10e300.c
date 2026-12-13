@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qt_plugin_query_metadata
 // address: 0x10e300

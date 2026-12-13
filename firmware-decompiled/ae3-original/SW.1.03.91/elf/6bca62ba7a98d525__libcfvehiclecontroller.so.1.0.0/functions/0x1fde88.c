@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetRcwSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetRcwSetting
 // address: 0x1fde88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rejected。
 // rea decompile_all
 // name: QQuickDialogButtonBox::rejected
 // address: 0x1850e0

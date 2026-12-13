@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：查找 Day。
 // rea decompile_all
 // name: QDateTimeParser::findDay
 // address: 0x22313c

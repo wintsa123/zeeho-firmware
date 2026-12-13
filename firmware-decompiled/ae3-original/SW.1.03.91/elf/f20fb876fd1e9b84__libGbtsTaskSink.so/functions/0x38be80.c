@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xf 写入 param_1 偏移 0x1b 处的操作。
 // rea decompile_all
 // name: ObexUtilGetContinueRequest
 // address: 0x38be80

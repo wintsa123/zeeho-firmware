@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Disconnect，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Disconnect
 // address: 0x240dd0

@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 格式。
 // rea decompile_all
 // name: QWindow::setFormat
 // address: 0x20fecc

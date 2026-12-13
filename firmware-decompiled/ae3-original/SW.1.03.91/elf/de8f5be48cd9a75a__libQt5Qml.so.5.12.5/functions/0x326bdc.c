@@ -1,3 +1,4 @@
+// 功能：QV8Engine：设置 Engine。
 // rea decompile_all
 // name: QV8Engine::setEngine
 // address: 0x326bdc

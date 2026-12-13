@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VP9RefFrameConfig。
 // rea decompile_all
 // name: VP9RefFrameConfig
 // address: 0x104ba0

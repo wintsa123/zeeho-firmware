@@ -1,3 +1,4 @@
+// 功能：构造 QDebugStateSaver 对象。
 // rea decompile_all
 // name: QDebugStateSaver::QDebugStateSaver
 // address: 0x18df50

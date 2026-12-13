@@ -1,3 +1,4 @@
+// 功能：析构 PasswordUnlockData 对象。
 // rea decompile_all
 // name: PasswordUnlockData::~PasswordUnlockData
 // address: 0x630ec0

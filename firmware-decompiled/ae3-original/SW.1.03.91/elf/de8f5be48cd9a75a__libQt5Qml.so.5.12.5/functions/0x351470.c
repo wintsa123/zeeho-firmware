@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModel：设置 模型。
 // rea decompile_all
 // name: QQmlDelegateModel::setModel
 // address: 0x351470

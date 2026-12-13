@@ -1,3 +1,4 @@
+// 功能：发出 QQuickColorImage 的 defaultColorChanged 信号。
 // rea decompile_all
 // name: QQuickColorImage::defaultColorChanged
 // address: 0x12348c

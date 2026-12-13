@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQString、QByteArray::resize 的调用。
 // rea decompile_all
 // name: FUN_0024ea2c
 // address: 0x24ea2c

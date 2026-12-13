@@ -1,3 +1,4 @@
+// 功能：初始化 words。
 // rea decompile_all
 // name: init_words
 // address: 0x1042b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtSetAddressedPlayerCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetAddressedPlayerCmdSend
 // address: 0x2399e0

@@ -1,3 +1,4 @@
+// 功能：BaseService：设置 SocWakeupState。
 // rea decompile_all
 // name: mmi::utils::BaseService::setSocWakeupState
 // address: 0x13c25c

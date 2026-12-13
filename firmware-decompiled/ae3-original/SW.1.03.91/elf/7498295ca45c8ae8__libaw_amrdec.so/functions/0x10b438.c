@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_UTIL_saturate 的调用。
 // rea decompile_all
 // name: AudioAMRD_DTX_rx_handler
 // address: 0x10b438

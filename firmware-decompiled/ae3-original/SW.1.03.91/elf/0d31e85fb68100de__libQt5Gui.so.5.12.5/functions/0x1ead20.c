@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windows，不传入参数。
 // rea decompile_all
 // name: QPlatformScreen::windows
 // address: 0x1ead20

@@ -1,3 +1,4 @@
+// 功能：构造 QSGSimpleTextureNode 对象。
 // rea decompile_all
 // name: QSGSimpleTextureNode::QSGSimpleTextureNode
 // address: 0x2090c0

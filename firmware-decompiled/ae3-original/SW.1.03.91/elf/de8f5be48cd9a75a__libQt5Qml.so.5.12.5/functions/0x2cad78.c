@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c0a20、FUN_001c2f98。
 // rea decompile_all
 // name: QQmlProperty::object
 // address: 0x2cad78

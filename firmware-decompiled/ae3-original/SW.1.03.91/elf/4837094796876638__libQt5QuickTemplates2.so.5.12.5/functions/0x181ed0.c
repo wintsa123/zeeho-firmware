@@ -1,3 +1,4 @@
+// 功能：QQuickContainerPrivate：移除 Item。
 // rea decompile_all
 // name: QQuickContainerPrivate::removeItem
 // address: 0x181ed0

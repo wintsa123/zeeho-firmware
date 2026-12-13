@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00261180。
 // rea decompile_all
 // name: QMovie::isValid
 // address: 0x2615c4

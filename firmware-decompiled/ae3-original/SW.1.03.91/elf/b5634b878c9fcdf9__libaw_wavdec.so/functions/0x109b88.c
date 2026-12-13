@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVget_bits_count、AudioWAVskip_bits 的调用。
 // rea decompile_all
 // name: AudioWAValign_get_bits
 // address: 0x109b88

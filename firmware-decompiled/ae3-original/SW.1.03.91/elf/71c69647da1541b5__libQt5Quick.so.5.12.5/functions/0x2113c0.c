@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlVME::enableComponentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlVME::enableComponentComplete
 // address: 0x2113c0

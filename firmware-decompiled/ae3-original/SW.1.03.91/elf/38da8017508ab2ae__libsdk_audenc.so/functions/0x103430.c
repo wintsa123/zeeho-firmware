@@ -1,3 +1,4 @@
+// 功能：使用互斥锁并通过条件变量通知等待者。
 // rea decompile_all
 // name: AutAudioEnc::AudioRecStart
 // address: 0x103430

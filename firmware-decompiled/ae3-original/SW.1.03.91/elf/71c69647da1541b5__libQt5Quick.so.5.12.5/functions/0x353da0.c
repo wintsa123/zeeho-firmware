@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 3 写入 plVar1 偏移 0xaf 处的操作。
 // rea decompile_all
 // name: QQuickItemView::animStopped
 // address: 0x353da0

@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：设置 SingleDashWordOptionMode。
 // rea decompile_all
 // name: QCommandLineParser::setSingleDashWordOptionMode
 // address: 0x22c640

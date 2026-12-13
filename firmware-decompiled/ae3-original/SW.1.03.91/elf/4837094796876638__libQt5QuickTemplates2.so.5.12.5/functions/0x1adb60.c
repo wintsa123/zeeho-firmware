@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：处理 ItemHovered 事件。
 // rea decompile_all
 // name: QQuickMenuPrivate::onItemHovered
 // address: 0x1adb60

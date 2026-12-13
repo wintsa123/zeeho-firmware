@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_job_slot_ctx_priority_check_locked 的调用。
 // rea decompile_all
 // name: kbase_js_dep_resolved_submit
 // address: 0x10cca8

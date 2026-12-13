@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 InitializeAudioEncoder。
 // rea decompile_all
 // name: <EXTERNAL>::InitializeAudioEncoder
 // address: 0x102620

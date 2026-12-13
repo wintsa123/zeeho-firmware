@@ -1,3 +1,4 @@
+// 功能：调用 EVP_get_cipherbyname 并返回其结果。
 // rea decompile_all
 // name: EVP_get_cipherbyname
 // address: 0x1906a0

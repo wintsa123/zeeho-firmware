@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shutdown、std::condition_variable::notify_all 的调用。
 // rea decompile_all
 // name: FUN_001a3ff4
 // address: 0x1a3ff4

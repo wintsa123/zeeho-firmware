@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScStartPairingWatchdog、CsrBtScAclPresent 的调用。
 // rea decompile_all
 // name: CsrBtScStartUi
 // address: 0x3d6690

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Init_Decod_ld8a，不传入参数。
 // rea decompile_all
 // name: Init_Decod_ld8a
 // address: 0x1024e0

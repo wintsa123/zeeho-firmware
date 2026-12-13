@@ -1,3 +1,4 @@
+// 功能：写入 uint16。
 // rea decompile_all
 // name: write_uint16
 // address: 0x2421c0

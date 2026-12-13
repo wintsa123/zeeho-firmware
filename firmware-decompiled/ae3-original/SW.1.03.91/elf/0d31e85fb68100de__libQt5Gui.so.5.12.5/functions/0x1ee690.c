@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Family。
 // rea decompile_all
 // name: QFont::setFamily
 // address: 0x1ee690

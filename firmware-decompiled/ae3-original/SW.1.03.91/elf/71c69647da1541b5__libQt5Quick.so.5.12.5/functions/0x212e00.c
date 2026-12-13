@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObjectFormat::QOpenGLFramebufferObjectFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObjectFormat::QOpenGLFramebufferObjectFormat
 // address: 0x212e00

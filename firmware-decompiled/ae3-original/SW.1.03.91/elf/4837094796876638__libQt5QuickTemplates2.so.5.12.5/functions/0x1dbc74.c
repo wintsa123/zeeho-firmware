@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 topInsetChanged 信号。
 // rea decompile_all
 // name: QQuickControl::topInsetChanged
 // address: 0x1dbc74

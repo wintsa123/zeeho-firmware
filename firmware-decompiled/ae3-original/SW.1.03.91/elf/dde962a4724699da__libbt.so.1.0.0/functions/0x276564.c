@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：启动 Scan。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::startScan
 // address: 0x276564

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _dsa_generate_dss_g，不传入参数。
 // rea decompile_all
 // name: _dsa_generate_dss_g
 // address: 0x1306a0

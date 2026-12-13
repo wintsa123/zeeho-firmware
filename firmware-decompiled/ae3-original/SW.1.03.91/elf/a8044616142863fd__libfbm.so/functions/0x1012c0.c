@@ -1,3 +1,4 @@
+// 功能：调用 FbmCreateBuffer 并返回其结果。
 // rea decompile_all
 // name: FbmCreateBuffer
 // address: 0x1012c0

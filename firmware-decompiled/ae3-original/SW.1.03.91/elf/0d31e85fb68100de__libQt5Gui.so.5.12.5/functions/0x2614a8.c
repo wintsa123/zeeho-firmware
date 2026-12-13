@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::device。
 // rea decompile_all
 // name: QMovie::device
 // address: 0x2614a8

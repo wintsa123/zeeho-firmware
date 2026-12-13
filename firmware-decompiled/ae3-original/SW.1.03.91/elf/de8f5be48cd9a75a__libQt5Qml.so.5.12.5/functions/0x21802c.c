@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Object::virtualResolveLookupSetter。
 // rea decompile_all
 // name: FUN_0021802c
 // address: 0x21802c

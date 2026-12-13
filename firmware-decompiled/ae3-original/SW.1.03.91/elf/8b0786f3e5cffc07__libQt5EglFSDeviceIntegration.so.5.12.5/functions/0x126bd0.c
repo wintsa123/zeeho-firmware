@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glIsEnabled。
 // rea decompile_all
 // name: QOpenGLFunctions::glIsEnabled
 // address: 0x126bd0

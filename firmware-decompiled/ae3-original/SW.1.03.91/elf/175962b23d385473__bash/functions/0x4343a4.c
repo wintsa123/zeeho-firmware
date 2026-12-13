@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qsort 的调用。
 // rea decompile_all
 // name: stupidly_hack_special_variables
 // address: 0x4343a4

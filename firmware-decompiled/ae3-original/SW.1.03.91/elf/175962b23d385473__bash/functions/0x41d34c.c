@@ -1,3 +1,4 @@
+// 功能：解析 command。
 // rea decompile_all
 // name: parse_command
 // address: 0x41d34c

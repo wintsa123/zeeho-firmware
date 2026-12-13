@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0044164c。
 // rea decompile_all
 // name: expand_string_to_string
 // address: 0x441cd0

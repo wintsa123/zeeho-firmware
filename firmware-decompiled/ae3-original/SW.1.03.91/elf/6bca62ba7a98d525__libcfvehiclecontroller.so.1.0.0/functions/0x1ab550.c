@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 LossLampInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleLossLampInfo
 // address: 0x1ab550

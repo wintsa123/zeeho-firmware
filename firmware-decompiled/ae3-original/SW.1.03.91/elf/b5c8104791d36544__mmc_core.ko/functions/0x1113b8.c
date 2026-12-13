@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_io_rw_direct 的调用。
 // rea decompile_all
 // name: sdio_f0_writeb
 // address: 0x1113b8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curs_set。
 // rea decompile_all
 // name: <EXTERNAL>::curs_set
 // address: 0x404330

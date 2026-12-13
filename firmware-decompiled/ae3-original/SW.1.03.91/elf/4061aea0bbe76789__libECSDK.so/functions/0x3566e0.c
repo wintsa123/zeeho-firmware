@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__codecvt_utf16_base::do_length。
 // rea decompile_all
 // name: FUN_003566e0
 // address: 0x3566e0

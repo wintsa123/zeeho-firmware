@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_muxd_head_size。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::get_muxd_head_size
 // address: 0x1930a0

@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 -((ulong)*(byte *)(param_1 + 0x117) & 1)。
 // rea decompile_all
 // name: FUN_ffffff80085b8100
 // address: 0xffffff80085b8100

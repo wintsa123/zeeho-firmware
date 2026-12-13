@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00166124，不传入参数。
 // rea decompile_all
 // name: sqlite3_blob_write
 // address: 0x166dd0

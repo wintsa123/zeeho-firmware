@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UnkSytemRegRead 的调用。
 // rea decompile_all
 // name: FUN_ffffff800800ee24
 // address: 0xffffff800800ee24

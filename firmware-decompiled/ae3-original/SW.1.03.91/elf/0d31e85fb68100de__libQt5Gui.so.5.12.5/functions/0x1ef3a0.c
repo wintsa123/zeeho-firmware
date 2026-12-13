@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 IndentWidth。
 // rea decompile_all
 // name: QTextDocument::setIndentWidth
 // address: 0x1ef3a0

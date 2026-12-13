@@ -1,3 +1,4 @@
+// 功能：将调用转交给 new_menu_sp，不传入参数。
 // rea decompile_all
 // name: new_menu_sp
 // address: 0x101e80

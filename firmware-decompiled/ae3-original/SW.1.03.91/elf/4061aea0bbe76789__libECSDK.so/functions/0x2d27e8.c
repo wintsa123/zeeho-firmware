@@ -1,3 +1,4 @@
+// 功能：读取 available_local_transport_index_locked。
 // rea decompile_all
 // name: get_available_local_transport_index_locked
 // address: 0x2d27e8

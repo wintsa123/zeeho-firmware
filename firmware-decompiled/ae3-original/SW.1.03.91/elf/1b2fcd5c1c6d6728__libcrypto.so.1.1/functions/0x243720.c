@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_get_signed_attribute、ASN1_item_d2i 的调用。
 // rea decompile_all
 // name: PKCS7_get_smimecap
 // address: 0x243720

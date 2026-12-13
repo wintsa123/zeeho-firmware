@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_cidr_to_string，不传入参数。
 // rea decompile_all
 // name: _gnutls_cidr_to_string
 // address: 0x12e7e0

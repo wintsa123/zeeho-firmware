@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDate::QDate、QDate::daysInMonth 的调用。
 // rea decompile_all
 // name: FUN_001d43fc
 // address: 0x1d43fc

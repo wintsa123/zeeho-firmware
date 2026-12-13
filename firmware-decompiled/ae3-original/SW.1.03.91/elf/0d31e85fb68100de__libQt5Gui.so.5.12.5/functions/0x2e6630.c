@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QBezier::tForY。
 // rea decompile_all
 // name: FUN_002e6630
 // address: 0x2e6630

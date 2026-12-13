@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformSurfaceEvent 对象。
 // rea decompile_all
 // name: QPlatformSurfaceEvent::QPlatformSurfaceEvent
 // address: 0x1e5570

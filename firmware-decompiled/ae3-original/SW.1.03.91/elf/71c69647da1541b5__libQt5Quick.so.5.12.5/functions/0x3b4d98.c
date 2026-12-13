@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：创建 Primitive。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::createPrimitive
 // address: 0x3b4d98

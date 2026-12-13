@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close_descriptors、open_descriptors 的调用。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::recreate
 // address: 0x2078a8

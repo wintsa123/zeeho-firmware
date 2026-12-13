@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfGetCurrentCallListCfm 消息。
 // rea decompile_all
 // name: CsrBtHfGetCurrentCallListCfmSer
 // address: 0x482d88

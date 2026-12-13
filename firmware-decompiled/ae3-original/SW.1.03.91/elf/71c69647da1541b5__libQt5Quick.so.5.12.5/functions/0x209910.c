@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canUndo。
 // rea decompile_all
 // name: QQuickTextInput::canUndo
 // address: 0x209910

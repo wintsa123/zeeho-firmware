@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2c_ASN1_BIT_STRING、memcpy 的调用。
 // rea decompile_all
 // name: asn1_ex_i2c
 // address: 0x250b00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pit_shrp，不传入参数。
 // rea decompile_all
 // name: pit_shrp
 // address: 0x1043c0

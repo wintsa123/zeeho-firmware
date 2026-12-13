@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonValue::QJsonValue、detach2 的调用。
 // rea decompile_all
 // name: QJsonArray::replace
 // address: 0x315d74

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyCount。
 // rea decompile_all
 // name: QMetaEnum::keyCount
 // address: 0x18ea20

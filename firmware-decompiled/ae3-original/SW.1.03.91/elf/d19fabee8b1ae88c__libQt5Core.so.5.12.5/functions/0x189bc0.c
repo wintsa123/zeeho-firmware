@@ -1,3 +1,4 @@
+// 功能：构造 QMimeData 对象。
 // rea decompile_all
 // name: QMimeData::QMimeData
 // address: 0x189bc0

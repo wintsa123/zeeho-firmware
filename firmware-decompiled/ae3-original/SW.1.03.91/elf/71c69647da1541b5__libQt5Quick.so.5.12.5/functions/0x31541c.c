@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：设置 TopPadding。
 // rea decompile_all
 // name: QQuickTextEditPrivate::setTopPadding
 // address: 0x31541c

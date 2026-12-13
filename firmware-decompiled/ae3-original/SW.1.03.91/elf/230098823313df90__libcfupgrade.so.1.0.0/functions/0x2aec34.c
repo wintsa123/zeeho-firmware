@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UpgradeUtils 日志“Download canceled by user”。
 // rea decompile_all
 // name: FUN_002aec34
 // address: 0x2aec34

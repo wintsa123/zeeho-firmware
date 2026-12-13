@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHidhGetIdleReq 消息。
 // rea decompile_all
 // name: CsrBtHidhGetIdleReqDes
 // address: 0x480e60

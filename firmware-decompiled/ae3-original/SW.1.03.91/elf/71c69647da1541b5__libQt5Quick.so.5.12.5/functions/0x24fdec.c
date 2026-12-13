@@ -1,3 +1,4 @@
+// 功能：读取 QQuickAnimator 的时长。
 // rea decompile_all
 // name: QQuickAnimator::duration
 // address: 0x24fdec

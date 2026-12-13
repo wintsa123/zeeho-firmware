@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECPKParameters_print。
 // rea decompile_all
 // name: <EXTERNAL>::ECPKParameters_print
 // address: 0x41bc90

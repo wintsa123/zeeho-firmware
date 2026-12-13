@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::c_str、open 的调用。
 // rea decompile_all
 // name: std::wfilebuf::open
 // address: 0x1e7820

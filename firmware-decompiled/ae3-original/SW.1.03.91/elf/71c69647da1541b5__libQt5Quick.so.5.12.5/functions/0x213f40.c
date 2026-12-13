@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeWasAdded。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeWasAdded
 // address: 0x213f40

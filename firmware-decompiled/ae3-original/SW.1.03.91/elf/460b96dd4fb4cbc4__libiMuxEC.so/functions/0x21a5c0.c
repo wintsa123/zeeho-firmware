@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OpenSSLDie、do_dtls1_write 的调用。
 // rea decompile_all
 // name: dtls1_write_bytes
 // address: 0x21a5c0

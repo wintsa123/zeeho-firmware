@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfFreeUpstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtHfFreeUpstreamMessageContents
 // address: 0x242280

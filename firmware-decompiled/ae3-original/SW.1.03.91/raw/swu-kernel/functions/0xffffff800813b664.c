@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Hint_Prefetch、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: FUN_ffffff800813b664
 // address: 0xffffff800813b664

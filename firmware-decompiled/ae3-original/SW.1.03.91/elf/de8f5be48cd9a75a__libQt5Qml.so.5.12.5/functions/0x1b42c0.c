@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupScript。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::lookupScript
 // address: 0x1b42c0

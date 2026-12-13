@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e350。
 // rea decompile_all
 // name: mnt_fs_set_target
 // address: 0x10ea6c

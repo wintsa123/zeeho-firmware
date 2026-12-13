@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_CIPHER *)&DAT_00348fa8 的值。
 // rea decompile_all
 // name: EVP_des_cfb8
 // address: 0x243038

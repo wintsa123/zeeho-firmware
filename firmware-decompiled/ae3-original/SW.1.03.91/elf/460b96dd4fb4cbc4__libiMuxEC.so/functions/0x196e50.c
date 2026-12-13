@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_cleanup_all_ex_data，不传入参数。
 // rea decompile_all
 // name: CRYPTO_cleanup_all_ex_data
 // address: 0x196e50

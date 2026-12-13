@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Host。
 // rea decompile_all
 // name: QUrl::setHost
 // address: 0x188580

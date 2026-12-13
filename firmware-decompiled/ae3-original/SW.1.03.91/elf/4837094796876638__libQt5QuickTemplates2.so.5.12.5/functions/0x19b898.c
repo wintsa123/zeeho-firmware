@@ -1,3 +1,4 @@
+// 功能：QQuickContainerPrivate：更新 ContentWidth。
 // rea decompile_all
 // name: QQuickContainerPrivate::updateContentWidth
 // address: 0x19b898

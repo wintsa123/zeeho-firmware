@@ -1,3 +1,4 @@
+// 功能：QTextDocument：查找 Block。
 // rea decompile_all
 // name: QTextDocument::findBlock
 // address: 0x2a5108

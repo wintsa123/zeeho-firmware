@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 send_hci_sniff_mode 的调用。
 // rea decompile_all
 // name: dm_acl_sniff_mode
 // address: 0x4ca424

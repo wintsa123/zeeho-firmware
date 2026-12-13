@@ -1,3 +1,4 @@
+// 功能：构造 thread_function 对象。
 // rea decompile_all
 // name: asio::detail::scheduler::thread_function::thread_function
 // address: 0x20978c

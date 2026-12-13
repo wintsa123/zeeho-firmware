@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 verticalCenterChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::verticalCenterChanged
 // address: 0x2ab574

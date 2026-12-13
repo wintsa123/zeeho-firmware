@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readdir64、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00295768
 // address: 0x295768

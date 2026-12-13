@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00135648 并返回其结果。
 // rea decompile_all
 // name: strtol_l
 // address: 0x135b08

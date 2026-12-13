@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSendAtChldSupport、CsrBtHfgSendAtOk 的调用。
 // rea decompile_all
 // name: CsrBtHfgAtChldTest
 // address: 0x3b90b0

@@ -1,3 +1,4 @@
+// 功能：判断是否为 wifi_connected。
 // rea decompile_all
 // name: is_wifi_connected
 // address: 0x125be0

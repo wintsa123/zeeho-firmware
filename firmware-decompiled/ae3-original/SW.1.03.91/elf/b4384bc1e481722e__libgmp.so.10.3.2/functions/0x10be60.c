@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_urandomb，不传入参数。
 // rea decompile_all
 // name: __gmpz_urandomb
 // address: 0x10be60

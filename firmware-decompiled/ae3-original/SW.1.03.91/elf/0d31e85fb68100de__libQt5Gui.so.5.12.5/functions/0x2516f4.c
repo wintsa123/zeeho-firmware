@@ -1,3 +1,4 @@
+// 功能：QPixmap：检查是否具有 Alpha。
 // rea decompile_all
 // name: QPixmap::hasAlpha
 // address: 0x2516f4

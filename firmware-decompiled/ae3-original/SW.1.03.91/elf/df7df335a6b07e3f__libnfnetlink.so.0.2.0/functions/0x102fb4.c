@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、setsockopt 的调用。
 // rea decompile_all
 // name: nfnl_rcvbufsiz
 // address: 0x102fb4

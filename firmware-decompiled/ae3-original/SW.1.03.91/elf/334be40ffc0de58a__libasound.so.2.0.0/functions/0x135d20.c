@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_new，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_new
 // address: 0x135d20

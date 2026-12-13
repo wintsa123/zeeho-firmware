@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Request_Size 的调用。
 // rea decompile_all
 // name: FT_Set_Char_Size
 // address: 0x1231e8

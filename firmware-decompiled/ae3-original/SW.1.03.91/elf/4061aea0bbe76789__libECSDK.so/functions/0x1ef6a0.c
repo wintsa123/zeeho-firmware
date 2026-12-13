@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8uprcodepoint，不传入参数。
 // rea decompile_all
 // name: utf8uprcodepoint
 // address: 0x1ef6a0

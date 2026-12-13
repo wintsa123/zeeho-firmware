@@ -1,3 +1,4 @@
+// 功能：Message：查找 Object。
 // rea decompile_all
 // name: mmi::utils::Message::findObject<std::vector<unsigned_int,std::allocator<unsigned_int>>>
 // address: 0x13fed4

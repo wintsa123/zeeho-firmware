@@ -1,3 +1,4 @@
+// 功能：QString：清除内容。
 // rea decompile_all
 // name: QString::clear
 // address: 0x120c04

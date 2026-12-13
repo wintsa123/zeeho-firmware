@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>,false>::_Hash_node
 // address: 0x219438

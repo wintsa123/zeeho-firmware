@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaMethod::fromSignalImpl、QObject::isSignalConnected 的调用。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::isPressAndHoldConnected
 // address: 0x18a9b8

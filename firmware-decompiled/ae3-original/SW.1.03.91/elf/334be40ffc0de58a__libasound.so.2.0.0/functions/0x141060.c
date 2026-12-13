@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x20 处的函数指针转发调用。
 // rea decompile_all
 // name: snd_output_flush
 // address: 0x141060

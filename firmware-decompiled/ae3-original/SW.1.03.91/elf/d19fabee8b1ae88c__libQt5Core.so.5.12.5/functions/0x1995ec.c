@@ -1,3 +1,4 @@
+// 功能：构造 QSequentialAnimationGroup 对象。
 // rea decompile_all
 // name: QSequentialAnimationGroup::QSequentialAnimationGroup
 // address: 0x1995ec

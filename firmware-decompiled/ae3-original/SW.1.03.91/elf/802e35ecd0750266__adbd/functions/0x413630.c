@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度；调用 malloc 分配堆内存。
 // rea decompile_all
 // name: FUN_00413630
 // address: 0x413630

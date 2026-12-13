@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIcon、QDir::isRelativePath 的调用。
 // rea decompile_all
 // name: QIcon::fromTheme
 // address: 0x258ff4

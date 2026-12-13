@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 KeyValueAt。
 // rea decompile_all
 // name: QVariantAnimation::setKeyValueAt
 // address: 0x18a690

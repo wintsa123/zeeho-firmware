@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sync_readmode。
 // rea decompile_all
 // name: sync_readmode
 // address: 0x1e44b0

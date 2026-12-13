@@ -1,3 +1,4 @@
+// 功能：直接返回常量 5。
 // rea decompile_all
 // name: CsrDspmCapabilityDownloadCfmSizeof
 // address: 0x51b7cc

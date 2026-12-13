@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 AlwaysRunToEnd。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setAlwaysRunToEnd
 // address: 0x20a340

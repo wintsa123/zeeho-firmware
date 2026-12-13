@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: SSL_CTX_set_cipher_list
 // address: 0x103524

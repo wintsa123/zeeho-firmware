@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OSAL_MutexCreate 的调用。
 // rea decompile_all
 // name: OSAL_QueueCreate
 // address: 0x121400

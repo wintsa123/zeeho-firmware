@@ -1,3 +1,4 @@
+// 功能：读取 UsedHfConnections。
 // rea decompile_all
 // name: getUsedHfConnections
 // address: 0x3ba2d8

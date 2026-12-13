@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::bt::CallState>,std::allocator<mmi::utils::CFFuture<mmi::bt::CallState>>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x274e98

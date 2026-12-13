@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_get_signature_nid，不传入参数。
 // rea decompile_all
 // name: X509_get_signature_nid
 // address: 0x190000

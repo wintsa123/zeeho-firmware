@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<mmi::wifi::WiFiNetwork,std::allocator<mmi::wifi::WiFiNetwork>>::_M_realloc_insert<mmi::wifi::WiFiNetwork_const&>
 // address: 0x1891d0

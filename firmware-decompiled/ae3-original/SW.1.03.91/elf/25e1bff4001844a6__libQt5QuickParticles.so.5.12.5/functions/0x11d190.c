@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::Attribute::create。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::Attribute::create
 // address: 0x11d190

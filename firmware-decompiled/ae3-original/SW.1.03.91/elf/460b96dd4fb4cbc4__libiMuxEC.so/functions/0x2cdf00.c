@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_add0_cert、CRYPTO_add_lock 的调用。
 // rea decompile_all
 // name: CMS_add1_cert
 // address: 0x2cdf00

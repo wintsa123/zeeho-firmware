@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_oceanus_mcs_lut_get 的调用。
 // rea decompile_all
 // name: atbm_oceanus_set_tx_power
 // address: 0x13e120

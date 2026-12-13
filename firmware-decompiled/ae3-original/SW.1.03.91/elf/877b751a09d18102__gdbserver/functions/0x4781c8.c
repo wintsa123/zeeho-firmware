@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: ps_lgetfpregs
 // address: 0x4781c8

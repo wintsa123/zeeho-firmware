@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001943e0。
 // rea decompile_all
 // name: QMetaObjectBuilder::classInfoCount
 // address: 0x2da584

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtls1_handle_timeout，不传入参数。
 // rea decompile_all
 // name: dtls1_handle_timeout
 // address: 0x18f0f0

@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Matrix。
 // rea decompile_all
 // name: QPainter::setMatrix
 // address: 0x336750

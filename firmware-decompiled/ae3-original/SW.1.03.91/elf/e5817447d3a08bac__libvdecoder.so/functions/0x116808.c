@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 requestStream、flushStream 的调用。
 // rea decompile_all
 // name: AvcSbmFrameCheckBitStreamType
 // address: 0x116808

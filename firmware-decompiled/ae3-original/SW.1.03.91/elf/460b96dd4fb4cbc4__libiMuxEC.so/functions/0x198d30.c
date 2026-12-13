@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collection_free，不传入参数。
 // rea decompile_all
 // name: collection_free
 // address: 0x198d30

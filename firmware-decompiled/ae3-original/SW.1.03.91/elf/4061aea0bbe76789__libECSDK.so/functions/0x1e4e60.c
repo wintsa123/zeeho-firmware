@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 OTAResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleOTAResult
 // address: 0x1e4e60

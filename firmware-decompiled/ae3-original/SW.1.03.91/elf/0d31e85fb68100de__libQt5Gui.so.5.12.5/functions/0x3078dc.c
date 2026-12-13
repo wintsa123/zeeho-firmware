@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_7 < 1。
 // rea decompile_all
 // name: FUN_003078dc
 // address: 0x3078dc

@@ -1,3 +1,4 @@
+// 功能：调用 AvsRequestBitstreamData 并返回其结果。
 // rea decompile_all
 // name: AvsRequestBitstreamData
 // address: 0x102320

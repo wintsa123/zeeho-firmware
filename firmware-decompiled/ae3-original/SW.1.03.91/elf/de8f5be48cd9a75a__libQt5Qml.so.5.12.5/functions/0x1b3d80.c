@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::measurementSystem。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::measurementSystem
 // address: 0x1b3d80

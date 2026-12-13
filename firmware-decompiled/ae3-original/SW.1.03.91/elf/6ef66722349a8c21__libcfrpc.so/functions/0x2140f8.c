@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_next 的调用。
 // rea decompile_all
 // name: std::__detail::_Node_iterator_base<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>,false>::_M_incr
 // address: 0x2140f8

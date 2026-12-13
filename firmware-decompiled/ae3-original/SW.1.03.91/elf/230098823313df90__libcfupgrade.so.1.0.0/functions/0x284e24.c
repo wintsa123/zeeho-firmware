@@ -1,3 +1,4 @@
+// 功能：string：插入元素。
 // rea decompile_all
 // name: std::__cxx11::string::insert
 // address: 0x284e24

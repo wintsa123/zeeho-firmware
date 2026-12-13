@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmBnepDisconnectReq 消息。
 // rea decompile_all
 // name: CsrBtCmBnepDisconnectReqDes
 // address: 0x434110

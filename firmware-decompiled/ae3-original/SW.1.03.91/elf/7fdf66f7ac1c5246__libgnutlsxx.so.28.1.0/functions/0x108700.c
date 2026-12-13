@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_alert_send_appropriate。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_alert_send_appropriate
 // address: 0x108700

@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 StopCarMicRecord 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onStopCarMicRecord
 // address: 0x156910

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabMouse。
 // rea decompile_all
 // name: QQuickItem::grabMouse
 // address: 0x209b00

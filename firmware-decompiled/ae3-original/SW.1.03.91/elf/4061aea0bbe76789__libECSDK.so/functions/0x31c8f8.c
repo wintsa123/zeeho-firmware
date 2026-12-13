@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、std::__throw_length_error 的调用。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::toStr[abi:cxx11]
 // address: 0x31c8f8

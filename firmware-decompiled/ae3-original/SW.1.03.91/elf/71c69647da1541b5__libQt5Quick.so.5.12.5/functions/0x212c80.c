@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glyphData。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::glyphData
 // address: 0x212c80

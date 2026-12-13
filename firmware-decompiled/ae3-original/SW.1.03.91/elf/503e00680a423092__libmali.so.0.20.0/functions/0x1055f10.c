@@ -1,3 +1,4 @@
+// 功能：析构 stdio_sync_filebuf 对象。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::~stdio_sync_filebuf
 // address: 0x1055f10

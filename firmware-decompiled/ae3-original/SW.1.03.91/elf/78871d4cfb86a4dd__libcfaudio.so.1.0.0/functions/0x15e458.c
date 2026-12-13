@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioManagerService 日志“Handle effects mute suc.”。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::triggleCustomerKey1
 // address: 0x15e458

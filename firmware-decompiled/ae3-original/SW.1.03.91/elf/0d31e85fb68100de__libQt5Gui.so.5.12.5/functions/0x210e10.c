@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 宽度。
 // rea decompile_all
 // name: QWindow::setWidth
 // address: 0x210e10

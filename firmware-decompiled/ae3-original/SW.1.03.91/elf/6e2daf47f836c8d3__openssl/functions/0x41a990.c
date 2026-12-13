@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_GROUP_method_of。
 // rea decompile_all
 // name: <EXTERNAL>::EC_GROUP_method_of
 // address: 0x41a990

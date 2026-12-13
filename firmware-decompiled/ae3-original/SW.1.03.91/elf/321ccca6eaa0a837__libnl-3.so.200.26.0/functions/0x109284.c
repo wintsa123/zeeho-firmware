@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 *param_1。
 // rea decompile_all
 // name: nl_addr_set_family
 // address: 0x109284

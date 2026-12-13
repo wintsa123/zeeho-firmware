@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FIFOEnqueue、FbmReturnBuffer 的调用。
 // rea decompile_all
 // name: Avs2UpdataDispList
 // address: 0x10ca50

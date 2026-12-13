@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glTexParameterf。
 // rea decompile_all
 // name: <EXTERNAL>::glTexParameterf
 // address: 0x126e80

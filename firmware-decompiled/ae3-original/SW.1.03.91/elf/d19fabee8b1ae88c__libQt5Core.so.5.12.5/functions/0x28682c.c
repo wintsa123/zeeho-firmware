@@ -1,3 +1,4 @@
+// 功能：QSettings：判断是否为 AtomicSyncRequired。
 // rea decompile_all
 // name: QSettings::isAtomicSyncRequired
 // address: 0x28682c

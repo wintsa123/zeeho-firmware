@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modificationChanged。
 // rea decompile_all
 // name: QTextDocument::modificationChanged
 // address: 0x1eaa30

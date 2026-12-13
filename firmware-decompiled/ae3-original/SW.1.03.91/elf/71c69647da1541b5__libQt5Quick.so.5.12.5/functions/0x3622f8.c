@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemViewAttached::viewChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003622f8
 // address: 0x3622f8

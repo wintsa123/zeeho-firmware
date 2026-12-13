@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::bt::PlayMode_const&)>,std::allocator<std::function<void(mmi::bt::PlayMode_const&)>>>::_M_deallocate
 // address: 0x228520

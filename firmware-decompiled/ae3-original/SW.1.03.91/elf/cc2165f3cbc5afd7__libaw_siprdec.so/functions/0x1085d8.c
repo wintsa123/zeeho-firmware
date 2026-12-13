@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 add、mult 的调用。
 // rea decompile_all
 // name: dec_lag3
 // address: 0x1085d8

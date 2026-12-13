@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DeliverTimerExit，不传入参数。
 // rea decompile_all
 // name: DeliverTimerExit
 // address: 0x1048d0

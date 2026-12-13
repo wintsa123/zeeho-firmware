@@ -1,3 +1,4 @@
+// 功能：调用 real_append 并返回其结果。
 // rea decompile_all
 // name: android::String8::real_append
 // address: 0x10a110

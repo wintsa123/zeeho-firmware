@@ -1,3 +1,4 @@
+// 功能：调用 BN_from_montgomery 并返回其结果。
 // rea decompile_all
 // name: BN_from_montgomery
 // address: 0x197770

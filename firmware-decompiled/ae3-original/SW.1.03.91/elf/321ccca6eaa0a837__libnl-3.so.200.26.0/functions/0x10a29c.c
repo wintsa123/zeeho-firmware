@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_data_get_size、nl_data_get 的调用。
 // rea decompile_all
 // name: nla_put_data
 // address: 0x10a29c

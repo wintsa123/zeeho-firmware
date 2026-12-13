@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_dane_tlsa_add。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_dane_tlsa_add
 // address: 0x41a720

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ensureEngineAt 的调用。
 // rea decompile_all
 // name: QFontEngineMulti::stringToCMap
 // address: 0x2755b8

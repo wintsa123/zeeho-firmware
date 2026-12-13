@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGMaterialShaderPrivate::loadShaderSource。
 // rea decompile_all
 // name: FUN_0025f930
 // address: 0x25f930

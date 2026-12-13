@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存。
 // rea decompile_all
 // name: CdxBitReaderCreate
 // address: 0x106edc

@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x70 处的字段。
 // rea decompile_all
 // name: alsa_lib_resampler_set_input_stride
 // address: 0x102dc0

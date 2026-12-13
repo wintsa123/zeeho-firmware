@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickPathView::mouseReleaseEvent
 // address: 0x37015c

@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimation：设置 LoopCount。
 // rea decompile_all
 // name: QAbstractAnimation::setLoopCount
 // address: 0x18cac0

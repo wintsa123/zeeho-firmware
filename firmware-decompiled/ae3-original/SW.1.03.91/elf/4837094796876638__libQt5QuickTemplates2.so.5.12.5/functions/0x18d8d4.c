@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 Shortcut。
 // rea decompile_all
 // name: QQuickAction::setShortcut
 // address: 0x18d8d4

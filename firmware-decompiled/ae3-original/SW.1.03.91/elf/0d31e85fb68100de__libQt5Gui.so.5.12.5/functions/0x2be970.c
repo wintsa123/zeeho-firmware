@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat、QTextBlock::charFormat 的调用。
 // rea decompile_all
 // name: QTextCursor::blockCharFormat
 // address: 0x2be970

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionSize。
 // rea decompile_all
 // name: QDateTimeParser::sectionSize
 // address: 0x18cc50

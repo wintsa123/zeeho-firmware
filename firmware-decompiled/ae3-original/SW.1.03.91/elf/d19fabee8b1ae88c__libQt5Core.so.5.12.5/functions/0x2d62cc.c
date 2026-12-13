@@ -1,3 +1,4 @@
+// 功能：QMetaType：注销 类型。
 // rea decompile_all
 // name: QMetaType::unregisterType
 // address: 0x2d62cc

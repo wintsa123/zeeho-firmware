@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffffffffffff。
 // rea decompile_all
 // name: gnutls_openpgp_privkey_get_subkey_creation_time
 // address: 0x16ff0c

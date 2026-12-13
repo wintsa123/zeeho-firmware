@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Symbol。
 // rea decompile_all
 // name: QChar::isSymbol
 // address: 0x1f9244

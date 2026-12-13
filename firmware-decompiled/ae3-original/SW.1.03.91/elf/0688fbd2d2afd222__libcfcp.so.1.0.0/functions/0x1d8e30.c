@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>::construct<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::weak_ptr<mmi::cp::ICPPropertyListener>>
 // address: 0x1d8e30

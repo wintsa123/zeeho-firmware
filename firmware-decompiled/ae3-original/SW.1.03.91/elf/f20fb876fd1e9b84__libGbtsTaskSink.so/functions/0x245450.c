@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_ckfifo_out，不传入参数。
 // rea decompile_all
 // name: profile_ckfifo_out
 // address: 0x245450

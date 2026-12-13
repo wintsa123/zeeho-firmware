@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowAt。
 // rea decompile_all
 // name: QQmlAdaptorModel::rowAt
 // address: 0x1ace90

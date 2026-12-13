@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：处理 GrabChanged 事件。
 // rea decompile_all
 // name: QQuickPointerHandler::onGrabChanged
 // address: 0x3af02c

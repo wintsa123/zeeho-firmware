@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 SidebarUrls。
 // rea decompile_all
 // name: QFileDialogOptions::setSidebarUrls
 // address: 0x22aadc

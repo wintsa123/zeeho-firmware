@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FT_Get_Sfnt_Name_Count
 // address: 0x111474

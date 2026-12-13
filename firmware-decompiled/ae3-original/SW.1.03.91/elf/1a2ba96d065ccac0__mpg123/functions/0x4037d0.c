@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_getparam。
 // rea decompile_all
 // name: <EXTERNAL>::out123_getparam
 // address: 0x4037d0

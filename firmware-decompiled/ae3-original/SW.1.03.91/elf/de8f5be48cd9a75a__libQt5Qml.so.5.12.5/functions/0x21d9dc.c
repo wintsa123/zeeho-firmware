@@ -1,3 +1,4 @@
+// 功能：SparseArrayData：设置 Attribute。
 // rea decompile_all
 // name: QV4::SparseArrayData::setAttribute
 // address: 0x21d9dc

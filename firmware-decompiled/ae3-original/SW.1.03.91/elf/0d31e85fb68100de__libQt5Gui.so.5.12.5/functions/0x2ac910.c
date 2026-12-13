@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::undoCommandAdded、finishEdit 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::endEditBlock
 // address: 0x2ac910

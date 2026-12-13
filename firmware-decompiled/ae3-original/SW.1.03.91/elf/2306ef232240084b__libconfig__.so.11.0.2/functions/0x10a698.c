@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: config_set_destructor
 // address: 0x10a698

@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 curseControlChanged 信号。
 // rea decompile_all
 // name: NotifyData::curseControlChanged
 // address: 0x6c3738

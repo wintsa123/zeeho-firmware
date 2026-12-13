@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_hash_table_del、__errno_location 的调用。
 // rea decompile_all
 // name: nl_cache_remove
 // address: 0x10b3b4

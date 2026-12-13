@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmLeConnparamUpdateCmpInd 消息。
 // rea decompile_all
 // name: CsrBtCmLeConnparamUpdateCmpIndDes
 // address: 0x444a2c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)*(byte *)((long)puVar21 + 6) 分派处理分支。
 // rea decompile_all
 // name: FUN_00445cf0
 // address: 0x445cf0

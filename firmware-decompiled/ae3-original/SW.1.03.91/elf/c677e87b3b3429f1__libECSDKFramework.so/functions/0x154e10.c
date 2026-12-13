@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<bool>::~Content
 // address: 0x154e10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_ATTRIBUTE_free。
 // rea decompile_all
 // name: X509_ATTRIBUTE_free
 // address: 0x18fe50

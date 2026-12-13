@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickDrawer::isInteractive
 // address: 0x1a8620

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compensating_work_started。
 // rea decompile_all
 // name: asio::detail::scheduler::compensating_work_started
 // address: 0x1ed570

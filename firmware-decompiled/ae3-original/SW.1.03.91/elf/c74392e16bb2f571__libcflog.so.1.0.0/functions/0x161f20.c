@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTimestamp_abi_cxx11_。
 // rea decompile_all
 // name: mmi::log::LogService::getTimestamp[abi:cxx11]
 // address: 0x161f20

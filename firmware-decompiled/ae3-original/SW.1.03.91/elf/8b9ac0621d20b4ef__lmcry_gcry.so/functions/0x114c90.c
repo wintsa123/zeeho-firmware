@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propIDToName，不传入参数。
 // rea decompile_all
 // name: propIDToName
 // address: 0x114c90

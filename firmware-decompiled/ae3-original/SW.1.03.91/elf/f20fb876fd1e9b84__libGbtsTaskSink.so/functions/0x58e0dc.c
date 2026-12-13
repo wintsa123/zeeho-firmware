@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x10) == *param_2 的值。
 // rea decompile_all
 // name: CsrBtGattAppInstFindGattId
 // address: 0x58e0dc

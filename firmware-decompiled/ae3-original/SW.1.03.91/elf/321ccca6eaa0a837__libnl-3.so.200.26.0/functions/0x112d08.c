@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 entry 的调用。
 // rea decompile_all
 // name: nl_object_get_id_attrs
 // address: 0x112d08

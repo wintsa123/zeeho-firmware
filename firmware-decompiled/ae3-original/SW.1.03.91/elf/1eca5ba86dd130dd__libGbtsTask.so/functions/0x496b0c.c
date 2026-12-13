@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsGetOwnerStatusInd 消息。
 // rea decompile_all
 // name: CsrBtMapsGetOwnerStatusIndSer
 // address: 0x496b0c

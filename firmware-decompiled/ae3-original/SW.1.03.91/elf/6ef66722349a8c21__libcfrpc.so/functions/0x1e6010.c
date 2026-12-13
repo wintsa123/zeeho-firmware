@@ -1,3 +1,4 @@
+// 功能：将调用转交给 top，不传入参数。
 // rea decompile_all
 // name: asio::detail::call_stack<asio::detail::thread_context,asio::detail::thread_info_base>::top
 // address: 0x1e6010

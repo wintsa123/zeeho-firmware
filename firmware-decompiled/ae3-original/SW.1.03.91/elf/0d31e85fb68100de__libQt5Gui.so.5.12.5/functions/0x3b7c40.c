@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLTexture::allocateStorage。
 // rea decompile_all
 // name: FUN_003b7c40
 // address: 0x3b7c40

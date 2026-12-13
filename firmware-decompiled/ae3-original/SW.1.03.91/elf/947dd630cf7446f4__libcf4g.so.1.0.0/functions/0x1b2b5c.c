@@ -1,3 +1,4 @@
+// 功能：FourGPowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGPowerObserver::onVehiclePowerStatus
 // address: 0x1b2b5c

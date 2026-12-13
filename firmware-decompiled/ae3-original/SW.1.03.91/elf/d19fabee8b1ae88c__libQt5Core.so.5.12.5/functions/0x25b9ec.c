@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 Hidden。
 // rea decompile_all
 // name: QFileInfo::isHidden
 // address: 0x25b9ec

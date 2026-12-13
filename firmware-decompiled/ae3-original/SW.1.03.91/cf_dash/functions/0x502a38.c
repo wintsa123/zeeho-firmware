@@ -1,3 +1,4 @@
+// 功能：初始化红黄告警图标等字符串资源并登记退出清理函数。
 // rea decompile_all
 // name: FUN_00502a38
 // address: 0x502a38

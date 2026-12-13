@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUInt。
 // rea decompile_all
 // name: Json::Value::isUInt
 // address: 0x1ef640

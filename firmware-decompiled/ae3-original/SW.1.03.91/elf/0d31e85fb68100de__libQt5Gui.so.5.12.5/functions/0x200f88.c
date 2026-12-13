@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformThemePrivate::currentKeyPlatforms、QKeySequence::QKeySequence 的调用。
 // rea decompile_all
 // name: QPlatformTheme::keyBindings
 // address: 0x200f88

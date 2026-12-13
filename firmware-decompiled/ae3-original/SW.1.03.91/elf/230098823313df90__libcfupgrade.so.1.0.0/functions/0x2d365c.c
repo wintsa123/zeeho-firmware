@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SIFDeviceUpgrade 日志“BootJumpRequest”。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::bootJumpRequest
 // address: 0x2d365c

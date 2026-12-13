@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUint8Ser、CsrUint16Ser 的调用。
 // rea decompile_all
 // name: CsrBtConverterSerialiseBtTypedAddr
 // address: 0x44bb88

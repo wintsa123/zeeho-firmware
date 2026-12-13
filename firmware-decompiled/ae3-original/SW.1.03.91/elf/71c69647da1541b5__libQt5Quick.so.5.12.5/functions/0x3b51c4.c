@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportMetaInfo：判断是否为 SubclassOf。
 // rea decompile_all
 // name: QQuickDesignerSupportMetaInfo::isSubclassOf
 // address: 0x3b51c4

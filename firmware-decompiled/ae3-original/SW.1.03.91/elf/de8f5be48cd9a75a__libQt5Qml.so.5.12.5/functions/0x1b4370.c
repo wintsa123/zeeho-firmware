@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move。
 // rea decompile_all
 // name: QQmlObjectModel::move
 // address: 0x1b4370

@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 AcceptedButtons。
 // rea decompile_all
 // name: QQuickMouseArea::setAcceptedButtons
 // address: 0x203700

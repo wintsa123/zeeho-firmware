@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsCharacter。
 // rea decompile_all
 // name: QRawFont::supportsCharacter
 // address: 0x2cc3c8

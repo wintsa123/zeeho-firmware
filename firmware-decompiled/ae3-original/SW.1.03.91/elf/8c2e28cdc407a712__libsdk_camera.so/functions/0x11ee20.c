@@ -1,3 +1,4 @@
+// 功能：调用 supportWhiteBalance 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportWhiteBalance
 // address: 0x11ee20

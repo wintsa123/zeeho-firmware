@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_strerror、_gnutls_buffer_append_str 的调用。
 // rea decompile_all
 // name: FUN_00193cc0
 // address: 0x193cc0

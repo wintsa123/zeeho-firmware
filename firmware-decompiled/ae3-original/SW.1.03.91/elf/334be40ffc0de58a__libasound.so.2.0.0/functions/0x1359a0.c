@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_direct_set_timer_params，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_direct_set_timer_params
 // address: 0x1359a0

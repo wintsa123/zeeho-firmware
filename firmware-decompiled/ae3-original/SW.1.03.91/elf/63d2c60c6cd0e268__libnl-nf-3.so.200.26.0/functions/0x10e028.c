@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_exp_get_family、nla_nest_start 的调用。
 // rea decompile_all
 // name: FUN_0010e028
 // address: 0x10e028

@@ -1,3 +1,4 @@
+// 功能：android：解析 SizesList。
 // rea decompile_all
 // name: android::parseSizesList
 // address: 0x138b78

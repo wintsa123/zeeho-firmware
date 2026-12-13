@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeExecutor 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::UpgradeExecutor
 // address: 0x220f80

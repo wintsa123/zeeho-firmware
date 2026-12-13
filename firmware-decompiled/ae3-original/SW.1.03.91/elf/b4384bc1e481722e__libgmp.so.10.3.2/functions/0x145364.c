@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_add_nc、__gmpn_sub_nc 的调用。
 // rea decompile_all
 // name: __gmpn_add_n_sub_n
 // address: 0x145364

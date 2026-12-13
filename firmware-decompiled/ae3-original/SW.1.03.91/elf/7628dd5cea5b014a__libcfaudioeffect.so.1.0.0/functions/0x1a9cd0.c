@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_fill_n_a<short*,unsigned_long,short,short>
 // address: 0x1a9cd0

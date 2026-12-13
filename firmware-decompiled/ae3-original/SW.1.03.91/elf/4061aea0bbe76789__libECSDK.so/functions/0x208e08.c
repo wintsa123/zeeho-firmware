@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CtrlSocket::CtrlSocket、Socket::open 的调用。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::start
 // address: 0x208e08

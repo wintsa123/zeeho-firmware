@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: X509_REVOKED_free
 // address: 0x27f2e4

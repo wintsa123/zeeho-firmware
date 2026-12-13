@@ -1,3 +1,4 @@
+// 功能：CpManager：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::cp::CpManager::onMessageReceived
 // address: 0x1e5d10

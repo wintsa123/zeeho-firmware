@@ -1,3 +1,4 @@
+// 功能：构造 QQuickItemViewTransitioner 对象。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::QQuickItemViewTransitioner
 // address: 0x20f1b0

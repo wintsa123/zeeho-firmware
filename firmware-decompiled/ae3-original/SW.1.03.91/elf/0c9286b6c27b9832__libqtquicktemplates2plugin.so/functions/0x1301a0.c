@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::nativeEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::nativeEvent
 // address: 0x1301a0

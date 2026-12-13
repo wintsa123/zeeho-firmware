@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caGetChannelInfoReqHandler
 // address: 0x403cac

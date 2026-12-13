@@ -1,3 +1,4 @@
+// 功能：QQuickImageProviderOptions：设置 PreserveAspectRatioCrop。
 // rea decompile_all
 // name: QQuickImageProviderOptions::setPreserveAspectRatioCrop
 // address: 0x248570

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::find_last_of、std::__cxx11::string::substr 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::extractBaseName
 // address: 0x2b23b8

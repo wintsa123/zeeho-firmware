@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::reallocData、QByteArray::append 的调用。
 // rea decompile_all
 // name: QtPrivate::QByteArrayList_join
 // address: 0x1b3e90

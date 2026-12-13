@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvSecurityInCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvSecurityInCfmSend
 // address: 0x2391e0

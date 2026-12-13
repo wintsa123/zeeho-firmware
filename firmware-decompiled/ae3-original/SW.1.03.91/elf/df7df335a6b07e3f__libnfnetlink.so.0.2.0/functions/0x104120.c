@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sendto 的调用。
 // rea decompile_all
 // name: rtnl_dump_type
 // address: 0x104120

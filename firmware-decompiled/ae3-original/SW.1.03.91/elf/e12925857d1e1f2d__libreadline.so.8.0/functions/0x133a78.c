@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 rl_get_previous_history。
 // rea decompile_all
 // name: FUN_00133a78
 // address: 0x133a78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_clear_error，不传入参数。
 // rea decompile_all
 // name: ERR_clear_error
 // address: 0x191fa0

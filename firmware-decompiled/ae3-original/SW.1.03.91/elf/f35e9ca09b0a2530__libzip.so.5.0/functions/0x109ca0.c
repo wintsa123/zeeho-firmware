@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_set、zip_source_seek 的调用。
 // rea decompile_all
 // name: FUN_00109ca0
 // address: 0x109ca0

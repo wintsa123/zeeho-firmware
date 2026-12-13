@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glBlendColor。
 // rea decompile_all
 // name: FUN_002f6a80
 // address: 0x2f6a80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 executeIndicator。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::executeIndicator
 // address: 0x188ef0

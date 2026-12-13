@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateFontCaches。
 // rea decompile_all
 // name: QQuickTextEdit::invalidateFontCaches
 // address: 0x212260

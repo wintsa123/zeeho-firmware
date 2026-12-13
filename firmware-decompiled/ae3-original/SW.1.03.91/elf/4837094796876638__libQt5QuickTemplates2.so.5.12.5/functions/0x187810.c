@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leftInsetChanged。
 // rea decompile_all
 // name: QQuickTextField::leftInsetChanged
 // address: 0x187810

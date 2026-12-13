@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、blocking_notifier_chain_unregister 的调用。
 // rea decompile_all
 // name: usb_unregister_notify
 // address: 0x11c2f8

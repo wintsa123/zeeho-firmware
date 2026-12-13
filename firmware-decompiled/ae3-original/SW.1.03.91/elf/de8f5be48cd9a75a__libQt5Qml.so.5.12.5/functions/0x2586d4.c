@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 method_destroy、method_toString 的调用。
 // rea decompile_all
 // name: QV4::QObjectMethod::callInternal
 // address: 0x2586d4

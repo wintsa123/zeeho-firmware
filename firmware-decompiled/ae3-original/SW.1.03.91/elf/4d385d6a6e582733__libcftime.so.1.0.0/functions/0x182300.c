@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 use_count 的调用。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::utils::Handler,(__gnu_cxx::_Lock_policy)2>::_M_assign
 // address: 0x182300

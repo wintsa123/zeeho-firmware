@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_opendir 的调用。
 // rea decompile_all
 // name: FUN_001182ac
 // address: 0x1182ac

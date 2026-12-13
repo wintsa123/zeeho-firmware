@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLExtensions 对象。
 // rea decompile_all
 // name: QOpenGLExtensions::QOpenGLExtensions
 // address: 0x39c1a4

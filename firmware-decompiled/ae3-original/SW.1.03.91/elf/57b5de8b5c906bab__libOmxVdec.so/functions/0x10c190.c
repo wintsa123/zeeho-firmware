@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 doRequestPortBuffer、memcpy 的调用。
 // rea decompile_all
 // name: liDealWithInitData
 // address: 0x10c190

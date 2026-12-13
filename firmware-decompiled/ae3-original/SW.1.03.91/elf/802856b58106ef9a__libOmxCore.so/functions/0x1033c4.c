@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlcpy_local 的调用。
 // rea decompile_all
 // name: OMX_ComponentNameEnum
 // address: 0x1033c4

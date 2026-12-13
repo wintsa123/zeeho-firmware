@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001f88ac
 // address: 0x1f88ac

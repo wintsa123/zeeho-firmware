@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uuid_generate。
 // rea decompile_all
 // name: <EXTERNAL>::uuid_generate
 // address: 0x115190

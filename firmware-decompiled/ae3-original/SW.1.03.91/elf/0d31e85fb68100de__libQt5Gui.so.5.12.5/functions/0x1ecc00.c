@@ -1,3 +1,4 @@
+// 功能：QPlatformCursorImage：创建 SystemCursor。
 // rea decompile_all
 // name: QPlatformCursorImage::createSystemCursor
 // address: 0x1ecc00

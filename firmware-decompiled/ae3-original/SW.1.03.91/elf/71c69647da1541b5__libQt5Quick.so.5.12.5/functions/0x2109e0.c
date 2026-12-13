@@ -1,3 +1,4 @@
+// 功能：将调用转交给 antialiasingChanged。
 // rea decompile_all
 // name: QQuickItem::antialiasingChanged
 // address: 0x2109e0

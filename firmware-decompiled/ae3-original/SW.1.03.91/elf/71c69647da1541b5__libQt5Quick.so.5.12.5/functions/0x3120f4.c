@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 bottomPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::bottomPaddingChanged
 // address: 0x3120f4

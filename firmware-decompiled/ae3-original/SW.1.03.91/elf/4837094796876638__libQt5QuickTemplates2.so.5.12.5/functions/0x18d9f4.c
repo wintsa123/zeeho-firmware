@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAction::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0018d9f4
 // address: 0x18d9f4

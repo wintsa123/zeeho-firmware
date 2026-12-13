@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x80) 的值。
 // rea decompile_all
 // name: QPdfWriter::pdfVersion
 // address: 0x3583a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
 // rea decompile_all
 // name: CRYPTO_cfb128_8_encrypt
 // address: 0x28faf0

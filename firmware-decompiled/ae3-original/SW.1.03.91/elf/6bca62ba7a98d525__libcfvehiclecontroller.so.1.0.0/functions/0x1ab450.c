@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mmi_vlog 的调用。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::triggleCustomerKey1
 // address: 0x1ab450

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __android_log_print、yuv420sp_blending 的调用。
 // rea decompile_all
 // name: watermark_blending
 // address: 0x123b98

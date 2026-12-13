@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Object::internalPut。
 // rea decompile_all
 // name: FUN_00223790
 // address: 0x223790

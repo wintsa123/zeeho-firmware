@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 Palette。
 // rea decompile_all
 // name: QQuickPopup::resetPalette
 // address: 0x189b70

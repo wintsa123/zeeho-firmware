@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::power::PowerRpcListener>::shared_ptr<std::allocator<mmi::power::PowerRpcListener>,std::weak_ptr<mmi::power::PowerManager>&>
 // address: 0x14ee50

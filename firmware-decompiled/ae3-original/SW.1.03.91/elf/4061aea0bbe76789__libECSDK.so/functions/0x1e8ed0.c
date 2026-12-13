@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 QueryWallpaperInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleQueryWallpaperInfo
 // address: 0x1e8ed0

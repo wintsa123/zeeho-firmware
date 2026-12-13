@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 Picture。
 // rea decompile_all
 // name: QPictureIO::setPicture
 // address: 0x24e658

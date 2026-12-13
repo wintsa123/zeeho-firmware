@@ -1,3 +1,4 @@
+// 功能：销毁 AString。
 // rea decompile_all
 // name: destroyAString
 // address: 0x1794a0

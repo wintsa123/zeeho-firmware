@@ -1,3 +1,4 @@
+// 功能：将调用转交给 variant。
 // rea decompile_all
 // name: QUuid::variant
 // address: 0x18b230

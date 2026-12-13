@@ -1,3 +1,4 @@
+// 功能：构造 posix_mutex 对象。
 // rea decompile_all
 // name: asio::detail::posix_mutex::posix_mutex
 // address: 0x205aa4

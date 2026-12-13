@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_strlcpy 的调用。
 // rea decompile_all
 // name: BUF_strlcat
 // address: 0x237e38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFontCache::findEngineData。
 // rea decompile_all
 // name: FUN_0026fcbc
 // address: 0x26fcbc

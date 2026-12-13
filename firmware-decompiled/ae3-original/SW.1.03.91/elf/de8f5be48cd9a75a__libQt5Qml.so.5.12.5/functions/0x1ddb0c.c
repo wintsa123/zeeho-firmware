@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::arg、QQmlJS::AST::FormalParameterList::formals 的调用。
 // rea decompile_all
 // name: FUN_001ddb0c
 // address: 0x1ddb0c

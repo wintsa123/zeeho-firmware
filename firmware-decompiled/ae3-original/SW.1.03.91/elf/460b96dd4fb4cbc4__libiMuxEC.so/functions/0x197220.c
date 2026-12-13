@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_NAME_get 并返回其结果。
 // rea decompile_all
 // name: OBJ_NAME_get
 // address: 0x197220

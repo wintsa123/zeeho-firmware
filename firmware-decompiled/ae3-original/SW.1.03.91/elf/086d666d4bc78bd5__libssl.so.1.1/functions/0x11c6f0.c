@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE。
 // rea decompile_all
 // name: <EXTERNAL>::CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE
 // address: 0x11c6f0

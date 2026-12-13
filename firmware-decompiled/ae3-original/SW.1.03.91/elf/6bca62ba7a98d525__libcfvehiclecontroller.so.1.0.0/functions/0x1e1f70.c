@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 MtcSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setMtcSetting
 // address: 0x1e1f70

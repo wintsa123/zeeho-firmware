@@ -1,3 +1,4 @@
+// 功能：创建 gocsdk_auth_server。
 // rea decompile_all
 // name: create_gocsdk_auth_server
 // address: 0x178f54

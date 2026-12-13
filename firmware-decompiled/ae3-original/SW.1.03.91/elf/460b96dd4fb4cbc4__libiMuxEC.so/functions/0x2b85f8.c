@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、EVP_DigestUpdate 的调用。
 // rea decompile_all
 // name: FUN_002b85f8
 // address: 0x2b85f8

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：启用 SocUpgradeKeyFlag。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::enableSocUpgradeKeyFlag
 // address: 0x2386f0

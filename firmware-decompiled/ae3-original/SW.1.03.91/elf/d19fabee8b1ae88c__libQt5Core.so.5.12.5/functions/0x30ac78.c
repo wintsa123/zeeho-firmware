@@ -1,3 +1,4 @@
+// 功能：QCborMap：按下标访问元素。
 // rea decompile_all
 // name: QCborMap::operator[]
 // address: 0x30ac78

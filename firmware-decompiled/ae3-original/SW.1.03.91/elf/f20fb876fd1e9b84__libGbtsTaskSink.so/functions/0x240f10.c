@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_has_hid，不传入参数。
 // rea decompile_all
 // name: ap_has_hid
 // address: 0x240f10

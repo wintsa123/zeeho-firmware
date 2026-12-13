@@ -1,3 +1,4 @@
+// 功能：处理 Start。
 // rea decompile_all
 // name: handleStart
 // address: 0x123070

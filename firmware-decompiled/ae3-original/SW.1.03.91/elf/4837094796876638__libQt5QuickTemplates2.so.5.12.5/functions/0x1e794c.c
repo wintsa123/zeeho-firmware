@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 topInsetChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::topInsetChanged
 // address: 0x1e794c

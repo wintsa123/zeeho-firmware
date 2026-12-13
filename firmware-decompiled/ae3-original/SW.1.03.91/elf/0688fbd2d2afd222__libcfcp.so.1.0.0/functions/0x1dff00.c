@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_buckets。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>,false>>>::_M_deallocate_buckets
 // address: 0x1dff00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickStyleSelector::QQuickStyleSelector、QQuickStyle::name 的调用。
 // rea decompile_all
 // name: QQuickStylePlugin::resolvedUrl
 // address: 0x121688

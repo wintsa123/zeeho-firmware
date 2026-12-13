@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowQmlImpl::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowQmlImpl::metaObject
 // address: 0x132cc0

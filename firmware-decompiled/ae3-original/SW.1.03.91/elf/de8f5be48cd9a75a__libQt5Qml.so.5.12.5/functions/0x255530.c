@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00252ff4。
 // rea decompile_all
 // name: QV4::QObjectMethod::create
 // address: 0x255530

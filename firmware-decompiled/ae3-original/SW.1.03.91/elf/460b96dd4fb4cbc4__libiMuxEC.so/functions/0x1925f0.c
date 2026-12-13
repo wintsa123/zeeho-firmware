@@ -1,3 +1,4 @@
+// 功能：调用 BIO_method_type 并返回其结果。
 // rea decompile_all
 // name: BIO_method_type
 // address: 0x1925f0

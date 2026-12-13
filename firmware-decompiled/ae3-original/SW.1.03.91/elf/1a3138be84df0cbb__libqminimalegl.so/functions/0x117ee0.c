@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setSwapInterval。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setSwapInterval
 // address: 0x117ee0

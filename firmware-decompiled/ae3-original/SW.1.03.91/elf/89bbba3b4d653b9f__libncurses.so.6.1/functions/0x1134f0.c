@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wchgat，不传入参数。
 // rea decompile_all
 // name: wchgat
 // address: 0x1134f0

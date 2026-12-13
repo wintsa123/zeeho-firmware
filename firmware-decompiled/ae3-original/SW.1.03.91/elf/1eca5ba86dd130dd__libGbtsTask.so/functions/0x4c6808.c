@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、send_to_hci 的调用。
 // rea decompile_all
 // name: FUN_004c6808
 // address: 0x4c6808

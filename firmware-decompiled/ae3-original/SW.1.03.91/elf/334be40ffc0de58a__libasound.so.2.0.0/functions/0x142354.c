@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、snd_card_load 的调用。
 // rea decompile_all
 // name: snd_card_get_index
 // address: 0x142354

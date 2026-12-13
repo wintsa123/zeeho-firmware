@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtSetVolumeCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetVolumeReqHandler
 // address: 0x39b02c

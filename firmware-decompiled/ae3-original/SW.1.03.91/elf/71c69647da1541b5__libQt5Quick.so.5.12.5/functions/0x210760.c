@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::isValid
 // address: 0x210760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wbkgdset，不传入参数。
 // rea decompile_all
 // name: wbkgdset
 // address: 0x1130c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutDirection。
 // rea decompile_all
 // name: QQuickTextInputPrivate::layoutDirection
 // address: 0x20f810

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgDialInd 消息。
 // rea decompile_all
 // name: CsrBtHfgDialIndSer
 // address: 0x4742a8

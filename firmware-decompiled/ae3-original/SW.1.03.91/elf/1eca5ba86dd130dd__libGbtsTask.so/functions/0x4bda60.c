@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pdestroy_array、CsrPmemFree 的调用。
 // rea decompile_all
 // name: FUN_004bda60
 // address: 0x4bda60

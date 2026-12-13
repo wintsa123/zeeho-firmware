@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_reserve。
 // rea decompile_all
 // name: <EXTERNAL>::nla_reserve
 // address: 0x106b00

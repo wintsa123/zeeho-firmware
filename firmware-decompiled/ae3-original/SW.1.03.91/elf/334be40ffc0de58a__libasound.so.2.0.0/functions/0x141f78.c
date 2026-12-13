@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 puVar1 偏移 4 处的操作。
 // rea decompile_all
 // name: snd_shm_area_create
 // address: 0x141f78

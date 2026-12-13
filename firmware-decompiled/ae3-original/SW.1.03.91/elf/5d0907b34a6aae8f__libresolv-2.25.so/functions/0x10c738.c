@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_makecanon、strcasecmp 的调用。
 // rea decompile_all
 // name: ns_samename
 // address: 0x10c738

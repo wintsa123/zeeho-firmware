@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_nettle_ripemd160_compress 的调用。
 // rea decompile_all
 // name: nettle_ripemd160_update
 // address: 0x117b64

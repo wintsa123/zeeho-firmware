@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 isDepartureShutdownChanged 信号。
 // rea decompile_all
 // name: SettingData::isDepartureShutdownChanged
 // address: 0x6c56e8

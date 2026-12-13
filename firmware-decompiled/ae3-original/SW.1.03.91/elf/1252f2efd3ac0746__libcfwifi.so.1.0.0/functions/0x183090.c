@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectSocket。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::disconnectSocket
 // address: 0x183090

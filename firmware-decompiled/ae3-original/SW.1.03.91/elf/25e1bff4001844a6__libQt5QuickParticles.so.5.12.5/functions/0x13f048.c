@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleSystem::initGroups。
 // rea decompile_all
 // name: FUN_0013f048
 // address: 0x13f048

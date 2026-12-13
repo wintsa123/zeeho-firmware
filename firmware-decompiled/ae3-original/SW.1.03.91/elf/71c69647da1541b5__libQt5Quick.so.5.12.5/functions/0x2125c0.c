@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::addCacheableShaderFromSourceCode。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::addCacheableShaderFromSourceCode
 // address: 0x2125c0

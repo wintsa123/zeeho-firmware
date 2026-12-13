@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 in_x5 + 1。
 // rea decompile_all
 // name: FUN_0018d780
 // address: 0x18d780

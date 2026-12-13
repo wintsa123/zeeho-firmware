@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wheel。
 // rea decompile_all
 // name: QQuickMouseArea::wheel
 // address: 0x206850

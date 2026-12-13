@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：判断是否为 Started。
 // rea decompile_all
 // name: android::V4L2CameraDevice::isStarted
 // address: 0x11fee0

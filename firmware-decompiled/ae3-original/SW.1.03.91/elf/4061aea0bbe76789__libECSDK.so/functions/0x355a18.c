@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__codecvt_utf8_utf16_base::do_in。
 // rea decompile_all
 // name: FUN_00355a18
 // address: 0x355a18

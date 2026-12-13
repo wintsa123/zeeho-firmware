@@ -1,3 +1,4 @@
+// 功能：调用 X509at_delete_attr 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_delete_attr
 // address: 0x222868

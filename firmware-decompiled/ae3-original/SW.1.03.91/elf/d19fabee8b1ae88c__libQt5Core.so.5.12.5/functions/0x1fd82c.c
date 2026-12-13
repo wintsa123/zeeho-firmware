@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 resize 的调用。
 // rea decompile_all
 // name: QString::truncate
 // address: 0x1fd82c

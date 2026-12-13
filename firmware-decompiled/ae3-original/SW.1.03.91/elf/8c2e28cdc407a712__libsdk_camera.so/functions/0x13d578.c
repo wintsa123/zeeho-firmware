@@ -1,3 +1,4 @@
+// 功能：CameraHardware：读取 TVINSystemType。
 // rea decompile_all
 // name: android::CameraHardware::getTVINSystemType
 // address: 0x13d578

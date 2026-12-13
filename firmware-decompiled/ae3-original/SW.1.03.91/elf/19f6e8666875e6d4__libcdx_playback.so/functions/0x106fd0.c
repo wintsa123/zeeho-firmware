@@ -1,3 +1,4 @@
+// 功能：将调用转交给 VideoRenderCompSetProtecedFlag。
 // rea decompile_all
 // name: VideoRenderCompSetProtecedFlag
 // address: 0x106fd0

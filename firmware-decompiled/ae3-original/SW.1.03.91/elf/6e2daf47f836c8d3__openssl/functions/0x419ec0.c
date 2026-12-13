@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_add1_reject_object。
 // rea decompile_all
 // name: <EXTERNAL>::X509_add1_reject_object
 // address: 0x419ec0

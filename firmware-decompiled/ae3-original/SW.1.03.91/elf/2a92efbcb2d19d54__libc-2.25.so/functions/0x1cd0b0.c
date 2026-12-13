@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: iswctype_l
 // address: 0x1cd0b0

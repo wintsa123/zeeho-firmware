@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Destroy_ResampleInfo，不传入参数。
 // rea decompile_all
 // name: Destroy_ResampleInfo
 // address: 0x102700

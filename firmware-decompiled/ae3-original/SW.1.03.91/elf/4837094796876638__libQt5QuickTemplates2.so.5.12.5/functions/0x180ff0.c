@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHorizontal。
 // rea decompile_all
 // name: QQuickScrollIndicator::isHorizontal
 // address: 0x180ff0

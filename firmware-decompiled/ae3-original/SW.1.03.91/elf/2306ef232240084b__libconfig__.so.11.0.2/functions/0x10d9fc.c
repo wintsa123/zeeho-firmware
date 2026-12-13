@@ -1,3 +1,4 @@
+// 功能：Config：写入 File。
 // rea decompile_all
 // name: libconfig::Config::writeFile
 // address: 0x10d9fc

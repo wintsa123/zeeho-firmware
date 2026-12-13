@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsdiff_set_stop，不传入参数。
 // rea decompile_all
 // name: dsdiff_set_stop
 // address: 0x101a90

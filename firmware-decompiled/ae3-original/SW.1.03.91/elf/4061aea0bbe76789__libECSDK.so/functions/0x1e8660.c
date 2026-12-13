@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_EndianSwapRequired。
 // rea decompile_all
 // name: ECSDK_MARKUP::x_EndianSwapRequired
 // address: 0x1e8660

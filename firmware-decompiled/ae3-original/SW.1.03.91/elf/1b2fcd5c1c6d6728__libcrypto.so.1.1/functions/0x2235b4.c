@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002233d0 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestSignInit
 // address: 0x2235b4

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_004019d0 并返回其结果。
 // rea decompile_all
 // name: _init
 // address: 0x4011e8

@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：移除 Columns。
 // rea decompile_all
 // name: QStandardItemModel::removeColumns
 // address: 0x3c2808

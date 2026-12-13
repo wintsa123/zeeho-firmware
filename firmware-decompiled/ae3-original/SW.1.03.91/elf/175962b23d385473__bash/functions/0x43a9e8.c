@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00438f68、FUN_00438e78。
 // rea decompile_all
 // name: job_exit_status
 // address: 0x43a9e8

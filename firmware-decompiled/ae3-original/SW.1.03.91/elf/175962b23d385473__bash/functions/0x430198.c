@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_dirstack_element 的调用。
 // rea decompile_all
 // name: FUN_00430198
 // address: 0x430198

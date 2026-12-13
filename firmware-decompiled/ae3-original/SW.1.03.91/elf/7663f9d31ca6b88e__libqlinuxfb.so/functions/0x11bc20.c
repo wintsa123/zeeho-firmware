@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_RoundFix，不传入参数。
 // rea decompile_all
 // name: FT_RoundFix
 // address: 0x11bc20

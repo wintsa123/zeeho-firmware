@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ImplicitHeight。
 // rea decompile_all
 // name: QQuickItem::setImplicitHeight
 // address: 0x2b2034

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>,std::allocator<mmi::utils::CFPromise<mmi::power::vehicle_power_state_t>>>
 // address: 0x15b634

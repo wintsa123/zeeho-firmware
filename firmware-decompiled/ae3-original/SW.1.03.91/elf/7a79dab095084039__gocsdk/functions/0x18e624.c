@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__cxx1998::unordered_map::~unordered_map。
 // rea decompile_all
 // name: FUN_0018e624
 // address: 0x18e624

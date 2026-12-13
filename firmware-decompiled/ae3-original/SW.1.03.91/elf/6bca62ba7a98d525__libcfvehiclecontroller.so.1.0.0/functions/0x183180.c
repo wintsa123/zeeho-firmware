@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetChargePowerAdaptationSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetChargePowerAdaptationSetting
 // address: 0x183180

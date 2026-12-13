@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：处理定时器事件。
 // rea decompile_all
 // name: QQuickTextField::timerEvent
 // address: 0x1d5d80

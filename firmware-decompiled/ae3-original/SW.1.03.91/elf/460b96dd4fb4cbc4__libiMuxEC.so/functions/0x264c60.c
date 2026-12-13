@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_load_cert_file、BIO_new_file 的调用。
 // rea decompile_all
 // name: X509_load_cert_crl_file
 // address: 0x264c60

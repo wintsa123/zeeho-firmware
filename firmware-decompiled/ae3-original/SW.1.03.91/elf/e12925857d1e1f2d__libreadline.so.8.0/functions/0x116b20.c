@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_dispatch_callback，不传入参数。
 // rea decompile_all
 // name: _rl_dispatch_callback
 // address: 0x116b20

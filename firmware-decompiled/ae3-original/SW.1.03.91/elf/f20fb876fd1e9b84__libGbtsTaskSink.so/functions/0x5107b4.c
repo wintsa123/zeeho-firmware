@@ -1,3 +1,4 @@
+// 功能：读取 btsnoop_dump_persist。
 // rea decompile_all
 // name: get_btsnoop_dump_persist
 // address: 0x5107b4

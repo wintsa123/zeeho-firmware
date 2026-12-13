@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存的操作。
 // rea decompile_all
 // name: FUN_002e860c
 // address: 0x2e860c

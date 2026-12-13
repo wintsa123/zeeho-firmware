@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、qt_QMetaEnum_flagDebugOperator 的调用。
 // rea decompile_all
 // name: FUN_00367b48
 // address: 0x367b48

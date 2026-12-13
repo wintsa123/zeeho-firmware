@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_list_count、aw_list_last 的调用。
 // rea decompile_all
 // name: struct_list_free
 // address: 0x125bd0

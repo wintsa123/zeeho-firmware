@@ -1,3 +1,4 @@
+// 功能：WiFiPowerObserver：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::wifi::WiFiPowerObserver::onSystemPowerStatus
 // address: 0x190080

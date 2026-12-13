@@ -1,3 +1,4 @@
+// 功能：读取 QTextFragment 的位置。
 // rea decompile_all
 // name: QTextFragment::position
 // address: 0x29ecb4

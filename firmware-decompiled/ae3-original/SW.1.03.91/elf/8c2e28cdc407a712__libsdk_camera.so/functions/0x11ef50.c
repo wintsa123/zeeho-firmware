@@ -1,3 +1,4 @@
+// 功能：调用 DiProcessLoop 并返回其结果。
 // rea decompile_all
 // name: DiHandle::DiProcessLoop
 // address: 0x11ef50

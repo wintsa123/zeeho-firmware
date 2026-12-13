@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_get_ex_data。
 // rea decompile_all
 // name: X509_STORE_get_ex_data
 // address: 0x27741c

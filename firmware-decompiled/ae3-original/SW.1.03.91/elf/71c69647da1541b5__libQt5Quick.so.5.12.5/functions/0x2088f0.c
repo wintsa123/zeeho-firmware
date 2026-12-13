@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontSizeModeChanged。
 // rea decompile_all
 // name: QQuickText::fontSizeModeChanged
 // address: 0x2088f0

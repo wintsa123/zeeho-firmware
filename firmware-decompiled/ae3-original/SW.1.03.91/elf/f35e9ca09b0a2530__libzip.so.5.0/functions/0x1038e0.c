@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_source_seek，不传入参数。
 // rea decompile_all
 // name: zip_source_seek
 // address: 0x1038e0

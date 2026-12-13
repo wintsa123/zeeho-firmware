@@ -1,3 +1,4 @@
+// 功能：将调用转交给 updated。
 // rea decompile_all
 // name: QQuickGradient::updated
 // address: 0x213230

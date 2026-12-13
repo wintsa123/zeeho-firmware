@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Rb_tree_rebalance_for_erase。
 // rea decompile_all
 // name: std::_Rb_tree_rebalance_for_erase
 // address: 0x1e50c0

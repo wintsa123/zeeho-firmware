@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvSuspendReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvSuspendReqHandler
 // address: 0x246640

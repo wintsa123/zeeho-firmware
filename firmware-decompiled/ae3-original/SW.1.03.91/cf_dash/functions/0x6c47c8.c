@@ -1,3 +1,4 @@
+// 功能：发出 PasswordUnlockData 的 siglePowerOff 信号。
 // rea decompile_all
 // name: PasswordUnlockData::siglePowerOff
 // address: 0x6c47c8

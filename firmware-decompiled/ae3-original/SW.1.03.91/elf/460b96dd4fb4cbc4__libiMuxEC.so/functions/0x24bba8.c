@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TIME_check、ASN1_GENERALIZEDTIME_new 的调用。
 // rea decompile_all
 // name: ASN1_TIME_to_generalizedtime
 // address: 0x24bba8

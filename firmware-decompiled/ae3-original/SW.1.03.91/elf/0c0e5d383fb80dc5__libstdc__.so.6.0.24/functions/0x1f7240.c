@@ -1,3 +1,4 @@
+// 功能：wios：交换对象内容。
 // rea decompile_all
 // name: std::wios::swap
 // address: 0x1f7240

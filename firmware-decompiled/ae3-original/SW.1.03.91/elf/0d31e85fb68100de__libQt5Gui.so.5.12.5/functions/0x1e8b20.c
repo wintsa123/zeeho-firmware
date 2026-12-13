@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDestroyImage。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDestroyImage
 // address: 0x1e8b20

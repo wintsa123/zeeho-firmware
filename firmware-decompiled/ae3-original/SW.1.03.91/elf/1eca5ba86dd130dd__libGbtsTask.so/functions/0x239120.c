@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScPasskeyResLocalCancelledBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScPasskeyResLocalCancelledBondingS
 // address: 0x239120

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVariantHash，不传入参数。
 // rea decompile_all
 // name: QCborMap::toVariantHash
 // address: 0x185730

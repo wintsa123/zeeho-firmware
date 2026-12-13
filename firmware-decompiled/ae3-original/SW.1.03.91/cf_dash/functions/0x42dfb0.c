@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::Connection::isConnected_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::Connection::isConnected_helper
 // address: 0x42dfb0

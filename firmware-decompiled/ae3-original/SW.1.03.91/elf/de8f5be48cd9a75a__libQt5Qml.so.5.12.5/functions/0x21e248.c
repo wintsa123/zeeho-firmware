@@ -1,3 +1,4 @@
+// 功能：Object：设置 ArrayLengthUnchecked。
 // rea decompile_all
 // name: QV4::Object::setArrayLengthUnchecked
 // address: 0x21e248

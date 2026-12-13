@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get_len、nl_addr_get_binary_addr 的调用。
 // rea decompile_all
 // name: FUN_0013dbf0
 // address: 0x13dbf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、CsrBtStat 的调用。
 // rea decompile_all
 // name: slip_delete_photo_image
 // address: 0x34aee0

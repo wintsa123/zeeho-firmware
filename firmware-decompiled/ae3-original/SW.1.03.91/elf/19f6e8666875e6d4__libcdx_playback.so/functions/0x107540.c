@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetWindow 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetWindow
 // address: 0x107540

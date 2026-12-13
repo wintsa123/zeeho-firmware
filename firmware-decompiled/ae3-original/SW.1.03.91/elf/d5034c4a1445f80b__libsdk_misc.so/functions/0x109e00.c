@@ -1,3 +1,4 @@
+// 功能：调用 strlen32 并返回其结果。
 // rea decompile_all
 // name: strlen32
 // address: 0x109e00

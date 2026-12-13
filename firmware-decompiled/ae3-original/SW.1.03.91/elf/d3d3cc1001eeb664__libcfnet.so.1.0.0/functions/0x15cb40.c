@@ -1,3 +1,4 @@
+// 功能：_Select1st：执行函数调用运算。
 // rea decompile_all
 // name: std::_Select1st<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>::operator()
 // address: 0x15cb40

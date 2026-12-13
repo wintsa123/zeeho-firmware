@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::killTimer 的调用。
 // rea decompile_all
 // name: QTimeLine::stop
 // address: 0x209888

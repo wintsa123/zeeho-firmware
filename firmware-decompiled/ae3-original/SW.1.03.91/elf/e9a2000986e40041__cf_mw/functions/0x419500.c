@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::vehicle_controller::VehicleControllerManagerService::VehicleControllerManagerService
 // address: 0x419500

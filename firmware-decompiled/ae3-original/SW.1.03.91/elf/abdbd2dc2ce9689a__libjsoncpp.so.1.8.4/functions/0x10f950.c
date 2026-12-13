@@ -1,3 +1,4 @@
+// 功能：deque：移除末尾元素。
 // rea decompile_all
 // name: std::deque<Json::Value*,std::allocator<Json::Value*>>::pop_back
 // address: 0x10f950

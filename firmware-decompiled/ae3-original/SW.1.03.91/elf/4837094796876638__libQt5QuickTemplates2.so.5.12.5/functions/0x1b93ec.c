@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：检查是否具有 Focus。
 // rea decompile_all
 // name: QQuickPopup::hasFocus
 // address: 0x1b93ec

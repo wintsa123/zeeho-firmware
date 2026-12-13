@@ -1,3 +1,4 @@
+// 功能：QRegExp：判断是否为 Valid。
 // rea decompile_all
 // name: QRegExp::isValid
 // address: 0x1f1490

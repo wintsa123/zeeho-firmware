@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、_dl_debug_state 的调用。
 // rea decompile_all
 // name: FUN_00104dac
 // address: 0x104dac

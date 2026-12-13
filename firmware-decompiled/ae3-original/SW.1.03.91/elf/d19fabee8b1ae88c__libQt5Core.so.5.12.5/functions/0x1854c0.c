@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginRemoveColumns。
 // rea decompile_all
 // name: QAbstractItemModel::beginRemoveColumns
 // address: 0x1854c0

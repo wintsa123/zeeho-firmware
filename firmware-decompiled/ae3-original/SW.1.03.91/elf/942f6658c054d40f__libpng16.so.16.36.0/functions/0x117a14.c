@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_get_uint_31 的调用。
 // rea decompile_all
 // name: FUN_00117a14
 // address: 0x117a14

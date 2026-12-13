@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Generate_HighFreq，不传入参数。
 // rea decompile_all
 // name: Generate_HighFreq
 // address: 0x102ef0

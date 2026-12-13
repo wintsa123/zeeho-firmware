@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newIdentifier、QV4::ExecutionEngine::newPromiseObject 的调用。
 // rea decompile_all
 // name: FUN_0026c36c
 // address: 0x26c36c

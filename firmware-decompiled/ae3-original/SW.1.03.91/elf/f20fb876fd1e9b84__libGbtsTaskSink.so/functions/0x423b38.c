@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtNotiPlaybackStatusInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiPlaybackStatusIndSer
 // address: 0x423b38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wostream::_M_insert<unsigned_long>
 // address: 0x1ee9c0

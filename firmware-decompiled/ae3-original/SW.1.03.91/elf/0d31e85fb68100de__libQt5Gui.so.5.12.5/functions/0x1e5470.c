@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adjustUnderlines。
 // rea decompile_all
 // name: QTextEngine::adjustUnderlines
 // address: 0x1e5470

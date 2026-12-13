@@ -1,3 +1,4 @@
+// 功能：将调用转交给 united。
 // rea decompile_all
 // name: QRegion::united
 // address: 0x1e83b0

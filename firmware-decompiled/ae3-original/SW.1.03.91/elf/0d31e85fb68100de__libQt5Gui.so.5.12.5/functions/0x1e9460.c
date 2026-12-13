@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QFactoryLoader::~QFactoryLoader。
 // rea decompile_all
 // name: <EXTERNAL>::QFactoryLoader::~QFactoryLoader
 // address: 0x1e9460

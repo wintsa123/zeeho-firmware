@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、vsnprintf 的调用。
 // rea decompile_all
 // name: snd_use_case_identifier
 // address: 0x1a6aa8

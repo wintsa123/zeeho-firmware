@@ -1,3 +1,4 @@
+// 功能：将 (short)(*param_1 + 4 >> 3) 写入 *param_1。
 // rea decompile_all
 // name: AudioATRCj_rev_dct1
 // address: 0x115188

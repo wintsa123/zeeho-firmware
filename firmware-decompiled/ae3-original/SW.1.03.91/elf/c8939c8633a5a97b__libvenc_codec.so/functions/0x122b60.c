@@ -1,3 +1,4 @@
+// 功能：读取 time_end。
 // rea decompile_all
 // name: get_time_end
 // address: 0x122b60

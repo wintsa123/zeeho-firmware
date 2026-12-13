@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_reset_colors_sp、_nc_init_color 的调用。
 // rea decompile_all
 // name: _nc_screen_resume_sp
 // address: 0x1232dc

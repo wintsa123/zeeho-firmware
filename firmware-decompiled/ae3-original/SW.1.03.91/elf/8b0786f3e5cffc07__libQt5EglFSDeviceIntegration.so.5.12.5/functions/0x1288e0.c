@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::keyBindings。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::keyBindings
 // address: 0x1288e0

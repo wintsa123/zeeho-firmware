@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase_at_end。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::_M_erase_at_end
 // address: 0x21fb70

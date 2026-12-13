@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TXT_DB_read。
 // rea decompile_all
 // name: <EXTERNAL>::TXT_DB_read
 // address: 0x419b20

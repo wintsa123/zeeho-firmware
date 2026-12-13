@@ -1,3 +1,4 @@
+// 功能：QWindowStateChangeEvent：判断是否为 Override。
 // rea decompile_all
 // name: QWindowStateChangeEvent::isOverride
 // address: 0x219100

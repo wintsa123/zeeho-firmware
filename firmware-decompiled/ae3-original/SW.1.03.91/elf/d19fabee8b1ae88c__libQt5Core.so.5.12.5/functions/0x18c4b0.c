@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexOfConstructor。
 // rea decompile_all
 // name: QMetaObject::indexOfConstructor
 // address: 0x18c4b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rb_tree_decrement、_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<std::pair<unsigned_int,unsigned_int>,std::pair<unsigned_int,unsigned_int>,std::_Identity<std::pair<unsigned_int,unsigned_int>>,std::function<bool(std::pair<unsigned_int,unsigned_int>const&,std::pair<unsigned_int,unsigned_int>const&)>,std::allocator<std::pair<unsigned_int,unsigned_int>>>::_M_insert_unique<std::pair<unsigned_int,unsigned_int>const&>
 // address: 0x79a22c

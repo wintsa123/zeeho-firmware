@@ -1,3 +1,4 @@
+// 功能：将调用转交给 netstrmsClassInit，不传入参数。
 // rea decompile_all
 // name: netstrmsClassInit
 // address: 0x100f50

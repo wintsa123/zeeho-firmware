@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmArrivalHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmArrivalHandler
 // address: 0x23bd90

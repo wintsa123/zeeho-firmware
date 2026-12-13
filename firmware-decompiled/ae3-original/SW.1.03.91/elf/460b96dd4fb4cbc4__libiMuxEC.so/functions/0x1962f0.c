@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_register_ECDH 并返回其结果。
 // rea decompile_all
 // name: ENGINE_register_ECDH
 // address: 0x1962f0

@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>::destroy<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>
 // address: 0x22c080

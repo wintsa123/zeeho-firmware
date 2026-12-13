@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 prctl、strcpy 的调用。
 // rea decompile_all
 // name: goodocom_inter_thread
 // address: 0x16a850

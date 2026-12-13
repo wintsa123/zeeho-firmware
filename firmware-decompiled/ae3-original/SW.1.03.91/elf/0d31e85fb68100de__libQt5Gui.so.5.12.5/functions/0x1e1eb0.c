@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::simplified_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::simplified_helper
 // address: 0x1e1eb0

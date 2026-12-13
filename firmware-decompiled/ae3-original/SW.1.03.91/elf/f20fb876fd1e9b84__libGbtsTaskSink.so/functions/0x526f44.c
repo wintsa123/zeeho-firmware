@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpEtherIfLinkUpReq 消息。
 // rea decompile_all
 // name: CsrIpEtherIfLinkUpReqDes
 // address: 0x526f44

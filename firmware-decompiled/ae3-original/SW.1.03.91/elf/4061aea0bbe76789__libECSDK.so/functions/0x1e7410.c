@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resize。
 // rea decompile_all
 // name: CarbitECSDK::ABuffer::resize
 // address: 0x1e7410

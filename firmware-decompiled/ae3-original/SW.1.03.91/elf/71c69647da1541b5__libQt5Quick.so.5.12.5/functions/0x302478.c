@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 selectionStartChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::selectionStartChanged
 // address: 0x302478

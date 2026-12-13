@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::canConvert、QVariant 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::sourceDestroyed
 // address: 0x380550

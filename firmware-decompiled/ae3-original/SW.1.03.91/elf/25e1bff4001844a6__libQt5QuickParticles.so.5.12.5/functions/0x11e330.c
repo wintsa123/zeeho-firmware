@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：注册 ParticleEmitter。
 // rea decompile_all
 // name: QQuickParticleSystem::registerParticleEmitter
 // address: 0x11e330

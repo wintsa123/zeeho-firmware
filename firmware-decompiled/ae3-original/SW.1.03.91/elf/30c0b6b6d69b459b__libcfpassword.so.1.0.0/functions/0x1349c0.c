@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy_aux<true>::__destroy<unsigned_int*>
 // address: 0x1349c0

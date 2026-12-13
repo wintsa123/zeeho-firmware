@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_alloc。
 // rea decompile_all
 // name: std::strstreambuf::_M_alloc
 // address: 0x196ce0

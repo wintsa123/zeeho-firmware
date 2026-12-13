@@ -1,3 +1,4 @@
+// 功能：读取 phys_pages。
 // rea decompile_all
 // name: get_phys_pages
 // address: 0x1c8c80

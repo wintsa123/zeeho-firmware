@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_step_time，不传入参数。
 // rea decompile_all
 // name: print_step_time
 // address: 0x10d3f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_iface_name，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_iface_name
 // address: 0x136560

@@ -1,3 +1,4 @@
+// 功能：QQuickProgressBar：设置 Indeterminate。
 // rea decompile_all
 // name: QQuickProgressBar::setIndeterminate
 // address: 0x1862d0

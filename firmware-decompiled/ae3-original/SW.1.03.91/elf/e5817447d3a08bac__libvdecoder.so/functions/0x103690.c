@@ -1,3 +1,4 @@
+// 功能：调用 SbmStreamGetBufferSize 并返回其结果。
 // rea decompile_all
 // name: SbmStreamGetBufferSize
 // address: 0x103690

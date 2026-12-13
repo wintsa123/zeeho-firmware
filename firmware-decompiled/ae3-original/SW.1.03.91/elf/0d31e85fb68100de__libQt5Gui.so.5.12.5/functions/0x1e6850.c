@@ -1,3 +1,4 @@
+// 功能：构造 QBackingStore 对象。
 // rea decompile_all
 // name: QBackingStore::QBackingStore
 // address: 0x1e6850

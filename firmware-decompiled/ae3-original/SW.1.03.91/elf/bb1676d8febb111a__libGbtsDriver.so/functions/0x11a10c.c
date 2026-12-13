@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_customer_id、syscall 的调用。
 // rea decompile_all
 // name: pwd_get_customer_input
 // address: 0x11a10c

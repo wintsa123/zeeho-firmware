@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalVelocityChanged。
 // rea decompile_all
 // name: QQuickFlickable::verticalVelocityChanged
 // address: 0x2103a0

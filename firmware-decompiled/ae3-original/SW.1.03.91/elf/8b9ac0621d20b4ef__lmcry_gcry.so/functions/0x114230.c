@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgSetHOSTNAME，不传入参数。
 // rea decompile_all
 // name: MsgSetHOSTNAME
 // address: 0x114230

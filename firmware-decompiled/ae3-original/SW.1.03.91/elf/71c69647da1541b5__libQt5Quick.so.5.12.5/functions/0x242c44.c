@@ -1,3 +1,4 @@
+// 功能：QQuickBehavior：设置 Target。
 // rea decompile_all
 // name: QQuickBehavior::setTarget
 // address: 0x242c44

@@ -1,3 +1,4 @@
+// 功能：创建 ABuffer。
 // rea decompile_all
 // name: createABuffer
 // address: 0x2b72d8

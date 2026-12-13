@@ -1,3 +1,4 @@
+// 功能：将调用转交给 properties。
 // rea decompile_all
 // name: QUnicodeTables::properties
 // address: 0x187bd0

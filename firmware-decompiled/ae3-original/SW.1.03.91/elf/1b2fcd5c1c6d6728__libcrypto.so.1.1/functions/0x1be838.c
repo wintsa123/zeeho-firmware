@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CTLOG_STORE_get0_log_by_id、CTLOG_get0_public_key 的调用。
 // rea decompile_all
 // name: SCT_validate
 // address: 0x1be838

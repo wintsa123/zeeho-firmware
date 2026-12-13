@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_free_config_descriptor。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_free_config_descriptor
 // address: 0x1e87c0

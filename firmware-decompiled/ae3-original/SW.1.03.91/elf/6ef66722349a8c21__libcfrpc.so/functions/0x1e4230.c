@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::scheduler>>::_S_destroy<asio::execution_context::allocator<asio::detail::scheduler>,asio::detail::scheduler>
 // address: 0x1e4230

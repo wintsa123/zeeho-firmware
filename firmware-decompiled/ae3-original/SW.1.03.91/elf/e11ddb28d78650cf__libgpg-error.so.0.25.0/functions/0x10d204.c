@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001264f0。
 // rea decompile_all
 // name: gpgrt_set_usage_outfnc
 // address: 0x10d204

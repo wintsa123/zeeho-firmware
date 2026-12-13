@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：设置 EnumName。
 // rea decompile_all
 // name: QMetaEnumBuilder::setEnumName
 // address: 0x18d450

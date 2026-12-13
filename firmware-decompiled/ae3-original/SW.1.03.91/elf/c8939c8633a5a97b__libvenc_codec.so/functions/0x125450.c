@@ -1,3 +1,4 @@
+// 功能：初始化 smart_func。
 // rea decompile_all
 // name: init_smart_func
 // address: 0x125450

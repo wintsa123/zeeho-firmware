@@ -1,3 +1,4 @@
+// 功能：构造 QQuickCheckLabel 对象。
 // rea decompile_all
 // name: QQuickCheckLabel::QQuickCheckLabel
 // address: 0x11b3c0

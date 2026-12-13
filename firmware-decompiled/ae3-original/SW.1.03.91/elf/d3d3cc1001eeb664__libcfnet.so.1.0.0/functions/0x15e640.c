@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::net::NetRpcRequestHandler>::shared_ptr<std::allocator<mmi::net::NetRpcRequestHandler>,mmi::net::NetManagerService*>
 // address: 0x15e640

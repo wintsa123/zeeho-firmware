@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointFFromString。
 // rea decompile_all
 // name: QQmlStringConverters::pointFFromString
 // address: 0x1ad640

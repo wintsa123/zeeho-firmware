@@ -1,3 +1,4 @@
+// 功能：调用 DWLMallocDispFrm 并返回其结果。
 // rea decompile_all
 // name: DWLMallocDispFrm
 // address: 0x104590

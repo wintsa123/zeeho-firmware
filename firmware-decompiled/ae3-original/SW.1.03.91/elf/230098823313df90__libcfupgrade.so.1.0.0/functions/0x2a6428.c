@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<S19Segment*,S19Segment*,std::allocator<S19Segment>>
 // address: 0x2a6428

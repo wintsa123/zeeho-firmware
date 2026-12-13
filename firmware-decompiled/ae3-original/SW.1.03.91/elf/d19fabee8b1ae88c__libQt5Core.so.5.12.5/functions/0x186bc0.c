@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlockInternal。
 // rea decompile_all
 // name: QBasicMutex::unlockInternal
 // address: 0x186bc0

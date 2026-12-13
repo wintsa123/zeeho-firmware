@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postTTSVRAudio。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::postTTSVRAudio
 // address: 0x1e6390

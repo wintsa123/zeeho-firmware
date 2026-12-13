@@ -1,3 +1,4 @@
+// 功能：QDebug：重置 格式。
 // rea decompile_all
 // name: QDebug::resetFormat
 // address: 0x24fd50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: FT_Get_SubGlyph_Info
 // address: 0x12b608

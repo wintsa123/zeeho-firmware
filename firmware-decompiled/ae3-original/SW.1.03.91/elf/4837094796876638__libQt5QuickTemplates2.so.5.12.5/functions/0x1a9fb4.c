@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickIcon、name 的调用。
 // rea decompile_all
 // name: QQuickIcon::resolve
 // address: 0x1a9fb4

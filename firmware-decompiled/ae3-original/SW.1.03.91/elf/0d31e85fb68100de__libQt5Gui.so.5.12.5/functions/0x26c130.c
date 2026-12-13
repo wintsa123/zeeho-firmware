@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00283654、FUN_001f37ac。
 // rea decompile_all
 // name: QFont::defaultFamily
 // address: 0x26c130

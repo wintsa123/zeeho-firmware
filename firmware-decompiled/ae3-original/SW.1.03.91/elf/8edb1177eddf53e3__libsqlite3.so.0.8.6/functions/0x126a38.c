@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *pbVar2 分派处理分支。
 // rea decompile_all
 // name: FUN_00126a38
 // address: 0x126a38

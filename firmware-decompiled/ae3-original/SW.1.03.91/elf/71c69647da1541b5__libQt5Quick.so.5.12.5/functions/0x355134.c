@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::cancelFlick、countChanged 的调用。
 // rea decompile_all
 // name: QQuickItemView::modelUpdated
 // address: 0x355134

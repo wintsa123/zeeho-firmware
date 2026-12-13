@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QWindow::vulkanInstance 的调用。
 // rea decompile_all
 // name: FUN_003cda28
 // address: 0x3cda28

@@ -1,3 +1,4 @@
+// 功能：QQuickGradient：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickGradient::qt_metacast
 // address: 0x2c2da4

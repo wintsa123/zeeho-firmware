@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 geteuid。
 // rea decompile_all
 // name: <EXTERNAL>::geteuid
 // address: 0x109e10

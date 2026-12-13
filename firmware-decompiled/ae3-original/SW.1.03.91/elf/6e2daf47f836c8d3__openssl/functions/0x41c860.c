@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_mdc2。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_mdc2
 // address: 0x41c860

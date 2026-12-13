@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetEbaSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetEbaSetting
 // address: 0x181640

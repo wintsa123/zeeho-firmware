@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：设置 ECSDKLogConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::setECSDKLogConfig
 // address: 0x16a1c0

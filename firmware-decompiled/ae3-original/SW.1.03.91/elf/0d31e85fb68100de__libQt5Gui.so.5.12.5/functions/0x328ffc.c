@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QRasterPaintEngine::coordinateOffset
 // address: 0x328ffc

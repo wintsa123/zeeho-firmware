@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connectionSlotLocateAvrcp，不传入参数。
 // rea decompile_all
 // name: connectionSlotLocateAvrcp
 // address: 0x239f30

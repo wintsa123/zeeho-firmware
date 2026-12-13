@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::call_once<void(&)()>
 // address: 0x190c70

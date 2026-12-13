@@ -1,3 +1,4 @@
+// 功能：调用 system 并返回其结果。
 // rea decompile_all
 // name: system_cls
 // address: 0x248bd0

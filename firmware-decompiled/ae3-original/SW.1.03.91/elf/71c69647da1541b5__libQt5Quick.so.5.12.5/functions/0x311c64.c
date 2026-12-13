@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 horizontalAlignmentChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::horizontalAlignmentChanged
 // address: 0x311c64

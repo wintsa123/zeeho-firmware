@@ -1,3 +1,4 @@
+// 功能：调用 __xstat 并返回其结果。
 // rea decompile_all
 // name: __stat
 // address: 0x109268

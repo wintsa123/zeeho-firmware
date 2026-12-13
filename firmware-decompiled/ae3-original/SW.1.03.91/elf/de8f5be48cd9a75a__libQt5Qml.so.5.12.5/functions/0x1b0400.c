@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isFinal。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isFinal
 // address: 0x1b0400

@@ -1,3 +1,4 @@
+// 功能：析构 item 对象。
 // rea decompile_all
 // name: asio::detail::thread_group<std::allocator<void>>::item::~item
 // address: 0x1ebe20

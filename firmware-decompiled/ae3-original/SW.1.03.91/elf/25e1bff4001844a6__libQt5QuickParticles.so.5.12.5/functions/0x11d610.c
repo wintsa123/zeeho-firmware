@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEmitConnected。
 // rea decompile_all
 // name: QQuickParticleEmitter::isEmitConnected
 // address: 0x11d610

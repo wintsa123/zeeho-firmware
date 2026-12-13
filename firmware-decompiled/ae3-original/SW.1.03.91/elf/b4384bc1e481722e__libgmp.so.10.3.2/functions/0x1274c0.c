@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sqrtrem、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: __gmpn_rootrem
 // address: 0x1274c0

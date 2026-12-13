@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：判断是否为 Pressed。
 // rea decompile_all
 // name: QQuickScrollBar::isPressed
 // address: 0x1c0894

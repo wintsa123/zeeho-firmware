@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_004a8000。
 // rea decompile_all
 // name: should_ignore_glob_matches
 // address: 0x44e5bc

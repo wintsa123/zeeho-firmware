@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVariant。
 // rea decompile_all
 // name: QV4::ExecutionEngine::toVariant
 // address: 0x1b5730

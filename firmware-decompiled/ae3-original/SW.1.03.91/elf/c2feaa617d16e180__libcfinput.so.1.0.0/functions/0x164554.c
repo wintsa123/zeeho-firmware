@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<void(mmi::input::InputManagerService::*)(),mmi::input::InputManagerService*>::tuple
 // address: 0x164554

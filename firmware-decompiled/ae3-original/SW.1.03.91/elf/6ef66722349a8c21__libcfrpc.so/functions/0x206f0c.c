@@ -1,3 +1,4 @@
+// 功能：构造 posix_thread 对象。
 // rea decompile_all
 // name: asio::detail::posix_thread::posix_thread
 // address: 0x206f0c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 function。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::function
 // address: 0x1ad580

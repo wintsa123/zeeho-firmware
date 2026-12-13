@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::QPainterPath 的调用。
 // rea decompile_all
 // name: QQuickPath::path
 // address: 0x258294

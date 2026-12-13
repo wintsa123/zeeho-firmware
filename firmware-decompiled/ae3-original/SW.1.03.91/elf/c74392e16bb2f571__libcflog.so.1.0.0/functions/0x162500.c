@@ -1,3 +1,4 @@
+// 功能：构造 _State_impl 对象。
 // rea decompile_all
 // name: std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>>>::_State_impl
 // address: 0x162500

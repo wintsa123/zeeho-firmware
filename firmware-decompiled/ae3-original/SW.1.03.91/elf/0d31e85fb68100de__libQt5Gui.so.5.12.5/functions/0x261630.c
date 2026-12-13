@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 Paused。
 // rea decompile_all
 // name: QMovie::setPaused
 // address: 0x261630

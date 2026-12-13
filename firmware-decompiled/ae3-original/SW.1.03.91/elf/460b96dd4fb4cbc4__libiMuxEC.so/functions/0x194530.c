@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_do_uncompress，不传入参数。
 // rea decompile_all
 // name: ssl3_do_uncompress
 // address: 0x194530

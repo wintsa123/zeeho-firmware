@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 emegencyRideChanged 信号。
 // rea decompile_all
 // name: NotifyData::emegencyRideChanged
 // address: 0x6c35a0

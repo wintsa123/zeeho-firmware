@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gettext。
 // rea decompile_all
 // name: <EXTERNAL>::gettext
 // address: 0x188ac0

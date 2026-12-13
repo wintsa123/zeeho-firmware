@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002cb4f8 并返回其结果。
 // rea decompile_all
 // name: UI_add_input_boolean
 // address: 0x2cbd00

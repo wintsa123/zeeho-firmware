@@ -1,3 +1,4 @@
+// 功能：按字节填充内存。
 // rea decompile_all
 // name: memset
 // address: 0x1799c0

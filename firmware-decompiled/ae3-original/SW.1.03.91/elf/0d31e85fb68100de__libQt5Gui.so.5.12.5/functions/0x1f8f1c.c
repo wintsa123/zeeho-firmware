@@ -1,3 +1,4 @@
+// 功能：构造 GeometryChangeEvent 对象。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::GeometryChangeEvent::GeometryChangeEvent
 // address: 0x1f8f1c

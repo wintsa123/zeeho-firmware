@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parserStatusCast。
 // rea decompile_all
 // name: QQmlType::parserStatusCast
 // address: 0x1b59e0

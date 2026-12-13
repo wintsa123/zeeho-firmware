@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant 的调用。
 // rea decompile_all
 // name: FUN_003c4fac
 // address: 0x3c4fac

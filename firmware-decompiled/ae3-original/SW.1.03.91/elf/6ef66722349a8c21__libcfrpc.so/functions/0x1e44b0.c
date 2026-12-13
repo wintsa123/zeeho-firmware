@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<unsigned_int,std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__detail::_Select1st,std::equal_to<unsigned_int>,unsigned_long,false>::_S_equals
 // address: 0x1e44b0

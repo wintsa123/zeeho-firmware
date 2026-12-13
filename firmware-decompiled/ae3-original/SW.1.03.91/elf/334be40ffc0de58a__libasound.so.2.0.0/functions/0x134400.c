@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_params_get_mask，不传入参数。
 // rea decompile_all
 // name: pcm_params_get_mask
 // address: 0x134400

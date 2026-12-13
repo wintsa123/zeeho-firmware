@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：发送 ContentPkg。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::sendContentPkg
 // address: 0x1a93b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_end_of_line
 // address: 0x130ab8

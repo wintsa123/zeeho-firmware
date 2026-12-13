@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAction::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAction::qt_metacast
 // address: 0x131cf0

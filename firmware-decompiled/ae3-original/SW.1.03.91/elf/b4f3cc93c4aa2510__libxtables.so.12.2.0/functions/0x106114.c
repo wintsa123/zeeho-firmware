@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_pton 的调用。
 // rea decompile_all
 // name: xtables_numeric_to_ip6addr
 // address: 0x106114

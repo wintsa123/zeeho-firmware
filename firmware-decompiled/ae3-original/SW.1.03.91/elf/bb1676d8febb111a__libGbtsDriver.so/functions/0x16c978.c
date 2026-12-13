@@ -1,3 +1,4 @@
+// 功能：设置 check_supper_database。
 // rea decompile_all
 // name: set_check_supper_database
 // address: 0x16c978

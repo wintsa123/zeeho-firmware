@@ -1,3 +1,4 @@
+// 功能：打开 path。
 // rea decompile_all
 // name: open_path
 // address: 0x1063b0

@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：重置 文本。
 // rea decompile_all
 // name: QQuickAbstractButton::resetText
 // address: 0x18b950

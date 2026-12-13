@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Object::virtualGetPrototypeOf。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Object::virtualGetPrototypeOf
 // address: 0x2158e0

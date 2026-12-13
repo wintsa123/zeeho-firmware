@@ -1,3 +1,4 @@
+// 功能：AudioEffectManager：设置 PowerStatus。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::setPowerStatus
 // address: 0x1b8c90

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x30。
 // rea decompile_all
 // name: snd_seq_system_info_sizeof
 // address: 0x19e454

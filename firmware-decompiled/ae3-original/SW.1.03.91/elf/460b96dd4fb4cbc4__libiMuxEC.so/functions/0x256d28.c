@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: asn1_enc_save
 // address: 0x256d28

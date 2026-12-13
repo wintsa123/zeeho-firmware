@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB84、SUB87 的调用。
 // rea decompile_all
 // name: FUN_0043eaf4
 // address: 0x43eaf4

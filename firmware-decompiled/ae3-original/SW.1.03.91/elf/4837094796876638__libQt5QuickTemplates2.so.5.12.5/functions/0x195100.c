@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroup：检查 状态。
 // rea decompile_all
 // name: QQuickButtonGroup::checkState
 // address: 0x195100

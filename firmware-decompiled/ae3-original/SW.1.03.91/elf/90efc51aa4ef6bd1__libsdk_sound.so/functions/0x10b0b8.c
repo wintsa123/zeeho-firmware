@@ -1,3 +1,4 @@
+// 功能：WarnHandle：启动 Thread。
 // rea decompile_all
 // name: WarnHandle::startThread
 // address: 0x10b0b8

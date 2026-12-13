@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offset。
 // rea decompile_all
 // name: QQuickPathView::offset
 // address: 0x2070f0

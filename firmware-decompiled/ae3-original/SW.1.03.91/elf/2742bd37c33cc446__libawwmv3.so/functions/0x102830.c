@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1ProcessPictureFinish。
 // rea decompile_all
 // name: Vc1ProcessPictureFinish
 // address: 0x102830

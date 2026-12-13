@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1DecBitPlaneNorm2Bits、Vc1DecBitPlaneDiff 的调用。
 // rea decompile_all
 // name: Vc1DecBitPlaneDiff2Bits
 // address: 0x11195c

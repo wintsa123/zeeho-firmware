@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lookupIdObject。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::lookupIdObject
 // address: 0x1b3fd0

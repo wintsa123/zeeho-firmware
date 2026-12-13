@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::accessibleAttached、QCursor::QCursor 的调用。
 // rea decompile_all
 // name: FUN_001d14c8
 // address: 0x1d14c8

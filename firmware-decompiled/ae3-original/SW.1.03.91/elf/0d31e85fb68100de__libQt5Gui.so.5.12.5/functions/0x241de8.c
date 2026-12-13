@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplicationPrivate::colorProfileForA32Text、QImage::height 的调用。
 // rea decompile_all
 // name: qGamma_correct_back_to_linear_cs
 // address: 0x241de8

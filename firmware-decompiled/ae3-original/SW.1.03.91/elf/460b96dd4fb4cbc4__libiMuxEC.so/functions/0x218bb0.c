@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_pop、dtls1_hm_fragment_free 的调用。
 // rea decompile_all
 // name: dtls1_clear_received_buffer
 // address: 0x218bb0

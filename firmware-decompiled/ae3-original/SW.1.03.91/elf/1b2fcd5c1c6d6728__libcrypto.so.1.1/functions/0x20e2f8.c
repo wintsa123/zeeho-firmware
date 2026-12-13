@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_SIG_INFO_set 的调用。
 // rea decompile_all
 // name: FUN_0020e2f8
 // address: 0x20e2f8

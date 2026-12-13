@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 ContentHeight。
 // rea decompile_all
 // name: QQuickTableView::setContentHeight
 // address: 0x36371c

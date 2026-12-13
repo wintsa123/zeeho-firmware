@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_add_user_data、ERR_put_error 的调用。
 // rea decompile_all
 // name: UI_dup_user_data
 // address: 0x2707f0

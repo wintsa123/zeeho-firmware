@@ -1,3 +1,4 @@
+// 功能：将调用转交给 halfrate_filter，不传入参数。
 // rea decompile_all
 // name: halfrate_filter
 // address: 0x1019b0

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTextArea 对象。
 // rea decompile_all
 // name: QQuickTextArea::~QQuickTextArea
 // address: 0x1d23f8

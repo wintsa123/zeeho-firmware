@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_tdiv_qr。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_tdiv_qr
 // address: 0x107670

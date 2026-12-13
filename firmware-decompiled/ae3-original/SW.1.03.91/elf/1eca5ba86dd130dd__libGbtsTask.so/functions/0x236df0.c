@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacSetRootFolderCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacSetRootFolderCfmSend
 // address: 0x236df0

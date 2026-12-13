@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::metaObject
 // address: 0x3baee8

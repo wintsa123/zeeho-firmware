@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QPlatformTheme::~QPlatformTheme。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::~QPlatformTheme
 // address: 0x1278e0

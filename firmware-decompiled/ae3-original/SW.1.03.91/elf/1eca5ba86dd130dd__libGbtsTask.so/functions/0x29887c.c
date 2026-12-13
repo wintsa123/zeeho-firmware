@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_ckfifo_len。
 // rea decompile_all
 // name: get_hidd_fifo_size
 // address: 0x29887c

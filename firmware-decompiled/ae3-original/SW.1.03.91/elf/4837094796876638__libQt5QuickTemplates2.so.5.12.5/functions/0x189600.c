@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：调整大小 Item。
 // rea decompile_all
 // name: QQuickMenuPrivate::resizeItem
 // address: 0x189600

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_get_tid，不传入参数。
 // rea decompile_all
 // name: usbi_get_tid
 // address: 0x104780

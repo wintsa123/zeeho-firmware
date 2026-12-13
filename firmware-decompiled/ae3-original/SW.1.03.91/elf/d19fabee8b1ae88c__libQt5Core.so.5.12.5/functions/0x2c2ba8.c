@@ -1,3 +1,4 @@
+// 功能：QLibrary：加载 Hints。
 // rea decompile_all
 // name: QLibrary::loadHints
 // address: 0x2c2ba8

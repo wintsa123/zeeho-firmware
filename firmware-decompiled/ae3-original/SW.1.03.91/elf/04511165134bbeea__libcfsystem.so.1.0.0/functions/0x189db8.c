@@ -1,3 +1,4 @@
+// 功能：SystemManager：通知 SystemIdsUpdated。
 // rea decompile_all
 // name: mmi::system::SystemManager::notifySystemIdsUpdated
 // address: 0x189db8

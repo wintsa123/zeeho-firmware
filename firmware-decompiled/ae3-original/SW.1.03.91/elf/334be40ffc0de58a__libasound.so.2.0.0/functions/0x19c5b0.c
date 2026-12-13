@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: snd_hwdep_dsp_image_set_length
 // address: 0x19c5b0

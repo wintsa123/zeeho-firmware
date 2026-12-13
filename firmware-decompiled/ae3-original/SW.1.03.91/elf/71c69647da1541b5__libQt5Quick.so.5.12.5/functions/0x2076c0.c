@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineHeightOffset。
 // rea decompile_all
 // name: QQuickTextPrivate::lineHeightOffset
 // address: 0x2076c0

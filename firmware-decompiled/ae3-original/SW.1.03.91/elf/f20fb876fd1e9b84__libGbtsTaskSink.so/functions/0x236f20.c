@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmIsScoPacketType，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmIsScoPacketType
 // address: 0x236f20

@@ -1,3 +1,4 @@
+// 功能：设置 clcc_numberlist_status。
 // rea decompile_all
 // name: set_clcc_numberlist_status
 // address: 0x23c690

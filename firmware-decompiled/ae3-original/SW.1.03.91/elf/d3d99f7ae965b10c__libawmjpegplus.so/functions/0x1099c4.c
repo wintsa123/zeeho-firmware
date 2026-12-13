@@ -1,3 +1,4 @@
+// 功能：设置 internal_intr_enable_bits。
 // rea decompile_all
 // name: set_internal_intr_enable_bits
 // address: 0x1099c4

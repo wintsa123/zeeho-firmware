@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickSwipe::enabledChanged
 // address: 0x1e5a08

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBnepMblkCreateDup，不传入参数。
 // rea decompile_all
 // name: CsrBtBnepMblkCreateDup
 // address: 0x241410

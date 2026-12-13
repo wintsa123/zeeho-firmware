@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、mmi::ate::AteHandler::onMessageReceived 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}>::_M_not_empty_function<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}>
 // address: 0x15e430

@@ -1,3 +1,4 @@
+// 功能：Connection：判断是否为 Connected_helper。
 // rea decompile_all
 // name: QMetaObject::Connection::isConnected_helper
 // address: 0x2e2680

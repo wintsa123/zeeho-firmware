@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：重置 DeviceFunctions。
 // rea decompile_all
 // name: QVulkanInstance::resetDeviceFunctions
 // address: 0x1e3370

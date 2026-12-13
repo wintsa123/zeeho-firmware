@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplDeleteAll，不传入参数。
 // rea decompile_all
 // name: tplDeleteAll
 // address: 0x1148a0

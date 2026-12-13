@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::itemsMoved、rowsMoved 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::endMoveRows
 // address: 0x29e5e0

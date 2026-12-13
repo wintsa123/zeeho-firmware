@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumSizeChanged。
 // rea decompile_all
 // name: QQuickScrollIndicator::minimumSizeChanged
 // address: 0x182010

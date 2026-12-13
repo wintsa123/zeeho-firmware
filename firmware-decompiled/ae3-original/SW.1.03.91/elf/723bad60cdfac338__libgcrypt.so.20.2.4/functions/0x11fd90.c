@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_md_get_algo。
 // rea decompile_all
 // name: FUN_0011fd90
 // address: 0x11fd90

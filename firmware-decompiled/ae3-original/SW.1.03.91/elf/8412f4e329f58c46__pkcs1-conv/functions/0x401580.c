@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_asn1_der_decode_constructed_last。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_asn1_der_decode_constructed_last
 // address: 0x401580

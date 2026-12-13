@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_0070e148。
 // rea decompile_all
 // name: mute
 // address: 0x356688

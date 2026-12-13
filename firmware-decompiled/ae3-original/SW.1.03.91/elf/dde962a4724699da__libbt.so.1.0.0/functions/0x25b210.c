@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtPhoneClient 日志“get dialResult error”。
 // rea decompile_all
 // name: FUN_0025b210
 // address: 0x25b210

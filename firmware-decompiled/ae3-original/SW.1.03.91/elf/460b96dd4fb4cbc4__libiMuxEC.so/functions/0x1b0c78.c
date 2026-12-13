@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 node_first_child、node_next_sibling 的调用。
 // rea decompile_all
 // name: node_nth_child
 // address: 0x1b0c78

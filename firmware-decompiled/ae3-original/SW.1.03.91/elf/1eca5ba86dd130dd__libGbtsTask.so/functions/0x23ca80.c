@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppAppInitInstanceData，不传入参数。
 // rea decompile_all
 // name: CsrBtSppAppInitInstanceData
 // address: 0x23ca80

@@ -1,3 +1,4 @@
+// 功能：QProcess：关闭 ReadChannel。
 // rea decompile_all
 // name: QProcess::closeReadChannel
 // address: 0x280304

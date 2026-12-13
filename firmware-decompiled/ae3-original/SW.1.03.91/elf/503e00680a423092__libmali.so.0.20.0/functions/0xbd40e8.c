@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 bVar2 != 9。
 // rea decompile_all
 // name: FUN_00bd40e8
 // address: 0xbd40e8

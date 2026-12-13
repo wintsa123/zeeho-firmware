@@ -1,3 +1,4 @@
+// 功能：将调用转交给 real。
 // rea decompile_all
 // name: std::complex<double>::real
 // address: 0x1984c0

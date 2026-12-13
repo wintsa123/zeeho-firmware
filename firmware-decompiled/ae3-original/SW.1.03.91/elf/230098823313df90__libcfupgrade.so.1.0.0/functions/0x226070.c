@@ -1,3 +1,4 @@
+// 功能：解引用 _Deque_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Deque_iterator<mmi::upgrade::DownloadProgressAggregator::Sample,mmi::upgrade::DownloadProgressAggregator::Sample&,mmi::upgrade::DownloadProgressAggregator::Sample*>::operator*
 // address: 0x226070

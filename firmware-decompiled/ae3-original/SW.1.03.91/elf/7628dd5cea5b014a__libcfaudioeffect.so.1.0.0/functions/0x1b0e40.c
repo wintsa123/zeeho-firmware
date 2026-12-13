@@ -1,3 +1,4 @@
+// 功能：unordered_map：返回尾后迭代器。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::OperateID,std::shared_ptr<mmi::audio::EffectStrategy>,std::hash<mmi::audio::OperateID>,std::equal_to<mmi::audio::OperateID>,std::allocator<std::pair<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>>>::end
 // address: 0x1b0e40

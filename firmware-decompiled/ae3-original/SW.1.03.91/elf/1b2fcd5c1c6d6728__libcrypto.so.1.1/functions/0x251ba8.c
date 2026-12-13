@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: RSA_meth_get0_name
 // address: 0x251ba8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_ops_lookup、rtnl_link_af_ops_put 的调用。
 // rea decompile_all
 // name: rtnl_link_af_data_compare
 // address: 0x12426c

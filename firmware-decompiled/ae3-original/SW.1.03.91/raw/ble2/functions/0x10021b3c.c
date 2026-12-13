@@ -1,3 +1,4 @@
+// 功能：在入口处调用三个外部例程，按第二次调用的结果决定是否清零偏移 0x2e 的字节。
 // rea decompile_all
 // name: entry
 // address: 0x10021b3c

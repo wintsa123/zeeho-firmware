@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_file_set_comment，不传入参数。
 // rea decompile_all
 // name: zip_file_set_comment
 // address: 0x103930

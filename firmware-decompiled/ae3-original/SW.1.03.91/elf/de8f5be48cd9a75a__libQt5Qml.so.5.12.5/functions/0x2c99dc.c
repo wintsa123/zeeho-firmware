@@ -1,3 +1,4 @@
+// 功能：QQmlExpression：清除 Error。
 // rea decompile_all
 // name: QQmlExpression::clearError
 // address: 0x2c99dc

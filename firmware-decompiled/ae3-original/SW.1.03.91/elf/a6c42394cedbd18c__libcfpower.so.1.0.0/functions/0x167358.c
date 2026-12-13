@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>::shared_ptr<std::allocator<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x167358

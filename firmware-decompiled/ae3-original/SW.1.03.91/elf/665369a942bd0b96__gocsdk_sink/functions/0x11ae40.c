@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gattDisConnect。
 // rea decompile_all
 // name: <EXTERNAL>::gattDisConnect
 // address: 0x11ae40

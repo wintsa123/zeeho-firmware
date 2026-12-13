@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_avrcp_play_item_fail，不传入参数。
 // rea decompile_all
 // name: ap_send_avrcp_play_item_fail
 // address: 0x237ed0

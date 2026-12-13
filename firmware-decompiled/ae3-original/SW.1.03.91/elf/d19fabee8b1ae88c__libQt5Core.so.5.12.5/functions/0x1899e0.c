@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resultIndex。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::resultIndex
 // address: 0x1899e0

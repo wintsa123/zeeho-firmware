@@ -1,3 +1,4 @@
+// 功能：QQmlData：设置 QueuedForDeletion。
 // rea decompile_all
 // name: QQmlData::setQueuedForDeletion
 // address: 0x2bf948

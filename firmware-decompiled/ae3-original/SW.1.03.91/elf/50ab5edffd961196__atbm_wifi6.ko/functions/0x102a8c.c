@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、cfg80211_cqm_pktloss_notify 的调用。
 // rea decompile_all
 // name: FUN_00102a8c
 // address: 0x102a8c

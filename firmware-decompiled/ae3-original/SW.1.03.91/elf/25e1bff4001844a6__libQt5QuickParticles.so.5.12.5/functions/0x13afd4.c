@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickParticleSystem::searchNextFreeGroupId
 // address: 0x13afd4

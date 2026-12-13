@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)*param_1 - 0x10 的值。
 // rea decompile_all
 // name: mnl_nlmsg_get_payload_len
 // address: 0x1020f0

@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：注册 DoubleClickEvent。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::registerDoubleClickEvent
 // address: 0x16824c

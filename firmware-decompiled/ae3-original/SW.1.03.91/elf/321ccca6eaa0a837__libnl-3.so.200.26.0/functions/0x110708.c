@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 8 的值。
 // rea decompile_all
 // name: nlmsg_get_src
 // address: 0x110708

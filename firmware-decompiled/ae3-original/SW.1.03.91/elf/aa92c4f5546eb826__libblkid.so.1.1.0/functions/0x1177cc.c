@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_free_probe 的调用。
 // rea decompile_all
 // name: FUN_001177cc
 // address: 0x1177cc

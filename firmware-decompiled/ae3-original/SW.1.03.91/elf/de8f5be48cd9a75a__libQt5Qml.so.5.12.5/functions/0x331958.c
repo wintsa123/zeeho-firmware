@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroupJob：更新 状态。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::updateState
 // address: 0x331958

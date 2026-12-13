@@ -1,3 +1,4 @@
+// 功能：析构 logic_error 对象。
 // rea decompile_all
 // name: std::logic_error::~logic_error
 // address: 0x197db0

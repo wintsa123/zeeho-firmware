@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontChanged。
 // rea decompile_all
 // name: QQuickTextField::fontChanged
 // address: 0x188840

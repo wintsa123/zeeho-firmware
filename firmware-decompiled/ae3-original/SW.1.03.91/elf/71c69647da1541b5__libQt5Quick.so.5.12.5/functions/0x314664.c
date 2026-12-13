@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：重置 HAlign。
 // rea decompile_all
 // name: QQuickTextEdit::resetHAlign
 // address: 0x314664

@@ -1,3 +1,4 @@
+// 功能：调用 aw_list_last 并返回其结果。
 // rea decompile_all
 // name: aw_list_last
 // address: 0x10ef30

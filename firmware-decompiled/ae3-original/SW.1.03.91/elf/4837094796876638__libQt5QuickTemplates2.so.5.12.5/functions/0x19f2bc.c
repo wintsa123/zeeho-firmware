@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a173c。
 // rea decompile_all
 // name: QQuickControl::horizontalPadding
 // address: 0x19f2bc

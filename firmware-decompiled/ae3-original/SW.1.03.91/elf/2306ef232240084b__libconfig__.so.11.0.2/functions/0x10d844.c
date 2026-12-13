@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_get_tab_width。
 // rea decompile_all
 // name: libconfig::Config::getTabWidth
 // address: 0x10d844

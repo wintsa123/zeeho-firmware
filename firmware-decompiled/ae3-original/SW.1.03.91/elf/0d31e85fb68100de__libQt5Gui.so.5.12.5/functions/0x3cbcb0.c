@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：设置 DeviceExtensions。
 // rea decompile_all
 // name: QVulkanWindow::setDeviceExtensions
 // address: 0x3cbcb0

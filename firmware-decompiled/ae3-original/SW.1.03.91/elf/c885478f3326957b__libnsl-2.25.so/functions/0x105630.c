@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 yp_match。
 // rea decompile_all
 // name: FUN_00105630
 // address: 0x105630

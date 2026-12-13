@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QRegExp::lastIndexIn。
 // rea decompile_all
 // name: QString::lastIndexOf
 // address: 0x1fa318

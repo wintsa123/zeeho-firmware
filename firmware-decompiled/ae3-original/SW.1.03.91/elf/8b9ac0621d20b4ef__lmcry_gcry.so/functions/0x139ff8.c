@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 llExecFunc 的调用。
 // rea decompile_all
 // name: FUN_00139ff8
 // address: 0x139ff8

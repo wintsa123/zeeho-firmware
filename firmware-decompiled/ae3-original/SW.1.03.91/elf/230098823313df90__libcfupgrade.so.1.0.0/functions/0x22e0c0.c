@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,UpgradeStatus>>>>::allocate
 // address: 0x22e0c0

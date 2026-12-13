@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureForFactory。
 // rea decompile_all
 // name: QSGRenderContext::textureForFactory
 // address: 0x207080

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::audio::SearchVehicleStrategy>,true>::_S_get
 // address: 0x1f8190

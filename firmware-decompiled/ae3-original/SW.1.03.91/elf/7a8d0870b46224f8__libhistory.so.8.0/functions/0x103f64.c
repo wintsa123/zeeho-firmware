@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00103920。
 // rea decompile_all
 // name: history_tokenize
 // address: 0x103f64

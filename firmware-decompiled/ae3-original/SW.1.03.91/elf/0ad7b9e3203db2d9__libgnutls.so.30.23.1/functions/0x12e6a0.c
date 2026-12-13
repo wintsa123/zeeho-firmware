@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_curve25519_mul。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_curve25519_mul
 // address: 0x12e6a0

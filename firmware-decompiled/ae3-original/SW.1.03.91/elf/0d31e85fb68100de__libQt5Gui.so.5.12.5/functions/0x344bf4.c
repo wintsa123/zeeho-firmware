@@ -1,3 +1,4 @@
+// 功能：QPainterPath：关闭 Subpath。
 // rea decompile_all
 // name: QPainterPath::closeSubpath
 // address: 0x344bf4

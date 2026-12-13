@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263SetPicSize。
 // rea decompile_all
 // name: Mp4H263SetPicSize
 // address: 0x1036d0

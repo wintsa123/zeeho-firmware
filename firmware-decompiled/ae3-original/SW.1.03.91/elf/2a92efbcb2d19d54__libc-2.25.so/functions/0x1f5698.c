@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __rpc_thread_svc_max_pollfd、svc_getreq_common 的调用。
 // rea decompile_all
 // name: svc_getreq_poll
 // address: 0x1f5698

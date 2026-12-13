@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001943e0、FUN_0019a460。
 // rea decompile_all
 // name: QTimerInfoList::timerRepair
 // address: 0x2fddec

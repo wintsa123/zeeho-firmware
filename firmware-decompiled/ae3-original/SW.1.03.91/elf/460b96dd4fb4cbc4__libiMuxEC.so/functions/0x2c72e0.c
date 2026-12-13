@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_PKCS8_bio、PEM_def_callback 的调用。
 // rea decompile_all
 // name: d2i_PKCS8PrivateKey_bio
 // address: 0x2c72e0

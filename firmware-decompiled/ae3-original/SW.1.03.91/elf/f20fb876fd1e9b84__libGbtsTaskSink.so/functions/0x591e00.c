@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementRemove、CsrCmnListSearch 的调用。
 // rea decompile_all
 // name: CsrBtGattQueueRestoreHandler
 // address: 0x591e00

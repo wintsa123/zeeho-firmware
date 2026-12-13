@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::cursorFlashTime。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::cursorFlashTime
 // address: 0x211ea0

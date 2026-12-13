@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Object::setPrototypeUnchecked。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Object::setPrototypeUnchecked
 // address: 0x11e6c0

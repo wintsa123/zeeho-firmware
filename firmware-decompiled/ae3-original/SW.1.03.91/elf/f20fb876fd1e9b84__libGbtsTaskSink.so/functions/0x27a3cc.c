@@ -1,3 +1,4 @@
+// 功能：处理 MapcSetMessageStatusCfm。
 // rea decompile_all
 // name: handleMapcSetMessageStatusCfm
 // address: 0x27a3cc

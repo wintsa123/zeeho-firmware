@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SameDomainName、LogMsgWithLevel 的调用。
 // rea decompile_all
 // name: DNSDigest_VerifyMessage
 // address: 0x294da0

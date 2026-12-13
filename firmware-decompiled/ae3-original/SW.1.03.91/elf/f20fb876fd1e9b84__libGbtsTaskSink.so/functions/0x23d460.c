@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtLslConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtLslConverterInit
 // address: 0x23d460

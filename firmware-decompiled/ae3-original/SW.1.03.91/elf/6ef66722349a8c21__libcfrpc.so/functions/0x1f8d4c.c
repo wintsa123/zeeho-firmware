@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::AsioRpcServer>>::construct<mmi::utils::AsioRpcServer,std::__cxx11::string_const&>
 // address: 0x1f8d4c

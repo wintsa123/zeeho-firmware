@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ov_read2，不传入参数。
 // rea decompile_all
 // name: ov_read2
 // address: 0x1035e0

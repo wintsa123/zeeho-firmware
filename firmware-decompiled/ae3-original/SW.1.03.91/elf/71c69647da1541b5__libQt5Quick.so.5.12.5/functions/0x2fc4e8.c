@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：清除 Cursor。
 // rea decompile_all
 // name: QQuickTextNode::clearCursor
 // address: 0x2fc4e8

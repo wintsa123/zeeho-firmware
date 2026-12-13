@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 chdir。
 // rea decompile_all
 // name: <EXTERNAL>::chdir
 // address: 0x108150

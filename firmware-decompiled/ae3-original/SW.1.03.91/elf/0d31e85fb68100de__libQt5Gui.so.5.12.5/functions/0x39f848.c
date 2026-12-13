@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObject：添加 ColorAttachment。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::addColorAttachment
 // address: 0x39f848

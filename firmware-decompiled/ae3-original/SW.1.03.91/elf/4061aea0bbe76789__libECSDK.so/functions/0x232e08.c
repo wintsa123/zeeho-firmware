@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 8 写入 this 偏移 8 处的操作。
 // rea decompile_all
 // name: std::_Deque_base<std::shared_ptr<CarbitECSDK::ABuffer>,std::allocator<std::shared_ptr<CarbitECSDK::ABuffer>>>::_M_initialize_map
 // address: 0x232e08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_gcm_digest 的调用。
 // rea decompile_all
 // name: nettle_gcm_aes192_digest
 // address: 0x113694

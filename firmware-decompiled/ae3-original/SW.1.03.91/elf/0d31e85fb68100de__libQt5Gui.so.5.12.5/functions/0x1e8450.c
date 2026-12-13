@@ -1,3 +1,4 @@
+// 功能：QTextCursorPrivate：设置 BlockFormat。
 // rea decompile_all
 // name: QTextCursorPrivate::setBlockFormat
 // address: 0x1e8450

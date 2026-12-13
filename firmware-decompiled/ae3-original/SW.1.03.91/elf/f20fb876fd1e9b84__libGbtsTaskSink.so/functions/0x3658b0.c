@@ -1,3 +1,4 @@
+// 功能：处理 SppDataInd。
 // rea decompile_all
 // name: handleSppDataInd
 // address: 0x3658b0

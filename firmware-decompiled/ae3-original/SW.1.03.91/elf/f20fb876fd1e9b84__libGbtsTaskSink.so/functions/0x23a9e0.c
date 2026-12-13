@@ -1,3 +1,4 @@
+// 功能：将调用转交给 btsnoop_setpath，不传入参数。
 // rea decompile_all
 // name: btsnoop_setpath
 // address: 0x23a9e0

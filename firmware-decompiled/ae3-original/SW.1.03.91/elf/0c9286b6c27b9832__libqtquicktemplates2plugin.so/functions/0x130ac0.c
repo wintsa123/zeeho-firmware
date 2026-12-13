@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollView::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollView::qt_metacall
 // address: 0x130ac0

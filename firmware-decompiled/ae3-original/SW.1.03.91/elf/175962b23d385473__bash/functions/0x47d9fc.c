@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、zread 的调用。
 // rea decompile_all
 // name: zmapfd
 // address: 0x47d9fc

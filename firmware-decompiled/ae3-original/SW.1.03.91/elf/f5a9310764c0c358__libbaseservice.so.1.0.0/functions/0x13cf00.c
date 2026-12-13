@@ -1,3 +1,4 @@
+// 功能：BaseService：初始化 Input。
 // rea decompile_all
 // name: mmi::utils::BaseService::initInput
 // address: 0x13cf00

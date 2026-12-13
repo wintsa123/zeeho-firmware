@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Contact::Contact、setValue 的调用。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::geContactInfo
 // address: 0x25c7a4

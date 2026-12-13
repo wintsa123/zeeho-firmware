@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTmBluecoreUnregisterCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreUnregisterCfmDes
 // address: 0x5299a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、QRegion::QRegion 的调用。
 // rea decompile_all
 // name: FUN_0029dc94
 // address: 0x29dc94

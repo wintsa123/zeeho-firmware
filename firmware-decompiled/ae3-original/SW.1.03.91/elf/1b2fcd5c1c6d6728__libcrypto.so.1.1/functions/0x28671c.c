@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: FUN_0028671c
 // address: 0x28671c

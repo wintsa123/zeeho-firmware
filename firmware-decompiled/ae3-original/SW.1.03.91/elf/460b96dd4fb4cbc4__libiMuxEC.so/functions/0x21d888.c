@@ -1,3 +1,4 @@
+// 功能：将 dyn_destroy_function 写入 DAT_0035e8d0。
 // rea decompile_all
 // name: CRYPTO_set_dynlock_destroy_callback
 // address: 0x21d888

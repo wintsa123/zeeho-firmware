@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>,std::allocator<mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>>&>
 // address: 0x1322dc

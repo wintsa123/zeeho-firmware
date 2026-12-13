@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nsd_ptcpClassInit、nsdsel_ptcpClassInit 的调用。
 // rea decompile_all
 // name: modInit
 // address: 0x1028f8

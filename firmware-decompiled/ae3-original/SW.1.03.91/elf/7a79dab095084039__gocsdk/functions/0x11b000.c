@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_send_atcmd。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_send_atcmd
 // address: 0x11b000

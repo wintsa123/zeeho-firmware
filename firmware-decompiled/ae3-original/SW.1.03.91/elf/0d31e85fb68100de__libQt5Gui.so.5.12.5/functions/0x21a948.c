@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Velocity。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setVelocity
 // address: 0x21a948

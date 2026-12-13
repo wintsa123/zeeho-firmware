@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previousPageAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::previousPageAction
 // address: 0x20ebe0

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 UpgradePhase。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setUpgradePhase
 // address: 0x2900ec

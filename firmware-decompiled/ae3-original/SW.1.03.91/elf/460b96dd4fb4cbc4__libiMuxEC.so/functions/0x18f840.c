@@ -1,3 +1,4 @@
+// 功能：调用 lh_new 并返回其结果。
 // rea decompile_all
 // name: lh_new
 // address: 0x18f840

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar2 + 0x2078 处的函数指针间接调用。
 // rea decompile_all
 // name: thunk_FUN_001069c4
 // address: 0x10872c

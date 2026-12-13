@@ -1,3 +1,4 @@
+// 功能：QLocale：设置 NumberOptions。
 // rea decompile_all
 // name: QLocale::setNumberOptions
 // address: 0x1e577c

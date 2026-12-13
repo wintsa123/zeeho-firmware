@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 run_return_trap 的调用。
 // rea decompile_all
 // name: source_file
 // address: 0x466cc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 s2i_ASN1_INTEGER、ERR_add_error_data 的调用。
 // rea decompile_all
 // name: X509V3_get_value_int
 // address: 0x268c78

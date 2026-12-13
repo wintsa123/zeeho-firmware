@@ -1,3 +1,4 @@
+// 功能：QPlatformMessageDialogHelper：设置 Options。
 // rea decompile_all
 // name: QPlatformMessageDialogHelper::setOptions
 // address: 0x22a50c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__facet_shims::__money_get<wchar_t>
 // address: 0x1eb8d0

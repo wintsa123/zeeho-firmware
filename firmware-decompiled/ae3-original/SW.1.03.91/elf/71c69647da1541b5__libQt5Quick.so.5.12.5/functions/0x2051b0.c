@@ -1,3 +1,4 @@
+// 功能：将调用转交给 originY。
 // rea decompile_all
 // name: QQuickFlickable::originY
 // address: 0x2051b0

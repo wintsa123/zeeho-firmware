@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeControl1YChanged。
 // rea decompile_all
 // name: QQuickPathCubic::relativeControl1YChanged
 // address: 0x214030

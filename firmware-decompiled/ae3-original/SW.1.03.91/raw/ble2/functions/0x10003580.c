@@ -1,3 +1,4 @@
+// 功能：直接返回常量 2。
 // rea decompile_all
 // name: thunk_FUN_100016c8
 // address: 0x10003580

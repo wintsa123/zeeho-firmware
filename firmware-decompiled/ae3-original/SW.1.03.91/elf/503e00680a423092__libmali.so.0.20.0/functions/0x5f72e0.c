@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点的操作。
 // rea decompile_all
 // name: FUN_005f72e0
 // address: 0x5f72e0

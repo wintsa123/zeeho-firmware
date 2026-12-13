@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCborStreamReader::QCborStreamReader、fromCbor 的调用。
 // rea decompile_all
 // name: QCborValue::fromCbor
 // address: 0x30bb30

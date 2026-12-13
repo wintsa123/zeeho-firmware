@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、sprintf 的调用。
 // rea decompile_all
 // name: FUN_0012bc30
 // address: 0x12bc30

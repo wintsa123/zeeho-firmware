@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSpinBox 对象。
 // rea decompile_all
 // name: QQuickSpinBox::QQuickSpinBox
 // address: 0x1c5ecc

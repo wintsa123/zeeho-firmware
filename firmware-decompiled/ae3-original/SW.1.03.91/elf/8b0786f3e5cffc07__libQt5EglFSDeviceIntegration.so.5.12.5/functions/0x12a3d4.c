@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textures。
 // rea decompile_all
 // name: QEglFSWindow::textures
 // address: 0x12a3d4

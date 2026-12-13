@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x14 处的字段。
 // rea decompile_all
 // name: snd_tplg_verbose
 // address: 0x1a8b90

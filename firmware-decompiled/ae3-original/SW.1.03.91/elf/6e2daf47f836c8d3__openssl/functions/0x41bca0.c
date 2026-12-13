@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_quiet_shutdown。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_quiet_shutdown
 // address: 0x41bca0

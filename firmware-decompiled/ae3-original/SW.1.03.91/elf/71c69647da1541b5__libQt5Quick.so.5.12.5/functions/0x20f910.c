@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 Header。
 // rea decompile_all
 // name: QQuickItemView::setHeader
 // address: 0x20f910

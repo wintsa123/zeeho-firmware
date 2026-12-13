@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSetAfhChannelClassReq 消息。
 // rea decompile_all
 // name: CsrBtCmSetAfhChannelClassReqDes
 // address: 0x42d2e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UpgradeUtils 日志“ADDM.zip file not exist”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::verifyADDMDownloadFile
 // address: 0x2af8e4

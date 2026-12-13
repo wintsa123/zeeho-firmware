@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 AddDisplacedTransition。
 // rea decompile_all
 // name: QQuickItemView::setAddDisplacedTransition
 // address: 0x35229c

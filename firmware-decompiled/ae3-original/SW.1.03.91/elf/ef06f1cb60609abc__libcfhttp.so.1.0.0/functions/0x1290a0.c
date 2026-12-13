@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::random_device::_M_fini。
 // rea decompile_all
 // name: <EXTERNAL>::std::random_device::_M_fini
 // address: 0x1290a0

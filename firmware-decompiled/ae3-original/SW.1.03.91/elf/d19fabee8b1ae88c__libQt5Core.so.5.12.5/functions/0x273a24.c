@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：查询 ItemValue。
 // rea decompile_all
 // name: QUrlQuery::queryItemValue
 // address: 0x273a24

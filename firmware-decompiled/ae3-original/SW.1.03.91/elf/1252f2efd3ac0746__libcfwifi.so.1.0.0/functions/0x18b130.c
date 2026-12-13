@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::wifi::WiFiRpcClientListener,std::allocator<mmi::wifi::WiFiRpcClientListener>,mmi::wifi::WiFiManagerClient*>
 // address: 0x18b130

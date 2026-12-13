@@ -1,3 +1,4 @@
+// 功能：初始化 SDS。
 // rea decompile_all
 // name: init_SDS
 // address: 0x4bce28

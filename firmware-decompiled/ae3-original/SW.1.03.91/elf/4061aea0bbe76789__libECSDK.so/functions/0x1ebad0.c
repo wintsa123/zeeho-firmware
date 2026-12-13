@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qrcodegen_encodeSegmentsAdvanced，不传入参数。
 // rea decompile_all
 // name: qrcodegen_encodeSegmentsAdvanced
 // address: 0x1ebad0

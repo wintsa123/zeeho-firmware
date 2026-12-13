@@ -1,3 +1,4 @@
+// 功能：将调用转交给 node_iterator_destroy，不传入参数。
 // rea decompile_all
 // name: node_iterator_destroy
 // address: 0x1934b0

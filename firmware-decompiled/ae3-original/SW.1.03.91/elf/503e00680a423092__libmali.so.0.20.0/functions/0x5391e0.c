@@ -1,3 +1,4 @@
+// 功能：调用 pthread_once 并返回其结果。
 // rea decompile_all
 // name: FUN_005391e0
 // address: 0x5391e0

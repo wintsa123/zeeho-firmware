@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buttonsChanged。
 // rea decompile_all
 // name: QQuickButtonGroup::buttonsChanged
 // address: 0x182230

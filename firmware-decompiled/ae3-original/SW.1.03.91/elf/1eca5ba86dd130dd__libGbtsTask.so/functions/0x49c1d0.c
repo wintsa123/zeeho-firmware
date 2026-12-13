@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpsGetRes 消息。
 // rea decompile_all
 // name: CsrBtOpsGetResSer
 // address: 0x49c1d0

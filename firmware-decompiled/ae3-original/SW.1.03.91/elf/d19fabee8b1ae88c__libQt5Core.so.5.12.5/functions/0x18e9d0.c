@@ -1,3 +1,4 @@
+// 功能：QDateTime：添加 Secs。
 // rea decompile_all
 // name: QDateTime::addSecs
 // address: 0x18e9d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见启动 Qt 定时器的操作。
 // rea decompile_all
 // name: FUN_0022dedc
 // address: 0x22dedc

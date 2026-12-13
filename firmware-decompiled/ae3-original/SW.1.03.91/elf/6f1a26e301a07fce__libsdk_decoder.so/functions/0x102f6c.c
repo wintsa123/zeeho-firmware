@@ -1,3 +1,4 @@
+// 功能：调用 ReturnPicture 并返回其结果。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::releasePicture
 // address: 0x102f6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tsearch、strlen 的调用。
 // rea decompile_all
 // name: __nss_lookup_function
 // address: 0x1e8a18

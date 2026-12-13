@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QImage::scanLine 的调用。
 // rea decompile_all
 // name: FUN_00239ff4
 // address: 0x239ff4

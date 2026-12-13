@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x70] >> 3 & 1 的值。
 // rea decompile_all
 // name: QAbstractAnimationJob::userControlDisabled
 // address: 0x32f4a0

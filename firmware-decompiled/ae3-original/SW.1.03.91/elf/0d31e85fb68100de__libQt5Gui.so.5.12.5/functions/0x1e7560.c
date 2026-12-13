@@ -1,3 +1,4 @@
+// 功能：析构 QImageIOPlugin 对象。
 // rea decompile_all
 // name: QImageIOPlugin::~QImageIOPlugin
 // address: 0x1e7560

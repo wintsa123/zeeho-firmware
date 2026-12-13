@@ -1,3 +1,4 @@
+// 功能：调用 CdxUrlNew 并返回其结果。
 // rea decompile_all
 // name: CdxUrlNew
 // address: 0x1045e0

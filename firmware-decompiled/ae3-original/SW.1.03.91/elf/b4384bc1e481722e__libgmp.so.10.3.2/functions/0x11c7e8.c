@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、strlen 的调用。
 // rea decompile_all
 // name: __gmpz_set_str
 // address: 0x11c7e8

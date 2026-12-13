@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateNonce_abi_cxx11_。
 // rea decompile_all
 // name: mmi::log::LogUpload::generateNonce[abi:cxx11]
 // address: 0x1619b0

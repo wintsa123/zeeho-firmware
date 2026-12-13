@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_finish_mac、ERR_put_error 的调用。
 // rea decompile_all
 // name: ssl3_get_message
 // address: 0x2133b0

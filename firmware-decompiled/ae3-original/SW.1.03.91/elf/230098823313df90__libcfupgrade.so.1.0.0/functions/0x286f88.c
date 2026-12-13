@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::upgrade::ADDMUpgrade>::shared_ptr<std::allocator<mmi::upgrade::ADDMUpgrade>,mmi::upgrade::UpgradeService*,mmi::upgrade::ComponentInfo&>
 // address: 0x286f88

@@ -1,3 +1,4 @@
+// 功能：判断是否为 chinese_ch。
 // rea decompile_all
 // name: is_chinese_ch
 // address: 0x349b04

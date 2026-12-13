@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::audio::AudioManagerRpcClientListener,std::allocator<mmi::audio::AudioManagerRpcClientListener>,(__gnu_cxx::_Lock_policy)2>>::~new_allocator
 // address: 0x14eff0

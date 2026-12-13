@@ -1,3 +1,4 @@
+// 功能：调用 pcm_params_get_max 并返回其结果。
 // rea decompile_all
 // name: pcm_params_get_max
 // address: 0x103fe0

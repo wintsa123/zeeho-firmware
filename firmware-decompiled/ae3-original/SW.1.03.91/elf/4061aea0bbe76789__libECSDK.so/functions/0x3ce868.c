@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_create
 // address: 0x3ce868

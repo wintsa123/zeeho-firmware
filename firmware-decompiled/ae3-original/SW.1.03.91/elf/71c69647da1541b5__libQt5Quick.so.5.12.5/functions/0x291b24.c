@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGRenderLoop::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_00291b24
 // address: 0x291b24

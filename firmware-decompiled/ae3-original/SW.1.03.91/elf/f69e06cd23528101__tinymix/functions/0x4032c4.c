@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 param_is_mask、param_to_mask 的调用。
 // rea decompile_all
 // name: param_set_mask
 // address: 0x4032c4

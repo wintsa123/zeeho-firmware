@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toChanged。
 // rea decompile_all
 // name: QQuickStochasticState::toChanged
 // address: 0x203010

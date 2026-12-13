@@ -1,3 +1,4 @@
+// 功能：处理 mce_line。
 // rea decompile_all
 // name: handle_mce_line
 // address: 0x23cd40

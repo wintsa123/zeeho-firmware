@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead 的调用。
 // rea decompile_all
 // name: Flac_GetInfo_GetBsInByte
 // address: 0x1b7004

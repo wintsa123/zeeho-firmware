@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __register_atfork。
 // rea decompile_all
 // name: <EXTERNAL>::__register_atfork
 // address: 0x209d20

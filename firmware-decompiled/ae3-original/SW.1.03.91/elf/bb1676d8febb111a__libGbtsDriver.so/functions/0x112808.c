@@ -1,3 +1,4 @@
+// 功能：读取 file_size。
 // rea decompile_all
 // name: read_file_size
 // address: 0x112808

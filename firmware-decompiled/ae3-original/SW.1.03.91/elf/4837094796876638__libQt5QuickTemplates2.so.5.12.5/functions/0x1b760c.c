@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 activeFocusChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::activeFocusChanged
 // address: 0x1b760c

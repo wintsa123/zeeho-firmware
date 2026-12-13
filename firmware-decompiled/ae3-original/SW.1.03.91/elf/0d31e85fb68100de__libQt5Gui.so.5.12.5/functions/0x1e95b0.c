@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metric，不传入参数。
 // rea decompile_all
 // name: QPdfEngine::metric
 // address: 0x1e95b0

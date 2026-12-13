@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clearok，不传入参数。
 // rea decompile_all
 // name: clearok
 // address: 0x112d10

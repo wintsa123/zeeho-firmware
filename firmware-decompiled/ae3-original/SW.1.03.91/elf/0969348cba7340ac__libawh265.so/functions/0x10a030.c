@@ -1,3 +1,4 @@
+// 功能：检查 StreamTypeWithoutStartCode。
 // rea decompile_all
 // name: checkStreamTypeWithoutStartCode
 // address: 0x10a030

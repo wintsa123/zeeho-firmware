@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_mmap_commit、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0017e398
 // address: 0x17e398

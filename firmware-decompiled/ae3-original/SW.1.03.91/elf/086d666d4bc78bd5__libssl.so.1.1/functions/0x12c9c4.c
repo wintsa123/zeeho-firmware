@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 COMP_zlib、CRYPTO_mem_ctrl 的调用。
 // rea decompile_all
 // name: FUN_0012c9c4
 // address: 0x12c9c4

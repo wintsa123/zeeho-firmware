@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 srSleep。
 // rea decompile_all
 // name: <EXTERNAL>::srSleep
 // address: 0x101470

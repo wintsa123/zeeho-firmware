@@ -1,3 +1,4 @@
+// 功能：_Vector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::_M_deallocate
 // address: 0x19fdac

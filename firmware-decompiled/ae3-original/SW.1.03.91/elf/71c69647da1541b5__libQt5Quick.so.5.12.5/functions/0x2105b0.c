@@ -1,3 +1,4 @@
+// 功能：QQuickViewPrivate：更新 尺寸。
 // rea decompile_all
 // name: QQuickViewPrivate::updateSize
 // address: 0x2105b0

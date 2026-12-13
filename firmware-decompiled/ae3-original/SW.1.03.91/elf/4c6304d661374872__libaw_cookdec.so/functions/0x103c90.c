@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
 // rea decompile_all
 // name: AudioCOOKrm_stream_is_realevent_mimetype
 // address: 0x103c90

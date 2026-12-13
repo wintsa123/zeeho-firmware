@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTransitionManager::isRunning 的调用。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::transitionRunning
 // address: 0x3584a0

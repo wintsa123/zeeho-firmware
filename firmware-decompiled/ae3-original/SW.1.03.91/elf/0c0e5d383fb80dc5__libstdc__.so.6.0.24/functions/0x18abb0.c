@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putback。
 // rea decompile_all
 // name: std::istream::putback
 // address: 0x18abb0

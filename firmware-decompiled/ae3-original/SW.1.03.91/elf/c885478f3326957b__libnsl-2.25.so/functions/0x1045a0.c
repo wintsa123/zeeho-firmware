@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_opaque 的调用。
 // rea decompile_all
 // name: xdr_ypbind_binding
 // address: 0x1045a0

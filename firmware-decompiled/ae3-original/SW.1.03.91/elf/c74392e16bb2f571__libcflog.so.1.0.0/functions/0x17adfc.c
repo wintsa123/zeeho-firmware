@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_complete_async
 // address: 0x17adfc

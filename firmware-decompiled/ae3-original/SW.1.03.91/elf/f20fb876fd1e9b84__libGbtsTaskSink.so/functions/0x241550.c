@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmPropgateBlueCoreInitializedEvents，不传入参数。
 // rea decompile_all
 // name: CsrBtCmPropgateBlueCoreInitializedEvents
 // address: 0x241550

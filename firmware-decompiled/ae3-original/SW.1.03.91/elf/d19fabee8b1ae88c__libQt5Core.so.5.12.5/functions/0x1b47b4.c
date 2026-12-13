@@ -1,3 +1,4 @@
+// 功能：QCollator：设置 Locale。
 // rea decompile_all
 // name: QCollator::setLocale
 // address: 0x1b47b4

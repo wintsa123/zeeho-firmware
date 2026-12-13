@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::count
 // address: 0x1b2710

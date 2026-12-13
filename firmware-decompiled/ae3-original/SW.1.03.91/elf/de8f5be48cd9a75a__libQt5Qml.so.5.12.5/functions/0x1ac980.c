@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newSyntaxErrorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newSyntaxErrorObject
 // address: 0x1ac980

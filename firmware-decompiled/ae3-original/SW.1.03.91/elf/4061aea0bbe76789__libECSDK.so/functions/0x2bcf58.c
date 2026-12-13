@@ -1,3 +1,4 @@
+// 功能：析构 SdkCoreDeviceInfo 对象。
 // rea decompile_all
 // name: SdkCoreDeviceInfo::~SdkCoreDeviceInfo
 // address: 0x2bcf58

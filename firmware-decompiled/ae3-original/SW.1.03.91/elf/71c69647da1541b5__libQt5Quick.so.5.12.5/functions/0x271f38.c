@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::rgba 的调用。
 // rea decompile_all
 // name: QSGFlatColorMaterial::compare
 // address: 0x271f38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“emit signalBluetoothConnected”。
 // rea decompile_all
 // name: FUN_0060386c
 // address: 0x60386c

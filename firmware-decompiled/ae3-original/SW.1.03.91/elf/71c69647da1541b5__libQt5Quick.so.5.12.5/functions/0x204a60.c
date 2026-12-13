@@ -1,3 +1,4 @@
+// 功能：QQuickPath：创建 PointCache。
 // rea decompile_all
 // name: QQuickPath::createPointCache
 // address: 0x204a60

@@ -1,3 +1,4 @@
+// 功能：读取 QPauseAnimationJob 的时长。
 // rea decompile_all
 // name: QPauseAnimationJob::duration
 // address: 0x3324dc

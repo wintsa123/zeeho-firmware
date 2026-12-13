@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0048ac58。
 // rea decompile_all
 // name: hadErrMsgs
 // address: 0x421740

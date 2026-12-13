@@ -1,3 +1,4 @@
+// 功能：调用 SHA1_Final 并返回其结果。
 // rea decompile_all
 // name: SHA1_Final
 // address: 0x197ce0

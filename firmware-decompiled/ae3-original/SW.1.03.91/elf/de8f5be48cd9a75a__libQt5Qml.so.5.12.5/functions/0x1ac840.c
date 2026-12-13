@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newArrayObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newArrayObject
 // address: 0x1ac840

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xfffefffe 写入 param_1 偏移 2 处的操作。
 // rea decompile_all
 // name: FUN_00277e90
 // address: 0x277e90

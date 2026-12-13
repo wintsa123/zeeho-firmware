@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_timer_stop 的调用。
 // rea decompile_all
 // name: FUN_0018ad30
 // address: 0x18ad30

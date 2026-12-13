@@ -1,3 +1,4 @@
+// 功能：将调用转交给 showformat。
 // rea decompile_all
 // name: android::V4L2CameraDevice::showformat
 // address: 0x11fe50

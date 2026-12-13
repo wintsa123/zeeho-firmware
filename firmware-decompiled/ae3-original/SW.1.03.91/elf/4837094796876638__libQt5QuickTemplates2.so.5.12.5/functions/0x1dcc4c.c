@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 liveChanged 信号。
 // rea decompile_all
 // name: QQuickDial::liveChanged
 // address: 0x1dcc4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_LOOKUP_hash_dir、X509_STORE_add_lookup 的调用。
 // rea decompile_all
 // name: X509_STORE_load_locations
 // address: 0x2760a0

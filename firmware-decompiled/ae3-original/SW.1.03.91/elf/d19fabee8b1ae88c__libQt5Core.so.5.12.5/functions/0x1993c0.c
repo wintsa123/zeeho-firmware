@@ -1,3 +1,4 @@
+// 功能：发出 QSequentialAnimationGroup 的 currentAnimationChanged 信号。
 // rea decompile_all
 // name: QSequentialAnimationGroup::currentAnimationChanged
 // address: 0x1993c0

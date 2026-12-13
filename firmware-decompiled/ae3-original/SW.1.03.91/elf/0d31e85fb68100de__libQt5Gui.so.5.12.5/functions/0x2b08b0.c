@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractTextDocumentLayout 的 updateBlock 信号。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::updateBlock
 // address: 0x2b08b0

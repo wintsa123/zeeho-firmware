@@ -1,3 +1,4 @@
+// 功能：构造 ThemeRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::theme::ThemeRpcClientListener::ThemeRpcClientListener
 // address: 0x151818

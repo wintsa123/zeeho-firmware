@@ -1,3 +1,4 @@
+// 功能：调用 QQuickGenericShaderEffect::propertyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0037d6e4
 // address: 0x37d6e4

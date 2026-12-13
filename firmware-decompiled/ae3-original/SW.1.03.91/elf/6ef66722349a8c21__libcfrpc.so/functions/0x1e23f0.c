@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_join，用于等待线程结束。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_join
 // address: 0x1e23f0

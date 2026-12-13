@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 FcwFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseFcwFeedback
 // address: 0x193330

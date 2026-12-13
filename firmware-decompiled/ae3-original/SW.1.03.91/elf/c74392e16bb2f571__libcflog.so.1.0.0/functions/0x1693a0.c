@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::time_put::put。
 // rea decompile_all
 // name: <EXTERNAL>::std::time_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
 // address: 0x1693a0

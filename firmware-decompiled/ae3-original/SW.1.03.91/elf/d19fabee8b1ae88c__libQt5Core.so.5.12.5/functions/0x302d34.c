@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、codecForMib 的调用。
 // rea decompile_all
 // name: QTextCodec::codecForUtfText
 // address: 0x302d34

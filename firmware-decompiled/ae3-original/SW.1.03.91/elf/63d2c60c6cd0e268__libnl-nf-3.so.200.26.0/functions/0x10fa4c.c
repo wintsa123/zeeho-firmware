@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nfnl_exp_test_dst
 // address: 0x10fa4c

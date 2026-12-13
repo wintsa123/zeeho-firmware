@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetCallback。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetCallback
 // address: 0x104630

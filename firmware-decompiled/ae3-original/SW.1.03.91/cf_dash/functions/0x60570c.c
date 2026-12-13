@@ -1,3 +1,4 @@
+// 功能：调用 BtConnectData::pairedDeviceStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0060570c
 // address: 0x60570c

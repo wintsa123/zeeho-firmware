@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
 // rea decompile_all
 // name: dm_sm_handle_read_local_oob_extended_data_req
 // address: 0x4ce53c

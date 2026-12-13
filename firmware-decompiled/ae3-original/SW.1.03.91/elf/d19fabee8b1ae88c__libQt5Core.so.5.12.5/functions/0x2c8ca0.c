@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplicationPrivate::checkInstance、QCoreApplicationPrivate::appName 的调用。
 // rea decompile_all
 // name: qAppName
 // address: 0x2c8ca0

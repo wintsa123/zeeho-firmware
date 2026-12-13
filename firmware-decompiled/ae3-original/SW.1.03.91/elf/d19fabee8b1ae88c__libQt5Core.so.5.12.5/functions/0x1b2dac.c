@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 left、resize 的调用。
 // rea decompile_all
 // name: QByteArray::rightJustified
 // address: 0x1b2dac

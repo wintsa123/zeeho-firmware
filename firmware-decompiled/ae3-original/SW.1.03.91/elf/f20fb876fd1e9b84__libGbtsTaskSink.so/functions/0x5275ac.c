@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfMulticastAddrRemoveRes 消息。
 // rea decompile_all
 // name: CsrIpEtherIfMulticastAddrRemoveResSer
 // address: 0x5275ac

@@ -1,3 +1,4 @@
+// 功能：发出 QRegularExpressionValidator 的 regularExpressionChanged 信号。
 // rea decompile_all
 // name: QRegularExpressionValidator::regularExpressionChanged
 // address: 0x3d98fc

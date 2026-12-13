@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMblkMallocCreate 的调用。
 // rea decompile_all
 // name: SIG_SignalCreate
 // address: 0x4d9e04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_ctl_elem_value_get_boolean
 // address: 0x10b524

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGBatchRenderer::Renderer::nodeChanged。
 // rea decompile_all
 // name: FUN_00263044
 // address: 0x263044

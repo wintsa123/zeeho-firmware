@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_delete 的调用。
 // rea decompile_all
 // name: sk_delete_ptr
 // address: 0x23c9a8

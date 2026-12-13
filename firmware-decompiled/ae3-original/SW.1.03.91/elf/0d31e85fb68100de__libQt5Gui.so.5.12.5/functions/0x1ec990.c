@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fixedPitch。
 // rea decompile_all
 // name: QFont::fixedPitch
 // address: 0x1ec990

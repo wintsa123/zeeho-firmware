@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: rtnl_route_get_ttl_propagate
 // address: 0x1452d0

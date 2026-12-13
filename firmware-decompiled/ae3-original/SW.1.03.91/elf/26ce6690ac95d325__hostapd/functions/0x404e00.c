@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rtnl_link_get_ifindex。
 // rea decompile_all
 // name: <EXTERNAL>::rtnl_link_get_ifindex
 // address: 0x404e00

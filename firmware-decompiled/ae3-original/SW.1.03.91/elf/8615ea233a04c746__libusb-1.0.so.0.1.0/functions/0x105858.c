@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010480c、FUN_0010c1bc。
 // rea decompile_all
 // name: libusb_reset_device
 // address: 0x105858

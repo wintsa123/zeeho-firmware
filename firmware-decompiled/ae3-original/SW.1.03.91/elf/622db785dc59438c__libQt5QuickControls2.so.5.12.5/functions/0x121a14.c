@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStyleSelector 对象。
 // rea decompile_all
 // name: QQuickStyleSelector::QQuickStyleSelector
 // address: 0x121a14

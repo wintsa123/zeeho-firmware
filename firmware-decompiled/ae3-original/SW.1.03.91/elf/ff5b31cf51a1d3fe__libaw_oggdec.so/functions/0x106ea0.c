@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MULT31_SHIFT15 的调用。
 // rea decompile_all
 // name: FUN_00106ea0
 // address: 0x106ea0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::JSUnitGenerator::registerConstant 的调用。
 // rea decompile_all
 // name: FUN_00204d10
 // address: 0x204d10

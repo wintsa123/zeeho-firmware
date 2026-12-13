@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_set_hostflags。
 // rea decompile_all
 // name: SSL_set_hostflags
 // address: 0x130bf8

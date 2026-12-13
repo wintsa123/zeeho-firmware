@@ -1,3 +1,4 @@
+// 功能：调用 QQuickOverlayAttached::overlayChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b3144
 // address: 0x1b3144

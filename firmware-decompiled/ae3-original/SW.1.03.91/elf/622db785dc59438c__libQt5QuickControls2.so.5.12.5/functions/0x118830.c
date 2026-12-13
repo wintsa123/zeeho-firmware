@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImage::setHorizontalAlignment。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImage::setHorizontalAlignment
 // address: 0x118830

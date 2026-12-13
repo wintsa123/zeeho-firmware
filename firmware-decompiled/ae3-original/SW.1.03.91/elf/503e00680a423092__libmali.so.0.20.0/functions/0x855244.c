@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(byte **)(param_1 + 0x50) - 0x30 < 10 的值。
 // rea decompile_all
 // name: FUN_00855244
 // address: 0x855244

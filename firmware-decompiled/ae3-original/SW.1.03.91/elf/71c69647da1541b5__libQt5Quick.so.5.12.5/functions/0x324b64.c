@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickFlickable::horizontalVelocity
 // address: 0x324b64

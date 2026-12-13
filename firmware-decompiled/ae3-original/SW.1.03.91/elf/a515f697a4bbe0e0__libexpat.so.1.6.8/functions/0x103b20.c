@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XmlGetUtf8InternalEncoding，不传入参数。
 // rea decompile_all
 // name: XmlGetUtf8InternalEncoding
 // address: 0x103b20

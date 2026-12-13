@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 TopInset。
 // rea decompile_all
 // name: QQuickPopup::setTopInset
 // address: 0x188d20

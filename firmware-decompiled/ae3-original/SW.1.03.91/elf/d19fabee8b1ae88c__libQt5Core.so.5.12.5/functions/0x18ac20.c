@@ -1,3 +1,4 @@
+// 功能：将调用转交给 batchSize。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::batchSize
 // address: 0x18ac20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::moneypunct<char,true>::neg_format
 // address: 0x1ffe50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _Unwind_ForcedUnwind。
 // rea decompile_all
 // name: FUN_0010d9b8
 // address: 0x10d9b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexAt。
 // rea decompile_all
 // name: QQuickItemView::indexAt
 // address: 0x213e00

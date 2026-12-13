@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickComboBox::QQuickComboBox。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickComboBox::QQuickComboBox
 // address: 0x131760

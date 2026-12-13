@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_template_print_ctx，不传入参数。
 // rea decompile_all
 // name: asn1_template_print_ctx
 // address: 0x1930c0

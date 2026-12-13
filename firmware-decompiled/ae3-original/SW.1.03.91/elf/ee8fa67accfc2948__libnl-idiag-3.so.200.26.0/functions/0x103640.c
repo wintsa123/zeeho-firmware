@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_object_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::nl_object_alloc
 // address: 0x103640

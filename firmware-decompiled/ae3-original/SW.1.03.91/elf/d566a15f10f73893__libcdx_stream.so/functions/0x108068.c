@@ -1,3 +1,4 @@
+// 功能：处理 Prepare。
 // rea decompile_all
 // name: handlePrepare
 // address: 0x108068

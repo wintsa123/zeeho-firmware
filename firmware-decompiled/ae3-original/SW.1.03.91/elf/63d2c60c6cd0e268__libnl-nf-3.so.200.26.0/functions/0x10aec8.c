@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0xa8 的值。
 // rea decompile_all
 // name: nfnl_ct_get_timestamp
 // address: 0x10aec8

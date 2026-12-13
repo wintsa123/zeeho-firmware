@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ProcessCookies。
 // rea decompile_all
 // name: ProcessCookies
 // address: 0x103ee0

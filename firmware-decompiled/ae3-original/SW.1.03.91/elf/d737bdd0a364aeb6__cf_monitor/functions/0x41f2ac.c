@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Message::what 的调用。
 // rea decompile_all
 // name: FUN_0041f2ac
 // address: 0x41f2ac

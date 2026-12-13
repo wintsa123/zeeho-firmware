@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0013499c。
 // rea decompile_all
 // name: gnutls_record_recv_seq
 // address: 0x135544

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxBitReaderDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::CdxBitReaderDestroy
 // address: 0x10dd10

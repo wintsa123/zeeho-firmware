@@ -1,3 +1,4 @@
+// 功能：Condition：通知 one。
 // rea decompile_all
 // name: mmi::utils::Condition::notify_one
 // address: 0x14c504

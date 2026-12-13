@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAACENCAllocMemory、AudioAACENCFilterBankEnd 的调用。
 // rea decompile_all
 // name: AudioAACENCFilterBankInit
 // address: 0x109dd8

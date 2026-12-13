@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QShortcutMap::translateModifiers
 // address: 0x226c1c

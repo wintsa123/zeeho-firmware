@@ -1,3 +1,4 @@
+// 功能：ClassicBtMusicManagerClient：注销 Observer。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::unregisterObserver
 // address: 0x236f24

@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：停止 AnimationTimer。
 // rea decompile_all
 // name: QUnifiedTimer::stopAnimationTimer
 // address: 0x192e9c

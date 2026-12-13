@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECWallPaperAction 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECWallPaperAction
 // address: 0x145198

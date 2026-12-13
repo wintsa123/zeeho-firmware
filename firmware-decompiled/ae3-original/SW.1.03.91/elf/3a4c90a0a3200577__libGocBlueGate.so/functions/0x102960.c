@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HFP_CallStatus_Cb，不传入参数。
 // rea decompile_all
 // name: HFP_CallStatus_Cb
 // address: 0x102960

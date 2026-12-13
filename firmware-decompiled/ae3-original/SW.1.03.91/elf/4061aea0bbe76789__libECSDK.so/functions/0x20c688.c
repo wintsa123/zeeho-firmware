@@ -1,3 +1,4 @@
+// 功能：PXC：发送 OTADownloadFromRemote。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendOTADownloadFromRemote
 // address: 0x20c688

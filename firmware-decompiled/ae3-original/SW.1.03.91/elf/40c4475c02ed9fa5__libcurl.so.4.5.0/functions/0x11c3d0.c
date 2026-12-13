@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_easy_upkeep。
 // rea decompile_all
 // name: FUN_0011c3d0
 // address: 0x11c3d0

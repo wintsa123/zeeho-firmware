@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mdiaGetMdhdTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: mdiaWriteMdhdTag
 // address: 0x10ad10

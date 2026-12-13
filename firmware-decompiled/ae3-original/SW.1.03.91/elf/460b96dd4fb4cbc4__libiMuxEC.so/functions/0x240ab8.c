@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、strlen 的调用。
 // rea decompile_all
 // name: ERR_add_error_vdata
 // address: 0x240ab8

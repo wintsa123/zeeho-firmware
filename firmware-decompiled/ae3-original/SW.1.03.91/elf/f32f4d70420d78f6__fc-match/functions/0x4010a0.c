@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcObjectSetAdd。
 // rea decompile_all
 // name: <EXTERNAL>::FcObjectSetAdd
 // address: 0x4010a0

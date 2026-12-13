@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 AoaDevice。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAoaDevice
 // address: 0x271480

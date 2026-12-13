@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_get_options、strdup 的调用。
 // rea decompile_all
 // name: mnt_update_force_rdonly
 // address: 0x11a2cc

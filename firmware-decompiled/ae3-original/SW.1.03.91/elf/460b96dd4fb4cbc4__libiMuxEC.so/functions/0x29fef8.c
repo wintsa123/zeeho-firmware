@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy、BN_GF2m_poly2arr 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_group_set_curve
 // address: 0x29fef8

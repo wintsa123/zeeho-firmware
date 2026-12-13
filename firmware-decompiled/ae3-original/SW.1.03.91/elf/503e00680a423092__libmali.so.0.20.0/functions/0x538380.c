@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 & 0x7fffffff) == 0x7f800000 的值。
 // rea decompile_all
 // name: FUN_00538380
 // address: 0x538380

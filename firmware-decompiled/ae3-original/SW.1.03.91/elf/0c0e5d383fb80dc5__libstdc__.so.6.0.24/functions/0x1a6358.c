@@ -1,3 +1,4 @@
+// 功能：析构 strstream 对象。
 // rea decompile_all
 // name: std::strstream::~strstream
 // address: 0x1a6358

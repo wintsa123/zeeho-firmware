@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFileInfo::exists。
 // rea decompile_all
 // name: QFile::exists
 // address: 0x2586a8

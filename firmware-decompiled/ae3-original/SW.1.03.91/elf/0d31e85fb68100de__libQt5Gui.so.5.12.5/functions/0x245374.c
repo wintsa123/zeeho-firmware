@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 ScaledSize。
 // rea decompile_all
 // name: QImageReader::setScaledSize
 // address: 0x245374

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rtld_lock_default_unlock_recursive
 // address: 0x100da0

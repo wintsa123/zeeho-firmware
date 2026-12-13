@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::four_g::BasicSimDateInfo>::construct<mmi::four_g::BasicSimDateInfo,mmi::four_g::BasicSimDateInfo_const&>
 // address: 0x1c3de4

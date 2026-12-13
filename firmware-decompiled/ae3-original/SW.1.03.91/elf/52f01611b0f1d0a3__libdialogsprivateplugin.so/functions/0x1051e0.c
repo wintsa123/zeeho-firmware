@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::headerData。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::headerData
 // address: 0x1051e0

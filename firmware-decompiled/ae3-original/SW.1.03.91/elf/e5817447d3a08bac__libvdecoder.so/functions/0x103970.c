@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ConvertPixelFormat。
 // rea decompile_all
 // name: ConvertPixelFormat
 // address: 0x103970

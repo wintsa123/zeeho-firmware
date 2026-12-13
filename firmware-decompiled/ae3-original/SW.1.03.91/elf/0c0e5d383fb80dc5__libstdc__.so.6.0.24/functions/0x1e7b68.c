@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::__cxx11::money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>
 // address: 0x1e7b68

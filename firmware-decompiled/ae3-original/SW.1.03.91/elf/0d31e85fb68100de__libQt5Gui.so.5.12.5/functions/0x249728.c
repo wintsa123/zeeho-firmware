@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x50) 的值。
 // rea decompile_all
 // name: QImageWriter::error
 // address: 0x249728

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_read_key、get_alias_value 的调用。
 // rea decompile_all
 // name: FUN_004579e4
 // address: 0x4579e4

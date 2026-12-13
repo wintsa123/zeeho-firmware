@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPromiseReactionHandler。
 // rea decompile_all
 // name: QV4::ExecutionEngine::getPromiseReactionHandler
 // address: 0x1b3050

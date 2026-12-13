@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 OpenBluetooth。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleOpenBluetooth
 // address: 0x1e8100

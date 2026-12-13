@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cmp。
 // rea decompile_all
 // name: QVariant::cmp
 // address: 0x187cc0

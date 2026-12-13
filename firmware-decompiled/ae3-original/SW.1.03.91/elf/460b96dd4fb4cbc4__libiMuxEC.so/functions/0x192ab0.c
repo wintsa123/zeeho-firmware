@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_EX_DATA_set_data，不传入参数。
 // rea decompile_all
 // name: EC_EX_DATA_set_data
 // address: 0x192ab0

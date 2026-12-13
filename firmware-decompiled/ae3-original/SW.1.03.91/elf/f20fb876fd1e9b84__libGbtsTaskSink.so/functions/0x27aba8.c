@@ -1,3 +1,4 @@
+// 功能：处理 MapcPushMessageCfm。
 // rea decompile_all
 // name: handleMapcPushMessageCfm
 // address: 0x27aba8

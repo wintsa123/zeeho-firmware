@@ -1,3 +1,4 @@
+// 功能：构造 initiate_async_accept 对象。
 // rea decompile_all
 // name: asio::basic_socket_acceptor<asio::local::stream_protocol,asio::any_io_executor>::initiate_async_accept::initiate_async_accept
 // address: 0x1e4760

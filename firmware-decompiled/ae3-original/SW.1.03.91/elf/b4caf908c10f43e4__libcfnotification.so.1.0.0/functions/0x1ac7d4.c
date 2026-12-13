@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::notification::NotificationID2>>::construct<mmi::notification::NotificationID2,mmi::notification::NotificationID2_const&>
 // address: 0x1ac7d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hwd_other_screen、hwd_setfbcfg 的调用。
 // rea decompile_all
 // name: android::HwDisplay::hwd_tvout
 // address: 0x102824

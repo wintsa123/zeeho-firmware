@@ -1,3 +1,4 @@
+// 功能：_Optional_payload：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::four_g::MaintainInfo,false,false>::_M_construct<mmi::four_g::MaintainInfo_const&>
 // address: 0x191820

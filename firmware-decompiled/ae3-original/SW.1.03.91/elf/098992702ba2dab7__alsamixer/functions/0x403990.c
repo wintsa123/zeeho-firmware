@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dynamic_field_info。
 // rea decompile_all
 // name: <EXTERNAL>::dynamic_field_info
 // address: 0x403990

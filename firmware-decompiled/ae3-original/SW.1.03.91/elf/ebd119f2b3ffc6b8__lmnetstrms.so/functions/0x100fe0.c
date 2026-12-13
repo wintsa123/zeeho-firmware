@@ -1,3 +1,4 @@
+// 功能：将调用转交给 netstrmDestruct，不传入参数。
 // rea decompile_all
 // name: netstrmDestruct
 // address: 0x100fe0

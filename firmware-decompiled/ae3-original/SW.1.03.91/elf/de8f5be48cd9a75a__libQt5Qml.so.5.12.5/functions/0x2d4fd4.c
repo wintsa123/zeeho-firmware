@@ -1,3 +1,4 @@
+// 功能：QQmlCustomParser：清除 Errors。
 // rea decompile_all
 // name: QQmlCustomParser::clearErrors
 // address: 0x2d4fd4

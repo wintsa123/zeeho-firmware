@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、FIFODequeue 的调用。
 // rea decompile_all
 // name: SbmFrameRequestFramePicNew
 // address: 0x11d2f0

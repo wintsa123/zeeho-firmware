@@ -1,3 +1,4 @@
+// 功能：QTextFormatCollection：设置 DefaultFont。
 // rea decompile_all
 // name: QTextFormatCollection::setDefaultFont
 // address: 0x29bbbc

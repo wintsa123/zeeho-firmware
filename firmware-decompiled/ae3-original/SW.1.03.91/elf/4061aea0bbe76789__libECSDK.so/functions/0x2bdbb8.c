@@ -1,3 +1,4 @@
+// 功能：ECHIDDeviceManager：发送 Descriptor。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDDeviceManager::sendDescriptor
 // address: 0x2bdbb8

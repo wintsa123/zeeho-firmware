@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimation：更新 状态。
 // rea decompile_all
 // name: QAbstractAnimation::updateState
 // address: 0x18b7c0

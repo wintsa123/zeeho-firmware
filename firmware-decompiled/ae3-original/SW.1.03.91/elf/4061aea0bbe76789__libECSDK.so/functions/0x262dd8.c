@@ -1,3 +1,4 @@
+// 功能：OTAManager：删除 FtpFile。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::deleteFtpFile
 // address: 0x262dd8

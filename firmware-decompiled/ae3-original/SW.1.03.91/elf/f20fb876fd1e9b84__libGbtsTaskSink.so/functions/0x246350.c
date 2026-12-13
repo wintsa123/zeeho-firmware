@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_pend_set，不传入参数。
 // rea decompile_all
 // name: att_pend_set
 // address: 0x246350

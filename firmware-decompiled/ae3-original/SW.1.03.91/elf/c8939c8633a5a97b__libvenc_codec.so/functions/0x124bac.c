@@ -1,3 +1,4 @@
+// 功能：初始化 hp_filter。
 // rea decompile_all
 // name: init_hp_filter
 // address: 0x124bac

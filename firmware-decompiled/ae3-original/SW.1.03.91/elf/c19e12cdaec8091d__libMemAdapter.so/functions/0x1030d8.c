@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ion_alloc_vir2phy_cpu 的调用。
 // rea decompile_all
 // name: ion_alloc_vir2phy_ve
 // address: 0x1030d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 __c & 0x7f。
 // rea decompile_all
 // name: toascii
 // address: 0x12ac60

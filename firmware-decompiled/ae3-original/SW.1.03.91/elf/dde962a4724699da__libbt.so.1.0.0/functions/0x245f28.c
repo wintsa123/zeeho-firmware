@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<mmi::bt::MusicInfo>>::shared_ptr<std::allocator<mmi::utils::CFPromise<mmi::bt::MusicInfo>>>
 // address: 0x245f28

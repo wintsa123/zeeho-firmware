@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_INQUIRY_RESULT_WITH_RSSI_IND_T 消息。
 // rea decompile_all
 // name: DM_HCI_INQUIRY_RESULT_WITH_RSSI_IND_TSer
 // address: 0x470b70

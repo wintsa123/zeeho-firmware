@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Clip。
 // rea decompile_all
 // name: QQuickPopup::setClip
 // address: 0x1b9390

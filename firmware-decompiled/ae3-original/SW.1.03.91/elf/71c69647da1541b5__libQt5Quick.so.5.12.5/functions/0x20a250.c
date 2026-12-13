@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closing。
 // rea decompile_all
 // name: QQuickWindow::closing
 // address: 0x20a250

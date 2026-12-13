@@ -1,3 +1,4 @@
+// 功能：析构 QObjectUserData 对象。
 // rea decompile_all
 // name: QObjectUserData::~QObjectUserData
 // address: 0x2e17e4

@@ -1,3 +1,4 @@
+// 功能：发送 SpeedCmdThread。
 // rea decompile_all
 // name: sendSpeedCmdThread
 // address: 0x1090e8

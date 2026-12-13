@@ -1,3 +1,4 @@
+// 功能：查找区间内第一个匹配指定值的元素。
 // rea decompile_all
 // name: std::find<__gnu_cxx::__normal_iterator<cfcp_adv_channel_t*,std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>,cfcp_adv_channel_t>
 // address: 0x1e1ab0

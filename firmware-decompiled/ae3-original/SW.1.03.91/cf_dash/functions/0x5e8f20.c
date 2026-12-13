@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BaseApplication 日志“loadMainPage done”。
 // rea decompile_all
 // name: FUN_005e8f20
 // address: 0x5e8f20

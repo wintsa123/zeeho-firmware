@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00504438。
 // rea decompile_all
 // name: QSettings::defaultFormat
 // address: 0x286958

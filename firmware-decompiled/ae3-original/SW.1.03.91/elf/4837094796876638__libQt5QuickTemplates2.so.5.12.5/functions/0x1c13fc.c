@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScrollBarAttached 对象。
 // rea decompile_all
 // name: QQuickScrollBarAttached::QQuickScrollBarAttached
 // address: 0x1c13fc

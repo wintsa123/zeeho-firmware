@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 updateGeometry、QSGNode::markDirty 的调用。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::update
 // address: 0x27cd90

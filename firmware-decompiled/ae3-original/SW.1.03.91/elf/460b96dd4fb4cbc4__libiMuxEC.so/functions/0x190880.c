@@ -1,3 +1,4 @@
+// 功能：OurReader：添加 Comment。
 // rea decompile_all
 // name: Json::OurReader::addComment
 // address: 0x190880

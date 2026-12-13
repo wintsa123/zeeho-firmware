@@ -1,3 +1,4 @@
+// 功能：QQuickStateAction：删除 FromBinding。
 // rea decompile_all
 // name: QQuickStateAction::deleteFromBinding
 // address: 0x230b40

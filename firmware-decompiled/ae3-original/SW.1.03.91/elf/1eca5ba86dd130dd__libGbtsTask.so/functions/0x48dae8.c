@@ -1,3 +1,4 @@
+// 功能：按字段序列化 L2CA_GETINFO_CFM_T 消息。
 // rea decompile_all
 // name: L2CA_GETINFO_CFM_TSer
 // address: 0x48dae8

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 FiltersChildMouseEvents。
 // rea decompile_all
 // name: QQuickPopup::setFiltersChildMouseEvents
 // address: 0x183cf0

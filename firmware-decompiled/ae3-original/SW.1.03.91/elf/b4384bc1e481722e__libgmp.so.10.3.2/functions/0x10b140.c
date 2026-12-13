@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpf_set_si，不传入参数。
 // rea decompile_all
 // name: __gmpf_set_si
 // address: 0x10b140

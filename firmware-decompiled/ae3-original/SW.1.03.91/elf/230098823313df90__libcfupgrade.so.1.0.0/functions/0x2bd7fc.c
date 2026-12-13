@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<UDSDevice::OneProgramData,std::move_iterator<UDSDevice::OneProgramData*>>
 // address: 0x2bd7fc

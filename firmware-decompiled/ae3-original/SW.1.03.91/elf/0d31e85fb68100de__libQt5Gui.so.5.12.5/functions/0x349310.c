@@ -1,3 +1,4 @@
+// 功能：构造 QPathClipper 对象。
 // rea decompile_all
 // name: QPathClipper::QPathClipper
 // address: 0x349310

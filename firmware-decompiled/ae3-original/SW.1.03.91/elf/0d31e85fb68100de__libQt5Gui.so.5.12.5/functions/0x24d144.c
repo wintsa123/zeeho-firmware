@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x54) 的值。
 // rea decompile_all
 // name: QPictureIO::gamma
 // address: 0x24d144

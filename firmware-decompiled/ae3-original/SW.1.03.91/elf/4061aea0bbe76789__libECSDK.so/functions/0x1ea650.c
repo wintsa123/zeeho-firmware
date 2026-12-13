@@ -1,3 +1,4 @@
+// 功能：OTAManager：通知 FtpDownloadProgress。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::notifyFtpDownloadProgress
 // address: 0x1ea650

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::weak_ptr<mmi::password::IStartByPasswordObserver>>::allocator
 // address: 0x131740

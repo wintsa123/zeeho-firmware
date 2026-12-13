@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::surface。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::surface
 // address: 0x204cc0

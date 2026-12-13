@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x38 处的函数指针转发调用。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get_year
 // address: 0x200d08

@@ -1,3 +1,4 @@
+// 功能：检查索引上界，设置位图中的对应位，并在状态为 5 时将其改为 4。
 // rea decompile_all
 // name: FUN_1000d7a2
 // address: 0x1000d7a2

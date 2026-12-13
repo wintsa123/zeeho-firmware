@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_disable_endpoint 的调用。
 // rea decompile_all
 // name: FUN_0010e54c
 // address: 0x10e54c

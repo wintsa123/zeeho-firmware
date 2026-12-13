@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 cursorDelegateChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::cursorDelegateChanged
 // address: 0x302644

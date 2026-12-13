@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::upgrade::ADDMHttp::getAddmInfo。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::upgrade::ADDMHttp::getAddmInfo
 // address: 0x2304a0

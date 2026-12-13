@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__copy_move_backward::__copy_move_b。
 // rea decompile_all
 // name: FUN_00273ef0
 // address: 0x273ef0

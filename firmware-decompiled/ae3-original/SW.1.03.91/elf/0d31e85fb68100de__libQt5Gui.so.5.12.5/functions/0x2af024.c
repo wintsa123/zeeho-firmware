@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocumentPrivate::appendUndoItem。
 // rea decompile_all
 // name: FUN_002af024
 // address: 0x2af024

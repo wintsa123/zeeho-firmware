@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a32f4。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::screenSize
 // address: 0x12c96c

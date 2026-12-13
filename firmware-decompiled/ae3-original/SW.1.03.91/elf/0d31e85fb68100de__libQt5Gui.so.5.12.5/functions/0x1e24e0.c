@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCmdEndRenderPass。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCmdEndRenderPass
 // address: 0x1e24e0

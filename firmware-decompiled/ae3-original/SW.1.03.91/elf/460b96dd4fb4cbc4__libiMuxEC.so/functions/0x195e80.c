@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DH_get_2048_224，不传入参数。
 // rea decompile_all
 // name: DH_get_2048_224
 // address: 0x195e80

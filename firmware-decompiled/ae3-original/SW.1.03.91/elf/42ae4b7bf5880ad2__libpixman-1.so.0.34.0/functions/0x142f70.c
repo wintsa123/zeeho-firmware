@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_rasterize_trapezoid、pixman_image_create_bits 的调用。
 // rea decompile_all
 // name: pixman_composite_trapezoids
 // address: 0x142f70

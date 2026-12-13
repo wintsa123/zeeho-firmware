@@ -1,3 +1,4 @@
+// 功能：构造 QTextImageFormat 对象。
 // rea decompile_all
 // name: QTextImageFormat::QTextImageFormat
 // address: 0x1e2330

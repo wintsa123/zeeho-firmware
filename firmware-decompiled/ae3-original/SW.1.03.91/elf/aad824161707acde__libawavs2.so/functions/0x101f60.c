@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2RemoveUnrefedFrame。
 // rea decompile_all
 // name: Avs2RemoveUnrefedFrame
 // address: 0x101f60

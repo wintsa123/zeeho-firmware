@@ -1,3 +1,4 @@
+// 功能：P2CService：读取 AudioType。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::getAudioType
 // address: 0x21f718

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fw_upload_CloseUart_Linux，不传入参数。
 // rea decompile_all
 // name: fw_upload_CloseUart_Linux
 // address: 0x10df80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pitch_downsample，不传入参数。
 // rea decompile_all
 // name: pitch_downsample
 // address: 0x106080

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::exposeEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::exposeEvent
 // address: 0x1878c0

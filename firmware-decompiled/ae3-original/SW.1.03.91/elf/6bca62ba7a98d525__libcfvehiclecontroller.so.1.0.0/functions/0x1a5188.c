@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：检查 AlertAntiTheft。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::checkAlertAntiTheft
 // address: 0x1a5188

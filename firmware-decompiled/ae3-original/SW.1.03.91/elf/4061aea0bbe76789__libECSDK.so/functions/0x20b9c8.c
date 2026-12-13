@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GyroscopeStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGyroscopeStatus
 // address: 0x20b9c8

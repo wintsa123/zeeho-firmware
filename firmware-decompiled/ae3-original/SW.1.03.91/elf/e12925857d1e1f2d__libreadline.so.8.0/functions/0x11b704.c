@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_char_search_internal、_rl_read_mbchar 的调用。
 // rea decompile_all
 // name: rl_vi_char_search
 // address: 0x11b704

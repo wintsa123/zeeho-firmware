@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_page_release、memchr_z 的调用。
 // rea decompile_all
 // name: AudioOGG_sync_pageseek
 // address: 0x110858

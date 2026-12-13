@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACdyn_decomp，不传入参数。
 // rea decompile_all
 // name: AudioALACdyn_decomp
 // address: 0x101980

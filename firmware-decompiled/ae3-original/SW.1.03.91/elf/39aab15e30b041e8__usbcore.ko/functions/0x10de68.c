@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hcd_reset_endpoint 的调用。
 // rea decompile_all
 // name: usb_reset_endpoint
 // address: 0x10de68

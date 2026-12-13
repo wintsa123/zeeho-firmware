@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::active、QQuickPointerHandler::setActive 的调用。
 // rea decompile_all
 // name: FUN_003ac948
 // address: 0x3ac948

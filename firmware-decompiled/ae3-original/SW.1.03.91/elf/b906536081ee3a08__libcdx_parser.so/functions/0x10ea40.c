@@ -1,3 +1,4 @@
+// 功能：调用 ComputeFilePts 并返回其结果。
 // rea decompile_all
 // name: ComputeFilePts
 // address: 0x10ea40

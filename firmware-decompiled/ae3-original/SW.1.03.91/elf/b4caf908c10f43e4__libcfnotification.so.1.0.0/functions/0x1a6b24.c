@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::notification::INotificationListener2>::weak_ptr
 // address: 0x1a6b24

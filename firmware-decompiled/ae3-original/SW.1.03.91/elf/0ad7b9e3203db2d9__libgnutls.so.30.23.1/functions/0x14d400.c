@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0014bd80、FUN_0014ccac。
 // rea decompile_all
 // name: gnutls_ext_set_data
 // address: 0x14d400

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::_Hash_bytes。
 // rea decompile_all
 // name: std::_Hash_impl::hash
 // address: 0x15f7fc

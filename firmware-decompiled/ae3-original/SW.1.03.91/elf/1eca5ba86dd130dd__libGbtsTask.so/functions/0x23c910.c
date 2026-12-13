@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanUpConnectionTable，不传入参数。
 // rea decompile_all
 // name: cleanUpConnectionTable
 // address: 0x23c910

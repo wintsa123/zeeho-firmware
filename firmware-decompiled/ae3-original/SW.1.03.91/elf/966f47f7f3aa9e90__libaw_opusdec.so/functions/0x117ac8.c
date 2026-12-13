@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x1f0。
 // rea decompile_all
 // name: opus_repacketizer_get_size
 // address: 0x117ac8

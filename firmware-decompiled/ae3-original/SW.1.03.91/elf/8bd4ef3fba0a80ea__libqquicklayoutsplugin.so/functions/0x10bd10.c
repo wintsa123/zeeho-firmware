@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutEngine::setVisualDirection。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutEngine::setVisualDirection
 // address: 0x10bd10

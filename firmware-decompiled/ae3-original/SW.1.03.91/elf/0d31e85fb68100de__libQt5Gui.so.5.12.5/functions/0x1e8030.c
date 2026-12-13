@@ -1,3 +1,4 @@
+// 功能：将调用转交给 minimumWidth。
 // rea decompile_all
 // name: QTextLayout::minimumWidth
 // address: 0x1e8030

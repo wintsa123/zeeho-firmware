@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qEnvironmentVariableIsSet。
 // rea decompile_all
 // name: FUN_0012551c
 // address: 0x12551c

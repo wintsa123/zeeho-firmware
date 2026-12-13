@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tsPut16Bits、memcpy 的调用。
 // rea decompile_all
 // name: tsWriteSection1
 // address: 0x110a28

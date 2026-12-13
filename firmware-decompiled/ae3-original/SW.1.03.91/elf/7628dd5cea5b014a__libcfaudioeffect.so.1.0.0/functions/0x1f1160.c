@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,false>>>::_M_allocate_buckets
 // address: 0x1f1160

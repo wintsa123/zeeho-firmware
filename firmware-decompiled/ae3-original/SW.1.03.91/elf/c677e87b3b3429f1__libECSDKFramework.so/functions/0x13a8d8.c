@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、std::chrono::_V2::system_clock::now 的调用。
 // rea decompile_all
 // name: ECAsyncEventBase::postECSDKEvent
 // address: 0x13a8d8

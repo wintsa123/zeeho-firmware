@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、fuse_add_direntry 的调用。
 // rea decompile_all
 // name: FUN_00109414
 // address: 0x109414

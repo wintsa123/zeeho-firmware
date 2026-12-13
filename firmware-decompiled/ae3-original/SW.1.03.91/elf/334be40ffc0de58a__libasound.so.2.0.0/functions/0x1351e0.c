@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_areas_from_bufs，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_areas_from_bufs
 // address: 0x1351e0

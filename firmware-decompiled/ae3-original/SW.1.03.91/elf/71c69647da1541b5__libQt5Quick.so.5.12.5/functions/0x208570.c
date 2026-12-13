@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalAlignment。
 // rea decompile_all
 // name: QQuickImage::verticalAlignment
 // address: 0x208570

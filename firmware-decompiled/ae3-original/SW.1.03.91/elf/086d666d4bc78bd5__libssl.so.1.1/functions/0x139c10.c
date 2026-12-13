@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: SSL_CTX_set_cookie_verify_cb
 // address: 0x139c10

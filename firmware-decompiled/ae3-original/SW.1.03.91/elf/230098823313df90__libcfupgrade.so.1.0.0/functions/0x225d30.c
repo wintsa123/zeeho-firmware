@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::emplace_back<S19Segment>
 // address: 0x225d30

@@ -1,3 +1,4 @@
+// 功能：构造 QMatrix4x4 对象。
 // rea decompile_all
 // name: QMatrix4x4::QMatrix4x4
 // address: 0x3940c4

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：判断是否为 InputMethodComposing。
 // rea decompile_all
 // name: QQuickTextEdit::isInputMethodComposing
 // address: 0x3135e0

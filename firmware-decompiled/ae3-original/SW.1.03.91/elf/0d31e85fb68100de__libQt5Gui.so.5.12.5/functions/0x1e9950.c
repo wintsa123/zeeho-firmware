@@ -1,3 +1,4 @@
+// 功能：将调用转交给 presentQueued。
 // rea decompile_all
 // name: QVulkanInstance::presentQueued
 // address: 0x1e9950

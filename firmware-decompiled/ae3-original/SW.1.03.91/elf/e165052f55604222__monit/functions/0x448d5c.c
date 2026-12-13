@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、OutputStream_flush 的调用。
 // rea decompile_all
 // name: OutputStream_free
 // address: 0x448d5c

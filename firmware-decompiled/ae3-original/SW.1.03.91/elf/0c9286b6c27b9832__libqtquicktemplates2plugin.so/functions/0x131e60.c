@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::focusObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::focusObject
 // address: 0x131e60

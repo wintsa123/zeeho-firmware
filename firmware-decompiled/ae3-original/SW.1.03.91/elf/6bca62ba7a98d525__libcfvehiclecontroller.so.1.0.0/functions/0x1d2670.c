@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<void(mmi::mmi_error_t),mmi::vehicle_controller::VehicleControllerSettingManager::getSetting<mmi::vehicle_controller::AbsSetting>(unsigned_int,unsigned_int)::{lambda(mmi::mmi_error_t)#2}>::_M_invoke
 // address: 0x1d2670

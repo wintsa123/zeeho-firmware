@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::_V2::error_category::~error_category
 // address: 0x1bb0a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_ops_resolve，不传入参数。
 // rea decompile_all
 // name: genl_ops_resolve
 // address: 0x1023a0

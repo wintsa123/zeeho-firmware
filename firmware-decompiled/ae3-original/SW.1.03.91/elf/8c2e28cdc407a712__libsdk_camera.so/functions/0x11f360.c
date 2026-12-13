@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 list_add_tail。
 // rea decompile_all
 // name: <EXTERNAL>::list_add_tail
 // address: 0x11f360

@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：判断是否为 Complete。
 // rea decompile_all
 // name: QQuickSwipe::isComplete
 // address: 0x1ccb4c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 defaultButtonChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::defaultButtonChanged
 // address: 0x3362a4

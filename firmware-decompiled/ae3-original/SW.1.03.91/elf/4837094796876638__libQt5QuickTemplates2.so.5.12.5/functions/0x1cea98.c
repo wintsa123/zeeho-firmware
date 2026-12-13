@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSwipeViewAttached 对象。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::QQuickSwipeViewAttached
 // address: 0x1cea98

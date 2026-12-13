@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits、Mp4H263SetMbInfo 的调用。
 // rea decompile_all
 // name: Mp4MacroblockH263Bvop
 // address: 0x110130

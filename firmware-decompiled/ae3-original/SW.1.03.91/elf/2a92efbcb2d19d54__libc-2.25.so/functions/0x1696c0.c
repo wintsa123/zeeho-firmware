@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*param_1 & 4) == 0 的值。
 // rea decompile_all
 // name: __freadable
 // address: 0x1696c0

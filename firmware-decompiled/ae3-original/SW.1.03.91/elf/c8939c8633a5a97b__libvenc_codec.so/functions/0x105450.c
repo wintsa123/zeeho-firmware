@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _StartSlice，不传入参数。
 // rea decompile_all
 // name: _StartSlice
 // address: 0x105450

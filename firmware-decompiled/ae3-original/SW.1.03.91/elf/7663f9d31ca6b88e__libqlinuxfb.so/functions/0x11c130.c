@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformBackingStore::window。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformBackingStore::window
 // address: 0x11c130

@@ -1,3 +1,4 @@
+// 功能：error：读取 netdb_category。
 // rea decompile_all
 // name: asio::error::get_netdb_category
 // address: 0x1f2690

@@ -1,3 +1,4 @@
+// 功能：QTextTable：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QTextTable::qt_metacall
 // address: 0x3d93d8

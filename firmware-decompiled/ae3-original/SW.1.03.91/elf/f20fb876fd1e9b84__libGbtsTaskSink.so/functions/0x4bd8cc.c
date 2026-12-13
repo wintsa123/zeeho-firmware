@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdp_uint32_r。
 // rea decompile_all
 // name: store_service_record_handle
 // address: 0x4bd8cc

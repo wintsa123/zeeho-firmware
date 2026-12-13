@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKAudioManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::~ECSDKAudioManagerImpl
 // address: 0x158560

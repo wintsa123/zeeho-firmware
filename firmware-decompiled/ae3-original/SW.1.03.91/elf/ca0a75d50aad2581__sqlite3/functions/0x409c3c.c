@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、sqlite3_value_int 的调用。
 // rea decompile_all
 // name: FUN_00409c3c
 // address: 0x409c3c

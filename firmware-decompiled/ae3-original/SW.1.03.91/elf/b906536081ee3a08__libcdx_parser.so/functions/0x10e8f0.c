@@ -1,3 +1,4 @@
+// 功能：调用 TSClrForceStop 并返回其结果。
 // rea decompile_all
 // name: TSClrForceStop
 // address: 0x10e8f0

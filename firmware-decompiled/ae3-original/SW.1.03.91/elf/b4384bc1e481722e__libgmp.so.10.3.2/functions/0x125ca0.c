@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_add_err1_n、__gmpn_add_err2_n 的调用。
 // rea decompile_all
 // name: __gmpn_toom42_mulmid
 // address: 0x125ca0

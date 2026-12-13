@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: DM_AMPM_READ_DATA_BLOCK_SIZE_IND_TSizeof
 // address: 0x45d2e8

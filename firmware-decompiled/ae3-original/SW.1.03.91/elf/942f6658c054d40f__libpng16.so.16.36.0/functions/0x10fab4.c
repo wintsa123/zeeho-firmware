@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_read_info、png_error 的调用。
 // rea decompile_all
 // name: png_read_png
 // address: 0x10fab4

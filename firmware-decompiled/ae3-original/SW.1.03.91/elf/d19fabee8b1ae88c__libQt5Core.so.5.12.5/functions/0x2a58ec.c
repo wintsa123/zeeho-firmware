@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00198614。
 // rea decompile_all
 // name: QItemSelectionModel::model
 // address: 0x2a58ec

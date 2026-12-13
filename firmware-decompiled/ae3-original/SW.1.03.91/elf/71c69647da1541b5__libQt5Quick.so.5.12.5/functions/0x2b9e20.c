@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：移除 Child。
 // rea decompile_all
 // name: QQuickItemPrivate::removeChild
 // address: 0x2b9e20

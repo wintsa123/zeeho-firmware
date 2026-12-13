@@ -1,3 +1,4 @@
+// 功能：调用 CMS_add0_crl 并返回其结果。
 // rea decompile_all
 // name: CMS_add0_crl
 // address: 0x191d30

@@ -1,3 +1,4 @@
+// 功能：QQuickIconImage：设置 名称。
 // rea decompile_all
 // name: QQuickIconImage::setName
 // address: 0x118e50

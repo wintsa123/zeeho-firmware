@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::filebuf::open。
 // rea decompile_all
 // name: <EXTERNAL>::std::filebuf::open
 // address: 0x11a7c0

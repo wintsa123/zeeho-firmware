@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 时间。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryTime
 // address: 0x1f8818

@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 Points。
 // rea decompile_all
 // name: QPaintEngineEx::drawPoints
 // address: 0x1e6c90

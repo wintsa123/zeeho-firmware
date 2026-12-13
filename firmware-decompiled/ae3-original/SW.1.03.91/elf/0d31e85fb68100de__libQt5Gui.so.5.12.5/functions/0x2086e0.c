@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：创建 PlatformIntegration。
 // rea decompile_all
 // name: QGuiApplicationPrivate::createPlatformIntegration
 // address: 0x2086e0

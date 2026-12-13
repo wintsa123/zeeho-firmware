@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glDispatchComputeIndirect。
 // rea decompile_all
 // name: FUN_002e7f00
 // address: 0x2e7f00

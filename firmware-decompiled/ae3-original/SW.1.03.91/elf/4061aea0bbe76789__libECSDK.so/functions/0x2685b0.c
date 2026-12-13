@@ -1,3 +1,4 @@
+// 功能：OTAManager：添加 OTAPhoneDownloadResult。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::addOTAPhoneDownloadResult
 // address: 0x2685b0

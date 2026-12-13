@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutData。
 // rea decompile_all
 // name: QTextFrame::layoutData
 // address: 0x1e5d20

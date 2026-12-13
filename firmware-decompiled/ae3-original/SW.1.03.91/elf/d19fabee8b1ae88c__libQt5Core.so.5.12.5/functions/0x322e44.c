@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00322d10、FUN_00329754。
 // rea decompile_all
 // name: QXmlStreamReader::namespaceDeclarations
 // address: 0x322e44

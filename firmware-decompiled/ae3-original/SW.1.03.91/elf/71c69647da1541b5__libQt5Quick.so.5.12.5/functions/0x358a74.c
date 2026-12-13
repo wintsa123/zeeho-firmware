@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clearCurrentScheduledTransition、QQuickItem::position 的调用。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::prepareTransition
 // address: 0x358a74

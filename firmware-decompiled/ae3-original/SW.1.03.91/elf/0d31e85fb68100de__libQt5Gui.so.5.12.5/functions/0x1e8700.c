@@ -1,3 +1,4 @@
+// 功能：QFontDialogOptions：设置 Options。
 // rea decompile_all
 // name: QFontDialogOptions::setOptions
 // address: 0x1e8700

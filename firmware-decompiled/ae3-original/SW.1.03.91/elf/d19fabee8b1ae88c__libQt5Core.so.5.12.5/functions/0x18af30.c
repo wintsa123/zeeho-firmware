@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：发送 PostedEvents。
 // rea decompile_all
 // name: QCoreApplication::sendPostedEvents
 // address: 0x18af30

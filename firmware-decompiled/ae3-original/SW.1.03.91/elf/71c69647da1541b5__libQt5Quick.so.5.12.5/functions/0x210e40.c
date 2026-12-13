@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：处理 TouchEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::handleTouchEvent
 // address: 0x210e40

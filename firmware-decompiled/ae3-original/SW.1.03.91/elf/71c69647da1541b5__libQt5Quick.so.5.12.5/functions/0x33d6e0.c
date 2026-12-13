@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::QQuickItem、QTouchEvent::TouchPoint::TouchPoint 的调用。
 // rea decompile_all
 // name: FUN_0033d6e0
 // address: 0x33d6e0

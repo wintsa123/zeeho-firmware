@@ -1,3 +1,4 @@
+// 功能：构造 QQuickEventPoint 对象。
 // rea decompile_all
 // name: QQuickEventPoint::QQuickEventPoint
 // address: 0x20ddd0

@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompDestroy 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompDestroy
 // address: 0x107580

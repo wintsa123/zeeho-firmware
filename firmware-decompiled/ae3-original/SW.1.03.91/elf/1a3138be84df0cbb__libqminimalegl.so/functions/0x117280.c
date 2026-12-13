@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::setMinorVersion。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::setMinorVersion
 // address: 0x117280

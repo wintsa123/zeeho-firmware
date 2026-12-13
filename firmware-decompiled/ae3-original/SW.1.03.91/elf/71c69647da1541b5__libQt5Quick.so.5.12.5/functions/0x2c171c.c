@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPen 的宽度。
 // rea decompile_all
 // name: QQuickPen::width
 // address: 0x2c171c

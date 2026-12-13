@@ -1,3 +1,4 @@
+// 功能：wfilebuf：执行赋值操作。
 // rea decompile_all
 // name: std::wfilebuf::operator=
 // address: 0x35f438

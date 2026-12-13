@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：设置 StandardButtons。
 // rea decompile_all
 // name: QQuickDialogButtonBox::setStandardButtons
 // address: 0x1a64b0

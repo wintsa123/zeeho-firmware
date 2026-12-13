@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unBindTransportDevice。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::unBindTransportDevice
 // address: 0x137cf0

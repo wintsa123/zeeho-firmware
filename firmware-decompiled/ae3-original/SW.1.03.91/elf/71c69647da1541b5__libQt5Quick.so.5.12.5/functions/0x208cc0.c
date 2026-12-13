@@ -1,3 +1,4 @@
+// 功能：构造 QSGAbstractRenderer 对象。
 // rea decompile_all
 // name: QSGAbstractRenderer::QSGAbstractRenderer
 // address: 0x208cc0

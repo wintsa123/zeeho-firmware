@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bitmap。
 // rea decompile_all
 // name: QCursor::bitmap
 // address: 0x1dffd0

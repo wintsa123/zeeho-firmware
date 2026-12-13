@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanConnectionLists。
 // rea decompile_all
 // name: QObjectPrivate::cleanConnectionLists
 // address: 0x18c3f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStylePrivate::readFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePrivate::readFont
 // address: 0x10fd20

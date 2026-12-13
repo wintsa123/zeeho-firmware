@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QCoreApplicationPrivate::mainThread 的调用。
 // rea decompile_all
 // name: QFactoryLoader::instance
 // address: 0x2bfa78

@@ -1,3 +1,4 @@
+// 功能：读取 bits。
 // rea decompile_all
 // name: get_bits
 // address: 0x109748

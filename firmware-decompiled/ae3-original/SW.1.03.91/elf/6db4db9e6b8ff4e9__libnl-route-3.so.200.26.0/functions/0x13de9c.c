@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配清零的内存的操作。
 // rea decompile_all
 // name: rtnl_pktloc_alloc
 // address: 0x13de9c

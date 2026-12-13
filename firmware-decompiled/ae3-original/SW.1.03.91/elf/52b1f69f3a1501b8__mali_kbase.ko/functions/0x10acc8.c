@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、LZCOUNT 的调用。
 // rea decompile_all
 // name: kbase_jm_kick
 // address: 0x10acc8

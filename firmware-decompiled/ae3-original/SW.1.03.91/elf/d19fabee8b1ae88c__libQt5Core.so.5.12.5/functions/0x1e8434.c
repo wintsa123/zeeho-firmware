@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QListData::dispose。
 // rea decompile_all
 // name: FUN_001e8434
 // address: 0x1e8434

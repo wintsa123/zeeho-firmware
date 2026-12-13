@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _exit 的调用。
 // rea decompile_all
 // name: __chk_fail
 // address: 0x114bb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmReturnConnIdServerContextStruct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmReturnConnIdServerContextStruct
 // address: 0x242860

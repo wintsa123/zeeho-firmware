@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_signatureVerify 并返回其结果。
 // rea decompile_all
 // name: PKCS7_signatureVerify
 // address: 0x198e70

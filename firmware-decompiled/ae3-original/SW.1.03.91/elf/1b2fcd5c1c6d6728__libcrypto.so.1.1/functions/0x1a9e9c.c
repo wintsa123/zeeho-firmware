@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_new、BN_set_word 的调用。
 // rea decompile_all
 // name: BN_dec2bn
 // address: 0x1a9e9c

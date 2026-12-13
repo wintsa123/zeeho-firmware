@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cnfobjDestruct。
 // rea decompile_all
 // name: <EXTERNAL>::cnfobjDestruct
 // address: 0x115700

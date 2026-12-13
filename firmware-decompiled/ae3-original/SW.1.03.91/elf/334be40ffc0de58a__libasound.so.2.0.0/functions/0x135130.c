@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_pcm_hw_param_set_minmax，不传入参数。
 // rea decompile_all
 // name: _snd_pcm_hw_param_set_minmax
 // address: 0x135130

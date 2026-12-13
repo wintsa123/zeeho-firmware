@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl_prepare_clienthello_tlsext
 // address: 0x1edc40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eglWindow。
 // rea decompile_all
 // name: QEglFSWindow::eglWindow
 // address: 0x125c80

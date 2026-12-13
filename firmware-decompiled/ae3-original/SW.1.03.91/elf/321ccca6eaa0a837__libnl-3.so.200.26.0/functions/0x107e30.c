@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_addr_set_prefixlen，不传入参数。
 // rea decompile_all
 // name: nl_addr_set_prefixlen
 // address: 0x107e30

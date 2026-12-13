@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_ctrl。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_ctrl
 // address: 0x41dbd0

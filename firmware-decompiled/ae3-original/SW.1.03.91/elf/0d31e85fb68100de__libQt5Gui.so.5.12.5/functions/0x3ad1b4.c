@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QPen::QPen 的调用。
 // rea decompile_all
 // name: FUN_003ad1b4
 // address: 0x3ad1b4

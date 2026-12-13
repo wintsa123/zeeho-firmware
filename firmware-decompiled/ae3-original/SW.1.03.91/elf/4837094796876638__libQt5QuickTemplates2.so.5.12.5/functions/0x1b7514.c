@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 topPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::topPaddingChanged
 // address: 0x1b7514

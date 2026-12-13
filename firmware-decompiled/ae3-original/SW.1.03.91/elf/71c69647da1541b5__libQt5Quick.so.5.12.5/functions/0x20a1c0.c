@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodComposingChanged。
 // rea decompile_all
 // name: QQuickTextInput::inputMethodComposingChanged
 // address: 0x20a1c0

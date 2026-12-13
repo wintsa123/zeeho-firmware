@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mbschr、sh_single_quote 的调用。
 // rea decompile_all
 // name: FUN_0045772c
 // address: 0x45772c

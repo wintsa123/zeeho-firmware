@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSwipeView::interactiveChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e6534
 // address: 0x1e6534

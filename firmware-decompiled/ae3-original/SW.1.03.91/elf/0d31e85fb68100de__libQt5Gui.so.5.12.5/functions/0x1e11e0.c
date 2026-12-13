@@ -1,3 +1,4 @@
+// 功能：构造 QConicalGradient 对象。
 // rea decompile_all
 // name: QConicalGradient::QConicalGradient
 // address: 0x1e11e0

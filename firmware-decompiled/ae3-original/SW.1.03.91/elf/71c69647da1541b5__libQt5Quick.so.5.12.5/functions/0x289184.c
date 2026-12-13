@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalRectangleNode：更新 MaterialAntialiasing。
 // rea decompile_all
 // name: QSGDefaultInternalRectangleNode::updateMaterialAntialiasing
 // address: 0x289184

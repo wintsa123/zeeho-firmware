@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_free_keys，不传入参数。
 // rea decompile_all
 // name: gnutls_certificate_free_keys
 // address: 0x12fd90

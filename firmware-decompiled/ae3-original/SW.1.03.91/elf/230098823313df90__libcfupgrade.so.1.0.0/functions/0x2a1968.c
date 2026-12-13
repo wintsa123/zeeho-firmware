@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“Rolling back Flash...”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::rollback
 // address: 0x2a1968

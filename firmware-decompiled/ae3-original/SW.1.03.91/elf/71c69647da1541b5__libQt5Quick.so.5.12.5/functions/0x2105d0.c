@@ -1,3 +1,4 @@
+// 功能：将调用转交给 continueExecute。
 // rea decompile_all
 // name: QQuickView::continueExecute
 // address: 0x2105d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTouchEvent::TouchPoint::rect。
 // rea decompile_all
 // name: FUN_0021c240
 // address: 0x21c240

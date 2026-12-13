@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 endmntent。
 // rea decompile_all
 // name: <EXTERNAL>::endmntent
 // address: 0x40a870

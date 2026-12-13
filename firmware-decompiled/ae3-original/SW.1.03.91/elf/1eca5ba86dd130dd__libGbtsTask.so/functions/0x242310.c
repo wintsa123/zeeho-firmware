@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfAudioDisconnectCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendHfAudioDisconnectCfm
 // address: 0x242310

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectNetstat。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectNetstat
 // address: 0x163280

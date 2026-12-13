@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finished。
 // rea decompile_all
 // name: QAbstractAnimationJob::finished
 // address: 0x1ac920

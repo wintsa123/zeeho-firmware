@@ -1,3 +1,4 @@
+// 功能：构造 auto_ptr 对象。
 // rea decompile_all
 // name: std::auto_ptr<std::Catalog_info>::auto_ptr
 // address: 0x199a60

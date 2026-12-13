@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_next、_M_deallocate_node 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false>>>::_M_deallocate_nodes
 // address: 0x13b748

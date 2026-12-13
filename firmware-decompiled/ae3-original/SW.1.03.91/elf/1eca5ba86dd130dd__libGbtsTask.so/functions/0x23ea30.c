@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_pts_test，不传入参数。
 // rea decompile_all
 // name: is_pts_test
 // address: 0x23ea30

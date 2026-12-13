@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 DAT_0140ff90 与掩码 0x7f 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_003562e0
 // address: 0x3562e0

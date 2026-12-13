@@ -1,3 +1,4 @@
+// 功能：读取 IdConnection。
 // rea decompile_all
 // name: getIdConnection
 // address: 0x3241e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parse，不传入参数。
 // rea decompile_all
 // name: QCss::Parser::parse
 // address: 0x1e9ee0

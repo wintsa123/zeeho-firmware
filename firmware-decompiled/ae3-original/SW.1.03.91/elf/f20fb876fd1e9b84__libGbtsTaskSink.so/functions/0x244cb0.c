@@ -1,3 +1,4 @@
+// 功能：将调用转交给 avrcp_get_music_info，不传入参数。
 // rea decompile_all
 // name: avrcp_get_music_info
 // address: 0x244cb0

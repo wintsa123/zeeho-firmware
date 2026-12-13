@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overlayEvent。
 // rea decompile_all
 // name: QQuickPopup::overlayEvent
 // address: 0x1859e0

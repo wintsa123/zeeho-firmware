@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connectPathElements。
 // rea decompile_all
 // name: QQuickPath::connectPathElements
 // address: 0x20d750

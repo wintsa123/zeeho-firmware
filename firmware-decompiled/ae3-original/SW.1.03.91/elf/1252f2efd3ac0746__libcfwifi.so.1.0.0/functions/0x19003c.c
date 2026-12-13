@@ -1,3 +1,4 @@
+// 功能：构造 WiFiPowerObserver 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiPowerObserver::WiFiPowerObserver
 // address: 0x19003c

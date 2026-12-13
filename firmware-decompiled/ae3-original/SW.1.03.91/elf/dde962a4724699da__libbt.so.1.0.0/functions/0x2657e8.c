@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>>::construct<std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>,std::weak_ptr<mmi::bt::IClassicBtPhoneObserver>>
 // address: 0x2657e8

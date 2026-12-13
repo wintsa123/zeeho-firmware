@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：重置 BottomPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::resetBottomPadding
 // address: 0x37342c

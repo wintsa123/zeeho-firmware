@@ -1,3 +1,4 @@
+// 功能：调用 SHA512_Init 并返回其结果。
 // rea decompile_all
 // name: SHA512_Init
 // address: 0x18ffb0

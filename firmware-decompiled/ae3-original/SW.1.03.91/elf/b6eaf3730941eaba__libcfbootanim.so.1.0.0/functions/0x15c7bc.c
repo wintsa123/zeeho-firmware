@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 stbi_is_hdr_from_memory。
 // rea decompile_all
 // name: FUN_0015c7bc
 // address: 0x15c7bc

@@ -1,3 +1,4 @@
+// 功能：QTextOption：设置 TabArray。
 // rea decompile_all
 // name: QTextOption::setTabArray
 // address: 0x1ee360

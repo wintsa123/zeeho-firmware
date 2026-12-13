@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_new、OBJ_dup 的调用。
 // rea decompile_all
 // name: OBJ_add_object
 // address: 0x2217f0

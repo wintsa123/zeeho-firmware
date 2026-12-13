@@ -1,3 +1,4 @@
+// 功能：utils：打开 OrCreateStorage。
 // rea decompile_all
 // name: mmi::utils::openOrCreateStorage
 // address: 0x11b7b0

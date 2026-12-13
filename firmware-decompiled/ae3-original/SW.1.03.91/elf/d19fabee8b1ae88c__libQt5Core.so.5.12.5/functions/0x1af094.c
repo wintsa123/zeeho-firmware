@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、operator_new__ 的调用。
 // rea decompile_all
 // name: qstrdup
 // address: 0x1af094

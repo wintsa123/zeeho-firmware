@@ -1,3 +1,4 @@
+// 功能：将调用转交给 realNumberNotation。
 // rea decompile_all
 // name: QTextStream::realNumberNotation
 // address: 0x185a70

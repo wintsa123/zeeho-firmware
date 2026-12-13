@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_v、_Identity::operator 的调用。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,unsigned_long,true>::_S_equals
 // address: 0x2114b8

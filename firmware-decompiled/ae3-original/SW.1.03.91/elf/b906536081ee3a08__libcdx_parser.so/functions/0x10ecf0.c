@@ -1,3 +1,4 @@
+// 功能：调用 AudioInProgram 并返回其结果。
 // rea decompile_all
 // name: AudioInProgram
 // address: 0x10ecf0

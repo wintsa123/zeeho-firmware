@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglCreateWindowSurface。
 // rea decompile_all
 // name: <EXTERNAL>::eglCreateWindowSurface
 // address: 0x101cb0

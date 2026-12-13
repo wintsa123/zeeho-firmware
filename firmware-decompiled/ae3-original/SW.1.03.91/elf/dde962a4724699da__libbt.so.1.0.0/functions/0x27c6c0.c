@@ -1,3 +1,4 @@
+// 功能：调用 snprintf 向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::convertAddressArrayToString[abi:cxx11]
 // address: 0x27c6c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_SDC_opensearch_Cfm、Send_SDC_CloseSearch_Ind 的调用。
 // rea decompile_all
 // name: sdc_fn_disconnected
 // address: 0x4b5df4

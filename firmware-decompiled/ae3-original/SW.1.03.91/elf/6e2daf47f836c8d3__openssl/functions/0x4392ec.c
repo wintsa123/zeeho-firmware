@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_srp_N、SSL_get_srp_g 的调用。
 // rea decompile_all
 // name: FUN_004392ec
 // address: 0x4392ec

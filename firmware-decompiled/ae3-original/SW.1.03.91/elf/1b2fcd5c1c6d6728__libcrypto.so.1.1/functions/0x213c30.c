@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002139f0 并返回其结果。
 // rea decompile_all
 // name: ERR_peek_last_error_line
 // address: 0x213c30

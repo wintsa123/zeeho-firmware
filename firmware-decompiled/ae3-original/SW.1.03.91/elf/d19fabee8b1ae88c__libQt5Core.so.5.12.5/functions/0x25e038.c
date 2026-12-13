@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QIPAddressUtils::parseIp4。
 // rea decompile_all
 // name: FUN_0025e038
 // address: 0x25e038

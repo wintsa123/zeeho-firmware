@@ -1,3 +1,4 @@
+// 功能：QQuickControl：检查是否具有 VisualFocus。
 // rea decompile_all
 // name: QQuickControl::hasVisualFocus
 // address: 0x19ef14

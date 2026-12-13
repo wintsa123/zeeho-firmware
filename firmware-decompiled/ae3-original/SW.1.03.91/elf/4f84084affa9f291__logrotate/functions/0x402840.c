@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setgid。
 // rea decompile_all
 // name: <EXTERNAL>::setgid
 // address: 0x402840

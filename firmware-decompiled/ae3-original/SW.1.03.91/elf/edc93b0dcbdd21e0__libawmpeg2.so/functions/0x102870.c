@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2FlushPictures。
 // rea decompile_all
 // name: Mpeg2FlushPictures
 // address: 0x102870

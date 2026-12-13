@@ -1,3 +1,4 @@
+// 功能：构造 QTransform 对象。
 // rea decompile_all
 // name: QTransform::QTransform
 // address: 0x1e18b0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 500) 的值。
 // rea decompile_all
 // name: QQuickTumbler::wrap
 // address: 0x1d7dec

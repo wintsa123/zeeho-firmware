@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_yarrow256_slow_reseed，不传入参数。
 // rea decompile_all
 // name: nettle_yarrow256_slow_reseed
 // address: 0x109310

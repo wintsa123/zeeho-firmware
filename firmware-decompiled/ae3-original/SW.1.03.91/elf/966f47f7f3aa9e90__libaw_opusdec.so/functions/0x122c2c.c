@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、silk_resampler_private_AR2 的调用。
 // rea decompile_all
 // name: FUN_00122c2c
 // address: 0x122c2c

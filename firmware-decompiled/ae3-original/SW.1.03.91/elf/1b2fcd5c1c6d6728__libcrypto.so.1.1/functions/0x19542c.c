@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_clear_flags、BIO_write 的调用。
 // rea decompile_all
 // name: FUN_0019542c
 // address: 0x19542c

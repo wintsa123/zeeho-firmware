@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initGetBits、getBits 的调用。
 // rea decompile_all
 // name: decodeWmv3SequenceHeader
 // address: 0x1125a0

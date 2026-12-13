@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPixmap::height。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPixmap::height
 // address: 0x118de0

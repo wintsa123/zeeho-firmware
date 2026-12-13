@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mbstowcs。
 // rea decompile_all
 // name: <EXTERNAL>::mbstowcs
 // address: 0x4176b0

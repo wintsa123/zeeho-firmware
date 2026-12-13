@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>>::construct<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,int&,std::shared_ptr<mmi::password::IVerifyCallback>&>
 // address: 0x1400b0

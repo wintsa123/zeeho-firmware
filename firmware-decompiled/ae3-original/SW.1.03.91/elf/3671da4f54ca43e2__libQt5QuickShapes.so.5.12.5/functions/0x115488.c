@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItem::classBegin，不传入参数。
 // rea decompile_all
 // name: QQuickShape::classBegin
 // address: 0x115488

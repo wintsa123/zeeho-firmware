@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 failure、std::runtime_error::what 的调用。
 // rea decompile_all
 // name: FUN_001e1e8c
 // address: 0x1e1e8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_SignerInfo_get0_pkey_ctx，不传入参数。
 // rea decompile_all
 // name: CMS_SignerInfo_get0_pkey_ctx
 // address: 0x195160

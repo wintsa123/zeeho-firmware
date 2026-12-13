@@ -1,3 +1,4 @@
+// 功能：析构 QQuickOpenGLShaderEffect 对象。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::~QQuickOpenGLShaderEffect
 // address: 0x215420

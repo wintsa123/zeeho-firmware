@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleSystem 的 systemInitialized 信号。
 // rea decompile_all
 // name: QQuickParticleSystem::systemInitialized
 // address: 0x13a82c

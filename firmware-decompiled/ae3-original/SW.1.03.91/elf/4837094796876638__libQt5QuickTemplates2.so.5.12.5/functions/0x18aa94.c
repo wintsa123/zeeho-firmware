@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：停止 PressRepeat。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::stopPressRepeat
 // address: 0x18aa94

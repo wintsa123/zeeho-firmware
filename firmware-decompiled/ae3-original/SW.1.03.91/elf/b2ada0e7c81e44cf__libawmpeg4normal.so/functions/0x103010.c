@@ -1,3 +1,4 @@
+// 功能：调用 Mp4DecodeFrameNormal 并返回其结果。
 // rea decompile_all
 // name: Mp4DecodeFrameNormal
 // address: 0x103010

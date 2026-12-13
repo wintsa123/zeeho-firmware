@@ -1,3 +1,4 @@
+// 功能：检查 tns。
 // rea decompile_all
 // name: check_tns
 // address: 0x43e728

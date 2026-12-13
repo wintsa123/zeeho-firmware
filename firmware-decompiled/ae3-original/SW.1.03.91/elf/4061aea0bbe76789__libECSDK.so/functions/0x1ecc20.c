@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 LocationStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendLocationStatus
 // address: 0x1ecc20

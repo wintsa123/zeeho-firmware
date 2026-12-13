@@ -1,3 +1,4 @@
+// 功能：调用 AudioEncodeCompStop 并返回其结果。
 // rea decompile_all
 // name: AudioEncodeCompStop
 // address: 0x102320

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Consume。
 // rea decompile_all
 // name: pcrecpp::RE::Consume
 // address: 0x103800

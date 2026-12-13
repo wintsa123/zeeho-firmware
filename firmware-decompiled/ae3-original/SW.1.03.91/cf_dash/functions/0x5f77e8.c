@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::shared_ptr<TranslatableObject>,std::allocator<std::shared_ptr<TranslatableObject>>>::~vector
 // address: 0x5f77e8

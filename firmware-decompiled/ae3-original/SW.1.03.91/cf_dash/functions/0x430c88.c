@@ -1,3 +1,4 @@
+// 功能：检查 App::AppTimer 单例的初始化标志并登记退出清理函数。
 // rea decompile_all
 // name: _INIT_8
 // address: 0x430c88

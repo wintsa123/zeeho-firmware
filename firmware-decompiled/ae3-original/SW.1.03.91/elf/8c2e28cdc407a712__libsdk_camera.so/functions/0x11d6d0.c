@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::splat_type<android::key_value_pair_t<android::String8,_android::String8>_>
 // address: 0x11d6d0

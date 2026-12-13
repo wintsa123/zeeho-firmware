@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::thread::_M_start_thread。
 // rea decompile_all
 // name: FUN_001dc700
 // address: 0x1dc700

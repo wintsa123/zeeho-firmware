@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(param_1 + 0x140) + 0x1f8) 的值。
 // rea decompile_all
 // name: SSL_CTX_get_security_callback
 // address: 0x134ed8

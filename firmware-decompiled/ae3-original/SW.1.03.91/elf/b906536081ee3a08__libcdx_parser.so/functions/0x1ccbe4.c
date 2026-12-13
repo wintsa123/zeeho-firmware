@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Id3BaseGetMetaData、Id3BaseExtraAlbumPic 的调用。
 // rea decompile_all
 // name: __Id3v2ParserGetMediaInfo
 // address: 0x1ccbe4

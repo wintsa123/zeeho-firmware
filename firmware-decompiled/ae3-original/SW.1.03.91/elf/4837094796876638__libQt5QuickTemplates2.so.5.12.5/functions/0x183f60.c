@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：添加 Action。
 // rea decompile_all
 // name: QQuickActionGroup::addAction
 // address: 0x183f60

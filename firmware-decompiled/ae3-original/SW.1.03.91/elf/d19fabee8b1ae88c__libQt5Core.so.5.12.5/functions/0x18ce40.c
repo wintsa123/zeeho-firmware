@@ -1,3 +1,4 @@
+// 功能：构造 QDeadlineTimer 对象。
 // rea decompile_all
 // name: QDeadlineTimer::QDeadlineTimer
 // address: 0x18ce40

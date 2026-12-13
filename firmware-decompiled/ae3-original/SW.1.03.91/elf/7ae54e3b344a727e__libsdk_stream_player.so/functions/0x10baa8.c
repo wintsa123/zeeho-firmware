@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_*>::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>
 // address: 0x10baa8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 validate。
 // rea decompile_all
 // name: QTextEngine::validate
 // address: 0x1e23f0

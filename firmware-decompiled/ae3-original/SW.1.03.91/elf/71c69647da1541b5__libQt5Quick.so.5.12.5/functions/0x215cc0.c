@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectedTextChanged。
 // rea decompile_all
 // name: QQuickTextInput::selectedTextChanged
 // address: 0x215cc0

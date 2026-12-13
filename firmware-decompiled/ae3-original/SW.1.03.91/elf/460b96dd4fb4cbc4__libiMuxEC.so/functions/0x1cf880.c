@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 property_list_service_client_new、mutex_init 的调用。
 // rea decompile_all
 // name: np_client_new
 // address: 0x1cf880

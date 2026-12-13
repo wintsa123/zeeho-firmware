@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 Culled。
 // rea decompile_all
 // name: QQuickItemPrivate::setCulled
 // address: 0x211910

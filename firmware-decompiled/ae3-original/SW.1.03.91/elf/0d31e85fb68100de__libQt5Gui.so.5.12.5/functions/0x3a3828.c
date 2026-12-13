@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFunctions::glGetIntegerv 的调用。
 // rea decompile_all
 // name: QOpenGLShaderProgram::patchVertexCount
 // address: 0x3a3828

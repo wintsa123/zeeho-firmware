@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizeOf。
 // rea decompile_all
 // name: QMetaType::sizeOf
 // address: 0x186e80

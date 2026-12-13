@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLEngineShaderManager 对象。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::QOpenGLEngineShaderManager
 // address: 0x3a9010

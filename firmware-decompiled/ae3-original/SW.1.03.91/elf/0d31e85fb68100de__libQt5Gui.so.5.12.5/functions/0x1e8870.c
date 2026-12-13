@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextImageDelay。
 // rea decompile_all
 // name: QImageReader::nextImageDelay
 // address: 0x1e8870

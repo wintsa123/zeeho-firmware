@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、exists 的调用。
 // rea decompile_all
 // name: QFile::copy
 // address: 0x259bb4

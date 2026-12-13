@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEncCreate。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEncCreate
 // address: 0x102930

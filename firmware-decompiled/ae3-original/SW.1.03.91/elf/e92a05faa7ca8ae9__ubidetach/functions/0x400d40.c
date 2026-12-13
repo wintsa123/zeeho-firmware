@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnu_dev_major。
 // rea decompile_all
 // name: <EXTERNAL>::gnu_dev_major
 // address: 0x400d40

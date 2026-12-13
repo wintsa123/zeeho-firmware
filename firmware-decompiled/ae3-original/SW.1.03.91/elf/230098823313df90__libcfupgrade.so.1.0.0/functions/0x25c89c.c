@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::_Rb_tree_key_compare<std::less<UpgradeFailedCode>>::_Rb_tree_key_compare
 // address: 0x25c89c

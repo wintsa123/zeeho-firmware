@@ -1,3 +1,4 @@
+// 功能：QQuickItemGrabResult：保存 ToFile。
 // rea decompile_all
 // name: QQuickItemGrabResult::saveToFile
 // address: 0x346a1c

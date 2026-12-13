@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 makeFileParentDirs。
 // rea decompile_all
 // name: <EXTERNAL>::makeFileParentDirs
 // address: 0x102300

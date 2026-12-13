@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_dup、ERR_put_error 的调用。
 // rea decompile_all
 // name: TS_TST_INFO_set_policy_id
 // address: 0x26dc38

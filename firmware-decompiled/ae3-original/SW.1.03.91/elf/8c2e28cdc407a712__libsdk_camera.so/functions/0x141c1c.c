@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 TakePictureState。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setTakePictureState
 // address: 0x141c1c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getReadDataByIdentifierMsg。
 // rea decompile_all
 // name: UDSDevice::getReadDataByIdentifierMsg
 // address: 0x21fb60

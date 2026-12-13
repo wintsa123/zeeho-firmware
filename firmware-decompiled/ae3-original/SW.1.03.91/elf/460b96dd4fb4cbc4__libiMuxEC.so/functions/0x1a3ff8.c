@@ -1,3 +1,4 @@
+// 功能：imuxTcp：停止 Action。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::stopAction
 // address: 0x1a3ff8

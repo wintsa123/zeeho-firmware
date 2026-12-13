@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、_M_insert_node 的调用。
 // rea decompile_all
 // name: FUN_003003e0
 // address: 0x3003e0

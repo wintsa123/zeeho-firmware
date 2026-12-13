@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_cronus_set_txpower_mode 的调用。
 // rea decompile_all
 // name: atbm_internal_wsm_set_rate_power
 // address: 0x171bc0

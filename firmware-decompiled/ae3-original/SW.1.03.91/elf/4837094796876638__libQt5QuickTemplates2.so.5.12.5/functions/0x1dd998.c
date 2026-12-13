@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPopup 的调用。
 // rea decompile_all
 // name: FUN_001dd998
 // address: 0x1dd998

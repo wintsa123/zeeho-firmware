@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>,false>>>::_M_allocate_node<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>const&>
 // address: 0x1a8f10

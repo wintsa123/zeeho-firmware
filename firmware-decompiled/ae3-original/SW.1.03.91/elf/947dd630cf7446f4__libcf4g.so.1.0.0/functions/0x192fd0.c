@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::four_g::BasicSimDateInfo>>::construct<mmi::four_g::BasicSimDateInfo,mmi::four_g::BasicSimDateInfo_const&>
 // address: 0x192fd0

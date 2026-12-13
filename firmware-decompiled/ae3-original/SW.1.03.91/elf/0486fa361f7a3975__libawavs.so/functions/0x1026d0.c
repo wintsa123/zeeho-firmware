@@ -1,3 +1,4 @@
+// 功能：调用 AvsSwSearchStartcode 并返回其结果。
 // rea decompile_all
 // name: AvsSwSearchStartcode
 // address: 0x1026d0

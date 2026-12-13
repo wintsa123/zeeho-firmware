@@ -1,3 +1,4 @@
+// 功能：调用 OtaData::otaErrorMessageChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005bf9d8
 // address: 0x5bf9d8

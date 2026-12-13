@@ -1,3 +1,4 @@
+// 功能：析构 QJsonObject 对象。
 // rea decompile_all
 // name: QJsonObject::~QJsonObject
 // address: 0x18ba70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_CIPHER_CTX_iv_length。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_CIPHER_CTX_iv_length
 // address: 0x11c8b0

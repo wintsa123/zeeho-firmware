@@ -1,3 +1,4 @@
+// 功能：读取 QFileInfo 的尺寸。
 // rea decompile_all
 // name: QFileInfo::size
 // address: 0x25be74

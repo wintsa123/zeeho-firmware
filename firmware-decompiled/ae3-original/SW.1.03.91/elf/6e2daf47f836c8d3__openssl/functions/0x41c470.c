@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DTLSv1_listen。
 // rea decompile_all
 // name: <EXTERNAL>::DTLSv1_listen
 // address: 0x41c470

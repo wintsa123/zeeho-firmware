@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 Environment。
 // rea decompile_all
 // name: QProcess::setEnvironment
 // address: 0x28202c

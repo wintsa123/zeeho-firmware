@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：更新 Polish。
 // rea decompile_all
 // name: QQuickBasePositioner::updatePolish
 // address: 0x372910

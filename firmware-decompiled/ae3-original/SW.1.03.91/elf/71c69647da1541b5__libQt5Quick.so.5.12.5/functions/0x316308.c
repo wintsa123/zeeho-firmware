@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 Selection。
 // rea decompile_all
 // name: QQuickTextEdit::updateSelection
 // address: 0x316308

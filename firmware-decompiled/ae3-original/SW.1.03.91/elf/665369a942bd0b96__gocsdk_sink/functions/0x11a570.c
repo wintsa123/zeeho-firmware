@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfg_register_conn_state_callback。
 // rea decompile_all
 // name: <EXTERNAL>::hfg_register_conn_state_callback
 // address: 0x11a570

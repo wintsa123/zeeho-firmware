@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_stream_check、ogg_stream_reset 的调用。
 // rea decompile_all
 // name: ogg_stream_reset_serialno
 // address: 0x102d30

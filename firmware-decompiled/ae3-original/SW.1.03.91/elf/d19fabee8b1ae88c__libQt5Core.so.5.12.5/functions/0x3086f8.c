@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001945ac、FUN_0030c894。
 // rea decompile_all
 // name: QCborValue::toString
 // address: 0x3086f8

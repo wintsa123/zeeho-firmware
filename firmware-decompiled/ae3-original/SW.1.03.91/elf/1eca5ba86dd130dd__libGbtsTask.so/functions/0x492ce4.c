@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcGetMessageListingReq 消息。
 // rea decompile_all
 // name: CsrBtMapcGetMessageListingReqSer
 // address: 0x492ce4

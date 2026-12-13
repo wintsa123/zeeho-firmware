@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGTransformNode::QSGTransformNode。
 // rea decompile_all
 // name: <EXTERNAL>::QSGTransformNode::QSGTransformNode
 // address: 0x108df0

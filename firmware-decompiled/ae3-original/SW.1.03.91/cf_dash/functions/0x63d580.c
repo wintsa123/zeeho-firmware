@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::battvoltLampChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063d580
 // address: 0x63d580

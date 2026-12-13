@@ -1,3 +1,4 @@
+// 功能：构造 InputManagerClient 对象。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::InputManagerClient
 // address: 0x15bca0

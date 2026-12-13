@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::setFont。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::setFont
 // address: 0x20eb10

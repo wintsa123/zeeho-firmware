@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlType。
 // rea decompile_all
 // name: QQmlMetaType::qmlType
 // address: 0x1b59d0

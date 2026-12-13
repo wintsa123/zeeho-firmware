@@ -1,3 +1,4 @@
+// 功能：析构 ECConfig 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::ECConfig::~ECConfig
 // address: 0x202b40

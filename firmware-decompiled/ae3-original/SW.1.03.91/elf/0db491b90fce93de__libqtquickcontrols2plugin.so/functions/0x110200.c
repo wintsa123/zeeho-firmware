@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStylePrivate::reset。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePrivate::reset
 // address: 0x110200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioSIPRrm_stream_get_properties
 // address: 0x104fe8

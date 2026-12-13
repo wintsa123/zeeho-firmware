@@ -1,3 +1,4 @@
+// 功能：QPdfEnginePrivate：创建 ShadingFunction。
 // rea decompile_all
 // name: QPdfEnginePrivate::createShadingFunction
 // address: 0x353798

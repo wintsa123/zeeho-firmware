@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__mutex_init 的调用。
 // rea decompile_all
 // name: ieee80211_ble_dev_int
 // address: 0x14a110

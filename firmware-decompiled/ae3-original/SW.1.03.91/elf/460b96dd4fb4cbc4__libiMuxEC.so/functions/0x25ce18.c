@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_get0_pubkey_bitstr
 // address: 0x25ce18

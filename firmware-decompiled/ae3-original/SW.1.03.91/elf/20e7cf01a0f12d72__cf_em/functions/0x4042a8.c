@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、pthread_cond_init 的调用。
 // rea decompile_all
 // name: FUN_004042a8
 // address: 0x4042a8

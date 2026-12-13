@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<asio::detail::cancellation_handler<asio::detail::reactive_socket_service_base::reactor_op_cancellation>*>
 // address: 0x1eaa20

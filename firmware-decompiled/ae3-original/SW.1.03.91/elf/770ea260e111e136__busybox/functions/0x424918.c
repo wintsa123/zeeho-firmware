@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fnmatch、putchar_unlocked 的调用。
 // rea decompile_all
 // name: FUN_00424918
 // address: 0x424918

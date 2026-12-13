@@ -1,3 +1,4 @@
+// 功能：调用 CsrUtf8StrCpy 并返回其结果。
 // rea decompile_all
 // name: CsrUtf8StrCpy
 // address: 0x242850

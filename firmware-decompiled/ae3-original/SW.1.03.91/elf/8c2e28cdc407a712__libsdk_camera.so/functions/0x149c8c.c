@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：禁用 Message。
 // rea decompile_all
 // name: android::CallbackNotifier::disableMessage
 // address: 0x149c8c

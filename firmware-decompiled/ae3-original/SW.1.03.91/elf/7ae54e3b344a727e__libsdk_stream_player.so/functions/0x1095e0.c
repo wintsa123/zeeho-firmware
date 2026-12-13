@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocFree、allocAlloc 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::reallocDMA
 // address: 0x1095e0

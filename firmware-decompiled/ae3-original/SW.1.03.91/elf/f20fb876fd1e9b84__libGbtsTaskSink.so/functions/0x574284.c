@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListDeinit。
 // rea decompile_all
 // name: CsrBtGattAppFreeDbPrimList
 // address: 0x574284

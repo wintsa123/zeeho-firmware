@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_update_egptr。
 // rea decompile_all
 // name: std::stringbuf::_M_update_egptr
 // address: 0x198a40

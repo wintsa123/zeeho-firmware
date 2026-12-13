@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pushQueue、mmi::utils::Message::setWhat 的调用。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::postPlayTask
 // address: 0x1cb5a4

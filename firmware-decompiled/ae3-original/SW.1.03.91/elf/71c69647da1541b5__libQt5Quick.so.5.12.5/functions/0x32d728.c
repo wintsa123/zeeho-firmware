@@ -1,3 +1,4 @@
+// 功能：QQuickView：处理定时器事件。
 // rea decompile_all
 // name: QQuickView::timerEvent
 // address: 0x32d728

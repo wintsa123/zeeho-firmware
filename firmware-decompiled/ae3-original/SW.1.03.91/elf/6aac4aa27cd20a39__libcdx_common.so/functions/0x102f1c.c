@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、IniParserGetBoolean 的调用。
 // rea decompile_all
 // name: GetConfigParamterBoolean
 // address: 0x102f1c

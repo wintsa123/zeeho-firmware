@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_rubout_char，不传入参数。
 // rea decompile_all
 // name: _rl_rubout_char
 // address: 0x116880

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_fill_hello_random，不传入参数。
 // rea decompile_all
 // name: ssl_fill_hello_random
 // address: 0x198ef0

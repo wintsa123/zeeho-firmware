@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeClipping。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeClipping
 // address: 0x210660

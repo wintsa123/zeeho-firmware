@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AVS2ConfigureRegister。
 // rea decompile_all
 // name: AVS2ConfigureRegister
 // address: 0x102030

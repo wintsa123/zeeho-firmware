@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0xffffffff。
 // rea decompile_all
 // name: out123_plain_strerror
 // address: 0x102410

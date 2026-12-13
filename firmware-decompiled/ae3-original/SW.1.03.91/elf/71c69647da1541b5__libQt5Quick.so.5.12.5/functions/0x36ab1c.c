@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 DragMargin。
 // rea decompile_all
 // name: QQuickPathView::setDragMargin
 // address: 0x36ab1c

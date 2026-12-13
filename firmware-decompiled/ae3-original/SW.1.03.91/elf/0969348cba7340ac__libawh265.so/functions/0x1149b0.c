@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_ue_golomb_long、HevcGetUEHardware 的调用。
 // rea decompile_all
 // name: HevcGetUeNormal
 // address: 0x1149b0

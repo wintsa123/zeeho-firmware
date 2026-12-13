@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickState::isWhenKnown、QQuickState::isNamed 的调用。
 // rea decompile_all
 // name: FUN_0023891c
 // address: 0x23891c

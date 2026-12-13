@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：移除 Menu。
 // rea decompile_all
 // name: QQuickMenuBar::removeMenu
 // address: 0x188a60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioG729Ffread，不传入参数。
 // rea decompile_all
 // name: AudioG729Ffread
 // address: 0x102690

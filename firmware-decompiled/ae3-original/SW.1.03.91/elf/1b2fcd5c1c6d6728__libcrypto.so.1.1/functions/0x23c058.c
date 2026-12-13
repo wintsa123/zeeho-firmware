@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、PEM_def_callback 的调用。
 // rea decompile_all
 // name: PEM_do_header
 // address: 0x23c058

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeOpacityUpdated
 // address: 0x29604c

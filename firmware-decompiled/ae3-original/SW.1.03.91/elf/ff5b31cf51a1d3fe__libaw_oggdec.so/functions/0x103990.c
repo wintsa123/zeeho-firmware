@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGres0_free_info，不传入参数。
 // rea decompile_all
 // name: AudioOGGres0_free_info
 // address: 0x103990

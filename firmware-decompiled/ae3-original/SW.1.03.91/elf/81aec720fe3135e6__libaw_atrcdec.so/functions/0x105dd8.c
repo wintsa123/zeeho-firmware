@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCshow_bits、AudioATRCget_bits_long 的调用。
 // rea decompile_all
 // name: AudioATRCshow_bits_long
 // address: 0x105dd8

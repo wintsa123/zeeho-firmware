@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 ColumnCount。
 // rea decompile_all
 // name: QStandardItemModel::setColumnCount
 // address: 0x3c3ecc

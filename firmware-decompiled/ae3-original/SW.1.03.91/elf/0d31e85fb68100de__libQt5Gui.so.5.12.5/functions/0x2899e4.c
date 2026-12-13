@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QFontPrivate::engineForScript 的调用。
 // rea decompile_all
 // name: QTextEngine::fontEngine
 // address: 0x2899e4

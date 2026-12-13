@@ -1,3 +1,4 @@
+// 功能：QEglFSWindow：判断是否为 Raster。
 // rea decompile_all
 // name: QEglFSWindow::isRaster
 // address: 0x12a8c0

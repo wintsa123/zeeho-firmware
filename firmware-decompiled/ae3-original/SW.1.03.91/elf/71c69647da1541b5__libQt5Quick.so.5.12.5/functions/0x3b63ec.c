@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPropertyChanges::attachToState 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupportPropertyChanges::attachToState
 // address: 0x3b63ec

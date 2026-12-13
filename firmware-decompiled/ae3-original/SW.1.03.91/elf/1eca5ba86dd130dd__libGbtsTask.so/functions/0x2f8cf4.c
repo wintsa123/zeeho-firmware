@@ -1,3 +1,4 @@
+// 功能：查找 ActiveConnectionType。
 // rea decompile_all
 // name: findActiveConnectionType
 // address: 0x2f8cf4

@@ -1,3 +1,4 @@
+// 功能：析构 QTranslator 对象。
 // rea decompile_all
 // name: QTranslator::~QTranslator
 // address: 0x2edfac

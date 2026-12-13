@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_eddsa_public_key_itch，不传入参数。
 // rea decompile_all
 // name: _nettle_eddsa_public_key_itch
 // address: 0x107bd0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::setFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::setFormat
 // address: 0x127b10

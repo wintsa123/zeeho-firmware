@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BitStreamFrameNum。
 // rea decompile_all
 // name: H264ValidBitStreamFrameNum
 // address: 0x1209a4

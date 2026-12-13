@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idevice_connection_enable_ssl，不传入参数。
 // rea decompile_all
 // name: idevice_connection_enable_ssl
 // address: 0x18e6a0

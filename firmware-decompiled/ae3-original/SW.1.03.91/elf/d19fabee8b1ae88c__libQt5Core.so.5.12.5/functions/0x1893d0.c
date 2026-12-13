@@ -1,3 +1,4 @@
+// 功能：将调用转交给 organizationDomain。
 // rea decompile_all
 // name: QCoreApplication::organizationDomain
 // address: 0x1893d0

@@ -1,3 +1,4 @@
+// 功能：构造 QStyleHints 对象。
 // rea decompile_all
 // name: QStyleHints::QStyleHints
 // address: 0x22883c

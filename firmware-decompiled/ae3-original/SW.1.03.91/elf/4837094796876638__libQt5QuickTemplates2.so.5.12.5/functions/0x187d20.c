@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::opacity。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::opacity
 // address: 0x187d20

@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::_Rb_tree_node<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>*&>
 // address: 0x26b08c

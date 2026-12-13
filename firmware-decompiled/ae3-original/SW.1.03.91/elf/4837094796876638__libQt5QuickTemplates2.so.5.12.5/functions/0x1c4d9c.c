@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handleRelease、QQuickSlider::valueAt 的调用。
 // rea decompile_all
 // name: FUN_001c4d9c
 // address: 0x1c4d9c

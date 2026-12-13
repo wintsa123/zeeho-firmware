@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dotProduct。
 // rea decompile_all
 // name: QVector2D::dotProduct
 // address: 0x1e6360

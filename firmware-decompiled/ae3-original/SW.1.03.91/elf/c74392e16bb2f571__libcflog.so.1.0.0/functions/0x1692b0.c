@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,std::__future_base::_Result<bool>*,std::__future_base::_Result_base::_Deleter>::_M_head
 // address: 0x1692b0

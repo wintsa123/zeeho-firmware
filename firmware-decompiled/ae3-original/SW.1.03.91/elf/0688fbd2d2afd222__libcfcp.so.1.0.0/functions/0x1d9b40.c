@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_equals。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<cfcp_adv_channel_t,std::pair<cfcp_adv_channel_t_const,bool>,std::__detail::_Select1st,std::equal_to<cfcp_adv_channel_t>,std::hash<cfcp_adv_channel_t>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_M_equals
 // address: 0x1d9b40

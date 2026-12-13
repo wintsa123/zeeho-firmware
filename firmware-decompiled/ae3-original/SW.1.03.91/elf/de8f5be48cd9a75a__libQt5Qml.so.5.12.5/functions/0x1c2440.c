@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Heap::InternalClass::changeVTableImpl、QV4::Heap::InternalClass::changePrototypeImpl 的调用。
 // rea decompile_all
 // name: FUN_001c2440
 // address: 0x1c2440

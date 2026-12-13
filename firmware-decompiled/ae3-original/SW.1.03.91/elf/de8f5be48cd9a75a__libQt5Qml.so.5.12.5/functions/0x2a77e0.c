@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ExecutionEngine::newArrayObject。
 // rea decompile_all
 // name: QV4::Runtime::method_arrayLiteral
 // address: 0x2a77e0

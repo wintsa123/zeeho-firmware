@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、veInquireIdle 的调用。
 // rea decompile_all
 // name: waitInterruptEncoder
 // address: 0x10348c

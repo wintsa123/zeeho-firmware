@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0031e420。
 // rea decompile_all
 // name: MD5::update
 // address: 0x31e4d8

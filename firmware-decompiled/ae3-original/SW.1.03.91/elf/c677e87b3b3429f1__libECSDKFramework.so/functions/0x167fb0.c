@@ -1,3 +1,4 @@
+// 功能：ECSDKConfig：设置 WorkSpace。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::setWorkSpace
 // address: 0x167fb0

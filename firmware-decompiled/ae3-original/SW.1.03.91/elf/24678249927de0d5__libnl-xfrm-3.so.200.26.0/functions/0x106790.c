@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_ae_alloc，不传入参数。
 // rea decompile_all
 // name: xfrmnl_ae_alloc
 // address: 0x106790

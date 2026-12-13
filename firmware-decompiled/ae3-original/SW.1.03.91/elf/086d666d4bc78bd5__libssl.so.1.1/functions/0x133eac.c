@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_LOOKUP_hash_dir、X509_STORE_add_lookup 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_default_verify_dir
 // address: 0x133eac

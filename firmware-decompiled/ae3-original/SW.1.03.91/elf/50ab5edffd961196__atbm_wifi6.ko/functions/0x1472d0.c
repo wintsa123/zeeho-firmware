@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、clear_bit 的调用。
 // rea decompile_all
 // name: ieee80211_tx_ba_session_handle_start
 // address: 0x1472d0

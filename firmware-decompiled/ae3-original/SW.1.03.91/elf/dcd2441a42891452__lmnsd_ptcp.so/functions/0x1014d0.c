@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsdpoll_ptcpClassExit，不传入参数。
 // rea decompile_all
 // name: nsdpoll_ptcpClassExit
 // address: 0x1014d0

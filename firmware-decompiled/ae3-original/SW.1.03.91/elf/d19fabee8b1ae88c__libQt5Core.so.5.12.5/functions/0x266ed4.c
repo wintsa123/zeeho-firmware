@@ -1,3 +1,4 @@
+// 功能：QResource：添加 SearchPath。
 // rea decompile_all
 // name: QResource::addSearchPath
 // address: 0x266ed4

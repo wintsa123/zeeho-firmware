@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sha256_init 的调用。
 // rea decompile_all
 // name: nettle_yarrow256_init
 // address: 0x12241c

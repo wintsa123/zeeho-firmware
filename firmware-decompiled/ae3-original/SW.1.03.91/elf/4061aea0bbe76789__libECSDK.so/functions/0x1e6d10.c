@@ -1,3 +1,4 @@
+// 功能：将调用转交给 natTraversalHandlePortMapReply，不传入参数。
 // rea decompile_all
 // name: natTraversalHandlePortMapReply
 // address: 0x1e6d10

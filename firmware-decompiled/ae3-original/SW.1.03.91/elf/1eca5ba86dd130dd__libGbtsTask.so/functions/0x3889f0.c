@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrIsSpace、CsrStrNICmp 的调用。
 // rea decompile_all
 // name: FUN_003889f0
 // address: 0x3889f0

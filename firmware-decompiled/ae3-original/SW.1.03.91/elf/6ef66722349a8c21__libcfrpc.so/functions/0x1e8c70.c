@@ -1,3 +1,4 @@
+// 功能：service_registry：添加 service。
 // rea decompile_all
 // name: asio::detail::service_registry::add_service<asio::detail::scheduler>
 // address: 0x1e8c70

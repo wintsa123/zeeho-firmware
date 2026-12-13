@@ -1,3 +1,4 @@
+// 功能：设置 form_term。
 // rea decompile_all
 // name: set_form_term
 // address: 0x1089f8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_get_string_descriptor_ascii。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_get_string_descriptor_ascii
 // address: 0x199940

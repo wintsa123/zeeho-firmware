@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::maintainContent1Changed 处理状态变化。
 // rea decompile_all
 // name: FUN_00626e1c
 // address: 0x626e1c

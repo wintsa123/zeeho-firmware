@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acceptableInputChanged。
 // rea decompile_all
 // name: QQuickTextInput::acceptableInputChanged
 // address: 0x20cb40

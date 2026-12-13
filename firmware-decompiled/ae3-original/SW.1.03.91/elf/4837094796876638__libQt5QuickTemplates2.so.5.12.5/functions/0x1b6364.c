@@ -1,3 +1,4 @@
+// 功能：QQuickPane：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPane::metaObject
 // address: 0x1b6364

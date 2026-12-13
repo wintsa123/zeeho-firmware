@@ -1,3 +1,4 @@
+// 功能：功能未能确认；伪代码中的间接调用目标为零地址，未解析出被调用函数。
 // rea decompile_all
 // name: FUN_001d7b80
 // address: 0x1d7b80

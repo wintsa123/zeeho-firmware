@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ellipseDiameters。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::ellipseDiameters
 // address: 0x1e4500

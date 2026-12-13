@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_trust_list_add_named_crt
 // address: 0x1be4c0

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 daytiRunngLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::daytiRunngLampChanged
 // address: 0x6c7950

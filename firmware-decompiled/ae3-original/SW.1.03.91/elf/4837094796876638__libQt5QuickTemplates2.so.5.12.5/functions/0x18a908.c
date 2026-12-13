@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::actionTextChange
 // address: 0x18a908

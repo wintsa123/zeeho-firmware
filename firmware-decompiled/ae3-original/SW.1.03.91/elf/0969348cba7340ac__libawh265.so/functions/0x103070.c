@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcFreePpsBuffer。
 // rea decompile_all
 // name: HevcFreePpsBuffer
 // address: 0x103070

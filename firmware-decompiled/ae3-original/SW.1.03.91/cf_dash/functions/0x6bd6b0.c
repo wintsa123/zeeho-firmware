@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 powerOffTimeChanged 信号。
 // rea decompile_all
 // name: PowerController::powerOffTimeChanged
 // address: 0x6bd6b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECAsyncEventBase::stopThread、ecLog 的调用。
 // rea decompile_all
 // name: FUN_00179b24
 // address: 0x179b24

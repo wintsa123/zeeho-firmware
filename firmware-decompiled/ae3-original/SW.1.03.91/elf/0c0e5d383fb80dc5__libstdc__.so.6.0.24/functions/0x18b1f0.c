@@ -1,3 +1,4 @@
+// 功能：析构 numpunct 对象。
 // rea decompile_all
 // name: std::__cxx11::numpunct<char>::~numpunct
 // address: 0x18b1f0

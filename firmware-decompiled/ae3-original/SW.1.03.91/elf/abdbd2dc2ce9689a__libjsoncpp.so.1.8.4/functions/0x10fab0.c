@@ -1,3 +1,4 @@
+// 功能：std：比较两个值的先后次序。
 // rea decompile_all
 // name: std::operator<
 // address: 0x10fab0

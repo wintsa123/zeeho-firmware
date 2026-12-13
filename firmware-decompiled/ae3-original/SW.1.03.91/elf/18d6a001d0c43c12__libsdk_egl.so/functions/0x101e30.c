@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glDeleteShader。
 // rea decompile_all
 // name: <EXTERNAL>::glDeleteShader
 // address: 0x101e30

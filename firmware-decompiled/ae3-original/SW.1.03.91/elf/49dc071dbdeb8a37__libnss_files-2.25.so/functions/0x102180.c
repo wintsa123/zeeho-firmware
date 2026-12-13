@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdecrypt。
 // rea decompile_all
 // name: <EXTERNAL>::xdecrypt
 // address: 0x102180

@@ -1,3 +1,4 @@
+// 功能：QQuickStackViewAttached：设置 可见性。
 // rea decompile_all
 // name: QQuickStackViewAttached::setVisible
 // address: 0x18a6f0

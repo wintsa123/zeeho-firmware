@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strncat。
 // rea decompile_all
 // name: <EXTERNAL>::strncat
 // address: 0x108610

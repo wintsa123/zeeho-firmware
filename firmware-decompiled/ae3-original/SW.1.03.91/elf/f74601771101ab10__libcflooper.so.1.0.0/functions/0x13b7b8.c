@@ -1,3 +1,4 @@
+// 功能：Message：设置 Double。
 // rea decompile_all
 // name: mmi::utils::Message::setDouble
 // address: 0x13b7b8

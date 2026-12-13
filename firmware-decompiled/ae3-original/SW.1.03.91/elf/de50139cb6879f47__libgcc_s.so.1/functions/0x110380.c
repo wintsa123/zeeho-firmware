@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00110380
 // address: 0x110380

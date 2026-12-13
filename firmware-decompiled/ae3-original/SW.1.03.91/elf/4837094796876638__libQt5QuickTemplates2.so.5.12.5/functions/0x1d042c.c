@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x3c。
 // rea decompile_all
 // name: QQuickTabBar::accessibleRole
 // address: 0x1d042c

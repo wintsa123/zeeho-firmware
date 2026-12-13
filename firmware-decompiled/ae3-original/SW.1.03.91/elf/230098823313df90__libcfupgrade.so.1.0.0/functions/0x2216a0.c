@@ -1,3 +1,4 @@
+// 功能：析构 IUpgradeComponent 对象。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::~IUpgradeComponent
 // address: 0x2216a0

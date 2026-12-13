@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 Fd。
 // rea decompile_all
 // name: android::CallbackNotifier::setFd
 // address: 0x11e620

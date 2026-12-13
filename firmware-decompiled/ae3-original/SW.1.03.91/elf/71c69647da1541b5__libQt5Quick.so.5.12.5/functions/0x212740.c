@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 FocusOnPress。
 // rea decompile_all
 // name: QQuickTextInput::setFocusOnPress
 // address: 0x212740

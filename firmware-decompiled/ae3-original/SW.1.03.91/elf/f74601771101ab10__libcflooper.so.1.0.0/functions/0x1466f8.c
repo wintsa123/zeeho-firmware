@@ -1,3 +1,4 @@
+// 功能：析构 LooperRoster 对象。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::~LooperRoster
 // address: 0x1466f8

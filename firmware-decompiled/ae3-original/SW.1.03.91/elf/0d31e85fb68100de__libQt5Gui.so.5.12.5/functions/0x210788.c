@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 BaseSize。
 // rea decompile_all
 // name: QWindow::setBaseSize
 // address: 0x210788

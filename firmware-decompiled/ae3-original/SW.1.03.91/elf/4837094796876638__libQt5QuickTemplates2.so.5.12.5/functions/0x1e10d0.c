@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopupAnchors 的 centerInChanged 信号。
 // rea decompile_all
 // name: QQuickPopupAnchors::centerInChanged
 // address: 0x1e10d0

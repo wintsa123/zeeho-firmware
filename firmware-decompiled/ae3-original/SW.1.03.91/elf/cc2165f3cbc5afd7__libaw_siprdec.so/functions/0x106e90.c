@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shr、add 的调用。
 // rea decompile_all
 // name: dec_acb_2p10b
 // address: 0x106e90

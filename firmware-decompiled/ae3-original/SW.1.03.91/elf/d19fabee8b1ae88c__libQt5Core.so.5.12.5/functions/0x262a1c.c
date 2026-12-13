@@ -1,3 +1,4 @@
+// 功能：构造 QNonContiguousByteDevice 对象。
 // rea decompile_all
 // name: QNonContiguousByteDevice::QNonContiguousByteDevice
 // address: 0x262a1c

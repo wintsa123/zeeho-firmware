@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 post_message_to_venc_and_wait、AlreadyUsedInputBuffer 的调用。
 // rea decompile_all
 // name: processThreadCommand
 // address: 0x10a8b8

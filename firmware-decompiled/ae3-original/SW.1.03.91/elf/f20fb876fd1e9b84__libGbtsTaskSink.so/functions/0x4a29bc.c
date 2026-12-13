@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacPullPbRes 消息。
 // rea decompile_all
 // name: CsrBtPacPullPbResSer
 // address: 0x4a29bc

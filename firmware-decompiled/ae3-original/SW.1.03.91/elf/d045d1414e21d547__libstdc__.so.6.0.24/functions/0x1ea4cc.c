@@ -1,3 +1,4 @@
+// 功能：ostringstream：执行赋值操作。
 // rea decompile_all
 // name: std::ostringstream::operator=
 // address: 0x1ea4cc

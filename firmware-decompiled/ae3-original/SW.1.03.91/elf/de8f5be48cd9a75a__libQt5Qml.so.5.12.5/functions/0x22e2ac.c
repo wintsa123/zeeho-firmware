@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::deallocate、QMapDataBase::freeTree 的调用。
 // rea decompile_all
 // name: FUN_0022e2ac
 // address: 0x22e2ac

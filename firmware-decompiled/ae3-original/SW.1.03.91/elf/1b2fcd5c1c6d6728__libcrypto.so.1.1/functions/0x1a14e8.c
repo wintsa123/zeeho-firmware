@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_is_odd、BN_mod_exp_recp 的调用。
 // rea decompile_all
 // name: BN_mod_exp
 // address: 0x1a14e8

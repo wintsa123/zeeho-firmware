@@ -1,3 +1,4 @@
+// 功能：QAbstractListModel：检查是否具有 Children。
 // rea decompile_all
 // name: QAbstractListModel::hasChildren
 // address: 0x299d38

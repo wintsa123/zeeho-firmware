@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 FillColor。
 // rea decompile_all
 // name: QQuickShapePath::setFillColor
 // address: 0x112acc

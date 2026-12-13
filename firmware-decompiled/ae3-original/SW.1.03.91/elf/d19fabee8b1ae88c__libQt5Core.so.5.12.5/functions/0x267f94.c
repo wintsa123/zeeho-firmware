@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::QDateTime、QDateTime::fromMSecsSinceEpoch 的调用。
 // rea decompile_all
 // name: QResource::lastModified
 // address: 0x267f94

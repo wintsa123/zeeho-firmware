@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paddingChanged。
 // rea decompile_all
 // name: QQuickText::paddingChanged
 // address: 0x2056c0

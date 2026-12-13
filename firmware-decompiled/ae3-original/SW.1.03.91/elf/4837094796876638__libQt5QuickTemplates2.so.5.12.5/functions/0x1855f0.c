@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlMetaObject::canConvert。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlMetaObject::canConvert
 // address: 0x1855f0

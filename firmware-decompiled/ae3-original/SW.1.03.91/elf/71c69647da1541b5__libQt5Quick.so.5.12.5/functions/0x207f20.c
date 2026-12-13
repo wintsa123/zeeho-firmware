@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromState，不传入参数。
 // rea decompile_all
 // name: QQuickTransition::fromState
 // address: 0x207f20

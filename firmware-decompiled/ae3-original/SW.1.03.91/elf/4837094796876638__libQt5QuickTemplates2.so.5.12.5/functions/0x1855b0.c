@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkedButtonChanged。
 // rea decompile_all
 // name: QQuickButtonGroup::checkedButtonChanged
 // address: 0x1855b0

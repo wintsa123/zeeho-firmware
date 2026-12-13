@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextTable::cellAt。
 // rea decompile_all
 // name: FUN_002c4784
 // address: 0x2c4784

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: rtnl_link_inet6_str2addrgenmode
 // address: 0x12aaa4

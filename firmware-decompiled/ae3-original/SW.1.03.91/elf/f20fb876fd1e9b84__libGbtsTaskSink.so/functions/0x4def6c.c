@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_AclReady、dm_acl_is_ble 的调用。
 // rea decompile_all
 // name: CH_ConnectInd
 // address: 0x4def6c

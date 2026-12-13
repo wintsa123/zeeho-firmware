@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodComposingChanged。
 // rea decompile_all
 // name: QQuickSpinBox::inputMethodComposingChanged
 // address: 0x1861d0

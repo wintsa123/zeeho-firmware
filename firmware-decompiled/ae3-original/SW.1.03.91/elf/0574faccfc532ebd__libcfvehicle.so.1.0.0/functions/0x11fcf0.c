@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManager：初始化 RpcClient。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::initRpcClient
 // address: 0x11fcf0

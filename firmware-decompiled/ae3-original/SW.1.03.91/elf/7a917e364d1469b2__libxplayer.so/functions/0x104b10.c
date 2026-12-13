@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSeekToResetUrl 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSeekToResetUrl
 // address: 0x104b10

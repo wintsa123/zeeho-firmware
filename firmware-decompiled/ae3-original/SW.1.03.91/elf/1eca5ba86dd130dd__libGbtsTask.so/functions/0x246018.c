@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 handle_mce_line。
 // rea decompile_all
 // name: FUN_00246018
 // address: 0x246018

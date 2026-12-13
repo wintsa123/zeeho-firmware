@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、epoll_create1 的调用。
 // rea decompile_all
 // name: mnt_monitor_get_fd
 // address: 0x1292c8

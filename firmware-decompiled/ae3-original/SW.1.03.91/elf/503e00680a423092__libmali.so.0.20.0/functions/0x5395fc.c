@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_mutex_static_get、newlocale 的调用。
 // rea decompile_all
 // name: FUN_005395fc
 // address: 0x5395fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resources_clear。
 // rea decompile_all
 // name: QQuickItemPrivate::resources_clear
 // address: 0x2096c0

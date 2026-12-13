@@ -1,3 +1,4 @@
+// 功能：构造 num_put 对象。
 // rea decompile_all
 // name: std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::num_put
 // address: 0x2243f0

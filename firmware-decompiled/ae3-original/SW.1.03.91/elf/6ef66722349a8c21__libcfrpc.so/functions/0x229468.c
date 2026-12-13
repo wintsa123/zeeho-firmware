@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
 // rea decompile_all
 // name: asio::detail::handler_work_base<asio::any_io_executor,void,asio::io_context,asio::executor,void>::owns_work
 // address: 0x229468

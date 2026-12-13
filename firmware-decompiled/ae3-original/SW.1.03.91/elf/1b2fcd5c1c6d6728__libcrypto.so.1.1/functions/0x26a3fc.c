@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OSSL_STORE_INFO_type_string
 // address: 0x26a3fc

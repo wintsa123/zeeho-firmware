@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_log_build_pf_unbind 的调用。
 // rea decompile_all
 // name: nfnl_log_pf_unbind
 // address: 0x10b97c

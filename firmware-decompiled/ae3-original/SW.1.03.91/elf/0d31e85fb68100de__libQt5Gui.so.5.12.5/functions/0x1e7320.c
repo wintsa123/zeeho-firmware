@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCmdCopyImage，不传入参数。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCmdCopyImage
 // address: 0x1e7320

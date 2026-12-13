@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L40_shl，不传入参数。
 // rea decompile_all
 // name: L40_shl
 // address: 0x103e40

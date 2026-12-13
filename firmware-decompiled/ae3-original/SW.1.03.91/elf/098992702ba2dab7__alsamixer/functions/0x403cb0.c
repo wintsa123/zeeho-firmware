@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tigetflag。
 // rea decompile_all
 // name: <EXTERNAL>::tigetflag
 // address: 0x403cb0

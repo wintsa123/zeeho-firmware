@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_system。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_system
 // address: 0x105170

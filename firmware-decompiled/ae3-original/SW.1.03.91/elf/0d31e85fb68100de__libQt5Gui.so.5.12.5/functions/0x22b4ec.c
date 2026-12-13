@@ -1,3 +1,4 @@
+// 功能：QColorDialogOptions：设置 CustomColor。
 // rea decompile_all
 // name: QColorDialogOptions::setCustomColor
 // address: 0x22b4ec

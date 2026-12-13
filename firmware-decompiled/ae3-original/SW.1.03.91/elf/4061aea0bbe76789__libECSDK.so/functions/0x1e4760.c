@@ -1,3 +1,4 @@
+// 功能：UsbManager：初始化 UsbFilter。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::initializeUsbFilter
 // address: 0x1e4760

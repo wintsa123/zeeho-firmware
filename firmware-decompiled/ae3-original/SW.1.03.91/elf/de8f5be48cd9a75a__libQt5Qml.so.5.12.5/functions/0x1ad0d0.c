@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finalizeCompositeType。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::finalizeCompositeType
 // address: 0x1ad0d0

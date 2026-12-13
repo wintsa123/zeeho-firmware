@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_write_info_before_PLTE、png_error 的调用。
 // rea decompile_all
 // name: png_write_info
 // address: 0x11b728

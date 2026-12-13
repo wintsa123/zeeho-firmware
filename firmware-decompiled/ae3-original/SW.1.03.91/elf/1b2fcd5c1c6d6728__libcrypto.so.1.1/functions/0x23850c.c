@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_REQ_CTX_nbio、BIO_ctrl 的调用。
 // rea decompile_all
 // name: OCSP_REQ_CTX_nbio_d2i
 // address: 0x23850c

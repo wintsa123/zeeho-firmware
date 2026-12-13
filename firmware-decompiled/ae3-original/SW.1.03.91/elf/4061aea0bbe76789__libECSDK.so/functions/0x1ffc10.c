@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：重置 ECConfig。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::resetECConfig
 // address: 0x1ffc10

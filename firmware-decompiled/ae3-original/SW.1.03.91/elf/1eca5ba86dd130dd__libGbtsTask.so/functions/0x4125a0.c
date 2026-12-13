@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 4。
 // rea decompile_all
 // name: sdp_get_uuid
 // address: 0x4125a0

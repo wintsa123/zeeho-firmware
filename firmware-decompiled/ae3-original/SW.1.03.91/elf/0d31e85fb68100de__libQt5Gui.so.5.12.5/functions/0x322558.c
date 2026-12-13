@@ -1,3 +1,4 @@
+// 功能：QPageSize：执行赋值操作。
 // rea decompile_all
 // name: QPageSize::operator=
 // address: 0x322558

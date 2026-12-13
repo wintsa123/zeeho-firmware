@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TYPE_unpack_sequence、OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: PKCS5_v2_PBE_keyivgen
 // address: 0x2242d0

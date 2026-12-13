@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x10f) & 0x7f 的值。
 // rea decompile_all
 // name: QQuickAnchors::usedAnchors
 // address: 0x2ad45c

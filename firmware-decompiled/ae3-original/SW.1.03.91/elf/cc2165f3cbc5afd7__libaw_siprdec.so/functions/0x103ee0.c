@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L_msu，不传入参数。
 // rea decompile_all
 // name: L_msu
 // address: 0x103ee0

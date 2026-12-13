@@ -1,3 +1,4 @@
+// 功能：析构 QQuickShaderEffectSource 对象。
 // rea decompile_all
 // name: QQuickShaderEffectSource::~QQuickShaderEffectSource
 // address: 0x2067d0

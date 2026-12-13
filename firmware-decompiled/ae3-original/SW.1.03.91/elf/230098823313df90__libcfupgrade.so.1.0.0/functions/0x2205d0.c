@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unpackMessage。
 // rea decompile_all
 // name: RS485Device::unpackMessage
 // address: 0x2205d0

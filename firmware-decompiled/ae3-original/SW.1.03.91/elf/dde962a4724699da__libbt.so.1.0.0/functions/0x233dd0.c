@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::bt::CallState>,std::allocator<mmi::utils::CFFuture<mmi::bt::CallState>>,(__gnu_cxx::_Lock_policy)2>>::~new_allocator
 // address: 0x233dd0

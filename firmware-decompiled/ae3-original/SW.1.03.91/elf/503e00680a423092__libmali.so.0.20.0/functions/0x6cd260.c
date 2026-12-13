@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 >> 7 & 1 的值。
 // rea decompile_all
 // name: FUN_006cd260
 // address: 0x6cd260

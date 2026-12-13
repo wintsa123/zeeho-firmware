@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_aese、NEON_aesmc 的调用。
 // rea decompile_all
 // name: FUN_0012f968
 // address: 0x12f968

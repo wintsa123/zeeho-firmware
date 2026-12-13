@@ -1,3 +1,4 @@
+// 功能：将调用转交给 top。
 // rea decompile_all
 // name: QQuickAnchors::top
 // address: 0x204b10

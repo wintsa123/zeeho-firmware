@@ -1,3 +1,4 @@
+// 功能：调用 InstructionSynchronizationBarrier 执行指令同步屏障。
 // rea decompile_all
 // name: FUN_ffffff800846ad50
 // address: 0xffffff800846ad50

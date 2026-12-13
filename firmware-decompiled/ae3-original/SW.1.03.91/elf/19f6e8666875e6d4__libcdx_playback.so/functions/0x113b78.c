@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwMessageQueueGetMessage 的调用。
 // rea decompile_all
 // name: SubtitleDecodeThread
 // address: 0x113b78

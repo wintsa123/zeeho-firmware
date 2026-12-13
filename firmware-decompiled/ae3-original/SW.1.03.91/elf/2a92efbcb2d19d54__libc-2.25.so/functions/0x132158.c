@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigprocmask、sigaddset 的调用。
 // rea decompile_all
 // name: sighold
 // address: 0x132158

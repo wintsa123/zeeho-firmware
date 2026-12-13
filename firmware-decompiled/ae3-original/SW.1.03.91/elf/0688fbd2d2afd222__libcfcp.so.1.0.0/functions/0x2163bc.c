@@ -1,3 +1,4 @@
+// 功能：CpManager：初始化 MassiveHandlers。
 // rea decompile_all
 // name: mmi::cp::CpManager::initMassiveHandlers
 // address: 0x2163bc

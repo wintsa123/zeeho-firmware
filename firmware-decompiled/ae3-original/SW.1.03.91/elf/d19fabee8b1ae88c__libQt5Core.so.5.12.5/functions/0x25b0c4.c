@@ -1,3 +1,4 @@
+// 功能：QFileDevice：读取 LineData。
 // rea decompile_all
 // name: QFileDevice::readLineData
 // address: 0x25b0c4

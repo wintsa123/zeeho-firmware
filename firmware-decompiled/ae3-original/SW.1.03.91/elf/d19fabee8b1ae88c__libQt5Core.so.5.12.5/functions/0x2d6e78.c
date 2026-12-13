@@ -1,3 +1,4 @@
+// 功能：QMetaType：检查是否具有 RegisteredComparators。
 // rea decompile_all
 // name: QMetaType::hasRegisteredComparators
 // address: 0x2d6e78

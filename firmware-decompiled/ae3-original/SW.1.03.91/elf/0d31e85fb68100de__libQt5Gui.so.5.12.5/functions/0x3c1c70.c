@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：检查是否具有 Children。
 // rea decompile_all
 // name: QStandardItemModel::hasChildren
 // address: 0x3c1c70

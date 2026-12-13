@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::invalidate、QFont::QFont 的调用。
 // rea decompile_all
 // name: QPicture::exec
 // address: 0x24e660

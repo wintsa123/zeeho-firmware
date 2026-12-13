@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamAttribute 的调用。
 // rea decompile_all
 // name: __MmfParserGetMediaInfo
 // address: 0x1c8e9c

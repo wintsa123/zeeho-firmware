@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genQrCodeBegin，不传入参数。
 // rea decompile_all
 // name: genQrCodeBegin
 // address: 0x1ee470

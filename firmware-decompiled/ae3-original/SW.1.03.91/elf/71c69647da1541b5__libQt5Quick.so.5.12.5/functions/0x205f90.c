@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visitChildren。
 // rea decompile_all
 // name: QSGNodeVisitorEx::visitChildren
 // address: 0x205f90

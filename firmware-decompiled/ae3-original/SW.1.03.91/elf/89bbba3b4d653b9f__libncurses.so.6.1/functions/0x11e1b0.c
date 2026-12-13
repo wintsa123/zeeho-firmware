@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_scroll_window、_nc_synchook 的调用。
 // rea decompile_all
 // name: wscrl
 // address: 0x11e1b0

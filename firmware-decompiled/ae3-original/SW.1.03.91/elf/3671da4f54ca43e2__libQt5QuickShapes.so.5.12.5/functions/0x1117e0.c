@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::color。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::color
 // address: 0x1117e0

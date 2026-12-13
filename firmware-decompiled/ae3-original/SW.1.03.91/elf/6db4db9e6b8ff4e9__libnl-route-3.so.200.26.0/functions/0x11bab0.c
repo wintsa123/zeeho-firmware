@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_qdisc_tbf_set_limit，不传入参数。
 // rea decompile_all
 // name: rtnl_qdisc_tbf_set_limit
 // address: 0x11bab0

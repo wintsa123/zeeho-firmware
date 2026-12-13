@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mcount，不传入参数。
 // rea decompile_all
 // name: kbase_jd_free_external_resources
 // address: 0x109220

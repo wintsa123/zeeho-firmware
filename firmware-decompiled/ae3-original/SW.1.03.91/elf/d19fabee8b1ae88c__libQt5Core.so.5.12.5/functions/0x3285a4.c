@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::resize 的调用。
 // rea decompile_all
 // name: FUN_003285a4
 // address: 0x3285a4

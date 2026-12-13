@@ -1,3 +1,4 @@
+// 功能：构造 QQuickParticleData 对象。
 // rea decompile_all
 // name: QQuickParticleData::QQuickParticleData
 // address: 0x11d230

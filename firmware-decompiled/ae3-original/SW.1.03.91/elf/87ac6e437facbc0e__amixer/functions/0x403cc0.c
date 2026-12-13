@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_info_is_tlv_readable。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_info_is_tlv_readable
 // address: 0x403cc0

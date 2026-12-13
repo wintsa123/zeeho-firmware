@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hw_param_interval 的调用。
 // rea decompile_all
 // name: hw_param_interval_c
 // address: 0x10862c

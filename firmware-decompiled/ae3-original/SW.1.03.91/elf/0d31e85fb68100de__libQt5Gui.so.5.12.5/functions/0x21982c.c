@@ -1,3 +1,4 @@
+// 功能：构造 QFileOpenEvent 对象。
 // rea decompile_all
 // name: QFileOpenEvent::QFileOpenEvent
 // address: 0x21982c

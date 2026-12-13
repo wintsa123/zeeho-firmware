@@ -1,3 +1,4 @@
+// 功能：构造 QPainter 对象。
 // rea decompile_all
 // name: QPainter::QPainter
 // address: 0x3395a8

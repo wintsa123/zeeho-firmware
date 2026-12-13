@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_packet_pad，不传入参数。
 // rea decompile_all
 // name: opus_packet_pad
 // address: 0x106250

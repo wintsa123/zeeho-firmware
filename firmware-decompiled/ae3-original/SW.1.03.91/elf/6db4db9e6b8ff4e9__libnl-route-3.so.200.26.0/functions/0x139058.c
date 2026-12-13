@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_vxlan_set_learning。
 // rea decompile_all
 // name: rtnl_link_vxlan_enable_learning
 // address: 0x139058

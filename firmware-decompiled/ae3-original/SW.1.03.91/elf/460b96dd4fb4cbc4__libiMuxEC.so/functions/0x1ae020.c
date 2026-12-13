@@ -1,3 +1,4 @@
+// 功能：Muxer：读取 ClientPlist。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::getClientPlist
 // address: 0x1ae020

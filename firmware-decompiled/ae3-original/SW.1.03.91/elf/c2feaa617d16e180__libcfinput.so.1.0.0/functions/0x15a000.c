@@ -1,3 +1,4 @@
+// 功能：将调用转交给 assign。
 // rea decompile_all
 // name: std::__cxx11::string::assign
 // address: 0x15a000

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glTexSubImage2D。
 // rea decompile_all
 // name: QOpenGLFunctions::glTexSubImage2D
 // address: 0x20e5c0

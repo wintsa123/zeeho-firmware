@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabWindow，不传入参数。
 // rea decompile_all
 // name: QQuickWindow::grabWindow
 // address: 0x210990

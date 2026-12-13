@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::move_iterator<mmi::upgrade::UpgradeFileInfo*>::base
 // address: 0x2269c0

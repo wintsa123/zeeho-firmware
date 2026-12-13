@@ -1,3 +1,4 @@
+// 功能：sp：提供指针式成员访问。
 // rea decompile_all
 // name: android::sp<android::CallbackNotifier::DoSavePictureThread>::operator->
 // address: 0x14b478

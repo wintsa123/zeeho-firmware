@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSubRange。
 // rea decompile_all
 // name: QBezier::getSubRange
 // address: 0x1efad0

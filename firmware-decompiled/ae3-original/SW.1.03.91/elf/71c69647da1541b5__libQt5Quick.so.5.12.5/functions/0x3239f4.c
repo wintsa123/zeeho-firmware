@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 flickStarted 信号。
 // rea decompile_all
 // name: QQuickFlickable::flickStarted
 // address: 0x3239f4

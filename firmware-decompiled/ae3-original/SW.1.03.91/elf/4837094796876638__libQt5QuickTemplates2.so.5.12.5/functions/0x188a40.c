@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::toLocale。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::toLocale
 // address: 0x188a40

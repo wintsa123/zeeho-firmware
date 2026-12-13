@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_multistream_decoder_ctl，不传入参数。
 // rea decompile_all
 // name: opus_multistream_decoder_ctl
 // address: 0x105fd0

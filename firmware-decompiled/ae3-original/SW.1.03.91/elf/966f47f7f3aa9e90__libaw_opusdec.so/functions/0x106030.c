@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_rcp，不传入参数。
 // rea decompile_all
 // name: celt_rcp
 // address: 0x106030

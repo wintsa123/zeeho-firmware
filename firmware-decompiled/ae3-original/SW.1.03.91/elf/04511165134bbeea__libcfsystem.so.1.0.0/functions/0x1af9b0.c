@@ -1,3 +1,4 @@
+// 功能：SystemRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::system::SystemRpcRequestHandler::handleRequest
 // address: 0x1af9b0

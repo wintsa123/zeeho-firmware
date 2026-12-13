@@ -1,3 +1,4 @@
+// 功能：显示 name_attributes。
 // rea decompile_all
 // name: show_name_attributes
 // address: 0x46e450

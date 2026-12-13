@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_base16_decode_final。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_base16_decode_final
 // address: 0x400d10

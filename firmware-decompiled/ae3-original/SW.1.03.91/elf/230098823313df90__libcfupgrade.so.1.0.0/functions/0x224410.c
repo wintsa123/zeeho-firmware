@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reflect8。
 // rea decompile_all
 // name: CRC32::reflect8
 // address: 0x224410

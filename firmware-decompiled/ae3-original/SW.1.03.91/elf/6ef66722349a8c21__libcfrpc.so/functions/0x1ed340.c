@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_v。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>>>::_M_v
 // address: 0x1ed340

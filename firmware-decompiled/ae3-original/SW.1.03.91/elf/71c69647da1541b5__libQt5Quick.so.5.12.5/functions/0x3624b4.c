@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 reuseItemsChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::reuseItemsChanged
 // address: 0x3624b4

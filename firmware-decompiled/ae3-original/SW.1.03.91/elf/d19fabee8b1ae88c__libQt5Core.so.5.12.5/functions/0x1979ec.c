@@ -1,3 +1,4 @@
+// 功能：QPropertyAnimation：更新 CurrentValue。
 // rea decompile_all
 // name: QPropertyAnimation::updateCurrentValue
 // address: 0x1979ec

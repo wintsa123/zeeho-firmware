@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex 的调用。
 // rea decompile_all
 // name: FUN_00120b5c
 // address: 0x120b5c

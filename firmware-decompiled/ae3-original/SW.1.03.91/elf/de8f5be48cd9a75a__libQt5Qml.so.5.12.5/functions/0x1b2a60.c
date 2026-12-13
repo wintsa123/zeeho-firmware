@@ -1,3 +1,4 @@
+// 功能：QQmlImports：更新 QmldirContent。
 // rea decompile_all
 // name: QQmlImports::updateQmldirContent
 // address: 0x1b2a60

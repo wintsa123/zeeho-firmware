@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update_export_env_inplace。
 // rea decompile_all
 // name: put_command_name_into_env
 // address: 0x432988

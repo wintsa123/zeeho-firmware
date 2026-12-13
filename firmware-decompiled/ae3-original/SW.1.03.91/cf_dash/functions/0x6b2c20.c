@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<IBasePage*(),PageFactory::registerPage<PowerOffLockFaultPage>(std::__cxx11::string_const&)::{lambda()#1}>::_M_invoke
 // address: 0x6b2c20

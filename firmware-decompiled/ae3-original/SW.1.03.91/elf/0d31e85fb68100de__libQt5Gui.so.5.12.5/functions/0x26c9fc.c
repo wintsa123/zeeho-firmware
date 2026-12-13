@@ -1,3 +1,4 @@
+// 功能：QFontInfo：执行赋值操作。
 // rea decompile_all
 // name: QFontInfo::operator=
 // address: 0x26c9fc

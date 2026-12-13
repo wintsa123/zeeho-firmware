@@ -1,3 +1,4 @@
+// 功能：调用 RSA_generate_key_ex 并返回其结果。
 // rea decompile_all
 // name: RSA_generate_key_ex
 // address: 0x190a00

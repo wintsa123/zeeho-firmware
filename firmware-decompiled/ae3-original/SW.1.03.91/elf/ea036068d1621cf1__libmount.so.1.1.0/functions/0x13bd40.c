@@ -1,3 +1,4 @@
+// 功能：调用 __xstat64 并返回其结果。
 // rea decompile_all
 // name: FUN_0013bd40
 // address: 0x13bd40

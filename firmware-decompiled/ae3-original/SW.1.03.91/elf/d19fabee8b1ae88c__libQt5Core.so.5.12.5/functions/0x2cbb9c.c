@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QCoreApplicationPrivate::notify_helper 的调用。
 // rea decompile_all
 // name: FUN_002cbb9c
 // address: 0x2cbb9c

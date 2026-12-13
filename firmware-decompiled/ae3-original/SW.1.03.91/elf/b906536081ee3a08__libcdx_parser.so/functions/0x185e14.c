@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_peek_id、matroska_add_stream 的调用。
 // rea decompile_all
 // name: matroska_parse_tracks
 // address: 0x185e14

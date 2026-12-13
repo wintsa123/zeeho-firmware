@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCursor::setPosition。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCursor::setPosition
 // address: 0x20d0a0

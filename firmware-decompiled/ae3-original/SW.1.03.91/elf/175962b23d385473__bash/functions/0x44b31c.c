@@ -1,3 +1,4 @@
+// 功能：重置 mail_timer。
 // rea decompile_all
 // name: reset_mail_timer
 // address: 0x44b31c

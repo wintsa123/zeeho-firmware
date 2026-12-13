@@ -1,3 +1,4 @@
+// 功能：检查是否具有 other_connection。
 // rea decompile_all
 // name: has_other_connection
 // address: 0x257b3c

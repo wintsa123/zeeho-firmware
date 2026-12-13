@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFactoryLoader::keyMap、QMapDataBase::freeTree 的调用。
 // rea decompile_all
 // name: QPlatformInputContextFactory::keys
 // address: 0x1fda48

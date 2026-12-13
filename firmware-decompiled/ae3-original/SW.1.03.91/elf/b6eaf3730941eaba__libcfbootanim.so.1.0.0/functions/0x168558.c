@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::unique_lock<std::mutex>::mutex
 // address: 0x168558

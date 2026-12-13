@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 FollowMeHomeSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setFollowMeHomeSetting
 // address: 0x1e0950

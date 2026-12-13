@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtPortParDefault、CsrBtUtilRfcConCancel 的调用。
 // rea decompile_all
 // name: CsrBtSppXStateSppCancelConnectReqHandler
 // address: 0x3ca58c

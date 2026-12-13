@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipEnabledChanged，不传入参数。
 // rea decompile_all
 // name: QRasterPaintEngine::clipEnabledChanged
 // address: 0x1e4930

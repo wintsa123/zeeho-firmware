@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 DrivingRecordCardFormatSettings。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setDrivingRecordCardFormatSettings
 // address: 0x1e6138

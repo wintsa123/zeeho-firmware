@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::collate<wchar_t>::transform
 // address: 0x25165c

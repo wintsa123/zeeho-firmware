@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 Loops。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setLoops
 // address: 0x20e4e0

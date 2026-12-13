@@ -1,3 +1,4 @@
+// 功能：调用 itemLocation 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::itemLocation
 // address: 0x10a3f0

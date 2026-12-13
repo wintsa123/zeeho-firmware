@@ -1,3 +1,4 @@
+// 功能：将调用转交给 path。
 // rea decompile_all
 // name: QQuickTumblerView::path
 // address: 0x119200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_chan_send 的调用。
 // rea decompile_all
 // name: fuse_reply_none
 // address: 0x113d64

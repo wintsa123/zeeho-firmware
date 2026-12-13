@@ -1,3 +1,4 @@
+// 功能：string：释放受管理的资源。
 // rea decompile_all
 // name: std::__cxx11::string::_M_dispose
 // address: 0x407cf4

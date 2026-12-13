@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathConfigReq 消息。
 // rea decompile_all
 // name: CsrAmAudioPathConfigReqSer
 // address: 0x513be0

@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：保存 LocationToStorage。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::saveLocationToStorage
 // address: 0x1813b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::signal_all
 // address: 0x1f2e88

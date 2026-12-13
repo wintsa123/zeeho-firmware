@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x4a。
 // rea decompile_all
 // name: blkid_superblocks_get_name
 // address: 0x11e7fc

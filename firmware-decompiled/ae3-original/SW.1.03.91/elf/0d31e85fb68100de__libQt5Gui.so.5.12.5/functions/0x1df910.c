@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseQuickSelectionThresholdChanged。
 // rea decompile_all
 // name: QStyleHints::mouseQuickSelectionThresholdChanged
 // address: 0x1df910

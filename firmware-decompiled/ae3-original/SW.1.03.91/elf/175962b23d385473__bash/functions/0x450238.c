@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_stat、same_file 的调用。
 // rea decompile_all
 // name: FUN_00450238
 // address: 0x450238

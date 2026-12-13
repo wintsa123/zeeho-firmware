@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：判断是否为 Editable。
 // rea decompile_all
 // name: QQuickComboBox::isEditable
 // address: 0x198060

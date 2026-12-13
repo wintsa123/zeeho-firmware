@@ -1,3 +1,4 @@
+// 功能：将调用转交给 playBrowser，不传入参数。
 // rea decompile_all
 // name: playBrowser
 // address: 0x23d300

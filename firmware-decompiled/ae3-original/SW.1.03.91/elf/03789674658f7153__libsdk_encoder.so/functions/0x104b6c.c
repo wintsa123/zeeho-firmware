@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：读取 Header。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::getHeader
 // address: 0x104b6c

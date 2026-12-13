@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stationaryYPoints。
 // rea decompile_all
 // name: QBezier::stationaryYPoints
 // address: 0x1e3a30

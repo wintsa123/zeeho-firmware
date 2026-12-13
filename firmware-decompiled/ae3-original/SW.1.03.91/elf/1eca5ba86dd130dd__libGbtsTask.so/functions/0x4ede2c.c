@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、rfc_host_handler 的调用。
 // rea decompile_all
 // name: rfc_iface_handler
 // address: 0x4ede2c

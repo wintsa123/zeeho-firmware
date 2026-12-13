@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtSetAddressedPlayerCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtSetAddressedPlayerCfmSer
 // address: 0x41c37c

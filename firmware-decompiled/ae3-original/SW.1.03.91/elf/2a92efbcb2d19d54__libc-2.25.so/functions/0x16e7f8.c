@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0016e2c0。
 // rea decompile_all
 // name: _IO_flush_all
 // address: 0x16e7f8

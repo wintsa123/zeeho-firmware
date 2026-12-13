@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(ulong *)(param_1 + 0x14e8) >> 0x23 & 0xf) == 0xf 的值。
 // rea decompile_all
 // name: FUN_006cd608
 // address: 0x6cd608

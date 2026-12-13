@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmIoCapabilityRequestRes 消息。
 // rea decompile_all
 // name: CsrBtCmSmIoCapabilityRequestResSer
 // address: 0x473e48

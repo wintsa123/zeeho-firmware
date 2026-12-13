@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanPath。
 // rea decompile_all
 // name: QDir::cleanPath
 // address: 0x18dda0

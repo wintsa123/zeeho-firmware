@@ -1,3 +1,4 @@
+// 功能：向文件流写入格式化内容。
 // rea decompile_all
 // name: fprintf
 // address: 0x14bb40

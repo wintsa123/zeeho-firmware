@@ -1,3 +1,4 @@
+// 功能：QPen：设置 WidthF。
 // rea decompile_all
 // name: QPen::setWidthF
 // address: 0x3596d0

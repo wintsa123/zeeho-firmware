@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,cfcp_adv_channel_t&&>::_Tuple_impl<cfcp_adv_channel_t>
 // address: 0x17f750

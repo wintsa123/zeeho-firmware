@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::onRpcRequest
 // address: 0x201900

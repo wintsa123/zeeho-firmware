@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDbRemoveCfm 消息。
 // rea decompile_all
 // name: CsrBtGattDbRemoveCfmSer
 // address: 0x4668c8

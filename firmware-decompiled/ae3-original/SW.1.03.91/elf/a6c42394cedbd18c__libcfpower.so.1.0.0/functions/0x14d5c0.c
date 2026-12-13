@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::optional<mmi::power::sys_power_state_t>::operator*
 // address: 0x14d5c0

@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractItemModel 的 headerDataChanged 信号。
 // rea decompile_all
 // name: QAbstractItemModel::headerDataChanged
 // address: 0x2995e4

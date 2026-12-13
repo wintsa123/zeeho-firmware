@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：判断是否为 Valid。
 // rea decompile_all
 // name: QVulkanWindow::isValid
 // address: 0x3cb2e0

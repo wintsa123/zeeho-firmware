@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：处理尺寸变化事件。
 // rea decompile_all
 // name: QOpenGLWindow::resizeEvent
 // address: 0x235838

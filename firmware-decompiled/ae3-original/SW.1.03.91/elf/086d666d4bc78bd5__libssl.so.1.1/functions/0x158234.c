@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SRP_Verify_A_mod_N、SRP_Calc_u 的调用。
 // rea decompile_all
 // name: FUN_00158234
 // address: 0x158234

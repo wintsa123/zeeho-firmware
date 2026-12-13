@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_rsa_pkcs1_verify。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_rsa_pkcs1_verify
 // address: 0x12ec30

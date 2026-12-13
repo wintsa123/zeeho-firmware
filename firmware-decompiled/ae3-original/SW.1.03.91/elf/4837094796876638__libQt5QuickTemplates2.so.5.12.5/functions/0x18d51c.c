@@ -1,3 +1,4 @@
+// 功能：QQuickAction：设置 Icon。
 // rea decompile_all
 // name: QQuickAction::setIcon
 // address: 0x18d51c

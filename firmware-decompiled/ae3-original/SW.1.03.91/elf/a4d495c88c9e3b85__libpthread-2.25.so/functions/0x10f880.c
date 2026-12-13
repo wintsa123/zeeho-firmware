@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_enable_asynccancel、CallSupervisor 的调用。
 // rea decompile_all
 // name: do_futex_wait
 // address: 0x10f880

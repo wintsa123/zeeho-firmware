@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_nonblock。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_nonblock
 // address: 0x403670

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 new_menu_sp。
 // rea decompile_all
 // name: new_menu
 // address: 0x103f80

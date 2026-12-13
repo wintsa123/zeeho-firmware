@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompGetVideoFbmBufInfo 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompGetVideoFbmBufInfo
 // address: 0x107410

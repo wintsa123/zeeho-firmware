@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004b9c28 的操作。
 // rea decompile_all
 // name: CsrAbcspCancelBcspTimer
 // address: 0x1ab63c

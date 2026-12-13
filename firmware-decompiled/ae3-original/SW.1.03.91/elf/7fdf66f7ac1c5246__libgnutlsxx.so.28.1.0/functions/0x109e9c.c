@@ -1,3 +1,4 @@
+// 功能：psk_server_credentials：设置 credentials_file。
 // rea decompile_all
 // name: gnutls::psk_server_credentials::set_credentials_file
 // address: 0x109e9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::current_exception、exception_ptr 的调用。
 // rea decompile_all
 // name: asio::detail::thread_info_base::capture_current_exception
 // address: 0x2054e4

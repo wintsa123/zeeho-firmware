@@ -1,3 +1,4 @@
+// 功能：VectorImpl：执行赋值操作。
 // rea decompile_all
 // name: android::VectorImpl::operator=
 // address: 0x10b314

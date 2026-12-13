@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：发送 FilteredMouseEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::sendFilteredMouseEvent
 // address: 0x20adb0

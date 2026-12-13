@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 SelectionColor。
 // rea decompile_all
 // name: QQuickTextEdit::setSelectionColor
 // address: 0x215ed0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CARRY8、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: FUN_ffffff80081c3f68
 // address: 0xffffff80081c3f68

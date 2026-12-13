@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0x87 < param_1。
 // rea decompile_all
 // name: sqlite3_keyword_name
 // address: 0x116624

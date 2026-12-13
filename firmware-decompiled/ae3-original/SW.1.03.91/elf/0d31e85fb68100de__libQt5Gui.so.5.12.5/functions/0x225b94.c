@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 primaryOrientation、QPlatformScreen::transformBetween 的调用。
 // rea decompile_all
 // name: QScreen::transformBetween
 // address: 0x225b94

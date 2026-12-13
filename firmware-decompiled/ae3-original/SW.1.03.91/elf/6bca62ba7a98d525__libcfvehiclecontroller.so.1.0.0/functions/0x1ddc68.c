@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：注册 SettingsObserver。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::registerSettingsObserver
 // address: 0x1ddc68

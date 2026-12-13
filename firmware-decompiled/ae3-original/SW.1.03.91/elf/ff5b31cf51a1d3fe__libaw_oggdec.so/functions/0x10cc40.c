@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010c8a8。
 // rea decompile_all
 // name: AudioOGGres1_inverse
 // address: 0x10cc40

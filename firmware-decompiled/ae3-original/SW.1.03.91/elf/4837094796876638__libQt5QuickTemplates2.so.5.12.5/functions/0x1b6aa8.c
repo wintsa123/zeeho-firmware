@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPane::contentChildrenChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickPanePrivate::contentChildrenChange
 // address: 0x1b6aa8

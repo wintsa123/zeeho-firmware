@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 尺寸。
 // rea decompile_all
 // name: QSGDefaultLayer::setSize
 // address: 0x28e254

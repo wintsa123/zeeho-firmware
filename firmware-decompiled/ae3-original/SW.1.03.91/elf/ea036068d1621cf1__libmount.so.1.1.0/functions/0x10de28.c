@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010dd70。
 // rea decompile_all
 // name: mnt_cache_find_tag_value
 // address: 0x10de28

@@ -1,3 +1,4 @@
+// 功能：QQuickMenuPrivate：移除 Item。
 // rea decompile_all
 // name: QQuickMenuPrivate::removeItem
 // address: 0x1adc60

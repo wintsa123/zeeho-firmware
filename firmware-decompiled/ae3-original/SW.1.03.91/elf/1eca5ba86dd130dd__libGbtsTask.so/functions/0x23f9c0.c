@@ -1,3 +1,4 @@
+// 功能：将调用转交给 csrTmBlueCoreActivate，不传入参数。
 // rea decompile_all
 // name: csrTmBlueCoreActivate
 // address: 0x23f9c0

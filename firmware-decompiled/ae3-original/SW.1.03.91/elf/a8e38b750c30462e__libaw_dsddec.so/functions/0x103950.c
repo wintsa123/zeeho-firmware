@@ -1,3 +1,4 @@
+// 功能：读取 data_header。
 // rea decompile_all
 // name: read_data_header
 // address: 0x103950

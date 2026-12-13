@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：查询对象的删除器。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
 // address: 0x297018

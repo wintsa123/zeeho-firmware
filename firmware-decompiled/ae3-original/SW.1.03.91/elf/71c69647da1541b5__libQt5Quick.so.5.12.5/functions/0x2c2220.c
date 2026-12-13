@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：设置 Gradient。
 // rea decompile_all
 // name: QQuickRectangle::setGradient
 // address: 0x2c2220

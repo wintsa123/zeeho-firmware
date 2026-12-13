@@ -1,3 +1,4 @@
+// 功能：析构 _Rb_tree_impl 对象。
 // rea decompile_all
 // name: std::_Rb_tree<UpgradeFailedCode,std::pair<UpgradeFailedCode_const,std::__cxx11::string>,std::_Select1st<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::_Rb_tree_impl<std::less<UpgradeFailedCode>,true>::~_Rb_tree_impl
 // address: 0x250574

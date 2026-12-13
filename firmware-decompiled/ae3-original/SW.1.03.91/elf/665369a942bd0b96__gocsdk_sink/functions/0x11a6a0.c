@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 default_setting_get_leAdvPower。
 // rea decompile_all
 // name: <EXTERNAL>::default_setting_get_leAdvPower
 // address: 0x11a6a0

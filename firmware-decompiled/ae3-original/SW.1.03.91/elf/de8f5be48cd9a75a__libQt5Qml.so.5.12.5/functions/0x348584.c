@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlListModel::move。
 // rea decompile_all
 // name: FUN_00348584
 // address: 0x348584

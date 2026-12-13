@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bounds，不传入参数。
 // rea decompile_all
 // name: QBezier::bounds
 // address: 0x1e3dd0

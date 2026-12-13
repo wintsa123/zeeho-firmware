@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_second_calling，不传入参数。
 // rea decompile_all
 // name: ap_send_second_calling
 // address: 0x23f9b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、mutex::unlock 的调用。
 // rea decompile_all
 // name: std::unique_lock<std::mutex>::unlock
 // address: 0x429fc8

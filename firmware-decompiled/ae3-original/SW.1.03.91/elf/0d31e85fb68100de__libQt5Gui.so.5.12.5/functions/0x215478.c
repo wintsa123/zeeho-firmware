@@ -1,3 +1,4 @@
+// 功能：将调用转交给 surfaceType。
 // rea decompile_all
 // name: QOffscreenSurface::surfaceType
 // address: 0x215478

@@ -1,3 +1,4 @@
+// 功能：调用 GetNextChunk 并返回其结果。
 // rea decompile_all
 // name: GetNextChunk
 // address: 0x10e290

@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::password::PasswordRpcClientListener>::construct<mmi::password::PasswordRpcClientListener,mmi::password::PasswordManager*>
 // address: 0x14318c

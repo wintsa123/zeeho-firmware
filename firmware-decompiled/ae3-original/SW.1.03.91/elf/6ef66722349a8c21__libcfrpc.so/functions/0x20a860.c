@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::scheduler::stop。
 // rea decompile_all
 // name: asio::io_context::stop
 // address: 0x20a860

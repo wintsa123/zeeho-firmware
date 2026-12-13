@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_free、engine_unlocked_finish 的调用。
 // rea decompile_all
 // name: FUN_002b4a78
 // address: 0x2b4a78

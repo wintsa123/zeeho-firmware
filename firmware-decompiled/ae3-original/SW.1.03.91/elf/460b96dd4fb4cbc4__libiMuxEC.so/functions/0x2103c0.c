@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_MD_size 的调用。
 // rea decompile_all
 // name: n_ssl3_mac
 // address: 0x2103c0

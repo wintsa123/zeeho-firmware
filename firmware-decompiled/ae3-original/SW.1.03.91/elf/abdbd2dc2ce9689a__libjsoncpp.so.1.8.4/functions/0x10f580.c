@@ -1,3 +1,4 @@
+// 功能：Reader：读取 CStyleComment。
 // rea decompile_all
 // name: Json::Reader::readCStyleComment
 // address: 0x10f580

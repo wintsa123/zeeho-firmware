@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userType。
 // rea decompile_all
 // name: QVariant::userType
 // address: 0x18a510

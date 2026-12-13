@@ -1,3 +1,4 @@
+// 功能：调用 RSA_PSS_PARAMS_new 并返回其结果。
 // rea decompile_all
 // name: RSA_PSS_PARAMS_new
 // address: 0x190cd0

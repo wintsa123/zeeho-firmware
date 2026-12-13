@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_0048bc78 的操作。
 // rea decompile_all
 // name: actionSetGlobalResumeInterval
 // address: 0x438d84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::x1
 // address: 0x113830

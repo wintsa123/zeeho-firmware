@@ -1,3 +1,4 @@
+// 功能：将调用转交给 polish。
 // rea decompile_all
 // name: QQuickItem::polish
 // address: 0x20f350

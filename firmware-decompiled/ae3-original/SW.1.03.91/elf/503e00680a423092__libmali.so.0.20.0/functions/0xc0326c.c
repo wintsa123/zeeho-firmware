@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<unsigned_long,std::allocator<unsigned_long>>::emplace_back<unsigned_long>
 // address: 0xc0326c

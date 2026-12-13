@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_SignalCreateConnectRsp、SIGH_DuplicateSetResponse 的调用。
 // rea decompile_all
 // name: CID_FsmConnectRspPnd
 // address: 0x4e5218

@@ -1,3 +1,4 @@
+// 功能：调用 Avs2DecodeStream 并返回其结果。
 // rea decompile_all
 // name: Avs2DecodeStream
 // address: 0x101fc0

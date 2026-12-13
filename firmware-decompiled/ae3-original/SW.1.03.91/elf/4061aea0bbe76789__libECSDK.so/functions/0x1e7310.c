@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AEventItem_assign，不传入参数。
 // rea decompile_all
 // name: AEventItem_assign
 // address: 0x1e7310

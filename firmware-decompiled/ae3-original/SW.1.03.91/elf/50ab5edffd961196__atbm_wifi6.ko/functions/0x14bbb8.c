@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_csa_busy 的调用。
 // rea decompile_all
 // name: ieee80211_start_next_roc
 // address: 0x14bbb8

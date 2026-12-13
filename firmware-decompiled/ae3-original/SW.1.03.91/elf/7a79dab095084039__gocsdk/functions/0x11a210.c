@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_is_audio_connected_by_addr。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_is_audio_connected_by_addr
 // address: 0x11a210

@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：清除 FocusObject。
 // rea decompile_all
 // name: QQuickWindowPrivate::clearFocusObject
 // address: 0x2caa94

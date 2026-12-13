@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：判断是否为 ComponentComplete。
 // rea decompile_all
 // name: QQuickDesignerSupport::isComponentComplete
 // address: 0x3b33cc

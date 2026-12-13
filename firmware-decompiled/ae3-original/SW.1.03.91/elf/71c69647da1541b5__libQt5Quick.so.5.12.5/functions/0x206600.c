@@ -1,3 +1,4 @@
+// 功能：构造 QQuickGridMesh 对象。
 // rea decompile_all
 // name: QQuickGridMesh::QQuickGridMesh
 // address: 0x206600

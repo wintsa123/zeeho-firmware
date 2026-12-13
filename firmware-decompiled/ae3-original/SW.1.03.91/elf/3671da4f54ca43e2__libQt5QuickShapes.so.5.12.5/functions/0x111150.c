@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 StrokeStyle。
 // rea decompile_all
 // name: QQuickShapePath::setStrokeStyle
 // address: 0x111150

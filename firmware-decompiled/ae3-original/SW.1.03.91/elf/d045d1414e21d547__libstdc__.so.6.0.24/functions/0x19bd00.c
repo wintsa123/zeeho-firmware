@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_void_ 并返回其结果。
 // rea decompile_all
 // name: std::ios::operator.cast.to.void*
 // address: 0x19bd00

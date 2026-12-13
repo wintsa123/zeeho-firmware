@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<int(SdkCoreEvent&),int(*)(SdkCoreEvent&)>::_M_invoke
 // address: 0x238480

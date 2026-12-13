@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：读取 Env。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::getEnv
 // address: 0x2b2be0

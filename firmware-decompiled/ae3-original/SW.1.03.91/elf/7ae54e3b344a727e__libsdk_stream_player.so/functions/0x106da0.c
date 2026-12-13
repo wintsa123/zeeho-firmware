@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finish。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::finish
 // address: 0x106da0

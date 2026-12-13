@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 info_aframe。
 // rea decompile_all
 // name: <EXTERNAL>::info_aframe
 // address: 0x11d920

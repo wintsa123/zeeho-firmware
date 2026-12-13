@@ -1,3 +1,4 @@
+// 功能：构造 IUpgradeComponent 对象。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::IUpgradeComponent
 // address: 0x29cb50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 av2HandleAvAppPrim，不传入参数。
 // rea decompile_all
 // name: av2HandleAvAppPrim
 // address: 0x23fbd0

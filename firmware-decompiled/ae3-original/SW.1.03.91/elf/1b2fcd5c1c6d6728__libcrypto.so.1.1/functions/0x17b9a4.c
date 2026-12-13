@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_free 的调用。
 // rea decompile_all
 // name: ASN1_d2i_bio
 // address: 0x17b9a4

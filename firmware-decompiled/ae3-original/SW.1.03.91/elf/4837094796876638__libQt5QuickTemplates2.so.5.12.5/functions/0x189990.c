@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Padding。
 // rea decompile_all
 // name: QQuickControl::setPadding
 // address: 0x189990

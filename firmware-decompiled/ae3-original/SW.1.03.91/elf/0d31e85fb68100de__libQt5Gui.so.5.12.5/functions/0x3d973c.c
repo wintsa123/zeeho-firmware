@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QDoubleValidator::metaObject
 // address: 0x3d973c

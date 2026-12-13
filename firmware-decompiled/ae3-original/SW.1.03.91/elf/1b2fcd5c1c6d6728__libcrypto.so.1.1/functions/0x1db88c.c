@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 EC_POINT_set_Jprojective_coordinates_GFp。
 // rea decompile_all
 // name: FUN_001db88c
 // address: 0x1db88c

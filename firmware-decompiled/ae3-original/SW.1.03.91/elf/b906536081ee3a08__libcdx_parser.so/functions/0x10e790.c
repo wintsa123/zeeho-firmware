@@ -1,3 +1,4 @@
+// 功能：调用 VobCheckPsPts 并返回其结果。
 // rea decompile_all
 // name: VobCheckPsPts
 // address: 0x10e790

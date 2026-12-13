@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 local_18 - iVar12 & 7 分派处理分支。
 // rea decompile_all
 // name: FUN_002ea780
 // address: 0x2ea780

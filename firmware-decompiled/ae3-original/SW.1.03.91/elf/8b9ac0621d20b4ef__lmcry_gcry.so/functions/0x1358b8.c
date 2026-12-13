@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glblGetWorkDirRaw、calloc 的调用。
 // rea decompile_all
 // name: qqueueConstruct
 // address: 0x1358b8

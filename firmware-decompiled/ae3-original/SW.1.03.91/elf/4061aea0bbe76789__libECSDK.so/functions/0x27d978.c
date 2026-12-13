@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffefff8。
 // rea decompile_all
 // name: mDNSPlatformTLSSetupCerts
 // address: 0x27d978

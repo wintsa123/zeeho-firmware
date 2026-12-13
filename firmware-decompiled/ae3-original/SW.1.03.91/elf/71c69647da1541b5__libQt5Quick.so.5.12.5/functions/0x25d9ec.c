@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0025d9ec
 // address: 0x25d9ec

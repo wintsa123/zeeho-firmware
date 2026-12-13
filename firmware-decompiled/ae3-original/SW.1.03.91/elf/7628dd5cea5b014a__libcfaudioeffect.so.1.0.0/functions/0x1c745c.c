@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“service stop.”。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::stop
 // address: 0x1c745c

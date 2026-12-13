@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_yank_nth_arg 的调用。
 // rea decompile_all
 // name: rl_vi_yank_arg
 // address: 0x1191b4

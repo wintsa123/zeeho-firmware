@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__atomic_futex_unsigned_base::_M_futex_wait_until 的调用。
 // rea decompile_all
 // name: std::__atomic_futex_unsigned<2147483648u>::_M_load_and_test_until
 // address: 0x17e89c

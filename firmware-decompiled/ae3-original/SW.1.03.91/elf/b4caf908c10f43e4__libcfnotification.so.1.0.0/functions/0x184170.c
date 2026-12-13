@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::notification::NotificationInfo,mmi::notification::NotificationInfo_const&>
 // address: 0x184170

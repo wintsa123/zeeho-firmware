@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvStreamDataInd 消息。
 // rea decompile_all
 // name: CsrBtAvStreamDataIndSer
 // address: 0x4248b4

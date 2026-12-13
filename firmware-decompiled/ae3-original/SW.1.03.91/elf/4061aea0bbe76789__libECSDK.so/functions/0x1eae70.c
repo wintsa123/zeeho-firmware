@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PutResourceRecordTTLWithLimit，不传入参数。
 // rea decompile_all
 // name: PutResourceRecordTTLWithLimit
 // address: 0x1eae70

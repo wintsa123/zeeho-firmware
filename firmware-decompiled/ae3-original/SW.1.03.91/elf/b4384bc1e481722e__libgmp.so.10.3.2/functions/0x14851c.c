@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init_set 的调用。
 // rea decompile_all
 // name: FUN_0014851c
 // address: 0x14851c

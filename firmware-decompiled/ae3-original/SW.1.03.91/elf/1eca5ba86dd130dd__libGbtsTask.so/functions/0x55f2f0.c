@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_supper_callback。
 // rea decompile_all
 // name: gatt_send_mtu_to_ap
 // address: 0x55f2f0

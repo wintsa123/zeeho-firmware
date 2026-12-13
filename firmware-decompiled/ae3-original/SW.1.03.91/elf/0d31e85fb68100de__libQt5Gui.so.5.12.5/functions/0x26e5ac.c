@@ -1,3 +1,4 @@
+// 功能：QFontCache：处理定时器事件。
 // rea decompile_all
 // name: QFontCache::timerEvent
 // address: 0x26e5ac

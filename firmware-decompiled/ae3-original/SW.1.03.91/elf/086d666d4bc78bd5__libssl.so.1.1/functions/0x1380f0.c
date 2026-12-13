@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00137958 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_use_certificate_chain_file
 // address: 0x1380f0

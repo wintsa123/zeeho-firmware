@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_FsmRun，不传入参数。
 // rea decompile_all
 // name: CID_FsmRun
 // address: 0x245a90

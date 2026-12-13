@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::simplified_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::simplified_helper
 // address: 0x104e30

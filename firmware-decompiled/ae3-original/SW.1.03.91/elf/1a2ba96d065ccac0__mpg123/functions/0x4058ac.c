@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_rates、mpg123_format_none 的调用。
 // rea decompile_all
 // name: FUN_004058ac
 // address: 0x4058ac

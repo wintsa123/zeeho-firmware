@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_mime_data，不传入参数。
 // rea decompile_all
 // name: curl_mime_data
 // address: 0x109b50

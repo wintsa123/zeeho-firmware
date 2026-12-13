@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_chacha_core、nettle_memxor3 的调用。
 // rea decompile_all
 // name: nettle_chacha_crypt
 // address: 0x10fb10

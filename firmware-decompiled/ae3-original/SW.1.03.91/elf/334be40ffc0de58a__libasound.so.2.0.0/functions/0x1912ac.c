@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_info、snd_pcm_info_get_card 的调用。
 // rea decompile_all
 // name: FUN_001912ac
 // address: 0x1912ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_GROUP_clear_free。
 // rea decompile_all
 // name: EC_GROUP_clear_free
 // address: 0x192840

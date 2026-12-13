@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::QStringList_contains、QFileInfo::QFileInfo 的调用。
 // rea decompile_all
 // name: FUN_0025706c
 // address: 0x25706c

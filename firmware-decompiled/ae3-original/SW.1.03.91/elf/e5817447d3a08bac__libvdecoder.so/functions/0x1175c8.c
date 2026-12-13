@@ -1,3 +1,4 @@
+// 功能：检查 CurStreamDataAddr。
 // rea decompile_all
 // name: checkCurStreamDataAddr
 // address: 0x1175c8

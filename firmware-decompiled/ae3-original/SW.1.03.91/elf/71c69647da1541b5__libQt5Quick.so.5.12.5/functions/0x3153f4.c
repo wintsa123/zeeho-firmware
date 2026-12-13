@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEditPrivate::resetInputMethod 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::clear
 // address: 0x3153f4

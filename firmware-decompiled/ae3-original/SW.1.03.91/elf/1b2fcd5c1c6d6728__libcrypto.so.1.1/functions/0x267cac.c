@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、d2i_X509_AUX 的调用。
 // rea decompile_all
 // name: FUN_00267cac
 // address: 0x267cac

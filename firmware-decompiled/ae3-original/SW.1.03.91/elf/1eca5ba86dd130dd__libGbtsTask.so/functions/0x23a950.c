@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_timer_expired，不传入参数。
 // rea decompile_all
 // name: rfc_timer_expired
 // address: 0x23a950

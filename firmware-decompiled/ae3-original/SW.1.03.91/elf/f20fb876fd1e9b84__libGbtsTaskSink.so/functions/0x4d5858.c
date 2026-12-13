@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、sm_free 的调用。
 // rea decompile_all
 // name: dm_acl_client_deinit_sm
 // address: 0x4d5858

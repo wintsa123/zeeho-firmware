@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_url_is_supported、gnutls_load_file 的调用。
 // rea decompile_all
 // name: gnutls_pcert_list_import_x509_file
 // address: 0x167334

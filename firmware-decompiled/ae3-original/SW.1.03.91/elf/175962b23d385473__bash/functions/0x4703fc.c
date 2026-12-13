@@ -1,3 +1,4 @@
+// 功能：解析 symbolic_mode。
 // rea decompile_all
 // name: parse_symbolic_mode
 // address: 0x4703fc

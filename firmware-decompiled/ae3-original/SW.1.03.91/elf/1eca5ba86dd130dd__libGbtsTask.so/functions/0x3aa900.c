@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cancelAtResponseTimer、CsrBtHfSendHfServiceConnectInd 的调用。
 // rea decompile_all
 // name: CsrBtHfOkHandler
 // address: 0x3aa900

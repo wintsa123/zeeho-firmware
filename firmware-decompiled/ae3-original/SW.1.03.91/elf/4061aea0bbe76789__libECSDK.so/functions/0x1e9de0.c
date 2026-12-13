@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_call_callbacks，不传入参数。
 // rea decompile_all
 // name: std::ios_base::_M_call_callbacks
 // address: 0x1e9de0

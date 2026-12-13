@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 touchPointById、QTouchEvent::TouchPoint::state 的调用。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::syntheticMouseEvent
 // address: 0x2a9af4

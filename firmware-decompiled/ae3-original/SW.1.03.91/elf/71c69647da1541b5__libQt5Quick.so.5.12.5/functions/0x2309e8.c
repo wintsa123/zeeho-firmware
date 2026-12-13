@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTransitionManager::cancel。
 // rea decompile_all
 // name: QQuickState::cancel
 // address: 0x2309e8

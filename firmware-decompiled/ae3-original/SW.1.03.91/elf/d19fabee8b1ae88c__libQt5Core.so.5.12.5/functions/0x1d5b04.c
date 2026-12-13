@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Data::isShort、isValid 的调用。
 // rea decompile_all
 // name: QDateTime::toMSecsSinceEpoch
 // address: 0x1d5b04

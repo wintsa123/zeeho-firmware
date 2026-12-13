@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsCStrAppendInt，不传入参数。
 // rea decompile_all
 // name: rsCStrAppendInt
 // address: 0x1144c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_get_digestbyname。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_get_digestbyname
 // address: 0x41aaa0

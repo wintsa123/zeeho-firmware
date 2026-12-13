@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::FileUtil::clearDirectory。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::FileUtil::clearDirectory
 // address: 0x1b5af0

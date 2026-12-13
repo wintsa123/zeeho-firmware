@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Set_Form_Page，不传入参数。
 // rea decompile_all
 // name: _nc_Set_Form_Page
 // address: 0x103590

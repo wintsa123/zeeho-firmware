@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSA_verify、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00446770
 // address: 0x446770

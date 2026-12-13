@@ -1,3 +1,4 @@
+// 功能：QSGPlainTexture：设置 TextureId。
 // rea decompile_all
 // name: QSGPlainTexture::setTextureId
 // address: 0x271a6c

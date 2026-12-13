@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 DefaultSuffix。
 // rea decompile_all
 // name: QFileDialogOptions::setDefaultSuffix
 // address: 0x229ec0

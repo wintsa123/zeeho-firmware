@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sm_find_by_cid
 // address: 0x4d5534

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QIntValidator::validate。
 // rea decompile_all
 // name: FUN_00380d8c
 // address: 0x380d8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 == 5。
 // rea decompile_all
 // name: BN_consttime_swap
 // address: 0x2291e8

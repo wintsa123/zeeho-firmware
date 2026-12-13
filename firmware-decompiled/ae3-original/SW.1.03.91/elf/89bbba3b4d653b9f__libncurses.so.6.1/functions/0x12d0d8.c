@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyok_sp。
 // rea decompile_all
 // name: keyok
 // address: 0x12d0d8

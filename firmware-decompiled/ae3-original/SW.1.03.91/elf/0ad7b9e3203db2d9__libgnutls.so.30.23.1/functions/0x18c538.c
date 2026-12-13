@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crq_get_extension_data2、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crq_get_extension_data
 // address: 0x18c538

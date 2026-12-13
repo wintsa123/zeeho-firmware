@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connectSocket。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::connectSocket
 // address: 0x18ade0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、MsgGetProp 的调用。
 // rea decompile_all
 // name: tplToString
 // address: 0x43d1a4

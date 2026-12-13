@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_read_node_value。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_read_node_value
 // address: 0x130020

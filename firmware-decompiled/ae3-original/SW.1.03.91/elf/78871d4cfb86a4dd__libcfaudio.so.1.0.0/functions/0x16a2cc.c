@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：打开 Mixer。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::openMixer
 // address: 0x16a2cc

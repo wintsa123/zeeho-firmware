@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_aoa_device。
 // rea decompile_all
 // name: is_aoa_device
 // address: 0x1eeaf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineForTextPosition。
 // rea decompile_all
 // name: QTextLayout::lineForTextPosition
 // address: 0x1df2a0

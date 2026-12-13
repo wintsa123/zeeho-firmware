@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_get0_seed 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_get0_seed
 // address: 0x1938c0

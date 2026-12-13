@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_mask_reset 的调用。
 // rea decompile_all
 // name: mask_reset_range
 // address: 0x1077a8

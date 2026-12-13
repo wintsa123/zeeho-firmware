@@ -1,3 +1,4 @@
+// 功能：QRasterPlatformPixmap：创建 CompatiblePlatformPixmap。
 // rea decompile_all
 // name: QRasterPlatformPixmap::createCompatiblePlatformPixmap
 // address: 0x256560

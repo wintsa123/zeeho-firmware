@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderGraphLoader::prototypes。
 // rea decompile_all
 // name: FUN_0038ecb0
 // address: 0x38ecb0

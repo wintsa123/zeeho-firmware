@@ -1,3 +1,4 @@
+// 功能：hash：执行函数调用运算。
 // rea decompile_all
 // name: std::tr1::hash<std::wstring>::operator()
 // address: 0x1a0c78

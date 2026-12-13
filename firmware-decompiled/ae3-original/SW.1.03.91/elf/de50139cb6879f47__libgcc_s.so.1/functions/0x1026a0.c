@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __floatditf，不传入参数。
 // rea decompile_all
 // name: __floatditf
 // address: 0x1026a0

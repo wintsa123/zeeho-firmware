@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx1998::_List_node_base::hook
 // address: 0x1b4f14

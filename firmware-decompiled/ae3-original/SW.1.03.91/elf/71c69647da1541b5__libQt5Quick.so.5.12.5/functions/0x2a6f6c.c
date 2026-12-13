@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickEventPoint::estimatedVelocity。
 // rea decompile_all
 // name: FUN_002a6f6c
 // address: 0x2a6f6c

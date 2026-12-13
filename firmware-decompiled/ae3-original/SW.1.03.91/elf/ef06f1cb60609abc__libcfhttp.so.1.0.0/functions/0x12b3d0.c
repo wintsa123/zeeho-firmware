@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string、weak_ptr 的调用。
 // rea decompile_all
 // name: FUN_0012b3d0
 // address: 0x12b3d0

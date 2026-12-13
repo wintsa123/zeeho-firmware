@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompSetEos 并返回其结果。
 // rea decompile_all
 // name: BaseCompSetEos
 // address: 0x1078e0

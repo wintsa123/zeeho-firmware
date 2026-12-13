@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_setting_length。
 // rea decompile_all
 // name: libconfig::Setting::getLength
 // address: 0x10db6c

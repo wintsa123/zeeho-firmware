@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickSinglePointHandler::qt_metacall 的调用。
 // rea decompile_all
 // name: FUN_003bea48
 // address: 0x3bea48

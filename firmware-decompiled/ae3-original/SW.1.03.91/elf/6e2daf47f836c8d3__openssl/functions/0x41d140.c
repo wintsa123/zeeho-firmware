@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NCONF_get_string。
 // rea decompile_all
 // name: <EXTERNAL>::NCONF_get_string
 // address: 0x41d140

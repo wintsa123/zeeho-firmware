@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::endsWith。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::endsWith
 // address: 0x210470

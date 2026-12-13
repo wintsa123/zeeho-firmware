@@ -1,3 +1,4 @@
+// 功能：imuxTcp：发送 tcp。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::send_tcp
 // address: 0x191c30

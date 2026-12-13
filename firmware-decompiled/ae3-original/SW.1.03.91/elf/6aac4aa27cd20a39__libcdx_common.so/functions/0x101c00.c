@@ -1,3 +1,4 @@
+// 功能：调用 IniParserGetBoolean 并返回其结果。
 // rea decompile_all
 // name: IniParserGetBoolean
 // address: 0x101c00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TYPE_new、ASN1_OBJECT_free 的调用。
 // rea decompile_all
 // name: X509_ALGOR_set0
 // address: 0x24d318

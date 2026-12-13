@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPauseAnimationJob::setDuration。
 // rea decompile_all
 // name: <EXTERNAL>::QPauseAnimationJob::setDuration
 // address: 0x208290

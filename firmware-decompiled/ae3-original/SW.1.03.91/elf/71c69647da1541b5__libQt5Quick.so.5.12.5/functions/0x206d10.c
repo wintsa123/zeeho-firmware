@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rows。
 // rea decompile_all
 // name: QQuickTableView::rows
 // address: 0x206d10

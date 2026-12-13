@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtLeBrowserAppUuid16ToUuid128，不传入参数。
 // rea decompile_all
 // name: CsrBtLeBrowserAppUuid16ToUuid128
 // address: 0x2426a0

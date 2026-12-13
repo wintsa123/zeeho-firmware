@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：检查 ReceiverThread。
 // rea decompile_all
 // name: QCoreApplicationPrivate::checkReceiverThread
 // address: 0x2c8558

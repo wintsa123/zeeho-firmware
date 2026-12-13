@@ -1,3 +1,4 @@
+// 功能：调用 SubInternalNextSubItemInfo 并返回其结果。
 // rea decompile_all
 // name: SubInternalNextSubItemInfo
 // address: 0x1038c0

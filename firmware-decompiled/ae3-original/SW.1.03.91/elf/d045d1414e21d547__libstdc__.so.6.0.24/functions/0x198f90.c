@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::close
 // address: 0x198f90

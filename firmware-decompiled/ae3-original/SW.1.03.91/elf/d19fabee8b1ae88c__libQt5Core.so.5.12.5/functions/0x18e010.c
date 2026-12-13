@@ -1,3 +1,4 @@
+// 功能：析构 QTextDecoder 对象。
 // rea decompile_all
 // name: QTextDecoder::~QTextDecoder
 // address: 0x18e010

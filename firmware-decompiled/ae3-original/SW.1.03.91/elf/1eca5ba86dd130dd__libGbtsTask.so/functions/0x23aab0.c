@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_get_reg_server_chan，不传入参数。
 // rea decompile_all
 // name: rfc_get_reg_server_chan
 // address: 0x23aab0

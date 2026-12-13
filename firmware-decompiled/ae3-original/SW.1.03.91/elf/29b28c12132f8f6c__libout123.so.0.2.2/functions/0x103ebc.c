@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fclose、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00103ebc
 // address: 0x103ebc

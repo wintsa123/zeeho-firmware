@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_pgp_put_uint32，不传入参数。
 // rea decompile_all
 // name: nettle_pgp_put_uint32
 // address: 0x107730

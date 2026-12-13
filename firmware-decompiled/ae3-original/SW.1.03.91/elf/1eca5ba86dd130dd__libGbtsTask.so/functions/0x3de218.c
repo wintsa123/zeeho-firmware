@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSearchValidateNormalResult。
 // rea decompile_all
 // name: CsrBtSdSearchSendAllResultsToInst
 // address: 0x3de218

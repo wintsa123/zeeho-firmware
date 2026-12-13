@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: QQmlPropertyMap::value
 // address: 0x1afbd0

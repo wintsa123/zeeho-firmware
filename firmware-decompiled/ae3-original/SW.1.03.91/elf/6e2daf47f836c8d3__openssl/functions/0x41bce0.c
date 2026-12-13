@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_to_ASN1_INTEGER。
 // rea decompile_all
 // name: <EXTERNAL>::BN_to_ASN1_INTEGER
 // address: 0x41bce0

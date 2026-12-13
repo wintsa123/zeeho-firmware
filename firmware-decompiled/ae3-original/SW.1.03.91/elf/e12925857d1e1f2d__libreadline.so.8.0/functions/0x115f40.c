@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_extend_line_buffer，不传入参数。
 // rea decompile_all
 // name: rl_extend_line_buffer
 // address: 0x115f40

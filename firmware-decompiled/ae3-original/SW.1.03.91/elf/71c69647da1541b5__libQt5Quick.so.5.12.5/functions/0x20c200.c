@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorChanged。
 // rea decompile_all
 // name: QQuickText::colorChanged
 // address: 0x20c200

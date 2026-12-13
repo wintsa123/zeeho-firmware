@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 Geometries。
 // rea decompile_all
 // name: QGridLayoutEngine::setGeometries
 // address: 0x384ddc

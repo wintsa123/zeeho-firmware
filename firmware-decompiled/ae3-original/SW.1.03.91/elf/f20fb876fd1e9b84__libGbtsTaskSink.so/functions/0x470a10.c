@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDisconnectInd 消息。
 // rea decompile_all
 // name: CsrBtGattDisconnectIndSer
 // address: 0x470a10

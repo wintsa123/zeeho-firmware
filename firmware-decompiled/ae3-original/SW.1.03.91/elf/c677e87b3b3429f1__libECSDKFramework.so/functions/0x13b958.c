@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayBuffer：添加 CacheFrameCount。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::addCacheFrameCount
 // address: 0x13b958

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImagePrivate::QQuickImagePrivate。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImagePrivate::QQuickImagePrivate
 // address: 0x109870

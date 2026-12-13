@@ -1,3 +1,4 @@
+// 功能：调用 OCSP_sendreq_new 并返回其结果。
 // rea decompile_all
 // name: OCSP_sendreq_new
 // address: 0x195ab0

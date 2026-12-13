@@ -1,3 +1,4 @@
+// 功能：QResource：判断是否为 Valid。
 // rea decompile_all
 // name: QResource::isValid
 // address: 0x267a28

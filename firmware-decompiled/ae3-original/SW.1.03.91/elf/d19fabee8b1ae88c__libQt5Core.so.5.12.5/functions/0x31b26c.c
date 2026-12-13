@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::digitValue、QLocale::negativeSign 的调用。
 // rea decompile_all
 // name: FUN_0031b26c
 // address: 0x31b26c

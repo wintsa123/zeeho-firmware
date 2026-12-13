@@ -1,3 +1,4 @@
+// 功能：将调用转交给 miterLimit。
 // rea decompile_all
 // name: QQuickShapePath::miterLimit
 // address: 0x111110

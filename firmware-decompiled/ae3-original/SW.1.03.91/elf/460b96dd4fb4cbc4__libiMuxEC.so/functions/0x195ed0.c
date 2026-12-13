@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbmuxd_recv，不传入参数。
 // rea decompile_all
 // name: usbmuxd_recv
 // address: 0x195ed0

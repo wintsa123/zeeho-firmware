@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 getgrgid_r。
 // rea decompile_all
 // name: FUN_001f94b8
 // address: 0x1f94b8

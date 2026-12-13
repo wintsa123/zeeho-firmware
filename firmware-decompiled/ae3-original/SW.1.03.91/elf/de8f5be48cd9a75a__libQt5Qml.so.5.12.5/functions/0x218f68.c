@@ -1,3 +1,4 @@
+// 功能：IdentifierTable：添加 Entry。
 // rea decompile_all
 // name: QV4::IdentifierTable::addEntry
 // address: 0x218f68

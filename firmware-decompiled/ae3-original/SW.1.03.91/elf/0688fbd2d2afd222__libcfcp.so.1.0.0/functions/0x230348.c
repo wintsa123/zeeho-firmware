@@ -1,3 +1,4 @@
+// 功能：CpUartHandler：判断是否为 DeviceOpened。
 // rea decompile_all
 // name: mmi::cp::CpUartHandler::isDeviceOpened
 // address: 0x230348

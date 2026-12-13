@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf。
 // rea decompile_all
 // name: osup_get_number_of_cpu_cores
 // address: 0x539000

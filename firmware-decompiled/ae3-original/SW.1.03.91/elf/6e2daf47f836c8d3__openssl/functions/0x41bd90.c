@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSSL_STORE_INFO_get0_PKEY。
 // rea decompile_all
 // name: <EXTERNAL>::OSSL_STORE_INFO_get0_PKEY
 // address: 0x41bd90

@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_ctrl 并返回其结果。
 // rea decompile_all
 // name: PKCS7_ctrl
 // address: 0x196430

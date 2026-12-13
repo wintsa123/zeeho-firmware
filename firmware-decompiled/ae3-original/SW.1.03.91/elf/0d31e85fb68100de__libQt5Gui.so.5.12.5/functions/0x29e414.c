@@ -1,3 +1,4 @@
+// 功能：析构 QTextBlockGroup 对象。
 // rea decompile_all
 // name: QTextBlockGroup::~QTextBlockGroup
 // address: 0x29e414

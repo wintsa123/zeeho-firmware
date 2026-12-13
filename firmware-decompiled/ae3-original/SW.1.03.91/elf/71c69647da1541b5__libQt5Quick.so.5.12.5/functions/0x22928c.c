@@ -1,3 +1,4 @@
+// 功能：QQuickAnimationGroup：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickAnimationGroup::qt_metacast
 // address: 0x22928c

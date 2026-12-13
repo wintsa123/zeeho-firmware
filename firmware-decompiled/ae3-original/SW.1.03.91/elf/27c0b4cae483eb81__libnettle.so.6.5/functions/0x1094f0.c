@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_des_fix_parity，不传入参数。
 // rea decompile_all
 // name: nettle_des_fix_parity
 // address: 0x1094f0

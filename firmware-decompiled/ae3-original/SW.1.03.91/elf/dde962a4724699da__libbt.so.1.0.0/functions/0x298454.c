@@ -1,3 +1,4 @@
+// 功能：析构 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::bt::ConnectionState>::~CFSharedState
 // address: 0x298454

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error、png_benign_error 的调用。
 // rea decompile_all
 // name: FUN_00108104
 // address: 0x108104

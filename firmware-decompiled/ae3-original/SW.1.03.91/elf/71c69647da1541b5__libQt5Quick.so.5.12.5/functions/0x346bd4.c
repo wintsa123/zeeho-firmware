@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl 的调用。
 // rea decompile_all
 // name: QQuickItemGrabResult::url
 // address: 0x346bd4

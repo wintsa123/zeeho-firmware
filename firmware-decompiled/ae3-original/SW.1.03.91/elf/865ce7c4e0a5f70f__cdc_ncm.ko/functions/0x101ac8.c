@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__netdev_alloc_skb 的调用。
 // rea decompile_all
 // name: cdc_ncm_rx_fixup
 // address: 0x101ac8

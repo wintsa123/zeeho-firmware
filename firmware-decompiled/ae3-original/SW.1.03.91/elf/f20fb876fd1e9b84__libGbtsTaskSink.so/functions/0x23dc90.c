@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexImgHandleHeaderIndex，不传入参数。
 // rea decompile_all
 // name: CsrBtObexImgHandleHeaderIndex
 // address: 0x23dc90

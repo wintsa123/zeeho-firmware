@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、BIO_sock_non_fatal_error 的调用。
 // rea decompile_all
 // name: BIO_sock_should_retry
 // address: 0x239ac0

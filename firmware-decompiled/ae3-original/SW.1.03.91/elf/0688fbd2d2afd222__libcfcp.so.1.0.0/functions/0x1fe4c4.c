@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<cfcp_adv_channel_t_const,std::pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>>>>::_M_v
 // address: 0x1fe4c4

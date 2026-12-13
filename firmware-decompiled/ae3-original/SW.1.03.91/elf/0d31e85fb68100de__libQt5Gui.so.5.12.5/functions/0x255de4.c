@@ -1,3 +1,4 @@
+// 功能：QPlatformPixmap：设置 DetachNumber。
 // rea decompile_all
 // name: QPlatformPixmap::setDetachNumber
 // address: 0x255de4

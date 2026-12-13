@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar2 & 0xffffffff。
 // rea decompile_all
 // name: QString::toUcs4_helper
 // address: 0x1f9d48

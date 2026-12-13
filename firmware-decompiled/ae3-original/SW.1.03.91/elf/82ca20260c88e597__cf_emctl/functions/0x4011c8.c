@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、向文件流写入数据的操作。
 // rea decompile_all
 // name: FUN_004011c8
 // address: 0x4011c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toInteger、QV4::Object::speciesConstructor 的调用。
 // rea decompile_all
 // name: FUN_0025ce78
 // address: 0x25ce78

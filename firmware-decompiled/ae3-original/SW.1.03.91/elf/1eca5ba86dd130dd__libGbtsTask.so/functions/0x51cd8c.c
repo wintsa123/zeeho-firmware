@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalDirFindFirstCfm 消息。
 // rea decompile_all
 // name: CsrFsalDirFindFirstCfmSer
 // address: 0x51cd8c

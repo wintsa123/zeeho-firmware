@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、getpid 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_server_create
 // address: 0x18cb68

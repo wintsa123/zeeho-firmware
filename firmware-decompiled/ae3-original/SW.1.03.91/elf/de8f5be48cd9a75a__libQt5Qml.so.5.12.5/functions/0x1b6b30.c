@@ -1,3 +1,4 @@
+// 功能：将调用转交给 originalClone。
 // rea decompile_all
 // name: QQmlPropertyCache::originalClone
 // address: 0x1b6b30

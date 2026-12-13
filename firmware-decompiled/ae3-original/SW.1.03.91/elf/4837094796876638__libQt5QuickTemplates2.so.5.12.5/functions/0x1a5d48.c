@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x220) 的值。
 // rea decompile_all
 // name: QQuickDialogButtonBox::delegate
 // address: 0x1a5d48

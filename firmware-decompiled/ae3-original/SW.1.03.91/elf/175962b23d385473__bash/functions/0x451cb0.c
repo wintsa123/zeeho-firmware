@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dequote_escapes 的调用。
 // rea decompile_all
 // name: array_dequote_escapes
 // address: 0x451cb0

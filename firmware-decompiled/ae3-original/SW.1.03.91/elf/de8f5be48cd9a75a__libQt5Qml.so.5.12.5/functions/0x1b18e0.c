@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：注销 InternalCompositeType。
 // rea decompile_all
 // name: QQmlEnginePrivate::unregisterInternalCompositeType
 // address: 0x1b18e0

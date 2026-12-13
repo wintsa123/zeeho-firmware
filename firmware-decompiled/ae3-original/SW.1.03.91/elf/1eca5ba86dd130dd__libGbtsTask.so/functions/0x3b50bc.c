@@ -1,3 +1,4 @@
+// 功能：启动 AtFeatureSearch。
 // rea decompile_all
 // name: startAtFeatureSearch
 // address: 0x3b50bc

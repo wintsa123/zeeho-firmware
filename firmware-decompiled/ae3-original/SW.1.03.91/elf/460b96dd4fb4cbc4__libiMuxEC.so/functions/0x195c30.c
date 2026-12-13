@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::istream::putback。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::putback
 // address: 0x195c30

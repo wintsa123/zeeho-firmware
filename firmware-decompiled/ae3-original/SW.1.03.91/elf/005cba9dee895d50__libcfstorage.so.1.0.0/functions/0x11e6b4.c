@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 Int64。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getInt64
 // address: 0x11e6b4

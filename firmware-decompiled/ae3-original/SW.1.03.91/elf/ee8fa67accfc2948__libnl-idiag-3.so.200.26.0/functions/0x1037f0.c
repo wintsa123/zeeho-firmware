@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idiagnl_vegasinfo_set_rttcnt，不传入参数。
 // rea decompile_all
 // name: idiagnl_vegasinfo_set_rttcnt
 // address: 0x1037f0

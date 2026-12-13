@@ -1,3 +1,4 @@
+// 功能：检查 match。
 // rea decompile_all
 // name: check_match
 // address: 0x1082f8

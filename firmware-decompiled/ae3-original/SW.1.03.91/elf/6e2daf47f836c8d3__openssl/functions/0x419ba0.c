@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_TIME_free。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_TIME_free
 // address: 0x419ba0

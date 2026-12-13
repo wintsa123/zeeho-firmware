@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 closestPauseAnimationTimeToFinish、QUnifiedTimer::pauseAnimationTimer 的调用。
 // rea decompile_all
 // name: QQmlAnimationTimer::restartAnimationTimer
 // address: 0x32f2b8

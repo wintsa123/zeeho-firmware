@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::QPen、QBrush::QBrush 的调用。
 // rea decompile_all
 // name: FUN_003382c0
 // address: 0x3382c0

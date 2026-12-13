@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 BottomPadding。
 // rea decompile_all
 // name: QQuickTextInput::resetBottomPadding
 // address: 0x20d700

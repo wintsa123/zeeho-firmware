@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::isLetterOrNumber_helper 的调用。
 // rea decompile_all
 // name: FUN_0030b6e8
 // address: 0x30b6e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QSocketNotifier::setEnabled 的调用。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::markPendingSocketNotifiers
 // address: 0x2fcb94

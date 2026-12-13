@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 5。
 // rea decompile_all
 // name: dm_acl_client_locks
 // address: 0x4cd788

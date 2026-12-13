@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_sync_reset 的调用。
 // rea decompile_all
 // name: AudioOGG_sync_destroy
 // address: 0x110280

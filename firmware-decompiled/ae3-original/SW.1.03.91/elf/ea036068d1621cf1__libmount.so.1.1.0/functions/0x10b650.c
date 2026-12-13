@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_unref_table，不传入参数。
 // rea decompile_all
 // name: mnt_unref_table
 // address: 0x10b650

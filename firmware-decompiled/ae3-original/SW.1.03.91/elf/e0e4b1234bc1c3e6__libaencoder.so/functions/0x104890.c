@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCCalcAvgEnrg，不传入参数。
 // rea decompile_all
 // name: AudioAACENCCalcAvgEnrg
 // address: 0x104890

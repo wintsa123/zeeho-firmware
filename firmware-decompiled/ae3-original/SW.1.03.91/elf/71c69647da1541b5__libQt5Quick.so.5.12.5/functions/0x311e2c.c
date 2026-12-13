@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 textMarginChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::textMarginChanged
 // address: 0x311e2c

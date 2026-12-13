@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：设置 CurrentTime。
 // rea decompile_all
 // name: QQuickAnimatedNode::setCurrentTime
 // address: 0x119920

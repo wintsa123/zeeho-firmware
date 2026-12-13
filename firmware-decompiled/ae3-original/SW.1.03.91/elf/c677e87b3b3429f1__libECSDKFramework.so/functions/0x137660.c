@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 LicenseAuthSuccess。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleLicenseAuthSuccess
 // address: 0x137660

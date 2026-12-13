@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspEvent、syscall 的调用。
 // rea decompile_all
 // name: CsrAbcspMsgSend
 // address: 0x1ae500

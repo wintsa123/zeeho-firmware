@@ -1,3 +1,4 @@
+// 功能：BaseServiceRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::utils::BaseServiceRequestHandler::handleRequest
 // address: 0x13ea60

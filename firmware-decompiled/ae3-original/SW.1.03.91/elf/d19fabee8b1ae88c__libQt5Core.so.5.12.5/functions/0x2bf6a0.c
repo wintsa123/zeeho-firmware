@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPluginLoader::staticPlugins、QStaticPlugin::metaData 的调用。
 // rea decompile_all
 // name: QFactoryLoader::metaData
 // address: 0x2bf6a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_invm。
 // rea decompile_all
 // name: FUN_001627e4
 // address: 0x1627e4

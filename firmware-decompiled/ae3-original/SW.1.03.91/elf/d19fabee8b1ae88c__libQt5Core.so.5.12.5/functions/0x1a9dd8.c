@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_error_string、QString::toLocal8Bit_helper 的调用。
 // rea decompile_all
 // name: FUN_001a9dd8
 // address: 0x1a9dd8

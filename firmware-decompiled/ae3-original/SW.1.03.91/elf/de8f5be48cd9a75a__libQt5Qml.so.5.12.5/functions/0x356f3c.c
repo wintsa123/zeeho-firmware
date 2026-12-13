@@ -1,3 +1,4 @@
+// 功能：发出 QQmlTimer 的 runningChanged 信号。
 // rea decompile_all
 // name: QQmlTimer::runningChanged
 // address: 0x356f3c

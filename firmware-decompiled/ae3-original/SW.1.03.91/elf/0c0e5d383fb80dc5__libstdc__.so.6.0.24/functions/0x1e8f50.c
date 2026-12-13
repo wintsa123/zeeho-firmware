@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_extract_via_format 的调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::get
 // address: 0x1e8f50

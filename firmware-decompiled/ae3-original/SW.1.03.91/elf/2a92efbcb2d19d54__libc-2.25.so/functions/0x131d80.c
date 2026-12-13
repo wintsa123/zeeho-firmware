@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0024703c。
 // rea decompile_all
 // name: __libc_current_sigrtmin
 // address: 0x131d80

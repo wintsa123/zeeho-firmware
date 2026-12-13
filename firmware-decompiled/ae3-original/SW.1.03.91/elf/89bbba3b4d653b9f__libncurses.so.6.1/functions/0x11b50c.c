@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_mvcur_sp。
 // rea decompile_all
 // name: _nc_mvcur
 // address: 0x11b50c

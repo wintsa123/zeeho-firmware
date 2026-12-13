@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderScene。
 // rea decompile_all
 // name: QSGRenderer::renderScene
 // address: 0x20ef20

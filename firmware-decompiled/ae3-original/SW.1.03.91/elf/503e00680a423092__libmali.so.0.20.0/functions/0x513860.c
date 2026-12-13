@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00513860
 // address: 0x513860

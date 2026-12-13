@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgStatusIndicatorSetReq 消息。
 // rea decompile_all
 // name: CsrBtHfgStatusIndicatorSetReqSer
 // address: 0x474d50

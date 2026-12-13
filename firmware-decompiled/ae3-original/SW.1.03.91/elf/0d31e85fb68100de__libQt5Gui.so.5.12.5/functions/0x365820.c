@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLineF::intersect、QLineF::angleTo 的调用。
 // rea decompile_all
 // name: QStroker::joinPoints
 // address: 0x365820

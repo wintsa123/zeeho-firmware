@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FifoRelease。
 // rea decompile_all
 // name: FifoRelease
 // address: 0x104430

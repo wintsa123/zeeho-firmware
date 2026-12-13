@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xec) 的值。
 // rea decompile_all
 // name: QFileDevice::error
 // address: 0x25a7f8

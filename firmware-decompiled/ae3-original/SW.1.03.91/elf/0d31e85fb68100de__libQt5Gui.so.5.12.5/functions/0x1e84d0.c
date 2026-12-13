@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLDebugMessage 对象。
 // rea decompile_all
 // name: QOpenGLDebugMessage::~QOpenGLDebugMessage
 // address: 0x1e84d0

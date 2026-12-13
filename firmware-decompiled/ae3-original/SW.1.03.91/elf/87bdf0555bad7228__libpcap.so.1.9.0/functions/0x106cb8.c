@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uname、strtol 的调用。
 // rea decompile_all
 // name: FUN_00106cb8
 // address: 0x106cb8

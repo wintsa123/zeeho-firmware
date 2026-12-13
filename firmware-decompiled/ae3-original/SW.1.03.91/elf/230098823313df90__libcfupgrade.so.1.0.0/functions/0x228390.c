@@ -1,3 +1,4 @@
+// 功能：返回 unique_ptr 持有的指针。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::ADDMUpgrade,std::default_delete<mmi::upgrade::ADDMUpgrade>>::get
 // address: 0x228390

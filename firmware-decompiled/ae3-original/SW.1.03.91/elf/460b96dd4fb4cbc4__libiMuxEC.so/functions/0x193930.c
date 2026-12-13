@@ -1,3 +1,4 @@
+// 功能：将调用转交给 np_client_new，不传入参数。
 // rea decompile_all
 // name: np_client_new
 // address: 0x193930

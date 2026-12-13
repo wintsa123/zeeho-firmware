@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFrameBuf。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getFrameBuf
 // address: 0x1ee170

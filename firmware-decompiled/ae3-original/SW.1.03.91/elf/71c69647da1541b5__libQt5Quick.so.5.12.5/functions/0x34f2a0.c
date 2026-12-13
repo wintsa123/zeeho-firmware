@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 displayMarginBeginningChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::displayMarginBeginningChanged
 // address: 0x34f2a0

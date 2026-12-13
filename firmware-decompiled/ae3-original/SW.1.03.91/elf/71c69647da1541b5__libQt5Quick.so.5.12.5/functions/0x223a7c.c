@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPauseAnimation 的 durationChanged 信号。
 // rea decompile_all
 // name: QQuickPauseAnimation::durationChanged
 // address: 0x223a7c

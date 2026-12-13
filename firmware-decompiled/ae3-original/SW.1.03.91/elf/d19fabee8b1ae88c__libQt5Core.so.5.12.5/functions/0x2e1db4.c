@@ -1,3 +1,4 @@
+// 功能：析构 QMetaCallEvent 对象。
 // rea decompile_all
 // name: QMetaCallEvent::~QMetaCallEvent
 // address: 0x2e1db4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_der_decoding。
 // rea decompile_all
 // name: asn1_der_decoding_element
 // address: 0x1073dc

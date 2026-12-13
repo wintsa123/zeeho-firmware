@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::theme::FileInfo>>::deallocate
 // address: 0x14a570

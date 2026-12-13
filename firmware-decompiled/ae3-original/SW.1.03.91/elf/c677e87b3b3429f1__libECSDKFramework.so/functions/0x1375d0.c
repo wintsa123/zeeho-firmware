@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 DisableSystemAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::handleDisableSystemAudio
 // address: 0x1375d0

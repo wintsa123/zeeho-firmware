@@ -1,3 +1,4 @@
+// 功能：读取 DomainName。
 // rea decompile_all
 // name: getDomainName
 // address: 0x28e738

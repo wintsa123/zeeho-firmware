@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_acl_get_cod_by_bd_addr 的调用。
 // rea decompile_all
 // name: dm_sm_hci_user_passkey_notification
 // address: 0x4ced2c

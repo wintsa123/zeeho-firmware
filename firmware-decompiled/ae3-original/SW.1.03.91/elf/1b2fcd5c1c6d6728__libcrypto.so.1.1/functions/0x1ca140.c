@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_d2i 的调用。
 // rea decompile_all
 // name: d2i_DSA_SIG
 // address: 0x1ca140

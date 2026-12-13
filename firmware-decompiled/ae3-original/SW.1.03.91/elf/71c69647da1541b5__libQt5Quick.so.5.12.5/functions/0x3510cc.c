@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：移除 DisplacedTransition。
 // rea decompile_all
 // name: QQuickItemView::removeDisplacedTransition
 // address: 0x3510cc

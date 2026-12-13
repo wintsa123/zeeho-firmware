@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0016e7cc，不传入参数。
 // rea decompile_all
 // name: snd_pcm_route_determine_ttable
 // address: 0x16ed3c

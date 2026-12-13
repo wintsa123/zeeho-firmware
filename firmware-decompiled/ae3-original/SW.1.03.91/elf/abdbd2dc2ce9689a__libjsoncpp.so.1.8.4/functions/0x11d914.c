@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、ABS 的调用。
 // rea decompile_all
 // name: FUN_0011d914
 // address: 0x11d914

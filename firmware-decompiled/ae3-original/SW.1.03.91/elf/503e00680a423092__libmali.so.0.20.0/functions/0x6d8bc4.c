@@ -1,3 +1,4 @@
+// 功能：返回表达式 &UNK_01261300 + (ulong)param_1 * 8 的值。
 // rea decompile_all
 // name: FUN_006d8bc4
 // address: 0x6d8bc4

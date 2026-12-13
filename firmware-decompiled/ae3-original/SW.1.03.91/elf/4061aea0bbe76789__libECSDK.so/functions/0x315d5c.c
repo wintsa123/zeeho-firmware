@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::swap、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_00315d5c
 // address: 0x315d5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 empty、std::__cxx11::ostringstream::ostringstream 的调用。
 // rea decompile_all
 // name: mmi::system::bytesToHex[abi:cxx11]
 // address: 0x1bbc24

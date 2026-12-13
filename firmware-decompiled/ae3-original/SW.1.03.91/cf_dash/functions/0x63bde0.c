@@ -1,3 +1,4 @@
+// 功能：析构 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<App::AppFlasher,std::default_delete<App::AppFlasher>>::~unique_ptr
 // address: 0x63bde0

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickItemViewTransitionableItem 对象。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::~QQuickItemViewTransitionableItem
 // address: 0x357ef0

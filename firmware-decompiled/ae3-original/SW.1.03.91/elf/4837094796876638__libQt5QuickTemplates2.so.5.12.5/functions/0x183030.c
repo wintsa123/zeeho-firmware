@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topMargin。
 // rea decompile_all
 // name: QQuickPopup::topMargin
 // address: 0x183030

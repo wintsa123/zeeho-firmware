@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>,std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>
 // address: 0x250f34

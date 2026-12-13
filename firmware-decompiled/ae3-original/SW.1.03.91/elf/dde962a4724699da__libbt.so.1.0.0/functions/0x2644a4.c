@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFPromise<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>>::allocator
 // address: 0x2644a4

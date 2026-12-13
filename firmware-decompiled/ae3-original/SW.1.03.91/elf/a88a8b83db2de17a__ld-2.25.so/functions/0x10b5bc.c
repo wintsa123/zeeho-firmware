@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_map_object 的调用。
 // rea decompile_all
 // name: FUN_0010b5bc
 // address: 0x10b5bc

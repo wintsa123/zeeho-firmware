@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：启用 DownloadPhoneAppAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::enableDownloadPhoneAppAudio
 // address: 0x157a90

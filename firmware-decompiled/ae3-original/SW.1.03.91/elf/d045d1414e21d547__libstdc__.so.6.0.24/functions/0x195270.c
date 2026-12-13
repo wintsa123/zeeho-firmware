@@ -1,3 +1,4 @@
+// 功能：析构 overflow_error 对象。
 // rea decompile_all
 // name: std::overflow_error::~overflow_error
 // address: 0x195270

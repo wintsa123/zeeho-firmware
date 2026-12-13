@@ -1,3 +1,4 @@
+// 功能：free_list：访问内部保存的值。
 // rea decompile_all
 // name: __gnu_cxx::free_list::_M_get
 // address: 0x1ad7c0

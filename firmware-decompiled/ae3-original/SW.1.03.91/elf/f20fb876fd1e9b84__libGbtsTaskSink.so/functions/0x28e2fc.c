@@ -1,3 +1,4 @@
+// 功能：处理 HidhConnectCfm。
 // rea decompile_all
 // name: handleHidhConnectCfm
 // address: 0x28e2fc

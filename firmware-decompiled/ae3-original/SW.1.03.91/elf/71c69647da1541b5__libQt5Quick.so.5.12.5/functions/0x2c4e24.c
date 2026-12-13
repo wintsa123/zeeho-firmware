@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 RenderTarget。
 // rea decompile_all
 // name: QQuickWindow::setRenderTarget
 // address: 0x2c4e24

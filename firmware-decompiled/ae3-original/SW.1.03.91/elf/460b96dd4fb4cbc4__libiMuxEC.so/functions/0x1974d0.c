@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idevice_connection_receive_timeout，不传入参数。
 // rea decompile_all
 // name: idevice_connection_receive_timeout
 // address: 0x1974d0

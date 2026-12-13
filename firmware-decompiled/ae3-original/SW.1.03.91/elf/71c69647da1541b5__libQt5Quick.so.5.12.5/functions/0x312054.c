@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 baseUrlChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::baseUrlChanged
 // address: 0x312054

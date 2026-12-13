@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>
 // address: 0x141adc

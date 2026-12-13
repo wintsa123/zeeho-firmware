@@ -1,3 +1,4 @@
+// 功能：发出 QVariantAnimation 的 valueChanged 信号。
 // rea decompile_all
 // name: QVariantAnimation::valueChanged
 // address: 0x194ec0

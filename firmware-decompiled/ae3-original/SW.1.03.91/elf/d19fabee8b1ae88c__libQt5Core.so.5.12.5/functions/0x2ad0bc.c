@@ -1,3 +1,4 @@
+// 功能：QAbstractProxyModel：设置 SourceModel。
 // rea decompile_all
 // name: QAbstractProxyModel::setSourceModel
 // address: 0x2ad0bc

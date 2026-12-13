@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
 // rea decompile_all
 // name: FUN_00275434
 // address: 0x275434

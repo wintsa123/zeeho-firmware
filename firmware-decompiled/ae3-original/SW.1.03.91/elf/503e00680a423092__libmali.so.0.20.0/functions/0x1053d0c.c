@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strftime_l 的调用。
 // rea decompile_all
 // name: std::__timepunct<char>::_M_put
 // address: 0x1053d0c

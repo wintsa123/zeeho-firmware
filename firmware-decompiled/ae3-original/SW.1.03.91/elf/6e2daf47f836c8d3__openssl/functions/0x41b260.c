@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_select_next_proto。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_select_next_proto
 // address: 0x41b260

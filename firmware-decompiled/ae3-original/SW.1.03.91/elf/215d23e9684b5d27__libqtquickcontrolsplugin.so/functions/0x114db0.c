@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setKeyboardGrabEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setKeyboardGrabEnabled
 // address: 0x114db0

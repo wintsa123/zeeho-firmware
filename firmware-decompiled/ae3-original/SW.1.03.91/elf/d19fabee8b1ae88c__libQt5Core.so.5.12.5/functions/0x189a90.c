@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastCapturedIndex。
 // rea decompile_all
 // name: QRegularExpressionMatch::lastCapturedIndex
 // address: 0x189a90

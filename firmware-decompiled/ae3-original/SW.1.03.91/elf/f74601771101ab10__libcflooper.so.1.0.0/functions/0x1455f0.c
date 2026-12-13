@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime、count 的调用。
 // rea decompile_all
 // name: mmi::utils::Condition::wait_for<long,std::ratio<1l,1000l>>
 // address: 0x1455f0

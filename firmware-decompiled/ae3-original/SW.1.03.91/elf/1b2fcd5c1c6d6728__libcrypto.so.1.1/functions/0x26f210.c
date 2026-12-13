@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TS_VERIFY_CTX_cleanup、CRYPTO_free 的调用。
 // rea decompile_all
 // name: TS_VERIFY_CTX_free
 // address: 0x26f210

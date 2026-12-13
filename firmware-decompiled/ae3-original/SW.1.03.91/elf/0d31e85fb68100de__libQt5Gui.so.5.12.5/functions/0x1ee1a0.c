@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapRect。
 // rea decompile_all
 // name: QTransform::mapRect
 // address: 0x1ee1a0

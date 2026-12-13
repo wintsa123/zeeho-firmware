@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 perror、fputs 的调用。
 // rea decompile_all
 // name: FUN_00406d68
 // address: 0x406d68

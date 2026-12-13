@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Avs2WqGetDefaultMatrix
 // address: 0x108ba8

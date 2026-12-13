@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGSoftwareRenderableNode::update。
 // rea decompile_all
 // name: FUN_0029a59c
 // address: 0x29a59c

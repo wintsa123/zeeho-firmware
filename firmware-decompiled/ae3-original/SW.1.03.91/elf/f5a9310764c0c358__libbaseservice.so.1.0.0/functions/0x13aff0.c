@@ -1,3 +1,4 @@
+// 功能：构造 BaseListener 对象。
 // rea decompile_all
 // name: mmi::utils::BaseListener::BaseListener
 // address: 0x13aff0

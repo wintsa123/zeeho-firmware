@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 MetaInformation。
 // rea decompile_all
 // name: QTextDocument::setMetaInformation
 // address: 0x2a2038

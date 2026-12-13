@@ -1,3 +1,4 @@
+// 功能：CCameraConfig：初始化 Parameters。
 // rea decompile_all
 // name: CCameraConfig::initParameters
 // address: 0x11d710

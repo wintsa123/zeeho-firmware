@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPixmap::isLoading。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPixmap::isLoading
 // address: 0x11e150

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_get_shutdown。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_get_shutdown
 // address: 0x11da00

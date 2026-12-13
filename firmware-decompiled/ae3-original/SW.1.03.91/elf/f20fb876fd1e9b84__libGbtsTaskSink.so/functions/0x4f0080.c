@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_pkt、att_send_error_rsp 的调用。
 // rea decompile_all
 // name: att_process_queued_ind
 // address: 0x4f0080

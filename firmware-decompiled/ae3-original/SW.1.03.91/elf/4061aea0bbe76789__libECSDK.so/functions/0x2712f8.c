@@ -1,3 +1,4 @@
+// 功能：将 (QTDeviceTimer)0x1 写入 this[0x20]。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::QTDeviceTimer::cancelTimer
 // address: 0x2712f8

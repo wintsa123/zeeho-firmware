@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: (mmi::log::FourGMonitor::*&&std::forward<void(mmi::log::FourGMonitor::*)()>(std::remove_reference<void(mmi::log::FourGMonitor::*)()>::type&))
 // address: 0x18912c

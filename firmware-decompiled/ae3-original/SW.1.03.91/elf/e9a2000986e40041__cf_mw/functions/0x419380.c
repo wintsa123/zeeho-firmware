@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__detail::_Prime_rehash_policy::_M_next_bkt。
 // rea decompile_all
 // name: <EXTERNAL>::std::__detail::_Prime_rehash_policy::_M_next_bkt
 // address: 0x419380

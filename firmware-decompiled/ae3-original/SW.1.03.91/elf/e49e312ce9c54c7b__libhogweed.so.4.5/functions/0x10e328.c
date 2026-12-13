@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init_set、__gmpz_sub_ui 的调用。
 // rea decompile_all
 // name: nettle_dsa_sign
 // address: 0x10e328

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentHasAlignment。
 // rea decompile_all
 // name: QTextDocumentLayout::contentHasAlignment
 // address: 0x1e97b0

@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineSharedShaders：查找 ProgramInCache。
 // rea decompile_all
 // name: QOpenGLEngineSharedShaders::findProgramInCache
 // address: 0x1ea1d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、hrtimer_cancel 的调用。
 // rea decompile_all
 // name: FUN_00138288
 // address: 0x138288

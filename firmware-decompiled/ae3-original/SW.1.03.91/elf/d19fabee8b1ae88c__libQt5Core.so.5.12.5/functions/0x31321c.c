@@ -1,3 +1,4 @@
+// 功能：QJsonObject：判断是否为 Empty。
 // rea decompile_all
 // name: QJsonObject::isEmpty
 // address: 0x31321c

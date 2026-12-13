@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrEventDestroy，不传入参数。
 // rea decompile_all
 // name: CsrEventDestroy
 // address: 0x23c160

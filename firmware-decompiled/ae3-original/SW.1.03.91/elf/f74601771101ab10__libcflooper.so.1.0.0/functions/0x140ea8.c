@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>::~pair
 // address: 0x140ea8

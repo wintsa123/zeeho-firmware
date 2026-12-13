@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_get_index_by_NID、X509_NAME_get_entry 的调用。
 // rea decompile_all
 // name: FUN_002902d0
 // address: 0x2902d0

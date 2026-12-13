@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Background。
 // rea decompile_all
 // name: QQuickControl::setBackground
 // address: 0x1a0eb0

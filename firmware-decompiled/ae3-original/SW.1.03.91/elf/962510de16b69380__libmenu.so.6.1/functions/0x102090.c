@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nc_screen_of。
 // rea decompile_all
 // name: <EXTERNAL>::_nc_screen_of
 // address: 0x102090

@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 HoverEnabled。
 // rea decompile_all
 // name: QQuickTextArea::setHoverEnabled
 // address: 0x1d26e8

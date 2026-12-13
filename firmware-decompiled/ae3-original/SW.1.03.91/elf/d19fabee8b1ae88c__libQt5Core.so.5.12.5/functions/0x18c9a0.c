@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positiveSign。
 // rea decompile_all
 // name: QLocale::positiveSign
 // address: 0x18c9a0

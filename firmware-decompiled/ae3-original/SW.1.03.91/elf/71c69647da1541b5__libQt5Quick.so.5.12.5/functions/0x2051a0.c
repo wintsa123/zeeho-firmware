@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSinglePointHandler 对象。
 // rea decompile_all
 // name: QQuickSinglePointHandler::QQuickSinglePointHandler
 // address: 0x2051a0

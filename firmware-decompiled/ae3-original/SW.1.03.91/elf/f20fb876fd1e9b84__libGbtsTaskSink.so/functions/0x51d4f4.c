@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDhcpServerStartReq 消息。
 // rea decompile_all
 // name: CsrDhcpServerStartReqSer
 // address: 0x51d4f4

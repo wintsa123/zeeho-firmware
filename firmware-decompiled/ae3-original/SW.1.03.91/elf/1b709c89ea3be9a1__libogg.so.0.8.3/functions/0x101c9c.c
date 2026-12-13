@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*param_1 + 6) 的值。
 // rea decompile_all
 // name: ogg_page_granulepos
 // address: 0x101c9c

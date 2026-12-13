@@ -1,3 +1,4 @@
+// 功能：调整已分配内存的大小（realloc）。
 // rea decompile_all
 // name: QListData::realloc
 // address: 0x1851e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_cipher_suite_get_name 的调用。
 // rea decompile_all
 // name: SSL_CIPHER_get_name
 // address: 0x103b4c

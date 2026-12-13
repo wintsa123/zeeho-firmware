@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUInt。
 // rea decompile_all
 // name: QV4::String::toUInt
 // address: 0x1b6420

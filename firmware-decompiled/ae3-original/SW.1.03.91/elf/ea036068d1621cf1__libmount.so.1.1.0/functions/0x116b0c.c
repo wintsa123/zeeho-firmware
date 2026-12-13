@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、getpid 的调用。
 // rea decompile_all
 // name: mnt_new_tabdiff
 // address: 0x116b0c

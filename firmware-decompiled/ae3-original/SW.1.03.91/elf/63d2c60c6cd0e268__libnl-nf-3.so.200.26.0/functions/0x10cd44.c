@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_socket_alloc、nl_socket_disable_auto_ack 的调用。
 // rea decompile_all
 // name: nfnl_queue_socket_alloc
 // address: 0x10cd44

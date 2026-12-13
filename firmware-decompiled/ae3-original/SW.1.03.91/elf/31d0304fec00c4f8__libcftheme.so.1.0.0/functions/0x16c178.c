@@ -1,3 +1,4 @@
+// 功能：析构 ThemeFileHandler 对象。
 // rea decompile_all
 // name: mmi::theme::ThemeFileHandler::~ThemeFileHandler
 // address: 0x16c178

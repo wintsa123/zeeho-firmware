@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgMainCancelPendingConnectHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgMainCancelPendingConnectHandler
 // address: 0x243f60

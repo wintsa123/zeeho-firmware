@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：打开 GLModuleType。
 // rea decompile_all
 // name: QPlatformIntegration::openGLModuleType
 // address: 0x1fe880

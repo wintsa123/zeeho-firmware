@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 Sequential。
 // rea decompile_all
 // name: QIODevice::isSequential
 // address: 0x25e1e4

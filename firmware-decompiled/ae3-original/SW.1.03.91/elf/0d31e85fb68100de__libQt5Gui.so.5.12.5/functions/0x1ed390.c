@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSysInfo::kernelVersion。
 // rea decompile_all
 // name: <EXTERNAL>::QSysInfo::kernelVersion
 // address: 0x1ed390

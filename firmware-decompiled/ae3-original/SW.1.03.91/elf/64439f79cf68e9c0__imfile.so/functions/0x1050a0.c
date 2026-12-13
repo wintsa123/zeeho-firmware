@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgSetThrdName、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_001050a0
 // address: 0x1050a0

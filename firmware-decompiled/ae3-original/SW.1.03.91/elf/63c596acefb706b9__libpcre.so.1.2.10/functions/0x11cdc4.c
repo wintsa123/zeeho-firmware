@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tolower、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: pcre_maketables
 // address: 0x11cdc4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recursiveRefFromEffectItem。
 // rea decompile_all
 // name: QQuickItemPrivate::recursiveRefFromEffectItem
 // address: 0x207970

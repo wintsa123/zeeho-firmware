@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcasecmp、strlen 的调用。
 // rea decompile_all
 // name: FUN_004150f4
 // address: 0x4150f4

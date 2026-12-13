@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、QByteArray::append 的调用。
 // rea decompile_all
 // name: FUN_002ce5e0
 // address: 0x2ce5e0

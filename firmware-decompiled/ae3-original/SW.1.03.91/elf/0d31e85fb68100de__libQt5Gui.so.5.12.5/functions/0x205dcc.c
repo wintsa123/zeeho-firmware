@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::frameGeometry、QWindow::minimumSize 的调用。
 // rea decompile_all
 // name: FUN_00205dcc
 // address: 0x205dcc

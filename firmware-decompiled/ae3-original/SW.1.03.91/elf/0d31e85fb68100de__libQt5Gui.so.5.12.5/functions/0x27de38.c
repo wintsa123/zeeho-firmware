@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromRawData、QFont::QFont 的调用。
 // rea decompile_all
 // name: QFontMetrics::charWidth
 // address: 0x27de38

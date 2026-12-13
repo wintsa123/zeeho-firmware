@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QEvent::QEvent 的调用。
 // rea decompile_all
 // name: FUN_0033ceac
 // address: 0x33ceac

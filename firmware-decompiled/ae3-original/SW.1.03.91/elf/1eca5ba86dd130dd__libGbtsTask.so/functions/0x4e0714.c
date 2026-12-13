@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_StandardDestroy 的调用。
 // rea decompile_all
 // name: CID_FsmDisconnectCfmInternal
 // address: 0x4e0714

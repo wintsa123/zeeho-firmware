@@ -1,3 +1,4 @@
+// 功能：将调用转交给 firstRow，不传入参数。
 // rea decompile_all
 // name: QGridLayoutItem::firstRow
 // address: 0x1ee3a0

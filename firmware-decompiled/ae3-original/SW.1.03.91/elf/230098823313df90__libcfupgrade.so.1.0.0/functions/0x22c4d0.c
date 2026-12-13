@@ -1,3 +1,4 @@
+// 功能：thread：执行赋值操作。
 // rea decompile_all
 // name: std::thread::operator=
 // address: 0x22c4d0

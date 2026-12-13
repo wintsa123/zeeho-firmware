@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_X509。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_X509
 // address: 0x41cb50

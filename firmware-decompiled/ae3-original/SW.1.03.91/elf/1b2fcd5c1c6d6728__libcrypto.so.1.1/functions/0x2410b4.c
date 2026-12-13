@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_pbe_crypt、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS12_item_decrypt_d2i
 // address: 0x2410b4

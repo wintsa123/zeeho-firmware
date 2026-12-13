@@ -1,3 +1,4 @@
+// 功能：写入 0th_IFD。
 // rea decompile_all
 // name: write_0th_IFD
 // address: 0x105440

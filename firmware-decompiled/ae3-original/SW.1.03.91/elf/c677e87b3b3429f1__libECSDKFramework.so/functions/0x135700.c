@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：停止 IRecorderMirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::stopIRecorderMirror
 // address: 0x135700

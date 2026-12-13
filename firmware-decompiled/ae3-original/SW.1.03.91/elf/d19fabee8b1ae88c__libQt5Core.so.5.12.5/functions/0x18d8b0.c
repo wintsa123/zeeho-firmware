@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasFragment。
 // rea decompile_all
 // name: QUrl::hasFragment
 // address: 0x18d8b0

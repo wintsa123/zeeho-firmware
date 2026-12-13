@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr、IspCreate 的调用。
 // rea decompile_all
 // name: H264Init
 // address: 0x11de40

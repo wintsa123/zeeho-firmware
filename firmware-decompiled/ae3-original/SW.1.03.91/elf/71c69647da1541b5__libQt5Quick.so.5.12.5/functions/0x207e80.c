@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalOvershoot。
 // rea decompile_all
 // name: QQuickFlickable::verticalOvershoot
 // address: 0x207e80

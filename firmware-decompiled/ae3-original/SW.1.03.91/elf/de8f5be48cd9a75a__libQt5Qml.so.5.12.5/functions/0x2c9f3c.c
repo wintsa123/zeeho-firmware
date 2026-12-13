@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：判断是否为 Property。
 // rea decompile_all
 // name: QQmlProperty::isProperty
 // address: 0x2c9f3c

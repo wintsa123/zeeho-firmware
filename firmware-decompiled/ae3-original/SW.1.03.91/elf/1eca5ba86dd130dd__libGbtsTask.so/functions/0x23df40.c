@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHoghAddDeviceCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHoghAddDeviceCfmSend
 // address: 0x23df40

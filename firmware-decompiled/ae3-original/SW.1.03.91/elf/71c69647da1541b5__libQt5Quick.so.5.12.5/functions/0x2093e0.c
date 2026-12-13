@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::screen。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::screen
 // address: 0x2093e0

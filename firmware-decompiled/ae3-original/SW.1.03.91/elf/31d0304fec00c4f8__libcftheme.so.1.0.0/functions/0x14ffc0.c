@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadWallDownloadState。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::uploadWallDownloadState
 // address: 0x14ffc0

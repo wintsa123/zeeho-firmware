@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_parse_rtattr，不传入参数。
 // rea decompile_all
 // name: rtnl_parse_rtattr
 // address: 0x101740

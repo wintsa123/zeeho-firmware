@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_digest。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_digest
 // address: 0x41e310

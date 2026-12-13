@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_ConfigParallelise 的调用。
 // rea decompile_all
 // name: FUN_004e47f8
 // address: 0x4e47f8

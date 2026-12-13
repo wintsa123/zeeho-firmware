@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 BN_GF2m_mod_mul_arr。
 // rea decompile_all
 // name: FUN_001a2904
 // address: 0x1a2904

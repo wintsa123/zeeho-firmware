@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00481ee8。
 // rea decompile_all
 // name: Pwd_flag_0304
 // address: 0x175ef0

@@ -1,3 +1,4 @@
+// 功能：处理 PacSetFolderCfm。
 // rea decompile_all
 // name: handlePacSetFolderCfm
 // address: 0x34890c

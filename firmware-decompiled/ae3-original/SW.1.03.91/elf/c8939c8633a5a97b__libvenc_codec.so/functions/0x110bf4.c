@@ -1,3 +1,4 @@
+// 功能：发出 dqt。
 // rea decompile_all
 // name: emit_dqt
 // address: 0x110bf4

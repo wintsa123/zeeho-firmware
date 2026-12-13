@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_current_sigrtmin、__libc_current_sigrtmax_private 的调用。
 // rea decompile_all
 // name: strsignal
 // address: 0x178a88

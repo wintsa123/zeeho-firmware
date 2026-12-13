@@ -1,3 +1,4 @@
+// 功能：Muxer：读取 DevicePlist。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::getDevicePlist
 // address: 0x1ad758

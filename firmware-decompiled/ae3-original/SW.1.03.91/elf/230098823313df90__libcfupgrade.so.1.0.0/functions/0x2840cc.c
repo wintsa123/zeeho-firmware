@@ -1,3 +1,4 @@
+// 功能：构造 _Reset 对象。
 // rea decompile_all
 // name: std::__basic_future<void>::_Reset::_Reset
 // address: 0x2840cc

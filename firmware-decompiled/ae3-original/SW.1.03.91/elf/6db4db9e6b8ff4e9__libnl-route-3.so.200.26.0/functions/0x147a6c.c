@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_parse、nla_strlcpy 的调用。
 // rea decompile_all
 // name: rtnl_tc_msg_parse
 // address: 0x147a6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerY。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::centerY
 // address: 0x111b00

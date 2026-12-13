@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 update_get_addr、tls_get_addr_tail 的调用。
 // rea decompile_all
 // name: __tls_get_addr
 // address: 0x1107a0

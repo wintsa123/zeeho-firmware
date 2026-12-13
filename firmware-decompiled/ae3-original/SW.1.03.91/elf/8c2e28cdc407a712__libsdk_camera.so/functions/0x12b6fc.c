@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 ExposureWind。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setExposureWind
 // address: 0x12b6fc

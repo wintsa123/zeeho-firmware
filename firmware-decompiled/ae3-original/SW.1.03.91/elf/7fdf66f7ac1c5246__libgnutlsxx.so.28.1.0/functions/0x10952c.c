@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_handshake_get_last_in。
 // rea decompile_all
 // name: gnutls::session::get_handshake_last_in
 // address: 0x10952c

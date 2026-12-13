@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_new。
 // rea decompile_all
 // name: <EXTERNAL>::out123_new
 // address: 0x4041f0

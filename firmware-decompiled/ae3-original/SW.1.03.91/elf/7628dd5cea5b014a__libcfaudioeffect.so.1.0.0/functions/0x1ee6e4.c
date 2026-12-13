@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::clamp<int>
 // address: 0x1ee6e4

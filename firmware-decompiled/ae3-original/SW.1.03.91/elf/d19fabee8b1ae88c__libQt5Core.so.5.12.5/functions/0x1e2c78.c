@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicMutex::lockInternal、QLocalePrivate::updateSystemPrivate 的调用。
 // rea decompile_all
 // name: FUN_001e2c78
 // address: 0x1e2c78

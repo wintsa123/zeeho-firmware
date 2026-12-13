@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_probe_lookup_value 的调用。
 // rea decompile_all
 // name: blkid_probe_has_value
 // address: 0x110ba4

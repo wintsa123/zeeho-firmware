@@ -1,3 +1,4 @@
+// 功能：析构 ICustomDataReceiverImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataReceiverImpl::~ICustomDataReceiverImpl
 // address: 0x17af90

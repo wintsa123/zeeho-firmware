@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mmu_hw_configure 的调用。
 // rea decompile_all
 // name: FUN_00122e78
 // address: 0x122e78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_cp_uuid，不传入参数。
 // rea decompile_all
 // name: is_cp_uuid
 // address: 0x23c300

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalPut，不传入参数。
 // rea decompile_all
 // name: QV4::Object::virtualPut
 // address: 0x239544

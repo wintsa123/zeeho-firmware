@@ -1,3 +1,4 @@
+// 功能：更新 ver。
 // rea decompile_all
 // name: update_ver
 // address: 0x104090

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Avs2GetUev、Avs2GetSev 的调用。
 // rea decompile_all
 // name: Avs2VlcReadAlfCoeff
 // address: 0x109e74

@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：设置 QueryDelimiters。
 // rea decompile_all
 // name: QUrlQuery::setQueryDelimiters
 // address: 0x27403c

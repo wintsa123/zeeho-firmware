@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SBORROW4、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00a7ccd8
 // address: 0xa7ccd8

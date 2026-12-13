@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDesignable。
 // rea decompile_all
 // name: QMetaProperty::isDesignable
 // address: 0x188a40

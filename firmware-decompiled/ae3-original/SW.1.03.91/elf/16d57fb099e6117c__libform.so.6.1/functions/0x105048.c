@@ -1,3 +1,4 @@
+// 功能：将调用转交给 new_form_sp。
 // rea decompile_all
 // name: new_form
 // address: 0x105048

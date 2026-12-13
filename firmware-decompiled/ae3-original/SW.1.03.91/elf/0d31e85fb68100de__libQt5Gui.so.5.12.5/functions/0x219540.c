@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x38 处的字段。
 // rea decompile_all
 // name: QScrollEvent::scrollState
 // address: 0x219540

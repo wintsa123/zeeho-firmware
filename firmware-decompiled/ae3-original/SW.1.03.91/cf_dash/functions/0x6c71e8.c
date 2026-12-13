@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 reverseModChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::reverseModChanged
 // address: 0x6c71e8

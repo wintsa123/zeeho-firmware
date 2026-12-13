@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a0434。
 // rea decompile_all
 // name: QAbstractProxyModel::sibling
 // address: 0x2accf0

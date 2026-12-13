@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollBar::hoverChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollBar::hoverChange
 // address: 0x1315e0

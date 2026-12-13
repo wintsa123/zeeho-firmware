@@ -1,3 +1,4 @@
+// 功能：将调用转交给 matchedLength。
 // rea decompile_all
 // name: QRegExp::matchedLength
 // address: 0x18fed0

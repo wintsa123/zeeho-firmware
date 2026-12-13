@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_bitreader_init、AudioFLAC_stream_decoder_reset 的调用。
 // rea decompile_all
 // name: FUN_001062f0
 // address: 0x1062f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_getspecific、libusb_alloc_transfer 的调用。
 // rea decompile_all
 // name: libusb_control_transfer
 // address: 0x111c68

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 activeFocusOnPressChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::activeFocusOnPressChanged
 // address: 0x30279c

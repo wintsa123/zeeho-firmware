@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存；调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: FUN_00136240
 // address: 0x136240

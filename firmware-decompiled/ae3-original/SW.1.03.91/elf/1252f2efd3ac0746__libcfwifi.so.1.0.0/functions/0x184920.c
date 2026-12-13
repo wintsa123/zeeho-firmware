@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：停止 EventListener。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::stopEventListener
 // address: 0x184920

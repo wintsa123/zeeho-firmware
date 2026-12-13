@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：检查 StateChanged。
 // rea decompile_all
 // name: QQuickCheckDelegate::checkStateChanged
 // address: 0x187f30

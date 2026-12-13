@@ -1,3 +1,4 @@
+// 功能：QQuickText：重置 BaseUrl。
 // rea decompile_all
 // name: QQuickText::resetBaseUrl
 // address: 0x209280

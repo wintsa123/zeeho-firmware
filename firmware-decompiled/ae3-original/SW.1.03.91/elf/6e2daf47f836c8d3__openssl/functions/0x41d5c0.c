@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CIPHER_standard_name。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CIPHER_standard_name
 // address: 0x41d5c0

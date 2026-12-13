@@ -1,3 +1,4 @@
+// 功能：QQuickState：设置 StateGroup。
 // rea decompile_all
 // name: QQuickState::setStateGroup
 // address: 0x204790

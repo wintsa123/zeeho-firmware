@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、perror 的调用。
 // rea decompile_all
 // name: android::buffer_export
 // address: 0x129e68

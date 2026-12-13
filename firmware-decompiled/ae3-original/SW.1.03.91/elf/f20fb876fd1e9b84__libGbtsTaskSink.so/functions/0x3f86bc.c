@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_write_inquiryscan_activity、dm_hci_read_local_name 的调用。
 // rea decompile_all
 // name: CsrBtCmDmSmInitCfmHandler
 // address: 0x3f86bc

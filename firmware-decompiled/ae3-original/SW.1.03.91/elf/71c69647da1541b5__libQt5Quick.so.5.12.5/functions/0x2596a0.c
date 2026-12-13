@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：设置 MoveToStart。
 // rea decompile_all
 // name: QQuickPathAngleArc::setMoveToStart
 // address: 0x2596a0

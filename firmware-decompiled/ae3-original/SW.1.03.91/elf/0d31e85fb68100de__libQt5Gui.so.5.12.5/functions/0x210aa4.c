@@ -1,3 +1,4 @@
+// 功能：QWindow：显示 Normal。
 // rea decompile_all
 // name: QWindow::showNormal
 // address: 0x210aa4

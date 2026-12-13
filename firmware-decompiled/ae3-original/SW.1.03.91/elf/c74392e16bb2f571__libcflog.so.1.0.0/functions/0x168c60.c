@@ -1,3 +1,4 @@
+// 功能：LogService：发送 LogUploadResultTo4G。
 // rea decompile_all
 // name: mmi::log::LogService::sendLogUploadResultTo4G
 // address: 0x168c60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPersistentSceneGraph。
 // rea decompile_all
 // name: QQuickWindow::isPersistentSceneGraph
 // address: 0x20b440

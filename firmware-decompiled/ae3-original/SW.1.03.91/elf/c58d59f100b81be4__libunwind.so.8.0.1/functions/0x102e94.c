@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_0013d240 的操作。
 // rea decompile_all
 // name: _U_dyn_register
 // address: 0x102e94

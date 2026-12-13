@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getifaddrs。
 // rea decompile_all
 // name: <EXTERNAL>::getifaddrs
 // address: 0x105ba0

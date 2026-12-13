@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_umac_set_key，不传入参数。
 // rea decompile_all
 // name: _nettle_umac_set_key
 // address: 0x108e30

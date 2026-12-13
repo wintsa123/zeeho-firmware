@@ -1,3 +1,4 @@
+// 功能：设置 default_local_name。
 // rea decompile_all
 // name: set_default_local_name
 // address: 0x54b47c

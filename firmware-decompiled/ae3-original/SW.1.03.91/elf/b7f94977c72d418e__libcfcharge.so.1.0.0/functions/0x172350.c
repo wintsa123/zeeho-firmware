@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::charge::IChargeObserver>>>::destroy<std::weak_ptr<mmi::charge::IChargeObserver>>
 // address: 0x172350

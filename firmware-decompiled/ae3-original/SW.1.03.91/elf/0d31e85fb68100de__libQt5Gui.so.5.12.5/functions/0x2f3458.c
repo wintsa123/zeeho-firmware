@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QColor::toHsv。
 // rea decompile_all
 // name: FUN_002f3458
 // address: 0x2f3458

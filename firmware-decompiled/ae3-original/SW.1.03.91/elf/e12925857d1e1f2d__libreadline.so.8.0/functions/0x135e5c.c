@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00135818。
 // rea decompile_all
 // name: history_tokenize
 // address: 0x135e5c

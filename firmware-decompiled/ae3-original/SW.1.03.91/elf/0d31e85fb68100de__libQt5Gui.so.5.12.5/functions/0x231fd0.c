@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getProcAddress。
 // rea decompile_all
 // name: QOpenGLContext::getProcAddress
 // address: 0x231fd0

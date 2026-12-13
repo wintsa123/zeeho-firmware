@@ -1,3 +1,4 @@
+// 功能：设置 dualDeviceEnable。
 // rea decompile_all
 // name: set_dualDeviceEnable
 // address: 0x546038

@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Revision。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setRevision
 // address: 0x2db600

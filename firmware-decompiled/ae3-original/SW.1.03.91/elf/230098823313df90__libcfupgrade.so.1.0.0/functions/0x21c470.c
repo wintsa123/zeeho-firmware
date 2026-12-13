@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_alloc。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::upgrade::UpgradeRpcRequestHandler*,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x21c470

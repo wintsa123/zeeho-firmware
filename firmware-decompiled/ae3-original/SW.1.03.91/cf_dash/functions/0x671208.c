@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::system::defaultSystemManager、std::__cxx11::string::_M_replace 的调用。
 // rea decompile_all
 // name: FUN_00671208
 // address: 0x671208

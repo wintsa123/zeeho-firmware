@@ -1,3 +1,4 @@
+// 功能：调用 RAND_SSLeay 并返回其结果。
 // rea decompile_all
 // name: RAND_SSLeay
 // address: 0x192c60

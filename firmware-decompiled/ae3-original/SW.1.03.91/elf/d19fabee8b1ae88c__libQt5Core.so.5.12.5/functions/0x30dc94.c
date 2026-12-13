@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x1c 处的字段。
 // rea decompile_all
 // name: QDataStream::status
 // address: 0x30dc94

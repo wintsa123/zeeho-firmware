@@ -1,3 +1,4 @@
+// 功能：设置 autoDownCallLogEnable。
 // rea decompile_all
 // name: set_autoDownCallLogEnable
 // address: 0x2409c0

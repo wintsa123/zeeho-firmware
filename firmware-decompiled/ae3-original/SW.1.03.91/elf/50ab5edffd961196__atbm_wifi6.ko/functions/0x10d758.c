@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mcount，不传入参数。
 // rea decompile_all
 // name: atbm_send_deauth_disossicate
 // address: 0x10d758

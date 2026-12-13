@@ -1,3 +1,4 @@
+// 功能：判断是否为 ActivedByUuid。
 // rea decompile_all
 // name: isActivedByUuid
 // address: 0x359250

@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：添加 ImportPath。
 // rea decompile_all
 // name: QQmlEngine::addImportPath
 // address: 0x2bfef8

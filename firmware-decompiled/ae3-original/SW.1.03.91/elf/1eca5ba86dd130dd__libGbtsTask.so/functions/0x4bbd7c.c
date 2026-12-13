@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_HCI_Disconnect、dm_acl_clear_active_mode 的调用。
 // rea decompile_all
 // name: dm_sync_hci_connect_complete
 // address: 0x4bbd7c

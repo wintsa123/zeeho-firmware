@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 autoPowerstatusChanged 信号。
 // rea decompile_all
 // name: PowerController::autoPowerstatusChanged
 // address: 0x6bd6e0

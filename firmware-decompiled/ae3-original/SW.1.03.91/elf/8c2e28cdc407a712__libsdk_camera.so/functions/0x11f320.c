@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getValue。
 // rea decompile_all
 // name: CameraList::getValue
 // address: 0x11f320

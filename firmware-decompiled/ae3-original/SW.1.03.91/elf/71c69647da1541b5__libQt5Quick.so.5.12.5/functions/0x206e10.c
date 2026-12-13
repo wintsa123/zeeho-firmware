@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 HighlightRangeMode。
 // rea decompile_all
 // name: QQuickPathView::setHighlightRangeMode
 // address: 0x206e10

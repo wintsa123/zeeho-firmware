@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ResetDecoderParams。
 // rea decompile_all
 // name: H264ResetDecoderParams
 // address: 0x1043d0

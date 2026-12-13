@@ -1,3 +1,4 @@
+// 功能：发出 QQuickListView 的 highlightResizeVelocityChanged 信号。
 // rea decompile_all
 // name: QQuickListView::highlightResizeVelocityChanged
 // address: 0x35a210

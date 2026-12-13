@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点、使用数据同步屏障的操作。
 // rea decompile_all
 // name: FUN_ffffff800830b508
 // address: 0xffffff800830b508

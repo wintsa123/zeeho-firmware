@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_config_get_bool 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_open
 // address: 0x1675bc

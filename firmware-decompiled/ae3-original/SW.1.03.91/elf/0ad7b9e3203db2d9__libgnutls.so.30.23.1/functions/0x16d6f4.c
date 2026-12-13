@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_00283030 的操作。
 // rea decompile_all
 // name: gnutls_pkcs11_set_pin_function
 // address: 0x16d6f4

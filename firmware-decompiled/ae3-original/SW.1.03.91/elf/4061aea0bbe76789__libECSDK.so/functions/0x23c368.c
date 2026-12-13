@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 PhoneSupportEnc。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneSupportEnc
 // address: 0x23c368

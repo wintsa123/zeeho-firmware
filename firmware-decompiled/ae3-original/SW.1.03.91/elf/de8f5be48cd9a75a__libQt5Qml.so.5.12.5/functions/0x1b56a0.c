@@ -1,3 +1,4 @@
+// 功能：将调用转交给 write，不传入参数。
 // rea decompile_all
 // name: QQmlValueType::write
 // address: 0x1b56a0

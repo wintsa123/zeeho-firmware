@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、MemAdapterGetOpsS 的调用。
 // rea decompile_all
 // name: VideoDecCompSetVideoStreamInfo
 // address: 0x10efcc

@@ -1,3 +1,4 @@
+// 功能：QPropertyAnimation：更新 状态。
 // rea decompile_all
 // name: QPropertyAnimation::updateState
 // address: 0x197e6c

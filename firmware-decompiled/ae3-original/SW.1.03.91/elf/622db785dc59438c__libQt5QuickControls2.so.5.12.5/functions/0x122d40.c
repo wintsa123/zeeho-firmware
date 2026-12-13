@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnimatedNode 的 started 信号。
 // rea decompile_all
 // name: QQuickAnimatedNode::started
 // address: 0x122d40

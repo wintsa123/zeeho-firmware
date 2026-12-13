@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::addDays。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::addDays
 // address: 0x114130

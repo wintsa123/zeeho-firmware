@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DigestFinal 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestFinal
 // address: 0x1969f0

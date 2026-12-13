@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opendir、fchdir 的调用。
 // rea decompile_all
 // name: FUN_001bebc8
 // address: 0x1bebc8

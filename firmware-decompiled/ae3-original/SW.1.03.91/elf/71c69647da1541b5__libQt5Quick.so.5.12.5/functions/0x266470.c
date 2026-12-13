@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、endl 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::renderBatches
 // address: 0x266470

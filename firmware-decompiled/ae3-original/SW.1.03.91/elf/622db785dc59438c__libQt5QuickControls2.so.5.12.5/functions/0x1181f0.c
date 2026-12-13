@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumbler::visibleItemCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumbler::visibleItemCount
 // address: 0x1181f0

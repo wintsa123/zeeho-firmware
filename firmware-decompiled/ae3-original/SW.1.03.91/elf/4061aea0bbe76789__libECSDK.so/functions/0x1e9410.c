@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSInterface_SetLogStatus，不传入参数。
 // rea decompile_all
 // name: mDNSInterface_SetLogStatus
 // address: 0x1e9410

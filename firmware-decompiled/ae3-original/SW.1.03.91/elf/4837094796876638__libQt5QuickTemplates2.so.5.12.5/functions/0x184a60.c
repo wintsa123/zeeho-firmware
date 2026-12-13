@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToHide。
 // rea decompile_all
 // name: QQuickPopup::aboutToHide
 // address: 0x184a60

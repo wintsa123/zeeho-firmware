@@ -1,3 +1,4 @@
+// 功能：调用 MD5_Final 并返回其结果。
 // rea decompile_all
 // name: MD5_Final
 // address: 0x1e6ab0

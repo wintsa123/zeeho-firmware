@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、es_str2cstr 的调用。
 // rea decompile_all
 // name: FUN_004183ac
 // address: 0x4183ac

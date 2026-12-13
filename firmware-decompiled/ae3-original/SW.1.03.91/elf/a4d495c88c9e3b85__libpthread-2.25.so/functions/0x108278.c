@@ -1,3 +1,4 @@
+// 功能：调用 sched_yield 并返回其结果。
 // rea decompile_all
 // name: pthread_yield
 // address: 0x108278

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 locale，不传入参数。
 // rea decompile_all
 // name: QValidator::locale
 // address: 0x1e8840

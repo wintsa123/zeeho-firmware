@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_free、CRYPTO_free 的调用。
 // rea decompile_all
 // name: HMAC_CTX_free
 // address: 0x2291f8

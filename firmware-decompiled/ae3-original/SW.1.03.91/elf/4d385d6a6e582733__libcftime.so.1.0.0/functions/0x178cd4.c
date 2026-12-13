@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::onRpcRequest
 // address: 0x178cd4

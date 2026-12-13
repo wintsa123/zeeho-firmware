@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 CallRecordPage 日志“start refreshRecordList==========”。
 // rea decompile_all
 // name: FUN_006598a4
 // address: 0x6598a4

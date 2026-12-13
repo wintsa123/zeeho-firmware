@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::bt::ClassicBtMusicManagerClient>::shared_ptr<std::allocator<mmi::bt::ClassicBtMusicManagerClient>>
 // address: 0x243b20

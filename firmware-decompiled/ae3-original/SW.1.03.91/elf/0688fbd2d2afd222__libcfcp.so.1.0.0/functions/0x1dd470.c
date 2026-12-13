@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::capacity
 // address: 0x1dd470

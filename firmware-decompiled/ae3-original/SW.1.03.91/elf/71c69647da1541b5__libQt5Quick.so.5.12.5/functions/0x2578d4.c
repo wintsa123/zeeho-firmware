@@ -1,3 +1,4 @@
+// 功能：QQuickPathCatmullRomCurve：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPathCatmullRomCurve::metaObject
 // address: 0x2578d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CalcAviAudioChunkPts、SearchNextIdx1IndexEntry 的调用。
 // rea decompile_all
 // name: SearchAudioChunkIdx1EntrySequence
 // address: 0x1543d4

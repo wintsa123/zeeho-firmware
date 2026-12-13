@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: posix_spawn_file_actions_destroy
 // address: 0x1bb980

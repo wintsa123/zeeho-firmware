@@ -1,3 +1,4 @@
+// 功能：QQmlInstanceModel：初始化 Item。
 // rea decompile_all
 // name: QQmlInstanceModel::initItem
 // address: 0x336034

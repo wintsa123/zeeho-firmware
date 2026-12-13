@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011a4a8。
 // rea decompile_all
 // name: fuse_mount
 // address: 0x11a850

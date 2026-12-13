@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_free_termtype，不传入参数。
 // rea decompile_all
 // name: _nc_free_termtype
 // address: 0x1133a0

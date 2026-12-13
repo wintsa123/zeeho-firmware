@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linkActivated。
 // rea decompile_all
 // name: QQuickTextEdit::linkActivated
 // address: 0x215030

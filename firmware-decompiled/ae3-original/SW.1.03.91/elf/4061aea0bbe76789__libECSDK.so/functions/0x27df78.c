@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: mDNSPlatformMemZero
 // address: 0x27df78

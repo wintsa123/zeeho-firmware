@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetStreamMuxConfig，不传入参数。
 // rea decompile_all
 // name: GetStreamMuxConfig
 // address: 0x23d160

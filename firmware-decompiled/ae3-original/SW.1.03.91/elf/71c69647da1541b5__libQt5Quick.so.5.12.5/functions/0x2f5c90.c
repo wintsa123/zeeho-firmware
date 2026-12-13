@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：设置 HAlign。
 // rea decompile_all
 // name: QQuickTextPrivate::setHAlign
 // address: 0x2f5c90

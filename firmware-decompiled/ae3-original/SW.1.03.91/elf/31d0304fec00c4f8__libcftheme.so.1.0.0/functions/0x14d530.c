@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backThemeJsonMsg_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::backThemeJsonMsg[abi:cxx11]
 // address: 0x14d530

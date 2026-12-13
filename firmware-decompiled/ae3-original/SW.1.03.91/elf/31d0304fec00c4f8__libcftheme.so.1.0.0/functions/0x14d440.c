@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_easy_init。
 // rea decompile_all
 // name: <EXTERNAL>::curl_easy_init
 // address: 0x14d440

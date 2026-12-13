@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_eax_digest。
 // rea decompile_all
 // name: nettle_eax_aes128_digest
 // address: 0x112b88

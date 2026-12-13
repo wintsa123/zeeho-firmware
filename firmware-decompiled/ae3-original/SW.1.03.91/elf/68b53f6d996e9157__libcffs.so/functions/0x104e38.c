@@ -1,3 +1,4 @@
+// 功能：FileUtil：判断是否为 Existed。
 // rea decompile_all
 // name: mmi::utils::FileUtil::isExisted
 // address: 0x104e38

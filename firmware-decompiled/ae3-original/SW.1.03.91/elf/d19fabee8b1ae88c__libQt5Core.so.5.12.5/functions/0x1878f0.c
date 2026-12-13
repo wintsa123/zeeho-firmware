@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromJsonObject。
 // rea decompile_all
 // name: QCborMap::fromJsonObject
 // address: 0x1878f0

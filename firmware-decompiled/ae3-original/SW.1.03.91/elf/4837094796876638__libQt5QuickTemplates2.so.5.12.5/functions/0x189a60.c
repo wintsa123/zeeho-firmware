@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHandleHeightChanged。
 // rea decompile_all
 // name: QQuickSlider::implicitHandleHeightChanged
 // address: 0x189a60

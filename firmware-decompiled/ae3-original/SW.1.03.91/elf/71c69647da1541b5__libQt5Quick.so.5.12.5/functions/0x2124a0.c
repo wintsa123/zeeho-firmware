@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::hsvSaturationF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::hsvSaturationF
 // address: 0x2124a0

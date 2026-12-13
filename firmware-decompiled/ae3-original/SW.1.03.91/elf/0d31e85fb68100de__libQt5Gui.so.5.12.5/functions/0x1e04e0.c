@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseDoubleClickInterval。
 // rea decompile_all
 // name: QStyleHints::mouseDoubleClickInterval
 // address: 0x1e04e0

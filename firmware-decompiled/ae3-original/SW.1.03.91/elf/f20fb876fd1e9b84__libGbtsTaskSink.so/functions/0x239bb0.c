@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcAttributeRangeReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcAttributeRangeReqSend
 // address: 0x239bb0

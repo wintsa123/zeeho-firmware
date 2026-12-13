@@ -1,3 +1,4 @@
+// 功能：析构 DownloadProgressAggregator 对象。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::~DownloadProgressAggregator
 // address: 0x22fd20

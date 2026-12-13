@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpConnectInd。
 // rea decompile_all
 // name: handleAvrcpConnectInd
 // address: 0x2c487c

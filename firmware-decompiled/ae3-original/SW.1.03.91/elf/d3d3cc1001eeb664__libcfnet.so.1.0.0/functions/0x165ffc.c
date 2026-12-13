@@ -1,3 +1,4 @@
+// 功能：NetManagerService：停止 P2PThread。
 // rea decompile_all
 // name: mmi::net::NetManagerService::stopP2PThread
 // address: 0x165ffc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScSspPairingResBondingS 的调用。
 // rea decompile_all
 // name: CsrBtScSspPairingResHandler
 // address: 0x3c8d4c

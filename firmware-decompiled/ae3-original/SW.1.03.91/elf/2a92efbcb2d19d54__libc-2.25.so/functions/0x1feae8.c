@@ -1,3 +1,4 @@
+// 功能：复制指定字节数的内存（memcpy）。
 // rea decompile_all
 // name: getutmpx
 // address: 0x1feae8

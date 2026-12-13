@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::classic 的调用。
 // rea decompile_all
 // name: FUN_00247ef8
 // address: 0x247ef8

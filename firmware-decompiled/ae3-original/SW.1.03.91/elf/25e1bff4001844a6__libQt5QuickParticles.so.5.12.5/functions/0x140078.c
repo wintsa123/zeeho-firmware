@@ -1,3 +1,4 @@
+// 功能：vector：调整元素数量。
 // rea decompile_all
 // name: std::vector<bool,std::allocator<bool>>::resize
 // address: 0x140078

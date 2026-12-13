@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ATTRIBUTE_create_by_txt、X509at_add1_attr 的调用。
 // rea decompile_all
 // name: FUN_002c8a6c
 // address: 0x2c8a6c

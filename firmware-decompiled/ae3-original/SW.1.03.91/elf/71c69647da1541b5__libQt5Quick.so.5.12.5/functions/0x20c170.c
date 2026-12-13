@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::glyphRuns。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::glyphRuns
 // address: 0x20c170

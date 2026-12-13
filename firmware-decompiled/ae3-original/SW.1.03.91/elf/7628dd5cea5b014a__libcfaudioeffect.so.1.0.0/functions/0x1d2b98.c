@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<mmi::audio::OperateID_const>
 // address: 0x1d2b98

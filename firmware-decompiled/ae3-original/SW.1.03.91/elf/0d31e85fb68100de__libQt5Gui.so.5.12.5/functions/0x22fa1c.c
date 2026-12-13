@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(this + 8) 的值。
 // rea decompile_all
 // name: QPlatformDragQtResponse::answerRect
 // address: 0x22fa1c

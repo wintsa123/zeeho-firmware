@@ -1,3 +1,4 @@
+// 功能：将调用转交给 increase。
 // rea decompile_all
 // name: QQuickRangeSliderNode::increase
 // address: 0x181b50

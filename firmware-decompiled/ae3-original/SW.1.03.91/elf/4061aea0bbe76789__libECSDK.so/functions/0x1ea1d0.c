@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 MirrorControl。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleMirrorControl
 // address: 0x1ea1d0

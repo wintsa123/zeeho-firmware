@@ -1,3 +1,4 @@
+// 功能：QPlatformSharedGraphicsCache：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QPlatformSharedGraphicsCache::qt_metacast
 // address: 0x3d674c

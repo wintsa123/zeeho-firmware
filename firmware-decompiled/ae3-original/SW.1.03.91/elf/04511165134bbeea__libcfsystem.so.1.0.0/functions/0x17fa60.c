@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVcdmSoftwareVersion。
 // rea decompile_all
 // name: mmi::system::getVcdmSoftwareVersion
 // address: 0x17fa60

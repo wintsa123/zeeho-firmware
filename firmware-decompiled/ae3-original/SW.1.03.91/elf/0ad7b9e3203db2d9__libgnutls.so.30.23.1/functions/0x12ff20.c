@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nettle_ecc_mod_random。
 // rea decompile_all
 // name: <EXTERNAL>::_nettle_ecc_mod_random
 // address: 0x12ff20

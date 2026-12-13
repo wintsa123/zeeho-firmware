@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 WindowStates。
 // rea decompile_all
 // name: QWindow::setWindowStates
 // address: 0x1eca70

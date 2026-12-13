@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：判断是否为 QueueBusy。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::isQueueBusy
 // address: 0x1c8028

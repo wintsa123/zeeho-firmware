@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_gcd_1、__gmpz_fac_ui 的调用。
 // rea decompile_all
 // name: __gmpz_mfac_uiui
 // address: 0x114c40

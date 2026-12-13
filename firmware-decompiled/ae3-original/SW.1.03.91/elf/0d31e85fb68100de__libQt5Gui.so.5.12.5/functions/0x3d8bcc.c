@@ -1,3 +1,4 @@
+// 功能：发出 QTextDocument 的 cursorPositionChanged 信号。
 // rea decompile_all
 // name: QTextDocument::cursorPositionChanged
 // address: 0x3d8bcc

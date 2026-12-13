@@ -1,3 +1,4 @@
+// 功能：调用 dvrsetvideoname 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::dvrsetvideoname
 // address: 0x11dbf0

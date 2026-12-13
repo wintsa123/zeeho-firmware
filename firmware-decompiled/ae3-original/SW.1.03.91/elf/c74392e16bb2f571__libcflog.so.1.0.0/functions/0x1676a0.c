@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFileSize。
 // rea decompile_all
 // name: mmi::log::LogUpload::getFileSize
 // address: 0x1676a0

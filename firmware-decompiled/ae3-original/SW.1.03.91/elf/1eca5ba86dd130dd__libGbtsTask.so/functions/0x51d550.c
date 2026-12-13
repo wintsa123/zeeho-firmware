@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalSessionCreateCfm 消息。
 // rea decompile_all
 // name: CsrFsalSessionCreateCfmSer
 // address: 0x51d550

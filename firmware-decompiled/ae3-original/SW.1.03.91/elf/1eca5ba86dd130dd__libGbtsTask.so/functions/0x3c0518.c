@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtHfgMessagePut 的调用。
 // rea decompile_all
 // name: CsrBtHfgSendHfgMicGainInd
 // address: 0x3c0518

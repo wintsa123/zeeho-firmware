@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf16StrLen 的调用。
 // rea decompile_all
 // name: CsrUtf16StringSerLen
 // address: 0x52dde4

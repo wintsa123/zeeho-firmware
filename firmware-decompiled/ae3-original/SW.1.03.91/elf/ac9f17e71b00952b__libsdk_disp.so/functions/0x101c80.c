@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hwd_exit。
 // rea decompile_all
 // name: android::HwDisplay::hwd_exit
 // address: 0x101c80

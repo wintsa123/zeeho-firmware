@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeFailConditionNotMetToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeFailConditionNotMetToCloud
 // address: 0x28c950

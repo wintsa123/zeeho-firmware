@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggeredOnStart。
 // rea decompile_all
 // name: QQmlTimer::triggeredOnStart
 // address: 0x1b6a30

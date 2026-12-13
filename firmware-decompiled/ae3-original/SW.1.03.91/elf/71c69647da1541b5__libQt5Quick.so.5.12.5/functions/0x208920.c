@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightRangeModeChanged。
 // rea decompile_all
 // name: QQuickPathView::highlightRangeModeChanged
 // address: 0x208920

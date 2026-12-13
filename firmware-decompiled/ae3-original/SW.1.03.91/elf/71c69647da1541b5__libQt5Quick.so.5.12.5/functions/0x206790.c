@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentPaintDevice。
 // rea decompile_all
 // name: QSGSoftwareRenderer::currentPaintDevice
 // address: 0x206790

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sync_find_by_handle、DM_SendBDADDRCommandComplete 的调用。
 // rea decompile_all
 // name: dm_sync_hci_connection_packet_type_changed
 // address: 0x4c08e4

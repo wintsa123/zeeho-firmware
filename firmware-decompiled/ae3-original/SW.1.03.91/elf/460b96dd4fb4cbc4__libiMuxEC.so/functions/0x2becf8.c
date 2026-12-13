@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002bd1c0 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_print_ex
 // address: 0x2becf8

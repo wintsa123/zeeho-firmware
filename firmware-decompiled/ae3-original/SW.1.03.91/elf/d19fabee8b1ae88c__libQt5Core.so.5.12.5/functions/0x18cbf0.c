@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedStart，不传入参数。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedStart
 // address: 0x18cbf0

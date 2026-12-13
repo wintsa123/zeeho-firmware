@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::_M_construct<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>
 // address: 0x229bb0

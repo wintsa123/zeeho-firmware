@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、strlen 的调用。
 // rea decompile_all
 // name: FUN_00ff7e94
 // address: 0xff7e94

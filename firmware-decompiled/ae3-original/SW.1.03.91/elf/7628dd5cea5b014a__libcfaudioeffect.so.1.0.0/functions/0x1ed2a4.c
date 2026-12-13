@@ -1,3 +1,4 @@
+// 功能：析构 _Temporary_value 对象。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_Temporary_value::~_Temporary_value
 // address: 0x1ed2a4

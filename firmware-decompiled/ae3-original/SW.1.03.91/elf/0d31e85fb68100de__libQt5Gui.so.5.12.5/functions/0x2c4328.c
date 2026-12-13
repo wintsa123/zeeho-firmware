@@ -1,3 +1,4 @@
+// 功能：QTextImageHandler：绘制 Object。
 // rea decompile_all
 // name: QTextImageHandler::drawObject
 // address: 0x2c4328

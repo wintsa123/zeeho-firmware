@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObjectFormat：设置 InternalTextureFormat。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::setInternalTextureFormat
 // address: 0x39e154

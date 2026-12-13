@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_CONF_set_signer_cert。
 // rea decompile_all
 // name: <EXTERNAL>::TS_CONF_set_signer_cert
 // address: 0x419ce0

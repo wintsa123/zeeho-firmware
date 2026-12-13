@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtPacPullvCardEntryCfmSend
 // address: 0x375a04

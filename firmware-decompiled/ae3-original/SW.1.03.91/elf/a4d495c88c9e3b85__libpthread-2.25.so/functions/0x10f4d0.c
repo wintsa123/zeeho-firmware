@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __shm_directory、strlen 的调用。
 // rea decompile_all
 // name: sem_unlink
 // address: 0x10f4d0

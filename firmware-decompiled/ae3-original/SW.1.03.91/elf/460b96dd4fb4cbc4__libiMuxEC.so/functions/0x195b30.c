@@ -1,3 +1,4 @@
+// 功能：调用 OCSP_REQ_CTX_set1_req 并返回其结果。
 // rea decompile_all
 // name: OCSP_REQ_CTX_set1_req
 // address: 0x195b30

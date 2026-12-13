@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::sender、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: FUN_00195604
 // address: 0x195604

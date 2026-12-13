@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSmSetEncryptionKeySizeReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSmSetEncryptionKeySizeReq_struct
 // address: 0x2364f0

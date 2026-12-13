@@ -1,3 +1,4 @@
+// 功能：调用 BitrateEstimaterGetBitrate 并返回其结果。
 // rea decompile_all
 // name: BitrateEstimaterGetBitrate
 // address: 0x1074c0

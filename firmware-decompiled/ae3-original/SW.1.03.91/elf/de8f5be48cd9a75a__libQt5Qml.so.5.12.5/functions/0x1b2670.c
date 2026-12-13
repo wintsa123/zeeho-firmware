@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateChoice：设置 Column。
 // rea decompile_all
 // name: QQmlDelegateChoice::setColumn
 // address: 0x1b2670

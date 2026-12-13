@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::fromAscii_helper，用于将字符数据转换为 Qt 字符串数据。
 // rea decompile_all
 // name: <EXTERNAL>::QString::fromAscii_helper
 // address: 0x42fb10

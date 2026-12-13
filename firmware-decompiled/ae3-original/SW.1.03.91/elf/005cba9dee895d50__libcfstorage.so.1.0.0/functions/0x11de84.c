@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 String。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setString
 // address: 0x11de84

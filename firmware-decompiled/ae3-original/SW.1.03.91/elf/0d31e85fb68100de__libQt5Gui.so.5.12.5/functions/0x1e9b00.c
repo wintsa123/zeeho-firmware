@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 ClipRect。
 // rea decompile_all
 // name: QPainter::setClipRect
 // address: 0x1e9b00

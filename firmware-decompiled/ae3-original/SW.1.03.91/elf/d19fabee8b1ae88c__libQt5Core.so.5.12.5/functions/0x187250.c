@@ -1,3 +1,4 @@
+// 功能：将调用转交给 midRef。
 // rea decompile_all
 // name: QString::midRef
 // address: 0x187250

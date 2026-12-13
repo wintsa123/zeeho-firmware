@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_List_Find、FT_Done_Size 的调用。
 // rea decompile_all
 // name: FUN_0013691c
 // address: 0x13691c

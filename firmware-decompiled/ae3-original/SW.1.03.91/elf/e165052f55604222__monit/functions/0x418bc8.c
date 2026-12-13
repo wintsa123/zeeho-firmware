@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opendir、__errno_location 的调用。
 // rea decompile_all
 // name: Event_queue_process
 // address: 0x418bc8

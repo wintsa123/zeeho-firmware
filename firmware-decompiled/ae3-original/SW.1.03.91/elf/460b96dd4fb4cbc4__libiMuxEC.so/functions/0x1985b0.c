@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_srp_server_param_with_username，不传入参数。
 // rea decompile_all
 // name: SSL_srp_server_param_with_username
 // address: 0x1985b0

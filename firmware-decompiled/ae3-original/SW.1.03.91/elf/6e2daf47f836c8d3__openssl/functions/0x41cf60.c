@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SRP_VBASE_new。
 // rea decompile_all
 // name: <EXTERNAL>::SRP_VBASE_new
 // address: 0x41cf60

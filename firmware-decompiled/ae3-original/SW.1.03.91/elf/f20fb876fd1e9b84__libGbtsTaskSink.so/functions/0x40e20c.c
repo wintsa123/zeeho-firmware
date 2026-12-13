@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdc_close_search_req、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtCmSdcCloseReqHandler
 // address: 0x40e20c

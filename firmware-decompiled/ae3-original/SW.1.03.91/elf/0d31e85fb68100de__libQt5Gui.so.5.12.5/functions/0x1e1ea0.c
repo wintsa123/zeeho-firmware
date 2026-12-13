@@ -1,3 +1,4 @@
+// 功能：QTextOption：执行赋值操作。
 // rea decompile_all
 // name: QTextOption::operator=
 // address: 0x1e1ea0

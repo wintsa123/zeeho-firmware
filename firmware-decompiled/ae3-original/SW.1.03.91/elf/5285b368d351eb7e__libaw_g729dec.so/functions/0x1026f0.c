@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Lsf_lsp2，不传入参数。
 // rea decompile_all
 // name: Lsf_lsp2
 // address: 0x1026f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 llGetNextElt 的调用。
 // rea decompile_all
 // name: llExecFunc
 // address: 0x126a2c

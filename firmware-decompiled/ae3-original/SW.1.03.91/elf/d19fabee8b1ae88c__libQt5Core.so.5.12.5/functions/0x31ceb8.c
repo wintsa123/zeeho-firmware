@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 Locale。
 // rea decompile_all
 // name: QTextStream::setLocale
 // address: 0x31ceb8

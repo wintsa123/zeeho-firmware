@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::input::InputManagerClient>>::destroy<mmi::input::InputManagerClient>
 // address: 0x15d8d0

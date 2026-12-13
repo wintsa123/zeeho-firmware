@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::documentLayout。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::documentLayout
 // address: 0x2055f0

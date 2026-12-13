@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_free。
 // rea decompile_all
 // name: FUN_00120db8
 // address: 0x120db8

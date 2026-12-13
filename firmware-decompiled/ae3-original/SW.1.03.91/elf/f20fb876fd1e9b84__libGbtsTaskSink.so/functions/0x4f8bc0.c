@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BKV_JumpToKey、BKV_ReadSeparator 的调用。
 // rea decompile_all
 // name: FUN_004f8bc0
 // address: 0x4f8bc0

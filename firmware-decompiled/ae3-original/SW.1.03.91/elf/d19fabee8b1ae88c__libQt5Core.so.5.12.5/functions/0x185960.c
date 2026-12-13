@@ -1,3 +1,4 @@
+// 功能：析构 QIODevice 对象。
 // rea decompile_all
 // name: QIODevice::~QIODevice
 // address: 0x185960

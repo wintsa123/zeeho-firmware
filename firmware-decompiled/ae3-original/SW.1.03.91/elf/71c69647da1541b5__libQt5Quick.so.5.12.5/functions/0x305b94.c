@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInputPrivate::selectWordAtPos 的调用。
 // rea decompile_all
 // name: QQuickTextInput::selectWord
 // address: 0x305b94

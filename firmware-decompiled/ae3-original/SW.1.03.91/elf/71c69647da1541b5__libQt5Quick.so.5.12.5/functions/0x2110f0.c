@@ -1,3 +1,4 @@
+// 功能：QSGAbstractSoftwareRenderer：构建 RenderList。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::buildRenderList
 // address: 0x2110f0

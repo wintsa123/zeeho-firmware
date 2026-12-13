@@ -1,3 +1,4 @@
+// 功能：Object：设置 Property。
 // rea decompile_all
 // name: QV4::Object::setProperty
 // address: 0x236f54

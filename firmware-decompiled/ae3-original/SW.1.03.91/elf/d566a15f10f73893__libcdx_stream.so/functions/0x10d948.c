@@ -1,3 +1,4 @@
+// 功能：设置 HeaderToDlctx。
 // rea decompile_all
 // name: setHeaderToDlctx
 // address: 0x10d948

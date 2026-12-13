@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getResetMsg。
 // rea decompile_all
 // name: RS485Device::getResetMsg
 // address: 0x231c00

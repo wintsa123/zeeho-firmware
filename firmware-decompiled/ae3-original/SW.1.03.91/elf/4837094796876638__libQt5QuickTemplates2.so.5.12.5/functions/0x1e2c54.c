@@ -1,3 +1,4 @@
+// 功能：调用 QQuickScrollBarAttached::horizontalChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e2c54
 // address: 0x1e2c54

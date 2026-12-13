@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tokenText，不传入参数。
 // rea decompile_all
 // name: QQmlJS::Lexer::tokenText
 // address: 0x1b5cd0

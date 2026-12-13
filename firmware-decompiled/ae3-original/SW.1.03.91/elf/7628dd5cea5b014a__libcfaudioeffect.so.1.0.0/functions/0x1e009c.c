@@ -1,3 +1,4 @@
+// 功能：unordered_map：返回尾后迭代器。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::AudioEffectType,std::__cxx11::string,std::hash<mmi::audio::AudioEffectType>,std::equal_to<mmi::audio::AudioEffectType>,std::allocator<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>>>::end
 // address: 0x1e009c

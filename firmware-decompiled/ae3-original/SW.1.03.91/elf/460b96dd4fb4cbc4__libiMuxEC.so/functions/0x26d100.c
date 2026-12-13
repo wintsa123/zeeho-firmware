@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_ENUMERATED_get、BUF_strdup 的调用。
 // rea decompile_all
 // name: i2s_ASN1_ENUMERATED_TABLE
 // address: 0x26d100

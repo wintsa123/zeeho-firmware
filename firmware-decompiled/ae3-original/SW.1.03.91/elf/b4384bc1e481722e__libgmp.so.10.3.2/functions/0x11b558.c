@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_realloc、__gmp_primesieve 的调用。
 // rea decompile_all
 // name: __gmpz_primorial_ui
 // address: 0x11b558

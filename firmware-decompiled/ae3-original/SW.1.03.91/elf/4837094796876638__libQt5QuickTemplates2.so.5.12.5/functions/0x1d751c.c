@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001d7154。
 // rea decompile_all
 // name: QQuickToolTipAttached::toolTip
 // address: 0x1d751c

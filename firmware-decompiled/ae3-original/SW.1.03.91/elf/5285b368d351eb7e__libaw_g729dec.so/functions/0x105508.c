@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729norm_l 的调用。
 // rea decompile_all
 // name: Inv_sqrt
 // address: 0x105508

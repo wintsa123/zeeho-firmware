@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 SetPhoneScreenBrightness。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendSetPhoneScreenBrightness
 // address: 0x1e9700

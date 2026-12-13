@@ -1,3 +1,4 @@
+// 功能：构造 string 对象。
 // rea decompile_all
 // name: std::__cxx11::string::string<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,void>
 // address: 0x39ec78

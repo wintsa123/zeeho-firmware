@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 CheckFileInfoFailedToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyCheckFileInfoFailedToCloud
 // address: 0x28cdc8

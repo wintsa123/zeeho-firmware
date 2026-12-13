@@ -1,3 +1,4 @@
+// 功能：将调用转交给 download_patch_freq，不传入参数。
 // rea decompile_all
 // name: download_patch_freq
 // address: 0x10dbd0

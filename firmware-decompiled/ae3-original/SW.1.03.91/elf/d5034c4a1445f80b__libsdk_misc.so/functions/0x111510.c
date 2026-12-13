@@ -1,3 +1,4 @@
+// 功能：析构 LibUtilsFirstStatics 对象。
 // rea decompile_all
 // name: android::LibUtilsFirstStatics::~LibUtilsFirstStatics
 // address: 0x111510

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_int_sqrt 的调用。
 // rea decompile_all
 // name: qt_int_sqrt
 // address: 0x19c444

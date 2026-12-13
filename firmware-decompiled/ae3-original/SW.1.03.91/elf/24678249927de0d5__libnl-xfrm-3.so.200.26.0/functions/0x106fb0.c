@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_mngt_register。
 // rea decompile_all
 // name: _INIT_2
 // address: 0x106fb0

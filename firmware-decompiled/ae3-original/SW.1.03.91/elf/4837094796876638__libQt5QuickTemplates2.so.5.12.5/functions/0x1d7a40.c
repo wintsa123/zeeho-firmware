@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：重置 ViewData。
 // rea decompile_all
 // name: QQuickTumblerPrivate::resetViewData
 // address: 0x1d7a40

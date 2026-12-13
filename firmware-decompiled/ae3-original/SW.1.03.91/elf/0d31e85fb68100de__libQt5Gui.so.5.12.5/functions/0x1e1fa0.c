@@ -1,3 +1,4 @@
+// 功能：将调用转交给 magentaF。
 // rea decompile_all
 // name: QColor::magentaF
 // address: 0x1e1fa0

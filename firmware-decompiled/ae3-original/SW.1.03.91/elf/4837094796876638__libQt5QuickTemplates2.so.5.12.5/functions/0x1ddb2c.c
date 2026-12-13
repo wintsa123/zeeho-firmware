@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBoxAttached 的 buttonBoxChanged 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::buttonBoxChanged
 // address: 0x1ddb2c

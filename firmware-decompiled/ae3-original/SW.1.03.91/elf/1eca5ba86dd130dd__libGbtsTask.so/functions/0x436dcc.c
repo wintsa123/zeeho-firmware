@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLocalNameChangeInd 消息。
 // rea decompile_all
 // name: CsrBtCmLocalNameChangeIndSer
 // address: 0x436dcc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::BaseListener,std::allocator<mmi::utils::BaseListener>,mmi::utils::BaseService*>
 // address: 0x1414a4

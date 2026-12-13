@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSmRebondNeeded，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSmRebondNeeded
 // address: 0x241cf0

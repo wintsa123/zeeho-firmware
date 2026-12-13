@@ -1,3 +1,4 @@
+// 功能：将调用转交给 surfaceClass。
 // rea decompile_all
 // name: QSurface::surfaceClass
 // address: 0x1e9740

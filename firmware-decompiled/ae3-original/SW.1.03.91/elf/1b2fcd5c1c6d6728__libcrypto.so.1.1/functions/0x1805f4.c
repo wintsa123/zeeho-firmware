@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ASN1_UTCTIME_check。
 // rea decompile_all
 // name: FUN_001805f4
 // address: 0x1805f4

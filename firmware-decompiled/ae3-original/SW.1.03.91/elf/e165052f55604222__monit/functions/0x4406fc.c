@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Statistics_deltaNormalize
 // address: 0x4406fc

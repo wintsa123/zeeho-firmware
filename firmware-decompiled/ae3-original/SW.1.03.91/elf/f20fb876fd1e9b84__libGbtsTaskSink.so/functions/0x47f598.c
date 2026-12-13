@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHfCallHandlingCfm 消息。
 // rea decompile_all
 // name: CsrBtHfCallHandlingCfmDes
 // address: 0x47f598

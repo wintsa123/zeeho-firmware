@@ -1,3 +1,4 @@
+// 功能：构造 QSGSmoothTextureMaterial 对象。
 // rea decompile_all
 // name: QSGSmoothTextureMaterial::QSGSmoothTextureMaterial
 // address: 0x2084a0

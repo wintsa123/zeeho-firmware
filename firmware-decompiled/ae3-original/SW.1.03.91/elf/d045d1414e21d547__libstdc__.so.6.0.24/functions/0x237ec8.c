@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stringbuf::str。
 // rea decompile_all
 // name: std::__cxx11::ostringstream::str
 // address: 0x237ec8

@@ -1,3 +1,4 @@
+// 功能：QThread：判断是否为 InterruptionRequested。
 // rea decompile_all
 // name: QThread::isInterruptionRequested
 // address: 0x1a3e2c

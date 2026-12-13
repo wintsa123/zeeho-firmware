@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GENERAL_NAME_new、X509_NAME_set 的调用。
 // rea decompile_all
 // name: OCSP_request_set1_name
 // address: 0x236f34

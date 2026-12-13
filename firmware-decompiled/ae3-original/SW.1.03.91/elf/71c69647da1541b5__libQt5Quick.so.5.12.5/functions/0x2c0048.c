@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItem::setFocus。
 // rea decompile_all
 // name: FUN_002c0048
 // address: 0x2c0048

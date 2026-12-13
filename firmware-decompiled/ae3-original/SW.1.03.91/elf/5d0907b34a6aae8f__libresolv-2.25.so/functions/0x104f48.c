@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_format_ttl、sprintf 的调用。
 // rea decompile_all
 // name: __p_time
 // address: 0x104f48

@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：注册 Observer。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::registerObserver
 // address: 0x123a4c

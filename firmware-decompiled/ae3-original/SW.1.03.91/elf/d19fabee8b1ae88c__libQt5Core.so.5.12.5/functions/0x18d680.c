@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterFixedString。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterFixedString
 // address: 0x18d680

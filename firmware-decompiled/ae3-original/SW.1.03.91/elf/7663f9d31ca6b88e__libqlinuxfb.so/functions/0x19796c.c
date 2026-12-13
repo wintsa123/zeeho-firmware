@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchDevice::QTouchDevice、QTouchDevice::setName 的调用。
 // rea decompile_all
 // name: FUN_0019796c
 // address: 0x19796c

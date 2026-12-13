@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：检查是否具有 FullImplementedListInterface。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::hasFullImplementedListInterface
 // address: 0x3b5998

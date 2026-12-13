@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 TextFormat。
 // rea decompile_all
 // name: QQuickTextEdit::setTextFormat
 // address: 0x312530

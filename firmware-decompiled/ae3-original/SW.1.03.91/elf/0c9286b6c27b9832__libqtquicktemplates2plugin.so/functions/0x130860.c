@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuSeparator::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuSeparator::metaObject
 // address: 0x130860

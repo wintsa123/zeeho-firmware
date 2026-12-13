@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 PowerState。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getPowerState
 // address: 0x23f9c8

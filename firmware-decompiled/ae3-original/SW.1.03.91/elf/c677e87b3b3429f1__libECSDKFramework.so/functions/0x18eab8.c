@@ -1,3 +1,4 @@
+// 功能：析构 RuntimeError 对象。
 // rea decompile_all
 // name: Json::RuntimeError::~RuntimeError
 // address: 0x18eab8

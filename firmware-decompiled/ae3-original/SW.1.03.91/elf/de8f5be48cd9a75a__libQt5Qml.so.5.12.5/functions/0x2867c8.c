@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant、vector 的调用。
 // rea decompile_all
 // name: FUN_002867c8
 // address: 0x2867c8

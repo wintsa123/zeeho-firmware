@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_norm_s，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_norm_s
 // address: 0x1037c0

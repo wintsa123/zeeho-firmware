@@ -1,3 +1,4 @@
+// 功能：QJSEngine：转换 V2。
 // rea decompile_all
 // name: QJSEngine::convertV2
 // address: 0x211e74

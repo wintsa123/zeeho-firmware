@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemClip，不传入参数。
 // rea decompile_all
 // name: QPaintEngine::systemClip
 // address: 0x1e0be0

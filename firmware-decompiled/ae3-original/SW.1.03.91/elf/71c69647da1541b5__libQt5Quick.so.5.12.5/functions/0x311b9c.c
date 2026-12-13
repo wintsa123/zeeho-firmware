@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 selectionEndChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::selectionEndChanged
 // address: 0x311b9c

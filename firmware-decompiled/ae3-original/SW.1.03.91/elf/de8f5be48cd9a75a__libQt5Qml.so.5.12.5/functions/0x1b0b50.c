@@ -1,3 +1,4 @@
+// 功能：将调用转交给 retranslate。
 // rea decompile_all
 // name: QQmlEngine::retranslate
 // address: 0x1b0b50

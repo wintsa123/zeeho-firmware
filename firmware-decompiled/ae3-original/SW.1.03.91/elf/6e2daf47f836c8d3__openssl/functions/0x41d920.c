@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_ADDR_service_string。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_ADDR_service_string
 // address: 0x41d920

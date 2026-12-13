@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_mime_init，不传入参数。
 // rea decompile_all
 // name: curl_mime_init
 // address: 0x1097b0

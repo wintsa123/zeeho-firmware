@@ -1,3 +1,4 @@
+// 功能：QQmlListReference：判断是否为 Manipulable。
 // rea decompile_all
 // name: QQmlListReference::isManipulable
 // address: 0x30d270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QPersistentModelIndex::model
 // address: 0x29a110

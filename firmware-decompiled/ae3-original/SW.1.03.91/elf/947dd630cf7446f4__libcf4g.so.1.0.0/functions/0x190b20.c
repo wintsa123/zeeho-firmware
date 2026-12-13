@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::CharReaderBuilder::operator[]。
 // rea decompile_all
 // name: <EXTERNAL>::Json::CharReaderBuilder::operator[]
 // address: 0x190b20

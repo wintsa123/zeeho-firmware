@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromScene、QDropEvent::QDropEvent 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverDragEvent
 // address: 0x2ce040

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLower_helper。
 // rea decompile_all
 // name: QString::toLower_helper
 // address: 0x18c650

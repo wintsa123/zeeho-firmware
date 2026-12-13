@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：启动 Logging。
 // rea decompile_all
 // name: QOpenGLDebugLogger::startLogging
 // address: 0x3b39f4

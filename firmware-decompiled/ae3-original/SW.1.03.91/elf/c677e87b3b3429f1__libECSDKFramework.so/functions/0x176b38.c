@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::getEventType、handleGenerateQRCodeUrl 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::callECSDKEvent
 // address: 0x176b38

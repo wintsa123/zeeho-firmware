@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::ate::AteManager>::destroy<mmi::ate::AteManager>
 // address: 0x15d680

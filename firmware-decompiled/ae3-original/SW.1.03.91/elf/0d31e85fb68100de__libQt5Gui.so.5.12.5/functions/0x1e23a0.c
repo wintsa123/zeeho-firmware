@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::rightJustified。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::rightJustified
 // address: 0x1e23a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaPropertyBuilder::setResettable。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaPropertyBuilder::setResettable
 // address: 0x1ad710

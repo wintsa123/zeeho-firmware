@@ -1,3 +1,4 @@
+// 功能：将调用转交给 set。
 // rea decompile_all
 // name: QPlatformCursorImage::set
 // address: 0x1ea9d0

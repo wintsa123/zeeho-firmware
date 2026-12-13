@@ -1,3 +1,4 @@
+// 功能：将调用转交给 period。
 // rea decompile_all
 // name: QEasingCurve::period
 // address: 0x1893a0

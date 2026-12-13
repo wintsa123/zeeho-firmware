@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: FUN_0066f668
 // address: 0x66f668

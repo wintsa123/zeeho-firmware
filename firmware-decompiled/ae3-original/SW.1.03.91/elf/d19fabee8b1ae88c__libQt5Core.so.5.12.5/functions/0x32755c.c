@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QXmlStreamAttribute::QXmlStreamAttribute。
 // rea decompile_all
 // name: FUN_0032755c
 // address: 0x32755c

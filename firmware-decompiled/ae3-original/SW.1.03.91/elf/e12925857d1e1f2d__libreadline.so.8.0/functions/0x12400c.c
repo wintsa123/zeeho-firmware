@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_function_of_keyseq_len
 // address: 0x12400c

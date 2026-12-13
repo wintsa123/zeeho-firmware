@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：重置 ButtonLayout。
 // rea decompile_all
 // name: QQuickDialogButtonBox::resetButtonLayout
 // address: 0x1a71c4

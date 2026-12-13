@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：追加 Signal。
 // rea decompile_all
 // name: QQmlPropertyCache::appendSignal
 // address: 0x1add80

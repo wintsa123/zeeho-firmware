@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDataBlob::startLoading、QMutex::unlock 的调用。
 // rea decompile_all
 // name: QQmlTypeLoader::doLoad<CachedLoader>
 // address: 0x2f160c

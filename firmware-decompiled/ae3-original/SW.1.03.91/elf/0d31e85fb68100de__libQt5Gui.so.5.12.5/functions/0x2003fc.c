@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFactoryLoader::indexOf、QFactoryLoader::instance 的调用。
 // rea decompile_all
 // name: FUN_002003fc
 // address: 0x2003fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isOTAChecking。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::isOTAChecking
 // address: 0x1e67f0

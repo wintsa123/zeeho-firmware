@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：设置 CheckedAction。
 // rea decompile_all
 // name: QQuickActionGroup::setCheckedAction
 // address: 0x18fd34

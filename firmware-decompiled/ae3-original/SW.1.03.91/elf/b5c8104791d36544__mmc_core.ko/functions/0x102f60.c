@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_interrupt_hpi 的调用。
 // rea decompile_all
 // name: mmc_stop_bkops
 // address: 0x102f60

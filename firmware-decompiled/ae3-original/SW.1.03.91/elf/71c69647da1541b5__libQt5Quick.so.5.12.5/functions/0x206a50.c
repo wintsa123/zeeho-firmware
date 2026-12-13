@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cullMode。
 // rea decompile_all
 // name: QQuickShaderEffect::cullMode
 // address: 0x206a50

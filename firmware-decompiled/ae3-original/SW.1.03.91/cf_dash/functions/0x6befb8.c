@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalRefreshDailog 信号。
 // rea decompile_all
 // name: StackController::signalRefreshDailog
 // address: 0x6befb8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fread，用于从文件流读取数据。
 // rea decompile_all
 // name: <EXTERNAL>::fread
 // address: 0x400890

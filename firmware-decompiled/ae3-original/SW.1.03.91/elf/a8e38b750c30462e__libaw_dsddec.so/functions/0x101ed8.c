@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsd_read_raw、memcmp 的调用。
 // rea decompile_all
 // name: aw_dsd_open
 // address: 0x101ed8

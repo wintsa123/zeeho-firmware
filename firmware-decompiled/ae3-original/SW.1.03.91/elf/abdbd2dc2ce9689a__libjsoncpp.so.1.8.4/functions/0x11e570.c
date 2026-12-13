@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::__cxx11::string::resize。
 // rea decompile_all
 // name: Json::StyledStreamWriter::unindent
 // address: 0x11e570

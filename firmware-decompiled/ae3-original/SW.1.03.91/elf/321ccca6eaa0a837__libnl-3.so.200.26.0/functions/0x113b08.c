@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_cb_put 的调用。
 // rea decompile_all
 // name: nl_socket_set_cb
 // address: 0x113b08

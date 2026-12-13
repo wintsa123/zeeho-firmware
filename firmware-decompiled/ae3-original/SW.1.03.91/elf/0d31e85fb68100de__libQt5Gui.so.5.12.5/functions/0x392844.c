@@ -1,3 +1,4 @@
+// 功能：读取 QTextureFileData 的尺寸。
 // rea decompile_all
 // name: QTextureFileData::size
 // address: 0x392844

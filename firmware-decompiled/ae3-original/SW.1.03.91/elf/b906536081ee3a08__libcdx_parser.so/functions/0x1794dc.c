@@ -1,3 +1,4 @@
+// 功能：设置 Int32。
 // rea decompile_all
 // name: setInt32
 // address: 0x1794dc

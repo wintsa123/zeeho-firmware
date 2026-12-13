@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSetVoiceRecognitionInd 消息。
 // rea decompile_all
 // name: CsrBtHfSetVoiceRecognitionIndSer
 // address: 0x4797bc

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadRemoteNameReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadRemoteNameReqSer
 // address: 0x436a98

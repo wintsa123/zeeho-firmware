@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010b6e4。
 // rea decompile_all
 // name: nfnl_log_build_pf_unbind
 // address: 0x10b96c

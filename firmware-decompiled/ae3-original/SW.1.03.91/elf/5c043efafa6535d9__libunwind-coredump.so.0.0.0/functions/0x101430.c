@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)*(short *)(*(long *)(param_1 + 0x28) + 0xc) 的值。
 // rea decompile_all
 // name: _UCD_get_cursig
 // address: 0x101430

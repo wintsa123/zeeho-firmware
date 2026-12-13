@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qgetenv、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::render
 // address: 0x26a2f0

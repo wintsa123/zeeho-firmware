@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pictureFormat。
 // rea decompile_all
 // name: QPictureIO::pictureFormat
 // address: 0x1e7cb0

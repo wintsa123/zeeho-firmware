@@ -1,3 +1,4 @@
+// 功能：DoPictureThread：启动 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoPictureThread::startThread
 // address: 0x120000

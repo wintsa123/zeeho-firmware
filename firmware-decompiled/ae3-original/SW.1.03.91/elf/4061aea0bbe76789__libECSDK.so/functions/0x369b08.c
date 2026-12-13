@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error、_M_mutate 的调用。
 // rea decompile_all
 // name: std::string::_M_replace_aux
 // address: 0x369b08

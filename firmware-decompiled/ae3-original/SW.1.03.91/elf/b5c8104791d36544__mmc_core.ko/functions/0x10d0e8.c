@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_app_cmd 的调用。
 // rea decompile_all
 // name: mmc_app_send_scr
 // address: 0x10d0e8

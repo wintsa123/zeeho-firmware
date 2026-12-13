@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opendir、readdir64 的调用。
 // rea decompile_all
 // name: FUN_001bf6c0
 // address: 0x1bf6c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propagateKeyEvent。
 // rea decompile_all
 // name: QQuickMenuPrivate::propagateKeyEvent
 // address: 0x188fb0

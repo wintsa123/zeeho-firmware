@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_unlink，不传入参数。
 // rea decompile_all
 // name: rtnl_ematch_unlink
 // address: 0x11ad00

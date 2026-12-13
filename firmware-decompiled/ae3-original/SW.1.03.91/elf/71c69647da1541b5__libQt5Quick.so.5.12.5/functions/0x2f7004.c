@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
 // rea decompile_all
 // name: QQuickTextPrivate::processHoverEvent
 // address: 0x2f7004

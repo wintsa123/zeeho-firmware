@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_size 的调用。
 // rea decompile_all
 // name: PKCS1_MGF1
 // address: 0x2a8e00

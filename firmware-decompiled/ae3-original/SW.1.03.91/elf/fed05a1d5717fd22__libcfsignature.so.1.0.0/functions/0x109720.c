@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 isalnum。
 // rea decompile_all
 // name: <EXTERNAL>::isalnum
 // address: 0x109720

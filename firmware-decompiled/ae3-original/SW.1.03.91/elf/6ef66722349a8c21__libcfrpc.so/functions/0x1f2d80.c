@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detail::service_registry::shutdown_services。
 // rea decompile_all
 // name: asio::execution_context::shutdown
 // address: 0x1f2d80

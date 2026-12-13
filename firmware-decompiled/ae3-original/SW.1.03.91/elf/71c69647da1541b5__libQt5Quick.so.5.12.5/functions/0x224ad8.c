@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x78) >> 5 & 1 的值。
 // rea decompile_all
 // name: QQuickAbstractAnimation::userControlDisabled
 // address: 0x224ad8

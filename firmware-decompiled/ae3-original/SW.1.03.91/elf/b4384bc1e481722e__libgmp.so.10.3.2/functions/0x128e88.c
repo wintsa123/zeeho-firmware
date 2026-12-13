@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_bc_set_str、__gmpn_dc_set_str 的调用。
 // rea decompile_all
 // name: __gmpn_dc_set_str
 // address: 0x128e88

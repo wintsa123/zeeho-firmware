@@ -1,3 +1,4 @@
+// 功能：Manager：启动 Loop。
 // rea decompile_all
 // name: tihmstar::Manager::startLoop
 // address: 0x18fbd0

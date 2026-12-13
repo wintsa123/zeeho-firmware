@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::QImage 的调用。
 // rea decompile_all
 // name: QQuickPixmap::image
 // address: 0x23d940

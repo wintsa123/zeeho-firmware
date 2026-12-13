@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x400) >> 7 的值。
 // rea decompile_all
 // name: QQuickFlickable::pixelAligned
 // address: 0x324c44

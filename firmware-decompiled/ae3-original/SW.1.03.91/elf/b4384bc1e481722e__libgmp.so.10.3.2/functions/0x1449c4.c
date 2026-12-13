@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mod_1s_4p 的调用。
 // rea decompile_all
 // name: __gmpn_trialdiv
 // address: 0x1449c4

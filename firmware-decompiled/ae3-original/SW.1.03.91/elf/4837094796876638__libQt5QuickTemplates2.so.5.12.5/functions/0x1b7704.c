@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 spacingChanged 的调用。
 // rea decompile_all
 // name: QQuickPopup::spacingChange
 // address: 0x1b7704

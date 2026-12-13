@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启用 DownloadSystemAudio。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::enableDownloadSystemAudio
 // address: 0x1feb98

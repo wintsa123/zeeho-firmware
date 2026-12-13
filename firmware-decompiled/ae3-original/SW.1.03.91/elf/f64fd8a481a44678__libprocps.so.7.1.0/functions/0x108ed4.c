@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、error 的调用。
 // rea decompile_all
 // name: strtosig
 // address: 0x108ed4

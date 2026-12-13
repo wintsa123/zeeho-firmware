@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：发出 KeyboardRectChanged。
 // rea decompile_all
 // name: QPlatformInputContext::emitKeyboardRectChanged
 // address: 0x1fe120

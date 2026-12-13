@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgMainDeactivateCmSdsRegisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgMainDeactivateCmSdsRegisterCfmHandler
 // address: 0x23f960

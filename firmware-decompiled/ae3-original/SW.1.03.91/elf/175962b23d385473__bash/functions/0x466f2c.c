@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal_is_trapped、any_signals_trapped 的调用。
 // rea decompile_all
 // name: should_suppress_fork
 // address: 0x466f2c

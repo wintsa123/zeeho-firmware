@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UTF8_getc 的调用。
 // rea decompile_all
 // name: FUN_0017cf74
 // address: 0x17cf74

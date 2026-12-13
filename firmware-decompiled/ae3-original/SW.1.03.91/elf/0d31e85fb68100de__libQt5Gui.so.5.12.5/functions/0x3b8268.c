@@ -1,3 +1,4 @@
+// 功能：读取 QOpenGLTexture 的宽度。
 // rea decompile_all
 // name: QOpenGLTexture::width
 // address: 0x3b8268

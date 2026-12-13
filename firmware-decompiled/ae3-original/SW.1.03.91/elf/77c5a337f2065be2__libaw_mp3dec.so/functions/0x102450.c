@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IMDCT，不传入参数。
 // rea decompile_all
 // name: IMDCT
 // address: 0x102450

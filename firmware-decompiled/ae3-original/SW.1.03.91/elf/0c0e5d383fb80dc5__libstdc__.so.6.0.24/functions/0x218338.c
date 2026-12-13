@@ -1,3 +1,4 @@
+// 功能：stringstream：执行赋值操作。
 // rea decompile_all
 // name: std::__cxx11::stringstream::operator=
 // address: 0x218338

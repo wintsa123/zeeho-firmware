@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 lzo1f_1_compress。
 // rea decompile_all
 // name: FUN_0010c25c
 // address: 0x10c25c

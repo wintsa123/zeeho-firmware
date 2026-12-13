@@ -1,3 +1,4 @@
+// 功能：读取 TimeoutCnt。
 // rea decompile_all
 // name: getTimeoutCnt
 // address: 0x2b7850

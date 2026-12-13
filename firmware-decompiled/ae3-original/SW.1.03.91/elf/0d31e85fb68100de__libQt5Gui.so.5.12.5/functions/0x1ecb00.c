@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endOfLine。
 // rea decompile_all
 // name: QTextEngine::endOfLine
 // address: 0x1ecb00

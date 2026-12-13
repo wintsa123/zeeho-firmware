@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsgcryExit，不传入参数。
 // rea decompile_all
 // name: rsgcryExit
 // address: 0x115e40

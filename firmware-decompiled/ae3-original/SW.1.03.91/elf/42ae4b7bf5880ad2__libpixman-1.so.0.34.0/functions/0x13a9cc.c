@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: pixman_transform_point_31_16_3d
 // address: 0x13a9cc

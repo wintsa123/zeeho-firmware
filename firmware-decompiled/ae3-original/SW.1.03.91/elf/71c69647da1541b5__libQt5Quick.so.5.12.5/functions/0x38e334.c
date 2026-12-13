@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFramebufferObject 的 textureFollowsItemSizeChanged 信号。
 // rea decompile_all
 // name: QQuickFramebufferObject::textureFollowsItemSizeChanged
 // address: 0x38e334

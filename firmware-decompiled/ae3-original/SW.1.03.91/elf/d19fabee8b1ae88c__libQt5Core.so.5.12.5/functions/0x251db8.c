@@ -1,3 +1,4 @@
+// 功能：QDir：设置 Current。
 // rea decompile_all
 // name: QDir::setCurrent
 // address: 0x251db8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTimeParser::parseFormat、QDateTimeParser::fromString 的调用。
 // rea decompile_all
 // name: QDateTime::fromString
 // address: 0x1d7cfc

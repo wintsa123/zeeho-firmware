@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quantize_xrpow_ISO，不传入参数。
 // rea decompile_all
 // name: quantize_xrpow_ISO
 // address: 0x104790

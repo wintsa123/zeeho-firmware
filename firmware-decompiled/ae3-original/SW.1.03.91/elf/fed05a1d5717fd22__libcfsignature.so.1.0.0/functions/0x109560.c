@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::lt
 // address: 0x109560

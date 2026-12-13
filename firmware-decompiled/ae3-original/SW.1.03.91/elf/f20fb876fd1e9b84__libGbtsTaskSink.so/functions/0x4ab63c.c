@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScRebondRes 消息。
 // rea decompile_all
 // name: CsrBtScRebondResSer
 // address: 0x4ab63c

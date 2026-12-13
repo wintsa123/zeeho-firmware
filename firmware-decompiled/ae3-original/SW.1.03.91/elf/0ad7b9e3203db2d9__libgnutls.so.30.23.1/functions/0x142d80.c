@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_dh_params_import_pkcs3。
 // rea decompile_all
 // name: FUN_00142d80
 // address: 0x142d80

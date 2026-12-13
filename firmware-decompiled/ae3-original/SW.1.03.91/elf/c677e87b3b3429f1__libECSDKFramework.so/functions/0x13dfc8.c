@@ -1,3 +1,4 @@
+// 功能：构造 ECAudioPlayManage 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::ECAudioPlayManage
 // address: 0x13dfc8

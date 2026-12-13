@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualDirection。
 // rea decompile_all
 // name: QGridLayoutEngine::visualDirection
 // address: 0x1e2490

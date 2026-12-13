@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpwnam。
 // rea decompile_all
 // name: <EXTERNAL>::getpwnam
 // address: 0x4026f0

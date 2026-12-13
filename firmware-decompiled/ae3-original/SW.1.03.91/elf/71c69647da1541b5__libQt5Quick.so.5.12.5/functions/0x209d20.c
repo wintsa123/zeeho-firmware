@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Flags。
 // rea decompile_all
 // name: QQuickItem::setFlags
 // address: 0x209d20

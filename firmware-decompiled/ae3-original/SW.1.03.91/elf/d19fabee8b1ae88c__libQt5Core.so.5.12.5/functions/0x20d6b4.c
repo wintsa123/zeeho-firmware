@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_deflateInit_、z_deflate 的调用。
 // rea decompile_all
 // name: z_compress2
 // address: 0x20d6b4

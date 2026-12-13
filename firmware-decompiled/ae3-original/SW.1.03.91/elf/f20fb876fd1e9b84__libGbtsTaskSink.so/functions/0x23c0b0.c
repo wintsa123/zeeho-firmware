@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_fifo_input，不传入参数。
 // rea decompile_all
 // name: spp_fifo_input
 // address: 0x23c0b0

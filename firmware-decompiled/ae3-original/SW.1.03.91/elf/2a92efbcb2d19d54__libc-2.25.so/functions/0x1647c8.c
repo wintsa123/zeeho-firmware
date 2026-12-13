@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 puVar3[0x26] + 0x18 处的函数指针间接调用。
 // rea decompile_all
 // name: _IO_switch_to_wget_mode
 // address: 0x1647c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、__xpg_basename 的调用。
 // rea decompile_all
 // name: curl_mime_filedata
 // address: 0x13956c

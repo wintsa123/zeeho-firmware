@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Heap::InternalClass::changePrototypeImpl。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Heap::InternalClass::changePrototypeImpl
 // address: 0x11dba0

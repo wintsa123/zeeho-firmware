@@ -1,3 +1,4 @@
+// 功能：构造 AudioManager 对象。
 // rea decompile_all
 // name: mmi::audio::AudioManager::AudioManager
 // address: 0x14dc10

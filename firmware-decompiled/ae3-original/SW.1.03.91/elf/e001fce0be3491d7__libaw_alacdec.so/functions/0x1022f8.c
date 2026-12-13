@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioALACBitBufferAdvance 的调用。
 // rea decompile_all
 // name: AudioALACdyn_decomp
 // address: 0x1022f8

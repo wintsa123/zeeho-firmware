@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>::_M_get_Tp_allocator
 // address: 0x2bcf2c

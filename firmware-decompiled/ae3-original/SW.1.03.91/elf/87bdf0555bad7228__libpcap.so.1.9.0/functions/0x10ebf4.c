@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 200 处的字段。
 // rea decompile_all
 // name: pcap_get_required_select_timeout
 // address: 0x10ebf4

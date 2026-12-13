@@ -1,3 +1,4 @@
+// 功能：_Base_manager：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}>::_M_destroy
 // address: 0x171ba0

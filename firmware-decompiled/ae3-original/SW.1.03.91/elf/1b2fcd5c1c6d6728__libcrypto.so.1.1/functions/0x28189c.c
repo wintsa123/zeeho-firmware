@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_sk_new。
 // rea decompile_all
 // name: FUN_0028189c
 // address: 0x28189c

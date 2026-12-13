@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MpgExit 的调用。
 // rea decompile_all
 // name: CdxMpgParserClose
 // address: 0x19f648

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、pthread_rwlock_unlock 的调用。
 // rea decompile_all
 // name: FUN_0012ffbc
 // address: 0x12ffbc

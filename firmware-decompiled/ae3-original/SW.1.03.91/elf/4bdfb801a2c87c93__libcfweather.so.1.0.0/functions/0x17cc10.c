@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::function<void(mmi::weather::WeatherInfo_const&)>,std::function<void(mmi::weather::WeatherInfo_const&)>>
 // address: 0x17cc10

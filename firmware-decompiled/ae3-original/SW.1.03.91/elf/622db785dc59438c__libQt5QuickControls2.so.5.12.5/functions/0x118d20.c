@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：重置 TopPadding。
 // rea decompile_all
 // name: QQuickIconLabel::resetTopPadding
 // address: 0x118d20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parameter。
 // rea decompile_all
 // name: QShaderNode::parameter
 // address: 0x1e18a0

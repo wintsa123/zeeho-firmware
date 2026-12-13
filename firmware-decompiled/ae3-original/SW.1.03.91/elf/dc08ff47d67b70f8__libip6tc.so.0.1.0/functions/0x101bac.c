@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ip6tc_read_counter。
 // rea decompile_all
 // name: FUN_00101bac
 // address: 0x101bac

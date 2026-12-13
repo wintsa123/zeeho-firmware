@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509at_get_attr_by_OBJ、X509at_get_attr 的调用。
 // rea decompile_all
 // name: X509at_get0_data_by_OBJ
 // address: 0x2c8bb8

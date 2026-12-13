@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 OTAFtpServiceRequest。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendOTAFtpServiceRequest
 // address: 0x1fbb68

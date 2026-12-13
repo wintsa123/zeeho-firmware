@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lgamma_r_finite、ABS 的调用。
 // rea decompile_all
 // name: lgamma_r
 // address: 0x13b188

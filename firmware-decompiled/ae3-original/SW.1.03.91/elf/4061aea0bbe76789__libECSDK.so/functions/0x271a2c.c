@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ECHIDTransferLinux::ECHIDTransferLinux、CarbitECSDK::ECHIDTransferLinux::addUsbDevice 的调用。
 // rea decompile_all
 // name: FUN_00271a2c
 // address: 0x271a2c

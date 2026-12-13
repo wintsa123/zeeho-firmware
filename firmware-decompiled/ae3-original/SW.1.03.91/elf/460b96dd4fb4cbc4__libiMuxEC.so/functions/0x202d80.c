@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x2121 写入 param_1 偏移 0x48 处的操作。
 // rea decompile_all
 // name: ssl3_send_hello_request
 // address: 0x202d80

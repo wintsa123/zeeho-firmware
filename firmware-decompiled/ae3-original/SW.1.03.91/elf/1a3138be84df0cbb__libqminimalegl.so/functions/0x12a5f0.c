@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: FT_Get_PS_Font_Info
 // address: 0x12a5f0

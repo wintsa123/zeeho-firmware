@@ -1,3 +1,4 @@
+// 功能：设置 pcm_routing_brcm。
 // rea decompile_all
 // name: set_pcm_routing_brcm
 // address: 0x10dbc0

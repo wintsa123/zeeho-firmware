@@ -1,3 +1,4 @@
+// 功能：_Function_handler：调用所包装的可调用对象。
 // rea decompile_all
 // name: std::_Function_handler<void(bool),void(*)(bool)>::_M_invoke
 // address: 0x1abe18

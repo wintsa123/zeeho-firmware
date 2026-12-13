@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：更新 TypeCacheTrimThreshold。
 // rea decompile_all
 // name: QQmlTypeLoader::updateTypeCacheTrimThreshold
 // address: 0x1b22d0

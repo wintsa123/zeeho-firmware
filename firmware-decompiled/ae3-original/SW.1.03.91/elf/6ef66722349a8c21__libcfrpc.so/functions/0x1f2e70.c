@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[8] 的值。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::scoped_lock::locked
 // address: 0x1f2e70

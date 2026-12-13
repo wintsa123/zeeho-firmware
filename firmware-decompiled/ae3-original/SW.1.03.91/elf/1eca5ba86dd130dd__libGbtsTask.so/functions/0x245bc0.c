@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmIssueBccmdStreamDisconnect，不传入参数。
 // rea decompile_all
 // name: CsrAmIssueBccmdStreamDisconnect
 // address: 0x245bc0

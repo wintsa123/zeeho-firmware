@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：添加 VersionOption。
 // rea decompile_all
 // name: QCommandLineParser::addVersionOption
 // address: 0x22cd70

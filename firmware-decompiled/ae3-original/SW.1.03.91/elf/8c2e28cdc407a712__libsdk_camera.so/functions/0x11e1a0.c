@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：设置 PreviewDisplayOn。
 // rea decompile_all
 // name: android::PreviewWindow::setPreviewDisplayOn
 // address: 0x11e1a0

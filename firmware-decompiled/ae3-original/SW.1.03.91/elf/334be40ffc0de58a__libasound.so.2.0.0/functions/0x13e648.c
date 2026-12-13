@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 page_size、__assert_fail 的调用。
 // rea decompile_all
 // name: page_ptr
 // address: 0x13e648

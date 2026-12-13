@@ -1,3 +1,4 @@
+// 功能：保存 parser_state。
 // rea decompile_all
 // name: save_parser_state
 // address: 0x4262c8

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickSprite 对象。
 // rea decompile_all
 // name: QQuickSprite::~QQuickSprite
 // address: 0x20e190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preferredHighlightBeginChanged。
 // rea decompile_all
 // name: QQuickPathView::preferredHighlightBeginChanged
 // address: 0x211b70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_add_user_data。
 // rea decompile_all
 // name: <EXTERNAL>::UI_add_user_data
 // address: 0x4199a0

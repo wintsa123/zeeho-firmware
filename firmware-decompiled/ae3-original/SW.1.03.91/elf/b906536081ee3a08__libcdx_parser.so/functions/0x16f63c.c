@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 len - skipped。
 // rea decompile_all
 // name: prob_h265_delete_emulation_code
 // address: 0x16f63c

@@ -1,3 +1,4 @@
+// 功能：将 0 写入 *param_1。
 // rea decompile_all
 // name: atomic_flag_clear_explicit
 // address: 0x18daf0

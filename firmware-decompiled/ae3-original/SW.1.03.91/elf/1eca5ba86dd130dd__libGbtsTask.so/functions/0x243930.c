@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putAnyType，不传入参数。
 // rea decompile_all
 // name: putAnyType
 // address: 0x243930

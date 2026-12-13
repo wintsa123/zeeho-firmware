@@ -1,3 +1,4 @@
+// 功能：构造 ICfStorage 对象。
 // rea decompile_all
 // name: mmi::utils::ICfStorage::ICfStorage
 // address: 0x128598

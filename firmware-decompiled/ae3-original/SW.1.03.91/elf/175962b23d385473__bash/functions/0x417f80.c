@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 using_history。
 // rea decompile_all
 // name: <EXTERNAL>::using_history
 // address: 0x417f80

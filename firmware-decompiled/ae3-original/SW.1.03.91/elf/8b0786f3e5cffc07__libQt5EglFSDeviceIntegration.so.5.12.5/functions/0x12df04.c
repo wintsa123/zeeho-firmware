@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nativeResourceFunctionForContext。
 // rea decompile_all
 // name: QEglFSIntegration::nativeResourceFunctionForContext
 // address: 0x12df04

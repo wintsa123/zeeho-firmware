@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x2c 处的操作。
 // rea decompile_all
 // name: xfrmnl_sel_set_userid
 // address: 0x10b884

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_ex_i2c、ASN1_put_object 的调用。
 // rea decompile_all
 // name: FUN_00250cd8
 // address: 0x250cd8

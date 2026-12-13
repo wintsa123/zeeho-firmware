@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、ASN1_ENUMERATED_get 的调用。
 // rea decompile_all
 // name: OCSP_RESPONSE_print
 // address: 0x238e44

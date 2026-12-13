@@ -1,3 +1,4 @@
+// 功能：构造 SystemConfig 对象。
 // rea decompile_all
 // name: mmi::system::SystemConfig::SystemConfig
 // address: 0x182a80

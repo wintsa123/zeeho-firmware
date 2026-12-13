@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 时长。
 // rea decompile_all
 // name: QVariantAnimation::setDuration
 // address: 0x18be20

@@ -1,3 +1,4 @@
+// 功能：调用 AviReaderGetChunkHeader 并返回其结果。
 // rea decompile_all
 // name: AviReaderGetChunkHeader
 // address: 0x10e420

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdSynchronizeReq 消息。
 // rea decompile_all
 // name: CsrBtSdSynchronizeReqSer
 // address: 0x4b1d74

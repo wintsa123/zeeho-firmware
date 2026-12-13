@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adjoint，不传入参数。
 // rea decompile_all
 // name: QTransform::adjoint
 // address: 0x1e4530

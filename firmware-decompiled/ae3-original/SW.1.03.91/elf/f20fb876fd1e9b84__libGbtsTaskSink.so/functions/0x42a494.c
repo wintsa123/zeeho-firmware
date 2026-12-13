@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvLpSupervisionTimer 消息。
 // rea decompile_all
 // name: CsrBtAvLpSupervisionTimerSer
 // address: 0x42a494

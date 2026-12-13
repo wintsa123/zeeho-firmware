@@ -1,3 +1,4 @@
+// 功能：调用 H264DecVuiParameters 并返回其结果。
 // rea decompile_all
 // name: H264DecVuiParameters
 // address: 0x104000

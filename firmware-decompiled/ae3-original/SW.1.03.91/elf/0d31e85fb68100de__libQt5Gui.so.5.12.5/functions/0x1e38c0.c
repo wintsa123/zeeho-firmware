@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameGeometry。
 // rea decompile_all
 // name: QWindow::frameGeometry
 // address: 0x1e38c0

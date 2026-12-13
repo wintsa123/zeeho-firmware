@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 V4L2CameraDevice::isStarted、PreviewWindow::isPreviewEnabled 的调用。
 // rea decompile_all
 // name: android::CameraHardware::doStartPreview
 // address: 0x1412ec

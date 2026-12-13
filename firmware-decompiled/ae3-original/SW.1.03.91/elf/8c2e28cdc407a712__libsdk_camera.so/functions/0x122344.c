@@ -1,3 +1,4 @@
+// 功能：读取 WordCharNum。
 // rea decompile_all
 // name: getWordCharNum
 // address: 0x122344

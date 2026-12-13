@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：发送 AndWaitResponse。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::sendAndWaitResponse
 // address: 0x2d50cc

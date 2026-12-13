@@ -1,3 +1,4 @@
+// 功能：初始化 socket_transport。
 // rea decompile_all
 // name: init_socket_transport
 // address: 0x2d2860

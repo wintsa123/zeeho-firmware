@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qCalculateGrowingBlockSize。
 // rea decompile_all
 // name: qCalculateGrowingBlockSize
 // address: 0x18e470

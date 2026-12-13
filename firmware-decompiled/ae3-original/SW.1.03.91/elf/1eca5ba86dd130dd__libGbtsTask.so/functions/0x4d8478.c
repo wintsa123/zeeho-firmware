@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004d7da0。
 // rea decompile_all
 // name: sm_aes_irk_distribute
 // address: 0x4d8478

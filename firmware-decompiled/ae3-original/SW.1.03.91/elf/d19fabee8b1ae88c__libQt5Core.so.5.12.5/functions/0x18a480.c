@@ -1,3 +1,4 @@
+// 功能：将调用转交给 warning，不传入参数。
 // rea decompile_all
 // name: QMessageLogger::warning
 // address: 0x18a480

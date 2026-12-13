@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>
 // address: 0x1944b0

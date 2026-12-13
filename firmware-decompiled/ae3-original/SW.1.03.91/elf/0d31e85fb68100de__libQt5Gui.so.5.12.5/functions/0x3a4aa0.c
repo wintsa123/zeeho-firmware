@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::sender、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QOpenGLShaderProgram::shaderDestroyed
 // address: 0x3a4aa0

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_rc4 并返回其结果。
 // rea decompile_all
 // name: EVP_rc4
 // address: 0x1941a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vfprintf、fwrite_unlocked 的调用。
 // rea decompile_all
 // name: vwarn
 // address: 0x1c7c70

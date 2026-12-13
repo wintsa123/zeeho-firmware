@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::isNull、QPixmap::cacheKey 的调用。
 // rea decompile_all
 // name: QOpenGLTextureCache::bindTexture
 // address: 0x3a7ae4

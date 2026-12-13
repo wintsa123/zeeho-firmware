@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverTouchEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverTouchEvent
 // address: 0x213b00

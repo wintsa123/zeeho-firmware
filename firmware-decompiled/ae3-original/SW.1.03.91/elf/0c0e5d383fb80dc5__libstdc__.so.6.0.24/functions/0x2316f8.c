@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_create、wmemcpy 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_assign
 // address: 0x2316f8

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickItemGrabResult 对象。
 // rea decompile_all
 // name: QQuickItemGrabResult::QQuickItemGrabResult
 // address: 0x346960

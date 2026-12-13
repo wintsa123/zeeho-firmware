@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_swap<std::allocator<std::function<void(mmi::time::TimeCalibrationStatus_const&)>>>
 // address: 0x166070

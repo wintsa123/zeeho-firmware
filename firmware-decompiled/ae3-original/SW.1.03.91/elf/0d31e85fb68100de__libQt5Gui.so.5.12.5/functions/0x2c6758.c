@@ -1,3 +1,4 @@
+// 功能：QTextTable：移除 Rows。
 // rea decompile_all
 // name: QTextTable::removeRows
 // address: 0x2c6758

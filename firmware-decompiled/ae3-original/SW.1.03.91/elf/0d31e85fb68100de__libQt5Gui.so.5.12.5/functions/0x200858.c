@@ -1,3 +1,4 @@
+// 功能：QPlatformTheme：创建 PlatformMenuBar。
 // rea decompile_all
 // name: QPlatformTheme::createPlatformMenuBar
 // address: 0x200858

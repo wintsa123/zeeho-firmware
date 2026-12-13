@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<long,int,char,int>
 // address: 0x17e5b0

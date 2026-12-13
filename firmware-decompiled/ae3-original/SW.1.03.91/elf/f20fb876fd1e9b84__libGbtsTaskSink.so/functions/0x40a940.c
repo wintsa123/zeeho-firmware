@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmControlIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: CsrBtCmRfcModemStatusIndHandler
 // address: 0x40a940

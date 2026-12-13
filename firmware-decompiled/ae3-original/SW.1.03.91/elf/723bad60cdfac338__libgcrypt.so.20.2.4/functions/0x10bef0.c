@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_fprintf。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_fprintf
 // address: 0x10bef0

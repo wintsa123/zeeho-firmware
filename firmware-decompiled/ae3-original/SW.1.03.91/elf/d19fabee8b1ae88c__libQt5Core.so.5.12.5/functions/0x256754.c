@@ -1,3 +1,4 @@
+// 功能：QDirIterator：检查是否具有 Next。
 // rea decompile_all
 // name: QDirIterator::hasNext
 // address: 0x256754

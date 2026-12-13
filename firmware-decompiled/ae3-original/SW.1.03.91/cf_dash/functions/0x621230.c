@@ -1,3 +1,4 @@
+// 功能：处理 ChargeData 的 TurnOff 槽调用。
 // rea decompile_all
 // name: ChargeData::slotsTurnOff
 // address: 0x621230

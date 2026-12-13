@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::hoverLeaveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::hoverLeaveEvent
 // address: 0x107c10

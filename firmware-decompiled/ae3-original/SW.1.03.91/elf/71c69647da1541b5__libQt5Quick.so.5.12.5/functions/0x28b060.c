@@ -1,3 +1,4 @@
+// 功能：构造 QSGDefaultContext 对象。
 // rea decompile_all
 // name: QSGDefaultContext::QSGDefaultContext
 // address: 0x28b060

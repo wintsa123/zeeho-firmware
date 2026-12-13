@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_zalloc 的调用。
 // rea decompile_all
 // name: ASYNC_init_thread
 // address: 0x18d4cc

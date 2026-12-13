@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001097e0。
 // rea decompile_all
 // name: gpgrt_setbuf
 // address: 0x10c978

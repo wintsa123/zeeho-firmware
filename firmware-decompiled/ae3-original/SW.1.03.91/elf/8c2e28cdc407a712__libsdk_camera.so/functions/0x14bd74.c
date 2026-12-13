@@ -1,3 +1,4 @@
+// 功能：dvr_factory：停止 Priview。
 // rea decompile_all
 // name: dvr_factory::stopPriview
 // address: 0x14bd74

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::ios_base::_M_move。
 // rea decompile_all
 // name: FUN_001da3d0
 // address: 0x1da3d0

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::execution_context::allocator_impl<std::allocator<void>>>>::allocate
 // address: 0x212a3c

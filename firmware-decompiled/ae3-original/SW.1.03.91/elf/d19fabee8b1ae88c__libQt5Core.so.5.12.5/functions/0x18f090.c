@@ -1,3 +1,4 @@
+// 功能：将调用转交给 methodOffset。
 // rea decompile_all
 // name: QMetaObject::methodOffset
 // address: 0x18f090

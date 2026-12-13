@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00124730。
 // rea decompile_all
 // name: blkid_get_dev_size
 // address: 0x10eca0

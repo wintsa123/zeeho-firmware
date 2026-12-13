@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocDMA。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::reallocDMA
 // address: 0x1070c0

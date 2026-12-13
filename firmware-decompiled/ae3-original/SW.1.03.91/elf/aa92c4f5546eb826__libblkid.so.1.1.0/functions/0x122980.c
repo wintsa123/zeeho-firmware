@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: blkid_topology_get_alignment_offset
 // address: 0x122980

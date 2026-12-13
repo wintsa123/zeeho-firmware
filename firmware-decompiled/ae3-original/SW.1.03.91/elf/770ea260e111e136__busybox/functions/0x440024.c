@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、unlink 的调用。
 // rea decompile_all
 // name: FUN_00440024
 // address: 0x440024

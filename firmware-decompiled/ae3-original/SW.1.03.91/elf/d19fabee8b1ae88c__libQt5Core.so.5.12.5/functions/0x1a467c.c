@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 quit、QObject::event 的调用。
 // rea decompile_all
 // name: QThread::event
 // address: 0x1a467c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<UDSDevice::OneProgramData*>,UDSDevice::OneProgramData*>
 // address: 0x2241f0

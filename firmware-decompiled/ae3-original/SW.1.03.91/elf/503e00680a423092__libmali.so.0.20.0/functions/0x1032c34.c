@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::stringbuf::showmanyc
 // address: 0x1032c34

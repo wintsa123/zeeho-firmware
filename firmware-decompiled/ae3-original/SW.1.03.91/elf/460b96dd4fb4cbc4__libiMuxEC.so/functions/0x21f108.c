@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl 的调用。
 // rea decompile_all
 // name: CRYPTO_remove_all_info
 // address: 0x21f108

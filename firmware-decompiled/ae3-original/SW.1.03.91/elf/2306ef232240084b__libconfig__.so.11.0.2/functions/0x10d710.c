@@ -1,3 +1,4 @@
+// 功能：SettingException：执行赋值操作。
 // rea decompile_all
 // name: libconfig::SettingException::operator=
 // address: 0x10d710

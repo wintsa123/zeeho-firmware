@@ -1,3 +1,4 @@
+// 功能：RefBase：处理 LastWeakRef 事件。
 // rea decompile_all
 // name: android::RefBase::onLastWeakRef
 // address: 0x10fa44

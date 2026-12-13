@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<unsigned_int_const,bool>
 // address: 0x26f9d8

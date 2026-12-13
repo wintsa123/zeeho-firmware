@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickButtonGroup::QQuickButtonGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickButtonGroup::QQuickButtonGroup
 // address: 0x130aa0

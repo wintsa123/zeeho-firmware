@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 BaselineOffset。
 // rea decompile_all
 // name: QQuickControl::setBaselineOffset
 // address: 0x18a060

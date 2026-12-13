@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_upload 日志“All upload attempts failed”。
 // rea decompile_all
 // name: mmi::log::LogUpload::uploadPacketToPreSingnedUrl
 // address: 0x174fe8

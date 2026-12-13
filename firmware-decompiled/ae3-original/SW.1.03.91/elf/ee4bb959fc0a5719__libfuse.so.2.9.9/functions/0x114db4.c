@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、calloc 的调用。
 // rea decompile_all
 // name: fuse_lowlevel_new
 // address: 0x114db4

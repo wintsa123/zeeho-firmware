@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_add_entry 并返回其结果。
 // rea decompile_all
 // name: X509_NAME_add_entry
 // address: 0x197f40

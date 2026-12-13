@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001da7c0、FUN_001daa7c。
 // rea decompile_all
 // name: std::random_device::_M_init_pretr1
 // address: 0x1da944

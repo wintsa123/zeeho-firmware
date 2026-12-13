@@ -1,3 +1,4 @@
+// 功能：将调用转交给 at_send_cmd，不传入参数。
 // rea decompile_all
 // name: at_send_cmd
 // address: 0x241a10

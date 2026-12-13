@@ -1,3 +1,4 @@
+// 功能：调用 Vp9DecodeBool128 并返回其结果。
 // rea decompile_all
 // name: Vp9DecodeBool128
 // address: 0x1045a0

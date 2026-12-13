@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetBits、ByteAlignBitstream 的调用。
 // rea decompile_all
 // name: dec_program_config_element
 // address: 0x106b38

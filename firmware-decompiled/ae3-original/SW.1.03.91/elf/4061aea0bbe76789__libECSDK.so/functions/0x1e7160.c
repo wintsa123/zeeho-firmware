@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWifiConnected。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::isWifiConnected
 // address: 0x1e7160

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::ate::AteHandler>>::destroy<mmi::ate::AteHandler>
 // address: 0x17fe04

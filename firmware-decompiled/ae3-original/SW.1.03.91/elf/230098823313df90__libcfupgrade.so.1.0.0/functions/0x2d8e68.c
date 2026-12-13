@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_pop_front_aux 的调用。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::pop_front
 // address: 0x2d8e68

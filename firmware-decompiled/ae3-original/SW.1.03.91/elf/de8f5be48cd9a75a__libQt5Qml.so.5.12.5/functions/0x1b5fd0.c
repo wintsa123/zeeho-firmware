@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelGroup：添加 Groups。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::addGroups
 // address: 0x1b5fd0

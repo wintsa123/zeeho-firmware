@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xa8。
 // rea decompile_all
 // name: snd_seq_port_info_sizeof
 // address: 0x19ec8c

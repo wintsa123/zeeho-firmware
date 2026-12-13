@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_read_master、__errno_location 的调用。
 // rea decompile_all
 // name: matroska_add_stream
 // address: 0x184668

@@ -1,3 +1,4 @@
+// 功能：析构 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::cp::CpRpcRequestHandler,std::default_delete<mmi::cp::CpRpcRequestHandler>>::~unique_ptr
 // address: 0x1fa7f8

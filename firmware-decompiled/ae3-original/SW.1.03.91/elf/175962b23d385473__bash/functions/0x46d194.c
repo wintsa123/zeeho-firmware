@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bind_variable、unbind_variable_noref 的调用。
 // rea decompile_all
 // name: FUN_0046d194
 // address: 0x46d194

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_004b2388 的操作。
 // rea decompile_all
 // name: FUN_0044d9ac
 // address: 0x44d9ac

@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 ScaledSize。
 // rea decompile_all
 // name: QMovie::setScaledSize
 // address: 0x261750

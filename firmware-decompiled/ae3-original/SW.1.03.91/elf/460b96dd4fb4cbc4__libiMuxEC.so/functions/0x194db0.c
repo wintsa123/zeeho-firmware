@@ -1,3 +1,4 @@
+// 功能：调用 ERR_func_error_string 并返回其结果。
 // rea decompile_all
 // name: ERR_func_error_string
 // address: 0x194db0

@@ -1,3 +1,4 @@
+// 功能：QQmlIncubator：判断是否为 Null。
 // rea decompile_all
 // name: QQmlIncubator::isNull
 // address: 0x2d1e5c

@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::log::LogManagerClient,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::log::LogManagerClient>>
 // address: 0x161ae0

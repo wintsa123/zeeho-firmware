@@ -1,3 +1,4 @@
+// 功能：调用 SbmAvcHwSearchStartCode 并返回其结果。
 // rea decompile_all
 // name: SbmAvcHwSearchStartCode
 // address: 0x101da0

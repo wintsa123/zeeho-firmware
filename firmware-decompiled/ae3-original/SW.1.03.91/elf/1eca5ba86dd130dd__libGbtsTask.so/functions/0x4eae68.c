@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、att_send_message 的调用。
 // rea decompile_all
 // name: att_connect_cfm
 // address: 0x4eae68

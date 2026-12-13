@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: X509V3_add_standard_extensions
 // address: 0x28af38

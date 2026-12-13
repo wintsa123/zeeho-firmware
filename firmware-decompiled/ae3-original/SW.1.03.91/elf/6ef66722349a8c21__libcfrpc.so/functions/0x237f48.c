@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_open、epoll_reactor::register_descriptor 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::do_assign
 // address: 0x237f48

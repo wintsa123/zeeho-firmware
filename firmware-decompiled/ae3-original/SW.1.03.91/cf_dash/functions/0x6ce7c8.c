@@ -1,3 +1,4 @@
+// 功能：发出 SystemVcdmPage 的 systemVcdmUpdated 信号。
 // rea decompile_all
 // name: SystemVcdmPage::systemVcdmUpdated
 // address: 0x6ce7c8

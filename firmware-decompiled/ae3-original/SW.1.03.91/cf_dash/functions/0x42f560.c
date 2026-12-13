@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThreadPool::globalInstance。
 // rea decompile_all
 // name: <EXTERNAL>::QThreadPool::globalInstance
 // address: 0x42f560

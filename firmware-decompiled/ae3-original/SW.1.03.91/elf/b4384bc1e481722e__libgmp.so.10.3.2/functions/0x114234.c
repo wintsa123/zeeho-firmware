@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_cmp_ui、LZCOUNT 的调用。
 // rea decompile_all
 // name: __gmpz_congruent_ui_p
 // address: 0x114234

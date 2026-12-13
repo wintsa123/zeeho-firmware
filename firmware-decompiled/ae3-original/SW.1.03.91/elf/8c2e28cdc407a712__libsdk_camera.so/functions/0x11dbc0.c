@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVideoSize。
 // rea decompile_all
 // name: android::CameraParameters::getVideoSize
 // address: 0x11dbc0

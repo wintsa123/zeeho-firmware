@@ -1,3 +1,4 @@
+// 功能：将调用转交给 trueMatrix。
 // rea decompile_all
 // name: QPixmap::trueMatrix
 // address: 0x1e4370

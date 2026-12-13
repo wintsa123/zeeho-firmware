@@ -1,3 +1,4 @@
+// 功能：调用 PEM_write_bio_PKCS8_PRIV_KEY_INFO 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS8_PRIV_KEY_INFO
 // address: 0x194b10

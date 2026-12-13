@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0027c9ac。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_ip
 // address: 0x27cf60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtCommandExecutorGoc 日志“use callRecordSaveInfoList”。
 // rea decompile_all
 // name: FUN_00464864
 // address: 0x464864

@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：停止 DecodeThread。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::stopDecodeThread
 // address: 0x1089e0

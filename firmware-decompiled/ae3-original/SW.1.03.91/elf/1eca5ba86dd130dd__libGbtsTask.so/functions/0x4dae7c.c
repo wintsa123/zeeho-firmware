@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_idle_timeout_extend_short、CH_DataTxBasic 的调用。
 // rea decompile_all
 // name: CID_DataWriteReq
 // address: 0x4dae7c

@@ -1,3 +1,4 @@
+// 功能：发出 ThemeData 的 signalBgPathUpdated 信号。
 // rea decompile_all
 // name: ThemeData::signalBgPathUpdated
 // address: 0x6cad50

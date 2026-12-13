@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 HoverEnabledRecur。
 // rea decompile_all
 // name: QQuickControlPrivate::updateHoverEnabledRecur
 // address: 0x1854b0

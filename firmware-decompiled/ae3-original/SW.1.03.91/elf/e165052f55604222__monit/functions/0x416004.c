@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 State_open、State_restore 的调用。
 // rea decompile_all
 // name: FUN_00416004
 // address: 0x416004

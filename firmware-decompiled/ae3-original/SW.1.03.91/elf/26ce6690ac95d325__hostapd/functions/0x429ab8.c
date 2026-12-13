@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 pbVar4[2] 分派处理分支。
 // rea decompile_all
 // name: FUN_00429ab8
 // address: 0x429ab8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexOfEnumerator。
 // rea decompile_all
 // name: QMetaObject::indexOfEnumerator
 // address: 0x18d770

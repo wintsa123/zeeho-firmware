@@ -1,3 +1,4 @@
+// 功能：处理 SppDisconnectInd。
 // rea decompile_all
 // name: handleSppDisconnectInd
 // address: 0x3611e8

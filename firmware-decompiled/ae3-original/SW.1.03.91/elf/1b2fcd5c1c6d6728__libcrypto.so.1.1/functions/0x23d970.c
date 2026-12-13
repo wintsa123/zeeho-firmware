@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_write_bio 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS8
 // address: 0x23d970

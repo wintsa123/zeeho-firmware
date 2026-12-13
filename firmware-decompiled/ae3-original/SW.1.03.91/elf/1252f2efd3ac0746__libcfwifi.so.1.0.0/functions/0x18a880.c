@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getP2pGoProfile。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getP2pGoProfile
 // address: 0x18a880

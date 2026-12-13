@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exc_filter，不传入参数。
 // rea decompile_all
 // name: exc_filter
 // address: 0x103e60

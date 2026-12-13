@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：读取 PixmapCursor。
 // rea decompile_all
 // name: QGuiApplicationPrivate::getPixmapCursor
 // address: 0x206b2c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 this 偏移 0x14 处的操作。
 // rea decompile_all
 // name: QMatrix4x4::scale
 // address: 0x394838

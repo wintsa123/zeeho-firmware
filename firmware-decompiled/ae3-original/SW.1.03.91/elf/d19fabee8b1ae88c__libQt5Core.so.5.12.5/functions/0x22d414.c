@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCommandLineOption::names、values 的调用。
 // rea decompile_all
 // name: QCommandLineParser::values
 // address: 0x22d414

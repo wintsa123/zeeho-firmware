@@ -1,3 +1,4 @@
+// 功能：QPlatformPixmap：创建 CompatiblePlatformPixmap。
 // rea decompile_all
 // name: QPlatformPixmap::createCompatiblePlatformPixmap
 // address: 0x2553e4

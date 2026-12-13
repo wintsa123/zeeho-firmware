@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::locale、strdup 的调用。
 // rea decompile_all
 // name: std::Catalogs::_M_add
 // address: 0x353648

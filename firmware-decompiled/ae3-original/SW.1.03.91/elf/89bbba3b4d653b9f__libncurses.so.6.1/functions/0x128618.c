@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、_nc_getenv_num 的调用。
 // rea decompile_all
 // name: _nc_locale_breaks_acs
 // address: 0x128618

@@ -1,3 +1,4 @@
+// 功能：构造 _Deque_base 对象。
 // rea decompile_all
 // name: std::_Deque_base<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_Deque_base
 // address: 0x116b14

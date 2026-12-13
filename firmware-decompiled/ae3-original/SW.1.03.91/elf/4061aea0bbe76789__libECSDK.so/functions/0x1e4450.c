@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 CarUuid。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setCarUuid
 // address: 0x1e4450

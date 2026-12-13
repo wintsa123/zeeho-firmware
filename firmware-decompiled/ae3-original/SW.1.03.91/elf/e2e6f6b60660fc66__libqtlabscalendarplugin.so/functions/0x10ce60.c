@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::enabledChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::enabledChange
 // address: 0x10ce60

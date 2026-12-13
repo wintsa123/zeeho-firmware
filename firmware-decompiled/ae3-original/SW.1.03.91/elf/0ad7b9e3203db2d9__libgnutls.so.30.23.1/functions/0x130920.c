@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_aki_get_cert_issuer，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_aki_get_cert_issuer
 // address: 0x130920

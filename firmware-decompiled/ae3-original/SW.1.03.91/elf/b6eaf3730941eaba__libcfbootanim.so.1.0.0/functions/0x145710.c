@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stbi_zlib_decode_malloc_guesssize，不传入参数。
 // rea decompile_all
 // name: stbi_zlib_decode_malloc_guesssize
 // address: 0x145710

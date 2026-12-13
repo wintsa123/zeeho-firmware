@@ -1,3 +1,4 @@
+// 功能：QDrag：设置 Pixmap。
 // rea decompile_all
 // name: QDrag::setPixmap
 // address: 0x22f31c

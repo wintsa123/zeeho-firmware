@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCurve 的 relativeYChanged 信号。
 // rea decompile_all
 // name: QQuickCurve::relativeYChanged
 // address: 0x2579f4

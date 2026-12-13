@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PageManager 日志“page is already exist”。
 // rea decompile_all
 // name: FUN_005efe00
 // address: 0x5efe00

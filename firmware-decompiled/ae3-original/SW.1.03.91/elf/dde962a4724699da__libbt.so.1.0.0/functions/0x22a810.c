@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::bt::ClassicBtManagerClient,std::allocator<mmi::bt::ClassicBtManagerClient>>
 // address: 0x22a810

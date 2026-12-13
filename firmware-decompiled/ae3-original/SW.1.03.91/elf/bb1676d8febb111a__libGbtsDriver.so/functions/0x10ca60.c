@@ -1,3 +1,4 @@
+// 功能：创建 local_goc。
 // rea decompile_all
 // name: create_local_goc
 // address: 0x10ca60

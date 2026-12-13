@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_abort_internal、_rl_dispatch_subseq 的调用。
 // rea decompile_all
 // name: _rl_dispatch_callback
 // address: 0x117edc

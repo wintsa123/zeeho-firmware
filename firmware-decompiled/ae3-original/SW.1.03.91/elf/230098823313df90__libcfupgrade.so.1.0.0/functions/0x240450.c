@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 UpgradeInfoFrom4G。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getUpgradeInfoFrom4G
 // address: 0x240450

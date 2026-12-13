@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 XML_ExternalEntityParserCreate。
 // rea decompile_all
 // name: FUN_00106ab4
 // address: 0x106ab4

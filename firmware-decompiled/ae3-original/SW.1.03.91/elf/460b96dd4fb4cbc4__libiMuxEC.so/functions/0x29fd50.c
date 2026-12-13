@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_2 + 0x40) == 0 的值。
 // rea decompile_all
 // name: ec_GF2m_simple_is_at_infinity
 // address: 0x29fd50

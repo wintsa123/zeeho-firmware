@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf8codepoint、utf8codepointsize 的调用。
 // rea decompile_all
 // name: utf8ncasecmp
 // address: 0x2778f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: goc_queue_deinit
 // address: 0x547b20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、SQRT 的调用。
 // rea decompile_all
 // name: FUN_001e4d2c
 // address: 0x1e4d2c

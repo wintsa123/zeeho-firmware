@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::indexData。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::indexData
 // address: 0x10a220

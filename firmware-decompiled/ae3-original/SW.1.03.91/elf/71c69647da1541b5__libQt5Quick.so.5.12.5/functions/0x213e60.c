@@ -1,3 +1,4 @@
+// 功能：QSGSmoothTextureMaterial：设置 Texture。
 // rea decompile_all
 // name: QSGSmoothTextureMaterial::setTexture
 // address: 0x213e60

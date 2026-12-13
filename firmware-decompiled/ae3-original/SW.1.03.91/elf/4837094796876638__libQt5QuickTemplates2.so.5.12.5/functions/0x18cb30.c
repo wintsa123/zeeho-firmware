@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickAbstractButton::keyPressEvent。
 // rea decompile_all
 // name: FUN_0018cb30
 // address: 0x18cb30

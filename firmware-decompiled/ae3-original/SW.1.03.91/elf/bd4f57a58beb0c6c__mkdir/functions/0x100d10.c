@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 parse_symbolic_mode。
 // rea decompile_all
 // name: <EXTERNAL>::parse_symbolic_mode
 // address: 0x100d10

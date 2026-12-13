@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComplete。
 // rea decompile_all
 // name: QQuickSwipe::isComplete
 // address: 0x183d10

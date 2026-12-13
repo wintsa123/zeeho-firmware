@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_print_private 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_print_private
 // address: 0x198c30

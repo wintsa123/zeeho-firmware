@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x2d3。
 // rea decompile_all
 // name: tls1_ec_nid2curve_id
 // address: 0x1eba20

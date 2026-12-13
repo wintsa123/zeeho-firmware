@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_crc8，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_crc8
 // address: 0x103f00

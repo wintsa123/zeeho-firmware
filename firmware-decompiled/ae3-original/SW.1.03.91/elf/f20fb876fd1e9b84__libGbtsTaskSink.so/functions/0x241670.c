@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_le_read_descriptor，不传入参数。
 // rea decompile_all
 // name: ap_send_le_read_descriptor
 // address: 0x241670

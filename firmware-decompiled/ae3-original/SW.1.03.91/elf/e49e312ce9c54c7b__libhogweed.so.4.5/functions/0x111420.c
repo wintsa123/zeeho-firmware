@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mul_1、__gmpn_addmul_1 的调用。
 // rea decompile_all
 // name: _nettle_ecc_mod_mul_1
 // address: 0x111420

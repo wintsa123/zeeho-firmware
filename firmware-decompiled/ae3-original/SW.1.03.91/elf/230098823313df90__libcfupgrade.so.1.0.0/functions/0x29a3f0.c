@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>::pair<std::__cxx11::string&,mmi::upgrade::UpgradeExecutor::BigModuleAggregate&,true>
 // address: 0x29a3f0

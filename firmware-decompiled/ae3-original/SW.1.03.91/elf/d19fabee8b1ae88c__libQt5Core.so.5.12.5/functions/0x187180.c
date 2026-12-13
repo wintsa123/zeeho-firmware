@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 futimens。
 // rea decompile_all
 // name: <EXTERNAL>::futimens
 // address: 0x187180

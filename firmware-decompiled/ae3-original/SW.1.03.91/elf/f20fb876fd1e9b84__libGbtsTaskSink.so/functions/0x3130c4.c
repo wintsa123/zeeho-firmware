@@ -1,3 +1,4 @@
+// 功能：处理 HfSpeaker_Gain_Ind。
 // rea decompile_all
 // name: handleHfSpeaker_Gain_Ind
 // address: 0x3130c4

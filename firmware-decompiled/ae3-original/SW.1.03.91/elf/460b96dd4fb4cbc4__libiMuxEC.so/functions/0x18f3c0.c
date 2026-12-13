@@ -1,3 +1,4 @@
+// 功能：调用 EVP_sha384 并返回其结果。
 // rea decompile_all
 // name: EVP_sha384
 // address: 0x18f3c0

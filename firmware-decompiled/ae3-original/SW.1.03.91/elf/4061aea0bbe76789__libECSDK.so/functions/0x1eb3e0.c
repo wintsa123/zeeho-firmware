@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDeviceName。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::getDeviceName
 // address: 0x1eb3e0

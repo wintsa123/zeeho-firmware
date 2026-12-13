@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mightBeRichText。
 // rea decompile_all
 // name: Qt::mightBeRichText
 // address: 0x1e81d0

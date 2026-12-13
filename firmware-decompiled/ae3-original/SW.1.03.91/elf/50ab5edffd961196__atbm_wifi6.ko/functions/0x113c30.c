@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_mem_zalloc 的调用。
 // rea decompile_all
 // name: ieee80211_work_start_cancle_work
 // address: 0x113c30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBccmdBccmdCommandBuild 的调用。
 // rea decompile_all
 // name: CsrTmBlueCoreBuildBccmdSetMsg
 // address: 0x5123b8

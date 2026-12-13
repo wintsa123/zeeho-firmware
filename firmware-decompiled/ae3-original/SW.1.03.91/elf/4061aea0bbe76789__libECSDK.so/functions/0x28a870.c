@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_Lock_、mDNSPlatformSetDNSConfig 的调用。
 // rea decompile_all
 // name: uDNS_SetupSearchDomains
 // address: 0x28a870

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now、std::string::string 的调用。
 // rea decompile_all
 // name: FUN_00ee4604
 // address: 0xee4604

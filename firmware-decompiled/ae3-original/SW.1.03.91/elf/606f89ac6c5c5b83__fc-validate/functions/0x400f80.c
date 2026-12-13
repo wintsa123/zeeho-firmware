@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcCharSetFirstPage。
 // rea decompile_all
 // name: <EXTERNAL>::FcCharSetFirstPage
 // address: 0x400f80

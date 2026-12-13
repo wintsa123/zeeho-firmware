@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001d2bd8。
 // rea decompile_all
 // name: argp_help
 // address: 0x1d3d60

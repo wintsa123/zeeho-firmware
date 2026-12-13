@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_post 的调用。
 // rea decompile_all
 // name: WakeUpThread
 // address: 0x10ed08

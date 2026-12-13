@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 Top。
 // rea decompile_all
 // name: QQuickAnchors::setTop
 // address: 0x2adad0

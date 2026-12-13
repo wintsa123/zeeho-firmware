@@ -1,3 +1,4 @@
+// 功能：析构 Connection 对象。
 // rea decompile_all
 // name: QMetaObject::Connection::~Connection
 // address: 0x2e2670

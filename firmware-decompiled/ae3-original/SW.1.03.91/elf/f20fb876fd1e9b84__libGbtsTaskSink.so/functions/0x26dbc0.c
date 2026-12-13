@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00735218 是否为空。
 // rea decompile_all
 // name: ap_sco_audio_stop
 // address: 0x26dbc0

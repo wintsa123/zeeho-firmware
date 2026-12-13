@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 Formats。
 // rea decompile_all
 // name: QTextLayout::setFormats
 // address: 0x292428

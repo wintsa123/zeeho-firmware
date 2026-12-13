@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Log2，不传入参数。
 // rea decompile_all
 // name: Log2
 // address: 0x1040d0

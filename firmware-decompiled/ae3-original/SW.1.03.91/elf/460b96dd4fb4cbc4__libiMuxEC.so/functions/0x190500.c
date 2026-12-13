@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryDevices。
 // rea decompile_all
 // name: queryDevices
 // address: 0x190500

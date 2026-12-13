@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickApplicationWindow::metaObject
 // address: 0x190dd0

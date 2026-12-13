@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 CloExec。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setCloExec
 // address: 0x31b580

@@ -1,3 +1,4 @@
+// 功能：QAbstractProxyModel：设置 HeaderData。
 // rea decompile_all
 // name: QAbstractProxyModel::setHeaderData
 // address: 0x188f20

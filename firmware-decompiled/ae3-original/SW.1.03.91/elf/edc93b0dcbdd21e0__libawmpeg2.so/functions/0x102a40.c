@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2VeIsr 并返回其结果。
 // rea decompile_all
 // name: Mpeg2VeIsr
 // address: 0x102a40

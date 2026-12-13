@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：设置 ReplaceEnter。
 // rea decompile_all
 // name: QQuickStackView::setReplaceEnter
 // address: 0x189c20

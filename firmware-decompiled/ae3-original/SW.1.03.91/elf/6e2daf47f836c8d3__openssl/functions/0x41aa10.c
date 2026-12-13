@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_request_onereq_count。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_request_onereq_count
 // address: 0x41aa10

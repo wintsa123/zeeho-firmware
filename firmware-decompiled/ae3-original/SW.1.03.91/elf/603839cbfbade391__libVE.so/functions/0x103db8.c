@@ -1,3 +1,4 @@
+// 功能：启用 JpegDecoder。
 // rea decompile_all
 // name: enableJpegDecoder
 // address: 0x103db8

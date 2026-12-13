@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<1ul,unsigned_int&&,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>&&,cfcp_adv_channel_t&&>
 // address: 0x1efbd4

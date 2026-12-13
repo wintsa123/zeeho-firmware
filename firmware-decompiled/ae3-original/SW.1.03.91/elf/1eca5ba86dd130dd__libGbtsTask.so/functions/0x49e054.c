@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacPullVcardListReq 消息。
 // rea decompile_all
 // name: CsrBtPacPullVcardListReqSer
 // address: 0x49e054

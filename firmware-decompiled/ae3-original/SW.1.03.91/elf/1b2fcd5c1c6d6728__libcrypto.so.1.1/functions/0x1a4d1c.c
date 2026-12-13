@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BN_get_word
 // address: 0x1a4d1c

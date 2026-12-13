@@ -1,3 +1,4 @@
+// 功能：调用 DSO_METHOD_dlfcn 并返回其结果。
 // rea decompile_all
 // name: DSO_METHOD_openssl
 // address: 0x2b3650

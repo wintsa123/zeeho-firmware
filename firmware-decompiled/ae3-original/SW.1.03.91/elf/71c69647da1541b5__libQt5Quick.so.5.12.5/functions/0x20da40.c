@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlTableInstanceModel::setModel。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlTableInstanceModel::setModel
 // address: 0x20da40

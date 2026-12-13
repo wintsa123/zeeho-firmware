@@ -1,3 +1,4 @@
+// 功能：发出 QSGGuiThreadShaderEffectManager 的 textureChanged 信号。
 // rea decompile_all
 // name: QSGGuiThreadShaderEffectManager::textureChanged
 // address: 0x276764

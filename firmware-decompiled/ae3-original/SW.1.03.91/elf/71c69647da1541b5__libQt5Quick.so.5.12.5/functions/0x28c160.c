@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 Mipmapping。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setMipmapping
 // address: 0x28c160

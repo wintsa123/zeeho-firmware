@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、QRingBuffer::reserve 的调用。
 // rea decompile_all
 // name: FUN_00282280
 // address: 0x282280

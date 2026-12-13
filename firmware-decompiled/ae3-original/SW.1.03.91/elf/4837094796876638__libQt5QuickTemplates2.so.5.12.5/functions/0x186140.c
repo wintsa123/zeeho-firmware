@@ -1,3 +1,4 @@
+// 功能：将调用转交给 geometryChanged。
 // rea decompile_all
 // name: QQuickControl::geometryChanged
 // address: 0x186140

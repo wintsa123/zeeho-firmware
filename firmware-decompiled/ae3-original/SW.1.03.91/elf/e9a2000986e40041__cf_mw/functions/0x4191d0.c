@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::notification::NotificationManagerService2::NotificationManagerService2。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::notification::NotificationManagerService2::NotificationManagerService2
 // address: 0x4191d0

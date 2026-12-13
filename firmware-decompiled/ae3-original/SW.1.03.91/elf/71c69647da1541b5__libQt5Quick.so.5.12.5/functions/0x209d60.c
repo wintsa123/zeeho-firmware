@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignWhenCentered。
 // rea decompile_all
 // name: QQuickAnchors::alignWhenCentered
 // address: 0x209d60

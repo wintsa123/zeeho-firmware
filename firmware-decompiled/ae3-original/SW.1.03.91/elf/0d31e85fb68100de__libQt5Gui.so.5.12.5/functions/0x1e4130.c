@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromRotationMatrix。
 // rea decompile_all
 // name: QQuaternion::fromRotationMatrix
 // address: 0x1e4130

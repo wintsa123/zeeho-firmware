@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 8。
 // rea decompile_all
 // name: gcry_mpi_get_flag
 // address: 0x10c66c

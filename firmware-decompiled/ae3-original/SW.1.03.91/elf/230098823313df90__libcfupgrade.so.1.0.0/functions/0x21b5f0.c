@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>::__uniq_ptr_impl<std::default_delete<mmi::upgrade::BleUpgrade>>
 // address: 0x21b5f0

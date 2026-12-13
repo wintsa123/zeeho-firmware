@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、usleep 的调用。
 // rea decompile_all
 // name: FUN_00408250
 // address: 0x408250

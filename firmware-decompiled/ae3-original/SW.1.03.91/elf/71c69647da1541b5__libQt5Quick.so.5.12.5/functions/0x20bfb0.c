@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentSection，不传入参数。
 // rea decompile_all
 // name: QQuickListView::currentSection
 // address: 0x20bfb0

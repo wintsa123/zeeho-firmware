@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadCarTheme。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::uploadCarTheme
 // address: 0x1e51c0

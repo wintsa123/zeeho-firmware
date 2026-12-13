@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：设置 OptionsAfterPositionalArgumentsMode。
 // rea decompile_all
 // name: QCommandLineParser::setOptionsAfterPositionalArgumentsMode
 // address: 0x22c64c

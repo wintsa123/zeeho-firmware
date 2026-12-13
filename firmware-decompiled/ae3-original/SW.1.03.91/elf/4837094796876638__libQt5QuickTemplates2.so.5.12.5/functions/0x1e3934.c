@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSlider 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickSlider::orientationChanged
 // address: 0x1e3934

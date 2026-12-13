@@ -1,3 +1,4 @@
+// 功能：将 0 写入 param_1 偏移 0x17 处的字段。
 // rea decompile_all
 // name: CsrBtCmDmUnlockQueueex
 // address: 0x4060b0

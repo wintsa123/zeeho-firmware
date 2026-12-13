@@ -1,3 +1,4 @@
+// 功能：发出 PasswordUnlockData 的 verifySuccess 信号。
 // rea decompile_all
 // name: PasswordUnlockData::verifySuccess
 // address: 0x6c47e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlListReference::canClear。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlListReference::canClear
 // address: 0x20a580

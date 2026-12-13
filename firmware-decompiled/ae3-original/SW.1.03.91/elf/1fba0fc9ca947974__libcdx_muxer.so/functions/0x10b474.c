@@ -1,3 +1,4 @@
+// 功能：写入 Latitude。
 // rea decompile_all
 // name: writeLatitude
 // address: 0x10b474

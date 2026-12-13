@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 不透明度。
 // rea decompile_all
 // name: QPainter::setOpacity
 // address: 0x1df310

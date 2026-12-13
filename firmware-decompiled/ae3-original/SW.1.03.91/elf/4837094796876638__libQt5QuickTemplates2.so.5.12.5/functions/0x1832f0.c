@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 StepSize。
 // rea decompile_all
 // name: QQuickScrollBar::setStepSize
 // address: 0x1832f0

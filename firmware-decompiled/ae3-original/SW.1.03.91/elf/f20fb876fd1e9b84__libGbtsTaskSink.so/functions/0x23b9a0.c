@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_get_mux_by_cid，不传入参数。
 // rea decompile_all
 // name: rfc_get_mux_by_cid
 // address: 0x23b9a0

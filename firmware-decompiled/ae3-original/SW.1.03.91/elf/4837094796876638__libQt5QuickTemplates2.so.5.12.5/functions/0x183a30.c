@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 Wrap。
 // rea decompile_all
 // name: QQuickDial::setWrap
 // address: 0x183a30

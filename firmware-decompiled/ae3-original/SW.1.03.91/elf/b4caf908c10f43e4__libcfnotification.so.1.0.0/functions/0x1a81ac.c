@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::weak_ptr<mmi::notification::INotificationListener2>>
 // address: 0x1a81ac

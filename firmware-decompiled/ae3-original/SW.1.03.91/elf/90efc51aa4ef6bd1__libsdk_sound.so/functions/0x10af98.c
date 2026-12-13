@@ -1,3 +1,4 @@
+// 功能：析构 WarnHandle 对象。
 // rea decompile_all
 // name: WarnHandle::~WarnHandle
 // address: 0x10af98

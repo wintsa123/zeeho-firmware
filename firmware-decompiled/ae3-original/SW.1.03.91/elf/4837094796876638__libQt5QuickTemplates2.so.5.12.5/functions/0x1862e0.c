@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickFlickable::setContentHeight。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickFlickable::setContentHeight
 // address: 0x1862e0

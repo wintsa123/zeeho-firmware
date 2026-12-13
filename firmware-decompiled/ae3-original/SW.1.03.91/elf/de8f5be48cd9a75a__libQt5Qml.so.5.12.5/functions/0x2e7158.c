@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：设置 Error。
 // rea decompile_all
 // name: QQmlDataBlob::setError
 // address: 0x2e7158

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 pcVar5[uVar6 * 0x10] 分派处理分支。
 // rea decompile_all
 // name: FUN_006aceec
 // address: 0x6aceec

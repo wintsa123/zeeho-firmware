@@ -1,3 +1,4 @@
+// 功能：QQuickOverlayAttached：设置 Modeless。
 // rea decompile_all
 // name: QQuickOverlayAttached::setModeless
 // address: 0x1b1fe8

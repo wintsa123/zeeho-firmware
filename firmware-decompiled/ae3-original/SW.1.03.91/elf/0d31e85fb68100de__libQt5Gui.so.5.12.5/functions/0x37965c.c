@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QOpenGLFunctions::glTexParameterf
 // address: 0x37965c

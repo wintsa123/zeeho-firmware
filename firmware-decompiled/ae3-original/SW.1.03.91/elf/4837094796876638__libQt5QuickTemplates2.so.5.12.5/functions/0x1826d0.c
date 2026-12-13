@@ -1,3 +1,4 @@
+// 功能：QQuickBusyIndicator：设置 Running。
 // rea decompile_all
 // name: QQuickBusyIndicator::setRunning
 // address: 0x1826d0

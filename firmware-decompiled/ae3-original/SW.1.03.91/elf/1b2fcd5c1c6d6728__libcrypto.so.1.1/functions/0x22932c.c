@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_copy_ex、memcpy 的调用。
 // rea decompile_all
 // name: HMAC_CTX_copy
 // address: 0x22932c

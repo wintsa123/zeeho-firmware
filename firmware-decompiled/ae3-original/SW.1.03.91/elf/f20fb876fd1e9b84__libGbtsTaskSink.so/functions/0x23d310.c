@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_is_buf_zero，不传入参数。
 // rea decompile_all
 // name: sm_is_buf_zero
 // address: 0x23d310

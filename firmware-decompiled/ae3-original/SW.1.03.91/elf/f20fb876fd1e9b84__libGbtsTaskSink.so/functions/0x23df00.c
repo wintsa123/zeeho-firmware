@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_SmAccessCfm，不传入参数。
 // rea decompile_all
 // name: CID_SmAccessCfm
 // address: 0x23df00

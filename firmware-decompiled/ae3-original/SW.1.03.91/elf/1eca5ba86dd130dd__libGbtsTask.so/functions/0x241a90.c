@@ -1,3 +1,4 @@
+// 功能：设置 autoConnectEnable。
 // rea decompile_all
 // name: set_autoConnectEnable
 // address: 0x241a90

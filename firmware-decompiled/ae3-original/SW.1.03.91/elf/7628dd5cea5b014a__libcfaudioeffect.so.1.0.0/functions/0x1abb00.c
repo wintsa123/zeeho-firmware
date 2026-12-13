@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_cast_to_OperateID。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.OperateID
 // address: 0x1abb00

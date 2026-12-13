@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_session_id_context
 // address: 0x130a2c

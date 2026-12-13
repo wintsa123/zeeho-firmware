@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_reset_table、getpid 的调用。
 // rea decompile_all
 // name: mnt_free_table
 // address: 0x1142c8

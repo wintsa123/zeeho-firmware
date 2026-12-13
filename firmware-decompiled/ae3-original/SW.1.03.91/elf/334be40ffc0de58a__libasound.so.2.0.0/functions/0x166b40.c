@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_hw_open、__errno_location 的调用。
 // rea decompile_all
 // name: snd_pcm_query_chmaps_from_hw
 // address: 0x166b40

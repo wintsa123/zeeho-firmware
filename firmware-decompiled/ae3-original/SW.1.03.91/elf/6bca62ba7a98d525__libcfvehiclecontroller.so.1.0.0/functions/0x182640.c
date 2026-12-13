@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TailboxInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTailboxInfo
 // address: 0x182640

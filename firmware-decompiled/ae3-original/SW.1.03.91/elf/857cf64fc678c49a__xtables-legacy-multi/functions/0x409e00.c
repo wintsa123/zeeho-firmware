@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ip6tc_flush_entries 的调用。
 // rea decompile_all
 // name: FUN_00409e00
 // address: 0x409e00

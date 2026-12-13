@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_find_info_cfm、att_find_by_type_value_cfm 的调用。
 // rea decompile_all
 // name: att_error_cfm
 // address: 0x4f0b88

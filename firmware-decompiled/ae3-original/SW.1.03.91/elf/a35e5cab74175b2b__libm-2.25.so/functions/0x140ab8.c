@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、NAN 的调用。
 // rea decompile_all
 // name: csinh
 // address: 0x140ab8

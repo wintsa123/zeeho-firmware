@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 syscall、driver_get_log_level 的调用。
 // rea decompile_all
 // name: rtk_insert_fw_patch_fragment_to_linklist
 // address: 0x1cb7f4

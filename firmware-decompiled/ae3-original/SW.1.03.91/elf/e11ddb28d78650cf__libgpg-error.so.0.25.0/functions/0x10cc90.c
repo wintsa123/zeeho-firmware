@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_001264c0。
 // rea decompile_all
 // name: gpgrt_log_set_socket_dir_cb
 // address: 0x10cc90

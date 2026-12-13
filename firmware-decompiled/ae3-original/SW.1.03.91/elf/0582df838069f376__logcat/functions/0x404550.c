@@ -1,3 +1,4 @@
+// 功能：创建 LogState。
 // rea decompile_all
 // name: createLogState
 // address: 0x404550

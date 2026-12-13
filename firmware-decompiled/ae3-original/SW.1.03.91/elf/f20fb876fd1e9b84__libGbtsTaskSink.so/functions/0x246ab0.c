@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScSspNotificationResRemoteBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScSspNotificationResRemoteBondingS
 // address: 0x246ab0

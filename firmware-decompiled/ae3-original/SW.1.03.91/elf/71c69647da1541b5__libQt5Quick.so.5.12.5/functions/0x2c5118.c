@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 SceneGraphBackend。
 // rea decompile_all
 // name: QQuickWindow::setSceneGraphBackend
 // address: 0x2c5118

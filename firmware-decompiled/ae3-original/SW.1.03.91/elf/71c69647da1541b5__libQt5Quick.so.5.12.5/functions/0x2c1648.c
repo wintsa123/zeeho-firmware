@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickRectangle::metaObject
 // address: 0x2c1648

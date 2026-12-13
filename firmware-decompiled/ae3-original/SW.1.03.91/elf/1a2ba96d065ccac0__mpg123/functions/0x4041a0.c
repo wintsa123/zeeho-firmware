@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_getvolume。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_getvolume
 // address: 0x4041a0

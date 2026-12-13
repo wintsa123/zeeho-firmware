@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toBool 的调用。
 // rea decompile_all
 // name: QTextFormat::boolProperty
 // address: 0x298f04

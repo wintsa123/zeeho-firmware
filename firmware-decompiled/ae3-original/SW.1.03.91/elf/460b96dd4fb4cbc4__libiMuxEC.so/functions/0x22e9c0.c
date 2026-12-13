@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_wNAF_have_precompute_mult 的调用。
 // rea decompile_all
 // name: EC_GROUP_have_precompute_mult
 // address: 0x22e9c0

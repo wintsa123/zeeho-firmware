@@ -1,3 +1,4 @@
+// 功能：调用 FIFODequeue 并返回其结果。
 // rea decompile_all
 // name: FIFODequeue
 // address: 0x101b80

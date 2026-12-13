@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mad_synth_init，不传入参数。
 // rea decompile_all
 // name: layerI_IIDecInit
 // address: 0x10c7f8

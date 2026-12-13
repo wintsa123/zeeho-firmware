@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>::_M_allocate_and_copy<mmi::notification::NotificationInfo_const*>
 // address: 0x17ddc0

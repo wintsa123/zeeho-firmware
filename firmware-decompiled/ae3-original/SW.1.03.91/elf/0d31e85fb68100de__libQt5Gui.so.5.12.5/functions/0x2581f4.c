@@ -1,3 +1,4 @@
+// 功能：QIcon：判断是否为 Null。
 // rea decompile_all
 // name: QIcon::isNull
 // address: 0x2581f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_hw_params_any，不传入参数。
 // rea decompile_all
 // name: snd_pcm_hw_params_any
 // address: 0x133cd0

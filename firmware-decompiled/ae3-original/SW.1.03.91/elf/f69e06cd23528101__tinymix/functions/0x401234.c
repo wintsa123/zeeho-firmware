@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_ctl_get_num_enums、mixer_ctl_get_enum_string 的调用。
 // rea decompile_all
 // name: tinymix_print_enum
 // address: 0x401234

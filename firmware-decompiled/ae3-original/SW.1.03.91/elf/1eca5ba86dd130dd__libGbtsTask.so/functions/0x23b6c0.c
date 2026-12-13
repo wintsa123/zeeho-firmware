@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattSetEventMask，不传入参数。
 // rea decompile_all
 // name: ancs_gattSetEventMask
 // address: 0x23b6c0

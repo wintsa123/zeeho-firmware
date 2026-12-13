@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::out_of_range::out_of_range。
 // rea decompile_all
 // name: <EXTERNAL>::std::out_of_range::out_of_range
 // address: 0x1e18f0

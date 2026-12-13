@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromUcs4。
 // rea decompile_all
 // name: QString::fromUcs4
 // address: 0x18bae0

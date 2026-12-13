@@ -1,3 +1,4 @@
+// 功能：调用 QQuickImageBase::statusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0031d0a8
 // address: 0x31d0a8

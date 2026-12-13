@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sprintf 的调用。
 // rea decompile_all
 // name: FUN_00114c00
 // address: 0x114c00

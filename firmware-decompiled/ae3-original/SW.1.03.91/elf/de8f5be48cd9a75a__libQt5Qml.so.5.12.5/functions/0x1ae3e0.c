@@ -1,3 +1,4 @@
+// 功能：将调用转交给 function，不传入参数。
 // rea decompile_all
 // name: QV4::CppStackFrame::function
 // address: 0x1ae3e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_strContains。
 // rea decompile_all
 // name: <EXTERNAL>::es_strContains
 // address: 0x40d8f0

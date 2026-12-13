@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ef3b4，不传入参数。
 // rea decompile_all
 // name: FUN_001ef3a0
 // address: 0x1ef3a0

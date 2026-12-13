@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertAction。
 // rea decompile_all
 // name: QQuickMenu::insertAction
 // address: 0x1898e0

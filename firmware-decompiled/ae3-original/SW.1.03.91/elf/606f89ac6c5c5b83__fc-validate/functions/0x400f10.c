@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcCharSetDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::FcCharSetDestroy
 // address: 0x400f10

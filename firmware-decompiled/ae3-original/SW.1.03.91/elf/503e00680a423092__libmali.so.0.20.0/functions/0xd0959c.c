@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 malloc、free 的调用。
 // rea decompile_all
 // name: FUN_00d0959c
 // address: 0xd0959c

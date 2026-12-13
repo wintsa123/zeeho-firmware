@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：查询 状态。
 // rea decompile_all
 // name: QFutureInterfaceBase::queryState
 // address: 0x1aae6c

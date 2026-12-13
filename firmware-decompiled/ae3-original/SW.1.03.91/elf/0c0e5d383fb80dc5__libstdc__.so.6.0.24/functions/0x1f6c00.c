@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0xe8 处的字段。
 // rea decompile_all
 // name: std::wios::rdbuf
 // address: 0x1f6c00

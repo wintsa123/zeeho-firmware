@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghRemoveDeviceCfm 消息。
 // rea decompile_all
 // name: CsrBtHoghRemoveDeviceCfmSer
 // address: 0x489204

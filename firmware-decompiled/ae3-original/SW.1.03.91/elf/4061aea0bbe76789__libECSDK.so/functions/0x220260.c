@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 WallpaperAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleWallpaperAction
 // address: 0x220260

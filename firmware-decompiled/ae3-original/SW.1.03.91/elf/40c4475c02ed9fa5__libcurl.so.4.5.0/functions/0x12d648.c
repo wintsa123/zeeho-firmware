@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: curl_slist_free_all
 // address: 0x12d648

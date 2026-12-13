@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_pread。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_pread
 // address: 0x101b50

@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_INTEGER_to_BN 并返回其结果。
 // rea decompile_all
 // name: ASN1_INTEGER_to_BN
 // address: 0x195a40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 particleDurationVariationChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::particleDurationVariationChanged
 // address: 0x11cd70

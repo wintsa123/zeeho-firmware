@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 flickableDirectionChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::flickableDirectionChanged
 // address: 0x32392c

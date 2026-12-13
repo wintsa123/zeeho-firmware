@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_wrap、_nc_mvcur_wrap 的调用。
 // rea decompile_all
 // name: endwin_sp
 // address: 0x116a50

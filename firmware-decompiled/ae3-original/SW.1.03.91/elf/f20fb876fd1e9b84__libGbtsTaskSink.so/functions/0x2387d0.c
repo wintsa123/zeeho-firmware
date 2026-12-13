@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_Free，不传入参数。
 // rea decompile_all
 // name: FLOW_Free
 // address: 0x2387d0

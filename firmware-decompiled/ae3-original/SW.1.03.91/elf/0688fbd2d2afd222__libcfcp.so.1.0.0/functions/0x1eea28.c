@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __type___ 的调用。
 // rea decompile_all
 // name: std::__invoke<void(mmi::cp::AbsCpChannelHandler::*&)(unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t),mmi::cp::AbsCpChannelHandler*&,unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t>
 // address: 0x1eea28

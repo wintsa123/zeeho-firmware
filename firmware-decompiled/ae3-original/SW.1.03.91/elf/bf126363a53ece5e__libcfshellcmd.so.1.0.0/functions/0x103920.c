@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<_IO_FILE,int(*)(_IO_FILE*)>::release
 // address: 0x103920

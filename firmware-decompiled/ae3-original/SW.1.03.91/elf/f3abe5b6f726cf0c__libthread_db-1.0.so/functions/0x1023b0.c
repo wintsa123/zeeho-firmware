@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、ps_getpid 的调用。
 // rea decompile_all
 // name: td_ta_thr_iter
 // address: 0x1023b0

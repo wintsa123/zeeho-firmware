@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__do_alloc_on_copy<std::allocator<std::weak_ptr<mmi::utils::ICFRpcClientListener>>>
 // address: 0x218bf4

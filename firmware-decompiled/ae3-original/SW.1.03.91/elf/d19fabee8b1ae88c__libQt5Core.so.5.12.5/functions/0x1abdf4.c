@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEvent::QEvent、QtPrivate::ResultStoreBase::begin 的调用。
 // rea decompile_all
 // name: FUN_001abdf4
 // address: 0x1abdf4

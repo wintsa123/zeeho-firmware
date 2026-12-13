@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRComa_read_packet，不传入参数。
 // rea decompile_all
 // name: AudioATRComa_read_packet
 // address: 0x1031d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_get_dst、nlmsg_get_creds 的调用。
 // rea decompile_all
 // name: nl_send_iovec
 // address: 0x1116a4

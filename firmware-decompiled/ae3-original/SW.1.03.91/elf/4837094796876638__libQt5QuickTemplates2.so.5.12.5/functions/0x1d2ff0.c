@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：重置 LeftInset。
 // rea decompile_all
 // name: QQuickTextArea::resetLeftInset
 // address: 0x1d2ff0

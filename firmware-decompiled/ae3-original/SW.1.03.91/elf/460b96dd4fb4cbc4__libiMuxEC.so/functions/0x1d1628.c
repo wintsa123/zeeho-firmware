@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pair_record_get_item_as_key_data 的调用。
 // rea decompile_all
 // name: pair_record_import_crt_with_name
 // address: 0x1d1628

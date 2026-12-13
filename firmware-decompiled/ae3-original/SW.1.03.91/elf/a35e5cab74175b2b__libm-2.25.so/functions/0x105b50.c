@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __strtod_nan。
 // rea decompile_all
 // name: <EXTERNAL>::__strtod_nan
 // address: 0x105b50

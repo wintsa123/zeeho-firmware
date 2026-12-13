@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_unregister_info 的调用。
 // rea decompile_all
 // name: _FINI_28
 // address: 0x11be2c

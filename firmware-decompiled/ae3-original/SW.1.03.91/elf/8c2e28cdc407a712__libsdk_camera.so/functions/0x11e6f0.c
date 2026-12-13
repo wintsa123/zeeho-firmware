@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::HwDisplay::aut_hwd_layer_render。
 // rea decompile_all
 // name: <EXTERNAL>::android::HwDisplay::aut_hwd_layer_render
 // address: 0x11e6f0

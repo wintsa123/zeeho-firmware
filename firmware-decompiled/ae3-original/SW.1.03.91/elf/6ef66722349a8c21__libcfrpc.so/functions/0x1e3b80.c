@@ -1,3 +1,4 @@
+// 功能：将调用转交给 total_consumed。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::total_consumed
 // address: 0x1e3b80

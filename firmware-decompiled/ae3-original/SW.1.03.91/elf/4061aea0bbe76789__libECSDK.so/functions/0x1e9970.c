@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformReadTCP，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformReadTCP
 // address: 0x1e9970

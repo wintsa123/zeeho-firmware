@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __fpending。
 // rea decompile_all
 // name: <EXTERNAL>::__fpending
 // address: 0x401290

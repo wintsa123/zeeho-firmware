@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockdownd_get_value，不传入参数。
 // rea decompile_all
 // name: lockdownd_get_value
 // address: 0x193e80

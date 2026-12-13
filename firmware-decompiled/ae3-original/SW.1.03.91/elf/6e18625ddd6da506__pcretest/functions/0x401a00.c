@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_copy_named_substring。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_copy_named_substring
 // address: 0x401a00

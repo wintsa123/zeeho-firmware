@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notation。
 // rea decompile_all
 // name: QDoubleValidator::notation
 // address: 0x1e6370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapcSetNotificationFilter，不传入参数。
 // rea decompile_all
 // name: mapcSetNotificationFilter
 // address: 0x23f790

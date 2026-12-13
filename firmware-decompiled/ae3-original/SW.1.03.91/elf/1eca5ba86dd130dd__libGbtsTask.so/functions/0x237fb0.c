@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attlib_read_blob_req，不传入参数。
 // rea decompile_all
 // name: attlib_read_blob_req
 // address: 0x237fb0

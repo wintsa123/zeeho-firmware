@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: asio::detail::socket_holder::release
 // address: 0x1ef9f0

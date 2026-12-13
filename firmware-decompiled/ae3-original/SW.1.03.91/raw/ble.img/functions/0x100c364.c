@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 *DAT_0100c38c 执行掩码为 8 的按位或操作。
 // rea decompile_all
 // name: FUN_0100c364
 // address: 0x100c364

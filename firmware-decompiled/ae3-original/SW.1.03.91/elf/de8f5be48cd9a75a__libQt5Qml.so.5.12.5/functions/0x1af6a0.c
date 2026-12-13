@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpStats。
 // rea decompile_all
 // name: QV4::MemoryManager::dumpStats
 // address: 0x1af6a0

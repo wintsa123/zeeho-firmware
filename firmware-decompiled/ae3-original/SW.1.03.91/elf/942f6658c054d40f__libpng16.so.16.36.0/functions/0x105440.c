@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_get_pixels_per_meter，不传入参数。
 // rea decompile_all
 // name: png_get_pixels_per_meter
 // address: 0x105440

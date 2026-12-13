@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: asio::asio_handler_is_continuation
 // address: 0x20a73c

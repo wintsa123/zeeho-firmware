@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010500c。
 // rea decompile_all
 // name: out123_buffered
 // address: 0x103ac8

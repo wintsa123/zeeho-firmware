@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adjustSize，不传入参数。
 // rea decompile_all
 // name: QTextDocument::adjustSize
 // address: 0x1ef050

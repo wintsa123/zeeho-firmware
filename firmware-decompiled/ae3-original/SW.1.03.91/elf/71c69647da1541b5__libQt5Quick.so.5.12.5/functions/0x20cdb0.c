@@ -1,3 +1,4 @@
+// 功能：将调用转交给 padding。
 // rea decompile_all
 // name: QQuickText::padding
 // address: 0x20cdb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetLE32、GetLE16 的调用。
 // rea decompile_all
 // name: PsrDataVideoStream
 // address: 0x11c578

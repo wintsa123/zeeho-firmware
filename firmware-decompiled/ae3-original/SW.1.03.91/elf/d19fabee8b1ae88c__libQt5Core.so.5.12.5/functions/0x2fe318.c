@@ -1,3 +1,4 @@
+// 功能：QTimerInfoList：注册 Timer。
 // rea decompile_all
 // name: QTimerInfoList::registerTimer
 // address: 0x2fe318

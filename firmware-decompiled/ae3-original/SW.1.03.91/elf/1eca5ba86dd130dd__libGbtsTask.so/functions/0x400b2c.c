@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBtDefaultSetLocalCod，不传入参数。
 // rea decompile_all
 // name: CsrBtCmReturnClassOfdevice
 // address: 0x400b2c

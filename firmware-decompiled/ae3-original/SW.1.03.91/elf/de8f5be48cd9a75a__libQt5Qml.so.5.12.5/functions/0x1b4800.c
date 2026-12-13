@@ -1,3 +1,4 @@
+// 功能：构造 QQmlValueTypeProvider 对象。
 // rea decompile_all
 // name: QQmlValueTypeProvider::QQmlValueTypeProvider
 // address: 0x1b4800

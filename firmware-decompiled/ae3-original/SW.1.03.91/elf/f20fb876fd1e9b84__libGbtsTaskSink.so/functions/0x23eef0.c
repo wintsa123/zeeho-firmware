@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScReadLocalOobDataCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtScReadLocalOobDataCfmSend
 // address: 0x23eef0

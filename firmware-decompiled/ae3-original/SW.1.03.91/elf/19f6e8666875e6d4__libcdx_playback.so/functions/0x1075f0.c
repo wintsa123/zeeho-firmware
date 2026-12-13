@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSetEOS 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSetEOS
 // address: 0x1075f0

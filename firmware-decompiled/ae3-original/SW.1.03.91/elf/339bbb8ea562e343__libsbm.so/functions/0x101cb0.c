@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_create，用于创建线程。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_create
 // address: 0x101cb0

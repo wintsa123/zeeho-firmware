@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 DrivingRecordCardSetVideoWaterMarkChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyDrivingRecordCardSetVideoWaterMarkChanged
 // address: 0x181700

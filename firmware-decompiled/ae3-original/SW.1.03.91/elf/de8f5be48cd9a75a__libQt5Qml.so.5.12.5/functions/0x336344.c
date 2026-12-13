@@ -1,3 +1,4 @@
+// 功能：构造 QQmlObjectModel 对象。
 // rea decompile_all
 // name: QQmlObjectModel::QQmlObjectModel
 // address: 0x336344

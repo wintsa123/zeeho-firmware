@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThreadStorageData::QThreadStorageData、QThreadStorageData::get 的调用。
 // rea decompile_all
 // name: FUN_0012344c
 // address: 0x12344c

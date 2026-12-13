@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlObjectModel::indexOf。
 // rea decompile_all
 // name: FUN_00336fc0
 // address: 0x336fc0

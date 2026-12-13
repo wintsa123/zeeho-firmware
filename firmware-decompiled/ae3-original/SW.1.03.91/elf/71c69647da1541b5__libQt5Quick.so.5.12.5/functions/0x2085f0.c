@@ -1,3 +1,4 @@
+// 功能：Renderer：构建 RenderListsForTaggedRoots。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::buildRenderListsForTaggedRoots
 // address: 0x2085f0

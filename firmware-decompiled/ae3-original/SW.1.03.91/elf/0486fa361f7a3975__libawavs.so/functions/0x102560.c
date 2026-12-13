@@ -1,3 +1,4 @@
+// 功能：调用 AvsVeIsr 并返回其结果。
 // rea decompile_all
 // name: AvsVeIsr
 // address: 0x102560

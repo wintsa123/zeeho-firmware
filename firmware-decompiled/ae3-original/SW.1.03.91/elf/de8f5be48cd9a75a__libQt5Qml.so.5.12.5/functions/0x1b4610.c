@@ -1,3 +1,4 @@
+// 功能：QQmlOpenMetaObjectType：创建 Property。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::createProperty
 // address: 0x1b4610

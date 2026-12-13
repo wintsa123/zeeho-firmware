@@ -1,3 +1,4 @@
+// 功能：QQuickPathMove：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathMove::addToPath
 // address: 0x2587f4

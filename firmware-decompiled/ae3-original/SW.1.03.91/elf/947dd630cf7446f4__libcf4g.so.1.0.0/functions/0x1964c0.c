@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::four_g::FourGInfo_const&)>,std::allocator<std::function<void(mmi::four_g::FourGInfo_const&)>>>::end
 // address: 0x1964c0

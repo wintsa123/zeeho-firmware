@@ -1,3 +1,4 @@
+// 功能：调用 AvsParseSeqExtensionInfo 并返回其结果。
 // rea decompile_all
 // name: AvsParseSeqExtensionInfo
 // address: 0x102470

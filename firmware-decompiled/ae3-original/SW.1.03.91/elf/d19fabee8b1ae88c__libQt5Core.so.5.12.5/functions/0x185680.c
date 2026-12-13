@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_subtract_from_timeout。
 // rea decompile_all
 // name: qt_subtract_from_timeout
 // address: 0x185680

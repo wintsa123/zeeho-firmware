@@ -1,3 +1,4 @@
+// 功能：将调用转交给 start。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::start
 // address: 0x1e75e0

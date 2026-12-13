@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fminf、ABS 的调用。
 // rea decompile_all
 // name: FUN_001b562c
 // address: 0x1b562c

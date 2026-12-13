@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_answer，不传入参数。
 // rea decompile_all
 // name: hfp_answer
 // address: 0x236880

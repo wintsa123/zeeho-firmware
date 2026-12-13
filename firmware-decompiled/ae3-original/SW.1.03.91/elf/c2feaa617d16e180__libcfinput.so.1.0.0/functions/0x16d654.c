@@ -1,3 +1,4 @@
+// 功能：set：移除指定元素。
 // rea decompile_all
 // name: std::set<mmi::input::KeyCode,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::erase
 // address: 0x16d654

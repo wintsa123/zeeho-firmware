@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_asn1_der_decode_constructed_last，不传入参数。
 // rea decompile_all
 // name: nettle_asn1_der_decode_constructed_last
 // address: 0x107fe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_vfs_register 的调用。
 // rea decompile_all
 // name: sqlite3_os_init
 // address: 0x12fa60

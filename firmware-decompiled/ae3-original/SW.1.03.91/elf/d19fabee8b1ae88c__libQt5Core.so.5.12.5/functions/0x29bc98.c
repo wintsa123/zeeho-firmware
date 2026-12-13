@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002a0ed0，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModel::roleNames
 // address: 0x29bc98

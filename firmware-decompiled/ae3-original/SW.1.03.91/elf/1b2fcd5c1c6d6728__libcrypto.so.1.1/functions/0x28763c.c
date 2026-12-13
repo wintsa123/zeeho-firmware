@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509v3_asid_inherits 的调用。
 // rea decompile_all
 // name: X509v3_asid_subset
 // address: 0x28763c

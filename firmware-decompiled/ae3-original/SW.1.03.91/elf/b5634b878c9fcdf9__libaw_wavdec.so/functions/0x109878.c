@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVshow_bits、AudioWAVget_bits_long 的调用。
 // rea decompile_all
 // name: AudioWAVshow_bits_long
 // address: 0x109878

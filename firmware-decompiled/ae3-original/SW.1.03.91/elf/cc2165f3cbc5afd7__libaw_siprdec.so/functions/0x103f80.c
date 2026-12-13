@@ -1,3 +1,4 @@
+// 功能：将调用转交给 int_lpc，不传入参数。
 // rea decompile_all
 // name: int_lpc
 // address: 0x103f80

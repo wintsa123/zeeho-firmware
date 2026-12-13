@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_shutdown、pthread_kill 的调用。
 // rea decompile_all
 // name: FUN_001a90c4
 // address: 0x1a90c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、tls12_get_psigalgs 的调用。
 // rea decompile_all
 // name: ssl3_get_req_cert_type
 // address: 0x20e7e8

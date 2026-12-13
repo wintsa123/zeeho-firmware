@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quitRV。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::quitRV
 // address: 0x1e4650

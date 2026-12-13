@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rename。
 // rea decompile_all
 // name: QTemporaryFile::rename
 // address: 0x187e50

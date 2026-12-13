@@ -1,3 +1,4 @@
+// 功能：发出 SettingsPageNew 的 cyclingEnergyIndexChanged 信号。
 // rea decompile_all
 // name: SettingsPageNew::cyclingEnergyIndexChanged
 // address: 0x6d0108

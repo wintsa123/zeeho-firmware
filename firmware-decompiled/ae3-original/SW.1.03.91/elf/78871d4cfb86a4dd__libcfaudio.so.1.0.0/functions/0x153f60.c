@@ -1,3 +1,4 @@
+// 功能：AudioManager：读取 VolumePercent。
 // rea decompile_all
 // name: mmi::audio::AudioManager::getVolumePercent
 // address: 0x153f60

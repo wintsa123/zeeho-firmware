@@ -1,3 +1,4 @@
+// 功能：构造 QTextEngine 对象。
 // rea decompile_all
 // name: QTextEngine::QTextEngine
 // address: 0x286f24

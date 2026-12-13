@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickIconLabel::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickIconLabel::qt_metacall
 // address: 0x10fcb0

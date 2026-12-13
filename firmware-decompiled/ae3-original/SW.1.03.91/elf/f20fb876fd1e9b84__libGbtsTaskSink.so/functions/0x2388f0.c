@@ -1,3 +1,4 @@
+// 功能：写入 pairlisttotal。
 // rea decompile_all
 // name: write_pairlisttotal
 // address: 0x2388f0

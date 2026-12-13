@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internal_set_debug_level，不传入参数。
 // rea decompile_all
 // name: internal_set_debug_level
 // address: 0x191990

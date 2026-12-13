@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 TextureSize。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setTextureSize
 // address: 0x28c8a0

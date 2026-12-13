@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 == 8。
 // rea decompile_all
 // name: silk_decode_pitch
 // address: 0x11c0f0

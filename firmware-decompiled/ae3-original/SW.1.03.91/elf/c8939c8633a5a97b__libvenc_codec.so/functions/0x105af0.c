@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BitStreamAddOneBitstream。
 // rea decompile_all
 // name: <EXTERNAL>::BitStreamAddOneBitstream
 // address: 0x105af0

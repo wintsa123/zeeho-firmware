@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_instanceof。
 // rea decompile_all
 // name: QV4::Runtime::method_instanceof
 // address: 0x1ad160

@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：设置 颜色。
 // rea decompile_all
 // name: QQuickRectangle::setColor
 // address: 0x20cce0

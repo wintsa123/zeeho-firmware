@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelAligned。
 // rea decompile_all
 // name: QQuickPen::pixelAligned
 // address: 0x20d740

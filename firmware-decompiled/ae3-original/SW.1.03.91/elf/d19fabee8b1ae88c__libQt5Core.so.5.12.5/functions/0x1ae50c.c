@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setBit、clearBit 的调用。
 // rea decompile_all
 // name: QBitArray::fill
 // address: 0x1ae50c

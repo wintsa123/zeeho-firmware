@@ -1,3 +1,4 @@
+// 功能：转换 ValueToElement。
 // rea decompile_all
 // name: convertValueToElement<double>
 // address: 0x1af750

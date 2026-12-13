@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tilde_expand、_rl_replace_text 的调用。
 // rea decompile_all
 // name: rl_tilde_expand
 // address: 0x12c7a0

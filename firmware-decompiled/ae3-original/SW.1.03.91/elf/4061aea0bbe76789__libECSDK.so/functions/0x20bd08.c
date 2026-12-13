@@ -1,3 +1,4 @@
+// 功能：PXC：发送 SwitchFront。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendSwitchFront
 // address: 0x20bd08

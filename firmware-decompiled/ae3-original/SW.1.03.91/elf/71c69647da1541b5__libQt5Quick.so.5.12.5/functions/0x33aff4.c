@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMimeData::hasText，不传入参数。
 // rea decompile_all
 // name: FUN_0033aff4
 // address: 0x33aff4

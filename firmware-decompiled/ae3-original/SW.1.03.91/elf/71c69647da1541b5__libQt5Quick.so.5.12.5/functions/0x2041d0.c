@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forceLayout。
 // rea decompile_all
 // name: QQuickTableView::forceLayout
 // address: 0x2041d0

@@ -1,3 +1,4 @@
+// 功能：析构 Content 对象。
 // rea decompile_all
 // name: ECVariant::Content<ECSDKFrameWork::ECMirrorConfig>::~Content
 // address: 0x171368

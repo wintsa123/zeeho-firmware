@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::posix_event::signal_all<asio::detail::conditionally_enabled_mutex::scoped_lock>
 // address: 0x1e71f0

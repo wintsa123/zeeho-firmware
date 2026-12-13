@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 contains、thread_info_base::capture_current_exception 的调用。
 // rea decompile_all
 // name: asio::detail::scheduler::capture_current_exception
 // address: 0x20a150

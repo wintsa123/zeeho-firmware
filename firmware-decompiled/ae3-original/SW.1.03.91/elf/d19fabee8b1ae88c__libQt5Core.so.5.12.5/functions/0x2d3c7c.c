@@ -1,3 +1,4 @@
+// 功能：QMetaType：销毁 Extended。
 // rea decompile_all
 // name: QMetaType::destroyExtended
 // address: 0x2d3c7c

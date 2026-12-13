@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 floatingPointPrecision、QIODevice::write 的调用。
 // rea decompile_all
 // name: QDataStream::operator<<
 // address: 0x30e55c

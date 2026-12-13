@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、gettimeofday 的调用。
 // rea decompile_all
 // name: delay_connect_device_handle
 // address: 0x1635d8

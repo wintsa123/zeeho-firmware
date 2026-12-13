@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariantAnimation::registerInterpolator 的调用。
 // rea decompile_all
 // name: FUN_003c0700
 // address: 0x3c0700

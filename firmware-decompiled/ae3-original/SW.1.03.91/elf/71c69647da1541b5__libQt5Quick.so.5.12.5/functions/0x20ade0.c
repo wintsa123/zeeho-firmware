@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::scale。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::scale
 // address: 0x20ade0

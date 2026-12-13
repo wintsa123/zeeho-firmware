@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>::max_size
 // address: 0x227ee8

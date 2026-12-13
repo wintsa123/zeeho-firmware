@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：执行赋值操作。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>::operator=
 // address: 0x232710

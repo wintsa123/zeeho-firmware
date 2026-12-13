@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>::destroy<mmi::utils::CFFuture<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>>
 // address: 0x2753d4

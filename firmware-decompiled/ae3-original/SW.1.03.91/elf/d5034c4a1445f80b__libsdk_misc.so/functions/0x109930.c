@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _do_construct。
 // rea decompile_all
 // name: android::VectorImpl::_do_construct
 // address: 0x109930

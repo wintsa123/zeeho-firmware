@@ -1,3 +1,4 @@
+// 功能：调用 AvTimerCreate 并返回其结果。
 // rea decompile_all
 // name: AvTimerCreate
 // address: 0x107920

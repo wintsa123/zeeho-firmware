@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::metaObject
 // address: 0x2aeafc

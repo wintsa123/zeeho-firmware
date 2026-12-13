@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationPid，不传入参数。
 // rea decompile_all
 // name: QCoreApplication::applicationPid
 // address: 0x188750

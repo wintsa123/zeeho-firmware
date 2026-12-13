@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DES_is_weak_key
 // address: 0x282f30

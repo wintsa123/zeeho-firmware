@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmReadLocalVersionCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmReadLocalVersionCfmSend
 // address: 0x2447b0

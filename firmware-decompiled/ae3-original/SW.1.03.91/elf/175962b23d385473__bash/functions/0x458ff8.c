@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_crlf、show_shell_version 的调用。
 // rea decompile_all
 // name: FUN_00458ff8
 // address: 0x458ff8

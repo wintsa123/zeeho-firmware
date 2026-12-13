@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、memcpy 的调用。
 // rea decompile_all
 // name: QBitArray::fromBits
 // address: 0x1ae5e4

@@ -1,3 +1,4 @@
+// 功能：构造 VideoPlayerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::player::VideoPlayerRpcClientListener::VideoPlayerRpcClientListener
 // address: 0x114440

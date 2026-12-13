@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ReferenceRefresh。
 // rea decompile_all
 // name: H264ReferenceRefresh
 // address: 0x1042a0

@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 chargeVoltageValidChanged 信号。
 // rea decompile_all
 // name: ChargeData::chargeVoltageValidChanged
 // address: 0x6c2658

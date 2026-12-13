@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00125a80 的值。
 // rea decompile_all
 // name: libusb_get_version
 // address: 0x107308

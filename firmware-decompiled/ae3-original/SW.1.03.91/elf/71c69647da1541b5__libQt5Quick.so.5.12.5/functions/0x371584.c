@@ -1,3 +1,4 @@
+// 功能：PositionedItem：启动 Transition。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::startTransition
 // address: 0x371584

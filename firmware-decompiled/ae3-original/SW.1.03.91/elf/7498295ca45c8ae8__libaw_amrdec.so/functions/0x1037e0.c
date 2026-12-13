@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRAMRWBCopyright，不传入参数。
 // rea decompile_all
 // name: AudioAMRAMRWBCopyright
 // address: 0x1037e0

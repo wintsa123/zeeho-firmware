@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deviceCount，不传入参数。
 // rea decompile_all
 // name: QInputDeviceManagerPrivate::deviceCount
 // address: 0x1ebaa0

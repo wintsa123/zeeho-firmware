@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindowAttached 的 windowChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::windowChanged
 // address: 0x190f00

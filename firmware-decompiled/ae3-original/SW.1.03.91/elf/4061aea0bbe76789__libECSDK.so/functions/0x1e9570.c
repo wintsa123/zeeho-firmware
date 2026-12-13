@@ -1,3 +1,4 @@
+// 功能：将调用转交给 trimString。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::trimString
 // address: 0x1e9570

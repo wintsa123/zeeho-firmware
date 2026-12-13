@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deallocate。
 // rea decompile_all
 // name: QSGAreaAllocator::deallocate
 // address: 0x212470

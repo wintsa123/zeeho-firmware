@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uart_get_fd、syscall 的调用。
 // rea decompile_all
 // name: nxp_check_is_sync_cmd
 // address: 0x1e9038

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_sdpTagList，不传入参数。
 // rea decompile_all
 // name: print_sdpTagList
 // address: 0x2466f0

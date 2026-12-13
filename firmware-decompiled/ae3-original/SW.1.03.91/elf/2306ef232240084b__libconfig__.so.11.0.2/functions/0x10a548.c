@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001097c0。
 // rea decompile_all
 // name: config_setting_get_member
 // address: 0x10a548

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_is_timer_running、rfc_timer_cancel 的调用。
 // rea decompile_all
 // name: rfc_af_msc_complete
 // address: 0x4f5b18

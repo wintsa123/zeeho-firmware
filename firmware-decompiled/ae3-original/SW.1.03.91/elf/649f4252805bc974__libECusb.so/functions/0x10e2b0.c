@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 usbi_device_cache_descriptor。
 // rea decompile_all
 // name: FUN_0010e2b0
 // address: 0x10e2b0

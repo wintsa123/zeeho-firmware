@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_SIGNER_INFO_sign 并返回其结果。
 // rea decompile_all
 // name: PKCS7_SIGNER_INFO_sign
 // address: 0x1921a0

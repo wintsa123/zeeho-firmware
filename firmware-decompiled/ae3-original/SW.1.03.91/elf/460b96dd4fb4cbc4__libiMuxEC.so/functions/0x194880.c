@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collection_remove，不传入参数。
 // rea decompile_all
 // name: collection_remove
 // address: 0x194880

@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 Texture。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawTexture
 // address: 0x3ae7dc

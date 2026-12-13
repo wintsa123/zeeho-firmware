@@ -1,3 +1,4 @@
+// 功能：析构 QTimeLine 对象。
 // rea decompile_all
 // name: QTimeLine::~QTimeLine
 // address: 0x209904

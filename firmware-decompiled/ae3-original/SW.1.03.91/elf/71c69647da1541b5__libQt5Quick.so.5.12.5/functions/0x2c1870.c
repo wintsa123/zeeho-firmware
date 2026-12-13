@@ -1,3 +1,4 @@
+// 功能：返回表达式 (byte)this[0x28] & 1 的值。
 // rea decompile_all
 // name: QQuickPen::pixelAligned
 // address: 0x2c1870

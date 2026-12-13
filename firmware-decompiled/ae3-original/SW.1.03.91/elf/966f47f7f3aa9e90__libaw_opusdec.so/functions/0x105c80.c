@@ -1,3 +1,4 @@
+// 功能：将调用转交给 denormalise_bands，不传入参数。
 // rea decompile_all
 // name: denormalise_bands
 // address: 0x105c80

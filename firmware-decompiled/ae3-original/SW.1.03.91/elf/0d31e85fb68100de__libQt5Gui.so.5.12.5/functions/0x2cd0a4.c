@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x40) 的值。
 // rea decompile_all
 // name: QGlyphRun::flags
 // address: 0x2cd0a4

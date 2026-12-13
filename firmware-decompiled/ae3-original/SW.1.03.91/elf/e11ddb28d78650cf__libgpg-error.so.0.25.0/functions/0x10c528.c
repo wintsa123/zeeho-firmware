@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00107dec。
 // rea decompile_all
 // name: gpgrt_fopencookie
 // address: 0x10c528

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmSetEventMaskReqSend 的调用。
 // rea decompile_all
 // name: CsrBtGattSdsRestoreHandler
 // address: 0x582cd4

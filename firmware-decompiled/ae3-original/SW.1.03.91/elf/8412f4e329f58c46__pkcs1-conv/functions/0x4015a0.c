@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_rsa_private_key_init。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_rsa_private_key_init
 // address: 0x4015a0

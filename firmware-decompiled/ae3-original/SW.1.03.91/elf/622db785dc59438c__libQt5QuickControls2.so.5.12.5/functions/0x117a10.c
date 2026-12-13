@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blend。
 // rea decompile_all
 // name: QQuickColor::blend
 // address: 0x117a10

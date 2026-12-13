@@ -1,3 +1,4 @@
+// 功能：将调用转交给 begin。
 // rea decompile_all
 // name: QPainter::begin
 // address: 0x1e9bc0

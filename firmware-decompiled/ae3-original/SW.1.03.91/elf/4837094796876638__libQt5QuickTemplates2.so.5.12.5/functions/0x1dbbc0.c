@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 contentItemChanged 信号。
 // rea decompile_all
 // name: QQuickControl::contentItemChanged
 // address: 0x1dbbc0

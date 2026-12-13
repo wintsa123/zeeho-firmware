@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: latm_init
 // address: 0x10b6b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fmtulong、bind_int_variable 的调用。
 // rea decompile_all
 // name: bind_var_to_int
 // address: 0x433b54

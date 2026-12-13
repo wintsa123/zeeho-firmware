@@ -1,3 +1,4 @@
+// 功能：QQuickView：处理尺寸变化事件。
 // rea decompile_all
 // name: QQuickView::resizeEvent
 // address: 0x32e63c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureTarget。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::textureTarget
 // address: 0x1e3cf0

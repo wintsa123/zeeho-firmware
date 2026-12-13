@@ -1,3 +1,4 @@
+// 功能：设置 minus_o_option。
 // rea decompile_all
 // name: set_minus_o_option
 // address: 0x46d6c0

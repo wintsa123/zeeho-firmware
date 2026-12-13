@@ -1,3 +1,4 @@
+// 功能：将调用转交给 kill。
 // rea decompile_all
 // name: QProcess::kill
 // address: 0x188ef0

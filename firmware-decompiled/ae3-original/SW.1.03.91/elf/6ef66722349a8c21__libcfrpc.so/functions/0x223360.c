@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::utils::ICFRpcClientListener>,std::weak_ptr<mmi::utils::ICFRpcClientListener>const&>
 // address: 0x223360

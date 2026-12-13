@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__msecs_to_jiffies 的调用。
 // rea decompile_all
 // name: sunxi_mmc_check_r1_ready
 // address: 0x1067c0

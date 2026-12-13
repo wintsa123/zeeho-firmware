@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columns。
 // rea decompile_all
 // name: QQuickTableView::columns
 // address: 0x208870

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_ding、_rl_untranslate_macro_value 的调用。
 // rea decompile_all
 // name: rl_print_last_kbd_macro
 // address: 0x12e624

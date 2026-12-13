@@ -1,3 +1,4 @@
+// 功能：构造 Parser 对象。
 // rea decompile_all
 // name: QCss::Parser::Parser
 // address: 0x2dd844

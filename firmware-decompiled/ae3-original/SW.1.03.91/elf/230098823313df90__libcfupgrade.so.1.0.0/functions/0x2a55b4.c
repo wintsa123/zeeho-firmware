@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::size
 // address: 0x2a55b4

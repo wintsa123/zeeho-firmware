@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0xc4) >> 5 & 1 的值。
 // rea decompile_all
 // name: mnt_context_is_nohelpers
 // address: 0x11dad4

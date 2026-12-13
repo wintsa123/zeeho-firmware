@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_get_proto 的调用。
 // rea decompile_all
 // name: FUN_00110b14
 // address: 0x110b14

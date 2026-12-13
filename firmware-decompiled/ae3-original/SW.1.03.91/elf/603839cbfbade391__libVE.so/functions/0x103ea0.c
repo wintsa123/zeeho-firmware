@@ -1,3 +1,4 @@
+// 功能：禁用 JpegDecoder。
 // rea decompile_all
 // name: disableJpegDecoder
 // address: 0x103ea0

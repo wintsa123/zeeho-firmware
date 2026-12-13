@@ -1,3 +1,4 @@
+// 功能：构造 String8 对象。
 // rea decompile_all
 // name: android::String8::String8
 // address: 0x10ffec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowToItemTransform。
 // rea decompile_all
 // name: QQuickItemPrivate::windowToItemTransform
 // address: 0x205440

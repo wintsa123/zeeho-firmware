@@ -1,3 +1,4 @@
+// 功能：构造 exception_ptr 对象。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::exception_ptr
 // address: 0x108ad78

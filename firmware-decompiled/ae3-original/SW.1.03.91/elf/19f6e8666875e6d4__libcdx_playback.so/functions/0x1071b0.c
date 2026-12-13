@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompSetVideoFbmBufAddress 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompSetVideoFbmBufAddress
 // address: 0x1071b0

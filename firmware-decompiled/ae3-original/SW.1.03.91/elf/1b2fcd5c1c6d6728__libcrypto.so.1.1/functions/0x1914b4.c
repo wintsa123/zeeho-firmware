@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_sock_init、BIO_lookup 的调用。
 // rea decompile_all
 // name: BIO_get_host_ip
 // address: 0x1914b4

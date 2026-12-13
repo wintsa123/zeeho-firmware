@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::theme::ThemeRpcClientListener,std::allocator<mmi::theme::ThemeRpcClientListener>,mmi::theme::ThemeManager*>
 // address: 0x14b590

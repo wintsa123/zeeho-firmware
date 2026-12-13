@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompSetCallback
 // address: 0x107c90

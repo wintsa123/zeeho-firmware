@@ -1,3 +1,4 @@
+// 功能：QQuickVector3dAnimation：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickVector3dAnimation::qt_metacast
 // address: 0x2291dc

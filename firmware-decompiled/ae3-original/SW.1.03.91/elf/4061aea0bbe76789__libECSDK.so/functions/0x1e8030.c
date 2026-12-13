@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSpaceEnough。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::isSpaceEnough
 // address: 0x1e8030

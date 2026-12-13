@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformBackingStore::toTexture。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformBackingStore::toTexture
 // address: 0x1059e0

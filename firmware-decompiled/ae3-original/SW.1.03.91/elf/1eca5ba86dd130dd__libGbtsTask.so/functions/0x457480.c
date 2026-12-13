@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_ULP_READ_ADVERTISING_CHANNEL_TX_POWER_CFM_T 消息。
 // rea decompile_all
 // name: DM_HCI_ULP_READ_ADVERTISING_CHANNEL_TX_POWER_CFM_TSer
 // address: 0x457480

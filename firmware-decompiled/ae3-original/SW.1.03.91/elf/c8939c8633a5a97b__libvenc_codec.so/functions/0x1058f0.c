@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h265WriteReg，不传入参数。
 // rea decompile_all
 // name: h265WriteReg
 // address: 0x1058f0

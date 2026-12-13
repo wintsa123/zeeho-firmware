@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“Preparing 485 device upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::prepare
 // address: 0x29da88

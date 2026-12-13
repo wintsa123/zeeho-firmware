@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSSL_STORE_find。
 // rea decompile_all
 // name: <EXTERNAL>::OSSL_STORE_find
 // address: 0x419cc0

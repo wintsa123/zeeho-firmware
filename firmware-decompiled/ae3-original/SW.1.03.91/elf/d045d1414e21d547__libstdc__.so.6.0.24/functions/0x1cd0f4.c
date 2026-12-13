@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__iterator_category<__gnu_cxx::__normal_iterator<std::Catalog_info*const*,std::vector<std::Catalog_info*,std::allocator<std::Catalog_info*>>>>
 // address: 0x1cd0f4

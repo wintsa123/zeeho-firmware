@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::cp::CpRpcClientEventListener>::construct<mmi::cp::CpRpcClientEventListener,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x1e7820

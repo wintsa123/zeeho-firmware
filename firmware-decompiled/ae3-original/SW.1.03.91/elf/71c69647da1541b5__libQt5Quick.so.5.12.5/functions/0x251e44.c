@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorProxyJob：更新 状态。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::updateState
 // address: 0x251e44

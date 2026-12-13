@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 McuSystemInfo。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyMcuSystemInfo
 // address: 0x1814f0

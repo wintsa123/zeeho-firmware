@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forceCompletion。
 // rea decompile_all
 // name: QQmlIncubator::forceCompletion
 // address: 0x1adcb0

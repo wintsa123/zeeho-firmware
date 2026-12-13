@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::isTopLevel、QWindow::type 的调用。
 // rea decompile_all
 // name: QGuiApplication::topLevelWindows
 // address: 0x207928

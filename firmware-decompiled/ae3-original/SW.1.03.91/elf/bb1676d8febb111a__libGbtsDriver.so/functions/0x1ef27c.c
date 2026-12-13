@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select、perror 的调用。
 // rea decompile_all
 // name: fw_upload_ComReadChars_Linux
 // address: 0x1ef27c

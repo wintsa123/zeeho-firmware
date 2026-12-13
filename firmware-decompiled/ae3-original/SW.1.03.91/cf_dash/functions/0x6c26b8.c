@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 firstChargeChanged 信号。
 // rea decompile_all
 // name: ChargeData::firstChargeChanged
 // address: 0x6c26b8

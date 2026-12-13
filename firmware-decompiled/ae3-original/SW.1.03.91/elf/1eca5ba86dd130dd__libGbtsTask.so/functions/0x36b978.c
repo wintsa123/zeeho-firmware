@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHidhDisconnectCfmSend、CsrBtCml2caDisconnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHidhDisconnectReqHandler
 // address: 0x36b978

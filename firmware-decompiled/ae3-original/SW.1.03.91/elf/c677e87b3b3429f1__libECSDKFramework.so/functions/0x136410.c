@@ -1,3 +1,4 @@
+// 功能：ECAudioPlayBuffer：启用 AudioDelay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::enableAudioDelay
 // address: 0x136410

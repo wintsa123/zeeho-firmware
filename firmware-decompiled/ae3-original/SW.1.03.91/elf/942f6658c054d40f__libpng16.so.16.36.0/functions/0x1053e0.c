@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_set_strip_16，不传入参数。
 // rea decompile_all
 // name: png_set_strip_16
 // address: 0x1053e0

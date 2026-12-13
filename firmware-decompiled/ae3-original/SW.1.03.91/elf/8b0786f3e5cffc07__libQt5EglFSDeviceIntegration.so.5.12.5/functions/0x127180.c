@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglChooseConfig。
 // rea decompile_all
 // name: <EXTERNAL>::eglChooseConfig
 // address: 0x127180

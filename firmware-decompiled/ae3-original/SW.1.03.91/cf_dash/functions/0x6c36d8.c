@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 weatherNotificationIdChanged 信号。
 // rea decompile_all
 // name: NotifyData::weatherNotificationIdChanged
 // address: 0x6c36d8

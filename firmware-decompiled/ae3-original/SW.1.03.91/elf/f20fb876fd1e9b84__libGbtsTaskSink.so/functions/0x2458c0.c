@@ -1,3 +1,4 @@
+// 功能：处理 PacPullVcardListCfm。
 // rea decompile_all
 // name: handlePacPullVcardListCfm
 // address: 0x2458c0

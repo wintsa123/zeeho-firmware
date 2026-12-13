@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_lock 的调用。
 // rea decompile_all
 // name: ENGINE_load_private_key
 // address: 0x236e20

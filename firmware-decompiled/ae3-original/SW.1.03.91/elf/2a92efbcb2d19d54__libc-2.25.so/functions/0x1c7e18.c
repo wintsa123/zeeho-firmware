@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vwarnx 的调用。
 // rea decompile_all
 // name: warnx
 // address: 0x1c7e18

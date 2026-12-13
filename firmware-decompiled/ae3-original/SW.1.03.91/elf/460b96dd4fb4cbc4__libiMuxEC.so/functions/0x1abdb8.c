@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<int(int,int,char_const*)>::~function
 // address: 0x1abdb8

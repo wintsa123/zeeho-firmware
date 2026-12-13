@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 rsa->version + 0x10 处的函数指针间接调用。
 // rea decompile_all
 // name: RSA_public_decrypt
 // address: 0x2505d8

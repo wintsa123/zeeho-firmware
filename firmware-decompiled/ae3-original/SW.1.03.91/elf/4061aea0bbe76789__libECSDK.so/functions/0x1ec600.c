@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWifiPhoneIp_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getWifiPhoneIp[abi:cxx11]
 // address: 0x1ec600

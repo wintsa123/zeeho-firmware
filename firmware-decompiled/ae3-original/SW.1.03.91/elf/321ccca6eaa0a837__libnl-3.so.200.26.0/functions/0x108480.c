@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_diff64，不传入参数。
 // rea decompile_all
 // name: nl_object_diff64
 // address: 0x108480

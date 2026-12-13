@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathCubic::relativeControl2X。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathCubic::relativeControl2X
 // address: 0x110950

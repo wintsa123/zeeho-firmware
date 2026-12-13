@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 puVar2[1] 与掩码 1 按位与的结果是否为零。
 // rea decompile_all
 // name: __gmp_mt_recalc_buffer
 // address: 0x148b3c

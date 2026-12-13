@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：移除 ExternalFunctions。
 // rea decompile_all
 // name: QOpenGLContext::removeExternalFunctions
 // address: 0x233064

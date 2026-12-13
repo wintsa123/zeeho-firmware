@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(uint *)(param_1 + 0x18) & 7) == 0 的值。
 // rea decompile_all
 // name: AudioFLAC_bitreader_is_consumed_byte_aligned
 // address: 0x1085b0

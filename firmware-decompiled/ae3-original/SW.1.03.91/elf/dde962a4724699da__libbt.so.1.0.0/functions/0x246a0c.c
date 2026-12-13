@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<unsigned_int>,std::allocator<mmi::utils::CFFuture<unsigned_int>>,std::shared_ptr<mmi::utils::CFSharedState<unsigned_int>>&>
 // address: 0x246a0c

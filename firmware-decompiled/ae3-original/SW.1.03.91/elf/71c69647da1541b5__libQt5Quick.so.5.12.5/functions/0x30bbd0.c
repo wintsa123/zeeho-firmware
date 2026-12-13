@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInputPrivate::findInMask 的调用。
 // rea decompile_all
 // name: FUN_0030bbd0
 // address: 0x30bbd0

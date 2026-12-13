@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x34 处的字段。
 // rea decompile_all
 // name: sqlite3_backup_remaining
 // address: 0x114a64

@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 DragEnabled。
 // rea decompile_all
 // name: QStandardItem::setDragEnabled
 // address: 0x3c140c

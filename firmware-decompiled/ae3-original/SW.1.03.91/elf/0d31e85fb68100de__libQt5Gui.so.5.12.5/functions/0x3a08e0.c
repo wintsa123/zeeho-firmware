@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：设置 DevicePixelRatio。
 // rea decompile_all
 // name: QOpenGLPaintDevice::setDevicePixelRatio
 // address: 0x3a08e0

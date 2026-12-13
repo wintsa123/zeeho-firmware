@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_tdiv_q，不传入参数。
 // rea decompile_all
 // name: __gmpz_tdiv_q
 // address: 0x10ab60

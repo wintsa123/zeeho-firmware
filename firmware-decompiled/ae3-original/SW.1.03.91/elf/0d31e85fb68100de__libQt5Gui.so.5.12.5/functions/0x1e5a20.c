@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：绘制 InlineObject。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::drawInlineObject
 // address: 0x1e5a20

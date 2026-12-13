@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_connected_by_bd_addr、tbdaddr_copy_from_public_bd_addr 的调用。
 // rea decompile_all
 // name: dm_sm_handle_encrypt_req
 // address: 0x4d6e98

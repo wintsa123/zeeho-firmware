@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：重置 InputMethod。
 // rea decompile_all
 // name: QQuickTextEditPrivate::resetInputMethod
 // address: 0x20dd70

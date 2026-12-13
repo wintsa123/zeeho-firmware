@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 EmptyElement。
 // rea decompile_all
 // name: QXmlStreamWriter::writeEmptyElement
 // address: 0x322358

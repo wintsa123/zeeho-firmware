@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lame_encode_buffer_sample_t，不传入参数。
 // rea decompile_all
 // name: lame_encode_buffer_sample_t
 // address: 0x1048d0

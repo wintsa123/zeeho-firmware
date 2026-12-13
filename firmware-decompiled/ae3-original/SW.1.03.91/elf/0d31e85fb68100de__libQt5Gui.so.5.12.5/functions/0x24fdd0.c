@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0024fb20。
 // rea decompile_all
 // name: QPicture::boundingRect
 // address: 0x24fdd0

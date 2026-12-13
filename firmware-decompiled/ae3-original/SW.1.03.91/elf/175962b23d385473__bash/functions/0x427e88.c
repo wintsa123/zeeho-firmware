@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、mbrlen 的调用。
 // rea decompile_all
 // name: make_word_flags
 // address: 0x427e88

@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: gnutls_handshake_set_private_extensions
 // address: 0x160584

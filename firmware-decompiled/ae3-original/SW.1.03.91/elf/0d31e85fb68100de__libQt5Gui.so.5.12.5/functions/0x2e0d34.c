@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCss::Parser::test、QCss::Parser::parseMedium 的调用。
 // rea decompile_all
 // name: FUN_002e0d34
 // address: 0x2e0d34

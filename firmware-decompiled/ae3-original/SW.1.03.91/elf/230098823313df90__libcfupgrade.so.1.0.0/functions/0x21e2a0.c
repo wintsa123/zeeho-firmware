@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_allocate_node。
 // rea decompile_all
 // name: std::_Deque_base<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::_M_allocate_node
 // address: 0x21e2a0

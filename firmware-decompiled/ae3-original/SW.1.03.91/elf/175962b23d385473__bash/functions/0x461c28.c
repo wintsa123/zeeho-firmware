@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strrchr、compspec_dispose 的调用。
 // rea decompile_all
 // name: programmable_completions
 // address: 0x461c28

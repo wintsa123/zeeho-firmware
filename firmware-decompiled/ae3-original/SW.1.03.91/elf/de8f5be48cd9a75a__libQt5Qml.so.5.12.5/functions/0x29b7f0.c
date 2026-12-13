@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(*(long *)this + 0x20) + 8 的值。
 // rea decompile_all
 // name: QV4::ExecutionEngine::currentContext
 // address: 0x29b7f0

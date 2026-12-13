@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __strsep_2c
 // address: 0x17f8b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: driver_register_addr_update_callback
 // address: 0x170010

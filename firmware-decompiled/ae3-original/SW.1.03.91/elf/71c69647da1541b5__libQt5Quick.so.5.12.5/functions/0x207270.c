@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasRelativeControlY。
 // rea decompile_all
 // name: QQuickPathQuad::hasRelativeControlY
 // address: 0x207270

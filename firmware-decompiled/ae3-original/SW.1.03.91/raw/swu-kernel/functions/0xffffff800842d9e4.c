@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 6000 写入 plVar5 偏移 2 处的操作。
 // rea decompile_all
 // name: FUN_ffffff800842d9e4
 // address: 0xffffff800842d9e4

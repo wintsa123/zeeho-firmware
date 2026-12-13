@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFindEndPointBySinkId，不传入参数。
 // rea decompile_all
 // name: CsrAmFindEndPointBySinkId
 // address: 0x244f40

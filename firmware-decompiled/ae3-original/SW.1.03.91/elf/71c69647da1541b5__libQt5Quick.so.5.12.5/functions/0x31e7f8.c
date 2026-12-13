@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 propagateComposedEventsChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::propagateComposedEventsChanged
 // address: 0x31e7f8

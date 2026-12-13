@@ -1,3 +1,4 @@
+// 功能：构造 ADDMHttp 对象。
 // rea decompile_all
 // name: mmi::upgrade::ADDMHttp::ADDMHttp
 // address: 0x11f22c

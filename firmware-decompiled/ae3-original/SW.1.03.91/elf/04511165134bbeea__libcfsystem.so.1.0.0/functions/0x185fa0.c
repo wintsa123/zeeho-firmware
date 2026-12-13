@@ -1,3 +1,4 @@
+// 功能：__weak_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::system::ISystemListener,(__gnu_cxx::_Lock_policy)2>::operator=
 // address: 0x185fa0

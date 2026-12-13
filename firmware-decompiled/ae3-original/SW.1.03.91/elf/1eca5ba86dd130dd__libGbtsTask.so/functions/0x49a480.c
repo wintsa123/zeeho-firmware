@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtOpcPutCfm 消息。
 // rea decompile_all
 // name: CsrBtOpcPutCfmDes
 // address: 0x49a480

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::wifi::P2pGoProfile_const&)>,std::allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>>::_Vector_impl::_M_swap_data
 // address: 0x18b8d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sha1_init、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001ecd9c
 // address: 0x1ecd9c

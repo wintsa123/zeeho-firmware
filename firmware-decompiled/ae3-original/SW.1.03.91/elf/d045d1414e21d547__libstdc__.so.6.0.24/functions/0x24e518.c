@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f87c0、FUN_002083dc。
 // rea decompile_all
 // name: std::time_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::put
 // address: 0x24e518

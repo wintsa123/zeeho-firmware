@@ -1,3 +1,4 @@
+// 功能：将调用转交给 srp_verify_server_param，不传入参数。
 // rea decompile_all
 // name: srp_verify_server_param
 // address: 0x195550

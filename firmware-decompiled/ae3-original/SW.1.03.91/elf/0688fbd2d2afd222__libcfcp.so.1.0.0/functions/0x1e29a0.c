@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<cfcp_adv_channel_t,std::move_iterator<cfcp_adv_channel_t*>>
 // address: 0x1e29a0

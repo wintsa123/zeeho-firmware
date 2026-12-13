@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::layoutAboutToBeChanged 处理状态变化。
 // rea decompile_all
 // name: QSortFilterProxyModel::invalidate
 // address: 0x2b2f78

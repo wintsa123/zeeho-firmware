@@ -1,3 +1,4 @@
+// 功能：QOpenGLTextureBlitter：设置 RedBlueSwizzle。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::setRedBlueSwizzle
 // address: 0x3b5ee4

@@ -1,3 +1,4 @@
+// 功能：调用 decode_brightness_change_factor 并返回其结果。
 // rea decompile_all
 // name: decode_brightness_change_factor
 // address: 0x1032b0

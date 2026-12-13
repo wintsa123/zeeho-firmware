@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_trust_clear。
 // rea decompile_all
 // name: <EXTERNAL>::X509_trust_clear
 // address: 0x41d1a0

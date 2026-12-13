@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureEffectiveFirstAndLastRows。
 // rea decompile_all
 // name: QGridLayoutEngine::ensureEffectiveFirstAndLastRows
 // address: 0x1e0e10

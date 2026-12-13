@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002e7088 的值。
 // rea decompile_all
 // name: EVP_blake2s256
 // address: 0x19bba4

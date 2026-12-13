@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 batteryChargeInfoChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::batteryChargeInfoChanged
 // address: 0x6c74b8

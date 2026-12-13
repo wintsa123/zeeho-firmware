@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：创建 MetaObject。
 // rea decompile_all
 // name: QQmlPropertyCache::createMetaObject
 // address: 0x1b5b30

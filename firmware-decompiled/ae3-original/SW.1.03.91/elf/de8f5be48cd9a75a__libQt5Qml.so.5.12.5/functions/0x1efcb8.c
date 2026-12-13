@@ -1,3 +1,4 @@
+// 功能：Object：追加 Alias。
 // rea decompile_all
 // name: QmlIR::Object::appendAlias
 // address: 0x1efcb8

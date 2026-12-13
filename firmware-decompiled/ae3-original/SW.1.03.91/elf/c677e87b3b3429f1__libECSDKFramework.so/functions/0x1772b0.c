@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：查询 GPS。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::queryGPS
 // address: 0x1772b0

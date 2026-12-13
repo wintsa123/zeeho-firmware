@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_seq_get_input_buffer_size、snd_seq_set_input_buffer_size 的调用。
 // rea decompile_all
 // name: FUN_0019aee4
 // address: 0x19aee4

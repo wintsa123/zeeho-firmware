@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfXStateHfSetBvraHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfXStateHfSetBvraHandler
 // address: 0x23f520

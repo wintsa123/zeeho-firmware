@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeDataProgress。
 // rea decompile_all
 // name: QQmlComponentPrivate::typeDataProgress
 // address: 0x2ce66c

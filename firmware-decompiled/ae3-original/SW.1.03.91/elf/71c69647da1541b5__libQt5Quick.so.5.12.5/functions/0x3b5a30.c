@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：检查是否具有 ValidResetBinding。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::hasValidResetBinding
 // address: 0x3b5a30

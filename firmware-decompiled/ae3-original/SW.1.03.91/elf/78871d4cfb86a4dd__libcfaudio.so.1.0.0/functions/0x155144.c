@@ -1,3 +1,4 @@
+// 功能：构造 AudioManagerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::audio::AudioManagerRpcClientListener::AudioManagerRpcClientListener
 // address: 0x155144

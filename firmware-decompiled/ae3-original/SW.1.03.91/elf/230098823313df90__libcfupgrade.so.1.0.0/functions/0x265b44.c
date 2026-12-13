@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::upgrade::ADDMUpgrade*,std::default_delete<mmi::upgrade::ADDMUpgrade>>::_Tuple_impl
 // address: 0x265b44

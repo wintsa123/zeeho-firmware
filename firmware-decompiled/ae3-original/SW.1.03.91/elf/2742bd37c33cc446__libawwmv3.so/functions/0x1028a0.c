@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecScHeaderIs3 并返回其结果。
 // rea decompile_all
 // name: Vc1DecScHeaderIs3
 // address: 0x1028a0

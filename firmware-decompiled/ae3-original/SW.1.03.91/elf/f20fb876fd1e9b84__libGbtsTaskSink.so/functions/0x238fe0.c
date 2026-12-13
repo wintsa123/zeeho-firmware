@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilRfcConSetServiceHandleIndexList，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilRfcConSetServiceHandleIndexList
 // address: 0x238fe0

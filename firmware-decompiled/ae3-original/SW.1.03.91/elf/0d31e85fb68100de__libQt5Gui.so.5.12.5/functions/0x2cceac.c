@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：比较两个值是否相等。
 // rea decompile_all
 // name: QGlyphRun::operator==
 // address: 0x2cceac

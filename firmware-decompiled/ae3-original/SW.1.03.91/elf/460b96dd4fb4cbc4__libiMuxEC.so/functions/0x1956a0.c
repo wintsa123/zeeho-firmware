@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RC2_decrypt。
 // rea decompile_all
 // name: RC2_decrypt
 // address: 0x1956a0

@@ -1,3 +1,4 @@
+// 功能：析构 NetlinkManager 对象。
 // rea decompile_all
 // name: NetlinkManager::~NetlinkManager
 // address: 0x104b80

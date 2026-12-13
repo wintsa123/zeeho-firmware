@@ -1,3 +1,4 @@
+// 功能：解析 CipherInfo。
 // rea decompile_all
 // name: parseCipherInfo
 // address: 0x17aa0c

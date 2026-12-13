@@ -1,3 +1,4 @@
+// 功能：析构 QImageReader 对象。
 // rea decompile_all
 // name: QImageReader::~QImageReader
 // address: 0x2455f0

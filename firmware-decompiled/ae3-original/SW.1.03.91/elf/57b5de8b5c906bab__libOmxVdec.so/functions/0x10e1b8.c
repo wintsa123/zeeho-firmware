@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxTryPostSem、OmxTimedWaitSem 的调用。
 // rea decompile_all
 // name: loopEntryWrapper
 // address: 0x10e1b8

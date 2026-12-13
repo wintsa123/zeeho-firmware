@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(short *)(param_1 + 0x50) == *param_2 的值。
 // rea decompile_all
 // name: CsrBtGattConnInstFindBtCid
 // address: 0x5915c4

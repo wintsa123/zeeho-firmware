@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_curve_nid_from_params，不传入参数。
 // rea decompile_all
 // name: ec_curve_nid_from_params
 // address: 0x199360

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_meta_value_alloc_id，不传入参数。
 // rea decompile_all
 // name: rtnl_meta_value_alloc_id
 // address: 0x11b5d0

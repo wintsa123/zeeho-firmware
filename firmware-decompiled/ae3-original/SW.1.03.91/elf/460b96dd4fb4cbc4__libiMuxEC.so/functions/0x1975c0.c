@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_DSA 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_DSA
 // address: 0x1975c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 DAT_00736519 的操作。
 // rea decompile_all
 // name: sm_set_enc_key_sizes
 // address: 0x4da6b0

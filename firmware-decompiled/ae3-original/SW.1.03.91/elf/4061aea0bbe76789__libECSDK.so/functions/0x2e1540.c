@@ -1,3 +1,4 @@
+// 功能：析构 invalid_iterator 对象。
 // rea decompile_all
 // name: nlohmann::detail::invalid_iterator::~invalid_iterator
 // address: 0x2e1540

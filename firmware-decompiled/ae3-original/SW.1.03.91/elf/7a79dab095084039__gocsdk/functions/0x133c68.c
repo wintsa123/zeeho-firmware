@@ -1,3 +1,4 @@
+// 功能：发送 pair_list。
 // rea decompile_all
 // name: send_pair_list
 // address: 0x133c68

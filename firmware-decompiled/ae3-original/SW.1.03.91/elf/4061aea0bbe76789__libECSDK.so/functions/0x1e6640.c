@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RemoveLabelSuffix，不传入参数。
 // rea decompile_all
 // name: RemoveLabelSuffix
 // address: 0x1e6640

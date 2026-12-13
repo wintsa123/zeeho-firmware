@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlError、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_00300b80
 // address: 0x300b80

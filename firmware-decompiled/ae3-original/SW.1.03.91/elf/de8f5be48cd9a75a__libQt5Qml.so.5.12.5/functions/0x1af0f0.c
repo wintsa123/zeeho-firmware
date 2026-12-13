@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCompleteOrError。
 // rea decompile_all
 // name: QQmlDataBlob::isCompleteOrError
 // address: 0x1af0f0

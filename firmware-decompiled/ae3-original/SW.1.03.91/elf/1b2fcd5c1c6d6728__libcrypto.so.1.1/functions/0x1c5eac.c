@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_DHxparams、i2d_DHparams 的调用。
 // rea decompile_all
 // name: FUN_001c5eac
 // address: 0x1c5eac

@@ -1,3 +1,4 @@
+// 功能：处理 BtPhoneData 的 ShowCallPage 槽调用。
 // rea decompile_all
 // name: BtPhoneData::slotShowCallPage
 // address: 0x61b548

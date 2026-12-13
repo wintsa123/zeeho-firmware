@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 RecvTimeOut。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setRecvTimeOut
 // address: 0x31b770

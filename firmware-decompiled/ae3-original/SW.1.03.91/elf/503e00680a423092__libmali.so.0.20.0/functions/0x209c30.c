@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sem_timedwait。
 // rea decompile_all
 // name: <EXTERNAL>::sem_timedwait
 // address: 0x209c30

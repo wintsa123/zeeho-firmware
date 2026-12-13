@@ -1,3 +1,4 @@
+// 功能：析构 scoped_lock 对象。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::scoped_lock::~scoped_lock
 // address: 0x1f2e30

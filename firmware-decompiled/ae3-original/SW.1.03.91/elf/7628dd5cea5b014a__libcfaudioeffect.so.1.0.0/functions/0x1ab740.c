@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::FileUtil::deletePath。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::FileUtil::deletePath
 // address: 0x1ab740

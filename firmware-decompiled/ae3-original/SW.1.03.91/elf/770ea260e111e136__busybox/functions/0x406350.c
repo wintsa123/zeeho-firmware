@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setenv。
 // rea decompile_all
 // name: <EXTERNAL>::setenv
 // address: 0x406350

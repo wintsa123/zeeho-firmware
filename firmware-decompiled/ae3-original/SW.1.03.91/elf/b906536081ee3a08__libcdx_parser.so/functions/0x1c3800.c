@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、GetFrame 的调用。
 // rea decompile_all
 // name: __AacParserPrefetch
 // address: 0x1c3800

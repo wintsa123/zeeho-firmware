@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::opacity。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::opacity
 // address: 0x127c90

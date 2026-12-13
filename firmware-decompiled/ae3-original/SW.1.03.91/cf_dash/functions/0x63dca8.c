@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::tireTemper_BackChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063dca8
 // address: 0x63dca8

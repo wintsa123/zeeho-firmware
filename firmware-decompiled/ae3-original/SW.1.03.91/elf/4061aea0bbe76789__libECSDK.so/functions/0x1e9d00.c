@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_loop，不传入参数。
 // rea decompile_all
 // name: fdevent_loop
 // address: 0x1e9d00

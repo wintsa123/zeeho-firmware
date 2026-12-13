@@ -1,3 +1,4 @@
+// 功能：构造 QDropEvent 对象。
 // rea decompile_all
 // name: QDropEvent::QDropEvent
 // address: 0x1e4c40

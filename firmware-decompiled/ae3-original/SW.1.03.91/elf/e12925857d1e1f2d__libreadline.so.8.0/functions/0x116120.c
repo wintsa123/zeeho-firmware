@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sh_single_quote，不传入参数。
 // rea decompile_all
 // name: sh_single_quote
 // address: 0x116120

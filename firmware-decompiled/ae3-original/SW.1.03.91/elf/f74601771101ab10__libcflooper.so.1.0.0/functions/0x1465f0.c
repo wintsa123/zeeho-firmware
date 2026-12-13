@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<1ul,std::default_delete<std::thread::_State>>
 // address: 0x1465f0

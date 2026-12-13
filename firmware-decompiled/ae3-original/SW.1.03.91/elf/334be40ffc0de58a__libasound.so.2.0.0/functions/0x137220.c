@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_pcm_copy_chmap_query，不传入参数。
 // rea decompile_all
 // name: _snd_pcm_copy_chmap_query
 // address: 0x137220

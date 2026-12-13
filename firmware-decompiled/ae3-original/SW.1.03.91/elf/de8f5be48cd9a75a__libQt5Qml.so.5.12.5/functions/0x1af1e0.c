@@ -1,3 +1,4 @@
+// 功能：将调用转交给 domain。
 // rea decompile_all
 // name: QQmlApplication::domain
 // address: 0x1af1e0

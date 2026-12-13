@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_003070b8 的值。
 // rea decompile_all
 // name: EVP_aria_128_cfb128
 // address: 0x21b3b4

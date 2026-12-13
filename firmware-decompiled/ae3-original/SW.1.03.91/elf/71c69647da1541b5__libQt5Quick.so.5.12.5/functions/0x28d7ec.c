@@ -1,3 +1,4 @@
+// 功能：QSGDefaultNinePatchNode：设置 Padding。
 // rea decompile_all
 // name: QSGDefaultNinePatchNode::setPadding
 // address: 0x28d7ec

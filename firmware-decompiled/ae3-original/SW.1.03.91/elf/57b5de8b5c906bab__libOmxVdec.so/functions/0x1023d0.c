@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecPortFreeBuffer 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecPortFreeBuffer
 // address: 0x1023d0

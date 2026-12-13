@@ -1,3 +1,4 @@
+// 功能：调用 QQuickDial::positionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001a3928
 // address: 0x1a3928

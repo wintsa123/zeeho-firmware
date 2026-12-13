@@ -1,3 +1,4 @@
+// 功能：QQuickUniformAnimator：设置 Uniform。
 // rea decompile_all
 // name: QQuickUniformAnimator::setUniform
 // address: 0x20efb0

@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 TextElement。
 // rea decompile_all
 // name: QXmlStreamWriter::writeTextElement
 // address: 0x3225d8

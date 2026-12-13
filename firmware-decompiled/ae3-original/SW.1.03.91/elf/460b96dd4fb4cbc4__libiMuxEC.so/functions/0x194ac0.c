@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_get_key_method_data 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_get_key_method_data
 // address: 0x194ac0

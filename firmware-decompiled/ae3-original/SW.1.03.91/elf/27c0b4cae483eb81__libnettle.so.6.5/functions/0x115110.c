@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_knuth_lfib_get 的调用。
 // rea decompile_all
 // name: nettle_knuth_lfib_get_array
 // address: 0x115110

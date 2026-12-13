@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_010324dc、FUN_0103253c。
 // rea decompile_all
 // name: std::_Rb_tree_rebalance_for_erase
 // address: 0x1032854

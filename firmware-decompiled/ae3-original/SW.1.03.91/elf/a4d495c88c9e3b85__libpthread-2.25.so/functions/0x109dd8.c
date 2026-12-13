@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_current_priority、__pthread_tpp_change_priority 的调用。
 // rea decompile_all
 // name: pthread_mutex_timedlock
 // address: 0x109dd8

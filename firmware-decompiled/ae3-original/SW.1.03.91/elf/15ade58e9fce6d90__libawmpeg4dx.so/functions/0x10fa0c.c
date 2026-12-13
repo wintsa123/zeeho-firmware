@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits、Mp4Getbits1 的调用。
 // rea decompile_all
 // name: msmpeg4_decode_picture_header
 // address: 0x10fa0c

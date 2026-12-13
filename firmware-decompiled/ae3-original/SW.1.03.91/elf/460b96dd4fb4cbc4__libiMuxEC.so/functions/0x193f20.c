@@ -1,3 +1,4 @@
+// 功能：调用 BN_nnmod 并返回其结果。
 // rea decompile_all
 // name: BN_nnmod
 // address: 0x193f20

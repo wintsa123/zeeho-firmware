@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::audio::AudioEffectService::AudioEffectService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::audio::AudioEffectService::AudioEffectService
 // address: 0x409850

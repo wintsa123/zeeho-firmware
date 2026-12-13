@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dbgprintf。
 // rea decompile_all
 // name: <EXTERNAL>::dbgprintf
 // address: 0x101660

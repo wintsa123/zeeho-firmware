@@ -1,3 +1,4 @@
+// 功能：调用 Mp4Bytealigned 并返回其结果。
 // rea decompile_all
 // name: Mp4Bytealigned
 // address: 0x102c50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asio_prefer_fn::impl::operator。
 // rea decompile_all
 // name: asio::execution::prefer<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,asio::execution::detail::relationship::continuation_t<0>>
 // address: 0x2270d8

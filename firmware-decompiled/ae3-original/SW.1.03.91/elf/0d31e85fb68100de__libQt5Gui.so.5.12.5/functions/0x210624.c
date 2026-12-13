@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MinimumHeight。
 // rea decompile_all
 // name: QWindow::setMinimumHeight
 // address: 0x210624

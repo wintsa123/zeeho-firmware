@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: RSA_OAEP_PARAMS_free
 // address: 0x24fe84

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnl_nlmsg_get_payload，不传入参数。
 // rea decompile_all
 // name: mnl_nlmsg_get_payload
 // address: 0x101a20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AutEvent::Instance。
 // rea decompile_all
 // name: <EXTERNAL>::AutEvent::Instance
 // address: 0x11f340

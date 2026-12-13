@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::~QMetaObjectBuilder。
 // rea decompile_all
 // name: FUN_002df1f4
 // address: 0x2df1f4

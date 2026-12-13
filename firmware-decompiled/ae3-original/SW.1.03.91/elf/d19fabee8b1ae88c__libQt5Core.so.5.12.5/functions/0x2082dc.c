@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QtPrivate::QStringList_indexOf。
 // rea decompile_all
 // name: FUN_002082dc
 // address: 0x2082dc

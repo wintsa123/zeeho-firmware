@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：设置 ClipX。
 // rea decompile_all
 // name: QQuickClippedText::setClipX
 // address: 0x117fb0

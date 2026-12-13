@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlContextData::propertyNames、QString::fromLatin1_helper 的调用。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::virtualPut
 // address: 0x240ec4

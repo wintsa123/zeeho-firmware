@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileOpen，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileOpen
 // address: 0x1eebb0

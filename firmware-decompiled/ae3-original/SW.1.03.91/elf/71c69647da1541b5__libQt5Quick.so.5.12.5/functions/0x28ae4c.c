@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 InternalRectangleNode。
 // rea decompile_all
 // name: QSGDefaultContext::createInternalRectangleNode
 // address: 0x28ae4c

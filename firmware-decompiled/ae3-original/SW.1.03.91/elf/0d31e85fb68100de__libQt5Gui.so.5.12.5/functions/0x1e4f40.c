@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodes，不传入参数。
 // rea decompile_all
 // name: QShaderNodesLoader::nodes
 // address: 0x1e4f40

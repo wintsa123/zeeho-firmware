@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 MirrorRequestReconnect。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isMirrorRequestReconnect
 // address: 0x239578

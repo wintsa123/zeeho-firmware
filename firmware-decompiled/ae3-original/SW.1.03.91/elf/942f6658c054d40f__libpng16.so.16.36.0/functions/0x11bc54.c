@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_create_write_struct_2，不传入参数。
 // rea decompile_all
 // name: png_create_write_struct
 // address: 0x11bc54

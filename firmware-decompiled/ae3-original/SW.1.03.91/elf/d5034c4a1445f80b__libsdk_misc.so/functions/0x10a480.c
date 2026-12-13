@@ -1,3 +1,4 @@
+// 功能：DoCommandThread：启动 Thread。
 // rea decompile_all
 // name: DebugLevelThread::DoCommandThread::startThread
 // address: 0x10a480

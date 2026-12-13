@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、gnutls_buffer_append_data 的调用。
 // rea decompile_all
 // name: FUN_001d4928
 // address: 0x1d4928

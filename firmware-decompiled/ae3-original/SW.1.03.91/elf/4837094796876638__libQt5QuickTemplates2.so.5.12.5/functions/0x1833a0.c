@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPressAndHoldConnected。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::isPressAndHoldConnected
 // address: 0x1833a0

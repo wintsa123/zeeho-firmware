@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postReply，不传入参数。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::postReply
 // address: 0x13a7a0

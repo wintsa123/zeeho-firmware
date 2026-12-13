@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextArea::geometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextArea::geometryChanged
 // address: 0x133130

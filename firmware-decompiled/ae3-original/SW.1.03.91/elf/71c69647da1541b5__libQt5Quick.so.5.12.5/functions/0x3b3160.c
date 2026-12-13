@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：重置 Anchor。
 // rea decompile_all
 // name: QQuickDesignerSupport::resetAnchor
 // address: 0x3b3160

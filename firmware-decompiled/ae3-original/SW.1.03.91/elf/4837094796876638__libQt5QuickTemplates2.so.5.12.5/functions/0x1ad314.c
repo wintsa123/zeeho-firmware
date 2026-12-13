@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：添加 Action。
 // rea decompile_all
 // name: QQuickMenu::addAction
 // address: 0x1ad314

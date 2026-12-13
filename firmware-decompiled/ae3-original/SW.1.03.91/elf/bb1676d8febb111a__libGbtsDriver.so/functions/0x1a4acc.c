@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 uart_data_msg_clear。
 // rea decompile_all
 // name: FUN_001a4acc
 // address: 0x1a4acc

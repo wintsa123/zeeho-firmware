@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_ios_failure、xsputn 的调用。
 // rea decompile_all
 // name: std::wfilebuf::_M_convert_to_external
 // address: 0x210634

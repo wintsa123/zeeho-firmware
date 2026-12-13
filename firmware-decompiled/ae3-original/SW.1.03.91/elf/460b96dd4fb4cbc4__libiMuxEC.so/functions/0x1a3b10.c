@@ -1,3 +1,4 @@
+// 功能：imuxClientManager：处理 client。
 // rea decompile_all
 // name: CarbitECSDK::imuxClientManager::handle_client
 // address: 0x1a3b10

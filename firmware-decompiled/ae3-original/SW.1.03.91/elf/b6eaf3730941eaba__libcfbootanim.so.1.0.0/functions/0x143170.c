@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::boot_animation::BootAnimationPowerObserver,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::boot_animation::BootAnimationPowerObserver>,mmi::boot_animation::BootAnimationService*>
 // address: 0x143170

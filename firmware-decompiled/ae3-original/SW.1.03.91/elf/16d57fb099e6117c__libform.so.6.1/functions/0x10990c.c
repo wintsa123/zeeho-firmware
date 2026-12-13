@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 field_buffer、set_field_buffer 的调用。
 // rea decompile_all
 // name: FUN_0010990c
 // address: 0x10990c

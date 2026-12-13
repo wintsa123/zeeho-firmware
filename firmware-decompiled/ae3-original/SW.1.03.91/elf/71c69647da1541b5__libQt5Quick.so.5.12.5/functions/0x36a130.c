@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 flickEnded 信号。
 // rea decompile_all
 // name: QQuickPathView::flickEnded
 // address: 0x36a130

@@ -1,3 +1,4 @@
+// 功能：deque：访问末尾元素。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::back
 // address: 0x22ca70

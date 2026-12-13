@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stop。
 // rea decompile_all
 // name: DownloadTask::stop
 // address: 0x14f080

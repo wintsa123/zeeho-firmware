@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DH_new、BN_dup 的调用。
 // rea decompile_all
 // name: DHparams_dup
 // address: 0x235cb8

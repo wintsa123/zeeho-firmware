@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、putchar 的调用。
 // rea decompile_all
 // name: dump_entries
 // address: 0x101f30

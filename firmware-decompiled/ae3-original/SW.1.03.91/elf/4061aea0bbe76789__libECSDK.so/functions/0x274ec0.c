@@ -1,3 +1,4 @@
+// 功能：UsbTransport：读取 TransportType。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::getTransportType
 // address: 0x274ec0

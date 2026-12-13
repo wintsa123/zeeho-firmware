@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、flush_work 的调用。
 // rea decompile_all
 // name: bus_fault_worker
 // address: 0x1084f8

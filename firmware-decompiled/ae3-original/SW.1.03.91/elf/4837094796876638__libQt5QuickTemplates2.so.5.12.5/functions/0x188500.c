@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ungrabShortcut。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::ungrabShortcut
 // address: 0x188500

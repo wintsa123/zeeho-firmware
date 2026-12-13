@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::normalGeometry。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::normalGeometry
 // address: 0x126840

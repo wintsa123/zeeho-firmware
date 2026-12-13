@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00374f78。
 // rea decompile_all
 // name: QQuickBasePositioner::padding
 // address: 0x371a08

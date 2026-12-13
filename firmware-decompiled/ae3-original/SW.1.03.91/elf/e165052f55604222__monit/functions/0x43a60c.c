@@ -1,3 +1,4 @@
+// 功能：检查 generic。
 // rea decompile_all
 // name: check_generic
 // address: 0x43a60c

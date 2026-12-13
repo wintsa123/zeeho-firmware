@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __vfork_ifunc
 // address: 0x1104a8

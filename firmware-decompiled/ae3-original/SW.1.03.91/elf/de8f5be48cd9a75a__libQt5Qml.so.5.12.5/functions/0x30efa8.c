@@ -1,3 +1,4 @@
+// 功能：QQmlApplication：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlApplication::metaObject
 // address: 0x30efa8

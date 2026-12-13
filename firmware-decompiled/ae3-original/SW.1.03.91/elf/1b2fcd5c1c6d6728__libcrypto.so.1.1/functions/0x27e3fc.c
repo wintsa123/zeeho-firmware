@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_sign 并返回其结果。
 // rea decompile_all
 // name: NETSCAPE_SPKI_sign
 // address: 0x27e3fc

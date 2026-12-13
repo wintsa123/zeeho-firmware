@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::utils::Handler>::_M_weak_assign<mmi::ate::AteHandler>
 // address: 0x15d6b0

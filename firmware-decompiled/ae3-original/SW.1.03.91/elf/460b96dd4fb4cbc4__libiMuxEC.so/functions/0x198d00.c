@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_mem_ctrl 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_mem_ctrl
 // address: 0x198d00

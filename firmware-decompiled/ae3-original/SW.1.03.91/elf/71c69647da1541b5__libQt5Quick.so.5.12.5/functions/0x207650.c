@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadBatch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::uploadBatch
 // address: 0x207650

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EncodeAudioStream。
 // rea decompile_all
 // name: <EXTERNAL>::EncodeAudioStream
 // address: 0x102280

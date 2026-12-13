@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010cf54。
 // rea decompile_all
 // name: nfnl_queue_msg_build_verdict_batch
 // address: 0x10d26c

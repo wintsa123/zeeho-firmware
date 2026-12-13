@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>::shared_ptr<std::allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>>
 // address: 0x1e7a50

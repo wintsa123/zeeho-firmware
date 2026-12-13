@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 8) 的值。
 // rea decompile_all
 // name: QImageWriter::device
 // address: 0x249568

@@ -1,3 +1,4 @@
+// 功能：设置 pipestatus_array。
 // rea decompile_all
 // name: set_pipestatus_array
 // address: 0x435950

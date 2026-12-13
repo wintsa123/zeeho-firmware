@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::bt::BluetoothDevice*,mmi::bt::BluetoothDevice*,std::allocator<mmi::bt::BluetoothDevice>>
 // address: 0x235660

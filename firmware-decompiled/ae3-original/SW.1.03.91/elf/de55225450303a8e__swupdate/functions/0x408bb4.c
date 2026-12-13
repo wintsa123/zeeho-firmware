@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、lseek64 的调用。
 // rea decompile_all
 // name: FUN_00408bb4
 // address: 0x408bb4

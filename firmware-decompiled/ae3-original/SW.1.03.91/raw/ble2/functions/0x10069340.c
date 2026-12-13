@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(short *)(DAT_10069348 + 0x178) 的值。
 // rea decompile_all
 // name: FUN_10069340
 // address: 0x10069340

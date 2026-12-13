@@ -1,3 +1,4 @@
+// 功能：将调用转交给 discovered_devs_append，不传入参数。
 // rea decompile_all
 // name: discovered_devs_append
 // address: 0x104720

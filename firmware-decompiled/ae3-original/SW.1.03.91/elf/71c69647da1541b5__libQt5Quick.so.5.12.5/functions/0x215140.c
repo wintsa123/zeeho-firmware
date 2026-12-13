@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlMetaType::isList。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlMetaType::isList
 // address: 0x215140

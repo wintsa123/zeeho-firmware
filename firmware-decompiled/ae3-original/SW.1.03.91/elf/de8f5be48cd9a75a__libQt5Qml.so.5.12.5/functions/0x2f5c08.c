@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMetaObject::metacall。
 // rea decompile_all
 // name: QQmlValueType::read
 // address: 0x2f5c08

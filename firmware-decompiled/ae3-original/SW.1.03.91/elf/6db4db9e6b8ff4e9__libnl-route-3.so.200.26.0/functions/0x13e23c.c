@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013df0c。
 // rea decompile_all
 // name: rtnl_pktloc_foreach
 // address: 0x13e23c

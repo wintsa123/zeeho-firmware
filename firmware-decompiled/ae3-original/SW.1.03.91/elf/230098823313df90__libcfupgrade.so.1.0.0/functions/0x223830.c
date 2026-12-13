@@ -1,3 +1,4 @@
+// 功能：ComponentInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::upgrade::ComponentInfo::operator=
 // address: 0x223830

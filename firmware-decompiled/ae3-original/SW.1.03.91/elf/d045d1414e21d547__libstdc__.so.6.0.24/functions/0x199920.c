@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open。
 // rea decompile_all
 // name: std::messages<wchar_t>::open
 // address: 0x199920

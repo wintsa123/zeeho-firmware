@@ -1,3 +1,4 @@
+// 功能：map：查找指定内容。
 // rea decompile_all
 // name: std::map<mmi::input::KeyCode,unsigned_int,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::find
 // address: 0x16cb24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _resolve、pthread_getspecific 的调用。
 // rea decompile_all
 // name: Socket_create
 // address: 0x420244

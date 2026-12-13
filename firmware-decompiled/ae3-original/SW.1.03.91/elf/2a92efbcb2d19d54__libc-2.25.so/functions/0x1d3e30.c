@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flockfile、vasprintf 的调用。
 // rea decompile_all
 // name: argp_error
 // address: 0x1d3e30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *pbVar3 与掩码 0xdf 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_ffffff800887d270
 // address: 0xffffff800887d270

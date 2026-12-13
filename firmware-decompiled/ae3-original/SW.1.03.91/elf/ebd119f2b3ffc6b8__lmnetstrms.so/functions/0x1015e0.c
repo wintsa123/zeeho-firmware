@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nsselClassExit、nspollClassExit 的调用。
 // rea decompile_all
 // name: FUN_001015e0
 // address: 0x1015e0

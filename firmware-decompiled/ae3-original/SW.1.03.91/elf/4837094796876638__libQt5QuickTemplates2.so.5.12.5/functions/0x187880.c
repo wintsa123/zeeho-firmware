@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpression::wildcardToRegularExpression。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpression::wildcardToRegularExpression
 // address: 0x187880

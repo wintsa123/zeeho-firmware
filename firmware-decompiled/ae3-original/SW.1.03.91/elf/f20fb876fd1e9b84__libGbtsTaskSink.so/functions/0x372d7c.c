@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHidhSdpServiceName、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtHidhCmSdcAttributeCfm
 // address: 0x372d7c

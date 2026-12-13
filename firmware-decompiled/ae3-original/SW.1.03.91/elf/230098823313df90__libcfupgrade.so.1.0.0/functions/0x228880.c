@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unzipToDirectory。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::unzipToDirectory
 // address: 0x228880

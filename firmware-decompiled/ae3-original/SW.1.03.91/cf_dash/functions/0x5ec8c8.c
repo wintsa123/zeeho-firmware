@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::detach、QFileInfo::QFileInfo 的调用。
 // rea decompile_all
 // name: FUN_005ec8c8
 // address: 0x5ec8c8

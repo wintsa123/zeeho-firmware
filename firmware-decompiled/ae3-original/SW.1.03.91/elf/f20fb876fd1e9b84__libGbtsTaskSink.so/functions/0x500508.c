@@ -1,3 +1,4 @@
+// 功能：构造 read_clock_offset 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_clock_offset
 // address: 0x500508

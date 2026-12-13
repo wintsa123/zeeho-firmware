@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Sp_counted_base、allocator 的调用。
 // rea decompile_all
 // name: FUN_00434d50
 // address: 0x434d50

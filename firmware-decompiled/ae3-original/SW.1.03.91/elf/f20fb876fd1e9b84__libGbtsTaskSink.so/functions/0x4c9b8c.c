@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_set_link_policy、CH_DataTxPending 的调用。
 // rea decompile_all
 // name: kick_policy_manager
 // address: 0x4c9b8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
 // rea decompile_all
 // name: CsrArgSearchValidate
 // address: 0x533d1c

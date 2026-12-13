@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmove、winsnstr 的调用。
 // rea decompile_all
 // name: mvwinsstr
 // address: 0x117ba8

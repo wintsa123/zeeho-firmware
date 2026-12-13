@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00294344，不传入参数。
 // rea decompile_all
 // name: QFSFileEngine::tempPath
 // address: 0x291e24

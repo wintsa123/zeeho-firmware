@@ -1,3 +1,4 @@
+// 功能：构造 FourGHandler 对象。
 // rea decompile_all
 // name: mmi::four_g::FourGHandler::FourGHandler
 // address: 0x1b1ccc

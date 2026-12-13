@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_insert_hint_unique_pos，不传入参数。
 // rea decompile_all
 // name: std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::_M_get_insert_hint_unique_pos
 // address: 0x1eec60

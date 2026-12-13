@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::addText。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::addText
 // address: 0x212b70

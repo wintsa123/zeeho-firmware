@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::neg_format
 // address: 0x1e4250

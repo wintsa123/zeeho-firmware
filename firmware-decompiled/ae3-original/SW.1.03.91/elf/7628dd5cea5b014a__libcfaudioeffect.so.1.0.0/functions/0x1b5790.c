@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::getline。
 // rea decompile_all
 // name: <EXTERNAL>::std::getline<char,std::char_traits<char>,std::allocator<char>>
 // address: 0x1b5790

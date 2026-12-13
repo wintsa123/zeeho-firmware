@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 File。
 // rea decompile_all
 // name: QFileInfo::isFile
 // address: 0x25baa0

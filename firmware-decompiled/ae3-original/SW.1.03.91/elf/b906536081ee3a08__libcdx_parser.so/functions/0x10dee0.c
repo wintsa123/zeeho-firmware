@@ -1,3 +1,4 @@
+// 功能：调用 MpgReadJudgePacket 并返回其结果。
 // rea decompile_all
 // name: MpgReadJudgePacket
 // address: 0x10dee0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontPrivate::engineForScript 的调用。
 // rea decompile_all
 // name: QFontMetrics::lineWidth
 // address: 0x27d0f4

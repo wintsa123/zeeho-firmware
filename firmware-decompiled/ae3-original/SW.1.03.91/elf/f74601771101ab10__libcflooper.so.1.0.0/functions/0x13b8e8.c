@@ -1,3 +1,4 @@
+// 功能：Message：查找 Int64。
 // rea decompile_all
 // name: mmi::utils::Message::findInt64
 // address: 0x13b8e8

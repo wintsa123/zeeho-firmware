@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUpper_helper。
 // rea decompile_all
 // name: QString::toUpper_helper
 // address: 0x18ae20

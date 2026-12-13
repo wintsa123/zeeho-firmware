@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_sm_remove_device 的调用。
 // rea decompile_all
 // name: dm_sm_handle_remove_device_req
 // address: 0x4c85f4

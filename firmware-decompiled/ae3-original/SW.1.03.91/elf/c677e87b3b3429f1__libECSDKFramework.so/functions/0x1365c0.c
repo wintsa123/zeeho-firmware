@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKAudioManager 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManager::ECSDKAudioManager
 // address: 0x1365c0

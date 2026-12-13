@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::theme::IThemeObserver>::shared_ptr
 // address: 0x14a7b0

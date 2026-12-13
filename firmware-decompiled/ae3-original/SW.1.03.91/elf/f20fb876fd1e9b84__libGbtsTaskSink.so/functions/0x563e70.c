@@ -1,3 +1,4 @@
+// 功能：读取 gattscan_gattId。
 // rea decompile_all
 // name: get_gattscan_gattId
 // address: 0x563e70

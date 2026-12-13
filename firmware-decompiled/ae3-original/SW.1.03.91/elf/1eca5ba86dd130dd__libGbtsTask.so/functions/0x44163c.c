@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeReportInd 消息。
 // rea decompile_all
 // name: CsrBtCmLeReportIndSer
 // address: 0x44163c

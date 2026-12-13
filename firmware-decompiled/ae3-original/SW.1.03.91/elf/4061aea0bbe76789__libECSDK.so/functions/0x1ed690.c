@@ -1,3 +1,4 @@
+// 功能：PXC：发送 OTAFtpServiceRequest。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendOTAFtpServiceRequest
 // address: 0x1ed690

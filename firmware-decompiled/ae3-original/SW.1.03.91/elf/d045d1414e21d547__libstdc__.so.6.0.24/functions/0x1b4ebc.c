@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b4fa8。
 // rea decompile_all
 // name: std::__cxx1998::_List_node_base::reverse
 // address: 0x1b4ebc

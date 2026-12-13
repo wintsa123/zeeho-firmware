@@ -1,3 +1,4 @@
+// 功能：将调用转交给 h264InitRegInfo，不传入参数。
 // rea decompile_all
 // name: h264InitRegInfo
 // address: 0x105b00

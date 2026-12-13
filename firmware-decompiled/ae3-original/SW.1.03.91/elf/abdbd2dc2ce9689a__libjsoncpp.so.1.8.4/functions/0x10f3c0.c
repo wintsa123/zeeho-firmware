@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMultilineArray。
 // rea decompile_all
 // name: Json::StyledStreamWriter::isMultilineArray
 // address: 0x10f3c0

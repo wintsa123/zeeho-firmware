@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::isMirrored、position 的调用。
 // rea decompile_all
 // name: QQuickProgressBar::visualPosition
 // address: 0x1bd7e8

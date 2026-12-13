@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: snd_seq_free_event
 // address: 0x1a0d6c

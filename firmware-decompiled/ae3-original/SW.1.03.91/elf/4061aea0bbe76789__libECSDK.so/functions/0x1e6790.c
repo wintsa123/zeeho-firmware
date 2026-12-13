@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unpack。
 // rea decompile_all
 // name: unpack
 // address: 0x1e6790

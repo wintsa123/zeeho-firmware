@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_stream_check 的调用。
 // rea decompile_all
 // name: ogg_stream_pageout
 // address: 0x1024d0

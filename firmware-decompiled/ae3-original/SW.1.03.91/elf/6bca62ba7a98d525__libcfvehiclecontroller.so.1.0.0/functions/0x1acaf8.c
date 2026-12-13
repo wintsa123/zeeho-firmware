@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 RainReminder。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleRainReminder
 // address: 0x1acaf8

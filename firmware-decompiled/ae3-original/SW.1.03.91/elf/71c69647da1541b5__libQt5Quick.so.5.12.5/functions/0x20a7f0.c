@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setScreen。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setScreen
 // address: 0x20a7f0

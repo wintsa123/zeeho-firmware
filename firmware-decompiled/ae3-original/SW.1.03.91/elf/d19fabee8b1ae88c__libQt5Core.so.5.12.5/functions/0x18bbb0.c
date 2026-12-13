@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qDeleteInEventHandler。
 // rea decompile_all
 // name: qDeleteInEventHandler
 // address: 0x18bbb0

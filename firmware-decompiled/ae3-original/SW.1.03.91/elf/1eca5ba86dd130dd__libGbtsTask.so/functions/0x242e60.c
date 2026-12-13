@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BKV_JumpToBlock，不传入参数。
 // rea decompile_all
 // name: BKV_JumpToBlock
 // address: 0x242e60

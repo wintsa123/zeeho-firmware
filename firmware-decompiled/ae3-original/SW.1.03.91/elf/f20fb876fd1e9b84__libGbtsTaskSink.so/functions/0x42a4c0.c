@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvLpSupervisionTimer 消息。
 // rea decompile_all
 // name: CsrBtAvLpSupervisionTimerDes
 // address: 0x42a4c0

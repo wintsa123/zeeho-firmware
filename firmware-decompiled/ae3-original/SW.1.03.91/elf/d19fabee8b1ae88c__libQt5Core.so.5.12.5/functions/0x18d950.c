@@ -1,3 +1,4 @@
+// 功能：将调用转交给 batchedAdvance。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::batchedAdvance
 // address: 0x18d950

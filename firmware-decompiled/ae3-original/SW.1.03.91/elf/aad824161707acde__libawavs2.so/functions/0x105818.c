@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Avs2GetSymbol 的调用。
 // rea decompile_all
 // name: Avs2GetSev
 // address: 0x105818

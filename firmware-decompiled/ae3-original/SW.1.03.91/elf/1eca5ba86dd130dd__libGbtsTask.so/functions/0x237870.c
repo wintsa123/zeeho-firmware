@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgMainNullCmSdsRegisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgMainNullCmSdsRegisterCfmHandler
 // address: 0x237870

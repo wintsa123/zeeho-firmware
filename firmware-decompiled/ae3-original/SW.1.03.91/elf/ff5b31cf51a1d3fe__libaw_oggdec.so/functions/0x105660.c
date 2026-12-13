@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGov_pcm_total 的调用。
 // rea decompile_all
 // name: AudioOGGov_pcm_total
 // address: 0x105660

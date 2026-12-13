@@ -1,3 +1,4 @@
+// 功能：写入 Le32Stream。
 // rea decompile_all
 // name: writeLe32Stream
 // address: 0x108750

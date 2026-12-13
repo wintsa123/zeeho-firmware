@@ -1,3 +1,4 @@
+// 功能：LicenseManager：读取 LicenseContent。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getLicenseContent
 // address: 0x24fc18

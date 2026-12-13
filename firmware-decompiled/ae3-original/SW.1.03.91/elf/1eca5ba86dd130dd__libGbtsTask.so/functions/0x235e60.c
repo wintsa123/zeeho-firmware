@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScRejectDmSmIoCapabilityRequestInd，不传入参数。
 // rea decompile_all
 // name: CsrBtScRejectDmSmIoCapabilityRequestInd
 // address: 0x235e60

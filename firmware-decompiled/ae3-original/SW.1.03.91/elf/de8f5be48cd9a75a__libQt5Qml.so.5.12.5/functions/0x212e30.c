@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Variant。
 // rea decompile_all
 // name: QJSValue::isVariant
 // address: 0x212e30

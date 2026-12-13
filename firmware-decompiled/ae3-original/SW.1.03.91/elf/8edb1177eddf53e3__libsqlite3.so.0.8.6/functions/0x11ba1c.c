@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011b63c。
 // rea decompile_all
 // name: sqlite3_strglob
 // address: 0x11ba1c

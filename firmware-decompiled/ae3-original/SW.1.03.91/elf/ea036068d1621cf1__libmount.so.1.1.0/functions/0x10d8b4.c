@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_put_cache 的调用。
 // rea decompile_all
 // name: mnt_free_cache
 // address: 0x10d8b4

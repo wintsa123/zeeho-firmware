@@ -1,3 +1,4 @@
+// 功能：设置 buffered_stream。
 // rea decompile_all
 // name: set_buffered_stream
 // address: 0x44d644

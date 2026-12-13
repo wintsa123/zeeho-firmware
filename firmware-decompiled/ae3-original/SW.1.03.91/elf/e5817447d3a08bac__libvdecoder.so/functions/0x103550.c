@@ -1,3 +1,4 @@
+// 功能：调用 FbmNextPictureInfo 并返回其结果。
 // rea decompile_all
 // name: FbmNextPictureInfo
 // address: 0x103550

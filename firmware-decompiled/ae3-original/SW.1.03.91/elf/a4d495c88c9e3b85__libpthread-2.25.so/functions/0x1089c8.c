@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lll_lock_wait_private、fopen 的调用。
 // rea decompile_all
 // name: pthread_getattr_np
 // address: 0x1089c8

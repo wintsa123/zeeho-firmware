@@ -1,3 +1,4 @@
+// 功能：将调用转交给 infinity，不传入参数。
 // rea decompile_all
 // name: std::numeric_limits<float>::infinity
 // address: 0x198ef0

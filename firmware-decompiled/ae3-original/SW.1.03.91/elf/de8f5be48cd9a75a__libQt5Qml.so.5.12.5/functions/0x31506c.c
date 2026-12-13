@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QV4::QmlListWrapper::virtualPut
 // address: 0x31506c

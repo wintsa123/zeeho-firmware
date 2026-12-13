@@ -1,3 +1,4 @@
+// 功能：析构 ChannelWriteHandler 对象。
 // rea decompile_all
 // name: mmi::cp::ChannelWriteHandler::~ChannelWriteHandler
 // address: 0x1f17ac

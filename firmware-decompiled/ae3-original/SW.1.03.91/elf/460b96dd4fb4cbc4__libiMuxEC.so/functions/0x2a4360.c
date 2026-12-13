@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EC_KEY_get0_group 的调用。
 // rea decompile_all
 // name: FUN_002a4360
 // address: 0x2a4360

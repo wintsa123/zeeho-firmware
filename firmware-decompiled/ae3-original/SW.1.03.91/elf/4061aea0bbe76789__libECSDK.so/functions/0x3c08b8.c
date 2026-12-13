@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,false>::frac_digits
 // address: 0x3c08b8

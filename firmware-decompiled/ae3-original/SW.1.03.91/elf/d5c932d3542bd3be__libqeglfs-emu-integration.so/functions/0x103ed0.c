@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::createNativeOffscreenWindow。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::createNativeOffscreenWindow
 // address: 0x103ed0

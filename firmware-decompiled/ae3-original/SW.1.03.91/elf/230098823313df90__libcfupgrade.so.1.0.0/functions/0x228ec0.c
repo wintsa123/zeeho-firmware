@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<mmi::upgrade::PackageBucketFileInfo>
 // address: 0x228ec0

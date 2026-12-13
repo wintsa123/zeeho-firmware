@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_0030a3a4
 // address: 0x30a3a4

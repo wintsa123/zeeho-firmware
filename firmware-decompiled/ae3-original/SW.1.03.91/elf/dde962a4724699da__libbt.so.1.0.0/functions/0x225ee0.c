@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_move_assign，不传入参数。
 // rea decompile_all
 // name: std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::_M_move_assign
 // address: 0x225ee0

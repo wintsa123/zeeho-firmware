@@ -1,3 +1,4 @@
+// 功能：处理 HfAtCmdInd。
 // rea decompile_all
 // name: handleHfAtCmdInd
 // address: 0x2fdebc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、P2CSocket::P2CSocket 的调用。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::start
 // address: 0x2318f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_module、CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: Bcm_Send_HCI_High_priority_Connection
 // address: 0x4c5b30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_goc_dir、driver_get_firmware_path 的调用。
 // rea decompile_all
 // name: FUN_001af9a4
 // address: 0x1af9a4

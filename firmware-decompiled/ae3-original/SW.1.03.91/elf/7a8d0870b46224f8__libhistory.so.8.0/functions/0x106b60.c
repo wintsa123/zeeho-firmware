@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_adjust_point、strlen 的调用。
 // rea decompile_all
 // name: _rl_find_next_mbchar
 // address: 0x106b60

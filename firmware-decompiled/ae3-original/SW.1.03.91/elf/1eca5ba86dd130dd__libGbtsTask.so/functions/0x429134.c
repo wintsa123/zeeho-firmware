@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvOpenReq 消息。
 // rea decompile_all
 // name: CsrBtAvOpenReqSer
 // address: 0x429134

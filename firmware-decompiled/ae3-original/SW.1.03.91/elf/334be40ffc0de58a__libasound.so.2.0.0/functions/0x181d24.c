@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_generic_hw_params 的调用。
 // rea decompile_all
 // name: FUN_00181d24
 // address: 0x181d24

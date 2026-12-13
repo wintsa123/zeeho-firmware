@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 VisualDirection。
 // rea decompile_all
 // name: QGridLayoutEngine::setVisualDirection
 // address: 0x381a20

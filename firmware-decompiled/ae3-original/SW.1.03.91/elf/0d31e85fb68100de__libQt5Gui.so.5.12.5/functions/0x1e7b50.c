@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endLayout。
 // rea decompile_all
 // name: QTextLayout::endLayout
 // address: 0x1e7b50

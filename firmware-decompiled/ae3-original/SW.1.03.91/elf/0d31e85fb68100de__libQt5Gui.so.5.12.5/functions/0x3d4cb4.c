@@ -1,3 +1,4 @@
+// 功能：QPlatformThemePlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformThemePlugin::metaObject
 // address: 0x3d4cb4

@@ -1,3 +1,4 @@
+// 功能：保存 input_line_state。
 // rea decompile_all
 // name: save_input_line_state
 // address: 0x4265d0

@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：处理 Event。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::handleEvent
 // address: 0x211e80

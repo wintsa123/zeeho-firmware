@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_perfect_power_p。
 // rea decompile_all
 // name: __gmpz_perfect_power_p
 // address: 0x11a234

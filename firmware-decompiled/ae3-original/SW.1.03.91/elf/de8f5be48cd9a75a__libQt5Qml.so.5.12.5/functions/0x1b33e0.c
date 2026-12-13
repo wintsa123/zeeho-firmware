@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defineDefaultProperty，不传入参数。
 // rea decompile_all
 // name: QV4::Object::defineDefaultProperty
 // address: 0x1b33e0

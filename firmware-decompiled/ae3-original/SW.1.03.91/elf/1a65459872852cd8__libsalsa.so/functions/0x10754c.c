@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_param_get 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_format
 // address: 0x10754c

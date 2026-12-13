@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qHasPixmapTexture。
 // rea decompile_all
 // name: qHasPixmapTexture
 // address: 0x1e02d0

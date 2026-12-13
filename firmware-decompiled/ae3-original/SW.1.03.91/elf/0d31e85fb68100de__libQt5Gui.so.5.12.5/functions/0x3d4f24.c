@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformMenuItem 的 activated 信号。
 // rea decompile_all
 // name: QPlatformMenuItem::activated
 // address: 0x3d4f24

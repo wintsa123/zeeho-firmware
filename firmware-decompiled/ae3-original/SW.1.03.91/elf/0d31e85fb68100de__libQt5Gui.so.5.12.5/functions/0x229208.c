@@ -1,3 +1,4 @@
+// 功能：QTouchDevice：设置 类型。
 // rea decompile_all
 // name: QTouchDevice::setType
 // address: 0x229208

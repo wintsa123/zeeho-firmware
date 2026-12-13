@@ -1,3 +1,4 @@
+// 功能：move_iterator：执行递增操作。
 // rea decompile_all
 // name: std::move_iterator<std::pair<std::__cxx11::string,unsigned_int>*>::operator++
 // address: 0x212f20

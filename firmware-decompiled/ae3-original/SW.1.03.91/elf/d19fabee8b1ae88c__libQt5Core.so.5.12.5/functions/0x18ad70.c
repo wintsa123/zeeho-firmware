@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：发送 Event。
 // rea decompile_all
 // name: QCoreApplication::sendEvent
 // address: 0x18ad70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 android::CameraManager::~CameraManager。
 // rea decompile_all
 // name: <EXTERNAL>::android::CameraManager::~CameraManager
 // address: 0x11eb80

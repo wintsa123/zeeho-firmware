@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTransition::metaObject
 // address: 0x239b88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、entry 的调用。
 // rea decompile_all
 // name: FUN_0011d234
 // address: 0x11d234

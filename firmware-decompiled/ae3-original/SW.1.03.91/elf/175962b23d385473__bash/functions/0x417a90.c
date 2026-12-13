@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_unbind_key_in_map。
 // rea decompile_all
 // name: <EXTERNAL>::rl_unbind_key_in_map
 // address: 0x417a90

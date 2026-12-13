@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::_M_replace_aux、strcmp 的调用。
 // rea decompile_all
 // name: std::locale::name
 // address: 0x37bec0

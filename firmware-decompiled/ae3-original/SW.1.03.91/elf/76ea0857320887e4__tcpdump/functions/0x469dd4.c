@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)bVar7 分派处理分支。
 // rea decompile_all
 // name: FUN_00469dd4
 // address: 0x469dd4

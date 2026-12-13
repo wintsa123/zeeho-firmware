@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 JpegEnc。
 // rea decompile_all
 // name: <EXTERNAL>::JpegEnc
 // address: 0x11de40

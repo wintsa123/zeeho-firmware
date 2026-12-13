@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSendSdMemoryConfigCfm、CsrBtSdUtilGo2Idle 的调用。
 // rea decompile_all
 // name: CsrBtSdMemoryConfigReqIdleState
 // address: 0x3d4d5c

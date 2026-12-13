@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RefreshDecRegisters。
 // rea decompile_all
 // name: RefreshDecRegisters
 // address: 0x104560

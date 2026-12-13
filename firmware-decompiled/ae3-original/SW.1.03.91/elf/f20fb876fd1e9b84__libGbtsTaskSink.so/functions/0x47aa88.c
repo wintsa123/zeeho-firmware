@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgConfigAtcmdHandlingReq 消息。
 // rea decompile_all
 // name: CsrBtHfgConfigAtcmdHandlingReqSer
 // address: 0x47aa88

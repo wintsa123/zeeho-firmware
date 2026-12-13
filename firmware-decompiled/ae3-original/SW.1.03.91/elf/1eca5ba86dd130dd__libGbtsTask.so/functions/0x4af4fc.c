@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtSppActivateReq 消息。
 // rea decompile_all
 // name: CsrBtSppActivateReqDes
 // address: 0x4af4fc

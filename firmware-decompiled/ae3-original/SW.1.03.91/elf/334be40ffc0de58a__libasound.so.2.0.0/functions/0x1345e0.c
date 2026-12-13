@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_is_ready，不传入参数。
 // rea decompile_all
 // name: pcm_is_ready
 // address: 0x1345e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 uuid_parse。
 // rea decompile_all
 // name: <EXTERNAL>::uuid_parse
 // address: 0x107530

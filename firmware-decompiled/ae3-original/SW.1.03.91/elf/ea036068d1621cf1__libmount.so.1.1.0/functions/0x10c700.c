@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_context_do_umount，不传入参数。
 // rea decompile_all
 // name: mnt_context_do_umount
 // address: 0x10c700

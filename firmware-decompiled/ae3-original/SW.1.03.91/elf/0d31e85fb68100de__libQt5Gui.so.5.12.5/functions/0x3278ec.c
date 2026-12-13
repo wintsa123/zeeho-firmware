@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::opacityChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::opacityChanged
 // address: 0x3278ec

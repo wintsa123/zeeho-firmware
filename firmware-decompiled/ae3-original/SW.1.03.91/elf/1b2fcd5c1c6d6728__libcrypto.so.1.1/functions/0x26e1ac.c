@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: TS_STATUS_INFO_get0_failure_info
 // address: 0x26e1ac

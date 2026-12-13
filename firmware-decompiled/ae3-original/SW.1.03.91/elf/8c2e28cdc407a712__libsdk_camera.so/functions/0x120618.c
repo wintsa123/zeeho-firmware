@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SC_hor_filter、memcpy 的调用。
 // rea decompile_all
 // name: do_scaler
 // address: 0x120618

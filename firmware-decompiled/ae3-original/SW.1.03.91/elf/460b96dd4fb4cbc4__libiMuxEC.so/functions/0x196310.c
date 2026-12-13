@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_clear。
 // rea decompile_all
 // name: BN_clear
 // address: 0x196310

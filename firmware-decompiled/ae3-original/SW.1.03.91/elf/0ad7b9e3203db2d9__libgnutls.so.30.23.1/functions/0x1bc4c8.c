@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、__assert_fail 的调用。
 // rea decompile_all
 // name: _gnutls_x509_name_constraints_merge
 // address: 0x1bc4c8

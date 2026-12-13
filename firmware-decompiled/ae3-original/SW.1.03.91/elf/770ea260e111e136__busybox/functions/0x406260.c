@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __xmknod。
 // rea decompile_all
 // name: <EXTERNAL>::__xmknod
 // address: 0x406260

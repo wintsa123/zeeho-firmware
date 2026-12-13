@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 plVar2 偏移 3 处的操作。
 // rea decompile_all
 // name: MemoryPool_Clear
 // address: 0x2b5c58

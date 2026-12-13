@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存。
 // rea decompile_all
 // name: gcryCtxNew
 // address: 0x117960

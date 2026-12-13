@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRegion::subtracted。
 // rea decompile_all
 // name: FUN_0035f5f0
 // address: 0x35f5f0

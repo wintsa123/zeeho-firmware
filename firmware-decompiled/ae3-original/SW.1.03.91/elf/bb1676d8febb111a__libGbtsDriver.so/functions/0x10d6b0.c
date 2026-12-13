@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wifi_genrate_addr_by_serial，不传入参数。
 // rea decompile_all
 // name: wifi_genrate_addr_by_serial
 // address: 0x10d6b0

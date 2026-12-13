@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_9 == 2。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_num
 // address: 0x22b950

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_malloc_warn、png_error 的调用。
 // rea decompile_all
 // name: png_set_longjmp_fn
 // address: 0x109a14

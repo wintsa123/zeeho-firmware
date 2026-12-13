@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_find_chan_by_id，不传入参数。
 // rea decompile_all
 // name: rfc_find_chan_by_id
 // address: 0x23f8b0

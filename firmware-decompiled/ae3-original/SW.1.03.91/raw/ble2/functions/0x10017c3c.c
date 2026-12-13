@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 iVar6 + 4 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_10017c3c
 // address: 0x10017c3c

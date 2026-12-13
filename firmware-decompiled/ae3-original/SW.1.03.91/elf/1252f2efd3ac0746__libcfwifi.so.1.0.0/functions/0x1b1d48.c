@@ -1,3 +1,4 @@
+// 功能：析构 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFSharedState<mmi::wifi::WiFiMode>,std::allocator<mmi::utils::CFSharedState<mmi::wifi::WiFiMode>>,(__gnu_cxx::_Lock_policy)2>::_Impl::~_Impl
 // address: 0x1b1d48

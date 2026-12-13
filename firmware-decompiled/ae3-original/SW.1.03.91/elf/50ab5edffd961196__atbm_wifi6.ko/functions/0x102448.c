@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_chan_csa_local_exit 的调用。
 // rea decompile_all
 // name: ieee80211_unregister_hw
 // address: 0x102448

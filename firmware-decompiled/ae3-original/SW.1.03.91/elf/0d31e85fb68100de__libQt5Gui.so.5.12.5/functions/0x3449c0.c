@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 Path。
 // rea decompile_all
 // name: QPainterPath::addPath
 // address: 0x3449c0

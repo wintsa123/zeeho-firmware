@@ -1,3 +1,4 @@
+// 功能：构造 session 对象。
 // rea decompile_all
 // name: gnutls::session::session
 // address: 0x10980c

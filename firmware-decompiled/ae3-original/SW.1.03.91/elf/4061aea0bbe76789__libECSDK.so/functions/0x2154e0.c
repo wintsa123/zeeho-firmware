@@ -1,3 +1,4 @@
+// 功能：C2PService：查询 时间。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::queryTime
 // address: 0x2154e0

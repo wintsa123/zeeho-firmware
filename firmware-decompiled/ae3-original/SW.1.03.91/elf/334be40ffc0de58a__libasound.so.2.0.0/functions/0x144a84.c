@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 - *param_2 的值。
 // rea decompile_all
 // name: snd_hctl_compare_fast
 // address: 0x144a84

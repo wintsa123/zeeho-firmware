@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::operator->
 // address: 0x28e224

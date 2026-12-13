@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTheme::QQuickTheme、QQuickStylePrivate::settings 的调用。
 // rea decompile_all
 // name: FUN_001126b0
 // address: 0x1126b0

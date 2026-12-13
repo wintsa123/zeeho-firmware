@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progressValueChanged。
 // rea decompile_all
 // name: QFutureWatcherBase::progressValueChanged
 // address: 0x189f70

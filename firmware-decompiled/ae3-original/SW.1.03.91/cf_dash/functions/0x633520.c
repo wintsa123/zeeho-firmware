@@ -1,3 +1,4 @@
+// 功能：析构 SettingData 对象。
 // rea decompile_all
 // name: SettingData::~SettingData
 // address: 0x633520

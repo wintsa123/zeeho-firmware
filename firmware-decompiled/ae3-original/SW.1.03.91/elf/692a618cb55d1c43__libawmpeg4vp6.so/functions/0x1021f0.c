@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_init_coeff_scale_factors。
 // rea decompile_all
 // name: vp6_init_coeff_scale_factors
 // address: 0x1021f0

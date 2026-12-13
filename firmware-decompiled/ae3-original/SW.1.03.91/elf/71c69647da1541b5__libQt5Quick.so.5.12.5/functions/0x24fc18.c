@@ -1,3 +1,4 @@
+// 功能：发出 QQuickUniformAnimator 的 uniformChanged 信号。
 // rea decompile_all
 // name: QQuickUniformAnimator::uniformChanged
 // address: 0x24fc18

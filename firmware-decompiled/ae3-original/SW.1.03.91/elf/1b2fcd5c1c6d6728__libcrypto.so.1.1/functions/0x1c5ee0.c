@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_new、BN_to_ASN1_INTEGER 的调用。
 // rea decompile_all
 // name: FUN_001c5ee0
 // address: 0x1c5ee0

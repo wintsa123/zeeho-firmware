@@ -1,3 +1,4 @@
+// 功能：QRegExp：判断是否为 Empty。
 // rea decompile_all
 // name: QRegExp::isEmpty
 // address: 0x1ed520

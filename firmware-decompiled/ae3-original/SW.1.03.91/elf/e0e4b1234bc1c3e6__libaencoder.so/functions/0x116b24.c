@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BitrateIndex、map2MP3FrequencyIndex 的调用。
 // rea decompile_all
 // name: FUN_00116b24
 // address: 0x116b24

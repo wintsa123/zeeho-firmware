@@ -1,3 +1,4 @@
+// 功能：DataService：处理 Send 事件。
 // rea decompile_all
 // name: CarbitECSDK::DataService::onSend
 // address: 0x2093e8

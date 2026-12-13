@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::settings::ISettingsObserver>::shared_ptr
 // address: 0x1ab9f0

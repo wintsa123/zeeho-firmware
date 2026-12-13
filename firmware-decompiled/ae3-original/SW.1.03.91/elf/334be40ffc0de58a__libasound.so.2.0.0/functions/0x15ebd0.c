@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(param_1 + 0x130) 的值。
 // rea decompile_all
 // name: _snd_pcm_mmap_hw_ptr
 // address: 0x15ebd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execv 的调用。
 // rea decompile_all
 // name: FUN_00484a4c
 // address: 0x484a4c

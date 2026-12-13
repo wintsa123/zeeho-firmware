@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 displayTextChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::displayTextChanged
 // address: 0x1e41cc

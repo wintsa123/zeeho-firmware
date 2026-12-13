@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vulkanInstance。
 // rea decompile_all
 // name: QWindow::vulkanInstance
 // address: 0x1df6f0

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_2。
 // rea decompile_all
 // name: std::__enable_shared_from_this_base
 // address: 0x1da118

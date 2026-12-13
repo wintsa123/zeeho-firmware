@@ -1,3 +1,4 @@
+// 功能：__shared_ptr_access：提供指针式成员访问。
 // rea decompile_all
 // name: std::__shared_ptr_access<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2,false,false>::operator->
 // address: 0x17be58

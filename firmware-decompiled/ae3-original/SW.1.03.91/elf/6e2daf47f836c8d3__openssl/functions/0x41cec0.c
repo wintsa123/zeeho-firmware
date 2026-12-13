@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SCRYPT_PARAMS_free。
 // rea decompile_all
 // name: <EXTERNAL>::SCRYPT_PARAMS_free
 // address: 0x41cec0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeReset、Mp4InitGlobalVariable 的调用。
 // rea decompile_all
 // name: mp4NormalInitReg
 // address: 0x105918

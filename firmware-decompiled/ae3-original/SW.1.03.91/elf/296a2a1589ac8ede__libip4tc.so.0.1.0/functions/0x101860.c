@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iptc_builtin，不传入参数。
 // rea decompile_all
 // name: iptc_builtin
 // address: 0x101860

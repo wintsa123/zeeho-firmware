@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDatabase：注册 AliasToFontFamily。
 // rea decompile_all
 // name: QPlatformFontDatabase::registerAliasToFontFamily
 // address: 0x2d3770

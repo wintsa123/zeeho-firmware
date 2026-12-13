@@ -1,3 +1,4 @@
+// 功能：调用 PKCS5_pbe_set 并返回其结果。
 // rea decompile_all
 // name: PKCS5_pbe_set
 // address: 0x190720

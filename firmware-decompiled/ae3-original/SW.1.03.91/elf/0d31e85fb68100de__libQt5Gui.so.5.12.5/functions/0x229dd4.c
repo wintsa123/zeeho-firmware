@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 Option。
 // rea decompile_all
 // name: QFileDialogOptions::setOption
 // address: 0x229dd4

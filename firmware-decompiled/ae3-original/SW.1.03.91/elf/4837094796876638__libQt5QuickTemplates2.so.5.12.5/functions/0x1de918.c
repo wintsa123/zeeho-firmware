@@ -1,3 +1,4 @@
+// 功能：QQuickGroupBox：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickGroupBox::metaObject
 // address: 0x1de918

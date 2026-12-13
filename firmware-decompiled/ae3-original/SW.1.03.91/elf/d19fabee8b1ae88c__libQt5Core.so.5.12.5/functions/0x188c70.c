@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resize。
 // rea decompile_all
 // name: QFile::resize
 // address: 0x188c70

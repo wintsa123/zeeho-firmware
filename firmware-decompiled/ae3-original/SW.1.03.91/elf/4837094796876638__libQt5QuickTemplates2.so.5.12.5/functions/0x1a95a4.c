@@ -1,3 +1,4 @@
+// 功能：QQuickGroupBox：设置 标题。
 // rea decompile_all
 // name: QQuickGroupBox::setTitle
 // address: 0x1a95a4

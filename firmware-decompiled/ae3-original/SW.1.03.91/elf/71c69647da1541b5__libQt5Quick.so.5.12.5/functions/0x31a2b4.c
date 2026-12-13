@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 cacheChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::cacheChanged
 // address: 0x31a2b4

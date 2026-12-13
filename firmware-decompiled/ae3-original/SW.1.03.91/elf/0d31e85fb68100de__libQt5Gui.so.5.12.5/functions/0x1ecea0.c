@@ -1,3 +1,4 @@
+// 功能：将调用转交给 model。
 // rea decompile_all
 // name: QStandardItem::model
 // address: 0x1ecea0

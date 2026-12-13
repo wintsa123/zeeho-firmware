@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0100abf0。
 // rea decompile_all
 // name: FUN_0100abec
 // address: 0x100abec

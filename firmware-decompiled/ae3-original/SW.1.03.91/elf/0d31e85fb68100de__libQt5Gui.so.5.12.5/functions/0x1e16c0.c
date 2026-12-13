@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsOpenGL。
 // rea decompile_all
 // name: QSurface::supportsOpenGL
 // address: 0x1e16c0

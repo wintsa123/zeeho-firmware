@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLDisableHw、DWLReleaseHw 的调用。
 // rea decompile_all
 // name: Vp9DecRelease
 // address: 0x107ccc

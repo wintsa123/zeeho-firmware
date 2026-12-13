@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_digest_exists，不传入参数。
 // rea decompile_all
 // name: _gnutls_digest_exists
 // address: 0x12f110

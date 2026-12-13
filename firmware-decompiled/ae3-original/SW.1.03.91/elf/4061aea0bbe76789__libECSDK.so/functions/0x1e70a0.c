@@ -1,3 +1,4 @@
+// 功能：将调用转交给 TruncateUTF8ToLength，不传入参数。
 // rea decompile_all
 // name: TruncateUTF8ToLength
 // address: 0x1e70a0

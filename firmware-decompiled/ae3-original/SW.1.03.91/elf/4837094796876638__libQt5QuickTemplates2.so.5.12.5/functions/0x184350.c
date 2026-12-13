@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：添加 Item。
 // rea decompile_all
 // name: QQuickContainer::addItem
 // address: 0x184350

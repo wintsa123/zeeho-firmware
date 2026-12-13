@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_window_private。
 // rea decompile_all
 // name: <EXTERNAL>::qt_window_private
 // address: 0x1166c0

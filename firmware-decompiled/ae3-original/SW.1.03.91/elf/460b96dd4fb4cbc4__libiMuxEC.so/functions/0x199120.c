@@ -1,3 +1,4 @@
+// 功能：调用 X509_get_default_cert_dir 并返回其结果。
 // rea decompile_all
 // name: X509_get_default_cert_dir
 // address: 0x199120

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_STORE_free、OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: TS_VERIFY_CTX_cleanup
 // address: 0x26f194

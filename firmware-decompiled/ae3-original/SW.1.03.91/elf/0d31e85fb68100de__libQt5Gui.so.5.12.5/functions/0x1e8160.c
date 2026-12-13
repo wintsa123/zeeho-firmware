@@ -1,3 +1,4 @@
+// 功能：将调用转交给 executePlatformPixmapModificationHooks。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::executePlatformPixmapModificationHooks
 // address: 0x1e8160

@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 尺寸。
 // rea decompile_all
 // name: QQuickItem::setSize
 // address: 0x2b2334

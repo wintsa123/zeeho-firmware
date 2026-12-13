@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fgetc。
 // rea decompile_all
 // name: <EXTERNAL>::fgetc
 // address: 0x40a780

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 contextProfile、QString::lastIndexOf 的调用。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::resolveShaderPath
 // address: 0x276170

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_lmap_name2id，不传入参数。
 // rea decompile_all
 // name: xtables_lmap_name2id
 // address: 0x103800

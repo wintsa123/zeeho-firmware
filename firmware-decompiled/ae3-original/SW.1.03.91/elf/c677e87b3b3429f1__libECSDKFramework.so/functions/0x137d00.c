@@ -1,3 +1,4 @@
+// 功能：析构 ECAudioPlayManage 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayManage::~ECAudioPlayManage
 // address: 0x137d00

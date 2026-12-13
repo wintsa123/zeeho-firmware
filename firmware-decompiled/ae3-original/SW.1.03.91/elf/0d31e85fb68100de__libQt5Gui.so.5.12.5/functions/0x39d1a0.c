@@ -1,3 +1,4 @@
+// 功能：QOpenGLExtensions：检查是否具有 OpenGLExtension。
 // rea decompile_all
 // name: QOpenGLExtensions::hasOpenGLExtension
 // address: 0x39d1a0

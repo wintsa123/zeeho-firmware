@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_1[0x3be] 分派处理分支。
 // rea decompile_all
 // name: h264CheckCapability
 // address: 0x12939c

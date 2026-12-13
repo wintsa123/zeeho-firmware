@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lseek64。
 // rea decompile_all
 // name: _IO_file_seek
 // address: 0x16b440

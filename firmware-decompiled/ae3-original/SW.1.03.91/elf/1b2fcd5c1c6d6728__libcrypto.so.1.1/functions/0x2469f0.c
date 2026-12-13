@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、PKCS7_get_signer_info 的调用。
 // rea decompile_all
 // name: PKCS7_get0_signers
 // address: 0x2469f0

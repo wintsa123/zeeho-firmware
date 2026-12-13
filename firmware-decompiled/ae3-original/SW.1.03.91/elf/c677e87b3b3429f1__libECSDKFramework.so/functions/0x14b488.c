@@ -1,3 +1,4 @@
+// 功能：ECSingleton：读取 Instance。
 // rea decompile_all
 // name: ECSingleton<ECSDKFrameWork::CallBackEventManager>::getInstance
 // address: 0x14b488

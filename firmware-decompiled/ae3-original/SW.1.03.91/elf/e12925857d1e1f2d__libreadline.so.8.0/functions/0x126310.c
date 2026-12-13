@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、_rl_pushed_input_available 的调用。
 // rea decompile_all
 // name: _rl_isearch_dispatch
 // address: 0x126310

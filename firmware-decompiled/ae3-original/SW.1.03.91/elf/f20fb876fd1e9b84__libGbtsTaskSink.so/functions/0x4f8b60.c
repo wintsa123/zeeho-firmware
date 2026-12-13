@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BKV_ReadSeparator
 // address: 0x4f8b60

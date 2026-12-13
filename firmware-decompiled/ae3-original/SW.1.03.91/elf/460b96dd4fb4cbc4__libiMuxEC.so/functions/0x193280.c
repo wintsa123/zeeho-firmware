@@ -1,3 +1,4 @@
+// 功能：调用 SSL_SESSION_new 并返回其结果。
 // rea decompile_all
 // name: SSL_SESSION_new
 // address: 0x193280

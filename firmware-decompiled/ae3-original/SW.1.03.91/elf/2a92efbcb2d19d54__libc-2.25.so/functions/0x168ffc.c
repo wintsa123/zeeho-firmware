@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 obstack_vprintf 的调用。
 // rea decompile_all
 // name: FUN_00168ffc
 // address: 0x168ffc

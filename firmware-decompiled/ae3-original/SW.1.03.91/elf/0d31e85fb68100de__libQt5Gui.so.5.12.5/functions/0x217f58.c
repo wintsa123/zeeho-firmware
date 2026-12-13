@@ -1,3 +1,4 @@
+// 功能：析构 QScreenOrientationChangeEvent 对象。
 // rea decompile_all
 // name: QScreenOrientationChangeEvent::~QScreenOrientationChangeEvent
 // address: 0x217f58

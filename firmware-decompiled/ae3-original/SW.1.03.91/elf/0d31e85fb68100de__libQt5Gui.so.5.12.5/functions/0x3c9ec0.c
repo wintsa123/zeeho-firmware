@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：设置 Flags。
 // rea decompile_all
 // name: QVulkanInstance::setFlags
 // address: 0x3c9ec0

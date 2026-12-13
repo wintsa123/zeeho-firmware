@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 SystemSettings。
 // rea decompile_all
 // name: mmi::system::SystemManager::getSystemSettings
 // address: 0x18c92c

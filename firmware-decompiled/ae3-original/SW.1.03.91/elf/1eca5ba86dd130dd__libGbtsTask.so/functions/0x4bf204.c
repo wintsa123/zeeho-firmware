@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
 // rea decompile_all
 // name: Send_HCI_Delete_Stored_Link_Key
 // address: 0x4bf204

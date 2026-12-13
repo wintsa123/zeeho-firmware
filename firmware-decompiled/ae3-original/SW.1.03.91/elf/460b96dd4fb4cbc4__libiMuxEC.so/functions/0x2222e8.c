@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_sn2nid、OBJ_ln2nid 的调用。
 // rea decompile_all
 // name: OBJ_txt2obj
 // address: 0x2222e8

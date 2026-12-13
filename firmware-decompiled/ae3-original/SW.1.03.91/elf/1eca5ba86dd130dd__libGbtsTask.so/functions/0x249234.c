@@ -1,3 +1,4 @@
+// 功能：删除 pairlistall。
 // rea decompile_all
 // name: delete_pairlistall
 // address: 0x249234

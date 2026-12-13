@@ -1,3 +1,4 @@
+// 功能：处理 SppDataPathStatusInd。
 // rea decompile_all
 // name: handleSppDataPathStatusInd
 // address: 0x243750

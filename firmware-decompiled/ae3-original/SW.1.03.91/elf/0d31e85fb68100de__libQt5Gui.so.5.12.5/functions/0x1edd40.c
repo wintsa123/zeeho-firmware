@@ -1,3 +1,4 @@
+// 功能：将调用转交给 descent。
 // rea decompile_all
 // name: QTextLine::descent
 // address: 0x1edd40

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Get_Char_Index。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Get_Char_Index
 // address: 0x1074a0

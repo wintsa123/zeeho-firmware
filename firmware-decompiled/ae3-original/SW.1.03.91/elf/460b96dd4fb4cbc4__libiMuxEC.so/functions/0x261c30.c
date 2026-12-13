@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_EXTENSION_set_critical
 // address: 0x261c30

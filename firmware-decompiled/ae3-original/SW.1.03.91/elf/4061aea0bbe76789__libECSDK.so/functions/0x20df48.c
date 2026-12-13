@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 DisableDownloadPhoneAudio。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendDisableDownloadPhoneAudio
 // address: 0x20df48

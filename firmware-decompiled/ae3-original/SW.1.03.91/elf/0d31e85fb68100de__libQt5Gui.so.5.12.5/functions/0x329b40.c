@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：设置 状态。
 // rea decompile_all
 // name: QRasterPaintEngine::setState
 // address: 0x329b40

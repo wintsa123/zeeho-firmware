@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_rep、_S_empty_rep 的调用。
 // rea decompile_all
 // name: std::wstring::_M_leak_hard
 // address: 0x1f3a84

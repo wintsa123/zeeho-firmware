@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail 的调用。
 // rea decompile_all
 // name: rtnl_link_can_get_sample_point
 // address: 0x129a68

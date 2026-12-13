@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QDeadlineTimer::deadline
 // address: 0x2c7470

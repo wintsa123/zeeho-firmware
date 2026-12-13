@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTextureList::source。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTextureList::source
 // address: 0x1269a0

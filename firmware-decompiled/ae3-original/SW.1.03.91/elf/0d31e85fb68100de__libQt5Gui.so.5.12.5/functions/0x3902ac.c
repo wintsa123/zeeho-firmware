@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderNode::addPort。
 // rea decompile_all
 // name: FUN_003902ac
 // address: 0x3902ac

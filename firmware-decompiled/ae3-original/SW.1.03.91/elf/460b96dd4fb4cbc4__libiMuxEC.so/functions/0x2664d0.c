@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a2i_ipadd、X509_VERIFY_PARAM_set1_ip 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_ip_asc
 // address: 0x2664d0

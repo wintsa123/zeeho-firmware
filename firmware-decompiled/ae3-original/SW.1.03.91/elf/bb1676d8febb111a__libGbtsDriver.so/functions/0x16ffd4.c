@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 g_profile_func + 0x110 处的函数指针间接调用。
 // rea decompile_all
 // name: driver_is_uart_logcat
 // address: 0x16ffd4

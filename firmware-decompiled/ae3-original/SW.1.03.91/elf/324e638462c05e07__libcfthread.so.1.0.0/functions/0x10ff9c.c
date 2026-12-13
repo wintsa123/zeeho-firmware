@@ -1,3 +1,4 @@
+// 功能：deque：返回起始迭代器。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::begin
 // address: 0x10ff9c

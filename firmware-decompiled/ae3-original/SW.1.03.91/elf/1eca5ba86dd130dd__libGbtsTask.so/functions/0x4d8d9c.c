@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: CH_DataAddHeader
 // address: 0x4d8d9c

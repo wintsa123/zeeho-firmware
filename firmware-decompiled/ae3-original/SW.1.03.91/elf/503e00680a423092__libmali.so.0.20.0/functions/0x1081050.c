@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wistream::sentry::sentry、wstring::_M_mutate 的调用。
 // rea decompile_all
 // name: std::getline<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>
 // address: 0x1081050

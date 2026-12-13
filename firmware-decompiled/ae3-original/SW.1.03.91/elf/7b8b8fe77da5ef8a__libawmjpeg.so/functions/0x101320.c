@@ -1,3 +1,4 @@
+// 功能：调用 JpegFirstMarker 并返回其结果。
 // rea decompile_all
 // name: JpegFirstMarker
 // address: 0x101320

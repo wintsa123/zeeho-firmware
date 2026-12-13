@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObjectData::dynamicMetaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QObjectData::dynamicMetaObject
 // address: 0x1314f0

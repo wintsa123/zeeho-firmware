@@ -1,3 +1,4 @@
+// 功能：将调用转交给 what，不传入参数。
 // rea decompile_all
 // name: std::bad_exception::what
 // address: 0x34ee48

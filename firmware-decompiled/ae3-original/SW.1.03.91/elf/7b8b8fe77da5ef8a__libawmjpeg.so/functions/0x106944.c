@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr、set_internal_intr_enable_bits 的调用。
 // rea decompile_all
 // name: JpegHwDec
 // address: 0x106944

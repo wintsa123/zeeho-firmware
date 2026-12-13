@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedRegisterTask 的调用。
 // rea decompile_all
 // name: CsrBtAppTaskInitBt
 // address: 0x34fb00

@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x30 的值。
 // rea decompile_all
 // name: OCSP_resp_get0_tbs_sigalg
 // address: 0x2371e4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ecc_point_clear。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ecc_point_clear
 // address: 0x130e60

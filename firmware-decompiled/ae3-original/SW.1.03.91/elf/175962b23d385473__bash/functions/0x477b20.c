@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度的操作。
 // rea decompile_all
 // name: internal_strmatch
 // address: 0x477b20

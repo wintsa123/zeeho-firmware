@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ptr_array_add，不传入参数。
 // rea decompile_all
 // name: ptr_array_add
 // address: 0x191380

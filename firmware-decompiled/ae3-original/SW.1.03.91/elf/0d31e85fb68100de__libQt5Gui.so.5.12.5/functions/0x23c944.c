@@ -1,3 +1,4 @@
+// 功能：QImage：转换 ToFormat。
 // rea decompile_all
 // name: QImage::convertToFormat
 // address: 0x23c944

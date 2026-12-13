@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_card_info、strdup 的调用。
 // rea decompile_all
 // name: snd_card_get_longname
 // address: 0x104a94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_0071f768 是否为空。
 // rea decompile_all
 // name: ap_get_max_calllog
 // address: 0x2670c8

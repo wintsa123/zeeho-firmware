@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: QQmlListModel::get
 // address: 0x1b0680

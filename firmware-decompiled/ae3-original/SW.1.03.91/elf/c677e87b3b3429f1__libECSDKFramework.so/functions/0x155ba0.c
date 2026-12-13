@@ -1,3 +1,4 @@
+// 功能：析构 IECAudioRecorder 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAudioRecorder::~IECAudioRecorder
 // address: 0x155ba0

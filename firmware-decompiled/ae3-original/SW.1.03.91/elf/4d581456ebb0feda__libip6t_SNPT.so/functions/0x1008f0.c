@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_register_target。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_register_target
 // address: 0x1008f0

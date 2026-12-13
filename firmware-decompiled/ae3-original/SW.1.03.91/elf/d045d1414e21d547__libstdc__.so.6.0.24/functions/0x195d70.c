@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fill。
 // rea decompile_all
 // name: std::ios::fill
 // address: 0x195d70

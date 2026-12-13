@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAccessibleCache::deleteInterface。
 // rea decompile_all
 // name: FUN_001f4c9c
 // address: 0x1f4c9c

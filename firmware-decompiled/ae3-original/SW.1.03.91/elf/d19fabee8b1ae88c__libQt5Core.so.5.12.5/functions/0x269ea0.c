@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 8) + 0x10d) 的值。
 // rea decompile_all
 // name: QSaveFile::directWriteFallback
 // address: 0x269ea0

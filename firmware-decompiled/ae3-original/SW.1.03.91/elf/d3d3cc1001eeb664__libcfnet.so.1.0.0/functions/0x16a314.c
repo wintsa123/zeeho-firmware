@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::net::NetLooperHandler,std::allocator<mmi::net::NetLooperHandler>,mmi::net::NetManagerService*>
 // address: 0x16a314

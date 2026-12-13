@@ -1,3 +1,4 @@
+// 功能：将调用转交给 control2X。
 // rea decompile_all
 // name: QQuickPathCubic::control2X
 // address: 0x211be0

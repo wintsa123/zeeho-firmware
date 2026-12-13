@@ -1,3 +1,4 @@
+// 功能：注册 send_player_all_attribute_callback。
 // rea decompile_all
 // name: register_send_player_all_attribute_callback
 // address: 0x2cc2d4

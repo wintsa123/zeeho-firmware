@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket。
 // rea decompile_all
 // name: asio::detail::socket_ops::socket
 // address: 0x1e2f80

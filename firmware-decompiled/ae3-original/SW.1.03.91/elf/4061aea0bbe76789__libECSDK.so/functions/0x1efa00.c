@@ -1,3 +1,4 @@
+// 功能：构造 P2CService 对象。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::P2CService
 // address: 0x1efa00

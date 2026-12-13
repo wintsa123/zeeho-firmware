@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>,std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>
 // address: 0x18e0e0

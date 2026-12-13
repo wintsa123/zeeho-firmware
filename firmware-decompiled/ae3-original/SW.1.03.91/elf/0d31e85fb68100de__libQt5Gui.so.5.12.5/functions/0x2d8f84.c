@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 test、parseFunction 的调用。
 // rea decompile_all
 // name: QCss::Parser::testAndParseUri
 // address: 0x2d8f84

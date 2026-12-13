@@ -1,3 +1,4 @@
+// 功能：ThemeManager：注册 Observer。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::registerObserver
 // address: 0x150974

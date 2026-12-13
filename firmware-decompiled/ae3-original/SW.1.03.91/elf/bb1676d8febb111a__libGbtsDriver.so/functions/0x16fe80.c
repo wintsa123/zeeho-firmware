@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 200 处的函数指针转发调用。
 // rea decompile_all
 // name: driver_config_read_int
 // address: 0x16fe80

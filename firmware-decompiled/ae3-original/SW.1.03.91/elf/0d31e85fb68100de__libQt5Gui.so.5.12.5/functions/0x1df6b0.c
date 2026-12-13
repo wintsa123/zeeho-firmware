@@ -1,3 +1,4 @@
+// 功能：QShaderNode：设置 Layers。
 // rea decompile_all
 // name: QShaderNode::setLayers
 // address: 0x1df6b0

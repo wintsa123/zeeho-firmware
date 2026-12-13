@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_alloc_cache_flags，不传入参数。
 // rea decompile_all
 // name: rtnl_link_alloc_cache
 // address: 0x126eb8

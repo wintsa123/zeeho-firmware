@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>::destroy<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>
 // address: 0x1373c0

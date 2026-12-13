@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_map_allocator，不传入参数。
 // rea decompile_all
 // name: std::_Deque_base<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::_M_get_map_allocator
 // address: 0x22cd60

@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 EffectiveEnableRecur。
 // rea decompile_all
 // name: QQuickItemPrivate::setEffectiveEnableRecur
 // address: 0x2b7490

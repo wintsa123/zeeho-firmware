@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_DIR_read、strlen 的调用。
 // rea decompile_all
 // name: SSL_add_dir_cert_subjects_to_stack
 // address: 0x12c328

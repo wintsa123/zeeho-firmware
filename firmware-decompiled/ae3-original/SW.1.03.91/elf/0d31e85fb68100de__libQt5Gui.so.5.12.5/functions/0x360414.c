@@ -1,3 +1,4 @@
+// 功能：析构 QRegion 对象。
 // rea decompile_all
 // name: QRegion::~QRegion
 // address: 0x360414

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002b2854。
 // rea decompile_all
 // name: QSortFilterProxyModel::mapFromSource
 // address: 0x2b2ce0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_gcm128_finish、memcpy 的调用。
 // rea decompile_all
 // name: CRYPTO_gcm128_tag
 // address: 0x232a64

@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 FlickDeceleration。
 // rea decompile_all
 // name: QQuickPathView::setFlickDeceleration
 // address: 0x36ab44

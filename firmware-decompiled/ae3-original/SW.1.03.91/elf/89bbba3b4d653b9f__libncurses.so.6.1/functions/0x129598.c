@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tigetnum_sp。
 // rea decompile_all
 // name: tigetnum
 // address: 0x129598

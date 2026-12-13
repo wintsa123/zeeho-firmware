@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleChanged。
 // rea decompile_all
 // name: QQuickItem::visibleChanged
 // address: 0x20c5a0

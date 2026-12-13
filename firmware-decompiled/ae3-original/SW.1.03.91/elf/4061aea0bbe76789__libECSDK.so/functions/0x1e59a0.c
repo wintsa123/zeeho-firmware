@@ -1,3 +1,4 @@
+// 功能：禁用 aoa。
 // rea decompile_all
 // name: disable_aoa
 // address: 0x1e59a0

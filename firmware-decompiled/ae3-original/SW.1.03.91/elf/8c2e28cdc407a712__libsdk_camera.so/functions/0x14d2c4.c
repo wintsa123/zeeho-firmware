@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print、notifyCallback 的调用。
 // rea decompile_all
 // name: dvr_factory::__notify_cb
 // address: 0x14d2c4

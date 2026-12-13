@@ -1,3 +1,4 @@
+// 功能：调用 HevcGetbitsHardware 并返回其结果。
 // rea decompile_all
 // name: HevcGetbitsHardware
 // address: 0x103180

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_add_substring 的调用。
 // rea decompile_all
 // name: mpg123_set_substring
 // address: 0x10f668

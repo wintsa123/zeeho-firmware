@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>::~allocator
 // address: 0x1dab20

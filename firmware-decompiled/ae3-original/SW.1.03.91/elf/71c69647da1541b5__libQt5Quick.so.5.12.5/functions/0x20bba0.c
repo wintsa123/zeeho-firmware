@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：发送 MouseEvent。
 // rea decompile_all
 // name: QQuickPathView::sendMouseEvent
 // address: 0x20bba0

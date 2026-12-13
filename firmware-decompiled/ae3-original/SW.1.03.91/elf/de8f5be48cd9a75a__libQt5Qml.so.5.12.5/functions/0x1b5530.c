@@ -1,3 +1,4 @@
+// 功能：将调用转交给 instantiate。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::instantiate
 // address: 0x1b5530

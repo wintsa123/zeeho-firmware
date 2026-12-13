@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1DecSetSbmBuffer。
 // rea decompile_all
 // name: Vc1DecSetSbmBuffer
 // address: 0x1026b0

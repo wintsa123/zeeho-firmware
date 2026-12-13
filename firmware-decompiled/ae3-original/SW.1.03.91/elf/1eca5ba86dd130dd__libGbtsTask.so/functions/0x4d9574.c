@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CH_DataSendQueued 的调用。
 // rea decompile_all
 // name: CH_DataTxFecCallback
 // address: 0x4d9574

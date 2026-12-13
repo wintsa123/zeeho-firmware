@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2obj、ERR_put_error 的调用。
 // rea decompile_all
 // name: X509_NAME_ENTRY_create_by_NID
 // address: 0x27dca4

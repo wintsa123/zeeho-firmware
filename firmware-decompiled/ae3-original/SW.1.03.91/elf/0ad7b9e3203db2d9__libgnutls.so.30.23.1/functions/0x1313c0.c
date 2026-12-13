@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_server_name_set_raw，不传入参数。
 // rea decompile_all
 // name: _gnutls_server_name_set_raw
 // address: 0x1313c0

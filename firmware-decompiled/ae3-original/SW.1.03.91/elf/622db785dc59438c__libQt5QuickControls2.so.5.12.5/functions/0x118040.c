@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::canonicalPath。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::canonicalPath
 // address: 0x118040

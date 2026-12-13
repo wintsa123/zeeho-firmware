@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bindtextdomain 的调用。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::open
 // address: 0x375660

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、QNonContiguousByteDevice::qt_metacast 的调用。
 // rea decompile_all
 // name: FUN_00263514
 // address: 0x263514

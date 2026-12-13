@@ -1,3 +1,4 @@
+// 功能：构造 QGlyphRun 对象。
 // rea decompile_all
 // name: QGlyphRun::QGlyphRun
 // address: 0x2cd210

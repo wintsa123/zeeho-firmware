@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0020ba34、FUN_0020ba80。
 // rea decompile_all
 // name: qHash
 // address: 0x20b340

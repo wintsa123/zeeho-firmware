@@ -1,3 +1,4 @@
+// 功能：将调用转交给 es_extendBuf，不传入参数。
 // rea decompile_all
 // name: es_extendBuf
 // address: 0x100ca0

@@ -1,3 +1,4 @@
+// 功能：android：复制 type。
 // rea decompile_all
 // name: android::copy_type<android::key_value_pair_t<android::String8,_android::String8>_>
 // address: 0x11f2a0

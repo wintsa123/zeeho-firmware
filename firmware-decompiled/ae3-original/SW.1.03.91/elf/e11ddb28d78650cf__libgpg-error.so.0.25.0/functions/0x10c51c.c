@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001078e8。
 // rea decompile_all
 // name: gpgrt_fpopen
 // address: 0x10c51c

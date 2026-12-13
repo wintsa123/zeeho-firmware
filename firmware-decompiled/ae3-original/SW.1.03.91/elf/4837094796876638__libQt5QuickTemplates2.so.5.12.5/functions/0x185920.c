@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHighlighted。
 // rea decompile_all
 // name: QQuickButton::isHighlighted
 // address: 0x185920

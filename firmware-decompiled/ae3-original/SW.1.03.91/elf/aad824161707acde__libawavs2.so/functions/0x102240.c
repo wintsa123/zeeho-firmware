@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2BsInit。
 // rea decompile_all
 // name: Avs2BsInit
 // address: 0x102240

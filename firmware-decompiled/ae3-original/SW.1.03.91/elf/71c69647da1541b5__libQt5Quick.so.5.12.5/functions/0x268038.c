@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLShaderProgram::QOpenGLShaderProgram、QSGShaderSourceBuilder::initializeProgramFromFiles 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualize
 // address: 0x268038

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x6c。
 // rea decompile_all
 // name: moovGetMvhdTagSize
 // address: 0x10b77c

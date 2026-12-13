@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<unsigned_int&,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>
 // address: 0x1fb934

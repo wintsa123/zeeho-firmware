@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 post_event 的调用。
 // rea decompile_all
 // name: __AwOmxVencEmptyThisBuffer
 // address: 0x108284

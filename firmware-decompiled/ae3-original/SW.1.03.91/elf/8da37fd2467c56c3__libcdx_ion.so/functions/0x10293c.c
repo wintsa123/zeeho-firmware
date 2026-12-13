@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: sunxi_ion_alloc_memset
 // address: 0x10293c

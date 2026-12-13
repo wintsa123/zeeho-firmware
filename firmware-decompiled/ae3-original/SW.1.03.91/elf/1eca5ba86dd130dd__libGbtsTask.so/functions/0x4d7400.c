@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 random_number、tbdaddr_is_private_nonresolvable 的调用。
 // rea decompile_all
 // name: sm_privacy_generate_nonresolvable_private_address
 // address: 0x4d7400

@@ -1,3 +1,4 @@
+// 功能：分配堆内存 并返回调用结果。
 // rea decompile_all
 // name: __sched_cpualloc
 // address: 0x1bc508

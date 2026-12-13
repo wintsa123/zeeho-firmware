@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 puVar1 偏移 0x31 处的操作。
 // rea decompile_all
 // name: FUN_00029ed4
 // address: 0x29ed4

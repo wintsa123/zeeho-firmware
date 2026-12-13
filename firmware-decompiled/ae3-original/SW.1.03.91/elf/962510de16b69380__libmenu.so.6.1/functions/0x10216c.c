@@ -1,3 +1,4 @@
+// 功能：设置 menu_fore。
 // rea decompile_all
 // name: set_menu_fore
 // address: 0x10216c

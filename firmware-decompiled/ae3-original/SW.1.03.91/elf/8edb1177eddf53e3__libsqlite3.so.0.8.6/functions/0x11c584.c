@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011c4f0。
 // rea decompile_all
 // name: sqlite3_column_name
 // address: 0x11c584

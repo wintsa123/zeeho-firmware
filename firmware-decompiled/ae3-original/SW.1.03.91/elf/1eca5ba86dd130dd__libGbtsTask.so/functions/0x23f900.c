@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_send_keys_to_peer，不传入参数。
 // rea decompile_all
 // name: sm_send_keys_to_peer
 // address: 0x23f900

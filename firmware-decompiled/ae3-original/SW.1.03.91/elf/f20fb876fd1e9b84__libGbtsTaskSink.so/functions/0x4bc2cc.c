@@ -1,3 +1,4 @@
+// 功能：初始化 sdp。
 // rea decompile_all
 // name: init_sdp
 // address: 0x4bc2cc

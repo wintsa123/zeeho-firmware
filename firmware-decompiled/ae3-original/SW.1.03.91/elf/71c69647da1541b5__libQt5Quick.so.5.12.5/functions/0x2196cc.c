@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRotationAnimator::QQuickRotationAnimator 的调用。
 // rea decompile_all
 // name: FUN_002196cc
 // address: 0x2196cc

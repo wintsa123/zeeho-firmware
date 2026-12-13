@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGradient::QGradient。
 // rea decompile_all
 // name: FUN_002f2b28
 // address: 0x2f2b28

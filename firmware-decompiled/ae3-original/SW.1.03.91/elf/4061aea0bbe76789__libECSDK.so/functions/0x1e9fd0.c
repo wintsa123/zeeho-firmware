@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMirrorInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getMirrorInfo
 // address: 0x1e9fd0

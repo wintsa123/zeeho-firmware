@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_Node_allocator。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::_M_get_Node_allocator
 // address: 0x158cf0

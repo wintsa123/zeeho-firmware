@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs_unlocked、putc_unlocked 的调用。
 // rea decompile_all
 // name: FUN_00481e84
 // address: 0x481e84

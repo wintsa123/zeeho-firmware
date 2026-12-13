@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_security_level、SSL_CTX_get_security_level 的调用。
 // rea decompile_all
 // name: FUN_0012b0e0
 // address: 0x12b0e0

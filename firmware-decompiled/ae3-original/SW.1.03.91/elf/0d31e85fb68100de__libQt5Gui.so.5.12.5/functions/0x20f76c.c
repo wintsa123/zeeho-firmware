@@ -1,3 +1,4 @@
+// 功能：QWindow：处理尺寸变化事件。
 // rea decompile_all
 // name: QWindow::resizeEvent
 // address: 0x20f76c

@@ -1,3 +1,4 @@
+// 功能：future：执行赋值操作。
 // rea decompile_all
 // name: std::future<bool>::operator=
 // address: 0x17cccc

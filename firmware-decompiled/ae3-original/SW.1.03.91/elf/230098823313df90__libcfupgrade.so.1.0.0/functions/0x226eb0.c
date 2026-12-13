@@ -1,3 +1,4 @@
+// 功能：析构 ITimeObserver 对象。
 // rea decompile_all
 // name: mmi::time::ITimeObserver::~ITimeObserver
 // address: 0x226eb0

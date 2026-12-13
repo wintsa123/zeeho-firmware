@@ -1,3 +1,4 @@
+// 功能：调用 Mp4V1V2BlockInter 并返回其结果。
 // rea decompile_all
 // name: Mp4V1V2BlockInter
 // address: 0x104970

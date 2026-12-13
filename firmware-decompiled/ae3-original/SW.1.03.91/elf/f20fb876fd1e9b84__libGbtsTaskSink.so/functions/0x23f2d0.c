@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgBatteryStatusOfCtIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgBatteryStatusOfCtIndSend
 // address: 0x23f2d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap、QSGTexture 的调用。
 // rea decompile_all
 // name: FUN_0029c370
 // address: 0x29c370

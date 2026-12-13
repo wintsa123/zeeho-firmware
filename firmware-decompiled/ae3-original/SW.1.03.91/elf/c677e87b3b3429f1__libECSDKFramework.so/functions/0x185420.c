@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_destroy_data_aux、readValue 的调用。
 // rea decompile_all
 // name: Json::OurReader::parse
 // address: 0x185420

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::stop。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::stop
 // address: 0x206b90

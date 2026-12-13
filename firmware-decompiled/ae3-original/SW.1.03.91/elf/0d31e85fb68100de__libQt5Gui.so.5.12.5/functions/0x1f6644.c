@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001fa2b0、FUN_001fa21c。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::nonUserInputEventsQueued
 // address: 0x1f6644

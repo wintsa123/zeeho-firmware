@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetCurrentDisplay。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetCurrentDisplay
 // address: 0x116900

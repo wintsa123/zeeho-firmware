@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 RdwSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyRdwSettingChanged
 // address: 0x1fe3d0

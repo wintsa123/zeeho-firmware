@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_convert_to_rfc1123_buffer，不传入参数。
 // rea decompile_all
 // name: png_convert_to_rfc1123_buffer
 // address: 0x105570

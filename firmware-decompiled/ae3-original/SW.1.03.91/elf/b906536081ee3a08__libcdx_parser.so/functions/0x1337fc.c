@@ -1,3 +1,4 @@
+// 功能：加载 NewStsc。
 // rea decompile_all
 // name: loadNewStsc
 // address: 0x1337fc

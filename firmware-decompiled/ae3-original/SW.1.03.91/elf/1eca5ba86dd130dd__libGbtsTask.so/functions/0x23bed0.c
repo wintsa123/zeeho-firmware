@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilIsUpdatedNameRequired，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilIsUpdatedNameRequired
 // address: 0x23bed0

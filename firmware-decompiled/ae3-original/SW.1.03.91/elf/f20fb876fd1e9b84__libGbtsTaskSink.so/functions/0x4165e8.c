@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrSchedTimerSet 的调用。
 // rea decompile_all
 // name: CsrBtBnepHandler
 // address: 0x4165e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_db_set_cache_expiration
 // address: 0x14a97c

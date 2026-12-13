@@ -1,3 +1,4 @@
+// 功能：写入 DescrStream。
 // rea decompile_all
 // name: writeDescrStream
 // address: 0x1090f4

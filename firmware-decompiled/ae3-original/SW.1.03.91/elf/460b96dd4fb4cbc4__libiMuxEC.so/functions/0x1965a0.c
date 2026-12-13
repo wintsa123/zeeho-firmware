@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_new 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_new
 // address: 0x1965a0

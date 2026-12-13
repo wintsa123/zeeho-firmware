@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fdopen。
 // rea decompile_all
 // name: <EXTERNAL>::fdopen
 // address: 0x417cc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Reject_Synchronous_Connection，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Reject_Synchronous_Connection
 // address: 0x23b270

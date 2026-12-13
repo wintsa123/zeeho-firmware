@@ -1,3 +1,4 @@
+// 功能：调用 xdr_opaque 并返回其结果。
 // rea decompile_all
 // name: xdr_des_block
 // address: 0x1ebe88

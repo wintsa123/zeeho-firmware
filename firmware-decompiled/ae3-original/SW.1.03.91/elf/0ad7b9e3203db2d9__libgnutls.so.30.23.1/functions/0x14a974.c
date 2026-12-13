@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x620 处的字段。
 // rea decompile_all
 // name: gnutls_db_get_ptr
 // address: 0x14a974

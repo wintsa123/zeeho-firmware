@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：启用 AttributeArray。
 // rea decompile_all
 // name: QOpenGLShaderProgram::enableAttributeArray
 // address: 0x3a2468

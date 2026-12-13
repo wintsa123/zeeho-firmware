@@ -1,3 +1,4 @@
+// 功能：Codegen：创建 TemplateObject。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::createTemplateObject
 // address: 0x1b3080

@@ -1,3 +1,4 @@
+// 功能：调用 subDivxRunLengthDecode 并返回其结果。
 // rea decompile_all
 // name: subDivxRunLengthDecode
 // address: 0x103560

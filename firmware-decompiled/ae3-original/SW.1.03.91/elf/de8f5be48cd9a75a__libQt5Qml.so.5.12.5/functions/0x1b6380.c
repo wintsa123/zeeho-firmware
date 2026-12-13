@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLength。
 // rea decompile_all
 // name: QV4::Value::toLength
 // address: 0x1b6380

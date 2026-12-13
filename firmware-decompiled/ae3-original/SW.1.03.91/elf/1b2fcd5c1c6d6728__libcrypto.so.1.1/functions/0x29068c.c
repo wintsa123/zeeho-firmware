@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、CONF_parse_list 的调用。
 // rea decompile_all
 // name: FUN_0029068c
 // address: 0x29068c

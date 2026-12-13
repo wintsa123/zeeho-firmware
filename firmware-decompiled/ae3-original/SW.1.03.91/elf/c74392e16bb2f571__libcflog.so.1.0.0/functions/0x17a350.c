@@ -1,3 +1,4 @@
+// 功能：Config：添加 Header。
 // rea decompile_all
 // name: mmi::log::HttpClient::Config::addHeader
 // address: 0x17a350

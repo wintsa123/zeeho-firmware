@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overlay。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::overlay
 // address: 0x1840e0

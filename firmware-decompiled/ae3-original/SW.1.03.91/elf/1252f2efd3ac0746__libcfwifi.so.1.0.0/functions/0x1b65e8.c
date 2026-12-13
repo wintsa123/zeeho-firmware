@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：启动 EventListener。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::startEventListener
 // address: 0x1b65e8

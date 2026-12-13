@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>::max_size
 // address: 0x221624

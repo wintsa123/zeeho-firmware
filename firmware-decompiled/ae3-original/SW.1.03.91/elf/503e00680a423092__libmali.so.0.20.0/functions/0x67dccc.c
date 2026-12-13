@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 func_0x0067dafc、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0067dccc
 // address: 0x67dccc

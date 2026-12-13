@@ -1,3 +1,4 @@
+// 功能：构造 CCameraConfig 对象。
 // rea decompile_all
 // name: CCameraConfig::CCameraConfig
 // address: 0x11fdb0

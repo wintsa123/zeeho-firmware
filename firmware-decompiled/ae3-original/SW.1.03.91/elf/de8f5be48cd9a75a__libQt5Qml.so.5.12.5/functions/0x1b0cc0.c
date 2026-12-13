@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fireTopLevelAnimationLoopChanged。
 // rea decompile_all
 // name: QAbstractAnimationJob::fireTopLevelAnimationLoopChanged
 // address: 0x1b0cc0

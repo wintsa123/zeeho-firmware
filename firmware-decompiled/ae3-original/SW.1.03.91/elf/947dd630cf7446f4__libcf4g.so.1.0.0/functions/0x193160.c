@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::four_g::FourGManagerRpcClientListener,std::allocator<mmi::four_g::FourGManagerRpcClientListener>,mmi::four_g::FourGManager*>
 // address: 0x193160

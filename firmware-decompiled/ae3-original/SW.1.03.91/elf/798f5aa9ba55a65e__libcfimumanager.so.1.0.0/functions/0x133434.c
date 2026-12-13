@@ -1,3 +1,4 @@
+// 功能：构造 IIMUManager 对象。
 // rea decompile_all
 // name: mmi::imu::IIMUManager::IIMUManager
 // address: 0x133434

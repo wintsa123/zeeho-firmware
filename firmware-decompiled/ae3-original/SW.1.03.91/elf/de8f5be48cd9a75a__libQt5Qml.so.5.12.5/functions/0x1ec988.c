@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Compiler::Codegen::Reference::asRValue、QV4::Compiler::StringTableGenerator::registerString 的调用。
 // rea decompile_all
 // name: FUN_001ec988
 // address: 0x1ec988

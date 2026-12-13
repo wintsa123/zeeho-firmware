@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putwin，不传入参数。
 // rea decompile_all
 // name: putwin
 // address: 0x1139c0

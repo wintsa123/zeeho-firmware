@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_alert_get_name、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_alert_send
 // address: 0x15b3bc

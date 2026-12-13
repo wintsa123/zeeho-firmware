@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCfree_vlc 的调用。
 // rea decompile_all
 // name: AudioATRCspectral_coeff_tabfree
 // address: 0x104a90

@@ -1,3 +1,4 @@
+// 功能：设置 dollar_vars_unchanged。
 // rea decompile_all
 // name: set_dollar_vars_unchanged
 // address: 0x464060

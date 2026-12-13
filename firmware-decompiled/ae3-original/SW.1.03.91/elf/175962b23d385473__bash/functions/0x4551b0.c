@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_copy、pat_subst 的调用。
 // rea decompile_all
 // name: assoc_patsub
 // address: 0x4551b0

@@ -1,3 +1,4 @@
+// 功能：复制 history_entry。
 // rea decompile_all
 // name: copy_history_entry
 // address: 0x102e80

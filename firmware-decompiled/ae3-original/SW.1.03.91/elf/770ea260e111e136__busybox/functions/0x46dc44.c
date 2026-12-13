@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dprintf 的调用。
 // rea decompile_all
 // name: FUN_0046dc44
 // address: 0x46dc44

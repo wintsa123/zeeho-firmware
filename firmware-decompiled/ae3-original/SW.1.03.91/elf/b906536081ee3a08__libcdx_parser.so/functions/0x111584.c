@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initGetBits、getBits 的调用。
 // rea decompile_all
 // name: probeH264SizeInfo
 // address: 0x111584

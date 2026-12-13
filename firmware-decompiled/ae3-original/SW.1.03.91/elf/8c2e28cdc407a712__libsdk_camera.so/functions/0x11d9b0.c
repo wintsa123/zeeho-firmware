@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCurrentDateTime。
 // rea decompile_all
 // name: android::CallbackNotifier::getCurrentDateTime
 // address: 0x11d9b0

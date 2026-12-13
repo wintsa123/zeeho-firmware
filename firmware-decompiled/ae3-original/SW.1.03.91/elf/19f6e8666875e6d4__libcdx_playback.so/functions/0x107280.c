@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompStreamBufferSize 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompStreamBufferSize
 // address: 0x107280

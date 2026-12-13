@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_alloc 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_Hashtable_alloc
 // address: 0x1f9814

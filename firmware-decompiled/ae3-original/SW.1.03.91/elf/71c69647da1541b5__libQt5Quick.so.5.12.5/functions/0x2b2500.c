@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 HasCursorInChild。
 // rea decompile_all
 // name: QQuickItemPrivate::setHasCursorInChild
 // address: 0x2b2500

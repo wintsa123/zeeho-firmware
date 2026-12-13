@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapRectToItem。
 // rea decompile_all
 // name: QQuickItem::mapRectToItem
 // address: 0x20fe90

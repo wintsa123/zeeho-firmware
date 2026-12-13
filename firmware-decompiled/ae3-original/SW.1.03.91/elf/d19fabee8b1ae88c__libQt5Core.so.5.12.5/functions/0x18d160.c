@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncResultCount。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::syncResultCount
 // address: 0x18d160

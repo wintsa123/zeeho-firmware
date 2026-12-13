@@ -1,3 +1,4 @@
+// 功能：调用 Mp4Showbits 并返回其结果。
 // rea decompile_all
 // name: Mp4Showbits
 // address: 0x102cd0

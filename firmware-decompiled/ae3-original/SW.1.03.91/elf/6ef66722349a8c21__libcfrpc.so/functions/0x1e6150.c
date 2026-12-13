@@ -1,3 +1,4 @@
+// 功能：构造 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>::CFPromise
 // address: 0x1e6150

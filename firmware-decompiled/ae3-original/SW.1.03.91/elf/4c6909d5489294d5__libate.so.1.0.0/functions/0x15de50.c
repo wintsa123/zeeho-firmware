@@ -1,3 +1,4 @@
+// 功能：_Base_manager：取得内部指针。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}>::_M_get_pointer
 // address: 0x15de50

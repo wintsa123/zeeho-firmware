@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：更新 OutlineMapper。
 // rea decompile_all
 // name: QRasterPaintEngine::updateOutlineMapper
 // address: 0x1e1cf0

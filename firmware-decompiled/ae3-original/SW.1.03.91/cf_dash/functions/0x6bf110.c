@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalPopCallFloatPage 信号。
 // rea decompile_all
 // name: StackController::signalPopCallFloatPage
 // address: 0x6bf110

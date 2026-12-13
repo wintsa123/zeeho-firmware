@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、destroy_workqueue 的调用。
 // rea decompile_all
 // name: usb_hub_cleanup
 // address: 0x1077b8

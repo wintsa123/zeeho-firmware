@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_get_hf_connecting_by_addr，不传入参数。
 // rea decompile_all
 // name: profile_get_hf_connecting_by_addr
 // address: 0x23b1b0

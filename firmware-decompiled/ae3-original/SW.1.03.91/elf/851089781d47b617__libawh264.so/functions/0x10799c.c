@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 H264ConfigTopLeveLRegisters、H264ConfigureQuantMatrixRegister 的调用。
 // rea decompile_all
 // name: H264ConfigureSliceRegister
 // address: 0x10799c

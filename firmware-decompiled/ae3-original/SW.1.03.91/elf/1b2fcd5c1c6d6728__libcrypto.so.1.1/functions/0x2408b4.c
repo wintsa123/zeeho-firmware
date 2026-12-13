@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get_attr_by_NID、EVP_PKEY_get_attr 的调用。
 // rea decompile_all
 // name: FUN_002408b4
 // address: 0x2408b4

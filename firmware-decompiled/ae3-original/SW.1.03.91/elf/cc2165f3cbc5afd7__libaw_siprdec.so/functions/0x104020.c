@@ -1,3 +1,4 @@
+// 功能：初始化 d_isf_ma。
 // rea decompile_all
 // name: init_d_isf_ma
 // address: 0x104020

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00293510、FUN_0025b3c8。
 // rea decompile_all
 // name: QFileInfo::permissions
 // address: 0x25bdfc

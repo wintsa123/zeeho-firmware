@@ -1,3 +1,4 @@
+// 功能：设置 if_not。
 // rea decompile_all
 // name: set_if_not
 // address: 0x4333d0

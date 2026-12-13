@@ -1,3 +1,4 @@
+// 功能：QTextBlock：设置 UserData。
 // rea decompile_all
 // name: QTextBlock::setUserData
 // address: 0x1ef970

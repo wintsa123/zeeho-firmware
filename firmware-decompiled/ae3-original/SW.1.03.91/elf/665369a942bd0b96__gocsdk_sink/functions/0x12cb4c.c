@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stpcpy、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_0012cb4c
 // address: 0x12cb4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool、lock_guard 的调用。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::execute
 // address: 0x10e5e0

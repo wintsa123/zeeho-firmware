@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetRDLength，不传入参数。
 // rea decompile_all
 // name: GetRDLength
 // address: 0x1eb1f0

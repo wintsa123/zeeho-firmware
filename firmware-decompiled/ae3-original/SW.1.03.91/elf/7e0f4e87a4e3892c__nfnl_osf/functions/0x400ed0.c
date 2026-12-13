@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nfnl_open。
 // rea decompile_all
 // name: <EXTERNAL>::nfnl_open
 // address: 0x400ed0

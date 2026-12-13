@@ -1,3 +1,4 @@
+// 功能：将调用转交给 viewportRect。
 // rea decompile_all
 // name: QSGAbstractRenderer::viewportRect
 // address: 0x2139f0

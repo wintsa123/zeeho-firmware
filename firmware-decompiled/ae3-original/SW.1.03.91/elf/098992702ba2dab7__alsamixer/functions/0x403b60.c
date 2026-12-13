@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wborder。
 // rea decompile_all
 // name: <EXTERNAL>::wborder
 // address: 0x403b60

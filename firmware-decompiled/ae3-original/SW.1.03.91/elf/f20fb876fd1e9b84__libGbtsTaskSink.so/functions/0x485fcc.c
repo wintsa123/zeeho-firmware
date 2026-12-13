@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHidhDisconnectReq 消息。
 // rea decompile_all
 // name: CsrBtHidhDisconnectReqDes
 // address: 0x485fcc

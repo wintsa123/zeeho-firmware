@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、BIO_set_data 的调用。
 // rea decompile_all
 // name: FUN_00455488
 // address: 0x455488

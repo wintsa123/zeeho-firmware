@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 PhoneConnected。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isPhoneConnected
 // address: 0x239548

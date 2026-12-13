@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_selem_get_enum_items、snd_mixer_selem_get_enum_item 的调用。
 // rea decompile_all
 // name: FUN_00408638
 // address: 0x408638

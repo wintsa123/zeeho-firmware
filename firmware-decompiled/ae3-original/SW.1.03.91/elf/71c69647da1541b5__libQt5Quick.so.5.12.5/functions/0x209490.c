@@ -1,3 +1,4 @@
+// 功能：构造 QSGBasicGeometryNode 对象。
 // rea decompile_all
 // name: QSGBasicGeometryNode::QSGBasicGeometryNode
 // address: 0x209490

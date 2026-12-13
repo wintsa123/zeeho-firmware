@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(mmi::time::TimeCalibrationStatus_const&)>*>
 // address: 0x162f40

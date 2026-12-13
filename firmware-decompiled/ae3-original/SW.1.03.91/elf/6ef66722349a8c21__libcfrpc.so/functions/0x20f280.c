@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__atomic_base::operator.cast.to.long
 // address: 0x20f280

@@ -1,3 +1,4 @@
+// 功能：处理 BackdDoorPage 的 UpgradeFailed 槽调用。
 // rea decompile_all
 // name: BackdDoorPage::slotUpgradeFailed
 // address: 0x64c188

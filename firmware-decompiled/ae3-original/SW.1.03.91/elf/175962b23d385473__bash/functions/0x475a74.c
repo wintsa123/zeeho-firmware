@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、glob_pattern_p 的调用。
 // rea decompile_all
 // name: glob_vector
 // address: 0x475a74

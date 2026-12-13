@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nettle_asn1_der_get_uint32
 // address: 0x10fcd0

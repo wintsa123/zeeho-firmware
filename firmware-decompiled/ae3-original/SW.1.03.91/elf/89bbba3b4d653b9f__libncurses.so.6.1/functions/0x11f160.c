@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_restore_sp。
 // rea decompile_all
 // name: slk_restore
 // address: 0x11f160

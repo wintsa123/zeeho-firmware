@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceRect。
 // rea decompile_all
 // name: QSGSimpleTextureNode::sourceRect
 // address: 0x2137e0

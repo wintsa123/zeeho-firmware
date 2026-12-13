@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MULT32、lsp_loop_asm 的调用。
 // rea decompile_all
 // name: AudioOGGaw_v_lsp_to_curve
 // address: 0x10d758

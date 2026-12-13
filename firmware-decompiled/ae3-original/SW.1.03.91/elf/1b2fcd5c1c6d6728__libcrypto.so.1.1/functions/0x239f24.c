@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
 // rea decompile_all
 // name: OCSP_resp_get0_signer
 // address: 0x239f24

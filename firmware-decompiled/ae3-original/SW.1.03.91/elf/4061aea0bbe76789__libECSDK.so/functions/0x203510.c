@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、stop 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::release
 // address: 0x203510

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 td_thr_set_event。
 // rea decompile_all
 // name: FUN_00104f90
 // address: 0x104f90

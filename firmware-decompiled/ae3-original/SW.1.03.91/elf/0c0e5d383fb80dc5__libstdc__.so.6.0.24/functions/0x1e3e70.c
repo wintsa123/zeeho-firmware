@@ -1,3 +1,4 @@
+// 功能：构造 moneypunct 对象。
 // rea decompile_all
 // name: std::__cxx11::moneypunct<wchar_t,true>::moneypunct
 // address: 0x1e3e70

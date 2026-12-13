@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_output_cert_chain，不传入参数。
 // rea decompile_all
 // name: ssl3_output_cert_chain
 // address: 0x190df0

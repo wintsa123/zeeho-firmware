@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、BIO_new_mem_buf 的调用。
 // rea decompile_all
 // name: FUN_001d0e88
 // address: 0x1d0e88

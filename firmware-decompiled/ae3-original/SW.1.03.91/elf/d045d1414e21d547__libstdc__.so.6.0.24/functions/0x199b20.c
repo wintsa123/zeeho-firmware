@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>const>
 // address: 0x199b20

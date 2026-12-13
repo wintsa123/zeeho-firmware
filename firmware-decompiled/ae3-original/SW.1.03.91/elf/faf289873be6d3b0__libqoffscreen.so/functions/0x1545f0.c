@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、FT_MulFix 的调用。
 // rea decompile_all
 // name: FUN_001545f0
 // address: 0x1545f0

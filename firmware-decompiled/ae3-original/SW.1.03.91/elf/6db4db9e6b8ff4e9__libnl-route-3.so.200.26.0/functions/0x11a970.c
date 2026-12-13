@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_get_user_hz。
 // rea decompile_all
 // name: <EXTERNAL>::nl_get_user_hz
 // address: 0x11a970

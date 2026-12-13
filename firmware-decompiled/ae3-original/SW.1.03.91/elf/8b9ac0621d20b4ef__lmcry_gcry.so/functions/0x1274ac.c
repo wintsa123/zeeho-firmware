@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、cstrGetSzStrNoNULL 的调用。
 // rea decompile_all
 // name: rsCStrSzStrMatchRegex
 // address: 0x1274ac

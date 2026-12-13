@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function 的调用。
 // rea decompile_all
 // name: iMuxGetUsbNotify
 // address: 0x1b8f30

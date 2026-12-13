@@ -1,3 +1,4 @@
+// 功能：调用 pthread_create 创建线程。
 // rea decompile_all
 // name: osup_thread_create
 // address: 0x5388e0

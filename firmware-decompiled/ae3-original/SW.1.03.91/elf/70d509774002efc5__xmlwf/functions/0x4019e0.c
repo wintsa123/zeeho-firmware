@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_SetEntityDeclHandler。
 // rea decompile_all
 // name: <EXTERNAL>::XML_SetEntityDeclHandler
 // address: 0x4019e0

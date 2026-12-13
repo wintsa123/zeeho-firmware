@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioDecoderSeek 的调用。
 // rea decompile_all
 // name: ResetAudioDecoder
 // address: 0x103218

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 filebuf::open、ios::clear 的调用。
 // rea decompile_all
 // name: std::ifstream::open
 // address: 0x35cf30

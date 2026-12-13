@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_set_strusage。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_set_strusage
 // address: 0x400d00

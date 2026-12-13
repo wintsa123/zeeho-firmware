@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unsetError、QAbstractFileEngine::map 的调用。
 // rea decompile_all
 // name: QFileDevice::map
 // address: 0x25ab88

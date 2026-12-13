@@ -1,3 +1,4 @@
+// 功能：处理 A2dpGetConfigurationCfm。
 // rea decompile_all
 // name: handleA2dpGetConfigurationCfm
 // address: 0x2409d0

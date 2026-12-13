@@ -1,3 +1,4 @@
+// 功能：使用互斥锁并通过条件变量通知等待者。
 // rea decompile_all
 // name: android::CameraHardware::autoFocusThread
 // address: 0x13aab8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnsInserted。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::columnsInserted
 // address: 0x18acf0

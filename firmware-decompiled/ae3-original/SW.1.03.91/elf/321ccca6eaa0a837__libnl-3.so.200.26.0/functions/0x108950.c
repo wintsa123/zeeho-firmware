@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_valid_hdr，不传入参数。
 // rea decompile_all
 // name: nlmsg_valid_hdr
 // address: 0x108950

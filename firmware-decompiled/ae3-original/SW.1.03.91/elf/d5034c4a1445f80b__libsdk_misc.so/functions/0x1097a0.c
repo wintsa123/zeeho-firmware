@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printTypeCode。
 // rea decompile_all
 // name: android::printTypeCode
 // address: 0x1097a0

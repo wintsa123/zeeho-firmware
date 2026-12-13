@@ -1,3 +1,4 @@
+// 功能：将调用转交给 property_list_service_client_free，不传入参数。
 // rea decompile_all
 // name: property_list_service_client_free
 // address: 0x198730

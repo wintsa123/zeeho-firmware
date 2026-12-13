@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMinTimeOut。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::getMinTimeOut
 // address: 0x1e6e00

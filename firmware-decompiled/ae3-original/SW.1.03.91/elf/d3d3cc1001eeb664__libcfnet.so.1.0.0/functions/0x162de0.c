@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase，不传入参数。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::net::INetObserver>,std::allocator<std::weak_ptr<mmi::net::INetObserver>>>::_M_erase
 // address: 0x162de0

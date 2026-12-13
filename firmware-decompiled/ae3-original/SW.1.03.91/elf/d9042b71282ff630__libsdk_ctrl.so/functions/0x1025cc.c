@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_ctl_set_array、fwrite 的调用。
 // rea decompile_all
 // name: tinymix_set_byte_ctl
 // address: 0x1025cc

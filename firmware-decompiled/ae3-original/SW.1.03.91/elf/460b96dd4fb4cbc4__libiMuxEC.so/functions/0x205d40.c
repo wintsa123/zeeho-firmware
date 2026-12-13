@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、X509_get_pubkey 的调用。
 // rea decompile_all
 // name: ssl3_get_cert_verify
 // address: 0x205d40

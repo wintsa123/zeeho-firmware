@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 xChanged 信号。
 // rea decompile_all
 // name: QQuickItem::xChanged
 // address: 0x2aee4c

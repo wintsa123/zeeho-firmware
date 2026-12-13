@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classInfoOffset。
 // rea decompile_all
 // name: QMetaObject::classInfoOffset
 // address: 0x188e60

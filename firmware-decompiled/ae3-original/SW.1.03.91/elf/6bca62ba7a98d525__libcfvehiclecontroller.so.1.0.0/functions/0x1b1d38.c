@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：重置 数据。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::resetData
 // address: 0x1b1d38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVinit_get_bits、get_bits 的调用。
 // rea decompile_all
 // name: AudioWAVg726_decode_frame
 // address: 0x10a5f8

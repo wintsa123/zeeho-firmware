@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Visibility。
 // rea decompile_all
 // name: QWindow::setVisibility
 // address: 0x211954

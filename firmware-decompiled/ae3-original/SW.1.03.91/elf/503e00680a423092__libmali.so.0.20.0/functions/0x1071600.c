@@ -1,3 +1,4 @@
+// 功能：string：返回元素数量。
 // rea decompile_all
 // name: std::string::size
 // address: 0x1071600

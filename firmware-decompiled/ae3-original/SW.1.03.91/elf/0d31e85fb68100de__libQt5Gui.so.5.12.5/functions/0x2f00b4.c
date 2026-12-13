@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 0x38) >> 2 & 1 的值。
 // rea decompile_all
 // name: QGradient::interpolationMode
 // address: 0x2f00b4

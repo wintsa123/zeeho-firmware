@@ -1,3 +1,4 @@
+// 功能：调用 strcoll 并返回其结果。
 // rea decompile_all
 // name: alphasort
 // address: 0x1991c8

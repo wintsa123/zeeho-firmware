@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_loadProperty。
 // rea decompile_all
 // name: QV4::Runtime::method_loadProperty
 // address: 0x1b1ec0

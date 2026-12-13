@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_ENCODE_CTX_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: PEM_read_bio_ex
 // address: 0x23cc50

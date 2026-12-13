@@ -1,3 +1,4 @@
+// 功能：构造 JSUnitGenerator 对象。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::JSUnitGenerator
 // address: 0x1b0ed0

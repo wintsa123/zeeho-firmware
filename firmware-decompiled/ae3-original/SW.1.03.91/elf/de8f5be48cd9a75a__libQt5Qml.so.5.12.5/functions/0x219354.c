@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveId，不传入参数。
 // rea decompile_all
 // name: QV4::IdentifierTable::stringForId
 // address: 0x219354

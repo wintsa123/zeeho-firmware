@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_key_length、EVP_CIPHER_iv_length 的调用。
 // rea decompile_all
 // name: FUN_001528cc
 // address: 0x1528cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BTMusicPage 日志“onFileChanged, signal coverPathChanged shoot”。
 // rea decompile_all
 // name: FUN_0060eedc
 // address: 0x60eedc

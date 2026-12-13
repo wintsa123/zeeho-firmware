@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_UnmapFixedCidReq，不传入参数。
 // rea decompile_all
 // name: MCB_UnmapFixedCidReq
 // address: 0x241b90

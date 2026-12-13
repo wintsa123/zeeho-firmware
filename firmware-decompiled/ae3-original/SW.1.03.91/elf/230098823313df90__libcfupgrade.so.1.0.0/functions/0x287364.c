@@ -1,3 +1,4 @@
+// 功能：unique_ptr：提供指针式成员访问。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::operator->
 // address: 0x287364

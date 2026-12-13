@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 StepSize。
 // rea decompile_all
 // name: QQuickRangeSlider::setStepSize
 // address: 0x1be88c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attachedPropertiesFuncId。
 // rea decompile_all
 // name: QQmlMetaType::attachedPropertiesFuncId
 // address: 0x1adbf0

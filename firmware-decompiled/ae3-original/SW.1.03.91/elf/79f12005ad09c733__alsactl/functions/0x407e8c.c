@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_value_set_boolean、snd_ctl_elem_value_set_integer 的调用。
 // rea decompile_all
 // name: FUN_00407e8c
 // address: 0x407e8c

@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 WindowText。
 // rea decompile_all
 // name: QQuickPalette::setWindowText
 // address: 0x1b5bf8

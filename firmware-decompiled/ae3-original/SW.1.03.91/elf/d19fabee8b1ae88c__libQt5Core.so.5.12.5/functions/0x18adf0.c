@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cd。
 // rea decompile_all
 // name: QDir::cd
 // address: 0x18adf0

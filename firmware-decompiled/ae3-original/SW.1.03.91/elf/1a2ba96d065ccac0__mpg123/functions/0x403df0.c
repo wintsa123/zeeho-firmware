@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 out123_errcode。
 // rea decompile_all
 // name: <EXTERNAL>::out123_errcode
 // address: 0x403df0

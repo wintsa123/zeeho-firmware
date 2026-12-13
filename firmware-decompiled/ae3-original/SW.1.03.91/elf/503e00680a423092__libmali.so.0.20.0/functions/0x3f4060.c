@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *puVar16 分派处理分支。
 // rea decompile_all
 // name: FUN_003f4060
 // address: 0x3f4060

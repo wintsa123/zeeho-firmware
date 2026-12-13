@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_cast5_set_key。
 // rea decompile_all
 // name: nettle_cast128_set_key
 // address: 0x10e97c

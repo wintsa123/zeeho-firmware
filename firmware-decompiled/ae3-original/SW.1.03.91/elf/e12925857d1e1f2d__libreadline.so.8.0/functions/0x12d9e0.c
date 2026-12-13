@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、rl_read_key 的调用。
 // rea decompile_all
 // name: _rl_bracketed_text
 // address: 0x12d9e0

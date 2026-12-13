@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 CloseFileTransport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleCloseFileTransport
 // address: 0x135ff0

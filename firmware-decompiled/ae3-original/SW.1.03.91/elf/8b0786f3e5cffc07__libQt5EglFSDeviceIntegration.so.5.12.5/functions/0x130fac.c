@@ -1,3 +1,4 @@
+// 功能：QEglFSContext：销毁 TemporaryOffscreenSurface。
 // rea decompile_all
 // name: QEglFSContext::destroyTemporaryOffscreenSurface
 // address: 0x130fac

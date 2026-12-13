@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00117258。
 // rea decompile_all
 // name: fuse_teardown
 // address: 0x1176e0

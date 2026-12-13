@@ -1,3 +1,4 @@
+// 功能：读取 stat_ctime。
 // rea decompile_all
 // name: get_stat_ctime
 // address: 0x104760

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_reg_write 的调用。
 // rea decompile_all
 // name: kbase_cache_set_coherency_mode
 // address: 0x12ecd0

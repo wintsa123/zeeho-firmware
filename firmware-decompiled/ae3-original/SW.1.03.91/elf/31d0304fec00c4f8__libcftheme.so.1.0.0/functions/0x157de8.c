@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：处理 ListenerUpdate 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::onListenerUpdate
 // address: 0x157de8

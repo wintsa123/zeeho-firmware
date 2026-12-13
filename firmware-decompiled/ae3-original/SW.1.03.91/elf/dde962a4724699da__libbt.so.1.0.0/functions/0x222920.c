@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::bt::CallState>>::weak_ptr<mmi::utils::CFSharedState<mmi::bt::CallState>,void>
 // address: 0x222920

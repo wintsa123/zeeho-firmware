@@ -1,3 +1,4 @@
+// 功能：调用 Mp4MallocBuffer 并返回其结果。
 // rea decompile_all
 // name: Mp4MallocBuffer
 // address: 0x102f80

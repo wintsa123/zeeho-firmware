@@ -1,3 +1,4 @@
+// 功能：将调用转交给 caseSensitivity。
 // rea decompile_all
 // name: QRegExp::caseSensitivity
 // address: 0x188a80

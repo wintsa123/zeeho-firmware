@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 RightPadding。
 // rea decompile_all
 // name: QQuickControl::resetRightPadding
 // address: 0x1a04d4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_THREAD_unlock。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_THREAD_unlock
 // address: 0x11ced0

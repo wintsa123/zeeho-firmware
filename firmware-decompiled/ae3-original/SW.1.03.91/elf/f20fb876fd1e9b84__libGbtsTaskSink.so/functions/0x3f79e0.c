@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_delete_stored_link_key。
 // rea decompile_all
 // name: CsrBtCmSmDeleteStoreLinkKeyReqHandler
 // address: 0x3f79e0

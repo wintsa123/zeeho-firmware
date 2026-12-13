@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompStop 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompStop
 // address: 0x107ad0

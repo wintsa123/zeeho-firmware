@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useImportVersion。
 // rea decompile_all
 // name: QQmlAdaptorModel::useImportVersion
 // address: 0x1ae670

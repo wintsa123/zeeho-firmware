@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimeZone::systemTimeZone。
 // rea decompile_all
 // name: <EXTERNAL>::QTimeZone::systemTimeZone
 // address: 0x1b4210

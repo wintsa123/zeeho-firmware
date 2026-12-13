@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_Queue 并返回其结果。
 // rea decompile_all
 // name: OSAL_Queue
 // address: 0x11f560

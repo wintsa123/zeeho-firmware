@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IECCallback 的调用。
 // rea decompile_all
 // name: FUN_0013fc14
 // address: 0x13fc14

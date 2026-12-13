@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 mouseYChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::mouseYChanged
 // address: 0x31e7b4

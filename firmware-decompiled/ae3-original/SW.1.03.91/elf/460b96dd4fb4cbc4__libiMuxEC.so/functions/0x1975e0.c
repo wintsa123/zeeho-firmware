@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsa_builtin_paramgen2，不传入参数。
 // rea decompile_all
 // name: dsa_builtin_paramgen2
 // address: 0x1975e0

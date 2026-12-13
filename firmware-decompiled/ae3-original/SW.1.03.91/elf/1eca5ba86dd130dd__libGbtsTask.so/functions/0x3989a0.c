@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint32、CsrBtAvrcpLpTimeoutHandler 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpLpTimeout
 // address: 0x3989a0

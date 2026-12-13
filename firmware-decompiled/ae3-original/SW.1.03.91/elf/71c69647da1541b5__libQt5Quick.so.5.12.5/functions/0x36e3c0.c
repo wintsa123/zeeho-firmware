@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fmod、setOffset 的调用。
 // rea decompile_all
 // name: QQuickPathView::positionViewAtIndex
 // address: 0x36e3c0

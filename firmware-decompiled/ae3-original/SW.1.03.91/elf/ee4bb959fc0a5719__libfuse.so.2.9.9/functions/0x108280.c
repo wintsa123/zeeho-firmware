@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cuse_lowlevel_new，不传入参数。
 // rea decompile_all
 // name: cuse_lowlevel_new
 // address: 0x108280

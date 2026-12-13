@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestProgress。
 // rea decompile_all
 // name: QQuickImageBase::requestProgress
 // address: 0x20f490

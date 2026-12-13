@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::AfterSaleFileHandler,std::allocator<mmi::upgrade::AfterSaleFileHandler>,mmi::upgrade::UpgradeService*>
 // address: 0x230620

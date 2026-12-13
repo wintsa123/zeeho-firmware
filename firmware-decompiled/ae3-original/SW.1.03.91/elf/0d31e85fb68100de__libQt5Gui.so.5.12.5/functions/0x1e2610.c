@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCopyOf。
 // rea decompile_all
 // name: QPalette::isCopyOf
 // address: 0x1e2610

@@ -1,3 +1,4 @@
+// 功能：析构 AWStreamPlayerImpl 对象。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::~AWStreamPlayerImpl
 // address: 0x107830

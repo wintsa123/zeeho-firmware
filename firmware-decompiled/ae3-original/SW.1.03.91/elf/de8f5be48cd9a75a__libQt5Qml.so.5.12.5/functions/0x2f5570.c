@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaCall。
 // rea decompile_all
 // name: QQmlValueType::metaCall
 // address: 0x2f5570

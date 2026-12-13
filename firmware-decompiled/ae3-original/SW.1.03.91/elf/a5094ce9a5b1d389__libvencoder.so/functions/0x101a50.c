@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ReturnOneAllocateInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::ReturnOneAllocateInputBuffer
 // address: 0x101a50

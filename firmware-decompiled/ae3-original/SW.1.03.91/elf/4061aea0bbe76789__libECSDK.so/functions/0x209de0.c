@@ -1,3 +1,4 @@
+// 功能：DataService：读取 FreeBuf。
 // rea decompile_all
 // name: CarbitECSDK::DataService::getFreeBuf
 // address: 0x209de0

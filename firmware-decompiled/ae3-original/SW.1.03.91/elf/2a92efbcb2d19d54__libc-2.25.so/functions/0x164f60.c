@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_free_wbackup_area 的调用。
 // rea decompile_all
 // name: _IO_unsave_wmarkers
 // address: 0x164f60

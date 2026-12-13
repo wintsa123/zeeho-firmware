@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_pickup_keep_syserr。
 // rea decompile_all
 // name: <EXTERNAL>::nl_pickup_keep_syserr
 // address: 0x11b070

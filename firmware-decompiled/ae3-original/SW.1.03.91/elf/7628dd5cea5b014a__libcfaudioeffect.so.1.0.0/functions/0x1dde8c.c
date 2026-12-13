@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：释放受管理的资源。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::AudioEffectHandler,std::allocator<mmi::audio::AudioEffectHandler>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
 // address: 0x1dde8c

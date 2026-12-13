@@ -1,3 +1,4 @@
+// 功能：设置 job_control。
 // rea decompile_all
 // name: set_job_control
 // address: 0x43d9a4

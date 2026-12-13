@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_GetTextRelBase、_Unwind_GetRegionStart 的调用。
 // rea decompile_all
 // name: FUN_0010be98
 // address: 0x10be98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmIsSco。
 // rea decompile_all
 // name: CsrBtCmScoCurrentNegotiateParmsIsSco
 // address: 0x3f37c0

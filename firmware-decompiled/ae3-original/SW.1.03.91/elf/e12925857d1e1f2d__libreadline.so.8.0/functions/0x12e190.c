@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _rl_prev_macro_key
 // address: 0x12e190

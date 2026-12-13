@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: CsrTlsConfigCompressionCfmSerFree
 // address: 0x52d53c

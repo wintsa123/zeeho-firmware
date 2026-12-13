@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_debug_printf 的调用。
 // rea decompile_all
 // name: print_statistics.isra.1
 // address: 0x101290

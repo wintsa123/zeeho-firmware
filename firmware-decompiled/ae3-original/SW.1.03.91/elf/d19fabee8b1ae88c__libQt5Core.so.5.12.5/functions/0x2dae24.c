@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 Tag。
 // rea decompile_all
 // name: QMetaMethodBuilder::setTag
 // address: 0x2dae24

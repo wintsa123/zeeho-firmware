@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QBackingStore::paintDevice。
 // rea decompile_all
 // name: QRasterWindow::redirected
 // address: 0x22cea4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 showbase。
 // rea decompile_all
 // name: showbase
 // address: 0x185d10

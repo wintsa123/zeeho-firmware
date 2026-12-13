@@ -1,3 +1,4 @@
+// 功能：WifiManager：关闭 Socket。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::closeSocket
 // address: 0x27a088

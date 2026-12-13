@@ -1,3 +1,4 @@
+// 功能：处理 GapDeBondCfm。
 // rea decompile_all
 // name: handleGapDeBondCfm
 // address: 0x23a860

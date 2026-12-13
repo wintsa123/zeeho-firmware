@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stateForWaitCondition。
 // rea decompile_all
 // name: QReadWriteLock::stateForWaitCondition
 // address: 0x18f6a0

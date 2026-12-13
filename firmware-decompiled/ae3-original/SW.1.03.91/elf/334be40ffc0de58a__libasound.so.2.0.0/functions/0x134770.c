@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uc_mgr_import_master_config，不传入参数。
 // rea decompile_all
 // name: uc_mgr_import_master_config
 // address: 0x134770

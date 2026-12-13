@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSendAtResponse、CsrBtHfgSendHfgDialInd 的调用。
 // rea decompile_all
 // name: CsrBtHfgAtAtdNumberExec
 // address: 0x3be824

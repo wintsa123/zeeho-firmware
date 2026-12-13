@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：创建 NinePatchNode。
 // rea decompile_all
 // name: QQuickWindow::createNinePatchNode
 // address: 0x2c7dc4

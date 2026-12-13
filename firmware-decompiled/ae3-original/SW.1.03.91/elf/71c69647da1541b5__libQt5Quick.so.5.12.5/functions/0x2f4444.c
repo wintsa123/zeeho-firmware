@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPaintedItem::fillColorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002f4444
 // address: 0x2f4444

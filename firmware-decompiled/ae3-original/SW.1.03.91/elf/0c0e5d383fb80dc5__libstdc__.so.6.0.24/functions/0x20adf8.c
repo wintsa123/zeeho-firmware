@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *param_1 + 0x30 处的函数指针间接调用。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get
 // address: 0x20adf8

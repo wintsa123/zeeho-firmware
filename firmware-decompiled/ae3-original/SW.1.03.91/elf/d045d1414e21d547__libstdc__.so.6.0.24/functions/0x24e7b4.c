@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_put 的调用。
 // rea decompile_all
 // name: std::time_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_put
 // address: 0x24e7b4

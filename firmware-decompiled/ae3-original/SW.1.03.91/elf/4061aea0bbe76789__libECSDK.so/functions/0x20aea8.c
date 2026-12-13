@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<CarbitECSDK::ABuffer*,std::allocator<CarbitECSDK::ABuffer*>>::_M_reallocate_map
 // address: 0x20aea8

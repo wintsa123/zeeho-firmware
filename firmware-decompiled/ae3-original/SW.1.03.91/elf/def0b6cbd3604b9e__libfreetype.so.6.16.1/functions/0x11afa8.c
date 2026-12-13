@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Stroker_Rewind、FT_Stroker_BeginSubPath 的调用。
 // rea decompile_all
 // name: FT_Stroker_ParseOutline
 // address: 0x11afa8

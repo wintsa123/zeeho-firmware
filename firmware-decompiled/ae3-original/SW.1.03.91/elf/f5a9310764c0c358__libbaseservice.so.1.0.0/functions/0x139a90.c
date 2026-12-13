@@ -1,3 +1,4 @@
+// 功能：Message：设置 Object。
 // rea decompile_all
 // name: mmi::utils::Message::setObject<std::vector<unsigned_int,std::allocator<unsigned_int>>>
 // address: 0x139a90

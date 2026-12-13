@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recordOTAResultFile。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::recordOTAResultFile
 // address: 0x1ee860

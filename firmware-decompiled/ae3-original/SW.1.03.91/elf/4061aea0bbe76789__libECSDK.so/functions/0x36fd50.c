@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_int[abi:cxx11]<unsigned_short>
 // address: 0x36fd50

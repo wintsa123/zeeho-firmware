@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 PhoneControlCarResult。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendPhoneControlCarResult
 // address: 0x1e62d0

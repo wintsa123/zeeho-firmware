@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListIterate 的调用。
 // rea decompile_all
 // name: CsrBtHoghWriteControlPoint
 // address: 0x596b3c

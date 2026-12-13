@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ResvFrameBegin、on_pe 的调用。
 // rea decompile_all
 // name: iteration_loop
 // address: 0x114b50

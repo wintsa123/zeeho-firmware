@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 NetLinkService。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openNetLinkService
 // address: 0x1fd818

@@ -1,3 +1,4 @@
+// 功能：调用 AviGetChunkHeader 并返回其结果。
 // rea decompile_all
 // name: AviGetChunkHeader
 // address: 0x10e630

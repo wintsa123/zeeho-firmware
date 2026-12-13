@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 Palette。
 // rea decompile_all
 // name: QQuickTextArea::setPalette
 // address: 0x1d3210

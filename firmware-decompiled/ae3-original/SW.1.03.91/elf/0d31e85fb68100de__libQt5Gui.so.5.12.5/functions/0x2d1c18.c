@@ -1,3 +1,4 @@
+// 功能：QInputControl：判断是否为 AcceptableInput。
 // rea decompile_all
 // name: QInputControl::isAcceptableInput
 // address: 0x2d1c18

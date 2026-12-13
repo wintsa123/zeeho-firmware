@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transform。
 // rea decompile_all
 // name: std::collate<char>::transform
 // address: 0x1982c0

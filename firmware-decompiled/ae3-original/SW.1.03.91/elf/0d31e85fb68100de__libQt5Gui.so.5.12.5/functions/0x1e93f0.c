@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::qt_metacast
 // address: 0x1e93f0

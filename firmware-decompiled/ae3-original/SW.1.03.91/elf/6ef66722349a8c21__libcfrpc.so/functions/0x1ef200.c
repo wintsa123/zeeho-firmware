@@ -1,3 +1,4 @@
+// 功能：构造 std_fenced_block 对象。
 // rea decompile_all
 // name: asio::detail::std_fenced_block::std_fenced_block
 // address: 0x1ef200

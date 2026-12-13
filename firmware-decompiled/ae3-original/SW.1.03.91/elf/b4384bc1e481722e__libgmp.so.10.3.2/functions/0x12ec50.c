@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mul_1、__gmpn_addmul_1 的调用。
 // rea decompile_all
 // name: __gmpn_hgcd_mul_matrix1_vector
 // address: 0x12ec50

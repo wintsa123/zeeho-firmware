@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_pop_front_aux。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_pop_front_aux
 // address: 0x10d2c0

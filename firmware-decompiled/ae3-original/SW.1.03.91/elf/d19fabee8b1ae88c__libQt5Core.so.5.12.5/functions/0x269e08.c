@@ -1,3 +1,4 @@
+// 功能：QSaveFile：设置 FileName。
 // rea decompile_all
 // name: QSaveFile::setFileName
 // address: 0x269e08

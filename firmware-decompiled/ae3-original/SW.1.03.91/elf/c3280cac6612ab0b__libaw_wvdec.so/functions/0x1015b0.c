@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unpack_samples，不传入参数。
 // rea decompile_all
 // name: unpack_samples
 // address: 0x1015b0

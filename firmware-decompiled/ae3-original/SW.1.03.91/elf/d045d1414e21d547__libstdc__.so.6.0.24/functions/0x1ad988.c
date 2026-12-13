@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete 的调用。
 // rea decompile_all
 // name: __gnu_cxx::free_list::_M_clear
 // address: 0x1ad988

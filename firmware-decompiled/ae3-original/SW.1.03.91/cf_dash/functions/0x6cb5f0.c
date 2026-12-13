@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 gyroZChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::gyroZChanged
 // address: 0x6cb5f0

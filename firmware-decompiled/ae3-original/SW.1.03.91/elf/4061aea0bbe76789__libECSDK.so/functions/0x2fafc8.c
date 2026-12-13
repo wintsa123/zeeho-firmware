@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strpbrk、strlen 的调用。
 // rea decompile_all
 // name: Json::valueToQuotedString[abi:cxx11]
 // address: 0x2fafc8

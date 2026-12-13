@@ -1,3 +1,4 @@
+// 功能：调用 X509_ATTRIBUTE_get0_data 并返回其结果。
 // rea decompile_all
 // name: X509_ATTRIBUTE_get0_data
 // address: 0x198df0

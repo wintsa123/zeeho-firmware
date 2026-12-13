@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar1 + 0x48 处的函数指针间接调用。
 // rea decompile_all
 // name: SetDecodePerformCmd
 // address: 0x111230

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 bVar2 分派处理分支。
 // rea decompile_all
 // name: FUN_0053d700
 // address: 0x53d700

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlError::QQmlError 的调用。
 // rea decompile_all
 // name: FUN_002d1c88
 // address: 0x2d1c88

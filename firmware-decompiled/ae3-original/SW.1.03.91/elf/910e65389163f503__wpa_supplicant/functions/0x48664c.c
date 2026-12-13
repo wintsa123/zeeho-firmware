@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、EVP_aes_128_cbc 的调用。
 // rea decompile_all
 // name: FUN_0048664c
 // address: 0x48664c

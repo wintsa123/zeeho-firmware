@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_seq_event_length 的调用。
 // rea decompile_all
 // name: snd_seq_extract_output
 // address: 0x1a107c

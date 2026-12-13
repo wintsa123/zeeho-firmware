@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_cbc128_decrypt，不传入参数。
 // rea decompile_all
 // name: CRYPTO_cbc128_decrypt
 // address: 0x1986f0

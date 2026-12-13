@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 var_lookup 的调用。
 // rea decompile_all
 // name: FUN_00430d54
 // address: 0x430d54

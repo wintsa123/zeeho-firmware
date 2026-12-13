@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、strlen 的调用。
 // rea decompile_all
 // name: Str_ndup
 // address: 0x446288

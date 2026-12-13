@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_GROUP_set_asn1_flag。
 // rea decompile_all
 // name: EC_GROUP_set_asn1_flag
 // address: 0x194150

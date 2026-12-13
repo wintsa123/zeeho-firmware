@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BackdDoorPage 日志“setWifiName”。
 // rea decompile_all
 // name: FUN_0064c284
 // address: 0x64c284

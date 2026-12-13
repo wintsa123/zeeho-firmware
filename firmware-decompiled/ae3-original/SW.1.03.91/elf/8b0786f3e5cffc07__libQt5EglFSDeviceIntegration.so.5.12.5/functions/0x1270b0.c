@@ -1,3 +1,4 @@
+// 功能：构造 QEglFSCursor 对象。
 // rea decompile_all
 // name: QEglFSCursor::QEglFSCursor
 // address: 0x1270b0

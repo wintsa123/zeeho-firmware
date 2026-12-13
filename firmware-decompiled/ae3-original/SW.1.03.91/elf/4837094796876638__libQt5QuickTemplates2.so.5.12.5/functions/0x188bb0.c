@@ -1,3 +1,4 @@
+// 功能：将调用转交给 position。
 // rea decompile_all
 // name: QQuickTabBarAttached::position
 // address: 0x188bb0

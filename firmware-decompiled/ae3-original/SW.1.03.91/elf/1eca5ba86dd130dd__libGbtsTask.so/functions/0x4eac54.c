@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、att_process_queued_ind 的调用。
 // rea decompile_all
 // name: att_check_pending_queue
 // address: 0x4eac54

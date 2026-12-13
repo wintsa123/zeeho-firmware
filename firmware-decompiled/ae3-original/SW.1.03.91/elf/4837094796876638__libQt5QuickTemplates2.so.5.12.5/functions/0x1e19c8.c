@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 liveChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::liveChanged
 // address: 0x1e19c8

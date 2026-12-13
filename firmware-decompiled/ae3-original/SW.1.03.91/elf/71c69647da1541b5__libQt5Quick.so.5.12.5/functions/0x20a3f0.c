@@ -1,3 +1,4 @@
+// 功能：QQuickText：重置 MaximumLineCount。
 // rea decompile_all
 // name: QQuickText::resetMaximumLineCount
 // address: 0x20a3f0

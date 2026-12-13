@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004bbce8 的值。
 // rea decompile_all
 // name: aic_get_local_addr
 // address: 0x1ebca4

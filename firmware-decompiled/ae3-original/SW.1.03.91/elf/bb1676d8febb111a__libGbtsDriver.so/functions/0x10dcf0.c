@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Goc_MD5Update，不传入参数。
 // rea decompile_all
 // name: Goc_MD5Update
 // address: 0x10dcf0

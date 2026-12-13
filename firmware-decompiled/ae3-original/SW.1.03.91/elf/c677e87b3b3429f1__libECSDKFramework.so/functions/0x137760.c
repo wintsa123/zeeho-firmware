@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_data_aux，不传入参数。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_destroy_data_aux
 // address: 0x137760

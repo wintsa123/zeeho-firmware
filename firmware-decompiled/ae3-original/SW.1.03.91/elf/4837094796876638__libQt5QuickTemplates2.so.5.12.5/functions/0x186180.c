@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：处理 Press。
 // rea decompile_all
 // name: QQuickControlPrivate::handlePress
 // address: 0x186180

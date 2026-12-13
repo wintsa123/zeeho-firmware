@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFSharedState<mmi::bt::MusicInfo>>::destroy<mmi::utils::CFSharedState<mmi::bt::MusicInfo>>
 // address: 0x22fd30

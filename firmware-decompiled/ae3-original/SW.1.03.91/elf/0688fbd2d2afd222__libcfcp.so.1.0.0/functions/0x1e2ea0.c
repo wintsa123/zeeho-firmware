@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::static_pointer_cast<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>,void>
 // address: 0x1e2ea0

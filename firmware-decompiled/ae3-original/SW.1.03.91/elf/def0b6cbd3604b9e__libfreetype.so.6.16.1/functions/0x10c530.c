@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Get_Next_Char，不传入参数。
 // rea decompile_all
 // name: FT_Get_Next_Char
 // address: 0x10c530

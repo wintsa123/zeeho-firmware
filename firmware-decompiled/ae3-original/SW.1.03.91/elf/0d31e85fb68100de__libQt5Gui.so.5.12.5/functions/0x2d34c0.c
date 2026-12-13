@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFontEngineQPF2::extractHeaderField。
 // rea decompile_all
 // name: FUN_002d34c0
 // address: 0x2d34c0

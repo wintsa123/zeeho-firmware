@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 u8、Vp9ReadBits 的调用。
 // rea decompile_all
 // name: Vp9DecodeCoeffUpdate
 // address: 0x10d968

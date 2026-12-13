@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QT_DISTANCEFIELD_RADIUS。
 // rea decompile_all
 // name: <EXTERNAL>::QT_DISTANCEFIELD_RADIUS
 // address: 0x206720

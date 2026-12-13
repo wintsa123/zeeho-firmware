@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDK_MARKUP::TokenPos::ParseNode、ECSDK_MARKUP::CMarkup::x_SetPos 的调用。
 // rea decompile_all
 // name: FUN_0031509c
 // address: 0x31509c

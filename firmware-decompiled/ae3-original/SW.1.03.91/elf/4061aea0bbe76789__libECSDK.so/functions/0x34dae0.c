@@ -1,3 +1,4 @@
+// 功能：析构 __function_type_info 对象。
 // rea decompile_all
 // name: __cxxabiv1::__function_type_info::~__function_type_info
 // address: 0x34dae0

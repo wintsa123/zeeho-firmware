@@ -1,3 +1,4 @@
+// 功能：判断是否为 subwin。
 // rea decompile_all
 // name: is_subwin
 // address: 0x118090

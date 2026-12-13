@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextInput::mousePressEvent、QQuickTextInput::mouseDoubleClickEvent 的调用。
 // rea decompile_all
 // name: QQuickTextField::mouseDoubleClickEvent
 // address: 0x1d5d1c

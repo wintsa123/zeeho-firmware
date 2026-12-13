@@ -1,3 +1,4 @@
+// 功能：处理 PowerController 的 DelayTimeOutOffTimer 槽调用。
 // rea decompile_all
 // name: PowerController::slotsDelayTimeOutOffTimer
 // address: 0x5f9b80

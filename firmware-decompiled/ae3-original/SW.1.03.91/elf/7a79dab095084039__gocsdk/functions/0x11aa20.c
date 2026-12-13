@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_set_link_policy。
 // rea decompile_all
 // name: <EXTERNAL>::gap_set_link_policy
 // address: 0x11aa20

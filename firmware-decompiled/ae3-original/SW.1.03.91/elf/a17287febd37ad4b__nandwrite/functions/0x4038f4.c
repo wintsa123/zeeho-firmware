@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnu_dev_major、gnu_dev_minor 的调用。
 // rea decompile_all
 // name: FUN_004038f4
 // address: 0x4038f4

@@ -1,3 +1,4 @@
+// 功能：构造 QPaintEvent 对象。
 // rea decompile_all
 // name: QPaintEvent::QPaintEvent
 // address: 0x1dfce0

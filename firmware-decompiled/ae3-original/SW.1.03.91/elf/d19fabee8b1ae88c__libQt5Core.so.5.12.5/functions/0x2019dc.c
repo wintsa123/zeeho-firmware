@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::lastIndexOf 的调用。
 // rea decompile_all
 // name: QString::lastIndexOf
 // address: 0x2019dc

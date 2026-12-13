@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtHfgFindLinkWithServerChan
 // address: 0x3c48d8

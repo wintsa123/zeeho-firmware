@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isScriptable。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isScriptable
 // address: 0x1b1c50

@@ -1,3 +1,4 @@
+// 功能：析构 QTextBlockUserData 对象。
 // rea decompile_all
 // name: QTextBlockUserData::~QTextBlockUserData
 // address: 0x1e89b0

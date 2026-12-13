@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::setApplicationName。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::setApplicationName
 // address: 0x1acf20

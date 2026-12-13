@@ -1,3 +1,4 @@
+// 功能：WiFiManagerClient：注销 Observer。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerClient::unregisterObserver
 // address: 0x19ed7c

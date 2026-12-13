@@ -1,3 +1,4 @@
+// 功能：调用 AudioEncodeCompStart 并返回其结果。
 // rea decompile_all
 // name: AudioEncodeCompStart
 // address: 0x102490

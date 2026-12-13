@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：设置 ApplicationFilePath。
 // rea decompile_all
 // name: QCoreApplicationPrivate::setApplicationFilePath
 // address: 0x18f120

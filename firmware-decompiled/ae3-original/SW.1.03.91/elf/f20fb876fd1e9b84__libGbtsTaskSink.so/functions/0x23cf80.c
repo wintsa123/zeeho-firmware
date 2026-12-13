@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_Disconnect_Confirm，不传入参数。
 // rea decompile_all
 // name: SDS_Disconnect_Confirm
 // address: 0x23cf80

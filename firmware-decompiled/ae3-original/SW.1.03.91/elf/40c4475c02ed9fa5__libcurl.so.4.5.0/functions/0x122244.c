@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001220ac。
 // rea decompile_all
 // name: curl_global_init
 // address: 0x122244

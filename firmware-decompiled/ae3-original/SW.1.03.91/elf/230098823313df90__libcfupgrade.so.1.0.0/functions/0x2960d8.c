@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus 的调用。
 // rea decompile_all
 // name: std::_Destroy<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>
 // address: 0x2960d8

@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：注册 CompositeSingletonType。
 // rea decompile_all
 // name: QQmlMetaType::registerCompositeSingletonType
 // address: 0x1b4510

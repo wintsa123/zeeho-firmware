@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPalette::setBrush。
 // rea decompile_all
 // name: <EXTERNAL>::QPalette::setBrush
 // address: 0x1069f0

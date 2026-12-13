@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCharStringSerLen，不传入参数。
 // rea decompile_all
 // name: CsrCharStringSerLen
 // address: 0x23ff70

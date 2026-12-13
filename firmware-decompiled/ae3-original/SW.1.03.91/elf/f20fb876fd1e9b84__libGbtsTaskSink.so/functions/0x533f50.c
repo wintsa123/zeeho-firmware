@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrHciCommandReq_struct、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: profile_CsrHciCommandReqSend
 // address: 0x533f50

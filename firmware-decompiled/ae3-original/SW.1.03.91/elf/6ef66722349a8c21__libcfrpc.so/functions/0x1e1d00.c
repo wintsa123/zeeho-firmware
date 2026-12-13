@@ -1,3 +1,4 @@
+// 功能：将调用转交给 first。
 // rea decompile_all
 // name: asio::detail::buffer_sequence_adapter<asio::mutable_buffer,asio::mutable_buffer>::first
 // address: 0x1e1d00

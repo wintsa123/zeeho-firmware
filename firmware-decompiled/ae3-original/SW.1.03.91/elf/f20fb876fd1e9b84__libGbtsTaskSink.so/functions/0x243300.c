@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_gatt_isClient_by_gattid，不传入参数。
 // rea decompile_all
 // name: get_gatt_isClient_by_gattid
 // address: 0x243300

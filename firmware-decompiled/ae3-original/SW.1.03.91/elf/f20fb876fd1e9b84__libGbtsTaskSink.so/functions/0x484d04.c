@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddSecurityOutReq 消息。
 // rea decompile_all
 // name: CsrBtHiddSecurityOutReqSer
 // address: 0x484d04

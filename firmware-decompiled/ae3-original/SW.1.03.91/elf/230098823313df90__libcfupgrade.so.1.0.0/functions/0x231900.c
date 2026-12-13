@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::upgrade::UpgradeSubFileInfo,mmi::upgrade::UpgradeSubFileInfo>
 // address: 0x231900

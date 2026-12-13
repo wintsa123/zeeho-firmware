@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLContext 对象。
 // rea decompile_all
 // name: QOpenGLContext::~QOpenGLContext
 // address: 0x233b94

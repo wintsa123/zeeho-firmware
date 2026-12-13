@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<unsigned_long>::allocator<std::__detail::_Hash_node<unsigned_long,false>>
 // address: 0x181d90

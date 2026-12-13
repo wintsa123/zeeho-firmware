@@ -1,3 +1,4 @@
+// 功能：WiFiManagerService：读取 StampTime。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getStampTime
 // address: 0x18e140

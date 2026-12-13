@@ -1,3 +1,4 @@
+// 功能：析构 UpgradeDetailInfo 对象。
 // rea decompile_all
 // name: UpgradeDetailInfo::~UpgradeDetailInfo
 // address: 0x5bfb38

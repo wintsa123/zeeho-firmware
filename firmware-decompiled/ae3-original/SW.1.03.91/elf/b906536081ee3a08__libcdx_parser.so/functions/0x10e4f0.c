@@ -1,3 +1,4 @@
+// 功能：调用 SearchNextODMLIndexEntry 并返回其结果。
 // rea decompile_all
 // name: SearchNextODMLIndexEntry
 // address: 0x10e4f0

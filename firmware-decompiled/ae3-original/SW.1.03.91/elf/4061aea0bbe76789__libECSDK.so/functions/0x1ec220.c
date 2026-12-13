@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CheckSN。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCheckSN
 // address: 0x1ec220

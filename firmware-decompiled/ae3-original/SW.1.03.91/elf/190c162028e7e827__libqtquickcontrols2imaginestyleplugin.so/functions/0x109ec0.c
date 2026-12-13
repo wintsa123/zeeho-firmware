@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::tr。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::tr
 // address: 0x109ec0

@@ -1,3 +1,4 @@
+// 功能：deque：访问末尾元素。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::back
 // address: 0x10dd00

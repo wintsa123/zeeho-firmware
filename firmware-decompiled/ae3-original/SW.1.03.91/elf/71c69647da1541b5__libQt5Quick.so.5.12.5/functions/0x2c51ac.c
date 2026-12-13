@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：设置 TextRenderType。
 // rea decompile_all
 // name: QQuickWindow::setTextRenderType
 // address: 0x2c51ac

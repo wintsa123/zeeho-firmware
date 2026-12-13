@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerReset 并返回其结果。
 // rea decompile_all
 // name: XPlayerReset
 // address: 0x104c50

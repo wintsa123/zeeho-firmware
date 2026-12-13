@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTabBarAttached 对象。
 // rea decompile_all
 // name: QQuickTabBarAttached::QQuickTabBarAttached
 // address: 0x1d0434

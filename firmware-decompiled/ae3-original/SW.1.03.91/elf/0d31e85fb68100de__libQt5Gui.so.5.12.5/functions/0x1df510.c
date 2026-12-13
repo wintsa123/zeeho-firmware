@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glyphIndexes，不传入参数。
 // rea decompile_all
 // name: QGlyphRun::glyphIndexes
 // address: 0x1df510

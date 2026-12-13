@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCleanUpCmL2caConnInst 的调用。
 // rea decompile_all
 // name: CsrBtCmL2capClearL2capTableIndex
 // address: 0x3ff578

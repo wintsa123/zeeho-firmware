@@ -1,3 +1,4 @@
+// 功能：析构 QPainter 对象。
 // rea decompile_all
 // name: QPainter::~QPainter
 // address: 0x1e2600

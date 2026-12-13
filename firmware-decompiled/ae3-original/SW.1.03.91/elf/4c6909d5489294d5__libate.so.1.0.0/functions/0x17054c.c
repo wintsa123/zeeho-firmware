@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::ate::AteListenHandler,std::allocator<mmi::ate::AteListenHandler>,mmi::ate::AteManagerService*>
 // address: 0x17054c

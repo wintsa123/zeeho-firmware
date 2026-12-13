@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：设置 SweepAngle。
 // rea decompile_all
 // name: QQuickPathAngleArc::setSweepAngle
 // address: 0x259660

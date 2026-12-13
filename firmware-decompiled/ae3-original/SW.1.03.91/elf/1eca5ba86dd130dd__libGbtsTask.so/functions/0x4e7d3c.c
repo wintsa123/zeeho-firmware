@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write_uint8 的调用。
 // rea decompile_all
 // name: att_attr_read
 // address: 0x4e7d3c

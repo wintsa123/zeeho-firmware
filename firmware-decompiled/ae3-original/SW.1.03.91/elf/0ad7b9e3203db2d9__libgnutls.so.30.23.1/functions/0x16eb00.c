@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_auth_get_type、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_certificate_get_ours
 // address: 0x16eb00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 directionChanged，不传入参数。
 // rea decompile_all
 // name: QAbstractAnimation::directionChanged
 // address: 0x186930

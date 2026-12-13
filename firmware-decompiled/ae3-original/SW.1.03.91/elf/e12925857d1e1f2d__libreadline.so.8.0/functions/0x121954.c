@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_insert_char、rl_complete_internal 的调用。
 // rea decompile_all
 // name: rl_complete
 // address: 0x121954

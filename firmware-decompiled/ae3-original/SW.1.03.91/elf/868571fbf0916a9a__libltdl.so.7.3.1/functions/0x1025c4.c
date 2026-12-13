@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 lt_dlpreload。
 // rea decompile_all
 // name: FUN_001025c4
 // address: 0x1025c4

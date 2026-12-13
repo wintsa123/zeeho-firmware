@@ -1,3 +1,4 @@
+// 功能：将调用转交给 live。
 // rea decompile_all
 // name: QQuickRangeSlider::live
 // address: 0x185b90

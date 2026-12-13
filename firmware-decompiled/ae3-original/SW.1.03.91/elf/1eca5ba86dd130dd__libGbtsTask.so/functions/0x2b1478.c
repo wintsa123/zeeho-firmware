@@ -1,3 +1,4 @@
+// 功能：启动 get_play_status。
 // rea decompile_all
 // name: start_get_play_status
 // address: 0x2b1478

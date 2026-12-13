@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“BtManagerService::BtManagerService”。
 // rea decompile_all
 // name: FUN_0042e25c
 // address: 0x42e25c

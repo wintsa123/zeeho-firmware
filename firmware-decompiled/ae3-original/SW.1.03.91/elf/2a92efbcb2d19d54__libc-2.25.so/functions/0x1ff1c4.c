@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 _dl_open_hook + 8 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_001ff1c4
 // address: 0x1ff1c4

@@ -1,3 +1,4 @@
+// 功能：读取 PROCID。
 // rea decompile_all
 // name: getPROCID
 // address: 0x419994

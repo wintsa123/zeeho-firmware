@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TXT_DB_create_index、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00452ed8
 // address: 0x452ed8

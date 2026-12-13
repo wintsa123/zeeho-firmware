@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPfree、CdcMemPalloc 的调用。
 // rea decompile_all
 // name: RePalloc_temp_sbmInfo
 // address: 0x108750

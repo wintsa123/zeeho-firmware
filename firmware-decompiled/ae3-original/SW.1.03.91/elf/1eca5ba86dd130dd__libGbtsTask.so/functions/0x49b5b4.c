@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcGetHeaderReq 消息。
 // rea decompile_all
 // name: CsrBtOpcGetHeaderReqSer
 // address: 0x49b5b4

@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtAic8800 事件。
 // rea decompile_all
 // name: onHciEvtAic8800
 // address: 0x10dc50

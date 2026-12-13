@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_0011f494 的操作。
 // rea decompile_all
 // name: L_add_c
 // address: 0x10a5d8

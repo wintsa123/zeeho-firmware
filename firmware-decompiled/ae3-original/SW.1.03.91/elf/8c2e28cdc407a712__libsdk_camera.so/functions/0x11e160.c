@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 FullSize。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getFullSize
 // address: 0x11e160

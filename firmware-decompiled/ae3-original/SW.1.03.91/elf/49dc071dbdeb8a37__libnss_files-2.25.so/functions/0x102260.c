@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 inet_network。
 // rea decompile_all
 // name: <EXTERNAL>::inet_network
 // address: 0x102260

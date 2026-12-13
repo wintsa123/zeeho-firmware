@@ -1,3 +1,4 @@
+// 功能：UsbTransport：读取 Thread。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::readThread
 // address: 0x2759c8

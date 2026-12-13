@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::createRpcServer。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::createRpcServer
 // address: 0x162c40

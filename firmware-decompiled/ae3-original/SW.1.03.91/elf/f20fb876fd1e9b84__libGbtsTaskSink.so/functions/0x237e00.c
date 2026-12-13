@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtRfcommConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtRfcommConverterInit
 // address: 0x237e00

@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：设置 Mesh。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::setMesh
 // address: 0x37c0fc

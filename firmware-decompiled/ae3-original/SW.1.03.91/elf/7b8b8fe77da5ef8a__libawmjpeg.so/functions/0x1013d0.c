@@ -1,3 +1,4 @@
+// 功能：调用 RotateMjpegBySoft 并返回其结果。
 // rea decompile_all
 // name: RotateMjpegBySoft
 // address: 0x1013d0

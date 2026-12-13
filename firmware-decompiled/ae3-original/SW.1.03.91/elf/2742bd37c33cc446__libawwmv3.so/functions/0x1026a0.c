@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecEntryPointLayer 并返回其结果。
 // rea decompile_all
 // name: Vc1DecEntryPointLayer
 // address: 0x1026a0

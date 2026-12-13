@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_V2::generic_category、error_condition::error_condition 的调用。
 // rea decompile_all
 // name: std::make_error_condition
 // address: 0x17a66c

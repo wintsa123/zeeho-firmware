@@ -1,3 +1,4 @@
+// 功能：删除 all_contexts。
 // rea decompile_all
 // name: delete_all_contexts
 // address: 0x433f90

@@ -1,3 +1,4 @@
+// 功能：读取 ssa_sub_info。
 // rea decompile_all
 // name: get_ssa_sub_info
 // address: 0x103a10

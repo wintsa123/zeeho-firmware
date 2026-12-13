@@ -1,3 +1,4 @@
+// 功能：将调用转交给 needCalibrate。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::needCalibrate
 // address: 0x15fc90

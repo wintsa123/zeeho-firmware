@@ -1,3 +1,4 @@
+// 功能：复制指定字节数的内存（memcpy）。
 // rea decompile_all
 // name: FUN_0032c724
 // address: 0x32c724

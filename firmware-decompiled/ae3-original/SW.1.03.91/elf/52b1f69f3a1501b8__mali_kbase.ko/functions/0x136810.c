@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_update_active 的调用。
 // rea decompile_all
 // name: kbase_hwaccess_pm_gpu_idle
 // address: 0x136810

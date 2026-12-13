@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_ENCODE_CTX_new、EVP_EncodeInit 的调用。
 // rea decompile_all
 // name: FUN_00265eb4
 // address: 0x265eb4

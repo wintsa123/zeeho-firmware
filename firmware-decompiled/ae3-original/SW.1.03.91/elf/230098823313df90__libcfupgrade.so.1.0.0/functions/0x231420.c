@@ -1,3 +1,4 @@
+// 功能：vector：访问首元素。
 // rea decompile_all
 // name: std::vector<mmi::upgrade::PackageFileInfo,std::allocator<mmi::upgrade::PackageFileInfo>>::front
 // address: 0x231420

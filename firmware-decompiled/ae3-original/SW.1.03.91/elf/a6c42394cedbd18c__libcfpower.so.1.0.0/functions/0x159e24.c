@@ -1,3 +1,4 @@
+// 功能：尝试从弱引用取得共享所有权。
 // rea decompile_all
 // name: std::weak_ptr<mmi::power::IPowerObserver>::lock
 // address: 0x159e24

@@ -1,3 +1,4 @@
+// 功能：构造 conditionally_enabled_event 对象。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::conditionally_enabled_event
 // address: 0x206c98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011c9d8。
 // rea decompile_all
 // name: FcPatternIterValueCount
 // address: 0x11cdd4

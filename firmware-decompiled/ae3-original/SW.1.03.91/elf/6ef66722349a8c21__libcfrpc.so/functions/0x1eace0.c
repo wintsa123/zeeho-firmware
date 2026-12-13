@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setsockopt。
 // rea decompile_all
 // name: asio::detail::socket_ops::setsockopt
 // address: 0x1eace0

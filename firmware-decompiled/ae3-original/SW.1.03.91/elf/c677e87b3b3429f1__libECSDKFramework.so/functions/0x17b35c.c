@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDKFrameWork::ICustomDataResponseImpl::getResponse、std::__throw_logic_error 的调用。
 // rea decompile_all
 // name: FUN_0017b35c
 // address: 0x17b35c

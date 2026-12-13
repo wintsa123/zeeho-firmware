@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::_Hash_bytes。
 // rea decompile_all
 // name: FUN_0019db04
 // address: 0x19db04

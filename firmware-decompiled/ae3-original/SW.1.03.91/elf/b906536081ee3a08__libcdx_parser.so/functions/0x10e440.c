@@ -1,3 +1,4 @@
+// 功能：调用 __CdxMkvParserClrForceStop 并返回其结果。
 // rea decompile_all
 // name: __CdxMkvParserClrForceStop
 // address: 0x10e440

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cert_dup、custom_exts_copy_flags 的调用。
 // rea decompile_all
 // name: SSL_set_SSL_CTX
 // address: 0x1f6f90

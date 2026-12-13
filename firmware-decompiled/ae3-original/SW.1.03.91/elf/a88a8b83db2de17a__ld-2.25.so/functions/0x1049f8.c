@@ -1,3 +1,4 @@
+// 功能：判断是否为 dst。
 // rea decompile_all
 // name: is_dst
 // address: 0x1049f8

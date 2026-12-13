@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 kick_policy_manager、timer_start 的调用。
 // rea decompile_all
 // name: FUN_004c9f14
 // address: 0x4c9f14

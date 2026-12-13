@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：处理 UpdatePaintNode。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::handleUpdatePaintNode
 // address: 0x381424

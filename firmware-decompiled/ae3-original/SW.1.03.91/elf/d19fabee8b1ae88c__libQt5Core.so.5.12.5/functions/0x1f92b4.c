@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Number_helper。
 // rea decompile_all
 // name: QChar::isNumber_helper
 // address: 0x1f92b4

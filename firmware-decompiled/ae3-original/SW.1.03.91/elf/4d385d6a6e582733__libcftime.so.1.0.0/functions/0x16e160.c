@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::time::TimeCalibrationStatus>,std::allocator<mmi::utils::CFFuture<mmi::time::TimeCalibrationStatus>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::time::TimeCalibrationStatus>>&>
 // address: 0x16e160

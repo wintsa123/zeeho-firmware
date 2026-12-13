@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、rl_extend_line_buffer 的调用。
 // rea decompile_all
 // name: rl_insert_text
 // address: 0x1302f0

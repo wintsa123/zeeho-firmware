@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、calloc 的调用。
 // rea decompile_all
 // name: OPENSSL_DIR_read
 // address: 0x2207b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“executeLocalUpgrade”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::executeLocalUpgrade
 // address: 0x23eff8

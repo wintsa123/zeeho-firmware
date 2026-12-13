@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_session_set_data，不传入参数。
 // rea decompile_all
 // name: gnutls_session_set_data
 // address: 0x12eb70

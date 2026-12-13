@@ -1,3 +1,4 @@
+// 功能：析构 __array_type_info 对象。
 // rea decompile_all
 // name: __cxxabiv1::__array_type_info::~__array_type_info
 // address: 0x195860

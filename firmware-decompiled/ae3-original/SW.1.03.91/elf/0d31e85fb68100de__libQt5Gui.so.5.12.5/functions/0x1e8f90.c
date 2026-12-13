@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastScreenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::lastScreenPos
 // address: 0x1e8f90

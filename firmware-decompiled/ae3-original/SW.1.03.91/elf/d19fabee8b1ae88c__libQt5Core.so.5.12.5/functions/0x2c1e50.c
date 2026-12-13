@@ -1,3 +1,4 @@
+// 功能：QUuid：判断是否为 Null。
 // rea decompile_all
 // name: QUuid::isNull
 // address: 0x2c1e50

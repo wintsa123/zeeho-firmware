@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_tdiv_q。
 // rea decompile_all
 // name: __gmpz_set_q
 // address: 0x11c7b8

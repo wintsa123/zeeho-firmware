@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FFT_32C 的调用。
 // rea decompile_all
 // name: QMF_Analysis
 // address: 0x1127e8

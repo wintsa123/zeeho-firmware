@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 extraout_x8[0x17] 与掩码 1 按位与的结果是否为零。
 // rea decompile_all
 // name: EVP_EncodeFinal
 // address: 0x2203a8

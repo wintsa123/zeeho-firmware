@@ -1,3 +1,4 @@
+// 功能：判断是否为 CharWhitespace。
 // rea decompile_all
 // name: isCharWhitespace
 // address: 0x102228

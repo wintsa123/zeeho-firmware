@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 PathItemCount。
 // rea decompile_all
 // name: QQuickPathView::setPathItemCount
 // address: 0x2167b0

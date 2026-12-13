@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 killpg。
 // rea decompile_all
 // name: <EXTERNAL>::killpg
 // address: 0x406e60

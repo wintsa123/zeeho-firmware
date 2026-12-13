@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1ff 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glSamplerParameterf
 // address: 0x26f9c0

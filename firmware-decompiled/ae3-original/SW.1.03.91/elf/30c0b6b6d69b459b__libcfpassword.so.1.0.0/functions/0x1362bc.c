@@ -1,3 +1,4 @@
+// 功能：PasswordManager：注册 Observer。
 // rea decompile_all
 // name: mmi::password::PasswordManager::registerObserver
 // address: 0x1362bc

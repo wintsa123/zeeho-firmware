@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ABuffer::ABuffer、_M_reallocate_map 的调用。
 // rea decompile_all
 // name: FUN_0020a34c
 // address: 0x20a34c

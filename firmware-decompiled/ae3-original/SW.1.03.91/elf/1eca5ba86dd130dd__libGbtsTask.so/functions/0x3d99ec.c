@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListIterate。
 // rea decompile_all
 // name: CsrBtSdGattEnableServiceNotifications
 // address: 0x3d99ec

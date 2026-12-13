@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endMap。
 // rea decompile_all
 // name: QCborStreamWriter::endMap
 // address: 0x187a80

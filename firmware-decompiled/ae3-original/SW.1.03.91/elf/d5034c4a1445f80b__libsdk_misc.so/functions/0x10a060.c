@@ -1,3 +1,4 @@
+// 功能：将调用转交给 broadcast。
 // rea decompile_all
 // name: android::Condition::broadcast
 // address: 0x10a060

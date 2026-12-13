@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_RESPID_free。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_RESPID_free
 // address: 0x11ca90

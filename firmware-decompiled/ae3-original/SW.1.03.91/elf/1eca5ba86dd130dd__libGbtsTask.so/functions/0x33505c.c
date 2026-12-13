@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_passkey、ap_get_default_pin_code 的调用。
 // rea decompile_all
 // name: gap_get_passkey
 // address: 0x33505c

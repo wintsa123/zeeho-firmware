@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_test_flags、EVP_EncodeBlock 的调用。
 // rea decompile_all
 // name: FUN_002e4a48
 // address: 0x2e4a48

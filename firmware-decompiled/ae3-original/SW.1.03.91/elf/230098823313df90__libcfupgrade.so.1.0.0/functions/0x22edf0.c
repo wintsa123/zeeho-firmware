@@ -1,3 +1,4 @@
+// 功能：UpgradeService：清除 SocEnv。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::clearSocEnv
 // address: 0x22edf0

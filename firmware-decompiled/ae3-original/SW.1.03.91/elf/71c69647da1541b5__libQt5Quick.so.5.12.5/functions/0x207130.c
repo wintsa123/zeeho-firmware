@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasStartY。
 // rea decompile_all
 // name: QQuickPath::hasStartY
 // address: 0x207130

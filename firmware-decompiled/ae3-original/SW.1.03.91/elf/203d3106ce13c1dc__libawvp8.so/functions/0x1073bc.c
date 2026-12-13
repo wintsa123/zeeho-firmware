@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_tree_probs_from_distribution 的调用。
 // rea decompile_all
 // name: vp8_initilize_coef_info
 // address: 0x1073bc

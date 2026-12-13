@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickSwipeDelegate::touchEvent
 // address: 0x1cce3c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_sign_ctx。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_sign_ctx
 // address: 0x41c8c0

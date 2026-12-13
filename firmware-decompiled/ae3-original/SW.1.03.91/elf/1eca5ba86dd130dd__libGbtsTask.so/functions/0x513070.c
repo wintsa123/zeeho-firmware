@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrEventSet。
 // rea decompile_all
 // name: CsrSchedStop
 // address: 0x513070

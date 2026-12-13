@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: CRYPTO_ocb128_copy_ctx
 // address: 0x23354c

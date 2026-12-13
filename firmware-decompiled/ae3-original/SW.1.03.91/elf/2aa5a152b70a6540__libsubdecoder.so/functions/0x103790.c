@@ -1,3 +1,4 @@
+// 功能：调用 subDivxParsePicInf 并返回其结果。
 // rea decompile_all
 // name: subDivxParsePicInf
 // address: 0x103790

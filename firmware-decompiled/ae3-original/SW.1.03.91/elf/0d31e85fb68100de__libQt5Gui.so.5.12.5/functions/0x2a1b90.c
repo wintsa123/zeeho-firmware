@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 MaximumBlockCount。
 // rea decompile_all
 // name: QTextDocument::setMaximumBlockCount
 // address: 0x2a1b90

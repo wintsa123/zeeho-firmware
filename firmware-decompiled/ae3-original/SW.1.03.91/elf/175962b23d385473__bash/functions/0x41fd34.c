@@ -1,3 +1,4 @@
+// 功能：读取 secondary_line。
 // rea decompile_all
 // name: read_secondary_line
 // address: 0x41fd34

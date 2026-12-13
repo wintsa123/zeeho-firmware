@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__alloc_skb 的调用。
 // rea decompile_all
 // name: ieee80211_rx_sta_cook_deauthen
 // address: 0x11ed60

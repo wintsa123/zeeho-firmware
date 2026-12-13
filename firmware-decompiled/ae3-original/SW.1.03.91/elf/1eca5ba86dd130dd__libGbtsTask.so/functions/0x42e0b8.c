@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmWriteInquiryscanSettingsReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteInquiryscanSettingsReqDes
 // address: 0x42e0b8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_get0_next_proto_negotiated。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_get0_next_proto_negotiated
 // address: 0x41af90

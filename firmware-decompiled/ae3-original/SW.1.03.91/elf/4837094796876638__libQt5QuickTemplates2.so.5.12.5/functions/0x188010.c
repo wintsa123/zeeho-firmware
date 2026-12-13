@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushEnterChanged。
 // rea decompile_all
 // name: QQuickStackView::pushEnterChanged
 // address: 0x188010

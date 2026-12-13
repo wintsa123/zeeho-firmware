@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_format_mask_test、snd_pcm_format_physical_width 的调用。
 // rea decompile_all
 // name: FUN_00161194
 // address: 0x161194

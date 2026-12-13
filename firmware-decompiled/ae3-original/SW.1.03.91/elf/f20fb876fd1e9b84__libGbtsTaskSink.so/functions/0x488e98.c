@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghServiceInd 消息。
 // rea decompile_all
 // name: CsrBtHoghServiceIndSer
 // address: 0x488e98

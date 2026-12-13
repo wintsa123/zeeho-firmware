@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_drop_input，不传入参数。
 // rea decompile_all
 // name: snd_seq_reset_pool_input
 // address: 0x1a2398

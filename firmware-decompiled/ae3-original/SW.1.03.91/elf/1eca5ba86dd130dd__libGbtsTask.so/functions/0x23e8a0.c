@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgLibPasAttribCount，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasAttribCount
 // address: 0x23e8a0

@@ -1,3 +1,4 @@
+// 功能：发送 uuid。
 // rea decompile_all
 // name: send_uuid
 // address: 0x13170c

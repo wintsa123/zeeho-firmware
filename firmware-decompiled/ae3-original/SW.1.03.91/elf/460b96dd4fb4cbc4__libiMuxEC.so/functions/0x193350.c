@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parse。
 // rea decompile_all
 // name: Json::Reader::parse
 // address: 0x193350

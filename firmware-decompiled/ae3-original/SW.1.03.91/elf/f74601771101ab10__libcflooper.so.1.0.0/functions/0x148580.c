@@ -1,3 +1,4 @@
+// 功能：unordered_map：查找指定内容。
 // rea decompile_all
 // name: std::unordered_map<int,mmi::utils::LooperRoster::HandlerInfo,std::hash<int>,std::equal_to<int>,std::allocator<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>>>::find
 // address: 0x148580

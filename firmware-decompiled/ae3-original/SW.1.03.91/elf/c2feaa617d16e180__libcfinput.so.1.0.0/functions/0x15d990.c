@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_const_cast。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<mmi::input::KeyCode_const,unsigned_int>>::_M_const_cast
 // address: 0x15d990

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::decreaseAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::decreaseAction
 // address: 0x205500

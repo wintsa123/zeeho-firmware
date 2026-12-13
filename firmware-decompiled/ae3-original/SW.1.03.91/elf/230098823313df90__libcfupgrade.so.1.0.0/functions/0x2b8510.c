@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: std::__get_helper<0ul,Json::CharReader*,std::default_delete<Json::CharReader>>
 // address: 0x2b8510

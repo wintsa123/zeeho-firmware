@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_get_min、snd1_pcm_hw_param_get_max 的调用。
 // rea decompile_all
 // name: snd1_pcm_hw_param_refine_near
 // address: 0x163bd0

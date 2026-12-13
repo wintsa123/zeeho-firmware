@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLineF::angleTo。
 // rea decompile_all
 // name: <EXTERNAL>::QLineF::angleTo
 // address: 0x1ed3f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextEdit::setOverwriteMode。
 // rea decompile_all
 // name: FUN_0030f1f0
 // address: 0x30f1f0

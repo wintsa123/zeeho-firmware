@@ -1,3 +1,4 @@
+// 功能：UpgradeService：解析 UpgradeJsonFile。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::parseUpgradeJsonFile
 // address: 0x2268d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_token_string，不传入参数。
 // rea decompile_all
 // name: nlohmann::detail::lexer<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::get_token_string
 // address: 0x1900b0

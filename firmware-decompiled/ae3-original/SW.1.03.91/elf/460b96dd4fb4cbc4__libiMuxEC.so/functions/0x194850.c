@@ -1,3 +1,4 @@
+// 功能：调用 SSL_CIPHER_get_name 并返回其结果。
 // rea decompile_all
 // name: SSL_CIPHER_get_name
 // address: 0x194850

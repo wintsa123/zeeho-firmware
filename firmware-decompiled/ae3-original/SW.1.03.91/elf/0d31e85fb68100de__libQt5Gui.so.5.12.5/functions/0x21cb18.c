@@ -1,3 +1,4 @@
+// 功能：QInputMethod：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QInputMethod::metaObject
 // address: 0x21cb18

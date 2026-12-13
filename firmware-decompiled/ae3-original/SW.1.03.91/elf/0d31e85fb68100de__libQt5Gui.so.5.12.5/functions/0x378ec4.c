@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::size、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: QPlatformBackingStore::toTexture
 // address: 0x378ec4

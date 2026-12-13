@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wfilebuf::close、__basic_file 的调用。
 // rea decompile_all
 // name: FUN_0036123c
 // address: 0x36123c

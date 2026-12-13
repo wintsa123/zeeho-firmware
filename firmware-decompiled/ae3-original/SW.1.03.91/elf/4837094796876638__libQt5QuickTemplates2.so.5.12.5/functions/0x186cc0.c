@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Light。
 // rea decompile_all
 // name: QQuickPalette::resetLight
 // address: 0x186cc0

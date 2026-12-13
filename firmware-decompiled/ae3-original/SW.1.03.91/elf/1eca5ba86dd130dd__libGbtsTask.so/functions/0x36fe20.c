@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCml2caConnectReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: FUN_0036fe20
 // address: 0x36fe20

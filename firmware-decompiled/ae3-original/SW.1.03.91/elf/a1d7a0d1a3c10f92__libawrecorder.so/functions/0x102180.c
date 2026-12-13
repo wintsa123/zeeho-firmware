@@ -1,3 +1,4 @@
+// 功能：调用 EncDataCompInit 并返回其结果。
 // rea decompile_all
 // name: EncDataCompInit
 // address: 0x102180

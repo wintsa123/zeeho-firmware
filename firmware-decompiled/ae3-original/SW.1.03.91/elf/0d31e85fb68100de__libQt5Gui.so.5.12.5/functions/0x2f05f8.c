@@ -1,3 +1,4 @@
+// 功能：QConicalGradient：设置 Center。
 // rea decompile_all
 // name: QConicalGradient::setCenter
 // address: 0x2f05f8

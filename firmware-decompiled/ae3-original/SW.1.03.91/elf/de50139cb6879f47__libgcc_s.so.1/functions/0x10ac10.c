@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar6 与掩码 7 按位与的结果是否为零。
 // rea decompile_all
 // name: __trunctfdf2
 // address: 0x10ac10

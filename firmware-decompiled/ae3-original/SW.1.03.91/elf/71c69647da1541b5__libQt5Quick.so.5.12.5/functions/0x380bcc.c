@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectCommon：更新 Shader。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::updateShader
 // address: 0x380bcc

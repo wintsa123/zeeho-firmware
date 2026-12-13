@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_internal_intr_enable_bits、CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: JpegHwDecPlus
 // address: 0x10863c

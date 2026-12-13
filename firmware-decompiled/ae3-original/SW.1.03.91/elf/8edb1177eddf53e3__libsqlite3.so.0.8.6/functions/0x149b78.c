@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_step。
 // rea decompile_all
 // name: FUN_00149b78
 // address: 0x149b78

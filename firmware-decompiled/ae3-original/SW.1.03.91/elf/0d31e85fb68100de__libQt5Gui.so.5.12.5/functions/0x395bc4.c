@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00396e08、FUN_00397118。
 // rea decompile_all
 // name: QMatrix4x4::mapRect
 // address: 0x395bc4

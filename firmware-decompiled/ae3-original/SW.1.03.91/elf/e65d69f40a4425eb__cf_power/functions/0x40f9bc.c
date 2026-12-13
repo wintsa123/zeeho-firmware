@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerService 日志“PowerManagerService”。
 // rea decompile_all
 // name: FUN_0040f9bc
 // address: 0x40f9bc

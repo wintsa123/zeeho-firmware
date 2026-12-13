@@ -1,3 +1,4 @@
+// 功能：QQmlType：创建 尺寸。
 // rea decompile_all
 // name: QQmlType::createSize
 // address: 0x2d6e00

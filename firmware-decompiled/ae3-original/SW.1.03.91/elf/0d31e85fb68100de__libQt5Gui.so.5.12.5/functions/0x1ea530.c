@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mipmap。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::mipmap
 // address: 0x1ea530

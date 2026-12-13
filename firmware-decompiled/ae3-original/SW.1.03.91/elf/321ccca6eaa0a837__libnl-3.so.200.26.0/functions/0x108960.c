@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_mark_all，不传入参数。
 // rea decompile_all
 // name: nl_cache_mark_all
 // address: 0x108960

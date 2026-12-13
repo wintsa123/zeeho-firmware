@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::function<void(mmi::mmi_error_t)>*>,std::function<void(mmi::mmi_error_t)>*>
 // address: 0x42f1fc

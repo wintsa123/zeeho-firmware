@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginCreateItem。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::beginCreateItem
 // address: 0x184f30

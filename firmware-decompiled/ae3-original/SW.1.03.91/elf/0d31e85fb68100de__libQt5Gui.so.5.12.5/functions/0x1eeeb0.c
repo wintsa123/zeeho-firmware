@@ -1,3 +1,4 @@
+// 功能：将调用转交给 picture。
 // rea decompile_all
 // name: QPictureIO::picture
 // address: 0x1eeeb0

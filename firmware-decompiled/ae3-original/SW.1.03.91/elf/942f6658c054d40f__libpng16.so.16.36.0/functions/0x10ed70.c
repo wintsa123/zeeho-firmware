@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_interlace_handling、png_read_update_info 的调用。
 // rea decompile_all
 // name: FUN_0010ed70
 // address: 0x10ed70

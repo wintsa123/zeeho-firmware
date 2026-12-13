@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 applied 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::applied
 // address: 0x1ddadc

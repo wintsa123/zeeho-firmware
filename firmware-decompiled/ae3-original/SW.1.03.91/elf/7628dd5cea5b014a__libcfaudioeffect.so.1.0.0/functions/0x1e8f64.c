@@ -1,3 +1,4 @@
+// 功能：_Temporary_value：取得内部存储指针。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_Temporary_value::_M_ptr
 // address: 0x1e8f64

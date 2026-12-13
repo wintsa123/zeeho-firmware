@@ -1,3 +1,4 @@
+// 功能：QObjectWrapper：初始化 Bindings。
 // rea decompile_all
 // name: QV4::QObjectWrapper::initializeBindings
 // address: 0x2533d8

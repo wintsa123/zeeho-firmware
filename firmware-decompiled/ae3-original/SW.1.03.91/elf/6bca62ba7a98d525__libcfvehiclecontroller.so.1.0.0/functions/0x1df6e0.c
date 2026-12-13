@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 AutoHoldSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setAutoHoldSetting
 // address: 0x1df6e0

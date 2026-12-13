@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathCubic::addToPath
 // address: 0x2590ec

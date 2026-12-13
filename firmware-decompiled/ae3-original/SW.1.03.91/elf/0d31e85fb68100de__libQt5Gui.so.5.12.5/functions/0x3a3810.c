@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：设置 PatchVertexCount。
 // rea decompile_all
 // name: QOpenGLShaderProgram::setPatchVertexCount
 // address: 0x3a3810

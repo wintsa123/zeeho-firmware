@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_sp_dir2str，不传入参数。
 // rea decompile_all
 // name: xfrmnl_sp_dir2str
 // address: 0x106870

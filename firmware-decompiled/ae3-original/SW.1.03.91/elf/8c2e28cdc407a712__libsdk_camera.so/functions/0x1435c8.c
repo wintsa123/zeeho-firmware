@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 CurRecordFileSave。
 // rea decompile_all
 // name: RecordCamera::setCurRecordFileSave
 // address: 0x1435c8

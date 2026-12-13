@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerView：更新 模型。
 // rea decompile_all
 // name: QQuickTumblerView::updateModel
 // address: 0x1225ec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、BIO_fd_non_fatal_error 的调用。
 // rea decompile_all
 // name: BIO_fd_should_retry
 // address: 0x197728

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264CalCulateRefFrameRegisterValue。
 // rea decompile_all
 // name: H264CalCulateRefFrameRegisterValue
 // address: 0x1040e0

@@ -1,3 +1,4 @@
+// 功能：new_allocator：分配元素存储空间。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>::allocate
 // address: 0x1b70cc

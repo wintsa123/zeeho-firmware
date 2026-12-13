@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_add 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_add
 // address: 0x18e8c0

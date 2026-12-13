@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasSelection。
 // rea decompile_all
 // name: QTextCursor::hasSelection
 // address: 0x1e53f0

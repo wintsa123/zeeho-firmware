@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destructExtended。
 // rea decompile_all
 // name: QMetaType::destructExtended
 // address: 0x18ed00

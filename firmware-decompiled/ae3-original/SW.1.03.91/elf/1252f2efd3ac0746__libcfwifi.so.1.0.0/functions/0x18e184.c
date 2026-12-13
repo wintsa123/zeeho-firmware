@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getDeviceInfo_abi_cxx11_、std::__cxx11::string::string 的调用。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getP2pGoProfile
 // address: 0x18e184

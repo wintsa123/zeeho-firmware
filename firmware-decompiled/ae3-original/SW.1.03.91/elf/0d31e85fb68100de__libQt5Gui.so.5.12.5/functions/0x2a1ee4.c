@@ -1,3 +1,4 @@
+// 功能：QTextDocument：判断是否为 UndoAvailable。
 // rea decompile_all
 // name: QTextDocument::isUndoAvailable
 // address: 0x2a1ee4

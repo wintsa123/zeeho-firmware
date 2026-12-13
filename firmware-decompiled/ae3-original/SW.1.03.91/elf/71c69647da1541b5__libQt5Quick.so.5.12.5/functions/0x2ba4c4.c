@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isVisible、update 的调用。
 // rea decompile_all
 // name: QQuickItem::event
 // address: 0x2ba4c4

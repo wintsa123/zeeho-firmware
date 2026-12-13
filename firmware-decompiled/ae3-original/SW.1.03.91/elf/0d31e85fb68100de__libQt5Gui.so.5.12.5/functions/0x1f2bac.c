@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAccessible::queryAccessibleInterface、QAccessible::uniqueId 的调用。
 // rea decompile_all
 // name: QAccessibleEvent::uniqueId
 // address: 0x1f2bac

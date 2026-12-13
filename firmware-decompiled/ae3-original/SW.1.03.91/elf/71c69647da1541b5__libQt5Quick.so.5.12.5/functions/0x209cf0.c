@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wantsPointerEvent。
 // rea decompile_all
 // name: QQuickPointerHandler::wantsPointerEvent
 // address: 0x209cf0

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DigestVerifyInit 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestVerifyInit
 // address: 0x196a80

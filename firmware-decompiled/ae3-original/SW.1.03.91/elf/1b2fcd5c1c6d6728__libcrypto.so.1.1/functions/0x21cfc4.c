@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002ee7e8 的值。
 // rea decompile_all
 // name: EVP_chacha20
 // address: 0x21cfc4

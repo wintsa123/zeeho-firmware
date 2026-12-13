@@ -1,3 +1,4 @@
+// 功能：调用 OTHERNAME_new 并返回其结果。
 // rea decompile_all
 // name: OTHERNAME_new
 // address: 0x192700

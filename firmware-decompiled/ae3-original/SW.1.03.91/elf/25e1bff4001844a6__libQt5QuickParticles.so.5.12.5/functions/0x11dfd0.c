@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemSync。
 // rea decompile_all
 // name: QQuickParticleSystem::systemSync
 // address: 0x11dfd0

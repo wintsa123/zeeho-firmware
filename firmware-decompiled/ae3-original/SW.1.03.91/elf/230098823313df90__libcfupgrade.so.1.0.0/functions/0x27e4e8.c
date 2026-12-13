@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 DownloadCanceled。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isDownloadCanceled
 // address: 0x27e4e8

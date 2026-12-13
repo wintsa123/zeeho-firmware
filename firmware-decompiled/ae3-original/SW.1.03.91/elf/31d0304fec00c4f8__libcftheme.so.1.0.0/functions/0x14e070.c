@@ -1,3 +1,4 @@
+// 功能：析构 ThemeManager 对象。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::~ThemeManager
 // address: 0x14e070

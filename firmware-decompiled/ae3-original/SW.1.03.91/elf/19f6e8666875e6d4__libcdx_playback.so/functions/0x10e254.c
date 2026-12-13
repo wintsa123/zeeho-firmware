@@ -1,3 +1,4 @@
+// 功能：通知 AudioPts。
 // rea decompile_all
 // name: notifyAudioPts
 // address: 0x10e254

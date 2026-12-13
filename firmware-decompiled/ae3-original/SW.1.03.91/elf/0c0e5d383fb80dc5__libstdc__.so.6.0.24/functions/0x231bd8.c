@@ -1,3 +1,4 @@
+// 功能：wstring：返回起始迭代器。
 // rea decompile_all
 // name: std::__cxx11::wstring::begin
 // address: 0x231bd8

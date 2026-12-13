@@ -1,3 +1,4 @@
+// 功能：构造 system_error 对象。
 // rea decompile_all
 // name: std::system_error::system_error
 // address: 0x1074478

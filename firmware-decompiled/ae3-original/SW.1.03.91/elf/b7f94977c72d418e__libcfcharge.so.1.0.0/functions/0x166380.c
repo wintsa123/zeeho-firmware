@@ -1,3 +1,4 @@
+// 功能：ChargeManagerService：发送 ChargeInfoData。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::sendChargeInfoData
 // address: 0x166380

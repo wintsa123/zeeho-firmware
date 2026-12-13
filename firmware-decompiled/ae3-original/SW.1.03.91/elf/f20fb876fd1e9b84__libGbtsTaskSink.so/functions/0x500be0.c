@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: dm_sm_init_req_le_enc
 // address: 0x500be0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSurfaceFormat::QSurfaceFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QSurfaceFormat::QSurfaceFormat
 // address: 0x118440

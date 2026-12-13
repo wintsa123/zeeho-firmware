@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sg_init_one 的调用。
 // rea decompile_all
 // name: mmc_io_rw_extended
 // address: 0x10f050

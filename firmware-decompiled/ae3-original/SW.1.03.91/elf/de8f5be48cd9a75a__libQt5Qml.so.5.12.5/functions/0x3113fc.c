@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：创建 TranslationBinding。
 // rea decompile_all
 // name: QQmlBinding::createTranslationBinding
 // address: 0x3113fc

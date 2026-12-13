@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderSet3DMode 并返回其结果。
 // rea decompile_all
 // name: VideoRenderSet3DMode
 // address: 0x107bc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、xrealloc 的调用。
 // rea decompile_all
 // name: _rl_add_macro_char
 // address: 0x12e3a4

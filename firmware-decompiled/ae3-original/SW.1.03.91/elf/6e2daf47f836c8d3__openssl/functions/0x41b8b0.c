@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_ECPKParameters。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_ECPKParameters
 // address: 0x41b8b0

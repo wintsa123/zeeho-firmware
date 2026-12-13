@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompSubmitStreamData 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompSubmitStreamData
 // address: 0x1076b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 decreaseCache、increaseCost 的调用。
 // rea decompile_all
 // name: QFontCache::insertEngine
 // address: 0x26e600

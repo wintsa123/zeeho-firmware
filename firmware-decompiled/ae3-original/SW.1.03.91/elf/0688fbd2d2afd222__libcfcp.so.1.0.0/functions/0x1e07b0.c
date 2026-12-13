@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<std::shared_ptr<mmi::cp::AbsCpChannelHandler>&,std::shared_ptr<mmi::cp::ICpChannelMessageHandler>&>
 // address: 0x1e07b0

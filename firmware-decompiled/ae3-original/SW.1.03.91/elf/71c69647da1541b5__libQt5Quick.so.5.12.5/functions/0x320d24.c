@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：发送 MouseEvent。
 // rea decompile_all
 // name: QQuickMouseArea::sendMouseEvent
 // address: 0x320d24

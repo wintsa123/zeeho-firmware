@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_page_granulepos，不传入参数。
 // rea decompile_all
 // name: AudioOGG_page_granulepos
 // address: 0x1037f0

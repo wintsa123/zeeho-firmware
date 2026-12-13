@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPixmap::hasAlphaChannel。
 // rea decompile_all
 // name: <EXTERNAL>::QPixmap::hasAlphaChannel
 // address: 0x2070c0

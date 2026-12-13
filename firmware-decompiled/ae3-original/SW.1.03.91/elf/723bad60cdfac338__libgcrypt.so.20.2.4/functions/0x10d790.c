@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010ea2c、FUN_001145d4。
 // rea decompile_all
 // name: gcry_random_bytes
 // address: 0x10d790

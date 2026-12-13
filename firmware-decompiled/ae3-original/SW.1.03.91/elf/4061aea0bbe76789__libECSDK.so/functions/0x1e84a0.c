@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StartVpn。
 // rea decompile_all
 // name: StartVpn
 // address: 0x1e84a0

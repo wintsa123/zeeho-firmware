@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompSwitchStream 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompSwitchStream
 // address: 0x107670

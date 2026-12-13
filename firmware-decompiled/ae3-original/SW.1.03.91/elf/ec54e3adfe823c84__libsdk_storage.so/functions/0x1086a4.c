@@ -1,3 +1,4 @@
+// 功能：NetlinkListener：处理 DataAvailable 事件。
 // rea decompile_all
 // name: NetlinkListener::onDataAvailable
 // address: 0x1086a4

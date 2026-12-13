@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_remove 的调用。
 // rea decompile_all
 // name: FUN_00210e7c
 // address: 0x210e7c

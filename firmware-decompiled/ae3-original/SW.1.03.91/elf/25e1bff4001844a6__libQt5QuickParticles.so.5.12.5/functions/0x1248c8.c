@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::isEmpty 的调用。
 // rea decompile_all
 // name: FUN_001248c8
 // address: 0x1248c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_value_one 的调用。
 // rea decompile_all
 // name: FUN_002e271c
 // address: 0x2e271c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::contentHeight、QQuickItem::height 的调用。
 // rea decompile_all
 // name: QQuickItemView::originY
 // address: 0x3569bc

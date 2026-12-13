@@ -1,3 +1,4 @@
+// 功能：PXC：发送 InputSelection。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendInputSelection
 // address: 0x1eb180

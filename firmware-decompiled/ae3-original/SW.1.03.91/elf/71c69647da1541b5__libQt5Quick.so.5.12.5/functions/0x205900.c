@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAnimationGroupJob::animationRemoved。
 // rea decompile_all
 // name: <EXTERNAL>::QAnimationGroupJob::animationRemoved
 // address: 0x205900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、CRYPTO_ocb128_cleanup 的调用。
 // rea decompile_all
 // name: FUN_00219770
 // address: 0x219770

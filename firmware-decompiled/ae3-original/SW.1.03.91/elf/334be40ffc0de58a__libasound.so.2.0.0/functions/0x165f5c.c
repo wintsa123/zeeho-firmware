@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_param_set、_snd_pcm_hw_param_set_minmax 的调用。
 // rea decompile_all
 // name: FUN_00165f5c
 // address: 0x165f5c

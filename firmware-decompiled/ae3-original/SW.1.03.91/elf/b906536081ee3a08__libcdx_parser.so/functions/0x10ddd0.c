@@ -1,3 +1,4 @@
+// 功能：调用 ProbeLastPTS 并返回其结果。
 // rea decompile_all
 // name: ProbeLastPTS
 // address: 0x10ddd0

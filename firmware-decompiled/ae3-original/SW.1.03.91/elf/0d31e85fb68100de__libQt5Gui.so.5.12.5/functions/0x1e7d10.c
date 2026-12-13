@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：设置 Extensions。
 // rea decompile_all
 // name: QShaderFormat::setExtensions
 // address: 0x1e7d10

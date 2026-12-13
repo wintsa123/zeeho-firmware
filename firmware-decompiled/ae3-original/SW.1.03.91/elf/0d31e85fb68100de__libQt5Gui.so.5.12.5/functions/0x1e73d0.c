@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leadingSpaceWidth。
 // rea decompile_all
 // name: QTextEngine::leadingSpaceWidth
 // address: 0x1e73d0

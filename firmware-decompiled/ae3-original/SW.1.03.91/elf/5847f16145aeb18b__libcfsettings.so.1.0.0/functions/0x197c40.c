@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::settings::DepartureShutdownSetting>>::weak_ptr<mmi::utils::CFSharedState<mmi::settings::DepartureShutdownSetting>,void>
 // address: 0x197c40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayMarginEndChanged。
 // rea decompile_all
 // name: QQuickItemView::displayMarginEndChanged
 // address: 0x20fd60

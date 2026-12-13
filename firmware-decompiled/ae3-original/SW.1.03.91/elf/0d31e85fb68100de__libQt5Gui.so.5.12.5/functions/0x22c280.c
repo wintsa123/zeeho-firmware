@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformServices 对象。
 // rea decompile_all
 // name: QPlatformServices::QPlatformServices
 // address: 0x22c280

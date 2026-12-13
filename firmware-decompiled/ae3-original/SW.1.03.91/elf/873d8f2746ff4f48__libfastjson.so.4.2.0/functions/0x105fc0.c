@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fjson_object_to_file_ext。
 // rea decompile_all
 // name: fjson_object_to_file
 // address: 0x105fc0

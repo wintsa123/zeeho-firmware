@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::isValid、QPersistentModelIndex::parent 的调用。
 // rea decompile_all
 // name: FUN_00335d30
 // address: 0x335d30

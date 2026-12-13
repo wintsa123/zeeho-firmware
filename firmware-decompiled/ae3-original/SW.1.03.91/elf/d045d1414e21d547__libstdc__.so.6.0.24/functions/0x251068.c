@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::messages<wchar_t>::get
 // address: 0x251068

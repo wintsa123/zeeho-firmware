@@ -1,3 +1,4 @@
+// 功能：P2CSocket：处理 Disconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::P2CSocket::onDisconnect
 // address: 0x232ff8

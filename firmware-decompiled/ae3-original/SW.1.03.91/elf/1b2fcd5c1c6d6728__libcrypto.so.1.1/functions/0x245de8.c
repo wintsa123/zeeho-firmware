@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get_default_digest_nid、OBJ_nid2sn 的调用。
 // rea decompile_all
 // name: PKCS7_add_signature
 // address: 0x245de8

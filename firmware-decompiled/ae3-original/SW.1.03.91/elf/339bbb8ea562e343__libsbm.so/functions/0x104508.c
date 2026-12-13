@@ -1,3 +1,4 @@
+// 功能：调用 printf 向标准输出写入格式化内容；调用 realloc 调整已分配内存的大小。
 // rea decompile_all
 // name: expandNaluList
 // address: 0x104508

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_http_nbio。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_http_nbio
 // address: 0x419e80

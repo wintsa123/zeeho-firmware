@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value。
 // rea decompile_all
 // name: QQuickProgressBar::value
 // address: 0x1895f0

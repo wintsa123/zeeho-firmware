@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DM_SendBadMessageInd，不传入参数。
 // rea decompile_all
 // name: DM_SendBadMessageInd
 // address: 0x241f60

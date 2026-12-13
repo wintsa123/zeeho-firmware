@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 currentTextChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::currentTextChanged
 // address: 0x1dac74

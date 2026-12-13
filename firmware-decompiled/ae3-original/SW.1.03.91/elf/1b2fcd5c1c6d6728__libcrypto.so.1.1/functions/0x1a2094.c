@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_abs_is_word、BN_is_zero 的调用。
 // rea decompile_all
 // name: FUN_001a2094
 // address: 0x1a2094

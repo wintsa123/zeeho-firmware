@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：设置 IdProperty。
 // rea decompile_all
 // name: QQmlContextData::setIdProperty
 // address: 0x1b6d60

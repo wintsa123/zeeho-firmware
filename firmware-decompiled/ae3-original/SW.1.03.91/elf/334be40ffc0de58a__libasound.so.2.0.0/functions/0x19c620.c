@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、ioctl 的调用。
 // rea decompile_all
 // name: FUN_0019c620
 // address: 0x19c620

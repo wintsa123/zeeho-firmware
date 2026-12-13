@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 GlobalLoop。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setGlobalLoop
 // address: 0x23a790

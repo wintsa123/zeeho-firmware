@@ -1,3 +1,4 @@
+// 功能：VehiclePowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehiclePowerObserver::onVehiclePowerStatus
 // address: 0x127d90

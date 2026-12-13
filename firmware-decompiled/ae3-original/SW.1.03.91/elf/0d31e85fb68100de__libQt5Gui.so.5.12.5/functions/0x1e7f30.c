@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alphaChannel，不传入参数。
 // rea decompile_all
 // name: QImage::alphaChannel
 // address: 0x1e7f30

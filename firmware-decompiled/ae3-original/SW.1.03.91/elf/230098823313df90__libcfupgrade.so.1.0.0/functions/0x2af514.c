@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UpgradeUtils 日志“verifyDownloadFiles packageInfo.packageFiles is empty”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::verifyDownloadFiles
 // address: 0x2af514

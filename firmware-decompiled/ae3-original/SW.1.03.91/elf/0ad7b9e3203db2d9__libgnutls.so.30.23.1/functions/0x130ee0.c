@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_get_secp_256r1。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_get_secp_256r1
 // address: 0x130ee0

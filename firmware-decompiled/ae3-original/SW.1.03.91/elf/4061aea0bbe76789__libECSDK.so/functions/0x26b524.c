@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、CarbitECSDK::OTAManager::openFtpCtrlConnection 的调用。
 // rea decompile_all
 // name: FUN_0026b524
 // address: 0x26b524

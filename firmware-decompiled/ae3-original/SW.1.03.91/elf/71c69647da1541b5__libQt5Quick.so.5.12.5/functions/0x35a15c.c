@@ -1,3 +1,4 @@
+// 功能：发出 QQuickViewSection 的 sectionsChanged 信号。
 // rea decompile_all
 // name: QQuickViewSection::sectionsChanged
 // address: 0x35a15c

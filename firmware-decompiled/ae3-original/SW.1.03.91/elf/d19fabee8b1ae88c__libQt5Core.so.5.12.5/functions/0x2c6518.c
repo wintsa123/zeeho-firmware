@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002c6210、FUN_002c67d0。
 // rea decompile_all
 // name: QAbstractEventDispatcherPrivate::allocateTimerId
 // address: 0x2c6518

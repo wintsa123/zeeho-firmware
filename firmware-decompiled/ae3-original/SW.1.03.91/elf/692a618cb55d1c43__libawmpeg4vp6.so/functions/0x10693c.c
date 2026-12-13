@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vp6_huff_cmp
 // address: 0x10693c

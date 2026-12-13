@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ancs_registe_callback。
 // rea decompile_all
 // name: <EXTERNAL>::ancs_registe_callback
 // address: 0x11b320

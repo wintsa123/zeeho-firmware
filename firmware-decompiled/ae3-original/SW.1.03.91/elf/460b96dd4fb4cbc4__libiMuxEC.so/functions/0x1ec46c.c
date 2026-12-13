@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_KEY_get0_group、EC_GROUP_method_of 的调用。
 // rea decompile_all
 // name: FUN_001ec46c
 // address: 0x1ec46c

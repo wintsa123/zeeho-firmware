@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_ENTRY_get_object 并返回其结果。
 // rea decompile_all
 // name: X509_NAME_ENTRY_get_object
 // address: 0x195bc0

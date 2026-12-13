@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickStarted。
 // rea decompile_all
 // name: QQuickPathView::flickStarted
 // address: 0x20d6e0

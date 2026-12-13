@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HeaderPositioning。
 // rea decompile_all
 // name: QQuickListView::setHeaderPositioning
 // address: 0x35aafc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、MemAdapterGetOpsS 的调用。
 // rea decompile_all
 // name: e843419@0006_00000056_6f8
 // address: 0x110724

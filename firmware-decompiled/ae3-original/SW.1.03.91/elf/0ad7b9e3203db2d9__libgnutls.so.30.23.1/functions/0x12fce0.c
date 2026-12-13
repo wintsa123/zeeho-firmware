@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_dn_oid_known，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_dn_oid_known
 // address: 0x12fce0

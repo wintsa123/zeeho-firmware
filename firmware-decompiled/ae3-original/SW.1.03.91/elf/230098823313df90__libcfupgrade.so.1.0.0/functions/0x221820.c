@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getS3Data。
 // rea decompile_all
 // name: S19Format::getS3Data
 // address: 0x221820

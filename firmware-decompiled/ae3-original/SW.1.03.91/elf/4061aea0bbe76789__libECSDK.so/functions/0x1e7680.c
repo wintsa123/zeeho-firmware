@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppJsonData。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppJsonData
 // address: 0x1e7680

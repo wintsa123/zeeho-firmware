@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_lock 的调用。
 // rea decompile_all
 // name: kbase_free_alloced_region
 // address: 0x1049e8

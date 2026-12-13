@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::insetChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::insetChange
 // address: 0x132e70

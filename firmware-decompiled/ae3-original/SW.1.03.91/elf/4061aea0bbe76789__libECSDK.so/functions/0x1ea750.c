@@ -1,3 +1,4 @@
+// 功能：设置 LogLevelFloor。
 // rea decompile_all
 // name: setLogLevelFloor
 // address: 0x1ea750

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GENERAL_NAMES_new。
 // rea decompile_all
 // name: <EXTERNAL>::GENERAL_NAMES_new
 // address: 0x41e110

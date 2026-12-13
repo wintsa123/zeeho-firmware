@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 Orientation。
 // rea decompile_all
 // name: QQuickScrollBar::setOrientation
 // address: 0x1824e0

@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 maximumHeightChanged 信号。
 // rea decompile_all
 // name: QWindow::maximumHeightChanged
 // address: 0x20faa0

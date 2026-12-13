@@ -1,3 +1,4 @@
+// 功能：发出 QTextDocument 的 modificationChanged 信号。
 // rea decompile_all
 // name: QTextDocument::modificationChanged
 // address: 0x3d8b9c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_next_proto_select_cb。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_next_proto_select_cb
 // address: 0x109ab0

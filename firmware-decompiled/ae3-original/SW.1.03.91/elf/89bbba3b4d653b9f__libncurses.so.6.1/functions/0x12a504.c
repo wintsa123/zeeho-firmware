@@ -1,3 +1,4 @@
+// 功能：调用 putchar 并返回其结果。
 // rea decompile_all
 // name: _nc_putchar_sp
 // address: 0x12a504

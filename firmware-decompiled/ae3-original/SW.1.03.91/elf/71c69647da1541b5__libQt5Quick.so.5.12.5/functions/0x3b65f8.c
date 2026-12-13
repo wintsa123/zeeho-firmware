@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportStates：判断是否为 StateActive。
 // rea decompile_all
 // name: QQuickDesignerSupportStates::isStateActive
 // address: 0x3b65f8

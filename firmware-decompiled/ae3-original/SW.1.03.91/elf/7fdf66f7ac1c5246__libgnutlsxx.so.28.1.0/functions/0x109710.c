@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_free_cas。
 // rea decompile_all
 // name: gnutls::certificate_credentials::free_cas
 // address: 0x109710

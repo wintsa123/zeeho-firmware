@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickActionGroup::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickActionGroup::metaObject
 // address: 0x1324f0

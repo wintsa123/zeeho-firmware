@@ -1,3 +1,4 @@
+// 功能：解析 mb_skip。
 // rea decompile_all
 // name: parse_mb_skip
 // address: 0x104aa0

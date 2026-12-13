@@ -1,3 +1,4 @@
+// 功能：析构 VehicleControllerSettingHandler 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingHandler::~VehicleControllerSettingHandler
 // address: 0x1f2710

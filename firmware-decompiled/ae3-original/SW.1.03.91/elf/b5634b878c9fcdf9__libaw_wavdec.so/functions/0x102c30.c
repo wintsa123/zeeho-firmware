@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAValaw2linear，不传入参数。
 // rea decompile_all
 // name: AudioWAValaw2linear
 // address: 0x102c30

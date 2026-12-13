@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bootUniqueId。
 // rea decompile_all
 // name: QSysInfo::bootUniqueId
 // address: 0x18fbb0

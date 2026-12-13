@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 push_back 的调用。
 // rea decompile_all
 // name: FUN_00362ae8
 // address: 0x362ae8

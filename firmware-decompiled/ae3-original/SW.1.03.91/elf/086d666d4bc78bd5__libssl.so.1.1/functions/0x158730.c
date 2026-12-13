@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012a1e0。
 // rea decompile_all
 // name: SSL_CTX_set_srp_password
 // address: 0x158730

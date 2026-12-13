@@ -1,3 +1,4 @@
+// 功能：析构 QQuickParticleSystem 对象。
 // rea decompile_all
 // name: QQuickParticleSystem::~QQuickParticleSystem
 // address: 0x11d2f0

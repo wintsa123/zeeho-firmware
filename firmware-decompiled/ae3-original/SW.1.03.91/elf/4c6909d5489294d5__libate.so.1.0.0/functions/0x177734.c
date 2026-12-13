@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(mmi::wifi::P2pGoProfile_const&)>>>::construct<std::function<void(mmi::wifi::P2pGoProfile_const&)>,std::function<void(mmi::wifi::P2pGoProfile_const&)>>
 // address: 0x177734

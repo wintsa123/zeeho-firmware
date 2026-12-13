@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __cxa_atexit，用于登记退出时的清理函数。
 // rea decompile_all
 // name: <EXTERNAL>::__cxa_atexit
 // address: 0x10d8f0

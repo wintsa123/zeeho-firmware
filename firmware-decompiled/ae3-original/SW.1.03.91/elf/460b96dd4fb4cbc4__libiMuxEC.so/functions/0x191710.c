@@ -1,3 +1,4 @@
+// 功能：调用 OTHERNAME_cmp 并返回其结果。
 // rea decompile_all
 // name: OTHERNAME_cmp
 // address: 0x191710

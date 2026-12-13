@@ -1,3 +1,4 @@
+// 功能：将调用转交给 onHciEvtRtlV2。
 // rea decompile_all
 // name: FUN_001c7b58
 // address: 0x1c7b58

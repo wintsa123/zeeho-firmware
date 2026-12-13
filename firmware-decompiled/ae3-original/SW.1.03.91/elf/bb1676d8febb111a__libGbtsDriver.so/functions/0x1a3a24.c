@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module 的调用。
 // rea decompile_all
 // name: vendor_deinit
 // address: 0x1a3a24

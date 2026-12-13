@@ -1,3 +1,4 @@
+// 功能：调用 matroska_ebmlnum_uint 并返回其结果。
 // rea decompile_all
 // name: matroska_ebmlnum_uint
 // address: 0x10d9e0

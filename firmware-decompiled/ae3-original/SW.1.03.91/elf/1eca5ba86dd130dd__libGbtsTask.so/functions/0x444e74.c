@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmAclCloseReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmAclCloseReqSer
 // address: 0x444e74

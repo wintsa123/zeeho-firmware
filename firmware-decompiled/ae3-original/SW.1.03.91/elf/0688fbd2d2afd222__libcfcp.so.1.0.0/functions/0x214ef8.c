@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<std::vector<unsigned_int,std::allocator<unsigned_int>>,std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
 // address: 0x214ef8

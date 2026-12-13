@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
 // rea decompile_all
 // name: FUN_00417fbc
 // address: 0x417fbc

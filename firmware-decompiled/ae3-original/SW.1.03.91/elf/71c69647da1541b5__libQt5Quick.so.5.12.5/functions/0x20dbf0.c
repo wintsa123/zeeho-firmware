@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::renderHints。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::renderHints
 // address: 0x20dbf0

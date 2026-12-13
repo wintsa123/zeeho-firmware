@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::loadResource。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::loadResource
 // address: 0x20dc20

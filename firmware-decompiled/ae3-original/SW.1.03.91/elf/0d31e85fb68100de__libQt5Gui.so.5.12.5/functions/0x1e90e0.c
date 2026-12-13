@@ -1,3 +1,4 @@
+// 功能：将调用转交给 systemNativeFormat，不传入参数。
 // rea decompile_all
 // name: QRasterPlatformPixmap::systemNativeFormat
 // address: 0x1e90e0

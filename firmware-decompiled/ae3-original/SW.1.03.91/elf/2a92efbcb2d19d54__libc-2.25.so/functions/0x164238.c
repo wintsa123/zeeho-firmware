@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _IO_switch_to_main_wget_area
 // address: 0x164238

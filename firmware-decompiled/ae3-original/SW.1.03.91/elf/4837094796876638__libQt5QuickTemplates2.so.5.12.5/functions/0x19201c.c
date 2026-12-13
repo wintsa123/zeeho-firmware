@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 Locale。
 // rea decompile_all
 // name: QQuickApplicationWindow::setLocale
 // address: 0x19201c

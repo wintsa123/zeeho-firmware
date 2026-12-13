@@ -1,3 +1,4 @@
+// 功能：QFontEngine：转换 ToPostscriptFontFamilyName。
 // rea decompile_all
 // name: QFontEngine::convertToPostscriptFontFamilyName
 // address: 0x272acc

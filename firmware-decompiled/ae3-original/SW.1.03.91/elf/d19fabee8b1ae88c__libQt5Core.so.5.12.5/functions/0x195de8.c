@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 EndValue。
 // rea decompile_all
 // name: QVariantAnimation::setEndValue
 // address: 0x195de8

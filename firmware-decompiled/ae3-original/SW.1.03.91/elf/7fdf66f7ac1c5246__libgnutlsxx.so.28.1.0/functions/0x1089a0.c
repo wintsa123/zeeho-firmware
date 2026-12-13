@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_handshake_set_max_packet_length。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_handshake_set_max_packet_length
 // address: 0x1089a0

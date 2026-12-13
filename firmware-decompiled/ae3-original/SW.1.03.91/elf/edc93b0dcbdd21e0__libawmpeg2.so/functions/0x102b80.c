@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ResetDecodeParams。
 // rea decompile_all
 // name: Mpeg2ResetDecodeParams
 // address: 0x102b80

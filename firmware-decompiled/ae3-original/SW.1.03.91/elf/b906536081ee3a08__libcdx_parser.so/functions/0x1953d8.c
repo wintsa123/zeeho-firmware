@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_reduce 的调用。
 // rea decompile_all
 // name: av_set_pts_info
 // address: 0x1953d8

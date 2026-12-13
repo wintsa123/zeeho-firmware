@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_get_ifindex、rtnl_link_release_ifindex 的调用。
 // rea decompile_all
 // name: rtnl_link_release
 // address: 0x128728

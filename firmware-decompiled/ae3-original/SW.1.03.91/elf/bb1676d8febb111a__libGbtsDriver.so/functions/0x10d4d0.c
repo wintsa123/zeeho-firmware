@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aic_get_local_addr，不传入参数。
 // rea decompile_all
 // name: aic_get_local_addr
 // address: 0x10d4d0

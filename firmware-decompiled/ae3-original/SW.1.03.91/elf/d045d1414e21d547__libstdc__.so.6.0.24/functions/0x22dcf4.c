@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、allocator 的调用。
 // rea decompile_all
 // name: std::collate<char>::do_transform
 // address: 0x22dcf4

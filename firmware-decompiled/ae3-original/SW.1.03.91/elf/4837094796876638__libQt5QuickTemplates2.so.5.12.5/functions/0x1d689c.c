@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x16。
 // rea decompile_all
 // name: QQuickToolBar::accessibleRole
 // address: 0x1d689c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 imux_log、lockdownd_client_new 的调用。
 // rea decompile_all
 // name: FUN_001b3a18
 // address: 0x1b3a18

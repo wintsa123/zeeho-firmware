@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_warning 的调用。
 // rea decompile_all
 // name: png_get_eXIf
 // address: 0x10a604

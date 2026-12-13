@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglBindAPI、eglMakeCurrent 的调用。
 // rea decompile_all
 // name: FUN_001a484c
 // address: 0x1a484c

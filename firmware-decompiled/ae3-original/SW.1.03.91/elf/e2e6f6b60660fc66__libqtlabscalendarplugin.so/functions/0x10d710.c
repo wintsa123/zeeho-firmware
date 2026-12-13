@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::resizeContent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::resizeContent
 // address: 0x10d710

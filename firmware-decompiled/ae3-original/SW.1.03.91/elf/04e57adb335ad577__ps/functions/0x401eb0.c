@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getbtime。
 // rea decompile_all
 // name: <EXTERNAL>::getbtime
 // address: 0x401eb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xstat、socket 的调用。
 // rea decompile_all
 // name: socket_connect_unix
 // address: 0x1b43b0

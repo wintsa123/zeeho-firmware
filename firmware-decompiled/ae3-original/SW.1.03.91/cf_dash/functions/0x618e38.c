@@ -1,3 +1,4 @@
+// 功能：处理 BtPhoneData 的 HideCallPage 槽调用。
 // rea decompile_all
 // name: BtPhoneData::slotHideCallPage
 // address: 0x618e38

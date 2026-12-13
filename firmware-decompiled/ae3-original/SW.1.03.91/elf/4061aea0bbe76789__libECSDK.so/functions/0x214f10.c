@@ -1,3 +1,4 @@
+// 功能：C2PService：查询 GPS。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::queryGPS
 // address: 0x214f10

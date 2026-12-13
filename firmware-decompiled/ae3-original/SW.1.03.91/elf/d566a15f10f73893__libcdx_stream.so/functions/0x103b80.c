@@ -1,3 +1,4 @@
+// 功能：调用 CdxHttpNewHeader 并返回其结果。
 // rea decompile_all
 // name: CdxHttpNewHeader
 // address: 0x103b80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 explicit_bzero 的调用。
 // rea decompile_all
 // name: gnutls_memset
 // address: 0x16d86c

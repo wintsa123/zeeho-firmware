@@ -1,3 +1,4 @@
+// 功能：QQuickToolTipAttached：判断是否为 可见性。
 // rea decompile_all
 // name: QQuickToolTipAttached::isVisible
 // address: 0x1d735c

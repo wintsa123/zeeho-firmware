@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、rtnl_pktloc_put 的调用。
 // rea decompile_all
 // name: FUN_0014b638
 // address: 0x14b638

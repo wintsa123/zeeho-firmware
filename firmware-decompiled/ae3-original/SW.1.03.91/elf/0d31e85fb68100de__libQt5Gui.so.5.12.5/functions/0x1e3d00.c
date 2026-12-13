@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformDropQtResponse 对象。
 // rea decompile_all
 // name: QPlatformDropQtResponse::QPlatformDropQtResponse
 // address: 0x1e3d00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 policy_node_free。
 // rea decompile_all
 // name: policy_node_free
 // address: 0x198c20

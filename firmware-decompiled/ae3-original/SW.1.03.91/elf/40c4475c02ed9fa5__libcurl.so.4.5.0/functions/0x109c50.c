@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_NAME_get_index_by_NID。
 // rea decompile_all
 // name: <EXTERNAL>::X509_NAME_get_index_by_NID
 // address: 0x109c50

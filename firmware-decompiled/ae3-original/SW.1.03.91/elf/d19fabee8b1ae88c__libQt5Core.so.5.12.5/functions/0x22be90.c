@@ -1,3 +1,4 @@
+// 功能：QCommandLineOption：设置 Description。
 // rea decompile_all
 // name: QCommandLineOption::setDescription
 // address: 0x22be90

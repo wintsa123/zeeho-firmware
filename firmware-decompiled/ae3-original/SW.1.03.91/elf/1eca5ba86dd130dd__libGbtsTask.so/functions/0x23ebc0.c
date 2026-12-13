@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpDataInsertAvctpHeader，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpDataInsertAvctpHeader
 // address: 0x23ebc0

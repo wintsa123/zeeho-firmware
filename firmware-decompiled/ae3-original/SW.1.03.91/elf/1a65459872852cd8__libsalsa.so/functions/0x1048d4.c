@@ -1,3 +1,4 @@
+// 功能：读取 card_info。
 // rea decompile_all
 // name: get_card_info
 // address: 0x1048d4

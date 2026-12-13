@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciSendScoDataInd，不传入参数。
 // rea decompile_all
 // name: CsrHciSendScoDataInd
 // address: 0x23f450

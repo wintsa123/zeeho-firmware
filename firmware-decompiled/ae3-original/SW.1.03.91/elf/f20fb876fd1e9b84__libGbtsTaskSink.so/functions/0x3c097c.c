@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgSendAtResponse、CsrBtHfgSendAtClcc 的调用。
 // rea decompile_all
 // name: CsrBtHfgConnectedHfgCallListResHandler
 // address: 0x3c097c

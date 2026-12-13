@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：设置 Period。
 // rea decompile_all
 // name: QEasingCurve::setPeriod
 // address: 0x1db478

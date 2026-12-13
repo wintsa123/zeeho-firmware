@@ -1,3 +1,4 @@
+// 功能：返回 unique_ptr 持有的指针。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::get
 // address: 0x22e5e0

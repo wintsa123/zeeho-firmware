@@ -1,3 +1,4 @@
+// 功能：构造 SettingIterator 对象。
 // rea decompile_all
 // name: libconfig::SettingIterator::SettingIterator
 // address: 0x108a00

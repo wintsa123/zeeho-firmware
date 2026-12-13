@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeStopProcInfo、IspDestroy 的调用。
 // rea decompile_all
 // name: H265UnInit
 // address: 0x156b0c

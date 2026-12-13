@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfigPrivate::getConfig
 // address: 0x137e40

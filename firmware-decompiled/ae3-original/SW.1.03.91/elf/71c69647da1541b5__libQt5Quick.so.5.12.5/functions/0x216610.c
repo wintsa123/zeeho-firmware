@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusOnPress。
 // rea decompile_all
 // name: QQuickTextInput::focusOnPress
 // address: 0x216610

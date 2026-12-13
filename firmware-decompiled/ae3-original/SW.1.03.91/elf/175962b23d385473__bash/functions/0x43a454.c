@@ -1,3 +1,4 @@
+// 功能：追加 process。
 // rea decompile_all
 // name: append_process
 // address: 0x43a454

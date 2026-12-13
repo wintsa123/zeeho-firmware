@@ -1,3 +1,4 @@
+// 功能：初始化 h264_param。
 // rea decompile_all
 // name: init_h264_param
 // address: 0x109970

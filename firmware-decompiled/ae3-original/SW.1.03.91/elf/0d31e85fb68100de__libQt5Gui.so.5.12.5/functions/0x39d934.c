@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0xc) 的值。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::textureTarget
 // address: 0x39d934

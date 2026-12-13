@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、RSA_size 的调用。
 // rea decompile_all
 // name: FUN_002506cc
 // address: 0x2506cc

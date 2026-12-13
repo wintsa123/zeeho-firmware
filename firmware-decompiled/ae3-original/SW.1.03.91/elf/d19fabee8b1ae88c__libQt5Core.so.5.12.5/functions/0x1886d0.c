@@ -1,3 +1,4 @@
+// 功能：将调用转交给 commit。
 // rea decompile_all
 // name: QSaveFile::commit
 // address: 0x1886d0

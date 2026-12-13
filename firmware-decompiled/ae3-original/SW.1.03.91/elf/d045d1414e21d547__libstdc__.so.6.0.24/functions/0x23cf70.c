@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egptr、gptr 的调用。
 // rea decompile_all
 // name: std::wstreambuf::in_avail
 // address: 0x23cf70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AW_FASTABS 的调用。
 // rea decompile_all
 // name: xmp3_AwMidSideProc
 // address: 0x10af98

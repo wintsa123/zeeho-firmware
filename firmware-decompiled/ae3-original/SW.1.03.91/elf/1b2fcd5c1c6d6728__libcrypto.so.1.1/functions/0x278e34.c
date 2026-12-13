@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_OBJECT_free、OBJ_dup 的调用。
 // rea decompile_all
 // name: X509_EXTENSION_set_object
 // address: 0x278e34

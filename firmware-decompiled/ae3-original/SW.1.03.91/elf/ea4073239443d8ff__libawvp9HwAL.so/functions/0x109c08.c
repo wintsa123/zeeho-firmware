@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9DecodeHeaders、Vp9AsicAllocateMem 的调用。
 // rea decompile_all
 // name: Vp9ProcessHeaders
 // address: 0x109c08

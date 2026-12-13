@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleValueChangeEvent 对象。
 // rea decompile_all
 // name: QAccessibleValueChangeEvent::~QAccessibleValueChangeEvent
 // address: 0x1ee3d0

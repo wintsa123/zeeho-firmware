@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Double。
 // rea decompile_all
 // name: Json::Value::isDouble
 // address: 0x18a350

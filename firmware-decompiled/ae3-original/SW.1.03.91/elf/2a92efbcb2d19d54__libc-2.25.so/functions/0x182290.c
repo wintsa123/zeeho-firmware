@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00181e08 并返回其结果。
 // rea decompile_all
 // name: wcstol_l
 // address: 0x182290

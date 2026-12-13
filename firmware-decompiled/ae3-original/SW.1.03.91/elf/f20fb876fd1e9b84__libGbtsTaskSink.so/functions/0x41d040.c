@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingServerGetObjectRes 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerGetObjectResSer
 // address: 0x41d040

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus、___ 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::**std::__uninitialized_move_if_noexcept_a<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>(UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>&))
 // address: 0x2321d0

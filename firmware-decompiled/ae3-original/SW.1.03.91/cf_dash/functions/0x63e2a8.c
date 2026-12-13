@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::crsTakeOverReqChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e2a8
 // address: 0x63e2a8

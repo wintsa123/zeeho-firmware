@@ -1,3 +1,4 @@
+// 功能：OurReader：添加 Error。
 // rea decompile_all
 // name: Json::OurReader::addError
 // address: 0x1d9148

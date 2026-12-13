@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS8_PRIV_KEY_INFO_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: EVP_PKEY2PKCS8
 // address: 0x222790

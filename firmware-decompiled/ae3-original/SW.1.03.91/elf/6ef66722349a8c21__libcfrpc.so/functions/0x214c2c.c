@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__array_traits<unsigned_char,4096ul>::_S_ptr
 // address: 0x214c2c

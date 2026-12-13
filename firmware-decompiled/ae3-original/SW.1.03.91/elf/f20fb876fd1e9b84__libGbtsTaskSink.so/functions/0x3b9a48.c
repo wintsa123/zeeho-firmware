@@ -1,3 +1,4 @@
+// 功能：发送 SetCmer。
 // rea decompile_all
 // name: sendSetCmer
 // address: 0x3b9a48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 prctl、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_0016cc5c
 // address: 0x16cc5c

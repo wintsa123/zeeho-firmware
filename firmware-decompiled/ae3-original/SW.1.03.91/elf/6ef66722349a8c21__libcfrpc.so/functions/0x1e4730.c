@@ -1,3 +1,4 @@
+// 功能：list：移除指定元素。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::erase
 // address: 0x1e4730

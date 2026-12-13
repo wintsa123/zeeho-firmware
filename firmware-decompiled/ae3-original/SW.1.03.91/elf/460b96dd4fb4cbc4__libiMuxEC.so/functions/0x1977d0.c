@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_point2oct 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_point2oct
 // address: 0x1977d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorCount。
 // rea decompile_all
 // name: QImage::colorCount
 // address: 0x1e2270

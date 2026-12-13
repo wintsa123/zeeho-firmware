@@ -1,3 +1,4 @@
+// 功能：调用 QQuickApplicationWindow::paletteChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00191dd0
 // address: 0x191dd0

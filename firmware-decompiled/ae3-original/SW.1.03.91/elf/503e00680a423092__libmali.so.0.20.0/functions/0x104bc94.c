@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_unlock_error、_Unwind_Resume 的调用。
 // rea decompile_all
 // name: std::locale::_Impl::_M_install_cache
 // address: 0x104bc94

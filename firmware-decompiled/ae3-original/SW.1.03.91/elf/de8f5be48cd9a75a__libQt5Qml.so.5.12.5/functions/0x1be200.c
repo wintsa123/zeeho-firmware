@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QtPrivate::QStringList_contains。
 // rea decompile_all
 // name: QQmlPropertyMap::contains
 // address: 0x1be200

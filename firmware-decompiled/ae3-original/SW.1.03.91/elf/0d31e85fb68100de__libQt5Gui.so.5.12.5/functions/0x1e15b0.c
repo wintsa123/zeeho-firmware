@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUnicodeTables::properties。
 // rea decompile_all
 // name: <EXTERNAL>::QUnicodeTables::properties
 // address: 0x1e15b0

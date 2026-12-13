@@ -1,3 +1,4 @@
+// 功能：初始化 HfgData。
 // rea decompile_all
 // name: initHfgData
 // address: 0x243cb0

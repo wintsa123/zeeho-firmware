@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wmouse_trafo，不传入参数。
 // rea decompile_all
 // name: wmouse_trafo
 // address: 0x113bd0

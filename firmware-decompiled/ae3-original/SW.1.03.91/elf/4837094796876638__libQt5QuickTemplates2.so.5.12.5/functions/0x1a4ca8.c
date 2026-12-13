@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x12。
 // rea decompile_all
 // name: QQuickDialog::accessibleRole
 // address: 0x1a4ca8

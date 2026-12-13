@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_set0_dane。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_set0_dane
 // address: 0x11d6a0

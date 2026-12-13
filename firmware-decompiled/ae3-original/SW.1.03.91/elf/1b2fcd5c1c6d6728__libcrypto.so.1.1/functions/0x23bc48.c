@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 PEM_read_bio_ex。
 // rea decompile_all
 // name: FUN_0023bc48
 // address: 0x23bc48

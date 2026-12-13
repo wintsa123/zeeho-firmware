@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printMessage。
 // rea decompile_all
 // name: printMessage
 // address: 0x1eb700

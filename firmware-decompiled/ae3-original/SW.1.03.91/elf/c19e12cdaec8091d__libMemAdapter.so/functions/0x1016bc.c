@@ -1,3 +1,4 @@
+// 功能：调用 __GetIonMemOpsS 并返回其结果。
 // rea decompile_all
 // name: MemAdapterGetOpsS
 // address: 0x1016bc

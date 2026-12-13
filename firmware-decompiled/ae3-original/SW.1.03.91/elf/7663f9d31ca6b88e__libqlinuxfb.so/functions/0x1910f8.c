@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSocketNotifier::setEnabled、SUB81 的调用。
 // rea decompile_all
 // name: FUN_001910f8
 // address: 0x1910f8

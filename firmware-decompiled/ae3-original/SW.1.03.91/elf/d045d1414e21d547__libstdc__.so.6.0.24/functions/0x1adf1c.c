@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002be288 + ((param_1 + 7 >> 3) - 1) * 8 的值。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_get_free_list
 // address: 0x1adf1c

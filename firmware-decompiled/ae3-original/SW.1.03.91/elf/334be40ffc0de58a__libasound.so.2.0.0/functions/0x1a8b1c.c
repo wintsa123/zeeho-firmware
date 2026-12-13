@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: snd_tplg_set_manifest_data
 // address: 0x1a8b1c

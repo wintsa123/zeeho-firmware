@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：停止 RpcService。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::stopRpcService
 // address: 0x1664c0

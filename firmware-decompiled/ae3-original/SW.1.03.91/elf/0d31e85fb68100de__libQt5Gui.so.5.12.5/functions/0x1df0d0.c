@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowState。
 // rea decompile_all
 // name: QWindow::windowState
 // address: 0x1df0d0

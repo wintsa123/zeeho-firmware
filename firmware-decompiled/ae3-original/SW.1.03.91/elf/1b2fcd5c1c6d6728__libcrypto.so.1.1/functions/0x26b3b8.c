@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_get_string、OBJ_txt2obj 的调用。
 // rea decompile_all
 // name: TS_CONF_set_def_policy
 // address: 0x26b3b8

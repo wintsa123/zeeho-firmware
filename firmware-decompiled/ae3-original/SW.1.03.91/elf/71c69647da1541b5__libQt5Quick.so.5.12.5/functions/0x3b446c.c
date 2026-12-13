@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：禁用 Transition。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::disableTransition
 // address: 0x3b446c

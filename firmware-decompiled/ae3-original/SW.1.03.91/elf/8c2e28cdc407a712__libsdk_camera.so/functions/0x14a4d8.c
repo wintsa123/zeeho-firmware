@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 ContinuousPictureCnt。
 // rea decompile_all
 // name: android::CallbackNotifier::setContinuousPictureCnt
 // address: 0x14a4d8

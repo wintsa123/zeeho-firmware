@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __floatditf、__multf3 的调用。
 // rea decompile_all
 // name: __floattidf
 // address: 0x105090

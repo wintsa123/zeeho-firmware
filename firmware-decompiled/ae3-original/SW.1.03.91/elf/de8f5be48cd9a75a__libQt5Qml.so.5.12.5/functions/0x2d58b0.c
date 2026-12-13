@@ -1,3 +1,4 @@
+// 功能：调用 QQmlJavaScriptExpression::setNotifyOnValueChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlBoundSignalExpression::init
 // address: 0x2d58b0

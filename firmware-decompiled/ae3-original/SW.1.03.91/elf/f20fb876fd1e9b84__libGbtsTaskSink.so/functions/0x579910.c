@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrCmnListIterateAllowRemove 的调用。
 // rea decompile_all
 // name: CsrBtGattAttDisconnectIndHandler
 // address: 0x579910

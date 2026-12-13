@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::allocate、ExecutionEngine::throwRangeError 的调用。
 // rea decompile_all
 // name: QV4::ArrayBuffer::detach
 // address: 0x25ca30

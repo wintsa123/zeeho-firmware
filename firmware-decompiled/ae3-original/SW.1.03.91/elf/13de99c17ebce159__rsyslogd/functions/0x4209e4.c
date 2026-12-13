@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0041fc94、FUN_0041fe60。
 // rea decompile_all
 // name: timeConvertToUTC
 // address: 0x4209e4

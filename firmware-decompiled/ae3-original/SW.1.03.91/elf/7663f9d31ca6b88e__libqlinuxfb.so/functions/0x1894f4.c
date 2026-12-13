@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)*(byte *)((long)param_2 + 0x11) 分派处理分支。
 // rea decompile_all
 // name: FUN_001894f4
 // address: 0x1894f4

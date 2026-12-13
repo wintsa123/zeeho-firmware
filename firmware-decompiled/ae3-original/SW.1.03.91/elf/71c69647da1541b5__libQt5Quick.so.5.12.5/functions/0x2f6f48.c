@@ -1,3 +1,4 @@
+// 功能：QQuickText：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickText::mousePressEvent
 // address: 0x2f6f48

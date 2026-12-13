@@ -1,3 +1,4 @@
+// 功能：将调用转交给 warnings。
 // rea decompile_all
 // name: QQmlEngine::warnings
 // address: 0x1b0f20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0020dbf0，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::allWindows
 // address: 0x206e58

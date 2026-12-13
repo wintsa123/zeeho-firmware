@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 == 0。
 // rea decompile_all
 // name: gcry_mpi_div
 // address: 0x10c3f4

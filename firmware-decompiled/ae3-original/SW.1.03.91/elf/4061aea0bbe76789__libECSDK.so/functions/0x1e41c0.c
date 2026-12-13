@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLightningBindApp。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isLightningBindApp
 // address: 0x1e41c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertEngine。
 // rea decompile_all
 // name: QFontCache::insertEngine
 // address: 0x1dfe00

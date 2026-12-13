@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteLinkPolicyErrorInd 消息。
 // rea decompile_all
 // name: CsrBtCmWriteLinkPolicyErrorIndSer
 // address: 0x444a04

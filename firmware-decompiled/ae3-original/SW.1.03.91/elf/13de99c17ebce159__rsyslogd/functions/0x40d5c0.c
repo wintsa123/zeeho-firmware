@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_object_iter_peek_name。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_object_iter_peek_name
 // address: 0x40d5c0

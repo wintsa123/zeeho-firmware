@@ -1,3 +1,4 @@
+// 功能：将调用转交给 platform_driver_unregister。
 // rea decompile_all
 // name: cleanup_module
 // address: 0x10b5a0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 bottomInsetChanged 信号。
 // rea decompile_all
 // name: QQuickControl::bottomInsetChanged
 // address: 0x1dbcb0

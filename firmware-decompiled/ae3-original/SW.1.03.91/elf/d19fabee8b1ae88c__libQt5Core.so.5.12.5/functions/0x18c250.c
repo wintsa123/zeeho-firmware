@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destruct。
 // rea decompile_all
 // name: QMetaType::destruct
 // address: 0x18c250

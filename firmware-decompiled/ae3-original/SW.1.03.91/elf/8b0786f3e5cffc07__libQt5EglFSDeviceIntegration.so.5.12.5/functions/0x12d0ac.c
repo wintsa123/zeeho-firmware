@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::screens、QScreen::handle 的调用。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::screenDestroy
 // address: 0x12d0ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_CreateNode。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_CreateNode
 // address: 0x1e9a80

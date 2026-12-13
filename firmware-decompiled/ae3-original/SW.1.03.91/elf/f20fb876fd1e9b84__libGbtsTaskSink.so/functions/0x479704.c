@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgDeregisterTimeReq 消息。
 // rea decompile_all
 // name: CsrBtHfgDeregisterTimeReqSer
 // address: 0x479704

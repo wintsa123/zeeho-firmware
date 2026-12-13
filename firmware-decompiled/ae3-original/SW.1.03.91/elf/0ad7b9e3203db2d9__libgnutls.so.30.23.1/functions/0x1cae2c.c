@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、gnutls_x509_crt_deinit 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_resp_get_certs
 // address: 0x1cae2c

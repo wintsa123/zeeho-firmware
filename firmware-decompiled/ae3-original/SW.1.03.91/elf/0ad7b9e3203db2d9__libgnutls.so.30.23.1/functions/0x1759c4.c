@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_privkey_deinit、gnutls_pcert_import_rawpk_raw 的调用。
 // rea decompile_all
 // name: gnutls_certificate_set_rawpk_key_mem
 // address: 0x1759c4

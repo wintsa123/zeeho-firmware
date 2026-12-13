@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::clear
 // address: 0x11f7b0

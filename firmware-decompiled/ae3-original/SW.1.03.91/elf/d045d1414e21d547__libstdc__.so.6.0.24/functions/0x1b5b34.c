@@ -1,3 +1,4 @@
+// 功能：析构 facet 对象。
 // rea decompile_all
 // name: std::locale::facet::~facet
 // address: 0x1b5b34

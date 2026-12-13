@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: driver_set_patch_done
 // address: 0x110cb8

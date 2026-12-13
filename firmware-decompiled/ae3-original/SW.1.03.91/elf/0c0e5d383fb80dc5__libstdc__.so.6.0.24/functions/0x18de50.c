@@ -1,3 +1,4 @@
+// 功能：析构 condition_variable_any 对象。
 // rea decompile_all
 // name: std::condition_variable_any::~condition_variable_any
 // address: 0x18de50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cloneBlockContext。
 // rea decompile_all
 // name: QV4::ExecutionContext::cloneBlockContext
 // address: 0x1adaa0

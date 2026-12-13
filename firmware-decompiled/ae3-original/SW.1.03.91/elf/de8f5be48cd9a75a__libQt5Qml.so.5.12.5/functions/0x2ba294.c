@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002bb2f0。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::propertyCreated
 // address: 0x2ba294

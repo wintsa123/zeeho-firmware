@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: mDNSInterface_reset_txt
 // address: 0x27c218

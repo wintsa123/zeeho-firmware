@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：绘制 Engine。
 // rea decompile_all
 // name: QPdfWriter::paintEngine
 // address: 0x358448

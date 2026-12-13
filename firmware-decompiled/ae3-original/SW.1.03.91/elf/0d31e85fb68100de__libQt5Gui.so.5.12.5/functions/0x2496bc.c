@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 ProgressiveScanWrite。
 // rea decompile_all
 // name: QImageWriter::setProgressiveScanWrite
 // address: 0x2496bc

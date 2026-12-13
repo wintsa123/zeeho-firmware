@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: fd_is_bash_input
 // address: 0x44d2ec

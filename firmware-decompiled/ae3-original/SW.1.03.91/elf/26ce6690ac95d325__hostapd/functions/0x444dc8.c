@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_alloc、nla_put_u32 的调用。
 // rea decompile_all
 // name: FUN_00444dc8
 // address: 0x444dc8

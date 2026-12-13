@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextStream::~QTextStream。
 // rea decompile_all
 // name: <EXTERNAL>::QTextStream::~QTextStream
 // address: 0x1e0630

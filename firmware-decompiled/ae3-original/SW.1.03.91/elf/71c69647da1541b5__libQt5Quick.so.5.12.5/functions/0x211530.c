@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alwaysRunToEndChanged。
 // rea decompile_all
 // name: QQuickAbstractAnimation::alwaysRunToEndChanged
 // address: 0x211530

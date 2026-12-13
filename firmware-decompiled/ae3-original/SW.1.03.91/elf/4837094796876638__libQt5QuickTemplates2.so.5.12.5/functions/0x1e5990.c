@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 leftItemChanged 信号。
 // rea decompile_all
 // name: QQuickSwipe::leftItemChanged
 // address: 0x1e5990

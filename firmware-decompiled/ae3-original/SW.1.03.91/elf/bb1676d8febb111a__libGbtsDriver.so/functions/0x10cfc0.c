@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 delete_module。
 // rea decompile_all
 // name: <EXTERNAL>::delete_module
 // address: 0x10cfc0

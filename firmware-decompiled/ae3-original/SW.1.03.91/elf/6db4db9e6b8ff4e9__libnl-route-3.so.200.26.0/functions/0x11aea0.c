@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_pktloc_put，不传入参数。
 // rea decompile_all
 // name: rtnl_pktloc_put
 // address: 0x11aea0

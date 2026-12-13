@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_init、AwMessageQueueCreate__ 的调用。
 // rea decompile_all
 // name: AudioEncodeCompCreate
 // address: 0x102de8

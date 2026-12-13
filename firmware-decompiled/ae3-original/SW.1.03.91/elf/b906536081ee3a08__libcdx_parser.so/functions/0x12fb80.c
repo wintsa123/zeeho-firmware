@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamRead、MoovGetLe32 的调用。
 // rea decompile_all
 // name: _MovParseFtyp
 // address: 0x12fb80

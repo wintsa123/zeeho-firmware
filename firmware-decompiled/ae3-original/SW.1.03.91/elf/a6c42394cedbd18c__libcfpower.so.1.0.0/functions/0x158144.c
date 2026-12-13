@@ -1,3 +1,4 @@
+// 功能：PowerRpcListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::power::PowerRpcListener::onNotify
 // address: 0x158144

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 putchar_unlocked 的调用。
 // rea decompile_all
 // name: FUN_0047e3c0
 // address: 0x47e3c0

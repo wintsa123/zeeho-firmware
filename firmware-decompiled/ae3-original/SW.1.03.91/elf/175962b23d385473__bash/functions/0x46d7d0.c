@@ -1,3 +1,4 @@
+// 功能：设置 shellopts。
 // rea decompile_all
 // name: set_shellopts
 // address: 0x46d7d0

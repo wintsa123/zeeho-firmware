@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::quit。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::quit
 // address: 0x127310

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
 // rea decompile_all
 // name: FUN_0008750c
 // address: 0x8750c

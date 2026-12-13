@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)((double)param_1 * 6144.0 * 0.0009765625 + 0.5) 的值。
 // rea decompile_all
 // name: AudioAACENCMaxBitrate
 // address: 0x111ed8

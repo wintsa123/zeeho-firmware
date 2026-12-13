@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<short,std::allocator<short>>::_Vector_impl::~_Vector_impl
 // address: 0x1e6d10

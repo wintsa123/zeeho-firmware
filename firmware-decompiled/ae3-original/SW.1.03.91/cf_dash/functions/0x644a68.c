@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::sideStandSettingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644a68
 // address: 0x644a68

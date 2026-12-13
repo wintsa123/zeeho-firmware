@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDataBufferEmptyReq 消息。
 // rea decompile_all
 // name: CsrBtCmDataBufferEmptyReqSer
 // address: 0x436910

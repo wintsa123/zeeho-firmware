@@ -1,3 +1,4 @@
+// 功能：QByteArray：判断是否为 Lower。
 // rea decompile_all
 // name: QByteArray::isLower
 // address: 0x1af9b0

@@ -1,3 +1,4 @@
+// 功能：调用 ERR_peek_error 并返回其结果。
 // rea decompile_all
 // name: ERR_peek_error
 // address: 0x195890

@@ -1,3 +1,4 @@
+// 功能：调用 setpgid 并返回其结果。
 // rea decompile_all
 // name: setpgrp
 // address: 0x19e838

@@ -1,3 +1,4 @@
+// 功能：设置 Priority。
 // rea decompile_all
 // name: setPriority
 // address: 0x35d5d4

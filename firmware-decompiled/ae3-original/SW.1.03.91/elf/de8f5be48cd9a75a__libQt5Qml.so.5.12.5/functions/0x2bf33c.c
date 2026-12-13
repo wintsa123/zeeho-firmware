@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xd0) 的值。
 // rea decompile_all
 // name: QQmlEngine::urlInterceptor
 // address: 0x2bf33c

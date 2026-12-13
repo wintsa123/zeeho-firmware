@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportedActions。
 // rea decompile_all
 // name: QDrag::supportedActions
 // address: 0x1e4880

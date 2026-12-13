@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_object_get_id_attrs，不传入参数。
 // rea decompile_all
 // name: nl_object_get_id_attrs
 // address: 0x108010

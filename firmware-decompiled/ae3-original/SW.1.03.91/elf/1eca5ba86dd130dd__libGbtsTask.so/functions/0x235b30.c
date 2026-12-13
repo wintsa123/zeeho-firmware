@@ -1,3 +1,4 @@
+// 功能：处理 GapBondInd。
 // rea decompile_all
 // name: handleGapBondInd
 // address: 0x235b30

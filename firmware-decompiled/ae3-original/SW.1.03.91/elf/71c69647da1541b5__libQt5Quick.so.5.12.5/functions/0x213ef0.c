@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pathItemCount。
 // rea decompile_all
 // name: QQuickPathView::pathItemCount
 // address: 0x213ef0

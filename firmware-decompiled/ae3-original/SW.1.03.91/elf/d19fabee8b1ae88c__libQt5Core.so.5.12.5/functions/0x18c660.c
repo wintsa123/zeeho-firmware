@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exitCode。
 // rea decompile_all
 // name: QProcess::exitCode
 // address: 0x18c660

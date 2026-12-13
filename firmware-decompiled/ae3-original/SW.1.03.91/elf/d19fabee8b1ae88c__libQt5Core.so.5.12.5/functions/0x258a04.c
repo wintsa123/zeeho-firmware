@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFile、link 的调用。
 // rea decompile_all
 // name: QFile::link
 // address: 0x258a04

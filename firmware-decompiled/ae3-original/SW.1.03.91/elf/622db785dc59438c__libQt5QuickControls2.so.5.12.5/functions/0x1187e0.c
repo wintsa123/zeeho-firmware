@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::window。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::window
 // address: 0x1187e0

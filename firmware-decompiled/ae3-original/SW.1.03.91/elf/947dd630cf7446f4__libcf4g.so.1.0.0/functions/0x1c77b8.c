@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::four_g::FourGCPListener,std::allocator<mmi::four_g::FourGCPListener>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc
 // address: 0x1c77b8

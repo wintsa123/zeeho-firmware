@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>>::construct<std::pair<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>,std::piecewise_construct_t_const&,std::tuple<mmi::audio::OperateID_const&>,std::tuple<>>
 // address: 0x1aa110

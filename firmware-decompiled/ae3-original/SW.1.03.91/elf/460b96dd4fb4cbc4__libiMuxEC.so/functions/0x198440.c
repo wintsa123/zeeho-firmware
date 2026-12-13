@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtls1_get_queue_priority，不传入参数。
 // rea decompile_all
 // name: dtls1_get_queue_priority
 // address: 0x198440

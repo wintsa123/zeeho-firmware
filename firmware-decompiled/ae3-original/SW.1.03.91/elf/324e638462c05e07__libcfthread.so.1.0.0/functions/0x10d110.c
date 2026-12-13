@@ -1,3 +1,4 @@
+// 功能：构造 CFThreadPool 对象。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::CFThreadPool
 // address: 0x10d110

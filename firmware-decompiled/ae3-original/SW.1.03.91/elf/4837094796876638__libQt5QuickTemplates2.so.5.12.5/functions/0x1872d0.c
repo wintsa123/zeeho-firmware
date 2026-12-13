@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_onViewContentYChanged。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_onViewContentYChanged
 // address: 0x1872d0

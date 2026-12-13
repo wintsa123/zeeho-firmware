@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 DragonHeadLockState。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendDragonHeadLockState
 // address: 0x1b33e0

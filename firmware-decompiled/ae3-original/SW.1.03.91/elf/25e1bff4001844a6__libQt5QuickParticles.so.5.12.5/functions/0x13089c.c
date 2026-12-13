@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：发出 Particles。
 // rea decompile_all
 // name: QQuickParticleEmitter::emitParticles
 // address: 0x13089c

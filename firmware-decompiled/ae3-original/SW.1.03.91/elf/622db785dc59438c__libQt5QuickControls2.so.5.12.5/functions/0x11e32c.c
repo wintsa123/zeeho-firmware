@@ -1,3 +1,4 @@
+// 功能：QQuickMnemonicLabel：设置 文本。
 // rea decompile_all
 // name: QQuickMnemonicLabel::setText
 // address: 0x11e32c

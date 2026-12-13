@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfAddCfm 消息。
 // rea decompile_all
 // name: CsrIpEtherIfAddCfmSer
 // address: 0x526b04

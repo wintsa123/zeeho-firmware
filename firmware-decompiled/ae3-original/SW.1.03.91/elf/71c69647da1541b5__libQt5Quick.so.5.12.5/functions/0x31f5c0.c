@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 PreventStealing。
 // rea decompile_all
 // name: QQuickMouseArea::setPreventStealing
 // address: 0x31f5c0

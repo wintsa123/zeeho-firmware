@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parent。
 // rea decompile_all
 // name: QWindow::parent
 // address: 0x1ed120

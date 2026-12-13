@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__deque_buf_size 的调用。
 // rea decompile_all
 // name: FUN_0040c0e4
 // address: 0x40c0e4

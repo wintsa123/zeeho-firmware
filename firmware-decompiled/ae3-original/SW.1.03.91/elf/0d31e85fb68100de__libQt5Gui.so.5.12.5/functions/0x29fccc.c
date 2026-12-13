@@ -1,3 +1,4 @@
+// 功能：iterator：执行递减操作。
 // rea decompile_all
 // name: QTextBlock::iterator::operator--
 // address: 0x29fccc

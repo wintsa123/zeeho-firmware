@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnlmsg_exp_parse，不传入参数。
 // rea decompile_all
 // name: nfnlmsg_exp_parse
 // address: 0x108d80

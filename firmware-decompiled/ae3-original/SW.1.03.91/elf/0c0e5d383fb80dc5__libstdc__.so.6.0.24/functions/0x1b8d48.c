@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettext、invalid_argument::invalid_argument 的调用。
 // rea decompile_all
 // name: std::__throw_invalid_argument
 // address: 0x1b8d48

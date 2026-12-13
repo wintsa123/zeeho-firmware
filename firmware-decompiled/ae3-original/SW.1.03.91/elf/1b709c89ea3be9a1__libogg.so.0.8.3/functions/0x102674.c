@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 8) >> 0x1f 的值。
 // rea decompile_all
 // name: ogg_sync_check
 // address: 0x102674

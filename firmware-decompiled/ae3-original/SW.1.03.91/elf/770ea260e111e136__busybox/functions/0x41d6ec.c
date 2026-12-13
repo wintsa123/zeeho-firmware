@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf、strcpy 的调用。
 // rea decompile_all
 // name: FUN_0041d6ec
 // address: 0x41d6ec

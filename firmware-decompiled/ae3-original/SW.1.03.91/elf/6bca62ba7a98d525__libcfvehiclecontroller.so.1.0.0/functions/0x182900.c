@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 ShockAbsorberSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyShockAbsorberSettingChanged
 // address: 0x182900

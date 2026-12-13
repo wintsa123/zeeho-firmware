@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUuidExpand、memcmp 的调用。
 // rea decompile_all
 // name: CsrBtUuidCompare
 // address: 0x502c48

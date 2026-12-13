@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>>::shared_ptr<std::allocator<mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>>>
 // address: 0x1a783c

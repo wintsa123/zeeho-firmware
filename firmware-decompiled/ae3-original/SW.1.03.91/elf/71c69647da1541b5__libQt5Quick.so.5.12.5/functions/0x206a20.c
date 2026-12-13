@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureProviderDestroyed。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::textureProviderDestroyed
 // address: 0x206a20

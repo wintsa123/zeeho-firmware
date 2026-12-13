@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickContainer::addItem。
 // rea decompile_all
 // name: QQuickContainerPrivate::contentChildren_append
 // address: 0x19cae0

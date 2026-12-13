@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickRenderControl::sceneChanged。
 // rea decompile_all
 // name: FUN_00345cf4
 // address: 0x345cf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发出预取提示的操作。
 // rea decompile_all
 // name: FUN_ffffff800817aef0
 // address: 0xffffff800817aef0

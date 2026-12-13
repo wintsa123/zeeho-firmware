@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stpcpy、_dl_signal_error 的调用。
 // rea decompile_all
 // name: _dl_reloc_bad_type
 // address: 0x10a4a8

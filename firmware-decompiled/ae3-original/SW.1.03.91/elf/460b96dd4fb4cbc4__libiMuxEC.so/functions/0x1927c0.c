@@ -1,3 +1,4 @@
+// 功能：调用 asn1_const_Finish 并返回其结果。
 // rea decompile_all
 // name: asn1_const_Finish
 // address: 0x1927c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gmpn_mul_fft。
 // rea decompile_all
 // name: FUN_00123c0c
 // address: 0x123c0c

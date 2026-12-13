@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwMessageQueueCreate__。
 // rea decompile_all
 // name: <EXTERNAL>::AwMessageQueueCreate__
 // address: 0x104cb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtGattAppUuid16ToCharName
 // address: 0x56fb10

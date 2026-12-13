@@ -1,3 +1,4 @@
+// 功能：析构 QEasingCurve 对象。
 // rea decompile_all
 // name: QEasingCurve::~QEasingCurve
 // address: 0x1dac9c

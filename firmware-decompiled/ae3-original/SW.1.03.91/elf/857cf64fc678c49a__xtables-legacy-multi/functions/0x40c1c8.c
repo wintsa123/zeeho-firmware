@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xpg_basename、strcmp 的调用。
 // rea decompile_all
 // name: FUN_0040c1c8
 // address: 0x40c1c8

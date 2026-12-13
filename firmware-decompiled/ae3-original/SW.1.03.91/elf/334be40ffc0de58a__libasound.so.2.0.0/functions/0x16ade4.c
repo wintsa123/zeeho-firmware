@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd1_pcm_plugin_init
 // address: 0x16ade4

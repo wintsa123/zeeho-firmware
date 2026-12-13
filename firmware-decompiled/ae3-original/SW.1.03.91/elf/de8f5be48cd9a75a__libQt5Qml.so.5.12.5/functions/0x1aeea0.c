@@ -1,3 +1,4 @@
+// 功能：Object：设置 InternalClass。
 // rea decompile_all
 // name: QV4::Object::setInternalClass
 // address: 0x1aeea0

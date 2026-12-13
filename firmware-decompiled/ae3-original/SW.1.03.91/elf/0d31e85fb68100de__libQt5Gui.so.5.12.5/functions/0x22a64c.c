@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0022b62c，不传入参数。
 // rea decompile_all
 // name: QFileDialogOptions::sidebarUrls
 // address: 0x22a64c

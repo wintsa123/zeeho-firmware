@@ -1,3 +1,4 @@
+// 功能：解析 PES。
 // rea decompile_all
 // name: parsePES
 // address: 0x10dd90

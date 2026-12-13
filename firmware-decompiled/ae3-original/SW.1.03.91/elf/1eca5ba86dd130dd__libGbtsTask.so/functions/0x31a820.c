@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_get_audio_connection_by_sco_handle、hfp_get_active_call 的调用。
 // rea decompile_all
 // name: inComingBcspSound
 // address: 0x31a820

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strcpy_trim。
 // rea decompile_all
 // name: strcpy_trim
 // address: 0x103580

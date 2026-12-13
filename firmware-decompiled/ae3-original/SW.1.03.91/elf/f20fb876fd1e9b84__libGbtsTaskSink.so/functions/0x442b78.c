@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSniffSubRatingInd 消息。
 // rea decompile_all
 // name: CsrBtCmSniffSubRatingIndDes
 // address: 0x442b78

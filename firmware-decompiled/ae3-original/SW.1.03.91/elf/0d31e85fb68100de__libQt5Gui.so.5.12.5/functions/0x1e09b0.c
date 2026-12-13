@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blackF。
 // rea decompile_all
 // name: QColor::blackF
 // address: 0x1e09b0

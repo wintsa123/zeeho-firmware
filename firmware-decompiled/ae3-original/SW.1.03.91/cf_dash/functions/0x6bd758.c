@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 signalStopDelayTimeOutOff 信号。
 // rea decompile_all
 // name: PowerController::signalStopDelayTimeOutOff
 // address: 0x6bd758

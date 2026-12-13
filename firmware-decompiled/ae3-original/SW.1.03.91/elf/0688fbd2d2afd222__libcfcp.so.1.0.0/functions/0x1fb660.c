@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 load 的调用。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.EmergencyMode
 // address: 0x1fb660

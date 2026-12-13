@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_aki_init、gnutls_strerror 的调用。
 // rea decompile_all
 // name: FUN_00194f7c
 // address: 0x194f7c

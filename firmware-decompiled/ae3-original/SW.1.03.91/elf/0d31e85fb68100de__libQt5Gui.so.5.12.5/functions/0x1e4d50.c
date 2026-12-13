@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginEditBlock。
 // rea decompile_all
 // name: QTextCursor::beginEditBlock
 // address: 0x1e4d50

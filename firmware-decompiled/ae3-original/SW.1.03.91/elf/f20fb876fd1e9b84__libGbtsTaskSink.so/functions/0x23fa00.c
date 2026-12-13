@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_hci_write_enc_mode_complete，不传入参数。
 // rea decompile_all
 // name: dm_sm_hci_write_enc_mode_complete
 // address: 0x23fa00

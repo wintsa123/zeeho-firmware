@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ISSUING_DIST_POINT_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_0026f26c
 // address: 0x26f26c

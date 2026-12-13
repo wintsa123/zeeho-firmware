@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPendingRemoval。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::isPendingRemoval
 // address: 0x20c120

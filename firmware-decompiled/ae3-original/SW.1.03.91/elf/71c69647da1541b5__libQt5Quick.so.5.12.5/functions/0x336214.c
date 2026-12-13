@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 selectableChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::selectableChanged
 // address: 0x336214

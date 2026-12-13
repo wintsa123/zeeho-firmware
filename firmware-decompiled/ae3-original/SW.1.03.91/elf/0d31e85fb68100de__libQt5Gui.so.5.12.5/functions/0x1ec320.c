@@ -1,3 +1,4 @@
+// 功能：QShaderNode：设置 Parameter。
 // rea decompile_all
 // name: QShaderNode::setParameter
 // address: 0x1ec320

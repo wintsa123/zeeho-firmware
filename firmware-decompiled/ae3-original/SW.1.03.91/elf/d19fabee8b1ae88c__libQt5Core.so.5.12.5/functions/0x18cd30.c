@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canceled。
 // rea decompile_all
 // name: QFutureWatcherBase::canceled
 // address: 0x18cd30

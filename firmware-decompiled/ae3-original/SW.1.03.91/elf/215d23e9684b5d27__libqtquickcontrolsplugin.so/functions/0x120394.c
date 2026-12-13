@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 0x18) != 0 的值。
 // rea decompile_all
 // name: FUN_00120394
 // address: 0x120394

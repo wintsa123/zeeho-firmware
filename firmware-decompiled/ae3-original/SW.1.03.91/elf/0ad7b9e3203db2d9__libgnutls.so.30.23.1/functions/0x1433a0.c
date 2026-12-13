@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_dh_params_import_raw2，不传入参数。
 // rea decompile_all
 // name: gnutls_dh_params_import_raw
 // address: 0x1433a0

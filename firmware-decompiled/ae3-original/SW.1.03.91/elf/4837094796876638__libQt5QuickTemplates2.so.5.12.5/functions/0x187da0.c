@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusControlChanged。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::activeFocusControlChanged
 // address: 0x187da0

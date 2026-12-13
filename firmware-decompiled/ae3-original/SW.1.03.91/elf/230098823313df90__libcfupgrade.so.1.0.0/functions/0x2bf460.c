@@ -1,3 +1,4 @@
+// 功能：UDSDevice：读取 NegativeResponseCodeDescription。
 // rea decompile_all
 // name: UDSDevice::getNegativeResponseCodeDescription
 // address: 0x2bf460

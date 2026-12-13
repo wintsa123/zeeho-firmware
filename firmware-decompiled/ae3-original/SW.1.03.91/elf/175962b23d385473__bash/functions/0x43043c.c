@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 legal_number、time 的调用。
 // rea decompile_all
 // name: FUN_0043043c
 // address: 0x43043c

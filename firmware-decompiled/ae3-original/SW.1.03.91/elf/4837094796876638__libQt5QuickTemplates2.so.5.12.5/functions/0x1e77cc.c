@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 fontChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::fontChanged
 // address: 0x1e77cc

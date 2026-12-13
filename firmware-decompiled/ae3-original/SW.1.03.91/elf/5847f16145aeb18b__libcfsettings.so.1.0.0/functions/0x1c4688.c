@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：读取 AmbientLightLuxFromHardware。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getAmbientLightLuxFromHardware
 // address: 0x1c4688

@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelGroup：设置 Groups。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::setGroups
 // address: 0x1af9e0

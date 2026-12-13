@@ -1,3 +1,4 @@
+// 功能：SettingException：读取 Path。
 // rea decompile_all
 // name: libconfig::SettingException::getPath
 // address: 0x10d6d0

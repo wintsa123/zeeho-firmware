@@ -1,3 +1,4 @@
+// 功能：析构 posix_global_impl 对象。
 // rea decompile_all
 // name: asio::detail::posix_global_impl<asio::system_context>::~posix_global_impl
 // address: 0x1f7ed8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: FUN_002610a8
 // address: 0x2610a8

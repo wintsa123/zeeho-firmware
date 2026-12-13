@@ -1,3 +1,4 @@
+// 功能：调用 rcmd_af 并返回其结果。
 // rea decompile_all
 // name: rcmd
 // address: 0x1df7c8

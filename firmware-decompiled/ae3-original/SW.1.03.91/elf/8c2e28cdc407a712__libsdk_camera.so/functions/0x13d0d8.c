@@ -1,3 +1,4 @@
+// 功能：CameraHardware：判断是否为 MsgTypeEnabled。
 // rea decompile_all
 // name: android::CameraHardware::isMsgTypeEnabled
 // address: 0x13d0d8

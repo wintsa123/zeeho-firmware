@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHighlighted。
 // rea decompile_all
 // name: QQuickItemDelegate::isHighlighted
 // address: 0x183560

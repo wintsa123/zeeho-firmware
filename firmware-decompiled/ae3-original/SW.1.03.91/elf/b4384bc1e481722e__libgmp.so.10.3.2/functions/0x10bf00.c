@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpf_div_2exp，不传入参数。
 // rea decompile_all
 // name: __gmpf_div_2exp
 // address: 0x10bf00

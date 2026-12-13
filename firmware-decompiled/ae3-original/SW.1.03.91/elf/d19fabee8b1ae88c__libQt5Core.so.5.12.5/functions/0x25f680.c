@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 Line。
 // rea decompile_all
 // name: QIODevice::readLine
 // address: 0x25f680

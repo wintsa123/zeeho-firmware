@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fnmatch 的调用。
 // rea decompile_all
 // name: FUN_0049adf4
 // address: 0x49adf4

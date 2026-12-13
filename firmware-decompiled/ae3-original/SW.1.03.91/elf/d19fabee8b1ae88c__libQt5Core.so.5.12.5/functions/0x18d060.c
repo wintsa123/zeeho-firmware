@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLetterOrNumber_helper。
 // rea decompile_all
 // name: QChar::isLetterOrNumber_helper
 // address: 0x18d060

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar8 与掩码 3 按位与的结果是否为零。
 // rea decompile_all
 // name: CopyPredInfo
 // address: 0x106bf0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDelegateModel::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::qt_metacall
 // address: 0x189240

@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：判断是否为 InputMethodComposing。
 // rea decompile_all
 // name: QQuickComboBox::isInputMethodComposing
 // address: 0x19810c

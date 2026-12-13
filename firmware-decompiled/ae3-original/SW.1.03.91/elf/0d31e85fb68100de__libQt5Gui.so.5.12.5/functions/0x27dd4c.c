@@ -1,3 +1,4 @@
+// 功能：QFontMetricsF：执行赋值操作。
 // rea decompile_all
 // name: QFontMetricsF::operator=
 // address: 0x27dd4c

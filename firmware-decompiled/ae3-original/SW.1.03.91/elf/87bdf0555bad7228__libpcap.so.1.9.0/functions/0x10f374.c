@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_open_dead_with_tstamp_precision。
 // rea decompile_all
 // name: pcap_open_dead
 // address: 0x10f374

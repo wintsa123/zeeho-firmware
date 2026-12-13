@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0xb0) 的值。
 // rea decompile_all
 // name: QStandardItemModel::invisibleRootItem
 // address: 0x3c15dc

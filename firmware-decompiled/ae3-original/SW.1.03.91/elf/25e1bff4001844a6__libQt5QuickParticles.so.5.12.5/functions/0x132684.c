@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleEmitter::systemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00132684
 // address: 0x132684

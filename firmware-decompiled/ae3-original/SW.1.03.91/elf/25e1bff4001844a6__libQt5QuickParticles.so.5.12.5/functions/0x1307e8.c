@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleAffector::shouldAffect。
 // rea decompile_all
 // name: FUN_001307e8
 // address: 0x1307e8

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 absFaultStatusChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::absFaultStatusChanged
 // address: 0x6c7728

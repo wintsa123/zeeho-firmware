@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_ofb128_encrypt 的调用。
 // rea decompile_all
 // name: FUN_00244200
 // address: 0x244200

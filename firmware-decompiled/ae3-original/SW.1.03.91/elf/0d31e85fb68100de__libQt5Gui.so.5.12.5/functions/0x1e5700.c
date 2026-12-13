@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Flags。
 // rea decompile_all
 // name: QWindow::setFlags
 // address: 0x1e5700

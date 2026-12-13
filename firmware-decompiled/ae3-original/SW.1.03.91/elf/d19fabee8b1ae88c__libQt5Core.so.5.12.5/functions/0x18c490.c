@@ -1,3 +1,4 @@
+// 功能：将调用转交给 chop。
 // rea decompile_all
 // name: QRingBuffer::chop
 // address: 0x18c490

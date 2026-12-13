@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：启用 DownloadSystemAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::enableDownloadSystemAudio
 // address: 0x157fa8

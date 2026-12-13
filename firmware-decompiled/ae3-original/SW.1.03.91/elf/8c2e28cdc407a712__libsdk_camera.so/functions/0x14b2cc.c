@@ -1,3 +1,4 @@
+// 功能：DoSavePictureThread：启动 Thread。
 // rea decompile_all
 // name: android::CallbackNotifier::DoSavePictureThread::startThread
 // address: 0x14b2cc

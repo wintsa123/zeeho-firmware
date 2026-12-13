@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：检查是否具有 AcceptableInput。
 // rea decompile_all
 // name: QQuickTextInput::hasAcceptableInput
 // address: 0x303304

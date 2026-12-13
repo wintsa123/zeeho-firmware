@@ -1,3 +1,4 @@
+// 功能：调用 i2v_GENERAL_NAME 并返回其结果。
 // rea decompile_all
 // name: i2v_GENERAL_NAME
 // address: 0x197830

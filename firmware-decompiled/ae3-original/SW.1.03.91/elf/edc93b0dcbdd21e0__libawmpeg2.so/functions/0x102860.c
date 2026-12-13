@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2RevertSomeData。
 // rea decompile_all
 // name: Mpeg2RevertSomeData
 // address: 0x102860

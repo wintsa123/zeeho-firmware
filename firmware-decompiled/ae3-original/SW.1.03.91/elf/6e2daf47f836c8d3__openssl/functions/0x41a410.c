@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509V3_EXT_add_nconf。
 // rea decompile_all
 // name: <EXTERNAL>::X509V3_EXT_add_nconf
 // address: 0x41a410

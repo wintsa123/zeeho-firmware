@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、add_mem_info 的调用。
 // rea decompile_all
 // name: cdc_calloc
 // address: 0x104230

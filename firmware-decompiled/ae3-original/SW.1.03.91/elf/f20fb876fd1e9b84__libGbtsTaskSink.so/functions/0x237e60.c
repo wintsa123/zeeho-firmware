@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattAddOrRemoveSubscribeElement，不传入参数。
 // rea decompile_all
 // name: CsrBtGattAddOrRemoveSubscribeElement
 // address: 0x237e60

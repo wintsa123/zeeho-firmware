@@ -1,3 +1,4 @@
+// 功能：析构 CallbackNotifier 对象。
 // rea decompile_all
 // name: android::CallbackNotifier::~CallbackNotifier
 // address: 0x11f3c0

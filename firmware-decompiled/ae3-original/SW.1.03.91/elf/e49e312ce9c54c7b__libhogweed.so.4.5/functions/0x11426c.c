@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_mpn_set_base256、__gmpn_rshift 的调用。
 // rea decompile_all
 // name: _nettle_ecc_hash
 // address: 0x11426c

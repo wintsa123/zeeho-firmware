@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topPaddingChanged。
 // rea decompile_all
 // name: QQuickTextInput::topPaddingChanged
 // address: 0x20c720

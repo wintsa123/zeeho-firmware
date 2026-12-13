@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 HwEncoder。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setHwEncoder
 // address: 0x141bf8

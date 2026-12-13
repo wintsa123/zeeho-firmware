@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQmlDelegateModel::~QQmlDelegateModel。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDelegateModel::~QQmlDelegateModel
 // address: 0x186e20

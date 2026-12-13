@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toHash，不传入参数。
 // rea decompile_all
 // name: QVariant::toHash
 // address: 0x1863b0

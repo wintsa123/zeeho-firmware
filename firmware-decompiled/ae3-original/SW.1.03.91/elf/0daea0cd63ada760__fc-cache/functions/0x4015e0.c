@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigGetCurrent。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigGetCurrent
 // address: 0x4015e0

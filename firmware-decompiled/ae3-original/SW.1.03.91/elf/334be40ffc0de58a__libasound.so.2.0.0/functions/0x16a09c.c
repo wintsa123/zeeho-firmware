@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_get_chmap。
 // rea decompile_all
 // name: snd1_pcm_generic_get_chmap
 // address: 0x16a09c

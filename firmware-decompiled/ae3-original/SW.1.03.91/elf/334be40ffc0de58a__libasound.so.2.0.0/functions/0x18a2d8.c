@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、calloc 的调用。
 // rea decompile_all
 // name: snd_pcm_dshare_open
 // address: 0x18a2d8

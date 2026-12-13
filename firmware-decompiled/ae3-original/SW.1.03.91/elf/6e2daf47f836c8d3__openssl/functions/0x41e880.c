@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_SINGLERESP_add1_ext_i2d。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_SINGLERESP_add1_ext_i2d
 // address: 0x41e880

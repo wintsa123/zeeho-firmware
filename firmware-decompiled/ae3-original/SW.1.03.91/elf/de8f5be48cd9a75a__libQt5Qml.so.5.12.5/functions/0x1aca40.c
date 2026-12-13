@@ -1,3 +1,4 @@
+// 功能：QQmlAnimationTimer：注册 RunningAnimation。
 // rea decompile_all
 // name: QQmlAnimationTimer::registerRunningAnimation
 // address: 0x1aca40

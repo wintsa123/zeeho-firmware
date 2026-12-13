@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rc_init_frame 的调用。
 // rea decompile_all
 // name: _RCInitPic
 // address: 0x13c7ac

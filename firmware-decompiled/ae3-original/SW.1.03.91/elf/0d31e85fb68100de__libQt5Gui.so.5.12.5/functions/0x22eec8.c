@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::isExposed、QDeadlineTimer::QDeadlineTimer 的调用。
 // rea decompile_all
 // name: QTest::qWaitForWindowExposed
 // address: 0x22eec8

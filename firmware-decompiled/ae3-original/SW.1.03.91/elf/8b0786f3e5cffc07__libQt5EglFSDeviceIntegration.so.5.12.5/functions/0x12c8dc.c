@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegration：创建 NativeWindow。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::createNativeWindow
 // address: 0x12c8dc

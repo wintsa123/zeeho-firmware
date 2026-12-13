@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xdc 处的字段。
 // rea decompile_all
 // name: nl_cb_active_type
 // address: 0x10f690

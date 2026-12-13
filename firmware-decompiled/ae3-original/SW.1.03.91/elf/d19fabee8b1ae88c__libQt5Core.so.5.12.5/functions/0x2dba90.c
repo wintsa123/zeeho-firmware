@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 Constructor。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeConstructor
 // address: 0x2dba90

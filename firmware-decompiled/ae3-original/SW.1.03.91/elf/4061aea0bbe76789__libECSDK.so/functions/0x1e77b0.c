@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 QueryWeather。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendQueryWeather
 // address: 0x1e77b0

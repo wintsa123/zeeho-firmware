@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*param_1 >> 2 & 1) + 1 的值。
 // rea decompile_all
 // name: opus_packet_get_nb_channels
 // address: 0x116718

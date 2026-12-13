@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::connectImpl、Connection 的调用。
 // rea decompile_all
 // name: QQuickDialogButtonBox::itemAdded
 // address: 0x1a6244

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_sqr_recursive，不传入参数。
 // rea decompile_all
 // name: bn_sqr_recursive
 // address: 0x190f60

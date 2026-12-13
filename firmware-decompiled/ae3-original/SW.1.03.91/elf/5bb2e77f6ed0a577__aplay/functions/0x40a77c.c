@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、_IO_putc 的调用。
 // rea decompile_all
 // name: FUN_0040a77c
 // address: 0x40a77c

@@ -1,3 +1,4 @@
+// 功能：构造 IClassicBtMusicManager 对象。
 // rea decompile_all
 // name: mmi::bt::IClassicBtMusicManager::IClassicBtMusicManager
 // address: 0x23c668

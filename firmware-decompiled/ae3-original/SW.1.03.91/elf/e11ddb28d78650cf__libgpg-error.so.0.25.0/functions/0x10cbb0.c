@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00126400 是否为空。
 // rea decompile_all
 // name: gpgrt_realloc
 // address: 0x10cbb0

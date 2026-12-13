@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsCheckErrorCase，不传入参数。
 // rea decompile_all
 // name: AvsCheckErrorCase
 // address: 0x102360

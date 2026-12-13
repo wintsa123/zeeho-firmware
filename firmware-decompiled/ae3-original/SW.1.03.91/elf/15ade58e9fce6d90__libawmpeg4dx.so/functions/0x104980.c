@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4Divx311SetIvopMbinfo。
 // rea decompile_all
 // name: mp4Divx311SetIvopMbinfo
 // address: 0x104980

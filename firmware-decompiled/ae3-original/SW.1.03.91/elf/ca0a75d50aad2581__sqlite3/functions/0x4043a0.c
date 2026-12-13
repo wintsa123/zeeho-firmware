@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_vtab_nochange。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_vtab_nochange
 // address: 0x4043a0

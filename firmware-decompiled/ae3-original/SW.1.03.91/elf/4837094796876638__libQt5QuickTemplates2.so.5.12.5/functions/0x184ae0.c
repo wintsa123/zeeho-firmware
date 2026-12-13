@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionChanged。
 // rea decompile_all
 // name: QQuickToolBar::positionChanged
 // address: 0x184ae0

@@ -1,3 +1,4 @@
+// 功能：标记局部静态对象初始化完成。
 // rea decompile_all
 // name: __cxa_guard_release
 // address: 0x190178

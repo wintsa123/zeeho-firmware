@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、nlmsg_datalen 的调用。
 // rea decompile_all
 // name: nla_put_nested
 // address: 0x10a5d8

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 TesterPresentManual。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendTesterPresentManual
 // address: 0x222100

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_read_buf、fuse_buf_copy 的调用。
 // rea decompile_all
 // name: fuse_fs_read
 // address: 0x10ca38

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDoubleValidator::setTop。
 // rea decompile_all
 // name: <EXTERNAL>::QDoubleValidator::setTop
 // address: 0x115a20

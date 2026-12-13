@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strInit，不传入参数。
 // rea decompile_all
 // name: strInit
 // address: 0x1162a0

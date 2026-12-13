@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)param_1 - *(long *)this 的值。
 // rea decompile_all
 // name: QElapsedTimer::secsTo
 // address: 0x2feff0

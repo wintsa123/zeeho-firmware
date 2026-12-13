@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIXPrivate：设置 SocketNotifierPending。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::setSocketNotifierPending
 // address: 0x2fca00

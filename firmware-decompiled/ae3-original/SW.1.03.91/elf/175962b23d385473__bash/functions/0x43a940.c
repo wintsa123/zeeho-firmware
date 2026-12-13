@@ -1,3 +1,4 @@
+// 功能：设置 tty_state。
 // rea decompile_all
 // name: set_tty_state
 // address: 0x43a940

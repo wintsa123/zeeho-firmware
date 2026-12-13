@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activatePreviousItem。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::activatePreviousItem
 // address: 0x1827b0

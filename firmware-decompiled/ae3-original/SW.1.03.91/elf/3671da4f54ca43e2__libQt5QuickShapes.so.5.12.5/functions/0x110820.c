@@ -1,3 +1,4 @@
+// 功能：QQuickShapeLinearGradient：设置 Y2。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::setY2
 // address: 0x110820

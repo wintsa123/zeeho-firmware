@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CIDME_GetCidcb、tbdaddr_copy 的调用。
 // rea decompile_all
 // name: L2CA_GetTpBdAddrFromCid
 // address: 0x4fa1ec

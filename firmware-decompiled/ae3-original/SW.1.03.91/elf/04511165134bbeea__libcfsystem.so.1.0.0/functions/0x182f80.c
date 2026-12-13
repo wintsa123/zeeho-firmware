@@ -1,3 +1,4 @@
+// 功能：将调用转交给 judgeUsbMode，不传入参数。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::judgeUsbMode
 // address: 0x182f80

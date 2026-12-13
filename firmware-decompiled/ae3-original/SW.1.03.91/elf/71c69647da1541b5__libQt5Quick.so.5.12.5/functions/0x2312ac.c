@@ -1,3 +1,4 @@
+// 功能：QQuickState：添加 EntriesToRevertList。
 // rea decompile_all
 // name: QQuickState::addEntriesToRevertList
 // address: 0x2312ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetThumbNailSize，不传入参数。
 // rea decompile_all
 // name: SetThumbNailSize
 // address: 0x1059c0

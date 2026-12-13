@@ -1,3 +1,4 @@
+// 功能：QQuickPointerScrollEvent：判断是否为 UpdateEvent。
 // rea decompile_all
 // name: QQuickPointerScrollEvent::isUpdateEvent
 // address: 0x2a6354

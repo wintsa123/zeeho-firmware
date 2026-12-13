@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::midRef、QStringRef::toUShort 的调用。
 // rea decompile_all
 // name: QCss::Scanner::preprocess
 // address: 0x2d7dac

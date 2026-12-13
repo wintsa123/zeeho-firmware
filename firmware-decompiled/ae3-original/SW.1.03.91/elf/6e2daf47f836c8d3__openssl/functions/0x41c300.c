@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_RSA_PUBKEY_bio。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_RSA_PUBKEY_bio
 // address: 0x41c300

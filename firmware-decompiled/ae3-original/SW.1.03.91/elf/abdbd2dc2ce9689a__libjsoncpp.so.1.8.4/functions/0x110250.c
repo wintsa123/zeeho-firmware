@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asBool。
 // rea decompile_all
 // name: Json::Value::asBool
 // address: 0x110250

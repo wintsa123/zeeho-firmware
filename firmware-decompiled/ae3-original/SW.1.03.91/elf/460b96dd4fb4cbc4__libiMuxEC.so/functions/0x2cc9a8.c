@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: UI_get0_result_string
 // address: 0x2cc9a8

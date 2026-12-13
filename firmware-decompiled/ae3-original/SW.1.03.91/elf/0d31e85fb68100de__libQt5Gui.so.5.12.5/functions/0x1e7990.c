@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stroke。
 // rea decompile_all
 // name: QPaintEngineEx::stroke
 // address: 0x1e7990

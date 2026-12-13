@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pipe、move_to_high_fd 的调用。
 // rea decompile_all
 // name: sh_openpipe
 // address: 0x4271f0

@@ -1,3 +1,4 @@
+// 功能：调用 UI_set_result 并返回其结果。
 // rea decompile_all
 // name: UI_set_result
 // address: 0x199ad0

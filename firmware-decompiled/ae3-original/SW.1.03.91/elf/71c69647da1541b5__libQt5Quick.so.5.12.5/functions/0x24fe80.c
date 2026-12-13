@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEasingCurve::QEasingCurve 的调用。
 // rea decompile_all
 // name: QQuickAnimator::easing
 // address: 0x24fe80

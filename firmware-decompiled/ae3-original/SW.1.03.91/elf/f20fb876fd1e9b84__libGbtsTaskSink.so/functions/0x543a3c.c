@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateNumber 的调用。
 // rea decompile_all
 // name: cJSON_CreateIntArray
 // address: 0x543a3c

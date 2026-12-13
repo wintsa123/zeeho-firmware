@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00241dbc 并返回其结果。
 // rea decompile_all
 // name: PKCS12_gen_mac
 // address: 0x2420cc

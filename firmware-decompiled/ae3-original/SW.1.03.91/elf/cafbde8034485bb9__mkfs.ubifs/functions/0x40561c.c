@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 uuid_generate_random、uuid_unparse_upper 的调用。
 // rea decompile_all
 // name: FUN_0040561c
 // address: 0x40561c

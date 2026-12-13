@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_CMS_ReceiptRequest、CMS_signed_add1_attr_by_NID 的调用。
 // rea decompile_all
 // name: CMS_add1_ReceiptRequest
 // address: 0x1b3808

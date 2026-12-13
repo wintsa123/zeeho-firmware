@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、glob64 的调用。
 // rea decompile_all
 // name: cnfDoInclude
 // address: 0x455790

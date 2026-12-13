@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 new_fd_bitmap、begin_unwind_frame 的调用。
 // rea decompile_all
 // name: execute_shell_function
 // address: 0x42f4c8

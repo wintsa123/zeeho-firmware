@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::AsioClientHandler>::construct<mmi::utils::AsioClientHandler,std::shared_ptr<mmi::utils::AsioRpcClient>>
 // address: 0x1ed740

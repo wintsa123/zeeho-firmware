@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BaseCompReset 的调用。
 // rea decompile_all
 // name: VideoRenderCompReset
 // address: 0x12215c

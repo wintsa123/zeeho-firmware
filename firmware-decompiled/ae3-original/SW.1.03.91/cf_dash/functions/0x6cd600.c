@@ -1,3 +1,4 @@
+// 功能：发出 CallRecordPage 的 indexChanged 信号。
 // rea decompile_all
 // name: CallRecordPage::indexChanged
 // address: 0x6cd600

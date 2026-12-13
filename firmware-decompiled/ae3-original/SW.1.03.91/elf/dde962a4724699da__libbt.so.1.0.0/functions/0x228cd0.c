@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<mmi::bt::Contact_const*,std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>,mmi::bt::Contact*>
 // address: 0x228cd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<std::move_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>,std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*,std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>
 // address: 0x17b660

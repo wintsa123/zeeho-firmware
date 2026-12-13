@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_get_max_phonebook，不传入参数。
 // rea decompile_all
 // name: ap_get_max_phonebook
 // address: 0x245860

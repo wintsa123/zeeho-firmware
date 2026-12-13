@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThreadPool::tryTake 的调用。
 // rea decompile_all
 // name: QThreadPoolPrivate::stealAndRunRunnable
 // address: 0x1a7cfc

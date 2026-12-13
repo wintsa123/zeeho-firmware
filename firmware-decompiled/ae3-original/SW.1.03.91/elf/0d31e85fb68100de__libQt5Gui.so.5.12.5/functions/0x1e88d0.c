@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shadersForContext。
 // rea decompile_all
 // name: QOpenGLEngineSharedShaders::shadersForContext
 // address: 0x1e88d0

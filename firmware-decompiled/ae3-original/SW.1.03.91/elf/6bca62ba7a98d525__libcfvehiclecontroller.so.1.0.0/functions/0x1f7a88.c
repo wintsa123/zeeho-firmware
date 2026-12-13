@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetDrivingRecordResetOperation。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetDrivingRecordResetOperation
 // address: 0x1f7a88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapNodeBase::nextNode、QObject::QObject 的调用。
 // rea decompile_all
 // name: FUN_0033e658
 // address: 0x33e658

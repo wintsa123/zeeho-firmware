@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_backward_a2<false,std::function<void()>**,std::function<void()>**>
 // address: 0x10d0a0

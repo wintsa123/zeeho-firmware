@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsSessionCreateReq 消息。
 // rea decompile_all
 // name: CsrTlsSessionCreateReqSer
 // address: 0x52c374

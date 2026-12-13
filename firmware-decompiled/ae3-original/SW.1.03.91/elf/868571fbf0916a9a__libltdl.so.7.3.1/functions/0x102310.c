@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dlopen，不传入参数。
 // rea decompile_all
 // name: lt_dlopen
 // address: 0x102310

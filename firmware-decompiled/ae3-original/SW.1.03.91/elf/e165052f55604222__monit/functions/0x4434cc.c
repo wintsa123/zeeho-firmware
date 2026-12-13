@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vfprintf、abort 的调用。
 // rea decompile_all
 // name: System_abort
 // address: 0x4434cc

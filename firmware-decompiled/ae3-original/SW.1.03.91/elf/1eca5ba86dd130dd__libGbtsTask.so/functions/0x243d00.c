@@ -1,3 +1,4 @@
+// 功能：将调用转交给 limit_files_by_size，不传入参数。
 // rea decompile_all
 // name: limit_files_by_size
 // address: 0x243d00

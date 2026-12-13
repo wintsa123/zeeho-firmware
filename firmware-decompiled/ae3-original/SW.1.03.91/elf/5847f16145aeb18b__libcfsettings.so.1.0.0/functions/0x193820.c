@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：检查 AndNotifyChanges。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::checkAndNotifyChanges
 // address: 0x193820

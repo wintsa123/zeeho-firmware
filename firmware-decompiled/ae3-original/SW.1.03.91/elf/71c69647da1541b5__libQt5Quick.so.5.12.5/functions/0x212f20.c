@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::Heap::QObjectWrapper::markObjects。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::Heap::QObjectWrapper::markObjects
 // address: 0x212f20

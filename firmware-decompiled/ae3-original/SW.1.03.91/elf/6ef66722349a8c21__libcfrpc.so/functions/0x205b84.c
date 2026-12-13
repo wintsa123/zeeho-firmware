@@ -1,3 +1,4 @@
+// 功能：构造 relationship_t 对象。
 // rea decompile_all
 // name: asio::execution::detail::relationship_t<0>::relationship_t
 // address: 0x205b84

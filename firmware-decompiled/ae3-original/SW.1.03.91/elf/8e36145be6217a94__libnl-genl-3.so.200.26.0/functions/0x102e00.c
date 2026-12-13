@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、genl_family_put 的调用。
 // rea decompile_all
 // name: genl_ctrl_resolve_grp
 // address: 0x102e00

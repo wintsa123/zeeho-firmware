@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x34。
 // rea decompile_all
 // name: QQuickSpinBox::accessibleRole
 // address: 0x1c5d48

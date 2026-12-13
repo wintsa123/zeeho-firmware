@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now、getrusage 的调用。
 // rea decompile_all
 // name: FUN_00ff8b10
 // address: 0xff8b10

@@ -1,3 +1,4 @@
+// 功能：调用 sprintf 并返回其结果。
 // rea decompile_all
 // name: FUN_0042b5f4
 // address: 0x42b5f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、devm_gpiod_get_index 的调用。
 // rea decompile_all
 // name: mmc_gpiod_request_cd
 // address: 0x1120e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerSet、CsrBtHfLpTimeoutHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfLpStart
 // address: 0x3b5e78

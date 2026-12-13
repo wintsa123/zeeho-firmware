@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_pkey_ctx 的调用。
 // rea decompile_all
 // name: FUN_0020e348
 // address: 0x20e348

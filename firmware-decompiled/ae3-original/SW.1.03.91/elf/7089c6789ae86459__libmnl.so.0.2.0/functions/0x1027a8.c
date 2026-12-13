@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnl_attr_get_type、__errno_location 的调用。
 // rea decompile_all
 // name: mnl_attr_type_valid
 // address: 0x1027a8

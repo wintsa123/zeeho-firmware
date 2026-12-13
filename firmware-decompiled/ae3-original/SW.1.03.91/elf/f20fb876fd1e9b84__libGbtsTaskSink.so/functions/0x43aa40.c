@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmScoCancelAcceptConnectReq 消息。
 // rea decompile_all
 // name: CsrBtCmScoCancelAcceptConnectReqSer
 // address: 0x43aa40

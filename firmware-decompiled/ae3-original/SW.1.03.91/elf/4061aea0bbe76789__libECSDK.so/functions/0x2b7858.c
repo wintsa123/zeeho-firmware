@@ -1,3 +1,4 @@
+// 功能：处理 Disconnect 事件。
 // rea decompile_all
 // name: onDisconnect
 // address: 0x2b7858

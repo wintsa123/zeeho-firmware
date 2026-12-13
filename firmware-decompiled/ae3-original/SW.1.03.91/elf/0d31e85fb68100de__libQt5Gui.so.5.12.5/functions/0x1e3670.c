@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 Ellipse。
 // rea decompile_all
 // name: QPainterPath::addEllipse
 // address: 0x1e3670

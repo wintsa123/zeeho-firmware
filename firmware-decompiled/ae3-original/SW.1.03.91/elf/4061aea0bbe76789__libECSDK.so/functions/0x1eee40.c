@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_ParseDoc。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_ParseDoc
 // address: 0x1eee40

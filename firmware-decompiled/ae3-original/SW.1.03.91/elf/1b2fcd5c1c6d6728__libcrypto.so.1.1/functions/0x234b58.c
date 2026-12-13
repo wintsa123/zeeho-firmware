@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: OPENSSL_buf2hexstr
 // address: 0x234b58

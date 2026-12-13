@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeLinearGradient 的 x2Changed 信号。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::x2Changed
 // address: 0x112638

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOHandler::nextImageDelay。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOHandler::nextImageDelay
 // address: 0x102b30

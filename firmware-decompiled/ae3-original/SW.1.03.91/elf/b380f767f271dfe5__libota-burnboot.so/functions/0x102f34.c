@@ -1,3 +1,4 @@
+// 功能：检查 is_ubi。
 // rea decompile_all
 // name: check_is_ubi
 // address: 0x102f34

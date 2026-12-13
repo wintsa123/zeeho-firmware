@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activating。
 // rea decompile_all
 // name: QQuickStackViewAttached::activating
 // address: 0x1866a0

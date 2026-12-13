@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpg_err_code_from_syserror 的调用。
 // rea decompile_all
 // name: FUN_001693e0
 // address: 0x1693e0

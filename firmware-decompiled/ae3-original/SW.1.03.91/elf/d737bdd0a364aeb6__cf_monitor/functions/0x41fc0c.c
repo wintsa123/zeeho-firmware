@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_2 + 0x20) < *(long *)(param_3 + 0x20) 的值。
 // rea decompile_all
 // name: FUN_0041fc0c
 // address: 0x41fc0c

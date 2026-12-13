@@ -1,3 +1,4 @@
+// 功能：调用 uevent_kernel_multicast_uid_recv 并返回其结果。
 // rea decompile_all
 // name: uevent_kernel_multicast_uid_recv
 // address: 0x104b30

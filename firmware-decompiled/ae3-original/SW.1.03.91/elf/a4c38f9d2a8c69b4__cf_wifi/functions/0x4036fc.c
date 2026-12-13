@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_base：释放一次共享引用。
 // rea decompile_all
 // name: std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
 // address: 0x4036fc

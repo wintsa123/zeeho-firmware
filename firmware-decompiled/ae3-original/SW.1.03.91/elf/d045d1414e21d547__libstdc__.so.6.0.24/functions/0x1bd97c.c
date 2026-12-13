@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::strstreambuf::strstreambuf。
 // rea decompile_all
 // name: FUN_001bd97c
 // address: 0x1bd97c

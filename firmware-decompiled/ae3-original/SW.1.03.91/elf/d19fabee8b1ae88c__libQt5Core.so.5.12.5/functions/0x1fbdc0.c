@@ -1,3 +1,4 @@
+// 功能：QStringMatcher：执行赋值操作。
 // rea decompile_all
 // name: QStringMatcher::operator=
 // address: 0x1fbdc0

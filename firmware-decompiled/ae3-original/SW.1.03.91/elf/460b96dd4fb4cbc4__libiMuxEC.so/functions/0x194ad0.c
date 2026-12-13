@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_get_device_record。
 // rea decompile_all
 // name: sysconf_get_device_record
 // address: 0x194ad0

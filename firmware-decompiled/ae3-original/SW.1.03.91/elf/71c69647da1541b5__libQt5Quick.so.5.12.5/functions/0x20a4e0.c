@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markGlyphsToRender。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::markGlyphsToRender
 // address: 0x20a4e0

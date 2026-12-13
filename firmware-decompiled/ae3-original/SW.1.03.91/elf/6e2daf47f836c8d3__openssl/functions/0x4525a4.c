@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、BN_is_zero 的调用。
 // rea decompile_all
 // name: FUN_004525a4
 // address: 0x4525a4

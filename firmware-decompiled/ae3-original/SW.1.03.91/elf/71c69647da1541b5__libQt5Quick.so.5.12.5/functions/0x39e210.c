@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::elementCount 的调用。
 // rea decompile_all
 // name: FUN_0039e210
 // address: 0x39e210

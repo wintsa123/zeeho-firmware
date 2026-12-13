@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 CachedGlyphs。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawCachedGlyphs
 // address: 0x328720

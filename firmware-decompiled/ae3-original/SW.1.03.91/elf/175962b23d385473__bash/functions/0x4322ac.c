@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 delete_all_variables、hash_dispose 的调用。
 // rea decompile_all
 // name: kill_all_local_variables
 // address: 0x4322ac

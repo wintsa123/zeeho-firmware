@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Outline_New_Internal，不传入参数。
 // rea decompile_all
 // name: FT_Outline_New_Internal
 // address: 0x10c590

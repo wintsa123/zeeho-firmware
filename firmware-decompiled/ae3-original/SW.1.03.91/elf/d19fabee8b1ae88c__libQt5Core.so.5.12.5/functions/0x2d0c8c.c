@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 User。
 // rea decompile_all
 // name: QMetaProperty::isUser
 // address: 0x2d0c8c

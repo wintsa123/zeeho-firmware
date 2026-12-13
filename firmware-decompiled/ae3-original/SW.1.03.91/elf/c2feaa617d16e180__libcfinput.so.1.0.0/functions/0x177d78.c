@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::construct<std::pair<mmi::input::KeyCode_const,unsigned_int>,std::piecewise_construct_t_const&,std::tuple<mmi::input::KeyCode_const&>,std::tuple<>>
 // address: 0x177d78

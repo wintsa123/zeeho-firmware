@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x1c20。
 // rea decompile_all
 // name: ssl3_default_timeout
 // address: 0x20d298

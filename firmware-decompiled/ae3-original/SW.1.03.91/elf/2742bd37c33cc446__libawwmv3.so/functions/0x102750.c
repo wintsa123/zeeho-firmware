@@ -1,3 +1,4 @@
+// 功能：调用 vc1DEC_DecodeSequence 并返回其结果。
 // rea decompile_all
 // name: vc1DEC_DecodeSequence
 // address: 0x102750

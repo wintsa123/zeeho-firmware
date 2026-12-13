@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_sess_cert_free，不传入参数。
 // rea decompile_all
 // name: ssl_sess_cert_free
 // address: 0x196980

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、asn1_get_length_der 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_resp_get_responder_raw_id
 // address: 0x1c9b00

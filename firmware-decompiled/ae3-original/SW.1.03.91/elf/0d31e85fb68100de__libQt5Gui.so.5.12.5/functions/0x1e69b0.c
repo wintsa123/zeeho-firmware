@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glBlendEquation。
 // rea decompile_all
 // name: QOpenGLFunctions::glBlendEquation
 // address: 0x1e69b0

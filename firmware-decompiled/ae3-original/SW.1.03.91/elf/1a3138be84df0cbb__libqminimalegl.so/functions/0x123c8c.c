@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00121c54，不传入参数。
 // rea decompile_all
 // name: FT_Property_Set
 // address: 0x123c8c

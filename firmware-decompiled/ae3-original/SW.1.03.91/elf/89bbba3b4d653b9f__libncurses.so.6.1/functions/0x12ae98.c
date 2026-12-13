@@ -1,3 +1,4 @@
+// 功能：重置 prog_mode。
 // rea decompile_all
 // name: reset_prog_mode
 // address: 0x12ae98

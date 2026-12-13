@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：判断是否为 Hovered。
 // rea decompile_all
 // name: QQuickRangeSliderNode::isHovered
 // address: 0x1bdd9c

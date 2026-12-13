@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9BufferQueueResetReferences。
 // rea decompile_all
 // name: Vp9BufferQueueResetReferences
 // address: 0x104190

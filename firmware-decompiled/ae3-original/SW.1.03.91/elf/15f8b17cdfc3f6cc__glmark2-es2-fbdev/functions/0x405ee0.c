@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_get_color_type。
 // rea decompile_all
 // name: <EXTERNAL>::png_get_color_type
 // address: 0x405ee0

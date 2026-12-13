@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 ABuffer。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::findABuffer
 // address: 0x30ac50

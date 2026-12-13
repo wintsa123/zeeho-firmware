@@ -1,3 +1,4 @@
+// 功能：将调用转交给 emptyChanged。
 // rea decompile_all
 // name: QQuickParticleSystem::emptyChanged
 // address: 0x11d8c0

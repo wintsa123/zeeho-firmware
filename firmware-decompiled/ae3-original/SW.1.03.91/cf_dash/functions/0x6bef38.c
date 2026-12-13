@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalNavigationRequested 信号。
 // rea decompile_all
 // name: StackController::signalNavigationRequested
 // address: 0x6bef38

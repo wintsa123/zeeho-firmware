@@ -1,3 +1,4 @@
+// 功能：处理 A2dpReconfigureInd。
 // rea decompile_all
 // name: handleA2dpReconfigureInd
 // address: 0x235400

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __res_hostalias。
 // rea decompile_all
 // name: <EXTERNAL>::__res_hostalias
 // address: 0x100df0

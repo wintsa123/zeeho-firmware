@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDate::fromString。
 // rea decompile_all
 // name: FUN_001d9994
 // address: 0x1d9994

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_add_input_string。
 // rea decompile_all
 // name: <EXTERNAL>::UI_add_input_string
 // address: 0x41e560

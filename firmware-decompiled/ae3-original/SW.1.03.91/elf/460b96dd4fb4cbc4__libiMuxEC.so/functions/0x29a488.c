@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_free、CRYPTO_free 的调用。
 // rea decompile_all
 // name: BN_BLINDING_free
 // address: 0x29a488

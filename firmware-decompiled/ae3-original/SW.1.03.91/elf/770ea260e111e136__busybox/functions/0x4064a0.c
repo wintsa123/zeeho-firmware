@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcgetsid。
 // rea decompile_all
 // name: <EXTERNAL>::tcgetsid
 // address: 0x4064a0

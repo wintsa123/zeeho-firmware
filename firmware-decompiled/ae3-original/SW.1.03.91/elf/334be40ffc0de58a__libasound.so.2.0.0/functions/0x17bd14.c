@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_pcm_hw_params_internal、snd_pcm_frames_to_bytes 的调用。
 // rea decompile_all
 // name: FUN_0017bd14
 // address: 0x17bd14

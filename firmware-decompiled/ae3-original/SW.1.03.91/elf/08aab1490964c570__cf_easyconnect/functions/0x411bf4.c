@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::IRpcListenHandler::IRpcListenHandler 的调用。
 // rea decompile_all
 // name: FUN_00411bf4
 // address: 0x411bf4

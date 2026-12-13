@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x28] 的值。
 // rea decompile_all
 // name: std::_Optional_base<mmi::utils::HttpResponseBinary>::_M_is_engaged
 // address: 0x131ebc

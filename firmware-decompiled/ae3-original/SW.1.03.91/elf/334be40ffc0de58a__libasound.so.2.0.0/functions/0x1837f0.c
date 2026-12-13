@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_lfloat_get_s32_index，不传入参数。
 // rea decompile_all
 // name: snd_pcm_lfloat_put_s32_index
 // address: 0x1837f0

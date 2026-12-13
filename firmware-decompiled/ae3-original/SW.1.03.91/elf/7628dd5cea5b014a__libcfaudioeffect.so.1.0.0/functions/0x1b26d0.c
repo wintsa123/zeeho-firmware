@@ -1,3 +1,4 @@
+// 功能：_Map_base：按下标访问元素。
 // rea decompile_all
 // name: std::__detail::_Map_base<mmi::audio::OperateID,std::pair<mmi::audio::OperateID_const,std::function<std::shared_ptr<mmi::audio::EffectStrategy>()>>,std::allocator<std::pair<mmi::audio::OperateID_const,std::function<std::shared_ptr<mmi::audio::EffectStrategy>()>>>,std::__detail::_Select1st,std::equal_to<mmi::audio::OperateID>,std::hash<mmi::audio::OperateID>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>,true>::operator[]
 // address: 0x1b26d0

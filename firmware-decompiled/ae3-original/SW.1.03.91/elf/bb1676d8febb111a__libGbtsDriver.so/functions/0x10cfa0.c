@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prepare_patch，不传入参数。
 // rea decompile_all
 // name: prepare_patch
 // address: 0x10cfa0

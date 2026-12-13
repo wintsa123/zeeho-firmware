@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>::_M_valptr
 // address: 0x1359e0

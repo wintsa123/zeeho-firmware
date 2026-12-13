@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScrollIndicator 对象。
 // rea decompile_all
 // name: QQuickScrollIndicator::QQuickScrollIndicator
 // address: 0x1c20b8

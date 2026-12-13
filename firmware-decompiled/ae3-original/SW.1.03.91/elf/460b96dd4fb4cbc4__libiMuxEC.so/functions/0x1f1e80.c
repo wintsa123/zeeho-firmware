@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cipher_get_evp、ERR_put_error 的调用。
 // rea decompile_all
 // name: tls1_setup_key_block
 // address: 0x1f1e80

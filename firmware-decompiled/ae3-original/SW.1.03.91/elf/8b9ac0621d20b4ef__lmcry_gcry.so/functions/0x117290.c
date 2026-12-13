@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gcry_cipher_open、gcry_cipher_setkey 的调用。
 // rea decompile_all
 // name: FUN_00117290
 // address: 0x117290

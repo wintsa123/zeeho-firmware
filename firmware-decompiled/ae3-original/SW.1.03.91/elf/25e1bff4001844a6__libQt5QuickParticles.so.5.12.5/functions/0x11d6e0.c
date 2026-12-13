@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertTimed。
 // rea decompile_all
 // name: QQuickParticleDataHeap::insertTimed
 // address: 0x11d6e0

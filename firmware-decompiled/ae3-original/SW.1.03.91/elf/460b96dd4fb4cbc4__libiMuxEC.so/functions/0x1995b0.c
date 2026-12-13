@@ -1,3 +1,4 @@
+// 功能：调用 sk_push 并返回其结果。
 // rea decompile_all
 // name: sk_push
 // address: 0x1995b0

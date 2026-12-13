@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_modelUpdated。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::_q_modelUpdated
 // address: 0x1ada40

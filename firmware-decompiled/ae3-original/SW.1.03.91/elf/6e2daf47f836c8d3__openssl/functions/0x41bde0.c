@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_request_onereq_get0。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_request_onereq_get0
 // address: 0x41bde0

@@ -1,3 +1,4 @@
+// 功能：QJSValue：执行赋值操作。
 // rea decompile_all
 // name: QJSValue::operator=
 // address: 0x1ad6a0

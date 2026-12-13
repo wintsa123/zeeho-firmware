@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformOffscreenSurface::QPlatformOffscreenSurface。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformOffscreenSurface::QPlatformOffscreenSurface
 // address: 0x1281d0

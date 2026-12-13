@@ -1,3 +1,4 @@
+// 功能：android：创建 ThreadEtc。
 // rea decompile_all
 // name: android::createThreadEtc
 // address: 0x10a300

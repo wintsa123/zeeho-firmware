@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalPaddingChanged。
 // rea decompile_all
 // name: QQuickControl::horizontalPaddingChanged
 // address: 0x1862a0

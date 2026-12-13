@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EC_GROUP_method_of 的调用。
 // rea decompile_all
 // name: EC_KEY_copy
 // address: 0x231290

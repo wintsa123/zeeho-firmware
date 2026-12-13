@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<mmi::bt::PlaybackState,true,true>::_Optional_payload
 // address: 0x245d64

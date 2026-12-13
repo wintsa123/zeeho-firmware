@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 reorderItems 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemSiblingOrderChanged
 // address: 0x19c30c

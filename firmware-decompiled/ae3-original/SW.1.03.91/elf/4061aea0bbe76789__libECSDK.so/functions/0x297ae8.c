@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SkipLeadingLabels、SameDomainName 的调用。
 // rea decompile_all
 // name: FUN_00297ae8
 // address: 0x297ae8

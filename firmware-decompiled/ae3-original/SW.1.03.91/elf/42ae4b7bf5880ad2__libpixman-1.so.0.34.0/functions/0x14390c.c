@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_001592e0。
 // rea decompile_all
 // name: _pixman_internal_only_get_implementation
 // address: 0x14390c

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathView::draggingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0036a9a0
 // address: 0x36a9a0

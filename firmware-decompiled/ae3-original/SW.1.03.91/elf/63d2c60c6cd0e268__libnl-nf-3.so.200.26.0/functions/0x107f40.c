@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_log_get_queue_threshold，不传入参数。
 // rea decompile_all
 // name: nfnl_log_get_queue_threshold
 // address: 0x107f40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_KEY_get_key_method_data、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: ecdsa_check
 // address: 0x2affc8

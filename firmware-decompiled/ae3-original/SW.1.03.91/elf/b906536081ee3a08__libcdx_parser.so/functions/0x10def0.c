@@ -1,3 +1,4 @@
+// 功能：解析 PID。
 // rea decompile_all
 // name: parsePID
 // address: 0x10def0

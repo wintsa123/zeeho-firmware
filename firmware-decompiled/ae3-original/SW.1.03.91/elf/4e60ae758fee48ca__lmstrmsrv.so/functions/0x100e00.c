@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strms_sessClassInit，不传入参数。
 // rea decompile_all
 // name: strms_sessClassInit
 // address: 0x100e00

@@ -1,3 +1,4 @@
+// 功能：调用 alloc 并返回其结果。
 // rea decompile_all
 // name: android::SharedBuffer::alloc
 // address: 0x1098c0

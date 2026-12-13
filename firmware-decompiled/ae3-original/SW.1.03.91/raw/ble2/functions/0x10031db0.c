@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _DAT_50000000 执行掩码为 0x30 的按位或操作。
 // rea decompile_all
 // name: FUN_10031db0
 // address: 0x10031db0

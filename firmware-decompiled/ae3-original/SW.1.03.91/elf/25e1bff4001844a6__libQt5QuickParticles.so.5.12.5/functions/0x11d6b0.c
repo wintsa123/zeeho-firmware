@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop，不传入参数。
 // rea decompile_all
 // name: QQuickParticleDataHeap::pop
 // address: 0x11d6b0

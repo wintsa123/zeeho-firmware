@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAction 的 checkedChanged 信号。
 // rea decompile_all
 // name: QQuickAction::checkedChanged
 // address: 0x18d01c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llGetNumElts。
 // rea decompile_all
 // name: iminternalHaveMsgReady
 // address: 0x44bd94

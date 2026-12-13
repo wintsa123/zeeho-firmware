@@ -1,3 +1,4 @@
+// 功能：构造 read_encryption_key_size 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_encryption_key_size
 // address: 0x4f8214

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getInstance，不传入参数。
 // rea decompile_all
 // name: ECSingleton<ECSDKFrameWork::ECSDKFrameContext>::getInstance
 // address: 0x135c20

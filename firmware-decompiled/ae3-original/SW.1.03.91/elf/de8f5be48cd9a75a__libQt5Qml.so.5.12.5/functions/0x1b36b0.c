@@ -1,3 +1,4 @@
+// 功能：将调用转交给 run。
 // rea decompile_all
 // name: QV4::Script::run
 // address: 0x1b36b0

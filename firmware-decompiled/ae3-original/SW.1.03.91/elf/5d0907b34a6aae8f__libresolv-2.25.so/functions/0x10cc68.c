@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、rewind 的调用。
 // rea decompile_all
 // name: _sethtent
 // address: 0x10cc68

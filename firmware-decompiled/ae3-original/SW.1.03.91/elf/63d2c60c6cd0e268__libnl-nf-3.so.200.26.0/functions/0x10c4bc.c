@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x94 处的字段。
 // rea decompile_all
 // name: nfnl_log_msg_get_seq_global
 // address: 0x10c4bc

@@ -1,3 +1,4 @@
+// 功能：IECCallback：处理 MirrorVideoInfoChanged 事件。
 // rea decompile_all
 // name: CarbitECSDK::IECCallback::onMirrorVideoInfoChanged
 // address: 0x14abd8

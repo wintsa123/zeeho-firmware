@@ -1,3 +1,4 @@
+// 功能：QXmlUtils：判断是否为 Char。
 // rea decompile_all
 // name: QXmlUtils::isChar
 // address: 0x32a0b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_get_char_len，不传入参数。
 // rea decompile_all
 // name: _rl_get_char_len
 // address: 0x116680

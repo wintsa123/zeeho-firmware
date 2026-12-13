@@ -1,3 +1,4 @@
+// 功能：调用 JpegNextMarkerPlus 并返回其结果。
 // rea decompile_all
 // name: JpegNextMarkerPlus
 // address: 0x101350

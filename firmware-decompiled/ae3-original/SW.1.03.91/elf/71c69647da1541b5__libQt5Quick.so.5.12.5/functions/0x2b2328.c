@@ -1,3 +1,4 @@
+// 功能：读取 QQuickItem 的尺寸。
 // rea decompile_all
 // name: QQuickItem::size
 // address: 0x2b2328

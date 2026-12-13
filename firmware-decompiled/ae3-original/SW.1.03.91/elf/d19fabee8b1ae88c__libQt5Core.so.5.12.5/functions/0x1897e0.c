@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qbswap<2>
 // address: 0x1897e0

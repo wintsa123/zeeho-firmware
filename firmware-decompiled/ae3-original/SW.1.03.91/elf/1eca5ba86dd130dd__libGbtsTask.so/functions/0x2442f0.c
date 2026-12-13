@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIGH_SignalPresend，不传入参数。
 // rea decompile_all
 // name: SIGH_SignalPresend
 // address: 0x2442f0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 bottomMarginChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::bottomMarginChanged
 // address: 0x3237d8

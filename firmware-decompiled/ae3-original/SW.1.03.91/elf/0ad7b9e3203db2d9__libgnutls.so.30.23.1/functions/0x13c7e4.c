@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_gnutls_buffer_init 的调用。
 // rea decompile_all
 // name: FUN_0013c7e4
 // address: 0x13c7e4

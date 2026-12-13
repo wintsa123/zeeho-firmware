@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_find_match，不传入参数。
 // rea decompile_all
 // name: xtables_find_match
 // address: 0x103650

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_find，不传入参数。
 // rea decompile_all
 // name: nla_find
 // address: 0x1082a0

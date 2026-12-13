@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bits2prm_ld8k
 // address: 0x104c80

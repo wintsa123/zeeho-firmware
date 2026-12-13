@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：设置 Blending。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::setBlending
 // address: 0x37ef74

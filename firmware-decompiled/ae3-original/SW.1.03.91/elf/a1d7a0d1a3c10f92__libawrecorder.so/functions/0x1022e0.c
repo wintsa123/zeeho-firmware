@@ -1,3 +1,4 @@
+// 功能：调用 AudioEncodeCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: AudioEncodeCompSetCallback
 // address: 0x1022e0

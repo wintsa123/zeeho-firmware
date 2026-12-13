@@ -1,3 +1,4 @@
+// 功能：将调用转交给 targetItem。
 // rea decompile_all
 // name: QQuickAnimator::targetItem
 // address: 0x210890

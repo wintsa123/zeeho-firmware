@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkedChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::checkedChanged
 // address: 0x188d80

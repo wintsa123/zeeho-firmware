@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_free_backup_area、abort 的调用。
 // rea decompile_all
 // name: FUN_00161ba8
 // address: 0x161ba8

@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：处理 ListenerUpdate 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::onListenerUpdate
 // address: 0x1c5300

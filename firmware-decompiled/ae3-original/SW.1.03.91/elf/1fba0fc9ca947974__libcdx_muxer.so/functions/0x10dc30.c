@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mkdir、makeMovTmpFullFilePath 的调用。
 // rea decompile_all
 // name: Mp4CreateTmpFile
 // address: 0x10dc30

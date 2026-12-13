@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Avs2SetTopReg、Avs2SetHeaderReg 的调用。
 // rea decompile_all
 // name: AVS2ConfigureRegister
 // address: 0x106ffc

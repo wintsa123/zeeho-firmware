@@ -1,3 +1,4 @@
+// 功能：构造 QTimerEvent 对象。
 // rea decompile_all
 // name: QTimerEvent::QTimerEvent
 // address: 0x2cdb68

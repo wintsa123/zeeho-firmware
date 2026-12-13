@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort 的调用。
 // rea decompile_all
 // name: FUN_00114d9c
 // address: 0x114d9c

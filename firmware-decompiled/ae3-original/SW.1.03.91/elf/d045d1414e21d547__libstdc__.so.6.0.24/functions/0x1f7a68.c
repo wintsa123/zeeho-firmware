@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_create、_M_refdata 的调用。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_clone
 // address: 0x1f7a68

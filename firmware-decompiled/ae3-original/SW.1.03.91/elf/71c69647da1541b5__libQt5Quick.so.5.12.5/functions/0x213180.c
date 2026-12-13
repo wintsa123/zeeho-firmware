@@ -1,3 +1,4 @@
+// 功能：将调用转交给 checkableChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::checkableChanged
 // address: 0x213180

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 physicalSize。
 // rea decompile_all
 // name: QScreen::physicalSize
 // address: 0x1eae50

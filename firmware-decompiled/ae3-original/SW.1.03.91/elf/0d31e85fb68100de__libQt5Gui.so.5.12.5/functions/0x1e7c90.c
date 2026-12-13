@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：创建 Database。
 // rea decompile_all
 // name: QFontDatabase::createDatabase
 // address: 0x1e7c90

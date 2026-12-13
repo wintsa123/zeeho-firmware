@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_send_error_rsp、att_pkt_create 的调用。
 // rea decompile_all
 // name: att_handle_read_multi_req
 // address: 0x4eefe0

@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManager：注销 Observer。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::unregisterObserver
 // address: 0x122ba8

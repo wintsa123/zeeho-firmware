@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConftabHighDataPriority，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConftabHighDataPriority
 // address: 0x23d330

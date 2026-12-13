@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_release 的调用。
 // rea decompile_all
 // name: std::__shared_ptr<std::__future_base::_State_baseV2,(__gnu_cxx::_Lock_policy)2>::reset
 // address: 0x1a4a40

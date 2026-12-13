@@ -1,3 +1,4 @@
+// 功能：析构 BluetoothDevice 对象。
 // rea decompile_all
 // name: mmi::bt::BluetoothDevice::~BluetoothDevice
 // address: 0x60cbd0

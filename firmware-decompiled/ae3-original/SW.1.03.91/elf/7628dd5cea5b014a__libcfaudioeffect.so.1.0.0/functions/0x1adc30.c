@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::remove。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::remove
 // address: 0x1adc30

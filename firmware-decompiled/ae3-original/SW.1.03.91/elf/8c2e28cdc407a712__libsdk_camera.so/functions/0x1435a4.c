@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 CurRecordFileLock。
 // rea decompile_all
 // name: RecordCamera::setCurRecordFileLock
 // address: 0x1435a4

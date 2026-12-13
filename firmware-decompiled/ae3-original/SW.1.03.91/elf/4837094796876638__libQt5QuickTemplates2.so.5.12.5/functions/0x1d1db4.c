@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextArea::paletteChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d1db4
 // address: 0x1d1db4

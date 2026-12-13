@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_next，不传入参数。
 // rea decompile_all
 // name: nlmsg_next
 // address: 0x107fa0

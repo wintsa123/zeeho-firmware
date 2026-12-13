@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY2PKCS8_broken 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY2PKCS8_broken
 // address: 0x1954e0

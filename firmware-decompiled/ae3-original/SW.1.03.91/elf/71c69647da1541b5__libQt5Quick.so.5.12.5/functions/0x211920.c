@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeBatch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeBatch
 // address: 0x211920

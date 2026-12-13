@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_msg_build，不传入参数。
 // rea decompile_all
 // name: rtnl_tc_msg_build
 // address: 0x11b0f0

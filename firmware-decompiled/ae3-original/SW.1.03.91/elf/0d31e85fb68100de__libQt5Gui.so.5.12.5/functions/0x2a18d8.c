@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextCodec::codecForHtml。
 // rea decompile_all
 // name: Qt::codecForHtml
 // address: 0x2a18d8

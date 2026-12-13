@@ -1,3 +1,4 @@
+// 功能：构造 QVulkanDeviceFunctions 对象。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::QVulkanDeviceFunctions
 // address: 0x3cac98

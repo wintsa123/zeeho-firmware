@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 32 位加法进位的操作。
 // rea decompile_all
 // name: FUN_1001e528
 // address: 0x1001e528

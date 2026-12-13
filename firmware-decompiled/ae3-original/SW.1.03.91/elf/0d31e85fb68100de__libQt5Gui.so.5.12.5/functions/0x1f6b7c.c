@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：设置 PlatformFiltersEvents。
 // rea decompile_all
 // name: QWindowSystemInterface::setPlatformFiltersEvents
 // address: 0x1f6b7c

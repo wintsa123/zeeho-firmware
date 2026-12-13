@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_datawrite_cfm、CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: sm_l2cap_handler
 // address: 0x4db0ec

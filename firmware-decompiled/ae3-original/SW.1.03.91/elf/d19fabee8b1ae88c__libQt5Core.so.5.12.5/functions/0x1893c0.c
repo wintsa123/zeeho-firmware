@@ -1,3 +1,4 @@
+// 功能：析构 QMessageAuthenticationCode 对象。
 // rea decompile_all
 // name: QMessageAuthenticationCode::~QMessageAuthenticationCode
 // address: 0x1893c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::saturation。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::saturation
 // address: 0x106890

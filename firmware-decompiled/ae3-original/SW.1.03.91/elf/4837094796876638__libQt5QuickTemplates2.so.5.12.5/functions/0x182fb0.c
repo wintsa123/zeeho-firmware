@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：设置 BottomInset。
 // rea decompile_all
 // name: QQuickTextField::setBottomInset
 // address: 0x182fb0

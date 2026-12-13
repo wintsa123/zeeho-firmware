@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLMultiGroupSharedResource::QOpenGLMultiGroupSharedResource。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLMultiGroupSharedResource::QOpenGLMultiGroupSharedResource
 // address: 0x111560

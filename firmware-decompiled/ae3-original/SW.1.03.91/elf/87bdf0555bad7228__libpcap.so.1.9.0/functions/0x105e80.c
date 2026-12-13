@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcap_open_dead，不传入参数。
 // rea decompile_all
 // name: pcap_open_dead
 // address: 0x105e80

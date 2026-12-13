@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 signalShowPowerOffPage 信号。
 // rea decompile_all
 // name: PowerController::signalShowPowerOffPage
 // address: 0x6bd788

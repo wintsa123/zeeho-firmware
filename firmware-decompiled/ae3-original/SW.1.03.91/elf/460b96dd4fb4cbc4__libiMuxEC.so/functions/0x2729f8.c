@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
 // rea decompile_all
 // name: PROXY_CERT_INFO_EXTENSION_new
 // address: 0x2729f8

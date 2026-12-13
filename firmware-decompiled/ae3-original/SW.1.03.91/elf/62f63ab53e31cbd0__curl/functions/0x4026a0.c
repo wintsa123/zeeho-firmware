@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 curl_free。
 // rea decompile_all
 // name: <EXTERNAL>::curl_free
 // address: 0x4026a0

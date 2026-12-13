@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：设置 Device。
 // rea decompile_all
 // name: QXmlStreamWriter::setDevice
 // address: 0x3202e0

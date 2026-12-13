@@ -1,3 +1,4 @@
+// 功能：FirmInfo：执行赋值操作。
 // rea decompile_all
 // name: FirmInfo::operator=
 // address: 0x2660e8

@@ -1,3 +1,4 @@
+// 功能：构造 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::AudioEffectType,std::__cxx11::string,std::hash<mmi::audio::AudioEffectType>,std::equal_to<mmi::audio::AudioEffectType>,std::allocator<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>>>::unordered_map
 // address: 0x1afc90

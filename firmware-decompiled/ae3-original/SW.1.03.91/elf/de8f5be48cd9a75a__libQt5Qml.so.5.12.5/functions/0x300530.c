@@ -1,3 +1,4 @@
+// 功能：QQmlScriptString：判断是否为 Empty。
 // rea decompile_all
 // name: QQmlScriptString::isEmpty
 // address: 0x300530

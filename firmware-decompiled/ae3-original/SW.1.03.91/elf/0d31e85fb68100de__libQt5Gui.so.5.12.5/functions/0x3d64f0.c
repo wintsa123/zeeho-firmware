@@ -1,3 +1,4 @@
+// 功能：QPlatformSharedGraphicsCache：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformSharedGraphicsCache::metaObject
 // address: 0x3d64f0

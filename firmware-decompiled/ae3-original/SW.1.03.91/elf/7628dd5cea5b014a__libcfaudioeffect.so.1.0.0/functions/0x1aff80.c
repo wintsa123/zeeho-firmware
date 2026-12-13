@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::utils::Looper>::_M_weak_assign<mmi::utils::Looper>
 // address: 0x1aff80

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlExtensionPlugin 对象。
 // rea decompile_all
 // name: QQmlExtensionPlugin::~QQmlExtensionPlugin
 // address: 0x300914

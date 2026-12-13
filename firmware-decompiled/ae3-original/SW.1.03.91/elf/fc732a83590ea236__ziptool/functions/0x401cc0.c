@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_error_fini。
 // rea decompile_all
 // name: <EXTERNAL>::zip_error_fini
 // address: 0x401cc0

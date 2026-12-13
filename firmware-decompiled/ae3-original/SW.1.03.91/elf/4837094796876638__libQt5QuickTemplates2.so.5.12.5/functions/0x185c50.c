@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：处理鼠标按下事件。
 // rea decompile_all
 // name: QQuickAbstractButton::mousePressEvent
 // address: 0x185c50

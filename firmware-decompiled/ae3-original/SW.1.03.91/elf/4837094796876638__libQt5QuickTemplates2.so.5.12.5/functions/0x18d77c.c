@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAction::shortcutChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0018d77c
 // address: 0x18d77c

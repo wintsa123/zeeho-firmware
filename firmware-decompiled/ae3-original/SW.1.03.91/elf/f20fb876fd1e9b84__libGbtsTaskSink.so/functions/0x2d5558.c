@@ -1,3 +1,4 @@
+// 功能：启动 Stream。
 // rea decompile_all
 // name: startStream
 // address: 0x2d5558

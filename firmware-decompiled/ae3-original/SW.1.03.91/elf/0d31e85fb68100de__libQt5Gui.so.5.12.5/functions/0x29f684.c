@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 length、QString::reallocData 的调用。
 // rea decompile_all
 // name: QTextBlock::text
 // address: 0x29f684

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dcngettext。
 // rea decompile_all
 // name: ngettext
 // address: 0x12c910

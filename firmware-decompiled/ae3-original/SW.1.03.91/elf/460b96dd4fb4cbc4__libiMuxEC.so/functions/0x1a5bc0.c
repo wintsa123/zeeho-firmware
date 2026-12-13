@@ -1,3 +1,4 @@
+// 功能：imuxUsbDevice：停止 Action。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::stopAction
 // address: 0x1a5bc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendCodecNegMsg，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendCodecNegMsg
 // address: 0x2446c0

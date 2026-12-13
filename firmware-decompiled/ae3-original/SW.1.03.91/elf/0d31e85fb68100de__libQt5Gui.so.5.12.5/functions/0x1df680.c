@@ -1,3 +1,4 @@
+// 功能：QLineF：设置 Length。
 // rea decompile_all
 // name: QLineF::setLength
 // address: 0x1df680

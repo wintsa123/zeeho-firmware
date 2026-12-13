@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QAccessible::installRootObjectHandler
 // address: 0x1f0b9c

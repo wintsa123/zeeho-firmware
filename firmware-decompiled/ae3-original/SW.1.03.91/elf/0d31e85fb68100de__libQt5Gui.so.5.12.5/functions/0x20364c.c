@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformOffscreenSurface 对象。
 // rea decompile_all
 // name: QPlatformOffscreenSurface::QPlatformOffscreenSurface
 // address: 0x20364c

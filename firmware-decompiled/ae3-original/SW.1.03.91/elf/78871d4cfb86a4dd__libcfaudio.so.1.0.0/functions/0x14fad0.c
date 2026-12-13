@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_replace。
 // rea decompile_all
 // name: std::__cxx11::string::_M_replace
 // address: 0x14fad0

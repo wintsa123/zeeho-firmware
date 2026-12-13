@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_find_mux_by_bd_addr、rfc_send_fc_cfm 的调用。
 // rea decompile_all
 // name: rfc_handle_fc_req
 // address: 0x4f2eb8

@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：重置 Recods。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::resetRecods
 // address: 0x1e44e0

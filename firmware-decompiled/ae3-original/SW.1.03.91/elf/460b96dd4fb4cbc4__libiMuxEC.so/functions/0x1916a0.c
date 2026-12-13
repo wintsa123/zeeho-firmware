@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_cbc_remove_padding，不传入参数。
 // rea decompile_all
 // name: ssl3_cbc_remove_padding
 // address: 0x1916a0

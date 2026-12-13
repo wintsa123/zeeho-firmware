@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocumentLayout::draw。
 // rea decompile_all
 // name: FUN_002bbf60
 // address: 0x2bbf60

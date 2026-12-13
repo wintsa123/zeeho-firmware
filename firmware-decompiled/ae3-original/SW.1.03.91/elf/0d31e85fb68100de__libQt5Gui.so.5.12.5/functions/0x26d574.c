@@ -1,3 +1,4 @@
+// 功能：QFont：设置 StyleHint。
 // rea decompile_all
 // name: QFont::setStyleHint
 // address: 0x26d574

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::keyPressEvent
 // address: 0x2094b0

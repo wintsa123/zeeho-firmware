@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 print_var_function。
 // rea decompile_all
 // name: <EXTERNAL>::print_var_function
 // address: 0x100a70

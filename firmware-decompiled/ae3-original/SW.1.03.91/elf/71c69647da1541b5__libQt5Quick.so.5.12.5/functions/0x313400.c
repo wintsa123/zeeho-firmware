@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030e288。
 // rea decompile_all
 // name: QQuickTextEdit::selectAll
 // address: 0x313400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::assign、memmove 的调用。
 // rea decompile_all
 // name: FUN_00efe14c
 // address: 0xefe14c

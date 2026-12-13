@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtor，不传入参数。
 // rea decompile_all
 // name: QMetaType::dtor
 // address: 0x189210

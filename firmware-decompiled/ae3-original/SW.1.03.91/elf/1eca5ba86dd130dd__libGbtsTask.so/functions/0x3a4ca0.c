@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint8、CsrCmnListSearchOffsetUint32 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetAddressedPlayerResHandler
 // address: 0x3a4ca0

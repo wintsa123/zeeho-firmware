@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_004cd950。
 // rea decompile_all
 // name: Driver_CsrTmBlueCoreRegisterUartHandleH4
 // address: 0x1d072c

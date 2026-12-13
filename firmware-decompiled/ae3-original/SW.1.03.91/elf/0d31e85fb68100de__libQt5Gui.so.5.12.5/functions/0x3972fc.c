@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqrtf。
 // rea decompile_all
 // name: QQuaternion::length
 // address: 0x3972fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、_nc_Set_Form_Page 的调用。
 // rea decompile_all
 // name: post_form
 // address: 0x108c74

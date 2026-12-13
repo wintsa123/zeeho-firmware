@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetEOS 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetEOS
 // address: 0x107300

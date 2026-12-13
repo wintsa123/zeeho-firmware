@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 QueryTime。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleQueryTime
 // address: 0x173d38

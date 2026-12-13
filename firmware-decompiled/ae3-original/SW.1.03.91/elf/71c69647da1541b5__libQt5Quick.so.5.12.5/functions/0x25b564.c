@@ -1,3 +1,4 @@
+// 功能：QQuickPath：设置 StartY。
 // rea decompile_all
 // name: QQuickPath::setStartY
 // address: 0x25b564

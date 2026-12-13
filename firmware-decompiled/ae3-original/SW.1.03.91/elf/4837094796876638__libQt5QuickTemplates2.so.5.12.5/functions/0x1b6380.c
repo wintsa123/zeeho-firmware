@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPane 的 contentWidthChanged 信号。
 // rea decompile_all
 // name: QQuickPane::contentWidthChanged
 // address: 0x1b6380

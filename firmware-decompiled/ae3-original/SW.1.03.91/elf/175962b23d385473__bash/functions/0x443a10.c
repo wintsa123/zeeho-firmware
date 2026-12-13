@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、xmalloc 的调用。
 // rea decompile_all
 // name: string_quote_removal
 // address: 0x443a10

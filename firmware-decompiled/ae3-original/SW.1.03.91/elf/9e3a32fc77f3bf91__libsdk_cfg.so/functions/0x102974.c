@@ -1,3 +1,4 @@
+// 功能：读取 ini_value_type。
 // rea decompile_all
 // name: get_ini_value_type
 // address: 0x102974

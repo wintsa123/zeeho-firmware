@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001cd828。
 // rea decompile_all
 // name: std::__distance<__gnu_cxx::__normal_iterator<wchar_t*,std::wstring>>
 // address: 0x1f8278

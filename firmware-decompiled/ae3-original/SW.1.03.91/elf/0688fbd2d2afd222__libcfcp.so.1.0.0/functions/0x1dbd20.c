@@ -1,3 +1,4 @@
+// 功能：__detail：比较两个值是否相等。
 // rea decompile_all
 // name: std::__detail::operator==
 // address: 0x1dbd20

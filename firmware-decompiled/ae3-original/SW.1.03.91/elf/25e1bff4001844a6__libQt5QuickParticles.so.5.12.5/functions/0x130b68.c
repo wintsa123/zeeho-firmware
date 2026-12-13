@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 startTimeChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::startTimeChanged
 // address: 0x130b68

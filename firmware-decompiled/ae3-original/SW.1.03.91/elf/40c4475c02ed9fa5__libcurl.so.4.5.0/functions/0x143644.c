@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_get_string_type、UI_get0_user_data 的调用。
 // rea decompile_all
 // name: FUN_00143644
 // address: 0x143644

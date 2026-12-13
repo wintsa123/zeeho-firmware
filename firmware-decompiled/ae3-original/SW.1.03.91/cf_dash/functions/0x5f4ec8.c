@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、pthread_once 的调用。
 // rea decompile_all
 // name: std::__future_base::_Async_state_commonV2::_M_complete_async
 // address: 0x5f4ec8

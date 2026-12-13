@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hour。
 // rea decompile_all
 // name: QTime::hour
 // address: 0x18e8f0

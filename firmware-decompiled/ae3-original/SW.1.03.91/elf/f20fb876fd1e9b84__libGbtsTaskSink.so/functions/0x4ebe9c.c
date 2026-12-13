@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_wq_free、CsrPmemFree 的调用。
 // rea decompile_all
 // name: att_conn_rm
 // address: 0x4ebe9c

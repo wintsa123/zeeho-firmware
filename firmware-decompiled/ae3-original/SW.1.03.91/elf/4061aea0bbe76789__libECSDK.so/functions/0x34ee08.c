@@ -1,3 +1,4 @@
+// 功能：析构 __foreign_exception 对象。
 // rea decompile_all
 // name: __cxxabiv1::__foreign_exception::~__foreign_exception
 // address: 0x34ee08

@@ -1,3 +1,4 @@
+// 功能：调用 CMS_dataFinal 并返回其结果。
 // rea decompile_all
 // name: CMS_dataFinal
 // address: 0x197d70

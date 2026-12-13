@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_construct_aux<wchar_t*>
 // address: 0x19b730

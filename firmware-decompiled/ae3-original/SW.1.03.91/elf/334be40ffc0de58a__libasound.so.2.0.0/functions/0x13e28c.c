@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、strdup 的调用。
 // rea decompile_all
 // name: snd1_config_search_alias_hooks
 // address: 0x13e28c

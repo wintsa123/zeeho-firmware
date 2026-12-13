@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapNodeBase::previousNode、QMapNodeBase::nextNode 的调用。
 // rea decompile_all
 // name: FUN_00326fac
 // address: 0x326fac

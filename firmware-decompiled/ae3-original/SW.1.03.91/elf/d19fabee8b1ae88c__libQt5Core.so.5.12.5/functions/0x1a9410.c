@@ -1,3 +1,4 @@
+// 功能：构造 QThreadStorageData 对象。
 // rea decompile_all
 // name: QThreadStorageData::QThreadStorageData
 // address: 0x1a9410

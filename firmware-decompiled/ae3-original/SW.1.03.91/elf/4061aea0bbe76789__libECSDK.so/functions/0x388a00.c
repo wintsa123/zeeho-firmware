@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast、wostream::put 的调用。
 // rea decompile_all
 // name: std::endl<wchar_t,std::char_traits<wchar_t>>
 // address: 0x388a00

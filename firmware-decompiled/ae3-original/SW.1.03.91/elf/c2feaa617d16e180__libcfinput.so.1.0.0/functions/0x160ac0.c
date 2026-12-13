@@ -1,3 +1,4 @@
+// 功能：InputManagerService：通知 ClientsForInputEvent。
 // rea decompile_all
 // name: mmi::input::InputManagerService::notifyClientsForInputEvent
 // address: 0x160ac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finishEdit。
 // rea decompile_all
 // name: QTextDocumentPrivate::finishEdit
 // address: 0x1e0c20

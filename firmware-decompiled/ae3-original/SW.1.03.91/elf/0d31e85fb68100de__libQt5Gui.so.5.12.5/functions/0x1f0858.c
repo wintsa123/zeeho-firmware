@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTableModelChangeEvent 对象。
 // rea decompile_all
 // name: QAccessibleTableModelChangeEvent::~QAccessibleTableModelChangeEvent
 // address: 0x1f0858

@@ -1,3 +1,4 @@
+// 功能：调用 DataMemoryBarrier 执行内存屏障。
 // rea decompile_all
 // name: FUN_ffffff8008087470
 // address: 0xffffff8008087470

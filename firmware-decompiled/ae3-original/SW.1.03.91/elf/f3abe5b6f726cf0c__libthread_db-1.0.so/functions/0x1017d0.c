@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ps_lgetregs。
 // rea decompile_all
 // name: <EXTERNAL>::ps_lgetregs
 // address: 0x1017d0

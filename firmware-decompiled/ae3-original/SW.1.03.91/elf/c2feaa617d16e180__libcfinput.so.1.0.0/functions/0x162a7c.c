@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: (mmi::input::InputManagerService::*&&std::forward<void(mmi::input::InputManagerService::*)()>(std::remove_reference<void(mmi::input::InputManagerService::*)()>::type&))
 // address: 0x162a7c

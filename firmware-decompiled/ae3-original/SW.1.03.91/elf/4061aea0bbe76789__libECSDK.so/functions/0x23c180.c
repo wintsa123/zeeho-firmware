@@ -1,3 +1,4 @@
+// 功能：ECContext：检查 NotNetWorkLicense。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::checkNotNetWorkLicense
 // address: 0x23c180

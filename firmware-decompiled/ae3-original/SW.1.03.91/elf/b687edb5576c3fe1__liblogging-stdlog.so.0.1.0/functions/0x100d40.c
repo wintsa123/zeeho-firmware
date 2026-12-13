@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stdlog_vlog，不传入参数。
 // rea decompile_all
 // name: stdlog_vlog
 // address: 0x100d40

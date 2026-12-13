@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_last_error。
 // rea decompile_all
 // name: asio::detail::socket_ops::get_last_error
 // address: 0x1ed960

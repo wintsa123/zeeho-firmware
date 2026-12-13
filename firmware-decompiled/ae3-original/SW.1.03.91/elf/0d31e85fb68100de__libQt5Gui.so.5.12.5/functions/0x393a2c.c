@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QByteArray::startsWith。
 // rea decompile_all
 // name: FUN_00393a2c
 // address: 0x393a2c

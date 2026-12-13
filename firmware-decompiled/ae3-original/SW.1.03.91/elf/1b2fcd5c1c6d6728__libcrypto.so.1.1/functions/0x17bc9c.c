@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_i2d、EVP_Digest 的调用。
 // rea decompile_all
 // name: ASN1_item_digest
 // address: 0x17bc9c

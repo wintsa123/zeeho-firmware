@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：判断是否为 Running。
 // rea decompile_all
 // name: QQuickAnimatedNode::isRunning
 // address: 0x119cbc

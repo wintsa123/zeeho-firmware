@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 VehicleControllerWorkData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendVehicleControllerWorkData
 // address: 0x181480

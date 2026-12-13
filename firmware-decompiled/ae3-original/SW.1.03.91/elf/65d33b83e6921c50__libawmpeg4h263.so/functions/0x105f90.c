@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mp4H263InitReg、Mp4SetInternalIntrEnableBits 的调用。
 // rea decompile_all
 // name: Mp4H263DecoderDecode
 // address: 0x105f90

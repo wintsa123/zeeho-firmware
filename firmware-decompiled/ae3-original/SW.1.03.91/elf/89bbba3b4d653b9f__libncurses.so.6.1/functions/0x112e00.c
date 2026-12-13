@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_get_hash_info，不传入参数。
 // rea decompile_all
 // name: _nc_get_hash_info
 // address: 0x112e00

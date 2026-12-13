@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _nettle_umac_poly128。
 // rea decompile_all
 // name: FUN_00120b84
 // address: 0x120b84

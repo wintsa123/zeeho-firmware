@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUnifiedTimer::updateAnimationTimers。
 // rea decompile_all
 // name: <EXTERNAL>::QUnifiedTimer::updateAnimationTimers
 // address: 0x1af8a0

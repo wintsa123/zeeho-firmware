@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 hasLyricChanged 信号。
 // rea decompile_all
 // name: BTMusicData::hasLyricChanged
 // address: 0x6c0ae0

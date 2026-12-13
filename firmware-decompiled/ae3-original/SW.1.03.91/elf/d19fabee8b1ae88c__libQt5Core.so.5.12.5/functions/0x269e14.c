@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isOpen、QMetaObject::tr 的调用。
 // rea decompile_all
 // name: QSaveFile::cancelWriting
 // address: 0x269e14

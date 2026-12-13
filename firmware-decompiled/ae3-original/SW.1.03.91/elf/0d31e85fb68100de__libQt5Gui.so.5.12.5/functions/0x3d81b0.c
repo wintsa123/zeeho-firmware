@@ -1,3 +1,4 @@
+// 功能：发出 QInputDeviceManager 的 cursorPositionChangeRequested 信号。
 // rea decompile_all
 // name: QInputDeviceManager::cursorPositionChangeRequested
 // address: 0x3d81b0

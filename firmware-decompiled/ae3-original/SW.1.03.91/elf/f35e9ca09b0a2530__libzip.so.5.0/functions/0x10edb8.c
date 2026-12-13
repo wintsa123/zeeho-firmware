@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010ec58。
 // rea decompile_all
 // name: zip_unchange
 // address: 0x10edb8

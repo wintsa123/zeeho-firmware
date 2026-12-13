@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence::QKeySequence 的调用。
 // rea decompile_all
 // name: QQuickAbstractButton::shortcut
 // address: 0x18b274

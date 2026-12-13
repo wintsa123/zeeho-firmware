@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxBitReaderCreate。
 // rea decompile_all
 // name: <EXTERNAL>::CdxBitReaderCreate
 // address: 0x10e5b0

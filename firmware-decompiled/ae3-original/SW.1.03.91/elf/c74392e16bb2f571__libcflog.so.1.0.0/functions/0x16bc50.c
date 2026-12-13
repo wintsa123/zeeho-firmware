@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_service 日志“LogService stopped.”。
 // rea decompile_all
 // name: mmi::log::LogService::stop
 // address: 0x16bc50

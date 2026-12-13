@@ -1,3 +1,4 @@
+// 功能：将调用转交给 np_observe_notification，不传入参数。
 // rea decompile_all
 // name: np_observe_notification
 // address: 0x196940

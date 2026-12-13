@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_upload 日志“Failed to execute tar command”。
 // rea decompile_all
 // name: mmi::log::LogUpload::packageLogFiles
 // address: 0x1738d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_DisconnectReq、CsrSchedTimerSet 的调用。
 // rea decompile_all
 // name: FUN_00410240
 // address: 0x410240

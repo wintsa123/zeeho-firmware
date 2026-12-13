@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_copy_session_id。
 // rea decompile_all
 // name: SSL_copy_session_id
 // address: 0x1910f0

@@ -1,3 +1,4 @@
+// 功能：QPlatformMenu：创建 MenuItem。
 // rea decompile_all
 // name: QPlatformMenu::createMenuItem
 // address: 0x22c884

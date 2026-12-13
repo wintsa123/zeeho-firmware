@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::MemoryManager::allocateObject。
 // rea decompile_all
 // name: FUN_0022e1d8
 // address: 0x22e1d8

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GpsSatelliteStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGpsSatelliteStatus
 // address: 0x1e7900

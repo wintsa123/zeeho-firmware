@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 0x20) == 0 的值。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::operator!
 // address: 0x20593c

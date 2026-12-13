@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存、从文件流读取数据的操作。
 // rea decompile_all
 // name: FUN_001076d0
 // address: 0x1076d0

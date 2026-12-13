@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: QMutex::lock
 // address: 0x18c4f0

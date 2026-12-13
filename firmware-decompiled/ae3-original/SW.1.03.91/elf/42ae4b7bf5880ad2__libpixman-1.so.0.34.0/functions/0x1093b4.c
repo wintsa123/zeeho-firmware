@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xd48。
 // rea decompile_all
 // name: pixman_version
 // address: 0x1093b4

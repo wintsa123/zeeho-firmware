@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、send 的调用。
 // rea decompile_all
 // name: FUN_004043f4
 // address: 0x4043f4

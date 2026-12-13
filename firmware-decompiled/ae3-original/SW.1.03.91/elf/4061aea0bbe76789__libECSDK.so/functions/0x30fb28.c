@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PathPos::ParsePath、x_FindElem 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::FindElem
 // address: 0x30fb28

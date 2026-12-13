@@ -1,3 +1,4 @@
+// 功能：构造 QInputMethod 对象。
 // rea decompile_all
 // name: QInputMethod::QInputMethod
 // address: 0x21cc14

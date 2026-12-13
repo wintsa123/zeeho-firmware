@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。
 // rea decompile_all
 // name: __android_log_buf_write
 // address: 0x1052ec

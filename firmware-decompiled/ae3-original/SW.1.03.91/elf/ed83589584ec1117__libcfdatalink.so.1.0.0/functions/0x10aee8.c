@@ -1,3 +1,4 @@
+// 功能：DataLinkRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::datalink::DataLinkRpcClientListener::onNotify
 // address: 0x10aee8

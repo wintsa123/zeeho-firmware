@@ -1,3 +1,4 @@
+// 功能：TableEqua：判断是否为 Valid。
 // rea decompile_all
 // name: mmi::audio::TableEqua::isValid
 // address: 0x16b714

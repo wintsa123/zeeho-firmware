@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickControl::backgroundChanged
 // address: 0x1dbbac

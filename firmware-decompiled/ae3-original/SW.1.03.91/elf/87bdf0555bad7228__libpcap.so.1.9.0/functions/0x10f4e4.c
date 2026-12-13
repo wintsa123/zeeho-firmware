@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 malloc、memset 的调用。
 // rea decompile_all
 // name: FUN_0010f4e4
 // address: 0x10f4e4

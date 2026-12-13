@@ -1,3 +1,4 @@
+// 功能：读取 IndexFromAvrcpConnId。
 // rea decompile_all
 // name: getIndexFromAvrcpConnId
 // address: 0x2b2ebc

@@ -1,3 +1,4 @@
+// 功能：调用 pcm_params_get_mask 并返回其结果。
 // rea decompile_all
 // name: pcm_params_get_mask
 // address: 0x104360

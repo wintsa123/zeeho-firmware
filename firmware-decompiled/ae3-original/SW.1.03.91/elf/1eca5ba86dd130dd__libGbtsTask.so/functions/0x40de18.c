@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBslFindIdIndex、CsrBtCmBnepDisconnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtBslXStateBslDisconnectReqHandler
 // address: 0x40de18

@@ -1,3 +1,4 @@
+// 功能：检查 signals。
 // rea decompile_all
 // name: check_signals
 // address: 0x44bf94

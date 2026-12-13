@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::onCPProperty
 // address: 0x160120

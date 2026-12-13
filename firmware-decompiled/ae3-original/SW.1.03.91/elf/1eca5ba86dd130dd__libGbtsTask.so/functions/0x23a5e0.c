@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScAppEventHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScAppEventHandler
 // address: 0x23a5e0

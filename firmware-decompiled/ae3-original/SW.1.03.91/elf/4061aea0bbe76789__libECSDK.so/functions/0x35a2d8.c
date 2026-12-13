@@ -1,3 +1,4 @@
+// 功能：构造 ofstream 对象。
 // rea decompile_all
 // name: std::ofstream::ofstream
 // address: 0x35a2d8

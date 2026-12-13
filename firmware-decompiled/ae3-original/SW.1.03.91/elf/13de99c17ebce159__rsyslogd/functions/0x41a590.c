@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_new_object、getMSG 的调用。
 // rea decompile_all
 // name: msgGetJSONMESG
 // address: 0x41a590

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShaderEffectMesh 对象。
 // rea decompile_all
 // name: QQuickShaderEffectMesh::QQuickShaderEffectMesh
 // address: 0x37a218

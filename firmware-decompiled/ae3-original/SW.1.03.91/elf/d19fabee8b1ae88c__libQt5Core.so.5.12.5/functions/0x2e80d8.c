@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::moveToThread_helper、QObjectPrivate::setThreadData_helper 的调用。
 // rea decompile_all
 // name: QObject::moveToThread
 // address: 0x2e80d8

@@ -1,3 +1,4 @@
+// 功能：构造 ClassicBtPhoneManagerClient 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerClient::ClassicBtPhoneManagerClient
 // address: 0x25a0b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::firstDayOfWeek。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::firstDayOfWeek
 // address: 0x1b3ab0

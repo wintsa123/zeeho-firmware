@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_0012614a 执行掩码为 1 的按位或操作。
 // rea decompile_all
 // name: mp4_set_ivop_mbinfo
 // address: 0x110c34

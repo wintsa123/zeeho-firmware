@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDirIterator::QDirIterator、QDirIterator::hasNext 的调用。
 // rea decompile_all
 // name: QAbstractFileEngine::entryList
 // address: 0x24e2d8

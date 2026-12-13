@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gsm610decodeframe，不传入参数。
 // rea decompile_all
 // name: gsm610decodeframe
 // address: 0x102a10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusItemChanged。
 // rea decompile_all
 // name: QQuickWindow::activeFocusItemChanged
 // address: 0x20b5c0

@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformSessionManager。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformSessionManager
 // address: 0x1fea74

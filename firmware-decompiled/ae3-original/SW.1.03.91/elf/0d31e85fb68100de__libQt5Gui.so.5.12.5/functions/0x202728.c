@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 可见性。
 // rea decompile_all
 // name: QPlatformWindow::setVisible
 // address: 0x202728

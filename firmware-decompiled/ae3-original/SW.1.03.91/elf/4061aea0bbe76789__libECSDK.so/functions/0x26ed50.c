@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、__detail::_List_node_base::_M_transfer 的调用。
 // rea decompile_all
 // name: std::__cxx11::list<CarbitECSDK::OTAManager::OTAFile,std::allocator<CarbitECSDK::OTAManager::OTAFile>>::merge
 // address: 0x26ed50

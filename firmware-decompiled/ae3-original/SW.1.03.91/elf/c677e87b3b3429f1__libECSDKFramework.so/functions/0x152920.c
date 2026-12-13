@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：查询 VRTips。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::queryVRTips
 // address: 0x152920

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 csrBtAvCalculateStreamBitRate，不传入参数。
 // rea decompile_all
 // name: csrBtAvCalculateStreamBitRate
 // address: 0x236d30

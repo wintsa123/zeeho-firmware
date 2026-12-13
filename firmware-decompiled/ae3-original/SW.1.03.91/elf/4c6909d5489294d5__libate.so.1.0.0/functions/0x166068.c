@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Bit_iterator_base::_M_incr 的调用。
 // rea decompile_all
 // name: std::_Bit_iterator::operator+=
 // address: 0x166068

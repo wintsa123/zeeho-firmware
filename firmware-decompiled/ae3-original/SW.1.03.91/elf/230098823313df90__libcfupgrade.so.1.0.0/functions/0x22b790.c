@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeSpeed。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::computeSpeed
 // address: 0x22b790

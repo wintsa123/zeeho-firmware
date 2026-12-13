@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vcard_clear，不传入参数。
 // rea decompile_all
 // name: vcard_clear
 // address: 0x23d8b0

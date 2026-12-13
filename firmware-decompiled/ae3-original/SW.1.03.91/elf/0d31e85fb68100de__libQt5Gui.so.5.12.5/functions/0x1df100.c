@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabs，不传入参数。
 // rea decompile_all
 // name: QTextOption::tabs
 // address: 0x1df100

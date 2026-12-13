@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 key_comp 的调用。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::key_comp
 // address: 0x40e5ac

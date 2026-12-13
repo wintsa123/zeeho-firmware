@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLengthKnown。
 // rea decompile_all
 // name: QCborStreamReader::isLengthKnown
 // address: 0x186d60

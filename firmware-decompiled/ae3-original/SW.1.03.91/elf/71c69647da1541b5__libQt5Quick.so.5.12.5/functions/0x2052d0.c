@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 PreferredHighlightEnd。
 // rea decompile_all
 // name: QQuickPathView::setPreferredHighlightEnd
 // address: 0x2052d0

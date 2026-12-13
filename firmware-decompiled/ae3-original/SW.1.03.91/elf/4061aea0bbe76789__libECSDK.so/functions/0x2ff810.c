@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::reserve
 // address: 0x2ff810

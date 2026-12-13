@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wprintw。
 // rea decompile_all
 // name: <EXTERNAL>::wprintw
 // address: 0x403f80

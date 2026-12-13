@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 dVar4 == dVar5。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::strictEqual
 // address: 0x2a8e7c

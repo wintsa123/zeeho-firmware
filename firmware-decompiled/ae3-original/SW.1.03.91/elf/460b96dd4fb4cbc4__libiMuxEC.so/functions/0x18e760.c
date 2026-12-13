@@ -1,3 +1,4 @@
+// 功能：调用 d2i_X509_NAME 并返回其结果。
 // rea decompile_all
 // name: d2i_X509_NAME
 // address: 0x18e760

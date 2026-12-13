@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vp8_process_pic_finish
 // address: 0x104c74

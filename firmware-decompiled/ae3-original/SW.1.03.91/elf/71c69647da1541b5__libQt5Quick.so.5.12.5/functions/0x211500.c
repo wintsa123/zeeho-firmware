@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imageDownloadFinished。
 // rea decompile_all
 // name: QQuickText::imageDownloadFinished
 // address: 0x211500

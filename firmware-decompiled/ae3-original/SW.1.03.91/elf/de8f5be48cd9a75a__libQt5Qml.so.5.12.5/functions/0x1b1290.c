@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evaluateModuleRequests。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::evaluateModuleRequests
 // address: 0x1b1290

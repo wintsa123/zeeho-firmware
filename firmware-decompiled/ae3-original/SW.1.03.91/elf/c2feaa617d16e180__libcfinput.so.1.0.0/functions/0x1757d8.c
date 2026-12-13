@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_rebalance_for_erase、_M_drop_node 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::_M_erase_aux
 // address: 0x1757d8

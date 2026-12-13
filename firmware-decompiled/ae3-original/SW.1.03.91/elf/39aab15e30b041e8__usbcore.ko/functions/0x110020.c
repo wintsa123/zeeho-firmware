@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_disabled 的调用。
 // rea decompile_all
 // name: usb_register_device_driver
 // address: 0x110020

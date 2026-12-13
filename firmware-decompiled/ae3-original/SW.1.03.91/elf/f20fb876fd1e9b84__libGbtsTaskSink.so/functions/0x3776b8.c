@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHiddModeChangeIndSend、CsrBtCml2caModeChangeReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHiddCmModeChangeHandler
 // address: 0x3776b8

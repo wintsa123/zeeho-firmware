@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_session_loop、fuse_session_next_chan 的调用。
 // rea decompile_all
 // name: fuse_loop
 // address: 0x10af28

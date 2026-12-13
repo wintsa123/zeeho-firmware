@@ -1,3 +1,4 @@
+// 功能：读取 DCsizeChr。
 // rea decompile_all
 // name: getDCsizeChr
 // address: 0x111b98

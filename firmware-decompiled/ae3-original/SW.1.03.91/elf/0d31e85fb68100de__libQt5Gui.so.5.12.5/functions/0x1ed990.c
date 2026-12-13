@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentChanged。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::currentChanged
 // address: 0x1ed990

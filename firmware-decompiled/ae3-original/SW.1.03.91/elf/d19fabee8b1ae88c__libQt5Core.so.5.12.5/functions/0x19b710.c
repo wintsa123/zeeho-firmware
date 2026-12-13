@@ -1,3 +1,4 @@
+// 功能：析构 QPauseAnimation 对象。
 // rea decompile_all
 // name: QPauseAnimation::~QPauseAnimation
 // address: 0x19b710

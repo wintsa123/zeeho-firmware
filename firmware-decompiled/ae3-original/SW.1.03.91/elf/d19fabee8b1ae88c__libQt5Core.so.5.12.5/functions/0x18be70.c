@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toCaseFolded_helper。
 // rea decompile_all
 // name: QString::toCaseFolded_helper
 // address: 0x18be70

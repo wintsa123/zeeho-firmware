@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::RefBase::decStrong 的调用。
 // rea decompile_all
 // name: android::sp<AutAudioEnc::AudioEncThread>::clear
 // address: 0x1038fc

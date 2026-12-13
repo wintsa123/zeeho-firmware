@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::upgrade::UpgradeLooperHandler>::destroy<mmi::upgrade::UpgradeLooperHandler>
 // address: 0x2725a4

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x80e。
 // rea decompile_all
 // name: CsrAbcspUartTxBufGet
 // address: 0x1ac9c8

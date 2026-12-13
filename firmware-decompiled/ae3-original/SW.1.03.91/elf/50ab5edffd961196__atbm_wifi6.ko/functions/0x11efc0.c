@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kfree_skb 的调用。
 // rea decompile_all
 // name: ieee80211_rx
 // address: 0x11efc0

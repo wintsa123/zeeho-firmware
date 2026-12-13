@@ -1,3 +1,4 @@
+// 功能：将调用转交给 negativeSign。
 // rea decompile_all
 // name: QLocale::negativeSign
 // address: 0x187030

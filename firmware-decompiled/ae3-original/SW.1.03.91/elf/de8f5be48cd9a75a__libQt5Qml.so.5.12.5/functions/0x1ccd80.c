@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ccef4，不传入参数。
 // rea decompile_all
 // name: QQmlJS::Engine::comments
 // address: 0x1ccd80

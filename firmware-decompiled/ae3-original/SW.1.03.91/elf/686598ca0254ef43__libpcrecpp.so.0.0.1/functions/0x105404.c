@@ -1,3 +1,4 @@
+// 功能：Arg：解析 int。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_int
 // address: 0x105404

@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度；调用 strcpy 复制字符串。
 // rea decompile_all
 // name: _rl_savestring
 // address: 0x12cc90

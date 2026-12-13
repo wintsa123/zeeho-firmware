@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_locker 对象。
 // rea decompile_all
 // name: std::_Sp_locker::~_Sp_locker
 // address: 0x37a5d8

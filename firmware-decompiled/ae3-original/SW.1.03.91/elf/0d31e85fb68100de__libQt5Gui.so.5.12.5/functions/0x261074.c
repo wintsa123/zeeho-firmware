@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 frameChanged 信号。
 // rea decompile_all
 // name: QMovie::frameChanged
 // address: 0x261074

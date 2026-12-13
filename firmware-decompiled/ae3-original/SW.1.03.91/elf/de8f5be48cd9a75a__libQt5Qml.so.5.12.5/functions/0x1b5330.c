@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recalcMostLeftNode。
 // rea decompile_all
 // name: QV4::SparseArray::recalcMostLeftNode
 // address: 0x1b5330

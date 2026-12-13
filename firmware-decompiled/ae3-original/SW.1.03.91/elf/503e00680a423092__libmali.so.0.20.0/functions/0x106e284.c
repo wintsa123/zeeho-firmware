@@ -1,3 +1,4 @@
+// 功能：wstring：访问首元素。
 // rea decompile_all
 // name: std::wstring::front
 // address: 0x106e284

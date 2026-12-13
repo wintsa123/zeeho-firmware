@@ -1,3 +1,4 @@
+// 功能：QDir：移除 Recursively。
 // rea decompile_all
 // name: QDir::removeRecursively
 // address: 0x188070

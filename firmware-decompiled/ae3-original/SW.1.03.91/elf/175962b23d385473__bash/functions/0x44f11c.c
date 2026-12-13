@@ -1,3 +1,4 @@
+// 功能：设置 sigwinch_handler。
 // rea decompile_all
 // name: set_sigwinch_handler
 // address: 0x44f11c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QMatrix4x4::translate
 // address: 0x3949e4

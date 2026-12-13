@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_get_header_ver，不传入参数。
 // rea decompile_all
 // name: png_get_header_ver
 // address: 0x1052d0

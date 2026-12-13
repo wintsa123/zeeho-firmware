@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_004ae4f8。
 // rea decompile_all
 // name: CsrUartDrvSetResetBaudrate
 // address: 0x19aa78

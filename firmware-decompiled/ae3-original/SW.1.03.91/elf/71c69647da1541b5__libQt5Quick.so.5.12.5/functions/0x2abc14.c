@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickAnchors::mirrored
 // address: 0x2abc14

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnsAboutToBeInserted。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::columnsAboutToBeInserted
 // address: 0x188710

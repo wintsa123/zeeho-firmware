@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 FollowMeHomeSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyFollowMeHomeSettingChanged
 // address: 0x1f8680

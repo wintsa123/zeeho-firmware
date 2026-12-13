@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Shadow。
 // rea decompile_all
 // name: QQuickPalette::resetShadow
 // address: 0x1b59d8

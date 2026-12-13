@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnl_ct_set_family、nl_addr_put 的调用。
 // rea decompile_all
 // name: nfnl_ct_set_src
 // address: 0x10a988

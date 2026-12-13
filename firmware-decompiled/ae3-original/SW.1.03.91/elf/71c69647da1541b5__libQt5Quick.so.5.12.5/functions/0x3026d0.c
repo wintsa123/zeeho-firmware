@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 inputMaskChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::inputMaskChanged
 // address: 0x3026d0

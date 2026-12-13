@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<mmi::bt::CallRecord,mmi::bt::CallRecord_const&>
 // address: 0x26aa4c

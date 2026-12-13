@@ -1,3 +1,4 @@
+// 功能：__exception_ptr：比较两个值是否相等。
 // rea decompile_all
 // name: std::__exception_ptr::operator==
 // address: 0x18fa28

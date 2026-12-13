@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_length。
 // rea decompile_all
 // name: std::__cxx11::string::_M_check_length
 // address: 0x132330

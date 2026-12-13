@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rootObjectSize。
 // rea decompile_all
 // name: QQuickViewPrivate::rootObjectSize
 // address: 0x213de0

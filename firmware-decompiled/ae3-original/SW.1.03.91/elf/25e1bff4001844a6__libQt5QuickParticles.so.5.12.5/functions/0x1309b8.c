@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 particleDurationVariationChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::particleDurationVariationChanged
 // address: 0x1309b8

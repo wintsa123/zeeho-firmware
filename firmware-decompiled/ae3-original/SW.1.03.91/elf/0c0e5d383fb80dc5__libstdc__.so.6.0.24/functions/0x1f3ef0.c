@@ -1,3 +1,4 @@
+// 功能：wifstream：执行赋值操作。
 // rea decompile_all
 // name: std::wifstream::operator=
 // address: 0x1f3ef0

@@ -1,3 +1,4 @@
+// 功能：QLocale：设置 Default。
 // rea decompile_all
 // name: QLocale::setDefault
 // address: 0x1e56d0

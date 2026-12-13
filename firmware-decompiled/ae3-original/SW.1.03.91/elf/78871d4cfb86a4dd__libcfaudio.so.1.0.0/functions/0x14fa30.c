@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pointer_to。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::pair<mmi::audio::AudioStreamType_const,std::__cxx11::string>,false>*>::pointer_to
 // address: 0x14fa30

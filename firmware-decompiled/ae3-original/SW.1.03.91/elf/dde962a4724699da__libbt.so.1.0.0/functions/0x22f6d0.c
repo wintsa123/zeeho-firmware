@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSharedState，不传入参数。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<unsigned_char,std::allocator<unsigned_char>>>::getSharedState
 // address: 0x22f6d0

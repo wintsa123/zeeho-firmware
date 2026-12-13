@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::trackedPositionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00350af4
 // address: 0x350af4

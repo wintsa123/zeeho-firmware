@@ -1,3 +1,4 @@
+// 功能：QIcon：判断是否为 Detached。
 // rea decompile_all
 // name: QIcon::isDetached
 // address: 0x2583e8

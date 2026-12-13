@@ -1,3 +1,4 @@
+// 功能：_Val_less_iter：执行函数调用运算。
 // rea decompile_all
 // name: __gnu_cxx::__ops::_Val_less_iter::operator()
 // address: 0x1670a0

@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::BluetoothDevice>::_M_construct<mmi::bt::BluetoothDevice>
 // address: 0x227d70

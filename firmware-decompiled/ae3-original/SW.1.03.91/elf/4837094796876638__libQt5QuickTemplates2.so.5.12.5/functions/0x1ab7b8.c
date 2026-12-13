@@ -1,3 +1,4 @@
+// 功能：调用 QQuickText::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickLabel::geometryChanged
 // address: 0x1ab7b8

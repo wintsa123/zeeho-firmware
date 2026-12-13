@@ -1,3 +1,4 @@
+// 功能：检查 binary_file。
 // rea decompile_all
 // name: check_binary_file
 // address: 0x4271c0

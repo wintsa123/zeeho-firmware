@@ -1,3 +1,4 @@
+// 功能：QInputControl：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QInputControl::metaObject
 // address: 0x3d945c

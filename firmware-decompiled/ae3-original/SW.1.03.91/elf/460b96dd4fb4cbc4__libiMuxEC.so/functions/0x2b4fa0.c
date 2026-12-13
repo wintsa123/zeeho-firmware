@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_table_unregister。
 // rea decompile_all
 // name: ENGINE_unregister_DSA
 // address: 0x2b4fa0

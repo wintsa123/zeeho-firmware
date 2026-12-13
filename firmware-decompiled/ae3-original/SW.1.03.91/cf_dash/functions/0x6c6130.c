@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalSingleDrivingMinTimeChanged 信号。
 // rea decompile_all
 // name: VehichleData::signalSingleDrivingMinTimeChanged
 // address: 0x6c6130

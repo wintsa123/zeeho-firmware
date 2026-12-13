@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3[2] != 0。
 // rea decompile_all
 // name: _dl_vsym
 // address: 0x1ff6a0

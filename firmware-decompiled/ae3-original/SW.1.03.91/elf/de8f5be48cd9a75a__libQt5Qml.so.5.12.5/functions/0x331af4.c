@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSequentialAnimationGroupJob::debugAnimation。
 // rea decompile_all
 // name: FUN_00331af4
 // address: 0x331af4

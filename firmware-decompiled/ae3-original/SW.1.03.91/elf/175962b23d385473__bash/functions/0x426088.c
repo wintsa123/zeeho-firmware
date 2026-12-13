@@ -1,3 +1,4 @@
+// 功能：解析 string_to_word_list。
 // rea decompile_all
 // name: parse_string_to_word_list
 // address: 0x426088

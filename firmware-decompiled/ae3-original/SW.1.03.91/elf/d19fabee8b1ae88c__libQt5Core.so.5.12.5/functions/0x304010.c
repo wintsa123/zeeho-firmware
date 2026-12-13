@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::remove 的调用。
 // rea decompile_all
 // name: FUN_00304010
 // address: 0x304010

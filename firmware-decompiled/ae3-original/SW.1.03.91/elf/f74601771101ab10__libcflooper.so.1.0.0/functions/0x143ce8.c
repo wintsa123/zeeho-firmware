@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::GetSystemUptimeMs、std::__cxx11::string::c_str 的调用。
 // rea decompile_all
 // name: mmi::utils::Looper::dump
 // address: 0x143ce8

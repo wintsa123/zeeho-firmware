@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DES_set_odd_parity。
 // rea decompile_all
 // name: DES_set_odd_parity
 // address: 0x18f340

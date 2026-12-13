@@ -1,3 +1,4 @@
+// 功能：调用 avccWriteSpsPps 并返回其结果。
 // rea decompile_all
 // name: avccWriteSpsPps
 // address: 0x102260

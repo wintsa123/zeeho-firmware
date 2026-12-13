@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::type_info::__do_catch。
 // rea decompile_all
 // name: <EXTERNAL>::std::type_info::__do_catch
 // address: 0x1361e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapBetween，不传入参数。
 // rea decompile_all
 // name: QPlatformScreen::mapBetween
 // address: 0x1e4030

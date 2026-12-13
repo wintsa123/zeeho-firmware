@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：打开 FileTransport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::openFileTransport
 // address: 0x177d80

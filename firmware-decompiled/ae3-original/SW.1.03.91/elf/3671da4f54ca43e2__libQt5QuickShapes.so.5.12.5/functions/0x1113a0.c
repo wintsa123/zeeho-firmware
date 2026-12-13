@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThreadPool::start。
 // rea decompile_all
 // name: <EXTERNAL>::QThreadPool::start
 // address: 0x1113a0

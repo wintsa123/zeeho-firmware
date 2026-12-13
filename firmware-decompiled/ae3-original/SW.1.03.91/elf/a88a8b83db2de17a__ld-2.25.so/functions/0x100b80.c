@@ -1,3 +1,4 @@
+// 功能：初始化 tls。
 // rea decompile_all
 // name: init_tls
 // address: 0x100b80

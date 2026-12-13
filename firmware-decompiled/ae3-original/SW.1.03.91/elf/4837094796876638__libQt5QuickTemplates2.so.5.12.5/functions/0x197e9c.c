@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 Flat。
 // rea decompile_all
 // name: QQuickComboBox::setFlat
 // address: 0x197e9c

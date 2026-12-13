@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：初始化 Package。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::initPackage
 // address: 0x14d2f0

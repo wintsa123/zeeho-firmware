@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uStack_34 * iVar9。
 // rea decompile_all
 // name: FUN_003f789c
 // address: 0x3f789c

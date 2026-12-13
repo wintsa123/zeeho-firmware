@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 DisableBTHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isDisableBTHID
 // address: 0x2395a8

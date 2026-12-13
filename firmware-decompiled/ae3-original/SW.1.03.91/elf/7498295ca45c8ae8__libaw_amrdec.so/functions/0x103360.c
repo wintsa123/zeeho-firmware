@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_bp_6k_7k，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_bp_6k_7k
 // address: 0x103360

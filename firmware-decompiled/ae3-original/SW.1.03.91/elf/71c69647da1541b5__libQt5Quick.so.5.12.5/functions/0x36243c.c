@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 rowSpacingChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::rowSpacingChanged
 // address: 0x36243c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getEngine。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::getEngine
 // address: 0x1ae0b0

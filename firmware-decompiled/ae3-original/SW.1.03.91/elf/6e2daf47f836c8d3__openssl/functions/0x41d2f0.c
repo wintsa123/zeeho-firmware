@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_srp_username_callback。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_srp_username_callback
 // address: 0x41d2f0

@@ -1,3 +1,4 @@
+// 功能：析构 QObject 对象。
 // rea decompile_all
 // name: QObject::~QObject
 // address: 0x1877a0

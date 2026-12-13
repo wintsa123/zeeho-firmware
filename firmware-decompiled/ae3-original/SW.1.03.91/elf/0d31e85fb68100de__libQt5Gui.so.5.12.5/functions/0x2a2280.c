@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextDocumentPrivate::rootFrame。
 // rea decompile_all
 // name: QTextDocument::rootFrame
 // address: 0x2a2280

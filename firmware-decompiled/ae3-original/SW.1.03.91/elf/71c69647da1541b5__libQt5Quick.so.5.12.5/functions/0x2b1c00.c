@@ -1,3 +1,4 @@
+// 功能：读取 QQuickItem 的位置。
 // rea decompile_all
 // name: QQuickItem::position
 // address: 0x2b1c00

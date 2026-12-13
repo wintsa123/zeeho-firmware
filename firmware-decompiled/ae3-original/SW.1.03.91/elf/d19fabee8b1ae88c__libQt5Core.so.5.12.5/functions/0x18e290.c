@@ -1,3 +1,4 @@
+// 功能：将调用转交给 startsWith，不传入参数。
 // rea decompile_all
 // name: QString::startsWith
 // address: 0x18e290

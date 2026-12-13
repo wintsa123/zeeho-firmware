@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activateCurrentAnimation。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::activateCurrentAnimation
 // address: 0x1b32d0

@@ -1,3 +1,4 @@
+// 功能：调用 TSControl 并返回其结果。
 // rea decompile_all
 // name: TSControl
 // address: 0x10e2d0

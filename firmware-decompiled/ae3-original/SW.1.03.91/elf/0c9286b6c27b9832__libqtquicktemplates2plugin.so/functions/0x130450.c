@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::componentComplete
 // address: 0x130450

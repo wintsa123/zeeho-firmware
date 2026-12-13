@@ -1,3 +1,4 @@
+// 功能：wstring：返回容器使用的分配器。
 // rea decompile_all
 // name: std::wstring::get_allocator
 // address: 0x1f6624

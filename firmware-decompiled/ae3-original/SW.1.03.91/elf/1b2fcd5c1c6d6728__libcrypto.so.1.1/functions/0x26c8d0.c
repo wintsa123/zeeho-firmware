@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_free、EVP_PKEY_up_ref 的调用。
 // rea decompile_all
 // name: TS_RESP_CTX_set_signer_key
 // address: 0x26c8d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 yChanged。
 // rea decompile_all
 // name: QQuickCurve::yChanged
 // address: 0x211120

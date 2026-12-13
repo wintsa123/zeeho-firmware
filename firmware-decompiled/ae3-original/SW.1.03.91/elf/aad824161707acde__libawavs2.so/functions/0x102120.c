@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdataDispList。
 // rea decompile_all
 // name: Avs2UpdataDispList
 // address: 0x102120

@@ -1,3 +1,4 @@
+// 功能：析构 __moneypunct_cache 对象。
 // rea decompile_all
 // name: std::__moneypunct_cache<char,false>::~__moneypunct_cache
 // address: 0x1c4d0c

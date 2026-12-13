@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf82Ucs2ByteString、ObexUtilServConnectResponseEx 的调用。
 // rea decompile_all
 // name: FUN_0037c0fc
 // address: 0x37c0fc

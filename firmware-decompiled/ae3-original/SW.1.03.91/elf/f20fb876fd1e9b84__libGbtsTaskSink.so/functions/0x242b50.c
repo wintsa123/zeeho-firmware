@@ -1,3 +1,4 @@
+// 功能：将调用转交给 polyPhaseSynthesisSB8，不传入参数。
 // rea decompile_all
 // name: polyPhaseSynthesisSB8
 // address: 0x242b50

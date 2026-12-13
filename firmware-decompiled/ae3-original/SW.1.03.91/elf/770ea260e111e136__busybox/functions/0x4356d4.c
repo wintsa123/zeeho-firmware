@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串的操作。
 // rea decompile_all
 // name: FUN_004356d4
 // address: 0x4356d4

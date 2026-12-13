@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasClipOperations。
 // rea decompile_all
 // name: QPaintEngineExPrivate::hasClipOperations
 // address: 0x1e3560

@@ -1,3 +1,4 @@
+// 功能：QQmlContext：判断是否为 Valid。
 // rea decompile_all
 // name: QQmlContext::isValid
 // address: 0x2d2fbc

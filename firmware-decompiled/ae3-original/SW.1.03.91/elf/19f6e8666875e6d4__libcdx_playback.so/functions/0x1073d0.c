@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompStart 并返回其结果。
 // rea decompile_all
 // name: BaseCompStart
 // address: 0x1073d0

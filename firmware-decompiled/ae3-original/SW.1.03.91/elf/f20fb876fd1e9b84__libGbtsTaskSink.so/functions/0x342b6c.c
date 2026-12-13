@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*param_1 + (ulong)*(byte *)(param_1 + 1) + 2) 的值。
 // rea decompile_all
 // name: ad_iterator_get_data_type
 // address: 0x342b6c

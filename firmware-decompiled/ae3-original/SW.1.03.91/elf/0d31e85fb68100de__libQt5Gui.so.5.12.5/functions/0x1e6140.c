@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：重置 状态。
 // rea decompile_all
 // name: QShortcutMap::resetState
 // address: 0x1e6140

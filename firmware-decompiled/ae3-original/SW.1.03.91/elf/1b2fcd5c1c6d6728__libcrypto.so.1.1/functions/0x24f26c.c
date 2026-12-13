@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_pkey_ctx、RSA_pkey_ctx_ctrl 的调用。
 // rea decompile_all
 // name: FUN_0024f26c
 // address: 0x24f26c

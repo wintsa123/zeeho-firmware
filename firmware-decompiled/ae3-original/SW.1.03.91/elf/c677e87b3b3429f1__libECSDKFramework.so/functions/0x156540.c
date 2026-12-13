@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 AudioStart 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::onAudioStart
 // address: 0x156540

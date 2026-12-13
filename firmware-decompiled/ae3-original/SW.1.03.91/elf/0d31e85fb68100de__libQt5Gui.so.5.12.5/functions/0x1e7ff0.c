@@ -1,3 +1,4 @@
+// 功能：将调用转交给 close。
 // rea decompile_all
 // name: QWindow::close
 // address: 0x1e7ff0

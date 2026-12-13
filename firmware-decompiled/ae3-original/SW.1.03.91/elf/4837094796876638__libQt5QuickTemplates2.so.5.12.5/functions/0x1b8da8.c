@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::padding。
 // rea decompile_all
 // name: QQuickPopup::padding
 // address: 0x1b8da8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、strncmp 的调用。
 // rea decompile_all
 // name: FUN_001634d0
 // address: 0x1634d0

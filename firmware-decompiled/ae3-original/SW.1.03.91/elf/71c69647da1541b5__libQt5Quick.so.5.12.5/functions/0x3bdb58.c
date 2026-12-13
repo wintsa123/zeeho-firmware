@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPointerHandler 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickPointerHandler::enabledChanged
 // address: 0x3bdb58

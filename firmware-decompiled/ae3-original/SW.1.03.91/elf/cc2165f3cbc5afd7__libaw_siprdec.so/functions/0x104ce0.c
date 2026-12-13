@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRrm_cleanup_rule_map、AudioSIPRrm_unpack16 的调用。
 // rea decompile_all
 // name: AudioSIPRrm_unpack_rule_map
 // address: 0x104ce0

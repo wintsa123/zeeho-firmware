@@ -1,3 +1,4 @@
+// 功能：设置 escdelay。
 // rea decompile_all
 // name: set_escdelay
 // address: 0x118278

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、d2i_PBEPARAM 的调用。
 // rea decompile_all
 // name: PKCS12_PBE_keyivgen
 // address: 0x27b1a0

@@ -1,3 +1,4 @@
+// 功能：_Base_manager：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::audio::AudioEffectHandler::playInLooper(std::shared_ptr<mmi::utils::Message>)::{lambda()#1}>::_M_destroy
 // address: 0x1b0650

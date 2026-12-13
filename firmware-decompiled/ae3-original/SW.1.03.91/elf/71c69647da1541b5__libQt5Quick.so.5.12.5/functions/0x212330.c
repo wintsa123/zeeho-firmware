@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObject::setCached。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObject::setCached
 // address: 0x212330

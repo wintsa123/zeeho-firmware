@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x58。
 // rea decompile_all
 // name: snd_seq_query_subscribe_sizeof
 // address: 0x19fa30

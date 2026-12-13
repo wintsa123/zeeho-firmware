@@ -1,3 +1,4 @@
+// 功能：std：比较两个值是否相等。
 // rea decompile_all
 // name: std::operator==
 // address: 0x19e1e4

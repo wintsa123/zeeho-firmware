@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getExportedNamesRecursively。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::getExportedNamesRecursively
 // address: 0x1b4080

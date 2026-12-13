@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _dl_rtld_di_serinfo。
 // rea decompile_all
 // name: <EXTERNAL>::_dl_rtld_di_serinfo
 // address: 0x100e00

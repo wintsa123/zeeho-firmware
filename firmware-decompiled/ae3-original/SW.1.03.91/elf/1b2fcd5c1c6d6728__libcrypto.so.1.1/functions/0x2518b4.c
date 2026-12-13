@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: RSA_get0_crt_params
 // address: 0x2518b4

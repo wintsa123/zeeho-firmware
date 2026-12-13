@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：创建 WithOwner。
 // rea decompile_all
 // name: QQmlListModel::createWithOwner
 // address: 0x33f52c

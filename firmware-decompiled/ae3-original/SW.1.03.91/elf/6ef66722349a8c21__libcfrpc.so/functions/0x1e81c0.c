@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>>::~allocator
 // address: 0x1e81c0

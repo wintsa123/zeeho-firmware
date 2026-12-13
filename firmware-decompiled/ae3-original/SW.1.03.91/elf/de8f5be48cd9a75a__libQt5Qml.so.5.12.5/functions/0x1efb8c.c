@@ -1,3 +1,4 @@
+// 功能：Object：追加 Property。
 // rea decompile_all
 // name: QmlIR::Object::appendProperty
 // address: 0x1efb8c

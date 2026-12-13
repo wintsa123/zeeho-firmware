@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerCanSupportSubtitleStream。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerCanSupportSubtitleStream
 // address: 0x104a90

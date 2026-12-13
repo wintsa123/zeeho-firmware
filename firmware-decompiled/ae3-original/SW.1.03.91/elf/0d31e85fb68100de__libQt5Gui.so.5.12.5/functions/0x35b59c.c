@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0035bda4、FUN_0035bf18。
 // rea decompile_all
 // name: QPolygon::putPoints
 // address: 0x35b59c

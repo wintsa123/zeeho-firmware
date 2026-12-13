@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：判断是否为 Complete。
 // rea decompile_all
 // name: QQmlDataBlob::isComplete
 // address: 0x2e5740

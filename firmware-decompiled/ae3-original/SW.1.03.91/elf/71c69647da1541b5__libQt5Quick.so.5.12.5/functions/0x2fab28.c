@@ -1,3 +1,4 @@
+// 功能：QQuickText：更新 Polish。
 // rea decompile_all
 // name: QQuickText::updatePolish
 // address: 0x2fab28

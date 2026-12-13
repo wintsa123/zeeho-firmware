@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_camellia192_set_decrypt_key。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_camellia192_set_decrypt_key
 // address: 0x12e870

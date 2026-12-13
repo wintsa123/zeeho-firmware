@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 method 的调用。
 // rea decompile_all
 // name: QQmlVMEMetaObject::vmeMethod
 // address: 0x2bc510

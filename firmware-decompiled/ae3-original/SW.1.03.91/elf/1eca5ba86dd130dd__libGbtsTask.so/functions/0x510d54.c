@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmChangeState、CsrSchedTaskQueueGet 的调用。
 // rea decompile_all
 // name: CsrAmRestoreSavedMessages
 // address: 0x510d54

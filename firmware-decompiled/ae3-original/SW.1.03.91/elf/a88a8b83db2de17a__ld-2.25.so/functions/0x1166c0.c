@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_sigaction 的调用。
 // rea decompile_all
 // name: sigaction
 // address: 0x1166c0

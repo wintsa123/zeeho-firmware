@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 TiledPixmap。
 // rea decompile_all
 // name: QRasterPaintEngine::drawTiledPixmap
 // address: 0x32f9b4

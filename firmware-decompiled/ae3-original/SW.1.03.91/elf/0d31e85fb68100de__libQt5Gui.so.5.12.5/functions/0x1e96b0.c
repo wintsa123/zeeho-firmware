@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getHsvF。
 // rea decompile_all
 // name: QColor::getHsvF
 // address: 0x1e96b0

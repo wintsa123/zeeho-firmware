@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
 // rea decompile_all
 // name: FUN_0040b5f4
 // address: 0x40b5f4

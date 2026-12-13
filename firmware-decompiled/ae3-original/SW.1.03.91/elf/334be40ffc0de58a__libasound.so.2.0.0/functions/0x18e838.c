@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_open_fd、snd_pcm_mmap 的调用。
 // rea decompile_all
 // name: snd1_pcm_direct_open_secondary_client
 // address: 0x18e838

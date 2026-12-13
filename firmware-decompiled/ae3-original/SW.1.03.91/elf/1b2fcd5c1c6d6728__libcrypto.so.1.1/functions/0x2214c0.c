@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_priv_bytes、EVP_CIPHER_CTX_ctrl 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_rand_key
 // address: 0x2214c0

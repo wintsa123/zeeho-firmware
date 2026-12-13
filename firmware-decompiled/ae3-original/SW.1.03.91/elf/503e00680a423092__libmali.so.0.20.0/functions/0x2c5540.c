@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 < 1。
 // rea decompile_all
 // name: FUN_002c5540
 // address: 0x2c5540

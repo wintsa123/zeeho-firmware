@@ -1,3 +1,4 @@
+// 功能：析构 QQuickBasePositioner 对象。
 // rea decompile_all
 // name: QQuickBasePositioner::~QQuickBasePositioner
 // address: 0x3722ac

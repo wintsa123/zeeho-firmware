@@ -1,3 +1,4 @@
+// 功能：Util：读取 TickCount。
 // rea decompile_all
 // name: CarbitECSDK::Util::getTickCount
 // address: 0x277c20

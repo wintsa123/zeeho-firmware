@@ -1,3 +1,4 @@
+// 功能：等待线程结束。
 // rea decompile_all
 // name: pthread_join
 // address: 0x107ec8

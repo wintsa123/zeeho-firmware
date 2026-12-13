@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: (mmi::boot_animation::BootAnimationService::*&&std::forward<void(mmi::boot_animation::BootAnimationService::*)()>(std::remove_reference<void(mmi::boot_animation::BootAnimationService::*)()>::type&))
 // address: 0x16470c

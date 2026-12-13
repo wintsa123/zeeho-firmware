@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_print 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_print
 // address: 0x192a50

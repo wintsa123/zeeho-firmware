@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 MirrorLoop。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setMirrorLoop
 // address: 0x23ac78

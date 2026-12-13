@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAoaInterface。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAoaInterface
 // address: 0x1eba30

@@ -1,3 +1,4 @@
+// 功能：QPainterPath：设置 FillRule。
 // rea decompile_all
 // name: QPainterPath::setFillRule
 // address: 0x342d14

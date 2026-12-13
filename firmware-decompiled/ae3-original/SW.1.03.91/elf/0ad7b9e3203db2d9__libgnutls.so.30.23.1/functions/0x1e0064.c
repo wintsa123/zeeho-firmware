@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、_gnutls_mpi_log 的调用。
 // rea decompile_all
 // name: FUN_001e0064
 // address: 0x1e0064

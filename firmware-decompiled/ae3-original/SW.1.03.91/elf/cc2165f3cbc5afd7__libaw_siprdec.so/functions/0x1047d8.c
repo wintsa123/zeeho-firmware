@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRra_decode_destroy 的调用。
 // rea decompile_all
 // name: SIPRDecExit
 // address: 0x1047d8

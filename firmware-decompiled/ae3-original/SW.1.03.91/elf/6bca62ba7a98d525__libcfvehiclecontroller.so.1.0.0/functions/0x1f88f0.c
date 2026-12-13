@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 CruiseControlSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyCruiseControlSettingChanged
 // address: 0x1f88f0

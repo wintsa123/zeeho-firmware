@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ogg_buffer_sub，不传入参数。
 // rea decompile_all
 // name: ogg_buffer_sub
 // address: 0x1034e0

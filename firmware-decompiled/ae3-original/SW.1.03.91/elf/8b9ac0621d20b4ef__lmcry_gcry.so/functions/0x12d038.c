@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rsCStrSzStrCmp、dbgprintf 的调用。
 // rea decompile_all
 // name: objDeserializeWithMethods
 // address: 0x12d038

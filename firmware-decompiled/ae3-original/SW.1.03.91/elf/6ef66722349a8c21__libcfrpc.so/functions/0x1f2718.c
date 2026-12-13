@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::error::detail::addrinfo_category::name
 // address: 0x1f2718

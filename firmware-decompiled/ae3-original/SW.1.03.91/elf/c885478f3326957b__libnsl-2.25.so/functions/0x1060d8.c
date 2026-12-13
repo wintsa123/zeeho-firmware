@@ -1,3 +1,4 @@
+// 功能：调用 nis_leaf_of_r 并返回其结果。
 // rea decompile_all
 // name: nis_leaf_of
 // address: 0x1060d8

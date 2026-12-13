@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::shapeText。
 // rea decompile_all
 // name: FUN_00244b64
 // address: 0x244b64

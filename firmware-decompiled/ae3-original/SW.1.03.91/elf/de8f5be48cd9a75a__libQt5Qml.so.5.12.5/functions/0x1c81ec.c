@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: QQmlJS::AST::LeftHandSideExpression::leftHandSideExpressionCast
 // address: 0x1c81ec

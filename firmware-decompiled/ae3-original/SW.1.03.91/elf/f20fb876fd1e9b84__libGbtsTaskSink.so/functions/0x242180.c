@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRoleSwitchCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRoleSwitchCfmSend
 // address: 0x242180

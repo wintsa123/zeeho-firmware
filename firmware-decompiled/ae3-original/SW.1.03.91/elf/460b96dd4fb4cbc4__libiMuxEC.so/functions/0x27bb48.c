@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_item_pack_safebag 并返回其结果。
 // rea decompile_all
 // name: PKCS12_x509crl2certbag
 // address: 0x27bb48

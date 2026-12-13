@@ -1,3 +1,4 @@
+// 功能：将调用转交给 justify。
 // rea decompile_all
 // name: QTextEngine::justify
 // address: 0x1e3860

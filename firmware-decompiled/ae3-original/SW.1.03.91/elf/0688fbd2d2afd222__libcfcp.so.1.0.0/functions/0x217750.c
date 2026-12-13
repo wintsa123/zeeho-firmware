@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、unique_lock 的调用。
 // rea decompile_all
 // name: mmi::cp::CpManager::syncPropertiesToServer
 // address: 0x217750

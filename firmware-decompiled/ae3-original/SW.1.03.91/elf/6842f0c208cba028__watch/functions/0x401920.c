@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 waddch。
 // rea decompile_all
 // name: <EXTERNAL>::waddch
 // address: 0x401920

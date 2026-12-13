@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0057c8b4、FUN_0057afb0。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivatePeripheralFailInitiating
 // address: 0x57ebf0

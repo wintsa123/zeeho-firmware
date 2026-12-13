@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmRequestBuffer、SbmStreamDataSize 的调用。
 // rea decompile_all
 // name: RequestVideoStreamBuffer
 // address: 0x10e0e8

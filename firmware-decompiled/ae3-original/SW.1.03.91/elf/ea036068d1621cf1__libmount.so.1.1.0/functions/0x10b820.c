@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_init_debug，不传入参数。
 // rea decompile_all
 // name: mnt_init_debug
 // address: 0x10b820

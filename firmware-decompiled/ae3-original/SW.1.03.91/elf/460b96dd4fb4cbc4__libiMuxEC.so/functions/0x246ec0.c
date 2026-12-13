@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 pEVar2 + 0x88 处的函数指针间接调用。
 // rea decompile_all
 // name: EVP_PKEY_cmp
 // address: 0x246ec0

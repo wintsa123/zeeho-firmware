@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::asUInt。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::asUInt
 // address: 0x231780

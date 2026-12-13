@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、strrchr 的调用。
 // rea decompile_all
 // name: FUN_001032a0
 // address: 0x1032a0

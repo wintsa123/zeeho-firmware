@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 lVar1 偏移 0x8c 处的操作。
 // rea decompile_all
 // name: QFSFileEngine::read
 // address: 0x27619c

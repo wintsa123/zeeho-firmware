@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion、QSGSoftwareRenderableNode::renderNode 的调用。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::renderNodes
 // address: 0x296b10

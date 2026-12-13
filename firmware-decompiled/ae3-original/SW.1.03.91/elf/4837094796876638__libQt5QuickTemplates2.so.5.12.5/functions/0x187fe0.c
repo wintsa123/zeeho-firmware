@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::displayChanged
 // address: 0x187fe0

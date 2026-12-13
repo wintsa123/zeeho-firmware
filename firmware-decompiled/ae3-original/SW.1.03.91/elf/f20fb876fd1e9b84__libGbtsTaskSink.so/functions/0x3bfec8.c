@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined1 *)(lVar1 + 8) 分派处理分支。
 // rea decompile_all
 // name: CsrBtHfgXHfgConfigAudioReqHandler
 // address: 0x3bfec8

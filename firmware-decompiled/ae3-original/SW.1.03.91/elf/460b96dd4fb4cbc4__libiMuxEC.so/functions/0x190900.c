@@ -1,3 +1,4 @@
+// 功能：调用 ISSUING_DIST_POINT_new 并返回其结果。
 // rea decompile_all
 // name: ISSUING_DIST_POINT_new
 // address: 0x190900

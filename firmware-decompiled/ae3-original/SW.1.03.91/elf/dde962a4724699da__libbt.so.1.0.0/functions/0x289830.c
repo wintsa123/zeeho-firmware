@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::bt::ClassicBtManagerRpcClientListener>::shared_ptr<std::allocator<mmi::bt::ClassicBtManagerRpcClientListener>,mmi::bt::ClassicBtManagerClient*>
 // address: 0x289830

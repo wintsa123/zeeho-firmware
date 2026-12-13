@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：启用 Message。
 // rea decompile_all
 // name: android::CallbackNotifier::enableMessage
 // address: 0x11dc70

@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 VCDMDashInfoTo4G。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyVCDMDashInfoTo4G
 // address: 0x1ab920

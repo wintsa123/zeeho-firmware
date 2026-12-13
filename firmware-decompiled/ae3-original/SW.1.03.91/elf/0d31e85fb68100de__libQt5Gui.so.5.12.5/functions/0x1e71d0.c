@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertBlock，不传入参数。
 // rea decompile_all
 // name: QTextDocumentPrivate::insertBlock
 // address: 0x1e71d0

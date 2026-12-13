@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHoghRegisterCfmSend、CsrBtHoghAddConnInst 的调用。
 // rea decompile_all
 // name: CsrBtHoghPrimHandler
 // address: 0x597c68

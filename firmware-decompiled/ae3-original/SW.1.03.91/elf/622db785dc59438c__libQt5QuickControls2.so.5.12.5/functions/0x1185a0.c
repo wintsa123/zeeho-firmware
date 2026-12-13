@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateDevicePixelRatio，不传入参数。
 // rea decompile_all
 // name: QQuickIconImagePrivate::calculateDevicePixelRatio
 // address: 0x1185a0

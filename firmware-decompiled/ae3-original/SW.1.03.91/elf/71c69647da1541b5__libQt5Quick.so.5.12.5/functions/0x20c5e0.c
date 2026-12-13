@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elideMode。
 // rea decompile_all
 // name: QQuickText::elideMode
 // address: 0x20c5e0

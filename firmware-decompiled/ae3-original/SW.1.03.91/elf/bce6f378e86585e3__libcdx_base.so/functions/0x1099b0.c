@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、CdxListDel 的调用。
 // rea decompile_all
 // name: __CdxMetaRemoveString
 // address: 0x1099b0

@@ -1,3 +1,4 @@
+// 功能：发送 dm_am_register_cfm。
 // rea decompile_all
 // name: send_dm_am_register_cfm
 // address: 0x240fd0

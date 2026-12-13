@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::bt::Contact_const&)>,std::allocator<std::function<void(mmi::bt::Contact_const&)>>>::~_Vector_base
 // address: 0x2265c0

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<unsigned_char>>>::destroy<mmi::utils::CFPromise<unsigned_char>>
 // address: 0x1c31c8

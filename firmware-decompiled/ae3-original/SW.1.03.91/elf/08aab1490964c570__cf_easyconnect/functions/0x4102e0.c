@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、std::__cxx11::string::c_str 的调用。
 // rea decompile_all
 // name: FUN_004102e0
 // address: 0x4102e0

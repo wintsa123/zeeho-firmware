@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_days。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_days
 // address: 0x194770

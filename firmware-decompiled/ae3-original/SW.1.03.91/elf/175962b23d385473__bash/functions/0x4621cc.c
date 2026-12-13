@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、fatal_error 的调用。
 // rea decompile_all
 // name: xrealloc
 // address: 0x4621cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00204030。
 // rea decompile_all
 // name: QStringRef::split
 // address: 0x204490

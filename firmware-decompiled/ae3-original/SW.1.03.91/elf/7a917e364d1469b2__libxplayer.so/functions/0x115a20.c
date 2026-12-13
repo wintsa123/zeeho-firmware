@@ -1,3 +1,4 @@
+// 功能：设置 CacheNodeVideo。
 // rea decompile_all
 // name: setCacheNodeVideo
 // address: 0x115a20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 insertResultItemIfValid 的调用。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::syncPendingResults
 // address: 0x1ada90

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<mmi::utils::HttpResponseBinary>>::shared_ptr<std::allocator<mmi::utils::CFPromise<mmi::utils::HttpResponseBinary>>>
 // address: 0x131bf4

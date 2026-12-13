@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QEvent::QEvent、QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_0033d2d4
 // address: 0x33d2d4

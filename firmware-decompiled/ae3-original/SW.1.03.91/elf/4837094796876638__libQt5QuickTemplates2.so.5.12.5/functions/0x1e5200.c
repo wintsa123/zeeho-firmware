@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStackView::busyChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e5200
 // address: 0x1e5200

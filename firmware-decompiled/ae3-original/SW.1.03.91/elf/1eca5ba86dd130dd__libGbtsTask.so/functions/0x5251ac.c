@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketTcpBindReq 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpBindReqSer
 // address: 0x5251ac

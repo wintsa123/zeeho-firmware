@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doubleProperty。
 // rea decompile_all
 // name: QTextFormat::doubleProperty
 // address: 0x1ed580

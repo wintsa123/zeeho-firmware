@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmalloc。
 // rea decompile_all
 // name: sh_getopt_alloc_istate
 // address: 0x473aac

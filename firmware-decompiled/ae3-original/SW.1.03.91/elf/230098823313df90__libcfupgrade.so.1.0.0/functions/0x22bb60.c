@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeRpcClientListener::UpgradeRpcClientListener
 // address: 0x22bb60

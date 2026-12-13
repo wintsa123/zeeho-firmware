@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、calloc 的调用。
 // rea decompile_all
 // name: Mem_calloc
 // address: 0x4407e8

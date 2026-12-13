@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_load_ssl_client_cert。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_load_ssl_client_cert
 // address: 0x11c700

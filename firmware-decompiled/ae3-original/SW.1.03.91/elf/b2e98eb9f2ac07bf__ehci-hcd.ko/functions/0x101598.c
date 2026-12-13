@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kstrtouint 的调用。
 // rea decompile_all
 // name: FUN_00101598
 // address: 0x101598

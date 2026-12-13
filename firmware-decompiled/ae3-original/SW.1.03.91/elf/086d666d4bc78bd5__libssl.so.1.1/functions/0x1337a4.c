@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、SSL_in_init 的调用。
 // rea decompile_all
 // name: SSL_do_handshake
 // address: 0x1337a4

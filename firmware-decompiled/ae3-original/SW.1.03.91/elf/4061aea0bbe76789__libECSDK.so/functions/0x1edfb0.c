@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDisableIphoneQt。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isDisableIphoneQt
 // address: 0x1edfb0

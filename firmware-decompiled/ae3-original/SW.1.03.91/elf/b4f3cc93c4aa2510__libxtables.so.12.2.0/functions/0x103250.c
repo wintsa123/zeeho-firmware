@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_set_params，不传入参数。
 // rea decompile_all
 // name: xtables_set_params
 // address: 0x103250

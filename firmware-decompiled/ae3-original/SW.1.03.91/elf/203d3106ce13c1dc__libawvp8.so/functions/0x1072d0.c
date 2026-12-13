@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_tokens_from_tree 的调用。
 // rea decompile_all
 // name: vp8_tokens_from_tree
 // address: 0x1072d0

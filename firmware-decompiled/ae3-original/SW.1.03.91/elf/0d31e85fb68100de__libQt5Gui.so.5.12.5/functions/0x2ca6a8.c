@@ -1,3 +1,4 @@
+// 功能：QStaticText：设置 TextWidth。
 // rea decompile_all
 // name: QStaticText::setTextWidth
 // address: 0x2ca6a8

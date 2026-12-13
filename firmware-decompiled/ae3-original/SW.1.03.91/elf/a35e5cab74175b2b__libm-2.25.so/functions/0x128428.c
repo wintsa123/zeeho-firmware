@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __sqrtl_finite、__hypotl_finite 的调用。
 // rea decompile_all
 // name: csqrtl
 // address: 0x128428

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::password::IStartByPasswordObserver>,std::weak_ptr<mmi::password::IStartByPasswordObserver>>
 // address: 0x143730

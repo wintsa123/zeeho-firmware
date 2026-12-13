@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、valid_array_reference 的调用。
 // rea decompile_all
 // name: FUN_00449ac8
 // address: 0x449ac8

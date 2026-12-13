@@ -1,3 +1,4 @@
+// 功能：构造 strstream 对象。
 // rea decompile_all
 // name: std::strstream::strstream
 // address: 0x1bd5b4

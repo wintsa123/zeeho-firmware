@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 XML_SetDoctypeDeclHandler。
 // rea decompile_all
 // name: <EXTERNAL>::XML_SetDoctypeDeclHandler
 // address: 0x107030

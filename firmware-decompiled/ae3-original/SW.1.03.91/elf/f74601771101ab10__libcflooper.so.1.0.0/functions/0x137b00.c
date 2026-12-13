@@ -1,3 +1,4 @@
+// 功能：构造 Message 对象。
 // rea decompile_all
 // name: mmi::utils::Message::Message
 // address: 0x137b00

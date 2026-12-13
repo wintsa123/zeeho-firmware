@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：清除 Hover。
 // rea decompile_all
 // name: QQuickWindowPrivate::clearHover
 // address: 0x209a80

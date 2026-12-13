@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_deposit_h、L_shr 的调用。
 // rea decompile_all
 // name: div_l
 // address: 0x10abb0

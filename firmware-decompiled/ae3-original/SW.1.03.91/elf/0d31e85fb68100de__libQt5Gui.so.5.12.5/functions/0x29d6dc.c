@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QMetaType::hasRegisteredConverterFunction 的调用。
 // rea decompile_all
 // name: FUN_0029d6dc
 // address: 0x29d6dc

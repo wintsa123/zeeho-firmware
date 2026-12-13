@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logmsgInternal。
 // rea decompile_all
 // name: rsyslogd_submitErrMsg
 // address: 0x4402dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thousands_sep。
 // rea decompile_all
 // name: std::moneypunct<char,true>::thousands_sep
 // address: 0x19a870

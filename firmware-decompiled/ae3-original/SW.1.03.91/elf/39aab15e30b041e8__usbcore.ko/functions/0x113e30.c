@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__unregister_chrdev 的调用。
 // rea decompile_all
 // name: usb_major_cleanup
 // address: 0x113e30

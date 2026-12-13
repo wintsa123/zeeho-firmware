@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTextInput 对象。
 // rea decompile_all
 // name: QQuickTextInput::~QQuickTextInput
 // address: 0x3029c0

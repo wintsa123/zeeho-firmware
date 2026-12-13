@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::__future_base::_State_baseV2>>::construct<std::__future_base::_State_baseV2>
 // address: 0x288d74

@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0013e020 并返回其结果。
 // rea decompile_all
 // name: strfmon_l
 // address: 0x13f220

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 3。
 // rea decompile_all
 // name: nettle_version_major
 // address: 0x122200

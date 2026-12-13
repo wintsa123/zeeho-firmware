@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_TYPE_get_int_octetstring 并返回其结果。
 // rea decompile_all
 // name: ASN1_TYPE_get_int_octetstring
 // address: 0x18eee0

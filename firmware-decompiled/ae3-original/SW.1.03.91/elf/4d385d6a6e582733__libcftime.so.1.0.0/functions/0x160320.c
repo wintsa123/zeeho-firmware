@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_unsigned_char 并返回其结果。
 // rea decompile_all
 // name: std::__atomic_base::operator.cast.to.unsigned_char
 // address: 0x160320

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpgrt_fclose_snatch。
 // rea decompile_all
 // name: <EXTERNAL>::gpgrt_fclose_snatch
 // address: 0x10bc20

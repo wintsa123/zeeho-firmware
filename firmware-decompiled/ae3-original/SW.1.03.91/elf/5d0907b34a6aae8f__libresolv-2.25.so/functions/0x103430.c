@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __res_iclose。
 // rea decompile_all
 // name: <EXTERNAL>::__res_iclose
 // address: 0x103430

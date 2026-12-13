@@ -1,3 +1,4 @@
+// 功能：ThemeManager：删除 Theme。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::deleteTheme
 // address: 0x1508e0

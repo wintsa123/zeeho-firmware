@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: _nss_files_endnetgrent
 // address: 0x1069a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo、CsrBtSppFreeDownstreamMessageContents 的调用。
 // rea decompile_all
 // name: FUN_003c6cb0
 // address: 0x3c6cb0

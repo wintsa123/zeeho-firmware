@@ -1,3 +1,4 @@
+// 功能：Data：判断是否为 Short。
 // rea decompile_all
 // name: QDateTime::Data::isShort
 // address: 0x1d9a34

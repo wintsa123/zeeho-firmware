@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>::destroy<std::weak_ptr<mmi::cp::ICPPropertyListener>>
 // address: 0x1e16b0

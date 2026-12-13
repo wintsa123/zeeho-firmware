@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Pseudo。
 // rea decompile_all
 // name: QCss::Parser::parsePseudo
 // address: 0x1e4970

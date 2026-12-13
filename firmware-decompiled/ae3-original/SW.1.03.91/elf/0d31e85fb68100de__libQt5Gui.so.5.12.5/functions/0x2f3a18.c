@@ -1,3 +1,4 @@
+// 功能：QColor：设置 HslF。
 // rea decompile_all
 // name: QColor::setHslF
 // address: 0x2f3a18

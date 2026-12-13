@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPage 的 implicitFooterWidthChanged 信号。
 // rea decompile_all
 // name: QQuickPage::implicitFooterWidthChanged
 // address: 0x1e0674

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __sched_cpufree。
 // rea decompile_all
 // name: <EXTERNAL>::__sched_cpufree
 // address: 0x137334

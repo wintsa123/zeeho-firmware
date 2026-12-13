@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_add，不传入参数。
 // rea decompile_all
 // name: std::Catalogs::_M_add
 // address: 0x1ee930

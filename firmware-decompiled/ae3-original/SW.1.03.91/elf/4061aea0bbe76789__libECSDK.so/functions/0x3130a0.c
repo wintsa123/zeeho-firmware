@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_AddResult、operator_new__ 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileReadText
 // address: 0x3130a0

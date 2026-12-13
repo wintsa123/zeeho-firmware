@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableView 的 modelChanged 信号。
 // rea decompile_all
 // name: QQuickTableView::modelChanged
 // address: 0x36248c

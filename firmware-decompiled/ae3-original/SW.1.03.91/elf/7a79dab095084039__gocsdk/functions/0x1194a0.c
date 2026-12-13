@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CsrPmemFree，用于释放内存。
 // rea decompile_all
 // name: <EXTERNAL>::CsrPmemFree
 // address: 0x1194a0

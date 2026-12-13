@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getLocationLineAndColumn、snprintf 的调用。
 // rea decompile_all
 // name: Json::Reader::getLocationLineAndColumn[abi:cxx11]
 // address: 0x17d5c8

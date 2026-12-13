@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_get_signature_nid。
 // rea decompile_all
 // name: <EXTERNAL>::X509_get_signature_nid
 // address: 0x11ca00

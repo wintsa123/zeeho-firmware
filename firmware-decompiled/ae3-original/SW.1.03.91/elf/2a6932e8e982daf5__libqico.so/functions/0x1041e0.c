@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::read、QIODevice::ungetChar 的调用。
 // rea decompile_all
 // name: thunk_FUN_001031d8
 // address: 0x1041e0

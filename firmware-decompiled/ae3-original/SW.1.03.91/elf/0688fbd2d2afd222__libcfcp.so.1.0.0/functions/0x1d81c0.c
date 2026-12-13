@@ -1,3 +1,4 @@
+// 功能：allocator_traits：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpWaitItem>>::max_size
 // address: 0x1d81c0

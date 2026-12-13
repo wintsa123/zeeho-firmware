@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::fromRawData、QUuid::fromRfc4122 的调用。
 // rea decompile_all
 // name: FUN_00310030
 // address: 0x310030

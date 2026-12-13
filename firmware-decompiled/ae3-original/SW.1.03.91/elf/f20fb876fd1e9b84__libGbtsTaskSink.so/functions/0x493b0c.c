@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSetRootFolderReq 消息。
 // rea decompile_all
 // name: CsrBtMapcSetRootFolderReqSer
 // address: 0x493b0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“getDeviceName”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getDeviceName[abi:cxx11]
 // address: 0x2792b8

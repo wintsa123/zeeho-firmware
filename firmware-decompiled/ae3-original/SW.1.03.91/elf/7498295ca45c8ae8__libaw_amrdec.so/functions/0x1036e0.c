@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_MAIN_decode，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_MAIN_decode
 // address: 0x1036e0

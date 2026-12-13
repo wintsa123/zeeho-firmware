@@ -1,3 +1,4 @@
+// 功能：析构 InputManagerService 对象。
 // rea decompile_all
 // name: mmi::input::InputManagerService::~InputManagerService
 // address: 0x15ff14

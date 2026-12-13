@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeUnicodeEscapeSequence。
 // rea decompile_all
 // name: Json::Reader::decodeUnicodeEscapeSequence
 // address: 0x10ff40

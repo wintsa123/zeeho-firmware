@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AES_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::AES_encrypt
 // address: 0x1e5560

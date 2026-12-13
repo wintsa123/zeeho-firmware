@@ -1,3 +1,4 @@
+// 功能：QFutureWatcherBase：判断是否为 Finished。
 // rea decompile_all
 // name: QFutureWatcherBase::isFinished
 // address: 0x1acb74

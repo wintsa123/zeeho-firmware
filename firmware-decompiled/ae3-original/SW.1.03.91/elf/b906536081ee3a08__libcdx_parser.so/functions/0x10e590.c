@@ -1,3 +1,4 @@
+// 功能：调用 EndianConvertInt64 并返回其结果。
 // rea decompile_all
 // name: EndianConvertInt64
 // address: 0x10e590

@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：启动 Work。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::startWork
 // address: 0x1ee070

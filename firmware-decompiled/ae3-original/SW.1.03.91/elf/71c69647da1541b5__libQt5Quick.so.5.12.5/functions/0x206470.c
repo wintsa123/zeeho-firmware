@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlock::iterator::operator--。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlock::iterator::operator--
 // address: 0x206470

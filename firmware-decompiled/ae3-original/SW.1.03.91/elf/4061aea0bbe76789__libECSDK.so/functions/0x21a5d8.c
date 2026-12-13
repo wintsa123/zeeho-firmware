@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、Json::Value::Value 的调用。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::uploadCarTheme
 // address: 0x21a5d8

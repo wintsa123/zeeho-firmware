@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string_const,std::unique_ptr<usb_handle,std::default_delete<usb_handle>>>::~pair
 // address: 0x1e8d90

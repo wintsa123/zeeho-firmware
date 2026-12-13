@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmp3_AWFDCT32、xmp3_AwPolyphaseStereo 的调用。
 // rea decompile_all
 // name: Subband
 // address: 0x10b8e0

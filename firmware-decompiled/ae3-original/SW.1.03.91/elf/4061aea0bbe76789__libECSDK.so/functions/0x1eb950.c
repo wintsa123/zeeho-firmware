@@ -1,3 +1,4 @@
+// 功能：将调用转交给 local_init。
 // rea decompile_all
 // name: local_init
 // address: 0x1eb950

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isOpenGLShaderEffect。
 // rea decompile_all
 // name: QQuickShaderEffect::isOpenGLShaderEffect
 // address: 0x2141a0

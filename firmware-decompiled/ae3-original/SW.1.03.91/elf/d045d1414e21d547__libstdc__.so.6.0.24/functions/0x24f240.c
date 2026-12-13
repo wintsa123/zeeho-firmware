@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_months_abbreviated、_M_months 的调用。
 // rea decompile_all
 // name: std::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::do_get_monthname
 // address: 0x24f240

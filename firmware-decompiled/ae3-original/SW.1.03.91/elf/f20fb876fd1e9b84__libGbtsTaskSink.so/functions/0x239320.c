@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_validate_line_status，不传入参数。
 // rea decompile_all
 // name: rfc_validate_line_status
 // address: 0x239320

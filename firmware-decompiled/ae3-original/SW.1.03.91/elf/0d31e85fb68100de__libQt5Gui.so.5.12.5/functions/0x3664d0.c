@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: QStrokerOps::strokePath
 // address: 0x3664d0

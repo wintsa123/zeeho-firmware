@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_shutdown，不传入参数。
 // rea decompile_all
 // name: dtls1_shutdown
 // address: 0x21d328

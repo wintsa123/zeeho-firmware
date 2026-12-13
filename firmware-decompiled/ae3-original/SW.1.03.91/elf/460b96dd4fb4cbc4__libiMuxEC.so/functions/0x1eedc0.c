@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: ssl_parse_clienthello_tlsext
 // address: 0x1eedc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putString。
 // rea decompile_all
 // name: QDebug::putString
 // address: 0x187ba0

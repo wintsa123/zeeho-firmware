@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcUtf16ToUcs4 的调用。
 // rea decompile_all
 // name: FcUtf16Len
 // address: 0x11e884

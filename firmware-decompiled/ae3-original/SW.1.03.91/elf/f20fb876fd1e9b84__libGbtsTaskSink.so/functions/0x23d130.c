@@ -1,3 +1,4 @@
+// 功能：处理 HidhPrim。
 // rea decompile_all
 // name: handleHidhPrim
 // address: 0x23d130

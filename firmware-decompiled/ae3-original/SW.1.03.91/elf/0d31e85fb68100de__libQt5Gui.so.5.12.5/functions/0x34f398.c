@@ -1,3 +1,4 @@
+// 功能：构造 QPdfEngine 对象。
 // rea decompile_all
 // name: QPdfEngine::QPdfEngine
 // address: 0x34f398

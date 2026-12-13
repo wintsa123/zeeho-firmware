@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontInfo::family。
 // rea decompile_all
 // name: <EXTERNAL>::QFontInfo::family
 // address: 0x1091b0

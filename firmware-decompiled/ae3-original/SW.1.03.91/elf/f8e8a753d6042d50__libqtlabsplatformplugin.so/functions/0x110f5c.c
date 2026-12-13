@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColorDialogOptions::options、QColorDialogOptions::setOptions 的调用。
 // rea decompile_all
 // name: FUN_00110f5c
 // address: 0x110f5c

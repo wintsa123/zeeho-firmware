@@ -1,3 +1,4 @@
+// 功能：将调用转交给 className，不传入参数。
 // rea decompile_all
 // name: QV4::Managed::className
 // address: 0x1b0aa0

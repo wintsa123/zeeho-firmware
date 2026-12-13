@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::type_info::__is_function_p。
 // rea decompile_all
 // name: <EXTERNAL>::std::type_info::__is_function_p
 // address: 0x135760

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 contain、find 的调用。
 // rea decompile_all
 // name: mmi::audio::StrategyFactory::create
 // address: 0x1f26a0

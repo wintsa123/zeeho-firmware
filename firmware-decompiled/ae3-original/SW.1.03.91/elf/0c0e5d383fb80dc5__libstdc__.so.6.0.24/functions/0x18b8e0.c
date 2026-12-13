@@ -1,3 +1,4 @@
+// 功能：ios：清除内容。
 // rea decompile_all
 // name: std::ios::clear
 // address: 0x18b8e0

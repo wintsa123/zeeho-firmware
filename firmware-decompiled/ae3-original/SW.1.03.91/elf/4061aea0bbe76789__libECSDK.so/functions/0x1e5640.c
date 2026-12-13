@@ -1,3 +1,4 @@
+// 功能：将调用转交给 initialize。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::initialize
 // address: 0x1e5640

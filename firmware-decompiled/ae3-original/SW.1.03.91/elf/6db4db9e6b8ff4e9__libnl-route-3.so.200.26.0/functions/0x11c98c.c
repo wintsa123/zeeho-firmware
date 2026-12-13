@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_alloc。
 // rea decompile_all
 // name: flnl_result_alloc_cache
 // address: 0x11c98c

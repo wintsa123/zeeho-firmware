@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002aec3c。
 // rea decompile_all
 // name: QTextCursor::atEnd
 // address: 0x2be738

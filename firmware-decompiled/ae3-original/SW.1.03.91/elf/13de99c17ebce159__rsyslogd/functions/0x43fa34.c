@@ -1,3 +1,4 @@
+// 功能：创建 MainQueue。
 // rea decompile_all
 // name: createMainQueue
 // address: 0x43fa34

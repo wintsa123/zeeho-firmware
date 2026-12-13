@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_first_rule。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_first_rule
 // address: 0x4036a0

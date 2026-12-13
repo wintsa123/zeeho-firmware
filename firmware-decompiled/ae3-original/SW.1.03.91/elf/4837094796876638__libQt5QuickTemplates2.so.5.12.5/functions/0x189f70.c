@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：设置 数量。
 // rea decompile_all
 // name: QQuickPageIndicator::setCount
 // address: 0x189f70

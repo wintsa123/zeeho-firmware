@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 private_AES_set_encrypt_key 的调用。
 // rea decompile_all
 // name: FUN_00288464
 // address: 0x288464

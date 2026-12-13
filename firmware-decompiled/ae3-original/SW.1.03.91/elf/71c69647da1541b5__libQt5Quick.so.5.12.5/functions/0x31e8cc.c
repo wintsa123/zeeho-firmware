@@ -1,3 +1,4 @@
+// 功能：调用 QMetaObject::activate 分发 Qt 信号。
 // rea decompile_all
 // name: QQuickMouseArea::doubleClicked
 // address: 0x31e8cc

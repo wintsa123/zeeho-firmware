@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 Ready。
 // rea decompile_all
 // name: QQmlFile::isReady
 // address: 0x31056c

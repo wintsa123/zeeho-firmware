@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_mod_add_fixed_top，不传入参数。
 // rea decompile_all
 // name: bn_mod_add_fixed_top
 // address: 0x18e5d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickDialogButtonBox::QQuickDialogButtonBox 的调用。
 // rea decompile_all
 // name: FUN_00136508
 // address: 0x136508

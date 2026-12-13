@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attachedProperties。
 // rea decompile_all
 // name: QQmlData::attachedProperties
 // address: 0x1b1640

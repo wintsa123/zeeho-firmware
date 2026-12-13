@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __shared_mutex_pthread::unlock。
 // rea decompile_all
 // name: std::shared_mutex::unlock
 // address: 0x23c378

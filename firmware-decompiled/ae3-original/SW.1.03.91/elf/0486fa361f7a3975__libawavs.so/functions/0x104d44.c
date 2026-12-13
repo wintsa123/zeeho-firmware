@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemFlushCache、AvsConfigureDecodeExtraDataBuffer 的调用。
 // rea decompile_all
 // name: AvsProcessExtraData
 // address: 0x104d44

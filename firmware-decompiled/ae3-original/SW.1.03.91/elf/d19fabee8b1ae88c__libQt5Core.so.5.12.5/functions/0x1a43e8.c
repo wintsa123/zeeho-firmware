@@ -1,3 +1,4 @@
+// 功能：析构 QThread 对象。
 // rea decompile_all
 // name: QThread::~QThread
 // address: 0x1a43e8

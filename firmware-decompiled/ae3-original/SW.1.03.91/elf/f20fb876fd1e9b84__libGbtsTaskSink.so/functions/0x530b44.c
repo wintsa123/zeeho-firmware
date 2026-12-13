@@ -1,3 +1,4 @@
+// 功能：调用 strncpy 并返回其结果。
 // rea decompile_all
 // name: CsrUtf8StrNCpy
 // address: 0x530b44

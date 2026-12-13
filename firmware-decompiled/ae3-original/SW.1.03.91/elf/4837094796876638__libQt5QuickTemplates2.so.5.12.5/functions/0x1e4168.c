@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 valueFromTextChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::valueFromTextChanged
 // address: 0x1e4168

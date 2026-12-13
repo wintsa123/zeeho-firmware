@@ -1,3 +1,4 @@
+// 功能：__allocated_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<mmi::four_g::BasicSimDateInfo,std::allocator<mmi::four_g::BasicSimDateInfo>,(__gnu_cxx::_Lock_policy)2>>>::operator=
 // address: 0x1c0ce8

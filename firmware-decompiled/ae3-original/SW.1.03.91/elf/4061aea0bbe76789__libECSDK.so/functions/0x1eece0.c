@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_convert_to_external。
 // rea decompile_all
 // name: std::filebuf::_M_convert_to_external
 // address: 0x1eece0

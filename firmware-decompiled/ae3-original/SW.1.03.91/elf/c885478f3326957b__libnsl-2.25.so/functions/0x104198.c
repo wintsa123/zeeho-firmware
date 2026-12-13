@@ -1,3 +1,4 @@
+// 功能：调用 xdr_string 并返回其结果。
 // rea decompile_all
 // name: xdr_mapname
 // address: 0x104198

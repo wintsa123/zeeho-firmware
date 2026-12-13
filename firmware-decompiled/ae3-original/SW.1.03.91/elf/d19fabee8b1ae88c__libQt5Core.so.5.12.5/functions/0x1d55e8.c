@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::startsWith 的调用。
 // rea decompile_all
 // name: QDateTimeParser::startsWithLocalTimeZone
 // address: 0x1d55e8

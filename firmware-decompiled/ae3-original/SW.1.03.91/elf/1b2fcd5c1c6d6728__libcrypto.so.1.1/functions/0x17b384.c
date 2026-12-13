@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_BIT_STRING_new、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_0017b384
 // address: 0x17b384

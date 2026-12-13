@@ -1,3 +1,4 @@
+// 功能：将调用转交给 excPackageCMD。
 // rea decompile_all
 // name: mmi::log::LogUpload::excPackageCMD
 // address: 0x165f50

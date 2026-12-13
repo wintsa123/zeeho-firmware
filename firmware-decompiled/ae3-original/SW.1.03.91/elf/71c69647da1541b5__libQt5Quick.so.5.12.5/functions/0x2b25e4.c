@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::setHasCursorInChild、QCursor::QCursor 的调用。
 // rea decompile_all
 // name: QQuickItem::unsetCursor
 // address: 0x2b25e4

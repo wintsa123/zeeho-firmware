@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_restore_prompt、rl_clear_message 的调用。
 // rea decompile_all
 // name: _rl_arg_dispatch
 // address: 0x133c34

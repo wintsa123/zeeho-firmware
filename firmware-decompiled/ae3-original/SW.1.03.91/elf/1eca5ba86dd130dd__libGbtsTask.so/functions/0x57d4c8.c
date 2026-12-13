@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0057b188。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralAdvModified
 // address: 0x57d4c8

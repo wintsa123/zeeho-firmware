@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_detach_single。
 // rea decompile_all
 // name: __gnu_debug::_Safe_iterator_base::_M_detach_single
 // address: 0x18ab10

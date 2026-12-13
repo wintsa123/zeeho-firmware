@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Pixmap。
 // rea decompile_all
 // name: QPdfEngine::drawPixmap
 // address: 0x356418

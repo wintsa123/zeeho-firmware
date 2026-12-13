@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：添加 CacheableShaderFromSourceFile。
 // rea decompile_all
 // name: QOpenGLShaderProgram::addCacheableShaderFromSourceFile
 // address: 0x3a5300

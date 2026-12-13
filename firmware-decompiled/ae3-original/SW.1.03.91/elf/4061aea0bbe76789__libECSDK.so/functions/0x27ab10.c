@@ -1,3 +1,4 @@
+// 功能：WifiManager：打开 WifiService。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::openWifiService
 // address: 0x27ab10

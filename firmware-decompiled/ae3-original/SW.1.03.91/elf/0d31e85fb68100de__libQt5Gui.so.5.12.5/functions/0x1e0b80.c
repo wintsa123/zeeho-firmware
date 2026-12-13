@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowSpan，不传入参数。
 // rea decompile_all
 // name: QGridLayoutItem::rowSpan
 // address: 0x1e0b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_cast_to_QVariant。
 // rea decompile_all
 // name: QVector2D::operator.cast.to.QVariant
 // address: 0x1e6e10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cnfexprEvalCollection。
 // rea decompile_all
 // name: <EXTERNAL>::cnfexprEvalCollection
 // address: 0x115b20

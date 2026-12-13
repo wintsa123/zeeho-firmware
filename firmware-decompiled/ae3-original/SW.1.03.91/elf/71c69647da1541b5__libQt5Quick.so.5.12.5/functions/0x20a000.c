@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::strokePath。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::strokePath
 // address: 0x20a000

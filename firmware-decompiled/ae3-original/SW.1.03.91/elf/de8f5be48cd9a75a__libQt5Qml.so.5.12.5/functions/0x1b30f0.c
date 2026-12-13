@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalGet，不传入参数。
 // rea decompile_all
 // name: QV4::Object::internalGet
 // address: 0x1b30f0

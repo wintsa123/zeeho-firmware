@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMimeData::hasText。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::hasText
 // address: 0x2164d0

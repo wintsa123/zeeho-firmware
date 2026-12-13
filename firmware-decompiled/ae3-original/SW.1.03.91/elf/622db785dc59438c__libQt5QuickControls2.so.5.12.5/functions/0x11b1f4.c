@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QMetaType::typeFlags 的调用。
 // rea decompile_all
 // name: FUN_0011b1f4
 // address: 0x11b1f4

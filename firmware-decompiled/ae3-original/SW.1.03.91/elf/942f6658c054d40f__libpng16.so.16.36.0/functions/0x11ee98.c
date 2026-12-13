@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、png_write_chunk_data 的调用。
 // rea decompile_all
 // name: FUN_0011ee98
 // address: 0x11ee98

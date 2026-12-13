@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineHeightChanged。
 // rea decompile_all
 // name: QQuickText::lineHeightChanged
 // address: 0x211f70

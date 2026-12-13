@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::UpgradeManager,std::allocator<mmi::upgrade::UpgradeManager>>
 // address: 0x2cf490

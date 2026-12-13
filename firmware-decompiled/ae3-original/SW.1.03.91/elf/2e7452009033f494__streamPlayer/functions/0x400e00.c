@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 awstreamplayer::AWStreamPlayer::create。
 // rea decompile_all
 // name: <EXTERNAL>::awstreamplayer::AWStreamPlayer::create
 // address: 0x400e00

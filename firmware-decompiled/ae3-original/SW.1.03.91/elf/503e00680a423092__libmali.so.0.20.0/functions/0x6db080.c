@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncpy 的调用。
 // rea decompile_all
 // name: FUN_006db080
 // address: 0x6db080

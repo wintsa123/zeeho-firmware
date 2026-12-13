@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 logicalDotsPerInchChanged 信号。
 // rea decompile_all
 // name: QScreen::logicalDotsPerInchChanged
 // address: 0x3d58e8

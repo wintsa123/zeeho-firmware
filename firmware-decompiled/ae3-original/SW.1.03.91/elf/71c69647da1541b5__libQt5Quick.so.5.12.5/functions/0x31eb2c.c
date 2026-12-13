@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：更新 PaintNode。
 // rea decompile_all
 // name: QQuickMouseArea::updatePaintNode
 // address: 0x31eb2c

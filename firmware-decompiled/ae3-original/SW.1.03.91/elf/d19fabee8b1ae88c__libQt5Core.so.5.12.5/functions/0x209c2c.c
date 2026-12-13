@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 Paused。
 // rea decompile_all
 // name: QTimeLine::setPaused
 // address: 0x209c2c

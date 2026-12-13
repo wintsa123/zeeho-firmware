@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Vector_base<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>::_Vector_impl::_M_swap_data
 // address: 0x28a5e0

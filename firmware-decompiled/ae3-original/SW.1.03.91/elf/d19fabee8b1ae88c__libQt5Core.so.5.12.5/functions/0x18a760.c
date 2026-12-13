@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wakeAll。
 // rea decompile_all
 // name: QWaitCondition::wakeAll
 // address: 0x18a760

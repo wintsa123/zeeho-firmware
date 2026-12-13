@@ -1,3 +1,4 @@
+// 功能：调用 PEM_get_EVP_CIPHER_INFO 并返回其结果。
 // rea decompile_all
 // name: PEM_get_EVP_CIPHER_INFO
 // address: 0x194400

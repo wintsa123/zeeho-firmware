@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9AsicStrmPosUpdate。
 // rea decompile_all
 // name: Vp9AsicStrmPosUpdate
 // address: 0x1043a0

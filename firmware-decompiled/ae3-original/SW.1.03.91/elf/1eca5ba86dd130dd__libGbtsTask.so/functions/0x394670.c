@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpUtilGo2Busy、CsrBtCmSdsUnRegisterExtReqSend 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpConfiqReqIdleState
 // address: 0x394670

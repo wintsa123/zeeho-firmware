@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dtls_set_mtu 的调用。
 // rea decompile_all
 // name: gnutls_dtls_set_data_mtu
 // address: 0x16ba54

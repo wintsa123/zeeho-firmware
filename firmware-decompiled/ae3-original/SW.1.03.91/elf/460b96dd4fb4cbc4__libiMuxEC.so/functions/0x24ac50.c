@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: EVP_aes_256_cbc_hmac_sha256
 // address: 0x24ac50

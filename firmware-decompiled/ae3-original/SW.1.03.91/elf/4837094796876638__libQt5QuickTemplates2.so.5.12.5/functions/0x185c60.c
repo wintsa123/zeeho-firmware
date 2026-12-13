@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromChanged。
 // rea decompile_all
 // name: QQuickRangeSlider::fromChanged
 // address: 0x185c60

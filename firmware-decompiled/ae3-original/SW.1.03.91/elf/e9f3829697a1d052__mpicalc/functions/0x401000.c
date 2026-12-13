@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_mpi_copy。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_mpi_copy
 // address: 0x401000

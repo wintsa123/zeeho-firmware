@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextStream::flush。
 // rea decompile_all
 // name: <EXTERNAL>::QTextStream::flush
 // address: 0x42e300

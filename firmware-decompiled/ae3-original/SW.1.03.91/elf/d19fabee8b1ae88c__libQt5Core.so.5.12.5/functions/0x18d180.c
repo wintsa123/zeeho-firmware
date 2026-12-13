@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectedColumns。
 // rea decompile_all
 // name: QItemSelectionModel::selectedColumns
 // address: 0x18d180

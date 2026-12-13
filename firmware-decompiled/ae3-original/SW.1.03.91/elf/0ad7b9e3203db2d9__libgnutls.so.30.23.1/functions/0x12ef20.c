@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_global_set_log_level，不传入参数。
 // rea decompile_all
 // name: gnutls_global_set_log_level
 // address: 0x12ef20

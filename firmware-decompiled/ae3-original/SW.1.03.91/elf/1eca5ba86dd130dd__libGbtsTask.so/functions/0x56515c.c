@@ -1,3 +1,4 @@
+// 功能：发送 hci_le_set_advertising_enable。
 // rea decompile_all
 // name: send_hci_le_set_advertising_enable
 // address: 0x56515c

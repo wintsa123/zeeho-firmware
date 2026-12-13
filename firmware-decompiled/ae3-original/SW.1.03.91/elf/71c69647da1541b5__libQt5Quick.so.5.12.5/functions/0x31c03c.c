@@ -1,3 +1,4 @@
+// 功能：QQuickImage：更新 PaintedGeometry。
 // rea decompile_all
 // name: QQuickImage::updatePaintedGeometry
 // address: 0x31c03c

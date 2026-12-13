@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputc、png_longjmp 的调用。
 // rea decompile_all
 // name: png_error
 // address: 0x109844

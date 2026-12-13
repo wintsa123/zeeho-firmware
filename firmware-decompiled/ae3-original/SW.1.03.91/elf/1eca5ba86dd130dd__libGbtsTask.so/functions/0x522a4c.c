@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpIfconfigForwardCfm 消息。
 // rea decompile_all
 // name: CsrIpIfconfigForwardCfmDes
 // address: 0x522a4c

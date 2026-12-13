@@ -1,3 +1,4 @@
+// 功能：QPlatformDropQtResponse：判断是否为 Accepted。
 // rea decompile_all
 // name: QPlatformDropQtResponse::isAccepted
 // address: 0x22f9d8

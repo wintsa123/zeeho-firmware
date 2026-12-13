@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::query_blocking<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>
 // address: 0x1e4470

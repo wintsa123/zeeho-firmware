@@ -1,3 +1,4 @@
+// 功能：构造 QSGDefaultInternalImageNode 对象。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::QSGDefaultInternalImageNode
 // address: 0x288f34

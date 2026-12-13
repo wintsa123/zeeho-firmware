@@ -1,3 +1,4 @@
+// 功能：QQmlDirParser：设置 Error。
 // rea decompile_all
 // name: QQmlDirParser::setError
 // address: 0x31f210

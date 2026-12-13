@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shapeChanged。
 // rea decompile_all
 // name: QQuickParticleAffector::shapeChanged
 // address: 0x11d670

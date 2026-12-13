@@ -1,3 +1,4 @@
+// 功能：析构 QQmlDelegateModel 对象。
 // rea decompile_all
 // name: QQmlDelegateModel::~QQmlDelegateModel
 // address: 0x1b2830

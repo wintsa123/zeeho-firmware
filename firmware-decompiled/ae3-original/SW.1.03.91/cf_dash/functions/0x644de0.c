@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::fcwForwardCollisionWarningChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644de0
 // address: 0x644de0

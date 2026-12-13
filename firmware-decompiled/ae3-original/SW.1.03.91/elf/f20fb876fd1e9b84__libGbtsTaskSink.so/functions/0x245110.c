@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmWriteLpSettingsForceLinkPolicyMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmWriteLpSettingsForceLinkPolicyMsgSend
 // address: 0x245110

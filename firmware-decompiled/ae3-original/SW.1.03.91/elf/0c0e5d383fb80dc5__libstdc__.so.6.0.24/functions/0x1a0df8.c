@@ -1,3 +1,4 @@
+// 功能：构造 failure 对象。
 // rea decompile_all
 // name: std::ios_base::failure::failure
 // address: 0x1a0df8

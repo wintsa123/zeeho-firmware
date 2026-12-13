@@ -1,3 +1,4 @@
+// 功能：QSGRenderLoop：处理 ContextCreationFailure。
 // rea decompile_all
 // name: QSGRenderLoop::handleContextCreationFailure
 // address: 0x27eac0

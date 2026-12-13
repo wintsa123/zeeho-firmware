@@ -1,3 +1,4 @@
+// 功能：QCborStreamReader：设置 Device。
 // rea decompile_all
 // name: QCborStreamReader::setDevice
 // address: 0x30609c

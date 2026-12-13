@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getPubkey_abi_cxx11_、std::__cxx11::string::_M_replace_aux 的调用。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::encryptPwdByPubkey
 // address: 0x264e80

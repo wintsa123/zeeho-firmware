@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_partlist_get_partition，不传入参数。
 // rea decompile_all
 // name: blkid_partlist_get_partition
 // address: 0x10a780

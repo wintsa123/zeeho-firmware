@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、wgetnstr 的调用。
 // rea decompile_all
 // name: _nc_wgetch
 // address: 0x1182ac

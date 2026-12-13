@@ -1,3 +1,4 @@
+// 功能：析构 ctype_byname 对象。
 // rea decompile_all
 // name: std::ctype_byname<wchar_t>::~ctype_byname
 // address: 0x1d4e64

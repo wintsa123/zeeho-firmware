@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant、QMapDataBase::freeTree 的调用。
 // rea decompile_all
 // name: FUN_0029ccc4
 // address: 0x29ccc4

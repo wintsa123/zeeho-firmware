@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x38) + 0x18) 的值。
 // rea decompile_all
 // name: QQmlOpenMetaObject::object
 // address: 0x2ba12c

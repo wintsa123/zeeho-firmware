@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_privkey_generate2，不传入参数。
 // rea decompile_all
 // name: gnutls_privkey_generate2
 // address: 0x12ebd0

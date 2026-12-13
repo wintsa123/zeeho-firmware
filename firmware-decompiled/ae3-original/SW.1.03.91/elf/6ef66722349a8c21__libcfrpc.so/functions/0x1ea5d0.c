@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate_descriptor_state。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::allocate_descriptor_state
 // address: 0x1ea5d0

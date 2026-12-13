@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strrchr。
 // rea decompile_all
 // name: <EXTERNAL>::strrchr
 // address: 0x1356e0

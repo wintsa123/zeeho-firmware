@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_serial_socket。
 // rea decompile_all
 // name: <EXTERNAL>::get_serial_socket
 // address: 0x119490

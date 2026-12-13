@@ -1,3 +1,4 @@
+// 功能：析构 AudioEncThread 对象。
 // rea decompile_all
 // name: AutAudioEnc::AudioEncThread::~AudioEncThread
 // address: 0x1039c0

@@ -1,3 +1,4 @@
+// 功能：QFileInfo：读取 Link。
 // rea decompile_all
 // name: QFileInfo::readLink
 // address: 0x18d5c0

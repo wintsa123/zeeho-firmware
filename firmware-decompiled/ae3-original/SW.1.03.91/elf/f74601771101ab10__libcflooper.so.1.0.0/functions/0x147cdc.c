@@ -1,3 +1,4 @@
+// 功能：LooperRoster：查找 Looper。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::findLooper
 // address: 0x147cdc

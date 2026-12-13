@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adler32_z。
 // rea decompile_all
 // name: adler32
 // address: 0x10275c

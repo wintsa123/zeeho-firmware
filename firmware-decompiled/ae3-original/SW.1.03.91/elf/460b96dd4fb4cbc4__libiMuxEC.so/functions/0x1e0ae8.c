@@ -1,3 +1,4 @@
+// 功能：Value：检查是否具有 Comment。
 // rea decompile_all
 // name: Json::Value::hasComment
 // address: 0x1e0ae8

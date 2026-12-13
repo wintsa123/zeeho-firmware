@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlObjectModel::move、itemAt 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::moveItem
 // address: 0x19c08c

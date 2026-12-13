@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeaderWidthChanged。
 // rea decompile_all
 // name: QQuickPage::implicitHeaderWidthChanged
 // address: 0x185390

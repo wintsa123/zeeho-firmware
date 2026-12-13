@@ -1,3 +1,4 @@
+// 功能：处理 HfRingInd。
 // rea decompile_all
 // name: handleHfRingInd
 // address: 0x314bdc

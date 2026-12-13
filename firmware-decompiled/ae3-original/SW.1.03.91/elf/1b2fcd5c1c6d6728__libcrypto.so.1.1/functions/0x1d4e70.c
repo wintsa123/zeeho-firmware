@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_clear_error、BN_CTX_new 的调用。
 // rea decompile_all
 // name: FUN_001d4e70
 // address: 0x1d4e70

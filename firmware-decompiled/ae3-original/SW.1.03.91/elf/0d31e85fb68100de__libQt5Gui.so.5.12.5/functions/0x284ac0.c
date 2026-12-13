@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：添加 ApplicationFont。
 // rea decompile_all
 // name: QFontDatabase::addApplicationFont
 // address: 0x284ac0

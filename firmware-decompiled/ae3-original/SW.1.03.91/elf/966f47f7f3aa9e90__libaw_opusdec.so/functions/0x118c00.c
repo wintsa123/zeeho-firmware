@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_ana_filt_bank_1
 // address: 0x118c00

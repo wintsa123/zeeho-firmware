@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 VideoCaptureSize。
 // rea decompile_all
 // name: android::CameraHardware::setVideoCaptureSize
 // address: 0x13e540

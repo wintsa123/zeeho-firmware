@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenRemoved。
 // rea decompile_all
 // name: QGuiApplication::screenRemoved
 // address: 0x1e2e80

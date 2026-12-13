@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_watch_goodocom_value，不传入参数。
 // rea decompile_all
 // name: driver_watch_goodocom_value
 // address: 0x10c960

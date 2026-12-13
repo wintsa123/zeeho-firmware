@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplicationPrivate::inputDeviceManager。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplicationPrivate::inputDeviceManager
 // address: 0x105830

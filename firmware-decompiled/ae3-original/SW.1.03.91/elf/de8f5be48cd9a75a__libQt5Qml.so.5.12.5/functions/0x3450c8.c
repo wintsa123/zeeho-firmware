@@ -1,3 +1,4 @@
+// 功能：构造 QQmlListModel 对象。
 // rea decompile_all
 // name: QQmlListModel::QQmlListModel
 // address: 0x3450c8

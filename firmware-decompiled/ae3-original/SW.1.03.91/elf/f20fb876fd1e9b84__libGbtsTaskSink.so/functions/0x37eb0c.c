@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtMapcRegisterQIDReqHandler
 // address: 0x37eb0c

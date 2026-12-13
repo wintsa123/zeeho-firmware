@@ -1,3 +1,4 @@
+// 功能：将调用转交给 noqiflush_sp，不传入参数。
 // rea decompile_all
 // name: noqiflush_sp
 // address: 0x113950

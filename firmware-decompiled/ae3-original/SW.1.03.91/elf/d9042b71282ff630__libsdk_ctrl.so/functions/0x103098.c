@@ -1,3 +1,4 @@
+// 功能：调用 lcd_power_ctrl 并返回其结果。
 // rea decompile_all
 // name: lcd_off
 // address: 0x103098

@@ -1,3 +1,4 @@
+// 功能：处理 AvStreamDataInd。
 // rea decompile_all
 // name: handleAvStreamDataInd
 // address: 0x2d7570

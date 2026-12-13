@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setDevice。
 // rea decompile_all
 // name: QDataStream::unsetDevice
 // address: 0x30dc00

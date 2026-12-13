@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 Populate。
 // rea decompile_all
 // name: QQuickBasePositioner::setPopulate
 // address: 0x20ec60

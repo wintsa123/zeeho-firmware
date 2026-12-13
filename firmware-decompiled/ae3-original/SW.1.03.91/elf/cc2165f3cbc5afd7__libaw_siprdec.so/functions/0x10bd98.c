@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 round、L_mult 的调用。
 // rea decompile_all
 // name: weight_a
 // address: 0x10bd98

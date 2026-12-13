@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：关闭 UdpSender。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::closeUdpSender
 // address: 0x12d8e8

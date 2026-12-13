@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printRefs。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::printRefs
 // address: 0x10a260

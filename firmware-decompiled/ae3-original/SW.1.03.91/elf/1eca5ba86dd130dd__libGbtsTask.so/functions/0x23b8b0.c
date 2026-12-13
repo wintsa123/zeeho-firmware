@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrGetThreadIndex，不传入参数。
 // rea decompile_all
 // name: CsrGetThreadIndex
 // address: 0x23b8b0

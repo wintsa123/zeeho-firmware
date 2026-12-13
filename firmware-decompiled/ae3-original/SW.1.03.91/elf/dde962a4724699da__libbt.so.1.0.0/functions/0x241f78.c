@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::bt::SoundChannel>::optional<mmi::bt::SoundChannel,true>
 // address: 0x241f78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、SBORROW4 的调用。
 // rea decompile_all
 // name: FUN_000187f0
 // address: 0x187f0

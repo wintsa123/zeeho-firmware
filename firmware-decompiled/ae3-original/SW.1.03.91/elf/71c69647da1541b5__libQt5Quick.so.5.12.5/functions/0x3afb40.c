@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPointerHandler::handlePointerEvent。
 // rea decompile_all
 // name: FUN_003afb40
 // address: 0x3afb40

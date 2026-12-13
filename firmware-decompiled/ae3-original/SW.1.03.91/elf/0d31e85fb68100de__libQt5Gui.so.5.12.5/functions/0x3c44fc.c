@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：清除 ItemData。
 // rea decompile_all
 // name: QStandardItemModel::clearItemData
 // address: 0x3c44fc

@@ -1,3 +1,4 @@
+// 功能：调用 ioctl 并返回其结果。
 // rea decompile_all
 // name: tcflow
 // address: 0x1c1bc0

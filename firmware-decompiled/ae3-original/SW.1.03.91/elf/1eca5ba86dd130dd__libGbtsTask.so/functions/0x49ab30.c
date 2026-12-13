@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcGetObjectCfm 消息。
 // rea decompile_all
 // name: CsrBtOpcGetObjectCfmSer
 // address: 0x49ab30

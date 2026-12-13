@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickControl::setBottomPadding
 // address: 0x1891e0

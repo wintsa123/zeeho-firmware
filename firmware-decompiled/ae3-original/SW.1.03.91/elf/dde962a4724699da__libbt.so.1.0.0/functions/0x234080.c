@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>const&)>>>::_M_get_Tp_allocator
 // address: 0x234080

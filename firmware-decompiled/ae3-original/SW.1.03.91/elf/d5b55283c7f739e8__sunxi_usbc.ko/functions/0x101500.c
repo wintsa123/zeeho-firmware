@@ -1,3 +1,4 @@
+// 功能：创建 node_file。
 // rea decompile_all
 // name: create_node_file
 // address: 0x101500

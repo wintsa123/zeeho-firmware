@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::Contact_const*,std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::base
 // address: 0x2705b0

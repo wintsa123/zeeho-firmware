@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStylePlugin::resolvedUrl。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStylePlugin::resolvedUrl
 // address: 0x108900

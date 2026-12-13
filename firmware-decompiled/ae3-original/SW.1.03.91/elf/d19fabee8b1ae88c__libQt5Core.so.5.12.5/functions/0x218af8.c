@@ -1,3 +1,4 @@
+// 功能：QTimeZone：执行赋值操作。
 // rea decompile_all
 // name: QTimeZone::operator=
 // address: 0x218af8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __exp_finite。
 // rea decompile_all
 // name: FUN_00402894
 // address: 0x402894

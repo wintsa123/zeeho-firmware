@@ -1,3 +1,4 @@
+// 功能：unordered_map：按下标访问元素。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::SystemIdTypeEnum,std::__cxx11::string,std::hash<mmi::system::SystemIdTypeEnum>,std::equal_to<mmi::system::SystemIdTypeEnum>,std::allocator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>>>::operator[]
 // address: 0x188450

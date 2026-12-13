@@ -1,3 +1,4 @@
+// 功能：检查 apache_status。
 // rea decompile_all
 // name: check_apache_status
 // address: 0x439578

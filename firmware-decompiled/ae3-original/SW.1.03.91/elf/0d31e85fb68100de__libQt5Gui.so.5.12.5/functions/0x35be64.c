@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPolygon::QPolygon。
 // rea decompile_all
 // name: FUN_0035be64
 // address: 0x35be64

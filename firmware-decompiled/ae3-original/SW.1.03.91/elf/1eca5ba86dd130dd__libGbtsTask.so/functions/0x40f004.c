@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SendBslHouseCleaning、StateChange 的调用。
 // rea decompile_all
 // name: Go2Idle
 // address: 0x40f004

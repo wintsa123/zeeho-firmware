@@ -1,3 +1,4 @@
+// 功能：调用 AviBuildIdxForIdx1SequenceMode 并返回其结果。
 // rea decompile_all
 // name: AviBuildIdxForIdx1SequenceMode
 // address: 0x10e0c0

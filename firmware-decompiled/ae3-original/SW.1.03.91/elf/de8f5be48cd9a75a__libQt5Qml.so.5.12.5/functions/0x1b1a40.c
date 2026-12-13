@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：设置 Direction。
 // rea decompile_all
 // name: QAbstractAnimationJob::setDirection
 // address: 0x1b1a40

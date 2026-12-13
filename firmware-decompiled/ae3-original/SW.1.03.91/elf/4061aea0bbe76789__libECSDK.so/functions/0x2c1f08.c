@@ -1,3 +1,4 @@
+// 功能：处理 host_request。
 // rea decompile_all
 // name: handle_host_request
 // address: 0x2c1f08

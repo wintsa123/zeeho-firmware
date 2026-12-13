@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 SIFDeviceUpgrade 日志“BootRequest”。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::bootRequest
 // address: 0x2d3bec

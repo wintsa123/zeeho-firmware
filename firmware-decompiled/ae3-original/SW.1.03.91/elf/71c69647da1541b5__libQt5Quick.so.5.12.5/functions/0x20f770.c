@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::QOpenGLShaderProgram。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::QOpenGLShaderProgram
 // address: 0x20f770

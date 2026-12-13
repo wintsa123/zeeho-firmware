@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：设置 LogInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::setLogInfo
 // address: 0x1fd030

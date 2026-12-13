@@ -1,3 +1,4 @@
+// 功能：析构 auto_allocator_ptr 对象。
 // rea decompile_all
 // name: asio::execution_context::auto_allocator_ptr::~auto_allocator_ptr
 // address: 0x1f2cf4

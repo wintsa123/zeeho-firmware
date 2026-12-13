@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ByteAlignBitstream，不传入参数。
 // rea decompile_all
 // name: ByteAlignBitstream
 // address: 0x102f70

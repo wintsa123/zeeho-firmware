@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exec，不传入参数。
 // rea decompile_all
 // name: QRegion::exec
 // address: 0x1e2030

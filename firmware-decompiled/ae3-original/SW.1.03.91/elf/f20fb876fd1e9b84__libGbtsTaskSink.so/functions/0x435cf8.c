@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmRoleDiscoveryReq 消息。
 // rea decompile_all
 // name: CsrBtCmRoleDiscoveryReqSer
 // address: 0x435cf8

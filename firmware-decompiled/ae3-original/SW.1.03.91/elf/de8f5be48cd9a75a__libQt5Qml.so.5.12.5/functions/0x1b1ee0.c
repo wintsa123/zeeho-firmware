@@ -1,3 +1,4 @@
+// 功能：将调用转交给 detachedPropertyNames。
 // rea decompile_all
 // name: QQmlContextData::detachedPropertyNames
 // address: 0x1b1ee0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_image_create_solid_fill，不传入参数。
 // rea decompile_all
 // name: pixman_image_create_solid_fill
 // address: 0x107de0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls1_heartbeat，不传入参数。
 // rea decompile_all
 // name: tls1_heartbeat
 // address: 0x195190

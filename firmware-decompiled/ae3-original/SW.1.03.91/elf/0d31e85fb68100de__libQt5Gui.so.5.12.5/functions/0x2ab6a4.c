@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：追加 UndoItem。
 // rea decompile_all
 // name: QTextDocumentPrivate::appendUndoItem
 // address: 0x2ab6a4

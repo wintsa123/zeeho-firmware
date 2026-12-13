@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattFreeDownstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtGattFreeDownstreamMessageContents
 // address: 0x23d130

@@ -1,3 +1,4 @@
+// 功能：NotificationHandler2：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationHandler2::onMessageReceived
 // address: 0x1c6a18

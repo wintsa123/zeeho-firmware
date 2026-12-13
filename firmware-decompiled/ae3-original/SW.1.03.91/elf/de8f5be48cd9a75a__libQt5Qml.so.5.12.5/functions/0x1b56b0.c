@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::revision。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::revision
 // address: 0x1b56b0

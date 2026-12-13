@@ -1,3 +1,4 @@
+// 功能：构造 QSGDistanceFieldStyledTextMaterial 对象。
 // rea decompile_all
 // name: QSGDistanceFieldStyledTextMaterial::QSGDistanceFieldStyledTextMaterial
 // address: 0x2881d8

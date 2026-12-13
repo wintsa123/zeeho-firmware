@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::currentThreadId。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::currentThreadId
 // address: 0x1ad9b0

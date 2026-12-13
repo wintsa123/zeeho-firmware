@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iswspace_l、towupper_l 的调用。
 // rea decompile_all
 // name: FUN_00181e08
 // address: 0x181e08

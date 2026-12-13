@@ -1,3 +1,4 @@
+// 功能：StatCollector：写入 Separator。
 // rea decompile_all
 // name: mmi::log::StatCollector::writeSeparator
 // address: 0x183538

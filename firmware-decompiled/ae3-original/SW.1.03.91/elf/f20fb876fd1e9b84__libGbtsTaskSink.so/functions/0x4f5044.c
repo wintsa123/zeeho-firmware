@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_free_primitive、CsrPmemFree 的调用。
 // rea decompile_all
 // name: rfc_flush_prim_queue
 // address: 0x4f5044

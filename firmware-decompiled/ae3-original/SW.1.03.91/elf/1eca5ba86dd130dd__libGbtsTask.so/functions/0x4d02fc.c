@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_device_db_init、dm_sm_service_db_init 的调用。
 // rea decompile_all
 // name: dm_sm_init
 // address: 0x4d02fc

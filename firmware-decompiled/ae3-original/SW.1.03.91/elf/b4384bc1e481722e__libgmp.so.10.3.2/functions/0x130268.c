@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_hgcd_jacobi、__gmpn_hgcd_matrix_adjust 的调用。
 // rea decompile_all
 // name: __gmpn_hgcd_jacobi
 // address: 0x130268

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、ttfd_nocanon 的调用。
 // rea decompile_all
 // name: ttnocanon
 // address: 0x47a0c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_parse_tag_string。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_parse_tag_string
 // address: 0x10c4e0

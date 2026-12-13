@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QOpenGLContext::qt_metacall
 // address: 0x233c6c

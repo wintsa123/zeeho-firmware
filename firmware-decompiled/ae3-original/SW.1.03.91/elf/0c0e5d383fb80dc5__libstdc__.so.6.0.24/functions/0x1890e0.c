@@ -1,3 +1,4 @@
+// 功能：将调用转交给 showmanyc。
 // rea decompile_all
 // name: std::__basic_file<char>::showmanyc
 // address: 0x1890e0

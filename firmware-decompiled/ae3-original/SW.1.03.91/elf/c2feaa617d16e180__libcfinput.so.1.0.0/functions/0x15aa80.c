@@ -1,3 +1,4 @@
+// 功能：InputManagerService：转换 KeyCode。
 // rea decompile_all
 // name: mmi::input::InputManagerService::convertKeyCode
 // address: 0x15aa80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_send_hci_long_term_key_request_reply，不传入参数。
 // rea decompile_all
 // name: sm_send_hci_long_term_key_request_reply
 // address: 0x23d4c0

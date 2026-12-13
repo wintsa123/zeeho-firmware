@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::stringbuf::str、std::__cxx11::string::rfind 的调用。
 // rea decompile_all
 // name: FUN_00442e80
 // address: 0x442e80

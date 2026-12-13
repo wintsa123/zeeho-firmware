@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VehicleControllerData::closeNfcPop 的调用。
 // rea decompile_all
 // name: FUN_0063d9a8
 // address: 0x63d9a8

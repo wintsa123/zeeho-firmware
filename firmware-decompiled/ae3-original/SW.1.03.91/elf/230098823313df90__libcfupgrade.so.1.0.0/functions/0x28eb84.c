@@ -1,3 +1,4 @@
+// 功能：UpgradeService：清除 DataByPid。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::clearDataByPid
 // address: 0x28eb84

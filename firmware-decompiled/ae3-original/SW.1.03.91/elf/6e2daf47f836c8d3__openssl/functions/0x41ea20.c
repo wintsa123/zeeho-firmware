@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_VERIFY_PARAM_set1_host。
 // rea decompile_all
 // name: <EXTERNAL>::X509_VERIFY_PARAM_set1_host
 // address: 0x41ea20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocument::clear。
 // rea decompile_all
 // name: FUN_002a99a8
 // address: 0x2a99a8

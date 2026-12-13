@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_forwardable 的调用。
 // rea decompile_all
 // name: FUN_00177ec0
 // address: 0x177ec0

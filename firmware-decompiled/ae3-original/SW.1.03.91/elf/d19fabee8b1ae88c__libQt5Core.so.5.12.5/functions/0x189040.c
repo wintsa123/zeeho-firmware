@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toRfc4122，不传入参数。
 // rea decompile_all
 // name: QUuid::toRfc4122
 // address: 0x189040

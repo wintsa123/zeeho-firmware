@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pcm_mmap_capture_avail
 // address: 0x405ab4

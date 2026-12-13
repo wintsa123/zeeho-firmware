@@ -1,3 +1,4 @@
+// 功能：构造 ios 对象。
 // rea decompile_all
 // name: std::ios::ios
 // address: 0x384ba8

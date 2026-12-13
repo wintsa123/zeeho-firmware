@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeGetControllerInfoReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeGetControllerInfoReqSer
 // address: 0x43eadc

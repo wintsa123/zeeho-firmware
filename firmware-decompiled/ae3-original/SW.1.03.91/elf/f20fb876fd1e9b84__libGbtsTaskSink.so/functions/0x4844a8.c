@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddModeChangeInd 消息。
 // rea decompile_all
 // name: CsrBtHiddModeChangeIndSer
 // address: 0x4844a8

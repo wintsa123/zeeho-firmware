@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 addChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::addChanged
 // address: 0x370bc0

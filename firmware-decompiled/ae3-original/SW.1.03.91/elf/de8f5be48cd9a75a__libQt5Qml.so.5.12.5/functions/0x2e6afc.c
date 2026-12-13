@@ -1,3 +1,4 @@
+// 功能：析构 QQmlDataBlob 对象。
 // rea decompile_all
 // name: QQmlDataBlob::~QQmlDataBlob
 // address: 0x2e6afc

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 Modified。
 // rea decompile_all
 // name: QTextDocument::setModified
 // address: 0x1e9af0

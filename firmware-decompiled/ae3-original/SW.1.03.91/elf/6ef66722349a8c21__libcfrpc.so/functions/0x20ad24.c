@@ -1,3 +1,4 @@
+// 功能：socket_ops：设置 internal_non_blocking。
 // rea decompile_all
 // name: asio::detail::socket_ops::set_internal_non_blocking
 // address: 0x20ad24

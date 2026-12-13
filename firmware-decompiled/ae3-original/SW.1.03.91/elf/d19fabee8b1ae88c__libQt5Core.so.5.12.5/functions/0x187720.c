@@ -1,3 +1,4 @@
+// 功能：QProcess：启动 Detached。
 // rea decompile_all
 // name: QProcess::startDetached
 // address: 0x187720

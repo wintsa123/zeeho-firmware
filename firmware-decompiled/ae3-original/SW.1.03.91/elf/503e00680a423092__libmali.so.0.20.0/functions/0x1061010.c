@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string、operator_new__ 的调用。
 // rea decompile_all
 // name: std::__moneypunct_cache<wchar_t,true>::_M_cache
 // address: 0x1061010

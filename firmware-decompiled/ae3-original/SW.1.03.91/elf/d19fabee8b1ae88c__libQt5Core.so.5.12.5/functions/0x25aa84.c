@@ -1,3 +1,4 @@
+// 功能：QFileDevice：写入 数据。
 // rea decompile_all
 // name: QFileDevice::writeData
 // address: 0x25aa84

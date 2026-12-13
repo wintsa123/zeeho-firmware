@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_0022a9ec
 // address: 0x22a9ec

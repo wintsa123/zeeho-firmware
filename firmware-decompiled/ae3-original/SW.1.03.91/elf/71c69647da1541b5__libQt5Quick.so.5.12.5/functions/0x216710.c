@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextState。
 // rea decompile_all
 // name: QQuickStochasticEngine::nextState
 // address: 0x216710

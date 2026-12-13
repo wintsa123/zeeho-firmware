@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toCmyk、black 的调用。
 // rea decompile_all
 // name: QColor::black
 // address: 0x2f56f4

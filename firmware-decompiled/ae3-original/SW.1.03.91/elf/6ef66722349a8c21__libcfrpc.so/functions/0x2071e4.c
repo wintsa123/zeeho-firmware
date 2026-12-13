@@ -1,3 +1,4 @@
+// 功能：config_service：读取 value。
 // rea decompile_all
 // name: asio::config_service::get_value
 // address: 0x2071e4

@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompReset 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompReset
 // address: 0x107100

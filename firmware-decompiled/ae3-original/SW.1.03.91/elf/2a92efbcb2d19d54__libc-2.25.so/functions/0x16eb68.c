@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x10) - *(int *)(param_2 + 0x10) 的值。
 // rea decompile_all
 // name: _IO_marker_difference
 // address: 0x16eb68

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockdownd_start_service，不传入参数。
 // rea decompile_all
 // name: lockdownd_start_service
 // address: 0x191e90

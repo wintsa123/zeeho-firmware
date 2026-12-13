@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childGroups，不传入参数。
 // rea decompile_all
 // name: QSettings::childGroups
 // address: 0x1881c0

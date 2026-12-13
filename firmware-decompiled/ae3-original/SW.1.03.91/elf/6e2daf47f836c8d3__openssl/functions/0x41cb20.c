@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_get_object。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_get_object
 // address: 0x41cb20

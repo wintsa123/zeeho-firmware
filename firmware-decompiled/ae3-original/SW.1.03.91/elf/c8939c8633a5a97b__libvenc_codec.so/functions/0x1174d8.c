@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0xf6] == 2。
 // rea decompile_all
 // name: SetH264RegVer1
 // address: 0x1174d8

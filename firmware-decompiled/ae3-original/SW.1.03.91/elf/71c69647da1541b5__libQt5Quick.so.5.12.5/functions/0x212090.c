@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::beginCreate。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::beginCreate
 // address: 0x212090

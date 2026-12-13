@@ -1,3 +1,4 @@
+// 功能：将调用转交给 next，不传入参数。
 // rea decompile_all
 // name: QTextBlock::next
 // address: 0x1edfd0

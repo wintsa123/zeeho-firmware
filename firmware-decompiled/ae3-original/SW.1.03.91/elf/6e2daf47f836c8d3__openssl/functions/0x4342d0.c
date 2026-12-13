@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_encrypt、EVP_PKEY_sign 的调用。
 // rea decompile_all
 // name: FUN_004342d0
 // address: 0x4342d0

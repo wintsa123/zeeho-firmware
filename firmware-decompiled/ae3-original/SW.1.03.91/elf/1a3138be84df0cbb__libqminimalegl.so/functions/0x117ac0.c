@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setSurfaceType。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setSurfaceType
 // address: 0x117ac0

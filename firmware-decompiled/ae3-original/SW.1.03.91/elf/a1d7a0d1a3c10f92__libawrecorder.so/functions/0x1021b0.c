@@ -1,3 +1,4 @@
+// 功能：调用 EncDataCompStart 并返回其结果。
 // rea decompile_all
 // name: EncDataCompStart
 // address: 0x1021b0

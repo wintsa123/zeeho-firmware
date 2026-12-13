@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hb_qt_script_to_script，不传入参数。
 // rea decompile_all
 // name: hb_qt_script_to_script
 // address: 0x1eca00

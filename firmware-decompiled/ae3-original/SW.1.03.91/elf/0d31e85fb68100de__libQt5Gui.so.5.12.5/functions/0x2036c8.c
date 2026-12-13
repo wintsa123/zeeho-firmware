@@ -1,3 +1,4 @@
+// 功能：QPlatformCursor：设置 Pos。
 // rea decompile_all
 // name: QPlatformCursor::setPos
 // address: 0x2036c8

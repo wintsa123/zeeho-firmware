@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_chacha_set_nonce96，不传入参数。
 // rea decompile_all
 // name: nettle_chacha_set_nonce96
 // address: 0x109100

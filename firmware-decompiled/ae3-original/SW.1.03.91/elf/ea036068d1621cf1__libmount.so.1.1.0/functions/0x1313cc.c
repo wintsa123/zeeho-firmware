@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、ttyname 的调用。
 // rea decompile_all
 // name: FUN_001313cc
 // address: 0x1313cc

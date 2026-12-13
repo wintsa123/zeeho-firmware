@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_init、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_00249154
 // address: 0x249154

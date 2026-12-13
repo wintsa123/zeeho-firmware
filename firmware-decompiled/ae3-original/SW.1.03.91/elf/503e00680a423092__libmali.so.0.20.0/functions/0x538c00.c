@@ -1,3 +1,4 @@
+// 功能：释放互斥锁 并返回调用结果。
 // rea decompile_all
 // name: osup_mutex_unlock
 // address: 0x538c00

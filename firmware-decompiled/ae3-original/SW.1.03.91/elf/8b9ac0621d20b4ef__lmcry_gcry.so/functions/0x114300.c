@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_object_array_get_idx。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_object_array_get_idx
 // address: 0x114300

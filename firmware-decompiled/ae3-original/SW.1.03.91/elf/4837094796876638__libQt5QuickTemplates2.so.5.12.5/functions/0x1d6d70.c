@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setTimeout、setText 的调用。
 // rea decompile_all
 // name: QQuickToolTip::show
 // address: 0x1d6d70

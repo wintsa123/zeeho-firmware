@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 4GUpgrade 日志“Start transferring data”。
 // rea decompile_all
 // name: mmi::upgrade::FourGUpgrade::transferData
 // address: 0x2a87e0

@@ -1,3 +1,4 @@
+// 功能：MmiStorageImpl：检查 InitializedAndValidKey。
 // rea decompile_all
 // name: mmi::utils::MmiStorageImpl::checkInitializedAndValidKey
 // address: 0x12031c

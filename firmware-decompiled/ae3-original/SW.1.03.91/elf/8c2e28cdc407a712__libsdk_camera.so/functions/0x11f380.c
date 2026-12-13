@@ -1,3 +1,4 @@
+// 功能：调用 config_set_camfileidx 并返回其结果。
 // rea decompile_all
 // name: config_set_camfileidx
 // address: 0x11f380

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_mem_zalloc 的调用。
 // rea decompile_all
 // name: ieee80211_wk_netq_ready
 // address: 0x10ca80

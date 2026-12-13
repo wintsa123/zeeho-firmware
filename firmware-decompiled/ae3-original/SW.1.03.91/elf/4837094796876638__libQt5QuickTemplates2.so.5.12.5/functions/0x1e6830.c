@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickSwipeView::qt_metacall
 // address: 0x1e6830

@@ -1,3 +1,4 @@
+// 功能：QByteArray：判断是否为 Upper。
 // rea decompile_all
 // name: QByteArray::isUpper
 // address: 0x1af948

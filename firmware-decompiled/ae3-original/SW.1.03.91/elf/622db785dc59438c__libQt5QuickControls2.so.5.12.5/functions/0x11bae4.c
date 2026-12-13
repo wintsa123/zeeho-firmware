@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickIconImage::geometryChanged。
 // rea decompile_all
 // name: FUN_0011bae4
 // address: 0x11bae4

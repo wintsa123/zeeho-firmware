@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_node、_M_get_Node_allocator 的调用。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_create_node<mmi::utils::PendingData&>
 // address: 0x219c38

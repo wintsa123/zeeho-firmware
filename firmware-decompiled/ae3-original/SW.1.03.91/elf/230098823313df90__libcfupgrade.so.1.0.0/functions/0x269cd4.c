@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::default_delete<mmi::upgrade::SIFDeviceUpgrade>>::_M_head
 // address: 0x269cd4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 fjson_object_new_double_s。
 // rea decompile_all
 // name: FUN_0010284c
 // address: 0x10284c

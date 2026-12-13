@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_weak_release。
 // rea decompile_all
 // name: FUN_0042d4a0
 // address: 0x42d4a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: FUN_00380b74
 // address: 0x380b74

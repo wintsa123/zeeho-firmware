@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::shared_ptr<mmi::utils::FrameParser>>,true>::_Hash_node
 // address: 0x1e4e30

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004508bc 的值。
 // rea decompile_all
 // name: QSGLoQSubPixelDistanceFieldTextMaterial::type
 // address: 0x28740c

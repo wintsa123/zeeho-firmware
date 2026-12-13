@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __multf3、__subtf3 的调用。
 // rea decompile_all
 // name: __multc3
 // address: 0x1039d8

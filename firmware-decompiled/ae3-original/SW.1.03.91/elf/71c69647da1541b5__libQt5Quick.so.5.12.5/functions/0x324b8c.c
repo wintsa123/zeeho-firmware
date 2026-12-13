@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 AtXBeginning。
 // rea decompile_all
 // name: QQuickFlickable::isAtXBeginning
 // address: 0x324b8c

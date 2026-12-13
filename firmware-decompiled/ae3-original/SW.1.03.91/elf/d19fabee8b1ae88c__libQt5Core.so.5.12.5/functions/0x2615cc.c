@@ -1,3 +1,4 @@
+// 功能：QLockFile：移除 StaleLockFile。
 // rea decompile_all
 // name: QLockFile::removeStaleLockFile
 // address: 0x2615cc

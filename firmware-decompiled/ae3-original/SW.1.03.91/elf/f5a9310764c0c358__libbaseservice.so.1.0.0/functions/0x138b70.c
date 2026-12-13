@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::BaseServiceRequestHandler,std::allocator<mmi::utils::BaseServiceRequestHandler>,mmi::utils::BaseService*>
 // address: 0x138b70

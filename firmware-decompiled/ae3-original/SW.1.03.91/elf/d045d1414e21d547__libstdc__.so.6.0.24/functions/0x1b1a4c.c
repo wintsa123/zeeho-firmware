@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::locale 的调用。
 // rea decompile_all
 // name: FUN_001b1a4c
 // address: 0x1b1a4c

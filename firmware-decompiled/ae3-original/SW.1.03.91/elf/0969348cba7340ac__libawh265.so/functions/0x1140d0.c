@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcMd5Init、HevcMd5Update 的调用。
 // rea decompile_all
 // name: HevcMd5CaculateSum
 // address: 0x1140d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rdstate。
 // rea decompile_all
 // name: std::ios::rdstate
 // address: 0x1996c0

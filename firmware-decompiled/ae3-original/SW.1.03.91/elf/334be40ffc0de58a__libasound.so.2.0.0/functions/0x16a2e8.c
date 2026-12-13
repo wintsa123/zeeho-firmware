@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_avail_update、snd_pcm_sw_params_sizeof 的调用。
 // rea decompile_all
 // name: snd1_pcm_plugin_may_wait_for_avail_min
 // address: 0x16a2e8

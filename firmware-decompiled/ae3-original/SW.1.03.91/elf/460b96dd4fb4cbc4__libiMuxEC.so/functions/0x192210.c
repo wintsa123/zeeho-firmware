@@ -1,3 +1,4 @@
+// 功能：调用 PBKDF2PARAM_new 并返回其结果。
 // rea decompile_all
 // name: PBKDF2PARAM_new
 // address: 0x192210

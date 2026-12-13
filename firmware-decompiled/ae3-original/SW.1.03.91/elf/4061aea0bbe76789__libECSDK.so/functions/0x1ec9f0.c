@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isBool。
 // rea decompile_all
 // name: Json::Value::isBool
 // address: 0x1ec9f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fseeko64、qsort 的调用。
 // rea decompile_all
 // name: FUN_0046c67c
 // address: 0x46c67c

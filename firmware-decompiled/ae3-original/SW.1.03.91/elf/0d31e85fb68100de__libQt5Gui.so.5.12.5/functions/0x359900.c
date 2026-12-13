@@ -1,3 +1,4 @@
+// 功能：QPen：设置 DashPattern。
 // rea decompile_all
 // name: QPen::setDashPattern
 // address: 0x359900

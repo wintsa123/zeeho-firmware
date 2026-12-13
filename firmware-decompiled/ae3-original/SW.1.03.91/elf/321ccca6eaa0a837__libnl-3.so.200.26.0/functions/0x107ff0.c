@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_socket_set_nonblocking，不传入参数。
 // rea decompile_all
 // name: nl_socket_set_nonblocking
 // address: 0x107ff0

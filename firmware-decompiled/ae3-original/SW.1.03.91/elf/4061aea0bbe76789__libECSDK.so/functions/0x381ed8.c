@@ -1,3 +1,4 @@
+// 功能：析构 wstring 对象。
 // rea decompile_all
 // name: std::wstring::~wstring
 // address: 0x381ed8

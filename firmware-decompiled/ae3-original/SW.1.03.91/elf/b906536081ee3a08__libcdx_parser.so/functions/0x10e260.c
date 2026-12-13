@@ -1,3 +1,4 @@
+// 功能：调用 ResetStreamsInProgram 并返回其结果。
 // rea decompile_all
 // name: ResetStreamsInProgram
 // address: 0x10e260

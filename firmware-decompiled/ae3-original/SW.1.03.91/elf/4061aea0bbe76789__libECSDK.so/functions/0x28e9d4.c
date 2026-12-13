@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformMemZero、getDomainName 的调用。
 // rea decompile_all
 // name: FUN_0028e9d4
 // address: 0x28e9d4

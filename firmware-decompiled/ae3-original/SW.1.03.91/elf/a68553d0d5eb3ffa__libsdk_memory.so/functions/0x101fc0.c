@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、aw_mem_list_del 的调用。
 // rea decompile_all
 // name: IonAllocClose
 // address: 0x101fc0

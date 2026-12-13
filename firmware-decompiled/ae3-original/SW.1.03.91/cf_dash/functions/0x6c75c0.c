@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 rpmValidChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::rpmValidChanged
 // address: 0x6c75c0

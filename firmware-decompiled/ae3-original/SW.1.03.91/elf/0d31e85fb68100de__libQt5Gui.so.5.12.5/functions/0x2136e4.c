@@ -1,3 +1,4 @@
+// 功能：QWindowPrivate：设置 可见性。
 // rea decompile_all
 // name: QWindowPrivate::setVisible
 // address: 0x2136e4

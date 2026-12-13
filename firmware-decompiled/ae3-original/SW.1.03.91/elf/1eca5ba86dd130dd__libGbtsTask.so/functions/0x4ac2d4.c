@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdReadServiceRecordReq 消息。
 // rea decompile_all
 // name: CsrBtSdReadServiceRecordReqSer
 // address: 0x4ac2d4

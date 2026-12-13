@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729L_add 的调用。
 // rea decompile_all
 // name: Pred_lt_3
 // address: 0x108760

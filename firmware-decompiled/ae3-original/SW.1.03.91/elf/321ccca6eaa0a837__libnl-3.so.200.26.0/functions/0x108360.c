@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nla_parse，不传入参数。
 // rea decompile_all
 // name: nla_parse
 // address: 0x108360

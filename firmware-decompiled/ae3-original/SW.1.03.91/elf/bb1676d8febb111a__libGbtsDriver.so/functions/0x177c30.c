@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 goc_thread_gocsdk_auth_handle。
 // rea decompile_all
 // name: FUN_00177c30
 // address: 0x177c30

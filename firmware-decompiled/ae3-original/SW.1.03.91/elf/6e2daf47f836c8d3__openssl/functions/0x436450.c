@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_get_default_digest_nid、EVP_DigestSignInit 的调用。
 // rea decompile_all
 // name: FUN_00436450
 // address: 0x436450

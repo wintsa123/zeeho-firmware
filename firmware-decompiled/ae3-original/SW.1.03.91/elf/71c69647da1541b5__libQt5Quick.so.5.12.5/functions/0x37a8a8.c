@@ -1,3 +1,4 @@
+// 功能：QQuickGridMesh：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickGridMesh::qt_metacast
 // address: 0x37a8a8

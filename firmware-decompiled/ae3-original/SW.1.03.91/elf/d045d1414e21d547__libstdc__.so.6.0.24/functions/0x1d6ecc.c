@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、__assert_fail 的调用。
 // rea decompile_all
 // name: __gnu_debug::_Error_formatter::_M_error
 // address: 0x1d6ecc

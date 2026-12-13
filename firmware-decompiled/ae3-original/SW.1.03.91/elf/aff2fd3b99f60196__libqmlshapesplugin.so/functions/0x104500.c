@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShapeLinearGradient::QQuickShapeLinearGradient。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShapeLinearGradient::QQuickShapeLinearGradient
 // address: 0x104500

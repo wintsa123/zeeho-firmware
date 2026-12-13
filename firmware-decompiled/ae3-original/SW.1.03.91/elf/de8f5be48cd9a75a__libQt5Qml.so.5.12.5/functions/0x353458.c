@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、memmove 的调用。
 // rea decompile_all
 // name: FUN_00353458
 // address: 0x353458

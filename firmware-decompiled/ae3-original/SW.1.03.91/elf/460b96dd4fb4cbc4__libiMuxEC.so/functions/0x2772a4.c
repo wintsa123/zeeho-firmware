@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NCONF_new、CONF_get1_default_config_file 的调用。
 // rea decompile_all
 // name: FUN_002772a4
 // address: 0x2772a4

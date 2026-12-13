@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 yp_master、host2netname 的调用。
 // rea decompile_all
 // name: yp_update
 // address: 0x105ca0

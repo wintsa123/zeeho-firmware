@@ -1,3 +1,4 @@
+// 功能：PXC：发送 OpenAppPage。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendOpenAppPage
 // address: 0x20be48

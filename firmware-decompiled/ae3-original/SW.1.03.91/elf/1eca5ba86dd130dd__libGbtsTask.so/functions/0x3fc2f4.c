@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmL2caModeChangeIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: CsrBtCmL2caConnectCfmMsgHandler
 // address: 0x3fc2f4

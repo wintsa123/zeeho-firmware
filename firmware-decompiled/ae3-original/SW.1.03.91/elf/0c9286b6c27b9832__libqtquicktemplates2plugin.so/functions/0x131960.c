@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabButton::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabButton::accessibleRole
 // address: 0x131960

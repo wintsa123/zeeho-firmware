@@ -1,3 +1,4 @@
+// 功能：析构 messages_byname 对象。
 // rea decompile_all
 // name: std::messages_byname<wchar_t>::~messages_byname
 // address: 0x3bfff0

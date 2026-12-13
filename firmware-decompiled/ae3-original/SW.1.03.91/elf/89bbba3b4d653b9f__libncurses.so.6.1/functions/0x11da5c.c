@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getwin_sp。
 // rea decompile_all
 // name: getwin
 // address: 0x11da5c

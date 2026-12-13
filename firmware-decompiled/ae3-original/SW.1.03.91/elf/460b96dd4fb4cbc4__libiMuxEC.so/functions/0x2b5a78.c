@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 engine_table_select 的调用。
 // rea decompile_all
 // name: ENGINE_get_pkey_asn1_meth_engine
 // address: 0x2b5a78

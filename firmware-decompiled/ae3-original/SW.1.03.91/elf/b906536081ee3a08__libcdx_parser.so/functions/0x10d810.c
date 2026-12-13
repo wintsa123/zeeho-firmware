@@ -1,3 +1,4 @@
+// 功能：调用 AviRead 并返回其结果。
 // rea decompile_all
 // name: AviRead
 // address: 0x10d810

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OPENSSL_LH_doall_arg
 // address: 0x22cc84

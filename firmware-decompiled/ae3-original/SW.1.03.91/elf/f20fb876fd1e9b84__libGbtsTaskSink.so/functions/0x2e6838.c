@@ -1,3 +1,4 @@
+// 功能：读取 PcmLocked。
 // rea decompile_all
 // name: getPcmLocked
 // address: 0x2e6838

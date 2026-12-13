@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_regiter_voice_r_state
 // address: 0x312678

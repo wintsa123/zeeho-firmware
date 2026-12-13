@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(DAT_100491e0 + 0x14) 的值。
 // rea decompile_all
 // name: FUN_100491d8
 // address: 0x100491d8

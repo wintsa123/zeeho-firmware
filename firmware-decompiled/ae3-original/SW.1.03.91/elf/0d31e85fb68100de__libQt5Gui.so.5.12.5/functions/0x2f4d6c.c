@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toHsv、value 的调用。
 // rea decompile_all
 // name: QColor::value
 // address: 0x2f4d6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_table_set_iter，不传入参数。
 // rea decompile_all
 // name: mnt_table_set_iter
 // address: 0x10cae0

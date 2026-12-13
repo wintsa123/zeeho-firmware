@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_lock 的调用。
 // rea decompile_all
 // name: ieee80211_process_addba_resp
 // address: 0x1479a8

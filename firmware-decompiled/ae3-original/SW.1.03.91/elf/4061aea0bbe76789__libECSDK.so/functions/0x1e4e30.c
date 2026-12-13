@@ -1,3 +1,4 @@
+// 功能：发送 packet2。
 // rea decompile_all
 // name: send_packet2
 // address: 0x1e4e30

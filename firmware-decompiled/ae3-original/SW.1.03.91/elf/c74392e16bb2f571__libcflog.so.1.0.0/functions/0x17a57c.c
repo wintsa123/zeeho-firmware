@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)this 的值。
 // rea decompile_all
 // name: std::error_code::value
 // address: 0x17a57c

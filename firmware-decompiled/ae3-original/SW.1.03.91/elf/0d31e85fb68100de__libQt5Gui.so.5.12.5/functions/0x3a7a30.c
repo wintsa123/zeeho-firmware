@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLMultiGroupSharedResource::resources、QOpenGLTextureCache::invalidate 的调用。
 // rea decompile_all
 // name: FUN_003a7a30
 // address: 0x3a7a30

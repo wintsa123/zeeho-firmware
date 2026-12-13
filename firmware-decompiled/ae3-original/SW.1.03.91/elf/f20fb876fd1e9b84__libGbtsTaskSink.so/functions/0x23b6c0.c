@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhCmL2caDisconnectInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhCmL2caDisconnectInd
 // address: 0x23b6c0

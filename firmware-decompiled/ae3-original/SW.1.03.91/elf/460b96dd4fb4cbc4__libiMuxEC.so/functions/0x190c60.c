@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_ctx_ctrl，不传入参数。
 // rea decompile_all
 // name: ssl3_ctx_ctrl
 // address: 0x190c60

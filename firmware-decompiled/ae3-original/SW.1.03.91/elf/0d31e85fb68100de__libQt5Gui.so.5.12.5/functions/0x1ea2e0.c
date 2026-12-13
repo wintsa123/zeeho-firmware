@@ -1,3 +1,4 @@
+// 功能：将调用转交给 controlPointRect。
 // rea decompile_all
 // name: QVectorPath::controlPointRect
 // address: 0x1ea2e0

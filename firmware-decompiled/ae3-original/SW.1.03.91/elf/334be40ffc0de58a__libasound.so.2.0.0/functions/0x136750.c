@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_device_name_free_hint，不传入参数。
 // rea decompile_all
 // name: snd_device_name_free_hint
 // address: 0x136750

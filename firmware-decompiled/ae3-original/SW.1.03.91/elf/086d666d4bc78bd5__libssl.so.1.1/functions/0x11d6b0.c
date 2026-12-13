@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_item_i2d。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_item_i2d
 // address: 0x11d6b0

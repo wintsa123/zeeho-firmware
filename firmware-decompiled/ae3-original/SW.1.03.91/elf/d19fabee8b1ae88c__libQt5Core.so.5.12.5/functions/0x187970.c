@@ -1,3 +1,4 @@
+// 功能：QSignalMapper：移除 Mappings。
 // rea decompile_all
 // name: QSignalMapper::removeMappings
 // address: 0x187970

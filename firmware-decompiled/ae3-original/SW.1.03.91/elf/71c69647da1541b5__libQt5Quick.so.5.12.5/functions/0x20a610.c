@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTextPrivate 对象。
 // rea decompile_all
 // name: QQuickTextPrivate::QQuickTextPrivate
 // address: 0x20a610

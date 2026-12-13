@@ -1,3 +1,4 @@
+// 功能：设置 LogModule。
 // rea decompile_all
 // name: setLogModule
 // address: 0x304640

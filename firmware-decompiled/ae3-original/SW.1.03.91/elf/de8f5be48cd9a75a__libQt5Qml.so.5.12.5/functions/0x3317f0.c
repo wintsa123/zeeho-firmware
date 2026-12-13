@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroupJob：更新 CurrentTime。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::updateCurrentTime
 // address: 0x3317f0

@@ -1,3 +1,4 @@
+// 功能：QLibrary：判断是否为 Library。
 // rea decompile_all
 // name: QLibrary::isLibrary
 // address: 0x2c31bc

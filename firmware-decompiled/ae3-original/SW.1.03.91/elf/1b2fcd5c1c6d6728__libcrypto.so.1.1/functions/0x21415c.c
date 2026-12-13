@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_load_ERR_strings、ERR_load_BN_strings 的调用。
 // rea decompile_all
 // name: FUN_0021415c
 // address: 0x21415c

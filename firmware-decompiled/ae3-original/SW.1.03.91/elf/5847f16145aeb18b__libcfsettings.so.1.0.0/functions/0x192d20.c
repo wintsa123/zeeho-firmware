@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>>::destroy<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>
 // address: 0x192d20

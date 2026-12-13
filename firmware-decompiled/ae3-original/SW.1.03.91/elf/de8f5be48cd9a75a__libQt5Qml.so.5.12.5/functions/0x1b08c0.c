@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：设置 Async。
 // rea decompile_all
 // name: QQmlInstantiator::setAsync
 // address: 0x1b08c0

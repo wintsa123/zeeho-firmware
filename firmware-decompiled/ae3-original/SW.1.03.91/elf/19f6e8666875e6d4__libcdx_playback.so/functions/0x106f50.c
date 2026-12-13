@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompReturnRelasePicture 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompReturnRelasePicture
 // address: 0x106f50

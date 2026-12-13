@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 termsig_handler、lseek64 的调用。
 // rea decompile_all
 // name: buffered_getchar
 // address: 0x44cfdc

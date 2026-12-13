@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 Clipping。
 // rea decompile_all
 // name: QPainter::setClipping
 // address: 0x1e1760

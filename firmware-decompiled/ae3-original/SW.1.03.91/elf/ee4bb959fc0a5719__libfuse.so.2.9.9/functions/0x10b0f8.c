@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_session_next_chan、fuse_chan_bufsize 的调用。
 // rea decompile_all
 // name: fuse_read_cmd
 // address: 0x10b0f8

@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 LayerFrameId。
 // rea decompile_all
 // name: android::HwDisplay::getLayerFrameId
 // address: 0x105464

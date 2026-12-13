@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030cd64。
 // rea decompile_all
 // name: QCborValue::dispose
 // address: 0x309610

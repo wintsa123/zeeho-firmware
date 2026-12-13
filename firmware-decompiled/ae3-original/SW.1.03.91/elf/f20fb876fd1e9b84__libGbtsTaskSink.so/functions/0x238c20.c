@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattUtilCreateCharacDefinitionWith16BitUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtGattUtilCreateCharacDefinitionWith16BitUuid
 // address: 0x238c20

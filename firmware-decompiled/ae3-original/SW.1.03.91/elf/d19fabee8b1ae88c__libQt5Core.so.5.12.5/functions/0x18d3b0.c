@@ -1,3 +1,4 @@
+// 功能：QStandardPaths：查找 Executable。
 // rea decompile_all
 // name: QStandardPaths::findExecutable
 // address: 0x18d3b0

@@ -1,3 +1,4 @@
+// 功能：QPen：设置 MiterLimit。
 // rea decompile_all
 // name: QPen::setMiterLimit
 // address: 0x359624

@@ -1,3 +1,4 @@
+// 功能：调用 pthread_once 并返回其结果。
 // rea decompile_all
 // name: _FINI_1
 // address: 0x230d20

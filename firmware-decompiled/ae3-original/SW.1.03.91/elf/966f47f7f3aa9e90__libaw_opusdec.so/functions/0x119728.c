@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_enc_icdf 的调用。
 // rea decompile_all
 // name: silk_encode_signs
 // address: 0x119728

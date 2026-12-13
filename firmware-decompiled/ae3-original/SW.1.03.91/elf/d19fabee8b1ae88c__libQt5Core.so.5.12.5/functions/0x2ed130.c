@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、QByteArray::QByteArray 的调用。
 // rea decompile_all
 // name: QTimer::singleShot
 // address: 0x2ed130

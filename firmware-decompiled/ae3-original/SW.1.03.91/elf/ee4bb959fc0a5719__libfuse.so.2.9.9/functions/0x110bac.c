@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001108c8，不传入参数。
 // rea decompile_all
 // name: fuse_new_compat22
 // address: 0x110bac

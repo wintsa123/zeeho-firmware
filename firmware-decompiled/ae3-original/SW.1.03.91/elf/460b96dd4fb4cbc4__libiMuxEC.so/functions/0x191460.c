@@ -1,3 +1,4 @@
+// 功能：调用 RSA_X931_hash_id 并返回其结果。
 // rea decompile_all
 // name: RSA_X931_hash_id
 // address: 0x191460

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIndex。
 // rea decompile_all
 // name: libconfig::Setting::getIndex
 // address: 0x108cb0

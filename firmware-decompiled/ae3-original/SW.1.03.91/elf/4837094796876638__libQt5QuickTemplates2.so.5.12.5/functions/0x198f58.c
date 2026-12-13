@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickComboBox::setCurrentIndex、QQuickComboBox::activated 的调用。
 // rea decompile_all
 // name: FUN_00198f58
 // address: 0x198f58

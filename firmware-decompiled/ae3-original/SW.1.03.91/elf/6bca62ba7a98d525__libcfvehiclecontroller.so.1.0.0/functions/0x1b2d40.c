@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 SeatInfoData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendSeatInfoData
 // address: 0x1b2d40

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpsPutNextRes 消息。
 // rea decompile_all
 // name: CsrBtOpsPutNextResSer
 // address: 0x49c950

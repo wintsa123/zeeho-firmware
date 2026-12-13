@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __cxa_vec_ctor
 // address: 0x190e68

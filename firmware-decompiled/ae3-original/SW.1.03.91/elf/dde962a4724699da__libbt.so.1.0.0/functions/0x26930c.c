@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_allocator、vector 的调用。
 // rea decompile_all
 // name: std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::_M_move_assign
 // address: 0x26930c

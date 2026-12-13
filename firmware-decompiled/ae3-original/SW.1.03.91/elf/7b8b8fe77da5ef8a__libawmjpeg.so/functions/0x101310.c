@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MjpegSetDispParams。
 // rea decompile_all
 // name: MjpegSetDispParams
 // address: 0x101310

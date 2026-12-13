@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 GLBaseInternalFormat。
 // rea decompile_all
 // name: QTextureFileData::setGLBaseInternalFormat
 // address: 0x1dfeb0

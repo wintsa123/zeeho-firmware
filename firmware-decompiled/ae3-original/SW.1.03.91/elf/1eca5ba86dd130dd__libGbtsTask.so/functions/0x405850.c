@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、RfcDatareadRspSend 的调用。
 // rea decompile_all
 // name: CsrBtCmRfcDataResHandler
 // address: 0x405850

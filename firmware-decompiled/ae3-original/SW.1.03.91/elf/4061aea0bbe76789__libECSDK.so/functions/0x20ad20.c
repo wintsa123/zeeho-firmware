@@ -1,3 +1,4 @@
+// 功能：析构 _Deque_base 对象。
 // rea decompile_all
 // name: std::_Deque_base<CarbitECSDK::ABuffer*,std::allocator<CarbitECSDK::ABuffer*>>::~_Deque_base
 // address: 0x20ad20

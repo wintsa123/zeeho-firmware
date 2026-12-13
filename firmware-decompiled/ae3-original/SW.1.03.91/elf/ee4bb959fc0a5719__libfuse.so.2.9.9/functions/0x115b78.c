@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011534c。
 // rea decompile_all
 // name: fuse_opt_add_opt
 // address: 0x115b78

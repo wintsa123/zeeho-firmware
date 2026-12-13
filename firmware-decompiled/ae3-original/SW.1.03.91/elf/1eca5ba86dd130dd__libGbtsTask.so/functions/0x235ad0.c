@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_has_other_connection，不传入参数。
 // rea decompile_all
 // name: hfp_has_other_connection
 // address: 0x235ad0

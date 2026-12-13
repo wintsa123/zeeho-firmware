@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_Find_FDE 的调用。
 // rea decompile_all
 // name: _Unwind_FindEnclosingFunction
 // address: 0x10be60

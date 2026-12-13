@@ -1,3 +1,4 @@
+// 功能：调用 QQuickRotationAnimation::directionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002260f0
 // address: 0x2260f0

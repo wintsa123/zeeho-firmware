@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x1c4) 的值。
 // rea decompile_all
 // name: QQuickControl::focusReason
 // address: 0x19ee8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wbkgd。
 // rea decompile_all
 // name: bkgd
 // address: 0x116ce4

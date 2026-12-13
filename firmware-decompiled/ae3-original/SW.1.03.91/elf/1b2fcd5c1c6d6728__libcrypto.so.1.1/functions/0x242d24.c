@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2sn、EVP_get_cipherbyname 的调用。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_create_pkcs8_encrypt
 // address: 0x242d24

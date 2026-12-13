@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 animatingChanged 信号。
 // rea decompile_all
 // name: QInputMethod::animatingChanged
 // address: 0x21cb98

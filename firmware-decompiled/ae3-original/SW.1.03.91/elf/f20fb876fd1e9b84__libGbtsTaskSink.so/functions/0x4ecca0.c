@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_timer_start 的调用。
 // rea decompile_all
 // name: att_pend_set
 // address: 0x4ecca0

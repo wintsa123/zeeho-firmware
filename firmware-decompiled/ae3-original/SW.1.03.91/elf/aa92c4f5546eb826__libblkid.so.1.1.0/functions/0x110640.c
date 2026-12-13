@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_probe_get_devno、blkid_probe_get_wholedisk_devno 的调用。
 // rea decompile_all
 // name: blkid_probe_is_wholedisk
 // address: 0x110640

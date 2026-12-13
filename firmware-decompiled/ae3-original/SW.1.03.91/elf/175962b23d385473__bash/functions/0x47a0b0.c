@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ttsetattr 的调用。
 // rea decompile_all
 // name: ttfd_nocanon
 // address: 0x47a0b0

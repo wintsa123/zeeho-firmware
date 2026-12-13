@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node、strcpy 的调用。
 // rea decompile_all
 // name: asn1_expand_octet_string
 // address: 0x107798

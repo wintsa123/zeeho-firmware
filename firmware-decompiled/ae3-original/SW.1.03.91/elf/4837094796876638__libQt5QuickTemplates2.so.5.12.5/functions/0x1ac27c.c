@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickMenuPrivate::itemAt、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QQuickMenu::actionAt
 // address: 0x1ac27c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::implicitHeight 的调用。
 // rea decompile_all
 // name: QQuickComboBox::implicitIndicatorHeight
 // address: 0x1981e0

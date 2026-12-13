@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCmInitInstData 的调用。
 // rea decompile_all
 // name: CsrBtCmInit
 // address: 0x3fff34

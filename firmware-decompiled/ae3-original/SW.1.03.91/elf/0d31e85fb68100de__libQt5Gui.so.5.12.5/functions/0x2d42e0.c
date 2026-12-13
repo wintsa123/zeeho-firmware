@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFile::exists、QDir::toNativeSeparators 的调用。
 // rea decompile_all
 // name: QPlatformFontDatabase::populateFontDatabase
 // address: 0x2d42e0

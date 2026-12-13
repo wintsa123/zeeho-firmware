@@ -1,3 +1,4 @@
+// 功能：QSGSoftwareRenderer：设置 BackingStore。
 // rea decompile_all
 // name: QSGSoftwareRenderer::setBackingStore
 // address: 0x29fd90

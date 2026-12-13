@@ -1,3 +1,4 @@
+// 功能：SubFileInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::upgrade::SubFileInfo::operator=
 // address: 0x22a040

@@ -1,3 +1,4 @@
+// 功能：读取 QWindow 的不透明度。
 // rea decompile_all
 // name: QWindow::opacity
 // address: 0x21025c

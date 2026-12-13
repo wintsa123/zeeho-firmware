@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、GetTotalTimeFromEnd 的调用。
 // rea decompile_all
 // name: FlvGetTotalTime
 // address: 0x13c184

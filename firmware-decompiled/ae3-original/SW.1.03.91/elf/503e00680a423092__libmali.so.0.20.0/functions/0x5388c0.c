@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_013dd078 + (param_1 & 0xffffffff) * 0x30 的值。
 // rea decompile_all
 // name: osup_mutex_static_get
 // address: 0x5388c0

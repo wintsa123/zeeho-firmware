@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、fuse_dirent_size 的调用。
 // rea decompile_all
 // name: fuse_add_direntry
 // address: 0x1126d0

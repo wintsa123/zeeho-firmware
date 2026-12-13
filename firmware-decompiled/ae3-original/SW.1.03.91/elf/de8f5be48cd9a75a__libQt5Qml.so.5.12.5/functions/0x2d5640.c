@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete__ 的调用。
 // rea decompile_all
 // name: thunk_FUN_002d55a0
 // address: 0x2d5640

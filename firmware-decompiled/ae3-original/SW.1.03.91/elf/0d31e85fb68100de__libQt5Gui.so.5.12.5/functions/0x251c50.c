@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isNull、QTransform::type 的调用。
 // rea decompile_all
 // name: QPixmap::transformed
 // address: 0x251c50

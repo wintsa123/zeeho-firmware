@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_interrupt_hpi 的调用。
 // rea decompile_all
 // name: FUN_00102f5c
 // address: 0x102f5c

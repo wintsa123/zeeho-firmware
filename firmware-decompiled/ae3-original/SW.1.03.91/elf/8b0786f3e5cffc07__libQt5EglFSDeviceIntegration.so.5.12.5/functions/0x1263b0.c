@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSocketNotifier::QSocketNotifier。
 // rea decompile_all
 // name: <EXTERNAL>::QSocketNotifier::QSocketNotifier
 // address: 0x1263b0

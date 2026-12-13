@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEnabled。
 // rea decompile_all
 // name: QQuickSwipe::isEnabled
 // address: 0x185780

@@ -1,3 +1,4 @@
+// 功能：调用 MpgOpenShowDword 并返回其结果。
 // rea decompile_all
 // name: MpgOpenShowDword
 // address: 0x10da50

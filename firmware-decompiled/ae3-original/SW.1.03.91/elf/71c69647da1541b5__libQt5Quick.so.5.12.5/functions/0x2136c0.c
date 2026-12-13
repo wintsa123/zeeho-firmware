@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameYChanged。
 // rea decompile_all
 // name: QQuickSprite::frameYChanged
 // address: 0x2136c0

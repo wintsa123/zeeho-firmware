@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、munmap 的调用。
 // rea decompile_all
 // name: FUN_001fba0c
 // address: 0x1fba0c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_increment、std::_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: FUN_006888e0
 // address: 0x6888e0

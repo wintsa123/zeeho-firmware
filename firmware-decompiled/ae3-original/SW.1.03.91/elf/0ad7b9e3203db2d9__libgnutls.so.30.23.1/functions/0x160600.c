@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 2。
 // rea decompile_all
 // name: gnutls_session_resumption_requested
 // address: 0x160600

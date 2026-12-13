@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __lzo_ptr_linear，不传入参数。
 // rea decompile_all
 // name: __lzo_ptr_linear
 // address: 0x1023f0

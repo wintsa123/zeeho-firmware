@@ -1,3 +1,4 @@
+// 功能：key_value_pair_t：比较两个值的先后次序。
 // rea decompile_all
 // name: android::key_value_pair_t<android::String8,_android::String8>::operator<
 // address: 0x13a200

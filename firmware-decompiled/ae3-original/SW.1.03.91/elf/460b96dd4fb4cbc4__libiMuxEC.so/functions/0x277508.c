@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_dataFinal、PKCS7_stream 的调用。
 // rea decompile_all
 // name: FUN_00277508
 // address: 0x277508

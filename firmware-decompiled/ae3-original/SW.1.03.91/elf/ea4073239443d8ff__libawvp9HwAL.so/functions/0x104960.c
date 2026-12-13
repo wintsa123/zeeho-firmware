@@ -1,3 +1,4 @@
+// 功能：调用 vp9_get_qindex 并返回其结果。
 // rea decompile_all
 // name: vp9_get_qindex
 // address: 0x104960

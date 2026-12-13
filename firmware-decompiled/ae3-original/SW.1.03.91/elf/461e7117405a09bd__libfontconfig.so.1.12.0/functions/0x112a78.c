@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、FcUtf16Len 的调用。
 // rea decompile_all
 // name: FUN_00112a78
 // address: 0x112a78

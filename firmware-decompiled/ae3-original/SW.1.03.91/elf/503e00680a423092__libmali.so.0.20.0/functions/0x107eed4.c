@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(this + (ulong)(byte)param_1 * 4 + 0x9c) 的值。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_widen
 // address: 0x107eed4

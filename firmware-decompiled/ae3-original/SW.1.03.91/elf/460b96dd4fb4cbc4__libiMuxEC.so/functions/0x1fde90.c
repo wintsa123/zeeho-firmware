@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x90 处的函数指针转发调用。
 // rea decompile_all
 // name: SSL_CIPHER_find
 // address: 0x1fde90

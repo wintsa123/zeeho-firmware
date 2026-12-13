@@ -1,3 +1,4 @@
+// 功能：转换 var_to_array。
 // rea decompile_all
 // name: convert_var_to_array
 // address: 0x452f74

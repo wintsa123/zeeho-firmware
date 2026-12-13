@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X9_62_CHARACTERISTIC_TWO_new，不传入参数。
 // rea decompile_all
 // name: X9_62_CHARACTERISTIC_TWO_new
 // address: 0x18e680

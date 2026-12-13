@@ -1,3 +1,4 @@
+// 功能：将调用转交给 equalValueType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::equalValueType
 // address: 0x1affb0

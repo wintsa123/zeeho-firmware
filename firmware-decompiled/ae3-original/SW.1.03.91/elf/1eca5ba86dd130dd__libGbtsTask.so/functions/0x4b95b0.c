@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_uint16_r、free_handle_list 的调用。
 // rea decompile_all
 // name: sds_fn_search_response
 // address: 0x4b95b0

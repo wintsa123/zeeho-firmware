@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见按指定时间暂停执行的操作。
 // rea decompile_all
 // name: FUN_001ecea0
 // address: 0x1ecea0

@@ -1,3 +1,4 @@
+// 功能：构造 ostream 对象。
 // rea decompile_all
 // name: std::ostream::ostream
 // address: 0x385de0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 meshChanged。
 // rea decompile_all
 // name: QQuickShaderEffect::meshChanged
 // address: 0x2115f0

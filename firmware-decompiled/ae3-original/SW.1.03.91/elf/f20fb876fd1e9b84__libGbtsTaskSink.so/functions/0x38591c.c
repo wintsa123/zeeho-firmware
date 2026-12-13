@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_pts_test 的调用。
 // rea decompile_all
 // name: FUN_0038591c
 // address: 0x38591c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003a5360。
 // rea decompile_all
 // name: egl_color_buffer_flush_mapping_to_cpu
 // address: 0x3061c0

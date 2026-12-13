@@ -1,3 +1,4 @@
+// 功能：将调用转交给 writableLocation，不传入参数。
 // rea decompile_all
 // name: QStandardPaths::writableLocation
 // address: 0x190050

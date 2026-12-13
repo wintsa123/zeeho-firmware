@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmDataBufferEmptyCfm 消息。
 // rea decompile_all
 // name: CsrBtCmDataBufferEmptyCfmDes
 // address: 0x432a24

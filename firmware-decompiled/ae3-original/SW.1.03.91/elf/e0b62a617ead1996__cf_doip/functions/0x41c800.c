@@ -1,3 +1,4 @@
+// 功能：构造 _Temporary_value 对象。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_Temporary_value::_Temporary_value<unsigned_char_const&>
 // address: 0x41c800

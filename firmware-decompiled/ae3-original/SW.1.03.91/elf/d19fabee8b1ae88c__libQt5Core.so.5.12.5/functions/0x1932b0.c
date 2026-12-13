@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：启动 AnimationTimer。
 // rea decompile_all
 // name: QUnifiedTimer::startAnimationTimer
 // address: 0x1932b0

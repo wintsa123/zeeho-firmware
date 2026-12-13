@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvGetCapabilitiesReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvGetCapabilitiesReqHandler
 // address: 0x2384d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 5。
 // rea decompile_all
 // name: fts_set
 // address: 0x1c0d40

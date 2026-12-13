@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillMode。
 // rea decompile_all
 // name: QQuickImage::fillMode
 // address: 0x215c30

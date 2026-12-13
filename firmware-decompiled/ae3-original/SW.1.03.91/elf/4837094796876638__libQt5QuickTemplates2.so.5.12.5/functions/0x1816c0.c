@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 StepSize。
 // rea decompile_all
 // name: QQuickSpinBox::setStepSize
 // address: 0x1816c0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::backgroundChanged
 // address: 0x1df09c

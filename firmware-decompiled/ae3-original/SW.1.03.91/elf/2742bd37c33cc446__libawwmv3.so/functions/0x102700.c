@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1SetDecoderBitsInfo。
 // rea decompile_all
 // name: Vc1SetDecoderBitsInfo
 // address: 0x102700

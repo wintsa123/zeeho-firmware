@@ -1,3 +1,4 @@
+// 功能：检查 selfref。
 // rea decompile_all
 // name: check_selfref
 // address: 0x426cd4

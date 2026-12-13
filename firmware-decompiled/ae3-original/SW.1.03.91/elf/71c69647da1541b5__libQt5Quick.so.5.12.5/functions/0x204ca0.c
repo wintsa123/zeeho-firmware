@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markDirtyTexture。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::markDirtyTexture
 // address: 0x204ca0

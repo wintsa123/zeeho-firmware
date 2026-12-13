@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkDuplicateCreate，不传入参数。
 // rea decompile_all
 // name: CsrMblkDuplicateCreate
 // address: 0x2377d0

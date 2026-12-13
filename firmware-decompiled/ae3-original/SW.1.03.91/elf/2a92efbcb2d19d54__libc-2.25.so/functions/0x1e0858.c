@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e0590、FUN_001e06b0。
 // rea decompile_all
 // name: __internal_setnetgrent
 // address: 0x1e0858

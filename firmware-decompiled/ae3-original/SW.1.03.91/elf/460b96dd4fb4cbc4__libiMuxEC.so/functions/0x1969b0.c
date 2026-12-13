@@ -1,3 +1,4 @@
+// 功能：调用 i2d_X509_PUBKEY 并返回其结果。
 // rea decompile_all
 // name: i2d_X509_PUBKEY
 // address: 0x1969b0

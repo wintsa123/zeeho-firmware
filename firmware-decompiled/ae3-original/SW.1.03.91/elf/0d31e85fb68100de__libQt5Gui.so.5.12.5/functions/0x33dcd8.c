@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Lines。
 // rea decompile_all
 // name: QPainter::drawLines
 // address: 0x33dcd8

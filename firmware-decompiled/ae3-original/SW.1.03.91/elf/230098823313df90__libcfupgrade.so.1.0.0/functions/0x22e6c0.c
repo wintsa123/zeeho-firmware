@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<UpgradeStatus*,UpgradeStatus*,std::allocator<UpgradeStatus>>
 // address: 0x22e6c0

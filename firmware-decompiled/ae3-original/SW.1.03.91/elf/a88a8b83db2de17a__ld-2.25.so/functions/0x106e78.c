@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strsep、expand_dynamic_string_token 的调用。
 // rea decompile_all
 // name: fillin_rpath
 // address: 0x106e78

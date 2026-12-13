@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *puVar3 与掩码 0x100 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_0016ebb4
 // address: 0x16ebb4

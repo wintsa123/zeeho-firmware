@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_modules_finish、sk_num 的调用。
 // rea decompile_all
 // name: FUN_00276fc4
 // address: 0x276fc4

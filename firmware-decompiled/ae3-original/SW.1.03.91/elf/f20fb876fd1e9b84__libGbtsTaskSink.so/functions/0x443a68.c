@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmConnectionRejSecurityInd 消息。
 // rea decompile_all
 // name: CsrBtCmConnectionRejSecurityIndSer
 // address: 0x443a68

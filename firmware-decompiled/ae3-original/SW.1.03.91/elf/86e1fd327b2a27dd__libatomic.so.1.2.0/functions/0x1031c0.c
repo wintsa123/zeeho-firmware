@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检测 64 位加法进位的操作。
 // rea decompile_all
 // name: __atomic_fetch_add_16
 // address: 0x1031c0

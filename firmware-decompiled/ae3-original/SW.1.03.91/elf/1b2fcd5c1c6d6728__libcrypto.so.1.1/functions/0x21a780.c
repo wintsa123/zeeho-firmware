@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、CRYPTO_gcm128_aad 的调用。
 // rea decompile_all
 // name: FUN_0021a780
 // address: 0x21a780

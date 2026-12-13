@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __kfifo_out。
 // rea decompile_all
 // name: FUN_0016be70
 // address: 0x16be70

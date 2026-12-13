@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QBlittablePlatformPixmap::blittable。
 // rea decompile_all
 // name: FUN_002572e8
 // address: 0x2572e8

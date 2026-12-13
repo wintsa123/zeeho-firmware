@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::delegateChanged
 // address: 0x1ddac8

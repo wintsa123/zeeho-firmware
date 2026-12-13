@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zlibVersion 的调用。
 // rea decompile_all
 // name: curl_version_info
 // address: 0x11cbe4

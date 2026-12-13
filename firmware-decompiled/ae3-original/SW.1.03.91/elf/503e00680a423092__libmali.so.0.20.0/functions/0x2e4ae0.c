@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见执行内存屏障、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: FUN_002e4ae0
 // address: 0x2e4ae0

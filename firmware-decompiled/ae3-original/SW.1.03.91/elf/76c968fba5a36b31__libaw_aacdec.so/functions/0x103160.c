@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dec_program_config_element，不传入参数。
 // rea decompile_all
 // name: dec_program_config_element
 // address: 0x103160

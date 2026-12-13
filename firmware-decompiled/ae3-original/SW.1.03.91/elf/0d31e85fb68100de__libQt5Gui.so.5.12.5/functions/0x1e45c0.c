@@ -1,3 +1,4 @@
+// 功能：将调用转交给 handle。
 // rea decompile_all
 // name: QOpenGLContext::handle
 // address: 0x1e45c0

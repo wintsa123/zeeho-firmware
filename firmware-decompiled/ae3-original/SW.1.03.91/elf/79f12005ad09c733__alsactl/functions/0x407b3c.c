@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_search、snd_ctl_elem_info_get_min 的调用。
 // rea decompile_all
 // name: FUN_00407b3c
 // address: 0x407b3c

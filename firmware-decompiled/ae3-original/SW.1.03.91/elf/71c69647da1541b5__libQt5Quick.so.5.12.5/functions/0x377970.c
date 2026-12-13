@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::itemChange 的调用。
 // rea decompile_all
 // name: FUN_00377970
 // address: 0x377970

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logName，不传入参数。
 // rea decompile_all
 // name: QTextureFileData::logName
 // address: 0x1e2e20

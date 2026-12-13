@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IsLocalDomain、CancelGetZoneData 的调用。
 // rea decompile_all
 // name: SleepRecordRegistrations
 // address: 0x28a5f0

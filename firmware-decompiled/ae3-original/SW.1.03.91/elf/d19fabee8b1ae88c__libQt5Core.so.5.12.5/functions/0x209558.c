@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 FrameRange。
 // rea decompile_all
 // name: QTimeLine::setFrameRange
 // address: 0x209558

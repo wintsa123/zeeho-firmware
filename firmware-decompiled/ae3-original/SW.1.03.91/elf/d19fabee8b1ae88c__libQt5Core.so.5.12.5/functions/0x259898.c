@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::isOpen、QFileDevice::unsetError 的调用。
 // rea decompile_all
 // name: QFile::open
 // address: 0x259898

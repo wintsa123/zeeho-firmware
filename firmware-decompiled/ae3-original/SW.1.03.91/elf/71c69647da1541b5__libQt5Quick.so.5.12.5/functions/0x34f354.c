@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 populateTransitionChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::populateTransitionChanged
 // address: 0x34f354

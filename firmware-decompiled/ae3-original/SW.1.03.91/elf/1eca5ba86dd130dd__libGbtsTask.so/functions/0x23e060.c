@@ -1,3 +1,4 @@
+// 功能：设置 playPhoneBell。
 // rea decompile_all
 // name: set_playPhoneBell
 // address: 0x23e060

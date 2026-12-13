@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00735268 是否为空。
 // rea decompile_all
 // name: gbts_a2dp_player_setvol
 // address: 0x26e9ac

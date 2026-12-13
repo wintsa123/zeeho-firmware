@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leaveRenderNode。
 // rea decompile_all
 // name: QSGNodeUpdater::leaveRenderNode
 // address: 0x2093f0

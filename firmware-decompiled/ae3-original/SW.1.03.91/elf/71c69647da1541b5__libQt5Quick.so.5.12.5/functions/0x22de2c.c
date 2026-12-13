@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAbstractAnimationJob::stop，不传入参数。
 // rea decompile_all
 // name: FUN_0022de2c
 // address: 0x22de2c

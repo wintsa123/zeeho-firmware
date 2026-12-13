@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、nis_lookup 的调用。
 // rea decompile_all
 // name: nis_ping
 // address: 0x10b410

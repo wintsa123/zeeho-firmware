@@ -1,3 +1,4 @@
+// 功能：QOpenGLContextGroupPrivate：删除 PendingResources。
 // rea decompile_all
 // name: QOpenGLContextGroupPrivate::deletePendingResources
 // address: 0x1efe40

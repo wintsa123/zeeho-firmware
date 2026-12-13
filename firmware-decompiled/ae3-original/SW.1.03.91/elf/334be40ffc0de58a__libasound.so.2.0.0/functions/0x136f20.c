@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_mixer_simple_none_register，不传入参数。
 // rea decompile_all
 // name: snd1_mixer_simple_none_register
 // address: 0x136f20

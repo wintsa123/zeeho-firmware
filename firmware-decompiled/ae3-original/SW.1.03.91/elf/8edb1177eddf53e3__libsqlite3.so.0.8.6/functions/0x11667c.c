@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x2e286b。
 // rea decompile_all
 // name: sqlite3_libversion_number
 // address: 0x11667c

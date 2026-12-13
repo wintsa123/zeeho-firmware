@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_on_stack、init_yy_io 的调用。
 // rea decompile_all
 // name: with_input_from_stdin
 // address: 0x41e5bc

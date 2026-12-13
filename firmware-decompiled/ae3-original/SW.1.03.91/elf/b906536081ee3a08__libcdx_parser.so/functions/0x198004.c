@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ogg_packet、ogg_get_duration 的调用。
 // rea decompile_all
 // name: ogg_read_header
 // address: 0x198004

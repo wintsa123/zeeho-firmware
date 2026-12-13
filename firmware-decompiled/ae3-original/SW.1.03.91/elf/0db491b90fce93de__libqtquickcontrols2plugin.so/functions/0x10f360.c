@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPluginLoader::setFileName。
 // rea decompile_all
 // name: <EXTERNAL>::QPluginLoader::setFileName
 // address: 0x10f360

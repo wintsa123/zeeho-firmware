@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_ascii_elem_id_parse。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_ascii_elem_id_parse
 // address: 0x403c20

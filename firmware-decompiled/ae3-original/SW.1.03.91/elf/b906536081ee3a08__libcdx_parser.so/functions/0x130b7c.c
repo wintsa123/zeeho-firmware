@@ -1,3 +1,4 @@
+// 功能：读取 Stts。
 // rea decompile_all
 // name: readStts
 // address: 0x130b7c

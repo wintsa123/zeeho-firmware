@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_char_ 并返回其结果。
 // rea decompile_all
 // name: libconfig::Setting::operator.cast.to.char*
 // address: 0x108950

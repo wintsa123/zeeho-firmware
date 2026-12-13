@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00103100、FUN_00103328。
 // rea decompile_all
 // name: setkey_r
 // address: 0x1039c8

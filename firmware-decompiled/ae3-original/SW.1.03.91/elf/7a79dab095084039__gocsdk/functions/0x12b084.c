@@ -1,3 +1,4 @@
+// 功能：发送 hf_connected_by_ind。
 // rea decompile_all
 // name: send_hf_connected_by_ind
 // address: 0x12b084

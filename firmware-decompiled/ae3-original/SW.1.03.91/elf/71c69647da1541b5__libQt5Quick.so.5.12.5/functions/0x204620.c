@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::toFillPolygon。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::toFillPolygon
 // address: 0x204620

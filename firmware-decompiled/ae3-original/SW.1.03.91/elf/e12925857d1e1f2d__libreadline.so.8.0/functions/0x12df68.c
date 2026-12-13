@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 puVar1 偏移 1 处的操作。
 // rea decompile_all
 // name: _rl_fix_last_undo_of_type
 // address: 0x12df68

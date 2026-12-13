@@ -1,3 +1,4 @@
+// 功能：将调用转交给 show。
 // rea decompile_all
 // name: QQuickToolTip::show
 // address: 0x1816a0

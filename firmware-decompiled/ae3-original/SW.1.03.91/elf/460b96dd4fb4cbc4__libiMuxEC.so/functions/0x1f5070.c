@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0xf。
 // rea decompile_all
 // name: SSL_CTX_callback_ctrl
 // address: 0x1f5070

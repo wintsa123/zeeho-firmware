@@ -1,3 +1,4 @@
+// 功能：调用 FlvBuildKeyFrameIndex 并返回其结果。
 // rea decompile_all
 // name: FlvBuildKeyFrameIndex
 // address: 0x10dde0

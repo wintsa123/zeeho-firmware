@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lower_bound。
 // rea decompile_all
 // name: std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::lower_bound
 // address: 0x110100

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmUserConfirmationRequestNegRes 消息。
 // rea decompile_all
 // name: CsrBtCmSmUserConfirmationRequestNegResDes
 // address: 0x4326d8

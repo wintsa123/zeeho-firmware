@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_construct、std::__cxx11::string::_M_append 的调用。
 // rea decompile_all
 // name: FUN_002f98ec
 // address: 0x2f98ec

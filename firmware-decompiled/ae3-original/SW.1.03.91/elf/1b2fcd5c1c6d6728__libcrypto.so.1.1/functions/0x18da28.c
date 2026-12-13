@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x1328 处的字段。
 // rea decompile_all
 // name: ASYNC_get_wait_ctx
 // address: 0x18da28

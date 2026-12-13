@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::reallocData。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::reallocData
 // address: 0x1328c0

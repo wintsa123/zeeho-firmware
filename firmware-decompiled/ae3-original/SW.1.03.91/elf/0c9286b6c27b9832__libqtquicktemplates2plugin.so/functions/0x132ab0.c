@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStackView::QQuickStackView。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStackView::QQuickStackView
 // address: 0x132ab0

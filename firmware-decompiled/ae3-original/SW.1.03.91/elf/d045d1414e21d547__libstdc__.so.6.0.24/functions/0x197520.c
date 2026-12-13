@@ -1,3 +1,4 @@
+// 功能：将调用转交给 atomic_flag_test_and_set_explicit，不传入参数。
 // rea decompile_all
 // name: atomic_flag_test_and_set_explicit
 // address: 0x197520

@@ -1,3 +1,4 @@
+// 功能：将 DAT_001264cc + 1 写入 DAT_001264cc。
 // rea decompile_all
 // name: gpgrt_inc_errorcount
 // address: 0x10cc88

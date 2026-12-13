@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::isSignalConnected。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::isSignalConnected
 // address: 0x188ed0

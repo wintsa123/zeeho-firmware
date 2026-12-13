@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLogicalChannelTypesInd 消息。
 // rea decompile_all
 // name: CsrBtCmLogicalChannelTypesIndSer
 // address: 0x43afc4

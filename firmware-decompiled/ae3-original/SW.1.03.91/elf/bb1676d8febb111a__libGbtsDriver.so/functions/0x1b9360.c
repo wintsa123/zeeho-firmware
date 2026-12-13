@@ -1,3 +1,4 @@
+// 功能：发送 hci_driver_change_baudrate。
 // rea decompile_all
 // name: send_hci_driver_change_baudrate
 // address: 0x1b9360

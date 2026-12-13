@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventDispatcherUNIX::unregisterSocketNotifier。
 // rea decompile_all
 // name: <EXTERNAL>::QEventDispatcherUNIX::unregisterSocketNotifier
 // address: 0x11e0a0

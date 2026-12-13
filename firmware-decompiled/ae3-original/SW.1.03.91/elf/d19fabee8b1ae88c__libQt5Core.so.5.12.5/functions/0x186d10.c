@@ -1,3 +1,4 @@
+// 功能：QIPAddressUtils：解析 Ip4。
 // rea decompile_all
 // name: QIPAddressUtils::parseIp4
 // address: 0x186d10

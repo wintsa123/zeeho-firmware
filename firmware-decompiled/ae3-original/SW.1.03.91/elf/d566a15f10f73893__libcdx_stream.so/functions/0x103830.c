@@ -1,3 +1,4 @@
+// 功能：调用 UdpDownloadData 并返回其结果。
 // rea decompile_all
 // name: UdpDownloadData
 // address: 0x103830

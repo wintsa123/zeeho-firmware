@@ -1,3 +1,4 @@
+// 功能：QEglFSDeviceIntegration：创建 Display。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::createDisplay
 // address: 0x12c928

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_cnd_swap，不传入参数。
 // rea decompile_all
 // name: __gmpn_cnd_swap
 // address: 0x10b180

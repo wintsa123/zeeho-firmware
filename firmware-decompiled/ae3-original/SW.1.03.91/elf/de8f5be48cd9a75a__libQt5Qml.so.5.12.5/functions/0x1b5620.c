@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlSingletonTypes。
 // rea decompile_all
 // name: QQmlMetaType::qmlSingletonTypes
 // address: 0x1b5620

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Gain_predict，不传入参数。
 // rea decompile_all
 // name: Gain_predict
 // address: 0x102520

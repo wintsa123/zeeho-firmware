@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：初始化 RpcClient。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::initRpcClient
 // address: 0x106b70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWorkerScriptEngine。
 // rea decompile_all
 // name: QQmlEnginePrivate::getWorkerScriptEngine
 // address: 0x1b3ad0

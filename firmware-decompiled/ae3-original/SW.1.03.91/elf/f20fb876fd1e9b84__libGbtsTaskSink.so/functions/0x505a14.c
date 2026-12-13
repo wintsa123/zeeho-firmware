@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSdcCloseReqSend、CsrBtUtilSdrRemoveNonSuccessStatusEntries 的调用。
 // rea decompile_all
 // name: FUN_00505a14
 // address: 0x505a14

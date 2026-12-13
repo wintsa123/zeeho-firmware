@@ -1,3 +1,4 @@
+// 功能：读取 QQuickComboBox 的当前索引。
 // rea decompile_all
 // name: QQuickComboBox::currentIndex
 // address: 0x197ad4

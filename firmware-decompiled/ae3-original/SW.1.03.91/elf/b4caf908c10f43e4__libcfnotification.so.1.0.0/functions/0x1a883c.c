@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<int,std::pair<int_const,std::shared_ptr<void>>,std::__detail::_Select1st,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_store_code
 // address: 0x1a883c

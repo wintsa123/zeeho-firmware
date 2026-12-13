@@ -1,3 +1,4 @@
+// 功能：处理 GapPasskeyInd。
 // rea decompile_all
 // name: handleGapPasskeyInd
 // address: 0x23bdb0

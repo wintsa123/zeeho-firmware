@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextCheckStateChanged。
 // rea decompile_all
 // name: QQuickCheckBox::nextCheckStateChanged
 // address: 0x181b20

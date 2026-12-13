@@ -1,3 +1,4 @@
+// 功能：ECHIDDeviceManager：发送 HIDControlEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDDeviceManager::sendHIDControlEvent
 // address: 0x1e9460

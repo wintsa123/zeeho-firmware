@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_cleanup_after_signal。
 // rea decompile_all
 // name: <EXTERNAL>::rl_cleanup_after_signal
 // address: 0x418130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rect。
 // rea decompile_all
 // name: QSGSimpleTextureNode::rect
 // address: 0x213610

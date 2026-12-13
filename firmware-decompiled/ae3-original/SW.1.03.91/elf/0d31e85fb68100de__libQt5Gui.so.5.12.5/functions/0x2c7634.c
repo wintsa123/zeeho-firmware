@@ -1,3 +1,4 @@
+// 功能：析构 QTextList 对象。
 // rea decompile_all
 // name: QTextList::~QTextList
 // address: 0x2c7634

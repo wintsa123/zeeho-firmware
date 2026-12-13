@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x10 的值。
 // rea decompile_all
 // name: std::system_error::code
 // address: 0x282db4

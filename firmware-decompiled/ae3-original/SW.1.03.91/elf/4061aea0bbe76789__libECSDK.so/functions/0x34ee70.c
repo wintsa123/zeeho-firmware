@@ -1,3 +1,4 @@
+// 功能：std：读取 new_handler。
 // rea decompile_all
 // name: std::get_new_handler
 // address: 0x34ee70

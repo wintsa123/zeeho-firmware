@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“Transferring data...”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::transferData
 // address: 0x2bbaac

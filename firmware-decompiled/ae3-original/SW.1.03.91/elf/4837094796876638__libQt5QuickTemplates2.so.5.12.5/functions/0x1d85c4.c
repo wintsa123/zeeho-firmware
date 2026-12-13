@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0018cd70。
 // rea decompile_all
 // name: QQuickTumblerAttached::tumbler
 // address: 0x1d85c4

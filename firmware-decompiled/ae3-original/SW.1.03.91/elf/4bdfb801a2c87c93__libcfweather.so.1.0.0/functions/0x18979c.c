@@ -1,3 +1,4 @@
+// 功能：析构 unique_lock 对象。
 // rea decompile_all
 // name: std::unique_lock<std::shared_mutex>::~unique_lock
 // address: 0x18979c

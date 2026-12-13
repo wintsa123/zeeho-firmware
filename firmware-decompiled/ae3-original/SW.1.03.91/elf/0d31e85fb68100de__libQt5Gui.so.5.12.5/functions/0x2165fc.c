@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mimeData、QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: QClipboard::pixmap
 // address: 0x2165fc

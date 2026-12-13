@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickSwipeView::qt_metacast
 // address: 0x1e67d8

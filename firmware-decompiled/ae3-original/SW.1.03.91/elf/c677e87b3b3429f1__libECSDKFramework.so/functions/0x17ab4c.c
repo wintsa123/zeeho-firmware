@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、AEvent::AEvent 的调用。
 // rea decompile_all
 // name: FUN_0017ab4c
 // address: 0x17ab4c

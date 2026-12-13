@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、reset 的调用。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::controlRpc
 // address: 0x1f3174

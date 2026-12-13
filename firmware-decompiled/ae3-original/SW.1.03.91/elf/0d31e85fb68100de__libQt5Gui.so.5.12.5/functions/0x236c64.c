@@ -1,3 +1,4 @@
+// 功能：读取 QImage 的高度。
 // rea decompile_all
 // name: QImage::height
 // address: 0x236c64

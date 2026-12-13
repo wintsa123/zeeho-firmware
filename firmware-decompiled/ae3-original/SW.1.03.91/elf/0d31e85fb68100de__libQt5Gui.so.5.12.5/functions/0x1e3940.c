@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layers，不传入参数。
 // rea decompile_all
 // name: QShaderNode::layers
 // address: 0x1e3940

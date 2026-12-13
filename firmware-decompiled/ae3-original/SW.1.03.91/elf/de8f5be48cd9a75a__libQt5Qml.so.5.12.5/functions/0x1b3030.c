@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contextForObject。
 // rea decompile_all
 // name: QQmlEngine::contextForObject
 // address: 0x1b3030

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 length 的调用。
 // rea decompile_all
 // name: QBezier::tAtLength
 // address: 0x2e61c8

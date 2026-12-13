@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_generate_confirm_rand_xor_p1，不传入参数。
 // rea decompile_all
 // name: sm_aes_generate_confirm_rand_xor_p1
 // address: 0x2411a0

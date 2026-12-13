@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSortLocaleAware。
 // rea decompile_all
 // name: QSortFilterProxyModel::isSortLocaleAware
 // address: 0x18b7d0

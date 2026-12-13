@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 AccessibleName。
 // rea decompile_all
 // name: QQuickControl::setAccessibleName
 // address: 0x186c80

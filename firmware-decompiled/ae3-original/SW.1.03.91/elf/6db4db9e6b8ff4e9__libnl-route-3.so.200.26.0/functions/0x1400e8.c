@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump、rtnl_tc_handle2str 的调用。
 // rea decompile_all
 // name: FUN_001400e8
 // address: 0x1400e8

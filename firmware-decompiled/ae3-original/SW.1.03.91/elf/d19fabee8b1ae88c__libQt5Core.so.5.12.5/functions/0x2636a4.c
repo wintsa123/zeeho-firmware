@@ -1,3 +1,4 @@
+// 功能：QStorageInfo：判断是否为 ReadOnly。
 // rea decompile_all
 // name: QStorageInfo::isReadOnly
 // address: 0x2636a4

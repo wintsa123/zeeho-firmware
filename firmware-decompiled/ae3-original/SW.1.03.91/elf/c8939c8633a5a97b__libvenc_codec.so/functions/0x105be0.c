@@ -1,3 +1,4 @@
+// 功能：将调用转交给 biari_encode_symbol，不传入参数。
 // rea decompile_all
 // name: biari_encode_symbol
 // address: 0x105be0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_add、__gmpz_fdiv_r 的调用。
 // rea decompile_all
 // name: FUN_001f6398
 // address: 0x1f6398

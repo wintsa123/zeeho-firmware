@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindowPrivate::handleMouseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindowPrivate::handleMouseEvent
 // address: 0x1853d0

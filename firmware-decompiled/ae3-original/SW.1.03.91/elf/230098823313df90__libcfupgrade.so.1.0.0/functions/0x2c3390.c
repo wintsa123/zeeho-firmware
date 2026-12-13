@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Failed to request security seed”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::requestSecuritySeed
 // address: 0x2c3390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 auto_service_ptr 的调用。
 // rea decompile_all
 // name: asio::detail::service_registry::make_service<asio::detail::scheduler,bool>
 // address: 0x213564

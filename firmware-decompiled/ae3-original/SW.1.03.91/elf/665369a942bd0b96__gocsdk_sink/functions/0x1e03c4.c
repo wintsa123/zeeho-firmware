@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)(param_1 << (ulong)(param_2 & 0x1f)) >> 0x17 & 0xff 的值。
 // rea decompile_all
 // name: FUN_001e03c4
 // address: 0x1e03c4

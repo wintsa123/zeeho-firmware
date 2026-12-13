@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_select_on_copy。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<char>>::_S_select_on_copy
 // address: 0x14e5c0

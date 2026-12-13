@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::notification::NotificationManager2>::_M_weak_assign<mmi::notification::NotificationManager2>
 // address: 0x1845f0

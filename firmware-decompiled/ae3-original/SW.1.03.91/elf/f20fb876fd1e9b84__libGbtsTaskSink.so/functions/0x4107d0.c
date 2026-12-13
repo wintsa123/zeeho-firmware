@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_ulp_set_advertise_enable_req、gap_get_local_address 的调用。
 // rea decompile_all
 // name: FUN_004107d0
 // address: 0x4107d0

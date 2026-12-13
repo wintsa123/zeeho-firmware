@@ -1,3 +1,4 @@
+// 功能：FunctionObject：创建 DefaultPrototypeProperty。
 // rea decompile_all
 // name: QV4::FunctionObject::createDefaultPrototypeProperty
 // address: 0x22b9e4

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: snd_ctl_elem_id_free
 // address: 0x147880

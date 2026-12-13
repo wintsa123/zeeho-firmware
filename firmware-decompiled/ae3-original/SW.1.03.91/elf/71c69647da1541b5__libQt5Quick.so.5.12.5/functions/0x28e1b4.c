@@ -1,3 +1,4 @@
+// 功能：析构 QSGDefaultLayer 对象。
 // rea decompile_all
 // name: QSGDefaultLayer::~QSGDefaultLayer
 // address: 0x28e1b4

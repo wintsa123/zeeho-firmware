@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_00735100 是否为空。
 // rea decompile_all
 // name: ap_is_send_hci_reset
 // address: 0x26a2f4

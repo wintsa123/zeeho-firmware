@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_status 的调用。
 // rea decompile_all
 // name: FUN_001886e0
 // address: 0x1886e0

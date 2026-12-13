@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。
 // rea decompile_all
 // name: FUN_0023fb10
 // address: 0x23fb10

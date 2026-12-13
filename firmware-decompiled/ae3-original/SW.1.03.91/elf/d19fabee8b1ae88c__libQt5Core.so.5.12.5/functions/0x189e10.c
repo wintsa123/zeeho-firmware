@@ -1,3 +1,4 @@
+// 功能：构造 QEvent 对象。
 // rea decompile_all
 // name: QEvent::QEvent
 // address: 0x189e10

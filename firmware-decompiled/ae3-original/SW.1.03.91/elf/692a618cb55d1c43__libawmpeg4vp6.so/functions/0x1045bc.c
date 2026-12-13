@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mp4Vp6FlushPictures、Mp4ResetVeCore 的调用。
 // rea decompile_all
 // name: Mp4Vp6DecoderReset
 // address: 0x1045bc

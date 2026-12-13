@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cb_set。
 // rea decompile_all
 // name: nl_socket_modify_cb
 // address: 0x113b90

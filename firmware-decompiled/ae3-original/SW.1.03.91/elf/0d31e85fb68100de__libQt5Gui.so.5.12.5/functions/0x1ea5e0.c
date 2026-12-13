@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibility。
 // rea decompile_all
 // name: QWindow::visibility
 // address: 0x1ea5e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overlay。
 // rea decompile_all
 // name: QQuickOverlayAttached::overlay
 // address: 0x182220

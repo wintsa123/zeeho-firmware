@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWindowPrivate::create。
 // rea decompile_all
 // name: QWindow::create
 // address: 0x212d78

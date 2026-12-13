@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientConfirmUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientConfirmUpgrade
 // address: 0x23a704

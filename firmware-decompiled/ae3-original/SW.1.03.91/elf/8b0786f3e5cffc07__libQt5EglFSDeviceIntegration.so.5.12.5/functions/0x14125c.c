@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Vector_Unit 的调用。
 // rea decompile_all
 // name: FT_Sin
 // address: 0x14125c

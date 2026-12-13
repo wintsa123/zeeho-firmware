@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_gcd_1，不传入参数。
 // rea decompile_all
 // name: __gmpn_gcd_1
 // address: 0x10aad0

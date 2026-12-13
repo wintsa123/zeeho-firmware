@@ -1,3 +1,4 @@
+// 功能：发送 media_info_callback。
 // rea decompile_all
 // name: send_media_info_callback
 // address: 0x13ec74

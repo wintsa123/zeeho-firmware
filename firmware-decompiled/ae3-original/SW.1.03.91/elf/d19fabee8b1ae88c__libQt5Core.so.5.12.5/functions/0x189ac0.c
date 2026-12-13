@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dateTimeToString，不传入参数。
 // rea decompile_all
 // name: QLocalePrivate::dateTimeToString
 // address: 0x189ac0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMS_RecipientInfo_kari_get0_ctx，不传入参数。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_get0_ctx
 // address: 0x18e650

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVerifyDataMsg。
 // rea decompile_all
 // name: SIFDevice::getVerifyDataMsg
 // address: 0x2258c0

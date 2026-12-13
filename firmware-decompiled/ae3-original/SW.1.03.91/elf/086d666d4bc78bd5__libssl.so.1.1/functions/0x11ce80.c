@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_MD_size。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_MD_size
 // address: 0x11ce80

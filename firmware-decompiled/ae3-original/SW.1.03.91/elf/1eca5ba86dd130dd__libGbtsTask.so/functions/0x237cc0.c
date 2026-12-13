@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtSearchCfmBuild，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtSearchCfmBuild
 // address: 0x237cc0

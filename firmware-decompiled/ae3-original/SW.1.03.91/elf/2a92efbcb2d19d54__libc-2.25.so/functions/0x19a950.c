@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __nss_group_lookup2、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: getgrgid_r
 // address: 0x19a950

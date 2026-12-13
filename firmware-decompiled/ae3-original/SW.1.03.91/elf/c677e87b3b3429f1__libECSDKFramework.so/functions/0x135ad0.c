@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interrupt。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::interrupt
 // address: 0x135ad0

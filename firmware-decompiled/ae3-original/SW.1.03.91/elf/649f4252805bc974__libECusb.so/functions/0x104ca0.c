@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_ref_device，不传入参数。
 // rea decompile_all
 // name: libusb_ref_device
 // address: 0x104ca0

@@ -1,3 +1,4 @@
+// 功能：读取 QResource 的尺寸。
 // rea decompile_all
 // name: QResource::size
 // address: 0x267b50

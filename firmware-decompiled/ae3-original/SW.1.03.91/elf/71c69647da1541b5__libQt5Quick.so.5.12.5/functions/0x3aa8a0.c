@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::target、QQuickPointerHandler::parentItem 的调用。
 // rea decompile_all
 // name: FUN_003aa8a0
 // address: 0x3aa8a0

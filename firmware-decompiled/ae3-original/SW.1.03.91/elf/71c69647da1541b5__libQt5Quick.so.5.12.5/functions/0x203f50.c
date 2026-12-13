@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_fontHasNarrowOutlines。
 // rea decompile_all
 // name: <EXTERNAL>::qt_fontHasNarrowOutlines
 // address: 0x203f50

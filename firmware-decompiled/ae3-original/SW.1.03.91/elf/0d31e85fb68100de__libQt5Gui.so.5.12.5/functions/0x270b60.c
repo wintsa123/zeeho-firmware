@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFontEngine::getTrueTypeGlyphIndex。
 // rea decompile_all
 // name: FUN_00270b60
 // address: 0x270b60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_resampler_private_AR2
 // address: 0x122bc8

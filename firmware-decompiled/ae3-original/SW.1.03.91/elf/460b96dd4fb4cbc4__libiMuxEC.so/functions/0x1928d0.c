@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls12_get_sigid，不传入参数。
 // rea decompile_all
 // name: tls12_get_sigid
 // address: 0x1928d0

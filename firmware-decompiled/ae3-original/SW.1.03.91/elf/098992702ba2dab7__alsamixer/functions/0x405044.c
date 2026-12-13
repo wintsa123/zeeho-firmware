@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unpost_form、free_form 的调用。
 // rea decompile_all
 // name: FUN_00405044
 // address: 0x405044

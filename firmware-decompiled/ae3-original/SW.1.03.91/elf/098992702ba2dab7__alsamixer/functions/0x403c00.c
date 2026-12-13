@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 keypad。
 // rea decompile_all
 // name: <EXTERNAL>::keypad
 // address: 0x403c00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _INTERNAL_trim_to_complete_utf8_characters，不传入参数。
 // rea decompile_all
 // name: _INTERNAL_trim_to_complete_utf8_characters
 // address: 0x103b40

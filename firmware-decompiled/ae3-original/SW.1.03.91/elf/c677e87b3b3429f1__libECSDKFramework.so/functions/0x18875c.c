@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::CZString::data、Json::Value::CZString::length 的调用。
 // rea decompile_all
 // name: FUN_0018875c
 // address: 0x18875c

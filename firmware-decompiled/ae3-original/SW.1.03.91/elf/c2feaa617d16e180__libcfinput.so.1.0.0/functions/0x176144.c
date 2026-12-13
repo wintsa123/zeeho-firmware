@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>>>::construct<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>,std::piecewise_construct_t_const&,std::tuple<mmi::input::KeyCode_const&>,std::tuple<>>
 // address: 0x176144

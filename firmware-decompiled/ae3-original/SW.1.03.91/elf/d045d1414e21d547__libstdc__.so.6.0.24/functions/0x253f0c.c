@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_copy_chars 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_S_copy_chars
 // address: 0x253f0c

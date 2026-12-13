@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pitch_search，不传入参数。
 // rea decompile_all
 // name: pitch_search
 // address: 0x1063c0

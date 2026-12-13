@@ -1,3 +1,4 @@
+// 功能：获取当前时间。
 // rea decompile_all
 // name: gettimeofday
 // address: 0x18ddf0

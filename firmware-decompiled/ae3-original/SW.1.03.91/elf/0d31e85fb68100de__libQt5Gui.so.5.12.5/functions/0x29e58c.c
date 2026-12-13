@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x98) 的值。
 // rea decompile_all
 // name: QTextFrame::layoutData
 // address: 0x29e58c

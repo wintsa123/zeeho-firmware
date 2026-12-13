@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACunmix32，不传入参数。
 // rea decompile_all
 // name: AudioALACunmix32
 // address: 0x101990

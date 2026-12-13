@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、get_ini_value 的调用。
 // rea decompile_all
 // name: config_get_buildid
 // address: 0x12f614

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::BaseService::unregisterProperty。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::BaseService::unregisterProperty
 // address: 0x17f9d0

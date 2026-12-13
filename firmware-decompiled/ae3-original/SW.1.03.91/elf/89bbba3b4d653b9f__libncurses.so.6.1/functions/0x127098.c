@@ -1,3 +1,4 @@
+// 功能：设置 curterm_sp。
 // rea decompile_all
 // name: set_curterm_sp
 // address: 0x127098

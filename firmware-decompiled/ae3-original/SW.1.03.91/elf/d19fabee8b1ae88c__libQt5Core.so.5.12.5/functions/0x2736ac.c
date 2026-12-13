@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：查询 PairDelimiter。
 // rea decompile_all
 // name: QUrlQuery::queryPairDelimiter
 // address: 0x2736ac

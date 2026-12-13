@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _ULaarch64_apply_reg_state。
 // rea decompile_all
 // name: FUN_0010453c
 // address: 0x10453c

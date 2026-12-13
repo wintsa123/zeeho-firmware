@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_ASN1_OCTET_STRING、RSA_size 的调用。
 // rea decompile_all
 // name: RSA_sign_ASN1_OCTET_STRING
 // address: 0x2d8618

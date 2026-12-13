@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IncreaseRefCount。
 // rea decompile_all
 // name: IncreaseRefCount
 // address: 0x105090

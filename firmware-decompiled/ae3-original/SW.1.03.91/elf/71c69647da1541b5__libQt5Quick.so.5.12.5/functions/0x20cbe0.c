@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQmlValueTypeProvider::~QQmlValueTypeProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlValueTypeProvider::~QQmlValueTypeProvider
 // address: 0x20cbe0

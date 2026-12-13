@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASIdentifierChoice_new、ASN1_NULL_new 的调用。
 // rea decompile_all
 // name: X509v3_asid_add_inherit
 // address: 0x286cf0

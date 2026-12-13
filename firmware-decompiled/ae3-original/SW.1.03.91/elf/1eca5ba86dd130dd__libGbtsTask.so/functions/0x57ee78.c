@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmLeAdvertiseReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivatePeripheralCancelled
 // address: 0x57ee78

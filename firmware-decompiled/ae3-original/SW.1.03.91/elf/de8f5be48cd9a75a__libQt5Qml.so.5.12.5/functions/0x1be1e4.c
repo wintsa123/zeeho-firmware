@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyMap：判断是否为 Empty。
 // rea decompile_all
 // name: QQmlPropertyMap::isEmpty
 // address: 0x1be1e4

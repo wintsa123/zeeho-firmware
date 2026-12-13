@@ -1,3 +1,4 @@
+// 功能：析构 QFileInfo 对象。
 // rea decompile_all
 // name: QFileInfo::~QFileInfo
 // address: 0x18b930

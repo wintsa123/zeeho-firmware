@@ -1,3 +1,4 @@
+// 功能：将调用转交给 variantMapFromJS。
 // rea decompile_all
 // name: QV4::ExecutionEngine::variantMapFromJS
 // address: 0x1ad2b0

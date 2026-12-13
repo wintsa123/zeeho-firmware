@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
 // rea decompile_all
 // name: ASN1_UTF8STRING_new
 // address: 0x2570f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_strglob 的调用。
 // rea decompile_all
 // name: FUN_0040ed84
 // address: 0x40ed84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::QPixmap、QPixmap 的调用。
 // rea decompile_all
 // name: FUN_0029a028
 // address: 0x29a028

@@ -1,3 +1,4 @@
+// 功能：读取 DeviceIdFromBdAddr。
 // rea decompile_all
 // name: getDeviceIdFromBdAddr
 // address: 0x36eb68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c8378。
 // rea decompile_all
 // name: dm_sm_update_sign_counter
 // address: 0x4c8480

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_test_l4protonum，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_test_l4protonum
 // address: 0x108330

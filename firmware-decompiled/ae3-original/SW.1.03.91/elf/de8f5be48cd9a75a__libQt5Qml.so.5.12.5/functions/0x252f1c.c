@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::constructorCount、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_00252f1c
 // address: 0x252f1c

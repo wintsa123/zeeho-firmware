@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：检查是否具有 Error。
 // rea decompile_all
 // name: QXmlStreamWriter::hasError
 // address: 0x3204d4

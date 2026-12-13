@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stop。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::stop
 // address: 0x12bcf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CompleteDeregistration，不传入参数。
 // rea decompile_all
 // name: CompleteDeregistration
 // address: 0x1e80c0

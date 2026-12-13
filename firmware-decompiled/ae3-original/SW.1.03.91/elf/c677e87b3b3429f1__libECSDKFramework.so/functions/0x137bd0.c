@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shareLock。
 // rea decompile_all
 // name: ECMutex::shareLock
 // address: 0x137bd0

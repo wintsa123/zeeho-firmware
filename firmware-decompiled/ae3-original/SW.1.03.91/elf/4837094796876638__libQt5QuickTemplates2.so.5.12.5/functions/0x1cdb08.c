@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::filtersChildMouseEvents、QQuickControl::mouseMoveEvent 的调用。
 // rea decompile_all
 // name: QQuickSwipeDelegate::mouseMoveEvent
 // address: 0x1cdb08

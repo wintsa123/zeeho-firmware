@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sort。
 // rea decompile_all
 // name: std::__cxx11::list<CarbitECSDK::OTAManager::OTAFile,std::allocator<CarbitECSDK::OTAManager::OTAFile>>::sort
 // address: 0x1e67b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_record_send2，不传入参数。
 // rea decompile_all
 // name: gnutls_record_send
 // address: 0x13522c

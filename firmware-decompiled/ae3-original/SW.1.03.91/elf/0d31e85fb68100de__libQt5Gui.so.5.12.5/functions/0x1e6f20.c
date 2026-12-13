@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLegacyVersion。
 // rea decompile_all
 // name: QOpenGLVersionProfile::isLegacyVersion
 // address: 0x1e6f20

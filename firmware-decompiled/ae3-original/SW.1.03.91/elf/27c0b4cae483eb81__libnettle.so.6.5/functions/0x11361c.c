@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_gcm_set_iv。
 // rea decompile_all
 // name: nettle_gcm_aes192_set_iv
 // address: 0x11361c

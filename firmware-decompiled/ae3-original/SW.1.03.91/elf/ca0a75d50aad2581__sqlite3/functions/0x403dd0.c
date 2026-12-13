@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_busy_timeout。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_busy_timeout
 // address: 0x403dd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qCalculateBlockSize。
 // rea decompile_all
 // name: qCalculateBlockSize
 // address: 0x189d80

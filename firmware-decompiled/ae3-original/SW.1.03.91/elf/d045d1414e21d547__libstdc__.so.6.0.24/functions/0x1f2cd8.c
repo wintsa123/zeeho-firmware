@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::c_str、strtoul 的调用。
 // rea decompile_all
 // name: std::random_device::_M_init_pretr1
 // address: 0x1f2cd8

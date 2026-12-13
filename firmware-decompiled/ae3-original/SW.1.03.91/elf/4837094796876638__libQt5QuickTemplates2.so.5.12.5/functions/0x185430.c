@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backgroundChanged。
 // rea decompile_all
 // name: QQuickControl::backgroundChanged
 // address: 0x185430

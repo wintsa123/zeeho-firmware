@@ -1,3 +1,4 @@
+// 功能：将调用转交给 category。
 // rea decompile_all
 // name: std::error_code::category
 // address: 0x167d30

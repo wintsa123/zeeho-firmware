@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVskip_bits，不传入参数。
 // rea decompile_all
 // name: AudioWAVskip_bits
 // address: 0x102a20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_fs_streq_srcpath，不传入参数。
 // rea decompile_all
 // name: mnt_fs_streq_srcpath
 // address: 0x10bb10

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRenderControl 的 sceneChanged 信号。
 // rea decompile_all
 // name: QQuickRenderControl::sceneChanged
 // address: 0x3458a4

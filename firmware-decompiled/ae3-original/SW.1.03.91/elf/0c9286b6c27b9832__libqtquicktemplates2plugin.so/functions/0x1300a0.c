@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemDelegate::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemDelegate::defaultFont
 // address: 0x1300a0

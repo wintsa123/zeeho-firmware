@@ -1,3 +1,4 @@
+// 功能：读取 gatt_by_gattId。
 // rea decompile_all
 // name: get_gatt_by_gattId
 // address: 0x5638f0

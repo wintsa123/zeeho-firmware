@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 1。
 // rea decompile_all
 // name: Sqrt_Fix
 // address: 0x1125c0

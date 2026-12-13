@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QPersistentModelIndex::~QPersistentModelIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QPersistentModelIndex::~QPersistentModelIndex
 // address: 0x1143d0

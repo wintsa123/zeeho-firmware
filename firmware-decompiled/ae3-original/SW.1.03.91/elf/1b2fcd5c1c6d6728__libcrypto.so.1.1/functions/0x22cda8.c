@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x30 处的字段。
 // rea decompile_all
 // name: OPENSSL_LH_get_down_load
 // address: 0x22cda8

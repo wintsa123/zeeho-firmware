@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPage::implicitFooterHeight。
 // rea decompile_all
 // name: QQuickDialog::implicitFooterHeight
 // address: 0x1a4c20

@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：设置 AttributeBuffer。
 // rea decompile_all
 // name: QOpenGLShaderProgram::setAttributeBuffer
 // address: 0x3a23e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_rev64、NEON_ext 的调用。
 // rea decompile_all
 // name: FUN_0025db80
 // address: 0x25db80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __do_upcast。
 // rea decompile_all
 // name: __cxxabiv1::__class_type_info::__do_upcast
 // address: 0x19b200

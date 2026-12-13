@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetXINGOffsetForTime、GetVBRIOffsetForTime 的调用。
 // rea decompile_all
 // name: CdxMp3ParserSeekTo
 // address: 0x1bd470

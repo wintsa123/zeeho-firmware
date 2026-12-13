@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_setting_set_format，不传入参数。
 // rea decompile_all
 // name: config_setting_set_format
 // address: 0x103430

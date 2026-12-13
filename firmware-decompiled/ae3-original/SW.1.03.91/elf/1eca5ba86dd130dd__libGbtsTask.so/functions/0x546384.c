@@ -1,3 +1,4 @@
+// 功能：设置 autoConnNum。
 // rea decompile_all
 // name: set_autoConnNum
 // address: 0x546384

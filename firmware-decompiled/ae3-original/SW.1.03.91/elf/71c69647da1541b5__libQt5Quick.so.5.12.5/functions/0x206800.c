@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemToWindowTransform，不传入参数。
 // rea decompile_all
 // name: QQuickItemPrivate::itemToWindowTransform
 // address: 0x206800

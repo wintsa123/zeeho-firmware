@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capture_current_exception。
 // rea decompile_all
 // name: asio::detail::scheduler::capture_current_exception
 // address: 0x1eb4d0

@@ -1,3 +1,4 @@
+// 功能：发出 QIODevice 的 readChannelFinished 信号。
 // rea decompile_all
 // name: QIODevice::readChannelFinished
 // address: 0x25e2f8

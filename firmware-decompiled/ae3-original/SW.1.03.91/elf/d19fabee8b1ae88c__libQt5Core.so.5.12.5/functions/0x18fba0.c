@@ -1,3 +1,4 @@
+// 功能：QRegExp：设置 Minimal。
 // rea decompile_all
 // name: QRegExp::setMinimal
 // address: 0x18fba0

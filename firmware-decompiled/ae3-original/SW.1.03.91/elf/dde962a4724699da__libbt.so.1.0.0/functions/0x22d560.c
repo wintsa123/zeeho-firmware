@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<mmi::bt::BluetoothDevice_const*,std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>,mmi::bt::BluetoothDevice*,mmi::bt::BluetoothDevice>
 // address: 0x22d560

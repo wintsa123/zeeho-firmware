@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_to_bd_addr、CsrBtScDbRead 的调用。
 // rea decompile_all
 // name: CsrBtScLeSecurityReqHandler
 // address: 0x3d158c

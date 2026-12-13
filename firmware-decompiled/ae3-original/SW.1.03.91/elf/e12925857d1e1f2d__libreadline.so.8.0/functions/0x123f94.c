@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_named_function、rl_unbind_function_in_map 的调用。
 // rea decompile_all
 // name: rl_unbind_command_in_map
 // address: 0x123f94

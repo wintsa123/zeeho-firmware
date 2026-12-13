@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickDialog::discarded、QQuickDialog::helpRequested 的调用。
 // rea decompile_all
 // name: FUN_001a4a6c
 // address: 0x1a4a6c

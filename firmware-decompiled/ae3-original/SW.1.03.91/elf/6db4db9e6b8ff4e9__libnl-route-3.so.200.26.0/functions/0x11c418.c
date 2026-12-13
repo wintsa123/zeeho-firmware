@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_register。
 // rea decompile_all
 // name: _INIT_44
 // address: 0x11c418

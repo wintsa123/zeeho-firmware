@@ -1,3 +1,4 @@
+// 功能：重置 signal_handlers。
 // rea decompile_all
 // name: reset_signal_handlers
 // address: 0x44cdec

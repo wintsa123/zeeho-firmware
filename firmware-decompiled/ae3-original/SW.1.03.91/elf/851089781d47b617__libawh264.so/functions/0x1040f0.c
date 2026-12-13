@@ -1,3 +1,4 @@
+// 功能：调用 H264PicNumExtract 并返回其结果。
 // rea decompile_all
 // name: H264PicNumExtract
 // address: 0x1040f0

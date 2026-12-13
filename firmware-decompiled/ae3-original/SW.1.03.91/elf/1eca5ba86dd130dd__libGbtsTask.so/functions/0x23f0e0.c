@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmReturnConnIdServerStruct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmReturnConnIdServerStruct
 // address: 0x23f0e0

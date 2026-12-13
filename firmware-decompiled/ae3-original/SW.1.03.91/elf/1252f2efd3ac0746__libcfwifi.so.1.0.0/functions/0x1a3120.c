@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::wifi::P2pGoProfile>::optional
 // address: 0x1a3120

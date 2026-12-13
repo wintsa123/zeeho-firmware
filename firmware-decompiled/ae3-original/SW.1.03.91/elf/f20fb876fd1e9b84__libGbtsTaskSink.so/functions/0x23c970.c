@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciInitScoHandle，不传入参数。
 // rea decompile_all
 // name: CsrHciInitScoHandle
 // address: 0x23c970

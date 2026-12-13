@@ -1,3 +1,4 @@
+// 功能：构造 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::SystemIdTypeEnum,std::__cxx11::string,std::hash<mmi::system::SystemIdTypeEnum>,std::equal_to<mmi::system::SystemIdTypeEnum>,std::allocator<std::pair<mmi::system::SystemIdTypeEnum_const,std::__cxx11::string>>>::unordered_map
 // address: 0x1879b0

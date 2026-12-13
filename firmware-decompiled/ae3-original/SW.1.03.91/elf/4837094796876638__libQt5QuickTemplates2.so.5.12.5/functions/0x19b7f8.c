@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：判断是否为 Content。
 // rea decompile_all
 // name: QQuickContainer::isContent
 // address: 0x19b7f8

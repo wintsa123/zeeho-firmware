@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_bdiv_dbm1c 的调用。
 // rea decompile_all
 // name: __gmpn_divexact_by3
 // address: 0x10c08c

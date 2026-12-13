@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::construct<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>const&>
 // address: 0x43ad0c

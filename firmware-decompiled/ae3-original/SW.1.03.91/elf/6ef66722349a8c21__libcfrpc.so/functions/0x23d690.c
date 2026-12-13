@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储地址。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::pair<std::__cxx11::string_const,std::shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>>::_M_addr
 // address: 0x23d690

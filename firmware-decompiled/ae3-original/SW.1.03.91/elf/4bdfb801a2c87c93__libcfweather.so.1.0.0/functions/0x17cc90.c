@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::weather::LocationInfo,std::allocator<mmi::weather::LocationInfo>>
 // address: 0x17cc90

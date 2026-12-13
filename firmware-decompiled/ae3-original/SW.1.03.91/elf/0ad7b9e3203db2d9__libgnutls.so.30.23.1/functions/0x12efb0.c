@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_trust_list_get_issuer_by_dn，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_trust_list_get_issuer_by_dn
 // address: 0x12efb0

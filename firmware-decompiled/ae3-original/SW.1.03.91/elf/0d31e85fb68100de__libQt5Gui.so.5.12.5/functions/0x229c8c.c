@@ -1,3 +1,4 @@
+// 功能：QFontDialogOptions：设置 WindowTitle。
 // rea decompile_all
 // name: QFontDialogOptions::setWindowTitle
 // address: 0x229c8c

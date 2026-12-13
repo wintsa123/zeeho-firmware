@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetServerForName，不传入参数。
 // rea decompile_all
 // name: GetServerForName
 // address: 0x1e86d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DemuxCompClear。
 // rea decompile_all
 // name: DemuxCompClear
 // address: 0x1047f0

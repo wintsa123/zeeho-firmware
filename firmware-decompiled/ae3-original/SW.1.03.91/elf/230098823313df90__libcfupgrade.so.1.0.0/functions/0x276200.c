@@ -1,3 +1,4 @@
+// 功能：UpgradeService：查询 UpgradeDetailInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::queryUpgradeDetailInfo
 // address: 0x276200

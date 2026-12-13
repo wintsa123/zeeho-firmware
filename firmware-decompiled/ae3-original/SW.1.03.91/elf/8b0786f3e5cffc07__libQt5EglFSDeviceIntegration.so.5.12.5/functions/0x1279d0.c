@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::shareGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::shareGroup
 // address: 0x1279d0

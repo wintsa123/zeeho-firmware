@@ -1,3 +1,4 @@
+// 功能：读取 metadata_buff。
 // rea decompile_all
 // name: read_metadata_buff
 // address: 0x102058

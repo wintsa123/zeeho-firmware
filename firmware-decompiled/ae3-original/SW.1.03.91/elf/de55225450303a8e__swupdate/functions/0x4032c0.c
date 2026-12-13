@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 umount。
 // rea decompile_all
 // name: <EXTERNAL>::umount
 // address: 0x4032c0

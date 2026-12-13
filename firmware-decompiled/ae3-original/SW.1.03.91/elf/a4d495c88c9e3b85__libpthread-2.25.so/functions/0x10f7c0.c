@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_testcancel、__new_sem_wait_slow_constprop_0 的调用。
 // rea decompile_all
 // name: sem_wait
 // address: 0x10f7c0

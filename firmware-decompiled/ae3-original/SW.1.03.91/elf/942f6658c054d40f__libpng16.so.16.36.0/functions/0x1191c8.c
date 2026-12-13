@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、png_malloc_warn 的调用。
 // rea decompile_all
 // name: png_set_pCAL
 // address: 0x1191c8

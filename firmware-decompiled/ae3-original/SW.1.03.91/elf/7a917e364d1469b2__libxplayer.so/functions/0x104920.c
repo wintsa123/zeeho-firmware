@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheNextFrame 并返回其结果。
 // rea decompile_all
 // name: StreamCacheNextFrame
 // address: 0x104920

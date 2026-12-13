@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalCenter。
 // rea decompile_all
 // name: QQuickAnchors::horizontalCenter
 // address: 0x215110

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rectCount。
 // rea decompile_all
 // name: QRegion::rectCount
 // address: 0x1e38f0

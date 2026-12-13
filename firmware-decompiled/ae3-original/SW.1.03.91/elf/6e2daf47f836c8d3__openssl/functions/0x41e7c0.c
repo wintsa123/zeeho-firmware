@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_REQ_CTX_set1_req。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_REQ_CTX_set1_req
 // address: 0x41e7c0

@@ -1,3 +1,4 @@
+// 功能：读取 DefaultParameter。
 // rea decompile_all
 // name: getDefaultParameter
 // address: 0x1028e0

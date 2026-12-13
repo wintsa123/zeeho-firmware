@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmUserConfirmationRequestNegRes 消息。
 // rea decompile_all
 // name: CsrBtCmSmUserConfirmationRequestNegResSer
 // address: 0x43263c

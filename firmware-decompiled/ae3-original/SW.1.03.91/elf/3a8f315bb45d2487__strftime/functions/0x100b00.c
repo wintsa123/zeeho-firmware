@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sh_invalidnum。
 // rea decompile_all
 // name: <EXTERNAL>::sh_invalidnum
 // address: 0x100b00

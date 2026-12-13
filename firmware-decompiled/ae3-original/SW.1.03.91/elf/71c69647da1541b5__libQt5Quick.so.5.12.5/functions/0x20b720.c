@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tweakObjects。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::tweakObjects
 // address: 0x20b720

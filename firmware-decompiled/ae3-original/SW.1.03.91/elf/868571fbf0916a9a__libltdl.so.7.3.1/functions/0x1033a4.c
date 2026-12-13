@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、argz_create_sep 的调用。
 // rea decompile_all
 // name: FUN_001033a4
 // address: 0x1033a4

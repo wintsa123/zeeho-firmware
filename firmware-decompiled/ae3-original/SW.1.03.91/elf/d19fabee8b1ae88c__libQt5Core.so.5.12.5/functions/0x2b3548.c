@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：检查是否具有 Children。
 // rea decompile_all
 // name: QSortFilterProxyModel::hasChildren
 // address: 0x2b3548

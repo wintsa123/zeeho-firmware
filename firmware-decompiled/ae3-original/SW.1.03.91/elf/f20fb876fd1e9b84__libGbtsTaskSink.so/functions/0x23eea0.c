@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsbcInitPLC，不传入参数。
 // rea decompile_all
 // name: MsbcInitPLC
 // address: 0x23eea0

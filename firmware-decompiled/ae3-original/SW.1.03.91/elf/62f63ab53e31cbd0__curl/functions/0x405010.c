@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、fileno 的调用。
 // rea decompile_all
 // name: FUN_00405010
 // address: 0x405010

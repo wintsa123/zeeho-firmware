@@ -1,3 +1,4 @@
+// 功能：string：查找 first_not_of。
 // rea decompile_all
 // name: std::string::find_first_not_of
 // address: 0x18aa90

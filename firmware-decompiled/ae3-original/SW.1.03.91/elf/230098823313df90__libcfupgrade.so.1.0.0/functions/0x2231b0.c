@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：重置 状态。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::resetStatus
 // address: 0x2231b0

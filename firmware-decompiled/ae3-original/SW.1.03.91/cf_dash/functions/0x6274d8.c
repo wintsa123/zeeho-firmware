@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“m_faultStack empty====”。
 // rea decompile_all
 // name: FUN_006274d8
 // address: 0x6274d8

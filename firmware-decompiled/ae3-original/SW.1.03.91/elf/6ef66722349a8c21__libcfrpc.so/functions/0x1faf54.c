@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::error_code::value 的调用。
 // rea decompile_all
 // name: FUN_001faf54
 // address: 0x1faf54

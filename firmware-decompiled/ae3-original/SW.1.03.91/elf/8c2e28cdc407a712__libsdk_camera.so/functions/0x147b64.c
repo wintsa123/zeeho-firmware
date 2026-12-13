@@ -1,3 +1,4 @@
+// 功能：sp：提供指针式成员访问。
 // rea decompile_all
 // name: android::sp<RecordCamera::RecordFileThread>::operator->
 // address: 0x147b64

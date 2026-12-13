@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 discarded 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::discarded
 // address: 0x1ddb04

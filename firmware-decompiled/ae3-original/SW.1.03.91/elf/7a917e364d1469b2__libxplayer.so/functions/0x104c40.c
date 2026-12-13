@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompCancelSeek 并返回其结果。
 // rea decompile_all
 // name: DemuxCompCancelSeek
 // address: 0x104c40

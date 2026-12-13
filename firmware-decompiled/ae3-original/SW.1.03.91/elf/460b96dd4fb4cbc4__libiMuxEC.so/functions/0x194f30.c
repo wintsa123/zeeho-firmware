@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userpref_delete_pair_record，不传入参数。
 // rea decompile_all
 // name: userpref_delete_pair_record
 // address: 0x194f30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::width。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::width
 // address: 0x108e10

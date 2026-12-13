@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gnu_cxx::__pool::_M_initialize。
 // rea decompile_all
 // name: FUN_001af51c
 // address: 0x1af51c

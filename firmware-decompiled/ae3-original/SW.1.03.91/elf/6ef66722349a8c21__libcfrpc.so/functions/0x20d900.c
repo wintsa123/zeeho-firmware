@@ -1,3 +1,4 @@
+// 功能：构造 scoped_lock 对象。
 // rea decompile_all
 // name: asio::detail::scoped_lock<asio::detail::posix_mutex>::scoped_lock
 // address: 0x20d900

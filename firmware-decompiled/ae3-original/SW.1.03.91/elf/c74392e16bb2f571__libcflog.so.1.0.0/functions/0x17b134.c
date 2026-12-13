@@ -1,3 +1,4 @@
+// 功能：构造 Config 对象。
 // rea decompile_all
 // name: mmi::log::HttpClient::Config::Config
 // address: 0x17b134

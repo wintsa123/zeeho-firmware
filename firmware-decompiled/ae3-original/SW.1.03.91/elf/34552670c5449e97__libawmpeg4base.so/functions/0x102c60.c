@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Flushbits。
 // rea decompile_all
 // name: Mp4Flushbits
 // address: 0x102c60

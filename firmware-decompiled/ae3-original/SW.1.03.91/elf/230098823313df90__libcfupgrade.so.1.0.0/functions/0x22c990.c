@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::system::VcdmInternalModuleEnum,std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,std::__detail::_Select1st,std::equal_to<mmi::system::VcdmInternalModuleEnum>,unsigned_long,false>::_S_equals
 // address: 0x22c990

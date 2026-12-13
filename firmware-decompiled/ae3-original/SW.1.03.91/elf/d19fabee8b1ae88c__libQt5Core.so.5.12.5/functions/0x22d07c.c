@@ -1,3 +1,4 @@
+// 功能：QCommandLineParser：清除 PositionalArguments。
 // rea decompile_all
 // name: QCommandLineParser::clearPositionalArguments
 // address: 0x22d07c

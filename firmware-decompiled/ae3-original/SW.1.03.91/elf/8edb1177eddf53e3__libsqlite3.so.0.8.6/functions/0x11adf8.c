@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usleep 的调用。
 // rea decompile_all
 // name: FUN_0011adf8
 // address: 0x11adf8

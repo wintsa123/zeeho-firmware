@@ -1,3 +1,4 @@
+// 功能：调用 ReadPluginEntry 并返回其结果。
 // rea decompile_all
 // name: ReadPluginEntry
 // address: 0x101ce0

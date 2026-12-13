@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::QString、QAbstractConcatenable::appendLatin1To 的调用。
 // rea decompile_all
 // name: FUN_002647a0
 // address: 0x2647a0

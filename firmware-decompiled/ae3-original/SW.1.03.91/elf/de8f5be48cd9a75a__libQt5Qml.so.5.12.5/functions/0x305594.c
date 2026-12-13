@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::isCompositeSingleton、QQmlType::isComposite 的调用。
 // rea decompile_all
 // name: QQmlImports::resolveType
 // address: 0x305594

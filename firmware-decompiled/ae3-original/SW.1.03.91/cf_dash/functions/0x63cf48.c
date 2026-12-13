@@ -1,3 +1,4 @@
+// 功能：VehicleControllerData：初始化 VehicleConfig。
 // rea decompile_all
 // name: VehicleControllerData::initializeVehicleConfig
 // address: 0x63cf48

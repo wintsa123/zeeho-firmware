@@ -1,3 +1,4 @@
+// 功能：QBuffer：设置 数据。
 // rea decompile_all
 // name: QBuffer::setData
 // address: 0x189a70

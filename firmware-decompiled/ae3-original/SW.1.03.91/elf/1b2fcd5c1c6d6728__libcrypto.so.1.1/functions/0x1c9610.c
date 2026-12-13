@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、d2i_DSA_SIG 的调用。
 // rea decompile_all
 // name: FUN_001c9610
 // address: 0x1c9610

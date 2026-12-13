@@ -1,3 +1,4 @@
+// 功能：析构 QEventLoopLocker 对象。
 // rea decompile_all
 // name: QEventLoopLocker::~QEventLoopLocker
 // address: 0x2c7b74

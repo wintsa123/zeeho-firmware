@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 valueModified 信号。
 // rea decompile_all
 // name: QQuickSpinBox::valueModified
 // address: 0x1e417c

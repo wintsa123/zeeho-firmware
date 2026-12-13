@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：设置 ControlY。
 // rea decompile_all
 // name: QQuickPathQuad::setControlY
 // address: 0x2588f4

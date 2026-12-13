@@ -1,3 +1,4 @@
+// 功能：Muxer：通知 device_add。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::notify_device_add
 // address: 0x1add50

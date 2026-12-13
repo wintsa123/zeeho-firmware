@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：添加 PlatformPixmapModificationHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::addPlatformPixmapModificationHook
 // address: 0x2575c4

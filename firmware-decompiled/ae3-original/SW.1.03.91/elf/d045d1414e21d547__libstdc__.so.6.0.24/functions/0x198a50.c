@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xsputn。
 // rea decompile_all
 // name: std::streambuf::xsputn
 // address: 0x198a50

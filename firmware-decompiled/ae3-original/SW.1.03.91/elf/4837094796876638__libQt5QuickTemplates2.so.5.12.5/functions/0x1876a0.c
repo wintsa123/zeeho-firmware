@@ -1,3 +1,4 @@
+// 功能：QQuickItemDelegate：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickItemDelegate::qt_metacast
 // address: 0x1876a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectAdded。
 // rea decompile_all
 // name: QQmlInstantiator::objectAdded
 // address: 0x1b2f10

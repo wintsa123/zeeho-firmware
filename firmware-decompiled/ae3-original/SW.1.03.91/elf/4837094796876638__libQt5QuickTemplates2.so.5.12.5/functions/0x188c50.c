@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Base。
 // rea decompile_all
 // name: QQuickPalette::setBase
 // address: 0x188c50

@@ -1,3 +1,4 @@
+// 功能：QString：调整元素数量。
 // rea decompile_all
 // name: QString::resize
 // address: 0x1898e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_read_encryption_key_size_cc，不传入参数。
 // rea decompile_all
 // name: dm_sm_read_encryption_key_size_cc
 // address: 0x23bd70

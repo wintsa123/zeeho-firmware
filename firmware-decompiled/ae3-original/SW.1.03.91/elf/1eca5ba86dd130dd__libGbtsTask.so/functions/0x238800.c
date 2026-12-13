@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hcicmd_set_event_filter，不传入参数。
 // rea decompile_all
 // name: hcicmd_set_event_filter
 // address: 0x238800

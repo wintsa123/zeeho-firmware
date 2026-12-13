@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00305ddc。
 // rea decompile_all
 // name: QQmlImports::locateQmldir
 // address: 0x3061cc

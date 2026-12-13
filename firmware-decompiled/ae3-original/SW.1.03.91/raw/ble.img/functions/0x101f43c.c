@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 iVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: FUN_0101f43c
 // address: 0x101f43c

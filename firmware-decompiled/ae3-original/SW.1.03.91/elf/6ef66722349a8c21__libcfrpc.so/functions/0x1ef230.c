@@ -1,3 +1,4 @@
+// 功能：返回 __allocated_ptr 持有的指针。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<std::array<unsigned_char,4096ul>,std::allocator<std::array<unsigned_char,4096ul>>,(__gnu_cxx::_Lock_policy)2>>>::get
 // address: 0x1ef230

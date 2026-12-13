@@ -1,3 +1,4 @@
+// 功能：调用 decRef 并返回其结果。
 // rea decompile_all
 // name: SocketClient::decRef
 // address: 0x104d90

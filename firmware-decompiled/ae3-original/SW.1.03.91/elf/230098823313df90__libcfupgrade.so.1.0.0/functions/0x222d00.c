@@ -1,3 +1,4 @@
+// 功能：构造 _AllocNode 对象。
 // rea decompile_all
 // name: std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>,false>>>::_AllocNode
 // address: 0x222d00

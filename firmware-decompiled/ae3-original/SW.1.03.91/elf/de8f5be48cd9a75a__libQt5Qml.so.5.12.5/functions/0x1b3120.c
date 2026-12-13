@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsVariant。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsVariant
 // address: 0x1b3120

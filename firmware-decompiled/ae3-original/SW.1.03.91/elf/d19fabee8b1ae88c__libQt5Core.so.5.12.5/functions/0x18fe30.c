@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::exception::what。
 // rea decompile_all
 // name: <EXTERNAL>::std::exception::what
 // address: 0x18fe30

@@ -1,3 +1,4 @@
+// 功能：QPicture：设置 BoundingRect。
 // rea decompile_all
 // name: QPicture::setBoundingRect
 // address: 0x24cf40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tcgetattr、builtin_memcpy 的调用。
 // rea decompile_all
 // name: FUN_00478744
 // address: 0x478744

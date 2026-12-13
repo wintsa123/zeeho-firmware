@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_chain_check_suiteb、SSL_version 的调用。
 // rea decompile_all
 // name: FUN_0015581c
 // address: 0x15581c

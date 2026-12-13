@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlLocale::wrap。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlLocale::wrap
 // address: 0x189d40

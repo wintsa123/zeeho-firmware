@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPhoneConnected。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isPhoneConnected
 // address: 0x1e68a0

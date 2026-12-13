@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_openpgp_privkey_get_subkey_revoked_status
 // address: 0x16fee4

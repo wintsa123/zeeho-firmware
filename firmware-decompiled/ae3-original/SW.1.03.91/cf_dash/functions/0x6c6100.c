@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalTotalDrivingTimeChanged 信号。
 // rea decompile_all
 // name: VehichleData::signalTotalDrivingTimeChanged
 // address: 0x6c6100

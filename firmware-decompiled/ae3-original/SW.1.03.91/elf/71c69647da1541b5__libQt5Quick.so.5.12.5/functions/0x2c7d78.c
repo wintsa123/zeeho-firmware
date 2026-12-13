@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：创建 ImageNode。
 // rea decompile_all
 // name: QQuickWindow::createImageNode
 // address: 0x2c7d78

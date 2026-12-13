@@ -1,3 +1,4 @@
+// 功能：构造 QFileDialogOptions 对象。
 // rea decompile_all
 // name: QFileDialogOptions::QFileDialogOptions
 // address: 0x229d90

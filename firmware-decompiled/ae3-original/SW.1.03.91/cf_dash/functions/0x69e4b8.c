@@ -1,3 +1,4 @@
+// 功能：调用 StateBarPage::temperatureChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069e4b8
 // address: 0x69e4b8

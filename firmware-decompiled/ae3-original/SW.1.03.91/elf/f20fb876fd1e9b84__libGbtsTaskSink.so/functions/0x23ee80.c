@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LYM_Set_Local_Version_Supported，不传入参数。
 // rea decompile_all
 // name: LYM_Set_Local_Version_Supported
 // address: 0x23ee80

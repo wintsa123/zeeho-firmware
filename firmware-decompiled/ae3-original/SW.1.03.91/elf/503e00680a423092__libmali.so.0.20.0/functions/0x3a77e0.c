@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(param_1 + (-10 - (ulong)*param_1)) 的值。
 // rea decompile_all
 // name: FUN_003a77e0
 // address: 0x3a77e0

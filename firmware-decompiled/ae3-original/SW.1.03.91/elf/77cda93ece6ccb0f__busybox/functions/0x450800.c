@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (uint)param_2[8] 分派处理分支。
 // rea decompile_all
 // name: FUN_00450800
 // address: 0x450800

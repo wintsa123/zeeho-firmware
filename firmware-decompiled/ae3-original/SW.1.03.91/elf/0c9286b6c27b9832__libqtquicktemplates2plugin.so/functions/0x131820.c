@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::mirrorChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::mirrorChange
 // address: 0x131820

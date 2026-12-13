@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFindAndRemoveSinkFromSinkList，不传入参数。
 // rea decompile_all
 // name: CsrAmFindAndRemoveSinkFromSinkList
 // address: 0x23cc20

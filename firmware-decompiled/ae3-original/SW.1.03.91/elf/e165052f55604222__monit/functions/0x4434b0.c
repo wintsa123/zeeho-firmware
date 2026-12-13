@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
 // rea decompile_all
 // name: System_getLastError
 // address: 0x4434b0

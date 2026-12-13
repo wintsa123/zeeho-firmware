@@ -1,3 +1,4 @@
+// 功能：QSGHiQSubPixelDistanceFieldTextMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGHiQSubPixelDistanceFieldTextMaterial::createShader
 // address: 0x288790

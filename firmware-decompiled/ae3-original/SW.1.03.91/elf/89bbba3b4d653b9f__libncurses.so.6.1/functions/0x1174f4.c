@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmove、winsch 的调用。
 // rea decompile_all
 // name: mvinsch
 // address: 0x1174f4

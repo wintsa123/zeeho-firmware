@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wait、_lambda 的调用。
 // rea decompile_all
 // name: mmi::utils::Condition::wait<mmi::utils::CFSharedState<mmi::mmi_error_t>::wait()::{lambda()#1}>
 // address: 0x15e2f0

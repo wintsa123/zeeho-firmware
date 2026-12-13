@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_exp_set_nat_dir，不传入参数。
 // rea decompile_all
 // name: nfnl_exp_set_nat_dir
 // address: 0x108ea0

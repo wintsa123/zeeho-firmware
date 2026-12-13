@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __static_initialization_and_destruction_0。
 // rea decompile_all
 // name: _GLOBAL__sub_I_AutoMount.cpp
 // address: 0x14fcd8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_new。
 // rea decompile_all
 // name: ADMISSION_SYNTAX_new
 // address: 0x284e20

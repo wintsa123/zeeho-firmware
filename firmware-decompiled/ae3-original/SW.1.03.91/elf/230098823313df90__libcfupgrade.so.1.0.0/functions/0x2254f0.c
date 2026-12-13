@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move_a2<true,__gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeFileInfo*,std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>>,__gnu_cxx::__normal_iterator<mmi::upgrade::UpgradeFileInfo*,std::vector<mmi::upgrade::UpgradeFileInfo,std::allocator<mmi::upgrade::UpgradeFileInfo>>>>
 // address: 0x2254f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_read_remote_features 的调用。
 // rea decompile_all
 // name: CsrBtCmReadRemoteFeaturesReqHandler
 // address: 0x3eb46c

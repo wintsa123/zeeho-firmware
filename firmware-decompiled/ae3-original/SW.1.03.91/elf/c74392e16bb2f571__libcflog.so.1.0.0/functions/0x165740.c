@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::thread::_S_make_state<std::thread::_Invoker<std::tuple<void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>>>
 // address: 0x165740

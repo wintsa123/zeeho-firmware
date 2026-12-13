@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 HeaderData。
 // rea decompile_all
 // name: QStandardItemModel::setHeaderData
 // address: 0x3c28ec

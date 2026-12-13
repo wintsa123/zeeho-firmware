@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 vsprintf。
 // rea decompile_all
 // name: <EXTERNAL>::vsprintf
 // address: 0x406190

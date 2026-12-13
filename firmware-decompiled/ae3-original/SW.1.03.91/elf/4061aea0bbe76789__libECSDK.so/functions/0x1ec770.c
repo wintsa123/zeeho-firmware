@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compareUUID。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::compareUUID
 // address: 0x1ec770

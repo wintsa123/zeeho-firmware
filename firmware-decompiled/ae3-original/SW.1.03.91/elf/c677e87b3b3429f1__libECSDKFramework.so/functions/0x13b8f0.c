@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar2 / 1。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioPlayBuffer::calculateFrameTimeSpan
 // address: 0x13b8f0

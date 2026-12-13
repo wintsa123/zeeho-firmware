@@ -1,3 +1,4 @@
+// 功能：stdio_filebuf：交换对象内容。
 // rea decompile_all
 // name: __gnu_cxx::stdio_filebuf<char,std::char_traits<char>>::swap
 // address: 0x3afe90

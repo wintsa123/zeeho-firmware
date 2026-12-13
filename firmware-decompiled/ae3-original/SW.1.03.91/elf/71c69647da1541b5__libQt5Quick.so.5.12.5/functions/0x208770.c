@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMatrix4x4::rotate。
 // rea decompile_all
 // name: <EXTERNAL>::QMatrix4x4::rotate
 // address: 0x208770

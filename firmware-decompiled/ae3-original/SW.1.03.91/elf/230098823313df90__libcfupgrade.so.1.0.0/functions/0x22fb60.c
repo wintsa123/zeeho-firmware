@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::charge::defaultChargeManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::charge::defaultChargeManager
 // address: 0x22fb60

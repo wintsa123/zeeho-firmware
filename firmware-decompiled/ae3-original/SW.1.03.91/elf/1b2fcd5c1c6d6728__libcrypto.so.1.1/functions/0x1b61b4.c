@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b5f98。
 // rea decompile_all
 // name: CMS_get0_SignerInfos
 // address: 0x1b61b4

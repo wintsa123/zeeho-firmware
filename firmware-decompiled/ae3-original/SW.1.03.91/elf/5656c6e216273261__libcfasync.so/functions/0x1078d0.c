@@ -1,3 +1,4 @@
+// 功能：构造 FutureHolder 对象。
 // rea decompile_all
 // name: mmi::utils::FutureHolder::FutureHolder
 // address: 0x1078d0

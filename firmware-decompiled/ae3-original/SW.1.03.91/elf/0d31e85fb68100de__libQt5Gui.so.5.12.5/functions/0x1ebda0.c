@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subtracted。
 // rea decompile_all
 // name: QPainterPath::subtracted
 // address: 0x1ebda0

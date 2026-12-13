@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickCheckDelegate::qt_metacall
 // address: 0x197224

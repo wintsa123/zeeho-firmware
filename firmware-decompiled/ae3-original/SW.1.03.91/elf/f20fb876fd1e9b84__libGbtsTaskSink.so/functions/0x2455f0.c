@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScLeReadRemoteName，不传入参数。
 // rea decompile_all
 // name: CsrBtScLeReadRemoteName
 // address: 0x2455f0

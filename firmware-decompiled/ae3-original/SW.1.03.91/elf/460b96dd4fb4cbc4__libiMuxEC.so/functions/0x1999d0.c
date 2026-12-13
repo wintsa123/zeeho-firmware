@@ -1,3 +1,4 @@
+// 功能：调用 pqueue_pop 并返回其结果。
 // rea decompile_all
 // name: pqueue_pop
 // address: 0x1999d0

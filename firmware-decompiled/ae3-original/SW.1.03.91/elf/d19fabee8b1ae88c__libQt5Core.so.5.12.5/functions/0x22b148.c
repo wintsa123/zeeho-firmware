@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hasNext、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QRegularExpressionMatchIterator::next
 // address: 0x22b148

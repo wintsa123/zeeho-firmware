@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_push_back_aux<std::__cxx11::string_const&>
 // address: 0x3065f0

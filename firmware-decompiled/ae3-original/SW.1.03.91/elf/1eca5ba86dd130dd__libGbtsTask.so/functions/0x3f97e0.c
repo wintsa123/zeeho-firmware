@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003f9274。
 // rea decompile_all
 // name: CsrBtCmPropgateRoleSwitchEvents
 // address: 0x3f97e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_is_tbox。
 // rea decompile_all
 // name: usb_is_tbox
 // address: 0x1e90c0

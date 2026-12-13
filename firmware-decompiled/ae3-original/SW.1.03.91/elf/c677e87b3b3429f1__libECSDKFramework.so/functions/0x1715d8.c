@@ -1,3 +1,4 @@
+// 功能：析构 IECOTAManagerListener 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECOTAManagerListener::~IECOTAManagerListener
 // address: 0x1715d8

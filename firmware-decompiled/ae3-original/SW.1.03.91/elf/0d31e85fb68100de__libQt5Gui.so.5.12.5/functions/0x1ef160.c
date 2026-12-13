@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameGrabbed。
 // rea decompile_all
 // name: QVulkanWindow::frameGrabbed
 // address: 0x1ef160

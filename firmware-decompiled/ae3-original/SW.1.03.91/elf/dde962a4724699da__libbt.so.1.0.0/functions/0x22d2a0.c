@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::size
 // address: 0x22d2a0

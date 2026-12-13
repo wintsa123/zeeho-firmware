@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::reversingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006c3958
 // address: 0x6c3958

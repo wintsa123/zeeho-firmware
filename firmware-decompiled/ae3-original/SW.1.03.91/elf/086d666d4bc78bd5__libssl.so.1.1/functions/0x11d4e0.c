@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_pop。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_pop
 // address: 0x11d4e0

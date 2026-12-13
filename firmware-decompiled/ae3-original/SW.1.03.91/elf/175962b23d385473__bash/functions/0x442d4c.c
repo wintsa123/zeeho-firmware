@@ -1,3 +1,4 @@
+// 功能：复制 fifo_list。
 // rea decompile_all
 // name: copy_fifo_list
 // address: 0x442d4c

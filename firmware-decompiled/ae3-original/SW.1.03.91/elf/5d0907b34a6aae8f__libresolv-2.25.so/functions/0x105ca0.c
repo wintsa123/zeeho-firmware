@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gettimeofday、memcpy 的调用。
 // rea decompile_all
 // name: __res_nmkquery
 // address: 0x105ca0

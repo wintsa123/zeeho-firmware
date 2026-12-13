@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x22。
 // rea decompile_all
 // name: QQuickSwipeDelegate::accessibleRole
 // address: 0x1cce9c

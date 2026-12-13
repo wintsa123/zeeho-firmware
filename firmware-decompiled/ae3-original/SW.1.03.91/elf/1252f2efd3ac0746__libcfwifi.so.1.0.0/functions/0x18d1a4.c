@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、mmi::utils::Looper::registerHandler 的调用。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::start
 // address: 0x18d1a4

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentWriter：设置 Codec。
 // rea decompile_all
 // name: QTextDocumentWriter::setCodec
 // address: 0x2c8210

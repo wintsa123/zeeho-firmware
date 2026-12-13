@@ -1,3 +1,4 @@
+// 功能：处理 SetRange 事件。
 // rea decompile_all
 // name: onSetRange
 // address: 0x1070bc

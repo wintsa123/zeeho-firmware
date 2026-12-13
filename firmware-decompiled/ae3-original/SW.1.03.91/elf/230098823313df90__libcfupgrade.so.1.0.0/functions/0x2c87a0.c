@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、encryptData 的调用。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::decryptData
 // address: 0x2c87a0

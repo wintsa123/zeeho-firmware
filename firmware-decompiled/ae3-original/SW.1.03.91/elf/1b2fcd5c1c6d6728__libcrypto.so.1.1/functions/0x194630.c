@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_new、BIO_ctrl 的调用。
 // rea decompile_all
 // name: BIO_dup_chain
 // address: 0x194630

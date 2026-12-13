@@ -1,3 +1,4 @@
+// 功能：调用 SSL_connect 并返回其结果。
 // rea decompile_all
 // name: SSL_connect
 // address: 0x18e7f0

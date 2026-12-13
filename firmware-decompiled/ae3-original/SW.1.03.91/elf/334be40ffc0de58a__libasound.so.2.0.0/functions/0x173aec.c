@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_poll_descriptors_revents 的调用。
 // rea decompile_all
 // name: FUN_00173aec
 // address: 0x173aec

@@ -1,3 +1,4 @@
+// 功能：连接 Qt 信号与接收端。
 // rea decompile_all
 // name: QObject::connect<void(QQuickOverlay::*)(),void(QQuickOverlayAttached::*)()>
 // address: 0x1895b0

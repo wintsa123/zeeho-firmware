@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 statfs。
 // rea decompile_all
 // name: <EXTERNAL>::statfs
 // address: 0x104b00

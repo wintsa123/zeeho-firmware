@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::net::NetRpcClientListener>::shared_ptr<std::allocator<mmi::net::NetRpcClientListener>,mmi::net::NetManager*>
 // address: 0x1786bc

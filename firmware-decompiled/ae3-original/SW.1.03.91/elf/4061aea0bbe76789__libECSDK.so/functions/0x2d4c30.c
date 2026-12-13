@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: nlohmann::detail::output_string_adapter<char,std::__cxx11::string>::~output_string_adapter
 // address: 0x2d4c30

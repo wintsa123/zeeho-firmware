@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::string::_S_construct<char*>
 // address: 0x195bc0

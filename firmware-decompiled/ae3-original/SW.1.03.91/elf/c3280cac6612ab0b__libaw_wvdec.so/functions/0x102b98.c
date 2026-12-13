@@ -1,3 +1,4 @@
+// 功能：初始化 wv_bitstream。
 // rea decompile_all
 // name: init_wv_bitstream
 // address: 0x102b98

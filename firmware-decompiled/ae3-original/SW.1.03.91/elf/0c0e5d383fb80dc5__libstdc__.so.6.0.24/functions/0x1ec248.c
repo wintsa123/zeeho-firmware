@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::wfilebuf::wfilebuf、sys_open 的调用。
 // rea decompile_all
 // name: FUN_001ec248
 // address: 0x1ec248

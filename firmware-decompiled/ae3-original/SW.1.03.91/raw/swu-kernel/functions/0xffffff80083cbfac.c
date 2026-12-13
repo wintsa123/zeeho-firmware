@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x400 写入 plVar9 偏移 3 处的操作。
 // rea decompile_all
 // name: FUN_ffffff80083cbfac
 // address: 0xffffff80083cbfac

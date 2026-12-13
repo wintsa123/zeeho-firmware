@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：判断是否为 Vertical。
 // rea decompile_all
 // name: QQuickScrollBar::isVertical
 // address: 0x1c0a0c

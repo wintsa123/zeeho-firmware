@@ -1,3 +1,4 @@
+// 功能：WifiManager：读取 FdExactly。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::readFdExactly
 // address: 0x279240

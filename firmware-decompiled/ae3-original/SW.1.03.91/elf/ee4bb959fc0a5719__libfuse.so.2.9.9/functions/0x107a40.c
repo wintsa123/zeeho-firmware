@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_opt_parse，不传入参数。
 // rea decompile_all
 // name: fuse_opt_parse
 // address: 0x107a40

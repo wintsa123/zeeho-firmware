@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_new 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_new
 // address: 0x194b60

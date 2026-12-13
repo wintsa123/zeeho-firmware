@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmemset 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_S_assign
 // address: 0x2315e8

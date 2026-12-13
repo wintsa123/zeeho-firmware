@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUpdateChangedDbHandleRange，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUpdateChangedDbHandleRange
 // address: 0x238410

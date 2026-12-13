@@ -1,3 +1,4 @@
+// 功能：读取 PhyFromIommu。
 // rea decompile_all
 // name: getPhyFromIommu
 // address: 0x101b0c

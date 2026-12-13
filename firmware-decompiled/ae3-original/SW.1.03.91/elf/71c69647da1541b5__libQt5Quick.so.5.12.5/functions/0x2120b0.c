@@ -1,3 +1,4 @@
+// 功能：Renderer：构建 RenderListsFromScratch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::buildRenderListsFromScratch
 // address: 0x2120b0

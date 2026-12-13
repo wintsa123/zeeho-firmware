@@ -1,3 +1,4 @@
+// 功能：处理 TimeShift。
 // rea decompile_all
 // name: handleTimeShift
 // address: 0x1154a4

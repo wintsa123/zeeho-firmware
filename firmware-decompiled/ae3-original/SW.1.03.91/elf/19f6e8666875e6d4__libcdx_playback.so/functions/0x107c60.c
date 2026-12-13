@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FramerateEstimaterDestroy。
 // rea decompile_all
 // name: FramerateEstimaterDestroy
 // address: 0x107c60

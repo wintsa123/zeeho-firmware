@@ -1,3 +1,4 @@
+// 功能：将调用转交给 string_list_internal。
 // rea decompile_all
 // name: string_list
 // address: 0x441640

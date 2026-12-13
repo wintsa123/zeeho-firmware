@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIconLoader::instance。
 // rea decompile_all
 // name: <EXTERNAL>::QIconLoader::instance
 // address: 0x1180f0

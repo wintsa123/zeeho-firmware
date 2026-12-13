@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_EXT_get_nid、ASN1_item_free 的调用。
 // rea decompile_all
 // name: FUN_00267644
 // address: 0x267644

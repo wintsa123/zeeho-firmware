@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：设置 颜色。
 // rea decompile_all
 // name: QQuickIcon::setColor
 // address: 0x1846b0

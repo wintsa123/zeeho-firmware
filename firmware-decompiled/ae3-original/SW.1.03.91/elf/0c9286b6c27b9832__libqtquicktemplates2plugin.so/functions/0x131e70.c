@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::accessibilityActiveChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::accessibilityActiveChanged
 // address: 0x131e70

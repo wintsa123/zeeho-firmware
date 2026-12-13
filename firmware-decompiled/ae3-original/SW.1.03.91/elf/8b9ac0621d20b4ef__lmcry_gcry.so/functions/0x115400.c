@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qqueueSetiDeqtWinToHr，不传入参数。
 // rea decompile_all
 // name: qqueueSetiDeqtWinToHr
 // address: 0x115400

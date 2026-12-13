@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：检查是否具有 Expired。
 // rea decompile_all
 // name: QDeadlineTimer::hasExpired
 // address: 0x2c722c

@@ -1,3 +1,4 @@
+// 功能：读取 SearchingState。
 // rea decompile_all
 // name: getSearchingState
 // address: 0x338ca0

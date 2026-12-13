@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cache_mngt_unregister。
 // rea decompile_all
 // name: _FINI_36
 // address: 0x11beb0

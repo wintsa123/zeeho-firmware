@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::function<void()>>::tuple
 // address: 0x18bca0

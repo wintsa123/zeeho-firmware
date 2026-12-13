@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromUnicode。
 // rea decompile_all
 // name: QTextEncoder::fromUnicode
 // address: 0x1868d0

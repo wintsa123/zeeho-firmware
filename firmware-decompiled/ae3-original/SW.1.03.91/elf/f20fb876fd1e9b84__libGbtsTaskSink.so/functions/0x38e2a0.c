@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecOutLevel 的调用。
 // rea decompile_all
 // name: CsrBtAvSecurityOutHandler
 // address: 0x38e2a0

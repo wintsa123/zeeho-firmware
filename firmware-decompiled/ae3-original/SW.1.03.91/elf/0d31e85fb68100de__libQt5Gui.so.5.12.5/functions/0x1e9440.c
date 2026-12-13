@@ -1,3 +1,4 @@
+// 功能：将调用转交给 underline。
 // rea decompile_all
 // name: QFont::underline
 // address: 0x1e9440

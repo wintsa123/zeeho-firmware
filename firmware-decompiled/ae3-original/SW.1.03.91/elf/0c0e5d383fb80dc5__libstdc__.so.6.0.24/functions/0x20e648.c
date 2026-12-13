@@ -1,3 +1,4 @@
+// 功能：构造 sentry 对象。
 // rea decompile_all
 // name: std::ostream::sentry::sentry
 // address: 0x20e648

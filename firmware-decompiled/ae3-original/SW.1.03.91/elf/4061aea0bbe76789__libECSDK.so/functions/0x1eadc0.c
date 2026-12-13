@@ -1,3 +1,4 @@
+// 功能：thread：启动线程。
 // rea decompile_all
 // name: std::thread::_M_start_thread
 // address: 0x1eadc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b15c8，不传入参数。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::getResetValue
 // address: 0x3b5a08

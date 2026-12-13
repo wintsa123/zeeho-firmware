@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionValidator：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QRegularExpressionValidator::qt_metacall
 // address: 0x3da184

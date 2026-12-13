@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、plist_new_array 的调用。
 // rea decompile_all
 // name: plist_from_bin
 // address: 0x19c650

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_trylock 的调用。
 // rea decompile_all
 // name: __ieee80211_suspend
 // address: 0x14c410

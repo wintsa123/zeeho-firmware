@@ -1,3 +1,4 @@
+// 功能：调用 X509_LOOKUP_ctrl 并返回其结果。
 // rea decompile_all
 // name: X509_LOOKUP_ctrl
 // address: 0x18fec0

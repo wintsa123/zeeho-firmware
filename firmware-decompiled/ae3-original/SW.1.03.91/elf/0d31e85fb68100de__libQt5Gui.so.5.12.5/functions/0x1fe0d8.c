@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：检查是否具有 Capability。
 // rea decompile_all
 // name: QPlatformInputContext::hasCapability
 // address: 0x1fe0d8

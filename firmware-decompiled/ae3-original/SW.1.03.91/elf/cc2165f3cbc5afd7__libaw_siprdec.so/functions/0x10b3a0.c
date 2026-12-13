@@ -1,3 +1,4 @@
+// 功能：初始化 hp2nd。
 // rea decompile_all
 // name: init_hp2nd
 // address: 0x10b3a0

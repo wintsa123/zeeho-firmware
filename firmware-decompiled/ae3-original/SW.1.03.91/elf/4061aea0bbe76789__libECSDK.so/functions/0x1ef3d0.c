@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GetBulkData。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGetBulkData
 // address: 0x1ef3d0

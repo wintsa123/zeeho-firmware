@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：处理定时器事件。
 // rea decompile_all
 // name: QUnifiedTimer::timerEvent
 // address: 0x193d2c

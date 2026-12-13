@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbmuxd_unsubscribe、debug_info_real 的调用。
 // rea decompile_all
 // name: FUN_001cc064
 // address: 0x1cc064

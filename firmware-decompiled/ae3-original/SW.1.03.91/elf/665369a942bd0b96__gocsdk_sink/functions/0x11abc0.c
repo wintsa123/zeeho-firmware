@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 opendir。
 // rea decompile_all
 // name: <EXTERNAL>::opendir
 // address: 0x11abc0

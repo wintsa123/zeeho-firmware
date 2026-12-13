@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xd。
 // rea decompile_all
 // name: blkid_partitions_get_name
 // address: 0x117a44

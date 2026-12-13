@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __cxa_bad_cast
 // address: 0x34ec98

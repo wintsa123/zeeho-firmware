@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
 // rea decompile_all
 // name: std::this_thread::__sleep_for
 // address: 0x1bb648

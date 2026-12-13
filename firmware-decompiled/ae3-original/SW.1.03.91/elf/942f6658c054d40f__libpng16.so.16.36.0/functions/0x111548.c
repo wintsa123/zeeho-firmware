@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_expand_gray_1_2_4_to_8 的调用。
 // rea decompile_all
 // name: png_set_gray_to_rgb
 // address: 0x111548

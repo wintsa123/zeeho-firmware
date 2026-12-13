@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rfc_find_chan_by_id
 // address: 0x4f4744

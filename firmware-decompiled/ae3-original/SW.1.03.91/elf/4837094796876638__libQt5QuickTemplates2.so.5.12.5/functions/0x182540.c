@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBox：设置 ButtonLayout。
 // rea decompile_all
 // name: QQuickDialogButtonBox::setButtonLayout
 // address: 0x182540

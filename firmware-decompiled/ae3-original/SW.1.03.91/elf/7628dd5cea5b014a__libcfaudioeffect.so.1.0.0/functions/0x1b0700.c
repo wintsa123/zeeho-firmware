@@ -1,3 +1,4 @@
+// 功能：析构 SimpleMixer 对象。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::~SimpleMixer
 // address: 0x1b0700

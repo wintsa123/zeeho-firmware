@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_skiprr、__dn_expand 的调用。
 // rea decompile_all
 // name: ns_parserr
 // address: 0x1098c8

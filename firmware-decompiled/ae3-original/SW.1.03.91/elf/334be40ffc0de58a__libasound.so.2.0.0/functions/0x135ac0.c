@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_sw_params_current，不传入参数。
 // rea decompile_all
 // name: snd_pcm_sw_params_current
 // address: 0x135ac0

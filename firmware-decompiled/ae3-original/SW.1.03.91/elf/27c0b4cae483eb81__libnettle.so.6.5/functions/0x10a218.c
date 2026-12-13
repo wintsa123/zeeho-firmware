@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_aes_invert。
 // rea decompile_all
 // name: nettle_aes256_invert_key
 // address: 0x10a218

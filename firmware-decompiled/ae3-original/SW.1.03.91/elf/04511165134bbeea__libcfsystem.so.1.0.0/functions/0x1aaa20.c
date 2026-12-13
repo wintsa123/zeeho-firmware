@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::judgeUsbMode
 // address: 0x1aaa20

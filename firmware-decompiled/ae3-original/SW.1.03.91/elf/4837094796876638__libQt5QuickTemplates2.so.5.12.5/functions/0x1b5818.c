@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Link。
 // rea decompile_all
 // name: QQuickPalette::resetLink
 // address: 0x1b5818

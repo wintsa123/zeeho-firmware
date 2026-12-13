@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickAction::~QQuickAction。
 // rea decompile_all
 // name: FUN_0018f490
 // address: 0x18f490

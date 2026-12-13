@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 ParkingBrakeStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendParkingBrakeStatus
 // address: 0x20f720

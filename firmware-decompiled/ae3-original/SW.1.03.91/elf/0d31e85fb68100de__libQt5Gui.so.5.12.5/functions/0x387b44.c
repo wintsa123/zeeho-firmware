@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpression::globalMatch、QRegularExpressionMatchIterator::hasNext 的调用。
 // rea decompile_all
 // name: FUN_00387b44
 // address: 0x387b44

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_des_set_key 的调用。
 // rea decompile_all
 // name: nettle_openssl_des_is_weak_key
 // address: 0x112658

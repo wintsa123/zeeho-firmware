@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickOpenGLShaderEffectCommon::updateMaterial。
 // rea decompile_all
 // name: FUN_00381e28
 // address: 0x381e28

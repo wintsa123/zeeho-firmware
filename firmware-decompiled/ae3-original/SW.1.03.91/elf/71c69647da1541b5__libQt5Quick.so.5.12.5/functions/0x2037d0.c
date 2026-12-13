@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 TransparentForPositioner。
 // rea decompile_all
 // name: QQuickItemPrivate::setTransparentForPositioner
 // address: 0x2037d0

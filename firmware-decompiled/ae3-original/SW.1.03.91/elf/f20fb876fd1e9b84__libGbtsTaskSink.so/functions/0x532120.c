@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrQueueMsgPop，不传入参数。
 // rea decompile_all
 // name: CsrQueueMsgTake
 // address: 0x532120

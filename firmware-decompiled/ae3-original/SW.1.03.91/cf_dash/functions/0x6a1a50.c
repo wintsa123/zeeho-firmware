@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 StateBarPage 日志“Statebar onCreate”。
 // rea decompile_all
 // name: FUN_006a1a50
 // address: 0x6a1a50

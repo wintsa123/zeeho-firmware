@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Stroker_ExportBorder，不传入参数。
 // rea decompile_all
 // name: FT_Stroker_ExportBorder
 // address: 0x10c0b0

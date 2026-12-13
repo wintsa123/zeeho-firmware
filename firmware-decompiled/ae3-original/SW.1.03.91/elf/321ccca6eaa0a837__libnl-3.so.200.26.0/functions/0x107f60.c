@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_socket_drop_memberships，不传入参数。
 // rea decompile_all
 // name: nl_socket_drop_memberships
 // address: 0x107f60

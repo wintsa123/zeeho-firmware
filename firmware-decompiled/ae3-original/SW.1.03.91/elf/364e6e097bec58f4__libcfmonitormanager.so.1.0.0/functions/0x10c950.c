@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::cfmonitor::MonitorManagerImpl*,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>
 // address: 0x10c950

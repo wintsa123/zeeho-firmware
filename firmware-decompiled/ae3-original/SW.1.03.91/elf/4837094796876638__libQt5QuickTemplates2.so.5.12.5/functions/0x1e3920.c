@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSlider 的 pressedChanged 信号。
 // rea decompile_all
 // name: QQuickSlider::pressedChanged
 // address: 0x1e3920

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleChildrenChanged。
 // rea decompile_all
 // name: QQuickItem::visibleChildrenChanged
 // address: 0x203690

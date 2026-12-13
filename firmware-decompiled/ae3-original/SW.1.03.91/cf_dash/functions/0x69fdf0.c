@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 StateBarPage 日志“systemManager is null”。
 // rea decompile_all
 // name: StateBarPage::hasVin
 // address: 0x69fdf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SEED_encrypt。
 // rea decompile_all
 // name: SEED_encrypt
 // address: 0x195730

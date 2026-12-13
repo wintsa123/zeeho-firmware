@@ -1,3 +1,4 @@
+// 功能：设置 send_streaming_by_sbc。
 // rea decompile_all
 // name: set_send_streaming_by_sbc
 // address: 0x2e7edc

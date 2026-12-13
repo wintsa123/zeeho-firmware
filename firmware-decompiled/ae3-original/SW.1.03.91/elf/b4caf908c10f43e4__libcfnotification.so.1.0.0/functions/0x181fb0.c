@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<mmi::notification::NotificationID2,false>>>::_M_allocate_node<mmi::notification::NotificationID2_const&>
 // address: 0x181fb0

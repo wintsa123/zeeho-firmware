@@ -1,3 +1,4 @@
+// 功能：QAccessible：移除 ActivationObserver。
 // rea decompile_all
 // name: QAccessible::removeActivationObserver
 // address: 0x1f3288

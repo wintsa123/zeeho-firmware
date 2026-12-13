@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_GENCB_free。
 // rea decompile_all
 // name: <EXTERNAL>::BN_GENCB_free
 // address: 0x41e940

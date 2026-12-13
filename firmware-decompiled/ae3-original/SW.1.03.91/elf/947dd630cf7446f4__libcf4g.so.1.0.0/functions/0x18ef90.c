@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::four_g::MaintainInfo>::construct<mmi::four_g::MaintainInfo,mmi::four_g::MaintainInfo_const&>
 // address: 0x18ef90

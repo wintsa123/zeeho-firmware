@@ -1,3 +1,4 @@
+// 功能：通过函数指针 PTR_FUN_004cae20 转发调用。
 // rea decompile_all
 // name: FUN_0045cedc
 // address: 0x45cedc

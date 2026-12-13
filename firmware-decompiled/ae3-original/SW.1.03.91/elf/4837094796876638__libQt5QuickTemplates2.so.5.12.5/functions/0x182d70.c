@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::createTransformNode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::createTransformNode
 // address: 0x182d70

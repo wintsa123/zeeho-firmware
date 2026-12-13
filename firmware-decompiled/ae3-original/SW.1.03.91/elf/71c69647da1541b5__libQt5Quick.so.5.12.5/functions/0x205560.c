@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAnchoredTo。
 // rea decompile_all
 // name: QQuickDesignerSupport::isAnchoredTo
 // address: 0x205560

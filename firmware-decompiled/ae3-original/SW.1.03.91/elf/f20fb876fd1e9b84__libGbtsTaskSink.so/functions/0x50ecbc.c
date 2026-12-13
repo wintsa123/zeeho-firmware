@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0072e690。
 // rea decompile_all
 // name: hci_vendor_response_register
 // address: 0x50ecbc

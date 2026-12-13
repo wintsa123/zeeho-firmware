@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、snd1_pcm_areas_from_buf 的调用。
 // rea decompile_all
 // name: FUN_0017b798
 // address: 0x17b798

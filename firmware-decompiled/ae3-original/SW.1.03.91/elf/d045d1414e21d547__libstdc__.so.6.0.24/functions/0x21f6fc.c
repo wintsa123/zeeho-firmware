@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::wistream::_M_extract。
 // rea decompile_all
 // name: FUN_0021f6fc
 // address: 0x21f6fc

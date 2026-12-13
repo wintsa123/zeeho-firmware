@@ -1,3 +1,4 @@
+// 功能：将调用转交给 oggpack_writeinit，不传入参数。
 // rea decompile_all
 // name: oggpackB_writeinit
 // address: 0x102e6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::widthValid、QQuickText::wrapMode 的调用。
 // rea decompile_all
 // name: QQuickTextPrivate::setupCustomLineGeometry
 // address: 0x2f6238

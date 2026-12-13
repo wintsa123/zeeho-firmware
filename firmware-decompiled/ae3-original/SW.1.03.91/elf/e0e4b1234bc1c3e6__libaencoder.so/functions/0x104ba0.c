@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioPCMEncExit，不传入参数。
 // rea decompile_all
 // name: AudioPCMEncExit
 // address: 0x104ba0

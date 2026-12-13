@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_module、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: FUN_004b9ce0
 // address: 0x4b9ce0

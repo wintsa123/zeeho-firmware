@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：判断是否为 PreviewTime。
 // rea decompile_all
 // name: android::V4L2CameraDevice::isPreviewTime
 // address: 0x128ae8

@@ -1,3 +1,4 @@
+// 功能：调用 prob_h264 并返回其结果。
 // rea decompile_all
 // name: prob_h264
 // address: 0x10eb40

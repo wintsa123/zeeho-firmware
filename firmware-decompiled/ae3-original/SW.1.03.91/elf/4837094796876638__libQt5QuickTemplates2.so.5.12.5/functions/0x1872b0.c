@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：重置 名称。
 // rea decompile_all
 // name: QQuickIcon::resetName
 // address: 0x1872b0

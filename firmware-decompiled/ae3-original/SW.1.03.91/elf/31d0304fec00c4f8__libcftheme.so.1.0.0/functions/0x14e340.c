@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getMemoryInfo。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::getMemoryInfo
 // address: 0x14e340

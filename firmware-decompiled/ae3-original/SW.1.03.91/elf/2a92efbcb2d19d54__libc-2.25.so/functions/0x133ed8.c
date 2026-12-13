@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00133cf8。
 // rea decompile_all
 // name: __cxa_at_quick_exit
 // address: 0x133ed8

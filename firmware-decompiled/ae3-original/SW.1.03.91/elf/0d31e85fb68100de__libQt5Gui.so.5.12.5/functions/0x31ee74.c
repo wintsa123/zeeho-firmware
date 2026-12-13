@@ -1,3 +1,4 @@
+// 功能：QPageLayout：绘制 RectPoints。
 // rea decompile_all
 // name: QPageLayout::paintRectPoints
 // address: 0x31ee74

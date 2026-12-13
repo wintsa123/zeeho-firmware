@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_add0_recipient_key。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_add0_recipient_key
 // address: 0x41b8d0

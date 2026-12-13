@@ -1,3 +1,4 @@
+// 功能：创建线程 并返回调用结果。
 // rea decompile_all
 // name: FUN_001dbe64
 // address: 0x1dbe64

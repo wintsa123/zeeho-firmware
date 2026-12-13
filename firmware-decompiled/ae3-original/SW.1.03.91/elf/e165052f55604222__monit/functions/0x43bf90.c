@@ -1,3 +1,4 @@
+// 功能：检查 mongodb。
 // rea decompile_all
 // name: check_mongodb
 // address: 0x43bf90

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::accessibleRole
 // address: 0x131af0

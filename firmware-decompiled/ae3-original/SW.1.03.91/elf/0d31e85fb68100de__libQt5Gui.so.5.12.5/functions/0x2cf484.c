@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QT_DISTANCEFIELD_RADIUS、QT_DISTANCEFIELD_SCALE 的调用。
 // rea decompile_all
 // name: QDistanceFieldData::create
 // address: 0x2cf484

@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPaddedRectangle::metaObject
 // address: 0x12404c

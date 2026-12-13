@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIGH_SignalQueueEmptyWithCid，不传入参数。
 // rea decompile_all
 // name: SIGH_SignalQueueEmptyWithCid
 // address: 0x23bd70

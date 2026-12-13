@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureInitialized。
 // rea decompile_all
 // name: QIconLoader::ensureInitialized
 // address: 0x1ec280

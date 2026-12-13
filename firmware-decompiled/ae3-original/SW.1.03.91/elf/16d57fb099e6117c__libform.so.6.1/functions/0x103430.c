@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 delwin。
 // rea decompile_all
 // name: <EXTERNAL>::delwin
 // address: 0x103430

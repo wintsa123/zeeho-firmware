@@ -1,3 +1,4 @@
+// 功能：QThread：设置 EventDispatcher。
 // rea decompile_all
 // name: QThread::setEventDispatcher
 // address: 0x188dc0

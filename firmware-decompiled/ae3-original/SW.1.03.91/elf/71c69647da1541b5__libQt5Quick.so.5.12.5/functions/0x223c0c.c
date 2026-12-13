@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRotationAnimation 的 directionChanged 信号。
 // rea decompile_all
 // name: QQuickRotationAnimation::directionChanged
 // address: 0x223c0c

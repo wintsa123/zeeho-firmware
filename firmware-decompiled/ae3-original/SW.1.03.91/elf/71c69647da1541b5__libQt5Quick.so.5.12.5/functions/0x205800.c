@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorRectangleChanged。
 // rea decompile_all
 // name: QQuickTextInput::cursorRectangleChanged
 // address: 0x205800

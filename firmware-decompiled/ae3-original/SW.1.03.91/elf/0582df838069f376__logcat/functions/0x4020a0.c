@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android_log_processLogBuffer、android_log_processBinaryLogBuffer 的调用。
 // rea decompile_all
 // name: android::processBuffer
 // address: 0x4020a0

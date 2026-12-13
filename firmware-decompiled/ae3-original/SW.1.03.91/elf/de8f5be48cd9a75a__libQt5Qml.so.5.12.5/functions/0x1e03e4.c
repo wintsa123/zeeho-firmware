@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Compiler::Codegen::destructureElementList。
 // rea decompile_all
 // name: FUN_001e03e4
 // address: 0x1e03e4

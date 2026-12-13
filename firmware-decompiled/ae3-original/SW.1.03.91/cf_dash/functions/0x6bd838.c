@@ -1,3 +1,4 @@
+// 功能：调用 PowerController::vehiclePowerStatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006bd838
 // address: 0x6bd838

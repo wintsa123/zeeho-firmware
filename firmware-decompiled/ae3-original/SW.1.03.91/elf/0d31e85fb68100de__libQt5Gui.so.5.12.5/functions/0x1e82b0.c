@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::startingUp。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::startingUp
 // address: 0x1e82b0

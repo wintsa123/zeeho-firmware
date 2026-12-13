@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeDataReady。
 // rea decompile_all
 // name: QQmlComponentPrivate::typeDataReady
 // address: 0x2cfdc4

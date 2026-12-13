@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcount。
 // rea decompile_all
 // name: std::strstreambuf::pcount
 // address: 0x19a370

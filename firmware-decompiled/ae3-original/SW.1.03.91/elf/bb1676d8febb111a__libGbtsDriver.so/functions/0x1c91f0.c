@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_goc_dir、snprintf 的调用。
 // rea decompile_all
 // name: rtk_get_bt_firmware
 // address: 0x1c91f0

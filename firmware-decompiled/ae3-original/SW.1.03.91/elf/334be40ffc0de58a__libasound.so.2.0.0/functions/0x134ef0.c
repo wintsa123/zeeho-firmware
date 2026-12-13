@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_value_get_boolean，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_value_get_boolean
 // address: 0x134ef0

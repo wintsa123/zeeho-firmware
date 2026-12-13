@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmReturnBuffer、Vp8CheckReturnBuffer 的调用。
 // rea decompile_all
 // name: vp8_flush_pictures
 // address: 0x104abc

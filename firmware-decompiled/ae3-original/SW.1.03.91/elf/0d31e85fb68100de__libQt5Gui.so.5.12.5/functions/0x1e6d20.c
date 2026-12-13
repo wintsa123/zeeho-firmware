@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intersected。
 // rea decompile_all
 // name: QPainterPath::intersected
 // address: 0x1e6d20

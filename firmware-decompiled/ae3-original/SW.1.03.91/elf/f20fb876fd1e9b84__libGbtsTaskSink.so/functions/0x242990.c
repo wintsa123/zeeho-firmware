@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_hfp_other_call_by_connection，不传入参数。
 // rea decompile_all
 // name: is_hfp_other_call_by_connection
 // address: 0x242990

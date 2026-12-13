@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wtiCancelThrd 的调用。
 // rea decompile_all
 // name: wtpCancelAll
 // address: 0x1347ec

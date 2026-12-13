@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAppBacklogReq 消息。
 // rea decompile_all
 // name: CsrAppBacklogReqSer
 // address: 0x514ba0

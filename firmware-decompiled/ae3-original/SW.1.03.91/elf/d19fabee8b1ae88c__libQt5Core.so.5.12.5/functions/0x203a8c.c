@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86a8、FUN_00203968。
 // rea decompile_all
 // name: QString::toUcs4
 // address: 0x203a8c

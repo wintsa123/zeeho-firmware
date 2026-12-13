@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_unlock 的调用。
 // rea decompile_all
 // name: kbase_dev_list_put
 // address: 0x122560

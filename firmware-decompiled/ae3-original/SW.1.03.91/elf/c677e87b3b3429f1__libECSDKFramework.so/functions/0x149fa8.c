@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PageIconReceived 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPageIconReceived
 // address: 0x149fa8

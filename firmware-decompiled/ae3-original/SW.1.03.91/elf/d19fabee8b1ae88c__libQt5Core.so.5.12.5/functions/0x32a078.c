@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isBaseChar、isIdeographic 的调用。
 // rea decompile_all
 // name: QXmlUtils::isLetter
 // address: 0x32a078

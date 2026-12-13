@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar1 < uVar4。
 // rea decompile_all
 // name: CsrBtCmScoGetNextNegotiateParms
 // address: 0x3f3860

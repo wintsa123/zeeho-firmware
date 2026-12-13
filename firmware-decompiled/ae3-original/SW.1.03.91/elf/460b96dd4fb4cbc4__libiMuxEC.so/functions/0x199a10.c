@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_get_default_DSA 并返回其结果。
 // rea decompile_all
 // name: ENGINE_get_default_DSA
 // address: 0x199a10

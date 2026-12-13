@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genQrCodeEnd，不传入参数。
 // rea decompile_all
 // name: genQrCodeEnd
 // address: 0x1e7580

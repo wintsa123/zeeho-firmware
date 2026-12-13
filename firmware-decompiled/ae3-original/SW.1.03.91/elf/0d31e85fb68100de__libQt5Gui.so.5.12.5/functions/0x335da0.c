@@ -1,3 +1,4 @@
+// 功能：读取 QPainter 的字体。
 // rea decompile_all
 // name: QPainter::font
 // address: 0x335da0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::append<unsigned_int>
 // address: 0x17ce50

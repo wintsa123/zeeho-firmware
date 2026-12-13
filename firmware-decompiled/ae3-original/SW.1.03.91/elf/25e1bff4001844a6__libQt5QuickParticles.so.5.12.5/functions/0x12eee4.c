@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleAffector 的 onceChanged 信号。
 // rea decompile_all
 // name: QQuickParticleAffector::onceChanged
 // address: 0x12eee4

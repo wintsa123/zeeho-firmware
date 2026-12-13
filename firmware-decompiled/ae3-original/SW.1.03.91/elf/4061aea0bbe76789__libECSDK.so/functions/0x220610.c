@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 SmallScreenWindowAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleSmallScreenWindowAction
 // address: 0x220610

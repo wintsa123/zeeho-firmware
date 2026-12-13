@@ -1,3 +1,4 @@
+// 功能：设置 VideoInfo。
 // rea decompile_all
 // name: setVideoInfo
 // address: 0x10778c

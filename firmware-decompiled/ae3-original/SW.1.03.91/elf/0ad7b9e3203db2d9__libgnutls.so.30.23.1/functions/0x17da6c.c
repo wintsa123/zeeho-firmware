@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_mac_to_entry 的调用。
 // rea decompile_all
 // name: gnutls_psk_allocate_server_credentials
 // address: 0x17da6c

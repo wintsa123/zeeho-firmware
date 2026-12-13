@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uDNS_Tasks，不传入参数。
 // rea decompile_all
 // name: uDNS_Tasks
 // address: 0x1ef680

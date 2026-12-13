@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 CameraHardwareInfo。
 // rea decompile_all
 // name: android::CameraHardware::setCameraHardwareInfo
 // address: 0x13cdb4

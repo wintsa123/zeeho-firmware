@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9AsicReleaseFilterBlockMem、DWLMallocLinear 的调用。
 // rea decompile_all
 // name: Vp9AsicAllocateFilterBlockMem
 // address: 0x10db3c

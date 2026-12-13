@@ -1,3 +1,4 @@
+// 功能：调用 InitFsDirectWrite 并返回其结果。
 // rea decompile_all
 // name: InitFsDirectWrite
 // address: 0x1022d0

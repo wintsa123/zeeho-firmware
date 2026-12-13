@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::setClassName。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::setClassName
 // address: 0x1ad310

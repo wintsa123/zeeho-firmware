@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DC_CVAU、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: __clear_cache
 // address: 0x102b38

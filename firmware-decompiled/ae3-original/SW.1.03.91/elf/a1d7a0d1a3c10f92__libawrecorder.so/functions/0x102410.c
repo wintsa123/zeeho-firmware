@@ -1,3 +1,4 @@
+// 功能：调用 AudioEncodeCompCreate 并返回其结果。
 // rea decompile_all
 // name: AudioEncodeCompCreate
 // address: 0x102410

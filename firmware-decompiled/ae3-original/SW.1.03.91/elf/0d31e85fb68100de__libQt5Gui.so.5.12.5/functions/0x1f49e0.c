@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleCache 对象。
 // rea decompile_all
 // name: QAccessibleCache::~QAccessibleCache
 // address: 0x1f49e0

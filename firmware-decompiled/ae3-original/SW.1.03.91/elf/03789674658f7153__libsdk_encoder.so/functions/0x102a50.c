@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 IntraRefresh。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initIntraRefresh
 // address: 0x102a50

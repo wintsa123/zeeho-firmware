@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Value::toLength 的调用。
 // rea decompile_all
 // name: QV4::Object::virtualGetLength
 // address: 0x236d38

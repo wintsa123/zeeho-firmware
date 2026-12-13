@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x3c 处的字段。
 // rea decompile_all
 // name: rtnl_route_get_protocol
 // address: 0x144a68

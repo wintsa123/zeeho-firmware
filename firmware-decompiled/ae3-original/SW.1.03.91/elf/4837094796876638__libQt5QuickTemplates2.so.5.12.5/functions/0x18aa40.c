@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：启动 PressAndHold。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::startPressAndHold
 // address: 0x18aa40

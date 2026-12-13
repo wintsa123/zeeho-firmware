@@ -1,3 +1,4 @@
+// 功能：调用 X509_CRL_digest 并返回其结果。
 // rea decompile_all
 // name: X509_CRL_digest
 // address: 0x1901d0

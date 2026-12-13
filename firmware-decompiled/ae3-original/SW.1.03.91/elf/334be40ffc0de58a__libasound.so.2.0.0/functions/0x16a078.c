@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x178 处的操作。
 // rea decompile_all
 // name: snd1_pcm_generic_munmap
 // address: 0x16a078

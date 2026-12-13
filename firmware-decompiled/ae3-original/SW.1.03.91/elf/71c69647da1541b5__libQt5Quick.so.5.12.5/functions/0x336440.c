@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 scrollRightAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollRightAction
 // address: 0x336440

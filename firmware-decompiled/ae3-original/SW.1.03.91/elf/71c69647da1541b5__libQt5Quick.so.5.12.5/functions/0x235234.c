@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyChanges：设置 Object。
 // rea decompile_all
 // name: QQuickPropertyChanges::setObject
 // address: 0x235234

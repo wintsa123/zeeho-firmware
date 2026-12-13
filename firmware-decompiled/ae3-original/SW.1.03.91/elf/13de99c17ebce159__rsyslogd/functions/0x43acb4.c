@@ -1,3 +1,4 @@
+// 功能：创建 hashtable。
 // rea decompile_all
 // name: create_hashtable
 // address: 0x43acb4

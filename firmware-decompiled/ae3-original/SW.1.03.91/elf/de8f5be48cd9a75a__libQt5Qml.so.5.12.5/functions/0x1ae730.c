@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateModelItemMetaType：解析 Groups。
 // rea decompile_all
 // name: QQmlDelegateModelItemMetaType::parseGroups
 // address: 0x1ae730

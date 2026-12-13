@@ -1,3 +1,4 @@
+// 功能：构造 __weak_ptr 对象。
 // rea decompile_all
 // name: std::__weak_ptr<mmi::password::IStartByPasswordObserver,(__gnu_cxx::_Lock_policy)2>::__weak_ptr<mmi::password::IStartByPasswordObserver,void>
 // address: 0x13aca0

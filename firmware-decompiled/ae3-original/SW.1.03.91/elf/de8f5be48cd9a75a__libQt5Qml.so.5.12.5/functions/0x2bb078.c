@@ -1,3 +1,4 @@
+// 功能：析构 QQmlOpenMetaObjectType 对象。
 // rea decompile_all
 // name: QQmlOpenMetaObjectType::~QQmlOpenMetaObjectType
 // address: 0x2bb078

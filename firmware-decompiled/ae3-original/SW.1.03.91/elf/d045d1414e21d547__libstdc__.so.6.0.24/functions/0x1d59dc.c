@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d5950、FUN_001d5bc0。
 // rea decompile_all
 // name: __gnu_debug::_Safe_local_iterator_base::_M_detach
 // address: 0x1d59dc

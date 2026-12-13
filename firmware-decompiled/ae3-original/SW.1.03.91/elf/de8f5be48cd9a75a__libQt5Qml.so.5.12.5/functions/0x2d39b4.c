@@ -1,3 +1,4 @@
+// 功能：QQmlContext：设置 BaseUrl。
 // rea decompile_all
 // name: QQmlContext::setBaseUrl
 // address: 0x2d39b4

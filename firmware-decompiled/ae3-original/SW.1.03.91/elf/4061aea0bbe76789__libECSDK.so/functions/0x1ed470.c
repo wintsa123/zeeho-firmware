@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_erase。
 // rea decompile_all
 // name: std::Catalogs::_M_erase
 // address: 0x1ed470

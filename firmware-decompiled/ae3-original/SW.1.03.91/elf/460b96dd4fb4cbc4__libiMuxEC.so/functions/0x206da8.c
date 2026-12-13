@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_MEM_grow、memcpy 的调用。
 // rea decompile_all
 // name: ssl3_send_cert_status
 // address: 0x206da8

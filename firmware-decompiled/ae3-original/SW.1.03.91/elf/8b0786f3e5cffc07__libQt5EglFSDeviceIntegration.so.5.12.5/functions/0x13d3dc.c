@@ -1,3 +1,4 @@
+// 功能：调用 strcmp 比较两个字符串。
 // rea decompile_all
 // name: FUN_0013d3dc
 // address: 0x13d3dc

@@ -1,3 +1,4 @@
+// 功能：处理 SetDeinterlace。
 // rea decompile_all
 // name: handleSetDeinterlace
 // address: 0x122290

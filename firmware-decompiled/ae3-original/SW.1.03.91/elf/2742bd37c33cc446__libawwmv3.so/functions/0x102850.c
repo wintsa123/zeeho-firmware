@@ -1,3 +1,4 @@
+// 功能：调用 vc1SearchStartcode 并返回其结果。
 // rea decompile_all
 // name: vc1SearchStartcode
 // address: 0x102850

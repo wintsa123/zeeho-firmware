@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::imu::IMURpcListener>::~allocator
 // address: 0x128eb0

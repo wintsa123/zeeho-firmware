@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glGenBuffers。
 // rea decompile_all
 // name: <EXTERNAL>::glGenBuffers
 // address: 0x405770

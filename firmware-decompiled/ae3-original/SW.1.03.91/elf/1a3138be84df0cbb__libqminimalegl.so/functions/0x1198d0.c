@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformIntegrationPlugin 的调用。
 // rea decompile_all
 // name: FUN_001198d0
 // address: 0x1198d0

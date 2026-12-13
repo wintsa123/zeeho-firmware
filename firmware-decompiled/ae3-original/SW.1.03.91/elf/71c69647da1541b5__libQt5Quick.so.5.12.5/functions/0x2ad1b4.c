@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickAnchors::horizontalCenterOffset
 // address: 0x2ad1b4

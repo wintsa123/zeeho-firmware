@@ -1,3 +1,4 @@
+// 功能：发出 QQuickProgressBar 的 indeterminateChanged 信号。
 // rea decompile_all
 // name: QQuickProgressBar::indeterminateChanged
 // address: 0x1e1420

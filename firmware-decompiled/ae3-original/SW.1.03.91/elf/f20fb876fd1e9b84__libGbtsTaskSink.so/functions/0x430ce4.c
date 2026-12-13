@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteAfhChannelAssessmentModeReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteAfhChannelAssessmentModeReqSer
 // address: 0x430ce4

@@ -1,3 +1,4 @@
+// 功能：析构 QInternalMimeData 对象。
 // rea decompile_all
 // name: QInternalMimeData::~QInternalMimeData
 // address: 0x21d870

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 300。
 // rea decompile_all
 // name: ssl23_default_timeout
 // address: 0x216c80

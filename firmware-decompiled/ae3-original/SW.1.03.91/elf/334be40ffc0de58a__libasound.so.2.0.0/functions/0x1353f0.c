@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_hctl_elem_get_subdevice，不传入参数。
 // rea decompile_all
 // name: snd_hctl_elem_get_subdevice
 // address: 0x1353f0

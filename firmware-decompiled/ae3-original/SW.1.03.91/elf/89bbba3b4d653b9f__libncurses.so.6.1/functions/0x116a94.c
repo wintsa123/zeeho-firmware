@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endwin_sp。
 // rea decompile_all
 // name: endwin
 // address: 0x116a94

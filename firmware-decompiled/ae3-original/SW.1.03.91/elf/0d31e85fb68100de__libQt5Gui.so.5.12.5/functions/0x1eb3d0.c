@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowRecreationRequired。
 // rea decompile_all
 // name: QWindowPrivate::windowRecreationRequired
 // address: 0x1eb3d0

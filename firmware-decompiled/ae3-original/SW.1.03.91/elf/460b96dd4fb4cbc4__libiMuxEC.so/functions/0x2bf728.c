@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 crl->meth + 0x18 处的函数指针间接调用。
 // rea decompile_all
 // name: X509_CRL_get0_by_serial
 // address: 0x2bf728

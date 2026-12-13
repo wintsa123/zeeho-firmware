@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::headerData
 // address: 0x299524

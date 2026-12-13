@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_f_transform_point 的调用。
 // rea decompile_all
 // name: pixman_f_transform_bounds
 // address: 0x13b8ec

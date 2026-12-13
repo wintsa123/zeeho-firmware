@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textRefAt。
 // rea decompile_all
 // name: QmlIR::IRBuilder::textRefAt
 // address: 0x1b27f0

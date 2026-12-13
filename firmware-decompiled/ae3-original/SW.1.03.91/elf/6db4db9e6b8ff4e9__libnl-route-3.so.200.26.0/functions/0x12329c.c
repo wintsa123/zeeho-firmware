@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_put、nl_data_get_size 的调用。
 // rea decompile_all
 // name: FUN_0012329c
 // address: 0x12329c

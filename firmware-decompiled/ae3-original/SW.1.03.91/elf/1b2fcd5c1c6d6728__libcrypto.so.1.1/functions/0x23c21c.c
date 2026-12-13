@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strspn 的调用。
 // rea decompile_all
 // name: PEM_get_EVP_CIPHER_INFO
 // address: 0x23c21c

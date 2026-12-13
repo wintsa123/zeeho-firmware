@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShaderEffect::fragmentShaderChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0037b2b4
 // address: 0x37b2b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00252ed8。
 // rea decompile_all
 // name: QV4::MemoryManager::allocate<QV4::QObjectMethod,QV4::ExecutionContext*>
 // address: 0x25b310

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::wstringbuf::pbackfail。
 // rea decompile_all
 // name: FUN_001e8078
 // address: 0x1e8078

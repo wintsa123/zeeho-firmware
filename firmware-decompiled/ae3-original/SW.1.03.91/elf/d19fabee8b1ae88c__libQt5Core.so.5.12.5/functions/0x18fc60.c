@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_sourceModelDestroyed。
 // rea decompile_all
 // name: QAbstractProxyModelPrivate::_q_sourceModelDestroyed
 // address: 0x18fc60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 moncontrol 的调用。
 // rea decompile_all
 // name: _mcleanup
 // address: 0x1cb258

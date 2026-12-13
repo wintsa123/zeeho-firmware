@@ -1,3 +1,4 @@
+// 功能：调用 shutdown 并返回其结果。
 // rea decompile_all
 // name: socket_shutdown
 // address: 0x1b4140

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_str2af。
 // rea decompile_all
 // name: <EXTERNAL>::nl_str2af
 // address: 0x11a2d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinBox 的 inputMethodComposingChanged 信号。
 // rea decompile_all
 // name: QQuickSpinBox::inputMethodComposingChanged
 // address: 0x1e41a4

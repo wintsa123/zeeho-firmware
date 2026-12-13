@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 VerticalHeaderLabels。
 // rea decompile_all
 // name: QStandardItemModel::setVerticalHeaderLabels
 // address: 0x3c330c

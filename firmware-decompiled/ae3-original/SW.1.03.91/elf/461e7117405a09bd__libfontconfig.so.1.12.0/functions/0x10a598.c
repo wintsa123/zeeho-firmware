@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(param_1 + *(long *)(param_1 + 0x28)) 的值。
 // rea decompile_all
 // name: FcCacheNumFont
 // address: 0x10a598

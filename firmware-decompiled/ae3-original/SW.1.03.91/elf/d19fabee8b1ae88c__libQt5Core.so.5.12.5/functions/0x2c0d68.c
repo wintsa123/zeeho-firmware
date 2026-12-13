@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCborValue::dispose 的调用。
 // rea decompile_all
 // name: FUN_002c0d68
 // address: 0x2c0d68

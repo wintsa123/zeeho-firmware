@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathArc 的 xAxisRotationChanged 信号。
 // rea decompile_all
 // name: QQuickPathArc::xAxisRotationChanged
 // address: 0x257b48

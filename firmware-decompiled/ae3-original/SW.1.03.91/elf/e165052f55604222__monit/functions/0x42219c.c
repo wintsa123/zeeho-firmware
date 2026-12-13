@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 Util_printRunList。
 // rea decompile_all
 // name: FUN_0042219c
 // address: 0x42219c

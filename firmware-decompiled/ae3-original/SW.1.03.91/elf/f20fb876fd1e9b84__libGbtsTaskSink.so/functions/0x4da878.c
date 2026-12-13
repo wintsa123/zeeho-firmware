@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、sm_find_by_handle 的调用。
 // rea decompile_all
 // name: sm_pairing_ltk_req
 // address: 0x4da878

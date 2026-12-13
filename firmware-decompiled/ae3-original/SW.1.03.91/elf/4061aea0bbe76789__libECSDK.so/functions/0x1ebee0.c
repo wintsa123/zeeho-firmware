@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_insufficient_space。
 // rea decompile_all
 // name: __gnu_cxx::__throw_insufficient_space
 // address: 0x1ebee0

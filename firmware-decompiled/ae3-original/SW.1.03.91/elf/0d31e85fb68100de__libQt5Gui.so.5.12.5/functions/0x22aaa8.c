@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 SupportedSchemes。
 // rea decompile_all
 // name: QFileDialogOptions::setSupportedSchemes
 // address: 0x22aaa8

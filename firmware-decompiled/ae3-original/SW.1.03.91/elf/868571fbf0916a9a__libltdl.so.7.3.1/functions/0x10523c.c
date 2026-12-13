@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00117298。
 // rea decompile_all
 // name: lt_dlgetsearchpath
 // address: 0x10523c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bind。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::bind
 // address: 0x1e33f0

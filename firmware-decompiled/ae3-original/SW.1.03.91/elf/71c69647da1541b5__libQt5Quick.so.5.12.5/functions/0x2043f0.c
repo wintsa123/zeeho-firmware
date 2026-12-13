@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snapPositionChanged。
 // rea decompile_all
 // name: QQuickPathView::snapPositionChanged
 // address: 0x2043f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_pgp_put_rsa_sha1_signature，不传入参数。
 // rea decompile_all
 // name: nettle_pgp_put_rsa_sha1_signature
 // address: 0x1075d0

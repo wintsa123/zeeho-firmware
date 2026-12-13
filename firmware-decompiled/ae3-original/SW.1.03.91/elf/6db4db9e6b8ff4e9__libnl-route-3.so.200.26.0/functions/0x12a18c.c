@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_dump、nl_cancel_down_bytes 的调用。
 // rea decompile_all
 // name: FUN_0012a18c
 // address: 0x12a18c

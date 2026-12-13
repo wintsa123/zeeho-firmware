@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 init_h263_dc_for_msmpeg4、init_vlc_sparse 的调用。
 // rea decompile_all
 // name: Mp4InitMSMPEGV1V2Table
 // address: 0x110264

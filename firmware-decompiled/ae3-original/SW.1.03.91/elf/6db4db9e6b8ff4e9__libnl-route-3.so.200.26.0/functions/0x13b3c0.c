@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put、nl_addr_get 的调用。
 // rea decompile_all
 // name: rtnl_neigh_set_dst
 // address: 0x13b3c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maxThreadCount。
 // rea decompile_all
 // name: QThreadPool::maxThreadCount
 // address: 0x189b20

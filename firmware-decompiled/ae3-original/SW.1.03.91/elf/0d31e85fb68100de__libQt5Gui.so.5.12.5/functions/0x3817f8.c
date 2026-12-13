@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 2。
 // rea decompile_all
 // name: QGridLayoutEngine::rowAlignment
 // address: 0x3817f8

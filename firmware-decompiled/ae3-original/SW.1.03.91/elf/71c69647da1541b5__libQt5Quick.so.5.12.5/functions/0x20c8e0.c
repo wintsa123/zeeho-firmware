@@ -1,3 +1,4 @@
+// 功能：QSGTextureProvider：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QSGTextureProvider::qt_metacast
 // address: 0x20c8e0

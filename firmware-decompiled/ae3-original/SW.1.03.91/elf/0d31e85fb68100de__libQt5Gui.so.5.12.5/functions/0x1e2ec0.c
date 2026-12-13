@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toVector3D。
 // rea decompile_all
 // name: QVector4D::toVector3D
 // address: 0x1e2ec0

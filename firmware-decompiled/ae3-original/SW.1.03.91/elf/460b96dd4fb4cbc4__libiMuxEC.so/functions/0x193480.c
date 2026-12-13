@@ -1,3 +1,4 @@
+// 功能：调用 DSO_convert_filename 并返回其结果。
 // rea decompile_all
 // name: DSO_convert_filename
 // address: 0x193480

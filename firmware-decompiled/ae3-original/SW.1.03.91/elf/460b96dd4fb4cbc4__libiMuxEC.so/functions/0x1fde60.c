@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ssl_get_cipher_by_char
 // address: 0x1fde60

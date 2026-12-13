@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_1 == 0。
 // rea decompile_all
 // name: nettle_memeql_sec
 // address: 0x116a28

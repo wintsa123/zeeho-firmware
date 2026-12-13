@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newRegExpObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newRegExpObject
 // address: 0x1af820

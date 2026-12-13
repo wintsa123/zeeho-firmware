@@ -1,3 +1,4 @@
+// 功能：析构 QSGEngine 对象。
 // rea decompile_all
 // name: QSGEngine::~QSGEngine
 // address: 0x26fda0

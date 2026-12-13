@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::back_inserter<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x22d860

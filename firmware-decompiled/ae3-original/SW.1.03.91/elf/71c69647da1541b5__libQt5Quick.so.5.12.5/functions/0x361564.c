@@ -1,3 +1,4 @@
+// 功能：QQuickListView：初始化 Item。
 // rea decompile_all
 // name: QQuickListView::initItem
 // address: 0x361564

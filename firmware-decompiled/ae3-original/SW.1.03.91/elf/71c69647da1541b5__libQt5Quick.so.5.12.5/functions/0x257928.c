@@ -1,3 +1,4 @@
+// 功能：QQuickPathSvg：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPathSvg::metaObject
 // address: 0x257928

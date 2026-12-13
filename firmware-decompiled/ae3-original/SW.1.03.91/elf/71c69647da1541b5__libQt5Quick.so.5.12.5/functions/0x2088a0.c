@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontInfo::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QFontInfo::operator=
 // address: 0x2088a0

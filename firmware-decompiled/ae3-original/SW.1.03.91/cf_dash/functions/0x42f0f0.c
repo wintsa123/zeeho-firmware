@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractListModel::parent。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractListModel::parent
 // address: 0x42f0f0

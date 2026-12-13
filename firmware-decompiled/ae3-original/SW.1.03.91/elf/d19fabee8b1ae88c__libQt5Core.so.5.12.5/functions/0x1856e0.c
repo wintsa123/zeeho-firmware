@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueForProgress。
 // rea decompile_all
 // name: QEasingCurve::valueForProgress
 // address: 0x1856e0

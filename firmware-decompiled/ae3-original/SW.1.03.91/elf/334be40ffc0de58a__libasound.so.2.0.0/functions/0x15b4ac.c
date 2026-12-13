@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00157bc8。
 // rea decompile_all
 // name: snd_pcm_hw_params_dump
 // address: 0x15b4ac

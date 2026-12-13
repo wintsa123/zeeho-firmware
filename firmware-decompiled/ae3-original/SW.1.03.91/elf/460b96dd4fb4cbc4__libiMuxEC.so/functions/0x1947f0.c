@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockdownd_validate_pair，不传入参数。
 // rea decompile_all
 // name: lockdownd_validate_pair
 // address: 0x1947f0

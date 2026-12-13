@@ -1,3 +1,4 @@
+// 功能：构造 IRBuilder 对象。
 // rea decompile_all
 // name: QmlIR::IRBuilder::IRBuilder
 // address: 0x1b2320

@@ -1,3 +1,4 @@
+// 功能：析构 execution_context_service_base 对象。
 // rea decompile_all
 // name: asio::detail::execution_context_service_base<asio::detail::epoll_reactor>::~execution_context_service_base
 // address: 0x207b90

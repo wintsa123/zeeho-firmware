@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recv_data。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::recv_data
 // address: 0x1917f0

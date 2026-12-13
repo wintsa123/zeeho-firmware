@@ -1,3 +1,4 @@
+// 功能：构造 config 对象。
 // rea decompile_all
 // name: asio::config::config
 // address: 0x1edba0

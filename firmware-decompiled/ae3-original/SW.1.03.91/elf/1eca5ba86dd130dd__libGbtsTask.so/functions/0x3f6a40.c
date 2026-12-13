@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmDmAclReturnNextMarkedForMss、CsrBtCmReadRemoteNameSetup 的调用。
 // rea decompile_all
 // name: CsrBtCmDmAclProcessNextMarkedForMss
 // address: 0x3f6a40

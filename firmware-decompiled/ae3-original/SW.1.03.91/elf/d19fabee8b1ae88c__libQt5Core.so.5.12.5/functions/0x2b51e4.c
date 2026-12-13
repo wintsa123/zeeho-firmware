@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterKeyColumn。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterKeyColumn
 // address: 0x2b51e4

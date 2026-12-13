@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DecryptFinal_ex 并返回其结果。
 // rea decompile_all
 // name: EVP_DecryptFinal
 // address: 0x2421b8

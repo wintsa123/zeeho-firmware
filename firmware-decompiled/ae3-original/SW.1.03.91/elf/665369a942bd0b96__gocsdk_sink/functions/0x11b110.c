@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_connect_sco。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_connect_sco
 // address: 0x11b110

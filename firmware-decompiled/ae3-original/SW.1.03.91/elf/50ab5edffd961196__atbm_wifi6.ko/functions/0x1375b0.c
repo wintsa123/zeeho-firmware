@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_get_efuse_status 的调用。
 // rea decompile_all
 // name: FUN_001375b0
 // address: 0x1375b0

@@ -1,3 +1,4 @@
+// 功能：注册 gn340_vendor_event_callback。
 // rea decompile_all
 // name: register_gn340_vendor_event_callback
 // address: 0x4b41a4

@@ -1,3 +1,4 @@
+// 功能：析构 srp_client_credentials 对象。
 // rea decompile_all
 // name: gnutls::srp_client_credentials::~srp_client_credentials
 // address: 0x10940c

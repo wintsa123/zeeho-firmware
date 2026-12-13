@@ -1,3 +1,4 @@
+// 功能：检查 dns。
 // rea decompile_all
 // name: check_dns
 // address: 0x439ed8

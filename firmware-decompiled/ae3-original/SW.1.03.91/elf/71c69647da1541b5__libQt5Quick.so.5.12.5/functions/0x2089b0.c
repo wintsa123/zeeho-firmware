@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVector3D::QVector3D。
 // rea decompile_all
 // name: <EXTERNAL>::QVector3D::QVector3D
 // address: 0x2089b0

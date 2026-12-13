@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getPhoneInfo、ecLog 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::XYtransformToPhone
 // address: 0x2beb58

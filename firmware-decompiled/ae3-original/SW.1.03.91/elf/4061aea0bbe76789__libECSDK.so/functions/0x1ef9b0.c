@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getImei_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getImei[abi:cxx11]
 // address: 0x1ef9b0

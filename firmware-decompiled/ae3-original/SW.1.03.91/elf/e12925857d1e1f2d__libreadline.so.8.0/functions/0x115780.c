@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_parse_and_bind，不传入参数。
 // rea decompile_all
 // name: rl_parse_and_bind
 // address: 0x115780

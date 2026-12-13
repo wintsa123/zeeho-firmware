@@ -1,3 +1,4 @@
+// 功能：构造 OurReader 对象。
 // rea decompile_all
 // name: Json::OurReader::OurReader
 // address: 0x10f570

@@ -1,3 +1,4 @@
+// 功能：调用 camera_video_file_save 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::camera_video_file_save
 // address: 0x11f2b0

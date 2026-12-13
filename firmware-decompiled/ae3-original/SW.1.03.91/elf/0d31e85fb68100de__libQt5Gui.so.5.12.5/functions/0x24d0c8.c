@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 FileName。
 // rea decompile_all
 // name: QPictureIO::setFileName
 // address: 0x24d0c8

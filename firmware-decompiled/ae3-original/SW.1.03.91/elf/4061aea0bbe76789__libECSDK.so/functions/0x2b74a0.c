@@ -1,3 +1,4 @@
+// 功能：销毁 Handler。
 // rea decompile_all
 // name: destroyHandler
 // address: 0x2b74a0

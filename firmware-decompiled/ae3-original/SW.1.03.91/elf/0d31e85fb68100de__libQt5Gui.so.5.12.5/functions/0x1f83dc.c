@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 PlatformPanelEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handlePlatformPanelEvent
 // address: 0x1f83dc

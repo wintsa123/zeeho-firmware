@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _dl_relocate_object。
 // rea decompile_all
 // name: relocate_doit
 // address: 0x100fc0

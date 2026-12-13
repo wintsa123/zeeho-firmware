@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrDspmOperatorMessageReqSizeof
 // address: 0x5190c0

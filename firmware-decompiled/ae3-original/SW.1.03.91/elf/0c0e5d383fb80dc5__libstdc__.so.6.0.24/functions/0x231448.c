@@ -1,3 +1,4 @@
+// 功能：wstring：销毁受管理的对象或存储。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_destroy
 // address: 0x231448

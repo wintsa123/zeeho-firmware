@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::shared_ptr<std::array<unsigned_char,4096ul>>&>
 // address: 0x1e6fe0

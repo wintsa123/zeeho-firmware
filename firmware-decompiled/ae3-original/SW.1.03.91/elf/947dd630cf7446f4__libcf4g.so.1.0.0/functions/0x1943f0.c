@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>::setValue
 // address: 0x1943f0

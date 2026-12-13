@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConftabMtu，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConftabMtu
 // address: 0x244d70

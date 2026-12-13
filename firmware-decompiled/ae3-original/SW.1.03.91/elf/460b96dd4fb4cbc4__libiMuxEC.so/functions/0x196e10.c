@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_DigestAlgorithm_find_ctx，不传入参数。
 // rea decompile_all
 // name: cms_DigestAlgorithm_find_ctx
 // address: 0x196e10

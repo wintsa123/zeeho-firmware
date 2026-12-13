@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFactoryLoader::instance。
 // rea decompile_all
 // name: <EXTERNAL>::QFactoryLoader::instance
 // address: 0x127660

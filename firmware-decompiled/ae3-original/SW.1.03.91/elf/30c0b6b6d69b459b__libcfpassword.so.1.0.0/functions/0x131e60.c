@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_node_allocator。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false>>>::_M_node_allocator
 // address: 0x131e60

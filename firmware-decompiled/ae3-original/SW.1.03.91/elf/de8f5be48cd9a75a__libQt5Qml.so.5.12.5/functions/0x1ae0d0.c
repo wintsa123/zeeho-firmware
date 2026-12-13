@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTime::hour。
 // rea decompile_all
 // name: <EXTERNAL>::QTime::hour
 // address: 0x1ae0d0

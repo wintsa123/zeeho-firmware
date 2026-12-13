@@ -1,3 +1,4 @@
+// 功能：析构 HttpResponseBinary 对象。
 // rea decompile_all
 // name: mmi::utils::HttpResponseBinary::~HttpResponseBinary
 // address: 0x1b7444

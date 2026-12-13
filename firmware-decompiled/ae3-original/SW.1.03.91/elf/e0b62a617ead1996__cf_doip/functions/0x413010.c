@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::thread::join。
 // rea decompile_all
 // name: <EXTERNAL>::std::thread::join
 // address: 0x413010

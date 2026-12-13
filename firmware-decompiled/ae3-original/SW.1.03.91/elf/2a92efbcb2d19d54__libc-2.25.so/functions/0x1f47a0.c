@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid、host2netname 的调用。
 // rea decompile_all
 // name: getnetname
 // address: 0x1f47a0

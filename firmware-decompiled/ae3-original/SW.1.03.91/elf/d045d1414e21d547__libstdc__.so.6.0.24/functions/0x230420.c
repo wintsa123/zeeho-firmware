@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::rdbuf、streambuf::sputn 的调用。
 // rea decompile_all
 // name: std::ostream::_M_write
 // address: 0x230420

@@ -1,3 +1,4 @@
+// 功能：QShaderFormat：判断是否为 Valid。
 // rea decompile_all
 // name: QShaderFormat::isValid
 // address: 0x386cc0

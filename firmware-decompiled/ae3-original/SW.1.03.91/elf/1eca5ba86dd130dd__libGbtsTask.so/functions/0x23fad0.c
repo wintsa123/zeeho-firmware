@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_Timeout，不传入参数。
 // rea decompile_all
 // name: CID_Timeout
 // address: 0x23fad0

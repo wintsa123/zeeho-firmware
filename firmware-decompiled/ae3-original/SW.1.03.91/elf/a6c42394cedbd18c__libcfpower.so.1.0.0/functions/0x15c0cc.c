@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::weak_ptr<mmi::power::IPowerObserver>&>
 // address: 0x15c0cc

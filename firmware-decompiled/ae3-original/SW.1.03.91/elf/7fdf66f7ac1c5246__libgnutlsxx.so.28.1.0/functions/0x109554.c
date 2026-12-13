@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_record_get_max_size。
 // rea decompile_all
 // name: gnutls::session::get_max_size
 // address: 0x109554

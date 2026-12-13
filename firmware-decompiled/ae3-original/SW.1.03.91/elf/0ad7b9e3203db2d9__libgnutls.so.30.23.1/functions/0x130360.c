@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_crl_dist_points_get，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_crl_dist_points_get
 // address: 0x130360

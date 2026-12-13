@@ -1,3 +1,4 @@
+// 功能：将调用转交给 format。
 // rea decompile_all
 // name: QTextEngine::format
 // address: 0x1ef7e0

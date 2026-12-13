@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CarRecordData。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCarRecordData
 // address: 0x20e490

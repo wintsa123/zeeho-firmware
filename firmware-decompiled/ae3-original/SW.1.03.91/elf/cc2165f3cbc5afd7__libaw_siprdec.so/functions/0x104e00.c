@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRrm_unpack32、AudioSIPRrm_unpack_rule_map 的调用。
 // rea decompile_all
 // name: AudioSIPRrm_unpack_multistream_hdr
 // address: 0x104e00

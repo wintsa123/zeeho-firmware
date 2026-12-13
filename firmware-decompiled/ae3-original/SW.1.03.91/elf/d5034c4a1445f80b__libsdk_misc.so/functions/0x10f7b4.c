@@ -1,3 +1,4 @@
+// 功能：RefBase：创建 Weak。
 // rea decompile_all
 // name: android::RefBase::createWeak
 // address: 0x10f7b4

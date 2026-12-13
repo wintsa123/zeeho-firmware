@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::maxWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::maxWidth
 // address: 0x20d810

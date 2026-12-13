@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：设置 InstrumentUnitToHardware。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::setInstrumentUnitToHardware
 // address: 0x1978d0

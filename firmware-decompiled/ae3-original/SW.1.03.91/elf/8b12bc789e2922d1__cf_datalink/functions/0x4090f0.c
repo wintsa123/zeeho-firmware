@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::imbue。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::imbue
 // address: 0x4090f0

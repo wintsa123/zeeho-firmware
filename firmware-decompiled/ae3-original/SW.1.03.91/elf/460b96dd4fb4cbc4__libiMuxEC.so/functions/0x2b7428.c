@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssleay_rand_bytes 的调用。
 // rea decompile_all
 // name: ssleay_rand_bytes_from_system
 // address: 0x2b7428

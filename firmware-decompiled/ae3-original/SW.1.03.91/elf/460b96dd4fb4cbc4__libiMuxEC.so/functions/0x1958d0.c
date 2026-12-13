@@ -1,3 +1,4 @@
+// 功能：调用 BUF_memdup 并返回其结果。
 // rea decompile_all
 // name: BUF_memdup
 // address: 0x1958d0

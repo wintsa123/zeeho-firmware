@@ -1,3 +1,4 @@
+// 功能：调用 EncDataCompSetVideoEncodeComp 并返回其结果。
 // rea decompile_all
 // name: EncDataCompSetVideoEncodeComp
 // address: 0x102560

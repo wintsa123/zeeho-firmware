@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmp_set_memory_functions
 // address: 0x10c294

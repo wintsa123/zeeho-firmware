@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：注册 Hid。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::registerHid
 // address: 0x2bf540

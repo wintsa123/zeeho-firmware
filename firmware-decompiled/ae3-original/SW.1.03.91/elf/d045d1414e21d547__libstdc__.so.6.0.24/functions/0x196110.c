@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbase。
 // rea decompile_all
 // name: std::streambuf::pbase
 // address: 0x196110

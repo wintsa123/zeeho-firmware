@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ffi_java_ptrarray_to_raw
 // address: 0x1021dc

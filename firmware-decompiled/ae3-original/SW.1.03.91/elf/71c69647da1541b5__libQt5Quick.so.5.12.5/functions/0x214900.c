@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::textWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::textWidth
 // address: 0x214900

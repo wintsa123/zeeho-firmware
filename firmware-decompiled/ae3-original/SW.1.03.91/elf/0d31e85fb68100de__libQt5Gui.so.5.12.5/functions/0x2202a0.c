@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence 的调用。
 // rea decompile_all
 // name: QKeySequence::fromString
 // address: 0x2202a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 decode_prompt_string、sh_quote_reusable 的调用。
 // rea decompile_all
 // name: FUN_0043dfe0
 // address: 0x43dfe0

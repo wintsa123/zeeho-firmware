@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::_M_deleter
 // address: 0x2861ec

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 InputText。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendInputText
 // address: 0x1fa9a8

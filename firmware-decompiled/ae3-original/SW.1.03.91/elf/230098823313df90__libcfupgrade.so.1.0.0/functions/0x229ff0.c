@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::vehicle_controller::defaultVehicleControllerManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::vehicle_controller::defaultVehicleControllerManager
 // address: 0x229ff0

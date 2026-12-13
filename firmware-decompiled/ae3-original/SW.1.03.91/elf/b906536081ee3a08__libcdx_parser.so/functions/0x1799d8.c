@@ -1,3 +1,4 @@
+// 功能：查找 ItemByIndex。
 // rea decompile_all
 // name: findItemByIndex
 // address: 0x1799d8

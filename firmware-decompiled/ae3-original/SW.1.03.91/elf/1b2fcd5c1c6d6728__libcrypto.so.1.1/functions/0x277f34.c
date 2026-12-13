@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_set 的调用。
 // rea decompile_all
 // name: X509_set_issuer_name
 // address: 0x277f34

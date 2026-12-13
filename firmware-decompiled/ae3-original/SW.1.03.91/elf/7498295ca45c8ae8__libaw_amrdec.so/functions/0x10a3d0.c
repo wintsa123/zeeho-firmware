@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRSpeech_Decode_Frame_exit 的调用。
 // rea decompile_all
 // name: AudioAMRSpeech_Decode_Frame_init
 // address: 0x10a3d0

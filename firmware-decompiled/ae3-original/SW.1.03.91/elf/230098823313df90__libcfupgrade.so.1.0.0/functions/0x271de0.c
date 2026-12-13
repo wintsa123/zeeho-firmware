@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<UpgradeStatus,std::allocator<UpgradeStatus>>::~vector
 // address: 0x271de0

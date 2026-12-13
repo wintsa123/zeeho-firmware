@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>::~new_allocator
 // address: 0x23bdf0

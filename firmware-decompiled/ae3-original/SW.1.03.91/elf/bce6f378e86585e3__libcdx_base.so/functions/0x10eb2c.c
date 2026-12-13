@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_self、pthread_detach 的调用。
 // rea decompile_all
 // name: SDSNetSearchWrap
 // address: 0x10eb2c

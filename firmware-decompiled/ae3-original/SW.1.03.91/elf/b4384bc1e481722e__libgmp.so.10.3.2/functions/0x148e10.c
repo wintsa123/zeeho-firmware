@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x80 写入 lVar1 偏移 0x9c0 处的操作。
 // rea decompile_all
 // name: __gmp_randinit_mt_noseed
 // address: 0x148e10

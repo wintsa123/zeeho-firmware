@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkGetPhysicalDeviceMemoryProperties。
 // rea decompile_all
 // name: QVulkanFunctions::vkGetPhysicalDeviceMemoryProperties
 // address: 0x1e77b0

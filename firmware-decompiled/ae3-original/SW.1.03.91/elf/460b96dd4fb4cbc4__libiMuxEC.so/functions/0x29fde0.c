@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_init 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_group_init
 // address: 0x29fde0

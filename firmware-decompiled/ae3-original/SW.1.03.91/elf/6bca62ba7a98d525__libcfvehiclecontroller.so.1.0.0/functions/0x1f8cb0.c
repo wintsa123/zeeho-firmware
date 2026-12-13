@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 ElectronicBrakeSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyElectronicBrakeSettingChanged
 // address: 0x1f8cb0

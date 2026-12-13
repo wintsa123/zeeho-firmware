@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 0x80。
 // rea decompile_all
 // name: FUN_00746e14
 // address: 0x746e14

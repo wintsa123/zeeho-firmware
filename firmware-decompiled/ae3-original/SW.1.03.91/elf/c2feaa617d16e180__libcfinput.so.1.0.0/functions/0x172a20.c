@@ -1,3 +1,4 @@
+// 功能：构造 _Alloc_node 对象。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::_Alloc_node::_Alloc_node
 // address: 0x172a20

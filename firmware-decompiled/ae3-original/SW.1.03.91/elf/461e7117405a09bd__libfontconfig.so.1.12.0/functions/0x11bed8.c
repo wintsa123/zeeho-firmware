@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FcPatternAdd。
 // rea decompile_all
 // name: FcPatternAddMatrix
 // address: 0x11bed8

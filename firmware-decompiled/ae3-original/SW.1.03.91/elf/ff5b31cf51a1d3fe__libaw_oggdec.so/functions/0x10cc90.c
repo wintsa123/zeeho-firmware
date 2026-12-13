@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGaw_v_block_alloc、AudioOGGaw_v_book_decode 的调用。
 // rea decompile_all
 // name: AudioOGGres2_inverse
 // address: 0x10cc90

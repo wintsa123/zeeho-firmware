@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_parse_compound，不传入参数。
 // rea decompile_all
 // name: tplg_parse_compound
 // address: 0x1345f0

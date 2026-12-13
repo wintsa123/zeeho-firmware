@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ungetwc。
 // rea decompile_all
 // name: <EXTERNAL>::ungetwc
 // address: 0x1edc30

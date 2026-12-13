@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfDialReq 消息。
 // rea decompile_all
 // name: CsrBtHfDialReqSer
 // address: 0x480a2c

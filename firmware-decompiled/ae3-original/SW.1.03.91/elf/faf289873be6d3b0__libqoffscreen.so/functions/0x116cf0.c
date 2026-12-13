@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::initialize。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::initialize
 // address: 0x116cf0

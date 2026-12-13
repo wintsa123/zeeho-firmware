@@ -1,3 +1,4 @@
+// 功能：VehicleRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleRpcClientListener::onNotify
 // address: 0x11faa0

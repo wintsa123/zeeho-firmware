@@ -1,3 +1,4 @@
+// 功能：调用 CreateBandwidthEst 并返回其结果。
 // rea decompile_all
 // name: CreateBandwidthEst
 // address: 0x1038e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeUnicodeCodePoint。
 // rea decompile_all
 // name: Json::OurReader::decodeUnicodeCodePoint
 // address: 0x198f80

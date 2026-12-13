@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar12 分派处理分支。
 // rea decompile_all
 // name: FUN_001302b0
 // address: 0x1302b0

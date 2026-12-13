@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_find_mux_by_bd_addr，不传入参数。
 // rea decompile_all
 // name: rfc_find_mux_by_bd_addr
 // address: 0x23ffb0

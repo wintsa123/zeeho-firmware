@@ -1,3 +1,4 @@
+// 功能：EmergecyStopStrategy：处理 SystemStatus 事件。
 // rea decompile_all
 // name: mmi::audio::EmergecyStopStrategy::onSystemStatus
 // address: 0x1f252c

@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderCompSetTimer 并返回其结果。
 // rea decompile_all
 // name: VideoRenderCompSetTimer
 // address: 0x107d80

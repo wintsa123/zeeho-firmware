@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：读取 ContentWidth。
 // rea decompile_all
 // name: QQuickControlPrivate::getContentWidth
 // address: 0x19dd68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_parse_tag_string 的调用。
 // rea decompile_all
 // name: mnt_table_find_source
 // address: 0x1156a8

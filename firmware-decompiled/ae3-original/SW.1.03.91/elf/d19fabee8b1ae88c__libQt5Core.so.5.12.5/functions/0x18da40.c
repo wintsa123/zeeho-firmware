@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toPercentEncoding。
 // rea decompile_all
 // name: QByteArray::toPercentEncoding
 // address: 0x18da40

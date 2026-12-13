@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_get_env_value、fileno 的调用。
 // rea decompile_all
 // name: _rl_init_terminal_io
 // address: 0x12fa9c

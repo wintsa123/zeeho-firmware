@@ -1,3 +1,4 @@
+// 功能：处理 hci_cc_bluestack。
 // rea decompile_all
 // name: handle_hci_cc_bluestack
 // address: 0x4c5484

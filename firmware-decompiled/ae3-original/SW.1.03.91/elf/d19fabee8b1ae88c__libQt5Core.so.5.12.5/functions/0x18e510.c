@@ -1,3 +1,4 @@
+// 功能：将调用转交给 size。
 // rea decompile_all
 // name: QCborMap::size
 // address: 0x18e510

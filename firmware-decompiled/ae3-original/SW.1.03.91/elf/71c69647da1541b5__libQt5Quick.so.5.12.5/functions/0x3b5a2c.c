@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003b13a8、FUN_003b1880。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::doResetProperty
 // address: 0x3b5a2c

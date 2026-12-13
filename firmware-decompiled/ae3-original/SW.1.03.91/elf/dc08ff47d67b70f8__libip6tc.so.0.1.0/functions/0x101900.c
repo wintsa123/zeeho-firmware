@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ip6tc_get_references，不传入参数。
 // rea decompile_all
 // name: ip6tc_get_references
 // address: 0x101900

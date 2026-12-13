@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::hoverMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::hoverMoveEvent
 // address: 0x184440

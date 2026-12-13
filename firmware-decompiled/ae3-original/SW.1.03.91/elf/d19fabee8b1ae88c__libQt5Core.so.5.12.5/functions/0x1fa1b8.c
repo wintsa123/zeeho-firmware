@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f80d8。
 // rea decompile_all
 // name: QString::count
 // address: 0x1fa1b8

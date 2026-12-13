@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 host、qTopLevelDomain 的调用。
 // rea decompile_all
 // name: QUrl::topLevelDomain
 // address: 0x26bf14

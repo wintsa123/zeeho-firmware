@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remainingTimeNSecs。
 // rea decompile_all
 // name: QDeadlineTimer::remainingTimeNSecs
 // address: 0x185b40

@@ -1,3 +1,4 @@
+// 功能：StreamWriterBuilder：设置 Defaults。
 // rea decompile_all
 // name: Json::StreamWriterBuilder::setDefaults
 // address: 0x1e5c08

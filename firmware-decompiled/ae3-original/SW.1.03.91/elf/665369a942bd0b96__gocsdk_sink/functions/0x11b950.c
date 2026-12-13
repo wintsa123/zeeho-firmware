@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_get_active_call。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_get_active_call
 // address: 0x11b950

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpSetpfRateLimiter，不传入参数。
 // rea decompile_all
 // name: wtpSetpfRateLimiter
 // address: 0x115730

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 watch。
 // rea decompile_all
 // name: QQuickItemGroup::watch
 // address: 0x118cf0

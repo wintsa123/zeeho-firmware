@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickGroupBox::QQuickGroupBox。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGroupBox::QQuickGroupBox
 // address: 0x130790

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureRefFrameRegister。
 // rea decompile_all
 // name: H264ConfigureRefFrameRegister
 // address: 0x104240

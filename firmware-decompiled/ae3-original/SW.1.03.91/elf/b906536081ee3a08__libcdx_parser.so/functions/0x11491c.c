@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxBitReaderCreate、CdxBitReaderSkipBits 的调用。
 // rea decompile_all
 // name: probeAvsSpecificData
 // address: 0x11491c

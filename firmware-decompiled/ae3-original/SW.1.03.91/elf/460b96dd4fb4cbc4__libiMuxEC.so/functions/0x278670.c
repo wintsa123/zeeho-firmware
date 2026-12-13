@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、X509_find_by_issuer_and_serial 的调用。
 // rea decompile_all
 // name: PKCS7_cert_from_signer_info
 // address: 0x278670

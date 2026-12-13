@@ -1,3 +1,4 @@
+// 功能：unordered_map：查找指定内容。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion,std::hash<mmi::system::VcdmInternalModuleEnum>,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>>>::find
 // address: 0x1873f0

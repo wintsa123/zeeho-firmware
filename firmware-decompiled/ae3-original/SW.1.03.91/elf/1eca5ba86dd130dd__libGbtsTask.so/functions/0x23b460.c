@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelDmMsg，不传入参数。
 // rea decompile_all
 // name: cancelDmMsg
 // address: 0x23b460

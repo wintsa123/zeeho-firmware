@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar1 + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::restart4GCpHandler
 // address: 0x2401f4

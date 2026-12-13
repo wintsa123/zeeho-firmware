@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFPromise<mmi::mmi_error_t>>::shared_ptr<std::allocator<mmi::utils::CFPromise<mmi::mmi_error_t>>>
 // address: 0x1a66d0

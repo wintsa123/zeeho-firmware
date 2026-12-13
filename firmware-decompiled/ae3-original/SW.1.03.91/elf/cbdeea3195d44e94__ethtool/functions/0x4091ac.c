@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、strtoll 的调用。
 // rea decompile_all
 // name: FUN_004091ac
 // address: 0x4091ac

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 snapModeChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::snapModeChanged
 // address: 0x1e19a0

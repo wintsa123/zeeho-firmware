@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、sdc_service_attribute_req 的调用。
 // rea decompile_all
 // name: CsrBtCmSdcAttrReqHandle
 // address: 0x40e0f0

@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 Bool。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setBool
 // address: 0x11dd58

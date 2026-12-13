@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_create_verifier_BN，不传入参数。
 // rea decompile_all
 // name: SRP_create_verifier_BN
 // address: 0x192980

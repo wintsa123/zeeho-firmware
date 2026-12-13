@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformOriginChanged，不传入参数。
 // rea decompile_all
 // name: QQuickItem::transformOriginChanged
 // address: 0x208f80

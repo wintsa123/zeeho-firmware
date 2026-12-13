@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw 的调用。
 // rea decompile_all
 // name: Str_hash
 // address: 0x4467e0

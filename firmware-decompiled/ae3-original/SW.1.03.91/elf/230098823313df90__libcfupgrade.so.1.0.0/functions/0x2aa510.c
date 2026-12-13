@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ADDMUpgrade 日志“Verifying ADDM data...”。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::verify
 // address: 0x2aa510

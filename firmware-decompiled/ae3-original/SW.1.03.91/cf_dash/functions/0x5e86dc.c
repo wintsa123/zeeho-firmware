@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BaseApplication 日志“Directory not exists:”。
 // rea decompile_all
 // name: FUN_005e86dc
 // address: 0x5e86dc

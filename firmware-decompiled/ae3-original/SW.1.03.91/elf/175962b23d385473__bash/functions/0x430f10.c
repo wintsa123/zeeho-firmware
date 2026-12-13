@@ -1,3 +1,4 @@
+// 功能：查找 variable_notempenv。
 // rea decompile_all
 // name: find_variable_notempenv
 // address: 0x430f10

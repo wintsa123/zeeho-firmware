@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fix_sqrt，不传入参数。
 // rea decompile_all
 // name: fix_sqrt
 // address: 0x23e0b0

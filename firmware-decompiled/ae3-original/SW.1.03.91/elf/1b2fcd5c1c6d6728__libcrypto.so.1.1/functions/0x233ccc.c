@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002331c0，不传入参数。
 // rea decompile_all
 // name: CRYPTO_ocb128_finish
 // address: 0x233ccc

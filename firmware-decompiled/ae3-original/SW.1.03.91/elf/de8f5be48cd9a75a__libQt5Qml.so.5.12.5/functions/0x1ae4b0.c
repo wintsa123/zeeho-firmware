@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushTemplateArgs。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::pushTemplateArgs
 // address: 0x1ae4b0

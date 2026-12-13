@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtiWakeupThrd，不传入参数。
 // rea decompile_all
 // name: wtiWakeupThrd
 // address: 0x116080

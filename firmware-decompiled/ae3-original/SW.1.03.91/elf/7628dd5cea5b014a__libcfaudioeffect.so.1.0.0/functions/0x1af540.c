@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_cast_to_PlayState。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.PlayState
 // address: 0x1af540

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<unsigned_int*,std::vector<unsigned_int,std::allocator<unsigned_int>>>
 // address: 0x1de000

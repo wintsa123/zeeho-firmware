@@ -1,3 +1,4 @@
+// 功能：返回 __allocated_ptr 持有的指针。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFFuture<mmi::bt::MusicInfo>,std::allocator<mmi::utils::CFFuture<mmi::bt::MusicInfo>>,(__gnu_cxx::_Lock_policy)2>>>::get
 // address: 0x2503c0

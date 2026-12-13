@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>>::new_allocator
 // address: 0x1ab940

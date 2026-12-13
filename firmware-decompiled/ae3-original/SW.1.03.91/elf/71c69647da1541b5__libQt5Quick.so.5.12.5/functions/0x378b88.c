@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 格式。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setFormat
 // address: 0x378b88

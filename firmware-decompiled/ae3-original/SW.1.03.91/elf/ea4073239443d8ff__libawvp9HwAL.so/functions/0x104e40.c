@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9MetadataConfig。
 // rea decompile_all
 // name: Vp9MetadataConfig
 // address: 0x104e40

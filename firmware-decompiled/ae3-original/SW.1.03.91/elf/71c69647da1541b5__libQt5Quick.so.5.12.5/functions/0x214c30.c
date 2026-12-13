@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overwriteMode。
 // rea decompile_all
 // name: QQuickTextInput::overwriteMode
 // address: 0x214c30

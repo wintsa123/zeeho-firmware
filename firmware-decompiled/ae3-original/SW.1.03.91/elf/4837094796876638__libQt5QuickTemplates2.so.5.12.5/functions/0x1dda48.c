@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 helpRequested 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::helpRequested
 // address: 0x1dda48

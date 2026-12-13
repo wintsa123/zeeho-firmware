@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_usage、reset_internal_getopt 的调用。
 // rea decompile_all
 // name: realpath_builtin
 // address: 0x100d38

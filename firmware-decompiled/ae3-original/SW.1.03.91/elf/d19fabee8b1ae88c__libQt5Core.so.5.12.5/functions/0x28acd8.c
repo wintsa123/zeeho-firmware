@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDir::separator、QStandardPaths::standardLocations 的调用。
 // rea decompile_all
 // name: FUN_0028acd8
 // address: 0x28acd8

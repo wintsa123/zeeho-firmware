@@ -1,3 +1,4 @@
+// 功能：QPlatformScreen：调整大小 MaximizedWindows。
 // rea decompile_all
 // name: QPlatformScreen::resizeMaximizedWindows
 // address: 0x1ff800

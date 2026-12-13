@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _txnal_cow_string_c_str、_ITM_addUserCommitAction 的调用。
 // rea decompile_all
 // name: _txnal_cow_string_D1
 // address: 0x3d2130

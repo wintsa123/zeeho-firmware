@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::locale 的调用。
 // rea decompile_all
 // name: std::ios_base::getloc
 // address: 0x17afc4

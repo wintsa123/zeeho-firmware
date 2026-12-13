@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 bVar4 分派处理分支。
 // rea decompile_all
 // name: AudioAMRD_IF_mms_conversion
 // address: 0x10c970

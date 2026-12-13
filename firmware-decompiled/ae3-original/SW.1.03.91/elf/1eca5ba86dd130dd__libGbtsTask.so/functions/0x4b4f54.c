@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: SDC_Dataread_Indication
 // address: 0x4b4f54

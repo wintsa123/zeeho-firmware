@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::static_pointer_cast<std::vector<unsigned_int,std::allocator<unsigned_int>>,void>
 // address: 0x1386b0

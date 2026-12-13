@@ -1,3 +1,4 @@
+// 功能：Function：更新 InternalClass。
 // rea decompile_all
 // name: QV4::Function::updateInternalClass
 // address: 0x22b278

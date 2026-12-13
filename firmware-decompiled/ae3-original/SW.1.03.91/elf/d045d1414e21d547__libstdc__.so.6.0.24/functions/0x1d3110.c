@@ -1,3 +1,4 @@
+// 功能：等待条件变量 并返回调用结果。
 // rea decompile_all
 // name: FUN_001d3110
 // address: 0x1d3110

@@ -1,3 +1,4 @@
+// 功能：QDropEvent：设置 DropAction。
 // rea decompile_all
 // name: QDropEvent::setDropAction
 // address: 0x1e90f0

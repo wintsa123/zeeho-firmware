@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getAccStsInfo error, rpcClient request error”。
 // rea decompile_all
 // name: FUN_001a1400
 // address: 0x1a1400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickText::resourcesLoading
 // address: 0x2f5e94

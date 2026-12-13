@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 NotifyData::~NotifyData。
 // rea decompile_all
 // name: FUN_0062f4c0
 // address: 0x62f4c0

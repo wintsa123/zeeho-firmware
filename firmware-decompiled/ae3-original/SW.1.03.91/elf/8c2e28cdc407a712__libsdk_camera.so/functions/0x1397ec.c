@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size 的调用。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::size
 // address: 0x1397ec

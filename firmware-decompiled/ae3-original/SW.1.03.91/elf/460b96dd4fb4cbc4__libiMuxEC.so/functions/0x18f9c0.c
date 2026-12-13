@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_set_configuration。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_set_configuration
 // address: 0x18f9c0

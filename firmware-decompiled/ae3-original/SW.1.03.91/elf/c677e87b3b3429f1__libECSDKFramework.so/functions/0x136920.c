@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：关闭 WiFiService。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::closeWiFiService
 // address: 0x136920

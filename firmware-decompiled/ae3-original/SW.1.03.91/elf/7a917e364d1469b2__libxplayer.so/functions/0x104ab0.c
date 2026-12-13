@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheUnderflow 并返回其结果。
 // rea decompile_all
 // name: StreamCacheUnderflow
 // address: 0x104ab0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCss::StyleSheet::buildIndexes。
 // rea decompile_all
 // name: FUN_002e1950
 // address: 0x2e1950

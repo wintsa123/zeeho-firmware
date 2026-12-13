@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：启动 Thread。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::startThread
 // address: 0x10800c

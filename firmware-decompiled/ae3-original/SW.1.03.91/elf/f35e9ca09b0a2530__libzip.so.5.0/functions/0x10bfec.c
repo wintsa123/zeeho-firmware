@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_set、zip_source_close 的调用。
 // rea decompile_all
 // name: zip_source_close
 // address: 0x10bfec

@@ -1,3 +1,4 @@
+// 功能：QQuickBehavior：设置 启用状态。
 // rea decompile_all
 // name: QQuickBehavior::setEnabled
 // address: 0x20de60

@@ -1,3 +1,4 @@
+// 功能：Engine：设置 Code。
 // rea decompile_all
 // name: QQmlJS::Engine::setCode
 // address: 0x1ccca8

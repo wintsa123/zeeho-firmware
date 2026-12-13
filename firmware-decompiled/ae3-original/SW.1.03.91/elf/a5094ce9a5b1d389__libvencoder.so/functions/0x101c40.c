@@ -1,3 +1,4 @@
+// 功能：调用 FreeOneBitStreamFrame 并返回其结果。
 // rea decompile_all
 // name: FreeOneBitStreamFrame
 // address: 0x101c40

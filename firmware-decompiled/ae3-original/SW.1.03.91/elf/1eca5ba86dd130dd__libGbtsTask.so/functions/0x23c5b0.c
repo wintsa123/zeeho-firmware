@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_DataReadInd，不传入参数。
 // rea decompile_all
 // name: CID_DataReadInd
 // address: 0x23c5b0

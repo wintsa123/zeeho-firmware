@@ -1,3 +1,4 @@
+// 功能：QFontMetrics：比较两个值是否相等。
 // rea decompile_all
 // name: QFontMetrics::operator==
 // address: 0x27c480

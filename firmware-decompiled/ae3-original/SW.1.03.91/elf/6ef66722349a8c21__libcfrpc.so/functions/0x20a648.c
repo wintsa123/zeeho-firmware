@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_event::maybe_unlock_and_signal_one、conditionally_enabled_mutex::scoped_lock::unlock 的调用。
 // rea decompile_all
 // name: asio::detail::scheduler::wake_one_thread_and_unlock
 // address: 0x20a648

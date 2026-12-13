@@ -1,3 +1,4 @@
+// 功能：析构 QTextDocumentWriter 对象。
 // rea decompile_all
 // name: QTextDocumentWriter::~QTextDocumentWriter
 // address: 0x2c8078

@@ -1,3 +1,4 @@
+// 功能：QQuickNumberAnimation：设置 From。
 // rea decompile_all
 // name: QQuickNumberAnimation::setFrom
 // address: 0x20f7a0

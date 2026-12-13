@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 GpsData。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setGpsData
 // address: 0x11dbe0

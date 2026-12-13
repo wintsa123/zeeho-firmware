@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxSubRenderHide 的调用。
 // rea decompile_all
 // name: FlushExpiredItems
 // address: 0x115890

@@ -1,3 +1,4 @@
+// 功能：启动 MapcConnecting。
 // rea decompile_all
 // name: startMapcConnecting
 // address: 0x284b24

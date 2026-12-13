@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioManagerService 日志“service stop.”。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::stop
 // address: 0x15d704

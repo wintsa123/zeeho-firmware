@@ -1,3 +1,4 @@
+// 功能：添加 alias。
 // rea decompile_all
 // name: add_alias
 // address: 0x4513a0

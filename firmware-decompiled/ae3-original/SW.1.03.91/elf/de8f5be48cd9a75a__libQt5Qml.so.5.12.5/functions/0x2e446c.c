@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasError。
 // rea decompile_all
 // name: QQmlDirParser::hasError
 // address: 0x2e446c

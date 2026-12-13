@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetCallback 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetCallback
 // address: 0x1077d0

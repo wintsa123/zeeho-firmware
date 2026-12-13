@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpMusicInfo。
 // rea decompile_all
 // name: handleAvrcpMusicInfo
 // address: 0x2434a0

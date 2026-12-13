@@ -1,3 +1,4 @@
+// 功能：析构 func 对象。
 // rea decompile_all
 // name: asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>::~func
 // address: 0x1e7950

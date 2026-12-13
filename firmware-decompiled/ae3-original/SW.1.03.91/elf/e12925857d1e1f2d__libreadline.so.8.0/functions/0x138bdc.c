@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_find_prev_mbchar_internal，不传入参数。
 // rea decompile_all
 // name: _rl_find_prev_mbchar
 // address: 0x138bdc

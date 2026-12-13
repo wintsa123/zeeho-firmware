@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QByteArray::clear，不传入参数。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::clear
 // address: 0x275cd8

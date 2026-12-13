@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPbHeaderValSize，不传入参数。
 // rea decompile_all
 // name: CsrBtPbHeaderValSize
 // address: 0x23d4b0

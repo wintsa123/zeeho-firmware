@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioCOOKrm_cleanup_rule_map，不传入参数。
 // rea decompile_all
 // name: AudioCOOKrm_cleanup_rule_map
 // address: 0x102d80

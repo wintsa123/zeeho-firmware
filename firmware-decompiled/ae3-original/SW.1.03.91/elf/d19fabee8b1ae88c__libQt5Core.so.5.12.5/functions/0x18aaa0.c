@@ -1,3 +1,4 @@
+// 功能：将调用转交给 port。
 // rea decompile_all
 // name: QUrl::port
 // address: 0x18aaa0

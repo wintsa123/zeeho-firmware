@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettext、range_error::range_error 的调用。
 // rea decompile_all
 // name: std::__throw_range_error
 // address: 0x1b8fb0

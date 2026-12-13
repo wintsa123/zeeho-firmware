@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nlmsg_convert，不传入参数。
 // rea decompile_all
 // name: nlmsg_convert
 // address: 0x107dd0

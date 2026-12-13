@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、nl_cb_set 的调用。
 // rea decompile_all
 // name: nl_cb_alloc
 // address: 0x10f79c

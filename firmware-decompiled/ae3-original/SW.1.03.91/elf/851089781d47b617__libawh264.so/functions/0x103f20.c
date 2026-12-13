@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureRefListRegister。
 // rea decompile_all
 // name: H264ConfigureRefListRegister
 // address: 0x103f20

@@ -1,3 +1,4 @@
+// 功能：判断是否为 wintouched。
 // rea decompile_all
 // name: is_wintouched
 // address: 0x11fa7c

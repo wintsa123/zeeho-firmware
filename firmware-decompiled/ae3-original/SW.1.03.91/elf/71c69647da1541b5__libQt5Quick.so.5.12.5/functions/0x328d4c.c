@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mouseMoveEvent 的调用。
 // rea decompile_all
 // name: QQuickFlickable::mouseMoveEvent
 // address: 0x328d4c

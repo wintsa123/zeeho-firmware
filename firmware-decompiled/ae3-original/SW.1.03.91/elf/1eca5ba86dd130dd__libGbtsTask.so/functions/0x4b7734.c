@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 writePtrValue、sdp_uint32_r 的调用。
 // rea decompile_all
 // name: FUN_004b7734
 // address: 0x4b7734

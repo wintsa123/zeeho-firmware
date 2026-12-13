@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>::function
 // address: 0x1632b0

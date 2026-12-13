@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBezier::fromPoints、QBezier::toPolygon 的调用。
 // rea decompile_all
 // name: FUN_00366d64
 // address: 0x366d64

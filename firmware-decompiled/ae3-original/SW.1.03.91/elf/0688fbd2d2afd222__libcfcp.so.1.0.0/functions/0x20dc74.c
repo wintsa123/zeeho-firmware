@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pair 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::pair<std::__cxx11::string,unsigned_int>>
 // address: 0x20dc74

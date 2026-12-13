@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::input::InputRpcRequestHandler*,std::default_delete<mmi::input::InputRpcRequestHandler>>::tuple<mmi::input::InputRpcRequestHandler*,std::default_delete<mmi::input::InputRpcRequestHandler>,true>
 // address: 0x159f80

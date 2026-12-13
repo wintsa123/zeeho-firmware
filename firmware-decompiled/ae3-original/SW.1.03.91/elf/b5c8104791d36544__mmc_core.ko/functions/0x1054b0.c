@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、register_pm_notifier 的调用。
 // rea decompile_all
 // name: mmc_register_pm_notifier
 // address: 0x1054b0

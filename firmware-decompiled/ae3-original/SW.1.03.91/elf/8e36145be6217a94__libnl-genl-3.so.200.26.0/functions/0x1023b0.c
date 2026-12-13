@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_family_set_hdrsize，不传入参数。
 // rea decompile_all
 // name: genl_family_set_hdrsize
 // address: 0x1023b0

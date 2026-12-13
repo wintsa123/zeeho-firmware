@@ -1,3 +1,4 @@
+// 功能：调用 QQuickToolSeparator::orientationChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e907c
 // address: 0x1e907c

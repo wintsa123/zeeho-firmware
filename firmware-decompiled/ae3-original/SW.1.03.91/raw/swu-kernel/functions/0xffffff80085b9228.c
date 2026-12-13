@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 *(undefined8 *)(param_1 + 0x9e8)。
 // rea decompile_all
 // name: FUN_ffffff80085b9228
 // address: 0xffffff80085b9228

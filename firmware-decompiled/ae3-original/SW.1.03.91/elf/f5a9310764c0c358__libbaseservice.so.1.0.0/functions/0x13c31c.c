@@ -1,3 +1,4 @@
+// 功能：BaseService：注册 Property。
 // rea decompile_all
 // name: mmi::utils::BaseService::registerProperty
 // address: 0x13c31c

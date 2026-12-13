@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupVertexAttribs。
 // rea decompile_all
 // name: QOpenGLTextureGlyphCache::setupVertexAttribs
 // address: 0x1e9000

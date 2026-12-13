@@ -1,3 +1,4 @@
+// 功能：构造 CpChannelMessageHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpChannelMessageHandler::CpChannelMessageHandler
 // address: 0x1e62a0

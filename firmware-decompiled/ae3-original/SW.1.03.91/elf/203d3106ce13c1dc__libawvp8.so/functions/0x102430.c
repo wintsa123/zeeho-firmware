@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_put_out_frame。
 // rea decompile_all
 // name: vp8_put_out_frame
 // address: 0x102430

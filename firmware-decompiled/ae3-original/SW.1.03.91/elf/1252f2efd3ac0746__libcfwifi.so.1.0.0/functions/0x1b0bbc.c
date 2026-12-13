@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::wifi::P2pGoProfile>>::construct<mmi::utils::CFFuture<mmi::wifi::P2pGoProfile>,std::shared_ptr<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>&>
 // address: 0x1b0bbc

@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::net::NetRpcRequestHandler,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::net::NetRpcRequestHandler>,mmi::net::NetManagerService*>
 // address: 0x160ca0

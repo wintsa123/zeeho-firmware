@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_ecc_curve_list
 // address: 0x1e4c90

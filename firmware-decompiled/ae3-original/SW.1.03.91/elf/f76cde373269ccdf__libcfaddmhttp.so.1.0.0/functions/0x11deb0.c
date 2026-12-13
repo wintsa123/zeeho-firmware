@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<true,false,true>>::_Hashtable_base
 // address: 0x11deb0

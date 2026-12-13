@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<mmi::audio::AudioEffectType,std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>,std::__detail::_Select1st,std::hash<mmi::audio::AudioEffectType>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,false>::_M_store_code
 // address: 0x1e12b4

@@ -1,3 +1,4 @@
+// 功能：AudioHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::audio::AudioHandler::onMessageReceived
 // address: 0x160288

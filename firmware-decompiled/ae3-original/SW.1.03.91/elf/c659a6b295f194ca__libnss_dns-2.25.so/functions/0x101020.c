@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ns_name_unpack、__ns_name_ntop 的调用。
 // rea decompile_all
 // name: FUN_00101020
 // address: 0x101020

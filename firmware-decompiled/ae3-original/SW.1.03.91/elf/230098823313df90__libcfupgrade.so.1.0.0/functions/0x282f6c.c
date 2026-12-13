@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::future_category、error_code::error_code 的调用。
 // rea decompile_all
 // name: std::make_error_code
 // address: 0x282f6c

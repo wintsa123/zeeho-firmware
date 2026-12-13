@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_TIME_print 并返回其结果。
 // rea decompile_all
 // name: ASN1_TIME_print
 // address: 0x197a00

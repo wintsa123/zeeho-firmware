@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPage 的 implicitHeaderWidthChanged 信号。
 // rea decompile_all
 // name: QQuickPage::implicitHeaderWidthChanged
 // address: 0x1e064c

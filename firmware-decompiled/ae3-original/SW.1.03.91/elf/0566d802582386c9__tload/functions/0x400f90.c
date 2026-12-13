@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pause。
 // rea decompile_all
 // name: <EXTERNAL>::pause
 // address: 0x400f90

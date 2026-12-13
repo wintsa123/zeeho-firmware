@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompStart 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompStart
 // address: 0x1076f0

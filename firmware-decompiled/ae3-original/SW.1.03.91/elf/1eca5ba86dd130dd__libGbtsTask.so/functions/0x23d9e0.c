@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tbdaddr_copy_from_public_bd_addr，不传入参数。
 // rea decompile_all
 // name: tbdaddr_copy_from_public_bd_addr
 // address: 0x23d9e0

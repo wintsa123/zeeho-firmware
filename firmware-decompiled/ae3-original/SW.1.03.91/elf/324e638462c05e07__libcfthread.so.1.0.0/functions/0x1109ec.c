@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::thread*,std::vector<std::thread,std::allocator<std::thread>>>::operator-
 // address: 0x1109ec

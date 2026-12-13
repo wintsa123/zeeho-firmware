@@ -1,3 +1,4 @@
+// 功能：StringTableGenerator：读取 StringId。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::getStringId
 // address: 0x1d7cf8

@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 ToolTipBase。
 // rea decompile_all
 // name: QQuickPalette::resetToolTipBase
 // address: 0x1b5ab8

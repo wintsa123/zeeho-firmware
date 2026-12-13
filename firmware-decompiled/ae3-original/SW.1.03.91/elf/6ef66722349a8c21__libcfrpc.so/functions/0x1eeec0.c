@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>>::deallocate
 // address: 0x1eeec0

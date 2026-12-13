@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 curl_getdate。
 // rea decompile_all
 // name: FUN_00121f5c
 // address: 0x121f5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 getpwuid_r。
 // rea decompile_all
 // name: FUN_001f8dd8
 // address: 0x1f8dd8

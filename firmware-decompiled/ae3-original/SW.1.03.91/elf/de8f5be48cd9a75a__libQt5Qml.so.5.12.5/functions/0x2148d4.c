@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 日期。
 // rea decompile_all
 // name: QJSValue::isDate
 // address: 0x2148d4

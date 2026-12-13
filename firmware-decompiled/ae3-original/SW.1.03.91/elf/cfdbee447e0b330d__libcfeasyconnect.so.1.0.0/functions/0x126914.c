@@ -1,3 +1,4 @@
+// 功能：EasyConnectRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::easy::EasyConnectRpcClientListener::onNotify
 // address: 0x126914

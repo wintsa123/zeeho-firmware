@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tcgetattr、tcsetattr 的调用。
 // rea decompile_all
 // name: FUN_00462d6c
 // address: 0x462d6c

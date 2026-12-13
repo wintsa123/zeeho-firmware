@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transferAudioType，不传入参数。
 // rea decompile_all
 // name: ECSDKHelper::transferAudioType
 // address: 0x137620

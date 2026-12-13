@@ -1,3 +1,4 @@
+// 功能：判断是否为 aa_or_cp_uuid。
 // rea decompile_all
 // name: is_aa_or_cp_uuid
 // address: 0x40ec8c

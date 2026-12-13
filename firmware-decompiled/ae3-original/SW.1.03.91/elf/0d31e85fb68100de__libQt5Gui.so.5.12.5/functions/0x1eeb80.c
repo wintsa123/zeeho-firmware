@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leading。
 // rea decompile_all
 // name: QFontMetricsF::leading
 // address: 0x1eeb80

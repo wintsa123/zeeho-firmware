@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 movementEnded 信号。
 // rea decompile_all
 // name: QQuickPathView::movementEnded
 // address: 0x36a0f4

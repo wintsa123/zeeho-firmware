@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recycleRecvBuf。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::recycleRecvBuf
 // address: 0x1ec560

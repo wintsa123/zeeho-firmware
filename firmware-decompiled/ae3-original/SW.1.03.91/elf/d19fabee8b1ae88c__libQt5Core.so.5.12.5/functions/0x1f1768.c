@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 capturedTexts 的调用。
 // rea decompile_all
 // name: QRegExp::cap
 // address: 0x1f1768

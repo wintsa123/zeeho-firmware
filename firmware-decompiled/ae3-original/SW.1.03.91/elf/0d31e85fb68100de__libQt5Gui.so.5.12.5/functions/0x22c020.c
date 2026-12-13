@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSettings::QSettings、QString::number 的调用。
 // rea decompile_all
 // name: FUN_0022c020
 // address: 0x22c020

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_00fe1084
 // address: 0xfe1084

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 DefaultTextOption。
 // rea decompile_all
 // name: QTextDocument::setDefaultTextOption
 // address: 0x2a1bf0

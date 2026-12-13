@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 chdir、getenv 的调用。
 // rea decompile_all
 // name: FUN_00484c80
 // address: 0x484c80

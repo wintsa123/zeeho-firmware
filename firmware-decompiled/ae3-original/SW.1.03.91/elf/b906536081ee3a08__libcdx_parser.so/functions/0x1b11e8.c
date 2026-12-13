@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VobCheckTitleEdge、CalculatePosIndex 的调用。
 // rea decompile_all
 // name: VobJudgePosValid
 // address: 0x1b11e8

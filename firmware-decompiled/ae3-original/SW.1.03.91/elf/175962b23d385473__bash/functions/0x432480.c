@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 map_over_funcs、sort_variables 的调用。
 // rea decompile_all
 // name: all_shell_functions
 // address: 0x432480

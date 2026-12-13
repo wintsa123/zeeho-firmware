@@ -1,3 +1,4 @@
+// 功能：发出 QQuickActionGroup 的 exclusiveChanged 信号。
 // rea decompile_all
 // name: QQuickActionGroup::exclusiveChanged
 // address: 0x18f7e4

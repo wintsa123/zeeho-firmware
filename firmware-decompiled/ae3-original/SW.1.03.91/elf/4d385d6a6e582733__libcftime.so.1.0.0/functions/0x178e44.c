@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：读取 StampTime。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::getStampTime
 // address: 0x178e44

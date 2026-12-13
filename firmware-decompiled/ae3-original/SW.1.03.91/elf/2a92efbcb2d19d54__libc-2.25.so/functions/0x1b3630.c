@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001b3080 并返回其结果。
 // rea decompile_all
 // name: re_match_2
 // address: 0x1b3630

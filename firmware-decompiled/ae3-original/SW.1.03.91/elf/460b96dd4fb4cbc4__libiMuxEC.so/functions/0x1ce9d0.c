@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001cddd0。
 // rea decompile_all
 // name: lockdownd_unpair
 // address: 0x1ce9d0

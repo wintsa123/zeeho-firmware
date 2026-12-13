@@ -1,3 +1,4 @@
+// 功能：将调用转交给 format。
 // rea decompile_all
 // name: QPictureIO::format
 // address: 0x1eed80

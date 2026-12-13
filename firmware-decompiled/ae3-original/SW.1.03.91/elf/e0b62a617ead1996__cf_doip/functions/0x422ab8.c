@@ -1,3 +1,4 @@
+// 功能：获取对象的实际地址。
 // rea decompile_all
 // name: std::addressof<unsigned_char>
 // address: 0x422ab8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preferredHighlightEndChanged。
 // rea decompile_all
 // name: QQuickPathView::preferredHighlightEndChanged
 // address: 0x20f680

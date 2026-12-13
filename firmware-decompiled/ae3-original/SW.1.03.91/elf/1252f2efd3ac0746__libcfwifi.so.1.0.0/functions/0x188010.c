@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_del。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::wifi::WiFiRpcRequestHandler*,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_del
 // address: 0x188010

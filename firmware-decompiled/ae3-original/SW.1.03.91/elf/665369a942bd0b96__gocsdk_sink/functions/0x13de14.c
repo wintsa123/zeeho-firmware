@@ -1,3 +1,4 @@
+// 功能：发送 a2dp_remote_sink_connected。
 // rea decompile_all
 // name: send_a2dp_remote_sink_connected
 // address: 0x13de14

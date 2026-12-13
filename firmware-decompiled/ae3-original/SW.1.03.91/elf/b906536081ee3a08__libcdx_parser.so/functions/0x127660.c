@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MoovGetLe32、MoovGetBe32 的调用。
 // rea decompile_all
 // name: _MovParseSbgp
 // address: 0x127660

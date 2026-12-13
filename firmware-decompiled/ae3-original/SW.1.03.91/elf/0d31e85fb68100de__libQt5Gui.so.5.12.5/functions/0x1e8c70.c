@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Ruleset。
 // rea decompile_all
 // name: QCss::Parser::parseRuleset
 // address: 0x1e8c70

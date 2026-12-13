@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::format，不传入参数。
 // rea decompile_all
 // name: QMovie::format
 // address: 0x2614ec

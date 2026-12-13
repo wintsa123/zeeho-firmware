@@ -1,3 +1,4 @@
+// 功能：deque：返回尾后迭代器。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::end
 // address: 0x10ffd4

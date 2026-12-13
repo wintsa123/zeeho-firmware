@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_sputbackwc、CallSupervisor 的调用。
 // rea decompile_all
 // name: ungetwc
 // address: 0x163418

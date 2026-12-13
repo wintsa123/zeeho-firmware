@@ -1,3 +1,4 @@
+// 功能：调用 X509_PUBKEY_set0_param 并返回其结果。
 // rea decompile_all
 // name: X509_PUBKEY_set0_param
 // address: 0x191a50

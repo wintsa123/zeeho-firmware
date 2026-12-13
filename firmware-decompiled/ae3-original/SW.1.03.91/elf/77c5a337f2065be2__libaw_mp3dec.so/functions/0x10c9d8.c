@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mad_synth_frame
 // address: 0x10c9d8

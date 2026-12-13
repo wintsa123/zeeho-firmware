@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：初始化 Item。
 // rea decompile_all
 // name: QQuickPathView::initItem
 // address: 0x36b4e8

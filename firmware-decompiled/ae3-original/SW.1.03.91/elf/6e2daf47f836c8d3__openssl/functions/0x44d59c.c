@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size、OPENSSL_hexstr2buf 的调用。
 // rea decompile_all
 // name: FUN_0044d59c
 // address: 0x44d59c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_onViewOffsetChanged。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_onViewOffsetChanged
 // address: 0x182f60

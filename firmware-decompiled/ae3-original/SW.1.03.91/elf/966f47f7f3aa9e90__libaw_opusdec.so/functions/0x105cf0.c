@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decode_pulses，不传入参数。
 // rea decompile_all
 // name: decode_pulses
 // address: 0x105cf0

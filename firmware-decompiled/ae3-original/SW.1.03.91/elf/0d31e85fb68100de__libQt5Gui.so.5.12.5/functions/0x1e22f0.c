@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonDocument::fromJson。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonDocument::fromJson
 // address: 0x1e22f0

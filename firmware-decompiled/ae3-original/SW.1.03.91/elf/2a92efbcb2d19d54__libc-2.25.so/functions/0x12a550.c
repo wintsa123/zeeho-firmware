@@ -1,3 +1,4 @@
+// 功能：释放区域设置对象。
 // rea decompile_all
 // name: freelocale
 // address: 0x12a550

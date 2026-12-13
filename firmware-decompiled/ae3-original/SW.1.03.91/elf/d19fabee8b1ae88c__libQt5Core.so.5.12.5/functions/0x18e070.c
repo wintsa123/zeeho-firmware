@@ -1,3 +1,4 @@
+// 功能：QTime：设置 HMS。
 // rea decompile_all
 // name: QTime::setHMS
 // address: 0x18e070

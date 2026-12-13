@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: EVP_ENCODE_CTX_copy
 // address: 0x2201b8

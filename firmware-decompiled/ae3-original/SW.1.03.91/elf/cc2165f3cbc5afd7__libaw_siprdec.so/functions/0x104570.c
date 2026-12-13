@@ -1,3 +1,4 @@
+// 功能：初始化 preemph。
 // rea decompile_all
 // name: init_preemph
 // address: 0x104570

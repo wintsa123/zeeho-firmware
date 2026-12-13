@@ -1,3 +1,4 @@
+// 功能：将调用转交给 terminate。
 // rea decompile_all
 // name: QThread::terminate
 // address: 0x1868b0

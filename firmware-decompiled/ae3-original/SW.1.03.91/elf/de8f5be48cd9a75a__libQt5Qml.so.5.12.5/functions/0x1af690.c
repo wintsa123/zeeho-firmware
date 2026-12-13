@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：初始化 Engine。
 // rea decompile_all
 // name: QQmlTypeLoader::initializeEngine
 // address: 0x1af690

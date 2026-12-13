@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：停止 PhoneVR。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::stopPhoneVR
 // address: 0x1f6cb8

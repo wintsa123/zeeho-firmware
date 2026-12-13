@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、gcry_cipher_close 的调用。
 // rea decompile_all
 // name: gcryfileGetBytesLeftInBlock
 // address: 0x11785c

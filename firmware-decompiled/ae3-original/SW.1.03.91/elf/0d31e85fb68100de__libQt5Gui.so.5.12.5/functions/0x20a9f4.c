@@ -1,3 +1,4 @@
+// 功能：调用 QGuiApplication::focusWindowChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processActivatedEvent
 // address: 0x20a9f4

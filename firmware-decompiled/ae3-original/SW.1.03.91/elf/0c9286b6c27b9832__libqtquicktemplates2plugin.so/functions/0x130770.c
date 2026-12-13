@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::touchUngrabEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::touchUngrabEvent
 // address: 0x130770

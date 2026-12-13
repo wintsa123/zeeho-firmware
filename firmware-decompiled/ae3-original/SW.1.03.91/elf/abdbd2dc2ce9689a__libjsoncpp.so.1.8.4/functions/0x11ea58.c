@@ -1,3 +1,4 @@
+// 功能：BuiltStyledStreamWriter：检查是否具有 CommentForValue。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::hasCommentForValue
 // address: 0x11ea58

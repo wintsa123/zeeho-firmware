@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cb_put。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cb_put
 // address: 0x4056a0

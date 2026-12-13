@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001e667c。
 // rea decompile_all
 // name: QLocale::toLongLong
 // address: 0x1e67f4

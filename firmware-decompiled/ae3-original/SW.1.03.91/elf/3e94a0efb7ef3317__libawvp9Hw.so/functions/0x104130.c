@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetCommonConfigRegs。
 // rea decompile_all
 // name: SetCommonConfigRegs
 // address: 0x104130

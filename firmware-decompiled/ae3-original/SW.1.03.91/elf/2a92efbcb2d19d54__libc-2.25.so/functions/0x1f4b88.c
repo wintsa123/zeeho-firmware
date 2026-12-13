@@ -1,3 +1,4 @@
+// 功能：调用 __libc_rpc_getport 并返回其结果。
 // rea decompile_all
 // name: pmap_getport
 // address: 0x1f4b88

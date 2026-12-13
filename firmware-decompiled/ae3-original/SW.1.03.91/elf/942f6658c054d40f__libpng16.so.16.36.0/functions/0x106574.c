@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010942c、FUN_001093e8。
 // rea decompile_all
 // name: png_convert_to_rfc1123_buffer
 // address: 0x106574

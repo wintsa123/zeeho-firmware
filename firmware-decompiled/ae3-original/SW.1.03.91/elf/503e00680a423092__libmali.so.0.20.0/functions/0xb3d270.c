@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、erase 的调用。
 // rea decompile_all
 // name: FUN_00b3d270
 // address: 0xb3d270

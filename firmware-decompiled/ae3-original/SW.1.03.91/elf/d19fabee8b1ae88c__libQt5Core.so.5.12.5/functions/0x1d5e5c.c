@@ -1,3 +1,4 @@
+// 功能：QDateTime：判断是否为 DaylightTime。
 // rea decompile_all
 // name: QDateTime::isDaylightTime
 // address: 0x1d5e5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decrease。
 // rea decompile_all
 // name: QQuickSlider::decrease
 // address: 0x189320

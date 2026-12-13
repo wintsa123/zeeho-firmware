@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilConnect，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilConnect
 // address: 0x239960

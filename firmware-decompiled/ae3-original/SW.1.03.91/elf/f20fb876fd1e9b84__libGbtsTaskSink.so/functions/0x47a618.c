@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgRejectInd 消息。
 // rea decompile_all
 // name: CsrBtHfgRejectIndSer
 // address: 0x47a618

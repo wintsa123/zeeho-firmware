@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSyncConnectCompleteIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSyncConnectCompleteIndHandler
 // address: 0x23e420

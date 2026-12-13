@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIconEngine::isNull 的调用。
 // rea decompile_all
 // name: QIcon::detach
 // address: 0x258950

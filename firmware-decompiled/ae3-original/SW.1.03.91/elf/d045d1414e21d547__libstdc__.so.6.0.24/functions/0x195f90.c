@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_get_c_name，不传入参数。
 // rea decompile_all
 // name: std::locale::facet::_S_get_c_name
 // address: 0x195f90

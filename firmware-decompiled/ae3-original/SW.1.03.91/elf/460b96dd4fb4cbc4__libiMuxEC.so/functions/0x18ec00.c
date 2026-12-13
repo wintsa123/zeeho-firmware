@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_STRING_set_default_mask。
 // rea decompile_all
 // name: ASN1_STRING_set_default_mask
 // address: 0x18ec00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lockdownd_client_new、debug_info_real 的调用。
 // rea decompile_all
 // name: FUN_001ceeb4
 // address: 0x1ceeb4

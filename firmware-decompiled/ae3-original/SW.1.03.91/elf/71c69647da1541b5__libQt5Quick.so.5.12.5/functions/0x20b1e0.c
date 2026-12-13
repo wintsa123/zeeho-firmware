@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Rotation。
 // rea decompile_all
 // name: QQuickItem::setRotation
 // address: 0x20b1e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_set_mark、CONF_set_nconf 的调用。
 // rea decompile_all
 // name: CONF_get_number
 // address: 0x1bb7f4

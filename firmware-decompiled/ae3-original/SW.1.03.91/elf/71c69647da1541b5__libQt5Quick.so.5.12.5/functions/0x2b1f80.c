@@ -1,3 +1,4 @@
+// 功能：读取 QQuickItem 的高度。
 // rea decompile_all
 // name: QQuickItem::height
 // address: 0x2b1f80

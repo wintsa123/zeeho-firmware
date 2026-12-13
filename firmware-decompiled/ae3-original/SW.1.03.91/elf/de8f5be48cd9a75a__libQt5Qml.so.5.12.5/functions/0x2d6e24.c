@@ -1,3 +1,4 @@
+// 功能：QQmlType：判断是否为 Creatable。
 // rea decompile_all
 // name: QQmlType::isCreatable
 // address: 0x2d6e24

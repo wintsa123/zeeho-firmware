@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c1ebc。
 // rea decompile_all
 // name: QQuickScrollIndicator::visualSize
 // address: 0x1c2420

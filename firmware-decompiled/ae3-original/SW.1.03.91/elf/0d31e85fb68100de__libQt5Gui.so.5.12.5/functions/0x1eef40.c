@@ -1,3 +1,4 @@
+// 功能：QDoubleValidator：设置 Decimals。
 // rea decompile_all
 // name: QDoubleValidator::setDecimals
 // address: 0x1eef40

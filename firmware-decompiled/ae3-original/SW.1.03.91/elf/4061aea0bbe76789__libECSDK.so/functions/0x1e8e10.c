@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getListener。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::getListener
 // address: 0x1e8e10

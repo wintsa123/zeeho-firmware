@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：停止 Preview_d。
 // rea decompile_all
 // name: android::V4L2CameraDevice::stopPreview_d
 // address: 0x12cfec

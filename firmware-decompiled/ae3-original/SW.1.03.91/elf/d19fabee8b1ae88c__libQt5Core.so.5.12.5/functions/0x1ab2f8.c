@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 Paused。
 // rea decompile_all
 // name: QFutureInterfaceBase::setPaused
 // address: 0x1ab2f8

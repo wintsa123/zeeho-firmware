@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 deleteNode 的调用。
 // rea decompile_all
 // name: QV4::SparseArray::erase
 // address: 0x21e1ac

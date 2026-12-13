@@ -1,3 +1,4 @@
+// 功能：调用 DH_get_default_method 并返回其结果。
 // rea decompile_all
 // name: DH_get_default_method
 // address: 0x199af0

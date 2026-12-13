@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultThemeHint，不传入参数。
 // rea decompile_all
 // name: QPlatformTheme::defaultThemeHint
 // address: 0x1e1650

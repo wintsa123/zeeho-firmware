@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAttribute 的 nameChanged 信号。
 // rea decompile_all
 // name: QQuickPathAttribute::nameChanged
 // address: 0x257990

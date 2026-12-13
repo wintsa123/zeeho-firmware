@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 CallAction 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onCallAction
 // address: 0x143510

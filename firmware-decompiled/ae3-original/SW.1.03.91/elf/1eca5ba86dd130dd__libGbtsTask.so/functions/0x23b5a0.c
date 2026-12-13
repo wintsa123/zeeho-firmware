@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_a2dp_player_start，不传入参数。
 // rea decompile_all
 // name: gbts_a2dp_player_start
 // address: 0x23b5a0

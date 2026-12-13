@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_new_node，不传入参数。
 // rea decompile_all
 // name: plist_new_node
 // address: 0x192b70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 formatIsOpaque。
 // rea decompile_all
 // name: QSGCompressedTexture::formatIsOpaque
 // address: 0x2112f0

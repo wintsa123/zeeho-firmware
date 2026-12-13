@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AiPetAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAiPetAction
 // address: 0x2207e8

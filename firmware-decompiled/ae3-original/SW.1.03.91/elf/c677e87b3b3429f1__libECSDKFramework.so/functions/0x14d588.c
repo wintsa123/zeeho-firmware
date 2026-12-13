@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKAPPManagerImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::~ECSDKAPPManagerImpl
 // address: 0x14d588

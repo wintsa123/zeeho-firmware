@@ -1,3 +1,4 @@
+// 功能：调用 HevcCallocNormal 并返回其结果。
 // rea decompile_all
 // name: HevcCallocNormal
 // address: 0x1031a0

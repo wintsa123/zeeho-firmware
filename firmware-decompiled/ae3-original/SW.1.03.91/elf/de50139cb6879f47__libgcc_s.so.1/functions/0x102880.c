@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Unwind_SetGR，不传入参数。
 // rea decompile_all
 // name: _Unwind_SetGR
 // address: 0x102880

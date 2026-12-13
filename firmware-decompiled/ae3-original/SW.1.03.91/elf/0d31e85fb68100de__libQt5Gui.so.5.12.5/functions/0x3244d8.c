@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 Pixmap。
 // rea decompile_all
 // name: QPaintEngineEx::drawPixmap
 // address: 0x3244d8

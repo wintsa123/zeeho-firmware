@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplToString，不传入参数。
 // rea decompile_all
 // name: tplToString
 // address: 0x1149c0

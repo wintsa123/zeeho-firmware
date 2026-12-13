@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 启用状态。
 // rea decompile_all
 // name: QQuickItem::isEnabled
 // address: 0x2b11e0

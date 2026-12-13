@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、snd_ctl_elem_id_set_interface 的调用。
 // rea decompile_all
 // name: __snd_ctl_ascii_elem_id_parse
 // address: 0x14ba9c

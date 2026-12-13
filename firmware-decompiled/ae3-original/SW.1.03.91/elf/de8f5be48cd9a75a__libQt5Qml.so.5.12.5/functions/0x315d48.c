@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeWrapper：判断是否为 Equal。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::isEqual
 // address: 0x315d48

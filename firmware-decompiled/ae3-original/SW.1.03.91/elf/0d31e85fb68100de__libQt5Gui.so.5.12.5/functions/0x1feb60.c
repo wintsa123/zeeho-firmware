@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWindowSystemInterface::handleScreenAdded。
 // rea decompile_all
 // name: QPlatformIntegration::screenAdded
 // address: 0x1feb60

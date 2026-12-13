@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 CurveShape。
 // rea decompile_all
 // name: QTimeLine::setCurveShape
 // address: 0x18f900

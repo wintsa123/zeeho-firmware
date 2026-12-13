@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::upgrade::UpgradeManager>::destroy<mmi::upgrade::UpgradeManager>
 // address: 0x22c8a0

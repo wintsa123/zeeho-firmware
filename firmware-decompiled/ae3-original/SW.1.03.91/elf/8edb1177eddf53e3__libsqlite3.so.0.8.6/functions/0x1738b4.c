@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、sqlite3_backup_step 的调用。
 // rea decompile_all
 // name: FUN_001738b4
 // address: 0x1738b4

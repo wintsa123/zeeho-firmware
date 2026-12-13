@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topInset。
 // rea decompile_all
 // name: QQuickLabel::topInset
 // address: 0x188970

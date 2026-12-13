@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint16、L2CA_UnknownSignalInd 的调用。
 // rea decompile_all
 // name: FUN_004e7354
 // address: 0x4e7354

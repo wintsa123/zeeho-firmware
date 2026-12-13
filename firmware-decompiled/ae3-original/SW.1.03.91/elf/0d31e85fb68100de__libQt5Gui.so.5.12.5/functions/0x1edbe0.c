@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Polygon。
 // rea decompile_all
 // name: QPainter::drawPolygon
 // address: 0x1edbe0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_gcm_camellia256_update。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_gcm_camellia256_update
 // address: 0x130900

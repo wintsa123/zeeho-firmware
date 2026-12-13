@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_is_private_resolvable、tbdaddr_is_static 的调用。
 // rea decompile_all
 // name: tbdaddr_is_valid
 // address: 0x4b9930

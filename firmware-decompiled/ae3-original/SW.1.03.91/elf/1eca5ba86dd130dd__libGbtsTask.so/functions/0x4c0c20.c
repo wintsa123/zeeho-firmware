@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: Send_HCI_Write_Default_Erroneous_Data_Reporting
 // address: 0x4c0c20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_get_system_buid。
 // rea decompile_all
 // name: sysconf_get_system_buid
 // address: 0x193290

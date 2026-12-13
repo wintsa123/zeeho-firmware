@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_visbuf2。
 // rea decompile_all
 // name: _nc_visbuf
 // address: 0x12cd48

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::onError
 // address: 0x2bc6a8

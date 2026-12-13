@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcre_fullinfo 的调用。
 // rea decompile_all
 // name: pcre_study
 // address: 0x11e428

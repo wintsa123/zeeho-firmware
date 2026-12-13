@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindow::rendererInterface、QSGMaterial::QSGMaterial 的调用。
 // rea decompile_all
 // name: FUN_00117734
 // address: 0x117734

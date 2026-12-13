@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__iterator_category<__gnu_cxx::__normal_iterator<wchar_t*,std::__cxx11::wstring>>
 // address: 0x194c40

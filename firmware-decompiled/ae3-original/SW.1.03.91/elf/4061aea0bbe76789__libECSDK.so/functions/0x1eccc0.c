@@ -1,3 +1,4 @@
+// 功能：将调用转交给 InitLinkedList，不传入参数。
 // rea decompile_all
 // name: InitLinkedList
 // address: 0x1eccc0

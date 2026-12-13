@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::isNull、QImage::convertToFormat_helper 的调用。
 // rea decompile_all
 // name: QBitmap::fromImage
 // address: 0x2360d8

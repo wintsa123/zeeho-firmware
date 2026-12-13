@@ -1,3 +1,4 @@
+// 功能：QTextDocumentWriter：设置 FileName。
 // rea decompile_all
 // name: QTextDocumentWriter::setFileName
 // address: 0x2c8164

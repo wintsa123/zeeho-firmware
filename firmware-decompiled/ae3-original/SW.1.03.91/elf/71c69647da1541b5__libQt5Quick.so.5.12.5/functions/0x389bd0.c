@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 frameDurationChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::frameDurationChanged
 // address: 0x389bd0

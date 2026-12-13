@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：判断是否为 Dragging。
 // rea decompile_all
 // name: QQuickPathView::isDragging
 // address: 0x36ac08

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmWriteLinkSuperVisionTimeoutReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmWriteLinkSuperVisionTimeoutReq_struct
 // address: 0x23b790

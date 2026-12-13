@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeEncoder，不传入参数。
 // rea decompile_all
 // name: QTextCodec::makeEncoder
 // address: 0x18a210

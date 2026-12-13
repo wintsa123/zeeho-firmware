@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStartTransDataMsg。
 // rea decompile_all
 // name: SIFDevice::getStartTransDataMsg
 // address: 0x221280

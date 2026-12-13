@@ -1,3 +1,4 @@
+// 功能：QQuickStackView：判断是否为 Busy。
 // rea decompile_all
 // name: QQuickStackView::isBusy
 // address: 0x1c8c74

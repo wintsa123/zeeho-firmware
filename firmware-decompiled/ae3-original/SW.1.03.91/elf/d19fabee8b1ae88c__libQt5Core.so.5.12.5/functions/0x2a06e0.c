@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractItemModel::match。
 // rea decompile_all
 // name: FUN_002a06e0
 // address: 0x2a06e0

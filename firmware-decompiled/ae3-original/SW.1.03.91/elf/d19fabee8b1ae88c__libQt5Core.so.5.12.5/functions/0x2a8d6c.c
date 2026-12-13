@@ -1,3 +1,4 @@
+// 功能：调用 QItemSelectionModel::selectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002a8d6c
 // address: 0x2a8d6c

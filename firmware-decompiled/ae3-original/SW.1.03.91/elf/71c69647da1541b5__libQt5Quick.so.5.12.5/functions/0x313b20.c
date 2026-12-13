@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：判断是否为 RightToLeft。
 // rea decompile_all
 // name: QQuickTextEdit::isRightToLeft
 // address: 0x313b20

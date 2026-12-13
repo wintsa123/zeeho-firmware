@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_cleanup，不传入参数。
 // rea decompile_all
 // name: usb_cleanup
 // address: 0x1e5ce0

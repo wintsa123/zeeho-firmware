@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDestroyFence。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDestroyFence
 // address: 0x1e62c0

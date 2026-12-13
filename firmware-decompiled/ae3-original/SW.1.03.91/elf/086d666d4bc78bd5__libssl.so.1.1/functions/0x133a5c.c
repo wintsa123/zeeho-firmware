@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(param_1 + 0xa8) + 0x238) 的值。
 // rea decompile_all
 // name: SSL_get_pending_cipher
 // address: 0x133a5c

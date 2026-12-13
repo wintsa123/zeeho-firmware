@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoRepeatChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::autoRepeatChanged
 // address: 0x183c80

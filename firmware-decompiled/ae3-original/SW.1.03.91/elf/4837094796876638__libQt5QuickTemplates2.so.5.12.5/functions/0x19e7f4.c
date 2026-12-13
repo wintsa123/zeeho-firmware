@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::parentItem、QQuickItem::window 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::parentFont
 // address: 0x19e7f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAbstractItemModel::itemData。
 // rea decompile_all
 // name: QAbstractProxyModel::itemData
 // address: 0x2ad7dc

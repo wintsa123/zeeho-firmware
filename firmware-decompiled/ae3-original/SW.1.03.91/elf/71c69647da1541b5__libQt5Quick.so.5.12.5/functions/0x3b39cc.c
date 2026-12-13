@@ -1,3 +1,4 @@
+// 功能：析构 QQuickDesignerSupport 对象。
 // rea decompile_all
 // name: QQuickDesignerSupport::~QQuickDesignerSupport
 // address: 0x3b39cc

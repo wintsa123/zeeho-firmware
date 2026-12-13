@@ -1,3 +1,4 @@
+// 功能：析构 AudioHandler 对象。
 // rea decompile_all
 // name: mmi::audio::AudioHandler::~AudioHandler
 // address: 0x14eb40

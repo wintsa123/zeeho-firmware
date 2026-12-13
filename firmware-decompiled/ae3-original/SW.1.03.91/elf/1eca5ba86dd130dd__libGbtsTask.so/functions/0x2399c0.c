@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListElementGetLast，不传入参数。
 // rea decompile_all
 // name: CsrCmnListElementGetLast
 // address: 0x2399c0

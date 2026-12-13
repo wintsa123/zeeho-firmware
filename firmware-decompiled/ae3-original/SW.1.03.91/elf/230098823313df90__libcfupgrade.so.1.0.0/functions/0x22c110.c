@@ -1,3 +1,4 @@
+// 功能：_Vector_base：返回容器使用的分配器。
 // rea decompile_all
 // name: std::_Vector_base<mmi::upgrade::UpgradeSubFileInfo,std::allocator<mmi::upgrade::UpgradeSubFileInfo>>::get_allocator
 // address: 0x22c110

@@ -1,3 +1,4 @@
+// 功能：QQuickStyle：添加 StylePath。
 // rea decompile_all
 // name: QQuickStyle::addStylePath
 // address: 0x11fb2c

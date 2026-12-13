@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::Value::toPropertyKey 的调用。
 // rea decompile_all
 // name: FUN_00242e5c
 // address: 0x242e5c

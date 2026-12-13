@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toChanged。
 // rea decompile_all
 // name: QQuickProgressBar::toChanged
 // address: 0x1822f0

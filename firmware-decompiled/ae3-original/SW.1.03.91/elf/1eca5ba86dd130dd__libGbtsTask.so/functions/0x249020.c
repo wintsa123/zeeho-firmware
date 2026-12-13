@@ -1,3 +1,4 @@
+// 功能：写入 local_name。
 // rea decompile_all
 // name: write_local_name
 // address: 0x249020

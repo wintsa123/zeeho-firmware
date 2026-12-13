@@ -1,3 +1,4 @@
+// 功能：构造 __numpunct_cache 对象。
 // rea decompile_all
 // name: std::__numpunct_cache<char>::__numpunct_cache
 // address: 0x3a0cd0

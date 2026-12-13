@@ -1,3 +1,4 @@
+// 功能：析构 basic_json 对象。
 // rea decompile_all
 // name: nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>::~basic_json
 // address: 0x1919c0

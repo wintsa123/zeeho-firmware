@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::__cxx11::ostringstream::~ostringstream。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::ostringstream::~ostringstream
 // address: 0x146560

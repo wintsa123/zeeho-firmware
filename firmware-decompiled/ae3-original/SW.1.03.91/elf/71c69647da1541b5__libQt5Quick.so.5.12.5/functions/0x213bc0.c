@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::QObjectWrapper::virtualOwnPropertyKeys。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::QObjectWrapper::virtualOwnPropertyKeys
 // address: 0x213bc0

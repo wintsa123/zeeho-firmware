@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__iterator_category<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>const*>
 // address: 0x1f19a8

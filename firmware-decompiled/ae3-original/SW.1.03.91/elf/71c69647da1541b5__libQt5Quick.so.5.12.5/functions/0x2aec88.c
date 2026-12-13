@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 parentChanged 信号。
 // rea decompile_all
 // name: QQuickItem::parentChanged
 // address: 0x2aec88

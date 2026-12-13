@@ -1,3 +1,4 @@
+// 功能：调用 EVP_sha256 并返回其结果。
 // rea decompile_all
 // name: EVP_sha256
 // address: 0x1902c0

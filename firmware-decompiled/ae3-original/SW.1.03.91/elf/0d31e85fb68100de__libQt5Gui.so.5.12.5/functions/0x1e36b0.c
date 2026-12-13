@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrored_inplace。
 // rea decompile_all
 // name: QImage::mirrored_inplace
 // address: 0x1e36b0

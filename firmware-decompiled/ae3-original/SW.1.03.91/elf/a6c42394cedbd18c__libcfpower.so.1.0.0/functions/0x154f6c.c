@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::mmi_strerror、lock 的调用。
 // rea decompile_all
 // name: FUN_00154f6c
 // address: 0x154f6c

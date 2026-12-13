@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioDecCompStart、AudioRenderCompStart 的调用。
 // rea decompile_all
 // name: PlayerStartAudio
 // address: 0x11c52c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_write_authenticated_payload_timeout，不传入参数。
 // rea decompile_all
 // name: dm_sm_write_authenticated_payload_timeout
 // address: 0x245010

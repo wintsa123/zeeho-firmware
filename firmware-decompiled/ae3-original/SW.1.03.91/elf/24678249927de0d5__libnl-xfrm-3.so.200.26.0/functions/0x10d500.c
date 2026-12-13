@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sel_put、xfrmnl_ltime_cfg_put 的调用。
 // rea decompile_all
 // name: FUN_0010d500
 // address: 0x10d500

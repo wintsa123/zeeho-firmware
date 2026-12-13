@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x28) 分派处理分支。
 // rea decompile_all
 // name: thunk_FUN_00342c80
 // address: 0x33c600

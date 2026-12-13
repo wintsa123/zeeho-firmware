@@ -1,3 +1,4 @@
+// 功能：QSGSmoothColorMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGSmoothColorMaterial::createShader
 // address: 0x2893ac

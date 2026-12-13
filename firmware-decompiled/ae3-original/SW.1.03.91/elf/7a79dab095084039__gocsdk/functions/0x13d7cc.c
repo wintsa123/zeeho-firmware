@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、snprintf 的调用。
 // rea decompile_all
 // name: FUN_0013d7cc
 // address: 0x13d7cc

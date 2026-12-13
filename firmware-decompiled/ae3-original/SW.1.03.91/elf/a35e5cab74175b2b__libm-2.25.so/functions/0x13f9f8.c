@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __hypot_finite、ABS 的调用。
 // rea decompile_all
 // name: cabs
 // address: 0x13f9f8

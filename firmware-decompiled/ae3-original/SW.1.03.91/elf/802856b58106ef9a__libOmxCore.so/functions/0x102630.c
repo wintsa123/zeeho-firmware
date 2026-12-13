@@ -1,3 +1,4 @@
+// 功能：读取 ComponentIndex。
 // rea decompile_all
 // name: getComponentIndex
 // address: 0x102630

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QParallelAnimationGroupJob::duration。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::duration
 // address: 0x20ca80

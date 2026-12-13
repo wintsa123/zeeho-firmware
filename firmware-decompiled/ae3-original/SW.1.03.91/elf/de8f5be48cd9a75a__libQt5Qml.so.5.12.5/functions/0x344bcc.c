@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::dataChanged 处理状态变化。
 // rea decompile_all
 // name: QQmlListModel::sync
 // address: 0x344bcc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SubInternalFlushSubItem。
 // rea decompile_all
 // name: SubInternalFlushSubItem
 // address: 0x103620

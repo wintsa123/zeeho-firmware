@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2->__ctype_b[param_1] & 4 的值。
 // rea decompile_all
 // name: ispunct_l
 // address: 0x12acf8

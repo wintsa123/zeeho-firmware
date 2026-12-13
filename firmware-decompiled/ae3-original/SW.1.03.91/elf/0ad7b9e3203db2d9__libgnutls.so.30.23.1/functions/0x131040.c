@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_sha512_digest。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_sha512_digest
 // address: 0x131040

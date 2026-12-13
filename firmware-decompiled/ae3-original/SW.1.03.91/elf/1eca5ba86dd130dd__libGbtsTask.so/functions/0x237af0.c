@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciRoleDiscoveryCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciRoleDiscoveryCompleteHandler
 // address: 0x237af0

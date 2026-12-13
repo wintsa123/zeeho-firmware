@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVerifyDataMsg。
 // rea decompile_all
 // name: RS485Device::getVerifyDataMsg
 // address: 0x227c50

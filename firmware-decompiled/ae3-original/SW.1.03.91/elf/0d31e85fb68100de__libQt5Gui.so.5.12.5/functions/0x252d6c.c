@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::completeSuffix 的调用。
 // rea decompile_all
 // name: QPixmap::load
 // address: 0x252d6c

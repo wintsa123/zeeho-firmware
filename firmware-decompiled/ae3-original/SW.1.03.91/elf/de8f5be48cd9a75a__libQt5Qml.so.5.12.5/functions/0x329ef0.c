@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQStringNoThrow、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_00329ef0
 // address: 0x329ef0

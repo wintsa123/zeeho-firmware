@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *in_x0 + 0x28 处的函数指针间接调用。
 // rea decompile_all
 // name: std::numpunct<char>::truename
 // address: 0x223708

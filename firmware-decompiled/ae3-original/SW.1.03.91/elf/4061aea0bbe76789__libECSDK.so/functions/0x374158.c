@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB41 的调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract_num
 // address: 0x374158

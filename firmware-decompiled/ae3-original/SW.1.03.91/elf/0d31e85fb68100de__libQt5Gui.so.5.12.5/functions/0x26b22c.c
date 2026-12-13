@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(*(long *)this + 0x34) >> 2 & 0xfff 的值。
 // rea decompile_all
 // name: QFont::stretch
 // address: 0x26b22c

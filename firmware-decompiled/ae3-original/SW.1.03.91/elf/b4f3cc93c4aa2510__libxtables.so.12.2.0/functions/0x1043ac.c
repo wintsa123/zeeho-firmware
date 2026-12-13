@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getservbyname 的调用。
 // rea decompile_all
 // name: xtables_service_to_port
 // address: 0x1043ac

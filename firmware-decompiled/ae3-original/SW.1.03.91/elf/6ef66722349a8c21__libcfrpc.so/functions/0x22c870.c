@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aligned_delete 的调用。
 // rea decompile_all
 // name: asio::detail::thread_info_base::deallocate<asio::detail::thread_info_base::executor_function_tag>
 // address: 0x22c870

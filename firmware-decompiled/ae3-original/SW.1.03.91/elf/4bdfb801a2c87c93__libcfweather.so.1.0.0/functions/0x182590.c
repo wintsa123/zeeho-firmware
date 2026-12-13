@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::weather::WeatherInfo>>::construct<mmi::utils::CFFuture<mmi::weather::WeatherInfo>,std::shared_ptr<mmi::utils::CFSharedState<mmi::weather::WeatherInfo>>&>
 // address: 0x182590

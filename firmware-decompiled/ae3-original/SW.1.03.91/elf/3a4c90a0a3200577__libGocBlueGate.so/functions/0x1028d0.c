@@ -1,3 +1,4 @@
+// 功能：将调用转交给 A2DP_ConnectStates_Cb，不传入参数。
 // rea decompile_all
 // name: A2DP_ConnectStates_Cb
 // address: 0x1028d0

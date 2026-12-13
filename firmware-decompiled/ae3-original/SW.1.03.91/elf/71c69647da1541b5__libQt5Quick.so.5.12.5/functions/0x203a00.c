@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFragment::length。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFragment::length
 // address: 0x203a00

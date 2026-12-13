@@ -1,3 +1,4 @@
+// 功能：QImage：绘制 Engine。
 // rea decompile_all
 // name: QImage::paintEngine
 // address: 0x1eb7c0

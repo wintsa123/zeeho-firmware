@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forceLayout。
 // rea decompile_all
 // name: QQuickBasePositioner::forceLayout
 // address: 0x2143c0

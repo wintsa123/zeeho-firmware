@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::setPixelSize。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::setPixelSize
 // address: 0x206c90

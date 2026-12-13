@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 ToolTipText。
 // rea decompile_all
 // name: QQuickPalette::resetToolTipText
 // address: 0x1b5b28

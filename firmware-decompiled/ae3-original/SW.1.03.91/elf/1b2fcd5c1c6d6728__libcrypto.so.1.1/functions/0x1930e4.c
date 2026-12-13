@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00303838 的值。
 // rea decompile_all
 // name: BIO_f_linebuffer
 // address: 0x1930e4

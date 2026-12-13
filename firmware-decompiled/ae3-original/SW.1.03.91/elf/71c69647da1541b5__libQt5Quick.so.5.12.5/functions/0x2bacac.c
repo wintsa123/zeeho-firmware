@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTransform::appendToItem 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::transform_append
 // address: 0x2bacac

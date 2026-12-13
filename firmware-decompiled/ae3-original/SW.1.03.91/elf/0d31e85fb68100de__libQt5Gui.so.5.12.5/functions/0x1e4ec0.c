@@ -1,3 +1,4 @@
+// 功能：将调用转交给 animatingChanged。
 // rea decompile_all
 // name: QInputMethod::animatingChanged
 // address: 0x1e4ec0

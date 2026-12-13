@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 uVar2 * 4 + DAT_100252ec 处的函数指针间接调用。
 // rea decompile_all
 // name: FUN_10024f9a
 // address: 0x10024f9a

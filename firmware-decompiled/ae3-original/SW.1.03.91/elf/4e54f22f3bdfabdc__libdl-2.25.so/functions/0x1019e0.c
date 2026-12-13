@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_001120f0 的操作。
 // rea decompile_all
 // name: _INIT_1
 // address: 0x1019e0

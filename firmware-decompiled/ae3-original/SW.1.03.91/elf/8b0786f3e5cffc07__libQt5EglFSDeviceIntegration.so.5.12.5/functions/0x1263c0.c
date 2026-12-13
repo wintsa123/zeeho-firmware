@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::createPlatformMenuBar。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::createPlatformMenuBar
 // address: 0x1263c0

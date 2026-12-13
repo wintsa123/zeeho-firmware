@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_cget 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_code_base<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::shared_ptr<void>>,std::__detail::_Select1st,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h2
 // address: 0x1be6b8

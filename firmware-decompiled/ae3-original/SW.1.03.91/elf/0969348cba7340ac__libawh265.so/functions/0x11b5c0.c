@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcParseNalSeiMessage、HevcMoreRbspData 的调用。
 // rea decompile_all
 // name: HevcDecodeNalSei
 // address: 0x11b5c0

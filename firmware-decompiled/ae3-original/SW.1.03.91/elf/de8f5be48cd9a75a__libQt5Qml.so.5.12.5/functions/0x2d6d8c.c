@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQmlType::singletonInstanceInfo
 // address: 0x2d6d8c

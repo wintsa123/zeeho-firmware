@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractAnimationJob 对象。
 // rea decompile_all
 // name: QAbstractAnimationJob::~QAbstractAnimationJob
 // address: 0x32f99c

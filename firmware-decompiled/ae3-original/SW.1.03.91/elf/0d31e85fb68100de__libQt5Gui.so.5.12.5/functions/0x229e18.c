@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 Filter。
 // rea decompile_all
 // name: QFileDialogOptions::setFilter
 // address: 0x229e18

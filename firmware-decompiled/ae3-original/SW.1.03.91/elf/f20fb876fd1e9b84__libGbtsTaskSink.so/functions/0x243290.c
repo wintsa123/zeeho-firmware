@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBccmdPsKeyCommandBuild，不传入参数。
 // rea decompile_all
 // name: CsrBccmdPsKeyCommandBuild
 // address: 0x243290

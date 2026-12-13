@@ -1,3 +1,4 @@
+// 功能：将调用转交给 operator_cast_to_EmergencyMode。
 // rea decompile_all
 // name: std::atomic::operator.cast.to.EmergencyMode
 // address: 0x1e3f60

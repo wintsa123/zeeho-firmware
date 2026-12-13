@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: le_browser_get_unused_connection
 // address: 0x54fcc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImage::depth、QColor::rgba 的调用。
 // rea decompile_all
 // name: QRasterPlatformPixmap::fill
 // address: 0x25621c

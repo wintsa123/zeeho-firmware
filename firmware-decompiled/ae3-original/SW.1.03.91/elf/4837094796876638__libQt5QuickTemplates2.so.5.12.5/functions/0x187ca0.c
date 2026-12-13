@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：设置 值。
 // rea decompile_all
 // name: QQuickRangeSliderNode::setValue
 // address: 0x187ca0

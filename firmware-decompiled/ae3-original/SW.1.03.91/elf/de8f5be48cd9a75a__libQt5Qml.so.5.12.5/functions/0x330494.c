@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：移除 AnimationChangeListener。
 // rea decompile_all
 // name: QAbstractAnimationJob::removeAnimationChangeListener
 // address: 0x330494

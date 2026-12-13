@@ -1,3 +1,4 @@
+// 功能：QAbstractProxyModel：设置 数据。
 // rea decompile_all
 // name: QAbstractProxyModel::setData
 // address: 0x2ac804

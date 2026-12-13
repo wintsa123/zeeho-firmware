@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPopup 的y 坐标。
 // rea decompile_all
 // name: QQuickPopup::y
 // address: 0x1b8584

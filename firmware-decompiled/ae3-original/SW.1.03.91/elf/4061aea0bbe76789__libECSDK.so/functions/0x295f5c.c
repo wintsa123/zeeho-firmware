@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformMemFree 的调用。
 // rea decompile_all
 // name: FUN_00295f5c
 // address: 0x295f5c

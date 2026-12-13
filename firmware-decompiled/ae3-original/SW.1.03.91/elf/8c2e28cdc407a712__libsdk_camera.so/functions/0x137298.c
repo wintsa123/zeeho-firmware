@@ -1,3 +1,4 @@
+// 功能：BufferListManager：读取 ItemCnt。
 // rea decompile_all
 // name: android::BufferListManager::getItemCnt
 // address: 0x137298

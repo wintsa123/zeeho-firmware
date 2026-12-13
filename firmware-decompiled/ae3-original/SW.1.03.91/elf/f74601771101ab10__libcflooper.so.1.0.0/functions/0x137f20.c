@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>>::~allocator
 // address: 0x137f20

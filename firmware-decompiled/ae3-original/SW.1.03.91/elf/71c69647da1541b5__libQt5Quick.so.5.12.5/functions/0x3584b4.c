@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：判断是否为 PendingRemoval。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::isPendingRemoval
 // address: 0x3584b4

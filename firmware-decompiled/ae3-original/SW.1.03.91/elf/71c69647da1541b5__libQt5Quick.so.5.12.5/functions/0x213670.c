@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDragMoveEvent::QDragMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QDragMoveEvent::QDragMoveEvent
 // address: 0x213670

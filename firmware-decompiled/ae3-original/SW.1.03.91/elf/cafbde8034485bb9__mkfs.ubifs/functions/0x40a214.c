@@ -1,3 +1,4 @@
+// 功能：调用 ioctl 并返回其结果。
 // rea decompile_all
 // name: FUN_0040a214
 // address: 0x40a214

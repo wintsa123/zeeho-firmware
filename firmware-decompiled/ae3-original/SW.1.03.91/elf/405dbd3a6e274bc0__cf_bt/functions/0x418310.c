@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_Enable。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_Enable
 // address: 0x418310

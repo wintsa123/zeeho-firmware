@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroupAttached：设置 Group。
 // rea decompile_all
 // name: QQuickActionGroupAttached::setGroup
 // address: 0x1901f8

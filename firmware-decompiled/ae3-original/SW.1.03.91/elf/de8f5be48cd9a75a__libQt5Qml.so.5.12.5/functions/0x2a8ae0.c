@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::trimmed、QStringRef::startsWith 的调用。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::stringToNumber
 // address: 0x2a8ae0

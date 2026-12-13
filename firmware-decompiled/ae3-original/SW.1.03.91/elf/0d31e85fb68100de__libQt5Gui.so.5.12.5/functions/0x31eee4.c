@@ -1,3 +1,4 @@
+// 功能：QPageLayout：绘制 RectPixels。
 // rea decompile_all
 // name: QPageLayout::paintRectPixels
 // address: 0x31eee4

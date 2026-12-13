@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_sctl_free，不传入参数。
 // rea decompile_all
 // name: snd_sctl_free
 // address: 0x134a30

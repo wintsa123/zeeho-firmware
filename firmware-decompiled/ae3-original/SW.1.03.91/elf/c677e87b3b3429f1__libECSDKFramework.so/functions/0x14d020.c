@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManager：读取 Instance。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManager::getInstance
 // address: 0x14d020

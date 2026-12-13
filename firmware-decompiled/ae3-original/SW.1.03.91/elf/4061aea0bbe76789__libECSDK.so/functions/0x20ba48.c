@@ -1,3 +1,4 @@
+// 功能：PXC：发送 SensorError。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendSensorError
 // address: 0x20ba48

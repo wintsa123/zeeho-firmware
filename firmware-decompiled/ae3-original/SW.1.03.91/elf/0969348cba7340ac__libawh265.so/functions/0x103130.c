@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecodeNalSps 并返回其结果。
 // rea decompile_all
 // name: HevcDecodeNalSps
 // address: 0x103130

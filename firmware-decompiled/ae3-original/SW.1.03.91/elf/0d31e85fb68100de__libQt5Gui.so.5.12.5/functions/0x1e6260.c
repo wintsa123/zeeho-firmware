@@ -1,3 +1,4 @@
+// 功能：将调用转交给 source。
 // rea decompile_all
 // name: QOpenGLDebugMessage::source
 // address: 0x1e6260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addError 的调用。
 // rea decompile_all
 // name: Json::OurReader::decodeUnicodeEscapeSequence
 // address: 0x1d9950

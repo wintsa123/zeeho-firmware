@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2NewUpdateSbmBuffer。
 // rea decompile_all
 // name: Mpeg2NewUpdateSbmBuffer
 // address: 0x102ba0

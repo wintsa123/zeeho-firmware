@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、gettimeofday 的调用。
 // rea decompile_all
 // name: libusb_init
 // address: 0x106b88

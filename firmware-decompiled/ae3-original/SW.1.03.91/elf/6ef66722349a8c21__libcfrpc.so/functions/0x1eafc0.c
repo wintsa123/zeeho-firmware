@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keys_match。
 // rea decompile_all
 // name: asio::detail::service_registry::keys_match
 // address: 0x1eafc0

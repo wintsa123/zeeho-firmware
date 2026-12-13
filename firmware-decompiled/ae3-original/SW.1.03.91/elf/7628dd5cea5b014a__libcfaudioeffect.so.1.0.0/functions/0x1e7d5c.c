@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_check_len、_M_allocate 的调用。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_M_range_insert<short*>
 // address: 0x1e7d5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize_ctype。
 // rea decompile_all
 // name: std::ctype<wchar_t>::_M_initialize_ctype
 // address: 0x196ca0

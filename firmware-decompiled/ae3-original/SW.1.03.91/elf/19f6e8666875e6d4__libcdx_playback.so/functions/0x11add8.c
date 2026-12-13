@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoDecCompRequestStreamBuffer、AudioDecCompRequestStreamBuffer 的调用。
 // rea decompile_all
 // name: PlayerRequestStreamBuffer
 // address: 0x11add8

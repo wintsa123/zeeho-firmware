@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNumeric。
 // rea decompile_all
 // name: Json::Value::isNumeric
 // address: 0x190570

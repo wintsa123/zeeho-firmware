@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_new_probe_from_filename。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_new_probe_from_filename
 // address: 0x10b7b0

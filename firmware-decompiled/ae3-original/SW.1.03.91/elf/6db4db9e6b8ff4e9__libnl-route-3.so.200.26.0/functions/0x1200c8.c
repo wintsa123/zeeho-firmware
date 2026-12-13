@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_get_u32、rtnl_ematch_parse_attr 的调用。
 // rea decompile_all
 // name: FUN_001200c8
 // address: 0x1200c8

@@ -1,3 +1,4 @@
+// 功能：LogService：写入 LogToFile。
 // rea decompile_all
 // name: mmi::log::LogService::writeLogToFile
 // address: 0x16a19c

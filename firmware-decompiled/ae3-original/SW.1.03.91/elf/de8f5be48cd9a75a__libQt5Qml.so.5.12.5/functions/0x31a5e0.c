@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlError::isValid、QQmlAbstractBinding::removeFromObject 的调用。
 // rea decompile_all
 // name: QQmlObjectCreator::finalize
 // address: 0x31a5e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、skb_queue_purge 的调用。
 // rea decompile_all
 // name: ieee80211_clear_tx_pending
 // address: 0x121180

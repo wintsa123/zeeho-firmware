@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_history_range。
 // rea decompile_all
 // name: <EXTERNAL>::read_history_range
 // address: 0x417bc0

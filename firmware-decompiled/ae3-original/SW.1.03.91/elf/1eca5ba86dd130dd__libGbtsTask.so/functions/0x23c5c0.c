@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_InvalidCid，不传入参数。
 // rea decompile_all
 // name: CID_InvalidCid
 // address: 0x23c5c0

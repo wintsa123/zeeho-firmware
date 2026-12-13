@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x70 写入 DAT_0044d50c 的操作。
 // rea decompile_all
 // name: FUN_00401d3c
 // address: 0x401d3c

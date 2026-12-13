@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_export_keying_material。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_export_keying_material
 // address: 0x41c080

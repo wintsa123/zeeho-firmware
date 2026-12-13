@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：停止 Mirror。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::stopMirror
 // address: 0x1f5e38

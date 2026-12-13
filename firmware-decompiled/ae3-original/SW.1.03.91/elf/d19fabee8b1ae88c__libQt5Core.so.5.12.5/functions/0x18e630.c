@@ -1,3 +1,4 @@
+// 功能：析构 QNonContiguousByteDevice 对象。
 // rea decompile_all
 // name: QNonContiguousByteDevice::~QNonContiguousByteDevice
 // address: 0x18e630

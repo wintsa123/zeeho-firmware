@@ -1,3 +1,4 @@
+// 功能：构造 NotificationPowerObserver 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationPowerObserver::NotificationPowerObserver
 // address: 0x1801b0

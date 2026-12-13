@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L_deposit_h，不传入参数。
 // rea decompile_all
 // name: L_deposit_h
 // address: 0x104270

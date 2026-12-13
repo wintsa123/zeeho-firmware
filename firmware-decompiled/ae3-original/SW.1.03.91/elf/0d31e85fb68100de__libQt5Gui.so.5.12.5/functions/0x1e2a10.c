@@ -1,3 +1,4 @@
+// 功能：将调用转交给 smallCapsFontPrivate。
 // rea decompile_all
 // name: QFontPrivate::smallCapsFontPrivate
 // address: 0x1e2a10

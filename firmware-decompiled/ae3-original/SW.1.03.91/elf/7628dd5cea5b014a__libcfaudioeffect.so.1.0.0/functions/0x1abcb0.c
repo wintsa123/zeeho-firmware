@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<unsigned_int,std::move_iterator<unsigned_int*>>
 // address: 0x1abcb0

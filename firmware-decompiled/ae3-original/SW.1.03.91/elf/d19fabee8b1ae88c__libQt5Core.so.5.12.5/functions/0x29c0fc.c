@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::QAbstractItemModel 的调用。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::staticEmptyModel
 // address: 0x29c0fc

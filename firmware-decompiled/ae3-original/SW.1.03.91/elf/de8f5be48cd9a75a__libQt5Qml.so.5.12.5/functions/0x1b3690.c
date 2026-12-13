@@ -1,3 +1,4 @@
+// 功能：构造 QQmlPropertyPrivate 对象。
 // rea decompile_all
 // name: QQmlPropertyPrivate::QQmlPropertyPrivate
 // address: 0x1b3690

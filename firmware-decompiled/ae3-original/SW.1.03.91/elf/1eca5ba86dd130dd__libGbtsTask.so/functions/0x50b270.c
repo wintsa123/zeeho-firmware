@@ -1,3 +1,4 @@
+// 功能：读取 property。
 // rea decompile_all
 // name: read_property
 // address: 0x50b270

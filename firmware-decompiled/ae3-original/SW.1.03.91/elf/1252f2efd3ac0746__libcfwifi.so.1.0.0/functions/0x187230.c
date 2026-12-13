@@ -1,3 +1,4 @@
+// 功能：构造 atomic 对象。
 // rea decompile_all
 // name: std::atomic<mmi::wifi::WiFiStatus>::atomic
 // address: 0x187230

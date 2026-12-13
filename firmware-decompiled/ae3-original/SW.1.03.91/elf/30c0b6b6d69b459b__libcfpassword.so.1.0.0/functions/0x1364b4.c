@@ -1,3 +1,4 @@
+// 功能：PasswordManager：注销 Observer。
 // rea decompile_all
 // name: mmi::password::PasswordManager::unregisterObserver
 // address: 0x1364b4

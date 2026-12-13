@@ -1,3 +1,4 @@
+// 功能：QDataStream：设置 ByteOrder。
 // rea decompile_all
 // name: QDataStream::setByteOrder
 // address: 0x30dcb4

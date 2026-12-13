@@ -1,3 +1,4 @@
+// 功能：back_insert_iterator：执行赋值操作。
 // rea decompile_all
 // name: std::back_insert_iterator<std::vector<unsigned_char,std::allocator<unsigned_char>>>::operator=
 // address: 0x2cbd44

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 b2i_PVK_bio。
 // rea decompile_all
 // name: <EXTERNAL>::b2i_PVK_bio
 // address: 0x41b9c0

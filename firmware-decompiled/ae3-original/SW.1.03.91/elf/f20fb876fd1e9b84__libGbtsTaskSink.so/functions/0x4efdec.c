@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_conn_find、att_conn_add 的调用。
 // rea decompile_all
 // name: att_register_req
 // address: 0x4efdec

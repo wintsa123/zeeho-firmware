@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addIfClose 的调用。
 // rea decompile_all
 // name: QBezier::length
 // address: 0x2e5ef4

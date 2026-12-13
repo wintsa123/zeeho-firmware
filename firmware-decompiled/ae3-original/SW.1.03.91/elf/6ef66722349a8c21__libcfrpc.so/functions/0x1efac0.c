@@ -1,3 +1,4 @@
+// 功能：allocator_t：执行函数调用运算。
 // rea decompile_all
 // name: asio::execution::allocator_t<void>::operator()
 // address: 0x1efac0

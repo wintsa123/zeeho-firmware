@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerService 日志“start”。
 // rea decompile_all
 // name: FUN_0040fc1c
 // address: 0x40fc1c

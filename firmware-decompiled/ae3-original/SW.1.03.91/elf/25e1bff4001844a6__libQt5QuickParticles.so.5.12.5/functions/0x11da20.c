@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：注册 ParticleAffector。
 // rea decompile_all
 // name: QQuickParticleSystem::registerParticleAffector
 // address: 0x11da20

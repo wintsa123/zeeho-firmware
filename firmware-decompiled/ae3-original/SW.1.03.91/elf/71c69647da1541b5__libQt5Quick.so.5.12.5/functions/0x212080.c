@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::maximumWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::maximumWidth
 // address: 0x212080

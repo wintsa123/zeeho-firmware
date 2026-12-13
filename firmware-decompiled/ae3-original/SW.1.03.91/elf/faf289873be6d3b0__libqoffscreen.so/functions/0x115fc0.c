@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::isAlertState。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::isAlertState
 // address: 0x115fc0

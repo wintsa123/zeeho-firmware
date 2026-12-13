@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 implicitHeightChanged3 信号。
 // rea decompile_all
 // name: QQuickTextArea::implicitHeightChanged3
 // address: 0x1e77f4

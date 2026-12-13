@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pauseAnimationTimer。
 // rea decompile_all
 // name: QUnifiedTimer::pauseAnimationTimer
 // address: 0x18ac50

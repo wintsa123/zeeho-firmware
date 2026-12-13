@@ -1,3 +1,4 @@
+// 功能：设置 signal_hard_ignored。
 // rea decompile_all
 // name: set_signal_hard_ignored
 // address: 0x44cee8

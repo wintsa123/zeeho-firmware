@@ -1,3 +1,4 @@
+// 功能：发出 QQuickGradient 的 updated 信号。
 // rea decompile_all
 // name: QQuickGradient::updated
 // address: 0x2c1678

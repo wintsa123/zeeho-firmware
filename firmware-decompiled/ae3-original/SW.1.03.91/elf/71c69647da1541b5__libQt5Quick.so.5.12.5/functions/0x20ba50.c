@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::toUtf8_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QString::toUtf8_helper
 // address: 0x20ba50

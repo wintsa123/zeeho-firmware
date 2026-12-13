@@ -1,3 +1,4 @@
+// 功能：析构 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::ate::AteManager>::~weak_ptr
 // address: 0x15d4a0

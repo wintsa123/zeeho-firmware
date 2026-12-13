@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::HwDisplay::aut_hwd_vsync_enable。
 // rea decompile_all
 // name: <EXTERNAL>::android::HwDisplay::aut_hwd_vsync_enable
 // address: 0x11e350

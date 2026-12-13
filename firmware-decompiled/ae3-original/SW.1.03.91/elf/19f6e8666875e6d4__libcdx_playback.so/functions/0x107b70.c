@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerStreamFrameNum 并返回其结果。
 // rea decompile_all
 // name: StreamManagerStreamFrameNum
 // address: 0x107b70

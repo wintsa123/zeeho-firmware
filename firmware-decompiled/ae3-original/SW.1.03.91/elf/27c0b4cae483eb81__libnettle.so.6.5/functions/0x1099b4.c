@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_nettle_aes_decrypt 的调用。
 // rea decompile_all
 // name: nettle_aes256_decrypt
 // address: 0x1099b4

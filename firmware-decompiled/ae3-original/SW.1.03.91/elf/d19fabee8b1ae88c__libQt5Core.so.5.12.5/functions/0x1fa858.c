@@ -1,3 +1,4 @@
+// 功能：QString：判断是否为 Lower。
 // rea decompile_all
 // name: QString::isLower
 // address: 0x1fa858

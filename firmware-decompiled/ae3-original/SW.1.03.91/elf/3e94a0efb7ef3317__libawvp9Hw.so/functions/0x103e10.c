@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ExistingRefRegister。
 // rea decompile_all
 // name: ExistingRefRegister
 // address: 0x103e10

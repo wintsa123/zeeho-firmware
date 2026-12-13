@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSCursor::setCurrentCursor。
 // rea decompile_all
 // name: FUN_0012ee28
 // address: 0x12ee28

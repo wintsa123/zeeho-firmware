@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_add_value_bool 并返回其结果。
 // rea decompile_all
 // name: X509V3_add_value_bool
 // address: 0x198350

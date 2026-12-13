@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DSA_set0_key。
 // rea decompile_all
 // name: <EXTERNAL>::DSA_set0_key
 // address: 0x41b2a0

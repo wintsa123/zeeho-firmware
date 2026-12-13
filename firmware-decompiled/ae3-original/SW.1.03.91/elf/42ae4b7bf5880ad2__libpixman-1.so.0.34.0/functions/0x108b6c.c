@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_init、pixman_region32_extents 的调用。
 // rea decompile_all
 // name: pixman_image_composite32
 // address: 0x108b6c

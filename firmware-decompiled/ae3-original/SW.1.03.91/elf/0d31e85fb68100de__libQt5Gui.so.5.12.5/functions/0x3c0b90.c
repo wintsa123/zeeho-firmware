@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStandardItem::~QStandardItem。
 // rea decompile_all
 // name: FUN_003c0b90
 // address: 0x3c0b90

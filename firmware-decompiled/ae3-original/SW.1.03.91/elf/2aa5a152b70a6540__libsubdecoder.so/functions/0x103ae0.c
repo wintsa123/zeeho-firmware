@@ -1,3 +1,4 @@
+// 功能：调用 ittxt_get_disp_control_inf 并返回其结果。
 // rea decompile_all
 // name: ittxt_get_disp_control_inf
 // address: 0x103ae0

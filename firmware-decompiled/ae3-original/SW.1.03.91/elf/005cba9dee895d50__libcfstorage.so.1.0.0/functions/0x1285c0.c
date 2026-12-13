@@ -1,3 +1,4 @@
+// 功能：构造 __mutex_base 对象。
 // rea decompile_all
 // name: std::__mutex_base::__mutex_base
 // address: 0x1285c0

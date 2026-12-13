@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waddchnstr，不传入参数。
 // rea decompile_all
 // name: waddchnstr
 // address: 0x113630

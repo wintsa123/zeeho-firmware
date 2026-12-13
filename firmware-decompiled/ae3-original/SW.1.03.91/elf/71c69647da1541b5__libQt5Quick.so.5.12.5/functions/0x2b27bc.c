@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindowPrivate::grabTouchPoints 的调用。
 // rea decompile_all
 // name: QQuickItem::grabTouchPoints
 // address: 0x2b27bc

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: rtnl_meta_value_put
 // address: 0x1224a0

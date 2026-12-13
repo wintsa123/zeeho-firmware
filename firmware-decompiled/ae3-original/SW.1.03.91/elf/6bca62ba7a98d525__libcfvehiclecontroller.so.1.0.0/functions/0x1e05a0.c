@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 EmergencyBrakeFlashSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setEmergencyBrakeFlashSetting
 // address: 0x1e05a0

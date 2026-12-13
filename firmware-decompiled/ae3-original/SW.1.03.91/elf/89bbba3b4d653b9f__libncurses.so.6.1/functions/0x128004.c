@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nocbreak_sp。
 // rea decompile_all
 // name: nocbreak
 // address: 0x128004

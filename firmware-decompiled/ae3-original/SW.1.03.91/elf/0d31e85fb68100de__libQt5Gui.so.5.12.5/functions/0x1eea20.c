@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinStyle。
 // rea decompile_all
 // name: QPen::joinStyle
 // address: 0x1eea20

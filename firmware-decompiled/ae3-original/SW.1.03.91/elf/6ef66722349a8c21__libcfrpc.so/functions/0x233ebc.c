@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initiate_async_accept::initiate_async_accept 的调用。
 // rea decompile_all
 // name: FUN_00233ebc
 // address: 0x233ebc

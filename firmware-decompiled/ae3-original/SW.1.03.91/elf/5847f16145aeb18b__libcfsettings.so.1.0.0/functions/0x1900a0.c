@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::notification::NotificationInfo>::shared_ptr<std::allocator<mmi::notification::NotificationInfo>,unsigned_long&,mmi::notification::NotificationID2&,mmi::notification::NotificationType2&,bool&,bool&>
 // address: 0x1900a0

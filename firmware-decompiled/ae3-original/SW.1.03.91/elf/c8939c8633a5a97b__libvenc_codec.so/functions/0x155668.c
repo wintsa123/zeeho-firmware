@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 check_chip、check_soc_limit 的调用。
 // rea decompile_all
 // name: H265Init
 // address: 0x155668

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_reset_eq。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_reset_eq
 // address: 0x4038a0

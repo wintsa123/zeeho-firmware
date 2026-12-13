@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedRef。
 // rea decompile_all
 // name: QRegularExpressionMatch::capturedRef
 // address: 0x186df0

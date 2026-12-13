@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strikeOut。
 // rea decompile_all
 // name: QFont::strikeOut
 // address: 0x1df320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamControl 的调用。
 // rea decompile_all
 // name: Mp3GetCacheState
 // address: 0x1bc9a8

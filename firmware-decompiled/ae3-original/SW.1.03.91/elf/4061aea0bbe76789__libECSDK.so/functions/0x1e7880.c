@@ -1,3 +1,4 @@
+// 功能：wstring：构造内部数据。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_construct
 // address: 0x1e7880

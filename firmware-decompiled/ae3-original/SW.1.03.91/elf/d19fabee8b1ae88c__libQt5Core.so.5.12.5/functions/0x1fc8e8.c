@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::QString 的调用。
 // rea decompile_all
 // name: QStringMatcher::pattern
 // address: 0x1fc8e8

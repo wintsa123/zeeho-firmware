@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslConvEtherBig2Native，不传入参数。
 // rea decompile_all
 // name: CsrBtBslConvEtherBig2Native
 // address: 0x23e800

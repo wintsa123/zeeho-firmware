@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Uaarch64_init_local。
 // rea decompile_all
 // name: <EXTERNAL>::_Uaarch64_init_local
 // address: 0x1067d0

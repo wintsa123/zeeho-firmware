@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileOpen、CsrFileSeek 的调用。
 // rea decompile_all
 // name: CsrBtScDbRemove
 // address: 0x50c388

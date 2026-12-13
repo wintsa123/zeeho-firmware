@@ -1,3 +1,4 @@
+// 功能：_Rb_tree：移除指定元素。
 // rea decompile_all
 // name: std::_Rb_tree<unsigned_int,unsigned_int,std::_Identity<unsigned_int>,std::less<unsigned_int>,std::allocator<unsigned_int>>::erase
 // address: 0x9b0540

@@ -1,3 +1,4 @@
+// 功能：重置 rate_info。
 // rea decompile_all
 // name: reset_rate_info
 // address: 0x142698

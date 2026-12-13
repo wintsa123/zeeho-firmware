@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ittxt_sub_convert_control_data。
 // rea decompile_all
 // name: ittxt_sub_convert_control_data
 // address: 0x103800

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readStco、CdxStreamAttribute 的调用。
 // rea decompile_all
 // name: MovReadSample
 // address: 0x13480c

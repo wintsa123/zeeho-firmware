@@ -1,3 +1,4 @@
+// 功能：析构 queue 对象。
 // rea decompile_all
 // name: std::queue<awstreamplayer::AWStreamPlayerImpl::videoData_,std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>>::~queue
 // address: 0x10acec

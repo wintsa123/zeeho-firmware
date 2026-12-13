@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sg_next 的调用。
 // rea decompile_all
 // name: FUN_001038a0
 // address: 0x1038a0

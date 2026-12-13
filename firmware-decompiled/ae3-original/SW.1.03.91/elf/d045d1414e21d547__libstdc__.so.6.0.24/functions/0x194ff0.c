@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __strtod_l。
 // rea decompile_all
 // name: <EXTERNAL>::__strtod_l
 // address: 0x194ff0

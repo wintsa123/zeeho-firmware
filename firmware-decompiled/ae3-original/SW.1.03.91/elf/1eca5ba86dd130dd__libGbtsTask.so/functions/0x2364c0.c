@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_set_len_EA_bit，不传入参数。
 // rea decompile_all
 // name: rfc_set_len_EA_bit
 // address: 0x2364c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OCSP_onereq_get0_id
 // address: 0x23926c

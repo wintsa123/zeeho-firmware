@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_record_send 的调用。
 // rea decompile_all
 // name: SSL_write
 // address: 0x1038f0

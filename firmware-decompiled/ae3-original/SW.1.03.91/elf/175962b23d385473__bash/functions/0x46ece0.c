@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dollar_vars_changed、dispose_saved_dollar_vars 的调用。
 // rea decompile_all
 // name: FUN_0046ece0
 // address: 0x46ece0

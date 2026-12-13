@@ -1,3 +1,4 @@
+// 功能：QTimer：处理定时器事件。
 // rea decompile_all
 // name: QTimer::timerEvent
 // address: 0x2ecb88

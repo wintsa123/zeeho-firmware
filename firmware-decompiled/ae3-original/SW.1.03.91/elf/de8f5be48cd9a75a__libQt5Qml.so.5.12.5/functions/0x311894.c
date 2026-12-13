@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 newBinding、QQmlContext::engine 的调用。
 // rea decompile_all
 // name: QQmlBinding::create
 // address: 0x311894

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unmap。
 // rea decompile_all
 // name: QAbstractFileEngine::unmap
 // address: 0x18ae60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_profile_fixup、memcpy 的调用。
 // rea decompile_all
 // name: _dl_runtime_profile
 // address: 0x112fd4

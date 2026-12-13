@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 chown。
 // rea decompile_all
 // name: <EXTERNAL>::chown
 // address: 0x116100

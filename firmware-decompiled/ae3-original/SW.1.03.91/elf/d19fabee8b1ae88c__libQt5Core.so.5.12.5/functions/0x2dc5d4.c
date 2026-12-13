@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Property。
 // rea decompile_all
 // name: QMetaObjectBuilder::addProperty
 // address: 0x2dc5d4

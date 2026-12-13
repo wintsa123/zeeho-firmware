@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemGroup::QQuickItemGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemGroup::QQuickItemGroup
 // address: 0x10ffa0

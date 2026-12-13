@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、scsi_eh_prep_cmnd 的调用。
 // rea decompile_all
 // name: usb_stor_invoke_transport
 // address: 0x1023b0

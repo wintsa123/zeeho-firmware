@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setNum 的调用。
 // rea decompile_all
 // name: QByteArray::number
 // address: 0x1b147c

@@ -1,3 +1,4 @@
+// 功能：析构 QRawFont 对象。
 // rea decompile_all
 // name: QRawFont::~QRawFont
 // address: 0x2cc61c

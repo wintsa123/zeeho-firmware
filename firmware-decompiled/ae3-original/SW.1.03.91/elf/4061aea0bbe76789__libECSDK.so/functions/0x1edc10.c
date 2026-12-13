@@ -1,3 +1,4 @@
+// 功能：PXC：发送 BulkDataToPhone。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendBulkDataToPhone
 // address: 0x1edc10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interrupt。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::interrupt
 // address: 0x20907c

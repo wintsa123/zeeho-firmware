@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pair_content_sp。
 // rea decompile_all
 // name: pair_content
 // address: 0x11665c

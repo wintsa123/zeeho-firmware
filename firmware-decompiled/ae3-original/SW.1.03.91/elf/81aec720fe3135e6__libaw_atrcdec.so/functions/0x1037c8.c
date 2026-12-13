@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCatrac3_decode_close、AudioATRCAVCodecContextFree 的调用。
 // rea decompile_all
 // name: ATRACDecExit
 // address: 0x1037c8

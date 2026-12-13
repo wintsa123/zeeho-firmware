@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvrcpImagingGetImageIndSend，不传入参数。
 // rea decompile_all
 // name: AvrcpImagingGetImageIndSend
 // address: 0x23a270

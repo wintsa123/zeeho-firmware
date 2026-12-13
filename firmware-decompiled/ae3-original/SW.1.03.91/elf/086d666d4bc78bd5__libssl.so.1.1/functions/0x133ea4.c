@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_set_default_paths 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_set_default_verify_paths
 // address: 0x133ea4

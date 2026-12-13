@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenForPosition。
 // rea decompile_all
 // name: QPlatformScreen::screenForPosition
 // address: 0x1ef3b0

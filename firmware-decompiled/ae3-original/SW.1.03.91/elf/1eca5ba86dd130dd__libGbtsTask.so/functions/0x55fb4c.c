@@ -1,3 +1,4 @@
+// 功能：读取 gatt_isClient_by_connid。
 // rea decompile_all
 // name: get_gatt_isClient_by_connid
 // address: 0x55fb4c

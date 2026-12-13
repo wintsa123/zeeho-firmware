@@ -1,3 +1,4 @@
+// 功能：析构 type_info 对象。
 // rea decompile_all
 // name: std::type_info::~type_info
 // address: 0x190cf8

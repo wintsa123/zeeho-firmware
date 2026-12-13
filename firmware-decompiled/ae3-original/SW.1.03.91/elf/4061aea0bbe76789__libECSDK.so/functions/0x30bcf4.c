@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0030bcf4
 // address: 0x30bcf4

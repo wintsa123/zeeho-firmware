@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：判断是否为 Cached。
 // rea decompile_all
 // name: QQuickPixmap::isCached
 // address: 0x23e8a0

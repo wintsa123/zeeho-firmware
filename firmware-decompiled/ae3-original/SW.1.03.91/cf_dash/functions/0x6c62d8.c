@@ -1,3 +1,4 @@
+// 功能：调用 VehichleData::tempUnitChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006c62d8
 // address: 0x6c62d8

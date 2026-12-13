@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dtls1_clear_received_buffer 的调用。
 // rea decompile_all
 // name: dtls1_reset_seq_numbers
 // address: 0x21a7e0

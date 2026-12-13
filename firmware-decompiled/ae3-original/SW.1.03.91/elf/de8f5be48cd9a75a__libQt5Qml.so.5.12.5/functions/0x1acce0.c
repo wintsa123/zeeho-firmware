@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_destroy。
 // rea decompile_all
 // name: QV4::QObjectMethod::method_destroy
 // address: 0x1acce0

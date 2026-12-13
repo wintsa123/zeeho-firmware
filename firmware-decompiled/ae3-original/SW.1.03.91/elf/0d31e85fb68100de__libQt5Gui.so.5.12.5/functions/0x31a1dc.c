@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 map 的调用。
 // rea decompile_all
 // name: QMatrix::map
 // address: 0x31a1dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyReleased。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::keyReleased
 // address: 0x2b86e4

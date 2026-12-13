@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 spp_connect_by_uuid。
 // rea decompile_all
 // name: <EXTERNAL>::spp_connect_by_uuid
 // address: 0x11a4d0

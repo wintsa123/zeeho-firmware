@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonValue::QJsonValue、QJsonObject::value 的调用。
 // rea decompile_all
 // name: FUN_001047c8
 // address: 0x1047c8

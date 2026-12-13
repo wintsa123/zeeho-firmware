@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_do_safeprobe。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_do_safeprobe
 // address: 0x10ba70

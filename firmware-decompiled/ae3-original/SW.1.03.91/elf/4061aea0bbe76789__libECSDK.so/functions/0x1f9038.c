@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 AudioPlayEnd。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendAudioPlayEnd
 // address: 0x1f9038

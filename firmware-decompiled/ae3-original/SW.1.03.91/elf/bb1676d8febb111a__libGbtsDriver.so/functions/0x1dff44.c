@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_goc_dir、sprintf 的调用。
 // rea decompile_all
 // name: rechange_nvm_qcom
 // address: 0x1dff44

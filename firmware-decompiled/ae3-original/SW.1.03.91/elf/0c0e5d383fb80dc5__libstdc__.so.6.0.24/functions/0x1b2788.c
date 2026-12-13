@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::messages::do_get。
 // rea decompile_all
 // name: FUN_001b2788
 // address: 0x1b2788

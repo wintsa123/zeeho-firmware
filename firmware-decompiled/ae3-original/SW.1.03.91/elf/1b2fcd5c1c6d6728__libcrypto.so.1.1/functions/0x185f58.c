@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_zalloc 的调用。
 // rea decompile_all
 // name: BIO_new_NDEF
 // address: 0x185f58

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: slk_label_sp
 // address: 0x11f44c

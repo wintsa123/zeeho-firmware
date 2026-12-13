@@ -1,3 +1,4 @@
+// 功能：__shared_ptr_access：访问内部保存的值。
 // rea decompile_all
 // name: std::__shared_ptr_access<std::vector<unsigned_int,std::allocator<unsigned_int>>,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get
 // address: 0x1fe954

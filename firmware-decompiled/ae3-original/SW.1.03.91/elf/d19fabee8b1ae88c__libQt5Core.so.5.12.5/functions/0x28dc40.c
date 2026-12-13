@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSettings::endArray。
 // rea decompile_all
 // name: FUN_0028dc40
 // address: 0x28dc40

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppExtendedActivateReq 消息。
 // rea decompile_all
 // name: CsrBtSppExtendedActivateReqSer
 // address: 0x4b5ce4

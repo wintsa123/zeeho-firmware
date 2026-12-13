@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Highlight。
 // rea decompile_all
 // name: QQuickPalette::setHighlight
 // address: 0x1882a0

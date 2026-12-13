@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_get、OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: FUN_0018c368
 // address: 0x18c368

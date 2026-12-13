@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_optstr_prepend_option 的调用。
 // rea decompile_all
 // name: mnt_fs_prepend_attributes
 // address: 0x10f3b4

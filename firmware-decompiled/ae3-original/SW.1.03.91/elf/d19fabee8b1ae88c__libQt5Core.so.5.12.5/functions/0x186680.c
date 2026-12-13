@@ -1,3 +1,4 @@
+// 功能：构造 QDate 对象。
 // rea decompile_all
 // name: QDate::QDate
 // address: 0x186680

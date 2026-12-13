@@ -1,3 +1,4 @@
+// 功能：QImageIOHandler：设置 格式。
 // rea decompile_all
 // name: QImageIOHandler::setFormat
 // address: 0x24506c

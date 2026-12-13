@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_CONF_load_certs。
 // rea decompile_all
 // name: <EXTERNAL>::TS_CONF_load_certs
 // address: 0x41d290

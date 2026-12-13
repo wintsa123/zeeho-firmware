@@ -1,3 +1,4 @@
+// 功能：调用 asn1_ex_i2c 并返回其结果。
 // rea decompile_all
 // name: asn1_ex_i2c
 // address: 0x1905b0

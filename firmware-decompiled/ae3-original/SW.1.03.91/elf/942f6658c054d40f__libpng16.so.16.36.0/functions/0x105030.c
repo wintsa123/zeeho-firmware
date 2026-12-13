@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_write_info，不传入参数。
 // rea decompile_all
 // name: png_write_info
 // address: 0x105030

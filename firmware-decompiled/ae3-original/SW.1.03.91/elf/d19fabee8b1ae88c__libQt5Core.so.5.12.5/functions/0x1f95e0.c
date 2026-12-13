@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x3400。
 // rea decompile_all
 // name: QChar::decompositionTag
 // address: 0x1f95e0

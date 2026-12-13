@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doImageIO。
 // rea decompile_all
 // name: QImageData::doImageIO
 // address: 0x1e2260

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicMutex::lockInternal、QBasicMutex::unlockInternal 的调用。
 // rea decompile_all
 // name: QSGDefaultRenderContext::renderNextFrame
 // address: 0x289794

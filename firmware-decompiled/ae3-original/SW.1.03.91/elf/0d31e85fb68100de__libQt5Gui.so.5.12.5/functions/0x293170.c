@@ -1,3 +1,4 @@
+// 功能：读取 QTextLine 的位置。
 // rea decompile_all
 // name: QTextLine::position
 // address: 0x293170

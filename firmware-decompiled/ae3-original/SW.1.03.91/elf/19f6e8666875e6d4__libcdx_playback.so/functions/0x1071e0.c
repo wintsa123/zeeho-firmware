@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderGet3DMode 并返回其结果。
 // rea decompile_all
 // name: VideoRenderGet3DMode
 // address: 0x1071e0

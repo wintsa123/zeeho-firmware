@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>>::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>,true>>
 // address: 0x1f6178

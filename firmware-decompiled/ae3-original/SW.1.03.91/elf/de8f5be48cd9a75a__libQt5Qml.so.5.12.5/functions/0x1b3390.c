@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getForMethod。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getForMethod
 // address: 0x1b3390

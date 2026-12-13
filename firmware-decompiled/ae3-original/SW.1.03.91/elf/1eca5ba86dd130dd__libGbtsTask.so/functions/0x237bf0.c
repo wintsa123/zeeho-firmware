@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrCreateAndInsertAttribute，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrCreateAndInsertAttribute
 // address: 0x237bf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RefreshPlaylistWaitTime、clock_gettime 的调用。
 // rea decompile_all
 // name: PeriodicTaskThread
 // address: 0x172b0c

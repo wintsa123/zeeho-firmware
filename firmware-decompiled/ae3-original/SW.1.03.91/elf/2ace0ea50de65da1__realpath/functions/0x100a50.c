@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sh_realpath。
 // rea decompile_all
 // name: <EXTERNAL>::sh_realpath
 // address: 0x100a50

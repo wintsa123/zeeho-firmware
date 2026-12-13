@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9BufferQueueAddRef。
 // rea decompile_all
 // name: Vp9BufferQueueAddRef
 // address: 0x1045d0

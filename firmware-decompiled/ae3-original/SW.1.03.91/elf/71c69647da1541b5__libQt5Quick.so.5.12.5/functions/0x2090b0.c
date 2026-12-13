@@ -1,3 +1,4 @@
+// 功能：将调用转交给 criteriaChanged。
 // rea decompile_all
 // name: QQuickViewSection::criteriaChanged
 // address: 0x2090b0

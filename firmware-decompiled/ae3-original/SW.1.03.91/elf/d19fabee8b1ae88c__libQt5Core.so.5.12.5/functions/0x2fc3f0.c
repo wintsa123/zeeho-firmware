@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTimerInfoList::timerRemainingTime。
 // rea decompile_all
 // name: QEventDispatcherUNIX::remainingTime
 // address: 0x2fc3f0

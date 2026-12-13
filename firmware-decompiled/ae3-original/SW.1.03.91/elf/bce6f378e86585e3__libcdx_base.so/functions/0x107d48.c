@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usleep、CdxListDel 的调用。
 // rea decompile_all
 // name: DeliverTimerProcess
 // address: 0x107d48

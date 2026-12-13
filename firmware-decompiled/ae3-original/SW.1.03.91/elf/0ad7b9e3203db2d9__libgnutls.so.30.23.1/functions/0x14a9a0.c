@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: gnutls_db_check_entry
 // address: 0x14a9a0

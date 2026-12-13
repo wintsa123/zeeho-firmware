@@ -1,3 +1,4 @@
+// 功能：析构 QQuickRangeSliderNode 对象。
 // rea decompile_all
 // name: QQuickRangeSliderNode::~QQuickRangeSliderNode
 // address: 0x1bdd04

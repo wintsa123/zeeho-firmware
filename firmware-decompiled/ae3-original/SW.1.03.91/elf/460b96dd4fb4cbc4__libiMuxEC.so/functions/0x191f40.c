@@ -1,3 +1,4 @@
+// 功能：调用 X509_get0_pubkey_bitstr 并返回其结果。
 // rea decompile_all
 // name: X509_get0_pubkey_bitstr
 // address: 0x191f40

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlTypeLoader 对象。
 // rea decompile_all
 // name: QQmlTypeLoader::~QQmlTypeLoader
 // address: 0x2e9158

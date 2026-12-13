@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgSetTAG，不传入参数。
 // rea decompile_all
 // name: MsgSetTAG
 // address: 0x115120

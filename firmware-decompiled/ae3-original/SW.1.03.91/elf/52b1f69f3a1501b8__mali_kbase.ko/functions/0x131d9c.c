@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_disjoint_state_up 的调用。
 // rea decompile_all
 // name: FUN_00131d9c
 // address: 0x131d9c

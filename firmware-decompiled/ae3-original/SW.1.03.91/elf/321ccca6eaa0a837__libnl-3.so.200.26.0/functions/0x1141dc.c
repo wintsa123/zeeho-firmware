@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、__errno_location 的调用。
 // rea decompile_all
 // name: __nl_read_num_str_file
 // address: 0x1141dc

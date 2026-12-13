@@ -1,3 +1,4 @@
+// 功能：检查 param。
 // rea decompile_all
 // name: check_param
 // address: 0x40170c

@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 MetaObject。
 // rea decompile_all
 // name: QMetaObjectBuilder::addMetaObject
 // address: 0x18a010

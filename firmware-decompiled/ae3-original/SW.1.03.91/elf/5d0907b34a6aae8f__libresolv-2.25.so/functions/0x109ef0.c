@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、__ctype_tolower_loc 的调用。
 // rea decompile_all
 // name: ns_name_ntol
 // address: 0x109ef0

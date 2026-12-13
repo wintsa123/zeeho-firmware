@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：处理 BasicSimDateFuture。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::handleBasicSimDateFuture
 // address: 0x191690

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decStrong。
 // rea decompile_all
 // name: android::RefBase::decStrong
 // address: 0x109de0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pkcs12_init、gnutls_pkcs12_import 的调用。
 // rea decompile_all
 // name: gnutls_certificate_set_x509_simple_pkcs12_mem
 // address: 0x162004

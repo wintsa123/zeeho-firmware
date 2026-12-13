@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：判断是否为 ProgressUpdateNeeded。
 // rea decompile_all
 // name: QFutureInterfaceBase::isProgressUpdateNeeded
 // address: 0x1aaa60

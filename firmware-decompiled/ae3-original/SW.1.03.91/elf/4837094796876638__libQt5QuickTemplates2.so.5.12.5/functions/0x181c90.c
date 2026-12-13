@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dismiss。
 // rea decompile_all
 // name: QQuickMenu::dismiss
 // address: 0x181c90

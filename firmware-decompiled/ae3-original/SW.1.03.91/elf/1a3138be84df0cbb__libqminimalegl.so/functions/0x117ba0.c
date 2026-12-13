@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::isNull
 // address: 0x117ba0

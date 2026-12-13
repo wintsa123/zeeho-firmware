@@ -1,3 +1,4 @@
+// 功能：构造 NetRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::net::NetRpcClientListener::NetRpcClientListener
 // address: 0x175170

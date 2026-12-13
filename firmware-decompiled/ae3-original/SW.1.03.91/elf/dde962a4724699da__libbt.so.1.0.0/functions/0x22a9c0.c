@@ -1,3 +1,4 @@
+// 功能：构造 ClassicBtManagerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerRpcClientListener::ClassicBtManagerRpcClientListener
 // address: 0x22a9c0

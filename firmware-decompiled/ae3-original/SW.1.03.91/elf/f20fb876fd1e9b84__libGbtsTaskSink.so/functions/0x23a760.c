@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rdpdu_struct，不传入参数。
 // rea decompile_all
 // name: rdpdu_struct
 // address: 0x23a760

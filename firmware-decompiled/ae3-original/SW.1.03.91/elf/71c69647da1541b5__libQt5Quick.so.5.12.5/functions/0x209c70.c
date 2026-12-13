@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlVMEMetaObject::QQmlVMEMetaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlVMEMetaObject::QQmlVMEMetaObject
 // address: 0x209c70

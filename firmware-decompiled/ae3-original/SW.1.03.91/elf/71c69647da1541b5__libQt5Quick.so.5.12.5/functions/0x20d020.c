@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureMirroring。
 // rea decompile_all
 // name: QQuickShaderEffectSource::textureMirroring
 // address: 0x20d020

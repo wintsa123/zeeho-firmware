@@ -1,3 +1,4 @@
+// 功能：调用 subDivxConvertIndexToBmp 并返回其结果。
 // rea decompile_all
 // name: subDivxConvertIndexToBmp
 // address: 0x103570

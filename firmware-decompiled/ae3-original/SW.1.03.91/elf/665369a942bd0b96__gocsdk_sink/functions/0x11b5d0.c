@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 av_has_other_connection。
 // rea decompile_all
 // name: <EXTERNAL>::av_has_other_connection
 // address: 0x11b5d0

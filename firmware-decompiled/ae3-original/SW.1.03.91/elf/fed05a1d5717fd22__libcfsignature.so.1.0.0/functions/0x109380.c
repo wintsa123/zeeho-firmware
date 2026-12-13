@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copy。
 // rea decompile_all
 // name: std::char_traits<char>::copy
 // address: 0x109380

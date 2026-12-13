@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _currentStringChunkSize。
 // rea decompile_all
 // name: QCborStreamReader::_currentStringChunkSize
 // address: 0x18a550

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::clear
 // address: 0x104f10

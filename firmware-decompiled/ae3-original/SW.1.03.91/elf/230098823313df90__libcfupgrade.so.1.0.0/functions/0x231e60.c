@@ -1,3 +1,4 @@
+// 功能：构造 function 对象。
 // rea decompile_all
 // name: std::function<void(unsigned_long,unsigned_long)>::function
 // address: 0x231e60

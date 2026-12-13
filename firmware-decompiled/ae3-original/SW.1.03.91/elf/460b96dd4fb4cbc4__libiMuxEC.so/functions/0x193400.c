@@ -1,3 +1,4 @@
+// 功能：调用 BN_mod_lshift1_quick 并返回其结果。
 // rea decompile_all
 // name: BN_mod_lshift1_quick
 // address: 0x193400

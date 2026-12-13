@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_EncryptFinal_ex、EVP_EncryptInit_ex 的调用。
 // rea decompile_all
 // name: EVP_SealFinal
 // address: 0x2259dc

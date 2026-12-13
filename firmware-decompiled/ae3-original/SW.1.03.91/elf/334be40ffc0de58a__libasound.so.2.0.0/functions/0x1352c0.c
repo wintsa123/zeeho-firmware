@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_subscribe_port，不传入参数。
 // rea decompile_all
 // name: snd_seq_subscribe_port
 // address: 0x1352c0

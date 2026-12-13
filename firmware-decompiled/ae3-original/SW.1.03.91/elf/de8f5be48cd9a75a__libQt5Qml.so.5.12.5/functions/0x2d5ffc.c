@@ -1,3 +1,4 @@
+// 功能：构造 QQmlBoundSignal 对象。
 // rea decompile_all
 // name: QQmlBoundSignal::QQmlBoundSignal
 // address: 0x2d5ffc

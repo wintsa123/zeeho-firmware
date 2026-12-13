@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applyGroupState。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::applyGroupState
 // address: 0x1ae3a0

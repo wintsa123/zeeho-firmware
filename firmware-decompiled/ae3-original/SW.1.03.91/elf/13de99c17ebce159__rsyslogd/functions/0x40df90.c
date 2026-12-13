@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_tokener_error_desc。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_tokener_error_desc
 // address: 0x40df90

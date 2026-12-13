@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupTextLayout。
 // rea decompile_all
 // name: QQuickTextPrivate::setupTextLayout
 // address: 0x20ab80

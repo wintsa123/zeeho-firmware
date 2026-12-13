@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: nettle_sha3_512_init
 // address: 0x11d10c

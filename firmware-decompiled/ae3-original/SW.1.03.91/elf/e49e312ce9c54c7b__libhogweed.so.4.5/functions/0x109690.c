@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_grow、nettle_sexp_vformat 的调用。
 // rea decompile_all
 // name: nettle_sexp_transport_vformat
 // address: 0x109690

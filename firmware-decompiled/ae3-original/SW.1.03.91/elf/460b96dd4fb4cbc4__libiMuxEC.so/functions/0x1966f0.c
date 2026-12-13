@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pqueue_free。
 // rea decompile_all
 // name: pqueue_free
 // address: 0x1966f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、fseek 的调用。
 // rea decompile_all
 // name: FUN_00101b98
 // address: 0x101b98

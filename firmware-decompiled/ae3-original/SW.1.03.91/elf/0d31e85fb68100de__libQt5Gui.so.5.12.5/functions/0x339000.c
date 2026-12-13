@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QPixmap::detach 的调用。
 // rea decompile_all
 // name: QPainter::begin
 // address: 0x339000

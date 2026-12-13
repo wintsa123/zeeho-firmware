@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGetVertexAttribiv。
 // rea decompile_all
 // name: QOpenGLFunctions::glGetVertexAttribiv
 // address: 0x1268e0

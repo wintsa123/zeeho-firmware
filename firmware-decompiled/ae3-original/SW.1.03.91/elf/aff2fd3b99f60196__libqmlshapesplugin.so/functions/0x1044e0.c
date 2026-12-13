@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShapePath::QQuickShapePath。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShapePath::QQuickShapePath
 // address: 0x1044e0

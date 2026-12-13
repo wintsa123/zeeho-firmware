@@ -1,3 +1,4 @@
+// 功能：调用 DSO_ctrl 并返回其结果。
 // rea decompile_all
 // name: DSO_ctrl
 // address: 0x196bd0

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 DM_HCI_INQUIRY_CANCEL_CFM_T 消息。
 // rea decompile_all
 // name: DM_HCI_INQUIRY_CANCEL_CFM_TDes
 // address: 0x45df78

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSpeakerGainStatusCfm 消息。
 // rea decompile_all
 // name: CsrBtHfSpeakerGainStatusCfmSer
 // address: 0x47d2b4

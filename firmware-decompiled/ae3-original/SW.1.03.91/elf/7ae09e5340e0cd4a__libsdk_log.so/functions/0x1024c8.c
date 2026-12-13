@@ -1,3 +1,4 @@
+// 功能：解析 MapLines。
 // rea decompile_all
 // name: parseMapLines
 // address: 0x1024c8

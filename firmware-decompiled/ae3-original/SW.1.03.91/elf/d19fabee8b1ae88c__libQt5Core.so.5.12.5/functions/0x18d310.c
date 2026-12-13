@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seek。
 // rea decompile_all
 // name: QTextStream::seek
 // address: 0x18d310

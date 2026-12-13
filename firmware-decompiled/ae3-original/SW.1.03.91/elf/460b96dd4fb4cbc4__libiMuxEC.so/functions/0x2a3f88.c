@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_type、ECDSA_verify 的调用。
 // rea decompile_all
 // name: FUN_002a3f88
 // address: 0x2a3f88

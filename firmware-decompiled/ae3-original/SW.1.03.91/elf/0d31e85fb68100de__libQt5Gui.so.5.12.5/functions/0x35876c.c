@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPdfEngine::pageLayout 的调用。
 // rea decompile_all
 // name: FUN_0035876c
 // address: 0x35876c

@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 speedCruiseChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::speedCruiseChanged
 // address: 0x6c7200

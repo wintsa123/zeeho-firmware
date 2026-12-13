@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509、X509_free 的调用。
 // rea decompile_all
 // name: FUN_001bec58
 // address: 0x1bec58

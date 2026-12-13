@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_DM_Inquiry_Result，不传入参数。
 // rea decompile_all
 // name: Send_DM_Inquiry_Result
 // address: 0x243360

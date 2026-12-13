@@ -1,3 +1,4 @@
+// 功能：NotificationManagerRpcClientListener2：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerRpcClientListener2::onNotify
 // address: 0x19b828

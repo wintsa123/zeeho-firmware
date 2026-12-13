@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*param_1 + 0x10) 的值。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_get_sample_rate
 // address: 0x106208

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 leaveOpacityNode。
 // rea decompile_all
 // name: QSGNodeUpdater::leaveOpacityNode
 // address: 0x20f560

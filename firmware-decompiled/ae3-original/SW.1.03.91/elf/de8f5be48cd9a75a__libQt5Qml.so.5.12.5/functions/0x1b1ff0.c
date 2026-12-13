@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newRangeErrorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newRangeErrorObject
 // address: 0x1b1ff0

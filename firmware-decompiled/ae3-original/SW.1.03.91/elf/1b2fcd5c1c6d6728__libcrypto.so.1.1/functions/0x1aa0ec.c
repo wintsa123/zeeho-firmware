@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、BN_is_zero 的调用。
 // rea decompile_all
 // name: BN_print
 // address: 0x1aa0ec

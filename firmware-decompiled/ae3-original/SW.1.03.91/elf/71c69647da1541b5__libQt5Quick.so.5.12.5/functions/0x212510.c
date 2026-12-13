@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirror。
 // rea decompile_all
 // name: QQuickImageBase::mirror
 // address: 0x212510

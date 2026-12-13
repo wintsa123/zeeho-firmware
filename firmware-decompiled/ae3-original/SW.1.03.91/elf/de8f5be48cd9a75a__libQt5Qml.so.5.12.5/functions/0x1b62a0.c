@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::insert。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::insert
 // address: 0x1b62a0

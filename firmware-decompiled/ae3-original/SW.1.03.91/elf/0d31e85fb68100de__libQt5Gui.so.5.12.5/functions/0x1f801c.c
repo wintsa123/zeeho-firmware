@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ThemeChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleThemeChange
 // address: 0x1f801c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canonicalPath，不传入参数。
 // rea decompile_all
 // name: QDir::canonicalPath
 // address: 0x188080

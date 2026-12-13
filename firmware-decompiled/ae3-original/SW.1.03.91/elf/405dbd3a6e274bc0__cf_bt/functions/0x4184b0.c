@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_HFP_Reject。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_HFP_Reject
 // address: 0x4184b0

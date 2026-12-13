@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zero，不传入参数。
 // rea decompile_all
 // name: std::chrono::duration_values<long>::zero
 // address: 0x165990

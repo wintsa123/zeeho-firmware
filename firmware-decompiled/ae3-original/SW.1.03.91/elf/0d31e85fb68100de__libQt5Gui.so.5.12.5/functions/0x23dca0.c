@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::QTransform、transformed 的调用。
 // rea decompile_all
 // name: QImage::transformed
 // address: 0x23dca0

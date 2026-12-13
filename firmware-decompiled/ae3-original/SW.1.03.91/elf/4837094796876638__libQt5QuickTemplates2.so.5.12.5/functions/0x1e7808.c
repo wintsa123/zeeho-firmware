@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 backgroundChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::backgroundChanged
 // address: 0x1e7808

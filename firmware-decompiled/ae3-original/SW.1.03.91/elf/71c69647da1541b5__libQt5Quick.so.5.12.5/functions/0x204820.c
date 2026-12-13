@@ -1,3 +1,4 @@
+// 功能：将调用转交给 internalSetText。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalSetText
 // address: 0x204820

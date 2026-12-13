@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>>::destroy<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>
 // address: 0x1a7a74

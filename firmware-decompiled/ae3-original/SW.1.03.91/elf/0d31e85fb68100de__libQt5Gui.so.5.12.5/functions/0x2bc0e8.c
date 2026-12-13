@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocumentLayout::tableBoundingRect。
 // rea decompile_all
 // name: FUN_002bc0e8
 // address: 0x2bc0e8

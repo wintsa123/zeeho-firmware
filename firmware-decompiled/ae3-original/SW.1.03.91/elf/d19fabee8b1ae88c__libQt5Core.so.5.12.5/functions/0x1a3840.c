@@ -1,3 +1,4 @@
+// 功能：QThread：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QThread::metaObject
 // address: 0x1a3840

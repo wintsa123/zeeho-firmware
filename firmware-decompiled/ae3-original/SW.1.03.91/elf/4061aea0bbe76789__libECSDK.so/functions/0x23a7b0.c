@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneConnected。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneConnected
 // address: 0x23a7b0

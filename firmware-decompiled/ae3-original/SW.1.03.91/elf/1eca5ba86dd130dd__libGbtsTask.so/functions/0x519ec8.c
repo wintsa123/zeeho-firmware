@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrDspmStreamCpOpenCfm 消息。
 // rea decompile_all
 // name: CsrDspmStreamCpOpenCfmDes
 // address: 0x519ec8

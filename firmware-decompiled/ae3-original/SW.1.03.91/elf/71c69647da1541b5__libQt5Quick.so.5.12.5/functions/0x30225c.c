@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextInputPrivate::updateLayout。
 // rea decompile_all
 // name: FUN_0030225c
 // address: 0x30225c

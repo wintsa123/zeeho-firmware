@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exit 的调用。
 // rea decompile_all
 // name: FUN_00425a84
 // address: 0x425a84

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStackView 对象。
 // rea decompile_all
 // name: QQuickStackView::QQuickStackView
 // address: 0x1c8ba4

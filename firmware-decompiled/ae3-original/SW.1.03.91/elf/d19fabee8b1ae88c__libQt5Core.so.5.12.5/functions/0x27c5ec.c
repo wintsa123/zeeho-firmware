@@ -1,3 +1,4 @@
+// 功能：QFileSystemWatcher：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QFileSystemWatcher::metaObject
 // address: 0x27c5ec

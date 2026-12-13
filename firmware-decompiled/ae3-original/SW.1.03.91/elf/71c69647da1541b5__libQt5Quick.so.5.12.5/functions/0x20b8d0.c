@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceRectChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceRectChanged
 // address: 0x20b8d0

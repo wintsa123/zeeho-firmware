@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_bitmath_silog2_wide 的调用。
 // rea decompile_all
 // name: AudioFLAC_lpc_restore_signal_wide
 // address: 0x1099c8

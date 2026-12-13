@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrHciFreeUpstreamMessageContents 的调用。
 // rea decompile_all
 // name: CsrBtHcishimDeinit
 // address: 0x4b420c

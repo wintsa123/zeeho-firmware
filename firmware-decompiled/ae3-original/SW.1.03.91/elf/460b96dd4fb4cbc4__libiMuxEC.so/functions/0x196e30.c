@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS12_BAGS_free。
 // rea decompile_all
 // name: PKCS12_BAGS_free
 // address: 0x196e30

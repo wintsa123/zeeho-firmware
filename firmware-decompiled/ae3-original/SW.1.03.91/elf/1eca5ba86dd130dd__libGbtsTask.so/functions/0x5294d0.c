@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmPingIntervalSetReq 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmPingIntervalSetReqSer
 // address: 0x5294d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、DeviceManager::getAndroidVersion 的调用。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::initialize
 // address: 0x206728

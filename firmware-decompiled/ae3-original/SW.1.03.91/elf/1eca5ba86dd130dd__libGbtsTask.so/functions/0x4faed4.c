@@ -1,3 +1,4 @@
+// 功能：构造 write_class_of_device 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_write_class_of_device
 // address: 0x4faed4

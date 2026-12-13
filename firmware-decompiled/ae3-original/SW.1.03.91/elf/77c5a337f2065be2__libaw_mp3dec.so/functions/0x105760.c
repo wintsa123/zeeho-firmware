@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExtractI4、ExtractIn 的调用。
 // rea decompile_all
 // name: GETTAG_VBRI
 // address: 0x105760

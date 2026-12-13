@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存；调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: AudioAACDecExit
 // address: 0x1033a0

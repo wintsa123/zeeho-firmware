@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_gzvprintf，不传入参数。
 // rea decompile_all
 // name: z_gzvprintf
 // address: 0x18c560

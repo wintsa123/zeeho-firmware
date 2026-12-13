@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar3 + 0x18 处的函数指针间接调用。
 // rea decompile_all
 // name: mmi::utils::BaseService::inEmergencyMode
 // address: 0x13c6e0

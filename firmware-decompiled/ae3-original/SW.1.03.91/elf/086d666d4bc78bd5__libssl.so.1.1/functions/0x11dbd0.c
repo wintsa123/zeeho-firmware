@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_atexit。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_atexit
 // address: 0x11dbd0

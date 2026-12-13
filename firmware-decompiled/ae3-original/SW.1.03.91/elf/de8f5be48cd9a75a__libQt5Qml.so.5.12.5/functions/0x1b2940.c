@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultProperty。
 // rea decompile_all
 // name: QQmlMetaType::defaultProperty
 // address: 0x1b2940

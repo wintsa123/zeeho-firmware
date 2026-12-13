@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_GROUP_get0_generator。
 // rea decompile_all
 // name: <EXTERNAL>::EC_GROUP_get0_generator
 // address: 0x41b770

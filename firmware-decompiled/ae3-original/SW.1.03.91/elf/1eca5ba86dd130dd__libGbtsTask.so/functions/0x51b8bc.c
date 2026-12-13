@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrCleanupInd 消息。
 // rea decompile_all
 // name: CsrCleanupIndSer
 // address: 0x51b8bc

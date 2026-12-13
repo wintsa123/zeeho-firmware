@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ad_iterator_has_more，不传入参数。
 // rea decompile_all
 // name: ad_iterator_has_more
 // address: 0x23b5d0

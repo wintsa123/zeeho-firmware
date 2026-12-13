@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ratelimitSetSeverity。
 // rea decompile_all
 // name: <EXTERNAL>::ratelimitSetSeverity
 // address: 0x101ff0

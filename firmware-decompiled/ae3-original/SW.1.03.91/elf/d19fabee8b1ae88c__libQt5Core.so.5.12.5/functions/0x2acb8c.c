@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::invalidatePersistentIndexes、QAbstractItemModelPrivate::staticEmptyModel 的调用。
 // rea decompile_all
 // name: QAbstractProxyModelPrivate::_q_sourceModelDestroyed
 // address: 0x2acb8c

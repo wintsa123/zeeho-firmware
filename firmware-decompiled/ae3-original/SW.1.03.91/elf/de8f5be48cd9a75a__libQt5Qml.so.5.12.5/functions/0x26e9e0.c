@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::toString、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_0026e9e0
 // address: 0x26e9e0

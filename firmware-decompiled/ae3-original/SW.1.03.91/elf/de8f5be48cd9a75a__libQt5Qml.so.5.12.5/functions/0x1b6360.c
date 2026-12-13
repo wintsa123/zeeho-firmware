@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printBindingLoopError。
 // rea decompile_all
 // name: QQmlAbstractBinding::printBindingLoopError
 // address: 0x1b6360

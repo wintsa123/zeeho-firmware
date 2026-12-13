@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: XmlGetUtf16InternalEncodingNS
 // address: 0x1160d8

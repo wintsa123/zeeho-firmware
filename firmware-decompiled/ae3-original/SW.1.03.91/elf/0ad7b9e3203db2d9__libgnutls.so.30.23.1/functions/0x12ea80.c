@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_x509_name_constraints_merge，不传入参数。
 // rea decompile_all
 // name: _gnutls_x509_name_constraints_merge
 // address: 0x12ea80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 errors，不传入参数。
 // rea decompile_all
 // name: QQmlDataBlob::errors
 // address: 0x1b6e50

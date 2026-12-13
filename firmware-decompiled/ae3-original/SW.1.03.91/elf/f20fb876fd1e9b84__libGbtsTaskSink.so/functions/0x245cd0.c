@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciInquiryResultHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciInquiryResultHandler
 // address: 0x245cd0

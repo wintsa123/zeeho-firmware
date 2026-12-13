@@ -1,3 +1,4 @@
+// 功能：QSGAbstractSoftwareRenderer：添加 NodeMapping。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::addNodeMapping
 // address: 0x29654c

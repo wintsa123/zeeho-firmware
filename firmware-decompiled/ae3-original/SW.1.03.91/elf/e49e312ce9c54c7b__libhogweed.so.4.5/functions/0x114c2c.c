@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_ecc_hash、_nettle_ecc_mod_mul 的调用。
 // rea decompile_all
 // name: nettle_ecc_ecdsa_verify
 // address: 0x114c2c

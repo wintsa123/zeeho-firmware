@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CdcMemFlushCache 的调用。
 // rea decompile_all
 // name: RotateMjpegBySoftPlus
 // address: 0x105c7c

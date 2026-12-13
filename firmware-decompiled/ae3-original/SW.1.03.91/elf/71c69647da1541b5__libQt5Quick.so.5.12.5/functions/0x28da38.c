@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 MirrorHorizontal。
 // rea decompile_all
 // name: QSGDefaultLayer::setMirrorHorizontal
 // address: 0x28da38

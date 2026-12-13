@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：解析 Log。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::parseLog
 // address: 0x3812e8

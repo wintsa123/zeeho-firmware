@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00114c54。
 // rea decompile_all
 // name: _nc_render
 // address: 0x114fa4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gles_vertexp_bb_neon_transform_and_produce_clip_bits 的调用。
 // rea decompile_all
 // name: FUN_002dcdc0
 // address: 0x2dcdc0

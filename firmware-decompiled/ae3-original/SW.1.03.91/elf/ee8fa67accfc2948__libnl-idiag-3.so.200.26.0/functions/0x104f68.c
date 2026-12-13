@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idiagnl_msg_alloc、nlmsg_parse 的调用。
 // rea decompile_all
 // name: idiagnl_msg_parse
 // address: 0x104f68

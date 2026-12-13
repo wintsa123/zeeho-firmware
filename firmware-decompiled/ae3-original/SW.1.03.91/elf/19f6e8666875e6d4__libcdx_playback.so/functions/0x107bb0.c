@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EmptyPictureBufferNum。
 // rea decompile_all
 // name: <EXTERNAL>::EmptyPictureBufferNum
 // address: 0x107bb0

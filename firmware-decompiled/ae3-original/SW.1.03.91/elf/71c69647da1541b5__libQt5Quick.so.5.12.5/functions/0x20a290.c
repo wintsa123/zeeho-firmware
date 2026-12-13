@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlListReference::canAppend。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlListReference::canAppend
 // address: 0x20a290

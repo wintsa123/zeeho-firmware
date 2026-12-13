@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：设置 Layers。
 // rea decompile_all
 // name: QVulkanInstance::setLayers
 // address: 0x3ca3e4

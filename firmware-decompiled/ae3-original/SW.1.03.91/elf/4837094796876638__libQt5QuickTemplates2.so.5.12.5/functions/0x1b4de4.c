@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPageIndicator 的当前索引。
 // rea decompile_all
 // name: QQuickPageIndicator::currentIndex
 // address: 0x1b4de4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_aes_set_key。
 // rea decompile_all
 // name: nettle_aes192_set_encrypt_key
 // address: 0x10a1b8

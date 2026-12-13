@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_audio_video_support 的调用。
 // rea decompile_all
 // name: filtersSetup
 // address: 0x2e12c0

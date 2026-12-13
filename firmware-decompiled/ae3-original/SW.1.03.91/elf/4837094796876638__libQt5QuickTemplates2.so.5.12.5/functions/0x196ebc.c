@@ -1,3 +1,4 @@
+// 功能：QQuickCheckDelegate：设置 Tristate。
 // rea decompile_all
 // name: QQuickCheckDelegate::setTristate
 // address: 0x196ebc

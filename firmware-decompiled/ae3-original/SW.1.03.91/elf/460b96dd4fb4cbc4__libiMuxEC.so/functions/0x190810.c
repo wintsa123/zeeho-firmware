@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dtls1_clear_sent_buffer，不传入参数。
 // rea decompile_all
 // name: dtls1_clear_sent_buffer
 // address: 0x190810

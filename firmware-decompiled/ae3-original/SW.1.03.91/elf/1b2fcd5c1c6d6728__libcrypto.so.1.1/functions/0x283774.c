@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00282604、FUN_002829c0。
 // rea decompile_all
 // name: X509v3_addr_get_range
 // address: 0x283774

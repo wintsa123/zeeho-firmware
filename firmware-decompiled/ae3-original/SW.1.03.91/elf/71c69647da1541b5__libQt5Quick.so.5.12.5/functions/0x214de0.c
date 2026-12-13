@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 启用状态。
 // rea decompile_all
 // name: QQuickItem::setEnabled
 // address: 0x214de0

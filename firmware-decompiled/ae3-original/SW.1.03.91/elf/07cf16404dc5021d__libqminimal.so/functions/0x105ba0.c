@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::drag。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::drag
 // address: 0x105ba0

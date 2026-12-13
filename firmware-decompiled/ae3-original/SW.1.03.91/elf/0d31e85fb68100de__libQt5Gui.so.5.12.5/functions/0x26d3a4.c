@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFont::QFont、QFont::pointSizeF 的调用。
 // rea decompile_all
 // name: QFontPrivate::smallCapsFontPrivate
 // address: 0x26d3a4

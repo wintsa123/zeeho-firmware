@@ -1,3 +1,4 @@
+// 功能：构造 ScriptDirectivesCollector 对象。
 // rea decompile_all
 // name: QmlIR::ScriptDirectivesCollector::ScriptDirectivesCollector
 // address: 0x1f0108

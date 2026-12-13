@@ -1,3 +1,4 @@
+// 功能：android：读取 ThreadId。
 // rea decompile_all
 // name: android::getThreadId
 // address: 0x11285c

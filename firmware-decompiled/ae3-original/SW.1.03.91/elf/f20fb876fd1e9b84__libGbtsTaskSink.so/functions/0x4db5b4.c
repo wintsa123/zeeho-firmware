@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、sm_lock_acl 的调用。
 // rea decompile_all
 // name: sm_handle_security_req
 // address: 0x4db5b4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001f8ffc。
 // rea decompile_all
 // name: QString::toLocal8Bit_helper
 // address: 0x1fa8f4

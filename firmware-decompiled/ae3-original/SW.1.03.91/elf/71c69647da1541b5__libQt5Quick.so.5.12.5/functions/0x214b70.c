@@ -1,3 +1,4 @@
+// 功能：构造 QQuickImageBase 对象。
 // rea decompile_all
 // name: QQuickImageBase::QQuickImageBase
 // address: 0x214b70

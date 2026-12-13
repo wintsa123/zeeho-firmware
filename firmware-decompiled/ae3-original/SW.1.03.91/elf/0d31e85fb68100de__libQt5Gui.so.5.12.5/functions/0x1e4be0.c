@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateRenderPass。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCreateRenderPass
 // address: 0x1e4be0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: std::type_info::__do_upcast
 // address: 0x10310cc

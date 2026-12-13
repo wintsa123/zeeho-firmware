@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PEM_dek_info。
 // rea decompile_all
 // name: PEM_dek_info
 // address: 0x196d30

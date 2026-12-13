@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::weak_ptr<mmi::power::IPowerObserver>>
 // address: 0x14fa50

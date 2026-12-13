@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_free_backup_area、_IO_free_wbackup_area 的调用。
 // rea decompile_all
 // name: __fpurge
 // address: 0x1696f0

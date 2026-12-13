@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindowAttached 的 headerChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::headerChanged
 // address: 0x190f3c

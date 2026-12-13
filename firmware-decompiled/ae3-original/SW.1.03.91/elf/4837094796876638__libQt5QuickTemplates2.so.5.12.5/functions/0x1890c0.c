@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHoverEnabled。
 // rea decompile_all
 // name: QQuickTextArea::isHoverEnabled
 // address: 0x1890c0

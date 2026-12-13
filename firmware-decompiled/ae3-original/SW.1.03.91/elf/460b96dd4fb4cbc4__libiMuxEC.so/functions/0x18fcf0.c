@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_set_locking_callback。
 // rea decompile_all
 // name: CRYPTO_set_locking_callback
 // address: 0x18fcf0

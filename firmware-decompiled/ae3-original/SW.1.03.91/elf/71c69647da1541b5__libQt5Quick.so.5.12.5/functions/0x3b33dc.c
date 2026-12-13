@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickRectangle::border 的调用。
 // rea decompile_all
 // name: QQuickDesignerSupport::borderWidth
 // address: 0x3b33dc

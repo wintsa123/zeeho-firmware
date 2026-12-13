@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteAuthPayloadTimeoutCfm 消息。
 // rea decompile_all
 // name: CsrBtCmWriteAuthPayloadTimeoutCfmSer
 // address: 0x43cfa4

@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::onVehiclePowerStatus
 // address: 0x19d194

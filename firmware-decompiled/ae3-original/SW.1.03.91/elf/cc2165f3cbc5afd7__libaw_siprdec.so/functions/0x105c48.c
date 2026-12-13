@@ -1,3 +1,4 @@
+// 功能：分配堆内存（malloc）。
 // rea decompile_all
 // name: AudioSIPRrm_memory_default_malloc
 // address: 0x105c48

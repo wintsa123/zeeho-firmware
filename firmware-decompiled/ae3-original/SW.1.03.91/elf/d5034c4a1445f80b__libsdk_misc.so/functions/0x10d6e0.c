@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 utf32_codepoint_utf8_length 的调用。
 // rea decompile_all
 // name: utf32_to_utf8_length
 // address: 0x10d6e0

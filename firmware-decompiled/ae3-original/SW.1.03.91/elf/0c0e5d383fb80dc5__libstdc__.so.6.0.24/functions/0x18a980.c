@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_months_abbreviated。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_months_abbreviated
 // address: 0x18a980

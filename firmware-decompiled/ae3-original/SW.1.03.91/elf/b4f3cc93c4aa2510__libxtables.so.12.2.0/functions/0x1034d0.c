@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_numeric_to_ipmask，不传入参数。
 // rea decompile_all
 // name: xtables_numeric_to_ipmask
 // address: 0x1034d0

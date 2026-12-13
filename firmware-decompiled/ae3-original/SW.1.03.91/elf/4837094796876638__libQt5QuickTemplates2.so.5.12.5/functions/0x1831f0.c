@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popupChanged。
 // rea decompile_all
 // name: QQuickComboBox::popupChanged
 // address: 0x1831f0

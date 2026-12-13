@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_cb_clone，不传入参数。
 // rea decompile_all
 // name: nl_cb_clone
 // address: 0x108550

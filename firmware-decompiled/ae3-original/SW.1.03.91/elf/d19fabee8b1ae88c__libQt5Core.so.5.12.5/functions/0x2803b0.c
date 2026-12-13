@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00284800。
 // rea decompile_all
 // name: QProcess::waitForStarted
 // address: 0x2803b0

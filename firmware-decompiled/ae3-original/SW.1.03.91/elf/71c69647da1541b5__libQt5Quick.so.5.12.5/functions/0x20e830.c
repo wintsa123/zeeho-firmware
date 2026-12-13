@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectMaterial：更新 Textures。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::updateTextures
 // address: 0x20e830

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DetectUTF8。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::DetectUTF8
 // address: 0x1e80e0

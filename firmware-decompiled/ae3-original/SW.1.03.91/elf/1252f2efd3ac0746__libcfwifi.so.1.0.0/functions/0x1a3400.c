@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::wifi::P2pGoProfile>::getFuturePtr
 // address: 0x1a3400

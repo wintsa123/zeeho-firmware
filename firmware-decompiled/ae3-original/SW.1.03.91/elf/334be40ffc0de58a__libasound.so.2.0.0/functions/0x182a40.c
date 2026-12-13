@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hook_remove、snd_dlclose 的调用。
 // rea decompile_all
 // name: FUN_00182a40
 // address: 0x182a40

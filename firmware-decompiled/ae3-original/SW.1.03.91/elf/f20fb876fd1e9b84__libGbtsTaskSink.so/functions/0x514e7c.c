@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined2 **)(param_1 + 0x10) 的值。
 // rea decompile_all
 // name: CsrAmGetBcValue
 // address: 0x514e7c

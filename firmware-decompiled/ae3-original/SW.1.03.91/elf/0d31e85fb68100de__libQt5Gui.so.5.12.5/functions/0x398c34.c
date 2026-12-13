@@ -1,3 +1,4 @@
+// 功能：构造 QVector3D 对象。
 // rea decompile_all
 // name: QVector3D::QVector3D
 // address: 0x398c34

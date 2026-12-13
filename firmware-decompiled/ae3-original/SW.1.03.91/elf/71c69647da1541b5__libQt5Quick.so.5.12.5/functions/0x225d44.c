@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyAnimation：设置 From。
 // rea decompile_all
 // name: QQuickPropertyAnimation::setFrom
 // address: 0x225d44

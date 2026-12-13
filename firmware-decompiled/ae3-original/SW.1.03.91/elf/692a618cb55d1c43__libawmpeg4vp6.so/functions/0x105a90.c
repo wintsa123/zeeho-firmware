@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vp6_init_coeff_scale_factors
 // address: 0x105a90

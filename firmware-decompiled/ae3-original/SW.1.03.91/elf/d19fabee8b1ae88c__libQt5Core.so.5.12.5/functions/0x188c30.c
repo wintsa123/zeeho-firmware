@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnsRemoved。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::columnsRemoved
 // address: 0x188c30

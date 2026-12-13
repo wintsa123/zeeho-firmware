@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QElapsedTimer::isMonotonic、timeChanged 的调用。
 // rea decompile_all
 // name: QTimerInfoList::repairTimersIfNeeded
 // address: 0x2fde7c

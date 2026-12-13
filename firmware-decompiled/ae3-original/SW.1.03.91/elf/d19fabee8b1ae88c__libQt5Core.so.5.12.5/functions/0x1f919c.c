@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Space_helper。
 // rea decompile_all
 // name: QChar::isSpace_helper
 // address: 0x1f919c

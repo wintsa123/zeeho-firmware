@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdReadDeviceListCfm 消息。
 // rea decompile_all
 // name: CsrBtSdReadDeviceListCfmSer
 // address: 0x47393c

@@ -1,3 +1,4 @@
+// 功能：调用 defaultColorEffectValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultColorEffectValue
 // address: 0x11d820

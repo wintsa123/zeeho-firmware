@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DTLS_client_method。
 // rea decompile_all
 // name: <EXTERNAL>::DTLS_client_method
 // address: 0x41ea00

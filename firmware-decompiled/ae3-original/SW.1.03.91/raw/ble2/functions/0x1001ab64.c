@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 7。
 // rea decompile_all
 // name: thunk_FUN_10021f9c
 // address: 0x1001ab64

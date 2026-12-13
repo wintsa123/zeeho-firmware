@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_get_current_cert。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_get_current_cert
 // address: 0x419e20

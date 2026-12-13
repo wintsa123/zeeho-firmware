@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtCmPropagateHighPriorityIndStatusEvents
 // address: 0x3ff328

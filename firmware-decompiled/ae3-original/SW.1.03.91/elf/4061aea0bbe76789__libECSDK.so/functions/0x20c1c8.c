@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CheckCarUuid。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCheckCarUuid
 // address: 0x20c1c8

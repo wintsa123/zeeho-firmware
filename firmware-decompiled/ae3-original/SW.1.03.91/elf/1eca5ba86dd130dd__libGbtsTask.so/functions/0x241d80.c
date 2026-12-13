@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMapcFreeDownstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtMapcFreeDownstreamMessageContents
 // address: 0x241d80

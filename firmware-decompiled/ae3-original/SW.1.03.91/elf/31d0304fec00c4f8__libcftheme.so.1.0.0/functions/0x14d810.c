@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::size
 // address: 0x14d810

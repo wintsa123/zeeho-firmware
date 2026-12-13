@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 data、size 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::bind
 // address: 0x23a3a0

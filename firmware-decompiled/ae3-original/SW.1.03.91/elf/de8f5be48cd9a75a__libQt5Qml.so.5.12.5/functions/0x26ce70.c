@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::ExecutionEngine::newIdentifier 的调用。
 // rea decompile_all
 // name: FUN_0026ce70
 // address: 0x26ce70

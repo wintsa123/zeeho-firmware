@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickGroupBox::~QQuickGroupBox。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGroupBox::~QQuickGroupBox
 // address: 0x130da0

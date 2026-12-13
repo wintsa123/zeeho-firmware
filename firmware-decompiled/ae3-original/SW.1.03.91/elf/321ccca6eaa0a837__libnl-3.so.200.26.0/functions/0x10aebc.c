@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、nl_hash_table_alloc 的调用。
 // rea decompile_all
 // name: nl_cache_alloc
 // address: 0x10aebc

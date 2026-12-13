@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMimeData::data、QDataStream::QDataStream 的调用。
 // rea decompile_all
 // name: QAbstractListModel::dropMimeData
 // address: 0x29fcac

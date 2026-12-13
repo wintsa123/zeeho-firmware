@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlock::lineCount。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlock::lineCount
 // address: 0x20f790

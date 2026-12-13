@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、PKCS5_PBKDF2_HMAC 的调用。
 // rea decompile_all
 // name: FUN_00248834
 // address: 0x248834

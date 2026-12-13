@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextureGlyphCache::fillInPendingGlyphs。
 // rea decompile_all
 // name: <EXTERNAL>::QTextureGlyphCache::fillInPendingGlyphs
 // address: 0x2151d0

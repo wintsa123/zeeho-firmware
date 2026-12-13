@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _rl_reset_completion_state
 // address: 0x120844

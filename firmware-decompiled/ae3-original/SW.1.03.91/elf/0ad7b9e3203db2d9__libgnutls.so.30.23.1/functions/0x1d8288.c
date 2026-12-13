@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d8080。
 // rea decompile_all
 // name: gnutls_srtp_get_profile_id
 // address: 0x1d8288

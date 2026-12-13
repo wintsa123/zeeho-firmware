@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 String。
 // rea decompile_all
 // name: QTextStream::setString
 // address: 0x31ae04

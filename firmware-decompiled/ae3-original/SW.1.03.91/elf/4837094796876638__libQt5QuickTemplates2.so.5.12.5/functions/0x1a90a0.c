@@ -1,3 +1,4 @@
+// 功能：构造 QQuickFrame 对象。
 // rea decompile_all
 // name: QQuickFrame::QQuickFrame
 // address: 0x1a90a0

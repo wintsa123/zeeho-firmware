@@ -1,3 +1,4 @@
+// 功能：解引用 _Rb_tree_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<mmi::input::KeyCode_const,unsigned_int>>::operator*
 // address: 0x15d640

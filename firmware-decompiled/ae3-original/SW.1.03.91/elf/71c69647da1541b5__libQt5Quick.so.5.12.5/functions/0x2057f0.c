@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentSizeChanged。
 // rea decompile_all
 // name: QQuickTextInput::contentSizeChanged
 // address: 0x2057f0

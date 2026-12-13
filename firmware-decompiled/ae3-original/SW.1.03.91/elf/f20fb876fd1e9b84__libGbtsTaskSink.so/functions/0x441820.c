@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmGetLinkQualityCfm 消息。
 // rea decompile_all
 // name: CsrBtCmGetLinkQualityCfmSer
 // address: 0x441820

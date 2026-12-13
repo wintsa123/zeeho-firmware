@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHttpUpgradeInfoValid。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isHttpUpgradeInfoValid
 // address: 0x225930

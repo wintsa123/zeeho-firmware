@@ -1,3 +1,4 @@
+// 功能：QQmlDelegateChoice：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQmlDelegateChoice::qt_metacast
 // address: 0x3819e8

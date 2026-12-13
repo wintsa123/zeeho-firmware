@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCav_freep。
 // rea decompile_all
 // name: AudioATRCff_fft_end
 // address: 0x114488

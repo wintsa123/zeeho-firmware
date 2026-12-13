@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrBtHfHsDeactivateHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfDeactivateStateCmSdsUnregisterCfmHandler
 // address: 0x3b69b8

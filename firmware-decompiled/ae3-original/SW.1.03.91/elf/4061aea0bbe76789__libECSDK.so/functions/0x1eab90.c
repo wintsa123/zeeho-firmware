@@ -1,3 +1,4 @@
+// 功能：将调用转交给 splitString。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::splitString
 // address: 0x1eab90

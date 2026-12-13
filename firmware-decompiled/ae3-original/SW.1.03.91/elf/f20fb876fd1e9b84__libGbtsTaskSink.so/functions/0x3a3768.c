@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtAvrcpCtPendingMsgUpdateResult
 // address: 0x3a3768

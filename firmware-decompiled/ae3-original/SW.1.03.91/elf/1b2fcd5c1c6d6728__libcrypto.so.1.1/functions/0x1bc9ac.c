@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: OPENSSL_isservice
 // address: 0x1bc9ac

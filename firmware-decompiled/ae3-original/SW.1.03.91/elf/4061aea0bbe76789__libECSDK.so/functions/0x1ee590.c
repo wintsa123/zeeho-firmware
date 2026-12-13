@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putQuestion，不传入参数。
 // rea decompile_all
 // name: putQuestion
 // address: 0x1ee590

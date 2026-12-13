@@ -1,3 +1,4 @@
+// 功能：将调用转交给 messageClicked。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::messageClicked
 // address: 0x1e1510

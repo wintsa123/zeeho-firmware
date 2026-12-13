@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：注册 Observer。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::registerObserver
 // address: 0x19cb6c

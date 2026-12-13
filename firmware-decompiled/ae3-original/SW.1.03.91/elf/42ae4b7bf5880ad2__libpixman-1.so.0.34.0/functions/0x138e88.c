@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x80 处的字段。
 // rea decompile_all
 // name: pixman_image_get_destroy_data
 // address: 0x138e88

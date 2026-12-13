@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmAclOpenCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmAclOpenCfm
 // address: 0x23b120

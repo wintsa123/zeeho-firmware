@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdReadDeviceInfoReq 消息。
 // rea decompile_all
 // name: CsrBtSdReadDeviceInfoReqSer
 // address: 0x4ab178

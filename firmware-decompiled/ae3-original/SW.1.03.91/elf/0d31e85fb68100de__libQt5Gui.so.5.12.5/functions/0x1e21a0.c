@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toAffine，不传入参数。
 // rea decompile_all
 // name: QTransform::toAffine
 // address: 0x1e21a0

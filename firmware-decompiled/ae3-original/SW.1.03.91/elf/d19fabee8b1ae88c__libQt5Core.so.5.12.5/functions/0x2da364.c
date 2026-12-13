@@ -1,3 +1,4 @@
+// 功能：QtPrivate：判断是否为 BuiltinType。
 // rea decompile_all
 // name: QtPrivate::isBuiltinType
 // address: 0x2da364

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、std::__throw_system_error 的调用。
 // rea decompile_all
 // name: std::__shared_mutex_pthread::lock
 // address: 0x187210

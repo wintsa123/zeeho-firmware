@@ -1,3 +1,4 @@
+// 功能：析构 _Reset 对象。
 // rea decompile_all
 // name: std::__basic_future<bool>::_Reset::~_Reset
 // address: 0x17e164

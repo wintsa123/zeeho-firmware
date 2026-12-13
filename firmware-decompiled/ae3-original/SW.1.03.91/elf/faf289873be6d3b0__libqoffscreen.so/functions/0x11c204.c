@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(ulong *)(*param_1 + 0x10) & 0x4001) == 0x4000 的值。
 // rea decompile_all
 // name: FUN_0011c204
 // address: 0x11c204

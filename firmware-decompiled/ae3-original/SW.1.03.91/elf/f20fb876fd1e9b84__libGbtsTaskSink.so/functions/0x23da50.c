@@ -1,3 +1,4 @@
+// 功能：启动 show_mem_status。
 // rea decompile_all
 // name: start_show_mem_status
 // address: 0x23da50

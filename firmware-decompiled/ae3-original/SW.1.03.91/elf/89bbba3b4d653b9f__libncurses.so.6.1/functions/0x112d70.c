@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseinterval_sp，不传入参数。
 // rea decompile_all
 // name: mouseinterval_sp
 // address: 0x112d70

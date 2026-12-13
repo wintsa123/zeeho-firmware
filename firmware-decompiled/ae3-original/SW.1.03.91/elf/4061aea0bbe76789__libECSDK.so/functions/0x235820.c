@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECContext::getCarDescription 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::start
 // address: 0x235820

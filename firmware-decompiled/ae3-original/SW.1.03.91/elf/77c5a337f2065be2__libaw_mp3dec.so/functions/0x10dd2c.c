@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + (long)param_2 * (long)param_3 的值。
 // rea decompile_all
 // name: MADD64
 // address: 0x10dd2c

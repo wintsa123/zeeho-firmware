@@ -1,3 +1,4 @@
+// 功能：调用 blockIntra_311 并返回其结果。
 // rea decompile_all
 // name: blockIntra_311
 // address: 0x1049b0

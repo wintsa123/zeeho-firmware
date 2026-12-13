@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractAnimation 对象。
 // rea decompile_all
 // name: QAbstractAnimation::QAbstractAnimation
 // address: 0x187550

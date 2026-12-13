@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_fs_is_swaparea、mnt_fs_get_source 的调用。
 // rea decompile_all
 // name: mnt_context_prepare_mount
 // address: 0x123ad0

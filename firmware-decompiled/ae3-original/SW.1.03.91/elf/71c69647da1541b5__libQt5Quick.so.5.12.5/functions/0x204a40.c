@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabPermissions。
 // rea decompile_all
 // name: QQuickPointerHandler::grabPermissions
 // address: 0x204a40

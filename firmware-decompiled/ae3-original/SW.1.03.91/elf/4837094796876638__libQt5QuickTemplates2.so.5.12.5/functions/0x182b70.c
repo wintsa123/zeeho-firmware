@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitHeaderWidth。
 // rea decompile_all
 // name: QQuickDialog::implicitHeaderWidth
 // address: 0x182b70

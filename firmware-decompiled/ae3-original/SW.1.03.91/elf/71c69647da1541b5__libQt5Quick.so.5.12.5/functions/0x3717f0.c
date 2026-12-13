@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x160 处的函数指针转发调用。
 // rea decompile_all
 // name: QQuickBasePositioner::forceLayout
 // address: 0x3717f0

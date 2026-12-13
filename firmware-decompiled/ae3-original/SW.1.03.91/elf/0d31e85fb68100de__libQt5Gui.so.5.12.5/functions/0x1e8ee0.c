@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endEditBlock。
 // rea decompile_all
 // name: QTextDocumentPrivate::endEditBlock
 // address: 0x1e8ee0

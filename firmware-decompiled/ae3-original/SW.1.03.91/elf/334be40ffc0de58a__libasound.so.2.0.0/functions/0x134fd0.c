@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_value_free。
 // rea decompile_all
 // name: snd_ctl_elem_value_free
 // address: 0x134fd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QItemSelection::merge。
 // rea decompile_all
 // name: FUN_002aac94
 // address: 0x2aac94

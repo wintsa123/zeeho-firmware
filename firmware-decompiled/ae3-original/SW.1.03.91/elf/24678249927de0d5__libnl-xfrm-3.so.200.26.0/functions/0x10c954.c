@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sel_get_daddr、nl_addr_get_binary_addr 的调用。
 // rea decompile_all
 // name: xfrmnl_sp_build_delete_request
 // address: 0x10c954

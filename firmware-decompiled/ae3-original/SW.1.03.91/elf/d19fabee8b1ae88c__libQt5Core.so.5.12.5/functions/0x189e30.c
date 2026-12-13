@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mid。
 // rea decompile_all
 // name: QString::mid
 // address: 0x189e30

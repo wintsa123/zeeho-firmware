@@ -1,3 +1,4 @@
+// 功能：QPlatformColorDialogHelper：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QPlatformColorDialogHelper::qt_metacall
 // address: 0x3d77e4

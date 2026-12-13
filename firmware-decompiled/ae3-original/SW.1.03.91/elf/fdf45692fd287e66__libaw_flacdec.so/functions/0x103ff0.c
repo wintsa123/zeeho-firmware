@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLACbitreader_read_from_client_，不传入参数。
 // rea decompile_all
 // name: AudioFLACbitreader_read_from_client_
 // address: 0x103ff0

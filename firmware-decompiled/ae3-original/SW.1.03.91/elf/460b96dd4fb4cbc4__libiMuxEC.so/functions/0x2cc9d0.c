@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、sk_num 的调用。
 // rea decompile_all
 // name: UI_get0_result
 // address: 0x2cc9d0

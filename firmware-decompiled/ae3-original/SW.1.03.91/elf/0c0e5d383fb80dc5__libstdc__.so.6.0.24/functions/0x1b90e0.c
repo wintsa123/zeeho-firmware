@@ -1,3 +1,4 @@
+// 功能：析构 bad_function_call 对象。
 // rea decompile_all
 // name: std::bad_function_call::~bad_function_call
 // address: 0x1b90e0

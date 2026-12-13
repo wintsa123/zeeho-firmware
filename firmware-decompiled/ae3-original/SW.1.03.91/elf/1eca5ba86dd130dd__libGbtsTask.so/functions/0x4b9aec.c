@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: tbdaddr_is_private_resolvable
 // address: 0x4b9aec

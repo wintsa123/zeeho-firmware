@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“get pairedDevices error”。
 // rea decompile_all
 // name: FUN_00276d24
 // address: 0x276d24

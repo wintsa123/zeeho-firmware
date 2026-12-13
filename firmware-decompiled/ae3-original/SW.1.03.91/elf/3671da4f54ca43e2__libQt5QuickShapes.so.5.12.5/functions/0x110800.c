@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QOpenGLBuffer::~QOpenGLBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLBuffer::~QOpenGLBuffer
 // address: 0x110800

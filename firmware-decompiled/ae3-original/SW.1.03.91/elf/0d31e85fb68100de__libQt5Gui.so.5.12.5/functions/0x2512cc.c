@@ -1,3 +1,4 @@
+// 功能：QPixmap：判断是否为 QBitmap。
 // rea decompile_all
 // name: QPixmap::isQBitmap
 // address: 0x2512cc

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：解析 DataInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::parseDataInfo
 // address: 0x1aca78

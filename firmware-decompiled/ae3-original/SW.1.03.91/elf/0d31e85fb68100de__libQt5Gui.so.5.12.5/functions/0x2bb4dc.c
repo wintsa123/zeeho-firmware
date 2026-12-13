@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentPrivate::rootFrame、QTextFrame::lastPosition 的调用。
 // rea decompile_all
 // name: QTextDocumentLayout::hitTest
 // address: 0x2bb4dc

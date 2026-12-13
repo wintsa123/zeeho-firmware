@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 0x50435245。
 // rea decompile_all
 // name: pcre_refcount
 // address: 0x11d480

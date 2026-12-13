@@ -1,3 +1,4 @@
+// 功能：析构 QTextFrameLayoutData 对象。
 // rea decompile_all
 // name: QTextFrameLayoutData::~QTextFrameLayoutData
 // address: 0x1ea050

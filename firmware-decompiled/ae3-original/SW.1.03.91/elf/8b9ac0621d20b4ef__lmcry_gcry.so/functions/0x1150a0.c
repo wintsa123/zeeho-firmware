@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplToArray，不传入参数。
 // rea decompile_all
 // name: tplToArray
 // address: 0x1150a0

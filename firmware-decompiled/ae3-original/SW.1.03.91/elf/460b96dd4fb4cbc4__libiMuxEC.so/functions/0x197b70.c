@@ -1,3 +1,4 @@
+// 功能：调用 i2d_PKCS8_bio 并返回其结果。
 // rea decompile_all
 // name: i2d_PKCS8_bio
 // address: 0x197b70

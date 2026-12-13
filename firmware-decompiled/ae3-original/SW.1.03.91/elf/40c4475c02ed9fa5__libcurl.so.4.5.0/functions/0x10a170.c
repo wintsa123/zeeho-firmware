@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_global_init，不传入参数。
 // rea decompile_all
 // name: curl_global_init
 // address: 0x10a170

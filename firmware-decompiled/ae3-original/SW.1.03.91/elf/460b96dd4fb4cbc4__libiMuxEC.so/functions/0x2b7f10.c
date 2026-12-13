@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_new、UI_add_input_string 的调用。
 // rea decompile_all
 // name: EVP_read_pw_string_min
 // address: 0x2b7f10

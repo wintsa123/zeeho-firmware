@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGBasicInternalRectangleNode::setRect。
 // rea decompile_all
 // name: FUN_0027a8c0
 // address: 0x27a8c0

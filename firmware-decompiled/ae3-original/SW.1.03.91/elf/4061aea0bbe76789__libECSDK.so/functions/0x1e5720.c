@@ -1,3 +1,4 @@
+// 功能：OTAManager：设置 OTAListener。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::setOTAListener
 // address: 0x1e5720

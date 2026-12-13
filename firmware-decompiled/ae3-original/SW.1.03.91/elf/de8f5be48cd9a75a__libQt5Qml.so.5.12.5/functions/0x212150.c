@@ -1,3 +1,4 @@
+// 功能：QJSEnginePrivate：添加 ToDebugServer。
 // rea decompile_all
 // name: QJSEnginePrivate::addToDebugServer
 // address: 0x212150

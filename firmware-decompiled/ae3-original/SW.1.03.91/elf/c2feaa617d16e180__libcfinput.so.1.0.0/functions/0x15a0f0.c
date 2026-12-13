@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::~vector
 // address: 0x15a0f0

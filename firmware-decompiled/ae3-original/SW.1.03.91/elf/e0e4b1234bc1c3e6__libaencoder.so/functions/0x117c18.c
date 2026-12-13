@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(param_1 + 0x30) + 0x20) 的值。
 // rea decompile_all
 // name: GetPcmDataSize
 // address: 0x117c18

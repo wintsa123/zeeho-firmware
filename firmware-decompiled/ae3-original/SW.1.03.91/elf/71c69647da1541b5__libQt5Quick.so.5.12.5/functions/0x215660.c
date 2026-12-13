@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderSceneGraph。
 // rea decompile_all
 // name: QQuickWindowPrivate::renderSceneGraph
 // address: 0x215660

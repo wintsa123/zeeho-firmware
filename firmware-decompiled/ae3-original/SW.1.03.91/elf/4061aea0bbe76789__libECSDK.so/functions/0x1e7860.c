@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xsputn。
 // rea decompile_all
 // name: std::wstreambuf::xsputn
 // address: 0x1e7860

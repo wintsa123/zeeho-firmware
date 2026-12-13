@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：清除 当前索引。
 // rea decompile_all
 // name: QItemSelectionModel::clearCurrentIndex
 // address: 0x2a30fc

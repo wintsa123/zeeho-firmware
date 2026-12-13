@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data 的调用。
 // rea decompile_all
 // name: rtnl_netem_get_reorder_probability
 // address: 0x1411cc

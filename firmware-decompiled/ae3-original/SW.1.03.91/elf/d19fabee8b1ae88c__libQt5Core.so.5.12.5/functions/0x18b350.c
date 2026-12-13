@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueChanged。
 // rea decompile_all
 // name: QVariantAnimation::valueChanged
 // address: 0x18b350

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioWAVpredictor_zero、AudioWAVpredictor_pole 的调用。
 // rea decompile_all
 // name: AudioWAVg723_24_decoder
 // address: 0x1066b8

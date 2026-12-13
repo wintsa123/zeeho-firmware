@@ -1,3 +1,4 @@
+// 功能：发送 player_info。
 // rea decompile_all
 // name: send_player_info
 // address: 0x13ff28

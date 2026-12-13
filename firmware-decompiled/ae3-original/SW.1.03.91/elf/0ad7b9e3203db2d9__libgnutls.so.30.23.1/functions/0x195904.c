@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_subject_alt_names_init、gnutls_strerror 的调用。
 // rea decompile_all
 // name: FUN_00195904
 // address: 0x195904

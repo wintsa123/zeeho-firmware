@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_check_purpose、sk_num 的调用。
 // rea decompile_all
 // name: FUN_00264290
 // address: 0x264290

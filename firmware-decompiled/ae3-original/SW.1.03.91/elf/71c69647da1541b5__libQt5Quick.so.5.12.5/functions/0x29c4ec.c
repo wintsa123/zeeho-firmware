@@ -1,3 +1,4 @@
+// 功能：析构 QSGSoftwareRenderableNode 对象。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::~QSGSoftwareRenderableNode
 // address: 0x29c4ec

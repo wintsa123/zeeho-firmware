@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFunctions::glBindTexture、QOpenGLFunctions::glDisable 的调用。
 // rea decompile_all
 // name: FUN_00130614
 // address: 0x130614

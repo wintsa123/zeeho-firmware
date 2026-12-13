@@ -1,3 +1,4 @@
+// 功能：QIntValidator：设置 Range。
 // rea decompile_all
 // name: QIntValidator::setRange
 // address: 0x37fdb8

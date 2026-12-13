@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::bt::CallRecord,mmi::bt::CallRecord>
 // address: 0x222a50

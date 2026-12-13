@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QIODevice::write。
 // rea decompile_all
 // name: FUN_002d34ac
 // address: 0x2d34ac

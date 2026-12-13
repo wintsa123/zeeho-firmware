@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTftpConnectRes 消息。
 // rea decompile_all
 // name: CsrTftpConnectResDes
 // address: 0x52ba38

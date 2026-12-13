@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sh_contains_shell_metas
 // address: 0x47c75c

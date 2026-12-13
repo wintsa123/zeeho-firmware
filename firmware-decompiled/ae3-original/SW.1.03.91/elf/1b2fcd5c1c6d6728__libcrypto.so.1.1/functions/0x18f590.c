@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 freeaddrinfo、CRYPTO_free 的调用。
 // rea decompile_all
 // name: BIO_ADDRINFO_free
 // address: 0x18f590

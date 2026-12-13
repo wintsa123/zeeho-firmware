@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_tic_dir，不传入参数。
 // rea decompile_all
 // name: _nc_tic_dir
 // address: 0x1137b0

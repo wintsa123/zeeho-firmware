@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd1_pcm_read_areas。
 // rea decompile_all
 // name: FUN_00157e5c
 // address: 0x157e5c

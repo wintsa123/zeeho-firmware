@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::upgrade::DownloadProgressAggregator*,std::default_delete<mmi::upgrade::DownloadProgressAggregator>>
 // address: 0x2254e0

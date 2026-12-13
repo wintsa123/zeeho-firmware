@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_initialize_funmap、strcasecmp 的调用。
 // rea decompile_all
 // name: rl_named_function
 // address: 0x123f38

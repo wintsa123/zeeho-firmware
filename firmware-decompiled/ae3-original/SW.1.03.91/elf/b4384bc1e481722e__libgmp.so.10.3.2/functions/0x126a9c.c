@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_sqr 的调用。
 // rea decompile_all
 // name: __gmpn_pow_1
 // address: 0x126a9c

@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 Variant。
 // rea decompile_all
 // name: AEvent::setVariant
 // address: 0x137490

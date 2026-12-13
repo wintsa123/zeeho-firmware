@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、builtin_error 的调用。
 // rea decompile_all
 // name: FUN_00471a5c
 // address: 0x471a5c

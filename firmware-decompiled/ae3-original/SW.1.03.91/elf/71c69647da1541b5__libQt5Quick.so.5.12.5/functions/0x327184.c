@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 Interactive。
 // rea decompile_all
 // name: QQuickFlickable::setInteractive
 // address: 0x327184

@@ -1,3 +1,4 @@
+// 功能：读取 QTextLine 的y 坐标。
 // rea decompile_all
 // name: QTextLine::y
 // address: 0x292fc4

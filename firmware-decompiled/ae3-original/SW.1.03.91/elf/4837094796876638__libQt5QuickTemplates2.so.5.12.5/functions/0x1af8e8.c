@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::contentData
 // address: 0x1af8e8

@@ -1,3 +1,4 @@
+// 功能：BootAnimationRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationRpcRequestHandler::handleRequest
 // address: 0x161478

@@ -1,3 +1,4 @@
+// 功能：设置 contactSaveLocal。
 // rea decompile_all
 // name: set_contactSaveLocal
 // address: 0x23d5d0

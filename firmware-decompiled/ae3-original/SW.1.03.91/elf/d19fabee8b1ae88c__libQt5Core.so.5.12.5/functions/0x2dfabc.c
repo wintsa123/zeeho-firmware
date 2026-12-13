@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 Urls。
 // rea decompile_all
 // name: QMimeData::hasUrls
 // address: 0x2dfabc

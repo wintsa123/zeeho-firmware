@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00721f18。
 // rea decompile_all
 // name: pbap_get_vcard_decode_type
 // address: 0x3435f0

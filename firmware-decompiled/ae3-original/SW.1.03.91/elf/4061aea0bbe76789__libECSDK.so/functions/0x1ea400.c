@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeCustomDataBuffer。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::makeCustomDataBuffer
 // address: 0x1ea400

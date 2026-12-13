@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPage 的 titleChanged 信号。
 // rea decompile_all
 // name: QQuickPage::titleChanged
 // address: 0x1e0610

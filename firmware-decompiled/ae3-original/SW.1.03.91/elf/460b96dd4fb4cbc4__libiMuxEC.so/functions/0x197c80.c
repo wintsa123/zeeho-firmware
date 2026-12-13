@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userpref_get_config_dir，不传入参数。
 // rea decompile_all
 // name: userpref_get_config_dir
 // address: 0x197c80

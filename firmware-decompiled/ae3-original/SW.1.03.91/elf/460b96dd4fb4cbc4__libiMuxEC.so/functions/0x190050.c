@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_sess_cert_new，不传入参数。
 // rea decompile_all
 // name: ssl_sess_cert_new
 // address: 0x190050

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<_IO_FILE,int(*)(_IO_FILE*)>::_M_deleter
 // address: 0x10a8a4

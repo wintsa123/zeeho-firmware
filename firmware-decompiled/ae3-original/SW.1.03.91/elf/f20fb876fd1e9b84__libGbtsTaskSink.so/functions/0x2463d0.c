@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhRegisterUserCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhRegisterUserCfmSend
 // address: 0x2463d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QSGMaterialShaderPrivate::loadShaderSource。
 // rea decompile_all
 // name: QSGMaterialShader::fragmentShader
 // address: 0x25f3e0

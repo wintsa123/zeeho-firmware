@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_write。
 // rea decompile_all
 // name: std::ostream::_M_write
 // address: 0x19a040

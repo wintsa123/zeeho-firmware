@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_write_file、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00451290
 // address: 0x451290

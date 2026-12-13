@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dumpObjectInfo。
 // rea decompile_all
 // name: QObject::dumpObjectInfo
 // address: 0x18ac90

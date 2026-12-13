@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::updateColoredRectGeometry、QSGNode::markDirty 的调用。
 // rea decompile_all
 // name: FUN_0028d010
 // address: 0x28d010

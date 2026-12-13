@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinButton 的 hoveredChanged 信号。
 // rea decompile_all
 // name: QQuickSpinButton::hoveredChanged
 // address: 0x1e4208

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnNumOfAclConnection 的调用。
 // rea decompile_all
 // name: CsrBtCmEnableMSSwitchParameter
 // address: 0x406068

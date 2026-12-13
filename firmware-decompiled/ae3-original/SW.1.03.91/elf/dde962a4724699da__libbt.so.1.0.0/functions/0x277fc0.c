@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“disconnectDevice”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::disconnectDevice
 // address: 0x277fc0

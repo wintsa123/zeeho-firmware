@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariantAnimation::setStartValue。
 // rea decompile_all
 // name: <EXTERNAL>::QVariantAnimation::setStartValue
 // address: 0x108450

@@ -1,3 +1,4 @@
+// 功能：QQuickControl：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickControl::qt_metacast
 // address: 0x1dc6c0

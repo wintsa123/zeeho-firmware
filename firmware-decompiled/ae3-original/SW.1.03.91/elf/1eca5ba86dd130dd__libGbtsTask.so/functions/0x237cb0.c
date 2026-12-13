@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmPortnegRes_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmPortnegRes_struct
 // address: 0x237cb0

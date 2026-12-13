@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729L_mult、AudioG729L_msu 的调用。
 // rea decompile_all
 // name: FUN_00106678
 // address: 0x106678

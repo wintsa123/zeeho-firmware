@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、blkid_probe_reset_buffers 的调用。
 // rea decompile_all
 // name: FUN_0010fe04
 // address: 0x10fe04

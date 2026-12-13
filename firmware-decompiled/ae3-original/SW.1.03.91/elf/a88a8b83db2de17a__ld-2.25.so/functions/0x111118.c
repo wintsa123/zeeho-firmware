@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_addr_inside_object、__assert_fail 的调用。
 // rea decompile_all
 // name: _dl_find_dso_for_object
 // address: 0x111118

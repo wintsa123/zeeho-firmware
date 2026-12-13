@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdrGetServiceUuid32AndResult、CsrBtUtilSdrGetStringAttributeFromAttributeUuid 的调用。
 // rea decompile_all
 // name: FUN_0037b5d4
 // address: 0x37b5d4

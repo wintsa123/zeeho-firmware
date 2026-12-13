@@ -1,3 +1,4 @@
+// 功能：QAbstractOpenGLFunctions：判断是否为 Initialized。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::isInitialized
 // address: 0x3b2b90

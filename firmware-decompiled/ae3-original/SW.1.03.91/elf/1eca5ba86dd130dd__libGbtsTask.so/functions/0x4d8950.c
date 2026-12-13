@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_eq、tbdaddr_copy 的调用。
 // rea decompile_all
 // name: sm_privacy_aes_hci
 // address: 0x4d8950

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::toLower、QChar::toUpper 的调用。
 // rea decompile_all
 // name: QFontPrivate::alterCharForCapitalization
 // address: 0x26af78

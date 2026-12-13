@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTimerInfoList::activateTimers。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::activateTimers
 // address: 0x2fc648

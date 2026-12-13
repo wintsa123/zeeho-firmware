@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvAbortReq 消息。
 // rea decompile_all
 // name: CsrBtAvAbortReqSer
 // address: 0x4244fc

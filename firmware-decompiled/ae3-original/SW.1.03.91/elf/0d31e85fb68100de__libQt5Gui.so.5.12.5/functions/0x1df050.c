@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorProfileForA8Text，不传入参数。
 // rea decompile_all
 // name: QGuiApplicationPrivate::colorProfileForA8Text
 // address: 0x1df050

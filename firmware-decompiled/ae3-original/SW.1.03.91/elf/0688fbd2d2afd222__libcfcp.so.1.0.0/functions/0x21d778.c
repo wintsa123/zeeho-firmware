@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wait、lock_guard 的调用。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>::get
 // address: 0x21d778

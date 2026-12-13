@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 window、QWindow::frameGeometry 的调用。
 // rea decompile_all
 // name: QPlatformWindow::windowFrameGeometry
 // address: 0x2030a0

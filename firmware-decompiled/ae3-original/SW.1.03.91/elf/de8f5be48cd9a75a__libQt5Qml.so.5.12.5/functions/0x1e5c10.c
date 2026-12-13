@@ -1,3 +1,4 @@
+// 功能：Codegen：处理 Construct。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::handleConstruct
 // address: 0x1e5c10

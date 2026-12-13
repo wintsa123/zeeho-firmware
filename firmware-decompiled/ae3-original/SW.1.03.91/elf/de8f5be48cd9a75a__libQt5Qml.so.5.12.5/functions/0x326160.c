@@ -1,3 +1,4 @@
+// 功能：返回表达式 this + 0x58 的值。
 // rea decompile_all
 // name: QV8Engine::illegalNames
 // address: 0x326160

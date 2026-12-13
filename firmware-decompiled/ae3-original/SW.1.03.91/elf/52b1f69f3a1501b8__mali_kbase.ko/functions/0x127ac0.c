@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_tlstream_msgbuf_acquire 的调用。
 // rea decompile_all
 // name: __kbase_tlstream_tl_lifelink_lpu_gpu
 // address: 0x127ac0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_ContentInfo_new、CMS_SignedData_init 的调用。
 // rea decompile_all
 // name: CMS_sign
 // address: 0x1b87f0

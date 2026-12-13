@@ -1,3 +1,4 @@
+// 功能：调用 PowerController::powerOffTimeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_005f9778
 // address: 0x5f9778

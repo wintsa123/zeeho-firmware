@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fileno、__errno_location 的调用。
 // rea decompile_all
 // name: pclose_ext
 // address: 0x174a4c

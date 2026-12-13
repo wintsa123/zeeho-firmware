@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetH264RegVer2，不传入参数。
 // rea decompile_all
 // name: SetH264RegVer2
 // address: 0x1056e0

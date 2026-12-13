@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_ovl_strategy2str，不传入参数。
 // rea decompile_all
 // name: nl_ovl_strategy2str
 // address: 0x11afa0

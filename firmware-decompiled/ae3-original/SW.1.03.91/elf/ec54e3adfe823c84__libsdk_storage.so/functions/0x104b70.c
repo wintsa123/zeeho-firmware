@@ -1,3 +1,4 @@
+// 功能：SocketClient：发送 数据。
 // rea decompile_all
 // name: SocketClient::sendData
 // address: 0x104b70

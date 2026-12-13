@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_01074df0。
 // rea decompile_all
 // name: std::wfilebuf::_M_allocate_internal_buffer
 // address: 0x10771d4

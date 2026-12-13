@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 JpegRotate。
 // rea decompile_all
 // name: android::CallbackNotifier::setJpegRotate
 // address: 0x11e470

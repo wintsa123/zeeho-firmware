@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_verify_cert_chain，不传入参数。
 // rea decompile_all
 // name: ssl_verify_cert_chain
 // address: 0x1915b0

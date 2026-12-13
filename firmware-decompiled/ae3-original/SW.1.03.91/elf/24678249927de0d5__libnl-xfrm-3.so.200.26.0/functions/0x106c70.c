@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_sel_set_sport，不传入参数。
 // rea decompile_all
 // name: xfrmnl_sel_set_sport
 // address: 0x106c70

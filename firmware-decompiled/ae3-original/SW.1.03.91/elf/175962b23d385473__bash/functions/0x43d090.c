@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_signal_handler、give_terminal_to 的调用。
 // rea decompile_all
 // name: FUN_0043d090
 // address: 0x43d090

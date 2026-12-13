@@ -1,3 +1,4 @@
+// 功能：读取 tun_data_ok。
 // rea decompile_all
 // name: get_tun_data_ok
 // address: 0x29c5d8

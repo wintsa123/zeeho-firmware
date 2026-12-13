@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketOptionsReq 消息。
 // rea decompile_all
 // name: CsrIpSocketOptionsReqSer
 // address: 0x528a20

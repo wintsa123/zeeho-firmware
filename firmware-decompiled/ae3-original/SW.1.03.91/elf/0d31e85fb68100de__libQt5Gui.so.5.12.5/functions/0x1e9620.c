@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decreaseCost。
 // rea decompile_all
 // name: QFontCache::decreaseCost
 // address: 0x1e9620

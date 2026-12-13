@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 bVar6 与掩码 0xf 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00292a0c
 // address: 0x292a0c

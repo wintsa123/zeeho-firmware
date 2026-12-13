@@ -1,3 +1,4 @@
+// 功能：读取 hostname_list。
 // rea decompile_all
 // name: get_hostname_list
 // address: 0x45aaf4

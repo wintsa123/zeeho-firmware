@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BUF_reverse
 // address: 0x1ac9dc

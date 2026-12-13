@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 regex_error::regex_error 的调用。
 // rea decompile_all
 // name: std::__throw_regex_error
 // address: 0x1dae7c

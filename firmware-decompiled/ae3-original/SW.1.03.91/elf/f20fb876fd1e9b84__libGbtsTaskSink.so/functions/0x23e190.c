@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtCompletePendingMsg，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtCompletePendingMsg
 // address: 0x23e190

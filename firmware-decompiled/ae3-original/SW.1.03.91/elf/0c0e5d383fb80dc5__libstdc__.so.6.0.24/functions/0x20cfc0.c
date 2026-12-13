@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::reserve、memchr 的调用。
 // rea decompile_all
 // name: std::money_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract<false>
 // address: 0x20cfc0

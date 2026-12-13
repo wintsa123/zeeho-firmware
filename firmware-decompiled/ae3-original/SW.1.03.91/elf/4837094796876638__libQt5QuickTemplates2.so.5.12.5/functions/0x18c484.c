@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControlPrivate::itemImplicitHeightChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::itemImplicitHeightChanged
 // address: 0x18c484

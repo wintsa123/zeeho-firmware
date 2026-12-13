@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::rehash、qHash 的调用。
 // rea decompile_all
 // name: FUN_0039bc00
 // address: 0x39bc00

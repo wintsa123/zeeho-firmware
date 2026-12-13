@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transition。
 // rea decompile_all
 // name: QQuickTransitionManager::transition
 // address: 0x212560

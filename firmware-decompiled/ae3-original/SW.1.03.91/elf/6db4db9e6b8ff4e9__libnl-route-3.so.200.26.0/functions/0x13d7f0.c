@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2flags。
 // rea decompile_all
 // name: rtnl_route_nh_str2flags
 // address: 0x13d7f0

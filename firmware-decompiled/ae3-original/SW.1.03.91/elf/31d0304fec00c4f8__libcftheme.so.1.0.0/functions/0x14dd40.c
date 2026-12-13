@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::BaseService::removeMessages。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::BaseService::removeMessages
 // address: 0x14dd40

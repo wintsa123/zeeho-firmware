@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_insmod，不传入参数。
 // rea decompile_all
 // name: xtables_insmod
 // address: 0x103590

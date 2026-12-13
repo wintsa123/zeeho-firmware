@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 SHA512_Final。
 // rea decompile_all
 // name: FUN_00225ff0
 // address: 0x225ff0

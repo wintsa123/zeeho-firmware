@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e924。
 // rea decompile_all
 // name: gpgrt_log_flush
 // address: 0x10d0f8

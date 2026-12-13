@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmReadRssiReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadRssiReqDes
 // address: 0x445b0c

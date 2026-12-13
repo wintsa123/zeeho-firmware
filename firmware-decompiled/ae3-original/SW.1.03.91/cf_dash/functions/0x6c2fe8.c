@@ -1,3 +1,4 @@
+// 功能：发出 MessageCenterData 的 messageListChanged 信号。
 // rea decompile_all
 // name: MessageCenterData::messageListChanged
 // address: 0x6c2fe8

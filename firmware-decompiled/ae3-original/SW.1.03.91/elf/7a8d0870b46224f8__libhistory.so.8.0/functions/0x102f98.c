@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、调整已分配内存的大小的操作。
 // rea decompile_all
 // name: _hs_append_history_line
 // address: 0x102f98

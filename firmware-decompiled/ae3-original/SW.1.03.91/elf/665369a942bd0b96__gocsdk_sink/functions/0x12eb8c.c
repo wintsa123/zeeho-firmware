@@ -1,3 +1,4 @@
+// 功能：发送 hfg_battery_level。
 // rea decompile_all
 // name: send_hfg_battery_level
 // address: 0x12eb8c

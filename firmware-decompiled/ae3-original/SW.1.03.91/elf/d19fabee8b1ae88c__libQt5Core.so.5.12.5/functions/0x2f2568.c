@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 0x18) >> 1 & 1 的值。
 // rea decompile_all
 // name: QSequentialIterable::canReverseIterate
 // address: 0x2f2568

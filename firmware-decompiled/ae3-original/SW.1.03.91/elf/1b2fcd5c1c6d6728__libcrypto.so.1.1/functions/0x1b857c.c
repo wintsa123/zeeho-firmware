@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CMS_dataInit、ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_final
 // address: 0x1b857c

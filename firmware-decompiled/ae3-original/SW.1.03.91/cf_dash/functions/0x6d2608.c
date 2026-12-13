@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 signalIsNewBottomLeftBarChanged 信号。
 // rea decompile_all
 // name: StateBarPage::signalIsNewBottomLeftBarChanged
 // address: 0x6d2608

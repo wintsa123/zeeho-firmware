@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glDeleteTextures。
 // rea decompile_all
 // name: QOpenGLFunctions::glDeleteTextures
 // address: 0x1e2910

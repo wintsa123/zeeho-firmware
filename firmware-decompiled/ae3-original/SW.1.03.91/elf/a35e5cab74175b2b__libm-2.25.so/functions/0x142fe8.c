@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __logf_finite、SQRT 的调用。
 // rea decompile_all
 // name: __acoshf_finite
 // address: 0x142fe8

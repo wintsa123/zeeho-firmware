@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
 // rea decompile_all
 // name: EXTENDED_KEY_USAGE_new
 // address: 0x28a494

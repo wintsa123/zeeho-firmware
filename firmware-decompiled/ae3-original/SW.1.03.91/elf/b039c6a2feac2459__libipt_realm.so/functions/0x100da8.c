@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xt_xlate_add、xtables_lmap_id2name 的调用。
 // rea decompile_all
 // name: FUN_00100da8
 // address: 0x100da8

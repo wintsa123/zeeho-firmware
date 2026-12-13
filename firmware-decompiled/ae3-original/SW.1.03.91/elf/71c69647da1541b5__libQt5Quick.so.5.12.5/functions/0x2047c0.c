@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBasicMutex::lockInternal。
 // rea decompile_all
 // name: <EXTERNAL>::QBasicMutex::lockInternal
 // address: 0x2047c0

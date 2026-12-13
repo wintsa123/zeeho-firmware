@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: std::codecvt<char,char,__mbstate_t>::do_encoding
 // address: 0x105caf8

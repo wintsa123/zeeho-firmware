@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutFinished。
 // rea decompile_all
 // name: QTextDocumentLayout::layoutFinished
 // address: 0x1eb980

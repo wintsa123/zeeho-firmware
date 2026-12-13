@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：重置 来源。
 // rea decompile_all
 // name: QQuickIcon::resetSource
 // address: 0x183f20

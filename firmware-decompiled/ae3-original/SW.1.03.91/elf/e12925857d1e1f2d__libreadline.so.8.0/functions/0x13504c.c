@@ -1,3 +1,4 @@
+// 功能：移除 history_range。
 // rea decompile_all
 // name: remove_history_range
 // address: 0x13504c

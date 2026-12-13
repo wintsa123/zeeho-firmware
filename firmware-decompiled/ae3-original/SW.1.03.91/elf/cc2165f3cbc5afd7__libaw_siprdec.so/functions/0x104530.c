@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L_shr_r，不传入参数。
 // rea decompile_all
 // name: L_shr_r
 // address: 0x104530

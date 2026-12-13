@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_create_module。
 // rea decompile_all
 // name: FUN_00411e08
 // address: 0x411e08

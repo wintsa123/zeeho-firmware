@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_handler_unregister，不传入参数。
 // rea decompile_all
 // name: rtnl_handler_unregister
 // address: 0x1017d0

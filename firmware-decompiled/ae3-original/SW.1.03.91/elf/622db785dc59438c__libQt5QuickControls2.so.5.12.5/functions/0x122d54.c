@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnimatedNode 的 stopped 信号。
 // rea decompile_all
 // name: QQuickAnimatedNode::stopped
 // address: 0x122d54

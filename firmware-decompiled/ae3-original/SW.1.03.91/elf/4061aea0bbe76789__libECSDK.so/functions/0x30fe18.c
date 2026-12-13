@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 x_GetTagName_abi_cxx11_、std::__cxx11::string::assign 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::GetTagName[abi:cxx11]
 // address: 0x30fe18

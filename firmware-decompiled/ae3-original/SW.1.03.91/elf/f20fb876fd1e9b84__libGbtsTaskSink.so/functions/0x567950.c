@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_gattId_by_connid、CsrBtGattExchangeMtuReq_struct 的调用。
 // rea decompile_all
 // name: gattClientChangeMtu
 // address: 0x567950

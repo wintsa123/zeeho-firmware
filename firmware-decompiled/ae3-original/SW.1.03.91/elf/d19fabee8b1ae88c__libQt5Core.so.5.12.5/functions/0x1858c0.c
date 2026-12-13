@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cdUp。
 // rea decompile_all
 // name: QDir::cdUp
 // address: 0x1858c0

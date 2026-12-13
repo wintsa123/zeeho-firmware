@@ -1,3 +1,4 @@
+// 功能：读取 QPaintEngineState 的不透明度。
 // rea decompile_all
 // name: QPaintEngineState::opacity
 // address: 0x336530

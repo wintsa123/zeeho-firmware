@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_disconnectall。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_disconnectall
 // address: 0x11a490

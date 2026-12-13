@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlist_create、get_hostname_list 的调用。
 // rea decompile_all
 // name: FUN_0045ff84
 // address: 0x45ff84

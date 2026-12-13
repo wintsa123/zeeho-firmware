@@ -1,3 +1,4 @@
+// 功能：BtConnectData：处理 ConnectTimeout 事件。
 // rea decompile_all
 // name: BtConnectData::onConnectTimeout
 // address: 0x606110

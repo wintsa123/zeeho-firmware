@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_ctl_add_boolean_elem_set 的调用。
 // rea decompile_all
 // name: snd_ctl_elem_add_boolean
 // address: 0x14675c

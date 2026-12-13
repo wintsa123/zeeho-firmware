@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4Divx311InitReg。
 // rea decompile_all
 // name: mp4Divx311InitReg
 // address: 0x104b90

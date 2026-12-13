@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调整已分配内存的大小的操作。
 // rea decompile_all
 // name: rtnl_link_vlan_set_egress_map
 // address: 0x136744

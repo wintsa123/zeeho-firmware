@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::QQuickItemPrivate、QUrl::QUrl 的调用。
 // rea decompile_all
 // name: FUN_00329d98
 // address: 0x329d98

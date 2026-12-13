@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOffscreenSurface::create。
 // rea decompile_all
 // name: <EXTERNAL>::QOffscreenSurface::create
 // address: 0x111ac0

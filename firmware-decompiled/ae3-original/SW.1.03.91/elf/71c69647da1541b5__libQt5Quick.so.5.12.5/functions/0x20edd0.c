@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sceneGraphInitialized。
 // rea decompile_all
 // name: QQuickWindow::sceneGraphInitialized
 // address: 0x20edd0

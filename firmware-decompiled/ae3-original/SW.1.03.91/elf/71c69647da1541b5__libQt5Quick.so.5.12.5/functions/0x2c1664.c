@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPen 的 penChanged 信号。
 // rea decompile_all
 // name: QQuickPen::penChanged
 // address: 0x2c1664

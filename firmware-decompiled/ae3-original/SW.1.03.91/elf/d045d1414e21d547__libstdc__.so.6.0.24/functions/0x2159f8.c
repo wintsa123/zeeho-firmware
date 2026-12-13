@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、ios_base::_M_call_callbacks 的调用。
 // rea decompile_all
 // name: std::wios::copyfmt
 // address: 0x2159f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECAsyncEventBase::ECAsyncEventBase、ECAsyncEventBase::startThread 的调用。
 // rea decompile_all
 // name: FUN_00179cac
 // address: 0x179cac

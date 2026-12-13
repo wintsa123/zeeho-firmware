@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_ifft，不传入参数。
 // rea decompile_all
 // name: opus_ifft
 // address: 0x1061c0

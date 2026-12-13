@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、__gmpz_mul 的调用。
 // rea decompile_all
 // name: nettle_rsa_private_key_prepare
 // address: 0x10b534

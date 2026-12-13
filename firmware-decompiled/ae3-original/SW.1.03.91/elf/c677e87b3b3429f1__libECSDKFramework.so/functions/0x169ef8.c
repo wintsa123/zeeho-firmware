@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：处理 BindTransportWifiDevice。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::handleBindTransportWifiDevice
 // address: 0x169ef8

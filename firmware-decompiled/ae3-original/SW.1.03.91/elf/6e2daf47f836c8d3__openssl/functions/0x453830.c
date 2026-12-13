@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_STORE_CTX_get0_policy_tree、X509_STORE_CTX_get_explicit_policy 的调用。
 // rea decompile_all
 // name: FUN_00453830
 // address: 0x453830

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCheckBox 的 checkStateChanged 信号。
 // rea decompile_all
 // name: QQuickCheckBox::checkStateChanged
 // address: 0x196458

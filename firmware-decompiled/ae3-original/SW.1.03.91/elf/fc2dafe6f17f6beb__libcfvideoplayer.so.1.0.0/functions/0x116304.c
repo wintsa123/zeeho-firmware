@@ -1,3 +1,4 @@
+// 功能：VideoPlayer：停止 Video。
 // rea decompile_all
 // name: mmi::player::VideoPlayer::stopVideo
 // address: 0x116304

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_set_reg_deltagain 的调用。
 // rea decompile_all
 // name: atbm_internal_wsm_txpwr_dcxo
 // address: 0x16f370

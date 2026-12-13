@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcIonGetFd。
 // rea decompile_all
 // name: <EXTERNAL>::CdcIonGetFd
 // address: 0x101ad0

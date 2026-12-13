@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setX。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setX
 // address: 0x10a710

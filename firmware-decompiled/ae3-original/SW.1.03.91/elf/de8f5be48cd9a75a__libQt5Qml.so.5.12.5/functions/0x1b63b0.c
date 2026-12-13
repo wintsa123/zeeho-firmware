@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toNumberImpl，不传入参数。
 // rea decompile_all
 // name: QV4::Value::toNumberImpl
 // address: 0x1b63b0

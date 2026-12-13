@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 raise、abort 的调用。
 // rea decompile_all
 // name: __gmp_invalid_operation
 // address: 0x10c1a8

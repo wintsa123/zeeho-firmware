@@ -1,3 +1,4 @@
+// 功能：重置 completer_word_break_chars。
 // rea decompile_all
 // name: reset_completer_word_break_chars
 // address: 0x45a8c4

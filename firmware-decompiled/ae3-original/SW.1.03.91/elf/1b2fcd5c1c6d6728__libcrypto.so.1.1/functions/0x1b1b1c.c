@@ -1,3 +1,4 @@
+// 功能：调用 X509at_get_attr 并返回其结果。
 // rea decompile_all
 // name: CMS_signed_get_attr
 // address: 0x1b1b1c

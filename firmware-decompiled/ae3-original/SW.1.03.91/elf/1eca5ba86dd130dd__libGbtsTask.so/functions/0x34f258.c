@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileSetEndOfFile 的调用。
 // rea decompile_all
 // name: CsrBtSetEndOfFile
 // address: 0x34f258

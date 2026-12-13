@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QPlatformOffscreenSurface::~QPlatformOffscreenSurface。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformOffscreenSurface::~QPlatformOffscreenSurface
 // address: 0x1258f0

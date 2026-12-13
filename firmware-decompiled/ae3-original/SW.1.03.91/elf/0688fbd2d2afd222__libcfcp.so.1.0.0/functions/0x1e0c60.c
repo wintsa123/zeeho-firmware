@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<mmi::cp::CpRpcRequestHandler,std::default_delete<mmi::cp::CpRpcRequestHandler>>::get_deleter
 // address: 0x1e0c60

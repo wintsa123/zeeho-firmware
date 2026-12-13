@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::dataChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00127a90
 // address: 0x127a90

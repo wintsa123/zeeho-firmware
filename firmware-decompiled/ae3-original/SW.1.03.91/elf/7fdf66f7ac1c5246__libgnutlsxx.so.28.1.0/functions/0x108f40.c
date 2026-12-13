@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_dh_params_init。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_dh_params_init
 // address: 0x108f40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、inet_aton 的调用。
 // rea decompile_all
 // name: FUN_0047dba4
 // address: 0x47dba4

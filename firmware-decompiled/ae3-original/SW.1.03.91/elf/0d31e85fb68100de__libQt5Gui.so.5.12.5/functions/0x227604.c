@@ -1,3 +1,4 @@
+// 功能：QShortcutMap：移除 Shortcut。
 // rea decompile_all
 // name: QShortcutMap::removeShortcut
 // address: 0x227604

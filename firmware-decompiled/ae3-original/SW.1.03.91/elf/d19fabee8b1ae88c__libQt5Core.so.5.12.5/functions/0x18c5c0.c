@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterKeyColumn。
 // rea decompile_all
 // name: QSortFilterProxyModel::filterKeyColumn
 // address: 0x18c5c0

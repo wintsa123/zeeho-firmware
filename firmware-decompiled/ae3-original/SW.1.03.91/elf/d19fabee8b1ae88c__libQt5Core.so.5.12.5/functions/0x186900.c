@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 Writable。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setWritable
 // address: 0x186900

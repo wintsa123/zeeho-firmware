@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xflick。
 // rea decompile_all
 // name: QQuickFlickable::xflick
 // address: 0x216150

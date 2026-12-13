@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00106c9c、FUN_001069c4。
 // rea decompile_all
 // name: _gpgrt_pending
 // address: 0x10c580

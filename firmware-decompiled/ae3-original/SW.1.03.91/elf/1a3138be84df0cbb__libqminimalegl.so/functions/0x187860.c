@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSurfaceFormat::redBufferSize、QSurfaceFormat::greenBufferSize 的调用。
 // rea decompile_all
 // name: FUN_00187860
 // address: 0x187860

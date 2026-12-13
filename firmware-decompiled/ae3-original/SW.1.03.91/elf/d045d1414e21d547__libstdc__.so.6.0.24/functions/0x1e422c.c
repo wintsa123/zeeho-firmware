@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 money_get 的调用。
 // rea decompile_all
 // name: FUN_001e422c
 // address: 0x1e422c

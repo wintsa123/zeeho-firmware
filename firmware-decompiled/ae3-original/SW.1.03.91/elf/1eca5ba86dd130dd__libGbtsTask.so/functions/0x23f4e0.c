@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_confirm_value_matches_stored，不传入参数。
 // rea decompile_all
 // name: sm_confirm_value_matches_stored
 // address: 0x23f4e0

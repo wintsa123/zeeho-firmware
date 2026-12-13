@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextDocumentPrivate::createObject。
 // rea decompile_all
 // name: FUN_002af290
 // address: 0x2af290

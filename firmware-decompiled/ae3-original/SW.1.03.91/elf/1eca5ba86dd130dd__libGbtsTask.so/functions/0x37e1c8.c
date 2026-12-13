@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtObexHeaderIndex 的调用。
 // rea decompile_all
 // name: CsrBtObexGetAppParametersOffset
 // address: 0x37e1c8

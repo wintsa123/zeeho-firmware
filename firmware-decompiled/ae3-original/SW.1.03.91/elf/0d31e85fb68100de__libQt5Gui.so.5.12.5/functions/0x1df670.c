@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateFence。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCreateFence
 // address: 0x1df670

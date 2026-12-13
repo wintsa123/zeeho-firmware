@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSppSaveMessage、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtSppIdleStateSppConnectReqHandler
 // address: 0x3c2c9c

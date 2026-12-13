@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_UTIL_bp_6k_7k
 // address: 0x10fbd0

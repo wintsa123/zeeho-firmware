@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightMoveDuration。
 // rea decompile_all
 // name: QQuickPathView::highlightMoveDuration
 // address: 0x205140

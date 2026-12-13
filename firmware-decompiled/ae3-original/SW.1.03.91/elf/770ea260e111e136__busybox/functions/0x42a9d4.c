@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fscanf、fclose 的调用。
 // rea decompile_all
 // name: FUN_0042a9d4
 // address: 0x42a9d4

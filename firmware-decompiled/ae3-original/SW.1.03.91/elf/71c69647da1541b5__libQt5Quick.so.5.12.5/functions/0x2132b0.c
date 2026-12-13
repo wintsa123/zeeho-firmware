@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::setFocusAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::setFocusAction
 // address: 0x2132b0

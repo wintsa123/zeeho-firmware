@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_mpz_sizeinbase_256_u、nettle_pgp_put_header 的调用。
 // rea decompile_all
 // name: nettle_pgp_put_public_rsa_key
 // address: 0x10f308

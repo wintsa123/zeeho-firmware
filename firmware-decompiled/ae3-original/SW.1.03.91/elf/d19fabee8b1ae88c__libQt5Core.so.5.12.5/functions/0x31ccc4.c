@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flush 的调用。
 // rea decompile_all
 // name: endl
 // address: 0x31ccc4

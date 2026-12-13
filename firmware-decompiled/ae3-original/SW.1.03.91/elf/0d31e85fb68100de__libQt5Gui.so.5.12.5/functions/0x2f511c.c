@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toHsl、getHslF 的调用。
 // rea decompile_all
 // name: QColor::getHslF
 // address: 0x2f511c

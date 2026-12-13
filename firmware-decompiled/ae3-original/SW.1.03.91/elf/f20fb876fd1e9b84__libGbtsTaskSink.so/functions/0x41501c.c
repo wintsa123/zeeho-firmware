@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtEtherAddrWordSwap 的调用。
 // rea decompile_all
 // name: CsrBtBslConvEtherBig2Native
 // address: 0x41501c

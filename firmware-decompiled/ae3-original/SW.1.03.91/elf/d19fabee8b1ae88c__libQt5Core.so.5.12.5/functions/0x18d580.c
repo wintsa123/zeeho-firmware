@@ -1,3 +1,4 @@
+// 功能：QCborStreamWriter：追加 TextString。
 // rea decompile_all
 // name: QCborStreamWriter::appendTextString
 // address: 0x18d580

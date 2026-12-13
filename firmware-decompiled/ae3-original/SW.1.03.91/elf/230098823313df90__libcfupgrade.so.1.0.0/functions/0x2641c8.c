@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,UpgradeStatus>>>>::destroy<std::pair<std::__cxx11::string_const,UpgradeStatus>>
 // address: 0x2641c8

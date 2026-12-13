@@ -1,3 +1,4 @@
+// 功能：析构 FourGManagerService 对象。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::~FourGManagerService
 // address: 0x1902e0

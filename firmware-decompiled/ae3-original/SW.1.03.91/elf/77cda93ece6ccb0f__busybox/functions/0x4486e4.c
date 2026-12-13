@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 piVar1 + 2。
 // rea decompile_all
 // name: FUN_004486e4
 // address: 0x4486e4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_GF2m_simple_set_compressed_coordinates，不传入参数。
 // rea decompile_all
 // name: ec_GF2m_simple_set_compressed_coordinates
 // address: 0x191f20

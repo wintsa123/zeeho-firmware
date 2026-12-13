@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qEnvironmentVariable。
 // rea decompile_all
 // name: qEnvironmentVariable
 // address: 0x187340

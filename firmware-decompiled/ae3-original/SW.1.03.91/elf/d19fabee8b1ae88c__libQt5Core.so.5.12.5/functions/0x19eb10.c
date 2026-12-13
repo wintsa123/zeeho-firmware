@@ -1,3 +1,4 @@
+// 功能：返回表达式 ABS(param_1) <= 1.79769313486232e+308 的值。
 // rea decompile_all
 // name: qIsFinite
 // address: 0x19eb10

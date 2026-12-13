@@ -1,3 +1,4 @@
+// 功能：析构 _State_base 对象。
 // rea decompile_all
 // name: std::__future_base::_State_base::~_State_base
 // address: 0x195580

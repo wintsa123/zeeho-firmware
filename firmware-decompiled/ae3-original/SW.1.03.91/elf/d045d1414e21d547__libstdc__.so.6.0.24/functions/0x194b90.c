@@ -1,3 +1,4 @@
+// 功能：string：返回尾后迭代器。
 // rea decompile_all
 // name: std::__cxx11::string::end
 // address: 0x194b90

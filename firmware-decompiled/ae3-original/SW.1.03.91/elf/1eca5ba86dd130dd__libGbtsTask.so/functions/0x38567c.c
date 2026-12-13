@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmUnRegisterReqSend、CsrBtUtilRfcConVerifyCmMsg 的调用。
 // rea decompile_all
 // name: ObexUtilCmMsgHandler
 // address: 0x38567c

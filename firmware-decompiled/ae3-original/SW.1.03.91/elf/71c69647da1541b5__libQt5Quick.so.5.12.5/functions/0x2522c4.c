@@ -1,3 +1,4 @@
+// 功能：QQuickOpacityAnimatorJob：写入 Back。
 // rea decompile_all
 // name: QQuickOpacityAnimatorJob::writeBack
 // address: 0x2522c4

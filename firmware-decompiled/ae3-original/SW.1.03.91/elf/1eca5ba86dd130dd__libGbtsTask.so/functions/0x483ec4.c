@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghSecurityReq 消息。
 // rea decompile_all
 // name: CsrBtHoghSecurityReqSer
 // address: 0x483ec4

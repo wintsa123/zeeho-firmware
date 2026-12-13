@@ -1,3 +1,4 @@
+// 功能：将调用转交给 noraw_sp。
 // rea decompile_all
 // name: noraw
 // address: 0x127f4c

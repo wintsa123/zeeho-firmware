@@ -1,3 +1,4 @@
+// 功能：将调用转交给 consume。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::consume
 // address: 0x1e27f0

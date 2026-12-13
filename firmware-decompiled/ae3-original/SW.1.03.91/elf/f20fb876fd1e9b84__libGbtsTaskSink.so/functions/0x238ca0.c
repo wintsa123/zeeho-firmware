@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmEncryptCfmEncryptionS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmEncryptCfmEncryptionS
 // address: 0x238ca0

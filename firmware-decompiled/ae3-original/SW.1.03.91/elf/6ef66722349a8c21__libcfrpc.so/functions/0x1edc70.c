@@ -1,3 +1,4 @@
+// 功能：构造 execution_context 对象。
 // rea decompile_all
 // name: asio::execution_context::execution_context
 // address: 0x1edc70

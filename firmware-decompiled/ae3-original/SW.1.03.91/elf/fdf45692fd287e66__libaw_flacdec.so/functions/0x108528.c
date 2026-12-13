@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioFLAC_bitreader_reset_read_crc16
 // address: 0x108528

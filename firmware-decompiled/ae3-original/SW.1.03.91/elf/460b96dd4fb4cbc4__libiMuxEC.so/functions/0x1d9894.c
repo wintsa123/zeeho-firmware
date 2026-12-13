@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::Value、Json::OurReader::decodeDouble 的调用。
 // rea decompile_all
 // name: FUN_001d9894
 // address: 0x1d9894

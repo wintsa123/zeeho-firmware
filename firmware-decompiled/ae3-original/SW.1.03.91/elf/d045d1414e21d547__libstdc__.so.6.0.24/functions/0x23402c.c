@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wostream::sentry::sentry、wostream::sentry::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: std::__ostream_insert<wchar_t,std::char_traits<wchar_t>>
 // address: 0x23402c

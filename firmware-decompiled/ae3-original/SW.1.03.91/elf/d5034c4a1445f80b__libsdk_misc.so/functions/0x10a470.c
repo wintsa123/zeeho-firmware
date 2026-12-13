@@ -1,3 +1,4 @@
+// 功能：weakref_impl：添加 StrongRef。
 // rea decompile_all
 // name: android::RefBase::weakref_impl::addStrongRef
 // address: 0x10a470

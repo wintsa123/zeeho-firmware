@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00174d50、FUN_00175e70。
 // rea decompile_all
 // name: Pwd_mcu_0304
 // address: 0x175ec4

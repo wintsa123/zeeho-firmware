@@ -1,3 +1,4 @@
+// 功能：调用 FUN_001bc370 并返回其结果。
 // rea decompile_all
 // name: posix_spawnp
 // address: 0x1bbd20

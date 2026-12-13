@@ -1,3 +1,4 @@
+// 功能：将调用转交给 affectSystem。
 // rea decompile_all
 // name: QQuickParticleAffector::affectSystem
 // address: 0x11dde0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::toUtf8、findProperty 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::property
 // address: 0x2f9128

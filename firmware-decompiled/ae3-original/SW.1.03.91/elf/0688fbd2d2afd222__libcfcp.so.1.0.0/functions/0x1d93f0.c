@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<3ul,std::_Placeholder<3>,true>::_Head_base<std::_Placeholder<3>>
 // address: 0x1d93f0

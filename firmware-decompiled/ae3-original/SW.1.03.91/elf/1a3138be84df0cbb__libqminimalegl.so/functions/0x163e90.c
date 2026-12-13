@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulDiv、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00163e90
 // address: 0x163e90

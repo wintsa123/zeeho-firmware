@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentIndexChanged。
 // rea decompile_all
 // name: QQuickContainer::currentIndexChanged
 // address: 0x183890

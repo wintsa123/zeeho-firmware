@@ -1,3 +1,4 @@
+// 功能：检查 VideoSupported。
 // rea decompile_all
 // name: checkVideoSupported
 // address: 0x1048b0

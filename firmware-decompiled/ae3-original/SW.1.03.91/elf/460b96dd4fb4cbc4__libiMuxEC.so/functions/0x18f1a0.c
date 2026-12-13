@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Camellia_EncryptBlock_Rounds，不传入参数。
 // rea decompile_all
 // name: Camellia_EncryptBlock_Rounds
 // address: 0x18f1a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_write_afh_channel_class_m 的调用。
 // rea decompile_all
 // name: CsrBtCmWriteAfhChannelAssesModeReqHandler
 // address: 0x3e6738

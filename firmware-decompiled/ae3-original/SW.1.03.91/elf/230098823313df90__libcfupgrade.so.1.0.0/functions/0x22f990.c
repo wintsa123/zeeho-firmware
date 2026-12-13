@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::_M_allocate_and_copy<std::move_iterator<FirmInfo*>>
 // address: 0x22f990

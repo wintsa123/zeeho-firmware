@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Message::Message。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Message::Message
 // address: 0x4194e0

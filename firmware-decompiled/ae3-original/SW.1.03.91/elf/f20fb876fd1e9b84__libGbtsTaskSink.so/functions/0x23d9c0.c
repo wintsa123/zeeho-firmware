@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_access_ind，不传入参数。
 // rea decompile_all
 // name: att_access_ind
 // address: 0x23d9c0

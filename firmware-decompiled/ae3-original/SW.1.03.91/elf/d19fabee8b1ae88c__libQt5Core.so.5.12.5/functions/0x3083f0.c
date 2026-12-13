@@ -1,3 +1,4 @@
+// 功能：构造 QCborArray 对象。
 // rea decompile_all
 // name: QCborArray::QCborArray
 // address: 0x3083f0

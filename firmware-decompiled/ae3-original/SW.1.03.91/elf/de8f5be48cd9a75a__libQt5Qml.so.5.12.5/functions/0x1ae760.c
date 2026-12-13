@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moduleForUrl。
 // rea decompile_all
 // name: QV4::ExecutionEngine::moduleForUrl
 // address: 0x1ae760

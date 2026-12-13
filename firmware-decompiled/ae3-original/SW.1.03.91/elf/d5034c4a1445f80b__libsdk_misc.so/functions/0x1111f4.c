@@ -1,3 +1,4 @@
+// 功能：String8：追加 Path。
 // rea decompile_all
 // name: android::String8::appendPath
 // address: 0x1111f4

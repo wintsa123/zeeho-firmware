@@ -1,3 +1,4 @@
+// 功能：QProcess：读取 数据。
 // rea decompile_all
 // name: QProcess::readData
 // address: 0x27ff24

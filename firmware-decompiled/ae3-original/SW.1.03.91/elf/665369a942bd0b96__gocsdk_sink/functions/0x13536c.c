@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfp_get_connection_addr_by_index、addr_to_str 的调用。
 // rea decompile_all
 // name: FUN_0013536c
 // address: 0x13536c

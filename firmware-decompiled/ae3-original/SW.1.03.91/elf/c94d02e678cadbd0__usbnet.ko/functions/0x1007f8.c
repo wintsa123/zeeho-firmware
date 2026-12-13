@@ -1,3 +1,4 @@
+// 功能：调用 snprintf 向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: usbnet_get_drvinfo
 // address: 0x1007f8

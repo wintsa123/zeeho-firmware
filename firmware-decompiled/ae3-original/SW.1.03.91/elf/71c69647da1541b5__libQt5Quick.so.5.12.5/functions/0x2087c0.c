@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveCursor。
 // rea decompile_all
 // name: QQuickTextInputPrivate::moveCursor
 // address: 0x2087c0

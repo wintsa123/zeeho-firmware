@@ -1,3 +1,4 @@
+// 功能：检查 redis。
 // rea decompile_all
 // name: check_redis
 // address: 0x43da14

@@ -1,3 +1,4 @@
+// 功能：调用 QTextDocument::cursorPositionChanged 处理状态变化。
 // rea decompile_all
 // name: QTextDocumentPrivate::finishEdit
 // address: 0x2ac5b4

@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：创建 TextureFromId。
 // rea decompile_all
 // name: QQuickWindow::createTextureFromId
 // address: 0x2c7a1c

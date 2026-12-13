@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：设置 RadiusY。
 // rea decompile_all
 // name: QQuickPathAngleArc::setRadiusY
 // address: 0x2595e0

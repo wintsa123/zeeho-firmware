@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_pad。
 // rea decompile_all
 // name: std::__pad<wchar_t,std::char_traits<wchar_t>>::_S_pad
 // address: 0x1e6100

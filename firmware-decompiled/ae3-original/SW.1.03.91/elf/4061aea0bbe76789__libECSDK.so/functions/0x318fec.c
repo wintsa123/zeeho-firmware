@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDK_MARKUP::CMarkup::x_CreateNode、ECSDK_MARKUP::CMarkup::x_InsertNew 的调用。
 // rea decompile_all
 // name: FUN_00318fec
 // address: 0x318fec

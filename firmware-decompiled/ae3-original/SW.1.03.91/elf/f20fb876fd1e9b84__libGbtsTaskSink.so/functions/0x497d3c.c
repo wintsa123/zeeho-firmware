@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapcGetMessageInd 消息。
 // rea decompile_all
 // name: CsrBtMapcGetMessageIndDes
 // address: 0x497d3c

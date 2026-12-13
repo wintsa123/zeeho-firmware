@@ -1,3 +1,4 @@
+// 功能：检查 TmpBufferIsEnough。
 // rea decompile_all
 // name: checkTmpBufferIsEnough
 // address: 0x1076ac

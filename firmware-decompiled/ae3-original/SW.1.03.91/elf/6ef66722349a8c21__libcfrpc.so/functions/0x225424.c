@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::consume
 // address: 0x225424

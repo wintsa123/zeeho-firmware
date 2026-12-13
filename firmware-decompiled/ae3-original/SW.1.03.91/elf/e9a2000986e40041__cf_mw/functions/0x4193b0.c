@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::init。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::init
 // address: 0x4193b0

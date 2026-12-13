@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 Artist。
 // rea decompile_all
 // name: BTMusicPage::setArtist
 // address: 0x69a708

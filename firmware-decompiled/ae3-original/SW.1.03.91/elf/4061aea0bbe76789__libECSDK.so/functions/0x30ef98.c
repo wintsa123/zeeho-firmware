@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_GetEncodingCodePage，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::GetEncodingCodePage
 // address: 0x30ef98

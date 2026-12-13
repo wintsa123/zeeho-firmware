@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_setlinebuf、initialize_shell_builtins 的调用。
 // rea decompile_all
 // name: FUN_004189c4
 // address: 0x4189c4

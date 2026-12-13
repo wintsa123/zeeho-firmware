@@ -1,3 +1,4 @@
+// 功能：调用 X509_PURPOSE_get0 并返回其结果。
 // rea decompile_all
 // name: X509_PURPOSE_get0
 // address: 0x1977c0

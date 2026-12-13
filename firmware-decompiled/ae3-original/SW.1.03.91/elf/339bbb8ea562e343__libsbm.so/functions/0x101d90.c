@@ -1,3 +1,4 @@
+// 功能：调用 GetSbmInterfaceStream 并返回其结果。
 // rea decompile_all
 // name: GetSbmInterfaceStream
 // address: 0x101d90

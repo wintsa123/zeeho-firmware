@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：重置 Locale。
 // rea decompile_all
 // name: QQuickApplicationWindow::resetLocale
 // address: 0x192110

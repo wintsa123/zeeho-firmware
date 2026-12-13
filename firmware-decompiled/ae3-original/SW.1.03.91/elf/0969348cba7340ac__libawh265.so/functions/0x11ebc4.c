@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset、printf 的调用。
 // rea decompile_all
 // name: HevcGetUEHardware
 // address: 0x11ebc4

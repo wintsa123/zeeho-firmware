@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineCountChanged。
 // rea decompile_all
 // name: QQuickTextEdit::lineCountChanged
 // address: 0x204990

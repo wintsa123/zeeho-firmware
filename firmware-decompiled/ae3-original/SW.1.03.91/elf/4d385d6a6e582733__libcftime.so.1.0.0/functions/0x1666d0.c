@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processTimeInfo。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::processTimeInfo
 // address: 0x1666d0

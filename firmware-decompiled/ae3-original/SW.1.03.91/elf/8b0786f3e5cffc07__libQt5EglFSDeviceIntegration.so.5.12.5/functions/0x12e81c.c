@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nativeResourceForScreen。
 // rea decompile_all
 // name: QEglFSIntegration::nativeResourceForScreen
 // address: 0x12e81c

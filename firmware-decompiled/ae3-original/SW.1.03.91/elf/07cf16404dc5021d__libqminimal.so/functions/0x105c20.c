@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::resolveFontFamilyAlias。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::resolveFontFamilyAlias
 // address: 0x105c20

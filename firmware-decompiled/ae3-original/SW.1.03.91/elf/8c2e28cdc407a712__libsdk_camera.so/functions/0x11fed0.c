@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPreviewFpsRange。
 // rea decompile_all
 // name: android::CameraParameters::getPreviewFpsRange
 // address: 0x11fed0

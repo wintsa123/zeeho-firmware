@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_iterator 对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>::_Rb_tree_iterator
 // address: 0x2225f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayTextChanged。
 // rea decompile_all
 // name: QQuickSpinBox::displayTextChanged
 // address: 0x184400

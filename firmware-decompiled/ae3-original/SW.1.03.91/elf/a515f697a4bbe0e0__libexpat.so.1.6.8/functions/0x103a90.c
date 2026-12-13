@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XML_GetBuffer，不传入参数。
 // rea decompile_all
 // name: XML_GetBuffer
 // address: 0x103a90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newNumberObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newNumberObject
 // address: 0x1b14f0

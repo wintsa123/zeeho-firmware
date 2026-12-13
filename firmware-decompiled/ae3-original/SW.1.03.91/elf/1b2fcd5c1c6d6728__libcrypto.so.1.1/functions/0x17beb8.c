@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0017bea0 并返回其结果。
 // rea decompile_all
 // name: ASN1_GENERALIZEDTIME_check
 // address: 0x17beb8

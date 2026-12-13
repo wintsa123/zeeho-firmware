@@ -1,3 +1,4 @@
+// 功能：将调用转交给 properties，不传入参数。
 // rea decompile_all
 // name: QQuickPropertyAnimation::properties
 // address: 0x20aa10

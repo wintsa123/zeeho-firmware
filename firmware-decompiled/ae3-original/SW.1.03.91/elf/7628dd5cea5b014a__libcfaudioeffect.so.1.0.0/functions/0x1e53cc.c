@@ -1,3 +1,4 @@
+// 功能：Mp3PlayerHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::audio::Mp3PlayerHandler::onMessageReceived
 // address: 0x1e53cc

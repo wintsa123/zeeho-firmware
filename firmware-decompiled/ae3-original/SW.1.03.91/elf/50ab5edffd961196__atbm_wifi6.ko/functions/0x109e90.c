@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ieee80211_get_he_iftype_cap 的调用。
 // rea decompile_all
 // name: ieee80211_he_cap_ie_to_sta_he_cap
 // address: 0x109e90

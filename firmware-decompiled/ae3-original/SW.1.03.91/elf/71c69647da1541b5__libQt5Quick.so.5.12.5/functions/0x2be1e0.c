@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickItemPrivate::hasHoverHandlers。
 // rea decompile_all
 // name: FUN_002be1e0
 // address: 0x2be1e0

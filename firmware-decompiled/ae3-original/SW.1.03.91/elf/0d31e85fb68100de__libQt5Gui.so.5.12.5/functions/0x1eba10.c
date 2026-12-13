@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumBlockCount。
 // rea decompile_all
 // name: QTextDocument::maximumBlockCount
 // address: 0x1eba10

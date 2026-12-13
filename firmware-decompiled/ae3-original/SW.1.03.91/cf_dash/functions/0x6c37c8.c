@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 otaOffTimeChanged 信号。
 // rea decompile_all
 // name: NotifyData::otaOffTimeChanged
 // address: 0x6c37c8

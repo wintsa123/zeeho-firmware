@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<mmi::upgrade::UpgradeExecutor::BigModuleAggregate&>
 // address: 0x22e120

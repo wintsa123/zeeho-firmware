@@ -1,3 +1,4 @@
+// 功能：设置 compatibility_opts。
 // rea decompile_all
 // name: set_compatibility_opts
 // address: 0x4711f8

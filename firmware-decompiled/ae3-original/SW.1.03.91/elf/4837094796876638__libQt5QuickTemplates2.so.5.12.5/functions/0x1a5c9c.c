@@ -1,3 +1,4 @@
+// 功能：读取 QQuickDialogButtonBox 的位置。
 // rea decompile_all
 // name: QQuickDialogButtonBox::position
 // address: 0x1a5c9c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、close_ 的调用。
 // rea decompile_all
 // name: FUN_002b8d5c
 // address: 0x2b8d5c

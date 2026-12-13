@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: std::chrono::duration_values<long>::zero
 // address: 0x1233fc

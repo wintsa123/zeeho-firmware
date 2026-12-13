@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 Roi。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initRoi
 // address: 0x10400c

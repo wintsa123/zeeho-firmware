@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPopup 对象。
 // rea decompile_all
 // name: QQuickPopup::QQuickPopup
 // address: 0x1bb43c

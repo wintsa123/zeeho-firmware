@@ -1,3 +1,4 @@
+// 功能：将调用转交给 q_textChanged。
 // rea decompile_all
 // name: QQuickTextEdit::q_textChanged
 // address: 0x208f30

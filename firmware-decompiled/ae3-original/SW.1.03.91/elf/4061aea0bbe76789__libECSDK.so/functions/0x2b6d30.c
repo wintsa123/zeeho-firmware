@@ -1,3 +1,4 @@
+// 功能：调整大小 ABuffer。
 // rea decompile_all
 // name: resize_ABuffer
 // address: 0x2b6d30

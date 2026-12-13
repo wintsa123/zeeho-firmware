@@ -1,3 +1,4 @@
+// 功能：读取 WordIndex。
 // rea decompile_all
 // name: getWordIndex
 // address: 0x1223c0

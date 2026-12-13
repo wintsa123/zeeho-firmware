@@ -1,3 +1,4 @@
+// 功能：析构 QTextTable 对象。
 // rea decompile_all
 // name: QTextTable::~QTextTable
 // address: 0x2c4478

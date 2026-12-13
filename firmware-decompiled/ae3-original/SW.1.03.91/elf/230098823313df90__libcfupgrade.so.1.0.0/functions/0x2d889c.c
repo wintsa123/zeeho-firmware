@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::currentAggregatedBytes
 // address: 0x2d889c

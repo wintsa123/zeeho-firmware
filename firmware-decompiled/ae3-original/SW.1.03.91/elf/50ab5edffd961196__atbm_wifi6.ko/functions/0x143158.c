@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rate_index_to_wsm_rate 的调用。
 // rea decompile_all
 // name: rate_info_to32bit
 // address: 0x143158

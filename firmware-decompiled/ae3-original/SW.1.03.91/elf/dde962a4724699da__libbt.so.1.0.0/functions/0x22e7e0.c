@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>,std::allocator<std::function<void(std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>const&)>>>::_Vector_impl::_M_swap_data
 // address: 0x22e7e0

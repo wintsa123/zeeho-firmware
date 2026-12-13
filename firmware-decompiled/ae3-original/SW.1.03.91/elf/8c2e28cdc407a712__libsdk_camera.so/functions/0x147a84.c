@@ -1,3 +1,4 @@
+// 功能：析构 sp 对象。
 // rea decompile_all
 // name: android::sp<RecordCamera::RecordFileThread>::~sp
 // address: 0x147a84

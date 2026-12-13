@@ -1,3 +1,4 @@
+// 功能：QTextCursorPrivate：设置 BlockCharFormat。
 // rea decompile_all
 // name: QTextCursorPrivate::setBlockCharFormat
 // address: 0x1e2380

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_tile_offset、CdcMemFlushCache 的调用。
 // rea decompile_all
 // name: Vp9AsicSetTileInfo
 // address: 0x1154dc

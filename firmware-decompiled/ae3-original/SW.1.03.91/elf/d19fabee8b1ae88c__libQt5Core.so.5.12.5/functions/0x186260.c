@@ -1,3 +1,4 @@
+// 功能：析构 QDateTime 对象。
 // rea decompile_all
 // name: QDateTime::~QDateTime
 // address: 0x186260

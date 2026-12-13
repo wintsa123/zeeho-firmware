@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_cfb128_encrypt，不传入参数。
 // rea decompile_all
 // name: CRYPTO_cfb128_encrypt
 // address: 0x18ea50

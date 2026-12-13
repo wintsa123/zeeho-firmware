@@ -1,3 +1,4 @@
+// 功能：将调用转交给 codeToScript，不传入参数。
 // rea decompile_all
 // name: QLocalePrivate::codeToScript
 // address: 0x186a90

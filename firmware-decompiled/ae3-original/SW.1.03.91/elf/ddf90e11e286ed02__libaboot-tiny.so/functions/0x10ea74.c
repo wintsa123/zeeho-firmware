@@ -1,3 +1,4 @@
+// 功能：调用 memcmp 逐字节比较两段内存。
 // rea decompile_all
 // name: FUN_0010ea74
 // address: 0x10ea74

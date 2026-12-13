@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00148c60。
 // rea decompile_all
 // name: log1pf
 // address: 0x14e120

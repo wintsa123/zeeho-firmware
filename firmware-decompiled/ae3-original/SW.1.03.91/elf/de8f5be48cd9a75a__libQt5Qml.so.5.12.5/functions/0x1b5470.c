@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signalParameterNames。
 // rea decompile_all
 // name: QQmlPropertyCache::signalParameterNames
 // address: 0x1b5470

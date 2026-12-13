@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QSGPlainTexture::QSGPlainTexture 的调用。
 // rea decompile_all
 // name: FUN_003a62a4
 // address: 0x3a62a4

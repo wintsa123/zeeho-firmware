@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::alignLine、QTextEngine::leadingSpaceWidth 的调用。
 // rea decompile_all
 // name: QTextLine::cursorToX
 // address: 0x296d10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_bin2bn、DH_size 的调用。
 // rea decompile_all
 // name: FUN_0045b000
 // address: 0x45b000

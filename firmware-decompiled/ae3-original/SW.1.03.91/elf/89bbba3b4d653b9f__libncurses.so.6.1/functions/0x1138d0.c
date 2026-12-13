@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newterm_sp，不传入参数。
 // rea decompile_all
 // name: newterm_sp
 // address: 0x1138d0

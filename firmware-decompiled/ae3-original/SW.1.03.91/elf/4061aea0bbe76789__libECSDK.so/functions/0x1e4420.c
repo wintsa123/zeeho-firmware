@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __is_ios_failure_handler。
 // rea decompile_all
 // name: std::__is_ios_failure_handler
 // address: 0x1e4420

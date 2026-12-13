@@ -1,3 +1,4 @@
+// 功能：QQuickPathArc：设置 UseLargeArc。
 // rea decompile_all
 // name: QQuickPathArc::setUseLargeArc
 // address: 0x2039f0

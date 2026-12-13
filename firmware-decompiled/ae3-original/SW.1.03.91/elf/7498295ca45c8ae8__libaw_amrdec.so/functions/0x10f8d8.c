@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_UTIL_mpy_32
 // address: 0x10f8d8

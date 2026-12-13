@@ -1,3 +1,4 @@
+// 功能：析构 service_registry 对象。
 // rea decompile_all
 // name: asio::detail::service_registry::~service_registry
 // address: 0x1e2210

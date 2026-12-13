@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::isInt64。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::isInt64
 // address: 0x21d610

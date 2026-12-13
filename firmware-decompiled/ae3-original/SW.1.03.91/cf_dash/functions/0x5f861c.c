@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PowerController::signalStopDelayTimeOutOff、PowerController::signalStartDelayTimeOutOff 的调用。
 // rea decompile_all
 // name: FUN_005f861c
 // address: 0x5f861c

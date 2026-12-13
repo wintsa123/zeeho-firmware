@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::metacall
 // address: 0x1826e0

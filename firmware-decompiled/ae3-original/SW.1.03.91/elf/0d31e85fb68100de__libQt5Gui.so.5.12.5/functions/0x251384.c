@@ -1,3 +1,4 @@
+// 功能：读取 QPixmap 的尺寸。
 // rea decompile_all
 // name: QPixmap::size
 // address: 0x251384

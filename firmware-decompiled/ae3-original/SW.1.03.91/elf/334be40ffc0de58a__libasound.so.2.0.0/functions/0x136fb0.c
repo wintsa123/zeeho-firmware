@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_search_definition，不传入参数。
 // rea decompile_all
 // name: snd_config_search_definition
 // address: 0x136fb0

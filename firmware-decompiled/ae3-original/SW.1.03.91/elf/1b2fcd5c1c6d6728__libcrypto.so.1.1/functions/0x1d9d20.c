@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: ECDSA_SIG_get0_s
 // address: 0x1d9d20

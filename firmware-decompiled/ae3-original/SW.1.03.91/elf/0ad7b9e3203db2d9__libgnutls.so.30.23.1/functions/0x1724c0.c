@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_ecc_curve_get_name、snprintf 的调用。
 // rea decompile_all
 // name: FUN_001724c0
 // address: 0x1724c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::reactor_op>::push
 // address: 0x1e3ea0

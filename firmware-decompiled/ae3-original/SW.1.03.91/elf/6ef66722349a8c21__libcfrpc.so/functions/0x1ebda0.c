@@ -1,3 +1,4 @@
+// 功能：析构 auto_delete_helper 对象。
 // rea decompile_all
 // name: asio::cancellation_slot::auto_delete_helper::~auto_delete_helper
 // address: 0x1ebda0

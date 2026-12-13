@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_class_unregister、snd_hctl_close 的调用。
 // rea decompile_all
 // name: snd_mixer_close
 // address: 0x14ea38

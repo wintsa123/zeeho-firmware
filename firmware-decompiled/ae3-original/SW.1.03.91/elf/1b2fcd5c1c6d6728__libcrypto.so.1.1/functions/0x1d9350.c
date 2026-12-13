@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OBJ_obj2nid 的调用。
 // rea decompile_all
 // name: EC_GROUP_new_from_ecpkparameters
 // address: 0x1d9350

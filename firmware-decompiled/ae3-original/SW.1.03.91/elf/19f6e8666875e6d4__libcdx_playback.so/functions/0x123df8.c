@@ -1,3 +1,4 @@
+// 功能：检查 Flags。
 // rea decompile_all
 // name: checkFlags
 // address: 0x123df8

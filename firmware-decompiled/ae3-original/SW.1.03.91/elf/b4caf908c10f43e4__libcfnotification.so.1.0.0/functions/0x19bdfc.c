@@ -1,3 +1,4 @@
+// 功能：析构 unordered_set 对象。
 // rea decompile_all
 // name: std::unordered_set<mmi::notification::NotificationID2,std::hash<mmi::notification::NotificationID2>,std::equal_to<mmi::notification::NotificationID2>,std::allocator<mmi::notification::NotificationID2>>::~unordered_set
 // address: 0x19bdfc

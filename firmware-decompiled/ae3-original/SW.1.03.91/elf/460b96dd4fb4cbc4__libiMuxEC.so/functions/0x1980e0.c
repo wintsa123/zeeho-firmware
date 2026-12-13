@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_CERT_AUX_free。
 // rea decompile_all
 // name: X509_CERT_AUX_free
 // address: 0x1980e0

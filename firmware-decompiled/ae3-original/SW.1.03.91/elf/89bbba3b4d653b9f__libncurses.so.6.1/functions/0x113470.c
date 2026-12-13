@@ -1,3 +1,4 @@
+// 功能：将调用转交给 use_legacy_coding_sp，不传入参数。
 // rea decompile_all
 // name: use_legacy_coding_sp
 // address: 0x113470

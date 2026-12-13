@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、netif_wake_subqueue 的调用。
 // rea decompile_all
 // name: ieee80211_propagate_queue_wake
 // address: 0x123338

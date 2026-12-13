@@ -1,3 +1,4 @@
+// 功能：QPagedPaintDevice：设置 Margins。
 // rea decompile_all
 // name: QPagedPaintDevice::setMargins
 // address: 0x31da9c

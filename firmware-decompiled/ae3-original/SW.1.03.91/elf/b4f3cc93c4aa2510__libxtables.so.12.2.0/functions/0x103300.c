@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_service_to_port，不传入参数。
 // rea decompile_all
 // name: xtables_service_to_port
 // address: 0x103300

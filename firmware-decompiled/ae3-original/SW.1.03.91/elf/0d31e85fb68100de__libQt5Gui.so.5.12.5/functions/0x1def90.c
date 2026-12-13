@@ -1,3 +1,4 @@
+// 功能：析构 QVulkanDeviceFunctions 对象。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::~QVulkanDeviceFunctions
 // address: 0x1def90

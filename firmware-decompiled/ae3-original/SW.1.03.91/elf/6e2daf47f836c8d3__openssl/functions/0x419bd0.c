@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DSA_sign。
 // rea decompile_all
 // name: <EXTERNAL>::DSA_sign
 // address: 0x419bd0

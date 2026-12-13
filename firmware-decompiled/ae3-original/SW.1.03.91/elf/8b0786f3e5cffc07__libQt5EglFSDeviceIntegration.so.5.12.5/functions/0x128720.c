@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformInputContextFactory::create。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformInputContextFactory::create
 // address: 0x128720

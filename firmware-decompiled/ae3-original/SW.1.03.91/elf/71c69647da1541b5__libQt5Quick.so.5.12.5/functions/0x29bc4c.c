@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickRectangle::updatePaintNode。
 // rea decompile_all
 // name: FUN_0029bc4c
 // address: 0x29bc4c

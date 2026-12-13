@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mpeg2_exchange_values
 // address: 0x109b08

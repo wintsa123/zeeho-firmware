@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zError。
 // rea decompile_all
 // name: <EXTERNAL>::zError
 // address: 0x40a6d0

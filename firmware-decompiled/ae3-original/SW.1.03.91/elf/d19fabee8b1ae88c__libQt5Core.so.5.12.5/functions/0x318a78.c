@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QByteArray::toInt 的调用。
 // rea decompile_all
 // name: FUN_00318a78
 // address: 0x318a78

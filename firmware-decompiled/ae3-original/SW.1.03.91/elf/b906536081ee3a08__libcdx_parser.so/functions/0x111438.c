@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getBits1、getSeGolomb 的调用。
 // rea decompile_all
 // name: decode_scaling_list
 // address: 0x111438

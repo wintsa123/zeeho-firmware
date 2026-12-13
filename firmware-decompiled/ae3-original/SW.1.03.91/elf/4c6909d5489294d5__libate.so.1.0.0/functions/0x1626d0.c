@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requestKeyTuMcu。
 // rea decompile_all
 // name: mmi::ate::AteManagerService::requestKeyTuMcu
 // address: 0x1626d0

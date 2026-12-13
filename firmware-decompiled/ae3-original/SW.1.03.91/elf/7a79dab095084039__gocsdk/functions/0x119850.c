@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hidd_is_connected。
 // rea decompile_all
 // name: <EXTERNAL>::hidd_is_connected
 // address: 0x119850

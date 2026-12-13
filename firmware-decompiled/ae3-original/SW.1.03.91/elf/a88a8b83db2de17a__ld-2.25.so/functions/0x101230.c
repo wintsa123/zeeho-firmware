@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、memchr 的调用。
 // rea decompile_all
 // name: dso_name_valid_for_suid
 // address: 0x101230

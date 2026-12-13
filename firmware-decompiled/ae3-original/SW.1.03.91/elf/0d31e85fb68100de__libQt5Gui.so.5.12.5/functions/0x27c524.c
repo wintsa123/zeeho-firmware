@@ -1,3 +1,4 @@
+// 功能：读取 QFontMetrics 的高度。
 // rea decompile_all
 // name: QFontMetrics::height
 // address: 0x27c524

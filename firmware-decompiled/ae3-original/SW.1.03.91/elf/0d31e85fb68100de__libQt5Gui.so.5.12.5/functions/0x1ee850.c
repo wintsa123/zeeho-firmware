@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectorMatches，不传入参数。
 // rea decompile_all
 // name: QCss::StyleSelector::selectorMatches
 // address: 0x1ee850

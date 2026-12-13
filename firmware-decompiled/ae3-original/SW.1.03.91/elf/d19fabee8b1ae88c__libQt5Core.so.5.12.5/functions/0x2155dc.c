@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_adler32 的调用。
 // rea decompile_all
 // name: z_inflateSetDictionary
 // address: 0x2155dc

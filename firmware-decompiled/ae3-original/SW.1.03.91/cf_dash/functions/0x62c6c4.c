@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“Storage initialized successfully.”。
 // rea decompile_all
 // name: FUN_0062c6c4
 // address: 0x62c6c4

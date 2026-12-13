@@ -1,3 +1,4 @@
+// 功能：构造 QFontInfo 对象。
 // rea decompile_all
 // name: QFontInfo::QFontInfo
 // address: 0x26ba64

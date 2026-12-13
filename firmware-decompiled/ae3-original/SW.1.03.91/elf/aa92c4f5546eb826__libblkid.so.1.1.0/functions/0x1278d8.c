@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dup2、close 的调用。
 // rea decompile_all
 // name: FUN_001278d8
 // address: 0x1278d8

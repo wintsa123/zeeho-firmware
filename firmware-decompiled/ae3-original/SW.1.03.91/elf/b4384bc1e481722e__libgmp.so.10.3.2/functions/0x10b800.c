@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strchr，用于查找字符串中的字符。
 // rea decompile_all
 // name: <EXTERNAL>::strchr
 // address: 0x10b800

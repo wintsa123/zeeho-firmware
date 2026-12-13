@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: nfnl_log_msg_get_timestamp
 // address: 0x10c1f8

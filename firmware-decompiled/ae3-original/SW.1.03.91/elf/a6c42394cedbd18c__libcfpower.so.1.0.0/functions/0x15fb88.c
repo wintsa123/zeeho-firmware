@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(mmi::power::sys_power_state_t_const&)>*>
 // address: 0x15fb88

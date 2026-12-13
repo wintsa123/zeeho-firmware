@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：读取 ScreenResolution。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::getScreenResolution
 // address: 0x160914

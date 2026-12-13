@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 screens、QScreen::virtualSiblings 的调用。
 // rea decompile_all
 // name: QGuiApplication::screenAt
 // address: 0x208468

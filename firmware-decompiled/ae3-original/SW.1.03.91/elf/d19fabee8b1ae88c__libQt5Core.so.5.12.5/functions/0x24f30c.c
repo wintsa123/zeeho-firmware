@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QIODevice::atEnd。
 // rea decompile_all
 // name: QBuffer::atEnd
 // address: 0x24f30c

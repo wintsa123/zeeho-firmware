@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::frontTireLearnStateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063d630
 // address: 0x63d630

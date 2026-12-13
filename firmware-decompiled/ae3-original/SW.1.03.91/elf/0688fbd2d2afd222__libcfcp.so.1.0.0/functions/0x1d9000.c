@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Rb_tree_node<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::allocator
 // address: 0x1d9000

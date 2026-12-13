@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::wifi::IWiFiManager::getDefault、_M_release 的调用。
 // rea decompile_all
 // name: FUN_0065276c
 // address: 0x65276c

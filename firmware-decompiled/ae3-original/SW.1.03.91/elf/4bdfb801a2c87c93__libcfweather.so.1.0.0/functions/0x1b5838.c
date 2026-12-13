@@ -1,3 +1,4 @@
+// 功能：构造 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::weather::LocationInfo_const&)>,std::allocator<std::function<void(mmi::weather::LocationInfo_const&)>>>::vector
 // address: 0x1b5838

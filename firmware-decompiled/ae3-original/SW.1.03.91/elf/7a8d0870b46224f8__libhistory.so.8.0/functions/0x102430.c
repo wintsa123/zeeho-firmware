@@ -1,3 +1,4 @@
+// 功能：将调用转交给 where_history，不传入参数。
 // rea decompile_all
 // name: where_history
 // address: 0x102430

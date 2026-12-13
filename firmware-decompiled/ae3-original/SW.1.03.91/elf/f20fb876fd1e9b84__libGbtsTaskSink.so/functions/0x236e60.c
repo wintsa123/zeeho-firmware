@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_base64，不传入参数。
 // rea decompile_all
 // name: is_base64
 // address: 0x236e60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00334830。
 // rea decompile_all
 // name: QPaintEngineState::brushNeedsResolving
 // address: 0x33646c

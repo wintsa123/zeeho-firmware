@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：判断是否为 可见性。
 // rea decompile_all
 // name: QQuickPopup::isVisible
 // address: 0x1b94a8

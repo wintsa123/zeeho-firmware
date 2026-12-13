@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioATRCget_sbits，不传入参数。
 // rea decompile_all
 // name: AudioATRCget_sbits
 // address: 0x103530

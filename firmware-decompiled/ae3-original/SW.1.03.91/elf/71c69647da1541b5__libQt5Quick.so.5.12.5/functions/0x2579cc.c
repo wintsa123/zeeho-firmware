@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCurve 的 yChanged 信号。
 // rea decompile_all
 // name: QQuickCurve::yChanged
 // address: 0x2579cc

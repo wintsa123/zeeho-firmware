@@ -1,3 +1,4 @@
+// 功能：构造 QColor 对象。
 // rea decompile_all
 // name: QColor::QColor
 // address: 0x2f38bc

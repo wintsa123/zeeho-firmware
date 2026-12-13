@@ -1,3 +1,4 @@
+// 功能：调用 vp9_ac_quant 并返回其结果。
 // rea decompile_all
 // name: vp9_ac_quant
 // address: 0x104ff0

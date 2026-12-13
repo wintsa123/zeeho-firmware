@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::topLevelWindows、QWindow::destroy 的调用。
 // rea decompile_all
 // name: QEglFSIntegration::destroy
 // address: 0x12e3f0

@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00709230。
 // rea decompile_all
 // name: profile_supper_callback_reg
 // address: 0x25818c

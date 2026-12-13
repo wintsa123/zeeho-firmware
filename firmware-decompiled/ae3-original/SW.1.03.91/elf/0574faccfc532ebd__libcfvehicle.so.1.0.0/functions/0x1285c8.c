@@ -1,3 +1,4 @@
+// 功能：析构 VehicleInfoManagerService 对象。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::~VehicleInfoManagerService
 // address: 0x1285c8

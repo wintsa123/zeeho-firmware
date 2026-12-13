@@ -1,3 +1,4 @@
+// 功能：ECHIDConsumerDevice：发送 HIDControlEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDConsumerDevice::sendHIDControlEvent
 // address: 0x2bd1a8

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorProxyJob：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::metaObject
 // address: 0x251358

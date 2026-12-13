@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattQueueRestoreHandler 的调用。
 // rea decompile_all
 // name: FUN_005784a4
 // address: 0x5784a4

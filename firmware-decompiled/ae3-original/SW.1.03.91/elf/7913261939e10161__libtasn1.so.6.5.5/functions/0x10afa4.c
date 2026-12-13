@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 asn1_find_node。
 // rea decompile_all
 // name: FUN_0010afa4
 // address: 0x10afa4

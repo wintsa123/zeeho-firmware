@@ -1,3 +1,4 @@
+// 功能：equal_to：执行函数调用运算。
 // rea decompile_all
 // name: std::equal_to<mmi::notification::NotificationID2>::operator()
 // address: 0x185380

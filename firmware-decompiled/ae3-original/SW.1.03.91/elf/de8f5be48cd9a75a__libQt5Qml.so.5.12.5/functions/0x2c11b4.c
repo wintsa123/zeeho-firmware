@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：移除 ImageProvider。
 // rea decompile_all
 // name: QQmlEngine::removeImageProvider
 // address: 0x2c11b4

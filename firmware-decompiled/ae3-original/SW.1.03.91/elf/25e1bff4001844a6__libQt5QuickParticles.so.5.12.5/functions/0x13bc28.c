@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleDataHeap::top、QQuickParticleDataHeap::pop 的调用。
 // rea decompile_all
 // name: QQuickParticleGroupData::recycle
 // address: 0x13bc28

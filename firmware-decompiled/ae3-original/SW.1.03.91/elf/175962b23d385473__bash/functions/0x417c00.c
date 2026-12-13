@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcswidth。
 // rea decompile_all
 // name: <EXTERNAL>::wcswidth
 // address: 0x417c00

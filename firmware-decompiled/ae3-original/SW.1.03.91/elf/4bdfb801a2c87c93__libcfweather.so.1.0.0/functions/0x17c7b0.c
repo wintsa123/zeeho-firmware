@@ -1,3 +1,4 @@
+// 功能：析构 CFSharedState 对象。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::weather::LocationInfo>::~CFSharedState
 // address: 0x17c7b0

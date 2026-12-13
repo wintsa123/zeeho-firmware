@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmWriteAuthPayloadTimeoutReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteAuthPayloadTimeoutReqDes
 // address: 0x44589c

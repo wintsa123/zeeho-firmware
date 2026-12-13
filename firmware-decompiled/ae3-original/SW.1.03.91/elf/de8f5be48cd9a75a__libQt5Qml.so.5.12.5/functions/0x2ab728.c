@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 numberToString、ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::stringFromNumber
 // address: 0x2ab728

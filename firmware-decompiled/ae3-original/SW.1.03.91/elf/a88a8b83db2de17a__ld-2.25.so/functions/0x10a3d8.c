@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存；调用 memset 按字节填充内存。
 // rea decompile_all
 // name: _dl_nothread_init_static_tls
 // address: 0x10a3d8

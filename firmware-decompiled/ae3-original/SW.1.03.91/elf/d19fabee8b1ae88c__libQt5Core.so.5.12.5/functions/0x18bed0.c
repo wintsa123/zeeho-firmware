@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexOfIn。
 // rea decompile_all
 // name: QStaticByteArrayMatcherBase::indexOfIn
 // address: 0x18bed0

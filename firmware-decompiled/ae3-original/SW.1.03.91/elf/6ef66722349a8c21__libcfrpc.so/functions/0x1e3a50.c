@@ -1,3 +1,4 @@
+// 功能：将调用转交给 front。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::reactor_op>::front
 // address: 0x1e3a50

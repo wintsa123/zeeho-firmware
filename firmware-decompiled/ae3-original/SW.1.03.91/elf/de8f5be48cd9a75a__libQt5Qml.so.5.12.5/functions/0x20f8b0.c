@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlObjectCreator::setPropertyValue。
 // rea decompile_all
 // name: FUN_0020f8b0
 // address: 0x20f8b0

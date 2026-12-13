@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __verify_grouping_impl。
 // rea decompile_all
 // name: std::__verify_grouping_impl
 // address: 0x1eef10

@@ -1,3 +1,4 @@
+// 功能：调用 FlvGetTotalTime 并返回其结果。
 // rea decompile_all
 // name: FlvGetTotalTime
 // address: 0x10ecd0

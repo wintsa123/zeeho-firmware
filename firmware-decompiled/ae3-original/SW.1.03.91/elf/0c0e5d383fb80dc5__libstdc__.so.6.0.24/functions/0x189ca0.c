@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_replace_categories。
 // rea decompile_all
 // name: std::locale::_Impl::_M_replace_categories
 // address: 0x189ca0

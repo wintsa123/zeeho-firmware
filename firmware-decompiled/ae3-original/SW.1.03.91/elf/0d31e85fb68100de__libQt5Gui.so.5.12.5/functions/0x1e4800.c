@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_gl_read_framebuffer。
 // rea decompile_all
 // name: qt_gl_read_framebuffer
 // address: 0x1e4800

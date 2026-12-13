@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticState 的 entered 信号。
 // rea decompile_all
 // name: QQuickStochasticState::entered
 // address: 0x3853bc

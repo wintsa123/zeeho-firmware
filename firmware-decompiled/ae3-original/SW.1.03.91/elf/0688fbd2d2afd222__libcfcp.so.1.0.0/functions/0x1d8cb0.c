@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>>>::_M_allocate_node<std::piecewise_construct_t_const&,std::tuple<cfcp_adv_channel_t_const&>,std::tuple<>>
 // address: 0x1d8cb0

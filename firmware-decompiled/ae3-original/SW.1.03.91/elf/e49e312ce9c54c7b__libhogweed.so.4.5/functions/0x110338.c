@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_sizeinbase、nettle_asn1_der_get_bignum 的调用。
 // rea decompile_all
 // name: nettle_dsa_public_key_from_der_iterator
 // address: 0x110338

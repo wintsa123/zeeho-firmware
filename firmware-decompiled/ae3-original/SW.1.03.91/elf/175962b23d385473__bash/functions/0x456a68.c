@@ -1,3 +1,4 @@
+// 功能：加载 history。
 // rea decompile_all
 // name: load_history
 // address: 0x456a68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_cleanup_after_signal、check_signals_and_traps 的调用。
 // rea decompile_all
 // name: FUN_0045987c
 // address: 0x45987c

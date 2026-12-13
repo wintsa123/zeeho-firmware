@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DecodeLfParams。
 // rea decompile_all
 // name: DecodeLfParams
 // address: 0x1051a0

@@ -1,3 +1,4 @@
+// 功能：调用 __CdxMetaCreate 并返回其结果。
 // rea decompile_all
 // name: __CdxMetaCreate
 // address: 0x104aa0

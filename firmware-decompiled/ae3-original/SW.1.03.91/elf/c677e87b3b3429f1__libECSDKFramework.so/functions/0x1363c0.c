@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwRuntimeError。
 // rea decompile_all
 // name: Json::throwRuntimeError
 // address: 0x1363c0

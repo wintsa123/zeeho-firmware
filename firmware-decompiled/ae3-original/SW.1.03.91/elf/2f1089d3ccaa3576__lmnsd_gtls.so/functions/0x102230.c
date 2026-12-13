@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_handshake。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_handshake
 // address: 0x102230

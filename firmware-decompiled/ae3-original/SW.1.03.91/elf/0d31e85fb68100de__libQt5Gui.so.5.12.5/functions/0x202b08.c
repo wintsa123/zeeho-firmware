@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::isTopLevel、QHighDpiScaling::scaleAndOrigin 的调用。
 // rea decompile_all
 // name: QPlatformWindow::initialGeometry
 // address: 0x202b08

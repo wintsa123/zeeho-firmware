@@ -1,3 +1,4 @@
+// 功能：QQmlContext：设置 ContextProperty。
 // rea decompile_all
 // name: QQmlContext::setContextProperty
 // address: 0x2d454c

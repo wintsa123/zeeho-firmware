@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAnimatorProxyJob::windowChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00252a60
 // address: 0x252a60

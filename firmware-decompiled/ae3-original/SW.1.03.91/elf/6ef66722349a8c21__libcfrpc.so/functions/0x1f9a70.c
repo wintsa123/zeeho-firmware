@@ -1,3 +1,4 @@
+// 功能：析构 AsioRpcClient 对象。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::~AsioRpcClient
 // address: 0x1f9a70

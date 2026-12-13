@@ -1,3 +1,4 @@
+// 功能：释放对象存储空间（operator_delete）。
 // rea decompile_all
 // name: QtMetaTypePrivate::IteratorOwnerCommon<QList<long_long>::const_iterator>::destroy
 // address: 0x6bcaf0

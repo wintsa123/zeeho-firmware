@@ -1,3 +1,4 @@
+// 功能：PowerOffChargePage：处理 ChargeStateChanged 事件。
 // rea decompile_all
 // name: PowerOffChargePage::onChargeStateChanged
 // address: 0x6b09c8

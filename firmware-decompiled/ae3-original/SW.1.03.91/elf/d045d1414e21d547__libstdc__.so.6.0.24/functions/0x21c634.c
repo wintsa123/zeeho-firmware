@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wios::widen、getline 的调用。
 // rea decompile_all
 // name: std::wistream::getline
 // address: 0x21c634

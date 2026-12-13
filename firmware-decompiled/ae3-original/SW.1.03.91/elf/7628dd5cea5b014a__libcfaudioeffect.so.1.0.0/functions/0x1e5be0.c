@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::audio::Mp3PlayerHandler>::~shared_ptr
 // address: 0x1e5be0

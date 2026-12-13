@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxUrlPrintf。
 // rea decompile_all
 // name: <EXTERNAL>::CdxUrlPrintf
 // address: 0x103ef0

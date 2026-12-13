@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS8_set0_pbe。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS8_set0_pbe
 // address: 0x41b9b0

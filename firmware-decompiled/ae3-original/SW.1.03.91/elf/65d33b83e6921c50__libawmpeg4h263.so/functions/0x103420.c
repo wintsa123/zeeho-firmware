@@ -1,3 +1,4 @@
+// 功能：调用 Mp4DecodeFrameH263 并返回其结果。
 // rea decompile_all
 // name: Mp4DecodeFrameH263
 // address: 0x103420

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VehicleControllerData::signalDrivingModeUpdated 的调用。
 // rea decompile_all
 // name: FUN_0063e6e8
 // address: 0x63e6e8

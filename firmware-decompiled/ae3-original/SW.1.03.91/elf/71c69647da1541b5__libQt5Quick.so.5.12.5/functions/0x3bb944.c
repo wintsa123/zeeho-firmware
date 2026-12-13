@@ -1,3 +1,4 @@
+// 功能：QQuickPointerTouchEvent：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::qt_metacast
 // address: 0x3bb944

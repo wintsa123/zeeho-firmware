@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate 的调用。
 // rea decompile_all
 // name: FUN_00194a30
 // address: 0x194a30

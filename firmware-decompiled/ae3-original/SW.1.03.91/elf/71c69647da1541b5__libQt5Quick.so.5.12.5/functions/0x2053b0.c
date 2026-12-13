@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QParallelAnimationGroupJob::QParallelAnimationGroupJob。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::QParallelAnimationGroupJob
 // address: 0x2053b0

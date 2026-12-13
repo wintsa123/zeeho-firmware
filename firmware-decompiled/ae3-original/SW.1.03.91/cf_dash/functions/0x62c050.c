@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、std::__throw_system_error 的调用。
 // rea decompile_all
 // name: FUN_0062c050
 // address: 0x62c050

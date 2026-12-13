@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::defaultFont
 // address: 0x130f30

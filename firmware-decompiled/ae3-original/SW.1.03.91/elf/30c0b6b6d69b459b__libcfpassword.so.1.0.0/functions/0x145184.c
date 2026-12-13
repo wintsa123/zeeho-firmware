@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysinfo、resetPassState 的调用。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::getPassWordState
 // address: 0x145184

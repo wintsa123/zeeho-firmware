@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sprintf 的调用。
 // rea decompile_all
 // name: atbm_get_rate_power_cfg_pathfile
 // address: 0x1702b0

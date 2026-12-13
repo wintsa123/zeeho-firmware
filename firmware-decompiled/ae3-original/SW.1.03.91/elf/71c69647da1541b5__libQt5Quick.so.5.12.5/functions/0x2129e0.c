@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progress。
 // rea decompile_all
 // name: QQuickAnimatorJob::progress
 // address: 0x2129e0

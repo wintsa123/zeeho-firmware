@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::out_of_range::out_of_range 的调用。
 // rea decompile_all
 // name: asio::detail::throw_exception<std::out_of_range>
 // address: 0x20f5d0

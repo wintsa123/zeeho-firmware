@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonArray::QJsonArray、QJsonArray::append 的调用。
 // rea decompile_all
 // name: FUN_00233424
 // address: 0x233424

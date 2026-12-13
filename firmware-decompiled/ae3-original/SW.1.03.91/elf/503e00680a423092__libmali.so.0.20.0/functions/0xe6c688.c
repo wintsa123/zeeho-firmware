@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、switchD_00e6a248::caseD_23 的调用。
 // rea decompile_all
 // name: FUN_00e6c688
 // address: 0xe6c688

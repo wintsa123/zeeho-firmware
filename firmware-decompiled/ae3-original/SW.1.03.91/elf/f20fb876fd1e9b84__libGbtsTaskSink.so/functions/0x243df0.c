@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgLpStop，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgLpStop
 // address: 0x243df0

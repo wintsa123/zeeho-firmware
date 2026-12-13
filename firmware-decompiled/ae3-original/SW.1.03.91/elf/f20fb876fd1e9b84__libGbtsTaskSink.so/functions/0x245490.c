@@ -1,3 +1,4 @@
+// 功能：设置 default_pin_code。
 // rea decompile_all
 // name: set_default_pin_code
 // address: 0x245490

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_mulmod_bnm1_next_size，不传入参数。
 // rea decompile_all
 // name: __gmpn_mulmod_bnm1_next_size
 // address: 0x10b360

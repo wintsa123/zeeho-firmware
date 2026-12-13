@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmemcpy 的调用。
 // rea decompile_all
 // name: std::wstring::_M_copy
 // address: 0x18ceb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSA_new、BN_GENCB_new 的调用。
 // rea decompile_all
 // name: DSA_generate_parameters
 // address: 0x1ca424

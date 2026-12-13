@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_find_node。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_find_node
 // address: 0x131430

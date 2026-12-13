@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAttribute 的 valueChanged 信号。
 // rea decompile_all
 // name: QQuickPathAttribute::valueChanged
 // address: 0x2579a4

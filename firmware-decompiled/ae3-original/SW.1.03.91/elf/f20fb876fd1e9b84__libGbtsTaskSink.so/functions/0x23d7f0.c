@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConnectReqConftab_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConnectReqConftab_struct
 // address: 0x23d7f0

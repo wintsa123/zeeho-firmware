@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collection_add，不传入参数。
 // rea decompile_all
 // name: collection_add
 // address: 0x18ef80

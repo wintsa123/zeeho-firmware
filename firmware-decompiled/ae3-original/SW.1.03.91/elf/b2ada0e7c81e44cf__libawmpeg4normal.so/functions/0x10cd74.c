@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmRequestBuffer、SbmRequestStream 的调用。
 // rea decompile_all
 // name: Mp4DecodeFrameNormal
 // address: 0x10cd74

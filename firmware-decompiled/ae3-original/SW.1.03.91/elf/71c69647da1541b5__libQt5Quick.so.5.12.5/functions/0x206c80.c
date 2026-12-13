@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backtab。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::backtab
 // address: 0x206c80

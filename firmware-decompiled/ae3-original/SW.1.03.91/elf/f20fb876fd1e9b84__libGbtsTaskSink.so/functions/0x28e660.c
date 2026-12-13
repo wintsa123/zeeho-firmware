@@ -1,3 +1,4 @@
+// 功能：处理 HidhCancelConnectAcceptCfm。
 // rea decompile_all
 // name: handleHidhCancelConnectAcceptCfm
 // address: 0x28e660

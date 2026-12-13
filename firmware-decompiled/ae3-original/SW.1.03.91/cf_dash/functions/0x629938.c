@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“Clearing all notifications on power off”。
 // rea decompile_all
 // name: FUN_00629938
 // address: 0x629938

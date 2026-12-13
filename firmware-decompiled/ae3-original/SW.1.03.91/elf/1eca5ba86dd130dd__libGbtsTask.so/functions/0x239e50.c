@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfBuildLocalHfIndicatorList，不传入参数。
 // rea decompile_all
 // name: CsrBtHfBuildLocalHfIndicatorList
 // address: 0x239e50

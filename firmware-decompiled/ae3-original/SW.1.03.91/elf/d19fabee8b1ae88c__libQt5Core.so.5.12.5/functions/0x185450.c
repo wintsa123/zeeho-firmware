@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：设置 模型。
 // rea decompile_all
 // name: QItemSelectionModel::setModel
 // address: 0x185450

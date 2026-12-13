@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：判断是否为 Empty。
 // rea decompile_all
 // name: QUrlQuery::isEmpty
 // address: 0x27364c

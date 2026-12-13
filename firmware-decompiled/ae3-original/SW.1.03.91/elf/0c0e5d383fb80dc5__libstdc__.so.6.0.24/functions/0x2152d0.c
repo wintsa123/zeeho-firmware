@@ -1,3 +1,4 @@
+// 功能：析构 istringstream 对象。
 // rea decompile_all
 // name: std::__cxx11::istringstream::~istringstream
 // address: 0x2152d0

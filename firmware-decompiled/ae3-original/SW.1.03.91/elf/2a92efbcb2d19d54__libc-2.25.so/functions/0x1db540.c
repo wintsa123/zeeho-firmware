@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getnetbyaddr_r、realloc 的调用。
 // rea decompile_all
 // name: getnetbyaddr
 // address: 0x1db540

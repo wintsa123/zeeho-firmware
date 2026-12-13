@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 obexUtilSearchAndSetL2capPsm、CsrBtUtilRfcConSetServiceHandleIndexList 的调用。
 // rea decompile_all
 // name: ObexUtilSetServiceHandleIndexListResponse
 // address: 0x38833c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 native_handle。
 // rea decompile_all
 // name: asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>::native_handle
 // address: 0x1e2c70

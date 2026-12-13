@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spread。
 // rea decompile_all
 // name: QQuickShapeGradient::spread
 // address: 0x111f90

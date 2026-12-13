@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 xChanged 信号。
 // rea decompile_all
 // name: QWindow::xChanged
 // address: 0x20f934

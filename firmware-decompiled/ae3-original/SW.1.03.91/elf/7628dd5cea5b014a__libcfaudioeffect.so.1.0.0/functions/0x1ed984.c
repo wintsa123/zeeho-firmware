@@ -1,3 +1,4 @@
+// 功能：_Temporary_value：取得内部存储指针。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_Temporary_value::_M_ptr
 // address: 0x1ed984

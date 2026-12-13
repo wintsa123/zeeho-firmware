@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rep::_S_create、wmemcpy 的调用。
 // rea decompile_all
 // name: std::wstring::_M_mutate
 // address: 0x1d7348

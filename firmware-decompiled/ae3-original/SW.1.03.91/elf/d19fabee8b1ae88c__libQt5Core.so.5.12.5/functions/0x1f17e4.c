@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cap。
 // rea decompile_all
 // name: QRegExp::cap
 // address: 0x1f17e4

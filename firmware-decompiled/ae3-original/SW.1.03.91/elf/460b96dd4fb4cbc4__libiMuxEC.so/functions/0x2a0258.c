@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BN_GF2m_mod_div。
 // rea decompile_all
 // name: ec_GF2m_simple_field_div
 // address: 0x2a0258

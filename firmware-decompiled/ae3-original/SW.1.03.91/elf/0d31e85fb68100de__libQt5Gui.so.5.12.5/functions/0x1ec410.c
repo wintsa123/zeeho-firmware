@@ -1,3 +1,4 @@
+// 功能：QPlatformBackingStore：设置 BackingStore。
 // rea decompile_all
 // name: QPlatformBackingStore::setBackingStore
 // address: 0x1ec410

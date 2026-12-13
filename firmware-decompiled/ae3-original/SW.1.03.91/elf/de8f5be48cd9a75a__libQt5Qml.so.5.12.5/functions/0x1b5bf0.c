@@ -1,3 +1,4 @@
+// 功能：Codegen：加载 Closure。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::loadClosure
 // address: 0x1b5bf0

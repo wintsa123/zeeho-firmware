@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CRYPTO_THREAD_lock_free。
 // rea decompile_all
 // name: <EXTERNAL>::CRYPTO_THREAD_lock_free
 // address: 0x11d170

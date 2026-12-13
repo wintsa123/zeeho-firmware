@@ -1,3 +1,4 @@
+// 功能：发出 QClipboard 的 selectionChanged 信号。
 // rea decompile_all
 // name: QClipboard::selectionChanged
 // address: 0x3d5488

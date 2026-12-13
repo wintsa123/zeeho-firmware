@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_get_connection。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_get_connection
 // address: 0x11a390

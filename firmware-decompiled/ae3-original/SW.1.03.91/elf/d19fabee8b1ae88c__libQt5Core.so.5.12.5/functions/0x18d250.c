@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterCaseSensitivity。
 // rea decompile_all
 // name: QSortFilterProxyModel::filterCaseSensitivity
 // address: 0x18d250

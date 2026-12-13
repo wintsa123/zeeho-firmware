@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dashPatternChanged。
 // rea decompile_all
 // name: QQuickShapePath::dashPatternChanged
 // address: 0x111430

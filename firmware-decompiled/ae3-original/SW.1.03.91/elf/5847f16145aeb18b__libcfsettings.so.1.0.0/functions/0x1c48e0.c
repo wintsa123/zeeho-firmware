@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：设置 ScreenBrightnessToHardware。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::setScreenBrightnessToHardware
 // address: 0x1c48e0

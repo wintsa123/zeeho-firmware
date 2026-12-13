@@ -1,3 +1,4 @@
+// 功能：将调用转交给 goc_socket_pcm_stop，不传入参数。
 // rea decompile_all
 // name: goc_socket_pcm_stop
 // address: 0x23b8c0

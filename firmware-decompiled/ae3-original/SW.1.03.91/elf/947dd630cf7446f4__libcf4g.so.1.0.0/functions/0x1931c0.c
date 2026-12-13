@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refreshData。
 // rea decompile_all
 // name: mmi::four_g::FourGManager::refreshData
 // address: 0x1931c0

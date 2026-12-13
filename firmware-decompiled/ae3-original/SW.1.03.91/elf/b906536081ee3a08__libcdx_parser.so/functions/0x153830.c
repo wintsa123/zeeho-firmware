@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AviReaderGetChunkHeader 的调用。
 // rea decompile_all
 // name: AviReadSequence
 // address: 0x153830

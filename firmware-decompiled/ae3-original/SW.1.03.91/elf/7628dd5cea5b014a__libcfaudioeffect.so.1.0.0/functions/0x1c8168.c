@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、begin 的调用。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::popQueue
 // address: 0x1c8168

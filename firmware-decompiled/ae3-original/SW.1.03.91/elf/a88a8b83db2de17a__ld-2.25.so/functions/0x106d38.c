@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、_dl_dst_count 的调用。
 // rea decompile_all
 // name: expand_dynamic_string_token
 // address: 0x106d38

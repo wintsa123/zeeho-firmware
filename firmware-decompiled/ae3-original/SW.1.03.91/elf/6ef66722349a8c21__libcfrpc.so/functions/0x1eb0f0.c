@@ -1,3 +1,4 @@
+// 功能：构造 bad_alloc 对象。
 // rea decompile_all
 // name: std::bad_alloc::bad_alloc
 // address: 0x1eb0f0

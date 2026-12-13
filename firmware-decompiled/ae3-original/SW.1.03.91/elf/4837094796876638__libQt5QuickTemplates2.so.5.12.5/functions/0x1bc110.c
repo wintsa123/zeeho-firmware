@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPane::contentItemChange 的调用。
 // rea decompile_all
 // name: FUN_001bc110
 // address: 0x1bc110

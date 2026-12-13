@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toByteArray。
 // rea decompile_all
 // name: QCborValue::toByteArray
 // address: 0x18fdc0

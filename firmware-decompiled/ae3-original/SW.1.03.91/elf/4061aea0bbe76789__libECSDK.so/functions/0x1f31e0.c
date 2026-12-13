@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 FileTransport。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openFileTransport
 // address: 0x1f31e0

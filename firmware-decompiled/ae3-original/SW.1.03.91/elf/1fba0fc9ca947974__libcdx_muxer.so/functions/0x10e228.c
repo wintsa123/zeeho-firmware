@@ -1,3 +1,4 @@
+// 功能：设置 TsAudioInfo。
 // rea decompile_all
 // name: setTsAudioInfo
 // address: 0x10e228

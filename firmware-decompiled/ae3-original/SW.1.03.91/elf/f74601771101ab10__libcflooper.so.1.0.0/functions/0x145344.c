@@ -1,3 +1,4 @@
+// 功能：_List_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::_List_iterator<mmi::utils::Looper::Event>::operator->
 // address: 0x145344

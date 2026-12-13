@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt__slist_cons，不传入参数。
 // rea decompile_all
 // name: lt__slist_cons
 // address: 0x102400

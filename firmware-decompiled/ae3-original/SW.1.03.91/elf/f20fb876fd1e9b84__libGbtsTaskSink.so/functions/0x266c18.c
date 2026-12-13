@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00734fe0 是否为空。
 // rea decompile_all
 // name: ap__gocmain_init
 // address: 0x266c18

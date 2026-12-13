@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__atomic_futex_unsigned_base::_M_futex_notify_all。
 // rea decompile_all
 // name: <EXTERNAL>::std::__atomic_futex_unsigned_base::_M_futex_notify_all
 // address: 0x42e0d0

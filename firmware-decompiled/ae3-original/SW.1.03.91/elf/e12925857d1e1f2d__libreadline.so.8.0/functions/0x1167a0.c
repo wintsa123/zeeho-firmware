@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpwent。
 // rea decompile_all
 // name: <EXTERNAL>::getpwent
 // address: 0x1167a0

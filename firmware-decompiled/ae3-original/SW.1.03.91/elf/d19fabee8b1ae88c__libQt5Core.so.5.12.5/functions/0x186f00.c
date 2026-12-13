@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fieldInfo。
 // rea decompile_all
 // name: QDateTimeParser::fieldInfo
 // address: 0x186f00

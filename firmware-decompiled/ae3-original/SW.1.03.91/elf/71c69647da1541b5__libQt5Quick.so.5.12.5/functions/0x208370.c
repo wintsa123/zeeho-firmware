@@ -1,3 +1,4 @@
+// 功能：将调用转交给 from。
 // rea decompile_all
 // name: QSGDefaultRenderContext::from
 // address: 0x208370

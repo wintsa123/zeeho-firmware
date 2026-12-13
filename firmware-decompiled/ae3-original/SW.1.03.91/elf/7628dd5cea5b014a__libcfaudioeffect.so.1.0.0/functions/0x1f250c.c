@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EffectStrategy::clear。
 // rea decompile_all
 // name: mmi::audio::EmergecyStopStrategy::clear
 // address: 0x1f250c

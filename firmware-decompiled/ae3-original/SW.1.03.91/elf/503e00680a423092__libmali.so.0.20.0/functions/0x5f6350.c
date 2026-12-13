@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x8c。
 // rea decompile_all
 // name: FUN_005f6350
 // address: 0x5f6350

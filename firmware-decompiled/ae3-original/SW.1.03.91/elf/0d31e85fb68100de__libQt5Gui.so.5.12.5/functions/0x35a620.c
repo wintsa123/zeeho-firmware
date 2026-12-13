@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPolygonF::containsPoint。
 // rea decompile_all
 // name: FUN_0035a620
 // address: 0x35a620

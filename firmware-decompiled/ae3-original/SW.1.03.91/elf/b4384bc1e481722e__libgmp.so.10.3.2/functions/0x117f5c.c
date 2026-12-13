@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_set_d 的调用。
 // rea decompile_all
 // name: __gmpz_init_set_d
 // address: 0x117f5c

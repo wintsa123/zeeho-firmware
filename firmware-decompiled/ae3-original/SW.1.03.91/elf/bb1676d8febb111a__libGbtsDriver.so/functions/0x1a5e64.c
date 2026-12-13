@@ -1,3 +1,4 @@
+// 功能：将 0xffff 写入 *param_1。
 // rea decompile_all
 // name: CsrAbcspCrcInit
 // address: 0x1a5e64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_single_quote、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00473f24
 // address: 0x473f24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _seterr_reply
 // address: 0x1ebf90

@@ -1,3 +1,4 @@
+// 功能：IECCallback：处理 InputSelection 事件。
 // rea decompile_all
 // name: CarbitECSDK::IECCallback::onInputSelection
 // address: 0x1f28e0

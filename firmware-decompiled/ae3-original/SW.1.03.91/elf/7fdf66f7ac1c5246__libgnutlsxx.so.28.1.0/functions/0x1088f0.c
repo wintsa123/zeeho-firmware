@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_record_recv。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_record_recv
 // address: 0x1088f0

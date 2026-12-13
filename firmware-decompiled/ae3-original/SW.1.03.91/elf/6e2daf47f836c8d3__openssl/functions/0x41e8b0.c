@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_item_unpack。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_item_unpack
 // address: 0x41e8b0

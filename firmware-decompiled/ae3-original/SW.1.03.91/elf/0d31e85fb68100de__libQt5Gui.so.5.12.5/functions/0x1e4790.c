@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDestroyDevice。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDestroyDevice
 // address: 0x1e4790

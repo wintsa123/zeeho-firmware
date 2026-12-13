@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FindName。
 // rea decompile_all
 // name: ECSDK_MARKUP::TokenPos::FindName
 // address: 0x1e79c0

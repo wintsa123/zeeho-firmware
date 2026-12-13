@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_session_remove_chan 的调用。
 // rea decompile_all
 // name: fuse_chan_destroy
 // address: 0x1161c8

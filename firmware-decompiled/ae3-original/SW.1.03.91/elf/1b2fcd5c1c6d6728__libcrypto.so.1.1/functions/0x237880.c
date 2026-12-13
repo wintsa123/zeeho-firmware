@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_get_d2i 并返回其结果。
 // rea decompile_all
 // name: OCSP_SINGLERESP_get1_ext_d2i
 // address: 0x237880

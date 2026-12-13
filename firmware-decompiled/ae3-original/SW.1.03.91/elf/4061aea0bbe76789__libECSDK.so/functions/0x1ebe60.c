@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resume。
 // rea decompile_all
 // name: CarbitECSDK::DataService::resume
 // address: 0x1ebe60

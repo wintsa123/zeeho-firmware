@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_refdata。
 // rea decompile_all
 // name: std::wstring::_Rep::_M_refdata
 // address: 0x1983e0

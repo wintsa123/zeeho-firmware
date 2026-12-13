@@ -1,3 +1,4 @@
+// 功能：析构 Handler 对象。
 // rea decompile_all
 // name: mmi::utils::Handler::~Handler
 // address: 0x1ae4e8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::chrono::_V2::steady_clock::now。
 // rea decompile_all
 // name: <EXTERNAL>::std::chrono::_V2::steady_clock::now
 // address: 0x4097b0

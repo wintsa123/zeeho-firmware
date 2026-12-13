@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::arguments、process 的调用。
 // rea decompile_all
 // name: QCommandLineParser::process
 // address: 0x22e9e8

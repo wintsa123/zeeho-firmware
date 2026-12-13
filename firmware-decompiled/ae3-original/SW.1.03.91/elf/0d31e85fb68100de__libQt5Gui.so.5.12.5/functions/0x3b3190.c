@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b3074。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::bind
 // address: 0x3b3190

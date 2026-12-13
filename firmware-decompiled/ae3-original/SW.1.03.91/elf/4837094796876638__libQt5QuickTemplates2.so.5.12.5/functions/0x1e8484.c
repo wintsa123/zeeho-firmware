@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 focusReasonChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::focusReasonChanged
 // address: 0x1e8484

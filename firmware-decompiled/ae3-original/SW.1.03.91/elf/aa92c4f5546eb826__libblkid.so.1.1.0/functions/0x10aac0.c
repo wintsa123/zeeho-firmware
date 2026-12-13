@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_verify，不传入参数。
 // rea decompile_all
 // name: blkid_verify
 // address: 0x10aac0

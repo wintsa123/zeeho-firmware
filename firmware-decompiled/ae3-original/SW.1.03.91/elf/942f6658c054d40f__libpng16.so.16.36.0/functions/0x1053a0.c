@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_chunk_warning，不传入参数。
 // rea decompile_all
 // name: png_chunk_warning
 // address: 0x1053a0

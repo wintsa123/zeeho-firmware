@@ -1,3 +1,4 @@
+// 功能：构造 executor_work_guard 对象。
 // rea decompile_all
 // name: asio::executor_work_guard<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,void,void>::executor_work_guard
 // address: 0x1e5230

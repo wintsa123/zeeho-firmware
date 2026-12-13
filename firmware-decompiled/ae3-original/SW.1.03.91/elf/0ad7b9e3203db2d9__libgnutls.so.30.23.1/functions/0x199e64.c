@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_read_value、asn1_write_value 的调用。
 // rea decompile_all
 // name: gnutls_pkcs12_set_bag
 // address: 0x199e64

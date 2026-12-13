@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_bind_key。
 // rea decompile_all
 // name: rl_unbind_key
 // address: 0x1234b4

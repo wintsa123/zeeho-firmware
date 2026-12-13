@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_nettle_mpn_set_base256 的调用。
 // rea decompile_all
 // name: _nettle_ecc_mod_random
 // address: 0x114304

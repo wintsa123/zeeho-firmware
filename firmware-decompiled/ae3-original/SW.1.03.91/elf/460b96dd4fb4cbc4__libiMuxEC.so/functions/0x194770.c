@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_cmd_is_executable 并返回其结果。
 // rea decompile_all
 // name: ENGINE_cmd_is_executable
 // address: 0x194770

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2BsAlain。
 // rea decompile_all
 // name: Avs2BsAlain
 // address: 0x102140

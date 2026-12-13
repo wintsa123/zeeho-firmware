@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BleUpgrade 日志“Verifying BLE data...”。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::verify
 // address: 0x29be88

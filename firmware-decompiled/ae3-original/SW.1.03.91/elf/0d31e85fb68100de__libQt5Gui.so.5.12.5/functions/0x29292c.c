@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 Flags。
 // rea decompile_all
 // name: QTextLayout::setFlags
 // address: 0x29292c

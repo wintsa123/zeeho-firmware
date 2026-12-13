@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_handle_events 的调用。
 // rea decompile_all
 // name: FUN_002e26cc
 // address: 0x2e26cc

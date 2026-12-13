@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Gain_predict、AudioG729L_mult 的调用。
 // rea decompile_all
 // name: Qua_gain
 // address: 0x108868

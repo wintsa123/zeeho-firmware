@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_get_port_numbers。
 // rea decompile_all
 // name: libusb_get_port_path
 // address: 0x1049a0

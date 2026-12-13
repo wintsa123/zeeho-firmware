@@ -1,3 +1,4 @@
+// 功能：QSessionManager：设置 RestartHint。
 // rea decompile_all
 // name: QSessionManager::setRestartHint
 // address: 0x204404

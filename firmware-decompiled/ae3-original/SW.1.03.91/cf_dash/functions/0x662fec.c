@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::settings::defaultSettingsManager 的调用。
 // rea decompile_all
 // name: FUN_00662fec
 // address: 0x662fec

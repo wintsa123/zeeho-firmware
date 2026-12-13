@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFactoryLoader::indexOf。
 // rea decompile_all
 // name: FUN_002c0e60
 // address: 0x2c0e60

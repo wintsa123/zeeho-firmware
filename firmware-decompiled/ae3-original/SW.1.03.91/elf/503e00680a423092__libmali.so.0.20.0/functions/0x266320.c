@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x207 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glShadeModel
 // address: 0x266320

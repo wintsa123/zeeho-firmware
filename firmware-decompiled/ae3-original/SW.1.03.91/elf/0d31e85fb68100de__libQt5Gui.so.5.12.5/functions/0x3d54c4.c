@@ -1,3 +1,4 @@
+// 功能：调用 QClipboard::selectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d54c4
 // address: 0x3d54c4

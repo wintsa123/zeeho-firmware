@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlJavaScriptExpression::sourceLocation 的调用。
 // rea decompile_all
 // name: QQmlBinding::sourceLocation
 // address: 0x312960

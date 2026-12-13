@@ -1,3 +1,4 @@
+// 功能：将调用转交给 post_message_to_venc。
 // rea decompile_all
 // name: post_message_to_venc
 // address: 0x102ae0

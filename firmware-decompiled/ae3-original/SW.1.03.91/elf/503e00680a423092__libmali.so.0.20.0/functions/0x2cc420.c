@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002bf200 并返回其结果。
 // rea decompile_all
 // name: FUN_002cc420
 // address: 0x2cc420

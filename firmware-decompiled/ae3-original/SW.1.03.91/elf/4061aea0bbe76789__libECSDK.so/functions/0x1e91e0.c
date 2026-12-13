@@ -1,3 +1,4 @@
+// 功能：AEvent：通知 Event。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::notifyEvent
 // address: 0x1e91e0

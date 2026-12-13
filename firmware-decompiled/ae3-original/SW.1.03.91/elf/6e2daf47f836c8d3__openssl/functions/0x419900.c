@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PBEPARAM_free。
 // rea decompile_all
 // name: <EXTERNAL>::PBEPARAM_free
 // address: 0x419900

@@ -1,3 +1,4 @@
+// 功能：构造 QWindowStateChangeEvent 对象。
 // rea decompile_all
 // name: QWindowStateChangeEvent::QWindowStateChangeEvent
 // address: 0x1eab40

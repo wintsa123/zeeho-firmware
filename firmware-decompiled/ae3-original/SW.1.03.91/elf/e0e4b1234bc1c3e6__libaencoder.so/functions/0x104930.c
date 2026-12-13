@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCTnsDecodeFilterOnly，不传入参数。
 // rea decompile_all
 // name: AudioAACENCTnsDecodeFilterOnly
 // address: 0x104930

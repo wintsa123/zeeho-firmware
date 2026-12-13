@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 size、allocator 的调用。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::backJsonMsg[abi:cxx11]
 // address: 0x15cc9c

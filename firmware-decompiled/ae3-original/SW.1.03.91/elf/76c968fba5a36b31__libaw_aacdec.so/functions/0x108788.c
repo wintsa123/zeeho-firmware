@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_3 写入 lVar5 偏移 0x870 处的操作。
 // rea decompile_all
 // name: aw_etRawBlockParams
 // address: 0x108788

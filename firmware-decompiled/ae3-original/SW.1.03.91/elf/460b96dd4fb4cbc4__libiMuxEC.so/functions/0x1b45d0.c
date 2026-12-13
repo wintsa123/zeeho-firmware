@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、perror 的调用。
 // rea decompile_all
 // name: socket_create
 // address: 0x1b45d0

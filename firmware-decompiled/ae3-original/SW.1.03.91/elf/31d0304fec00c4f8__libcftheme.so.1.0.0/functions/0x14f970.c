@@ -1,3 +1,4 @@
+// 功能：析构 FileInfo 对象。
 // rea decompile_all
 // name: mmi::theme::FileInfo::~FileInfo
 // address: 0x14f970

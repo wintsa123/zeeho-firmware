@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_InitMarkup
 // address: 0x30f5c0

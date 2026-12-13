@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strstreambuf::freeze。
 // rea decompile_all
 // name: std::strstream::freeze
 // address: 0x1bd910

@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<std::vector<unsigned_char,std::allocator<unsigned_char>>>::optional
 // address: 0x181050

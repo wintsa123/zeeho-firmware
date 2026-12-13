@@ -1,3 +1,4 @@
+// 功能：char_traits：查找指定内容。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::find
 // address: 0x420b24

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumbler::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumbler::defaultPalette
 // address: 0x1303d0

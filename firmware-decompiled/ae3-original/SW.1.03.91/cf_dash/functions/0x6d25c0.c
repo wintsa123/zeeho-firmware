@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 isShowTcLightChanged 信号。
 // rea decompile_all
 // name: StateBarPage::isShowTcLightChanged
 // address: 0x6d25c0

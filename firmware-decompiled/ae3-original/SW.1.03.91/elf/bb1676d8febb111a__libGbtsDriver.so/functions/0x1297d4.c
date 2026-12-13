@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_enc_pwdtype、syscall 的调用。
 // rea decompile_all
 // name: FUN_001297d4
 // address: 0x1297d4

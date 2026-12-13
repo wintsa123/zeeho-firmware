@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 bVar1 >> 4。
 // rea decompile_all
 // name: FUN_00517f40
 // address: 0x517f40

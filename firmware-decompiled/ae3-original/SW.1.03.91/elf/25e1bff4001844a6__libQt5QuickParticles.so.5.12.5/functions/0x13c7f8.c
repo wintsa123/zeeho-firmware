@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleEmitter::groupChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickParticleSystem::stateRedirect
 // address: 0x13c7f8

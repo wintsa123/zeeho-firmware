@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_STORE_up_ref、SSL_CTX_set_cert_store 的调用。
 // rea decompile_all
 // name: SSL_CTX_set1_cert_store
 // address: 0x1340d8

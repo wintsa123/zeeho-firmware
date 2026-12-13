@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_handshake_get_last_out。
 // rea decompile_all
 // name: gnutls::session::get_handshake_last_out
 // address: 0x109524

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf16StrNICmp、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrXML2Utf16String
 // address: 0x5307b4

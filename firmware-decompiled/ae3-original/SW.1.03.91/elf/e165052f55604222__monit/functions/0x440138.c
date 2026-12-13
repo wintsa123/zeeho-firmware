@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realpath 的调用。
 // rea decompile_all
 // name: File_getRealPath
 // address: 0x440138

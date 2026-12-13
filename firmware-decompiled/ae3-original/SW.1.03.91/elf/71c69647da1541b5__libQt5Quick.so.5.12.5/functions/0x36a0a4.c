@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 highlightChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::highlightChanged
 // address: 0x36a0a4

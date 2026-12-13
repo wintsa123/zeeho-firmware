@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ecc_size、nettle_ecc_ecdsa_verify_itch 的调用。
 // rea decompile_all
 // name: nettle_ecdsa_verify
 // address: 0x114dfc

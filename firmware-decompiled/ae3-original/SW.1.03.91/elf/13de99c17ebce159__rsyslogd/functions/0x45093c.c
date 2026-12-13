@@ -1,3 +1,4 @@
+// 功能：将调用转交给 es_strbufcmp。
 // rea decompile_all
 // name: FUN_0045093c
 // address: 0x45093c

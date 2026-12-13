@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 TopPadding。
 // rea decompile_all
 // name: QQuickText::setTopPadding
 // address: 0x208590

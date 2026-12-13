@@ -1,3 +1,4 @@
+// 功能：调用 CdcIniparserGetDouble 并返回其结果。
 // rea decompile_all
 // name: CdcIniparserGetDouble
 // address: 0x1024f0

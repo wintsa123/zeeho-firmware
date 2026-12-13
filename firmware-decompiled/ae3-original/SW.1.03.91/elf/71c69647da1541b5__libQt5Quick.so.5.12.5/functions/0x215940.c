@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::setPositions。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::setPositions
 // address: 0x215940

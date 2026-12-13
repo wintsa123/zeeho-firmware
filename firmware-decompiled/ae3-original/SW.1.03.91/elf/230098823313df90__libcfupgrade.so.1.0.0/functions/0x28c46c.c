@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeConditionNotMetToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeConditionNotMetToCloud
 // address: 0x28c46c

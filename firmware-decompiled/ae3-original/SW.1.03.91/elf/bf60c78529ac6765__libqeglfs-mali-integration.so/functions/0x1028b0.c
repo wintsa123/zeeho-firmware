@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::wlDisplay。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::wlDisplay
 // address: 0x1028b0

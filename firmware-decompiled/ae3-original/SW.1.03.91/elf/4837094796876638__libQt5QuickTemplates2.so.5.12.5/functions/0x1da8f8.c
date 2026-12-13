@@ -1,3 +1,4 @@
+// 功能：发出 QQuickButton 的 highlightedChanged 信号。
 // rea decompile_all
 // name: QQuickButton::highlightedChanged
 // address: 0x1da8f8

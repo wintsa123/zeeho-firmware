@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::ios_base::setf。
 // rea decompile_all
 // name: FUN_001b38a0
 // address: 0x1b38a0

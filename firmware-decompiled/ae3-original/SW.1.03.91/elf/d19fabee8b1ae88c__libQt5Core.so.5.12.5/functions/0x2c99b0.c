@@ -1,3 +1,4 @@
+// 功能：调用 QCoreApplication::organizationNameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002c99b0
 // address: 0x2c99b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flushSignal。
 // rea decompile_all
 // name: QQmlPropertyPrivate::flushSignal
 // address: 0x1b0660

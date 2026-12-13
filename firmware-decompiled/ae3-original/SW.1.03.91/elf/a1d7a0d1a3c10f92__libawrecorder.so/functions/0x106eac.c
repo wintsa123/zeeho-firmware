@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AwMessageQueuePostMessage、SemTimedWait 的调用。
 // rea decompile_all
 // name: VideoEncodeCompStop
 // address: 0x106eac

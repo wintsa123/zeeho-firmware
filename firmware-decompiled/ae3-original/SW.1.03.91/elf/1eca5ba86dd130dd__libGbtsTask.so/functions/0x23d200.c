@@ -1,3 +1,4 @@
+// 功能：将调用转交给 memcpy_pack128，不传入参数。
 // rea decompile_all
 // name: memcpy_pack128
 // address: 0x23d200

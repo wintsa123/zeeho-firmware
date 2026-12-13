@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: CTLOG_STORE_load_file
 // address: 0x1bcfc8

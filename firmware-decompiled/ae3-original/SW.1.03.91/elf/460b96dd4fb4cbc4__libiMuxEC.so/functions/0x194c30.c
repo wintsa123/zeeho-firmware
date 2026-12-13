@@ -1,3 +1,4 @@
+// 功能：调用 sk_dup 并返回其结果。
 // rea decompile_all
 // name: sk_dup
 // address: 0x194c30

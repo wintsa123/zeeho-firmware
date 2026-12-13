@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 remove_history、free_history_entry 的调用。
 // rea decompile_all
 // name: bash_delete_histent
 // address: 0x456b28

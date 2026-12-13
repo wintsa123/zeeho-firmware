@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<Json::PathArgument_const*,std::allocator<Json::PathArgument_const*>>::_M_realloc_insert<Json::PathArgument_const*>
 // address: 0x1e4fd0

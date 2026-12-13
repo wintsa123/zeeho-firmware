@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_pcm_poll_descriptor，不传入参数。
 // rea decompile_all
 // name: _snd_pcm_poll_descriptor
 // address: 0x1352f0

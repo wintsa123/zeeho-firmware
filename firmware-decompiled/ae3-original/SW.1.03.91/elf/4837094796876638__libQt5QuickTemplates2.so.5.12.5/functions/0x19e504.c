@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControl::implicitBackgroundHeightChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickControlPrivate::itemImplicitHeightChanged
 // address: 0x19e504

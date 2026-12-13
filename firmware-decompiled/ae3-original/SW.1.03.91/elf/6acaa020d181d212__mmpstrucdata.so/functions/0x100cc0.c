@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MsgGetStructuredData。
 // rea decompile_all
 // name: <EXTERNAL>::MsgGetStructuredData
 // address: 0x100cc0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x14。
 // rea decompile_all
 // name: QQuickGroupBox::accessibleRole
 // address: 0x1a984c

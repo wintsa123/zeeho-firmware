@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_read_ahead 并返回其结果。
 // rea decompile_all
 // name: SSL_get_read_ahead
 // address: 0x1940b0

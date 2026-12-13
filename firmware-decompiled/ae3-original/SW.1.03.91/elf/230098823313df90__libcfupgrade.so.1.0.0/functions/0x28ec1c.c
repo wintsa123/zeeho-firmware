@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 DataCountByPid。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getDataCountByPid
 // address: 0x28ec1c

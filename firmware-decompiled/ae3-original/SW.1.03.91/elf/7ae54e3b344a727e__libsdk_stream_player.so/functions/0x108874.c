@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：发送 FrameToThread。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::sendFrameToThread
 // address: 0x108874

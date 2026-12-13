@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFpCreateReq 消息。
 // rea decompile_all
 // name: CsrFpCreateReqSer
 // address: 0x521394

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::possibleKeys。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::possibleKeys
 // address: 0x118420

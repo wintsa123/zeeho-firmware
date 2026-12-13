@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：判断是否为 Empty。
 // rea decompile_all
 // name: QGlyphRun::isEmpty
 // address: 0x2cd1fc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_cos_norm，不传入参数。
 // rea decompile_all
 // name: celt_cos_norm
 // address: 0x105d50

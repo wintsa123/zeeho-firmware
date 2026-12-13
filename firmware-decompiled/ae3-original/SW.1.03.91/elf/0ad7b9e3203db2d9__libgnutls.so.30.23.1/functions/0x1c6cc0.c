@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、strrchr 的调用。
 // rea decompile_all
 // name: FUN_001c6cc0
 // address: 0x1c6cc0

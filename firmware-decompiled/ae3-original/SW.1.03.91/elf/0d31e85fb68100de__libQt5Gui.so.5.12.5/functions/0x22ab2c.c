@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 InitiallySelectedFiles。
 // rea decompile_all
 // name: QFileDialogOptions::setInitiallySelectedFiles
 // address: 0x22ab2c

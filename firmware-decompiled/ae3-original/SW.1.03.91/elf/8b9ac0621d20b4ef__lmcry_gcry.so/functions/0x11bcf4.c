@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcasecmp、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_0011bcf4
 // address: 0x11bcf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b28b8、FUN_001b2590。
 // rea decompile_all
 // name: std::messages<char>::do_close
 // address: 0x1ab958

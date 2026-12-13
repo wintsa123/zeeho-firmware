@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSysInfo::buildAbi。
 // rea decompile_all
 // name: <EXTERNAL>::QSysInfo::buildAbi
 // address: 0x1e2d50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00216184、FUN_001f8954。
 // rea decompile_all
 // name: std::ios::narrow
 // address: 0x2151f4

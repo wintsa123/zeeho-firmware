@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_options_xfrm。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_options_xfrm
 // address: 0x403190

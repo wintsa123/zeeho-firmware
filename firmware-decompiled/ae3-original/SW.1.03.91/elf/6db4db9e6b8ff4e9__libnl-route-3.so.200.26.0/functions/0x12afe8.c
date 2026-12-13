@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_af_alloc 的调用。
 // rea decompile_all
 // name: rtnl_link_inet_set_conf
 // address: 0x12afe8

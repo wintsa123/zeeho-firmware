@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowChanged。
 // rea decompile_all
 // name: QQmlDelegateChoice::rowChanged
 // address: 0x1af040

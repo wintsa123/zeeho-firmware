@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_bind。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_bind
 // address: 0x419860

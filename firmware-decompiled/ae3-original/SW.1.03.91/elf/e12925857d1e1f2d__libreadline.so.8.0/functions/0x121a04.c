@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_free_match_list、_rl_find_completion_word 的调用。
 // rea decompile_all
 // name: rl_old_menu_complete
 // address: 0x121a04

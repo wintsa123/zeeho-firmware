@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FcConfigSubstituteWithPat。
 // rea decompile_all
 // name: FcConfigSubstitute
 // address: 0x10cae0

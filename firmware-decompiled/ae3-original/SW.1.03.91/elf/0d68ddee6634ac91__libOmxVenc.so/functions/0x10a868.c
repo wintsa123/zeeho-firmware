@@ -1,3 +1,4 @@
+// 功能：关闭 VencDriver。
 // rea decompile_all
 // name: closeVencDriver
 // address: 0x10a868

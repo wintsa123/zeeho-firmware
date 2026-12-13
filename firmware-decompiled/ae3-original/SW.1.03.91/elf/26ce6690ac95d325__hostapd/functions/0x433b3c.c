@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
 // rea decompile_all
 // name: FUN_00433b3c
 // address: 0x433b3c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_inner_prod_aligned_scale，不传入参数。
 // rea decompile_all
 // name: silk_inner_prod_aligned_scale
 // address: 0x1060c0

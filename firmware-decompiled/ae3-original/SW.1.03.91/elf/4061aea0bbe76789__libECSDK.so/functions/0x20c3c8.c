@@ -1,3 +1,4 @@
+// 功能：PXC：发送 NotifyOTAFtpFile。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendNotifyOTAFtpFile
 // address: 0x20c3c8

@@ -1,3 +1,4 @@
+// 功能：QFontEngine：读取 PointInOutline。
 // rea decompile_all
 // name: QFontEngine::getPointInOutline
 // address: 0x27071c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clnt_sperrno 的调用。
 // rea decompile_all
 // name: clnt_perrno
 // address: 0x1f26e8

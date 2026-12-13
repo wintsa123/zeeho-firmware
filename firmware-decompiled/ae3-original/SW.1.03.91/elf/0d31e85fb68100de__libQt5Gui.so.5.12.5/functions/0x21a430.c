@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 ScenePos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setScenePos
 // address: 0x21a430

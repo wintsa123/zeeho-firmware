@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::position、QTextDocument::undo 的调用。
 // rea decompile_all
 // name: FUN_0030d8d8
 // address: 0x30d8d8

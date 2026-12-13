@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_decode_indices，不传入参数。
 // rea decompile_all
 // name: silk_decode_indices
 // address: 0x1062e0

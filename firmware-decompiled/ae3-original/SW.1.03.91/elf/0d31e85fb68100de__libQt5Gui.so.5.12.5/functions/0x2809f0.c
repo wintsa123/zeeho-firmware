@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::QStringList_contains 的调用。
 // rea decompile_all
 // name: FUN_002809f0
 // address: 0x2809f0

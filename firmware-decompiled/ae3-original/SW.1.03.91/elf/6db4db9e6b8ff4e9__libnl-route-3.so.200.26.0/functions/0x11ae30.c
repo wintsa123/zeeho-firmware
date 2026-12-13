@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_u32_add_key，不传入参数。
 // rea decompile_all
 // name: rtnl_u32_add_key
 // address: 0x11ae30

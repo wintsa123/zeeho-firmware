@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq、gettimeofday 的调用。
 // rea decompile_all
 // name: hfp_get_roam
 // address: 0x3086d0

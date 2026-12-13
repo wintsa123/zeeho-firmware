@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_set_ciphersuites、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_ssl_version
 // address: 0x130930

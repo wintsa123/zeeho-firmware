@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_DecryptUpdate 的调用。
 // rea decompile_all
 // name: FUN_00486b40
 // address: 0x486b40

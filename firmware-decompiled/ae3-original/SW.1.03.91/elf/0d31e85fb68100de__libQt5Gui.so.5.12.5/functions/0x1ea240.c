@@ -1,3 +1,4 @@
+// 功能：将调用转交给 harfbuzzFace。
 // rea decompile_all
 // name: QFontEngine::harfbuzzFace
 // address: 0x1ea240

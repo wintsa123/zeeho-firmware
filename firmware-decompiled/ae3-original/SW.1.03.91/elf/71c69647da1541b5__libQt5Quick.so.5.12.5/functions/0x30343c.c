@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 PasswordMaskDelay。
 // rea decompile_all
 // name: QQuickTextInput::resetPasswordMaskDelay
 // address: 0x30343c

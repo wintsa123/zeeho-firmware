@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x10 处的函数指针转发调用。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::service_registry>::deallocate
 // address: 0x1f4a30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BF_encrypt 的调用。
 // rea decompile_all
 // name: BF_ofb64_encrypt
 // address: 0x18ec70

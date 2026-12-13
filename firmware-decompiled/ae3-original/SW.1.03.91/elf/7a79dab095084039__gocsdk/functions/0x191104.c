@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、__gnu_profile::__get__S_trace_file_name 的调用。
 // rea decompile_all
 // name: FUN_00191104
 // address: 0x191104

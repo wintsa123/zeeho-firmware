@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>>::destroy<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>
 // address: 0x242fac

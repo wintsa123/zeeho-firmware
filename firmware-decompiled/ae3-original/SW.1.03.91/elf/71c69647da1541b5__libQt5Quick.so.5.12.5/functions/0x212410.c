@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPropertyBlackListed。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::isPropertyBlackListed
 // address: 0x212410

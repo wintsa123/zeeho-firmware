@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmWriteLpSettingsOverrideMssMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmWriteLpSettingsOverrideMssMsgSend
 // address: 0x238770

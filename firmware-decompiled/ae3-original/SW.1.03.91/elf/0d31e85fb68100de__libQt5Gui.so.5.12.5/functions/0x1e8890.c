@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：更新 Pen。
 // rea decompile_all
 // name: QRasterPaintEngine::updatePen
 // address: 0x1e8890

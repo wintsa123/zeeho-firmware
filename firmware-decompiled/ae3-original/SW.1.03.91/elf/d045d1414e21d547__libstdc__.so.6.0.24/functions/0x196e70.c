@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transform。
 // rea decompile_all
 // name: std::__cxx11::collate<wchar_t>::transform
 // address: 0x196e70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printf、pthread_mutex_lock 的调用。
 // rea decompile_all
 // name: StreamManagerReset
 // address: 0x117440

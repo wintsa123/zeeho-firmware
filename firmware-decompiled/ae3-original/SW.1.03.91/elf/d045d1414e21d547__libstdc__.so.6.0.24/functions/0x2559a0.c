@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 push_back 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::operator+=
 // address: 0x2559a0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 fontSizeModeChanged 信号。
 // rea decompile_all
 // name: QQuickText::fontSizeModeChanged
 // address: 0x2f4dfc

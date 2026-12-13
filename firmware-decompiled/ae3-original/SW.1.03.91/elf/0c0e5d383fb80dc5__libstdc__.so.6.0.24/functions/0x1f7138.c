@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::_M_init、_M_cache_locale 的调用。
 // rea decompile_all
 // name: std::wios::init
 // address: 0x1f7138

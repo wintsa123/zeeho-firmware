@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 look_up_our_self。
 // rea decompile_all
 // name: <EXTERNAL>::look_up_our_self
 // address: 0x402c60

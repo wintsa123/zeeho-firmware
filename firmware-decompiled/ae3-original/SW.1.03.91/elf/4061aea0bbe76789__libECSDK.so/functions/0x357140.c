@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 != 0。
 // rea decompile_all
 // name: std::__codecvt_utf8_base<char16_t>::do_length
 // address: 0x357140

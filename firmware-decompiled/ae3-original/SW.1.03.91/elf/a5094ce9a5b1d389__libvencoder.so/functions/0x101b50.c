@@ -1,3 +1,4 @@
+// 功能：调用 AddOneInputBuffer 并返回其结果。
 // rea decompile_all
 // name: AddOneInputBuffer
 // address: 0x101b50

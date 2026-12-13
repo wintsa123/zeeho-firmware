@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacSetBackFolderCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacSetBackFolderCfmSend
 // address: 0x23c800

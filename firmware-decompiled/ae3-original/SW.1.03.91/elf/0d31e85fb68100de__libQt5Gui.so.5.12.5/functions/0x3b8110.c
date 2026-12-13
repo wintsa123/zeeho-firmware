@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b6e14。
 // rea decompile_all
 // name: QOpenGLTexture::release
 // address: 0x3b8110

@@ -1,3 +1,4 @@
+// 功能：QPageLayout：执行赋值操作。
 // rea decompile_all
 // name: QPageLayout::operator=
 // address: 0x1ec1d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglDestroySurface、qt_egl_device_integration 的调用。
 // rea decompile_all
 // name: QEglFSWindow::invalidateSurface
 // address: 0x12a3f0

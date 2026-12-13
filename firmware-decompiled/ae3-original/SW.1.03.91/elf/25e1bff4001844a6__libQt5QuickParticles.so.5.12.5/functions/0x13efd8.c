@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleSystem::~QQuickParticleSystem。
 // rea decompile_all
 // name: FUN_0013efd8
 // address: 0x13efd8

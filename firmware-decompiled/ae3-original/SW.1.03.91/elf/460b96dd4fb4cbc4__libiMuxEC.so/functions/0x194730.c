@@ -1,3 +1,4 @@
+// 功能：调用 PBEPARAM_new 并返回其结果。
 // rea decompile_all
 // name: PBEPARAM_new
 // address: 0x194730

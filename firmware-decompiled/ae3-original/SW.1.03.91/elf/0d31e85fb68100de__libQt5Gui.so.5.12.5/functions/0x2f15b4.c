@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 Texture。
 // rea decompile_all
 // name: QBrush::setTexture
 // address: 0x2f15b4

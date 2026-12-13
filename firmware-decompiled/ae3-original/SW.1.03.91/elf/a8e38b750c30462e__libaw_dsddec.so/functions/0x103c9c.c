@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsd_read_raw、load64 的调用。
 // rea decompile_all
 // name: FUN_00103c9c
 // address: 0x103c9c

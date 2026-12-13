@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTheme::font。
 // rea decompile_all
 // name: QQuickMenu::defaultFont
 // address: 0x1abacc

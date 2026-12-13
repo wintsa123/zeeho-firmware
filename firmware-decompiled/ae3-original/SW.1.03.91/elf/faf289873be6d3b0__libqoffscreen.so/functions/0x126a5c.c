@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Check、FT_Get_Font_Format 的调用。
 // rea decompile_all
 // name: FT_Load_Glyph
 // address: 0x126a5c

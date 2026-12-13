@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 ConvexPolygon。
 // rea decompile_all
 // name: QPainter::drawConvexPolygon
 // address: 0x1e5e90

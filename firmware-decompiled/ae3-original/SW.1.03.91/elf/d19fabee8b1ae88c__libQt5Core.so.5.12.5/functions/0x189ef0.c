@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectName，不传入参数。
 // rea decompile_all
 // name: QObject::objectName
 // address: 0x189ef0

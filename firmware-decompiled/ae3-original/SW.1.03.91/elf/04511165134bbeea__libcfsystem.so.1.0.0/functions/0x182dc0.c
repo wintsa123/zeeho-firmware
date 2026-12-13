@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBootVersion。
 // rea decompile_all
 // name: mmi::system::getBootVersion
 // address: 0x182dc0

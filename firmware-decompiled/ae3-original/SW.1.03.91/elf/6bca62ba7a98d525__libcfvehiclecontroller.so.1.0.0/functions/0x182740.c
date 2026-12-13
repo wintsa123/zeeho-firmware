@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetBsdLcaSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetBsdLcaSetting
 // address: 0x182740

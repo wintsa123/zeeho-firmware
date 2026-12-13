@@ -1,3 +1,4 @@
+// 功能：析构 Script 对象。
 // rea decompile_all
 // name: QV4::Script::~Script
 // address: 0x1b5c90

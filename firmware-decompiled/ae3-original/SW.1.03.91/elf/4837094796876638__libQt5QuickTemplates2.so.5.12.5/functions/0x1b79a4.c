@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 topInsetChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::topInsetChanged
 // address: 0x1b79a4

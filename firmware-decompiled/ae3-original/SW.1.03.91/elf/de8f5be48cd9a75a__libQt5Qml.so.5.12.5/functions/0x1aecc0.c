@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeHexEscapeCharacter。
 // rea decompile_all
 // name: QQmlJS::Lexer::decodeHexEscapeCharacter
 // address: 0x1aecc0

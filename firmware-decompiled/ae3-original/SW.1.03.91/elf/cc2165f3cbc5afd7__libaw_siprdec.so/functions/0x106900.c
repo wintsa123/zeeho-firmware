@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hxSiproAdaptInit 的调用。
 // rea decompile_all
 // name: sipro_decode_init
 // address: 0x106900

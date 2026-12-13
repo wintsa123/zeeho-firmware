@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::append、QString::number 的调用。
 // rea decompile_all
 // name: FUN_002a325c
 // address: 0x2a325c

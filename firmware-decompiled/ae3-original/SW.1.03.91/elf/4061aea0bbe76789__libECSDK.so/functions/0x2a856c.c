@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DomainNameLengthLimit、mDNSPlatformMemCopy 的调用。
 // rea decompile_all
 // name: FUN_002a856c
 // address: 0x2a856c

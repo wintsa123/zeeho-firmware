@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xdr_uint64_t
 // address: 0x1f7998

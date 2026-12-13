@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 BottomMargin。
 // rea decompile_all
 // name: QQuickAnchors::resetBottomMargin
 // address: 0x20bcb0

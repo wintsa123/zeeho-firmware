@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUnifiedTimer::instance、QUnifiedTimer::updateAnimationTimers 的调用。
 // rea decompile_all
 // name: FUN_00192c5c
 // address: 0x192c5c

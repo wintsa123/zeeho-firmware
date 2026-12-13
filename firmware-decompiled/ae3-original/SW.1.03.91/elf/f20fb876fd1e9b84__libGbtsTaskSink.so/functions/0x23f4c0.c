@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHqHciVendorSpecificEventIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrHqHciVendorSpecificEventIndHandler
 // address: 0x23f4c0

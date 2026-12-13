@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeyEvent::QKeyEvent、QShortcutMap::state 的调用。
 // rea decompile_all
 // name: qt_sendShortcutOverrideEvent
 // address: 0x1f90f4

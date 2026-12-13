@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_iterator_end，不传入参数。
 // rea decompile_all
 // name: snd_config_iterator_end
 // address: 0x136210

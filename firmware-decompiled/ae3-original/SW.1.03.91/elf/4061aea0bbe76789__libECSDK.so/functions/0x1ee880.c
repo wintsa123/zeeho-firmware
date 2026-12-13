@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileClose。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileClose
 // address: 0x1ee880

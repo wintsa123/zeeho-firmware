@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toggleAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::toggleAction
 // address: 0x214f80

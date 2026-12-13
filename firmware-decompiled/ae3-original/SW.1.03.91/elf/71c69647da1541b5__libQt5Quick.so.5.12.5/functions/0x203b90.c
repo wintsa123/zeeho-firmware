@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processPath。
 // rea decompile_all
 // name: QQuickPath::processPath
 // address: 0x203b90

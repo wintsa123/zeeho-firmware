@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_group_int、_M_pad 的调用。
 // rea decompile_all
 // name: std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert_int<unsigned_long>
 // address: 0x3a5d08

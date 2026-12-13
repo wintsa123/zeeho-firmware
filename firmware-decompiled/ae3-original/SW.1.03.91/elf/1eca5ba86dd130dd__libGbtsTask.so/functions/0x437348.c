@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmAclDetachReq 消息。
 // rea decompile_all
 // name: CsrBtCmAclDetachReqSer
 // address: 0x437348

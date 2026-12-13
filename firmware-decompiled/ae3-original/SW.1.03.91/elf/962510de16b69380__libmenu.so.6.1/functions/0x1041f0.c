@@ -1,3 +1,4 @@
+// 功能：设置 menu_pattern。
 // rea decompile_all
 // name: set_menu_pattern
 // address: 0x1041f0

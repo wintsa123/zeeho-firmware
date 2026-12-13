@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompSetAudioStreamInfo 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompSetAudioStreamInfo
 // address: 0x106fa0

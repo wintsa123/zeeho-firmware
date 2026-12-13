@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook、memmove 的调用。
 // rea decompile_all
 // name: FUN_00d4cc20
 // address: 0xd4cc20

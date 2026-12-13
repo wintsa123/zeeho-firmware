@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toArrayIndex。
 // rea decompile_all
 // name: QV4::String::toArrayIndex
 // address: 0x1b67f0

@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatedNode：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAnimatedNode::metaObject
 // address: 0x122d24

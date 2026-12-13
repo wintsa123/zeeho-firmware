@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 MUServiceDisconnected。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleMUServiceDisconnected
 // address: 0x137b60

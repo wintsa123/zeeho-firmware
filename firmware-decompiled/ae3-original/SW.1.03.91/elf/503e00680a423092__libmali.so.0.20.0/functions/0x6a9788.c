@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 cVar13 分派处理分支。
 // rea decompile_all
 // name: FUN_006a9788
 // address: 0x6a9788

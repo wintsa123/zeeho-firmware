@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libconfig_yyalloc、libconfig_yy_scan_buffer 的调用。
 // rea decompile_all
 // name: libconfig_yy_scan_bytes
 // address: 0x1064ac

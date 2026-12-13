@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigDownReq 消息。
 // rea decompile_all
 // name: CsrIpIfconfigDownReqSer
 // address: 0x522d5c

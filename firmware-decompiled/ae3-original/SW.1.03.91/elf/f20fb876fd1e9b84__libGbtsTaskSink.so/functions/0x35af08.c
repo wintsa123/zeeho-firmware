@@ -1,3 +1,4 @@
+// 功能：设置 inited。
 // rea decompile_all
 // name: set_inited
 // address: 0x35af08

@@ -1,3 +1,4 @@
+// 功能：调用 OCSP_REQ_CTX_i2d 并返回其结果。
 // rea decompile_all
 // name: OCSP_REQ_CTX_set1_req
 // address: 0x27c320

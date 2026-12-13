@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num、BIO_printf 的调用。
 // rea decompile_all
 // name: X509V3_EXT_val_prn
 // address: 0x2c9330

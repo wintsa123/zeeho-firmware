@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 EnableUserControl。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setEnableUserControl
 // address: 0x2073f0

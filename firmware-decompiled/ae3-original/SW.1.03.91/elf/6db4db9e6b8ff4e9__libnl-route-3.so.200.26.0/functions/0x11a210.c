@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_opnd2txt，不传入参数。
 // rea decompile_all
 // name: rtnl_ematch_opnd2txt
 // address: 0x11a210

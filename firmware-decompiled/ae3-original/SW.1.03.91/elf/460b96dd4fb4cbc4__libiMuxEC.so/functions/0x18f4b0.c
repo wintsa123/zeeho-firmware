@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_send_certificate_request，不传入参数。
 // rea decompile_all
 // name: ssl3_send_certificate_request
 // address: 0x18f4b0

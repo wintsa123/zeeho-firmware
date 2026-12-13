@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,mmi::log::HttpClient*,std::default_delete<mmi::log::HttpClient>>
 // address: 0x180104

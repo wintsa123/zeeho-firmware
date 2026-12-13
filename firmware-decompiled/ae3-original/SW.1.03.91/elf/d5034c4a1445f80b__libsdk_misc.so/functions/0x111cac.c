@@ -1,3 +1,4 @@
+// 功能：检查 DoSchedulingGroup。
 // rea decompile_all
 // name: checkDoSchedulingGroup
 // address: 0x111cac

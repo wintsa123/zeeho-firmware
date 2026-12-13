@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 TargetRect。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setTargetRect
 // address: 0x27d2e8

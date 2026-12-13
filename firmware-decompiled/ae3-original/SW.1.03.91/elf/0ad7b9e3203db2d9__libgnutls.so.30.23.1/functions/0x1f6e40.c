@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_md5_update、nettle_sha1_update 的调用。
 // rea decompile_all
 // name: FUN_001f6e40
 // address: 0x1f6e40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movingChanged。
 // rea decompile_all
 // name: QQuickTumbler::movingChanged
 // address: 0x184ac0

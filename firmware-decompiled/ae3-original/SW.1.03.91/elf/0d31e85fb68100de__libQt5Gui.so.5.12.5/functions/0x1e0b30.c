@@ -1,3 +1,4 @@
+// 功能：QImage：转换 ToFormat_inplace。
 // rea decompile_all
 // name: QImage::convertToFormat_inplace
 // address: 0x1e0b30

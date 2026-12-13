@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::mouseButtons。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::mouseButtons
 // address: 0x117510

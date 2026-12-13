@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)((long)param_1 * (long)param_2) >> 0xf 的值。
 // rea decompile_all
 // name: MULT31_SHIFT15
 // address: 0x1122cc

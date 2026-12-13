@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdc_open_search_req，不传入参数。
 // rea decompile_all
 // name: sdc_open_search_req
 // address: 0x242660

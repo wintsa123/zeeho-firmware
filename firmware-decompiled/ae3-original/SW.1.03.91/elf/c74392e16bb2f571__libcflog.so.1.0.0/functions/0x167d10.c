@@ -1,3 +1,4 @@
+// 功能：构造 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::mmi_error_t>::CFFuture
 // address: 0x167d10

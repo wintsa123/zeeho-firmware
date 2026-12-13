@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::easyRideSettingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644a40
 // address: 0x644a40

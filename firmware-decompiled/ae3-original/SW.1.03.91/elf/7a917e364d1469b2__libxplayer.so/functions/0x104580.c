@@ -1,3 +1,4 @@
+// 功能：更新 AudioInfo。
 // rea decompile_all
 // name: updateAudioInfo
 // address: 0x104580

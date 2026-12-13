@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::width、QQuickText::leftPadding 的调用。
 // rea decompile_all
 // name: QQuickTextPrivate::availableWidth
 // address: 0x2f61f0

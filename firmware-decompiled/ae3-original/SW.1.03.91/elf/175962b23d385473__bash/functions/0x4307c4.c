@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_command、array_dispose 的调用。
 // rea decompile_all
 // name: FUN_004307c4
 // address: 0x4307c4

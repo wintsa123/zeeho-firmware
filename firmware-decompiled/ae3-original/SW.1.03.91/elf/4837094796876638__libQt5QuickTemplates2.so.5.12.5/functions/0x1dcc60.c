@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 inputModeChanged 信号。
 // rea decompile_all
 // name: QQuickDial::inputModeChanged
 // address: 0x1dcc60

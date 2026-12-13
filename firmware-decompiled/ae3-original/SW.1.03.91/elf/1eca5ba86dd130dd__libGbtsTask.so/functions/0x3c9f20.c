@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScSmIoCapabilityRequestIndLocalBondingS、CsrBtScRejectDmSmAuthoriseInd 的调用。
 // rea decompile_all
 // name: FUN_003c9f20
 // address: 0x3c9f20

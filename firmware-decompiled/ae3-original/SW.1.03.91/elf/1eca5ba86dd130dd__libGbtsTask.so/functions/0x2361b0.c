@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_log_level，不传入参数。
 // rea decompile_all
 // name: get_log_level
 // address: 0x2361b0

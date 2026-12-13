@@ -1,3 +1,4 @@
+// 功能：构造 __timepunct 对象。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::__timepunct
 // address: 0x3c16d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_rwlockattr_setkind_np。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_rwlockattr_setkind_np
 // address: 0x40d4a0

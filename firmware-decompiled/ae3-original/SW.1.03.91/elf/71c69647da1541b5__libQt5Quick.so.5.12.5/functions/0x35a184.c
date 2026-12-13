@@ -1,3 +1,4 @@
+// 功能：发出 QQuickViewSection 的 criteriaChanged 信号。
 // rea decompile_all
 // name: QQuickViewSection::criteriaChanged
 // address: 0x35a184

@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 started 信号。
 // rea decompile_all
 // name: QMovie::started
 // address: 0x260f94

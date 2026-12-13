@@ -1,3 +1,4 @@
+// 功能：启用 Encoder。
 // rea decompile_all
 // name: enableEncoder
 // address: 0x103644

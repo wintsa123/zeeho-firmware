@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyPrivate：初始化 Property。
 // rea decompile_all
 // name: QQmlPropertyPrivate::initProperty
 // address: 0x2cbc88

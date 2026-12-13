@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 Double。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setDouble
 // address: 0x11dc28

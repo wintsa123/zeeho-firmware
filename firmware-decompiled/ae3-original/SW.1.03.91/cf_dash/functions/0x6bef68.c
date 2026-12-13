@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalReplaceMainPage 信号。
 // rea decompile_all
 // name: StackController::signalReplaceMainPage
 // address: 0x6bef68

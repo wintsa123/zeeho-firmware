@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddUnplugReq 消息。
 // rea decompile_all
 // name: CsrBtHiddUnplugReqSer
 // address: 0x484de0

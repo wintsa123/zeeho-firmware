@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mixer_get_num_ctls、mixer_get_ctl 的调用。
 // rea decompile_all
 // name: tinymix_list_controls
 // address: 0x401168

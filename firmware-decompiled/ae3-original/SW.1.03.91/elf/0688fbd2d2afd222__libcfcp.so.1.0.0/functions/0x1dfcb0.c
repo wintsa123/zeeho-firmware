@@ -1,3 +1,4 @@
+// 功能：将调用转交给 emergencyModeToChannel，不传入参数。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::emergencyModeToChannel
 // address: 0x1dfcb0

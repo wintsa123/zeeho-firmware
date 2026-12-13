@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_serial_generic_submit_read_urbs 的调用。
 // rea decompile_all
 // name: FUN_00102994
 // address: 0x102994

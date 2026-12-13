@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_X509_ALGORS、CMS_signed_add1_attr_by_NID 的调用。
 // rea decompile_all
 // name: CMS_add_smimecap
 // address: 0x2cfd60

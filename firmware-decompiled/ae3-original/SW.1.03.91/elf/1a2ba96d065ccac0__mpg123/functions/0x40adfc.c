@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_decode_frame_64、mpg123_getstate 的调用。
 // rea decompile_all
 // name: FUN_0040adfc
 // address: 0x40adfc

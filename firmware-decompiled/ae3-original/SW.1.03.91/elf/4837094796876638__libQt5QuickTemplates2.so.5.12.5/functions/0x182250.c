@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 TopMargin。
 // rea decompile_all
 // name: QQuickPopup::resetTopMargin
 // address: 0x182250

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00138d38、FUN_0014362c。
 // rea decompile_all
 // name: pixman_image_create_solid_fill
 // address: 0x1425d0

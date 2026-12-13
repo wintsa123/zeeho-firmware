@@ -1,3 +1,4 @@
+// 功能：调用 LoadPlugin 并返回其结果。
 // rea decompile_all
 // name: LoadPlugin
 // address: 0x101c80

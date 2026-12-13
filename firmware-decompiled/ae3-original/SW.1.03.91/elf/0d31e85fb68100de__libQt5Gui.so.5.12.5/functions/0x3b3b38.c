@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugLogger：停止 Logging。
 // rea decompile_all
 // name: QOpenGLDebugLogger::stopLogging
 // address: 0x3b3b38

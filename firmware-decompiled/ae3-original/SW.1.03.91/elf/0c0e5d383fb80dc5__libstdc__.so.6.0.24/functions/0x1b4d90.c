@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 - extraout_w18。
 // rea decompile_all
 // name: std::__codecvt_utf8_utf16_base<char32_t>::do_length
 // address: 0x1b4d90

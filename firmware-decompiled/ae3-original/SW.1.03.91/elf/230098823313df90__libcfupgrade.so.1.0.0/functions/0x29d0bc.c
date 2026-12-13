@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_copy<std::allocator<mmi::upgrade::SubFileInfo>>
 // address: 0x29d0bc

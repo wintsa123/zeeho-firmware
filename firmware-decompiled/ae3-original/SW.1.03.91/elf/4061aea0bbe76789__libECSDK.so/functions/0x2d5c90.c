@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::_M_replace、__cxx11::string::_M_append 的调用。
 // rea decompile_all
 // name: std::operator+
 // address: 0x2d5c90

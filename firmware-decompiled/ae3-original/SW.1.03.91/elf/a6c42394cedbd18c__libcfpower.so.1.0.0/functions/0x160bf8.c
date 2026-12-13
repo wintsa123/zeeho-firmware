@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::power::PowerRpcListener,std::allocator<mmi::power::PowerRpcListener>,std::weak_ptr<mmi::power::PowerManager>&>
 // address: 0x160bf8

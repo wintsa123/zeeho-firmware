@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 Line。
 // rea decompile_all
 // name: QQmlError::setLine
 // address: 0x1b5bd0

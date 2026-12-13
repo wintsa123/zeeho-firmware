@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clock_gettime、pthread_rwlock_timedrdlock 的调用。
 // rea decompile_all
 // name: SelectNextSegment
 // address: 0x17406c

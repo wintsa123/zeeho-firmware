@@ -1,3 +1,4 @@
+// 功能：QEvent：执行赋值操作。
 // rea decompile_all
 // name: QEvent::operator=
 // address: 0x2cda8c

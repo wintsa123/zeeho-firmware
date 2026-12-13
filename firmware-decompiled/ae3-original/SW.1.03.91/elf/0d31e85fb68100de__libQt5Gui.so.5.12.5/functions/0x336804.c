@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: QPainter::combinedTransform
 // address: 0x336804

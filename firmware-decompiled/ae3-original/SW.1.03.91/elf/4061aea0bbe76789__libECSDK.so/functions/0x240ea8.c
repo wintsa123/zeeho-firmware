@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：处理 CustomDataSended 事件。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::onCustomDataSended
 // address: 0x240ea8

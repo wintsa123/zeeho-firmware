@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator、UpgradeStatus 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)(),std::vector<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::allocator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)()>>>::operator-
 // address: 0x2989ec

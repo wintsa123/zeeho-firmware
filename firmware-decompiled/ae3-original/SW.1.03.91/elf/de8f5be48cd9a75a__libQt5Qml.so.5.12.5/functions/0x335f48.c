@@ -1,3 +1,4 @@
+// 功能：QQmlObjectModel：判断是否为 Valid。
 // rea decompile_all
 // name: QQmlObjectModel::isValid
 // address: 0x335f48

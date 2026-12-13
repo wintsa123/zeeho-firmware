@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(mmi::bt::ConnectionState_const&)>*,std::function<void(mmi::bt::ConnectionState_const&)>>
 // address: 0x28ad44

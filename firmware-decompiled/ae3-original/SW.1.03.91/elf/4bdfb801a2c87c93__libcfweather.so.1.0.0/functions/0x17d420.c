@@ -1,3 +1,4 @@
+// 功能：allocator_traits：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>>>::max_size
 // address: 0x17d420

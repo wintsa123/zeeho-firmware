@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_get_interval、snd1_interval_muldiv 的调用。
 // rea decompile_all
 // name: FUN_00172870
 // address: 0x172870

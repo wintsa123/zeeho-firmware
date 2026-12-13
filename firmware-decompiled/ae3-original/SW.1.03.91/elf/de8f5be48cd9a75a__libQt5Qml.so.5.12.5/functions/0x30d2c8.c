@@ -1,3 +1,4 @@
+// 功能：QQmlListReference：判断是否为 Readable。
 // rea decompile_all
 // name: QQmlListReference::isReadable
 // address: 0x30d2c8

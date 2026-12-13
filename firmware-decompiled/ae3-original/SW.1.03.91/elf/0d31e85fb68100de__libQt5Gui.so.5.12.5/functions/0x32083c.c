@@ -1,3 +1,4 @@
+// 功能：构造 QPageSize 对象。
 // rea decompile_all
 // name: QPageSize::QPageSize
 // address: 0x32083c

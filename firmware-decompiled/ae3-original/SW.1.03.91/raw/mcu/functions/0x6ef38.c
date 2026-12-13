@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined1 *)puVar1 分派处理分支。
 // rea decompile_all
 // name: FUN_0006ef38
 // address: 0x6ef38

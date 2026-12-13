@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlIncubator::QQmlIncubator、QQmlIncubator::clear 的调用。
 // rea decompile_all
 // name: QQmlTableInstanceModel::incubateModelItem
 // address: 0x33b1f0

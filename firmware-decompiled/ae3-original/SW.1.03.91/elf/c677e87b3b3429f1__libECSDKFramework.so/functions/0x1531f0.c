@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：查询 PageIcon。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::queryPageIcon
 // address: 0x1531f0

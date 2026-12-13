@@ -1,3 +1,4 @@
+// 功能：调用 BN_lshift1 并返回其结果。
 // rea decompile_all
 // name: BN_lshift1
 // address: 0x1953b0

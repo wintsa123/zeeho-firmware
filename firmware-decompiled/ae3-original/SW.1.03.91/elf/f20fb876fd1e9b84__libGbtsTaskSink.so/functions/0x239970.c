@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetMessageCfm。
 // rea decompile_all
 // name: handleMapcGetMessageCfm
 // address: 0x239970

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmpf_fits_ulong_p
 // address: 0x110978

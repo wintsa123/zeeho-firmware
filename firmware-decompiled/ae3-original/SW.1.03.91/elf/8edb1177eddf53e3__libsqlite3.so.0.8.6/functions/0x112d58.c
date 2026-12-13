@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: sqlite3_release_memory
 // address: 0x112d58

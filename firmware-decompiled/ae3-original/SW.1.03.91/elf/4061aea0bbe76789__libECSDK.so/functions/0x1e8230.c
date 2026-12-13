@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asFloat。
 // rea decompile_all
 // name: Json::Value::asFloat
 // address: 0x1e8230

@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<mmi::wifi::WiFiNetwork,std::allocator<mmi::wifi::WiFiNetwork>>::end
 // address: 0x188660

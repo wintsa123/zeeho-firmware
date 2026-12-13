@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_psk_set_client_credentials_function。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_psk_set_client_credentials_function
 // address: 0x108a60

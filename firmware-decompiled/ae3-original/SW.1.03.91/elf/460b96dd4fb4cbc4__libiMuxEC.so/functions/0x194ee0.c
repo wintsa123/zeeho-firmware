@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_NAME_init 并返回其结果。
 // rea decompile_all
 // name: OBJ_NAME_init
 // address: 0x194ee0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、EVP_sha256 的调用。
 // rea decompile_all
 // name: EVP_PBE_scrypt
 // address: 0x225f6c

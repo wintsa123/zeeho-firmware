@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<cfcp_adv_channel_t_const,unsigned_long>
 // address: 0x1d8450

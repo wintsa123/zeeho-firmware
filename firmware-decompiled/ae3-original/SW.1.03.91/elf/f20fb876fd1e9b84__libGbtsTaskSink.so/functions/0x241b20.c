@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtFwrite，不传入参数。
 // rea decompile_all
 // name: CsrBtFwrite
 // address: 0x241b20

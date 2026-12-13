@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_size 的调用。
 // rea decompile_all
 // name: HMAC_size
 // address: 0x2291d4

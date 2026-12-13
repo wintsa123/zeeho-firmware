@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plist_xml_deinit，不传入参数。
 // rea decompile_all
 // name: plist_xml_deinit
 // address: 0x198db0

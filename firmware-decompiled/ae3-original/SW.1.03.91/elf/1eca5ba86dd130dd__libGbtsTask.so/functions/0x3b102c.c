@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtRespondCmPortNegInd。
 // rea decompile_all
 // name: CsrBtHfActivatedStateCmPortnegIndHandler
 // address: 0x3b102c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 arcPoints、realloc 的调用。
 // rea decompile_all
 // name: QTriangulatingStroker::moveTo
 // address: 0x36c804

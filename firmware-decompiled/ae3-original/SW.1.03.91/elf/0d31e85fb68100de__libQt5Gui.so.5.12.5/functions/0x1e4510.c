@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processWindowStateChangedEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processWindowStateChangedEvent
 // address: 0x1e4510

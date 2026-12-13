@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exponential。
 // rea decompile_all
 // name: QLocale::exponential
 // address: 0x187b30

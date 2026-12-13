@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: snd_use_case_free_list
 // address: 0x1a6b80

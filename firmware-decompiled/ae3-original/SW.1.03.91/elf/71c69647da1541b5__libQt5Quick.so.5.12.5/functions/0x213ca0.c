@@ -1,3 +1,4 @@
+// 功能：QSGTransformNode：设置 Matrix。
 // rea decompile_all
 // name: QSGTransformNode::setMatrix
 // address: 0x213ca0

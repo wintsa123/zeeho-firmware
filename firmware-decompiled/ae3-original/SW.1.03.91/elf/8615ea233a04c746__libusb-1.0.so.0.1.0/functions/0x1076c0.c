@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[2] == 3。
 // rea decompile_all
 // name: libusb_get_ss_usb_device_capability_descriptor
 // address: 0x1076c0

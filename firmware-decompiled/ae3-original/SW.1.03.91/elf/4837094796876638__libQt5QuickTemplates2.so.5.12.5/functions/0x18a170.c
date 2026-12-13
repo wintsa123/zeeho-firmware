@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegateModelChanged。
 // rea decompile_all
 // name: QQuickComboBox::delegateModelChanged
 // address: 0x18a170

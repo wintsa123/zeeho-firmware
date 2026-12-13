@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lower_bound。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::lower_bound
 // address: 0x2243e0

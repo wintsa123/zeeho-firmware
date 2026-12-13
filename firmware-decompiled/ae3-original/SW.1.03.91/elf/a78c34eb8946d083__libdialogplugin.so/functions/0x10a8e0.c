@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::url。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::url
 // address: 0x10a8e0

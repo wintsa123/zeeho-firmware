@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calculateDisplacements，不传入参数。
 // rea decompile_all
 // name: QQuickTumblerPrivate::calculateDisplacements
 // address: 0x185c20

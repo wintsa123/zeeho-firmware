@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: _rl_null_function
 // address: 0x12c6c8

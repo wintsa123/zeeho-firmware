@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __flags2str。
 // rea decompile_all
 // name: idiagnl_exts2str
 // address: 0x105788

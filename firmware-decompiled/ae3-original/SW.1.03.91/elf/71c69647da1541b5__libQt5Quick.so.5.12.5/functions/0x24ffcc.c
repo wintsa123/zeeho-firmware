@@ -1,3 +1,4 @@
+// 功能：构造 QQuickOpacityAnimator 对象。
 // rea decompile_all
 // name: QQuickOpacityAnimator::QQuickOpacityAnimator
 // address: 0x24ffcc

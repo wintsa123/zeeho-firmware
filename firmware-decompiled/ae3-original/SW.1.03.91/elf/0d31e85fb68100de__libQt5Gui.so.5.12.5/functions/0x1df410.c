@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkAllocateCommandBuffers。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkAllocateCommandBuffers
 // address: 0x1df410

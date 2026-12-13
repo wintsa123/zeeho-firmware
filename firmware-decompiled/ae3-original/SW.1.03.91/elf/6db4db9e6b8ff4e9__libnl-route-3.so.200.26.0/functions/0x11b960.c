@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_mode2str，不传入参数。
 // rea decompile_all
 // name: rtnl_link_mode2str
 // address: 0x11b960

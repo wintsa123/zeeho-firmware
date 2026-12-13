@@ -1,3 +1,4 @@
+// 功能：调用 createdir 并返回其结果。
 // rea decompile_all
 // name: createdir
 // address: 0x104ed0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDownloadState。
 // rea decompile_all
 // name: DownloadTask::getDownloadState
 // address: 0x14c5b0

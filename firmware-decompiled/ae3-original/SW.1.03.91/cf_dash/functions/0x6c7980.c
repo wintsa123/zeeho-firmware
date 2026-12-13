@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 battvoltLampChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::battvoltLampChanged
 // address: 0x6c7980

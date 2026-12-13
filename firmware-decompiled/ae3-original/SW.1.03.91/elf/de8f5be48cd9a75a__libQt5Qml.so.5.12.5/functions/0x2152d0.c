@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::QJSValue、QV4::ExecutionEngine::catchException 的调用。
 // rea decompile_all
 // name: QJSValueIterator::value
 // address: 0x2152d0

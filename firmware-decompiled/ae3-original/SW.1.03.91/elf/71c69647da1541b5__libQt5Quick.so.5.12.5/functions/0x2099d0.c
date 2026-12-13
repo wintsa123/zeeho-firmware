@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QParallelAnimationGroupJob::~QParallelAnimationGroupJob。
 // rea decompile_all
 // name: <EXTERNAL>::QParallelAnimationGroupJob::~QParallelAnimationGroupJob
 // address: 0x2099d0

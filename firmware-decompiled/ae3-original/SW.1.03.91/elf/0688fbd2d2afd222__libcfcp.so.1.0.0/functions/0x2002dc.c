@@ -1,3 +1,4 @@
+// 功能：CpWaitItem：执行赋值操作。
 // rea decompile_all
 // name: mmi::cp::CpWaitItem::operator=
 // address: 0x2002dc

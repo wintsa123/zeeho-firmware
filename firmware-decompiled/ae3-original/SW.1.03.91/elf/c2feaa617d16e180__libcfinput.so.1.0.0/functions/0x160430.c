@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、select 的调用。
 // rea decompile_all
 // name: mmi::input::InputManagerService::eventLoop
 // address: 0x160430

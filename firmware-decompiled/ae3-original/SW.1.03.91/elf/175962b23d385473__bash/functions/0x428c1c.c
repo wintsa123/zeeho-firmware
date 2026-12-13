@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 list_reverse、command_error 的调用。
 // rea decompile_all
 // name: clean_simple_command
 // address: 0x428c1c

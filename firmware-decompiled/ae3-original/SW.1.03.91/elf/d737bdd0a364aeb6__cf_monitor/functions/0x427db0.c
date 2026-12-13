@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: FUN_00427db0
 // address: 0x427db0

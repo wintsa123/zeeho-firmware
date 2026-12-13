@@ -1,3 +1,4 @@
+// 功能：调用 segfeature_active 并返回其结果。
 // rea decompile_all
 // name: segfeature_active
 // address: 0x104ab0

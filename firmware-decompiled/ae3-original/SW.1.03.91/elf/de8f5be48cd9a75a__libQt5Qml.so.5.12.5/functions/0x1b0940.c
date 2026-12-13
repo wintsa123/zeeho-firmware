@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toQObject。
 // rea decompile_all
 // name: QQmlEnginePrivate::toQObject
 // address: 0x1b0940

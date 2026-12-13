@@ -1,3 +1,4 @@
+// 功能：QQuickFrame：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickFrame::qt_metacall
 // address: 0x1de8c4

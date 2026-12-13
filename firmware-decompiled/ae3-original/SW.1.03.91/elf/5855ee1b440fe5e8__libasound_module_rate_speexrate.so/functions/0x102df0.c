@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: alsa_lib_resampler_skip_zeros
 // address: 0x102df0

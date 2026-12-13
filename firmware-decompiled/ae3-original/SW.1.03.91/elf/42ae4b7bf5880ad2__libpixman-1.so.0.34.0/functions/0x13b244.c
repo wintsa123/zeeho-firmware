@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar2 < 3。
 // rea decompile_all
 // name: pixman_transform_is_int_translate
 // address: 0x13b244

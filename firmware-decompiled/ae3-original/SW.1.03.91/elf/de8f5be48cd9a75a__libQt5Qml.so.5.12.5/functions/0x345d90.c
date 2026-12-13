@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 engine、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: QQmlListModel::set
 // address: 0x345d90

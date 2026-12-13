@@ -1,3 +1,4 @@
+// 功能：读取 PortIndex。
 // rea decompile_all
 // name: getPortIndex
 // address: 0x109d28

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::runtime_error::what，不传入参数。
 // rea decompile_all
 // name: nlohmann::detail::exception::what
 // address: 0x1c86e8

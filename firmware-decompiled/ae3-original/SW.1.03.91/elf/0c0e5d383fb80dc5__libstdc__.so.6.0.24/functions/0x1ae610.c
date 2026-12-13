@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __uselocale、__ctype_get_mb_cur_max 的调用。
 // rea decompile_all
 // name: std::codecvt<wchar_t,char,__mbstate_t>::do_max_length
 // address: 0x1ae610

@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_base 对象。
 // rea decompile_all
 // name: std::_Optional_base<mmi::time::TimeCalibrationStatus>::_Optional_base<mmi::time::TimeCalibrationStatus,false>
 // address: 0x162900

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见刷新流缓冲区、关闭文件流的操作。
 // rea decompile_all
 // name: FUN_001066c0
 // address: 0x1066c0

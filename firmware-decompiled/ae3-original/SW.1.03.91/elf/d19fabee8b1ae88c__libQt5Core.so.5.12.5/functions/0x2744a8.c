@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：移除 AllQueryItems。
 // rea decompile_all
 // name: QUrlQuery::removeAllQueryItems
 // address: 0x2744a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_window_private。
 // rea decompile_all
 // name: qt_window_private
 // address: 0x1edff0

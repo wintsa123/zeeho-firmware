@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHidhGetProtocolReq 消息。
 // rea decompile_all
 // name: CsrBtHidhGetProtocolReqDes
 // address: 0x48189c

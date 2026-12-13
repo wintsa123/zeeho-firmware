@@ -1,3 +1,4 @@
+// 功能：QVulkanInstance：设置 Extensions。
 // rea decompile_all
 // name: QVulkanInstance::setExtensions
 // address: 0x3ca348

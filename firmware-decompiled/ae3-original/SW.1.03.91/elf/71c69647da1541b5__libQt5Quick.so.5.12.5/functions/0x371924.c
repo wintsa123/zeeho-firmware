@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：移除 PositionedItem。
 // rea decompile_all
 // name: QQuickBasePositioner::removePositionedItem
 // address: 0x371924

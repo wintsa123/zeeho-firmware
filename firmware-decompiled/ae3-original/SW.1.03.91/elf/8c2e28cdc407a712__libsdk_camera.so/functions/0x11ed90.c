@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 createdir。
 // rea decompile_all
 // name: <EXTERNAL>::createdir
 // address: 0x11ed90

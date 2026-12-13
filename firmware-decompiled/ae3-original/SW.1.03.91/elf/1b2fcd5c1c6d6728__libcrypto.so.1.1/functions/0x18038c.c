@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TIME_diff 的调用。
 // rea decompile_all
 // name: ASN1_TIME_compare
 // address: 0x18038c

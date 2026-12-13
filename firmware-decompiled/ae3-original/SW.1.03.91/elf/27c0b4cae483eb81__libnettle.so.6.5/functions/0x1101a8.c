@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_poly1305_block、nettle_poly1305_digest 的调用。
 // rea decompile_all
 // name: nettle_chacha_poly1305_digest
 // address: 0x1101a8

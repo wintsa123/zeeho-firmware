@@ -1,3 +1,4 @@
+// 功能：调用 Avs2GetSymbol 并返回其结果。
 // rea decompile_all
 // name: Avs2GetSymbol
 // address: 0x1021d0

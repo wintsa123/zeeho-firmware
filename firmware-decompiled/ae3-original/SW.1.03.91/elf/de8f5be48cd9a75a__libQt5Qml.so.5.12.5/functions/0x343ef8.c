@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::type、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: FUN_00343ef8
 // address: 0x343ef8

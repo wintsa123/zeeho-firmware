@@ -1,3 +1,4 @@
+// 功能：Lexer：判断是否为 OctalDigit。
 // rea decompile_all
 // name: QQmlJS::Lexer::isOctalDigit
 // address: 0x1cf680

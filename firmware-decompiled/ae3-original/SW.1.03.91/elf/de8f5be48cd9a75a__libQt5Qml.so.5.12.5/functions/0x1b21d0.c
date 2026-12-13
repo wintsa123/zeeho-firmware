@@ -1,3 +1,4 @@
+// 功能：将调用转交给 repeatChanged。
 // rea decompile_all
 // name: QQmlTimer::repeatChanged
 // address: 0x1b21d0

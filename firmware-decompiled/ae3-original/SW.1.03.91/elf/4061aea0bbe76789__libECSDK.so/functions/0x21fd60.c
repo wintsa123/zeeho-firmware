@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 PhoneAppQuit。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handlePhoneAppQuit
 // address: 0x21fd60

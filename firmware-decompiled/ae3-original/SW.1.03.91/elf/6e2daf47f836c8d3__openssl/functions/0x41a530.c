@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_ciphersuites。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_ciphersuites
 // address: 0x41a530

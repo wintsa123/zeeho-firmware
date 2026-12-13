@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UnescapeText_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::UnescapeText[abi:cxx11]
 // address: 0x1e7e20

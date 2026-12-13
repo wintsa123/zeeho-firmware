@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPalette::QPalette 的调用。
 // rea decompile_all
 // name: FUN_002056c0
 // address: 0x2056c0

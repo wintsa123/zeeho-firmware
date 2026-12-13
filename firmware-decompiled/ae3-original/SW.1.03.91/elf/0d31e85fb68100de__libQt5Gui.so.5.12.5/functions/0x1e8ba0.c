@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：清除 UndoRedoStacks。
 // rea decompile_all
 // name: QTextDocumentPrivate::clearUndoRedoStacks
 // address: 0x1e8ba0

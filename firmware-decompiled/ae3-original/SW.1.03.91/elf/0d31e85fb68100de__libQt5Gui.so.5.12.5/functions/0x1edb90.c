@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameMargins。
 // rea decompile_all
 // name: QWindow::frameMargins
 // address: 0x1edb90

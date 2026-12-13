@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“set power status: invalid data”。
 // rea decompile_all
 // name: mmi::audio::AudioEffectRpcRequestHandler::seriousSetPowerStatus
 // address: 0x1ce3dc

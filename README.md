@@ -19,7 +19,7 @@
 | [`tools/push_dash.py`](tools/push_dash.py) | AE5i TCP OTA 推送工具 |
 | [`tools/legacy/gemini_check.py`](tools/legacy/gemini_check.py) | 原有 GEMINI 检查工具 |
 | [`simulator/`](simulator/) | Rust/GTK 桌面客户端、ARM 硬件适配、OTA 接收和回归测试 |
-| [`firmware-decompiled/ae3-original/SW.1.03.91/`](firmware-decompiled/ae3-original/SW.1.03.91/README.md) | AE3 原厂 `cf_dash` 的 Ghidra 伪代码、导出索引与覆盖说明 |
+| [`firmware-decompiled/ae3-original/SW.1.03.91/`](firmware-decompiled/ae3-original/SW.1.03.91/README.md) | AE3 原厂主仪表、其他 ELF、BLE、MCU 和恢复内核的伪代码、中文功能注释与索引 |
 
 归档内含 WS 新增和修改部分的源码。原厂 Launcher、系统库、内核及 MCU 固件以原始二进制保留。
 

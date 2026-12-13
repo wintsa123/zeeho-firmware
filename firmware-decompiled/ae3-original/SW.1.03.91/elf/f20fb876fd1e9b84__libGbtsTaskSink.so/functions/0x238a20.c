@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FLOW_FlushQueue，不传入参数。
 // rea decompile_all
 // name: FLOW_FlushQueue
 // address: 0x238a20

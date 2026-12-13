@@ -1,3 +1,4 @@
+// 功能：QSyntaxHighlighter：设置 Document。
 // rea decompile_all
 // name: QSyntaxHighlighter::setDocument
 // address: 0x1eeb10

@@ -1,3 +1,4 @@
+// 功能：读取 QQuickItem 的不透明度。
 // rea decompile_all
 // name: QQuickItem::opacity
 // address: 0x2b0ee0

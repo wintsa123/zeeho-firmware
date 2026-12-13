@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_ltime_cfg_get_hard_bytelimit，不传入参数。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_get_hard_bytelimit
 // address: 0x1065f0

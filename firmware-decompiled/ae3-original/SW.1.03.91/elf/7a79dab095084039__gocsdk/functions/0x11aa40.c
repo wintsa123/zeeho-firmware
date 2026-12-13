@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hidd_unregister。
 // rea decompile_all
 // name: <EXTERNAL>::hidd_unregister
 // address: 0x11aa40

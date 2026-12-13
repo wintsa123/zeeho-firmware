@@ -1,3 +1,4 @@
+// 功能：发出 QQmlComponentAttached 的 destruction 信号。
 // rea decompile_all
 // name: QQmlComponentAttached::destruction
 // address: 0x380ac0

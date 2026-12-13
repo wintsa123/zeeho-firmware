@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XYtransformToIOSBT，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::XYtransformToIOSBT
 // address: 0x1ebc60

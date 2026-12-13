@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 LeftPadding。
 // rea decompile_all
 // name: QQuickTextInput::setLeftPadding
 // address: 0x306ec4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSetEventMaskReqSend、CsrStateEventExceptionWithInfo 的调用。
 // rea decompile_all
 // name: CsrBtGattAttRegisterCfmHandler
 // address: 0x578d2c

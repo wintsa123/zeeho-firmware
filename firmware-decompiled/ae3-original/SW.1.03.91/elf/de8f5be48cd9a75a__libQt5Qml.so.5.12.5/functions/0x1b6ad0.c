@@ -1,3 +1,4 @@
+// 功能：Object：添加 SymbolSpecies。
 // rea decompile_all
 // name: QV4::Object::addSymbolSpecies
 // address: 0x1b6ad0

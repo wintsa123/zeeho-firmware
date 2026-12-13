@@ -1,3 +1,4 @@
+// 功能：调用 vc1_decode_sequence_header 并返回其结果。
 // rea decompile_all
 // name: vc1_decode_sequence_header
 // address: 0x10e170

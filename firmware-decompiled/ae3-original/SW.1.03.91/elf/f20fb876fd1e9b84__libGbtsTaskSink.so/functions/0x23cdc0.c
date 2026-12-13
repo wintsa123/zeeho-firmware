@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfAllowConnectCheck，不传入参数。
 // rea decompile_all
 // name: CsrBtHfAllowConnectCheck
 // address: 0x23cdc0

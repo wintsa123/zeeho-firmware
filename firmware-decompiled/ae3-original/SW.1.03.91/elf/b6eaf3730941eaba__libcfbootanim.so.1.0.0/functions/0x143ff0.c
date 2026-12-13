@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::boot_animation::BootAnimationClient>::_M_weak_assign<mmi::boot_animation::BootAnimationClient>
 // address: 0x143ff0

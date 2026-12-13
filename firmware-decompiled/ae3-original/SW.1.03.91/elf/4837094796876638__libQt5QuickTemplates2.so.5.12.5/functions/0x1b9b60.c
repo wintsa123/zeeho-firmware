@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::horizontalPadding。
 // rea decompile_all
 // name: QQuickPopup::horizontalPadding
 // address: 0x1b9b60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VInit、AudioALACBitBufferInit 的调用。
 // rea decompile_all
 // name: ALACframeDec
 // address: 0x101d38

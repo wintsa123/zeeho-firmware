@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractAnimation 的 directionChanged 信号。
 // rea decompile_all
 // name: QAbstractAnimation::directionChanged
 // address: 0x191a68

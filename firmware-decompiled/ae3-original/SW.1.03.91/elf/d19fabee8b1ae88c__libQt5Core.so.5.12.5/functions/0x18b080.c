@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contains。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::contains
 // address: 0x18b080

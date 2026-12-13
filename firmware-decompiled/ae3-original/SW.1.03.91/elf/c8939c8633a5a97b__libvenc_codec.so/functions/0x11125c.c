@@ -1,3 +1,4 @@
+// 功能：写入 exif_element_struct。
 // rea decompile_all
 // name: write_exif_element_struct
 // address: 0x11125c

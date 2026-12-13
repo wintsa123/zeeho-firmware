@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、strncpy 的调用。
 // rea decompile_all
 // name: genl_family_add_grp
 // address: 0x103390

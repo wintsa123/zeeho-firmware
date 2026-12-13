@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPluginLoader::load。
 // rea decompile_all
 // name: <EXTERNAL>::QPluginLoader::load
 // address: 0x1b4530

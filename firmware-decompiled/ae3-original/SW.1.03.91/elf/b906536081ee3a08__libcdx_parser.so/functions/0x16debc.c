@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdx_read_golomb 的调用。
 // rea decompile_all
 // name: ReadGolomb
 // address: 0x16debc

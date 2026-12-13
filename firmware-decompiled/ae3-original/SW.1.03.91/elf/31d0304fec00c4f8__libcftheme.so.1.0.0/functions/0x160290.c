@@ -1,3 +1,4 @@
+// 功能：OtaObserver：处理 OtaStatusChanged 事件。
 // rea decompile_all
 // name: mmi::theme::OtaObserver::onOtaStatusChanged
 // address: 0x160290

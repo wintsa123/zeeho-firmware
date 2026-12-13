@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenuBarItem 的 highlightedChanged 信号。
 // rea decompile_all
 // name: QQuickMenuBarItem::highlightedChanged
 // address: 0x1df644

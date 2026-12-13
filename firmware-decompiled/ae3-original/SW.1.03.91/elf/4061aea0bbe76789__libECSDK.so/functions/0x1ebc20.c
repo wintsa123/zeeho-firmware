@@ -1,3 +1,4 @@
+// 功能：UsbTransport：读取 Device。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::readDevice
 // address: 0x1ebc20

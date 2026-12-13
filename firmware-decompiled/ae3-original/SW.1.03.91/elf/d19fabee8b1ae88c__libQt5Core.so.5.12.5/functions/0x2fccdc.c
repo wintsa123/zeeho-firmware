@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：注销 SocketNotifier。
 // rea decompile_all
 // name: QEventDispatcherUNIX::unregisterSocketNotifier
 // address: 0x2fccdc

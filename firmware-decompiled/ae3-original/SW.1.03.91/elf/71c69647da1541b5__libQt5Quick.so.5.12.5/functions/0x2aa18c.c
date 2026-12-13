@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickPointerDevice::touchDevice。
 // rea decompile_all
 // name: FUN_002aa18c
 // address: 0x2aa18c

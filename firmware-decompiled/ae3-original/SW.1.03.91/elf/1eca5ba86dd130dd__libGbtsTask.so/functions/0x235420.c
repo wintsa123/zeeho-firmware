@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_get_vcard_decode_type，不传入参数。
 // rea decompile_all
 // name: pbap_get_vcard_decode_type
 // address: 0x235420

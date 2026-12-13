@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。
 // rea decompile_all
 // name: FUN_0018f9f0
 // address: 0x18f9f0

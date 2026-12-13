@@ -1,3 +1,4 @@
+// 功能：调用 read 并返回其结果。
 // rea decompile_all
 // name: zreadintr
 // address: 0x479bdc

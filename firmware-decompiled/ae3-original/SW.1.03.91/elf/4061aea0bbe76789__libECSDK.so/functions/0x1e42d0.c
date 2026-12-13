@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postSendCustomData。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::postSendCustomData
 // address: 0x1e42d0

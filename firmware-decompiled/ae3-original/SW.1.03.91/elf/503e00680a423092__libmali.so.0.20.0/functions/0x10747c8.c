@@ -1,3 +1,4 @@
+// 功能：调用 nanosleep 按指定时间暂停执行。
 // rea decompile_all
 // name: std::this_thread::__sleep_for
 // address: 0x10747c8

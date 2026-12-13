@@ -1,3 +1,4 @@
+// 功能：ConfigParser：加载 FromFile。
 // rea decompile_all
 // name: mmi::utils::ConfigParser::loadFromFile
 // address: 0x104ea8

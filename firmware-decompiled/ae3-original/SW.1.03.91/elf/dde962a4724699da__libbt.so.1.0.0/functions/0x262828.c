@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::getFuturePtr
 // address: 0x262828

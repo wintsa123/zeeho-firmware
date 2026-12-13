@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp6_check_bitsfunc_free 的调用。
 // rea decompile_all
 // name: vp6_ac_get_bit_prob
 // address: 0x109aa4

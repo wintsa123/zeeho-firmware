@@ -1,3 +1,4 @@
+// 功能：构造 Runtime 对象。
 // rea decompile_all
 // name: QV4::Runtime::Runtime
 // address: 0x2a8734

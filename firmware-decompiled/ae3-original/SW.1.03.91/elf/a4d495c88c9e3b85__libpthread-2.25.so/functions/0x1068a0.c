@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lll_lock_wait_private、memcpy 的调用。
 // rea decompile_all
 // name: __pthread_init_static_tls
 // address: 0x1068a0

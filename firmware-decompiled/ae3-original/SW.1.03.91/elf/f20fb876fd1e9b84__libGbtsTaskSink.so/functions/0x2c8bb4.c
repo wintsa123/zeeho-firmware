@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtGetPlayStatusCfm。
 // rea decompile_all
 // name: handleAvrcpCtGetPlayStatusCfm
 // address: 0x2c8bb4

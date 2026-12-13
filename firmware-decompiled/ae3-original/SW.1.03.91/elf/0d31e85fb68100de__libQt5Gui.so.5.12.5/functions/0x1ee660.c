@@ -1,3 +1,4 @@
+// 功能：QIcon：添加 File。
 // rea decompile_all
 // name: QIcon::addFile
 // address: 0x1ee660

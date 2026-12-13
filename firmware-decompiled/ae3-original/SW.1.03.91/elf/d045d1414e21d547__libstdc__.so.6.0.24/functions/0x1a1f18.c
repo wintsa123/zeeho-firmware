@@ -1,3 +1,4 @@
+// 功能：析构 __si_class_type_info 对象。
 // rea decompile_all
 // name: __cxxabiv1::__si_class_type_info::~__si_class_type_info
 // address: 0x1a1f18

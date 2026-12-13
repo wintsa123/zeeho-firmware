@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0038efcc。
 // rea decompile_all
 // name: QShaderNode::type
 // address: 0x38f09c

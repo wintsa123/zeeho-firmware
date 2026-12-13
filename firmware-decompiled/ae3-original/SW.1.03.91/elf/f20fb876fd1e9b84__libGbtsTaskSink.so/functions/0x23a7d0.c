@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRC_FLOW_CheckFcs，不传入参数。
 // rea decompile_all
 // name: CRC_FLOW_CheckFcs
 // address: 0x23a7d0

@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::onCPProperty
 // address: 0x1c8858

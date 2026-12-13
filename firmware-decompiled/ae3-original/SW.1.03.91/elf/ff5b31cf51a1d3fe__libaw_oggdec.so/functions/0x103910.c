@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lsp_norm_asm，不传入参数。
 // rea decompile_all
 // name: lsp_norm_asm
 // address: 0x103910

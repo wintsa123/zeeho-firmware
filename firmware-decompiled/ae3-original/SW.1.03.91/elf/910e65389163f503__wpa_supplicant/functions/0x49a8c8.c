@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memset 的调用。
 // rea decompile_all
 // name: FUN_0049a8c8
 // address: 0x49a8c8

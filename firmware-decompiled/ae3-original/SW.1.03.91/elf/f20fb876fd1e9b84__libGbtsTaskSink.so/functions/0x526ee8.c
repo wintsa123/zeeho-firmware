@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfLinkUpReq 消息。
 // rea decompile_all
 // name: CsrIpEtherIfLinkUpReqSer
 // address: 0x526ee8

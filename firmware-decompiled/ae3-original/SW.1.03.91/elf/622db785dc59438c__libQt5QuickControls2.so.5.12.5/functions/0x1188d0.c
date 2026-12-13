@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::setElideMode。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::setElideMode
 // address: 0x1188d0

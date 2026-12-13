@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_KEY_check_key。
 // rea decompile_all
 // name: <EXTERNAL>::EC_KEY_check_key
 // address: 0x41a5d0

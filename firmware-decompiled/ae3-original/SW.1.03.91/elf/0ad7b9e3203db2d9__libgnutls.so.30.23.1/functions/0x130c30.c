@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_der_decoding_startEnd。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_der_decoding_startEnd
 // address: 0x130c30

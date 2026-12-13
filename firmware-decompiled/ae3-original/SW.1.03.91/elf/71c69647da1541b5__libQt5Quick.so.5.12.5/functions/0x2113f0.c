@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populate。
 // rea decompile_all
 // name: QQuickBasePositioner::populate
 // address: 0x2113f0

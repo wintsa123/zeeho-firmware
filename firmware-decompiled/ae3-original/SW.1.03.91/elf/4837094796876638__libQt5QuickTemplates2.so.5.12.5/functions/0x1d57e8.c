@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::classBegin 的调用。
 // rea decompile_all
 // name: QQuickTextField::classBegin
 // address: 0x1d57e8

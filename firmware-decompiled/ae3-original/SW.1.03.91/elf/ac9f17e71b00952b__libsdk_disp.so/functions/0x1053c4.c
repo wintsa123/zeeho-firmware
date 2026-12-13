@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 ScreenHeight。
 // rea decompile_all
 // name: android::HwDisplay::getScreenHeight
 // address: 0x1053c4

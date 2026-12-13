@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::utils::CFPromise<mmi::bt::MusicInfo>,std::allocator<mmi::utils::CFPromise<mmi::bt::MusicInfo>>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::utils::CFPromise<mmi::bt::MusicInfo>>
 // address: 0x223e70

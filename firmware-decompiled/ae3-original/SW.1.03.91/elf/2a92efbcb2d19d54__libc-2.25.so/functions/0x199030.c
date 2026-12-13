@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、CallSupervisor 的调用。
 // rea decompile_all
 // name: rewinddir
 // address: 0x199030

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resetNextTransitionPos。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::finishedTransition
 // address: 0x3585d8

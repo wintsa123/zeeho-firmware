@@ -1,3 +1,4 @@
+// 功能：调用 MD5 并返回其结果。
 // rea decompile_all
 // name: MD5
 // address: 0x1e5b50

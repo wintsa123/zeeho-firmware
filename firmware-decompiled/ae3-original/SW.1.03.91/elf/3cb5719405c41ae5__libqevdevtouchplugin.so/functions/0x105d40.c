@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchDevice::setCapabilities。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchDevice::setCapabilities
 // address: 0x105d40

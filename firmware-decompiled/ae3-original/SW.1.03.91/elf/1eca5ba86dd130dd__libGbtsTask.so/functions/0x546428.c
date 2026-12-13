@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00706f70。
 // rea decompile_all
 // name: default_setting_get_bt_pcm_enable
 // address: 0x546428

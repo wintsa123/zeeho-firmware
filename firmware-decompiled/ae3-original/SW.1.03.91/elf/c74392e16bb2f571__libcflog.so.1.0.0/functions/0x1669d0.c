@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LogUploadByRetry。
 // rea decompile_all
 // name: mmi::log::LogService::LogUploadByRetry
 // address: 0x1669d0

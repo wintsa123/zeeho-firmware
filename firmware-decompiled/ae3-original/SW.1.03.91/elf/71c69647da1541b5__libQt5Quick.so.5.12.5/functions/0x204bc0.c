@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 SnapMode。
 // rea decompile_all
 // name: QQuickListView::setSnapMode
 // address: 0x204bc0

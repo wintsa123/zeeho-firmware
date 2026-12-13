@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 5 写入 this 偏移 8 处的操作。
 // rea decompile_all
 // name: QQmlObjectCreator::clear
 // address: 0x31a984

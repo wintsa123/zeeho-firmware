@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：设置 QuitOnLastWindowClosed。
 // rea decompile_all
 // name: QGuiApplication::setQuitOnLastWindowClosed
 // address: 0x1e3b60

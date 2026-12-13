@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPluginLoader::unload、QPluginLoader::errorString 的调用。
 // rea decompile_all
 // name: FUN_00304538
 // address: 0x304538

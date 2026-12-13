@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcslen。
 // rea decompile_all
 // name: <EXTERNAL>::wcslen
 // address: 0x1987f0

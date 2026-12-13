@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_edge_step 的调用。
 // rea decompile_all
 // name: pixman_edge_init
 // address: 0x142afc

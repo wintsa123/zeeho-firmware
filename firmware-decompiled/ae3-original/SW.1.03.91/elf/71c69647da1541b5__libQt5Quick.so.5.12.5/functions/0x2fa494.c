@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 BaseUrl。
 // rea decompile_all
 // name: QQuickText::setBaseUrl
 // address: 0x2fa494

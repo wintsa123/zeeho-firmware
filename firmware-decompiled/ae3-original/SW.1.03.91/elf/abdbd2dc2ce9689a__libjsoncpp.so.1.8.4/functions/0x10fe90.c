@@ -1,3 +1,4 @@
+// 功能：deque：在末尾就地构造元素。
 // rea decompile_all
 // name: std::deque<Json::Value*,std::allocator<Json::Value*>>::emplace_back<Json::Value*>
 // address: 0x10fe90

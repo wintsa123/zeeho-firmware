@@ -1,3 +1,4 @@
+// 功能：QTimeLine：更新 Interval。
 // rea decompile_all
 // name: QTimeLine::updateInterval
 // address: 0x209564

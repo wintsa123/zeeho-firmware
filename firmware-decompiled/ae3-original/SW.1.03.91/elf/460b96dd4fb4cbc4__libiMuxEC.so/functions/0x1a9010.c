@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见创建线程、刷新流缓冲区的操作。
 // rea decompile_all
 // name: usbmuxd_subscribe
 // address: 0x1a9010

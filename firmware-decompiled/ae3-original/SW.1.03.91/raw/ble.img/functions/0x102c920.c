@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 8。
 // rea decompile_all
 // name: FUN_0102c920
 // address: 0x102c920

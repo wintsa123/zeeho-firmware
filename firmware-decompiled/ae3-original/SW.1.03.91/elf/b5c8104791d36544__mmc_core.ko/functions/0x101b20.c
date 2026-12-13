@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、add_wait_queue 的调用。
 // rea decompile_all
 // name: __mmc_claim_host
 // address: 0x101b20

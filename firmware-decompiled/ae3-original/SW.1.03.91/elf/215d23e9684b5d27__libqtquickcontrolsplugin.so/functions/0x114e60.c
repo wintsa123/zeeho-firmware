@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QIcon::pixmap。
 // rea decompile_all
 // name: <EXTERNAL>::QIcon::pixmap
 // address: 0x114e60

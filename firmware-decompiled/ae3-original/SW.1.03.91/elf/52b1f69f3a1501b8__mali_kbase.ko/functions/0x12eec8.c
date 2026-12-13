@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、vfree 的调用。
 // rea decompile_all
 // name: kbase_io_history_term
 // address: 0x12eec8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickSwipe::setLeft。
 // rea decompile_all
 // name: FUN_001cc658
 // address: 0x1cc658

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 endmntent 的调用。
 // rea decompile_all
 // name: endfsent
 // address: 0x1c36c8

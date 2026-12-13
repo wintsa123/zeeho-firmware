@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMovingVertically。
 // rea decompile_all
 // name: QQuickFlickable::isMovingVertically
 // address: 0x213e80

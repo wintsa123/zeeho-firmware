@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_get_mask、snd_pcm_access_mask_any 的调用。
 // rea decompile_all
 // name: FUN_00178c80
 // address: 0x178c80

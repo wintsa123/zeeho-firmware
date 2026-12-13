@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：解析 DisasterAlarm。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::parseDisasterAlarm
 // address: 0x1986bc

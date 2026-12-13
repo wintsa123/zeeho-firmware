@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_is_init_finished。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_is_init_finished
 // address: 0x419e50

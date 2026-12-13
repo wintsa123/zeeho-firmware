@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_insert_hint_unique_pos，不传入参数。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::_M_get_insert_hint_unique_pos
 // address: 0x221e40

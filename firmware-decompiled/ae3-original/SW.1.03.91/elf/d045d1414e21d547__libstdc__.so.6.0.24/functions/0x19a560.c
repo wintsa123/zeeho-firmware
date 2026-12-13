@@ -1,3 +1,4 @@
+// 功能：将调用转交给 egptr。
 // rea decompile_all
 // name: std::streambuf::egptr
 // address: 0x19a560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentFragment::isEmpty、QString::fromLatin1_helper 的调用。
 // rea decompile_all
 // name: FUN_00310248
 // address: 0x310248

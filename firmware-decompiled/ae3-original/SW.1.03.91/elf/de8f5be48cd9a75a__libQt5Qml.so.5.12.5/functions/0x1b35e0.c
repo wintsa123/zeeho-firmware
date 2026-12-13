@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_createClass。
 // rea decompile_all
 // name: QV4::Runtime::method_createClass
 // address: 0x1b35e0

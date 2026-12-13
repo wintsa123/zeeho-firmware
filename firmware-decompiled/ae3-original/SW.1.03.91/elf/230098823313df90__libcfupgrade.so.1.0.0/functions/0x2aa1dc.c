@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ADDMUpgrade 日志“Check addm upgrade status...”。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::transferData
 // address: 0x2aa1dc

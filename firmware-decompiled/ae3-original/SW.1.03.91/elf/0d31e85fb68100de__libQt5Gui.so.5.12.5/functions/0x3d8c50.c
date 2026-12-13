@@ -1,3 +1,4 @@
+// 功能：发出 QTextDocument 的 documentLayoutChanged 信号。
 // rea decompile_all
 // name: QTextDocument::documentLayoutChanged
 // address: 0x3d8c50

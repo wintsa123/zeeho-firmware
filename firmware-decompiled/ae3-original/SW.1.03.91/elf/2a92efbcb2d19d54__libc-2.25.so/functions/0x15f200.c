@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、_IO_setb 的调用。
 // rea decompile_all
 // name: _IO_file_doallocate
 // address: 0x15f200

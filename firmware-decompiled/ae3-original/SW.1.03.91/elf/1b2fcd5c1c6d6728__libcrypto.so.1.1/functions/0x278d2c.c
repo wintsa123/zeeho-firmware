@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_new_null 的调用。
 // rea decompile_all
 // name: X509v3_add_ext
 // address: 0x278d2c

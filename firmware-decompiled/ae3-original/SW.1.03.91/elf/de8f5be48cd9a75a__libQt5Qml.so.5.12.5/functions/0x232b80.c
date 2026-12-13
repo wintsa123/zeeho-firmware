@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::append、QV4::ObjectIterator::nextPropertyNameAsString 的调用。
 // rea decompile_all
 // name: FUN_00232b80
 // address: 0x232b80

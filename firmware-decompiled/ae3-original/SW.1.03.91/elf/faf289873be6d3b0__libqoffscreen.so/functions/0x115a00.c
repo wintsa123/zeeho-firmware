@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_adler32。
 // rea decompile_all
 // name: <EXTERNAL>::z_adler32
 // address: 0x115a00

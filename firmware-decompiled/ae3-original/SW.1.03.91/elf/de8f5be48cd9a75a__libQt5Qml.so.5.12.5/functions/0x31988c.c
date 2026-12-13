@@ -1,3 +1,4 @@
+// 功能：构造 QQmlFileSelector 对象。
 // rea decompile_all
 // name: QQmlFileSelector::QQmlFileSelector
 // address: 0x31988c

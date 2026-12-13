@@ -1,3 +1,4 @@
+// 功能：调用 compare 并返回其结果。
 // rea decompile_all
 // name: android::String8::compare
 // address: 0x11e8c0

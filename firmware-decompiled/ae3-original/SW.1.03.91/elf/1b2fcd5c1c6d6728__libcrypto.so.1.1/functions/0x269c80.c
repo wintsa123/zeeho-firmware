@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: OSSL_STORE_SEARCH_get0_bytes
 // address: 0x269c80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPictureIO::inputFormats。
 // rea decompile_all
 // name: FUN_00248e90
 // address: 0x248e90

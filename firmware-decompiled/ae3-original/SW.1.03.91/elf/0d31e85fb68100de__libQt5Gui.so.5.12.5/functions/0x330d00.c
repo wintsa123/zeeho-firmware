@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 StaticTextItem。
 // rea decompile_all
 // name: QRasterPaintEngine::drawStaticTextItem
 // address: 0x330d00

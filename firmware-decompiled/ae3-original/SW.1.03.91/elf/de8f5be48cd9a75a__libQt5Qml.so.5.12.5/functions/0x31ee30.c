@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x30] 的值。
 // rea decompile_all
 // name: QQmlDirParser::designerSupported
 // address: 0x31ee30

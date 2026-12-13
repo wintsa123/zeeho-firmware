@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::boundingRect。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::boundingRect
 // address: 0x106aa0

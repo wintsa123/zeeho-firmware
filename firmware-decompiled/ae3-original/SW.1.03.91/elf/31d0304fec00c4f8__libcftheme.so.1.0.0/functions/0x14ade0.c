@@ -1,3 +1,4 @@
+// 功能：ValueConstIterator：执行递增操作。
 // rea decompile_all
 // name: Json::ValueConstIterator::operator++
 // address: 0x14ade0

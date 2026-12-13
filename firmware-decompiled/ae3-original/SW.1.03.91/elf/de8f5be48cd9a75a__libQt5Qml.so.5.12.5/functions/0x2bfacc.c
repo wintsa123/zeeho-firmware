@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 ObjectOwnership。
 // rea decompile_all
 // name: QQmlEngine::setObjectOwnership
 // address: 0x2bfacc
