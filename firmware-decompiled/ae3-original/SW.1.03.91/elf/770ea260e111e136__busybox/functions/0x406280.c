@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setutxent。
 // rea decompile_all
 // name: <EXTERNAL>::setutxent
 // address: 0x406280

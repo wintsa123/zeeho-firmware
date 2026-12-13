@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 Overline。
 // rea decompile_all
 // name: QGlyphRun::setOverline
 // address: 0x2cd478

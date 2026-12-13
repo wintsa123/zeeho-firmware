@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_init_io。
 // rea decompile_all
 // name: <EXTERNAL>::png_init_io
 // address: 0x147350

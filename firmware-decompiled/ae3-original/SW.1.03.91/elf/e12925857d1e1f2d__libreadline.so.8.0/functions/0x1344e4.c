@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_maybe_replace_line、using_history 的调用。
 // rea decompile_all
 // name: rl_end_of_history
 // address: 0x1344e4

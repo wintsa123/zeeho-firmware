@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 EncProcInfo。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initEncProcInfo
 // address: 0x1042c8

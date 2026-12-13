@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_find_chan_by_id、crank_channel_fsm 的调用。
 // rea decompile_all
 // name: rfc_check_sm_response
 // address: 0x4ef75c

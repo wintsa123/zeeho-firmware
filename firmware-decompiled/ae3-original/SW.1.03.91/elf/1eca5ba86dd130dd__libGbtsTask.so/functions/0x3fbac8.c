@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 != 0xffff。
 // rea decompile_all
 // name: CsrBtCmL2caConftabHighDataPriority
 // address: 0x3fbac8

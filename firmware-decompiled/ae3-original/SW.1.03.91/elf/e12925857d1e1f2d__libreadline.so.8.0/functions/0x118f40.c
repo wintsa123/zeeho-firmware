@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_0014dcc0 的操作。
 // rea decompile_all
 // name: _rl_vi_reset_last
 // address: 0x118f40

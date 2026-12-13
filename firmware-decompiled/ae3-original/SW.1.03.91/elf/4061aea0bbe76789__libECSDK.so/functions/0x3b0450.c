@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::streambuf::seekoff
 // address: 0x3b0450

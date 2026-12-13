@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_swap_current_and_last_seg_map。
 // rea decompile_all
 // name: vp9_swap_current_and_last_seg_map
 // address: 0x104bd0

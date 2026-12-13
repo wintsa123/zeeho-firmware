@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_UTIL_norm_l 的调用。
 // rea decompile_all
 // name: AudioAMRD_UTIL_log2
 // address: 0x10f808

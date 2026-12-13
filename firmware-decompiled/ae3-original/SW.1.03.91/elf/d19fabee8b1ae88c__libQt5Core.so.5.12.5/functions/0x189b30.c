@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDate。
 // rea decompile_all
 // name: QDate::getDate
 // address: 0x189b30

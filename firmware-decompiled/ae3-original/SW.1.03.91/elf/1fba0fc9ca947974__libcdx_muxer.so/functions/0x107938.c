@@ -1,3 +1,4 @@
+// 功能：设置 AudioInfo。
 // rea decompile_all
 // name: setAudioInfo
 // address: 0x107938

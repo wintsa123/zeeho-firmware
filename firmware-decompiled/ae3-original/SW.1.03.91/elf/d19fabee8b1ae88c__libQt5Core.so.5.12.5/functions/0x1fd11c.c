@@ -1,3 +1,4 @@
+// 功能：QString：设置 RawData。
 // rea decompile_all
 // name: QString::setRawData
 // address: 0x1fd11c

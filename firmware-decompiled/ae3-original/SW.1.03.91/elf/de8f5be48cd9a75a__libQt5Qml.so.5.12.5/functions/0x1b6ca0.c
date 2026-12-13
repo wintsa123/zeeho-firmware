@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidate。
 // rea decompile_all
 // name: QQmlContextData::invalidate
 // address: 0x1b6ca0

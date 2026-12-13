@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::size。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::size
 // address: 0x42f630

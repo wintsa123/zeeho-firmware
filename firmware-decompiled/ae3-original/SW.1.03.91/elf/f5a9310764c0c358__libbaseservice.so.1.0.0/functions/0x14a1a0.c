@@ -1,3 +1,4 @@
+// 功能：析构 BaseServiceHandler 对象。
 // rea decompile_all
 // name: mmi::utils::BaseServiceHandler::~BaseServiceHandler
 // address: 0x14a1a0

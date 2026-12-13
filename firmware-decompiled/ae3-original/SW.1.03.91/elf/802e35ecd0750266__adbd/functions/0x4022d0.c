@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dup2。
 // rea decompile_all
 // name: <EXTERNAL>::dup2
 // address: 0x4022d0

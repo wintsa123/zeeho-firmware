@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECContext::getTransportLoop 的调用。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::ttsVRLoop
 // address: 0x22a050

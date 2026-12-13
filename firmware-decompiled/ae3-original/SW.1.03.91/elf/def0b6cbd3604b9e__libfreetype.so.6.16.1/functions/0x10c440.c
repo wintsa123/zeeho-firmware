@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_set_palette_to_rgb。
 // rea decompile_all
 // name: <EXTERNAL>::png_set_palette_to_rgb
 // address: 0x10c440

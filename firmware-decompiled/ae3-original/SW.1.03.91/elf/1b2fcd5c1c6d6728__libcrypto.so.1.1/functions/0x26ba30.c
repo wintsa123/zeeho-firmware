@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、X509v3_get_ext_count 的调用。
 // rea decompile_all
 // name: TS_ext_print_bio
 // address: 0x26ba30

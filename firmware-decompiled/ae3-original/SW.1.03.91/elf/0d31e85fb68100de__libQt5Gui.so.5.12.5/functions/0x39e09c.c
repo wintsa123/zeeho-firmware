@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObjectFormat：设置 Samples。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::setSamples
 // address: 0x39e09c

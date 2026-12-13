@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_STORE_CTX_get_by_subject 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_get_obj_by_subject
 // address: 0x276c1c

@@ -1,3 +1,4 @@
+// 功能：_Hashtable：计算哈希桶索引。
 // rea decompile_all
 // name: std::_Hashtable<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>,std::allocator<std::pair<std::__cxx11::string_const,std::weak_ptr<mmi::utils::ICFRpcClient>>>,std::__detail::_Select1st,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_bucket_index
 // address: 0x1f5e14

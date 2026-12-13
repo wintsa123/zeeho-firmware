@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：设置 Exclusive。
 // rea decompile_all
 // name: QQuickActionGroup::setExclusive
 // address: 0x18f9bc

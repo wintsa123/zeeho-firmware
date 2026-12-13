@@ -1,3 +1,4 @@
+// 功能：调用 dictionary_hash 并返回其结果。
 // rea decompile_all
 // name: dictionary_hash
 // address: 0x102710

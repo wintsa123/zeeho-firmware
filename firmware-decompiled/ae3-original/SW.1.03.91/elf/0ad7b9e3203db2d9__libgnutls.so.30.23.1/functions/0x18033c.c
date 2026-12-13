@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、比较两个字符串的操作。
 // rea decompile_all
 // name: gnutls_x509_dn_oid_known
 // address: 0x18033c

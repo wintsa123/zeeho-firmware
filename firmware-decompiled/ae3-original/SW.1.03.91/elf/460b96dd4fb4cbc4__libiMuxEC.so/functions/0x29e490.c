@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_new。
 // rea decompile_all
 // name: X9_62_CHARACTERISTIC_TWO_new
 // address: 0x29e490

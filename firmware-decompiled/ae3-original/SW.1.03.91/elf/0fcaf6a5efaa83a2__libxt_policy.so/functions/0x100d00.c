@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_ipmask_to_numeric。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_ipmask_to_numeric
 // address: 0x100d00

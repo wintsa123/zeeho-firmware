@@ -1,3 +1,4 @@
+// 功能：查找 StreamByPID。
 // rea decompile_all
 // name: findStreamByPID
 // address: 0x15cf00

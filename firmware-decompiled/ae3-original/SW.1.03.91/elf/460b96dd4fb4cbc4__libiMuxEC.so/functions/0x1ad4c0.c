@@ -1,3 +1,4 @@
+// 功能：Muxer：通知 device_paired。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::notify_device_paired
 // address: 0x1ad4c0

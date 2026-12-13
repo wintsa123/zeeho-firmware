@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::enumeratorCount、QMetaObject::enumerator 的调用。
 // rea decompile_all
 // name: QV4::QMetaObjectWrapper::init
 // address: 0x253558

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wattr_on。
 // rea decompile_all
 // name: attr_on
 // address: 0x116c98

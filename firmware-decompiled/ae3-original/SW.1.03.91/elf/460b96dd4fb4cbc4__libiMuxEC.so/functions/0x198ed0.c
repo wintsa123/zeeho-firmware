@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UI_free。
 // rea decompile_all
 // name: UI_free
 // address: 0x198ed0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 3。
 // rea decompile_all
 // name: CsrBtAvrcpTgLibPasAttribCount
 // address: 0x3a2ed0

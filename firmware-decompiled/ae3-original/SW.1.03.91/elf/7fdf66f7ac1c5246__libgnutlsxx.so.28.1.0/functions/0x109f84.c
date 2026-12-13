@@ -1,3 +1,4 @@
+// 功能：session：设置 transport_lowat。
 // rea decompile_all
 // name: gnutls::session::set_transport_lowat
 // address: 0x109f84

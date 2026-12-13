@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 MouseEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleMouseEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fc314

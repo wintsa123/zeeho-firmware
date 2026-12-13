@@ -1,3 +1,4 @@
+// 功能：发出 DebugMessageController 的 signal4GIsConnectedChanged 信号。
 // rea decompile_all
 // name: DebugMessageController::signal4GIsConnectedChanged
 // address: 0x6be8e0

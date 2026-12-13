@@ -1,3 +1,4 @@
+// 功能：CpRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::cp::CpRpcRequestHandler::handleRequest
 // address: 0x1f7488

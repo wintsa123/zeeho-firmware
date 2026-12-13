@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x18 处的函数指针转发调用。
 // rea decompile_all
 // name: std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::put
 // address: 0x3c10e0

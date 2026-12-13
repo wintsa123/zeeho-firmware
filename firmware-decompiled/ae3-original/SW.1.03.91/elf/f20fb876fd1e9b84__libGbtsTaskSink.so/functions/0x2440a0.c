@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgNumberOfXtraCodecsSupported，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgNumberOfXtraCodecsSupported
 // address: 0x2440a0

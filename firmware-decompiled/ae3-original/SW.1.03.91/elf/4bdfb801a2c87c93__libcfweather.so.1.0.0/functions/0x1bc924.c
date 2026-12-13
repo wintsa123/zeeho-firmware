@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<1,std::hash<std::__cxx11::string>,true>::_S_cget
 // address: 0x1bc924

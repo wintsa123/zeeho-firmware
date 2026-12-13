@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DTLSv1_2_server_method，不传入参数。
 // rea decompile_all
 // name: DTLSv1_2_server_method
 // address: 0x1998f0

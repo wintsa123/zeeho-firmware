@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_get_hashes。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_get_hashes
 // address: 0x400c10

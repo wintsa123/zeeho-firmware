@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_pcm_prefer_subdevice，不传入参数。
 // rea decompile_all
 // name: snd_ctl_pcm_prefer_subdevice
 // address: 0x136d60

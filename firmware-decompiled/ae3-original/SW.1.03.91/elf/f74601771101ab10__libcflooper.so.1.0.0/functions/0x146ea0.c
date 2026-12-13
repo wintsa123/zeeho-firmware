@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__detail::_Hash_node_base*>::allocator<std::__detail::_Hash_node<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>,false>>
 // address: 0x146ea0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ConsumeSkip。
 // rea decompile_all
 // name: pcrecpp::Scanner::ConsumeSkip
 // address: 0x1038b0

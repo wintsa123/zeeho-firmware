@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_get_type、fjson_object_get_boolean 的调用。
 // rea decompile_all
 // name: FUN_004178d4
 // address: 0x4178d4

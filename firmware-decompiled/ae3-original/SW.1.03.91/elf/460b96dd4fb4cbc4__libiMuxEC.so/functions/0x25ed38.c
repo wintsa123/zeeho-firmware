@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、sk_new_null 的调用。
 // rea decompile_all
 // name: X509_verify_cert
 // address: 0x25ed38

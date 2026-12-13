@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformBackingStore 对象。
 // rea decompile_all
 // name: QPlatformBackingStore::~QPlatformBackingStore
 // address: 0x1e6be0

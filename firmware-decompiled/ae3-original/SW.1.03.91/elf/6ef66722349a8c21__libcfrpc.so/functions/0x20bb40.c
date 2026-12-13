@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_open、std::error_code::error_code 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::close
 // address: 0x20bb40

@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<char,std::char_traits<char>,std::allocator<char>>
 // address: 0x427218

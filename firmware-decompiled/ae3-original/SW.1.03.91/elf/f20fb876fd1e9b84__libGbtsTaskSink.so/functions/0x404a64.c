@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtCleanUpCmL2caConnInst
 // address: 0x404a64

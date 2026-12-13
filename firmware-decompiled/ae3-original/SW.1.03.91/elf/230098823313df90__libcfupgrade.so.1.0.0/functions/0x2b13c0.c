@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：读取 MmiConfigFileAndParse。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::readMmiConfigFileAndParse
 // address: 0x2b13c0

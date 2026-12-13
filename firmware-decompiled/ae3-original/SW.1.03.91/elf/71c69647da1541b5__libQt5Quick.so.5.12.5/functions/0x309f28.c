@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：处理按键按下事件。
 // rea decompile_all
 // name: QQuickTextInput::keyPressEvent
 // address: 0x309f28

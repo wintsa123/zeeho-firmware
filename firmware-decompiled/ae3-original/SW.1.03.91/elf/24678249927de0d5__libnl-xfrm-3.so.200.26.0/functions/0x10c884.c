@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_sp_build_add_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: xfrmnl_sp_add
 // address: 0x10c884

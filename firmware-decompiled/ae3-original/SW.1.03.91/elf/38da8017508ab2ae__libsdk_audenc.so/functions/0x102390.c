@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OSAL_GetElemNum。
 // rea decompile_all
 // name: <EXTERNAL>::OSAL_GetElemNum
 // address: 0x102390

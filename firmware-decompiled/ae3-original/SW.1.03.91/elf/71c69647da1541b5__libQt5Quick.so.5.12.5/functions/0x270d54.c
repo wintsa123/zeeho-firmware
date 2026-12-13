@@ -1,3 +1,4 @@
+// 功能：QSGTexture：判断是否为 AtlasTexture。
 // rea decompile_all
 // name: QSGTexture::isAtlasTexture
 // address: 0x270d54

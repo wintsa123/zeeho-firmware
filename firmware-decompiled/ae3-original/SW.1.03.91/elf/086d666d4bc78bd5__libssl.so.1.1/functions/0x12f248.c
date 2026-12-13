@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、SSL_add_file_cert_subjects_to_stack 的调用。
 // rea decompile_all
 // name: FUN_0012f248
 // address: 0x12f248

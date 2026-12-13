@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CallSecureMonitor。
 // rea decompile_all
 // name: FUN_ffffff800835cca0
 // address: 0xffffff800835cca0

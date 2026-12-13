@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREADID_cpy。
 // rea decompile_all
 // name: CRYPTO_THREADID_cpy
 // address: 0x18eb40

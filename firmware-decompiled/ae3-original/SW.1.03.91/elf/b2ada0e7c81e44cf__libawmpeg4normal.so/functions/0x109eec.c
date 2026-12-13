@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Bytealign、Mp4Showbits 的调用。
 // rea decompile_all
 // name: Mp4GetVopHdr
 // address: 0x109eec

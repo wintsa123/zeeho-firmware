@@ -1,3 +1,4 @@
+// 功能：转换 ValueToElement。
 // rea decompile_all
 // name: convertValueToElement<QItemSelectionRange>
 // address: 0x26f8ec

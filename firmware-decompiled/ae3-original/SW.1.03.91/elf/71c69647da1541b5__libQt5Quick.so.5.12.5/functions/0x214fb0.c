@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObject::setValue。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObject::setValue
 // address: 0x214fb0

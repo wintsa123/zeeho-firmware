@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 deliverSinglePointEventUntilAccepted、deliverTouchEvent 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverPointerEvent
 // address: 0x2cd2a4

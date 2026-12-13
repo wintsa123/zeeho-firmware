@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFPromise<mmi::wifi::WiFiMode>>>::construct<mmi::utils::CFPromise<mmi::wifi::WiFiMode>>
 // address: 0x187810

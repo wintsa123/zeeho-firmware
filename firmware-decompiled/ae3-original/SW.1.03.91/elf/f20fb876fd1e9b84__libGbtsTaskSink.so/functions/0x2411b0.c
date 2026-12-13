@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmGetBcValue，不传入参数。
 // rea decompile_all
 // name: CsrAmGetBcValue
 // address: 0x2411b0

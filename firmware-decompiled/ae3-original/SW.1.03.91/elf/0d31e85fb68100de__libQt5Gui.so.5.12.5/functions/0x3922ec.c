@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::readAll、QJsonDocument::fromJson 的调用。
 // rea decompile_all
 // name: QShaderNodesLoader::load
 // address: 0x3922ec

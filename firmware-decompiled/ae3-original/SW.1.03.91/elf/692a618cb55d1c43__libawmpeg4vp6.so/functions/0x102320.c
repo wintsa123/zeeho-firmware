@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp6_init_coeff_order_table。
 // rea decompile_all
 // name: vp6_init_coeff_order_table
 // address: 0x102320

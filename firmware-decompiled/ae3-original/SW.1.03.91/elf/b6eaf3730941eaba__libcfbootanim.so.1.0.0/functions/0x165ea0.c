@@ -1,3 +1,4 @@
+// 功能：构造 _State_impl 对象。
 // rea decompile_all
 // name: std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>>>::_State_impl
 // address: 0x165ea0

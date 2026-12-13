@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FT_Atan2。
 // rea decompile_all
 // name: FUN_00121fb8
 // address: 0x121fb8

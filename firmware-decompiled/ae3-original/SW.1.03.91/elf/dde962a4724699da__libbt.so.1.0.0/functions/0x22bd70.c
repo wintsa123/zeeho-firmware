@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::bt::ClassicBtPhoneManagerClient*>
 // address: 0x22bd70

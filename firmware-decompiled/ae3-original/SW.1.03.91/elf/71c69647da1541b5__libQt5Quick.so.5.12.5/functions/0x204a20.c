@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeExpression。
 // rea decompile_all
 // name: QQuickPropertyChanges::changeExpression
 // address: 0x204a20

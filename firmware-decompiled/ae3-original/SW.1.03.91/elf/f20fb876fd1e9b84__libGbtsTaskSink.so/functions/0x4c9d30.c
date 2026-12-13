@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_hci_role_change、dm_acl_policy_reset 的调用。
 // rea decompile_all
 // name: dm_policy_acl_closed
 // address: 0x4c9d30

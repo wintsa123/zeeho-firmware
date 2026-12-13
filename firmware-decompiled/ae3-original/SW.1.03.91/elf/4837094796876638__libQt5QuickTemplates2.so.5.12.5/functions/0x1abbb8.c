@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::delegateChanged
 // address: 0x1abbb8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_key_generate。
 // rea decompile_all
 // name: gnutls_session_ticket_key_generate
 // address: 0x1cfc78

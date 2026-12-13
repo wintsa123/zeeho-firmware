@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::release
 // address: 0x28531c

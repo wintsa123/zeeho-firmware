@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 acl_af_disconnect 的调用。
 // rea decompile_all
 // name: acl_af_link_loss
 // address: 0x4cc4f8

@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECQueryThemeInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECQueryThemeInfo
 // address: 0x141c70

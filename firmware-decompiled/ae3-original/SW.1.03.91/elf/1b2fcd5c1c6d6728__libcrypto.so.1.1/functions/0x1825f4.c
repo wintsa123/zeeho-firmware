@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ASN1_check_infinite_end
 // address: 0x1825f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cb_alloc、genl_ctrl_resolve 的调用。
 // rea decompile_all
 // name: FUN_004ade3c
 // address: 0x4ade3c

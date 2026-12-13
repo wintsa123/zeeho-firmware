@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ATTRIBUTE_create_by_NID、X509at_add1_attr 的调用。
 // rea decompile_all
 // name: X509at_add1_attr_by_NID
 // address: 0x27554c

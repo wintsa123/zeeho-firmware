@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 simple_pkcs12_file。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_simple_pkcs12_file
 // address: 0x109d34

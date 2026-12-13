@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、__gmpz_realloc 的调用。
 // rea decompile_all
 // name: FUN_00111e68
 // address: 0x111e68

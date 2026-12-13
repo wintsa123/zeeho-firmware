@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、getuid 的调用。
 // rea decompile_all
 // name: sigqueue
 // address: 0x132088

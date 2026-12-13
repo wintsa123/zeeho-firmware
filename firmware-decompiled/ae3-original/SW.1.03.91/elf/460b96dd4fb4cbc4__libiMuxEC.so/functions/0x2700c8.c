@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_PURPOSE_get_trust
 // address: 0x2700c8

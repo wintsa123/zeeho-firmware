@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_options 的调用。
 // rea decompile_all
 // name: FUN_0014f004
 // address: 0x14f004

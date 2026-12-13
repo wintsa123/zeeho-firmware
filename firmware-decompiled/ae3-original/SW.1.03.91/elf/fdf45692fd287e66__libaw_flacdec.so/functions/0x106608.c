@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_stream_decoder_get_total_samples、AudioFLAC_bitreader_is_consumed_byte_aligned 的调用。
 // rea decompile_all
 // name: AudioFLACframe_sync_
 // address: 0x106608

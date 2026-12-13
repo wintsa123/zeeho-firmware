@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 printf_builtin。
 // rea decompile_all
 // name: <EXTERNAL>::printf_builtin
 // address: 0x100df0

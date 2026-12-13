@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generateFromModule。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::generateFromModule
 // address: 0x1afbc0

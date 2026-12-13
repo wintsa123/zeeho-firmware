@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调整已分配内存的大小、分配清零的内存的操作。
 // rea decompile_all
 // name: FUN_001a6268
 // address: 0x1a6268

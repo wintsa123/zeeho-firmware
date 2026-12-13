@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::componentComplete、QJSValue::toQObject 的调用。
 // rea decompile_all
 // name: QQuickStackView::componentComplete
 // address: 0x1ca48c

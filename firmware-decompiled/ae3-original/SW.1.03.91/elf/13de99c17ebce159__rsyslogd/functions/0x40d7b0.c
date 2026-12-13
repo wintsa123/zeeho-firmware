@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_object_get_type。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_object_get_type
 // address: 0x40d7b0

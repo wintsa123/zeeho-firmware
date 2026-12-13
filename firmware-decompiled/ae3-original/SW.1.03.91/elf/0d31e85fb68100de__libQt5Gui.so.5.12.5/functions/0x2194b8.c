@@ -1,3 +1,4 @@
+// 功能：QScrollPrepareEvent：设置 ContentPos。
 // rea decompile_all
 // name: QScrollPrepareEvent::setContentPos
 // address: 0x2194b8

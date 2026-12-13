@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromScene、QQuickItem::isEnabled 的调用。
 // rea decompile_all
 // name: QQuickFlickable::filterMouseEvent
 // address: 0x32877c

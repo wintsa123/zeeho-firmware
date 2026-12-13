@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::disconnect、QQuickItem::window 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::disconnectPropertySignals
 // address: 0x37f254

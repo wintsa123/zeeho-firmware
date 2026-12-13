@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: cJSON_GetArraySize
 // address: 0x53df78

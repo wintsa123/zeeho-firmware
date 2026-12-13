@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1960 处的操作。
 // rea decompile_all
 // name: _gnutls_set_session_ticket_key_rotation_callback
 // address: 0x1757b0

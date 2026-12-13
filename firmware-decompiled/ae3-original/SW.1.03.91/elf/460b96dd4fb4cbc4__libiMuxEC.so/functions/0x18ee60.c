@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_session 并返回其结果。
 // rea decompile_all
 // name: SSL_get_session
 // address: 0x18ee60

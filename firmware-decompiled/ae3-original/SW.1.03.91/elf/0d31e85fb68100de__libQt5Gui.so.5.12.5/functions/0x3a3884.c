@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：检查是否具有 OpenGLShaderPrograms。
 // rea decompile_all
 // name: QOpenGLShaderProgram::hasOpenGLShaderPrograms
 // address: 0x3a3884

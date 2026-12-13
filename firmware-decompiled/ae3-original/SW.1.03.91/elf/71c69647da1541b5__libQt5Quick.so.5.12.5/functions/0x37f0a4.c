@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：更新 GeometryIfAtlased。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::updateGeometryIfAtlased
 // address: 0x37f0a4

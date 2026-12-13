@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“RPC_CMD_VIDEO_SHOW_STATE data size error”。
 // rea decompile_all
 // name: FUN_00411d60
 // address: 0x411d60

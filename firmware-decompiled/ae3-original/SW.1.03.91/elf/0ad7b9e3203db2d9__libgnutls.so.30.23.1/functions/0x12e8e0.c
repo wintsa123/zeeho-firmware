@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_sec_param_to_pk_bits，不传入参数。
 // rea decompile_all
 // name: gnutls_sec_param_to_pk_bits
 // address: 0x12e8e0

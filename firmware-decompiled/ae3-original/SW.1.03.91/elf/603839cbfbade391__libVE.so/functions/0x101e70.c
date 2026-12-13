@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIcVersion。
 // rea decompile_all
 // name: getIcVersion
 // address: 0x101e70

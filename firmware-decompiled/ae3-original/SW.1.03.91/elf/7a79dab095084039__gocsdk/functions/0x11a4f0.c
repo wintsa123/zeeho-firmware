@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 default_setting_get_maxContactsSizePerItem。
 // rea decompile_all
 // name: <EXTERNAL>::default_setting_get_maxContactsSizePerItem
 // address: 0x11a4f0

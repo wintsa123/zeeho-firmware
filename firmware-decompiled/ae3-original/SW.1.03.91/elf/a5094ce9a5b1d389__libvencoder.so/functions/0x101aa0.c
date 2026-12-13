@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncodeOneFrame 并返回其结果。
 // rea decompile_all
 // name: VideoEncodeOneFrame
 // address: 0x101aa0

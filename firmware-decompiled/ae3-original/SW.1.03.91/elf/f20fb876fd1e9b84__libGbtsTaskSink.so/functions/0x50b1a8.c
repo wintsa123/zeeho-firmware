@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xstat、__errno_location 的调用。
 // rea decompile_all
 // name: CsrDirStat
 // address: 0x50b1a8

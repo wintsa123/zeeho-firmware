@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextBlock::iterator::fragment。
 // rea decompile_all
 // name: <EXTERNAL>::QTextBlock::iterator::fragment
 // address: 0x209790

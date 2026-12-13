@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 imaxdiv。
 // rea decompile_all
 // name: <EXTERNAL>::imaxdiv
 // address: 0x417990

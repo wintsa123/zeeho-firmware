@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickActionGroup::metaObject
 // address: 0x18f784

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_add_serverhello_use_srtp_ext，不传入参数。
 // rea decompile_all
 // name: ssl_add_serverhello_use_srtp_ext
 // address: 0x18fac0

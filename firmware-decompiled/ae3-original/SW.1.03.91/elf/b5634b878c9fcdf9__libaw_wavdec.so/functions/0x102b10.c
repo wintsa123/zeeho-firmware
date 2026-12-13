@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVreconstruct，不传入参数。
 // rea decompile_all
 // name: AudioWAVreconstruct
 // address: 0x102b10

@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 ReadChannel。
 // rea decompile_all
 // name: QProcess::setReadChannel
 // address: 0x18c2c0

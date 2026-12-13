@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::split。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::split
 // address: 0x1ef0d0

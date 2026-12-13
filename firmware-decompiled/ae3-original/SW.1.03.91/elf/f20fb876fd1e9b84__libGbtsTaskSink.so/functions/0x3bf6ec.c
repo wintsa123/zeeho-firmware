@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtHfgSendHfgConfigAtCmdHandlingCfm 的调用。
 // rea decompile_all
 // name: CsrBtHfgXConfigAtCmdHandling
 // address: 0x3bf6ec

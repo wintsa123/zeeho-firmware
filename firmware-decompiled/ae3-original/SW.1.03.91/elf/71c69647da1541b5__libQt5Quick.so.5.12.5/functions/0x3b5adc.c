@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportProperties：判断是否为 PropertyBlackListed。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::isPropertyBlackListed
 // address: 0x3b5adc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sub_n、__gmpn_cnd_add_n 的调用。
 // rea decompile_all
 // name: __gmpn_sec_pi1_div_qr
 // address: 0x1443d0

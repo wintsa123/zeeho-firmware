@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_lookup、SettingNotFoundException::SettingNotFoundException 的调用。
 // rea decompile_all
 // name: libconfig::Config::lookup
 // address: 0x10dc14

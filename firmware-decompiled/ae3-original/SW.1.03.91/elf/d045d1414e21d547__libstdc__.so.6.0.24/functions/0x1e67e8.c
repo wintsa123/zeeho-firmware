@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __towlower_l。
 // rea decompile_all
 // name: std::ctype<wchar_t>::do_tolower
 // address: 0x1e67e8

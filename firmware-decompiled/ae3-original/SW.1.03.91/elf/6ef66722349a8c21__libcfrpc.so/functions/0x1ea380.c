@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>>::destroy<asio::detail::reactive_socket_service<asio::local::stream_protocol>>
 // address: 0x1ea380

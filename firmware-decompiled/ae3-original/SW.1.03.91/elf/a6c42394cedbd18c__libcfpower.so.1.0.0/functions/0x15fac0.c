@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::function<void(mmi::power::sys_power_state_t_const&)>>::~allocator
 // address: 0x15fac0

@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：设置 LoopCount。
 // rea decompile_all
 // name: QAbstractAnimationJob::setLoopCount
 // address: 0x1adb80

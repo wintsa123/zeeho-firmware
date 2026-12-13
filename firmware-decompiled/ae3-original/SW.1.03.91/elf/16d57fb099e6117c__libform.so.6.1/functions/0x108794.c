@@ -1,3 +1,4 @@
+// 功能：设置 field_buffer。
 // rea decompile_all
 // name: set_field_buffer
 // address: 0x108794

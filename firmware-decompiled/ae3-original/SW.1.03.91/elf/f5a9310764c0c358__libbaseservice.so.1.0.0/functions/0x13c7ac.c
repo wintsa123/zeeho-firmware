@@ -1,3 +1,4 @@
+// 功能：BaseService：清除 Cache。
 // rea decompile_all
 // name: mmi::utils::BaseService::clearCache
 // address: 0x13c7ac

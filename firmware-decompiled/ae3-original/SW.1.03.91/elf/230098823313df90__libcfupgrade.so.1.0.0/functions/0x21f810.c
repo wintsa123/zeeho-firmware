@@ -1,3 +1,4 @@
+// 功能：将调用转交给 packMessage。
 // rea decompile_all
 // name: SIFDevice::packMessage
 // address: 0x21f810

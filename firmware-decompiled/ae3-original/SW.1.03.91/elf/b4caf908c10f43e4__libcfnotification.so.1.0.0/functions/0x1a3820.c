@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::__detail::_Hash_node<mmi::notification::NotificationID2,false>::_M_next
 // address: 0x1a3820

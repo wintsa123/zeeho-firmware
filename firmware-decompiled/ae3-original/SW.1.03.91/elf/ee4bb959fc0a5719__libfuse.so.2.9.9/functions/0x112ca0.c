@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_chan_bufsize、fuse_reply_err 的调用。
 // rea decompile_all
 // name: FUN_00112ca0
 // address: 0x112ca0

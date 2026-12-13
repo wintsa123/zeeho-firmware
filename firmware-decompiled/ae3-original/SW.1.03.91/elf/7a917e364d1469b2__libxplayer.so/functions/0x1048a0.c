@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheSetPlayer 并返回其结果。
 // rea decompile_all
 // name: StreamCacheSetPlayer
 // address: 0x1048a0

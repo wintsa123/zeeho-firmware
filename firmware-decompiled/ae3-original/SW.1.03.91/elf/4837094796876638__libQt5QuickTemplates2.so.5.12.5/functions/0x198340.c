@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019ad0c、FUN_0018cba8。
 // rea decompile_all
 // name: QQuickComboBox::textAt
 // address: 0x198340

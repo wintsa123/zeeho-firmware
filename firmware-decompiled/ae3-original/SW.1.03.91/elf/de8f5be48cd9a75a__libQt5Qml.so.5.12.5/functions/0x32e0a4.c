@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQStringNoThrow、QV4::CppStackFrame::source 的调用。
 // rea decompile_all
 // name: FUN_0032e0a4
 // address: 0x32e0a4

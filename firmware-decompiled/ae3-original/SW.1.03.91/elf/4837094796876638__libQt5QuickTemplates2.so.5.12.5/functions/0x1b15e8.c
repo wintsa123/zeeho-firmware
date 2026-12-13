@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x280) 的值。
 // rea decompile_all
 // name: QQuickMenuItem::subMenu
 // address: 0x1b15e8

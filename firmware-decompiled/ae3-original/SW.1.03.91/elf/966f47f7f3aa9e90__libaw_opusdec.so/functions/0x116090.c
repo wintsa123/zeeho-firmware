@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_decoder_get_size、silk_Get_Decoder_Size 的调用。
 // rea decompile_all
 // name: opus_decoder_init
 // address: 0x116090

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_7 == 0。
 // rea decompile_all
 // name: nettle_hkdf_expand
 // address: 0x115244

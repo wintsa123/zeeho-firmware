@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time_since_epoch 的调用。
 // rea decompile_all
 // name: std::chrono::operator-
 // address: 0x1b85f0

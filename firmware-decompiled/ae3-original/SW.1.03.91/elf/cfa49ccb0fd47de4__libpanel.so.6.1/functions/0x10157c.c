@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、_nc_panelhook_sp 的调用。
 // rea decompile_all
 // name: panel_hidden
 // address: 0x10157c

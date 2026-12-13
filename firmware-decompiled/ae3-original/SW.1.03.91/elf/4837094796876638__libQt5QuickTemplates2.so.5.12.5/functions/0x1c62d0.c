@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：设置 Hovered。
 // rea decompile_all
 // name: QQuickSpinButton::setHovered
 // address: 0x1c62d0

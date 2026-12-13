@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_hmac_digest。
 // rea decompile_all
 // name: nettle_hmac_sha224_digest
 // address: 0x114e50

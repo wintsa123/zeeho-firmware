@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c4424。
 // rea decompile_all
 // name: QQuickSlider::handle
 // address: 0x1c49bc

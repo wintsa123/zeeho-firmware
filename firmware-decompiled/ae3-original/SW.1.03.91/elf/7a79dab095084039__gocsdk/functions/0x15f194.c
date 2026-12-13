@@ -1,3 +1,4 @@
+// 功能：检查 profile_connect_handle。
 // rea decompile_all
 // name: check_profile_connect_handle
 // address: 0x15f194

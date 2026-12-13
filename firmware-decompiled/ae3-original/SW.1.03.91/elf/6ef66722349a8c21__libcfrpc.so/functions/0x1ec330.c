@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare_exchange_strong，不传入参数。
 // rea decompile_all
 // name: std::atomic<mmi::utils::AsioConnectionState>::compare_exchange_strong
 // address: 0x1ec330

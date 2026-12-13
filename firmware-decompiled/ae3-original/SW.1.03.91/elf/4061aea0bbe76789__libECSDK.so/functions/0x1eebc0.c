@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 LaunchPhoneApp。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleLaunchPhoneApp
 // address: 0x1eebc0

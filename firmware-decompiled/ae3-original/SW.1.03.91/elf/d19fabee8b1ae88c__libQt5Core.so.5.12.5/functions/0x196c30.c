@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qBadAlloc、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00196c30
 // address: 0x196c30

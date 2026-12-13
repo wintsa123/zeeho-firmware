@@ -1,3 +1,4 @@
+// 功能：将调用转交给 remainingTime。
 // rea decompile_all
 // name: QTimer::remainingTime
 // address: 0x186d20

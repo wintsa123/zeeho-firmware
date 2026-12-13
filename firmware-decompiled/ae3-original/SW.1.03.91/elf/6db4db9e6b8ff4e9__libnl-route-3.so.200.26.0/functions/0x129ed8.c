@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __flags2str，不传入参数。
 // rea decompile_all
 // name: rtnl_link_can_ctrlmode2str
 // address: 0x129ed8

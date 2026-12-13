@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::QQmlType 的调用。
 // rea decompile_all
 // name: FUN_002d7e94
 // address: 0x2d7e94

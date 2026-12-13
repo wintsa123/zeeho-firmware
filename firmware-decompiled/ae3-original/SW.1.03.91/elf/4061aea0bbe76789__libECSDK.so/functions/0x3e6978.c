@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __cxa_current_exception_type
 // address: 0x3e6978

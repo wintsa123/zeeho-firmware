@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stopPolling、mmi::utils::BaseService::unregisterProperty 的调用。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::stop
 // address: 0x1c40d4

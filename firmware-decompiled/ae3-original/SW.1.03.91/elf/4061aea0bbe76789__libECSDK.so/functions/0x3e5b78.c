@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_catalogs、Catalogs::_M_erase 的调用。
 // rea decompile_all
 // name: std::messages<char>::do_close
 // address: 0x3e5b78

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtHiddStatusInd 消息。
 // rea decompile_all
 // name: CsrBtHiddStatusIndDes
 // address: 0x4841b8

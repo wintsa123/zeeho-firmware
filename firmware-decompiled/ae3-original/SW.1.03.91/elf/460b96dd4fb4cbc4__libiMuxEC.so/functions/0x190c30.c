@@ -1,3 +1,4 @@
+// 功能：调用 RSA_padding_check_PKCS1_type_1 并返回其结果。
 // rea decompile_all
 // name: RSA_padding_check_PKCS1_type_1
 // address: 0x190c30

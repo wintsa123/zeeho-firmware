@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QObjectCleanupHandler::clear。
 // rea decompile_all
 // name: FUN_002eafd0
 // address: 0x2eafd0

@@ -1,3 +1,4 @@
+// 功能：调用 QQmlDelegateModel::filterGroupChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003529fc
 // address: 0x3529fc

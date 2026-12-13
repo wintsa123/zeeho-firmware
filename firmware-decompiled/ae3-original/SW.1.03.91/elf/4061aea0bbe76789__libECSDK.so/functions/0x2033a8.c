@@ -1,3 +1,4 @@
+// 功能：Mirror：关闭 Mirror。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::closeMirror
 // address: 0x2033a8

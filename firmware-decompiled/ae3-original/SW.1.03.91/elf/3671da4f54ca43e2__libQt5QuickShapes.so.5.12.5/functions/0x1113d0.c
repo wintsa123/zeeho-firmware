@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerRadiusChanged。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::centerRadiusChanged
 // address: 0x1113d0

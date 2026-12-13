@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：发送 MouseEventToInputContext。
 // rea decompile_all
 // name: QQuickTextInputPrivate::sendMouseEventToInputContext
 // address: 0x303364

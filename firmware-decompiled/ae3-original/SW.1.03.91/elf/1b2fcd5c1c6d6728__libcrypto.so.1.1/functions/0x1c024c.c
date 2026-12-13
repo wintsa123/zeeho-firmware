@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_encrypt1、SUB83 的调用。
 // rea decompile_all
 // name: DES_cfb_encrypt
 // address: 0x1c024c

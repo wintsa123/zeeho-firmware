@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 CarCmd。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleCarCmd
 // address: 0x224c38

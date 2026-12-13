@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcGetUeNormal、HevcCeilLog2 的调用。
 // rea decompile_all
 // name: HevcParseLongTermRefSet
 // address: 0x115dc0

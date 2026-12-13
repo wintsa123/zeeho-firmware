@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002afd80。
 // rea decompile_all
 // name: LogMsgWithLevel
 // address: 0x2aff70

@@ -1,3 +1,4 @@
+// 功能：调用 AVIGetAudioStreamInfo 并返回其结果。
 // rea decompile_all
 // name: AVIGetAudioStreamInfo
 // address: 0x10ea80

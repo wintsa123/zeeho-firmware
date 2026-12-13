@@ -1,3 +1,4 @@
+// 功能：将调用转交给 virtualResolveLookupGetter。
 // rea decompile_all
 // name: QV4::Object::virtualResolveLookupGetter
 // address: 0x1b0820

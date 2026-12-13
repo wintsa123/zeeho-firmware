@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::allocator<std::_Rb_tree_node<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>&>
 // address: 0x14a090

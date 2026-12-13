@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CheckPhoneNetwork。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCheckPhoneNetwork
 // address: 0x214aa0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 canUndoChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::canUndoChanged
 // address: 0x312004

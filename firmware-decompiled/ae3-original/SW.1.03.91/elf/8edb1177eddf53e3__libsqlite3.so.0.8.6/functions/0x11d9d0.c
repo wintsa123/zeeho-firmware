@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_db_release_memory。
 // rea decompile_all
 // name: FUN_0011d9d0
 // address: 0x11d9d0

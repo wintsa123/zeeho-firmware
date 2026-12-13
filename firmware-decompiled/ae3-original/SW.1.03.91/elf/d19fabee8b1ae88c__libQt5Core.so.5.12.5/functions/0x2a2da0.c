@@ -1,3 +1,4 @@
+// 功能：析构 QItemSelectionModel 对象。
 // rea decompile_all
 // name: QItemSelectionModel::~QItemSelectionModel
 // address: 0x2a2da0

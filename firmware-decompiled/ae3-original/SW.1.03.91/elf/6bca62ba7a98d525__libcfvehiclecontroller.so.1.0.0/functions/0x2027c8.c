@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingListenHandler::handleClientListening
 // address: 0x2027c8

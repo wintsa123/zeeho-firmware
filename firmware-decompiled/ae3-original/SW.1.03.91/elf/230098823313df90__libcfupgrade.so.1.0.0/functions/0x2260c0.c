@@ -1,3 +1,4 @@
+// 功能：istreambuf_iterator：访问内部保存的值。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::_M_get
 // address: 0x2260c0

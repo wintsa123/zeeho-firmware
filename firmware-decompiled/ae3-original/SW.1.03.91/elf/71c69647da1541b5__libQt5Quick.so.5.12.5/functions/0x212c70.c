@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDoubleValidator::validate。
 // rea decompile_all
 // name: <EXTERNAL>::QDoubleValidator::validate
 // address: 0x212c70

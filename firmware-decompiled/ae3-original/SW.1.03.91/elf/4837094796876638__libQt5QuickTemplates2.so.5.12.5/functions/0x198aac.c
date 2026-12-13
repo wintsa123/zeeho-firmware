@@ -1,3 +1,4 @@
+// 功能：调用 QQuickComboBox::currentTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00198aac
 // address: 0x198aac

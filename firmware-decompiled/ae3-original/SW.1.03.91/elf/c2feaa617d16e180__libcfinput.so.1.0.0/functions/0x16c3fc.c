@@ -1,3 +1,4 @@
+// 功能：vector：移除指定元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::input::IInputEventListener>,std::allocator<std::weak_ptr<mmi::input::IInputEventListener>>>::erase
 // address: 0x16c3fc

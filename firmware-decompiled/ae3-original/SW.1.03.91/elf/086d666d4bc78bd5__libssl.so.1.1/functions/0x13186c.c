@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_set_depth。
 // rea decompile_all
 // name: SSL_set_verify_depth
 // address: 0x13186c

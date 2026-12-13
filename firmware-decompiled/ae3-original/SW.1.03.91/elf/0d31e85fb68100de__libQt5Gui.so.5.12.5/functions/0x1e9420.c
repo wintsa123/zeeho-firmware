@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonValue::toVariant。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonValue::toVariant
 // address: 0x1e9420

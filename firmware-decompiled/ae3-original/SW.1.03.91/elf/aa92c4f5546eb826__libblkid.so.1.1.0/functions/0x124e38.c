@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid、getegid 的调用。
 // rea decompile_all
 // name: FUN_00124e38
 // address: 0x124e38

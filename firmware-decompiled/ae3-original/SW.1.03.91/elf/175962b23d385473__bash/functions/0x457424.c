@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 using_history、previous_history 的调用。
 // rea decompile_all
 // name: last_history_line
 // address: 0x457424

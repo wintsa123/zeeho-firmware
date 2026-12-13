@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、mmi::utils::Looper::registerHandler 的调用。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::start
 // address: 0x1f2850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickAbstractAnimation::setGroup 的调用。
 // rea decompile_all
 // name: FUN_00227c00
 // address: 0x227c00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_etRawBlockParams 的调用。
 // rea decompile_all
 // name: AACSetRawBlockParams
 // address: 0x105a88

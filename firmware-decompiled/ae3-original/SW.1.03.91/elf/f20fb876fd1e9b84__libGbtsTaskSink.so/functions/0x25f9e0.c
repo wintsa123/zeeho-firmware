@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、localtime_r 的调用。
 // rea decompile_all
 // name: ap_send_avrcp_current_playing_uid
 // address: 0x25f9e0

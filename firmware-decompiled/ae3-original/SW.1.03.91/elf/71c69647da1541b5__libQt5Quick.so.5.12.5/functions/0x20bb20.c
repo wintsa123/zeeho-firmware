@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultButtonChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::defaultButtonChanged
 // address: 0x20bb20

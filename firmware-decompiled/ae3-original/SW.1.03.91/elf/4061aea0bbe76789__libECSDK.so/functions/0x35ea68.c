@@ -1,3 +1,4 @@
+// 功能：析构 filebuf 对象。
 // rea decompile_all
 // name: std::filebuf::~filebuf
 // address: 0x35ea68

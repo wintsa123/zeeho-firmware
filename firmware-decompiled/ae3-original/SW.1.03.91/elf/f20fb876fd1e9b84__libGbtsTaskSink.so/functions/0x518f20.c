@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrAmAudioPathRemoveSinkCfm 消息。
 // rea decompile_all
 // name: CsrAmAudioPathRemoveSinkCfmSer
 // address: 0x518f20

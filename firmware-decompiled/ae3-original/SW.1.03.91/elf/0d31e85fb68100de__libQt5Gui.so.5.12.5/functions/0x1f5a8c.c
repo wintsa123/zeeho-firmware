@@ -1,3 +1,4 @@
+// 功能：QPlatformAccessibility：通知 AccessibilityUpdate。
 // rea decompile_all
 // name: QPlatformAccessibility::notifyAccessibilityUpdate
 // address: 0x1f5a8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 4。
 // rea decompile_all
 // name: FUN_0012260c
 // address: 0x12260c

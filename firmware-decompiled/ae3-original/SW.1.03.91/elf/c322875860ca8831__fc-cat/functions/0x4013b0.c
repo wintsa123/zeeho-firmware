@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcConfigDestroy。
 // rea decompile_all
 // name: <EXTERNAL>::FcConfigDestroy
 // address: 0x4013b0

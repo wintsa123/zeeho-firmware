@@ -1,3 +1,4 @@
+// 功能：构造 xHttp 对象。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::xHttp
 // address: 0x1e9e90

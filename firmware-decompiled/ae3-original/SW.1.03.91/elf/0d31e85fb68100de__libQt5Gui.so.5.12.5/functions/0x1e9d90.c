@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capitalization。
 // rea decompile_all
 // name: QFont::capitalization
 // address: 0x1e9d90

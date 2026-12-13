@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_number_of_elements、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crl_get_crt_count
 // address: 0x188b7c

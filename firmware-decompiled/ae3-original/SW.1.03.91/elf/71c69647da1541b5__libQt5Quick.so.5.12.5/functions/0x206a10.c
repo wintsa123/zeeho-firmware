@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleInterface::foregroundColor。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleInterface::foregroundColor
 // address: 0x206a10

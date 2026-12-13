@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ibegin、replace 的调用。
 // rea decompile_all
 // name: std::wstring::replace
 // address: 0x1f5fa0

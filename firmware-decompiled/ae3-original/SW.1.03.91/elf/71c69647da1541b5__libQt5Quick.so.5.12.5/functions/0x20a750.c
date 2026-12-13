@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceItemChanged。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceItemChanged
 // address: 0x20a750

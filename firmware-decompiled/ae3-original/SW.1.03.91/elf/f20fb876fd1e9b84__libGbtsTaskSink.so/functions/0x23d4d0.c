@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgFindLinkIndexAvailable，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgFindLinkIndexAvailable
 // address: 0x23d4d0

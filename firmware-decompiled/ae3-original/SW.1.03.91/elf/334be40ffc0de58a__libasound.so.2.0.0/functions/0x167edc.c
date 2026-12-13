@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0xeU < 4 的值。
 // rea decompile_all
 // name: snd_pcm_format_float
 // address: 0x167edc

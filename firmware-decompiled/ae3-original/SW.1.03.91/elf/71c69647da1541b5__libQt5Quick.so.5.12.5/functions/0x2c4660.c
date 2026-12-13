@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x168) 的值。
 // rea decompile_all
 // name: QQuickWindow::activeFocusItem
 // address: 0x2c4660

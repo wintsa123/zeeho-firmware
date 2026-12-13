@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 LayoutMirror。
 // rea decompile_all
 // name: QQuickItemPrivate::setLayoutMirror
 // address: 0x20e6b0

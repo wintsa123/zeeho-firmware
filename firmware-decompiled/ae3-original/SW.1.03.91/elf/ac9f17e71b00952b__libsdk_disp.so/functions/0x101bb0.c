@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hwd_other_screen。
 // rea decompile_all
 // name: android::HwDisplay::hwd_other_screen
 // address: 0x101bb0

@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：处理 Ungrab。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::handleUngrab
 // address: 0x18c3cc

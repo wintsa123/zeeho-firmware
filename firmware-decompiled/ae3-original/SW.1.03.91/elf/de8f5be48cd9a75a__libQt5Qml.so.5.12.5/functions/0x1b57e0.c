@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyTypeCategory。
 // rea decompile_all
 // name: QQmlPropertyPrivate::propertyTypeCategory
 // address: 0x1b57e0

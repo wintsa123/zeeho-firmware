@@ -1,3 +1,4 @@
+// 功能：构造 _Deque_impl 对象。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_Deque_impl::_Deque_impl
 // address: 0x110f64

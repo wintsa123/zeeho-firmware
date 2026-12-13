@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、localtime 的调用。
 // rea decompile_all
 // name: GOCBT_HFP_Dial
 // address: 0x10469c

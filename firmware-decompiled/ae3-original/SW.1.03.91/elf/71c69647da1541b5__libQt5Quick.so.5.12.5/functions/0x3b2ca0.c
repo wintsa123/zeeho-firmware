@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：判断是否为 AnchoredTo。
 // rea decompile_all
 // name: QQuickDesignerSupport::isAnchoredTo
 // address: 0x3b2ca0

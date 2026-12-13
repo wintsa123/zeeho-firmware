@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_generate_v3 并返回其结果。
 // rea decompile_all
 // name: ASN1_generate_v3
 // address: 0x194220

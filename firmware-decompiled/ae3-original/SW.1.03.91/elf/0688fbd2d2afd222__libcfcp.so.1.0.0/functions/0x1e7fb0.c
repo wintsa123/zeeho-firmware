@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>::new_allocator
 // address: 0x1e7fb0

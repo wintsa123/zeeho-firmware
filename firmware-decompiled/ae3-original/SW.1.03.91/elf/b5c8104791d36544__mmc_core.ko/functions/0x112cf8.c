@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、simple_read_from_buffer 的调用。
 // rea decompile_all
 // name: FUN_00112cf8
 // address: 0x112cf8

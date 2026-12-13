@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update，不传入参数。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::markMaterialDirty
 // address: 0x29cf2c

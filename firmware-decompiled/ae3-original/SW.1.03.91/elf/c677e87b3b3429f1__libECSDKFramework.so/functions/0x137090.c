@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::push
 // address: 0x137090

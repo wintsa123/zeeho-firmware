@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattReadByUuidReq_struct、CsrBtGattNewReqHandler 的调用。
 // rea decompile_all
 // name: CsrBtGattReadByUuidPrivateHandler
 // address: 0x58bd08

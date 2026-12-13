@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shareGroup。
 // rea decompile_all
 // name: QOpenGLContext::shareGroup
 // address: 0x1ed450

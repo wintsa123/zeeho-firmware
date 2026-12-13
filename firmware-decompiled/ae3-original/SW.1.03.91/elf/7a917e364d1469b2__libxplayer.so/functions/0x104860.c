@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheOverflow 并返回其结果。
 // rea decompile_all
 // name: StreamCacheOverflow
 // address: 0x104860

@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 字体。
 // rea decompile_all
 // name: QQuickLabel::setFont
 // address: 0x1ab2bc

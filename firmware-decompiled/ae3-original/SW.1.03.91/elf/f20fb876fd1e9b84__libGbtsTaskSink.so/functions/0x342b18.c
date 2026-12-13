@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(param_1 + 8) < *(byte *)(param_1 + 9) 的值。
 // rea decompile_all
 // name: ad_iterator_has_more
 // address: 0x342b18

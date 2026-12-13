@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 AppReported。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setAppReported
 // address: 0x23a7a0

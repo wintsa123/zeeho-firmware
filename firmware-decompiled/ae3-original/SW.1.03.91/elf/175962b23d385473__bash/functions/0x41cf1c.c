@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fflush、read_tty_modified 的调用。
 // rea decompile_all
 // name: exit_shell
 // address: 0x41cf1c

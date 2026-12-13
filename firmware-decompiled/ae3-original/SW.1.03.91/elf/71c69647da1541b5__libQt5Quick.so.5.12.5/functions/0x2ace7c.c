@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 HorizontalCenter。
 // rea decompile_all
 // name: QQuickAnchors::resetHorizontalCenter
 // address: 0x2ace7c

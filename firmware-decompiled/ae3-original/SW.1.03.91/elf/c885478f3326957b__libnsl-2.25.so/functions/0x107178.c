@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dcgettext、fputs 的调用。
 // rea decompile_all
 // name: nis_print_directory
 // address: 0x107178

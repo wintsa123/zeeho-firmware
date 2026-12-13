@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExceptionHolder::ExceptionHolder 的调用。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::exception
 // address: 0x1aa6f4

@@ -1,3 +1,4 @@
+// 功能：设置环境变量。
 // rea decompile_all
 // name: setenv
 // address: 0x1336d0

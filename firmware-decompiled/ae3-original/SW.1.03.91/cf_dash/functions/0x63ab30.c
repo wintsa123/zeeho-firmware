@@ -1,3 +1,4 @@
+// 功能：调用 VehichleData::todayPowerConsumptionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063ab30
 // address: 0x63ab30

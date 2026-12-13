@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xffffffff。
 // rea decompile_all
 // name: std::char_traits<char>::eof
 // address: 0x243fe4

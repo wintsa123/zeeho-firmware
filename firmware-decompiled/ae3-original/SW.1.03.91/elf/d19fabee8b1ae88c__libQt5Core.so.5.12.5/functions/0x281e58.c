@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00283b18、FUN_002834b8。
 // rea decompile_all
 // name: QProcessEnvironment::insert
 // address: 0x281e58

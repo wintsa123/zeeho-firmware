@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QCoreApplicationPrivate::mainThread
 // address: 0x2c8520

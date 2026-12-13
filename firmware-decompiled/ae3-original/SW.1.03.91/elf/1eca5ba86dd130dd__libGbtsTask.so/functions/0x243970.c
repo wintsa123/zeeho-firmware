@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDataBufferEmptyCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDataBufferEmptyCfmSend
 // address: 0x243970

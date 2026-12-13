@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 stdlog_get_msgbuf_size。
 // rea decompile_all
 // name: <EXTERNAL>::stdlog_get_msgbuf_size
 // address: 0x4006e0

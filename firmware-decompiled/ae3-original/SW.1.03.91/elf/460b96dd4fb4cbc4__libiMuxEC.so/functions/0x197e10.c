@@ -1,3 +1,4 @@
+// 功能：调用 X509_STORE_add_lookup 并返回其结果。
 // rea decompile_all
 // name: X509_STORE_add_lookup
 // address: 0x197e10

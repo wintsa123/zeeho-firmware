@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_cancel、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: FUN_004c2de8
 // address: 0x4c2de8

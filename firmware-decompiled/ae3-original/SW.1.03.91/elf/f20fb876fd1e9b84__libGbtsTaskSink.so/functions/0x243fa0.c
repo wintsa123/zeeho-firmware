@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrGeneralWarningWithInfo，不传入参数。
 // rea decompile_all
 // name: CsrGeneralWarningWithInfo
 // address: 0x243fa0

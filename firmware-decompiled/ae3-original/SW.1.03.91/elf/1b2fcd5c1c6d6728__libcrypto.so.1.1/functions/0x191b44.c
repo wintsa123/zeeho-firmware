@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_socket_nbio、setsockopt 的调用。
 // rea decompile_all
 // name: BIO_connect
 // address: 0x191b44

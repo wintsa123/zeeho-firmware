@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 FileName。
 // rea decompile_all
 // name: QImageReader::setFileName
 // address: 0x2456b8

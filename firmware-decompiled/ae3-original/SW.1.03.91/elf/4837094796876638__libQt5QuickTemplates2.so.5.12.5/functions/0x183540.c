@@ -1,3 +1,4 @@
+// 功能：将调用转交给 light，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::light
 // address: 0x183540

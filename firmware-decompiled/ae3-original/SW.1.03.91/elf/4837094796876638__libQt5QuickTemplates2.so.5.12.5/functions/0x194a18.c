@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickBusyIndicator::touchEvent
 // address: 0x194a18

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 baseObject，不传入参数。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::Reference::baseObject
 // address: 0x1b4ef0

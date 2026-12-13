@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_memcpy 的调用。
 // rea decompile_all
 // name: HevcScalingListDefaultData
 // address: 0x11656c

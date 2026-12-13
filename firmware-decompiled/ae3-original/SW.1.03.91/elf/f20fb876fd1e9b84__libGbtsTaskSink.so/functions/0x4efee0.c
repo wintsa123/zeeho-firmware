@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_attr_add、att_add_cfm 的调用。
 // rea decompile_all
 // name: att_add_req
 // address: 0x4efee0

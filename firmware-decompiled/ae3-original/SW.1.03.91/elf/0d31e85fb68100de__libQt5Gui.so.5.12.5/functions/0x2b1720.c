@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAbstractTextDocumentLayout::handlerForObject。
 // rea decompile_all
 // name: FUN_002b1720
 // address: 0x2b1720

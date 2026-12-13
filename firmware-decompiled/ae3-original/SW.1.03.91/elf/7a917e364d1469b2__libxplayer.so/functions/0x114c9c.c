@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StreamCacheGetSize 的调用。
 // rea decompile_all
 // name: DemuxCompGetCacheSize
 // address: 0x114c9c

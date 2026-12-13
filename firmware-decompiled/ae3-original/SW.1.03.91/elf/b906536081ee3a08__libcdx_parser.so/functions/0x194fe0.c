@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: avcodec_get_context_defaults2
 // address: 0x194fe0

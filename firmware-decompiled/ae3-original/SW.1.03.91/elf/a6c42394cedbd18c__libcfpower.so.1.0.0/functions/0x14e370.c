@@ -1,3 +1,4 @@
+// 功能：构造 ICFRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::utils::ICFRpcClientListener::ICFRpcClientListener
 // address: 0x14e370

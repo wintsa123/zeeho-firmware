@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_set、zip_source_read 的调用。
 // rea decompile_all
 // name: zip_fread
 // address: 0x108df4

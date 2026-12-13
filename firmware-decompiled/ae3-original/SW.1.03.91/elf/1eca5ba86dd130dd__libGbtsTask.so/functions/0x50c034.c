@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDataCreate、CsrHciVendorSpecificCommandReq_struct 的调用。
 // rea decompile_all
 // name: FUN_0050c034
 // address: 0x50c034

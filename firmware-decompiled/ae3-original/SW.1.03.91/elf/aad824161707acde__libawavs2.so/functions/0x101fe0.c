@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2SetHeaderReg。
 // rea decompile_all
 // name: Avs2SetHeaderReg
 // address: 0x101fe0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: FUN_002bf9e8
 // address: 0x2bf9e8

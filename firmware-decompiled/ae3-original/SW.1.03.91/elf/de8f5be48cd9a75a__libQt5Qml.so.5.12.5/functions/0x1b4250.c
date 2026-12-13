@@ -1,3 +1,4 @@
+// 功能：将调用转交给 urlFromLocalFileOrQrcOrUrl。
 // rea decompile_all
 // name: QQmlImports::urlFromLocalFileOrQrcOrUrl
 // address: 0x1b4250

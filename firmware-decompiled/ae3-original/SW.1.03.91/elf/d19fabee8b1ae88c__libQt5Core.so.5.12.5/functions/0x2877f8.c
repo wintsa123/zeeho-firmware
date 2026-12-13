@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::startsWith、QByteArray::insert 的调用。
 // rea decompile_all
 // name: FUN_002877f8
 // address: 0x2877f8

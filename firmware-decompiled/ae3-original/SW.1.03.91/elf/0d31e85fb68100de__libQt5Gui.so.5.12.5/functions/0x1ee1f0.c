@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineAt。
 // rea decompile_all
 // name: QTextLayout::lineAt
 // address: 0x1ee1f0

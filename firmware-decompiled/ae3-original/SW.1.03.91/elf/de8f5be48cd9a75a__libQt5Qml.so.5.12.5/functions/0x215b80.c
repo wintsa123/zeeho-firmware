@@ -1,3 +1,4 @@
+// 功能：ExecutionContext：读取 PropertyAndBase。
 // rea decompile_all
 // name: QV4::ExecutionContext::getPropertyAndBase
 // address: 0x215b80

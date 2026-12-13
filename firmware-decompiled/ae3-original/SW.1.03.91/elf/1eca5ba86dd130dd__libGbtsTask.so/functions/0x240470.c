@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdp_start，不传入参数。
 // rea decompile_all
 // name: sdp_start
 // address: 0x240470

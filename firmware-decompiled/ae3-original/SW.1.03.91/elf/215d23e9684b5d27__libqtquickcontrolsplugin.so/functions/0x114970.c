@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDateTime::~QDateTime。
 // rea decompile_all
 // name: <EXTERNAL>::QDateTime::~QDateTime
 // address: 0x114970

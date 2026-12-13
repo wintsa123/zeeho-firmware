@@ -1,3 +1,4 @@
+// 功能：调用 StateBarPage::isShowAudioViewChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069e598
 // address: 0x69e598

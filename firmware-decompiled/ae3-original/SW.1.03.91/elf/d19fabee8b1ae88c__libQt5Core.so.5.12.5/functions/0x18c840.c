@@ -1,3 +1,4 @@
+// 功能：将调用转交给 monthName，不传入参数。
 // rea decompile_all
 // name: QLocale::monthName
 // address: 0x18c840

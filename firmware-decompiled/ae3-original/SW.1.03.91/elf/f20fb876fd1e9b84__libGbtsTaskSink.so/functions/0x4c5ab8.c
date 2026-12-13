@@ -1,3 +1,4 @@
+// 功能：将 1 写入 DAT_007090f0。
 // rea decompile_all
 // name: CsrBtDmHciInit
 // address: 0x4c5ab8

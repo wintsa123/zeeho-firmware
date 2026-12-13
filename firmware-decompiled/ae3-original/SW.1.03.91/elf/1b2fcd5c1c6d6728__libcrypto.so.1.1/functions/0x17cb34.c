@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0017c564。
 // rea decompile_all
 // name: ASN1_INTEGER_get_int64
 // address: 0x17cb34

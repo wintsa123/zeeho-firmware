@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x11。
 // rea decompile_all
 // name: rfc_af_cancel_connection
 // address: 0x4f0974

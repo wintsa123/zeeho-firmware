@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObjectFormat::samples、QArrayData::allocate 的调用。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::textures
 // address: 0x39f928

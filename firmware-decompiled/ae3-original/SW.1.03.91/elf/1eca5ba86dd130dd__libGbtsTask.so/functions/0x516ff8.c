@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDataStoreRecordWriteCfm 消息。
 // rea decompile_all
 // name: CsrDataStoreRecordWriteCfmSer
 // address: 0x516ff8

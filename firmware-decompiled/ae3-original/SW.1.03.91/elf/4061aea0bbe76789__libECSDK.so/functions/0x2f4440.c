@@ -1,3 +1,4 @@
+// 功能：构造 Value 对象。
 // rea decompile_all
 // name: Json::Value::Value
 // address: 0x2f4440

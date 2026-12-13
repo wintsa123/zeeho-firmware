@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: send_a2dp_remote_sink_audio_status
 // address: 0x12bf4c

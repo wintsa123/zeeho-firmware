@@ -1,3 +1,4 @@
+// 功能：读取 QQmlPropertyMap 的尺寸。
 // rea decompile_all
 // name: QQmlPropertyMap::size
 // address: 0x1be1e0

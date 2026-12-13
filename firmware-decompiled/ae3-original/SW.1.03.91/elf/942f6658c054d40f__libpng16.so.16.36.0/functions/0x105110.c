@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_set_expand_gray_1_2_4_to_8，不传入参数。
 // rea decompile_all
 // name: png_set_expand_gray_1_2_4_to_8
 // address: 0x105110

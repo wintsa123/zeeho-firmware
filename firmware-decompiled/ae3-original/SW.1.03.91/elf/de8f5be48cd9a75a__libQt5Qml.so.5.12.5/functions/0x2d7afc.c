@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：判断是否为 AnyModule。
 // rea decompile_all
 // name: QQmlMetaType::isAnyModule
 // address: 0x2d7afc

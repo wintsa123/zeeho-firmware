@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：启动 DecodeThread。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::startDecodeThread
 // address: 0x106930

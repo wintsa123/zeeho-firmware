@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signalMcuModuleUpgradeExited。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::signalMcuModuleUpgradeExited
 // address: 0x21d760

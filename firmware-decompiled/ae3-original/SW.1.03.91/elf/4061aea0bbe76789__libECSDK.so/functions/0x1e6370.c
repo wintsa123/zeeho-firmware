@@ -1,3 +1,4 @@
+// 功能：ECHandler：清除 DelayEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECHandler::clearDelayEvent
 // address: 0x1e6370

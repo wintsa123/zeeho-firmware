@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_clearAlert。
 // rea decompile_all
 // name: QWindowPrivate::_q_clearAlert
 // address: 0x1dee30

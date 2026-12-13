@@ -1,3 +1,4 @@
+// 功能：QQuickGradientStop：设置 位置。
 // rea decompile_all
 // name: QQuickGradientStop::setPosition
 // address: 0x209a30

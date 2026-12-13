@@ -1,3 +1,4 @@
+// 功能：处理 MapcSetNotificationFilterCfm。
 // rea decompile_all
 // name: handleMapcSetNotificationFilterCfm
 // address: 0x277998

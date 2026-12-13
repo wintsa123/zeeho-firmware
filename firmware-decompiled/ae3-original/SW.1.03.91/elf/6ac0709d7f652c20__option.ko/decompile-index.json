@@ -38,7 +38,7 @@
       "name": "FUN_00100000",
       "status": "written",
       "relative_path": "functions/0x100000.c",
-      "sha256": "db04a4441d34b5cf7ec027d720ed790a7d8d01fdbc0768f68ad8daf9de18c7ef",
+      "sha256": "df0dd15a771848deffa8dc0a05baf33110de057fca46cbff613391dbf3d0ad8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -73,7 +73,7 @@
       "name": "FUN_00100094",
       "status": "written",
       "relative_path": "functions/0x100094.c",
-      "sha256": "3266f46c1501dc998e1e56a1c32cff3b21a2a35eb135dfa49daab7b5e793eda8",
+      "sha256": "7f5400f0ea41a3c0558abf313556e871fcc6e583d17d47f79a2072cf14074f4a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -104,7 +104,7 @@
       "name": "FUN_00100170",
       "status": "written",
       "relative_path": "functions/0x100170.c",
-      "sha256": "54fb9b8927ce82fb3352b674195cf95abd91380110a9e04a74eeb29292c9b01c",
+      "sha256": "72fc4a37d9876cc1c887bb26b10915a2e58d10f792bc2e7962227585631db8c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -135,7 +135,7 @@
       "name": "FUN_001001a0",
       "status": "written",
       "relative_path": "functions/0x1001a0.c",
-      "sha256": "6982772d06d7e1b22df7f851f2b06e484f2b0a3f552c1d0d4de0be1e1ca6f243",
+      "sha256": "4e3dab867151cbaaded921d102034d7e9d38cc0aebbf81491a7dfed12252522a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -166,7 +166,7 @@
       "name": "init_module",
       "status": "written",
       "relative_path": "functions/0x100230.c",
-      "sha256": "754120d5faad0f087d5a8ddc015657535228f200d061be75ffd29958e45c8734",
+      "sha256": "78fe18b83995feaee246bda32043e3d1ab0d8f67c4492fcd7dfb77185cbca3c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "cleanup_module",
       "status": "written",
       "relative_path": "functions/0x100270.c",
-      "sha256": "71eb1ee3f7120aec6784a04a835b00cd7c5f711a9618aa1c05a08ba27d4b7dfa",
+      "sha256": "d1ef0be2fb35f4930a54d11fc18ac735f8067a30a94411d4408cd787cceb264f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -228,7 +228,7 @@
       "name": "<EXTERNAL>::kfree",
       "status": "written",
       "relative_path": "functions/0x119018.c",
-      "sha256": "ef6fbf0bcbeb76f65d4c08cbec07bd30b3a7cebb626e81a4b8c4a07cc996f29e",
+      "sha256": "8f8fab78ef3d9be789d12a328e2e2b468f65eea0d0916adb2a3a751baa70356d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -259,7 +259,7 @@
       "name": "<EXTERNAL>::tty_port_tty_hangup",
       "status": "written",
       "relative_path": "functions/0x119020.c",
-      "sha256": "f1f99e33da1cd8af85445e230b225c329030ff9bac2545852d75bdd9ad30d51c",
+      "sha256": "cfa489eaf436d3977d1995e2eb4141426ef7cfc03907e574f751feead65b2a4f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -290,7 +290,7 @@
       "name": "<EXTERNAL>::kmem_cache_alloc_trace",
       "status": "written",
       "relative_path": "functions/0x119028.c",
-      "sha256": "9c038b8c2109314fdbc1d27702200e9acc08c0b41249f50277226a0107b8358a",
+      "sha256": "db28a2aa5145181857a3ad0d983c87370925bc59305c145ebab09205cc8e5192",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -321,7 +321,7 @@
       "name": "<EXTERNAL>::usb_submit_urb",
       "status": "written",
       "relative_path": "functions/0x119038.c",
-      "sha256": "be8af801c3bd086211021ac94bc21f31fc991e03ab4f2a9842ff98d203fe9cd8",
+      "sha256": "a7f88a62622b35150982e2f5f1e23a5c158636d35276930c600dec636a5df5ab",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -352,7 +352,7 @@
       "name": "<EXTERNAL>::usb_serial_deregister_drivers",
       "status": "written",
       "relative_path": "functions/0x119060.c",
-      "sha256": "792effd729d3be5c827ff30d8ca7610a22c3911923021af991afc643579b7374",
+      "sha256": "8cf8404ab00fd058399e846112f887031088ab3ef69258f63dfc37b3131c7023",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -383,7 +383,7 @@
       "name": "<EXTERNAL>::_mcount",
       "status": "written",
       "relative_path": "functions/0x119088.c",
-      "sha256": "3b4177cb4ba7952292cae5e5f0fd772dd184a4b1d1cc265add930a2f705cda5f",
+      "sha256": "3ea00056852e69112fc30ccf9b19bb6420746db8c8d5f7fc2c9da5bec2d1c2ec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -414,7 +414,7 @@
       "name": "<EXTERNAL>::usb_serial_register_drivers",
       "status": "written",
       "relative_path": "functions/0x1190a0.c",
-      "sha256": "a43509c4d30ddb4f15926587527f53806f39ce9e24bab6b686a7f307f7d91060",
+      "sha256": "d0703518eb458f788ab6a12db5789d44a3419ca664a95491e1dd98acd18a635f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

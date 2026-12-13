@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 EditText。
 // rea decompile_all
 // name: QQuickComboBox::setEditText
 // address: 0x1989fc

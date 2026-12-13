@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getQmlProperty，不传入参数。
 // rea decompile_all
 // name: QV4::QObjectWrapper::getQmlProperty
 // address: 0x1aed70

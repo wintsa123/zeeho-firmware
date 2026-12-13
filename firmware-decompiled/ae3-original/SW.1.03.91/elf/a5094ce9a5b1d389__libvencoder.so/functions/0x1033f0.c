@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeFreeIommuAddr 的调用。
 // rea decompile_all
 // name: VideoEncoderFreeVeIommuAddr
 // address: 0x1033f0

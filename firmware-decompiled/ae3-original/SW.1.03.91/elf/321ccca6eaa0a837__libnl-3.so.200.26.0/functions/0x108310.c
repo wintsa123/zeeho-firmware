@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __nl_cache_mngt_require，不传入参数。
 // rea decompile_all
 // name: __nl_cache_mngt_require
 // address: 0x108310

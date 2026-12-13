@@ -1,3 +1,4 @@
+// 功能：解引用 istreambuf_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::operator*
 // address: 0x230c00

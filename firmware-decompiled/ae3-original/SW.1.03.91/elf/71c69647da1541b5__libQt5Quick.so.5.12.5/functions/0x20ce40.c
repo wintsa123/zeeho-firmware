@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrored。
 // rea decompile_all
 // name: QQuickAnchors::mirrored
 // address: 0x20ce40

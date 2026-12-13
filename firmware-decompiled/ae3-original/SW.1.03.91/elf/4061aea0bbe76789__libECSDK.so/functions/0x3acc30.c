@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get、_M_widen_init 的调用。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get
 // address: 0x3acc30

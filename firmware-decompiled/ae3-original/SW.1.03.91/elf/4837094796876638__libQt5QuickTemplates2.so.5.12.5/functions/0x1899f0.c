@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemViewTransitioner::transitionNextReposition。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemViewTransitioner::transitionNextReposition
 // address: 0x1899f0

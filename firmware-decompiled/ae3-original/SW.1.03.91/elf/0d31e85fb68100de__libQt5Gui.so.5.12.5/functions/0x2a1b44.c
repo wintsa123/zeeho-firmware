@@ -1,3 +1,4 @@
+// 功能：QTextDocument：清除 UndoRedoStacks。
 // rea decompile_all
 // name: QTextDocument::clearUndoRedoStacks
 // address: 0x2a1b44

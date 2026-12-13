@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 backJsonMsg_abi_cxx11_、std::__cxx11::string::begin 的调用。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::uploadWallDownloadState
 // address: 0x1589b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::nativeLanguageName、QV4::ExecutionEngine::newString 的调用。
 // rea decompile_all
 // name: FUN_00322f10
 // address: 0x322f10

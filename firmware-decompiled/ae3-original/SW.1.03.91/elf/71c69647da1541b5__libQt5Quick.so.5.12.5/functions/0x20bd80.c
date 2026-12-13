@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prependChildNode。
 // rea decompile_all
 // name: QSGNode::prependChildNode
 // address: 0x20bd80

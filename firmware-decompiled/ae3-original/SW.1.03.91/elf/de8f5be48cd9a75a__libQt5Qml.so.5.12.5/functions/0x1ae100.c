@@ -1,3 +1,4 @@
+// 功能：析构 Blob 对象。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::~Blob
 // address: 0x1ae100

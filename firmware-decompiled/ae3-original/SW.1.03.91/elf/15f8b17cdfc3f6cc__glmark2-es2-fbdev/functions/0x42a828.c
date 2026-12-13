@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glGetIntegerv、glGetBooleanv 的调用。
 // rea decompile_all
 // name: FUN_0042a828
 // address: 0x42a828

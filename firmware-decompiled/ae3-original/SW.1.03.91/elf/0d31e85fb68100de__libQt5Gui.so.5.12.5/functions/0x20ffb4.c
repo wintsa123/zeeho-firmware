@@ -1,3 +1,4 @@
+// 功能：调用 flags 并返回其结果。
 // rea decompile_all
 // name: QWindow::type
 // address: 0x20ffb4

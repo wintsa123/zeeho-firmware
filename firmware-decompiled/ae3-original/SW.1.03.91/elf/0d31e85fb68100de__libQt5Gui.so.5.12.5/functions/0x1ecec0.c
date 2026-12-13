@@ -1,3 +1,4 @@
+// 功能：QStyleHints：启动 DragVelocity。
 // rea decompile_all
 // name: QStyleHints::startDragVelocity
 // address: 0x1ecec0

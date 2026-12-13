@@ -1,3 +1,4 @@
+// 功能：调用 MoovGetBe24 并返回其结果。
 // rea decompile_all
 // name: MoovGetBe24
 // address: 0x10f0c0

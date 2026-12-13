@@ -1,3 +1,4 @@
+// 功能：使用互斥锁并通过条件变量通知等待者。
 // rea decompile_all
 // name: android::V4L2CameraDevice::singalDisconnect
 // address: 0x1261e0

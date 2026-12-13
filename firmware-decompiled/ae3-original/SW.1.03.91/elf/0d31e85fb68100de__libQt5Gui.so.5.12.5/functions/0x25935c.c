@@ -1,3 +1,4 @@
+// 功能：析构 QPixmapIconEngine 对象。
 // rea decompile_all
 // name: QPixmapIconEngine::~QPixmapIconEngine
 // address: 0x25935c

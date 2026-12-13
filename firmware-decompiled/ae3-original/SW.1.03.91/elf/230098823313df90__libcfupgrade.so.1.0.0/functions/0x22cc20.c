@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<__gnu_cxx::__normal_iterator<FirmInfo*,std::vector<FirmInfo,std::allocator<FirmInfo>>>>
 // address: 0x22cc20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_backup_finish。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_backup_finish
 // address: 0x4042b0

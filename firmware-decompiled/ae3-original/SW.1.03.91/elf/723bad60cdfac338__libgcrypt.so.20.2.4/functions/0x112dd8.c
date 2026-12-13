@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_free。
 // rea decompile_all
 // name: FUN_00112dd8
 // address: 0x112dd8

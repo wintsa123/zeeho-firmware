@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IC_IVAU、DC_CIVAC 的调用。
 // rea decompile_all
 // name: FUN_ffffff800800ade8
 // address: 0xffffff800800ade8

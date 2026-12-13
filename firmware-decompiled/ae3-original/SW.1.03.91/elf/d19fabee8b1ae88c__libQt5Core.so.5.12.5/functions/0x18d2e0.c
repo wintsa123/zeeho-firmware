@@ -1,3 +1,4 @@
+// 功能：析构 QException 对象。
 // rea decompile_all
 // name: QException::~QException
 // address: 0x18d2e0

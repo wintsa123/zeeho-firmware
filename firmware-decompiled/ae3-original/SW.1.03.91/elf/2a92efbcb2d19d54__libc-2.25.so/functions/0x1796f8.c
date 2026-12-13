@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strspn、strcspn 的调用。
 // rea decompile_all
 // name: strtok_r
 // address: 0x1796f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QQmlDelegateModelItemMetaType::parseGroups 的调用。
 // rea decompile_all
 // name: FUN_00350cb8
 // address: 0x350cb8

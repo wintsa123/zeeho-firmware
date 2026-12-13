@@ -1,3 +1,4 @@
+// 功能：构造 _Iter_equals_val 对象。
 // rea decompile_all
 // name: __gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>::_Iter_equals_val
 // address: 0x25a388

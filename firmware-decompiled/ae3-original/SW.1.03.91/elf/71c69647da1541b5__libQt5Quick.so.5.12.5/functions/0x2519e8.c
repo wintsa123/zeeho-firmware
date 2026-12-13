@@ -1,3 +1,4 @@
+// 功能：构造 QQuickRotationAnimatorJob 对象。
 // rea decompile_all
 // name: QQuickRotationAnimatorJob::QQuickRotationAnimatorJob
 // address: 0x2519e8

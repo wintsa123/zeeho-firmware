@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 batchRootInfo、tagSubRoots 的调用。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::tagSubRoots
 // address: 0x2691d4

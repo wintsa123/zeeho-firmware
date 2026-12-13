@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_bitreader_read_raw_uint32、AudioFLAC_bitreader_skip_byte_block_aligned_no_crc 的调用。
 // rea decompile_all
 // name: FUN_00105d54
 // address: 0x105d54

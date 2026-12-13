@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemAt。
 // rea decompile_all
 // name: QQuickContainer::currentItem
 // address: 0x19c40c

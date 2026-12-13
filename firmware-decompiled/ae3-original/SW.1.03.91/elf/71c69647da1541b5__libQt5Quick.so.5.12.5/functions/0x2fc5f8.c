@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：添加 Glyphs。
 // rea decompile_all
 // name: QQuickTextNode::addGlyphs
 // address: 0x2fc5f8

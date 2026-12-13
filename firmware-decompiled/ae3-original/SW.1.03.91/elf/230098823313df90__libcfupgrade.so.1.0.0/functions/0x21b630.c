@@ -1,3 +1,4 @@
+// 功能：将调用转交给 udsCalcKey。
 // rea decompile_all
 // name: UDSDevice::udsCalcKey
 // address: 0x21b630

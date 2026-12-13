@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::allocate
 // address: 0x1b25b0

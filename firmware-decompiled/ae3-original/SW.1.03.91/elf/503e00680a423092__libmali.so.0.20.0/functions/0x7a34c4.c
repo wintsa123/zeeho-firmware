@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 cVar3 分派处理分支。
 // rea decompile_all
 // name: FUN_007a34c4
 // address: 0x7a34c4

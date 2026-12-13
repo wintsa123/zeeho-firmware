@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gap_get_local_le_address、snprintf 的调用。
 // rea decompile_all
 // name: FUN_00133d70
 // address: 0x133d70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 send_av_play_status_ex_callback。
 // rea decompile_all
 // name: FUN_0015f168
 // address: 0x15f168

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 interpolationMode。
 // rea decompile_all
 // name: QGradient::interpolationMode
 // address: 0x1e3e90

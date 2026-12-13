@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_safe_poll。
 // rea decompile_all
 // name: FUN_002fc280
 // address: 0x2fc280

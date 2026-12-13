@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::dayName。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::dayName
 // address: 0x1ae250

@@ -1,3 +1,4 @@
+// 功能：vector：返回可容纳的最大元素数。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::max_size
 // address: 0x119b3c

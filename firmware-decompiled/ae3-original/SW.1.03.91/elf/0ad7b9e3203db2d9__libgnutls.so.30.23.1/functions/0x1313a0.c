@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pcert_import_rawpk，不传入参数。
 // rea decompile_all
 // name: gnutls_pcert_import_rawpk
 // address: 0x1313a0

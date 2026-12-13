@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串的操作。
 // rea decompile_all
 // name: __cxxabiv1::__vmi_class_type_info::__do_dyncast
 // address: 0x107d1f4

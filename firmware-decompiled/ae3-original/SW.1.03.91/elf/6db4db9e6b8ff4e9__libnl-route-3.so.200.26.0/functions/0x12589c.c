@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __type2str。
 // rea decompile_all
 // name: rtnl_link_bridge_hwmode2str
 // address: 0x12589c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pclose。
 // rea decompile_all
 // name: <EXTERNAL>::pclose
 // address: 0x103160

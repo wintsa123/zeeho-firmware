@@ -1,3 +1,4 @@
+// 功能：读取 QTextBoundaryFinder 的位置。
 // rea decompile_all
 // name: QTextBoundaryFinder::position
 // address: 0x208a44

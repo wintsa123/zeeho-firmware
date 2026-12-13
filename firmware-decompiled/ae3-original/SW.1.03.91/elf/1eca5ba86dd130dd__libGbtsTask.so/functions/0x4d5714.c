@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_aes_pairing_freed、dm_free_upstream_primitive 的调用。
 // rea decompile_all
 // name: sm_free
 // address: 0x4d5714

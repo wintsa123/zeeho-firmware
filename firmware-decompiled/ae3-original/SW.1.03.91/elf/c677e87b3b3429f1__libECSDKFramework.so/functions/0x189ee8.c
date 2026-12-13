@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 type、isInt64 的调用。
 // rea decompile_all
 // name: Json::Value::asInt64
 // address: 0x189ee8

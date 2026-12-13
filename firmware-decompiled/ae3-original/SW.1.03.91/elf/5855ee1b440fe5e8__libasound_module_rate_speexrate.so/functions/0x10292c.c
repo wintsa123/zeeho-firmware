@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alsa_lib_resampler_process_float 的调用。
 // rea decompile_all
 // name: FUN_0010292c
 // address: 0x10292c

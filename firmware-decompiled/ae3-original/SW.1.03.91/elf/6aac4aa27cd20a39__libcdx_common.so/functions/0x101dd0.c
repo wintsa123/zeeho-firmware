@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxPluginLoadList。
 // rea decompile_all
 // name: CdxPluginLoadList
 // address: 0x101dd0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 notify4GSystemInfo。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notify4GSystemInfo
 // address: 0x181c40

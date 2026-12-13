@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsGetConversationListingHeaderInd 消息。
 // rea decompile_all
 // name: CsrBtMapsGetConversationListingHeaderIndSer
 // address: 0x496e58

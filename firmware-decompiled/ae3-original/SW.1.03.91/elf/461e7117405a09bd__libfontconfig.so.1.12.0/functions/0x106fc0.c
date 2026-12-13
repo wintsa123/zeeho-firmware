@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Load_Glyph。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Load_Glyph
 // address: 0x106fc0

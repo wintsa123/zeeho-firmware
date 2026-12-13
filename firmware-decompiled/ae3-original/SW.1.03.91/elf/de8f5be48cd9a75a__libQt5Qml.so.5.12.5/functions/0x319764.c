@@ -1,3 +1,4 @@
+// 功能：构造 QQmlFileSelectorPrivate 对象。
 // rea decompile_all
 // name: QQmlFileSelectorPrivate::QQmlFileSelectorPrivate
 // address: 0x319764

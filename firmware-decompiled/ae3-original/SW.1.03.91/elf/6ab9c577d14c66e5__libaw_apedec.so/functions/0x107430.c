@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ape_freep 的调用。
 // rea decompile_all
 // name: ape_realloc
 // address: 0x107430

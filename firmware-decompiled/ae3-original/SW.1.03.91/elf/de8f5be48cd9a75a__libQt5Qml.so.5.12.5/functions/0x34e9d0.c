@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QDebug 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::cancel
 // address: 0x34e9d0

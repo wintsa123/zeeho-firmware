@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemView::currentIndex。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemView::currentIndex
 // address: 0x119160

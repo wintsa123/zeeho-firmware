@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleObject::QAccessibleObject。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleObject::QAccessibleObject
 // address: 0x20f2e0

@@ -1,3 +1,4 @@
+// 功能：QTextStream：设置 IntegerBase。
 // rea decompile_all
 // name: QTextStream::setIntegerBase
 // address: 0x31aef4

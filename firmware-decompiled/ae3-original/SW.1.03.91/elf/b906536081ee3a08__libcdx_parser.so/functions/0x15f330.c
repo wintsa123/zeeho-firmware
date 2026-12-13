@@ -1,3 +1,4 @@
+// 功能：处理 PayloadData 事件。
 // rea decompile_all
 // name: onPayloadData
 // address: 0x15f330

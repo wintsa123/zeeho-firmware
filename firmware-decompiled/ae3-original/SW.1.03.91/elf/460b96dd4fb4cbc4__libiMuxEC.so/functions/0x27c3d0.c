@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_REQ_CTX_new、OCSP_REQ_CTX_http 的调用。
 // rea decompile_all
 // name: OCSP_sendreq_new
 // address: 0x27c3d0

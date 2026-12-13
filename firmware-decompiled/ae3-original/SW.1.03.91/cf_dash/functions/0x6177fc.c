@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileSystemWatcher、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_006177fc
 // address: 0x6177fc

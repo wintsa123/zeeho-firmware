@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
 // rea decompile_all
 // name: FUN_003d4894
 // address: 0x3d4894

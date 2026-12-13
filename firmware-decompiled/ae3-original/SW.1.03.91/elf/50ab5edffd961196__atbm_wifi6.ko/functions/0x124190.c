@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__sw_hweight8 的调用。
 // rea decompile_all
 // name: ieee80211_ie_build_he_cap
 // address: 0x124190

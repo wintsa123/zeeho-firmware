@@ -1,3 +1,4 @@
+// 功能：QPlatformMessageDialogHelper：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QPlatformMessageDialogHelper::qt_metacall
 // address: 0x3d7964

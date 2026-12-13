@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x2f8) 的值。
 // rea decompile_all
 // name: QQuickView::initialSize
 // address: 0x32d398

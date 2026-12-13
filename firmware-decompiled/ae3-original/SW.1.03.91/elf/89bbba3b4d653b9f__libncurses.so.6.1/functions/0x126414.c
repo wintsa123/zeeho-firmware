@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00126308、FUN_00126214。
 // rea decompile_all
 // name: _nc_last_db
 // address: 0x126414

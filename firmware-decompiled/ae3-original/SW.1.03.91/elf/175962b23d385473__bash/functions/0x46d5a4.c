@@ -1,3 +1,4 @@
+// 功能：读取 current_options。
 // rea decompile_all
 // name: get_current_options
 // address: 0x46d5a4

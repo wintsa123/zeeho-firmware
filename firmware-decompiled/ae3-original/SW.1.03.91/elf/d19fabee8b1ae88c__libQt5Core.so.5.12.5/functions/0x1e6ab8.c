@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001e6a04。
 // rea decompile_all
 // name: QLocale::toUInt
 // address: 0x1e6ab8

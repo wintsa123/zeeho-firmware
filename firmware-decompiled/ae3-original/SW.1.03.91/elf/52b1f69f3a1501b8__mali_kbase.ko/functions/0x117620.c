@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kmalloc 的调用。
 // rea decompile_all
 // name: kbase_prepare_soft_job
 // address: 0x117620

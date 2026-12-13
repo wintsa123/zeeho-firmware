@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：设置 PaintDevice。
 // rea decompile_all
 // name: QPaintEngine::setPaintDevice
 // address: 0x1e3630

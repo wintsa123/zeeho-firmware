@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：判断是否为 Down。
 // rea decompile_all
 // name: QQuickComboBox::isDown
 // address: 0x197ebc

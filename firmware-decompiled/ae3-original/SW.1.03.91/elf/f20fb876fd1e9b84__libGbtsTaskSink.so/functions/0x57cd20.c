@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、tbdaddr_eq 的调用。
 // rea decompile_all
 // name: csrBtGattLeReportHandle
 // address: 0x57cd20

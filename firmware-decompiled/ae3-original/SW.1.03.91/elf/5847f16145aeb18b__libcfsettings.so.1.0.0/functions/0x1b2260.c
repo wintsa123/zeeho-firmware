@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_base<int,std::pair<int_const,std::shared_ptr<void>>,std::__detail::_Select1st,std::equal_to<int>,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<false,false,true>>::_M_equals
 // address: 0x1b2260

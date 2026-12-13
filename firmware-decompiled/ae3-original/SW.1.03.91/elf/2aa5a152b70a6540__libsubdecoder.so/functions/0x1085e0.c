@@ -1,3 +1,4 @@
+// 功能：删除 region_display_list。
 // rea decompile_all
 // name: delete_region_display_list
 // address: 0x1085e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sqlite3_value_subtype
 // address: 0x114ecc

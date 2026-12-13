@@ -1,3 +1,4 @@
+// 功能：读取 current_prompt_level。
 // rea decompile_all
 // name: get_current_prompt_level
 // address: 0x41ec1c

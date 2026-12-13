@@ -1,3 +1,4 @@
+// 功能：VehicleControllerListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerListenHandler::handleClientListening
 // address: 0x1b9780

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_fourG_monitor 日志“4G monitor stopping...”。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::stop
 // address: 0x1885d8

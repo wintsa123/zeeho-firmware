@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_set_bus_mode 的调用。
 // rea decompile_all
 // name: mmc_attach_mmc
 // address: 0x109b20

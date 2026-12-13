@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0xffffffff。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::pbackfail
 // address: 0x212658

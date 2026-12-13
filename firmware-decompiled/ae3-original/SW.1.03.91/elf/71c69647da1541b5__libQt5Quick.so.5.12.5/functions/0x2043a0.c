@@ -1,3 +1,4 @@
+// 功能：构造 QQuickWindowAttached 对象。
 // rea decompile_all
 // name: QQuickWindowAttached::QQuickWindowAttached
 // address: 0x2043a0

@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x40 处的函数指针转发调用。
 // rea decompile_all
 // name: driver_get_init_baudrate
 // address: 0x16fc94

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::ValueIteratorBase::isEqual。
 // rea decompile_all
 // name: <EXTERNAL>::Json::ValueIteratorBase::isEqual
 // address: 0x1660f0

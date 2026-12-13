@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>>::construct<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>,std::shared_ptr<mmi::utils::CFSharedState<mmi::settings::DepartureShutdownSetting>>&>
 // address: 0x1925d0

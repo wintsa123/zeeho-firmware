@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glCheckFramebufferStatus。
 // rea decompile_all
 // name: <EXTERNAL>::glCheckFramebufferStatus
 // address: 0x4057c0

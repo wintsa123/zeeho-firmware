@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::toggleAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::toggleAction
 // address: 0x20aa60

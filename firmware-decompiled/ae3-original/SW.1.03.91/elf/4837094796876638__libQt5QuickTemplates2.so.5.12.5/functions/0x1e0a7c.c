@@ -1,3 +1,4 @@
+// 功能：QQuickPageIndicator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPageIndicator::metaObject
 // address: 0x1e0a7c

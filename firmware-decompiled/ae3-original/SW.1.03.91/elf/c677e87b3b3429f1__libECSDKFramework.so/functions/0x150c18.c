@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：发送 CarBluetooth。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::sendCarBluetooth
 // address: 0x150c18

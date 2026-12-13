@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigTopLeveLRegisters。
 // rea decompile_all
 // name: H264ConfigTopLeveLRegisters
 // address: 0x104120

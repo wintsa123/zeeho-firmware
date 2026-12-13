@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_2 - param_4) / 1000 + (param_1 - param_3) * 1000 的值。
 // rea decompile_all
 // name: FUN_0040fdcc
 // address: 0x40fdcc

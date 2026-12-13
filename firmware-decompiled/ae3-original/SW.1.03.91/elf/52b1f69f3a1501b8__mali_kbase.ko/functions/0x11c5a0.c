@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbasep_os_process_page_usage_update 的调用。
 // rea decompile_all
 // name: kbase_mem_evictable_mark_reclaim
 // address: 0x11c5a0

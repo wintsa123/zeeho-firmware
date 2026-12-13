@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0016ae78。
 // rea decompile_all
 // name: gnutls_record_overhead_size
 // address: 0x16afa0

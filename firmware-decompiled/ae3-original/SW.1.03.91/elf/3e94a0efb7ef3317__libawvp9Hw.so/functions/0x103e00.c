@@ -1,3 +1,4 @@
+// 功能：调用 Vp9DecodeFrameTag 并返回其结果。
 // rea decompile_all
 // name: Vp9DecodeFrameTag
 // address: 0x103e00

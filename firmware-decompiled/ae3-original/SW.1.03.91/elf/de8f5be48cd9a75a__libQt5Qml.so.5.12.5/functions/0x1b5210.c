@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLineTerminator。
 // rea decompile_all
 // name: QQmlJS::Lexer::isLineTerminator
 // address: 0x1b5210

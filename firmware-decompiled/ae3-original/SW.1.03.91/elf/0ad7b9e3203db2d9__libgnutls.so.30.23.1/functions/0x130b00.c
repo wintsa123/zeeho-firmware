@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pcert_import_x509_list，不传入参数。
 // rea decompile_all
 // name: gnutls_pcert_import_x509_list
 // address: 0x130b00

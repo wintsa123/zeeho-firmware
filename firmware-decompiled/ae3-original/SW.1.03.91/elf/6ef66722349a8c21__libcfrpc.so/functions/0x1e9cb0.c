@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<std::weak_ptr<mmi::utils::ICFRpcClientEventListener>*,std::weak_ptr<mmi::utils::ICFRpcClientEventListener>*>
 // address: 0x1e9cb0

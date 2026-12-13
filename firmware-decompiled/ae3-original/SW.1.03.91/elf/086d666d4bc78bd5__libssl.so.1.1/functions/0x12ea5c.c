@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: SSL_COMP_get0_name
 // address: 0x12ea5c

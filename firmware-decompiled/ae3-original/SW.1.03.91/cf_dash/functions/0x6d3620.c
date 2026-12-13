@@ -1,3 +1,4 @@
+// 功能：发出 MyZeehoPage 的 cyclingEnergyIndexChanged 信号。
 // rea decompile_all
 // name: MyZeehoPage::cyclingEnergyIndexChanged
 // address: 0x6d3620

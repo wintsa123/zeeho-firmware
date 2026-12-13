@@ -1,3 +1,4 @@
+// 功能：发出 QStandardItemModel 的 itemChanged 信号。
 // rea decompile_all
 // name: QStandardItemModel::itemChanged
 // address: 0x3c0ae8

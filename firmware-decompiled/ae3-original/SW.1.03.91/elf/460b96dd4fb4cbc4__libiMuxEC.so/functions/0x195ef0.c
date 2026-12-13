@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HMAC_CTX_set_flags。
 // rea decompile_all
 // name: HMAC_CTX_set_flags
 // address: 0x195ef0

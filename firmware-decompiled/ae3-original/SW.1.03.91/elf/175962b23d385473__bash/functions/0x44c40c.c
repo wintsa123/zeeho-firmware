@@ -1,3 +1,4 @@
+// 功能：设置 original_signal。
 // rea decompile_all
 // name: set_original_signal
 // address: 0x44c40c

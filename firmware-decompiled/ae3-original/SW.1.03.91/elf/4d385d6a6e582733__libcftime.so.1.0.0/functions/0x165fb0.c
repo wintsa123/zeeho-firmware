@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<std::thread::_State,std::default_delete<std::thread::_State>>::_M_ptr
 // address: 0x165fb0

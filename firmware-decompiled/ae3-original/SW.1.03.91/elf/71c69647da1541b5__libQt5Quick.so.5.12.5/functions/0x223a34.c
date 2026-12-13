@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 loopCountChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::loopCountChanged
 // address: 0x223a34

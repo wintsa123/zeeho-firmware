@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::NetworkLicense::sendCheckSN、ecLog 的调用。
 // rea decompile_all
 // name: FUN_00253edc
 // address: 0x253edc

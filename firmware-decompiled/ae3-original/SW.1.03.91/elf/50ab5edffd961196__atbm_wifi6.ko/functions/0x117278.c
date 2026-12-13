@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、register_netdevice_notifier 的调用。
 // rea decompile_all
 // name: ieee80211_iface_init
 // address: 0x117278

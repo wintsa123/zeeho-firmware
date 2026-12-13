@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clear、retrieverSetDataSource 的调用。
 // rea decompile_all
 // name: XRetrieverSetDataSource
 // address: 0x1030bc

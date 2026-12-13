@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFontDialogOptions::testOption。
 // rea decompile_all
 // name: FUN_00105a38
 // address: 0x105a38

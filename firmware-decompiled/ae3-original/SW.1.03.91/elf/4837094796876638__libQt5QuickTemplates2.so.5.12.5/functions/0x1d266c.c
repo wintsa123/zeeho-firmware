@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextArea::hoverEnabledChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d266c
 // address: 0x1d266c

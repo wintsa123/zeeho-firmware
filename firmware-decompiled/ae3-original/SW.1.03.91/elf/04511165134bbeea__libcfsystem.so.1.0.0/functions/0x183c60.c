@@ -1,3 +1,4 @@
+// 功能：析构 SystemCPListener 对象。
 // rea decompile_all
 // name: mmi::system::SystemCPListener::~SystemCPListener
 // address: 0x183c60

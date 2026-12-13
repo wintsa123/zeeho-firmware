@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_bytes、builtin_memcpy 的调用。
 // rea decompile_all
 // name: RSA_padding_add_SSLv23
 // address: 0x2566b0

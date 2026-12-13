@@ -1,3 +1,4 @@
+// 功能：设置 TopRegistersJpeg。
 // rea decompile_all
 // name: setTopRegistersJpeg
 // address: 0x101e80

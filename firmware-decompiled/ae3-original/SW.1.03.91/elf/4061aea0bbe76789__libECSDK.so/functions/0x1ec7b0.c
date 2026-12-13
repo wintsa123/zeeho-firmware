@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneBrand。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneBrand
 // address: 0x1ec7b0

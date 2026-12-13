@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_init_msbc，不传入参数。
 // rea decompile_all
 // name: sbc_init_msbc
 // address: 0x235f40

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>>::construct<std::pair<int_const,mmi::upgrade::PackageFileInfo>,int&,mmi::upgrade::PackageFileInfo&>
 // address: 0x2202e0

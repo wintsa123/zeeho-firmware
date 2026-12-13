@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_handshake_description_get_name，不传入参数。
 // rea decompile_all
 // name: gnutls_handshake_description_get_name
 // address: 0x131600

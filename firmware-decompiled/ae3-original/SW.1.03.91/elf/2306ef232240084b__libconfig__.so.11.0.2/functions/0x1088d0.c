@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanctx_cleanup，不传入参数。
 // rea decompile_all
 // name: scanctx_cleanup
 // address: 0x1088d0

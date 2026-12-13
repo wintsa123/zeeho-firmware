@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattSetEventMaskCfm 消息。
 // rea decompile_all
 // name: CsrBtGattSetEventMaskCfmSer
 // address: 0x470110

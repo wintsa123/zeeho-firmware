@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::logicalDotsPerInch。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::logicalDotsPerInch
 // address: 0x213760

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sync_init，不传入参数。
 // rea decompile_all
 // name: dm_sync_init
 // address: 0x241660

@@ -1,3 +1,4 @@
+// 功能：Engine：设置 Directives。
 // rea decompile_all
 // name: QQmlJS::Engine::setDirectives
 // address: 0x1ad1b0

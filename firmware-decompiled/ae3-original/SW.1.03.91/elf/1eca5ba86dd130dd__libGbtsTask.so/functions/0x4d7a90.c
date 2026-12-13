@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DM_SendMessage 的调用。
 // rea decompile_all
 // name: sm_data_unsign_key_missing
 // address: 0x4d7a90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attrib_capture，不传入参数。
 // rea decompile_all
 // name: attrib_capture
 // address: 0x236310

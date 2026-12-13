@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_if_noexcept_a<mmi::cp::CpWaitItem*,mmi::cp::CpWaitItem*,std::allocator<mmi::cp::CpWaitItem>>
 // address: 0x204504

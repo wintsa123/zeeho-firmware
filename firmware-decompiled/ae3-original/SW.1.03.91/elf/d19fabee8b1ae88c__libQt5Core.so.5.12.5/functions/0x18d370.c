@@ -1,3 +1,4 @@
+// 功能：将调用转交给 critical。
 // rea decompile_all
 // name: QMessageLogger::critical
 // address: 0x18d370

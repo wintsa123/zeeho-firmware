@@ -1,3 +1,4 @@
+// 功能：QPlatformSessionManager：设置 RestartHint。
 // rea decompile_all
 // name: QPlatformSessionManager::setRestartHint
 // address: 0x22c5a0

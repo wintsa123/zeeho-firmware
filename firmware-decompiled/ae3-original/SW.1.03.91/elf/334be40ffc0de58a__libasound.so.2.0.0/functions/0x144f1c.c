@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x1c 处的字段。
 // rea decompile_all
 // name: snd_hctl_get_count
 // address: 0x144f1c

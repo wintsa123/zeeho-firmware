@@ -1,3 +1,4 @@
+// 功能：将调用转交给 control2YChanged。
 // rea decompile_all
 // name: QQuickPathCubic::control2YChanged
 // address: 0x214300

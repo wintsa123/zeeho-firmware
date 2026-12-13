@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeGetGroupRegAddr 的调用。
 // rea decompile_all
 // name: Mpeg2SetRotateScaleBuf
 // address: 0x10c1bc

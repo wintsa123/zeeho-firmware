@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：判断是否为 FallbackSessionManagementEnabled。
 // rea decompile_all
 // name: QGuiApplication::isFallbackSessionManagementEnabled
 // address: 0x206804

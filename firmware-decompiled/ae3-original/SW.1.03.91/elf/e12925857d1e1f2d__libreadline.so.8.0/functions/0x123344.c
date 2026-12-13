@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_generic_bind。
 // rea decompile_all
 // name: rl_bind_keyseq
 // address: 0x123344

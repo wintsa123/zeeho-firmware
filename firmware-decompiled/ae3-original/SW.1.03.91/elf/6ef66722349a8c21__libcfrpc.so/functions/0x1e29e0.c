@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_implementation。
 // rea decompile_all
 // name: asio::detail::io_object_impl<asio::detail::reactive_socket_service<asio::local::stream_protocol>,asio::any_io_executor>::get_implementation
 // address: 0x1e29e0

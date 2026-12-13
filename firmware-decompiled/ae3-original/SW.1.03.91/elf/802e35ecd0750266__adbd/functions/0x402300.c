@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 execl。
 // rea decompile_all
 // name: <EXTERNAL>::execl
 // address: 0x402300

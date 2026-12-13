@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_route_add_nexthop，不传入参数。
 // rea decompile_all
 // name: rtnl_route_add_nexthop
 // address: 0x11b3d0

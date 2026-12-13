@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：发送 BulkDataToPhone。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::sendBulkDataToPhone
 // address: 0x178898

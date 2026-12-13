@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_set_ifindex、rtnl_tc_set_handle 的调用。
 // rea decompile_all
 // name: rtnl_qdisc_build_update_request
 // address: 0x13e46c

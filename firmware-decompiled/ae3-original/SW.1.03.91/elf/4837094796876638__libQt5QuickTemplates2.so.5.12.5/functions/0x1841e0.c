@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 AutoRepeat。
 // rea decompile_all
 // name: QQuickAbstractButton::setAutoRepeat
 // address: 0x1841e0

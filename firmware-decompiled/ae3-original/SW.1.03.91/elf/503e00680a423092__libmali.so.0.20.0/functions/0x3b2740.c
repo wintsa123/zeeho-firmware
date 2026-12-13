@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 prctl、osup_sync_object_set_and_broadcast 的调用。
 // rea decompile_all
 // name: FUN_003b2740
 // address: 0x3b2740

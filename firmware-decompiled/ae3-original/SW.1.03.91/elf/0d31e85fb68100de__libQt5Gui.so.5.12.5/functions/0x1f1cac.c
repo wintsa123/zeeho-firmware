@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f1b80、FUN_001f3470。
 // rea decompile_all
 // name: QAccessibleActionInterface::localizedActionDescription
 // address: 0x1f1cac

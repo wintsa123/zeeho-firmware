@@ -1,3 +1,4 @@
+// 功能：LogService：初始化 LogDirectories。
 // rea decompile_all
 // name: mmi::log::LogService::initLogDirectories
 // address: 0x163510

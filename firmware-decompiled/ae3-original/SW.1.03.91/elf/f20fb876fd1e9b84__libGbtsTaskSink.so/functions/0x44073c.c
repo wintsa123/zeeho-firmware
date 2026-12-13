@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmScoAcceptConnectCfm 消息。
 // rea decompile_all
 // name: CsrBtCmScoAcceptConnectCfmSer
 // address: 0x44073c

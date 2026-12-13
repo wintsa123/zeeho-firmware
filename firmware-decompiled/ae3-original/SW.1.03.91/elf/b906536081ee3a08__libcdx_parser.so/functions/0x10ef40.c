@@ -1,3 +1,4 @@
+// 功能：调用 MovReadSampleFragment 并返回其结果。
 // rea decompile_all
 // name: MovReadSampleFragment
 // address: 0x10ef40

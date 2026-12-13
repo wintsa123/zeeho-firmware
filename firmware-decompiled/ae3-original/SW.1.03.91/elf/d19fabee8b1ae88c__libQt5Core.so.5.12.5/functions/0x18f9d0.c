@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRunning。
 // rea decompile_all
 // name: QAnimationDriver::isRunning
 // address: 0x18f9d0

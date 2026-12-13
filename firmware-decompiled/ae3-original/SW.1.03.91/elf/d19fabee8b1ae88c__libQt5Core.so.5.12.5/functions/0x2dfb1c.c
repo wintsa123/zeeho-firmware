@@ -1,3 +1,4 @@
+// 功能：QMimeData：检查是否具有 文本。
 // rea decompile_all
 // name: QMimeData::hasText
 // address: 0x2dfb1c

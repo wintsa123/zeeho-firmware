@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)param_1 的值。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::native_handle
 // address: 0x23a790

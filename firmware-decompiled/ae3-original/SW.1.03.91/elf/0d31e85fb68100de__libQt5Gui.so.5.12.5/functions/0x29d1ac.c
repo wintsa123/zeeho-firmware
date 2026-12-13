@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextBlockFormat::tabPositions。
 // rea decompile_all
 // name: FUN_0029d1ac
 // address: 0x29d1ac

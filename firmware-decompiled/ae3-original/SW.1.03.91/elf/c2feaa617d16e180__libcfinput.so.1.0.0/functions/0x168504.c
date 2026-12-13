@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：设置 EventDispatchEnabled。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::setEventDispatchEnabled
 // address: 0x168504

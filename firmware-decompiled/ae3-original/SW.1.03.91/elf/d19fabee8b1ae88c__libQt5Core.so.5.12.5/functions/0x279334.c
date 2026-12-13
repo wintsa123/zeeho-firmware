@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSysInfo::kernelType、QSysInfo::productType 的调用。
 // rea decompile_all
 // name: QFileSelectorPrivate::platformSelectors
 // address: 0x279334

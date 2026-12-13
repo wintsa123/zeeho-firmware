@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Heap::StringOrSymbol::createHashValue、Heap::String::simplifyString 的调用。
 // rea decompile_all
 // name: QV4::IdentifierTable::asPropertyKeyImpl
 // address: 0x219164

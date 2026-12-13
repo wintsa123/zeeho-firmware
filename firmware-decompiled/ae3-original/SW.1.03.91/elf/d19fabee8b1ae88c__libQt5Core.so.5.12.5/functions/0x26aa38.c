@@ -1,3 +1,4 @@
+// 功能：QStandardPaths：判断是否为 TestModeEnabled。
 // rea decompile_all
 // name: QStandardPaths::isTestModeEnabled
 // address: 0x26aa38

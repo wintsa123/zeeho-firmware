@@ -1,3 +1,4 @@
+// 功能：解析 bashopts。
 // rea decompile_all
 // name: parse_bashopts
 // address: 0x471930

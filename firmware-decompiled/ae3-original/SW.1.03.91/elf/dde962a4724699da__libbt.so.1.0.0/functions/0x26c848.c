@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::CallRecord_const*,std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::base
 // address: 0x26c848

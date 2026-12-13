@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRDecoder_Interface_exit、AudioAMRD_IF_exit 的调用。
 // rea decompile_all
 // name: AMRDecExit
 // address: 0x103a60

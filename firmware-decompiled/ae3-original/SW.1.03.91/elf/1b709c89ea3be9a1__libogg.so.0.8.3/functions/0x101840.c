@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ogg_stream_reset，不传入参数。
 // rea decompile_all
 // name: ogg_stream_reset
 // address: 0x101840

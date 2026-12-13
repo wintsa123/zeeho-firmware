@@ -1,3 +1,4 @@
+// 功能：DoCommandThread：读取 ThreadStatus。
 // rea decompile_all
 // name: DebugLevelThread::DoCommandThread::getThreadStatus
 // address: 0x1140ac

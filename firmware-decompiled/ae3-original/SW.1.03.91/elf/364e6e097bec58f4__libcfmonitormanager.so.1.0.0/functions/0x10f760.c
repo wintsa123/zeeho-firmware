@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::cfmonitor::MonitorManagerImpl,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>::unique_ptr<std::default_delete<mmi::cfmonitor::MonitorManagerImpl>,void>
 // address: 0x10f760

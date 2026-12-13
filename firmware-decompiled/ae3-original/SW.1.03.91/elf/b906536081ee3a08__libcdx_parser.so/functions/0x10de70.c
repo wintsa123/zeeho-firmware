@@ -1,3 +1,4 @@
+// 功能：调用 AVIReaderOpenFile 并返回其结果。
 // rea decompile_all
 // name: AVIReaderOpenFile
 // address: 0x10de70

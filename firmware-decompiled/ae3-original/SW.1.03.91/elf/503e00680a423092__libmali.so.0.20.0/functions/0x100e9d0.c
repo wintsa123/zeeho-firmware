@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、std::string::swap 的调用。
 // rea decompile_all
 // name: FUN_0100e9d0
 // address: 0x100e9d0

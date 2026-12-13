@@ -1,3 +1,4 @@
+// 功能：QPlatformDrag：更新 Action。
 // rea decompile_all
 // name: QPlatformDrag::updateAction
 // address: 0x22fb54

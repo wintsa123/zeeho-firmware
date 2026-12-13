@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_SignalCreate、SIGH_SignalSend 的调用。
 // rea decompile_all
 // name: FUN_004e7700
 // address: 0x4e7700

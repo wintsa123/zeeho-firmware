@@ -1,3 +1,4 @@
+// 功能：读取 MSG。
 // rea decompile_all
 // name: getMSG
 // address: 0x121a90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progressMaximum。
 // rea decompile_all
 // name: QFutureInterfaceBase::progressMaximum
 // address: 0x18f990

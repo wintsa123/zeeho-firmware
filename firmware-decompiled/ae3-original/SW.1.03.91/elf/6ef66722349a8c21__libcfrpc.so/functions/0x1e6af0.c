@@ -1,3 +1,4 @@
+// 功能：析构 AsioRpcServer 对象。
 // rea decompile_all
 // name: mmi::utils::AsioRpcServer::~AsioRpcServer
 // address: 0x1e6af0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 primaryOrientation。
 // rea decompile_all
 // name: QScreen::primaryOrientation
 // address: 0x1e7c80

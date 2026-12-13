@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo1x_decompress_dict_safe。
 // rea decompile_all
 // name: <EXTERNAL>::lzo1x_decompress_dict_safe
 // address: 0x402aa0

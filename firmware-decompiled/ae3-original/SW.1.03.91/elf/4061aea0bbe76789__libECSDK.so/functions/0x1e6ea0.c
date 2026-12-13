@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qrcodegen_encodeText，不传入参数。
 // rea decompile_all
 // name: qrcodegen_encodeText
 // address: 0x1e6ea0

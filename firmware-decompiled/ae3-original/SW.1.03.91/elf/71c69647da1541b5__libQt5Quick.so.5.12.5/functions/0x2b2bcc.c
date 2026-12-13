@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QByteArray::QByteArray 的调用。
 // rea decompile_all
 // name: FUN_002b2bcc
 // address: 0x2b2bcc

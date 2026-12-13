@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wdelch，不传入参数。
 // rea decompile_all
 // name: wdelch
 // address: 0x113050

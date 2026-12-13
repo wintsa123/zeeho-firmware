@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlIncubator::incubationMode 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::incubate
 // address: 0x2d2848

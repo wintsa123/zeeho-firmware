@@ -1,3 +1,4 @@
+// 功能：显示 bits_long。
 // rea decompile_all
 // name: show_bits_long
 // address: 0x1144e4

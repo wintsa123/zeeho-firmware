@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getgrnam。
 // rea decompile_all
 // name: <EXTERNAL>::getgrnam
 // address: 0x100cb0

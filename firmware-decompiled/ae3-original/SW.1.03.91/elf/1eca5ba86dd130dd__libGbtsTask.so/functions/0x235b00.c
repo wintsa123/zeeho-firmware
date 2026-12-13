@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdSendReadServicesCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtSdSendReadServicesCfm
 // address: 0x235b00

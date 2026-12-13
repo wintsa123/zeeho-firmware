@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glBindBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::glBindBuffer
 // address: 0x405490

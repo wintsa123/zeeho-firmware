@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplicationPrivate::inputDeviceManager、QInputDeviceManager::keyboardModifiers 的调用。
 // rea decompile_all
 // name: FUN_001917b0
 // address: 0x1917b0

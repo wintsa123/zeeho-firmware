@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc 的调用。
 // rea decompile_all
 // name: cstrTrimTrailingWhiteSpace
 // address: 0x1273c0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 linkActivated 信号。
 // rea decompile_all
 // name: QQuickTextEdit::linkActivated
 // address: 0x311ef0

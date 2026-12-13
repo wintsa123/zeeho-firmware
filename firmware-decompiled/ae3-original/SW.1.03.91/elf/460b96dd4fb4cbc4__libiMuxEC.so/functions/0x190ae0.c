@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GENERAL_NAME_set0_value。
 // rea decompile_all
 // name: GENERAL_NAME_set0_value
 // address: 0x190ae0

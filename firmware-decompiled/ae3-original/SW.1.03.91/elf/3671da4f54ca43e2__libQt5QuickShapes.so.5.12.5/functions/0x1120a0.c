@@ -1,3 +1,4 @@
+// 功能：将调用转交给 joinStyleChanged。
 // rea decompile_all
 // name: QQuickShapePath::joinStyleChanged
 // address: 0x1120a0

@@ -1,3 +1,4 @@
+// 功能：QKeySequence：判断是否为 Empty。
 // rea decompile_all
 // name: QKeySequence::isEmpty
 // address: 0x21e980

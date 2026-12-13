@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AudioInterrupt。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAudioInterrupt
 // address: 0x22c420

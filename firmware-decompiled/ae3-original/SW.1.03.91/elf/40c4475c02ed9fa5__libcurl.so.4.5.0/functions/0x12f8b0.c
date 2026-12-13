@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、curl_msnprintf 的调用。
 // rea decompile_all
 // name: FUN_0012f8b0
 // address: 0x12f8b0

@@ -1,3 +1,4 @@
+// 功能：设置 Timestamp。
 // rea decompile_all
 // name: setTimestamp
 // address: 0x2e66bc

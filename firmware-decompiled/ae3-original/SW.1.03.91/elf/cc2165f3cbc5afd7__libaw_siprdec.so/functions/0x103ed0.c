@@ -1,3 +1,4 @@
+// 功能：将调用转交给 weight_a，不传入参数。
 // rea decompile_all
 // name: weight_a
 // address: 0x103ed0

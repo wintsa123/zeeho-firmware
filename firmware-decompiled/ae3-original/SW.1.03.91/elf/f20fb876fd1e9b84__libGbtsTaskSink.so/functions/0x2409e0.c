@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcFindRfcConnElementFromServerState，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcFindRfcConnElementFromServerState
 // address: 0x2409e0

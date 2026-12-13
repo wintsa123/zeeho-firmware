@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node_value_base 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>>::_Hash_node_value_base
 // address: 0x1ab6c0

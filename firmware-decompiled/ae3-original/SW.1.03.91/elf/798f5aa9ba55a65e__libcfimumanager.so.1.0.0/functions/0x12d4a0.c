@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：关闭 CsvFile。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::closeCsvFile
 // address: 0x12d4a0

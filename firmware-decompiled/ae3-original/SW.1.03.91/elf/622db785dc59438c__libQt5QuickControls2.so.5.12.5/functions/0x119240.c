@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::typeFlags。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::typeFlags
 // address: 0x119240

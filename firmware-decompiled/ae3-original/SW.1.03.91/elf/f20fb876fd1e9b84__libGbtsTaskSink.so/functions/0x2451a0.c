@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrSbcEncode，不传入参数。
 // rea decompile_all
 // name: CsrSbcEncode
 // address: 0x2451a0

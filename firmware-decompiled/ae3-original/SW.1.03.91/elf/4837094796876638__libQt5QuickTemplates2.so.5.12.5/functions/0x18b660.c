@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Checkable。
 // rea decompile_all
 // name: QQuickAbstractButton::setCheckable
 // address: 0x18b660

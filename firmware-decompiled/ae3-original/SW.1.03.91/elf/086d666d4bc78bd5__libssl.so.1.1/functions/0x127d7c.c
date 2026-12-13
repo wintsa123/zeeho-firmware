@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_free、EVP_MD_CTX_free 的调用。
 // rea decompile_all
 // name: FUN_00127d7c
 // address: 0x127d7c

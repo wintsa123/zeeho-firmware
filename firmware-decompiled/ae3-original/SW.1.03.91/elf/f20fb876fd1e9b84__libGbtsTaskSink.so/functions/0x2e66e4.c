@@ -1,3 +1,4 @@
+// 功能：读取 CurrentShandle。
 // rea decompile_all
 // name: getCurrentShandle
 // address: 0x2e66e4

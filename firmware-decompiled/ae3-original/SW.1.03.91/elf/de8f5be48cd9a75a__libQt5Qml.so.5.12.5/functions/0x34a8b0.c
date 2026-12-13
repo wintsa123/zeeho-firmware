@@ -1,3 +1,4 @@
+// 功能：调用 QQmlInstanceModel::countChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0034a8b0
 // address: 0x34a8b0

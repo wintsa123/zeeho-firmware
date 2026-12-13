@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLPaintDevice::QOpenGLPaintDevice。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLPaintDevice::QOpenGLPaintDevice
 // address: 0x207d80

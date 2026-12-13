@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusChanged。
 // rea decompile_all
 // name: QQuickPopup::focusChanged
 // address: 0x188b60

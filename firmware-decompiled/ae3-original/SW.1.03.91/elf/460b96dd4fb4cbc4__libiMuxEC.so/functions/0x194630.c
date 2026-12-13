@@ -1,3 +1,4 @@
+// 功能：将调用转交给 byte_array_free，不传入参数。
 // rea decompile_all
 // name: byte_array_free
 // address: 0x194630

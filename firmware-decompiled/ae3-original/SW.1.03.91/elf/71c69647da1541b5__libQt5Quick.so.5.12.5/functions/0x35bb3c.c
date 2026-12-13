@@ -1,3 +1,4 @@
+// 功能：调用 QQuickViewSection::sectionsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035bb3c
 // address: 0x35bb3c

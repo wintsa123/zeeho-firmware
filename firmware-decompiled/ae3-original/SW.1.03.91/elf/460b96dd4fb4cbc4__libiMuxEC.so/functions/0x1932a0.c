@@ -1,3 +1,4 @@
+// 功能：调用 UI_process 并返回其结果。
 // rea decompile_all
 // name: UI_process
 // address: 0x1932a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init、OBJ_nid2sn 的调用。
 // rea decompile_all
 // name: EVP_add_digest
 // address: 0x245c60

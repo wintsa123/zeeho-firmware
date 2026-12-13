@@ -1,3 +1,4 @@
+// 功能：将调用转交给 performRequest。
 // rea decompile_all
 // name: mmi::log::HttpClient::performRequest
 // address: 0x167cc0

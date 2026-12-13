@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PageManager 日志“showpage is dialog”。
 // rea decompile_all
 // name: FUN_005f07a4
 // address: 0x5f07a4

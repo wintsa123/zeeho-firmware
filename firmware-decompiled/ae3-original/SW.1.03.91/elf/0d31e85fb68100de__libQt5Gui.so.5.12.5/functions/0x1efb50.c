@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 TextItem。
 // rea decompile_all
 // name: QPainter::drawTextItem
 // address: 0x1efb50

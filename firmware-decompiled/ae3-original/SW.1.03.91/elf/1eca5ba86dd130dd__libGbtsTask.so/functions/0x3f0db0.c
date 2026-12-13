@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_failed_contact_counter 的调用。
 // rea decompile_all
 // name: CsrBtCmReadFailedContactCounterReqHandler
 // address: 0x3f0db0

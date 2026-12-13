@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 Token。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getToken
 // address: 0x238f80

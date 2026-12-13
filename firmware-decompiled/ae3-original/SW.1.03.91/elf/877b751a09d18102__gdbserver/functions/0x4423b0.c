@@ -1,3 +1,4 @@
+// 功能：将调用转交给 builtin_strncpy。
 // rea decompile_all
 // name: FUN_004423b0
 // address: 0x4423b0

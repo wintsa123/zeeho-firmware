@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wait、lock_guard 的调用。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::mmi_error_t>::get
 // address: 0x166d2c

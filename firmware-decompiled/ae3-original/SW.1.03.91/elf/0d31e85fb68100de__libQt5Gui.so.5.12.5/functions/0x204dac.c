@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 MinorVersion。
 // rea decompile_all
 // name: QSurfaceFormat::setMinorVersion
 // address: 0x204dac

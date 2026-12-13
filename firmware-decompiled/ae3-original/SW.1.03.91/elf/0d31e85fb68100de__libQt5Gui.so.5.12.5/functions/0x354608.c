@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB81、generateRadialGradientShader 的调用。
 // rea decompile_all
 // name: QPdfEnginePrivate::generateGradientShader
 // address: 0x354608

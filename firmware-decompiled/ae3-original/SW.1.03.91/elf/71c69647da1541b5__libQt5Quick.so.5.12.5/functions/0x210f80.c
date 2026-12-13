@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageReader::errorString。
 // rea decompile_all
 // name: <EXTERNAL>::QImageReader::errorString
 // address: 0x210f80

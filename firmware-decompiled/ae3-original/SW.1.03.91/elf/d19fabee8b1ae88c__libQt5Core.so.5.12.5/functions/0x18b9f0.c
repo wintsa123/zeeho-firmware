@@ -1,3 +1,4 @@
+// 功能：将调用转交给 read。
 // rea decompile_all
 // name: QIODevice::read
 // address: 0x18b9f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmp_tmp_reentrant_alloc，不传入参数。
 // rea decompile_all
 // name: __gmp_tmp_reentrant_alloc
 // address: 0x10b640

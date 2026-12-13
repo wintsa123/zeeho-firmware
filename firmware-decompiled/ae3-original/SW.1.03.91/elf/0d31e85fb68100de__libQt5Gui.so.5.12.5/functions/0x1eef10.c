@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::setAttribute。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::setAttribute
 // address: 0x1eef10

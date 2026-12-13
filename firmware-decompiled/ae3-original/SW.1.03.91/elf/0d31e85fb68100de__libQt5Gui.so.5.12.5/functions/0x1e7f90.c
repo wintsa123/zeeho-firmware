@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyBindings，不传入参数。
 // rea decompile_all
 // name: QKeySequence::keyBindings
 // address: 0x1e7f90

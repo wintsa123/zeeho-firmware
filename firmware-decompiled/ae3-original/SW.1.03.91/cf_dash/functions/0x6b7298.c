@@ -1,3 +1,4 @@
+// 功能：调用 EasyConnectData::isStartMirrorChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006b7298
 // address: 0x6b7298

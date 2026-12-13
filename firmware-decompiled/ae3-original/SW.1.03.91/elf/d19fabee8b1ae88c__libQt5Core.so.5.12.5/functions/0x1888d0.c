@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportedDropActions，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModel::supportedDropActions
 // address: 0x1888d0

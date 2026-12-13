@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFileSelectorPrivate::select。
 // rea decompile_all
 // name: QFileSelector::select
 // address: 0x279bc4

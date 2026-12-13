@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 currentIndexChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::currentIndexChanged
 // address: 0x19b85c

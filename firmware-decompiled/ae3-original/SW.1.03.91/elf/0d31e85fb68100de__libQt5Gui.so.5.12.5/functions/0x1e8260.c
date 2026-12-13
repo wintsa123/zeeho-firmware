@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xprintf。
 // rea decompile_all
 // name: QPdfEnginePrivate::xprintf
 // address: 0x1e8260

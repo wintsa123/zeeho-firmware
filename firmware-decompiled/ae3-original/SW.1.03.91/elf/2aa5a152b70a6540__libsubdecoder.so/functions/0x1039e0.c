@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SubInternalExit。
 // rea decompile_all
 // name: SubInternalExit
 // address: 0x1039e0

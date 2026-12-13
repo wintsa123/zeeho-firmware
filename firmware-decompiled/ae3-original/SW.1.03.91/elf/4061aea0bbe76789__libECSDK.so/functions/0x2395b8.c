@@ -1,3 +1,4 @@
+// 功能：ECContext：判断是否为 DisableIphoneQt。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isDisableIphoneQt
 // address: 0x2395b8

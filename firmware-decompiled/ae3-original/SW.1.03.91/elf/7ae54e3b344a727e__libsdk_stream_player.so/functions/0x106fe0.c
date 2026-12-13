@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_node。
 // rea decompile_all
 // name: std::_Deque_base<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_M_deallocate_node
 // address: 0x106fe0

@@ -1,3 +1,4 @@
+// 功能：设置 locale_var。
 // rea decompile_all
 // name: set_locale_var
 // address: 0x45d684

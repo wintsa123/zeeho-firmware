@@ -1,3 +1,4 @@
+// 功能：将调用转交给 started。
 // rea decompile_all
 // name: QMovie::started
 // address: 0x1df450

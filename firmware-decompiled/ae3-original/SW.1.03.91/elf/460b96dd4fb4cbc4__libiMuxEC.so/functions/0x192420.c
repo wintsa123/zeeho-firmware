@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_memcmp 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_memcmp
 // address: 0x192420

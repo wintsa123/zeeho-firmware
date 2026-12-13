@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::openGLModuleType。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::openGLModuleType
 // address: 0x1180b0

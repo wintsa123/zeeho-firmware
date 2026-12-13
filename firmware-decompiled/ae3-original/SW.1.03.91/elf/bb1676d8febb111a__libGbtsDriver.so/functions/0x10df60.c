@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtALTOBeam 事件。
 // rea decompile_all
 // name: onHciEvtALTOBeam
 // address: 0x10df60

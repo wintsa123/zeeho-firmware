@@ -1,3 +1,4 @@
+// 功能：调用 probeH264SpecificData 并返回其结果。
 // rea decompile_all
 // name: probeH264SpecificData
 // address: 0x10dc20

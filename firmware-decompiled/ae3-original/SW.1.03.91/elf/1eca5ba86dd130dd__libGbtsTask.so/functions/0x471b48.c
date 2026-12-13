@@ -1,3 +1,4 @@
+// 功能：释放内存（CsrPmemFree）。
 // rea decompile_all
 // name: DM_HCI_SET_EVENT_FILTER_REQ_TSerFree
 // address: 0x471b48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamControl、CdxStreamClose 的调用。
 // rea decompile_all
 // name: clear
 // address: 0x102ce4

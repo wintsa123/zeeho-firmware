@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppStatusScreenLocked。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppStatusScreenLocked
 // address: 0x220900

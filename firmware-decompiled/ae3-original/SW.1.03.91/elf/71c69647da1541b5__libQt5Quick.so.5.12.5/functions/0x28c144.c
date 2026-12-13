@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 ContentsScale。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setContentsScale
 // address: 0x28c144

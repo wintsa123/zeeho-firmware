@@ -1,3 +1,4 @@
+// 功能：将调用转交给 locale。
 // rea decompile_all
 // name: QQuickPopup::locale
 // address: 0x184c30

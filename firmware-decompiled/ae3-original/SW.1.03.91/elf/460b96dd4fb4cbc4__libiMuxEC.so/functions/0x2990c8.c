@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_recursive、bn_mul_low_normal 的调用。
 // rea decompile_all
 // name: bn_mul_low_recursive
 // address: 0x2990c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_gcm128_aad 的调用。
 // rea decompile_all
 // name: FUN_004456cc
 // address: 0x4456cc

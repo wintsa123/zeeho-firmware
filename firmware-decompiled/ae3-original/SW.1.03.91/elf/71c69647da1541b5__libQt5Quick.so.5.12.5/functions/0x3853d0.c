@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticState 的 randomStartChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticState::randomStartChanged
 // address: 0x3853d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GETTAG_XING、GETTAG_VBRI 的调用。
 // rea decompile_all
 // name: VBRITagCheck
 // address: 0x105878

@@ -1,3 +1,4 @@
+// 功能：构造 key 对象。
 // rea decompile_all
 // name: asio::execution_context::service::key::key
 // address: 0x205bc8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformPixmap::create 的调用。
 // rea decompile_all
 // name: QPixmap::doInit
 // address: 0x251880

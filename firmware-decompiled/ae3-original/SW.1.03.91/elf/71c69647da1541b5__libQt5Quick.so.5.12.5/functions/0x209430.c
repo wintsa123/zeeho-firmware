@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::rotation。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::rotation
 // address: 0x209430

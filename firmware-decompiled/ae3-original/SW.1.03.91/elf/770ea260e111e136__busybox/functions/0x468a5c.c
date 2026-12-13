@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sscanf、mktime 的调用。
 // rea decompile_all
 // name: FUN_00468a5c
 // address: 0x468a5c

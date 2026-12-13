@@ -1,3 +1,4 @@
+// 功能：CameraHardware：判断是否为 PreviewEnabled。
 // rea decompile_all
 // name: android::CameraHardware::isPreviewEnabled
 // address: 0x13d244

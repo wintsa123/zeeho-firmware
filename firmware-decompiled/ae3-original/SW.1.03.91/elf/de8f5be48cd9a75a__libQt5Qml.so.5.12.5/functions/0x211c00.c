@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newArrayObject、QV4::ArrayData::realloc 的调用。
 // rea decompile_all
 // name: QJSEngine::newArray
 // address: 0x211c00

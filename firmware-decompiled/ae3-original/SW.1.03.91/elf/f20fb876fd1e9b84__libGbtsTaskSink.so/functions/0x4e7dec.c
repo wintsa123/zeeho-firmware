@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_FsmRun。
 // rea decompile_all
 // name: CID_MapFixedCidInd
 // address: 0x4e7dec

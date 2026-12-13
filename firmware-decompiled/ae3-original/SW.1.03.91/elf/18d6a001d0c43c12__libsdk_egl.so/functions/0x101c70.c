@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glClear。
 // rea decompile_all
 // name: <EXTERNAL>::glClear
 // address: 0x101c70

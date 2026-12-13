@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfg_connect_sco，不传入参数。
 // rea decompile_all
 // name: hfg_connect_sco
 // address: 0x23b8f0

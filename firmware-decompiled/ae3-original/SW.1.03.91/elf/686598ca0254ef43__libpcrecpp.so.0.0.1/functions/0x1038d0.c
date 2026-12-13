@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Cleanup。
 // rea decompile_all
 // name: pcrecpp::RE::Cleanup
 // address: 0x1038d0

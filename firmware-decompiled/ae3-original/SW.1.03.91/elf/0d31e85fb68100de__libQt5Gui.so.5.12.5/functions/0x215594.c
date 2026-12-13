@@ -1,3 +1,4 @@
+// 功能：QOffscreenSurface：设置 NativeHandle。
 // rea decompile_all
 // name: QOffscreenSurface::setNativeHandle
 // address: 0x215594

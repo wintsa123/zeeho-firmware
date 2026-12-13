@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_NAME_add_entry_by_txt。
 // rea decompile_all
 // name: <EXTERNAL>::X509_NAME_add_entry_by_txt
 // address: 0x41cc30

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::qt_metacast
 // address: 0x181c50

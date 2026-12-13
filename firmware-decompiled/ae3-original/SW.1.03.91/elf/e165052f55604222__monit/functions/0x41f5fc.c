@@ -1,3 +1,4 @@
+// 功能：设置 signal_block。
 // rea decompile_all
 // name: set_signal_block
 // address: 0x41f5fc

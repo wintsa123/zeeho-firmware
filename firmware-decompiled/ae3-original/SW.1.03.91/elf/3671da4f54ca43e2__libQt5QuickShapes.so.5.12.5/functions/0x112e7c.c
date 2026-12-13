@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShapePath::shapePathChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickShapePathPrivate::_q_fillGradientChanged
 // address: 0x112e7c

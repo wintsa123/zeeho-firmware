@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free 的调用。
 // rea decompile_all
 // name: stbi_zlib_decode_malloc_guesssize_headerflag
 // address: 0x153ba4

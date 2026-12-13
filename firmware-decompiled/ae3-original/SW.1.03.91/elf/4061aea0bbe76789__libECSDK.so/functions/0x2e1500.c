@@ -1,3 +1,4 @@
+// 功能：析构 out_of_range 对象。
 // rea decompile_all
 // name: nlohmann::detail::out_of_range::~out_of_range
 // address: 0x2e1500

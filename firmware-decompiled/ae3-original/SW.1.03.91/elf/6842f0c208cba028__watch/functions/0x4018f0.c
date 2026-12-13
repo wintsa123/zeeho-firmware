@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 use_default_colors。
 // rea decompile_all
 // name: <EXTERNAL>::use_default_colors
 // address: 0x4018f0

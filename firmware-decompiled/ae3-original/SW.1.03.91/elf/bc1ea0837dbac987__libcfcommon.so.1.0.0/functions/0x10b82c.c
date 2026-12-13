@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 2。
 // rea decompile_all
 // name: mmi::audio::mmi_scontrol_name
 // address: 0x10b82c

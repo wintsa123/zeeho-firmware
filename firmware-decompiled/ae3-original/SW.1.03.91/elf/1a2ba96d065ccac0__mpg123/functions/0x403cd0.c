@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_store_utf8。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_store_utf8
 // address: 0x403cd0

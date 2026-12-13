@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_disconnect，不传入参数。
 // rea decompile_all
 // name: pbap_disconnect
 // address: 0x2454d0

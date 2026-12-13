@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoEngineGetFbm、FbmEmptyBufferNum 的调用。
 // rea decompile_all
 // name: EmptyPictureBufferNum
 // address: 0x11001c

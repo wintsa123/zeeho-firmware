@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlProperty::type、QQmlProperty::isWritable 的调用。
 // rea decompile_all
 // name: QQmlPropertyPrivate::write
 // address: 0x2cda1c

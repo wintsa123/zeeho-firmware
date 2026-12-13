@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_pairing_complete，不传入参数。
 // rea decompile_all
 // name: sm_pairing_complete
 // address: 0x23c220

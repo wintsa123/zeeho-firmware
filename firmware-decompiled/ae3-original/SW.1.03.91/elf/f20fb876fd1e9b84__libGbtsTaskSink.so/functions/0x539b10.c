@@ -1,3 +1,4 @@
+// 功能：读取 serial_socket。
 // rea decompile_all
 // name: get_serial_socket
 // address: 0x539b10

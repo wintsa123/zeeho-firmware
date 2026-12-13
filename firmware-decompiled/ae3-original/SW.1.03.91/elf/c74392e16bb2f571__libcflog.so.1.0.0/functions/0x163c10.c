@@ -1,3 +1,4 @@
+// 功能：LogUpload：检查 File。
 // rea decompile_all
 // name: mmi::log::LogUpload::checkFile
 // address: 0x163c10

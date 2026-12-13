@@ -1,3 +1,4 @@
+// 功能：析构 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::four_g::BasicSimDateInfo>::~optional
 // address: 0x18f530

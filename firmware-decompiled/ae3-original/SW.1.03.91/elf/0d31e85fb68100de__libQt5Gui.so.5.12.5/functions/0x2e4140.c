@@ -1,3 +1,4 @@
+// 功能：读取 QBackingStore 的尺寸。
 // rea decompile_all
 // name: QBackingStore::size
 // address: 0x2e4140

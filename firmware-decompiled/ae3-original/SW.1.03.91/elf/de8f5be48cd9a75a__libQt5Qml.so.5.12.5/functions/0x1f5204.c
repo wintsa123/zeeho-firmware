@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 defineQMLObject、appendBinding 的调用。
 // rea decompile_all
 // name: QmlIR::IRBuilder::visit
 // address: 0x1f5204

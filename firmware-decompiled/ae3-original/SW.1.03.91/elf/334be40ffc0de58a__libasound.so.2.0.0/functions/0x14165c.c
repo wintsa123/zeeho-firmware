@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strerror 的调用。
 // rea decompile_all
 // name: snd_strerror
 // address: 0x14165c

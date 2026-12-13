@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformCursor::clearOverrideCursor。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformCursor::clearOverrideCursor
 // address: 0x11c660

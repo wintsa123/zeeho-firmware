@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lexer。
 // rea decompile_all
 // name: QQmlJS::Engine::lexer
 // address: 0x1af340

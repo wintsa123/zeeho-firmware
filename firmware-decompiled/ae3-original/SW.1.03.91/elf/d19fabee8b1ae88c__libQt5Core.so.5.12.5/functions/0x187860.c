@@ -1,3 +1,4 @@
+// 功能：将调用转交给 msecsSinceReference。
 // rea decompile_all
 // name: QElapsedTimer::msecsSinceReference
 // address: 0x187860

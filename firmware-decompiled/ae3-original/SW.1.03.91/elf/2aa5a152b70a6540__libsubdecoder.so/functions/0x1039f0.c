@@ -1,3 +1,4 @@
+// 功能：将调用转交给 IdxsubSearchSub。
 // rea decompile_all
 // name: IdxsubSearchSub
 // address: 0x1039f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_tab_insert。
 // rea decompile_all
 // name: <EXTERNAL>::rl_tab_insert
 // address: 0x417e50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rc_update_pict_frame，不传入参数。
 // rea decompile_all
 // name: rc_update_pict_frame
 // address: 0x105750

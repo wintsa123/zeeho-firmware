@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fileInfo，不传入参数。
 // rea decompile_all
 // name: QDirIterator::fileInfo
 // address: 0x18bd80

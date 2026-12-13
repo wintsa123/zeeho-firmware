@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 pausedChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::pausedChanged
 // address: 0x2239d4

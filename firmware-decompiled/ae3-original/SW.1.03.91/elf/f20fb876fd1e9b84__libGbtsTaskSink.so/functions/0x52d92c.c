@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionDisconnectReq 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDisconnectReqSer
 // address: 0x52d92c

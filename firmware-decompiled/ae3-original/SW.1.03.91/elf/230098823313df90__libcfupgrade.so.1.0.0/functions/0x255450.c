@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::clear
 // address: 0x255450

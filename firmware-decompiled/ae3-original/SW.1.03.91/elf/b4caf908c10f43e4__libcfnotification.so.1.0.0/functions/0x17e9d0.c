@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<std::__detail::_Node_iterator<mmi::notification::NotificationID2,true,false>,bool>
 // address: 0x17e9d0

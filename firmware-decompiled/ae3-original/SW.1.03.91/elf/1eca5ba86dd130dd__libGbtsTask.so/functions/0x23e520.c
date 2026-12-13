@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCliDisconnect，不传入参数。
 // rea decompile_all
 // name: ObexUtilCliDisconnect
 // address: 0x23e520

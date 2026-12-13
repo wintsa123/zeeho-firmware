@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __explicit_bzero_chk。
 // rea decompile_all
 // name: <EXTERNAL>::__explicit_bzero_chk
 // address: 0x100c20

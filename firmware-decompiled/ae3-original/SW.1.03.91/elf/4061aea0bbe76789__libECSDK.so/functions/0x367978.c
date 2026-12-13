@@ -1,3 +1,4 @@
+// 功能：wiostream：执行赋值操作。
 // rea decompile_all
 // name: std::wiostream::operator=
 // address: 0x367978

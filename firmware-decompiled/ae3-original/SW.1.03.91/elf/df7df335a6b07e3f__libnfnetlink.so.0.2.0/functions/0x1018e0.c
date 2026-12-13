@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getsockname。
 // rea decompile_all
 // name: <EXTERNAL>::getsockname
 // address: 0x1018e0

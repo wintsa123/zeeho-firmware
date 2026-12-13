@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: dm_ble_accept_connection_par_update_rsp
 // address: 0x4cccb8

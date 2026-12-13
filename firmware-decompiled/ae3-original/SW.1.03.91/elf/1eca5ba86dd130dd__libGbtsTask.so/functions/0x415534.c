@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 ATT_FIND_BY_TYPE_VALUE_CFM_T 消息。
 // rea decompile_all
 // name: ATT_FIND_BY_TYPE_VALUE_CFM_TDes
 // address: 0x415534

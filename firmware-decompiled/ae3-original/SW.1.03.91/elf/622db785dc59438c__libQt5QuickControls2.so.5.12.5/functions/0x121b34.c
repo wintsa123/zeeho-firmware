@@ -1,3 +1,4 @@
+// 功能：QQuickStyleSelector：添加 Selector。
 // rea decompile_all
 // name: QQuickStyleSelector::addSelector
 // address: 0x121b34

@@ -1,3 +1,4 @@
+// 功能：判断是否为 has_mmc_cid。
 // rea decompile_all
 // name: is_has_mmc_cid
 // address: 0x129170

@@ -1,3 +1,4 @@
+// 功能：返回表达式 ABS(param_1) <= 2.225073858507201e-308 && param_1 != 0.0 的值。
 // rea decompile_all
 // name: FUN_00538500
 // address: 0x538500

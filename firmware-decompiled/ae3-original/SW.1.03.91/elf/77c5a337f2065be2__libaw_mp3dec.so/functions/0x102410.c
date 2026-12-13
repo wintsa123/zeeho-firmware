@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xmp3_AwIntensityProcMPEG2，不传入参数。
 // rea decompile_all
 // name: xmp3_AwIntensityProcMPEG2
 // address: 0x102410

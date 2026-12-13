@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompCreate 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompCreate
 // address: 0x107040

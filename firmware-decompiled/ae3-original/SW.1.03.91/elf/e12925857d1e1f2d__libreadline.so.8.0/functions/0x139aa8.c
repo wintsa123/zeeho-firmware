@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_crlf，不传入参数。
 // rea decompile_all
 // name: crlf
 // address: 0x139aa8

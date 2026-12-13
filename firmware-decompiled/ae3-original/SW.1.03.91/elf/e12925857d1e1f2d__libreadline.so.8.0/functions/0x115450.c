@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stifle_history，不传入参数。
 // rea decompile_all
 // name: stifle_history
 // address: 0x115450

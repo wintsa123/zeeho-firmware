@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::enumValue、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: FUN_00317c40
 // address: 0x317c40

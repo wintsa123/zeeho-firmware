@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 ClipRect。
 // rea decompile_all
 // name: QImageReader::setClipRect
 // address: 0x245358

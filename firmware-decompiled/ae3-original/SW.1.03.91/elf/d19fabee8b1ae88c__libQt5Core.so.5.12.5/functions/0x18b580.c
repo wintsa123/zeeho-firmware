@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromStringList。
 // rea decompile_all
 // name: QJsonArray::fromStringList
 // address: 0x18b580

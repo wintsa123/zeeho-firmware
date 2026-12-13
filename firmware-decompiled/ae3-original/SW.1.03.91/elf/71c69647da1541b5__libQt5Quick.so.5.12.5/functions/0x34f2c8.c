@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 layoutDirectionChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::layoutDirectionChanged
 // address: 0x34f2c8

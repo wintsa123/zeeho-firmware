@@ -1,3 +1,4 @@
+// 功能：处理 AvStatusInd。
 // rea decompile_all
 // name: handleAvStatusInd
 // address: 0x240a10

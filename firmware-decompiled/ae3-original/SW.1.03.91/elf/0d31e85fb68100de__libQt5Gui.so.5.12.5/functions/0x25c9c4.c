@@ -1,3 +1,4 @@
+// 功能：QIconLoader：更新 SystemTheme。
 // rea decompile_all
 // name: QIconLoader::updateSystemTheme
 // address: 0x25c9c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: nfnl_log_str2copy_mode
 // address: 0x10c780

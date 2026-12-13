@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_device_info_by_addr。
 // rea decompile_all
 // name: <EXTERNAL>::write_device_info_by_addr
 // address: 0x11a130

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 estimatedVelocity。
 // rea decompile_all
 // name: QQuickEventPoint::estimatedVelocity
 // address: 0x203cd0

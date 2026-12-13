@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::QObject、QPlatformServices::QPlatformServices 的调用。
 // rea decompile_all
 // name: FUN_0011f8ec
 // address: 0x11f8ec

@@ -1,3 +1,4 @@
+// 功能：QBackingStore：绘制 Device。
 // rea decompile_all
 // name: QBackingStore::paintDevice
 // address: 0x1e20c0

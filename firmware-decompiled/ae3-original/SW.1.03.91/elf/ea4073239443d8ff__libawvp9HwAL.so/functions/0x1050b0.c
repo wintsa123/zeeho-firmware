@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_enable_segfeature。
 // rea decompile_all
 // name: vp9_enable_segfeature
 // address: 0x1050b0

@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLPixelTransferOptions 对象。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::QOpenGLPixelTransferOptions
 // address: 0x1ed010

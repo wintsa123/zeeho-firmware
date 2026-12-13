@@ -1,3 +1,4 @@
+// 功能：WiFiManagerService：处理 RpcRequest。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::handleRpcRequest
 // address: 0x188fa0

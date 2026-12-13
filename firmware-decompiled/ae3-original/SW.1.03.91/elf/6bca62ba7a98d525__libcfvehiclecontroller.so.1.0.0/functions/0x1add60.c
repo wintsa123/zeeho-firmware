@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 PowerInfoWorkData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendPowerInfoWorkData
 // address: 0x1add60

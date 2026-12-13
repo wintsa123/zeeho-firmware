@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_free、EVP_MD_CTX_free 的调用。
 // rea decompile_all
 // name: FUN_00148cf0
 // address: 0x148cf0

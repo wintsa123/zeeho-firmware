@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存。
 // rea decompile_all
 // name: config_clear
 // address: 0x104f3c

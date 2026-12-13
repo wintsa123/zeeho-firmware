@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextSystemIndex。
 // rea decompile_all
 // name: QQuickParticleSystem::nextSystemIndex
 // address: 0x11cfa0

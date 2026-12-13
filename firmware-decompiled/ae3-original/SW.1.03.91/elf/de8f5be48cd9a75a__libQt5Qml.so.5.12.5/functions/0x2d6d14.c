@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QMetaObject::className 的调用。
 // rea decompile_all
 // name: QQmlType::typeName
 // address: 0x2d6d14

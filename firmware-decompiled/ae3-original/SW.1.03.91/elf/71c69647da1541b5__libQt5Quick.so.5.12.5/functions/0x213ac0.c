@@ -1,3 +1,4 @@
+// 功能：将调用转交给 controlY。
 // rea decompile_all
 // name: QQuickPathQuad::controlY
 // address: 0x213ac0

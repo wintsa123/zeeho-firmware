@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x48 处的函数指针转发调用。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::get
 // address: 0x223cd8

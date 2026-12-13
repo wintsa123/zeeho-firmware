@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toQString、QString::toUtf8_helper 的调用。
 // rea decompile_all
 // name: qt_color_from_string
 // address: 0x393714

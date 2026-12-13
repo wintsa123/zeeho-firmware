@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：发出 InputPanelVisibleChanged。
 // rea decompile_all
 // name: QPlatformInputContext::emitInputPanelVisibleChanged
 // address: 0x1fe148

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(**(long **)param_1 + 100) 的值。
 // rea decompile_all
 // name: QV4::Object::virtualIsExtensible
 // address: 0x236c08

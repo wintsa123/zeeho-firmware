@@ -1,3 +1,4 @@
+// 功能：调用 QScreen::orientationChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::reportScreenOrientationChange
 // address: 0x20cccc

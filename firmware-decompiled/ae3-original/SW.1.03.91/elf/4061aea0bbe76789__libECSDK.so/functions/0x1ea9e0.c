@@ -1,3 +1,4 @@
+// 功能：OTAManager：添加 ToFileList。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::addToFileList
 // address: 0x1ea9e0

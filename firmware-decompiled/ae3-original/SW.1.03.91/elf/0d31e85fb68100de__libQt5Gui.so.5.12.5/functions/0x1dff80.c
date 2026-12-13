@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertImage。
 // rea decompile_all
 // name: QTextCursor::insertImage
 // address: 0x1dff80

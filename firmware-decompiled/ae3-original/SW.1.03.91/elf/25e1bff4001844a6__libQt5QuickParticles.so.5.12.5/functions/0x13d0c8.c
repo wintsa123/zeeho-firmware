@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleGroupData::prepareRecycler 的调用。
 // rea decompile_all
 // name: QQuickParticleSystem::finishNewDatum
 // address: 0x13d0c8

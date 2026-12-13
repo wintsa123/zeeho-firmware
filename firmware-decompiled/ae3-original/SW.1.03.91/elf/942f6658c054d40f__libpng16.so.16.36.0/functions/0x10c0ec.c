@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010b200、FUN_0010c0bc。
 // rea decompile_all
 // name: png_process_data
 // address: 0x10c0ec

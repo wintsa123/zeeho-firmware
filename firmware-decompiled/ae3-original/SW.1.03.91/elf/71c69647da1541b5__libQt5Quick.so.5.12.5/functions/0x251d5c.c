@@ -1,3 +1,4 @@
+// 功能：QQuickUniformAnimatorJob：设置 Target。
 // rea decompile_all
 // name: QQuickUniformAnimatorJob::setTarget
 // address: 0x251d5c

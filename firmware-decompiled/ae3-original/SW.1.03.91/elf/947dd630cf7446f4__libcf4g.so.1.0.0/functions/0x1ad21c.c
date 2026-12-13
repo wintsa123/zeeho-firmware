@@ -1,3 +1,4 @@
+// 功能：FourGManagerService：解析 Maintain。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::parseMaintain
 // address: 0x1ad21c

@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 CacheBuffer。
 // rea decompile_all
 // name: QQuickItemView::setCacheBuffer
 // address: 0x353d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::streambuf::gbump
 // address: 0x23c4f8

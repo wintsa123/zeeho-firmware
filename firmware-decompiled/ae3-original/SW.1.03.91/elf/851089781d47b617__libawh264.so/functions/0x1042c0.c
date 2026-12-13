@@ -1,3 +1,4 @@
+// 功能：调用 H264InitDecode 并返回其结果。
 // rea decompile_all
 // name: H264InitDecode
 // address: 0x1042c0

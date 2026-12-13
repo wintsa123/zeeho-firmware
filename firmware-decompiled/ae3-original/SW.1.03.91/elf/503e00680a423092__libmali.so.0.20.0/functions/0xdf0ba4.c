@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new、memset 的调用。
 // rea decompile_all
 // name: FUN_00df0ba4
 // address: 0xdf0ba4

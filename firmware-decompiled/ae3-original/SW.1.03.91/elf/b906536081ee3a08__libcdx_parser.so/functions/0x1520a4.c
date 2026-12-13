@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CalcAviAudioChunkPts、SearchNextODMLIndexEntry 的调用。
 // rea decompile_all
 // name: SearchAudioChunkIndxEntryOdmlSequence
 // address: 0x1520a4

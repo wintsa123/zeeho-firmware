@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLFramebufferObject 对象。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::~QOpenGLFramebufferObject
 // address: 0x39e8e0

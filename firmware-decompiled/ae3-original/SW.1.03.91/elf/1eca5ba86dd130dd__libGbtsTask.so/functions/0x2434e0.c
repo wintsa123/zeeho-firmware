@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_hci_remote_supported_features，不传入参数。
 // rea decompile_all
 // name: dm_acl_hci_remote_supported_features
 // address: 0x2434e0

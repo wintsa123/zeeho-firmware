@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_inquiry、CsrBtCmStartInquiry 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteInquiryTransmitPowerLevelCompleteHandler
 // address: 0x3f1030

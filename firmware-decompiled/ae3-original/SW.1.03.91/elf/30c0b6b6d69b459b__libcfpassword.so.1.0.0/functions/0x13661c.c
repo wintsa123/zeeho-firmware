@@ -1,3 +1,4 @@
+// 功能：PasswordManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::password::PasswordManager::onRpcNotify
 // address: 0x13661c

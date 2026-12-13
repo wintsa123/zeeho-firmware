@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTransactionStarted。
 // rea decompile_all
 // name: QIODevice::isTransactionStarted
 // address: 0x18b820

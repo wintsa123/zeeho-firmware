@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTime::msec。
 // rea decompile_all
 // name: <EXTERNAL>::QTime::msec
 // address: 0x1ad2a0

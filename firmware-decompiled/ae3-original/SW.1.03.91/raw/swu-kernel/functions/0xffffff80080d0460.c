@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_1 + 500U) / 1000 的值。
 // rea decompile_all
 // name: FUN_ffffff80080d0460
 // address: 0xffffff80080d0460

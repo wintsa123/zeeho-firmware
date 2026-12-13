@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010f458、FUN_0010f498。
 // rea decompile_all
 // name: AudioOGG_page_granulepos
 // address: 0x10fed8

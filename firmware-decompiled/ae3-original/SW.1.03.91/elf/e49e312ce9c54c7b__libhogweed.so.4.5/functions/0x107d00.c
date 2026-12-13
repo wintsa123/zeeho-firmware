@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_ecc_dup_jj，不传入参数。
 // rea decompile_all
 // name: _nettle_ecc_dup_jj
 // address: 0x107d00

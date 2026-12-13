@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_ematch_nbyte_set_pattern，不传入参数。
 // rea decompile_all
 // name: rtnl_ematch_nbyte_set_pattern
 // address: 0x11b8d0

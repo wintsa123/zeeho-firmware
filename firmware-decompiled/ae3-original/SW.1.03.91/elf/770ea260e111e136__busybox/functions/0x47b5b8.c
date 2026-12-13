@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access 的调用。
 // rea decompile_all
 // name: FUN_0047b5b8
 // address: 0x47b5b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2sn、EVP_get_digestbyname 的调用。
 // rea decompile_all
 // name: FUN_002464b8
 // address: 0x2464b8

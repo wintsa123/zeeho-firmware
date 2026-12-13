@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickImageProviderWithOptions::checkedCast
 // address: 0x2482a8

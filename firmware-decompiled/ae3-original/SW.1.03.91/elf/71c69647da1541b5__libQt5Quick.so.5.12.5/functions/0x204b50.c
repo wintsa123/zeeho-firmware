@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::layoutDirection。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::layoutDirection
 // address: 0x204b50

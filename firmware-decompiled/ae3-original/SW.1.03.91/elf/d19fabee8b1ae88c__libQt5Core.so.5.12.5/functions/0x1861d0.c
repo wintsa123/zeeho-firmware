@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bcp47Name。
 // rea decompile_all
 // name: QLocalePrivate::bcp47Name
 // address: 0x1861d0

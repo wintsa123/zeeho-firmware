@@ -1,3 +1,4 @@
+// 功能：QQuickStateGroup：移除 状态。
 // rea decompile_all
 // name: QQuickStateGroup::removeState
 // address: 0x237fd4

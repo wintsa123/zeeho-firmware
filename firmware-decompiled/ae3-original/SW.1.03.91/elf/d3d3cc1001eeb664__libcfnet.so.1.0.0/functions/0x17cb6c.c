@@ -1,3 +1,4 @@
+// 功能：析构 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::net::NetRpcClientListener,std::allocator<mmi::net::NetRpcClientListener>,(__gnu_cxx::_Lock_policy)2>::_Impl::~_Impl
 // address: 0x17cb6c

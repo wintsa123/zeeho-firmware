@@ -1,3 +1,4 @@
+// 功能：string：在末尾添加元素。
 // rea decompile_all
 // name: std::string::push_back
 // address: 0x1efb40

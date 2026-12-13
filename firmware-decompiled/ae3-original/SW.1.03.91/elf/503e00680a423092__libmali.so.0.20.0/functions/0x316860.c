@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_cobj_surface_format_create 的调用。
 // rea decompile_all
 // name: eglp_call_config_get_color_buffer_format
 // address: 0x316860

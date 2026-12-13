@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioMP3ENChuffman_init
 // address: 0x1148e8

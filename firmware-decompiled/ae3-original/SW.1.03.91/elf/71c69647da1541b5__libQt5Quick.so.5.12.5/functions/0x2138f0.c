@@ -1,3 +1,4 @@
+// 功能：将调用转交给 combinedMatrix。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::combinedMatrix
 // address: 0x2138f0

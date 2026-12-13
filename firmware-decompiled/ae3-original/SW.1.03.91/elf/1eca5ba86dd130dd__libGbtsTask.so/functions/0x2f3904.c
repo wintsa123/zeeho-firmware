@@ -1,3 +1,4 @@
+// 功能：处理 A2dpStartCfm。
 // rea decompile_all
 // name: handleA2dpStartCfm
 // address: 0x2f3904

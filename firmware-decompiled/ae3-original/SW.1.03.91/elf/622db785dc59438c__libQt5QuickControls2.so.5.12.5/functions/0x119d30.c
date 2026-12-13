@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnectImpl、stopped 的调用。
 // rea decompile_all
 // name: QQuickAnimatedNode::stop
 // address: 0x119d30

@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 SendBuf。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setSendBuf
 // address: 0x31b7d8

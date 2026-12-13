@@ -1,3 +1,4 @@
+// 功能：QDistanceField：设置 Glyph。
 // rea decompile_all
 // name: QDistanceField::setGlyph
 // address: 0x1ea1f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Jv_RegisterClasses 的调用。
 // rea decompile_all
 // name: _INIT_0
 // address: 0x101798

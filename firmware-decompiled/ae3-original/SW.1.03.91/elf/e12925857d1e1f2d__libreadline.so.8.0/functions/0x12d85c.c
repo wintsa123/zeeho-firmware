@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012ce50。
 // rea decompile_all
 // name: rl_copy_region_to_kill
 // address: 0x12d85c

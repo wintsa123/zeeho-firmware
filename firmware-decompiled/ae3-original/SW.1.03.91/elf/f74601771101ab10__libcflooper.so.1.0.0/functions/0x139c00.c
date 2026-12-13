@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<bool(std::shared_ptr<mmi::utils::Message>)>::operator()
 // address: 0x139c00

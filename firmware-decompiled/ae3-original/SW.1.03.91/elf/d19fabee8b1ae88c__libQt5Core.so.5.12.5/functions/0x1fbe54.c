@@ -1,3 +1,4 @@
+// 功能：QStringMatcher：设置 Pattern。
 // rea decompile_all
 // name: QStringMatcher::setPattern
 // address: 0x1fbe54

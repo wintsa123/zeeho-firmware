@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strdup、string_concat 的调用。
 // rea decompile_all
 // name: userpref_get_config_dir
 // address: 0x1d0fd0

@@ -1,3 +1,4 @@
+// 功能：QBezier：添加 ToPolygon。
 // rea decompile_all
 // name: QBezier::addToPolygon
 // address: 0x1eaac0

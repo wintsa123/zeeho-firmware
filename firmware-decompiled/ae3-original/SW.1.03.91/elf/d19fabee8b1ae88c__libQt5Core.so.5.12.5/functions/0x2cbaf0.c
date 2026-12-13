@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：通知 helper。
 // rea decompile_all
 // name: QCoreApplicationPrivate::notify_helper
 // address: 0x2cbaf0

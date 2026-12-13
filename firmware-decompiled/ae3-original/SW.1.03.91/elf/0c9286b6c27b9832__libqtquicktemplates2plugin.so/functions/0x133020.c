@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickApplicationWindow::QQuickApplicationWindow。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickApplicationWindow::QQuickApplicationWindow
 // address: 0x133020

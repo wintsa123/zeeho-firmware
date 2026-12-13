@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::weak_ptr<mmi::settings::ISettingsObserver>>::~allocator
 // address: 0x1ac2e8

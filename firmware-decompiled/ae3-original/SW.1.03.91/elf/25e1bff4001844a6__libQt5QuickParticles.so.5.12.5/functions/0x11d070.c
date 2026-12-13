@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QV4::MemoryManager::allocObjectWithMemberData。
 // rea decompile_all
 // name: <EXTERNAL>::QV4::MemoryManager::allocObjectWithMemberData
 // address: 0x11d070

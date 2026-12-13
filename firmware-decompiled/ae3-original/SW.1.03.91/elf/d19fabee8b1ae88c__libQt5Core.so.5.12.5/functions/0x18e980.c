@@ -1,3 +1,4 @@
+// 功能：QDate：添加 Days。
 // rea decompile_all
 // name: QDate::addDays
 // address: 0x18e980

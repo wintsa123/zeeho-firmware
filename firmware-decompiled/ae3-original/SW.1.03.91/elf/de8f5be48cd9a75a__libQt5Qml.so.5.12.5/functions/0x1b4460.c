@@ -1,3 +1,4 @@
+// 功能：将调用转交给 protectNamespace。
 // rea decompile_all
 // name: QQmlMetaType::protectNamespace
 // address: 0x1b4460

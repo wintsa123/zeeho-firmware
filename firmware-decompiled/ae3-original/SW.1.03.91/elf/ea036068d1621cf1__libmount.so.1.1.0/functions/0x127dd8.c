@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_context_helper_executed、mnt_context_get_helper_status 的调用。
 // rea decompile_all
 // name: FUN_00127dd8
 // address: 0x127dd8

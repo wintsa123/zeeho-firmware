@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlEngine::offlineStoragePath、QDir::separator 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::offlineStorageDatabaseDirectory
 // address: 0x2c2db4

@@ -1,3 +1,4 @@
+// 功能：构造 _Bit_iterator 对象。
 // rea decompile_all
 // name: std::_Bit_iterator::_Bit_iterator
 // address: 0x165ff8

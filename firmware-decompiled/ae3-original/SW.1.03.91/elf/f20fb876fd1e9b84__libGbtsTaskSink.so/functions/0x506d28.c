@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtReturnSizeDescriptorValue 的调用。
 // rea decompile_all
 // name: CsrBtSdcGetAttribute
 // address: 0x506d28

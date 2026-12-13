@@ -1,3 +1,4 @@
+// 功能：设置 maxchild。
 // rea decompile_all
 // name: set_maxchild
 // address: 0x43dae8

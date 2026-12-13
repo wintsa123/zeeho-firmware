@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：启用 ComponentComplete。
 // rea decompile_all
 // name: QQuickDesignerSupport::enableComponentComplete
 // address: 0x3b34bc

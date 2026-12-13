@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_free_all 的调用。
 // rea decompile_all
 // name: SSL_set0_rbio
 // address: 0x1313b8

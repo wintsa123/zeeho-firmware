@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgConverterInit
 // address: 0x2425a0

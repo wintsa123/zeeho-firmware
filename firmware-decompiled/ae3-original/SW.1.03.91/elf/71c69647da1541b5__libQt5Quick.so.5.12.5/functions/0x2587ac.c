@@ -1,3 +1,4 @@
+// 功能：QQuickPathLine：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathLine::addToPath
 // address: 0x2587ac

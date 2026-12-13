@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00276b3c
 // address: 0x276b3c

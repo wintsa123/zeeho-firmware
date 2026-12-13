@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sync。
 // rea decompile_all
 // name: <EXTERNAL>::sync
 // address: 0x406d20

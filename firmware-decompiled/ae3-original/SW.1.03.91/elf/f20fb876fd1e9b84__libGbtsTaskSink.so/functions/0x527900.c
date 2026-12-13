@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpEtherIfFlowControlPauseReq 消息。
 // rea decompile_all
 // name: CsrIpEtherIfFlowControlPauseReqSer
 // address: 0x527900

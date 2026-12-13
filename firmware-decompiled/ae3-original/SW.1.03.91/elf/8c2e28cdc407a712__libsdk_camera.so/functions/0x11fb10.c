@@ -1,3 +1,4 @@
+// 功能：调用 stop 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::stop
 // address: 0x11fb10

@@ -1,3 +1,4 @@
+// 功能：调用 __EncAdapterMemPalloc 并返回其结果。
 // rea decompile_all
 // name: __EncAdapterMemPalloc
 // address: 0x101360

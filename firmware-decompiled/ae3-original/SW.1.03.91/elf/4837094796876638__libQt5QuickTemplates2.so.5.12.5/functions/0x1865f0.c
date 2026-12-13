@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::z
 // address: 0x1865f0

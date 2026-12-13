@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aosp_create_socket，不传入参数。
 // rea decompile_all
 // name: aosp_create_socket
 // address: 0x244b10

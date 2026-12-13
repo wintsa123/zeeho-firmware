@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_v，不传入参数。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<cfcp_adv_channel_t_const,unsigned_long>>::_M_v
 // address: 0x1ddc00

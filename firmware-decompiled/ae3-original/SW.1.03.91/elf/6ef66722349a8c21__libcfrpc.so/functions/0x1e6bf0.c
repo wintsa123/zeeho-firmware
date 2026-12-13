@@ -1,3 +1,4 @@
+// 功能：构造 executor_function_view 对象。
 // rea decompile_all
 // name: asio::detail::executor_function_view::executor_function_view<asio::detail::executor_function_view>
 // address: 0x1e6bf0

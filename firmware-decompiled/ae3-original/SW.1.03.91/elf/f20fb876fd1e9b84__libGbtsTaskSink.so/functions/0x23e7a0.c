@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScoFreePacketTypeArray，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScoFreePacketTypeArray
 // address: 0x23e7a0

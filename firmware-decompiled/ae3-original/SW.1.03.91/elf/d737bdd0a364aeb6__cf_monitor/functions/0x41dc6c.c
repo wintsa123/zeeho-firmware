@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 cf_monitor 日志“Core report suppress, wait 60s interval, skip report”。
 // rea decompile_all
 // name: FUN_0041dc6c
 // address: 0x41dc6c

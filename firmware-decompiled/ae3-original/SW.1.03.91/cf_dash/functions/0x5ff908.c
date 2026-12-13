@@ -1,3 +1,4 @@
+// 功能：析构 ScreenController 对象。
 // rea decompile_all
 // name: ScreenController::~ScreenController
 // address: 0x5ff908

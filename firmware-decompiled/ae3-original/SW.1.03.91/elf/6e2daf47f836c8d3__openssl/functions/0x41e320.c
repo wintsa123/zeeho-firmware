@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_EncryptFinal_ex。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_EncryptFinal_ex
 // address: 0x41e320

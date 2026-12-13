@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>::clear
 // address: 0x22a360

@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：发送 SpontaneousEvent。
 // rea decompile_all
 // name: QCoreApplication::sendSpontaneousEvent
 // address: 0x2cc044

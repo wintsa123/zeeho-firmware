@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x30。
 // rea decompile_all
 // name: rtnl_meta_value_alloc_id
 // address: 0x122454

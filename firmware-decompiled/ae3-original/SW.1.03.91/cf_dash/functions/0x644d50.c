@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::rapidReductionSystemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644d50
 // address: 0x644d50

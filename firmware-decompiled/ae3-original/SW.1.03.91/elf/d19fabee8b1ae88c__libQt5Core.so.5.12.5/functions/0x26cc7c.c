@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QByteArray::toPercentEncoding 的调用。
 // rea decompile_all
 // name: QUrl::toPercentEncoding
 // address: 0x26cc7c

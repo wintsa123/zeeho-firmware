@@ -1,3 +1,4 @@
+// 功能：读取 SyncIdle。
 // rea decompile_all
 // name: readSyncIdle
 // address: 0x102354

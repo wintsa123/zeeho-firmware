@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：启用 VideoRecording。
 // rea decompile_all
 // name: android::CallbackNotifier::enableVideoRecording
 // address: 0x149d70

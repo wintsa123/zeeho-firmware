@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::terminate、__gnu_cxx::__throw_concurrence_unlock_error 的调用。
 // rea decompile_all
 // name: __cxa_allocate_dependent_exception
 // address: 0x10309c8

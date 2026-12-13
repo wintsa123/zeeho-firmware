@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isBuiltinType。
 // rea decompile_all
 // name: QtPrivate::isBuiltinType
 // address: 0x1895d0

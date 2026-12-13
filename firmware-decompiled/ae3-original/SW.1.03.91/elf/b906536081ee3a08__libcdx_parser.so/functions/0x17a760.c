@@ -1,3 +1,4 @@
+// 功能：解析 MetaDataDuration。
 // rea decompile_all
 // name: parseMetaDataDuration
 // address: 0x17a760

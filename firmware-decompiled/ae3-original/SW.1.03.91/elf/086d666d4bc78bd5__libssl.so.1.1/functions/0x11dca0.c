@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_verify_cert_error_string。
 // rea decompile_all
 // name: <EXTERNAL>::X509_verify_cert_error_string
 // address: 0x11dca0

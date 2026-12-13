@@ -1,3 +1,4 @@
+// 功能：BasePage：处理 ChangeTheme 事件。
 // rea decompile_all
 // name: BasePage::onChangeTheme
 // address: 0x5ef790

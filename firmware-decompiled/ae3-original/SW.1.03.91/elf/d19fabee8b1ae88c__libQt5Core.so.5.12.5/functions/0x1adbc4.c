@@ -1,3 +1,4 @@
+// 功能：ResultStoreBase：添加 Result。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::addResult
 // address: 0x1adbc4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 codecForUtfText、QByteArray::left 的调用。
 // rea decompile_all
 // name: QTextCodec::codecForHtml
 // address: 0x302df4

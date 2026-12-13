@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::equal_to<mmi::audio::AudioEffectType>,true>::_S_cget
 // address: 0x1e20ec

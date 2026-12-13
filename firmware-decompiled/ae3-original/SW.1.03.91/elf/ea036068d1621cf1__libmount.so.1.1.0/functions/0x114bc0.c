@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、mnt_reset_iter 的调用。
 // rea decompile_all
 // name: mnt_table_find_target
 // address: 0x114bc0

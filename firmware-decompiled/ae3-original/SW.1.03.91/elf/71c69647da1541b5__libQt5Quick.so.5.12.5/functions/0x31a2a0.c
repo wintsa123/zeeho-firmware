@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 asynchronousChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::asynchronousChanged
 // address: 0x31a2a0

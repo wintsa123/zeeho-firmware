@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlInstantiator::metaObject
 // address: 0x338b98

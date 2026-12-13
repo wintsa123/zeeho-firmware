@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 epoll_reactor::deregister_descriptor、std::error_code::error_code 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::destroy
 // address: 0x20ba8c

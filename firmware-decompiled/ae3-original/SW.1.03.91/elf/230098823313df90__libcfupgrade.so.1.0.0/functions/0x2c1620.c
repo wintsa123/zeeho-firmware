@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Failed to clear diagnostics”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::activate
 // address: 0x2c1620

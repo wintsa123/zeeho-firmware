@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::dispose。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::dispose
 // address: 0x108300

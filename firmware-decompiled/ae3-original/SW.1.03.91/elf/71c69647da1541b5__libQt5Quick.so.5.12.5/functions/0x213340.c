@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QByteArray::clear。
 // rea decompile_all
 // name: <EXTERNAL>::QByteArray::clear
 // address: 0x213340

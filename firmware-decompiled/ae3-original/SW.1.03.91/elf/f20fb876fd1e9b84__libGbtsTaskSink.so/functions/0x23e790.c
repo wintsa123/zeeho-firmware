@@ -1,3 +1,4 @@
+// 功能：处理 A2dpGetCapabilitiesCfm。
 // rea decompile_all
 // name: handleA2dpGetCapabilitiesCfm
 // address: 0x23e790

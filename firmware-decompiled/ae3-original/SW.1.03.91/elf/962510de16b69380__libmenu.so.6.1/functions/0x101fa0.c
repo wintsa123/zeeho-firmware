@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Calculate_Text_Width，不传入参数。
 // rea decompile_all
 // name: _nc_Calculate_Text_Width
 // address: 0x101fa0

@@ -1,3 +1,4 @@
+// 功能：QSGBasicGlyphNode：设置 StyleColor。
 // rea decompile_all
 // name: QSGBasicGlyphNode::setStyleColor
 // address: 0x27e704

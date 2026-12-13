@@ -1,3 +1,4 @@
+// 功能：构造 enable_shared_from_this 对象。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::input::InputManagerService>::enable_shared_from_this
 // address: 0x15d980

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspTxSlipInit，不传入参数。
 // rea decompile_all
 // name: CsrAbcspTxSlipInit
 // address: 0x10d2c0

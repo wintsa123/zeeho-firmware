@@ -1,3 +1,4 @@
+// 功能：构造 ICFRpcServer 对象。
 // rea decompile_all
 // name: mmi::utils::ICFRpcServer::ICFRpcServer
 // address: 0x1e9130

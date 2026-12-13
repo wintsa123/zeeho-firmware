@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_rsa_sec_decrypt、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001f54c4
 // address: 0x1f54c4

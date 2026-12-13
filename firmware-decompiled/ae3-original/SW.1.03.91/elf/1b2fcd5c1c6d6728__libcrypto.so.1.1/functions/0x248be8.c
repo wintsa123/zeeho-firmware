@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CipherUpdate、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00248be8
 // address: 0x248be8

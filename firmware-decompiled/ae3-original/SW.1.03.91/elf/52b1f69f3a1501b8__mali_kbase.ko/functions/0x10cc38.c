@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: kbase_js_is_atom_valid
 // address: 0x10cc38

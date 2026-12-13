@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_current_user_info。
 // rea decompile_all
 // name: <EXTERNAL>::get_current_user_info
 // address: 0x100930

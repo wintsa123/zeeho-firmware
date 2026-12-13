@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、scsi_get_host_dev 的调用。
 // rea decompile_all
 // name: sierra_ms_init
 // address: 0x103dc0

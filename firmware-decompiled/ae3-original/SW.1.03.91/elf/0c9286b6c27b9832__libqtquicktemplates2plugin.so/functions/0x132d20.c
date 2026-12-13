@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuBar::hoverLeaveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuBar::hoverLeaveEvent
 // address: 0x132d20

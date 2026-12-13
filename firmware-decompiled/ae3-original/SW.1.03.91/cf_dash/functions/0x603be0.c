@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::mmi_strerror、mmi::utils::defaultFutureHolder 的调用。
 // rea decompile_all
 // name: FUN_00603be0
 // address: 0x603be0

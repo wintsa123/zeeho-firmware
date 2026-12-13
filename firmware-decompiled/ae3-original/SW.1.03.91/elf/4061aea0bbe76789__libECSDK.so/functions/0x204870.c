@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、CtrlService::sendStart 的调用。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::start
 // address: 0x204870

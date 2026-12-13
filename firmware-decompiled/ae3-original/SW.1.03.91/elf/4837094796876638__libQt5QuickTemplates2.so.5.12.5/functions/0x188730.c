@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitContentWidthChanged。
 // rea decompile_all
 // name: QQuickPopup::implicitContentWidthChanged
 // address: 0x188730

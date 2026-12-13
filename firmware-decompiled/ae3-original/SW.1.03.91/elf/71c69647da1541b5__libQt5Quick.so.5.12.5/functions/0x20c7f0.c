@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFormattedText。
 // rea decompile_all
 // name: QQuickTextEdit::getFormattedText
 // address: 0x20c7f0

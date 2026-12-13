@@ -1,3 +1,4 @@
+// 功能：析构 QEglFSOffscreenWindow 对象。
 // rea decompile_all
 // name: QEglFSOffscreenWindow::~QEglFSOffscreenWindow
 // address: 0x128c70

@@ -1,3 +1,4 @@
+// 功能：析构 __pointer_to_member_type_info 对象。
 // rea decompile_all
 // name: __cxxabiv1::__pointer_to_member_type_info::~__pointer_to_member_type_info
 // address: 0x18b9c0

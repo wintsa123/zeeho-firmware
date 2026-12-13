@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_eax_set_nonce，不传入参数。
 // rea decompile_all
 // name: nettle_eax_set_nonce
 // address: 0x109500

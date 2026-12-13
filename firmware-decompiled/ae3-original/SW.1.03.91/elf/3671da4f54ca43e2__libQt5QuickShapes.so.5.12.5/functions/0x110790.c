@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThreadPool::QThreadPool。
 // rea decompile_all
 // name: <EXTERNAL>::QThreadPool::QThreadPool
 // address: 0x110790

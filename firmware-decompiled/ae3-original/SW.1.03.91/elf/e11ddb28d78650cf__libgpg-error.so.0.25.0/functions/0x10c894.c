@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00109570，不传入参数。
 // rea decompile_all
 // name: gpgrt_fprintf_sf
 // address: 0x10c894

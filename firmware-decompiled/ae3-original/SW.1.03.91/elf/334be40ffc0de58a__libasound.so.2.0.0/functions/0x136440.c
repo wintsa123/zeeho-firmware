@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bag_free，不传入参数。
 // rea decompile_all
 // name: bag_free
 // address: 0x136440

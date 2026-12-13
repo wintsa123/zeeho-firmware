@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x1e8) 的值。
 // rea decompile_all
 // name: QQuickPageIndicator::delegate
 // address: 0x1b4e9c

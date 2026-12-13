@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_output_stdio_attach，不传入参数。
 // rea decompile_all
 // name: snd_output_stdio_attach
 // address: 0x134410

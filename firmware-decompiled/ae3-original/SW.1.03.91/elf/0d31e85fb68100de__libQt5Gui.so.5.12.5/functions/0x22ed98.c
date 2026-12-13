@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QHighDpiScaling::mapPositionToNative。
 // rea decompile_all
 // name: FUN_0022ed98
 // address: 0x22ed98

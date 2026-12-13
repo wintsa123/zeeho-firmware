@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickParticleSystem::updateCurrentTime
 // address: 0x11ce60

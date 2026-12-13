@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：接收 File。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::receiveFile
 // address: 0x10b698

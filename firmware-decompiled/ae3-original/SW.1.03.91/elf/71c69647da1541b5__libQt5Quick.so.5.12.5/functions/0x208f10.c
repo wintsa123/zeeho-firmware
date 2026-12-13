@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contextCreationFailureMessage。
 // rea decompile_all
 // name: QQuickWindowPrivate::contextCreationFailureMessage
 // address: 0x208f10

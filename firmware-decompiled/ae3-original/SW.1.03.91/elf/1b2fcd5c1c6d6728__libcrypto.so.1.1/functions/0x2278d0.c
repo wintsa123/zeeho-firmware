@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022776c。
 // rea decompile_all
 // name: EVP_PKEY_CTX_new_id
 // address: 0x2278d0

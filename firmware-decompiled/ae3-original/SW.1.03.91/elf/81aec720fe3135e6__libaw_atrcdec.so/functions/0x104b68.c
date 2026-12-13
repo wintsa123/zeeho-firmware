@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCbswap_32、AudioATRCinit_get_bits 的调用。
 // rea decompile_all
 // name: AudioATRCatrac3_decode_frame
 // address: 0x104b68

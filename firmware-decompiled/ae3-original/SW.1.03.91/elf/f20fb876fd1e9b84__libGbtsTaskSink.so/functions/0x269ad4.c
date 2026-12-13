@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_007350d8 是否为空。
 // rea decompile_all
 // name: ap_is_ring_local
 // address: 0x269ad4

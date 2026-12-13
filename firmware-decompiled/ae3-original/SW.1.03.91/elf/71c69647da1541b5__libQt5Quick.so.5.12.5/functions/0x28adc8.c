@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 ImageNode。
 // rea decompile_all
 // name: QSGDefaultContext::createImageNode
 // address: 0x28adc8

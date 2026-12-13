@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mkdir_p。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::mkdir_p
 // address: 0x222140

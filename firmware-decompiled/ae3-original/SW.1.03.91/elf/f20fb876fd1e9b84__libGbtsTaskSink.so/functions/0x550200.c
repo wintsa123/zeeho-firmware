@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtGattUtilCreatePrimaryServiceWith16BitUuid 的调用。
 // rea decompile_all
 // name: CsrBtGenericSrvDbCreate
 // address: 0x550200

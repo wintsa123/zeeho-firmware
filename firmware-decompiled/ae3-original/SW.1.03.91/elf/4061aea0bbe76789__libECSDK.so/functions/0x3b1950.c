@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x10) + 0x48) 的值。
 // rea decompile_all
 // name: std::__cxx11::numpunct<wchar_t>::do_decimal_point
 // address: 0x3b1950

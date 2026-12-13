@@ -1,3 +1,4 @@
+// 功能：读取 NumActivations。
 // rea decompile_all
 // name: getNumActivations
 // address: 0x392f70

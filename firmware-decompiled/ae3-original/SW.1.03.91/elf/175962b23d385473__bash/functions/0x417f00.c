@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wcsrtombs。
 // rea decompile_all
 // name: <EXTERNAL>::wcsrtombs
 // address: 0x417f00

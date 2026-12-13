@@ -1,3 +1,4 @@
+// 功能：QSGDefaultImageNode：设置 TextureCoordinatesTransform。
 // rea decompile_all
 // name: QSGDefaultImageNode::setTextureCoordinatesTransform
 // address: 0x28d310

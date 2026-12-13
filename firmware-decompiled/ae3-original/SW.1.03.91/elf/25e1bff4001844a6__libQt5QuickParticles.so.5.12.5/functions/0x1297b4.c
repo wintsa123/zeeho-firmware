@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::free_helper、QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_001297b4
 // address: 0x1297b4

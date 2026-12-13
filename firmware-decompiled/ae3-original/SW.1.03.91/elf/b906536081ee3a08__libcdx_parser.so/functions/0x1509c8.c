@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamTell、GetNextChunkHead 的调用。
 // rea decompile_all
 // name: AviGetChunkHeader
 // address: 0x1509c8

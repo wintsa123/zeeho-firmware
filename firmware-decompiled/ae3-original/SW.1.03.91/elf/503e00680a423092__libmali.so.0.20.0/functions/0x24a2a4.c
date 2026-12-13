@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_013f1858 的操作。
 // rea decompile_all
 // name: _INIT_156
 // address: 0x24a2a4

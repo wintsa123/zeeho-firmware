@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 BorderColor。
 // rea decompile_all
 // name: QOpenGLTexture::setBorderColor
 // address: 0x1e00c0

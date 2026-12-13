@@ -1,3 +1,4 @@
+// 功能：重置 parser。
 // rea decompile_all
 // name: reset_parser
 // address: 0x41e818

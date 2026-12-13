@@ -1,3 +1,4 @@
+// 功能：调用 CheckVideoId 并返回其结果。
 // rea decompile_all
 // name: CheckVideoId
 // address: 0x10ee70

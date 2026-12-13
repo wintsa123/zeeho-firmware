@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region_rectangles、pixman_region32_fini 的调用。
 // rea decompile_all
 // name: FUN_00143830
 // address: 0x143830

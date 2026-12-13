@@ -1,3 +1,4 @@
+// 功能：解析 ProgramAssociationTable。
 // rea decompile_all
 // name: parseProgramAssociationTable
 // address: 0x10dc80

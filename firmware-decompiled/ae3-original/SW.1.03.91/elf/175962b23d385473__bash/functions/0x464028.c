@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_from_word_list 的调用。
 // rea decompile_all
 // name: make_builtin_argv
 // address: 0x464028

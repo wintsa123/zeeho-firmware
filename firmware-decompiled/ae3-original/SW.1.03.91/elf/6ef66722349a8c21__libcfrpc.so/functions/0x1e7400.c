@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::throw_exception<asio::execution::bad_executor>
 // address: 0x1e7400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar1 != 0。
 // rea decompile_all
 // name: ip6tc_is_chain
 // address: 0x102ef4

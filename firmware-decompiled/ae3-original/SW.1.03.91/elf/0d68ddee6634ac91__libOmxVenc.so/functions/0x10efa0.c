@@ -1,3 +1,4 @@
+// 功能：更新 OmxDebugFlag。
 // rea decompile_all
 // name: updateOmxDebugFlag
 // address: 0x10efa0

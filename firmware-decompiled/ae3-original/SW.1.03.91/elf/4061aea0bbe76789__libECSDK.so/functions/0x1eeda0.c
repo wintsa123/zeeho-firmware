@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AppendDNSNameString，不传入参数。
 // rea decompile_all
 // name: AppendDNSNameString
 // address: 0x1eeda0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layer。
 // rea decompile_all
 // name: QQuickItemPrivate::layer
 // address: 0x20d5d0

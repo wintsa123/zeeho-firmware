@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 getmntent_r。
 // rea decompile_all
 // name: FUN_001c37d0
 // address: 0x1c37d0

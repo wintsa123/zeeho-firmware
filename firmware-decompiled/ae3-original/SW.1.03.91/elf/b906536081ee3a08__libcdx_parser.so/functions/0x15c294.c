@@ -1,3 +1,4 @@
+// 功能：检查 Counter。
 // rea decompile_all
 // name: checkCounter
 // address: 0x15c294

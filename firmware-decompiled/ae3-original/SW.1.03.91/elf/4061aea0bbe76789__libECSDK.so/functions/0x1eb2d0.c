@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::ABuffer>,std::allocator<std::shared_ptr<CarbitECSDK::ABuffer>>>::_M_push_back_aux<std::shared_ptr<CarbitECSDK::ABuffer>const&>
 // address: 0x1eb2d0

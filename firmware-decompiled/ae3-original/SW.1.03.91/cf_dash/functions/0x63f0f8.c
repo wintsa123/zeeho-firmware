@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::nitrogenStatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063f0f8
 // address: 0x63f0f8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadEncryptionKeySizeCfm 消息。
 // rea decompile_all
 // name: CsrBtCmReadEncryptionKeySizeCfmSer
 // address: 0x439154

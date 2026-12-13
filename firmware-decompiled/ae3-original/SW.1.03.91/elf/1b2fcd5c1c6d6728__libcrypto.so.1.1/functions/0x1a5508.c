@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 & *(uint *)(param_1 + 0x14) 的值。
 // rea decompile_all
 // name: BN_get_flags
 // address: 0x1a5508

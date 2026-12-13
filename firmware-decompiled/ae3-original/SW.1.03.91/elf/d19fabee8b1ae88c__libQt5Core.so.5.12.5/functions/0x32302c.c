@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：设置 Device。
 // rea decompile_all
 // name: QXmlStreamReader::setDevice
 // address: 0x32302c

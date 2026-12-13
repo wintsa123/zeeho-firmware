@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 0。
 // rea decompile_all
 // name: pixman_image_get_stride
 // address: 0x1396c0

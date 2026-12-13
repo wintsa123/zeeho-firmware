@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_CTX_flush_sessions。
 // rea decompile_all
 // name: SSL_CTX_flush_sessions
 // address: 0x193f40

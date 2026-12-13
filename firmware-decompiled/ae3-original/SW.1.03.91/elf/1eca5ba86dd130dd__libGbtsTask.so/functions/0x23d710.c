@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattDiscoverService，不传入参数。
 // rea decompile_all
 // name: CsrBtGattDiscoverService
 // address: 0x23d710

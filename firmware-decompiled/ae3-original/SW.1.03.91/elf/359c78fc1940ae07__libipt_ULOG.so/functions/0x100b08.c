@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、xtables_save_string 的调用。
 // rea decompile_all
 // name: FUN_00100b08
 // address: 0x100b08

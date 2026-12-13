@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<1ul,_IO_FILE*,int(*)(_IO_FILE*)>
 // address: 0x104b10

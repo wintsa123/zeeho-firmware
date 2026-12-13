@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIG_ReadGetInfoType、L2CA_GetInfoCfm 的调用。
 // rea decompile_all
 // name: SIGH_SignalQueueEmpty
 // address: 0x4e6c08

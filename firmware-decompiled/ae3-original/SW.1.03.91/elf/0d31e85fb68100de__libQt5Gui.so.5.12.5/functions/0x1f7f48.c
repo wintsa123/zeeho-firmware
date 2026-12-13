@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenLogicalDotsPerInchChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenLogicalDotsPerInchChange
 // address: 0x1f7f48

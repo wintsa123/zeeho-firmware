@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_adb_usb_ini。
 // rea decompile_all
 // name: get_adb_usb_ini
 // address: 0x1e4560

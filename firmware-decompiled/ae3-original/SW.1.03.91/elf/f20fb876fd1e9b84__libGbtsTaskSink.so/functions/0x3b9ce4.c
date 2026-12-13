@@ -1,3 +1,4 @@
+// 功能：启动 SdcFeatureSearch。
 // rea decompile_all
 // name: startSdcFeatureSearch
 // address: 0x3b9ce4

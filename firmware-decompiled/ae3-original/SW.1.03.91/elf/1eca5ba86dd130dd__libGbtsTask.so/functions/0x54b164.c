@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattUnregisterReq_struct、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: CsrBtHogdAppDeactivate
 // address: 0x54b164

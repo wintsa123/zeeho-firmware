@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertionPointsForLine。
 // rea decompile_all
 // name: QTextEngine::insertionPointsForLine
 // address: 0x1e73c0

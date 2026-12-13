@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 Item。
 // rea decompile_all
 // name: QStandardItemModel::setItem
 // address: 0x3c3d74

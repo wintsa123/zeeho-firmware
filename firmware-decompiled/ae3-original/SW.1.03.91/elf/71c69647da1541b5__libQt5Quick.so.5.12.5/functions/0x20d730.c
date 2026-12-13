@@ -1,3 +1,4 @@
+// 功能：将调用转交给 control1Y。
 // rea decompile_all
 // name: QQuickPathCubic::control1Y
 // address: 0x20d730

@@ -1,3 +1,4 @@
+// 功能：QPalette：判断是否为 BrushSet。
 // rea decompile_all
 // name: QPalette::isBrushSet
 // address: 0x221378

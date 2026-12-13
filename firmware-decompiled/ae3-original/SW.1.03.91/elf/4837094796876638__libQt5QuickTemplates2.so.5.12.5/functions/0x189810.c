@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 BottomInset。
 // rea decompile_all
 // name: QQuickTextArea::setBottomInset
 // address: 0x189810

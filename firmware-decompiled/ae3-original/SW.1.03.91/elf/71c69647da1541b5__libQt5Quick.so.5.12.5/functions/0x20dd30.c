@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：更新 AttachedProperties。
 // rea decompile_all
 // name: QQuickBasePositioner::updateAttachedProperties
 // address: 0x20dd30

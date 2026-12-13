@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::SimpleArrayData::put。
 // rea decompile_all
 // name: FUN_0021c914
 // address: 0x21c914

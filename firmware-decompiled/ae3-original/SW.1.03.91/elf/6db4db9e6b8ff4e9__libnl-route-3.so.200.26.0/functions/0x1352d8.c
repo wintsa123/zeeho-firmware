@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __type2str，不传入参数。
 // rea decompile_all
 // name: rtnl_link_vf_linkstate2str
 // address: 0x1352d8

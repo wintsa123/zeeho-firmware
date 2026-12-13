@@ -1,3 +1,4 @@
+// 功能：调用 autoFocusMsg 并返回其结果。
 // rea decompile_all
 // name: android::CallbackNotifier::autoFocusMsg
 // address: 0x11e910

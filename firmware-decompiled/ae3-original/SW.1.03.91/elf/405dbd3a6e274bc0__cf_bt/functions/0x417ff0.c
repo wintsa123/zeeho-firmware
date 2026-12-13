@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_Reset。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_Reset
 // address: 0x417ff0

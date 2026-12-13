@@ -1,3 +1,4 @@
+// 功能：析构 RefBase 对象。
 // rea decompile_all
 // name: android::RefBase::~RefBase
 // address: 0x109db0

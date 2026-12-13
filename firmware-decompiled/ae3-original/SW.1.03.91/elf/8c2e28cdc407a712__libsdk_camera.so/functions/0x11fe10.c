@@ -1,3 +1,4 @@
+// 功能：调用 xxGetCameraId 并返回其结果。
 // rea decompile_all
 // name: xxGetCameraId
 // address: 0x11fe10

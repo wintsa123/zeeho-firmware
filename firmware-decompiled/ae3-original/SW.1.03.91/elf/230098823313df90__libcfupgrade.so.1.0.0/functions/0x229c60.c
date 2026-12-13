@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::vehicle_controller::ControllerInfo>::get
 // address: 0x229c60

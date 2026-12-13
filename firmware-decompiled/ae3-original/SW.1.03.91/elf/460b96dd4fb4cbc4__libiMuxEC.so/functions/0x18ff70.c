@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_PRIVATEKEY_new，不传入参数。
 // rea decompile_all
 // name: EC_PRIVATEKEY_new
 // address: 0x18ff70

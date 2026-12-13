@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 *DAT_0008323c 执行掩码为 0xfd 的按位与操作。
 // rea decompile_all
 // name: FUN_00082fe0
 // address: 0x82fe0

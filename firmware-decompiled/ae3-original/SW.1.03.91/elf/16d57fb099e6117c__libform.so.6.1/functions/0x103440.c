@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_form，不传入参数。
 // rea decompile_all
 // name: free_form
 // address: 0x103440

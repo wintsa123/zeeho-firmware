@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、SeemToBeMvc 的调用。
 // rea decompile_all
 // name: SetMediaInfo
 // address: 0x166458

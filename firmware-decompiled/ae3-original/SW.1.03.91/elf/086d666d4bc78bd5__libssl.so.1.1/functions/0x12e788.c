@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001338c8。
 // rea decompile_all
 // name: SSL_CIPHER_get_version
 // address: 0x12e788

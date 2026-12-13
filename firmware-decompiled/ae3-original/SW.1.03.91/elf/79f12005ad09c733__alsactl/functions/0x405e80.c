@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __lxstat64。
 // rea decompile_all
 // name: <EXTERNAL>::__lxstat64
 // address: 0x405e80

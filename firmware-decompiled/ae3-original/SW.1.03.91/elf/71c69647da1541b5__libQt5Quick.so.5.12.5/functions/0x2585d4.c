@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：检查是否具有 RelativeY。
 // rea decompile_all
 // name: QQuickCurve::hasRelativeY
 // address: 0x2585d4

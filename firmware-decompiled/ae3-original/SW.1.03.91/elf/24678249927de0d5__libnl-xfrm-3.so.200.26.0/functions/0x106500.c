@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_nest_start。
 // rea decompile_all
 // name: <EXTERNAL>::nla_nest_start
 // address: 0x106500

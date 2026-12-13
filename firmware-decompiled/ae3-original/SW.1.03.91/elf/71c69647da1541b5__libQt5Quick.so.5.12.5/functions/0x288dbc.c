@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalImageNode：设置 VerticalWrapMode。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::setVerticalWrapMode
 // address: 0x288dbc

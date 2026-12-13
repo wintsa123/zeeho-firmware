@@ -1,3 +1,4 @@
+// 功能：将调用转交给 base。
 // rea decompile_all
 // name: std::reverse_iterator<std::_List_iterator<mmi::utils::Looper::Event>>::base
 // address: 0x13a600

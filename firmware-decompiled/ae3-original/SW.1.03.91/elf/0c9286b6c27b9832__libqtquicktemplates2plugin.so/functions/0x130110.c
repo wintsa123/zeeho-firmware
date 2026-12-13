@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::QQuickTabBar。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::QQuickTabBar
 // address: 0x130110

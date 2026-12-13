@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 FixQp。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initFixQp
 // address: 0x103e68

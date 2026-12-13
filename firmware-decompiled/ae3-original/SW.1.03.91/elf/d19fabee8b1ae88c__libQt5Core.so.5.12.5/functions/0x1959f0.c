@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：启动 值。
 // rea decompile_all
 // name: QVariantAnimation::startValue
 // address: 0x1959f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QVersionNumber::segments。
 // rea decompile_all
 // name: FUN_001f3d14
 // address: 0x1f3d14

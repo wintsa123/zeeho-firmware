@@ -1,3 +1,4 @@
+// 功能：检查 Device。
 // rea decompile_all
 // name: checkDevice
 // address: 0x2c3410

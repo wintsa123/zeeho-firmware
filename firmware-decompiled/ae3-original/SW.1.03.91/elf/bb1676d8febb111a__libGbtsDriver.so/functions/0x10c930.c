@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cfgetispeed。
 // rea decompile_all
 // name: <EXTERNAL>::cfgetispeed
 // address: 0x10c930

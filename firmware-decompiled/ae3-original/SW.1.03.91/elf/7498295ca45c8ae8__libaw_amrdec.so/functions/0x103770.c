@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRDecoder_Interface_init，不传入参数。
 // rea decompile_all
 // name: AudioAMRDecoder_Interface_init
 // address: 0x103770

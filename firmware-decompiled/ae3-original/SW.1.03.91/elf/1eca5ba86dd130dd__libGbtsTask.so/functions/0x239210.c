@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilConnectCheck，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilConnectCheck
 // address: 0x239210

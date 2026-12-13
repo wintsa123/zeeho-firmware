@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTransition::fromChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0023a1ec
 // address: 0x23a1ec

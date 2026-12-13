@@ -1,3 +1,4 @@
+// 功能：停止 AdbService。
 // rea decompile_all
 // name: stopAdbService
 // address: 0x1e9920

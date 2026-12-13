@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __android_log_print 的调用。
 // rea decompile_all
 // name: dumpTags
 // address: 0x404484

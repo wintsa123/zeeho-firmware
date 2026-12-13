@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、ERR_put_error 的调用。
 // rea decompile_all
 // name: CRYPTO_set_ex_data
 // address: 0x2282e4

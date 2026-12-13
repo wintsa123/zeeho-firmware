@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rowCount 的调用。
 // rea decompile_all
 // name: QStandardItem::takeRow
 // address: 0x3c2ba8

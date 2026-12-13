@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x1e。
 // rea decompile_all
 // name: _ULaarch64_get_reg
 // address: 0x103270

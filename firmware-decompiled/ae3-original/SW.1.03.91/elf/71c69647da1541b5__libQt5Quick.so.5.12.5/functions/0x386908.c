@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：设置 数量。
 // rea decompile_all
 // name: QQuickStochasticEngine::setCount
 // address: 0x386908

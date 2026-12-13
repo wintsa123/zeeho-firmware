@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmLeUnlockSmQueueReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmLeUnlockSmQueueReq_struct
 // address: 0x23d3b0

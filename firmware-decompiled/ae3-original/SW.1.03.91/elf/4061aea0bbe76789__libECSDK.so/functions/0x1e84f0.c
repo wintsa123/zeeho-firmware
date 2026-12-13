@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileReadNextBuffer。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileReadNextBuffer
 // address: 0x1e84f0

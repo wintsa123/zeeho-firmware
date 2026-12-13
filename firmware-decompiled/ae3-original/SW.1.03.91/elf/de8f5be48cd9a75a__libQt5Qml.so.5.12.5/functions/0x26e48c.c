@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::vector::~vector。
 // rea decompile_all
 // name: FUN_0026e48c
 // address: 0x26e48c

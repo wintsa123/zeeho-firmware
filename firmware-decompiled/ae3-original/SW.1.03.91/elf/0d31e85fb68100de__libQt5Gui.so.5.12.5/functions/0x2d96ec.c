@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021e650、FUN_001f3308。
 // rea decompile_all
 // name: QCss::StyleSelector::nodeIds
 // address: 0x2d96ec

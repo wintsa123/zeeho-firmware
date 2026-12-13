@@ -1,3 +1,4 @@
+// 功能：析构 RVMirror 对象。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::~RVMirror
 // address: 0x204ba8

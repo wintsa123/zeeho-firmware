@@ -1,3 +1,4 @@
+// 功能：构造 QShaderNodePort 对象。
 // rea decompile_all
 // name: QShaderNodePort::QShaderNodePort
 // address: 0x1e5760

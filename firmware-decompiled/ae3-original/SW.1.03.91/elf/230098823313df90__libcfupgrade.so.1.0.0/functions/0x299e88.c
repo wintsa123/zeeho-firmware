@@ -1,3 +1,4 @@
+// 功能：返回表达式 (string *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<std::__cxx11::string_const,mmi::upgrade::UpgradeExecutor::BigModuleAggregate>
 // address: 0x299e88

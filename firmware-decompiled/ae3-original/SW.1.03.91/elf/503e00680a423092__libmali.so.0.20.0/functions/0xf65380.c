@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExclusiveMonitorPass、ExclusiveMonitorsStatus 的调用。
 // rea decompile_all
 // name: FUN_00f65380
 // address: 0xf65380

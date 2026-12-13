@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv、build_path 的调用。
 // rea decompile_all
 // name: get_adb_usb_ini
 // address: 0x2e6b80

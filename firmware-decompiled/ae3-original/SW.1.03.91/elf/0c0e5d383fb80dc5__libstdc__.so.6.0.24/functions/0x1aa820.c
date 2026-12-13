@@ -1,3 +1,4 @@
+// 功能：valarray：按下标访问元素。
 // rea decompile_all
 // name: std::valarray<unsigned_long>::operator[]
 // address: 0x1aa820

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 profile_supper_callback_reg。
 // rea decompile_all
 // name: <EXTERNAL>::profile_supper_callback_reg
 // address: 0x11a570

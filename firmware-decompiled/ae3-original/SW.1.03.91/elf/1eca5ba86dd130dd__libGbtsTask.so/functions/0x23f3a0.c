@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslSendBslServiceSearchCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtBslSendBslServiceSearchCfm
 // address: 0x23f3a0

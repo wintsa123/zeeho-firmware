@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 isAudioEffectEnabledChanged 信号。
 // rea decompile_all
 // name: SettingData::isAudioEffectEnabledChanged
 // address: 0x6c56d0

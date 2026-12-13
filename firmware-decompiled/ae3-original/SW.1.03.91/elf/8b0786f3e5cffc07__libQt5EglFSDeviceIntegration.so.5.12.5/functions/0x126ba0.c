@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformNativeInterface::nativeResourceForCursor。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformNativeInterface::nativeResourceForCursor
 // address: 0x126ba0

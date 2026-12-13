@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<std::thread,std::default_delete<std::thread>>::unique_ptr<std::default_delete<std::thread>,void>
 // address: 0x162b7c

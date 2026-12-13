@@ -1,3 +1,4 @@
+// 功能：QPlatformFontDatabase：注册 字体。
 // rea decompile_all
 // name: QPlatformFontDatabase::registerFont
 // address: 0x1e6d00

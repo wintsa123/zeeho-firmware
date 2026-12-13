@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、sub_ssa_ass_parse_style_info 的调用。
 // rea decompile_all
 // name: sub_internal_issa_dec
 // address: 0x106f08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002bd790、FUN_002be660。
 // rea decompile_all
 // name: QPluginLoader::staticPlugins
 // address: 0x2bd8dc

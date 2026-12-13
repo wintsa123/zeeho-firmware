@@ -1,3 +1,4 @@
+// 功能：QBasicDrag：启用 EventFilter。
 // rea decompile_all
 // name: QBasicDrag::enableEventFilter
 // address: 0x1e2c10

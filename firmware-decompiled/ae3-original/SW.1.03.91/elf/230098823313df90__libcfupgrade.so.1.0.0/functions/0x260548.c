@@ -1,3 +1,4 @@
+// 功能：_Vector_base：创建内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::upgrade::SubFileInfo,std::allocator<mmi::upgrade::SubFileInfo>>::_M_create_storage
 // address: 0x260548

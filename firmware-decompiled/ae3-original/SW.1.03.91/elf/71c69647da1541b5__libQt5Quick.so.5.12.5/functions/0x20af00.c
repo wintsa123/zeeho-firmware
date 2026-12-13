@@ -1,3 +1,4 @@
+// 功能：将调用转交给 entered。
 // rea decompile_all
 // name: QQuickStochasticState::entered
 // address: 0x20af00

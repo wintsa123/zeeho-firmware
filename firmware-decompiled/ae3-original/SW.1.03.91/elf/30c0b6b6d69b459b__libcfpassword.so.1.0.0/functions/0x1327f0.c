@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lockPassState。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::lockPassState
 // address: 0x1327f0

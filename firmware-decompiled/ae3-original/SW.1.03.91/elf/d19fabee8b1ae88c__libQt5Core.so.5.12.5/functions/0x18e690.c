@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resultAt。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::resultAt
 // address: 0x18e690

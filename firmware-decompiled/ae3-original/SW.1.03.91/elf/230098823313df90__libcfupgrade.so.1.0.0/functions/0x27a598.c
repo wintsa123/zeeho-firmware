@@ -1,3 +1,4 @@
+// 功能：计算两个迭代器之间的距离。
 // rea decompile_all
 // name: std::distance<std::pair<std::__cxx11::string_const,std::__cxx11::string>const*>
 // address: 0x27a598

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 HorizontalPadding。
 // rea decompile_all
 // name: QQuickPopup::setHorizontalPadding
 // address: 0x1b9b6c

@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 Layer。
 // rea decompile_all
 // name: QSGDefaultContext::createLayer
 // address: 0x28ac30

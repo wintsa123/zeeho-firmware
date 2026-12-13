@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlListModel::count。
 // rea decompile_all
 // name: FUN_00348860
 // address: 0x348860

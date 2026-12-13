@@ -1,3 +1,4 @@
+// 功能：将调用转交给 title，不传入参数。
 // rea decompile_all
 // name: QWindow::title
 // address: 0x1e4ed0

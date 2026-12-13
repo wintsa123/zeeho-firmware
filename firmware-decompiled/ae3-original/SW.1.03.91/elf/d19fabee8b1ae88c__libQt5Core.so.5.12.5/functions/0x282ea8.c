@@ -1,3 +1,4 @@
+// 功能：QProcess：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QProcess::qt_metacall
 // address: 0x282ea8

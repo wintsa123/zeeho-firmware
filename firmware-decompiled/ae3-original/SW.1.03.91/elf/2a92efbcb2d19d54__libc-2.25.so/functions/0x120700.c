@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0024bc90。
 // rea decompile_all
 // name: __gconv_get_modules_db
 // address: 0x120700

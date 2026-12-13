@@ -1,3 +1,4 @@
+// 功能：ECSDKConfig：设置 UUID。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::setUUID
 // address: 0x167e58

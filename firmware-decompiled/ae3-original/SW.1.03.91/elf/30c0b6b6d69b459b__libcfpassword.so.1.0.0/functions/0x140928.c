@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>::destroy<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>>
 // address: 0x140928

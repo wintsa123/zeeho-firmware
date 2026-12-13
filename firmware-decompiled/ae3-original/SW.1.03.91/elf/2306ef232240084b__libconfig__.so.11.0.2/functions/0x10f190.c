@@ -1,3 +1,4 @@
+// 功能：SettingIterator：执行递减操作。
 // rea decompile_all
 // name: libconfig::SettingIterator::operator--
 // address: 0x10f190

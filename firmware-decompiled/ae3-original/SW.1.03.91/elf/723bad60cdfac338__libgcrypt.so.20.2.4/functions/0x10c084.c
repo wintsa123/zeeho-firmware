@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gpg_strsource，不传入参数。
 // rea decompile_all
 // name: gcry_strsource
 // address: 0x10c084

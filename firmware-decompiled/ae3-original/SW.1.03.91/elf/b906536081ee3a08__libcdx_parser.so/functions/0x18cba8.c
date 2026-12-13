@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamClose 的调用。
 // rea decompile_all
 // name: matroska_read_close
 // address: 0x18cba8

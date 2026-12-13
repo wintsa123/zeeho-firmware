@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[8] == 0。
 // rea decompile_all
 // name: pcap_next_ex
 // address: 0x10d9e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、gnu_dev_major 的调用。
 // rea decompile_all
 // name: blkid_send_uevent
 // address: 0x10e710

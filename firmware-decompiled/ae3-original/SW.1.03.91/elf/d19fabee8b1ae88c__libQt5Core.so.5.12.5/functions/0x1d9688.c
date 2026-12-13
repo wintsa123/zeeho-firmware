@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromMSecsSinceEpoch。
 // rea decompile_all
 // name: QDateTime::fromTime_t
 // address: 0x1d9688

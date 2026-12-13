@@ -1,3 +1,4 @@
+// 功能：UsbTransport：读取 TransportName。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::getTransportName
 // address: 0x275dd8

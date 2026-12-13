@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ahb_write 的调用。
 // rea decompile_all
 // name: atbm_fw_write
 // address: 0x17b560

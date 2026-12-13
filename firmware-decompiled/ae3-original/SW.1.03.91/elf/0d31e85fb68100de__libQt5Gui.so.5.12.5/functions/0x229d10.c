@@ -1,3 +1,4 @@
+// 功能：QColorDialogOptions：设置 WindowTitle。
 // rea decompile_all
 // name: QColorDialogOptions::setWindowTitle
 // address: 0x229d10

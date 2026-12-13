@@ -1,3 +1,4 @@
+// 功能：_Optional_base：执行赋值操作。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::ConnectionState>::operator=
 // address: 0x288a50

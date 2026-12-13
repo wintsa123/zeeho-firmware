@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 VerticalPadding。
 // rea decompile_all
 // name: QQuickPopup::setVerticalPadding
 // address: 0x1892a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iswlower。
 // rea decompile_all
 // name: <EXTERNAL>::iswlower
 // address: 0x418700

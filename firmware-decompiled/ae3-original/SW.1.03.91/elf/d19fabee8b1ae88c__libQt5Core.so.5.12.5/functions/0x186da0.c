@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_inflateReset，不传入参数。
 // rea decompile_all
 // name: z_inflateReset
 // address: 0x186da0

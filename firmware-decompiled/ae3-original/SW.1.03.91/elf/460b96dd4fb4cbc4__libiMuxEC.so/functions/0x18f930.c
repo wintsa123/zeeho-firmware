@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_STRING_to_UTF8 并返回其结果。
 // rea decompile_all
 // name: ASN1_STRING_to_UTF8
 // address: 0x18f930

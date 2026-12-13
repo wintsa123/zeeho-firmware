@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultMethod。
 // rea decompile_all
 // name: QQmlMetaType::defaultMethod
 // address: 0x1b40d0

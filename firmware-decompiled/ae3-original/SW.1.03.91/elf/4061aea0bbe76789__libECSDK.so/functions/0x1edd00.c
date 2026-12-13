@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryGPS。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::queryGPS
 // address: 0x1edd00

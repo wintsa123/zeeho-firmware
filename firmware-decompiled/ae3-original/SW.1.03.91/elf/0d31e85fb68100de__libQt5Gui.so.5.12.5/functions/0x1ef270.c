@@ -1,3 +1,4 @@
+// 功能：将调用转交给 takeRow。
 // rea decompile_all
 // name: QStandardItem::takeRow
 // address: 0x1ef270

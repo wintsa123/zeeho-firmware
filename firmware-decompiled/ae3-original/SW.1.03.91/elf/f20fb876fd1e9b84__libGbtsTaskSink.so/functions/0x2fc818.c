@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00721598。
 // rea decompile_all
 // name: hfp_msbc_is_init
 // address: 0x2fc818

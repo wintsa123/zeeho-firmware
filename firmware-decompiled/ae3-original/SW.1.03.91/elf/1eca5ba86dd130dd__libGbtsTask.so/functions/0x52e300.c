@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrMessageCsrUint16CsrCharString 消息。
 // rea decompile_all
 // name: CsrMessageCsrUint16CsrCharStringSer
 // address: 0x52e300

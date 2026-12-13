@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLatin1_helper_inplace。
 // rea decompile_all
 // name: QString::toLatin1_helper_inplace
 // address: 0x186400

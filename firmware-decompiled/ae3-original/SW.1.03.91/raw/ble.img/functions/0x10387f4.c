@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 thunk_EXT_FUN_0002bc18。
 // rea decompile_all
 // name: <EXTERNAL>::thunk_EXT_FUN_0002bc18
 // address: 0x10387f4

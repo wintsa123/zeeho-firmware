@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>::size
 // address: 0x17c270

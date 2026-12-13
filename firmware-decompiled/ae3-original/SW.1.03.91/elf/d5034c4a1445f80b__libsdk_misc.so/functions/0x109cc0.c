@@ -1,3 +1,4 @@
+// 功能：调用 sort 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::sort
 // address: 0x109cc0

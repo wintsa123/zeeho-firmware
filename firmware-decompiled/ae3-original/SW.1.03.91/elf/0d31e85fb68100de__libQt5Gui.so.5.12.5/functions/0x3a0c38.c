@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLContextGroup::currentContextGroup、QOpenGLFunctions::glBindBuffer 的调用。
 // rea decompile_all
 // name: QOpenGLBuffer::bind
 // address: 0x3a0c38

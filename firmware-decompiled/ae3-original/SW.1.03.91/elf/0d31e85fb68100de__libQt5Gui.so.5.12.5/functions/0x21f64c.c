@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toString、QString::append 的调用。
 // rea decompile_all
 // name: QKeySequence::listToString
 // address: 0x21f64c

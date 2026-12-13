@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: HMAC_CTX_get_md
 // address: 0x2294cc

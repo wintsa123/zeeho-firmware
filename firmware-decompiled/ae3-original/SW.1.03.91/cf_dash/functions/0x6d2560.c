@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 isShowAudioViewChanged 信号。
 // rea decompile_all
 // name: StateBarPage::isShowAudioViewChanged
 // address: 0x6d2560

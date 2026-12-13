@@ -1,3 +1,4 @@
+// 功能：转换 var_to_assoc。
 // rea decompile_all
 // name: convert_var_to_assoc
 // address: 0x453004

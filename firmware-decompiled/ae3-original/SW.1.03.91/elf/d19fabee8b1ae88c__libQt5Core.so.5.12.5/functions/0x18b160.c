@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vasprintf，不传入参数。
 // rea decompile_all
 // name: QString::vasprintf
 // address: 0x18b160

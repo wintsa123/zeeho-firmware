@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<mmi::bt::PlaybackState>>::shared_ptr<std::allocator<mmi::utils::CFFuture<mmi::bt::PlaybackState>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::PlaybackState>>&>
 // address: 0x248e78

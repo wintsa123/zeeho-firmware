@@ -1,3 +1,4 @@
+// 功能：析构 scheduler_operation 对象。
 // rea decompile_all
 // name: asio::detail::scheduler_operation::~scheduler_operation
 // address: 0x1e4690

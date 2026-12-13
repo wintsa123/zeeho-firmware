@@ -1,3 +1,4 @@
+// 功能：将调用转交给 profile_driver_version，不传入参数。
 // rea decompile_all
 // name: profile_driver_version
 // address: 0x244e80

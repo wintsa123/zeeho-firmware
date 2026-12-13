@@ -1,3 +1,4 @@
+// 功能：查找 FirstActiveConnection。
 // rea decompile_all
 // name: findFirstActiveConnection
 // address: 0x2f8d4c

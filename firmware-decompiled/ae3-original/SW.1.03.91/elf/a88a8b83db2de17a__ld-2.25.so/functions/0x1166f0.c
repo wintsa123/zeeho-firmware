@@ -1,3 +1,4 @@
+// 功能：查找字符串中的字符。
 // rea decompile_all
 // name: strchr
 // address: 0x1166f0

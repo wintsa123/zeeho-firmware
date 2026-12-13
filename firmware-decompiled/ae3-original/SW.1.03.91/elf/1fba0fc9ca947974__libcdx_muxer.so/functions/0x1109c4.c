@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: tsPut16Bits
 // address: 0x1109c4

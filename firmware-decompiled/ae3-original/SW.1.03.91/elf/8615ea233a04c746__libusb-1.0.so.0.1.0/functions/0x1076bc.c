@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: libusb_free_usb_2_0_extension_descriptor
 // address: 0x1076bc

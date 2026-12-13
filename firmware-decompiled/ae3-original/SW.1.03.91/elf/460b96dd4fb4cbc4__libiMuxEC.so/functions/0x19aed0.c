@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、condition_variable 的调用。
 // rea decompile_all
 // name: tihmstar::releaseTimer
 // address: 0x19aed0

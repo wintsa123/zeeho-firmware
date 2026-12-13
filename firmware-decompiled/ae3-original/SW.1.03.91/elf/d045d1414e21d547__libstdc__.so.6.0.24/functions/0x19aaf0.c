@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_empty_rep，不传入参数。
 // rea decompile_all
 // name: std::wstring::_S_empty_rep
 // address: 0x19aaf0

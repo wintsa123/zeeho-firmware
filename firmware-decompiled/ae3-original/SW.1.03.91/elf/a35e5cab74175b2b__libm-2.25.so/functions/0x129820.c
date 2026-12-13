@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __strtold_nan。
 // rea decompile_all
 // name: nanl
 // address: 0x129820

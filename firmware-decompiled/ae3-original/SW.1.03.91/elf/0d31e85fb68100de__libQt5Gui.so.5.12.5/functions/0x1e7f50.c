@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: QOpenGLFramebufferObject::release
 // address: 0x1e7f50

@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：设置 DotsPerMeterY。
 // rea decompile_all
 // name: QOpenGLPaintDevice::setDotsPerMeterY
 // address: 0x3a0910

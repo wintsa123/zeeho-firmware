@@ -1,3 +1,4 @@
+// 功能：调用 X509v3_get_ext_by_OBJ 并返回其结果。
 // rea decompile_all
 // name: TS_TST_INFO_get_ext_by_OBJ
 // address: 0x26e148

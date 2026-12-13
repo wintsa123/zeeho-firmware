@@ -1,3 +1,4 @@
+// 功能：读取 SuperMode。
 // rea decompile_all
 // name: getSuperMode
 // address: 0x124b28

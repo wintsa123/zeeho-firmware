@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useTextureUploadWorkaround。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::useTextureUploadWorkaround
 // address: 0x213920

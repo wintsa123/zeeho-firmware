@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint32 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpUtilGetConnFromL2caCid
 // address: 0x39e318

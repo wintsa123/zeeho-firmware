@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end、base 的调用。
 // rea decompile_all
 // name: std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_erase
 // address: 0x23afcc

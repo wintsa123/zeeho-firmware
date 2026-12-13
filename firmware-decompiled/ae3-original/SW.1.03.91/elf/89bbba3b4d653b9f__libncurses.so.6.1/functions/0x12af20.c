@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_get_tty_mode_sp 的调用。
 // rea decompile_all
 // name: savetty_sp
 // address: 0x12af20

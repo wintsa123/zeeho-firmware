@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hb_qt_get_font_funcs，不传入参数。
 // rea decompile_all
 // name: hb_qt_get_font_funcs
 // address: 0x1eef20

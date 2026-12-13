@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00103e90。
 // rea decompile_all
 // name: config_setting_get_member
 // address: 0x104c18

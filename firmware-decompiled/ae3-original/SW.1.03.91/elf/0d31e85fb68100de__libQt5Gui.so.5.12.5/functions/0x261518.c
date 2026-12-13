@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 BackgroundColor。
 // rea decompile_all
 // name: QMovie::setBackgroundColor
 // address: 0x261518

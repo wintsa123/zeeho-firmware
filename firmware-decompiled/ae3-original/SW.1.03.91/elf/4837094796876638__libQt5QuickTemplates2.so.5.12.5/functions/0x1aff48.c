@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickMenuBarItem::setHighlighted、QQuickMenuBarItem::menu 的调用。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::activateItem
 // address: 0x1aff48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FIFOEnqueueToHead。
 // rea decompile_all
 // name: FIFOEnqueueToHead
 // address: 0x1034b0

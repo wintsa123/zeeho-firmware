@@ -1,3 +1,4 @@
+// 功能：发出 PasswordUnlockData 的 hasSetPasswordChanged 信号。
 // rea decompile_all
 // name: PasswordUnlockData::hasSetPasswordChanged
 // address: 0x6c4720

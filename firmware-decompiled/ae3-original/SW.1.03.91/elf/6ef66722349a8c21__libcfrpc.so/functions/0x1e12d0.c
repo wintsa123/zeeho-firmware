@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 timerfd_settime。
 // rea decompile_all
 // name: <EXTERNAL>::timerfd_settime
 // address: 0x1e12d0

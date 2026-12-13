@@ -1,3 +1,4 @@
+// 功能：复制字符串。
 // rea decompile_all
 // name: strcpy
 // address: 0x177d40

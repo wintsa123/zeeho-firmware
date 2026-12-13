@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_sgetn 的调用。
 // rea decompile_all
 // name: fread_unlocked
 // address: 0x16a5e0

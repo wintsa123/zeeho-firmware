@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(char *)(*param_1 + (uint)*(byte *)(param_1 + 1)) + -1 的值。
 // rea decompile_all
 // name: FUN_100168e0
 // address: 0x100168e0

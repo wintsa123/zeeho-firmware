@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::setHsl。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::setHsl
 // address: 0x106970

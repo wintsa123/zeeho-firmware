@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_code_zip、zip_error_system_type 的调用。
 // rea decompile_all
 // name: FUN_0010ab88
 // address: 0x10ab88

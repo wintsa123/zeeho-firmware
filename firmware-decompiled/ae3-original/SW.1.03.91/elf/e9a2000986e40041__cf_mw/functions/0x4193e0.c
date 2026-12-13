@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::imu::IMUManagerService::IMUManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::imu::IMUManagerService::IMUManagerService
 // address: 0x4193e0

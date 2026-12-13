@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::getline<char,std::char_traits<char>,std::allocator<char>>
 // address: 0x189320

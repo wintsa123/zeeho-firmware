@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_M_default_append 的调用。
 // rea decompile_all
 // name: FUN_00aea580
 // address: 0xaea580

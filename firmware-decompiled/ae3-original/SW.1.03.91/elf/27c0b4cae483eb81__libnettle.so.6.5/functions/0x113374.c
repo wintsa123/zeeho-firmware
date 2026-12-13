@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_memxor3 的调用。
 // rea decompile_all
 // name: nettle_gcm_digest
 // address: 0x113374

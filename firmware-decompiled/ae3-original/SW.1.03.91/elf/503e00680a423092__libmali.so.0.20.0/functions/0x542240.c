@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: thunk_FUN_00542de0
 // address: 0x542240

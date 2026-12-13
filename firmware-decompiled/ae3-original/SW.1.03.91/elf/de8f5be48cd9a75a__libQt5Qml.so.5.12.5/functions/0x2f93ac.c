@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 findProperty 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::defaultProperty
 // address: 0x2f93ac

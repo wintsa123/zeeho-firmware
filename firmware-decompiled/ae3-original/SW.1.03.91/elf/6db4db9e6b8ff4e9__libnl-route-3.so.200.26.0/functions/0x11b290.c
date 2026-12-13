@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 free，用于释放堆内存。
 // rea decompile_all
 // name: <EXTERNAL>::free
 // address: 0x11b290

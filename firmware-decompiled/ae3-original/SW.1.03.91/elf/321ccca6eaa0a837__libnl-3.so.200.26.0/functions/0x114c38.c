@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getprotobynumber、snprintf 的调用。
 // rea decompile_all
 // name: nl_ip_proto2str
 // address: 0x114c38

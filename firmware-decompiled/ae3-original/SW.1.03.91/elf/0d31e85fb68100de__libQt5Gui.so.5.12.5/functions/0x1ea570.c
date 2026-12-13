@@ -1,3 +1,4 @@
+// 功能：将调用转交给 constBits。
 // rea decompile_all
 // name: QImage::constBits
 // address: 0x1ea570

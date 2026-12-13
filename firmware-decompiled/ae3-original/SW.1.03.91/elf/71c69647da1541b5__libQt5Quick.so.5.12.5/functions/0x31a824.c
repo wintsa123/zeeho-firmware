@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickPixmap::image，不传入参数。
 // rea decompile_all
 // name: QQuickImageBase::image
 // address: 0x31a824

@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：重置 TopInset。
 // rea decompile_all
 // name: QQuickLabel::resetTopInset
 // address: 0x1ab060

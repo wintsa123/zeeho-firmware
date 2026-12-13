@@ -1,3 +1,4 @@
+// 功能：调用 UI_add_verify_string 并返回其结果。
 // rea decompile_all
 // name: UI_add_verify_string
 // address: 0x190d80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 open64。
 // rea decompile_all
 // name: <EXTERNAL>::open64
 // address: 0x103c00

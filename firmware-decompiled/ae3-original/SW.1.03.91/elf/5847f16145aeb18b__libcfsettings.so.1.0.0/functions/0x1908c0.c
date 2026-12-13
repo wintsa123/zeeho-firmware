@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 EngeryRecoveryFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseEngeryRecoveryFeedback
 // address: 0x1908c0

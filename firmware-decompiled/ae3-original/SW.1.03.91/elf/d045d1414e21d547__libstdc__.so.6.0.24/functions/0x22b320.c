@@ -1,3 +1,4 @@
+// 功能：析构 time_get 对象。
 // rea decompile_all
 // name: std::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::~time_get
 // address: 0x22b320

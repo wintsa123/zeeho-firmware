@@ -1,3 +1,4 @@
+// 功能：构造 __cow_string 对象。
 // rea decompile_all
 // name: std::__cow_string::__cow_string
 // address: 0x3d1e98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CCameraConfig::defaultFrameRateValue
 // address: 0x1332f0

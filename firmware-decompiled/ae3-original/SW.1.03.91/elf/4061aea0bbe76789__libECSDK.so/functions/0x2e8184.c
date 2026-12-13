@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_make_sockaddr_un、connect 的调用。
 // rea decompile_all
 // name: FUN_002e8184
 // address: 0x2e8184

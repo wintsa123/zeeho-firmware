@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDataInd 消息。
 // rea decompile_all
 // name: CsrBtCmDataIndSer
 // address: 0x4379c4

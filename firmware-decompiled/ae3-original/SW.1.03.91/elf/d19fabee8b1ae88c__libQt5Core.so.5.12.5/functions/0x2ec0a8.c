@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::willGrow、QHashData::allocateNode 的调用。
 // rea decompile_all
 // name: FUN_002ec0a8
 // address: 0x2ec0a8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_update_cores_state_nolock 的调用。
 // rea decompile_all
 // name: kbase_pm_set_debug_core_mask
 // address: 0x136790

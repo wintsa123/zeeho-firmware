@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamCacheFlushOneFrame。
 // rea decompile_all
 // name: StreamCacheFlushOneFrame
 // address: 0x104770

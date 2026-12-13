@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCloseEvent::QCloseEvent、QCoreApplication::sendSpontaneousEvent 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processCloseEvent
 // address: 0x20b05c

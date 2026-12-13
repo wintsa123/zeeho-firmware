@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_List_node<mmi::utils::Looper::Event>>::~allocator
 // address: 0x1457fc

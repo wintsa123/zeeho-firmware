@@ -1,3 +1,4 @@
+// 功能：发出 QSGAbstractRenderer 的 sceneGraphChanged 信号。
 // rea decompile_all
 // name: QSGAbstractRenderer::sceneGraphChanged
 // address: 0x25e498

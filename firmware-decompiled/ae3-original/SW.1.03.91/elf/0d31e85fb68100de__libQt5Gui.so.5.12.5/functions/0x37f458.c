@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setUrlHandler。
 // rea decompile_all
 // name: QDesktopServices::unsetUrlHandler
 // address: 0x37f458

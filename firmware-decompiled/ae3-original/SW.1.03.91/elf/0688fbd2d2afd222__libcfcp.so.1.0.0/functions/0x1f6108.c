@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::canPidCached
 // address: 0x1f6108

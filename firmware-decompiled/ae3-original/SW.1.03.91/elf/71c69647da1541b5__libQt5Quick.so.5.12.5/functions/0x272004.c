@@ -1,3 +1,4 @@
+// 功能：QSGFlatColorMaterial：创建 Shader。
 // rea decompile_all
 // name: QSGFlatColorMaterial::createShader
 // address: 0x272004

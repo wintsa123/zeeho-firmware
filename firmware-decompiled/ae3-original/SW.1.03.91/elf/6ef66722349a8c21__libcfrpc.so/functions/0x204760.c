@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x8000000000000000。
 // rea decompile_all
 // name: std::numeric_limits<long>::min
 // address: 0x204760

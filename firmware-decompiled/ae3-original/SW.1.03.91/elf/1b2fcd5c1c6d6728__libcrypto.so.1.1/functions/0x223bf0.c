@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_NAME_cleanup、EVP_PBE_cleanup 的调用。
 // rea decompile_all
 // name: FUN_00223bf0
 // address: 0x223bf0

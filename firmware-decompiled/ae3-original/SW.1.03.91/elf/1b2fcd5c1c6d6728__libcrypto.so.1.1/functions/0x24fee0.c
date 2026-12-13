@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、BN_num_bits 的调用。
 // rea decompile_all
 // name: RSA_check_key_ex
 // address: 0x24fee0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_hctl_load。
 // rea decompile_all
 // name: FUN_00144410
 // address: 0x144410

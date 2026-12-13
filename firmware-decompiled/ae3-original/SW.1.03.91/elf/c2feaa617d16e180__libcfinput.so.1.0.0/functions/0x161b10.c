@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::utils::CFThreadPool*,std::default_delete<mmi::utils::CFThreadPool>>::tuple<mmi::utils::CFThreadPool*,std::default_delete<mmi::utils::CFThreadPool>,true>
 // address: 0x161b10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 localizePosition。
 // rea decompile_all
 // name: QQuickEventPoint::localizePosition
 // address: 0x213320

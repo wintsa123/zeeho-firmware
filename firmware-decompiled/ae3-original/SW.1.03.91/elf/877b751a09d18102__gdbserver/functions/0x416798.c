@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 canonicalize_file_name 的调用。
 // rea decompile_all
 // name: FUN_00416798
 // address: 0x416798

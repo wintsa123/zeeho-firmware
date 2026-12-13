@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_is_server、SSL_get_sigalgs 的调用。
 // rea decompile_all
 // name: FUN_00456a10
 // address: 0x456a10

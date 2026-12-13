@@ -1,3 +1,4 @@
+// 功能：检查 GoneAwaySenders。
 // rea decompile_all
 // name: checkGoneAwaySenders
 // address: 0x12fc34

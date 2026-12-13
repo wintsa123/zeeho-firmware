@@ -1,3 +1,4 @@
+// 功能：调用 SHA256_Final 并返回其结果。
 // rea decompile_all
 // name: SHA224_Final
 // address: 0x225fe8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLower。
 // rea decompile_all
 // name: android::String8::toLower
 // address: 0x109c00

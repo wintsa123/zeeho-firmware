@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickStochasticEngine::setGoal 的调用。
 // rea decompile_all
 // name: FUN_0038a9b4
 // address: 0x38a9b4

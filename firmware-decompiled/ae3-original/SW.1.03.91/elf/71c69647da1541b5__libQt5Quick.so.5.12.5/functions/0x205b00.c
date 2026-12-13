@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tagSubRoots。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::tagSubRoots
 // address: 0x205b00

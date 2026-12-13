@@ -1,3 +1,4 @@
+// 功能：初始化 pair_sp。
 // rea decompile_all
 // name: init_pair_sp
 // address: 0x113490

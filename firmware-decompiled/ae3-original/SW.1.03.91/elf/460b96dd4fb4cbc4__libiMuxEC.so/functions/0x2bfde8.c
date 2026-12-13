@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、i2a_ASN1_OBJECT 的调用。
 // rea decompile_all
 // name: X509_signature_print
 // address: 0x2bfde8

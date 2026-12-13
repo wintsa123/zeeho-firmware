@@ -1,3 +1,4 @@
+// 功能：调用 BaseSettingsPage::noticeTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00689fc0
 // address: 0x689fc0

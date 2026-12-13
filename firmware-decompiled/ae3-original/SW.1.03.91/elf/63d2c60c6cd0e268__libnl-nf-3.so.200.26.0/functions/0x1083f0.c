@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nlmsg_put。
 // rea decompile_all
 // name: <EXTERNAL>::nlmsg_put
 // address: 0x1083f0

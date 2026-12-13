@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、listen 的调用。
 // rea decompile_all
 // name: FUN_00414700
 // address: 0x414700

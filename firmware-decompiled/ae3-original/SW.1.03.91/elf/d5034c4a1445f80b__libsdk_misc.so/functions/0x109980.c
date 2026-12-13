@@ -1,3 +1,4 @@
+// 功能：android：初始化 string8。
 // rea decompile_all
 // name: android::initialize_string8
 // address: 0x109980

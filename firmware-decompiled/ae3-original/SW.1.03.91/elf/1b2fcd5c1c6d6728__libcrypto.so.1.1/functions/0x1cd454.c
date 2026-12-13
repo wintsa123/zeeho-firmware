@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_strdup 的调用。
 // rea decompile_all
 // name: FUN_001cd454
 // address: 0x1cd454

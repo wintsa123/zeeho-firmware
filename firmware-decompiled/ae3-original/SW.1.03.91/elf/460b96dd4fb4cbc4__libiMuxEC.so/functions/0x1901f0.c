@@ -1,3 +1,4 @@
+// 功能：调用 PKCS8_encrypt 并返回其结果。
 // rea decompile_all
 // name: PKCS8_encrypt
 // address: 0x1901f0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcAbortCfm 消息。
 // rea decompile_all
 // name: CsrBtOpcAbortCfmSer
 // address: 0x49f610

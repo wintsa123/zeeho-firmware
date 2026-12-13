@@ -1,3 +1,4 @@
+// 功能：将调用转交给 upload。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::upload
 // address: 0x22b120

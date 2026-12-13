@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 SnapMode。
 // rea decompile_all
 // name: QQuickRangeSlider::setSnapMode
 // address: 0x186a00

@@ -1,3 +1,4 @@
+// 功能：QLibrary：设置 LoadHints。
 // rea decompile_all
 // name: QLibrary::setLoadHints
 // address: 0x2c3400

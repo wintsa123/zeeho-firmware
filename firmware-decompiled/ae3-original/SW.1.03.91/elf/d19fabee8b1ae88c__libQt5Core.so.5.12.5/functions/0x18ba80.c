@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromUserInput。
 // rea decompile_all
 // name: QUrl::fromUserInput
 // address: 0x18ba80

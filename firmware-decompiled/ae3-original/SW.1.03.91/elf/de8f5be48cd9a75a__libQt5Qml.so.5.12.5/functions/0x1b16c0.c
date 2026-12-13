@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newURIErrorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newURIErrorObject
 // address: 0x1b16c0

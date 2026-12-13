@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasHoverHandlers。
 // rea decompile_all
 // name: QQuickItemPrivate::hasHoverHandlers
 // address: 0x2123a0

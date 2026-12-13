@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dma_pool_destroy 的调用。
 // rea decompile_all
 // name: hcd_buffer_destroy
 // address: 0x113f60

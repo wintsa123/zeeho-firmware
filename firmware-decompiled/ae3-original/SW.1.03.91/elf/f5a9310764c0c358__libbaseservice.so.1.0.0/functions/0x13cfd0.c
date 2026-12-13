@@ -1,3 +1,4 @@
+// 功能：BaseService：注册 WakeUpLock。
 // rea decompile_all
 // name: mmi::utils::BaseService::registerWakeUpLock
 // address: 0x13cfd0

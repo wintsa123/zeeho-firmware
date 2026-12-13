@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickAbstractAnimationPrivate::commence。
 // rea decompile_all
 // name: FUN_0022a5fc
 // address: 0x22a5fc

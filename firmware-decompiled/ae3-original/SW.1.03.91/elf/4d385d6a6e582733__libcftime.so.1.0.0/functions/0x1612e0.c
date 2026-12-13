@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::weak_ptr<mmi::time::ITimeObserver>,std::move_iterator<std::weak_ptr<mmi::time::ITimeObserver>*>>
 // address: 0x1612e0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionDestroyCfm 消息。
 // rea decompile_all
 // name: CsrTlsConnectionDestroyCfmSer
 // address: 0x52d754

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmRfcModeChangeInd 消息。
 // rea decompile_all
 // name: CsrBtCmRfcModeChangeIndDes
 // address: 0x4405a0

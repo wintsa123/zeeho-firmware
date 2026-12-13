@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketRawDataReq 消息。
 // rea decompile_all
 // name: CsrIpSocketRawDataReqSer
 // address: 0x525c98

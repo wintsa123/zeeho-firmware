@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplication::translate、QString::arg 的调用。
 // rea decompile_all
 // name: FUN_003209ac
 // address: 0x3209ac

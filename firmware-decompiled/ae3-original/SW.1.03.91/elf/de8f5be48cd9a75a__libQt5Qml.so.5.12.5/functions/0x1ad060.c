@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push_back。
 // rea decompile_all
 // name: QV4::Object::push_back
 // address: 0x1ad060

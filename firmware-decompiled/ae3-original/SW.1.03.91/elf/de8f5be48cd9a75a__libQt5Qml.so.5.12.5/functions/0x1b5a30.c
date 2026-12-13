@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modelObject。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::modelObject
 // address: 0x1b5a30

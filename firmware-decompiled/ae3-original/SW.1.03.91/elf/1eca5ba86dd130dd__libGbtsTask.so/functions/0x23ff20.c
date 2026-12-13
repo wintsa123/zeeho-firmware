@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hcievt_ulp_id_pdufmt，不传入参数。
 // rea decompile_all
 // name: hcievt_ulp_id_pdufmt
 // address: 0x23ff20

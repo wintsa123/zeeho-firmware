@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idevice_connection_send，不传入参数。
 // rea decompile_all
 // name: idevice_connection_send
 // address: 0x197f60

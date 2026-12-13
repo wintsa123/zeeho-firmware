@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x5c 处的字段。
 // rea decompile_all
 // name: QQmlJS::Lexer::errorCode
 // address: 0x1cf6f4

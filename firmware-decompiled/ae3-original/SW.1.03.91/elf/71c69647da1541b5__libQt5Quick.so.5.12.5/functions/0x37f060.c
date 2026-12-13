@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffect：设置 SupportsAtlasTextures。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::setSupportsAtlasTextures
 // address: 0x37f060

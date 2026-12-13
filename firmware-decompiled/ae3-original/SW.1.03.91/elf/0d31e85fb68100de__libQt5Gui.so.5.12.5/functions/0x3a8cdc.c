@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：设置 OpacityMode。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::setOpacityMode
 // address: 0x3a8cdc

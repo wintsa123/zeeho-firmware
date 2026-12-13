@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 Points。
 // rea decompile_all
 // name: QRasterPaintEngine::drawPoints
 // address: 0x3311d8

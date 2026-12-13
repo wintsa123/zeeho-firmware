@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmClearEventFilterCfm 消息。
 // rea decompile_all
 // name: CsrBtCmClearEventFilterCfmSer
 // address: 0x44729c

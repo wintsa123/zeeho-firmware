@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStochasticEngine::stop。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStochasticEngine::stop
 // address: 0x11db50

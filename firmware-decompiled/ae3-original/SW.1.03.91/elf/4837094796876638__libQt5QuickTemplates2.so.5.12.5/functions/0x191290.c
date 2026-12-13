@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickWindow::contentItem、QQuickContentItem::QQuickContentItem 的调用。
 // rea decompile_all
 // name: QQuickApplicationWindow::contentItem
 // address: 0x191290

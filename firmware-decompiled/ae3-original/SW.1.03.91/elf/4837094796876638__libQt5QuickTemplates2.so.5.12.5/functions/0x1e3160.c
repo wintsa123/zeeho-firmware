@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollIndicator 的 minimumSizeChanged 信号。
 // rea decompile_all
 // name: QQuickScrollIndicator::minimumSizeChanged
 // address: 0x1e3160

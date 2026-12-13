@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentFont。
 // rea decompile_all
 // name: QQuickControlPrivate::parentFont
 // address: 0x181870

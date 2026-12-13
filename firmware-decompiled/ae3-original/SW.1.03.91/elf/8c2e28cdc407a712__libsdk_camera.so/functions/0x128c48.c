@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 CurrentFaceFrame。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getCurrentFaceFrame
 // address: 0x128c48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_init_locale、strcmp 的调用。
 // rea decompile_all
 // name: _rl_init_eightbit
 // address: 0x133a00

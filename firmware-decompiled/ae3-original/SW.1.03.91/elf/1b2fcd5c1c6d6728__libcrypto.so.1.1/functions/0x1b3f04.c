@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、CMS_get0_eContentType 的调用。
 // rea decompile_all
 // name: SMIME_write_CMS
 // address: 0x1b3f04

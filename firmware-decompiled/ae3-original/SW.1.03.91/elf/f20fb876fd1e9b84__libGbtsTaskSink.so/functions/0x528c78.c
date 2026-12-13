@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketOptionsCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketOptionsCfmDes
 // address: 0x528c78

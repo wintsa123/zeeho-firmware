@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExclusiveMonitorPass、ExclusiveMonitorsStatus 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__pool<true>::_M_reserve_block
 // address: 0x19d9f0

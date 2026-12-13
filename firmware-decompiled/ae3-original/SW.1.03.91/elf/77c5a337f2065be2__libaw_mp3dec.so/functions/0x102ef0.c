@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 do_func、MP3FRAMEDEC 的调用。
 // rea decompile_all
 // name: mp3frameDec
 // address: 0x102ef0

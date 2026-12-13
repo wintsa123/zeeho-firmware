@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调整已分配内存的大小、从文件流读取数据的操作。
 // rea decompile_all
 // name: FUN_0040d654
 // address: 0x40d654

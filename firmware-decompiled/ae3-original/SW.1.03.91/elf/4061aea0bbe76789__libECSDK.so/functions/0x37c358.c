@@ -1,3 +1,4 @@
+// 功能：condition_variable：通知 one。
 // rea decompile_all
 // name: std::condition_variable::notify_one
 // address: 0x37c358

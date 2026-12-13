@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda 的调用。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::wifi::WiFiMode>::wait()::{lambda()#1}::operator()
 // address: 0x1a8154

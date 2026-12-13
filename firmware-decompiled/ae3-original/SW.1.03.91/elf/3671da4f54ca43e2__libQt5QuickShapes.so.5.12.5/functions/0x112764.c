@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 fillRuleChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::fillRuleChanged
 // address: 0x112764

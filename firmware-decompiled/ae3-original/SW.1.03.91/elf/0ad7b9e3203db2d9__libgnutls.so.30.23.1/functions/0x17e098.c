@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_x509_trust_list_add_cas。
 // rea decompile_all
 // name: FUN_0017e098
 // address: 0x17e098

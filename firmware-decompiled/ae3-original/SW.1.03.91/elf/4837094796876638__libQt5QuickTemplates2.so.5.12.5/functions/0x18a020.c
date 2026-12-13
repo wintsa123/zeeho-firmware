@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBarAttached：设置 Vertical。
 // rea decompile_all
 // name: QQuickScrollBarAttached::setVertical
 // address: 0x18a020

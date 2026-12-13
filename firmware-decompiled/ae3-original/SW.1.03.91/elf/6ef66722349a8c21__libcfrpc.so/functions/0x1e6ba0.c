@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>::~new_allocator
 // address: 0x1e6ba0

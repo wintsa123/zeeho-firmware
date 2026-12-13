@@ -1,3 +1,4 @@
+// 功能：iter_impl：比较两个值是否相等。
 // rea decompile_all
 // name: nlohmann::detail::iter_impl<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::operator==
 // address: 0x199530

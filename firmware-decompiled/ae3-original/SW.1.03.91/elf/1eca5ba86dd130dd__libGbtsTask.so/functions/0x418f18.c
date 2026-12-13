@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpImagingServerAssociateConnectionReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingServerAssociateConnectionReqDes
 // address: 0x418f18

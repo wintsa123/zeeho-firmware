@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_sync_wrote，不传入参数。
 // rea decompile_all
 // name: AudioOGG_sync_wrote
 // address: 0x1039d0

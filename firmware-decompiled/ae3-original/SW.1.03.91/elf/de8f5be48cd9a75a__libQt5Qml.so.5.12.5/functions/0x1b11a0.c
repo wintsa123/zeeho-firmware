@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isQObject。
 // rea decompile_all
 // name: QQmlMetaType::isQObject
 // address: 0x1b11a0

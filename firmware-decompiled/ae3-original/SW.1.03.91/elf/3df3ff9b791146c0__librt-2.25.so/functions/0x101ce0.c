@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __shm_directory。
 // rea decompile_all
 // name: <EXTERNAL>::__shm_directory
 // address: 0x101ce0

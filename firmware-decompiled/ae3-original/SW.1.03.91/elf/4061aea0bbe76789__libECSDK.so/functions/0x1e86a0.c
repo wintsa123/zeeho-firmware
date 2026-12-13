@@ -1,3 +1,4 @@
+// 功能：构造 Socket 对象。
 // rea decompile_all
 // name: CarbitECSDK::Socket::Socket
 // address: 0x1e86a0

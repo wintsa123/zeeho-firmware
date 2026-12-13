@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 es_unescapeStr。
 // rea decompile_all
 // name: <EXTERNAL>::es_unescapeStr
 // address: 0x115d10

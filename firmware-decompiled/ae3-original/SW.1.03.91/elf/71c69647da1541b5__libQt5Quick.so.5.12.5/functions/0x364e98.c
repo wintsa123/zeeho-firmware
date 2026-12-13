@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTableViewAttached::viewChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00364e98
 // address: 0x364e98

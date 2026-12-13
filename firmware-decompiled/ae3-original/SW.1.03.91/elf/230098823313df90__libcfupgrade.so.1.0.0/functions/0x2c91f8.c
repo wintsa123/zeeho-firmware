@@ -1,3 +1,4 @@
+// 功能：__atomic_base：执行赋值操作。
 // rea decompile_all
 // name: std::__atomic_base<bool>::operator=
 // address: 0x2c91f8

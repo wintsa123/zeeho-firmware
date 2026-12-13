@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::resumeMirror
 // address: 0x1690b8

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 2。
 // rea decompile_all
 // name: FUN_000542ec
 // address: 0x542ec

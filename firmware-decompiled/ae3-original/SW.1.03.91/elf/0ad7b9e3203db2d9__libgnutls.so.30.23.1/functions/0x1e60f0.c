@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_pubkey_get_preferred_hash_algorithm。
 // rea decompile_all
 // name: FUN_001e60f0
 // address: 0x1e60f0

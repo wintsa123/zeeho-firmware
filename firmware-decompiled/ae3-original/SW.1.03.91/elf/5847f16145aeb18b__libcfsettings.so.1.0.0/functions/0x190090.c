@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBmsAndVCUMCUVersion。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getBmsAndVCUMCUVersion
 // address: 0x190090

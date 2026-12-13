@@ -1,3 +1,4 @@
+// 功能：复制字符串并分配存储空间 并返回调用结果。
 // rea decompile_all
 // name: FcStrCopy
 // address: 0x11dc90

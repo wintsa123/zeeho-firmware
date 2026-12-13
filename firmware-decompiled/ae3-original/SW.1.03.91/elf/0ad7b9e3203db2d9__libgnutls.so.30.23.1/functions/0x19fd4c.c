@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、snprintf 的调用。
 // rea decompile_all
 // name: gnutls_pkcs7_get_crl_raw2
 // address: 0x19fd4c

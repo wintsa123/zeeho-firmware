@@ -1,3 +1,4 @@
+// 功能：构造 QShortcutEvent 对象。
 // rea decompile_all
 // name: QShortcutEvent::QShortcutEvent
 // address: 0x1eb3b0

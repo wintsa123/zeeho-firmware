@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractItemModel::layoutAboutToBeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003c3820
 // address: 0x3c3820

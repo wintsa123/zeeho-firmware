@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_need_rehash、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::_Hashtable<std::string,std::string,std::allocator<std::string>,std::__detail::_Identity,std::equal_to<std::string>,std::hash<std::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert_unique_node
 // address: 0xee7190

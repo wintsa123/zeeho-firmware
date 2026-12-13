@@ -1,3 +1,4 @@
+// 功能：NetworkLicense：检查 SNThread。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::checkSNThread
 // address: 0x25a778

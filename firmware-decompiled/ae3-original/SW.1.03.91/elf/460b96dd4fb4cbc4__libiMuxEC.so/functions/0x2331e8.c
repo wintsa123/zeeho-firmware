@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RSA_blinding_off、RSA_setup_blinding 的调用。
 // rea decompile_all
 // name: RSA_blinding_on
 // address: 0x2331e8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShapeRadialGradient::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShapeRadialGradient::metaObject
 // address: 0x104770

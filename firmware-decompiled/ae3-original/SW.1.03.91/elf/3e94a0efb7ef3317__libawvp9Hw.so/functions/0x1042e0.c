@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9HwDecodeSetSbmBuf。
 // rea decompile_all
 // name: Vp9HwDecodeSetSbmBuf
 // address: 0x1042e0

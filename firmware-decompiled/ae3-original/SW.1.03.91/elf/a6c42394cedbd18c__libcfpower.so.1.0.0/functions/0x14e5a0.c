@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>::setError
 // address: 0x14e5a0

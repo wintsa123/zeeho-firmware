@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glBlendFunc。
 // rea decompile_all
 // name: <EXTERNAL>::glBlendFunc
 // address: 0x4059b0

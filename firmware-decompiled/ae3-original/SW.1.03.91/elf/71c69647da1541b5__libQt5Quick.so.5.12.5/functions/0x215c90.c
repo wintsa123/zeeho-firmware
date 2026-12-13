@@ -1,3 +1,4 @@
+// 功能：QQuickPath：启动 YChanged。
 // rea decompile_all
 // name: QQuickPath::startYChanged
 // address: 0x215c90

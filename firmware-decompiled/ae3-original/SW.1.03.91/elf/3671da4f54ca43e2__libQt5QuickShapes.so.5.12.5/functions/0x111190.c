@@ -1,3 +1,4 @@
+// 功能：QQuickShape：设置 Asynchronous。
 // rea decompile_all
 // name: QQuickShape::setAsynchronous
 // address: 0x111190

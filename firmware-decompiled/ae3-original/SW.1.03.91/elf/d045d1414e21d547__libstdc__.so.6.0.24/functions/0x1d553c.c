@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001d5044。
 // rea decompile_all
 // name: __gnu_debug::_Safe_sequence_base::_M_get_mutex
 // address: 0x1d553c

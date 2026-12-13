@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：处理 CameraDeviceError 事件。
 // rea decompile_all
 // name: android::CallbackNotifier::onCameraDeviceError
 // address: 0x14b1ac

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_CIPHER_CTX_free。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_free
 // address: 0x191cb0

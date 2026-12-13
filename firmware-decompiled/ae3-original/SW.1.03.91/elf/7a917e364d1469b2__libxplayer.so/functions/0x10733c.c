@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 XPlayerStart、PlayerSetDiscardAudio 的调用。
 // rea decompile_all
 // name: XPlayerSetFloatSpeed
 // address: 0x10733c

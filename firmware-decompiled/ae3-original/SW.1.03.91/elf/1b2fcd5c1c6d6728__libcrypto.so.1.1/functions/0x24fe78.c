@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_new。
 // rea decompile_all
 // name: RSA_OAEP_PARAMS_new
 // address: 0x24fe78

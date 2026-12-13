@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(std::__cxx11::string_const&)>,std::allocator<std::function<void(std::__cxx11::string_const&)>>>::swap
 // address: 0x288f70

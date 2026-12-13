@@ -1,3 +1,4 @@
+// 功能：析构 LogicError 对象。
 // rea decompile_all
 // name: Json::LogicError::~LogicError
 // address: 0x2f80a8

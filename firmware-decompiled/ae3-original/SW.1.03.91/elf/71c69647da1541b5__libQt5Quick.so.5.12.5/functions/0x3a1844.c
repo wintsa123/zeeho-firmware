@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwError、QV4::ExecutionEngine::toVariant 的调用。
 // rea decompile_all
 // name: FUN_003a1844
 // address: 0x3a1844

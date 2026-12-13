@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECPKPARAMETERS_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: i2d_ECPKParameters
 // address: 0x29f028

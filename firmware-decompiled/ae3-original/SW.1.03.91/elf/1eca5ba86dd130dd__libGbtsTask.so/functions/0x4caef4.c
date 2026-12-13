@@ -1,3 +1,4 @@
+// 功能：将 DAT_00710c50 & 0xfff0 写入 DAT_00710c50。
 // rea decompile_all
 // name: dm_acl_reset_con_flags
 // address: 0x4caef4

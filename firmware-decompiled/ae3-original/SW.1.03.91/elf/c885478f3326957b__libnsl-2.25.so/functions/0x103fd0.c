@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svc_sendreply。
 // rea decompile_all
 // name: <EXTERNAL>::svc_sendreply
 // address: 0x103fd0

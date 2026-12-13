@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_pback。
 // rea decompile_all
 // name: std::filebuf::_M_destroy_pback
 // address: 0x1980e0

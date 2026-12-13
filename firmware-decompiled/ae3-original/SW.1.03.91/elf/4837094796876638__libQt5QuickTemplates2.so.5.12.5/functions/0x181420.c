@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::contentHeight。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::contentHeight
 // address: 0x181420

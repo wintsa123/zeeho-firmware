@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_set_default_key 的调用。
 // rea decompile_all
 // name: FUN_00118c88
 // address: 0x118c88

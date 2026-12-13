@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::qmlContext、IdentifierTable::asPropertyKeyImpl 的调用。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::lookupInParentContextHierarchy
 // address: 0x2422a8

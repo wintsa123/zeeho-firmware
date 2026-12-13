@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、_nc_doalloc 的调用。
 // rea decompile_all
 // name: _nc_read_termtype
 // address: 0x12b51c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_makenew_sp、calloc 的调用。
 // rea decompile_all
 // name: newpad_sp
 // address: 0x11c308

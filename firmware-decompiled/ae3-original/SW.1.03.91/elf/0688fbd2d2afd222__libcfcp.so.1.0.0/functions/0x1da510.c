@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: std::unique_ptr<mmi::cp::CpRpcRequestHandler,std::default_delete<mmi::cp::CpRpcRequestHandler>>::release
 // address: 0x1da510

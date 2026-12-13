@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractAnimation 的 alwaysRunToEndChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractAnimation::alwaysRunToEndChanged
 // address: 0x223a04

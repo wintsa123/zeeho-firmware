@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 semctl。
 // rea decompile_all
 // name: <EXTERNAL>::semctl
 // address: 0x1342b0

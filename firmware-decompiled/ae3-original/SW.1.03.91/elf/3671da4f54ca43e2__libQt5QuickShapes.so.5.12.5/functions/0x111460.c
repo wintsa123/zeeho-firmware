@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathCubic::control2Y。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathCubic::control2Y
 // address: 0x111460

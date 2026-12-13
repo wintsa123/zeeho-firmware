@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppActivatedStateSdsUnregisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSppActivatedStateSdsUnregisterCfmHandler
 // address: 0x23dfc0

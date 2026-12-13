@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::isNull。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::isNull
 // address: 0x205240

@@ -1,3 +1,4 @@
+// 功能：QBlittablePlatformPixmap：设置 Blittable。
 // rea decompile_all
 // name: QBlittablePlatformPixmap::setBlittable
 // address: 0x256f3c

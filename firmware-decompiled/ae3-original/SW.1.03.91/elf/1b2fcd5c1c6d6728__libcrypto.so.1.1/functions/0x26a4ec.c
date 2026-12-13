@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_destroy、CRYPTO_free 的调用。
 // rea decompile_all
 // name: CRYPTO_THREAD_lock_free
 // address: 0x26a4ec

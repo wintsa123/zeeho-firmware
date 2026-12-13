@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtSubUnitInfoCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtSubUnitInfoCmdSend
 // address: 0x237da0

@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：写入 Block。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::writeBlock
 // address: 0x1d7d4c

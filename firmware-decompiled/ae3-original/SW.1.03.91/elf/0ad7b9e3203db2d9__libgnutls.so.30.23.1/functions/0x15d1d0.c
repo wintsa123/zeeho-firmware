@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_buffer_init、memcpy 的调用。
 // rea decompile_all
 // name: _gnutls_buffer_to_datum
 // address: 0x15d1d0

@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::shared_ptr<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>&>
 // address: 0x1a7d48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 catchException。
 // rea decompile_all
 // name: QV4::ExecutionEngine::catchException
 // address: 0x1b13f0

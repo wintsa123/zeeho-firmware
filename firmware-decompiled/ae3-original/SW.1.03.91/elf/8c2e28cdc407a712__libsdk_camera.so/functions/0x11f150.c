@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 CameraType。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getCameraType
 // address: 0x11f150

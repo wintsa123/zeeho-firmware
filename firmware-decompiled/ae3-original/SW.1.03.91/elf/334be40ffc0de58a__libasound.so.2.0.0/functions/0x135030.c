@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_tlv_parse_dB_info，不传入参数。
 // rea decompile_all
 // name: snd_tlv_parse_dB_info
 // address: 0x135030

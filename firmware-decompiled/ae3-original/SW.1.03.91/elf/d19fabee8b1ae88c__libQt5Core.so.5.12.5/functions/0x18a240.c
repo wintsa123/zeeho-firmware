@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutChanged，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModel::layoutChanged
 // address: 0x18a240

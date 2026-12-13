@@ -1,3 +1,4 @@
+// 功能：将调用转交给 copys，不传入参数。
 // rea decompile_all
 // name: copys
 // address: 0x23db00

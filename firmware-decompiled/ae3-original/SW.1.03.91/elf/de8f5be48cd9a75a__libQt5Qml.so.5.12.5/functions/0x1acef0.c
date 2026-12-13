@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scopedEnumValue。
 // rea decompile_all
 // name: QQmlType::scopedEnumValue
 // address: 0x1acef0

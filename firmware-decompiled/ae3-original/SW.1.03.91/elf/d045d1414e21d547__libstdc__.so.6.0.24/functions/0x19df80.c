@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_category::error_category 的调用。
 // rea decompile_all
 // name: FUN_0019df80
 // address: 0x19df80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xtables_lmap_id2name
 // address: 0x10897c

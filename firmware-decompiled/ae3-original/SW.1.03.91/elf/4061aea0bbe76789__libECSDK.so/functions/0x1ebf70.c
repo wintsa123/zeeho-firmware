@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAoaInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAoaInfo
 // address: 0x1ebf70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ctor。
 // rea decompile_all
 // name: QMetaType::ctor
 // address: 0x188a70

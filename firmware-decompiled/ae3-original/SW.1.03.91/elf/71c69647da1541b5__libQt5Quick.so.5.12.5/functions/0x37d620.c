@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：处理 Event。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::handleEvent
 // address: 0x37d620

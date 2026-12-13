@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 editingFinished 信号。
 // rea decompile_all
 // name: QQuickTextInput::editingFinished
 // address: 0x3024dc

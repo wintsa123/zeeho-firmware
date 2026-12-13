@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vidputs_sp。
 // rea decompile_all
 // name: vidattr_sp
 // address: 0x120740

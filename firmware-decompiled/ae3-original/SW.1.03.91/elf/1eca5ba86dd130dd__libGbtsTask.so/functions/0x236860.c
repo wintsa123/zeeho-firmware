@@ -1,3 +1,4 @@
+// 功能：处理 CievInd。
 // rea decompile_all
 // name: handleCievInd
 // address: 0x236860

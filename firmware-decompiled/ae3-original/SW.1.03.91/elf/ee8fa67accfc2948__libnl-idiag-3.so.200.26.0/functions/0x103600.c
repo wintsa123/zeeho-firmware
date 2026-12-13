@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idiagnl_meminfo_put，不传入参数。
 // rea decompile_all
 // name: idiagnl_meminfo_put
 // address: 0x103600

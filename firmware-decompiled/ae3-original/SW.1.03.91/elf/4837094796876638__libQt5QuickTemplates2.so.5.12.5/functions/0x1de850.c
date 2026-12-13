@@ -1,3 +1,4 @@
+// 功能：QQuickFrame：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickFrame::metaObject
 // address: 0x1de850

@@ -1,3 +1,4 @@
+// 功能：QQuickToolBar：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickToolBar::metaObject
 // address: 0x1e8d58

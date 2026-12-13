@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nulTerminated，不传入参数。
 // rea decompile_all
 // name: QByteArray::nulTerminated
 // address: 0x18bd70

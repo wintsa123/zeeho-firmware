@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Select_Charmap、FT_Set_Charmap 的调用。
 // rea decompile_all
 // name: FUN_0018661c
 // address: 0x18661c

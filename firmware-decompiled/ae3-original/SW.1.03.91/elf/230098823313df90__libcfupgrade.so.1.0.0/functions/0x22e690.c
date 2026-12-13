@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<UDSDevice::OneProgramData>>::construct<UDSDevice::OneProgramData,UDSDevice::OneProgramData>
 // address: 0x22e690

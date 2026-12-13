@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __gmp_tmp_reentrant_free
 // address: 0x10c8e4

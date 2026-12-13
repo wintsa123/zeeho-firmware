@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentColumnChanged。
 // rea decompile_all
 // name: QItemSelectionModel::currentColumnChanged
 // address: 0x189560

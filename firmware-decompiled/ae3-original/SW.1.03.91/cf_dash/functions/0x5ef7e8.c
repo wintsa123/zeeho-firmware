@@ -1,3 +1,4 @@
+// 功能：调用 QString::fromAscii_helper 将字符数据转换为 Qt 字符串数据。
 // rea decompile_all
 // name: BasePage::contextName
 // address: 0x5ef7e8

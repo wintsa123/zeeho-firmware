@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_table_next_fs，不传入参数。
 // rea decompile_all
 // name: mnt_table_next_fs
 // address: 0x10b7c0

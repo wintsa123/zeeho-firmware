@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reset。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::PlaybackState>::_M_reset
 // address: 0x231d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QVariantAnimationPrivate::getInterpolator 的调用。
 // rea decompile_all
 // name: FUN_00195314
 // address: 0x195314

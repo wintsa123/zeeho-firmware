@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_sign 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_sign
 // address: 0x18f270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_test_flags、HMAC_CTX_set_flags 的调用。
 // rea decompile_all
 // name: FUN_00228b40
 // address: 0x228b40

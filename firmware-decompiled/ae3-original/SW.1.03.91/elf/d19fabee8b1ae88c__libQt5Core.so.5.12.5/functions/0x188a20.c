@@ -1,3 +1,4 @@
+// 功能：将调用转交给 patternOptions。
 // rea decompile_all
 // name: QRegularExpression::patternOptions
 // address: 0x188a20

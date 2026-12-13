@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、cdc_malloc 的调用。
 // rea decompile_all
 // name: SbmStreamInit
 // address: 0x111a68

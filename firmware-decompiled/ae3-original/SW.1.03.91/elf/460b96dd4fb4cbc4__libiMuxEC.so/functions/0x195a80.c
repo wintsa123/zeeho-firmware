@@ -1,3 +1,4 @@
+// 功能：调用 X509_OBJECT_idx_by_subject 并返回其结果。
 // rea decompile_all
 // name: X509_OBJECT_idx_by_subject
 // address: 0x195a80

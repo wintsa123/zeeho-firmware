@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_optstr_prepend_option，不传入参数。
 // rea decompile_all
 // name: mnt_optstr_prepend_option
 // address: 0x10bdd0

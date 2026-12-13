@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_info_get_min64，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_info_get_min64
 // address: 0x135570

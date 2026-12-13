@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DecodeSubtitleStream。
 // rea decompile_all
 // name: <EXTERNAL>::DecodeSubtitleStream
 // address: 0x107790

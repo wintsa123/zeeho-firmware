@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：更新 Block。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::updateBlock
 // address: 0x1efd80

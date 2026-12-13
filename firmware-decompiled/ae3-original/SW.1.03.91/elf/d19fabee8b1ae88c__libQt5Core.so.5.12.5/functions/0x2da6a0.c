@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 Property。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeProperty
 // address: 0x2da6a0

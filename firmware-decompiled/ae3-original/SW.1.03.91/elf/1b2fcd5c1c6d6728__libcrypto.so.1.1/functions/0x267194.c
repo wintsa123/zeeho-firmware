@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_insert 的调用。
 // rea decompile_all
 // name: OPENSSL_sk_push
 // address: 0x267194

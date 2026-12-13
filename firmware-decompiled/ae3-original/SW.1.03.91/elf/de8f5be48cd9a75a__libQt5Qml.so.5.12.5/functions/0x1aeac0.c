@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canCount。
 // rea decompile_all
 // name: QQmlListReference::canCount
 // address: 0x1aeac0

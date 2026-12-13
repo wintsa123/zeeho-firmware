@@ -1,3 +1,4 @@
+// 功能：析构 FrameParser 对象。
 // rea decompile_all
 // name: mmi::utils::FrameParser::~FrameParser
 // address: 0x1ec920

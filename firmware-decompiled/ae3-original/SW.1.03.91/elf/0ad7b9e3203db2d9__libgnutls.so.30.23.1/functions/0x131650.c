@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_policies_get，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_policies_get
 // address: 0x131650

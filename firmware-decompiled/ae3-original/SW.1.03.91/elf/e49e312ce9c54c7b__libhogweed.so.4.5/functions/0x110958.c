@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_limbs_write、__gmpn_copyi 的调用。
 // rea decompile_all
 // name: _nettle_mpz_set_n
 // address: 0x110958

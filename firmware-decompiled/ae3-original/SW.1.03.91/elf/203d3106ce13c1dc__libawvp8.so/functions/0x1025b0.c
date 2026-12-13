@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_dec_set_vbv_buf。
 // rea decompile_all
 // name: vp8_dec_set_vbv_buf
 // address: 0x1025b0

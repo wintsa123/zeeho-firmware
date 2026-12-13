@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_mixer_elem_throw_event、remove_simple_element 的调用。
 // rea decompile_all
 // name: hctl_elem_event_handler
 // address: 0x10bdf4

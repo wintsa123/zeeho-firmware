@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 ProcessState。
 // rea decompile_all
 // name: QProcess::setProcessState
 // address: 0x2804f8

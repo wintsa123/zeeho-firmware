@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::setGlyphIndexes。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::setGlyphIndexes
 // address: 0x211c30

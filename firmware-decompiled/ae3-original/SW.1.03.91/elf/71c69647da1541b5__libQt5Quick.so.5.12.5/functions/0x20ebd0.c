@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_resourceObjectDeleted。
 // rea decompile_all
 // name: QQuickItemPrivate::_q_resourceObjectDeleted
 // address: 0x20ebd0

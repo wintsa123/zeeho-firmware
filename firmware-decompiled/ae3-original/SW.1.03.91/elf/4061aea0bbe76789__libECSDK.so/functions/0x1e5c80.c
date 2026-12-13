@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FindRaggedEnd。
 // rea decompile_all
 // name: ECSDK_MARKUP::TextEncoding::FindRaggedEnd
 // address: 0x1e5c80

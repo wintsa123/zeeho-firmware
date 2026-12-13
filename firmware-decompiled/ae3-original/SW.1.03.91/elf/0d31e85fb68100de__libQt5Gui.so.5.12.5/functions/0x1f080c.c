@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: QAccessibleInterface::virtual_hook
 // address: 0x1f080c

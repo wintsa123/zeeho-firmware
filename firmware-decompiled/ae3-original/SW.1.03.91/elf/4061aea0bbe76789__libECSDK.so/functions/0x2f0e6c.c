@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::CharReaderBuilder::CharReaderBuilder、Json::parseFromStream 的调用。
 // rea decompile_all
 // name: FUN_002f0e6c
 // address: 0x2f0e6c

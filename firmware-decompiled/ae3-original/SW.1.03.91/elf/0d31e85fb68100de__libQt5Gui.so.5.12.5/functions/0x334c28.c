@@ -1,3 +1,4 @@
+// 功能：QPainter：判断是否为 Active。
 // rea decompile_all
 // name: QPainter::isActive
 // address: 0x334c28

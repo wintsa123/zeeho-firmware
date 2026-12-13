@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 Radius。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setRadius
 // address: 0x27a9ec

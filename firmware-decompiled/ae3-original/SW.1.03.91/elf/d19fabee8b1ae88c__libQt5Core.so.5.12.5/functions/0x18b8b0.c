@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_QModelIndex_ 并返回其结果。
 // rea decompile_all
 // name: QPersistentModelIndex::operator.cast.to.QModelIndex&
 // address: 0x18b8b0

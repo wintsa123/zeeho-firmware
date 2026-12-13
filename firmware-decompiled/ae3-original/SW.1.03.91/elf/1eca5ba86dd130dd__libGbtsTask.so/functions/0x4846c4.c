@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghDeviceInfoInd 消息。
 // rea decompile_all
 // name: CsrBtHoghDeviceInfoIndSer
 // address: 0x4846c4

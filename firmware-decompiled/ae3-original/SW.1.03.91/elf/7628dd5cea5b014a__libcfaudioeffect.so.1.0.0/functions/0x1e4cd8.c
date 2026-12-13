@@ -1,3 +1,4 @@
+// 功能：Mp3Player：判断是否为 Playing。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::isPlaying
 // address: 0x1e4cd8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hb_qt_font_get_for_engine。
 // rea decompile_all
 // name: hb_qt_font_get_for_engine
 // address: 0x1e4e70

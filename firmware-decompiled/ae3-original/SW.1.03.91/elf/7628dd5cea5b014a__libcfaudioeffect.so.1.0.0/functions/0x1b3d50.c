@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stop，不传入参数。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::stop
 // address: 0x1b3d50

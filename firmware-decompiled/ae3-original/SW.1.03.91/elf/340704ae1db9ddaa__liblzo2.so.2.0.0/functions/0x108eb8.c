@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _lzo1c_do_compress，不传入参数。
 // rea decompile_all
 // name: lzo1c_4_compress
 // address: 0x108eb8

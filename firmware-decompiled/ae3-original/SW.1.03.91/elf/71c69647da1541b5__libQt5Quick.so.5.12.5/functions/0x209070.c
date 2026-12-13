@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previousDirtyRegion。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::previousDirtyRegion
 // address: 0x209070

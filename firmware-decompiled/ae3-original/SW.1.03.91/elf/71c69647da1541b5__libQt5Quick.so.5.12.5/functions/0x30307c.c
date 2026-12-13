@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：设置 HAlign。
 // rea decompile_all
 // name: QQuickTextInputPrivate::setHAlign
 // address: 0x30307c

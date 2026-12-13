@@ -1,3 +1,4 @@
+// 功能：调用 d2i_PBEPARAM 并返回其结果。
 // rea decompile_all
 // name: d2i_PBEPARAM
 // address: 0x193b60

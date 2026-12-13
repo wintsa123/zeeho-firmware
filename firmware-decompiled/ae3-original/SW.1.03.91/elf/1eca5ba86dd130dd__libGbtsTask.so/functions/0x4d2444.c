@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble、sm_fixed_cid_unmapped 的调用。
 // rea decompile_all
 // name: FUN_004d2444
 // address: 0x4d2444

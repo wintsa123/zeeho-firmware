@@ -1,3 +1,4 @@
+// 功能：将调用转交给 x_LinkElem。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_LinkElem
 // address: 0x1ec530

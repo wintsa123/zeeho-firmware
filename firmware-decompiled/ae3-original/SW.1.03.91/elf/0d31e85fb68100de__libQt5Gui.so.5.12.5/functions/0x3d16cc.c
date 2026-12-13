@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_convert_rgb888_to_rgb32_neon 的调用。
 // rea decompile_all
 // name: FUN_003d16cc
 // address: 0x3d16cc

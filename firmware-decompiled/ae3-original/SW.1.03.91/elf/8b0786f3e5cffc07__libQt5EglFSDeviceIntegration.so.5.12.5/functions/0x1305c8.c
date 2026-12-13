@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x300 处的函数指针转发调用。
 // rea decompile_all
 // name: QOpenGLFunctions::glGetVertexAttribiv
 // address: 0x1305c8

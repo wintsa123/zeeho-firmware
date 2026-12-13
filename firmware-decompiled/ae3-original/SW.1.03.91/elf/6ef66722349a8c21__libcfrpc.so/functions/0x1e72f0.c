@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::epoll_reactor::descriptor_state>>::_S_destroy<asio::execution_context::allocator<asio::detail::epoll_reactor::descriptor_state>,asio::detail::epoll_reactor::descriptor_state>
 // address: 0x1e72f0

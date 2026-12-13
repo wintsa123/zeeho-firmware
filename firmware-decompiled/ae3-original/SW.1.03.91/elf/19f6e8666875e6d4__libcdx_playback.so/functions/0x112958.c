@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubtitleDecCompSetSubtitleStreamInfo、memcpy 的调用。
 // rea decompile_all
 // name: SubtitleDecCompAddSubtitleStream
 // address: 0x112958

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SIGH_SignalMtuExceeded、CsrMblkMap 的调用。
 // rea decompile_all
 // name: SIGH_LeSignalReceive
 // address: 0x4e2678

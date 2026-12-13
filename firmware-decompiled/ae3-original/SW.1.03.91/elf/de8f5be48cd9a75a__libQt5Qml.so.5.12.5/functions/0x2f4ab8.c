@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 Url。
 // rea decompile_all
 // name: QQmlError::setUrl
 // address: 0x2f4ab8

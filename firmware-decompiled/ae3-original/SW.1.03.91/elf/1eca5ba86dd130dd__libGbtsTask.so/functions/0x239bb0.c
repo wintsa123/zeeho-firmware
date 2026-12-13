@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMblkGetLength，不传入参数。
 // rea decompile_all
 // name: CsrMblkGetLength
 // address: 0x239bb0

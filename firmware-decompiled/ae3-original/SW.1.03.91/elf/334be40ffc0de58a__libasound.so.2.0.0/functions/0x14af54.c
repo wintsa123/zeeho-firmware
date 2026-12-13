@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_type、calloc 的调用。
 // rea decompile_all
 // name: snd_sctl_build
 // address: 0x14af54

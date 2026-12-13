@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::ExecutionEngine::metaTypeFromJS。
 // rea decompile_all
 // name: FUN_0024cac8
 // address: 0x24cac8

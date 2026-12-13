@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScrollIndicatorAttached 对象。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::QQuickScrollIndicatorAttached
 // address: 0x1c26d0

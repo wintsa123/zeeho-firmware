@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：通知 AllWaitingOnMe。
 // rea decompile_all
 // name: QQmlDataBlob::notifyAllWaitingOnMe
 // address: 0x2e6d4c

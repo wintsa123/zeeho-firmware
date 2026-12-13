@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、SHA1Transform 的调用。
 // rea decompile_all
 // name: SHA1Update
 // address: 0x127b4c

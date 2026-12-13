@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __pthread_get_minstack。
 // rea decompile_all
 // name: <EXTERNAL>::__pthread_get_minstack
 // address: 0x101bd0

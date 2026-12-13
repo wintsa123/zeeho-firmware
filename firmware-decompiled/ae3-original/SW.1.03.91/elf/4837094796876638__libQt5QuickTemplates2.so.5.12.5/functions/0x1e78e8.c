@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 hoverEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::hoverEnabledChanged
 // address: 0x1e78e8

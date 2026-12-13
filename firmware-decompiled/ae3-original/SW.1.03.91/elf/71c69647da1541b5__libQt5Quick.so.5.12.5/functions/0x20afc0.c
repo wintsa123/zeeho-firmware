@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextEngine::elidedText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextEngine::elidedText
 // address: 0x20afc0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &UNK_00147d38 + (param_1 & 0xff) * 0x20 的值。
 // rea decompile_all
 // name: _nc_get_hash_info
 // address: 0x125ce0

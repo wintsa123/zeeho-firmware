@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmDataBufferEmptyCfm 消息。
 // rea decompile_all
 // name: CsrBtCmDataBufferEmptyCfmSer
 // address: 0x4329d8

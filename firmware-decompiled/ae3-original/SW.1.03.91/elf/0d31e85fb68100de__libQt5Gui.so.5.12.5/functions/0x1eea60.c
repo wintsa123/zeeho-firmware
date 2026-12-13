@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processFileOpenEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processFileOpenEvent
 // address: 0x1eea60

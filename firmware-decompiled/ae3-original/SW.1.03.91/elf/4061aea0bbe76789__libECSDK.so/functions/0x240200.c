@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：注册 CustomDataReceiver。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::registerCustomDataReceiver
 // address: 0x240200

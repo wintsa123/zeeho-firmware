@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::pointer_traits<std::__detail::_Hash_node<std::pair<int_const,mmi::utils::LooperRoster::HandlerInfo>,false>*>::pointer_to
 // address: 0x146dac

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_randomness。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_randomness
 // address: 0x4043d0

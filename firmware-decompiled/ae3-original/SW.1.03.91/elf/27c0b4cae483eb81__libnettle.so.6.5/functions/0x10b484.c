@@ -1,3 +1,4 @@
+// 功能：将 0 写入 *param_1。
 // rea decompile_all
 // name: nettle_base16_decode_init
 // address: 0x10b484

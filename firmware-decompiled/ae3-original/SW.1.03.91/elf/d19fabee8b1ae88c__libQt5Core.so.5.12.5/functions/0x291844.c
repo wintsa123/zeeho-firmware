@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00276f04，不传入参数。
 // rea decompile_all
 // name: thunk_FUN_00276f04
 // address: 0x291844

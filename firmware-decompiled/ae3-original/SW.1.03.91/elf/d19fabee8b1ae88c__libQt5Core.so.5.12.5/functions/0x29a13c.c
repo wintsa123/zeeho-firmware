@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractItemModel 对象。
 // rea decompile_all
 // name: QAbstractItemModel::QAbstractItemModel
 // address: 0x29a13c

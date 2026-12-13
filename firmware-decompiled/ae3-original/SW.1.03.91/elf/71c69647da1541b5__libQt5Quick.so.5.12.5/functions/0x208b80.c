@@ -1,3 +1,4 @@
+// 功能：将调用转交给 status。
 // rea decompile_all
 // name: QQuickImageBase::status
 // address: 0x208b80

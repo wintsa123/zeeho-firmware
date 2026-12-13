@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uc_mgr_config_load，不传入参数。
 // rea decompile_all
 // name: uc_mgr_config_load
 // address: 0x1358a0

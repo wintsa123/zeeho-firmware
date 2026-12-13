@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dl_iterate_phdr 的调用。
 // rea decompile_all
 // name: _Unwind_Find_FDE
 // address: 0x10fc60

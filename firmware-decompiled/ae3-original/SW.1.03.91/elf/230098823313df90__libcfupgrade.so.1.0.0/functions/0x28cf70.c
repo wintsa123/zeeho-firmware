@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 UpgradeConfigInfoErrorToCloud。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyUpgradeConfigInfoErrorToCloud
 // address: 0x28cf70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::left。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::left
 // address: 0x20ea10

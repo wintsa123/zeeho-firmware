@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_sizeinbase，不传入参数。
 // rea decompile_all
 // name: __gmpz_sizeinbase
 // address: 0x10bcb0

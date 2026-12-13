@@ -1,3 +1,4 @@
+// 功能：调用 ResetCacheBuffer 并返回其结果。
 // rea decompile_all
 // name: ResetCacheBuffer
 // address: 0x10e570

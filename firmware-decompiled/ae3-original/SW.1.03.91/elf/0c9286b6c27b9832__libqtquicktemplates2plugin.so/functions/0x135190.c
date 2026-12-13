@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qdeclarativeelement_destructor、QQuickComboBox 的调用。
 // rea decompile_all
 // name: FUN_00135190
 // address: 0x135190

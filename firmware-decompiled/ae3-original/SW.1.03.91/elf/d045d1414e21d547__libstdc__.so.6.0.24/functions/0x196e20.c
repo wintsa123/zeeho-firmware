@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_sync。
 // rea decompile_all
 // name: std::stringbuf::_M_sync
 // address: 0x196e20

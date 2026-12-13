@@ -1,3 +1,4 @@
+// 功能：初始化 InstanceData。
 // rea decompile_all
 // name: initInstanceData
 // address: 0x2fc824

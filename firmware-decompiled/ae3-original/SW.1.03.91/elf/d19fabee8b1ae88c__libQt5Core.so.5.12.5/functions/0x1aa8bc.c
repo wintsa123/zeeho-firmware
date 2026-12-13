@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：判断是否为 ResultReadyAt。
 // rea decompile_all
 // name: QFutureInterfaceBase::isResultReadyAt
 // address: 0x1aa8bc

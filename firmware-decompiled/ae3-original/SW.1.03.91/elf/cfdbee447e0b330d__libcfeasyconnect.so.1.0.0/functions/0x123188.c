@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：停止 Mirror。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::stopMirror
 // address: 0x123188

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x84) 的值。
 // rea decompile_all
 // name: QScreen::primaryOrientation
 // address: 0x225b20

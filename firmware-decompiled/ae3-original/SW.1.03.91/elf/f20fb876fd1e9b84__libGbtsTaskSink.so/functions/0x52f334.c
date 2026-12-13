@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreUnregisterReq 消息。
 // rea decompile_all
 // name: CsrTmBluecoreUnregisterReqSer
 // address: 0x52f334

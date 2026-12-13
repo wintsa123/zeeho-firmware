@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::append。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::append
 // address: 0x15e7f0

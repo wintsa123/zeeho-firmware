@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：判断是否为 Active。
 // rea decompile_all
 // name: QQuickScrollIndicator::isActive
 // address: 0x1c2278

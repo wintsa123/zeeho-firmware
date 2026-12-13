@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_impl 对象。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_int>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_int>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_int>>>::_Rb_tree_impl<std::less<mmi::input::KeyCode>,true>::_Rb_tree_impl
 // address: 0x16b138

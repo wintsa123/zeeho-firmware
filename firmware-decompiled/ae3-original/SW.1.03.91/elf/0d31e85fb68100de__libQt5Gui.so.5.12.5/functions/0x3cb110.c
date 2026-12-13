@@ -1,3 +1,4 @@
+// 功能：QVulkanWindow：设置 Flags。
 // rea decompile_all
 // name: QVulkanWindow::setFlags
 // address: 0x3cb110

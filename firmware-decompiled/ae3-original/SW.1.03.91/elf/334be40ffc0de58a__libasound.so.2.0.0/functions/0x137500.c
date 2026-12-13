@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_generic_hw_params，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_generic_hw_params
 // address: 0x137500

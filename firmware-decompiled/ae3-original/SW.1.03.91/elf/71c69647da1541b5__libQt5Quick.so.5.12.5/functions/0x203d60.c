@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::pointAtPercent。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::pointAtPercent
 // address: 0x203d60

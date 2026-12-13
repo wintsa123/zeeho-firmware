@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toMap。
 // rea decompile_all
 // name: QCborValue::toMap
 // address: 0x18a160

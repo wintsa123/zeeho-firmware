@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_write_bio_ASN1_stream 的调用。
 // rea decompile_all
 // name: PEM_write_bio_CMS_stream
 // address: 0x1b3ef0

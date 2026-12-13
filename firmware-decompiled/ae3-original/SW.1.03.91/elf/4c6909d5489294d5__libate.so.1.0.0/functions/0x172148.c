@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::ate::AteCPListener>::shared_ptr<std::allocator<mmi::ate::AteCPListener>,mmi::ate::AteManagerService*>
 // address: 0x172148

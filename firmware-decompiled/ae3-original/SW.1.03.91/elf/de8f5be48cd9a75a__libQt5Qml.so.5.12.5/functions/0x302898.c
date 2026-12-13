@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::QUrl、QUrl::resolved 的调用。
 // rea decompile_all
 // name: QQmlImports::resolvedScripts
 // address: 0x302898

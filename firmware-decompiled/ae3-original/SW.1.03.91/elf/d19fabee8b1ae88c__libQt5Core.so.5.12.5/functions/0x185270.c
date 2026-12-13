@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exactMatch。
 // rea decompile_all
 // name: QRegExp::exactMatch
 // address: 0x185270

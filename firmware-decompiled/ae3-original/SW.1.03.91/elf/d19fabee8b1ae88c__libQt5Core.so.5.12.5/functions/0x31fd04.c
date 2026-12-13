@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：判断是否为 CDATA。
 // rea decompile_all
 // name: QXmlStreamReader::isCDATA
 // address: 0x31fd04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *pbVar20 分派处理分支。
 // rea decompile_all
 // name: FUN_0045fb08
 // address: 0x45fb08

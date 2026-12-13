@@ -1,3 +1,4 @@
+// 功能：_Tuple_impl：访问内部首部成员。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,mmi::cfmonitor::MonitorManagerImpl*,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>::_M_head
 // address: 0x1106c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、wsm_scan 的调用。
 // rea decompile_all
 // name: wsm_send_result_start_scan_etf
 // address: 0x152918

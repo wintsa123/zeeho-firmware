@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_transport_set_ptr 的调用。
 // rea decompile_all
 // name: SSL_set_fd
 // address: 0x103694

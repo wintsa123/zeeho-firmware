@@ -1,3 +1,4 @@
+// 功能：ChargeManager：注册 Observer。
 // rea decompile_all
 // name: mmi::charge::ChargeManager::registerObserver
 // address: 0x16a530

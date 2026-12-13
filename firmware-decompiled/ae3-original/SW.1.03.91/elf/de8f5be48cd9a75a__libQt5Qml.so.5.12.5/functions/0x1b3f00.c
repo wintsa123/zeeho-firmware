@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bindingsTarget。
 // rea decompile_all
 // name: QmlIR::IRBuilder::bindingsTarget
 // address: 0x1b3f00

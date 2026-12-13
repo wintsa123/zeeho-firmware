@@ -1,3 +1,4 @@
+// 功能：构造 Contact 对象。
 // rea decompile_all
 // name: mmi::bt::Contact::Contact
 // address: 0x235e80

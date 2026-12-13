@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BIO_ctrl 的调用。
 // rea decompile_all
 // name: BIO_nread0
 // address: 0x195eac

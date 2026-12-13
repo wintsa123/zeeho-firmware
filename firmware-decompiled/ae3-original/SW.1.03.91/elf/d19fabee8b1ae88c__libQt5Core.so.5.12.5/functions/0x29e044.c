@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rowsAboutToBeRemoved、QAbstractItemModelPrivate::rowsAboutToBeRemoved 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::beginRemoveRows
 // address: 0x29e044

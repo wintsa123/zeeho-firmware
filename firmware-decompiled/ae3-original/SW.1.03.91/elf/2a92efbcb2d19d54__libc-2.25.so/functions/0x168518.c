@@ -1,3 +1,4 @@
+// 功能：打开 memstream。
 // rea decompile_all
 // name: open_memstream
 // address: 0x168518

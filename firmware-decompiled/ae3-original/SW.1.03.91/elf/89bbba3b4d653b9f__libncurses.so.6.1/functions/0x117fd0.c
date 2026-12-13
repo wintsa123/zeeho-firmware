@@ -1,3 +1,4 @@
+// 功能：判断是否为 idcok。
 // rea decompile_all
 // name: is_idcok
 // address: 0x117fd0

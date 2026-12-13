@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、sscanf 的调用。
 // rea decompile_all
 // name: FUN_0019f06c
 // address: 0x19f06c

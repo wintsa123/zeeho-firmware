@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：设置 IsScoped。
 // rea decompile_all
 // name: QMetaEnumBuilder::setIsScoped
 // address: 0x188dd0

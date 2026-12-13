@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBitArray::QBitArray。
 // rea decompile_all
 // name: <EXTERNAL>::QBitArray::QBitArray
 // address: 0x212940

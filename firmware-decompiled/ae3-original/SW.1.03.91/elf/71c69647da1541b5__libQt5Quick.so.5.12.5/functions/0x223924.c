@@ -1,3 +1,4 @@
+// 功能：QQuickAnimationGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAnimationGroup::metaObject
 // address: 0x223924

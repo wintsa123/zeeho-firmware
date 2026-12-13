@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<int,std::pair<int_const,mmi::upgrade::PackageFileInfo>,std::_Select1st<std::pair<int_const,mmi::upgrade::PackageFileInfo>>,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::_M_insert_node
 // address: 0x2b6d08

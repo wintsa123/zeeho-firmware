@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_sha512_224_init 的调用。
 // rea decompile_all
 // name: nettle_sha512_224_digest
 // address: 0x11bd80

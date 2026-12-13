@@ -1,3 +1,4 @@
+// 功能：ICustomDataResponseImpl：处理 Timeout 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataResponseImpl::onTimeout
 // address: 0x17b4c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::initBasic 的调用。
 // rea decompile_all
 // name: FUN_0018b32c
 // address: 0x18b32c

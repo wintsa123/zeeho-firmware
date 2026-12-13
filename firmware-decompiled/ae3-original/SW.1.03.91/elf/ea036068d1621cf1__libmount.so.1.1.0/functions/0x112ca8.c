@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
 // rea decompile_all
 // name: mnt_optstr_set_option
 // address: 0x112ca8

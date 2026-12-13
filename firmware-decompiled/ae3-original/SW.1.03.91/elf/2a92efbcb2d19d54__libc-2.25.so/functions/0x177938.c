@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_dynarray_resize 的调用。
 // rea decompile_all
 // name: __libc_dynarray_resize_clear
 // address: 0x177938

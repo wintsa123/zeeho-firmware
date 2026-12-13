@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：判断是否为 Valid。
 // rea decompile_all
 // name: QTextureFileData::isValid
 // address: 0x392704

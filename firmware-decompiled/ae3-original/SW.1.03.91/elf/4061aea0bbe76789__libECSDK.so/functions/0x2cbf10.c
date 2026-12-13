@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、setsockopt 的调用。
 // rea decompile_all
 // name: socket_inaddr_any_server
 // address: 0x2cbf10

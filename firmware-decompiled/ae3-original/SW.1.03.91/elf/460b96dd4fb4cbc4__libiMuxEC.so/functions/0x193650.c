@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DSA_SIG_free。
 // rea decompile_all
 // name: DSA_SIG_free
 // address: 0x193650

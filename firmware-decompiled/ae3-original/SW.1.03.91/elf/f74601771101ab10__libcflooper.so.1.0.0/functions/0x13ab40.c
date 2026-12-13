@@ -1,3 +1,4 @@
+// 功能：将调用转交给 what。
 // rea decompile_all
 // name: mmi::utils::Message::what
 // address: 0x13ab40

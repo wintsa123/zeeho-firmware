@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRegion::translate。
 // rea decompile_all
 // name: FUN_00364b24
 // address: 0x364b24

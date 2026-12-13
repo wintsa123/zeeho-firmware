@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_MergeConfigPtrs 的调用。
 // rea decompile_all
 // name: FUN_004dcf1c
 // address: 0x4dcf1c

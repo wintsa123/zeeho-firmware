@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::contentWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::contentWidth
 // address: 0x188e50

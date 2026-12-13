@@ -1,3 +1,4 @@
+// 功能：将 flags 写入 DAT_00360580。
 // rea decompile_all
 // name: ENGINE_set_table_flags
 // address: 0x2b4b20

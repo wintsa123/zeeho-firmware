@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_get、BIO_printf 的调用。
 // rea decompile_all
 // name: TS_TST_INFO_print_bio
 // address: 0x26c170

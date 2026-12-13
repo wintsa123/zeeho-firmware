@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: atbm_get_rate_from_rateid
 // address: 0x1682d0

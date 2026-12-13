@@ -1,3 +1,4 @@
+// 功能：CameraHardware：读取 Parameters。
 // rea decompile_all
 // name: android::CameraHardware::getParameters
 // address: 0x1407c8

@@ -1,3 +1,4 @@
+// 功能：QFont：设置 StyleStrategy。
 // rea decompile_all
 // name: QFont::setStyleStrategy
 // address: 0x26dac4

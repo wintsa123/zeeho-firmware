@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumblerView::QQuickTumblerView。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumblerView::QQuickTumblerView
 // address: 0x10f4f0

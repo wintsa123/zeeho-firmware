@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extends，不传入参数。
 // rea decompile_all
 // name: QQuickState::extends
 // address: 0x207f30

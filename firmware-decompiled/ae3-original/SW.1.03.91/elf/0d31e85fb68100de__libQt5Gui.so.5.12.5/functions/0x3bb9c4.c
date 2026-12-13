@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MaximumAnisotropy。
 // rea decompile_all
 // name: QOpenGLTexture::setMaximumAnisotropy
 // address: 0x3bb9c4

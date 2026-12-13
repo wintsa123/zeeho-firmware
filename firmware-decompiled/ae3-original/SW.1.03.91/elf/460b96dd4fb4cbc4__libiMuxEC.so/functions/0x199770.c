@@ -1,3 +1,4 @@
+// 功能：调用 BN_generate_prime_ex 并返回其结果。
 // rea decompile_all
 // name: BN_generate_prime_ex
 // address: 0x199770

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、SSL_in_before 的调用。
 // rea decompile_all
 // name: SSL_read_early_data
 // address: 0x1349e8

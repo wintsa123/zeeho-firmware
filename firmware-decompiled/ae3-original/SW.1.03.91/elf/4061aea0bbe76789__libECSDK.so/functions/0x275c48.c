@@ -1,3 +1,4 @@
+// 功能：UsbTransport：写入 Thread。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::writeThread
 // address: 0x275c48

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickTextEdit::mouseReleaseEvent
 // address: 0x3118ec

@@ -1,3 +1,4 @@
+// 功能：处理 SppStatusInd。
 // rea decompile_all
 // name: handleSppStatusInd
 // address: 0x245a20

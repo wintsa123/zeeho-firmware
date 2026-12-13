@@ -1,3 +1,4 @@
+// 功能：检查 unbind_variable。
 // rea decompile_all
 // name: check_unbind_variable
 // address: 0x43485c

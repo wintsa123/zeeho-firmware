@@ -1,3 +1,4 @@
+// 功能：将调用转交给 amplitude。
 // rea decompile_all
 // name: QEasingCurve::amplitude
 // address: 0x18fe80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 start_pipeline、delete_all_jobs 的调用。
 // rea decompile_all
 // name: without_job_control
 // address: 0x43da28

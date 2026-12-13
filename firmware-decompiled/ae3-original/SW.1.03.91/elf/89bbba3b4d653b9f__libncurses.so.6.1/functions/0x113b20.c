@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_add_to_try，不传入参数。
 // rea decompile_all
 // name: _nc_add_to_try
 // address: 0x113b20

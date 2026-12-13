@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_enc_list、out123_enc_name 的调用。
 // rea decompile_all
 // name: FUN_00403d60
 // address: 0x403d60

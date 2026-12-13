@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_verify_client_post_handshake。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_verify_client_post_handshake
 // address: 0x41a780

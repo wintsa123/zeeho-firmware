@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wstreambuf::pbase、wstreambuf::eback 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstringbuf::seekoff
 // address: 0x2394ec

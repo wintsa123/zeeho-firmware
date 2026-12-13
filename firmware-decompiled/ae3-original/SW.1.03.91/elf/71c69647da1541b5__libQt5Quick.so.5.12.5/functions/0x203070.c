@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 MoveTransition。
 // rea decompile_all
 // name: QQuickItemView::setMoveTransition
 // address: 0x203070

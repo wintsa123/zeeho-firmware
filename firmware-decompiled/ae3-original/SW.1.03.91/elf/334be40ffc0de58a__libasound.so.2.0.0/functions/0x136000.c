@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_generic_may_wait_for_avail_min，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_generic_may_wait_for_avail_min
 // address: 0x136000

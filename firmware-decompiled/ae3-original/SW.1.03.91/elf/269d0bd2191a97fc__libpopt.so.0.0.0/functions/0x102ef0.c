@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 poptFreeContext。
 // rea decompile_all
 // name: FUN_00102ef0
 // address: 0x102ef0

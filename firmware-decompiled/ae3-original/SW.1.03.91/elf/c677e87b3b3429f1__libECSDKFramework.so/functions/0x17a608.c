@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManagerImpl：发送 TouchEvent。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::sendTouchEvent
 // address: 0x17a608

@@ -1,3 +1,4 @@
+// 功能：写入 UVLC2buffer。
 // rea decompile_all
 // name: writeUVLC2buffer
 // address: 0x105640

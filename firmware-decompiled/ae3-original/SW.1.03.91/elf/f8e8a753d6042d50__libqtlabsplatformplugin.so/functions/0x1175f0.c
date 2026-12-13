@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::indexOfSlot 的调用。
 // rea decompile_all
 // name: FUN_001175f0
 // address: 0x1175f0

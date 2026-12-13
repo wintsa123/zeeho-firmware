@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickEnded。
 // rea decompile_all
 // name: QQuickFlickable::flickEnded
 // address: 0x203bc0

@@ -1,3 +1,4 @@
+// 功能：构造 underflow_error 对象。
 // rea decompile_all
 // name: std::underflow_error::underflow_error
 // address: 0x1b5a48

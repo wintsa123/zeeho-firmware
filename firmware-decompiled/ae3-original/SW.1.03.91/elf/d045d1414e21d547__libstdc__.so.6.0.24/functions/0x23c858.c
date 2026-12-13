@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gptr、gbump 的调用。
 // rea decompile_all
 // name: std::streambuf::uflow
 // address: 0x23c858

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: CsrBtHfSpeakerGainStatusReqSizeof
 // address: 0x47b3e8

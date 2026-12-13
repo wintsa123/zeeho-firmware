@@ -1,3 +1,4 @@
+// 功能：读取 QQuickPauseAnimation 的时长。
 // rea decompile_all
 // name: QQuickPauseAnimation::duration
 // address: 0x224ed4

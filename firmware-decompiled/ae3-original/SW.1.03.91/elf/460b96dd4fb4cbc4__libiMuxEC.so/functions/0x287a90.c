@@ -1,3 +1,4 @@
+// 功能：调用 private_AES_set_decrypt_key 并返回其结果。
 // rea decompile_all
 // name: AES_set_decrypt_key
 // address: 0x287a90

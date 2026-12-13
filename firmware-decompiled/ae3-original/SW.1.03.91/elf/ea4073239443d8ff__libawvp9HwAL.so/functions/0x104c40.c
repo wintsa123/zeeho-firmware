@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UpdateModeProbs。
 // rea decompile_all
 // name: UpdateModeProbs
 // address: 0x104c40

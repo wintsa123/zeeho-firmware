@@ -1,3 +1,4 @@
+// 功能：string：构造内部数据。
 // rea decompile_all
 // name: std::__cxx11::string::_M_construct<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x14c6a0

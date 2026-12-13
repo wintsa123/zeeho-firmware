@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::detail::thread_group<std::allocator<void>>::item>::destroy<asio::detail::thread_group<std::allocator<void>>::item>
 // address: 0x1f5a38

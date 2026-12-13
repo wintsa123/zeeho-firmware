@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：加载 WithCachedUnit。
 // rea decompile_all
 // name: QQmlTypeLoader::loadWithCachedUnit
 // address: 0x1b0b70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QPageSize::definitionUnits
 // address: 0x32069c

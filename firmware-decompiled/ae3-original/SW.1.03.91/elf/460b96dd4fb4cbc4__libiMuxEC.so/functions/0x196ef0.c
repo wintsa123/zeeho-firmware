@@ -1,3 +1,4 @@
+// 功能：调用 X509V3_add_value 并返回其结果。
 // rea decompile_all
 // name: X509V3_add_value
 // address: 0x196ef0

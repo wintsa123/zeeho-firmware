@@ -1,3 +1,4 @@
+// 功能：构造 istringstream 对象。
 // rea decompile_all
 // name: std::istringstream::istringstream
 // address: 0x1cca28

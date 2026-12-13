@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickSwipeView::isInteractive
 // address: 0x1ce9dc

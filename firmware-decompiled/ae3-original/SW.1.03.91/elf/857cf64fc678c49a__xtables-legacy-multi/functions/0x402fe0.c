@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ip6tc_get_references。
 // rea decompile_all
 // name: <EXTERNAL>::ip6tc_get_references
 // address: 0x402fe0

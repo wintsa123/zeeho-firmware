@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::upgrade::BleUpgrade*,std::default_delete<mmi::upgrade::BleUpgrade>>::tuple<mmi::upgrade::BleUpgrade*,std::default_delete<mmi::upgrade::BleUpgrade>,true>
 // address: 0x260994

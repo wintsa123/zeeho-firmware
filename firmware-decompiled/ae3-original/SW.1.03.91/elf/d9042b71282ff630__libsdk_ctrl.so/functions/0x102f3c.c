@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、perror 的调用。
 // rea decompile_all
 // name: lcd_power_ctrl
 // address: 0x102f3c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: xfrmnl_user_tmpl_str2mode
 // address: 0x10d770

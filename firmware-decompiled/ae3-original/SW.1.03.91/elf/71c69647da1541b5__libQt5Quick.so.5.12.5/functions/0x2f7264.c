@@ -1,3 +1,4 @@
+// 功能：QQuickTextPrivate：设置 LineGeometry。
 // rea decompile_all
 // name: QQuickTextPrivate::setLineGeometry
 // address: 0x2f7264

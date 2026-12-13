@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 coproc_rclose、coproc_wclose 的调用。
 // rea decompile_all
 // name: coproc_fdclose
 // address: 0x42c170

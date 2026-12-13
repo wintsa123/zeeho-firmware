@@ -1,3 +1,4 @@
+// 功能：wstring：交换对象内容。
 // rea decompile_all
 // name: std::__cxx11::wstring::swap
 // address: 0x189040

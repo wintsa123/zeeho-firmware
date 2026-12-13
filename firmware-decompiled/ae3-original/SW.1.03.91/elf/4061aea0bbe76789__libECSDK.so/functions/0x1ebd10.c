@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 Start。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendStart
 // address: 0x1ebd10

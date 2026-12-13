@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::utils::HttpResponseBinary_const&)>,std::allocator<std::function<void(mmi::utils::HttpResponseBinary_const&)>>>::_M_check_len
 // address: 0x1b4880

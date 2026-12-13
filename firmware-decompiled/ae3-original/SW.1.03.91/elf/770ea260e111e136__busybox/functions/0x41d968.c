@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getservbyport 的调用。
 // rea decompile_all
 // name: FUN_0041d968
 // address: 0x41d968

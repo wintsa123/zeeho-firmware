@@ -1,3 +1,4 @@
+// 功能：PXC：发送 StopPhoneNavigation。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendStopPhoneNavigation
 // address: 0x20bd48

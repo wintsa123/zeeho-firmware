@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_aes_pairing_freed，不传入参数。
 // rea decompile_all
 // name: sm_aes_pairing_freed
 // address: 0x241860

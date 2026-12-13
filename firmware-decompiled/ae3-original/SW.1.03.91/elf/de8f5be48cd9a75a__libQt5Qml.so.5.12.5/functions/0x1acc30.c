@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHashData::detach_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QHashData::detach_helper
 // address: 0x1acc30

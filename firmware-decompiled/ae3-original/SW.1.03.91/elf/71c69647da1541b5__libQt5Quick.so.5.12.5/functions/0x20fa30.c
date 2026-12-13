@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cut。
 // rea decompile_all
 // name: QQuickTextEdit::cut
 // address: 0x20fa30

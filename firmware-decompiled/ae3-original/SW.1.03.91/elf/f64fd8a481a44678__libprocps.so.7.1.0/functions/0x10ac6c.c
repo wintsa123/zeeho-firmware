@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、open64 的调用。
 // rea decompile_all
 // name: lookup_wchan
 // address: 0x10ac6c

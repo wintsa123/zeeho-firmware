@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mnt_get_library_features
 // address: 0x11d57c

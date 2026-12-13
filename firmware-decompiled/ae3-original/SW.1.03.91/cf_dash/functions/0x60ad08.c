@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“btmanager is null”。
 // rea decompile_all
 // name: FUN_0060ad08
 // address: 0x60ad08

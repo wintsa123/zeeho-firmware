@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RC2_encrypt。
 // rea decompile_all
 // name: RC2_encrypt
 // address: 0x199aa0

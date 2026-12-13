@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QUnifiedTimer::metaObject
 // address: 0x1919a8

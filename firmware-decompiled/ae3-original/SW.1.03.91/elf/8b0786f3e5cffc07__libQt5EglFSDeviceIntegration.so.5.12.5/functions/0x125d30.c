@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformOpenGLContext::defaultFramebufferObject。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformOpenGLContext::defaultFramebufferObject
 // address: 0x125d30

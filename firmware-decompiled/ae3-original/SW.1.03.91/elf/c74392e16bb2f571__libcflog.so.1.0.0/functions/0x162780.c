@@ -1,3 +1,4 @@
+// 功能：将调用转交给 execCommand。
 // rea decompile_all
 // name: mmi::log::StatCollector::execCommand
 // address: 0x162780

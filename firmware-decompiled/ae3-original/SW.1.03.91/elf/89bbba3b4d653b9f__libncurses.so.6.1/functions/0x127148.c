@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_free_termtype、set_curterm_sp 的调用。
 // rea decompile_all
 // name: del_curterm_sp
 // address: 0x127148

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Vp6SetBuffer。
 // rea decompile_all
 // name: Mp4Vp6SetBuffer
 // address: 0x1022d0

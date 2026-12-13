@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 SendPlayEnd。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::handleSendPlayEnd
 // address: 0x1578b0

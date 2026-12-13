@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSuspInfo response”。
 // rea decompile_all
 // name: FUN_001a0010
 // address: 0x1a0010

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 iVar35 分派处理分支。
 // rea decompile_all
 // name: opus_ifft
 // address: 0x10f2f8

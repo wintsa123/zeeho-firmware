@@ -1,3 +1,4 @@
+// 功能：调用 i2d_ASN1_OCTET_STRING 并返回其结果。
 // rea decompile_all
 // name: i2d_ASN1_OCTET_STRING
 // address: 0x190ea0

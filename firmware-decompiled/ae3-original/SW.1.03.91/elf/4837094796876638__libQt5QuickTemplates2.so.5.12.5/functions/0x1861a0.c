@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isHovered。
 // rea decompile_all
 // name: QQuickTextField::isHovered
 // address: 0x1861a0

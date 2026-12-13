@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (&DAT_003f0db8)[(int)uVar1] 分派处理分支。
 // rea decompile_all
 // name: FUN_0023fb18
 // address: 0x23fb18

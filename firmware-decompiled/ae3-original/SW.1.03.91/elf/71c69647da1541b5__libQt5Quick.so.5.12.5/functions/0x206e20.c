@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocumentFragment::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocumentFragment::operator=
 // address: 0x206e20

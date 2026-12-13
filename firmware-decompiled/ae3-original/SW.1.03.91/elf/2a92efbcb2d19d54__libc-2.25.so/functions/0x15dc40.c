@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __isoc99_vsscanf 的调用。
 // rea decompile_all
 // name: __isoc99_sscanf
 // address: 0x15dc40

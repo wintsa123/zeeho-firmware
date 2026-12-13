@@ -1,3 +1,4 @@
+// 功能：处理 GapSspNotificationInd。
 // rea decompile_all
 // name: handleGapSspNotificationInd
 // address: 0x339bfc

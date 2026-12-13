@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get_app_data、EVP_PKEY_CTX_get_keygen_info 的调用。
 // rea decompile_all
 // name: FUN_00435fbc
 // address: 0x435fbc

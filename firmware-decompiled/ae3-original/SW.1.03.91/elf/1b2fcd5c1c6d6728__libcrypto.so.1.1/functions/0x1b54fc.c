@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get0_subject_key_id、ASN1_OCTET_STRING_cmp 的调用。
 // rea decompile_all
 // name: FUN_001b54fc
 // address: 0x1b54fc

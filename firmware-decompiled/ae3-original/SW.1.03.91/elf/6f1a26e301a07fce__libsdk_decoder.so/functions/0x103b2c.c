@@ -1,3 +1,4 @@
+// 功能：AWVideoDecoderImpl：停止 AndGetLeftFream。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::stopAndGetLeftFream
 // address: 0x103b2c

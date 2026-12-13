@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deselect。
 // rea decompile_all
 // name: QQuickTextInput::deselect
 // address: 0x210bc0

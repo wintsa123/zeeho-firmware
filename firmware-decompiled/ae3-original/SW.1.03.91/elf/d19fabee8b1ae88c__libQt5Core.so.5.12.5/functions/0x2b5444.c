@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 FilterWildcard。
 // rea decompile_all
 // name: QSortFilterProxyModel::setFilterWildcard
 // address: 0x2b5444

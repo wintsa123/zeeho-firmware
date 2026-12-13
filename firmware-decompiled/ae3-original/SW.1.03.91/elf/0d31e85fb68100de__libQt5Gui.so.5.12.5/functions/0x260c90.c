@@ -1,3 +1,4 @@
+// 功能：QIconEngine：判断是否为 Null。
 // rea decompile_all
 // name: QIconEngine::isNull
 // address: 0x260c90

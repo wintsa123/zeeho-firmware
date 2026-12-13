@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001365c8。
 // rea decompile_all
 // name: strtof_l
 // address: 0x138488

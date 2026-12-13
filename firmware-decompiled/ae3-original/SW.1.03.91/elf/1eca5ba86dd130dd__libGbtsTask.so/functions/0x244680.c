@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_sniff_sub_rate，不传入参数。
 // rea decompile_all
 // name: dm_hci_sniff_sub_rate
 // address: 0x244680

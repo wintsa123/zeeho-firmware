@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlTableInstanceModel::cancel。
 // rea decompile_all
 // name: FUN_0033c6c0
 // address: 0x33c6c0

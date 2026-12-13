@@ -1,3 +1,4 @@
+// 功能：将时间转换为本地分解时间。
 // rea decompile_all
 // name: localtime
 // address: 0x18d6a0

@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 todayOdoChanged 信号。
 // rea decompile_all
 // name: VehichleData::todayOdoChanged
 // address: 0x6c6070

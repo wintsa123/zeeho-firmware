@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_column_blob。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_column_blob
 // address: 0x403e10

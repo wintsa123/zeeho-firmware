@@ -1,3 +1,4 @@
+// 功能：QHighDpiScaling：设置 ScreenFactor。
 // rea decompile_all
 // name: QHighDpiScaling::setScreenFactor
 // address: 0x22e19c

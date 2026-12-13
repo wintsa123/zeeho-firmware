@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 8 处的字段。
 // rea decompile_all
 // name: QSurface::surfaceClass
 // address: 0x215e3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborStreamWriter::appendByteString。
 // rea decompile_all
 // name: FUN_00304228
 // address: 0x304228

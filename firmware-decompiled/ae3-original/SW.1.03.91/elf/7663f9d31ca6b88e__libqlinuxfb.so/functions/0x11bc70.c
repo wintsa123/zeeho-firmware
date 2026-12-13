@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmap。
 // rea decompile_all
 // name: <EXTERNAL>::mmap
 // address: 0x11bc70

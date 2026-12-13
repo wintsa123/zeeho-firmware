@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_create、strmatch 的调用。
 // rea decompile_all
 // name: ignore_glob_matches
 // address: 0x44e5c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexHeaderIndex，不传入参数。
 // rea decompile_all
 // name: CsrBtObexHeaderIndex
 // address: 0x242a40

@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpRemoteFeaturesInd。
 // rea decompile_all
 // name: handleAvrcpRemoteFeaturesInd
 // address: 0x2c4d80

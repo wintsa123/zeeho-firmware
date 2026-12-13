@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fullRectPoints。
 // rea decompile_all
 // name: QPageLayout::fullRectPoints
 // address: 0x1ebf70

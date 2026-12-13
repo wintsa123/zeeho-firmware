@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、_IO_list_lock 的调用。
 // rea decompile_all
 // name: fork
 // address: 0x19d990

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hook_get_private、snd_sctl_free 的调用。
 // rea decompile_all
 // name: FUN_001828c8
 // address: 0x1828c8

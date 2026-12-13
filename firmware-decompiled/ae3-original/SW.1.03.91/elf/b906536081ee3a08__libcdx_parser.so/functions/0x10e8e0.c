@@ -1,3 +1,4 @@
+// 功能：调用 AviExit 并返回其结果。
 // rea decompile_all
 // name: AviExit
 // address: 0x10e8e0

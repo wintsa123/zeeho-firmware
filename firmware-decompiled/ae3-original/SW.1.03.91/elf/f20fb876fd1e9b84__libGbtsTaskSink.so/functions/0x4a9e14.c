@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScSspNotificationInd 消息。
 // rea decompile_all
 // name: CsrBtScSspNotificationIndSer
 // address: 0x4a9e14

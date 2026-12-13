@@ -1,3 +1,4 @@
+// 功能：构造 certificate_credentials 对象。
 // rea decompile_all
 // name: gnutls::certificate_credentials::certificate_credentials
 // address: 0x109bcc

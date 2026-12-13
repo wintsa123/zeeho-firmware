@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：清除 模式。
 // rea decompile_all
 // name: QSGAbstractRenderer::clearMode
 // address: 0x25e780

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x100) 的值。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::flags
 // address: 0x2193e0

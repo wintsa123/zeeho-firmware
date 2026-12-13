@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprint_uptime 的调用。
 // rea decompile_all
 // name: print_uptime
 // address: 0x10b1c4

@@ -1,3 +1,4 @@
+// 功能：QMessageDialogOptions：设置 Icon。
 // rea decompile_all
 // name: QMessageDialogOptions::setIcon
 // address: 0x22a020

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、down_trylock 的调用。
 // rea decompile_all
 // name: kbase_jm_try_kick_all
 // address: 0x10adf0

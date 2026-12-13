@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_read_lock、OPENSSL_LH_retrieve 的调用。
 // rea decompile_all
 // name: FUN_002130c0
 // address: 0x2130c0

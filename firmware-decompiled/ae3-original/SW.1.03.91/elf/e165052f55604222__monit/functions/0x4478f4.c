@@ -1,3 +1,4 @@
+// 功能：调用 pthread_attr_destroy 并返回其结果。
 // rea decompile_all
 // name: Thread_fini
 // address: 0x4478f4

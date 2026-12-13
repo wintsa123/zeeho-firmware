@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：启动 AutoConnect。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::startAutoConnect
 // address: 0x27aae0

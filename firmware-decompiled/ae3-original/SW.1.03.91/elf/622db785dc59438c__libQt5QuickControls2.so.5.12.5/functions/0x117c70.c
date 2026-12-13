@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickImageProviderOptions::~QQuickImageProviderOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageProviderOptions::~QQuickImageProviderOptions
 // address: 0x117c70

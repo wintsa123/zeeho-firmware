@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnu_dev_minor。
 // rea decompile_all
 // name: <EXTERNAL>::gnu_dev_minor
 // address: 0x1011f0

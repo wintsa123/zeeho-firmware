@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x580) 的值。
 // rea decompile_all
 // name: QQuickItemView::displayMarginEnd
 // address: 0x34fa28

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001631c0。
 // rea decompile_all
 // name: sqlite3_close_v2
 // address: 0x163328

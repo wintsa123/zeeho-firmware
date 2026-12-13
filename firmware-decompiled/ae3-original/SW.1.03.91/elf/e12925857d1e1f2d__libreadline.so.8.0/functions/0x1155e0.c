@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rltty_set_default_bindings，不传入参数。
 // rea decompile_all
 // name: rltty_set_default_bindings
 // address: 0x1155e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGlyphRun::glyphIndexes、QGlyphRun::positions 的调用。
 // rea decompile_all
 // name: FUN_00297264
 // address: 0x297264

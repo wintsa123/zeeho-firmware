@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::vehicle::VehicleInfoManagerService::VehicleInfoManagerService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::vehicle::VehicleInfoManagerService::VehicleInfoManagerService
 // address: 0x419480

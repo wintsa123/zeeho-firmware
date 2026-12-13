@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_probe_enable_partitions。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_probe_enable_partitions
 // address: 0x10b9a0

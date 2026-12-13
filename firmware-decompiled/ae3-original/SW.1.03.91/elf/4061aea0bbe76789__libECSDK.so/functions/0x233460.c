@@ -1,3 +1,4 @@
+// 功能：PXCService：读取 RecvBuf。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::getRecvBuf
 // address: 0x233460

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containsPressChanged。
 // rea decompile_all
 // name: QQuickMouseArea::containsPressChanged
 // address: 0x205f30

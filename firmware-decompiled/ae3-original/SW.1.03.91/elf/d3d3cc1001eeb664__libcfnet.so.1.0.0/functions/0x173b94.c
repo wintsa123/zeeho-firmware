@@ -1,3 +1,4 @@
+// 功能：NetManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::net::NetManager::onRpcNotify
 // address: 0x173b94

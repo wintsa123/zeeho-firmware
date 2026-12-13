@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509V3_EXT_get、X509_EXTENSION_get_data 的调用。
 // rea decompile_all
 // name: X509V3_EXT_d2i
 // address: 0x28af40

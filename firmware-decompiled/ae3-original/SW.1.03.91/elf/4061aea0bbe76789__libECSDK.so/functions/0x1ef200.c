@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 SensorError。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendSensorError
 // address: 0x1ef200

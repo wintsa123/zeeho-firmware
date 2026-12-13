@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：发送 WindowSystemEvents。
 // rea decompile_all
 // name: QWindowSystemInterface::sendWindowSystemEvents
 // address: 0x1edc50

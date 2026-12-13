@@ -1,3 +1,4 @@
+// 功能：QResource：注销 Resource。
 // rea decompile_all
 // name: QResource::unregisterResource
 // address: 0x2685e4

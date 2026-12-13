@@ -1,3 +1,4 @@
+// 功能：String8：执行赋值操作。
 // rea decompile_all
 // name: android::String8::operator=
 // address: 0x13960c

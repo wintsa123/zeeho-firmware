@@ -1,3 +1,4 @@
+// 功能：设置 field_status。
 // rea decompile_all
 // name: set_field_status
 // address: 0x1048a4

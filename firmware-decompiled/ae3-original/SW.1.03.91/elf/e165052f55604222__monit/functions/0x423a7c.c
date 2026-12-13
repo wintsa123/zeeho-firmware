@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004221b8。
 // rea decompile_all
 // name: Util_urlDecode
 // address: 0x423a7c

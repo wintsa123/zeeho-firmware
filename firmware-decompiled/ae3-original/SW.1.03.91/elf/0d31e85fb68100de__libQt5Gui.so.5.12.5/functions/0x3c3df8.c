@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 columnCount、setColumnCount 的调用。
 // rea decompile_all
 // name: QStandardItem::insertRow
 // address: 0x3c3df8

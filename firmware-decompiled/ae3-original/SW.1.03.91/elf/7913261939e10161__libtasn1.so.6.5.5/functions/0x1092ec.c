@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_b_loc、asn1_find_node 的调用。
 // rea decompile_all
 // name: FUN_001092ec
 // address: 0x1092ec

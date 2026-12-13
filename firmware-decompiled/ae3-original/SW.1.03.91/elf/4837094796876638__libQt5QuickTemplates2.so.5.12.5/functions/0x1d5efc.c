@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTextField::leftInset。
 // rea decompile_all
 // name: FUN_001d5efc
 // address: 0x1d5efc

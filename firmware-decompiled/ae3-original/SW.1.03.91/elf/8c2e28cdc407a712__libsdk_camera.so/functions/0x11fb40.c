@@ -1,3 +1,4 @@
+// 功能：调用 diProcess3ByAddr 并返回其结果。
 // rea decompile_all
 // name: DiProcess::diProcess3ByAddr
 // address: 0x11fb40

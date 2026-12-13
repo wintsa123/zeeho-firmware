@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaMethodBuilder::parameterTypes。
 // rea decompile_all
 // name: FUN_002dea9c
 // address: 0x2dea9c

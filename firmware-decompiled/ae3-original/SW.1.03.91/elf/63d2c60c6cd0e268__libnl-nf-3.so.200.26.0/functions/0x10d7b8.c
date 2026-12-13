@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: nfnl_queue_msg_get_group
 // address: 0x10d7b8

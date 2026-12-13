@@ -1,3 +1,4 @@
+// 功能：发出 OtaData 的 updatePercentageChanged 信号。
 // rea decompile_all
 // name: OtaData::updatePercentageChanged
 // address: 0x6b7730

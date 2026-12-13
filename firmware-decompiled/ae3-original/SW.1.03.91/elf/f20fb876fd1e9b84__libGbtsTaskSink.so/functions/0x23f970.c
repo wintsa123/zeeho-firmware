@@ -1,3 +1,4 @@
+// 功能：显示 Header。
 // rea decompile_all
 // name: showHeader
 // address: 0x23f970

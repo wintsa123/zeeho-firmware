@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_EncodeInit、strlen 的调用。
 // rea decompile_all
 // name: PEM_write_bio
 // address: 0x259a60

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::setCacheMode。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::setCacheMode
 // address: 0x212590

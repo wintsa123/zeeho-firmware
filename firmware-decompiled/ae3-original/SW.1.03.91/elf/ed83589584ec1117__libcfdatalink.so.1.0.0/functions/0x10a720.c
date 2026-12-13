@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::onRpcNotify
 // address: 0x10a720

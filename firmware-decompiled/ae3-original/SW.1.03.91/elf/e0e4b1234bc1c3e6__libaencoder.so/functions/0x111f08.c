@@ -1,3 +1,4 @@
+// 功能：直接返回常量 8000。
 // rea decompile_all
 // name: AudioAACENCMinBitrate
 // address: 0x111f08

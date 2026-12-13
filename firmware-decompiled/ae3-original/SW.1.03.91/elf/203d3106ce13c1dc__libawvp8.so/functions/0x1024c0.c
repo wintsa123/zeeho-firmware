@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_check_refresh_reference_frame。
 // rea decompile_all
 // name: vp8_check_refresh_reference_frame
 // address: 0x1024c0

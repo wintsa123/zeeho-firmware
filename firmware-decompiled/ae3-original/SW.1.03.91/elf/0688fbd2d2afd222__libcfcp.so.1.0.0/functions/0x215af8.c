@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpManagerListenHandler>>::destroy<mmi::cp::CpManagerListenHandler>
 // address: 0x215af8

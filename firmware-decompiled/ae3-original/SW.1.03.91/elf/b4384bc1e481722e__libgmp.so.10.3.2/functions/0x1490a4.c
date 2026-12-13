@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_randseed 的调用。
 // rea decompile_all
 // name: __gmp_randseed_ui
 // address: 0x1490a4

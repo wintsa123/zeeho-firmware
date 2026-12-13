@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattParamAdvertiseReq 消息。
 // rea decompile_all
 // name: CsrBtGattParamAdvertiseReqSer
 // address: 0x46f11c

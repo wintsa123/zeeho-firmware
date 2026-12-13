@@ -1,3 +1,4 @@
+// 功能：调用 Vp9AllocateProbCoutSeg 并返回其结果。
 // rea decompile_all
 // name: Vp9AllocateProbCoutSeg
 // address: 0x104f50

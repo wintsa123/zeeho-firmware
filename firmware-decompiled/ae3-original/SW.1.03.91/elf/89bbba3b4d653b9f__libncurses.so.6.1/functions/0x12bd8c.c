@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_access、fopen64 的调用。
 // rea decompile_all
 // name: _nc_read_file_entry
 // address: 0x12bd8c

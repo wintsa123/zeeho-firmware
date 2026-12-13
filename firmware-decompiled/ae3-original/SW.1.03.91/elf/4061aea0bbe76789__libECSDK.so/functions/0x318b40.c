@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、x_SetAttrib 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::x_SetAttrib
 // address: 0x318b40

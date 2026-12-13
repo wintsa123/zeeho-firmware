@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 CDATA。
 // rea decompile_all
 // name: QXmlStreamWriter::writeCDATA
 // address: 0x187a20

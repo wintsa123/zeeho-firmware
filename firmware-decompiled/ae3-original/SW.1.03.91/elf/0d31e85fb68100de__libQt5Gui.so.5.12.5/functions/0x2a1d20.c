@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentPrivate::documentChange 的调用。
 // rea decompile_all
 // name: QTextDocument::markContentsDirty
 // address: 0x2a1d20

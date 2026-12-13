@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightedText，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::highlightedText
 // address: 0x184110

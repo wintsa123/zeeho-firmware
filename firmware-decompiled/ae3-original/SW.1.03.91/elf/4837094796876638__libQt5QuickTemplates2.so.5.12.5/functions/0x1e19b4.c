@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSlider 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSlider::orientationChanged
 // address: 0x1e19b4

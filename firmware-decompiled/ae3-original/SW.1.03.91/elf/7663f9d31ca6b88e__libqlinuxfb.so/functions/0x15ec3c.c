@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、FT_Get_Glyph_Name 的调用。
 // rea decompile_all
 // name: FUN_0015ec3c
 // address: 0x15ec3c

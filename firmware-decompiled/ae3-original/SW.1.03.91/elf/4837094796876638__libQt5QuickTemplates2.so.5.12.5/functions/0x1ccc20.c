@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 启用状态。
 // rea decompile_all
 // name: QQuickSwipe::setEnabled
 // address: 0x1ccc20

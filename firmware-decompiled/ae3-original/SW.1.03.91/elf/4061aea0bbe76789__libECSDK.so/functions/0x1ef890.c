@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Hash_bytes。
 // rea decompile_all
 // name: std::_Hash_bytes
 // address: 0x1ef890

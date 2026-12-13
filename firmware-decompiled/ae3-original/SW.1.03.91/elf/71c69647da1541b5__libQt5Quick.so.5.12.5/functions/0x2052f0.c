@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::physicalDotsPerInch。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::physicalDotsPerInch
 // address: 0x2052f0

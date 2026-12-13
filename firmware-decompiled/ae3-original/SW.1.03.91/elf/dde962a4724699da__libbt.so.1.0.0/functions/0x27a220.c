@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：禁用 Bt。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::disableBt
 // address: 0x27a220

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpg_err_set_errno 的调用。
 // rea decompile_all
 // name: FUN_00113024
 // address: 0x113024

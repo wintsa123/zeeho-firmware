@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_push_back_aux<Json::Reader::ErrorInfo_const&>
 // address: 0x2f2318

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_init_extra。
 // rea decompile_all
 // name: std::locale::_Impl::_M_init_extra
 // address: 0x1e4210

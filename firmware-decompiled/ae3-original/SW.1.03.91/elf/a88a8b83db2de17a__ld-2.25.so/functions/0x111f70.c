@@ -1,3 +1,4 @@
+// 功能：移除 slotinfo。
 // rea decompile_all
 // name: remove_slotinfo
 // address: 0x111f70

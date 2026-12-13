@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_str_vappendf 的调用。
 // rea decompile_all
 // name: sqlite3_vsnprintf
 // address: 0x13d71c

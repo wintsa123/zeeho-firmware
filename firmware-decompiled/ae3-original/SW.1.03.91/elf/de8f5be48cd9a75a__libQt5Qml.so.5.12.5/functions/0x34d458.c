@@ -1,3 +1,4 @@
+// 功能：调用 QQmlDelegateModelGroup::countChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0034d458
 // address: 0x34d458

@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：设置 PassiveGrab。
 // rea decompile_all
 // name: QQuickPointerHandler::setPassiveGrab
 // address: 0x203640

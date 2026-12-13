@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCoreApplication::isQuitLockEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::isQuitLockEnabled
 // address: 0x1ed800

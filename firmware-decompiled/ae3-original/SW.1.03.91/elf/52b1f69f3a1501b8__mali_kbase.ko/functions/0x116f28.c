@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcpy 的调用。
 // rea decompile_all
 // name: kbase_mem_copy_from_extres_page
 // address: 0x116f28

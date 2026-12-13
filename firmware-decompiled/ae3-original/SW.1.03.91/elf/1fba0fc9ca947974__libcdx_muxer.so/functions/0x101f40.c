@@ -1,3 +1,4 @@
+// 功能：调用 DestroyFsWriter 并返回其结果。
 // rea decompile_all
 // name: DestroyFsWriter
 // address: 0x101f40

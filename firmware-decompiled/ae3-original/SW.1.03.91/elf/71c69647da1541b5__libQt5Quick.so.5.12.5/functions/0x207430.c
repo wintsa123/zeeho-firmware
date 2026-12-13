@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loopCountChanged。
 // rea decompile_all
 // name: QQuickAbstractAnimation::loopCountChanged
 // address: 0x207430

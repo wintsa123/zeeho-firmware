@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：注册 Handler。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::registerHandler
 // address: 0x1e8380

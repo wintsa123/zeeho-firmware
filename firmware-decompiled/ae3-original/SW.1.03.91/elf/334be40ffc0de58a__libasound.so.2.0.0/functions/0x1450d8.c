@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_read、calloc 的调用。
 // rea decompile_all
 // name: snd_hctl_handle_events
 // address: 0x1450d8

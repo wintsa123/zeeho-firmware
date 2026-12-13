@@ -1,3 +1,4 @@
+// 功能：_Node_const_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,false,false>::operator->
 // address: 0x19cbbc

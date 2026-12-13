@@ -1,3 +1,4 @@
+// 功能：__shared_ptr_access：访问内部保存的值。
 // rea decompile_all
 // name: std::__shared_ptr_access<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get
 // address: 0x1eca90

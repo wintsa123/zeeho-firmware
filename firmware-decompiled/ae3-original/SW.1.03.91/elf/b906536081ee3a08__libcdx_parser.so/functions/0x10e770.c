@@ -1,3 +1,4 @@
+// 功能：调用 MpgReadFindStartCode 并返回其结果。
 // rea decompile_all
 // name: MpgReadFindStartCode
 // address: 0x10e770

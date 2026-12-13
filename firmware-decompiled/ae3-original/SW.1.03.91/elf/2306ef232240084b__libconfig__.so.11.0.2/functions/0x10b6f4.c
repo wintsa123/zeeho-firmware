@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libconfig_yylex。
 // rea decompile_all
 // name: FUN_0010b6f4
 // address: 0x10b6f4

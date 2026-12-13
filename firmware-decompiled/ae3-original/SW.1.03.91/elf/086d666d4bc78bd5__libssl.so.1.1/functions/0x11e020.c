@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_get_ssl_client_cert_function。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_get_ssl_client_cert_function
 // address: 0x11e020

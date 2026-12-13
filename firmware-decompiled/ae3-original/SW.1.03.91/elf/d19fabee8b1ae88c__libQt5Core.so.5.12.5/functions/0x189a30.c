@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipCurrentElement。
 // rea decompile_all
 // name: QXmlStreamReader::skipCurrentElement
 // address: 0x189a30

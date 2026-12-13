@@ -1,3 +1,4 @@
+// 功能：PXC：发送 DownloadCarUuidLicense。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendDownloadCarUuidLicense
 // address: 0x1ea2a0

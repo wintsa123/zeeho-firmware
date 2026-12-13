@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度；调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: FUN_00434000
 // address: 0x434000

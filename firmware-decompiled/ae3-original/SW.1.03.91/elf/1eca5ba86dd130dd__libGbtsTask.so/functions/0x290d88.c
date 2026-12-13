@@ -1,3 +1,4 @@
+// 功能：发送 Response。
 // rea decompile_all
 // name: sendResponse
 // address: 0x290d88

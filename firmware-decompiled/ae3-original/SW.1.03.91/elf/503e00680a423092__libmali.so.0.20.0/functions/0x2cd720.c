@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0xde1。
 // rea decompile_all
 // name: FUN_002cd720
 // address: 0x2cd720

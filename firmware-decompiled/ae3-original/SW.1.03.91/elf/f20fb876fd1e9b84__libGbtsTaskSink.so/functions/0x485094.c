@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHiddRestoreInd 消息。
 // rea decompile_all
 // name: CsrBtHiddRestoreIndSer
 // address: 0x485094

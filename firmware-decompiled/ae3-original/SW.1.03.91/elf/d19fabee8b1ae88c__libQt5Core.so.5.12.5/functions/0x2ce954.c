@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMetaObject::indexOfSlot。
 // rea decompile_all
 // name: FUN_002ce954
 // address: 0x2ce954

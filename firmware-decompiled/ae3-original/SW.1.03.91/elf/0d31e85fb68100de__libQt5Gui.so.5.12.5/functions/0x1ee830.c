@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableSize。
 // rea decompile_all
 // name: QScreen::availableSize
 // address: 0x1ee830

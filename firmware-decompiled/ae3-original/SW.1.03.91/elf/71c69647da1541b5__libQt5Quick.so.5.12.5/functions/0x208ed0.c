@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessibleActionInterface::scrollRightAction。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::scrollRightAction
 // address: 0x208ed0

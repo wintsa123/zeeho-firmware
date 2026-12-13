@@ -1,3 +1,4 @@
+// 功能：构造 wistream 对象。
 // rea decompile_all
 // name: std::wistream::wistream
 // address: 0x196040

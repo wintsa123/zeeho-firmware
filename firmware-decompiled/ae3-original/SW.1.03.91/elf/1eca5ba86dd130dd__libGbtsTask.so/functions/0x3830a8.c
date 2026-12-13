@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo、CsrSchedTimerCancel 的调用。
 // rea decompile_all
 // name: FUN_003830a8
 // address: 0x3830a8

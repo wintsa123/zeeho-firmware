@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathView::setHighlightMoveDuration。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathView::setHighlightMoveDuration
 // address: 0x117e60

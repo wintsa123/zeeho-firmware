@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x267a58

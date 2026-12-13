@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 np_observe_notification 的调用。
 // rea decompile_all
 // name: np_observe_notifications
 // address: 0x1d0068

@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 SkipRows。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setSkipRows
 // address: 0x3beb6c

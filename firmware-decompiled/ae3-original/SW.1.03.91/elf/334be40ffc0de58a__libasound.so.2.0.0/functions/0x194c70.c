@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_ext_parm_mask_refine、snd1_ext_parm_interval_refine 的调用。
 // rea decompile_all
 // name: FUN_00194c70
 // address: 0x194c70

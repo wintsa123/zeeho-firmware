@@ -1,3 +1,4 @@
+// 功能：QShaderGraph：创建 Statements。
 // rea decompile_all
 // name: QShaderGraph::createStatements
 // address: 0x38b39c

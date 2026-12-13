@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::__cxx11::string&&>::tuple<std::__cxx11::string,true>
 // address: 0x11dd40

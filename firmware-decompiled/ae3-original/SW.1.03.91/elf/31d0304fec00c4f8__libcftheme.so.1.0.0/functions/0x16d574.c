@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DownloadTask 日志“Download is already running”。
 // rea decompile_all
 // name: DownloadTask::start
 // address: 0x16d574

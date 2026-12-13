@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 deallocate、allocator 的调用。
 // rea decompile_all
 // name: asio::detail::deallocate_object<std::allocator<void>,asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>>
 // address: 0x22f370

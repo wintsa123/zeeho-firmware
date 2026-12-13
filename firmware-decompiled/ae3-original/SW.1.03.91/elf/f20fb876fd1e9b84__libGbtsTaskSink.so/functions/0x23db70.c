@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_ssp_enable，不传入参数。
 // rea decompile_all
 // name: ap_is_ssp_enable
 // address: 0x23db70

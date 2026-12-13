@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gradientBrush。
 // rea decompile_all
 // name: QPdfEnginePrivate::gradientBrush
 // address: 0x1e6db0

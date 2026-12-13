@@ -1,3 +1,4 @@
+// 功能：将调用转交给 burnSpinorUboot，不传入参数。
 // rea decompile_all
 // name: burnSpinorUboot
 // address: 0x1014d0

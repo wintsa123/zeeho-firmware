@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyChanges：设置 IsExplicit。
 // rea decompile_all
 // name: QQuickPropertyChanges::setIsExplicit
 // address: 0x234fdc

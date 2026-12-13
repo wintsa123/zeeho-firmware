@@ -1,3 +1,4 @@
+// 功能：析构 NetlinkListener 对象。
 // rea decompile_all
 // name: NetlinkListener::~NetlinkListener
 // address: 0x1050c0

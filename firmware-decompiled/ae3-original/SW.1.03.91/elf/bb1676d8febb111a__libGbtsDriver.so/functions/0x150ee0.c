@@ -1,3 +1,4 @@
+// 功能：检查 local_auth_database。
 // rea decompile_all
 // name: check_local_auth_database
 // address: 0x150ee0

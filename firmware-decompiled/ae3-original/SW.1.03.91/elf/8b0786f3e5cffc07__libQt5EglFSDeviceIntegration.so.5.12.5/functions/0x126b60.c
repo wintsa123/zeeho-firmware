@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QWindowSystemInterface::handleMouseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindowSystemInterface::handleMouseEvent<QWindowSystemInterface::DefaultDelivery>
 // address: 0x126b60

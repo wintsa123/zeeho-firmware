@@ -1,3 +1,4 @@
+// 功能：析构 QChildEvent 对象。
 // rea decompile_all
 // name: QChildEvent::~QChildEvent
 // address: 0x18b5f0

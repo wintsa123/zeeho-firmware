@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 writeString 的调用。
 // rea decompile_all
 // name: mmi::upgrade::serializeFirmInfo
 // address: 0x2b34b0

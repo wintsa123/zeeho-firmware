@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_init、strdup 的调用。
 // rea decompile_all
 // name: OmxCreateSem
 // address: 0x10f12c

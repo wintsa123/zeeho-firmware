@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QTransform::map 的调用。
 // rea decompile_all
 // name: qt_draw_helper
 // address: 0x33bb54

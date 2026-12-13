@@ -1,3 +1,4 @@
+// 功能：构造 PathArgument 对象。
 // rea decompile_all
 // name: Json::PathArgument::PathArgument
 // address: 0x18c060

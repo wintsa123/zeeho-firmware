@@ -1,3 +1,4 @@
+// 功能：Util：读取 Timestamp。
 // rea decompile_all
 // name: CarbitECSDK::Util::getTimestamp
 // address: 0x277d88

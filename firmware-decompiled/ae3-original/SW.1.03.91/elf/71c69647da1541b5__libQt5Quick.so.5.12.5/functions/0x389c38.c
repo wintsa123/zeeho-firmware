@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 frameSyncChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::frameSyncChanged
 // address: 0x389c38

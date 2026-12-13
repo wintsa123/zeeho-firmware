@@ -1,3 +1,4 @@
+// 功能：QPagedPaintDevice：设置 PageLayout。
 // rea decompile_all
 // name: QPagedPaintDevice::setPageLayout
 // address: 0x31de14

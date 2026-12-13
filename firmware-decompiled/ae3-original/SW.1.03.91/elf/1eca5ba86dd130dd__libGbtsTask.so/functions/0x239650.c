@@ -1,3 +1,4 @@
+// 功能：将调用转交给 del_esc_character，不传入参数。
 // rea decompile_all
 // name: del_esc_character
 // address: 0x239650

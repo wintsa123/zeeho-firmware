@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_upload 日志“Upload in thread.”。
 // rea decompile_all
 // name: mmi::log::LogUpload::uploadInThread
 // address: 0x1757e0

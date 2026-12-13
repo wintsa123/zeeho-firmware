@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clockType，不传入参数。
 // rea decompile_all
 // name: QElapsedTimer::clockType
 // address: 0x18c1d0

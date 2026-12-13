@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickRangeSlider::touchDragThreshold
 // address: 0x1be1dc

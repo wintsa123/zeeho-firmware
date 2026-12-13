@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存；调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: AudioAPEDecExit
 // address: 0x100eb8

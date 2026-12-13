@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、addError 的调用。
 // rea decompile_all
 // name: Json::Reader::decodeUnicodeEscapeSequence
 // address: 0x17c2e8

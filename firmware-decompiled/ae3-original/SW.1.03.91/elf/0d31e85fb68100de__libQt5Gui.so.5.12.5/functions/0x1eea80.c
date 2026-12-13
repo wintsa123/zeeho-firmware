@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseEventSource。
 // rea decompile_all
 // name: QGuiApplicationPrivate::mouseEventSource
 // address: 0x1eea80

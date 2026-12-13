@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见发送本地事件、等待事件的操作。
 // rea decompile_all
 // name: FUN_ffffff8008683f60
 // address: 0xffffff8008683f60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wattr_off。
 // rea decompile_all
 // name: attr_off
 // address: 0x116c80

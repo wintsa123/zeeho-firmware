@@ -1,3 +1,4 @@
+// 功能：QJsonValue：比较两个值是否不同。
 // rea decompile_all
 // name: QJsonValue::operator!=
 // address: 0x189f20

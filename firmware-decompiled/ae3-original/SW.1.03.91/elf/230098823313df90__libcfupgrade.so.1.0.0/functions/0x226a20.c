@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：更新 BigModuleProgress。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::updateBigModuleProgress
 // address: 0x226a20

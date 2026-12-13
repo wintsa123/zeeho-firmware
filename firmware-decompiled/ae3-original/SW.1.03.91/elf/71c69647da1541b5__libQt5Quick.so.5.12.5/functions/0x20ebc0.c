@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changeValueInRevertList。
 // rea decompile_all
 // name: QQuickState::changeValueInRevertList
 // address: 0x20ebc0

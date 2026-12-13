@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDataValid，不传入参数。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::isDataValid
 // address: 0x184d40

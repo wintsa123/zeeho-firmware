@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_read 并返回其结果。
 // rea decompile_all
 // name: PEM_ASN1_read
 // address: 0x199ae0

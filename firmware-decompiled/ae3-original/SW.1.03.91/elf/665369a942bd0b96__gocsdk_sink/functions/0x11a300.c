@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mapc_disconnect。
 // rea decompile_all
 // name: <EXTERNAL>::mapc_disconnect
 // address: 0x11a300

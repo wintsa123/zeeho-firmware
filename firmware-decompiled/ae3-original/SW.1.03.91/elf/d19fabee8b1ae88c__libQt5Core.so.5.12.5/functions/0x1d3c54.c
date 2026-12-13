@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d99e4。
 // rea decompile_all
 // name: QDate::dayOfWeek
 // address: 0x1d3c54

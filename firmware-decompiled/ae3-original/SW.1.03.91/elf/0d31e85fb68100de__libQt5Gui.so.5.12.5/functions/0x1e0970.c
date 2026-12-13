@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowAlignment，不传入参数。
 // rea decompile_all
 // name: QGridLayoutEngine::rowAlignment
 // address: 0x1e0970

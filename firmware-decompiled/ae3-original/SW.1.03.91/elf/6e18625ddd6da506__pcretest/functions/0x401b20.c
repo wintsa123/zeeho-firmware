@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcre_free_study。
 // rea decompile_all
 // name: <EXTERNAL>::pcre_free_study
 // address: 0x401b20

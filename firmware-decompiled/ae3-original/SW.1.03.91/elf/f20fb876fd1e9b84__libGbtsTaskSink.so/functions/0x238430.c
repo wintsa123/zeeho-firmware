@@ -1,3 +1,4 @@
+// 功能：将调用转交给 default_setting_get_ProductId，不传入参数。
 // rea decompile_all
 // name: default_setting_get_ProductId
 // address: 0x238430

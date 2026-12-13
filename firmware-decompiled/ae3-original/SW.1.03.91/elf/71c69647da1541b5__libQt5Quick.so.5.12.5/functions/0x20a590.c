@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textChanged。
 // rea decompile_all
 // name: QQuickText::textChanged
 // address: 0x20a590

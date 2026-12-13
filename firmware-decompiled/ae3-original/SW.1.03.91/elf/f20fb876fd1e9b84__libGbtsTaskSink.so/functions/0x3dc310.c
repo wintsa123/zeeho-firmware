@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSearchClearCodFilter、CsrBtSdSearchInquiryStartFirst 的调用。
 // rea decompile_all
 // name: CsrBtSdCmSetEventFilterCodCfm
 // address: 0x3dc310

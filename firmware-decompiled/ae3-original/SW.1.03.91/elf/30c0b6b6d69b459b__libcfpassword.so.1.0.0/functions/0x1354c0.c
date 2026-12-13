@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：重置 PassState。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::resetPassState
 // address: 0x1354c0

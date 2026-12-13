@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFontMetricsF::tightBoundingRect。
 // rea decompile_all
 // name: FUN_0025528c
 // address: 0x25528c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ResetAudioEncoder。
 // rea decompile_all
 // name: <EXTERNAL>::ResetAudioEncoder
 // address: 0x1022b0

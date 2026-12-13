@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 drivingRecordWaterMarkDataUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::drivingRecordWaterMarkDataUpdated
 // address: 0x6ca170

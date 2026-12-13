@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ccm_encrypt_message 的调用。
 // rea decompile_all
 // name: FUN_001f77d4
 // address: 0x1f77d4

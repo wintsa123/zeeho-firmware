@@ -1,3 +1,4 @@
+// 功能：QPolygon：设置 Points。
 // rea decompile_all
 // name: QPolygon::setPoints
 // address: 0x35b490

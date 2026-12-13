@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001d19d8。
 // rea decompile_all
 // name: QQuickTextArea::insetChange
 // address: 0x1d2918

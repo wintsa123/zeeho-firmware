@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rs_strerror_r。
 // rea decompile_all
 // name: <EXTERNAL>::rs_strerror_r
 // address: 0x1019c0

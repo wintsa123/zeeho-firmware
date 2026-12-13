@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_RESPONSE_new、ASN1_ENUMERATED_set 的调用。
 // rea decompile_all
 // name: OCSP_response_create
 // address: 0x2392c8

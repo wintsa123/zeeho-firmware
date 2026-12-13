@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformOpenGLContext 对象。
 // rea decompile_all
 // name: QPlatformOpenGLContext::QPlatformOpenGLContext
 // address: 0x23124c

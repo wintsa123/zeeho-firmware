@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: fjson_object_object_length
 // address: 0x102db8

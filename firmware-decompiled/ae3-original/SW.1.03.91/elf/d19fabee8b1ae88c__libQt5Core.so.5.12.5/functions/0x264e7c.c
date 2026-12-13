@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTemporaryFile::fileName。
 // rea decompile_all
 // name: FUN_00264e7c
 // address: 0x264e7c

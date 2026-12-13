@@ -1,3 +1,4 @@
+// 功能：调用 __lxstat 并返回其结果。
 // rea decompile_all
 // name: __lstat
 // address: 0x1043e0

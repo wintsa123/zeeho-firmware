@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 FtpServer。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openFtpServer
 // address: 0x1fef48

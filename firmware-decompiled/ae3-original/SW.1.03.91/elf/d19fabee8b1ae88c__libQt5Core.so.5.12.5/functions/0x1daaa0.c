@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 auVar8._0_4_ & 0xff。
 // rea decompile_all
 // name: FUN_001daaa0
 // address: 0x1daaa0

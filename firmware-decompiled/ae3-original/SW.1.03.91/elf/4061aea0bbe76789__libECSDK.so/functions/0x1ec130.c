@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ValidateRData，不传入参数。
 // rea decompile_all
 // name: ValidateRData
 // address: 0x1ec130

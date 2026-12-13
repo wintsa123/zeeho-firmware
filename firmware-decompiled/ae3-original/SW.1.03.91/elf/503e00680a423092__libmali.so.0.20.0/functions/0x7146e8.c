@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<void_const*,void_const*,std::_Identity<void_const*>,std::less<void_const*>,std::allocator<void_const*>>::_M_emplace_unique<void_const*>
 // address: 0x7146e8

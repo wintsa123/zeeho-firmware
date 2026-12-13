@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThreadStorageData::get、QUnifiedTimer 的调用。
 // rea decompile_all
 // name: QUnifiedTimer::instance
 // address: 0x1927a4

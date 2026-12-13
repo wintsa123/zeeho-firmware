@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 codeToLanguage、codeToScript 的调用。
 // rea decompile_all
 // name: QLocalePrivate::getLangAndCountry
 // address: 0x1e234c

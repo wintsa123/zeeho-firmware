@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00360558。
 // rea decompile_all
 // name: DSO_get_default_method
 // address: 0x2b2bc8

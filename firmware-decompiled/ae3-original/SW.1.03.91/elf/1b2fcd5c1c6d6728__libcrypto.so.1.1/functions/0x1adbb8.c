@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_cfb128_1_encrypt，不传入参数。
 // rea decompile_all
 // name: Camellia_cfb1_encrypt
 // address: 0x1adbb8

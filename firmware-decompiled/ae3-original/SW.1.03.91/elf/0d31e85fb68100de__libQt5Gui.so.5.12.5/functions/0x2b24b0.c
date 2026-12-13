@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFormat::brushProperty、QTextFormat 的调用。
 // rea decompile_all
 // name: FUN_002b24b0
 // address: 0x2b24b0

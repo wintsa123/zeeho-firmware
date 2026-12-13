@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnNumOfAclConnection，不传入参数。
 // rea decompile_all
 // name: returnNumOfAclConnection
 // address: 0x2388b0

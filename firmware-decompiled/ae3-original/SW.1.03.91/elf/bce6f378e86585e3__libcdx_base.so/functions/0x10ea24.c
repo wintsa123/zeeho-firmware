@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、getaddrinfo 的调用。
 // rea decompile_all
 // name: SDSNetSearch
 // address: 0x10ea24

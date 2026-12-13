@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canAcceptTabFocus。
 // rea decompile_all
 // name: QQuickItemPrivate::canAcceptTabFocus
 // address: 0x207440

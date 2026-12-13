@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicData 的 deviceNameChanged 信号。
 // rea decompile_all
 // name: BTMusicData::deviceNameChanged
 // address: 0x6c0960

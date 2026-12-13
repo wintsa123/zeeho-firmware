@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::function<void(std::__cxx11::string_const&)>,std::allocator<std::function<void(std::__cxx11::string_const&)>>>::~vector
 // address: 0x232370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dlag85，不传入参数。
 // rea decompile_all
 // name: dlag85
 // address: 0x104370

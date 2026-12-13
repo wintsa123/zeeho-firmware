@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 ContentsScale。
 // rea decompile_all
 // name: QQuickPaintedItem::setContentsScale
 // address: 0x2f42d4

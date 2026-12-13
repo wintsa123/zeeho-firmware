@@ -1,3 +1,4 @@
+// 功能：调用 M3u8Parse 并返回其结果。
 // rea decompile_all
 // name: M3u8Parse
 // address: 0x10ef20

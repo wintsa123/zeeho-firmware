@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: Json::Value::Comments::get[abi:cxx11]
 // address: 0x1379e0

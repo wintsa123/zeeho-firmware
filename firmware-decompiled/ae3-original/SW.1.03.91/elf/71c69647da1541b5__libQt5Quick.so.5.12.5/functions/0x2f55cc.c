@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextLayout::text、QTextLine::textStart 的调用。
 // rea decompile_all
 // name: QQuickTextPrivate::elidedText
 // address: 0x2f55cc

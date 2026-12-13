@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 StartCarMicRecord 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onStartCarMicRecord
 // address: 0x13fdc0

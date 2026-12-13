@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 UseSubProcess。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setUseSubProcess
 // address: 0x23af50

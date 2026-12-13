@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_2 与掩码 0xff00 按位与的结果是否为零。
 // rea decompile_all
 // name: slk_attroff_sp
 // address: 0x11f1ec

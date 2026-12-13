@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptSaveInt，不传入参数。
 // rea decompile_all
 // name: poptSaveInt
 // address: 0x102020

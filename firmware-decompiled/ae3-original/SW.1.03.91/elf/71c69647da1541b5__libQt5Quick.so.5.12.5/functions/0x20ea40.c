@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 TextureSize。
 // rea decompile_all
 // name: QQuickPaintedItem::setTextureSize
 // address: 0x20ea40

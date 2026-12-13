@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_unlock，不传入参数。
 // rea decompile_all
 // name: ecQueue_unlock
 // address: 0x1ea5c0

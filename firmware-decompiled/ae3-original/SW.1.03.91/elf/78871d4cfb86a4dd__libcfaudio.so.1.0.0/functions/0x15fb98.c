@@ -1,3 +1,4 @@
+// 功能：AudioRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::audio::AudioRpcRequestHandler::handleRequest
 // address: 0x15fb98

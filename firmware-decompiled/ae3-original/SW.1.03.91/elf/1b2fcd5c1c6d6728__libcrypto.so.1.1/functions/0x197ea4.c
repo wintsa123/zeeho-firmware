@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
 // rea decompile_all
 // name: BIO_new_fp
 // address: 0x197ea4

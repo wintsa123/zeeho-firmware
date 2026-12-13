@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath、translate 的调用。
 // rea decompile_all
 // name: QPainterPath::translated
 // address: 0x342f7c

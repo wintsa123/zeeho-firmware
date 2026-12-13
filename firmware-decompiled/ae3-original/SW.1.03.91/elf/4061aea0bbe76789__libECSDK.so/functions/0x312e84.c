@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fread、ECSDK_MARKUP::x_AddResult 的调用。
 // rea decompile_all
 // name: FUN_00312e84
 // address: 0x312e84

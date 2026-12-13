@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmEnEnableEnhancementsReq 消息。
 // rea decompile_all
 // name: CsrBtCmEnEnableEnhancementsReqSer
 // address: 0x433ed8

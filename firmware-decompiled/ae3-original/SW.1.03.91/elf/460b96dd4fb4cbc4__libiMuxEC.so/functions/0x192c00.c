@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_set_Jprojective_coordinates_GFp 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_set_Jprojective_coordinates_GFp
 // address: 0x192c00

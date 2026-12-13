@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>::size
 // address: 0x26c390

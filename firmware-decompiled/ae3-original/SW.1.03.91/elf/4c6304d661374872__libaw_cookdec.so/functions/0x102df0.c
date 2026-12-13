@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioCOOKrm_unpack16，不传入参数。
 // rea decompile_all
 // name: AudioCOOKrm_unpack16
 // address: 0x102df0

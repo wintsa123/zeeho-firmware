@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::system::SystemRpcRequestHandler>::shared_ptr<std::allocator<mmi::system::SystemRpcRequestHandler>,mmi::system::SystemManagerService*>
 // address: 0x1b3338

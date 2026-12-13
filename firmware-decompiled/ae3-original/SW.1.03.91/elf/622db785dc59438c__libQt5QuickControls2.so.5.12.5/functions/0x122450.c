@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTumblerView 对象。
 // rea decompile_all
 // name: QQuickTumblerView::QQuickTumblerView
 // address: 0x122450

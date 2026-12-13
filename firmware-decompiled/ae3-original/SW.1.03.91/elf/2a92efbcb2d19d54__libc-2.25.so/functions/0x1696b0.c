@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_1 & 0x804 的值。
 // rea decompile_all
 // name: __fwriting
 // address: 0x1696b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGPlainTexture::QSGPlainTexture、QSGPlainTexture::setTextureId 的调用。
 // rea decompile_all
 // name: FUN_002814c0
 // address: 0x2814c0

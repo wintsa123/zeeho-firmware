@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_clear_free、CRYPTO_secure_clear_free 的调用。
 // rea decompile_all
 // name: BUF_MEM_free
 // address: 0x1ac794

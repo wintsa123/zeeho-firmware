@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlPropertyCache::invalidate。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlPropertyCache::invalidate
 // address: 0x20a1d0

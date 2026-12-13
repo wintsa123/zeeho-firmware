@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Object::virtualGet、QObjectMethod::create 的调用。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::virtualGet
 // address: 0x316a78

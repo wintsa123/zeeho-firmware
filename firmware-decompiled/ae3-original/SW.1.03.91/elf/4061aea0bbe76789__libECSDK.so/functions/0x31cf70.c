@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、getRet 的调用。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsManager::getInfo
 // address: 0x31cf70

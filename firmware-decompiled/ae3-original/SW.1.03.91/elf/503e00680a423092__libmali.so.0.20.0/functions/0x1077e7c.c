@@ -1,3 +1,4 @@
+// 功能：析构 __close_sentry 对象。
 // rea decompile_all
 // name: std::filebuf::close()::__close_sentry::~__close_sentry
 // address: 0x1077e7c

@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportMetaInfo：注册 MockupObject。
 // rea decompile_all
 // name: QQuickDesignerSupportMetaInfo::registerMockupObject
 // address: 0x3b52e4

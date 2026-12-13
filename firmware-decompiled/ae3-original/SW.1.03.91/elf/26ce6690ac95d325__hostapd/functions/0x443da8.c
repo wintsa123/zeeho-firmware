@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_alloc、genl_ctrl_resolve 的调用。
 // rea decompile_all
 // name: FUN_00443da8
 // address: 0x443da8

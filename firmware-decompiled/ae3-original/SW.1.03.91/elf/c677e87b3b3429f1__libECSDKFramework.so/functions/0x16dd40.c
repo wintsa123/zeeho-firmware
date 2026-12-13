@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：停止 Mirror。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::stopMirror
 // address: 0x16dd40

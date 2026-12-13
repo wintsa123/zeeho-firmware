@@ -1,3 +1,4 @@
+// 功能：调用 genfilename 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::genfilename
 // address: 0x11e7e0

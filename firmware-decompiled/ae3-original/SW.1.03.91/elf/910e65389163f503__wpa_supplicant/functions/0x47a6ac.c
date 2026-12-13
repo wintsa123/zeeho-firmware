@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar3 == 0。
 // rea decompile_all
 // name: FUN_0047a6ac
 // address: 0x47a6ac

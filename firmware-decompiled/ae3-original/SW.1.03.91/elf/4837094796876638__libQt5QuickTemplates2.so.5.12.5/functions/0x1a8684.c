@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a7da4。
 // rea decompile_all
 // name: QQuickDrawer::mouseMoveEvent
 // address: 0x1a8684

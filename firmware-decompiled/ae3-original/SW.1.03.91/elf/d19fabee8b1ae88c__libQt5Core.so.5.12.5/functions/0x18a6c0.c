@@ -1,3 +1,4 @@
+// 功能：将调用转交给 togglePaused。
 // rea decompile_all
 // name: QFutureInterfaceBase::togglePaused
 // address: 0x18a6c0

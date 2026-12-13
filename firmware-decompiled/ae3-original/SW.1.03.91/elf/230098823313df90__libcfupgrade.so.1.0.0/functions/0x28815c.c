@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::__future_base::_State_baseV2::_Setter<bool,bool&&>const>
 // address: 0x28815c

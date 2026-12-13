@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_tl_event_atom_softjob_start 的调用。
 // rea decompile_all
 // name: kbase_process_soft_job
 // address: 0x1172b8

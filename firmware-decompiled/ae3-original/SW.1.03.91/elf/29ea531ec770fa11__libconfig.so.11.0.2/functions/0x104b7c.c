@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、config_write 的调用。
 // rea decompile_all
 // name: config_write_file
 // address: 0x104b7c

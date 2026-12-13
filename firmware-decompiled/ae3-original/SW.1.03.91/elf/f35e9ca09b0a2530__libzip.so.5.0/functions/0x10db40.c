@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_close、zip_source_rollback_write 的调用。
 // rea decompile_all
 // name: FUN_0010db40
 // address: 0x10db40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattParamConnUpdateReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtGattParamConnUpdateReq_struct
 // address: 0x23e5d0

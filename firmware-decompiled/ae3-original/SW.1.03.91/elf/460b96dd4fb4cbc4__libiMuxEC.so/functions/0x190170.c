@@ -1,3 +1,4 @@
+// 功能：调用 BN_mul 并返回其结果。
 // rea decompile_all
 // name: BN_mul
 // address: 0x190170

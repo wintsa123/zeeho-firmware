@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementAddLast、CsrTmBlueCoreTransportStart 的调用。
 // rea decompile_all
 // name: CsrTmBlueCoreTmBlueCoreMsgHandler
 // address: 0x50d3e4

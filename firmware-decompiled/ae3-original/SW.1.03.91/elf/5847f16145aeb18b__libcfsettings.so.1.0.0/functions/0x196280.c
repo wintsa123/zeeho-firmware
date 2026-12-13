@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<unsigned_int>>>::destroy<mmi::utils::CFFuture<unsigned_int>>
 // address: 0x196280

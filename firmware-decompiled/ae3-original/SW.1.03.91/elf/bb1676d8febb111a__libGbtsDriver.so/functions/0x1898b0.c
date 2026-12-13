@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: rdabt_poweroff
 // address: 0x1898b0

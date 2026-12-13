@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 NotifyOTAFtpFileDownload。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendNotifyOTAFtpFileDownload
 // address: 0x1fbaa8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_parse_tag_string 的调用。
 // rea decompile_all
 // name: mnt_tag_is_valid
 // address: 0x11b5a4

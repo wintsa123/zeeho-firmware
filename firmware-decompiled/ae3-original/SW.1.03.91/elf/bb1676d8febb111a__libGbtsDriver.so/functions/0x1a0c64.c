@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、driver_watch_goodocom_value 的调用。
 // rea decompile_all
 // name: FUN_001a0c64
 // address: 0x1a0c64

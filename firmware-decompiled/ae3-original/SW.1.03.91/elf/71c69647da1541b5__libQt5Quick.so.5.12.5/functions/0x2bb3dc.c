@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::setParentItem、setImplicitLayoutMirror 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::init
 // address: 0x2bb3dc

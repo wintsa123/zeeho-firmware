@@ -1,3 +1,4 @@
+// 功能：将调用转交给 onceChanged。
 // rea decompile_all
 // name: QQuickParticleAffector::onceChanged
 // address: 0x11e680

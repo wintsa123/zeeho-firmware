@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_DigestUpdate。
 // rea decompile_all
 // name: PEM_SignUpdate
 // address: 0x23e690

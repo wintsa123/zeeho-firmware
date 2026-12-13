@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_CsrRandom、CsrAbcspCancelBcspTimer 的调用。
 // rea decompile_all
 // name: CsrAbcspStartBcspTimer
 // address: 0x1ab688

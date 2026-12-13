@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmServiceManagerL2caConnectAcceptProvider，不传入参数。
 // rea decompile_all
 // name: CsrBtCmServiceManagerL2caConnectAcceptProvider
 // address: 0x241400

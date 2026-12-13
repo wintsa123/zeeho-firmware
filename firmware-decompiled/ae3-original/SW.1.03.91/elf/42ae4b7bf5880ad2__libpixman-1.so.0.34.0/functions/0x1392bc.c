@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_copy 的调用。
 // rea decompile_all
 // name: pixman_image_set_clip_region32
 // address: 0x1392bc

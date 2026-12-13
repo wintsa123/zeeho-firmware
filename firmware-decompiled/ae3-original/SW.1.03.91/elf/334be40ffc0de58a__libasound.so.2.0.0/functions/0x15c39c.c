@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_set_mask。
 // rea decompile_all
 // name: snd_pcm_hw_params_set_access_mask
 // address: 0x15c39c

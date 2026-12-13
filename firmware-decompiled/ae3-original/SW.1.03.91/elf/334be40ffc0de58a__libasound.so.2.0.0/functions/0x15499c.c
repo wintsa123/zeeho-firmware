@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00154638。
 // rea decompile_all
 // name: snd1_interval_refine_first
 // address: 0x15499c

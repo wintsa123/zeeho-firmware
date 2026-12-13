@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_card_info_get_driver，不传入参数。
 // rea decompile_all
 // name: snd_ctl_card_info_get_driver
 // address: 0x134db0

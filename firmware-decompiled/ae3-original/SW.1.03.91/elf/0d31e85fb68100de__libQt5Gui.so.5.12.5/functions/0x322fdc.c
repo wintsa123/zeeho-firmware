@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QPaintEngine::syncState
 // address: 0x322fdc

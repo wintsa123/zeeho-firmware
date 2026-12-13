@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decimal_point。
 // rea decompile_all
 // name: std::moneypunct<char,true>::decimal_point
 // address: 0x19a640

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtUtilMsgGetTLabel、CsrBtAvrcpUtilDataCheckVendor 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtRxControlHandler
 // address: 0x3a2e18

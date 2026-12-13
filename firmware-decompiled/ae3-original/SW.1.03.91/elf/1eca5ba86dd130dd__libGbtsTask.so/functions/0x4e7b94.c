@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_attr_isaux、att_attr_next 的调用。
 // rea decompile_all
 // name: att_attr_perm_ext
 // address: 0x4e7b94

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算前导零位数、发出预取提示的操作。
 // rea decompile_all
 // name: FUN_ffffff80081cc790
 // address: 0xffffff80081cc790

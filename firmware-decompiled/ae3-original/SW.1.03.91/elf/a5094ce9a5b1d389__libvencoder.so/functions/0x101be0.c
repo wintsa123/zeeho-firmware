@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AllocateInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::AllocateInputBuffer
 // address: 0x101be0

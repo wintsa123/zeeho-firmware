@@ -1,3 +1,4 @@
+// 功能：将调用转交给 palette，不传入参数。
 // rea decompile_all
 // name: QQuickControl::palette
 // address: 0x1839f0

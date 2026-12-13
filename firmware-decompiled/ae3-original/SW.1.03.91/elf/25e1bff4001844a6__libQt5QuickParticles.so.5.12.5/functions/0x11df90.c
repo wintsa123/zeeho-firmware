@@ -1,3 +1,4 @@
+// 功能：将调用转交给 particlesPerSecondChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::particlesPerSecondChanged
 // address: 0x11df90

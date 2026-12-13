@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、计算字符串长度的操作。
 // rea decompile_all
 // name: SetMetaData
 // address: 0x119c00

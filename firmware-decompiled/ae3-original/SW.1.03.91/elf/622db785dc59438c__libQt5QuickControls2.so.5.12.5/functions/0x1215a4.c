@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStylePlugin 对象。
 // rea decompile_all
 // name: QQuickStylePlugin::QQuickStylePlugin
 // address: 0x1215a4

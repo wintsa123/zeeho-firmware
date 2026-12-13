@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_set_immediate_mode。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_set_immediate_mode
 // address: 0x4026c0

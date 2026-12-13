@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 UseHoverEffects。
 // rea decompile_all
 // name: QStyleHints::setUseHoverEffects
 // address: 0x228f00

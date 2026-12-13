@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move。
 // rea decompile_all
 // name: std::char_traits<char>::move
 // address: 0x10cbc0

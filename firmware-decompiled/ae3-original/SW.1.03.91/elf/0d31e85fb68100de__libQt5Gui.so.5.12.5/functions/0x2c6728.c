@@ -1,3 +1,4 @@
+// 功能：QTextTable：追加 Columns。
 // rea decompile_all
 // name: QTextTable::appendColumns
 // address: 0x2c6728

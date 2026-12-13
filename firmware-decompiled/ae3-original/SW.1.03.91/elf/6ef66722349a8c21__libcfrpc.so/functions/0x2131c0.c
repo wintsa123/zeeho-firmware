@@ -1,3 +1,4 @@
+// 功能：object_pool：销毁 list。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::destroy_list
 // address: 0x2131c0

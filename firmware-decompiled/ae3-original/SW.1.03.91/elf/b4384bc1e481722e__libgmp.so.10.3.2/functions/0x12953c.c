@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 < 0。
 // rea decompile_all
 // name: __gmpn_cmp
 // address: 0x12953c

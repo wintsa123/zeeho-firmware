@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRandomGenerator64::global、QRandomGenerator::_fillRange 的调用。
 // rea decompile_all
 // name: FUN_00234e34
 // address: 0x234e34

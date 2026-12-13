@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 form_driver。
 // rea decompile_all
 // name: <EXTERNAL>::form_driver
 // address: 0x403d20

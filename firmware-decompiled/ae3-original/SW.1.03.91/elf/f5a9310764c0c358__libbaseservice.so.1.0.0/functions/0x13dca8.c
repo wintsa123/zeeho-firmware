@@ -1,3 +1,4 @@
+// 功能：BaseServiceHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::utils::BaseServiceHandler::onMessageReceived
 // address: 0x13dca8

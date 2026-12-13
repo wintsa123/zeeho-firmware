@@ -1,3 +1,4 @@
+// 功能：QQmlNotifier：发出 Notify。
 // rea decompile_all
 // name: QQmlNotifier::emitNotify
 // address: 0x2fda30

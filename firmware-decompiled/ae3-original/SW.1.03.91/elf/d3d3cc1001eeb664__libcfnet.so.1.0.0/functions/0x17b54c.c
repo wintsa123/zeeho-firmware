@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 weak_ptr 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::weak_ptr<mmi::net::INetObserver>>
 // address: 0x17b54c

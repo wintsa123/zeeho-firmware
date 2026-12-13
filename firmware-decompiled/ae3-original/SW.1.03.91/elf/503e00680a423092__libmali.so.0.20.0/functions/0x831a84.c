@@ -1,3 +1,4 @@
+// 功能：vector：调整元素数量。
 // rea decompile_all
 // name: std::vector<unsigned_int,std::allocator<unsigned_int>>::resize
 // address: 0x831a84

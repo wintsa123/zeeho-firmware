@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwError、QFont::toString 的调用。
 // rea decompile_all
 // name: FUN_00396854
 // address: 0x396854

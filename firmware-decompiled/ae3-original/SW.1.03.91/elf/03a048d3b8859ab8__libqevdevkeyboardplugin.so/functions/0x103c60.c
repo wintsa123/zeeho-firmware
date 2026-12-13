@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStringRef::toString。
 // rea decompile_all
 // name: <EXTERNAL>::QStringRef::toString
 // address: 0x103c60

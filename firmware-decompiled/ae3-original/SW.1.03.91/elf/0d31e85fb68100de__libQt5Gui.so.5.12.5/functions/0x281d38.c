@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：判断是否为 FixedPitch。
 // rea decompile_all
 // name: QFontDatabase::isFixedPitch
 // address: 0x281d38

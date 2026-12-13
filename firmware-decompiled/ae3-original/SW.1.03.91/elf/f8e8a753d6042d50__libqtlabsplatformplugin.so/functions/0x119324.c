@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMessageDialogOptions::standardButtons，不传入参数。
 // rea decompile_all
 // name: FUN_00119324
 // address: 0x119324

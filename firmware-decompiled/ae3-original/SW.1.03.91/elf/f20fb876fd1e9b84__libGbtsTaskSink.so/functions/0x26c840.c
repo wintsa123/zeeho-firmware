@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_007351b0 是否为空。
 // rea decompile_all
 // name: ap_has_volume_control
 // address: 0x26c840

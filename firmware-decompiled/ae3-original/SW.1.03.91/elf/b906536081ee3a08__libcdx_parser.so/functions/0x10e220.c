@@ -1,3 +1,4 @@
+// 功能：调用 ProbeVideo 并返回其结果。
 // rea decompile_all
 // name: ProbeVideo
 // address: 0x10e220

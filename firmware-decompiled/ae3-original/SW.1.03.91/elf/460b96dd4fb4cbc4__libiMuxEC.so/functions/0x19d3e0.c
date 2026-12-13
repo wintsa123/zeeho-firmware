@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fprintf 的调用。
 // rea decompile_all
 // name: collection_remove
 // address: 0x19d3e0

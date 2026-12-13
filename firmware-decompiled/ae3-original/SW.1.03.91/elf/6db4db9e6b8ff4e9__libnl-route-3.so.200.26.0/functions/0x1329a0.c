@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_set_type 的调用。
 // rea decompile_all
 // name: FUN_001329a0
 // address: 0x1329a0

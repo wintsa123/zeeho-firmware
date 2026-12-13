@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 4) 的值。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::samples
 // address: 0x39d90c

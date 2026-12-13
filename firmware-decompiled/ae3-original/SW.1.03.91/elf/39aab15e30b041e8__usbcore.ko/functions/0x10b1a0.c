@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_raw_spin_lock_irq 的调用。
 // rea decompile_all
 // name: usb_hcd_flush_endpoint
 // address: 0x10b1a0

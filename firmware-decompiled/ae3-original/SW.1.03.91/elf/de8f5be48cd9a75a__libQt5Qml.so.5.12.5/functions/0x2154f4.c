@@ -1,3 +1,4 @@
+// 功能：构造 QJSValueIterator 对象。
 // rea decompile_all
 // name: QJSValueIterator::QJSValueIterator
 // address: 0x2154f4

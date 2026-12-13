@@ -1,3 +1,4 @@
+// 功能：读取 AvErrorString。
 // rea decompile_all
 // name: getAvErrorString
 // address: 0x2e40a8

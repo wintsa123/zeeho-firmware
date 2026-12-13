@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SetAudioBsHeader_PCM，不传入参数。
 // rea decompile_all
 // name: SetAudioBsHeader_PCM
 // address: 0x102540

@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：重置 PressAndHoldInterval。
 // rea decompile_all
 // name: QQuickMouseArea::resetPressAndHoldInterval
 // address: 0x2070d0

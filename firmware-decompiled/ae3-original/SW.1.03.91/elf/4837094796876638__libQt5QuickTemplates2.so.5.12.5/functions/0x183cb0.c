@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 TextRole。
 // rea decompile_all
 // name: QQuickComboBox::setTextRole
 // address: 0x183cb0

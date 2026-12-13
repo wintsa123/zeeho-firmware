@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GETTAG_XING，不传入参数。
 // rea decompile_all
 // name: GETTAG_XING
 // address: 0x102790

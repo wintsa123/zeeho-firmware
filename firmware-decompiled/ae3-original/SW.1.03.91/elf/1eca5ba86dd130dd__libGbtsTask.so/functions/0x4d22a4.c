@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type 的调用。
 // rea decompile_all
 // name: dm_sm_hci_link_key_request
 // address: 0x4d22a4

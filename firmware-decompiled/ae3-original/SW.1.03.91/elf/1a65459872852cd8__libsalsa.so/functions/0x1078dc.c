@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ffs 的调用。
 // rea decompile_all
 // name: mask_get_min
 // address: 0x1078dc

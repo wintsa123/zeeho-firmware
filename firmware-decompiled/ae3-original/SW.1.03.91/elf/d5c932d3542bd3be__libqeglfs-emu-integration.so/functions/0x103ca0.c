@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSScreen::QEglFSScreen。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSScreen::QEglFSScreen
 // address: 0x103ca0

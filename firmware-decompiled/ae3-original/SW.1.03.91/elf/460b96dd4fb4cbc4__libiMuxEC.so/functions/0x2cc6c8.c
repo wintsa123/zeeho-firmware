@@ -1,3 +1,4 @@
+// 功能：将 meth 写入 DAT_00360ad0。
 // rea decompile_all
 // name: UI_set_default_method
 // address: 0x2cc6c8

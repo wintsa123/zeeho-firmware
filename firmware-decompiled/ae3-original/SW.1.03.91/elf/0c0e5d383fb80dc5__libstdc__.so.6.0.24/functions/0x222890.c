@@ -1,3 +1,4 @@
+// 功能：析构 time_put 对象。
 // rea decompile_all
 // name: std::time_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::~time_put
 // address: 0x222890

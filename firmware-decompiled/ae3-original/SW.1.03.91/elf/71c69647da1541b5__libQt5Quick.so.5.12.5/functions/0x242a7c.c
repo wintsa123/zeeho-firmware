@@ -1,3 +1,4 @@
+// 功能：QQuickBehavior：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickBehavior::metaObject
 // address: 0x242a7c

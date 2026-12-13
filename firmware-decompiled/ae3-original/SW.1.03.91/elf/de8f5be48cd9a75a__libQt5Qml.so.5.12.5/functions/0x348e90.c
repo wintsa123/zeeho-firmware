@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateModelGroup 的 defaultIncludeChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::defaultIncludeChanged
 // address: 0x348e90

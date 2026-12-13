@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xe1 写入 puVar3 偏移 9 处的操作。
 // rea decompile_all
 // name: thunk_FUN_004cbee0
 // address: 0x4c0a60

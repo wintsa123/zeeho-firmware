@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::fromHsvF。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::fromHsvF
 // address: 0x207ec0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f554。
 // rea decompile_all
 // name: blkid_probe_reset_partitions_filter
 // address: 0x11731c

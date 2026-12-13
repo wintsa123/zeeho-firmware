@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipReusedFile。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::skipReusedFile
 // address: 0x231370

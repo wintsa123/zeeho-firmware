@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetWindow。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetWindow
 // address: 0x104910

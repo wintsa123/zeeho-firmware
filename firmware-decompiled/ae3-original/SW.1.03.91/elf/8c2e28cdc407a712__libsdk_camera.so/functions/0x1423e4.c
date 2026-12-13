@@ -1,3 +1,4 @@
+// 功能：KeyedVector：执行赋值操作。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::operator=
 // address: 0x1423e4

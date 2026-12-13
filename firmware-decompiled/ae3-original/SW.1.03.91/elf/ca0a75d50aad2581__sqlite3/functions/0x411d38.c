@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_create_function、sqlite3_create_module 的调用。
 // rea decompile_all
 // name: FUN_00411d38
 // address: 0x411d38

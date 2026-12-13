@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：更新 SystemInfo。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::updateSystemInfo
 // address: 0x1a822c

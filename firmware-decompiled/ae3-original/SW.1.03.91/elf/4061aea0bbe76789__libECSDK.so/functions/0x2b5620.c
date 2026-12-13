@@ -1,3 +1,4 @@
+// 功能：读取 memory_list_count。
 // rea decompile_all
 // name: get_memory_list_count
 // address: 0x2b5620

@@ -1,3 +1,4 @@
+// 功能：QIdentityProxyModel：移除 Columns。
 // rea decompile_all
 // name: QIdentityProxyModel::removeColumns
 // address: 0x2add10

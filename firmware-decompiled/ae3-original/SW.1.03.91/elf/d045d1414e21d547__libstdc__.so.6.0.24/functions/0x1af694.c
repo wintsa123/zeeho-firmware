@@ -1,3 +1,4 @@
+// 功能：__pool：销毁受管理的对象或存储。
 // rea decompile_all
 // name: __gnu_cxx::__pool<false>::_M_destroy
 // address: 0x1af694

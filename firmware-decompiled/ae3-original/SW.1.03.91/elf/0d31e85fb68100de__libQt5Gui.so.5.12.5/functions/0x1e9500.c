@@ -1,3 +1,4 @@
+// 功能：将调用转交给 colorProfileForA32Text。
 // rea decompile_all
 // name: QGuiApplicationPrivate::colorProfileForA32Text
 // address: 0x1e9500

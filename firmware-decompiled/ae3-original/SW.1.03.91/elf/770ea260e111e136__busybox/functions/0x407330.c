@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 clearenv。
 // rea decompile_all
 // name: <EXTERNAL>::clearenv
 // address: 0x407330

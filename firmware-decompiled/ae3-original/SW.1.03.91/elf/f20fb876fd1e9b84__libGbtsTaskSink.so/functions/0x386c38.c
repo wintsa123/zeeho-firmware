@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllFreeLinkedList、CsrBtUtilSdcRfcDeinit 的调用。
 // rea decompile_all
 // name: FUN_00386c38
 // address: 0x386c38

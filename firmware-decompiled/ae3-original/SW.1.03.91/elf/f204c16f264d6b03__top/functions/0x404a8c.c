@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoul、getpwuid 的调用。
 // rea decompile_all
 // name: FUN_00404a8c
 // address: 0x404a8c

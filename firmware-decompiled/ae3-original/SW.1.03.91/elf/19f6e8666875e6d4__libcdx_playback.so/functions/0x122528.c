@@ -1,3 +1,4 @@
+// 功能：设置 LayerInfo。
 // rea decompile_all
 // name: setLayerInfo
 // address: 0x122528

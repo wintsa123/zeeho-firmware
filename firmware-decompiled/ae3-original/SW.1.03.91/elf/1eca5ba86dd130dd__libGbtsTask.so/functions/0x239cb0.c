@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScRejectPendingMsg，不传入参数。
 // rea decompile_all
 // name: CsrBtScRejectPendingMsg
 // address: 0x239cb0

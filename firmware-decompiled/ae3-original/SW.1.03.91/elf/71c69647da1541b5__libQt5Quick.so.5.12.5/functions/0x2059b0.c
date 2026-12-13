@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：设置 ControlX。
 // rea decompile_all
 // name: QQuickPathQuad::setControlX
 // address: 0x2059b0

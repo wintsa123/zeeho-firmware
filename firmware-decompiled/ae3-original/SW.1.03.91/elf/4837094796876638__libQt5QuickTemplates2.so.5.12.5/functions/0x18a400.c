@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 TopPadding。
 // rea decompile_all
 // name: QQuickPopup::setTopPadding
 // address: 0x18a400

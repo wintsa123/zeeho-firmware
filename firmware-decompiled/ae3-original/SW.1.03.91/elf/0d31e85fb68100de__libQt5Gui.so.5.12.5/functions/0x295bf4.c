@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::formatIndex 的调用。
 // rea decompile_all
 // name: QTextInlineObject::formatIndex
 // address: 0x295bf4

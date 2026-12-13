@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 GetterLookup。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerGetterLookup
 // address: 0x1b0bb0

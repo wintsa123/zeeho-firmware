@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extractFont。
 // rea decompile_all
 // name: QCss::ValueExtractor::extractFont
 // address: 0x1eafb0

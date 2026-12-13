@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：添加 NamedBundle。
 // rea decompile_all
 // name: QQmlEngine::addNamedBundle
 // address: 0x2e45fc

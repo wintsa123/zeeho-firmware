@@ -1,3 +1,4 @@
+// 功能：QQuickImage：更新 PaintNode。
 // rea decompile_all
 // name: QQuickImage::updatePaintNode
 // address: 0x31b578

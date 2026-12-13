@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB81、QFont::setFamily 的调用。
 // rea decompile_all
 // name: FUN_0024b470
 // address: 0x24b470

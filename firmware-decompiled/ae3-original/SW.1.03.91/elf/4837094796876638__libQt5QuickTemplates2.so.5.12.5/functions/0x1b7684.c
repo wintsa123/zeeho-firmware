@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 closePolicyChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::closePolicyChanged
 // address: 0x1b7684

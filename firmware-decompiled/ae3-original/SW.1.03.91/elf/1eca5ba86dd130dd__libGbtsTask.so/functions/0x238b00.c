@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_get_audio_connection_by_sco_handle，不传入参数。
 // rea decompile_all
 // name: hfp_get_audio_connection_by_sco_handle
 // address: 0x238b00

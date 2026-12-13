@@ -1,3 +1,4 @@
+// 功能：将调用转交给 publishMdns。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::publishMdns
 // address: 0x1eadf0

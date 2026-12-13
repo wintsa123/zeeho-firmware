@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetDrivingPatternSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetDrivingPatternSetting
 // address: 0x181f70

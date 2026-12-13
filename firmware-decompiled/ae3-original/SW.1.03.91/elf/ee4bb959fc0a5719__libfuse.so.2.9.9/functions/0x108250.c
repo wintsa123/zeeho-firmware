@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_kill。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_kill
 // address: 0x108250

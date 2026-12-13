@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmap64、munmap 的调用。
 // rea decompile_all
 // name: FUN_003af980
 // address: 0x3af980

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isEmpty。
 // rea decompile_all
 // name: QTextDocumentFragment::isEmpty
 // address: 0x1e7790

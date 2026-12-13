@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_uint32_t。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_uint32_t
 // address: 0x103e30

@@ -1,3 +1,4 @@
+// 功能：构造 FourGInfo 对象。
 // rea decompile_all
 // name: mmi::four_g::FourGInfo::FourGInfo
 // address: 0x19b660

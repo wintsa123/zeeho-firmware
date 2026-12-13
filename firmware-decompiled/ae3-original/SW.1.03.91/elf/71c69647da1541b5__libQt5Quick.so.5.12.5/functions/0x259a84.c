@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathPercent::valueChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00259a84
 // address: 0x259a84

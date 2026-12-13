@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrInsertPerformExtendedSearch，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertPerformExtendedSearch
 // address: 0x2453a0

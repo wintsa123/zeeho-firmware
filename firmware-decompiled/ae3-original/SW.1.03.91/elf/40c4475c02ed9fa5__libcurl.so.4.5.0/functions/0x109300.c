@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_default_passwd_cb。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_default_passwd_cb
 // address: 0x109300

@@ -1,3 +1,4 @@
+// 功能：调用 BN_mask_bits 并返回其结果。
 // rea decompile_all
 // name: BN_mask_bits
 // address: 0x1947b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_lushCodecSBR，不传入参数。
 // rea decompile_all
 // name: aw_lushCodecSBR
 // address: 0x102f90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASIdentifierChoice_new、OPENSSL_sk_new 的调用。
 // rea decompile_all
 // name: X509v3_asid_add_id_or_range
 // address: 0x286d74

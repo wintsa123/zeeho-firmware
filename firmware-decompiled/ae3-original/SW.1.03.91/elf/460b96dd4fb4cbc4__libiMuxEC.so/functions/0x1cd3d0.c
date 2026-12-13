@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strdup 的调用。
 // rea decompile_all
 // name: lockdownd_client_set_label
 // address: 0x1cd3d0

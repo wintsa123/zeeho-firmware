@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::setPath。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::setPath
 // address: 0x104190

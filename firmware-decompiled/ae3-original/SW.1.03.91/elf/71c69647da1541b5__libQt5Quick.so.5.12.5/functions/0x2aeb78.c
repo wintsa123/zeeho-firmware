@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 childrenRectChanged 信号。
 // rea decompile_all
 // name: QQuickItem::childrenRectChanged
 // address: 0x2aeb78

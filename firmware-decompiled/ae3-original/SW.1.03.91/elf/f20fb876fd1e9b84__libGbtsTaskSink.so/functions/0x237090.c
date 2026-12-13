@@ -1,3 +1,4 @@
+// 功能：将调用转交给 addr_to_str，不传入参数。
 // rea decompile_all
 // name: addr_to_str
 // address: 0x237090

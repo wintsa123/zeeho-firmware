@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_serial_port、usleep 的调用。
 // rea decompile_all
 // name: auth3007_handle
 // address: 0x17781c

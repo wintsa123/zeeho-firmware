@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、gnu_dev_major 的调用。
 // rea decompile_all
 // name: FUN_0044c520
 // address: 0x44c520

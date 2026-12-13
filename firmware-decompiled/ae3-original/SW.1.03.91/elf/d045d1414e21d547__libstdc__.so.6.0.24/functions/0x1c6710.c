@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001cbecc、FUN_001cbc8c。
 // rea decompile_all
 // name: std::__cxx11::messages<wchar_t>::do_close
 // address: 0x1c6710

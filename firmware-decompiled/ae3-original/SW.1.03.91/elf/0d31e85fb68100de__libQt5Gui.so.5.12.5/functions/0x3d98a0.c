@@ -1,3 +1,4 @@
+// 功能：发出 QDoubleValidator 的 notationChanged 信号。
 // rea decompile_all
 // name: QDoubleValidator::notationChanged
 // address: 0x3d98a0

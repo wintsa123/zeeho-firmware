@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 footerChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::footerChanged
 // address: 0x190e9c

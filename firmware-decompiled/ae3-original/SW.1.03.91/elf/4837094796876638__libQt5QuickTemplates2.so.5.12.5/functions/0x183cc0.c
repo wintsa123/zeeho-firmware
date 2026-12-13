@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snapModeChanged。
 // rea decompile_all
 // name: QQuickScrollBar::snapModeChanged
 // address: 0x183cc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QPersistentModelIndex::internalId
 // address: 0x299fe4

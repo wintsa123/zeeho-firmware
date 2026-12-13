@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractTextDocumentLayout::format。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractTextDocumentLayout::format
 // address: 0x2062d0

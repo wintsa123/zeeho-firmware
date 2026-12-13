@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ieee80211_get_vht_cap 的调用。
 // rea decompile_all
 // name: FUN_001403c4
 // address: 0x1403c4

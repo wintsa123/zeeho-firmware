@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isWheelEnabled。
 // rea decompile_all
 // name: QQuickControl::isWheelEnabled
 // address: 0x1878f0

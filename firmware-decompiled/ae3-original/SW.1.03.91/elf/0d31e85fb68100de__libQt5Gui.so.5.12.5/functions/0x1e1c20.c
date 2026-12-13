@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentColorChanged。
 // rea decompile_all
 // name: QPlatformColorDialogHelper::currentColorChanged
 // address: 0x1e1c20

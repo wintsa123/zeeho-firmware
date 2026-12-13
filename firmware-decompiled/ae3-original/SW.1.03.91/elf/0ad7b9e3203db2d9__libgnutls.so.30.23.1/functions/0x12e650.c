@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_trust_list_remove_trust_mem，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_trust_list_remove_trust_mem
 // address: 0x12e650

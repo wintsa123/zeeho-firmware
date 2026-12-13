@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：处理定时器事件。
 // rea decompile_all
 // name: QQuickFlickable::timerEvent
 // address: 0x328730

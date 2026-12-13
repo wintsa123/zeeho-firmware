@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_err_abort，不传入参数。
 // rea decompile_all
 // name: _nc_err_abort
 // address: 0x113a50

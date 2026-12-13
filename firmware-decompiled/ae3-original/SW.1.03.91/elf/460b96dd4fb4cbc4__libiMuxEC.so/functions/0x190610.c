@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_add0_attrib_signing_time 并返回其结果。
 // rea decompile_all
 // name: PKCS7_add0_attrib_signing_time
 // address: 0x190610

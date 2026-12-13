@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmConnectionCreateReq 消息。
 // rea decompile_all
 // name: CsrDspmConnectionCreateReqSer
 // address: 0x51edc4

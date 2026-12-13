@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 chmod。
 // rea decompile_all
 // name: <EXTERNAL>::chmod
 // address: 0x40a6e0

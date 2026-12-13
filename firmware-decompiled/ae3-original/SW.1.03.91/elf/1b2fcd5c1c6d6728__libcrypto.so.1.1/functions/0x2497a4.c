@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、time 的调用。
 // rea decompile_all
 // name: RAND_DRBG_generate
 // address: 0x2497a4

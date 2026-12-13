@@ -1,3 +1,4 @@
+// 功能：析构 V4L2CameraDevice 对象。
 // rea decompile_all
 // name: android::V4L2CameraDevice::~V4L2CameraDevice
 // address: 0x124e30

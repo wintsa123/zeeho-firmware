@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Send_HCI_Reject_Connection，不传入参数。
 // rea decompile_all
 // name: Send_HCI_Reject_Connection
 // address: 0x241050

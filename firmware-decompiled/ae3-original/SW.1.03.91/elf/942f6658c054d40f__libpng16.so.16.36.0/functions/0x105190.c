@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_destroy_read_struct，不传入参数。
 // rea decompile_all
 // name: png_destroy_read_struct
 // address: 0x105190

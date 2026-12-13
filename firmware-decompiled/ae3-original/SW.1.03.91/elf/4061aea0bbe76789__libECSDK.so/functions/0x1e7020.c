@@ -1,3 +1,4 @@
+// 功能：WifiManager：关闭 WifiService。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::closeWifiService
 // address: 0x1e7020

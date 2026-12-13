@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_acl_from_pairing，不传入参数。
 // rea decompile_all
 // name: sm_acl_from_pairing
 // address: 0x236f10

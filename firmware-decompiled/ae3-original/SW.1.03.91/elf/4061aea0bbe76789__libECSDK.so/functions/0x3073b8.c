@@ -1,3 +1,4 @@
+// 功能：构造 ECTimerManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::ECTimerManager
 // address: 0x3073b8

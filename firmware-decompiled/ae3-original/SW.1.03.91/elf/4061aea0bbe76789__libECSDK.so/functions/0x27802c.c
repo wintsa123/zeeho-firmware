@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace 的调用。
 // rea decompile_all
 // name: FUN_0027802c
 // address: 0x27802c

@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Display。
 // rea decompile_all
 // name: QQuickAbstractButton::setDisplay
 // address: 0x18b208

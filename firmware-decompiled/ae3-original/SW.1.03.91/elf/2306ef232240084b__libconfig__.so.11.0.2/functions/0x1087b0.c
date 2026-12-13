@@ -1,3 +1,4 @@
+// 功能：构造 SettingConstIterator 对象。
 // rea decompile_all
 // name: libconfig::SettingConstIterator::SettingConstIterator
 // address: 0x1087b0

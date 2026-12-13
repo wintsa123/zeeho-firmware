@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>>,true>::_S_get
 // address: 0x20bb50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar1 + 0x110 处的函数指针间接调用。
 // rea decompile_all
 // name: QFontEngineMulti::averageCharWidth
 // address: 0x2736d8

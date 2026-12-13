@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reMallocDecodeBuf。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::reMallocDecodeBuf
 // address: 0x106d90

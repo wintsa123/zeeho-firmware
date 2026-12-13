@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ensureActive 的调用。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::fill
 // address: 0x3af0e8

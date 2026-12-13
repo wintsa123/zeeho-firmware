@@ -1,3 +1,4 @@
+// 功能：调用 SwGetBits 并返回其结果。
 // rea decompile_all
 // name: SwGetBits
 // address: 0x104340

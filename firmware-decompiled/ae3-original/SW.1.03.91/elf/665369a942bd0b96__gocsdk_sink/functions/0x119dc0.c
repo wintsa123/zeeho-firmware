@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hogh_disconnect。
 // rea decompile_all
 // name: <EXTERNAL>::hogh_disconnect
 // address: 0x119dc0

@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 Int64。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::findInt64
 // address: 0x30a8d0

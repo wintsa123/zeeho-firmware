@@ -1,3 +1,4 @@
+// 功能：将调用转交给 screenDestroyed。
 // rea decompile_all
 // name: QOffscreenSurface::screenDestroyed
 // address: 0x1e98a0

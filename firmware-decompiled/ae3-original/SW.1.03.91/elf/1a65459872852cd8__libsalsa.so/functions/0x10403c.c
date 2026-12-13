@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_add、snd_ctl_elem_write 的调用。
 // rea decompile_all
 // name: snd_ctl_elem_add_integer
 // address: 0x10403c

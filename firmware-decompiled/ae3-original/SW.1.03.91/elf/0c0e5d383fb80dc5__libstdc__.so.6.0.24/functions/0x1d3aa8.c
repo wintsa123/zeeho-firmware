@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_construct。
 // rea decompile_all
 // name: std::string::_S_construct_aux_2
 // address: 0x1d3aa8

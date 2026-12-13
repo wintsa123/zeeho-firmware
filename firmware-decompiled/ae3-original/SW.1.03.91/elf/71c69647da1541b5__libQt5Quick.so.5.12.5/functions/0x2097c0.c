@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spriteFrames。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteFrames
 // address: 0x2097c0

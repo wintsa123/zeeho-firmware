@@ -1,3 +1,4 @@
+// 功能：构造 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::Looper,std::allocator<mmi::utils::Looper>,(__gnu_cxx::_Lock_policy)2>::_Impl::_Impl
 // address: 0x1f01ac

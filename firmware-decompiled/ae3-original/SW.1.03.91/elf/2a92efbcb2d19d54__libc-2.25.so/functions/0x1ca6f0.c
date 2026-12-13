@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xstat 的调用。
 // rea decompile_all
 // name: ftok
 // address: 0x1ca6f0

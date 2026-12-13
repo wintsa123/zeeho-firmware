@@ -1,3 +1,4 @@
+// 功能：将调用转交给 captureCount。
 // rea decompile_all
 // name: QRegularExpression::captureCount
 // address: 0x188190

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickToolTipAttached::visibleChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickToolTip::itemChange
 // address: 0x1d703c

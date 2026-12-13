@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d 并返回其结果。
 // rea decompile_all
 // name: i2d_ACCESS_DESCRIPTION
 // address: 0x270cd0

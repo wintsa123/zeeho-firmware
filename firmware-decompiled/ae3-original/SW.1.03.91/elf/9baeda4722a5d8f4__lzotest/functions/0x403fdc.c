@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lzo1y_999_compress_level，不传入参数。
 // rea decompile_all
 // name: FUN_00403fdc
 // address: 0x403fdc

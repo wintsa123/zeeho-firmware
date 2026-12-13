@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_object_size 并返回其结果。
 // rea decompile_all
 // name: ASN1_object_size
 // address: 0x193aa0

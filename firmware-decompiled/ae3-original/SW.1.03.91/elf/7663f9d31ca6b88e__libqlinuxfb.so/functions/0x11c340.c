@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::alphaRGBMapForGlyph。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::alphaRGBMapForGlyph
 // address: 0x11c340

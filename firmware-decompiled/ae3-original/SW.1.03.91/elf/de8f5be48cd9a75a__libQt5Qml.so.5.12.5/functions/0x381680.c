@@ -1,3 +1,4 @@
+// 功能：调用 QQmlDelegateChooser::roleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00381680
 // address: 0x381680

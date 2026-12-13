@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postJson。
 // rea decompile_all
 // name: mmi::log::HttpClient::postJson
 // address: 0x162210

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_strdup、ERR_put_error 的调用。
 // rea decompile_all
 // name: UI_dup_verify_string
 // address: 0x270228

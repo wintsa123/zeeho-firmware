@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Success 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::utils::HttpResponseBinary>::onSuccess
 // address: 0x1b3958

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011e548。
 // rea decompile_all
 // name: rtnl_addr_set_broadcast
 // address: 0x11edc8

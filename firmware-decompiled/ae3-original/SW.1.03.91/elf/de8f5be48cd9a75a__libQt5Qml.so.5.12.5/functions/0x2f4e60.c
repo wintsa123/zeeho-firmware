@@ -1,3 +1,4 @@
+// 功能：QQmlError：设置 Object。
 // rea decompile_all
 // name: QQmlError::setObject
 // address: 0x2f4e60

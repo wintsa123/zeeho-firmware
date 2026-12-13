@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print、ioctl 的调用。
 // rea decompile_all
 // name: DiProcess::diProcess3ByAddr
 // address: 0x130e84

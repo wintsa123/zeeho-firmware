@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_data、nl_data_append 的调用。
 // rea decompile_all
 // name: rtnl_u32_add_key
 // address: 0x1238e8

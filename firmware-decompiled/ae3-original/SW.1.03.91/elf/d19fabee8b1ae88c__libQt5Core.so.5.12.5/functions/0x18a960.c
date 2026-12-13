@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromLatin1_helper。
 // rea decompile_all
 // name: QString::fromLatin1_helper
 // address: 0x18a960

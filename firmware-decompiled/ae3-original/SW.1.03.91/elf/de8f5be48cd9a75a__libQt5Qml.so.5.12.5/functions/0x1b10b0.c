@@ -1,3 +1,4 @@
+// 功能：将调用转交给 change。
 // rea decompile_all
 // name: QQmlChangeSet::change
 // address: 0x1b10b0

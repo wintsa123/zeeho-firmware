@@ -1,3 +1,4 @@
+// 功能：发出 QIODevice 的 aboutToClose 信号。
 // rea decompile_all
 // name: QIODevice::aboutToClose
 // address: 0x25e2e4

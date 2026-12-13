@@ -1,3 +1,4 @@
+// 功能：将调用转交给 history_search_prefix，不传入参数。
 // rea decompile_all
 // name: history_search_prefix
 // address: 0x116090

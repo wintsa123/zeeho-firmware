@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_usb_input，不传入参数。
 // rea decompile_all
 // name: is_usb_input
 // address: 0x10dde0

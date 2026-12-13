@@ -1,3 +1,4 @@
+// 功能：QUrl：判断是否为 Relative。
 // rea decompile_all
 // name: QUrl::isRelative
 // address: 0x26b47c

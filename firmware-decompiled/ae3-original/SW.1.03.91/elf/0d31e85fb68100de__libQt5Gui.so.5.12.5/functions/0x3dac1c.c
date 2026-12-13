@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_crc32 的调用。
 // rea decompile_all
 // name: FUN_003dac1c
 // address: 0x3dac1c

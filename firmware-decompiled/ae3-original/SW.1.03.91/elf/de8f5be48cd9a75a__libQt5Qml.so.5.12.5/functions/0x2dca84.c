@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlTypeLoader::normalize、QQmlType::QQmlType 的调用。
 // rea decompile_all
 // name: QQmlMetaType::qmlType
 // address: 0x2dca84

@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 VCDMSwVersionToMcu。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyVCDMSwVersionToMcu
 // address: 0x180ad0

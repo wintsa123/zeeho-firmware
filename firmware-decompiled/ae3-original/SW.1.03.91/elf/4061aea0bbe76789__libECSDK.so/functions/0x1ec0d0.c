@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AddToTail，不传入参数。
 // rea decompile_all
 // name: AddToTail
 // address: 0x1ec0d0

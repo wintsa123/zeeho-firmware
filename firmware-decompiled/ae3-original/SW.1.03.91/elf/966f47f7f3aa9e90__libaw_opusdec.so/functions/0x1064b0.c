@@ -1,3 +1,4 @@
+// 功能：将调用转交给 quant_all_bands，不传入参数。
 // rea decompile_all
 // name: quant_all_bands
 // address: 0x1064b0

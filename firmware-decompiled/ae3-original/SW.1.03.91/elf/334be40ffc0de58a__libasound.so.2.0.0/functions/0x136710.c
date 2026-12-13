@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_midi_event_free，不传入参数。
 // rea decompile_all
 // name: snd_midi_event_free
 // address: 0x136710

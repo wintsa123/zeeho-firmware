@@ -1,3 +1,4 @@
+// 功能：将调用转交给 writex。
 // rea decompile_all
 // name: writex
 // address: 0x1eaef0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_updateItemWidths。
 // rea decompile_all
 // name: QQuickTumblerPrivate::_q_updateItemWidths
 // address: 0x186780

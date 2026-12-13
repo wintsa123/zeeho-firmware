@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QLocale::QLocale 的调用。
 // rea decompile_all
 // name: FUN_00380c88
 // address: 0x380c88

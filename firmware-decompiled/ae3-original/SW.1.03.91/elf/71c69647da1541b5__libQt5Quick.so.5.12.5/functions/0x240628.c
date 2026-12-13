@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImageProviderOptions::QQuickImageProviderOptions、QUrl::scheme 的调用。
 // rea decompile_all
 // name: QQuickPixmap::load
 // address: 0x240628

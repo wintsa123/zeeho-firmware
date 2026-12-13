@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0024fed8，不传入参数。
 // rea decompile_all
 // name: QQmlDataBlob::errors
 // address: 0x2e595c

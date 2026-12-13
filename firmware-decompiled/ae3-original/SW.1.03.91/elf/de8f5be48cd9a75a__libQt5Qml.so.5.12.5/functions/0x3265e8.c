@@ -1,3 +1,4 @@
+// 功能：QV8Engine：启动 Timer。
 // rea decompile_all
 // name: QV8Engine::startTimer
 // address: 0x3265e8

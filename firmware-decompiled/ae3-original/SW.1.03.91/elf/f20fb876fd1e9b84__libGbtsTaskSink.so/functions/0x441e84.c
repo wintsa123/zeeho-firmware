@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeLockSmQueueInd 消息。
 // rea decompile_all
 // name: CsrBtCmLeLockSmQueueIndSer
 // address: 0x441e84

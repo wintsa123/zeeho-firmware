@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 Error。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::vehicle_controller::ControllerInfo>::setError
 // address: 0x182f00

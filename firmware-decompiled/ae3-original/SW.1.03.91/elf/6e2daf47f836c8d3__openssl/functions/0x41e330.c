@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_dec2bn。
 // rea decompile_all
 // name: <EXTERNAL>::BN_dec2bn
 // address: 0x41e330

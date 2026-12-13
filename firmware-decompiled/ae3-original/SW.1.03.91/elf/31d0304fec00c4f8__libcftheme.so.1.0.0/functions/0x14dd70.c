@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::theme::IThemeObserver>*,std::vector<std::weak_ptr<mmi::theme::IThemeObserver>,std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>>,__gnu_cxx::__normal_iterator<std::weak_ptr<mmi::theme::IThemeObserver>*,std::vector<std::weak_ptr<mmi::theme::IThemeObserver>,std::allocator<std::weak_ptr<mmi::theme::IThemeObserver>>>>>
 // address: 0x14dd70

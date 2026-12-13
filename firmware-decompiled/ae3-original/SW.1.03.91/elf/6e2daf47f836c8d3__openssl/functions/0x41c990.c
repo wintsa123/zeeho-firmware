@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_ASN1_TYPE。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_ASN1_TYPE
 // address: 0x41c990

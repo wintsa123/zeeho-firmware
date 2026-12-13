@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_flag、set_job_control 的调用。
 // rea decompile_all
 // name: change_flag
 // address: 0x4383d8

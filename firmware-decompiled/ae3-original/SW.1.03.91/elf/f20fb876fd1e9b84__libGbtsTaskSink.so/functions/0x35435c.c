@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtFopen、CsrBtFseek 的调用。
 // rea decompile_all
 // name: CsrBtDiskstat
 // address: 0x35435c

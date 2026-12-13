@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCborMap::QCborMap、toMap 的调用。
 // rea decompile_all
 // name: QCborValue::toMap
 // address: 0x3098c0

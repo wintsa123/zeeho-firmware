@@ -1,3 +1,4 @@
+// 功能：将调用转交给 relativeXChanged。
 // rea decompile_all
 // name: QQuickCurve::relativeXChanged
 // address: 0x211d00

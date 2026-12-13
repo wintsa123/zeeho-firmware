@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_make_bare_keymap、rl_get_keymap 的调用。
 // rea decompile_all
 // name: bind_keyseq_to_unix_command
 // address: 0x45c9f0

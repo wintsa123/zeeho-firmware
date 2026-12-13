@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::setPriority。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::setPriority
 // address: 0x42f4c0

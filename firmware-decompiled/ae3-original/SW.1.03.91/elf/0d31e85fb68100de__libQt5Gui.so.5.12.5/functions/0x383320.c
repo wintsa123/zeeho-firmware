@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 RowStretchFactor。
 // rea decompile_all
 // name: QGridLayoutEngine::setRowStretchFactor
 // address: 0x383320

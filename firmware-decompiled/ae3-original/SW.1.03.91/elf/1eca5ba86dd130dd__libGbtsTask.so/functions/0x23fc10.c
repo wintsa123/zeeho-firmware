@@ -1,3 +1,4 @@
+// 功能：处理 ScPasskeyInd。
 // rea decompile_all
 // name: handleScPasskeyInd
 // address: 0x23fc10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancel。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service_base::cancel
 // address: 0x1e9f70

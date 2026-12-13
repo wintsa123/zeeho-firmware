@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、send_dm_sm_common 的调用。
 // rea decompile_all
 // name: dm_sm_handle_read_device_req
 // address: 0x4c3318

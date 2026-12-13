@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::onCPProperty
 // address: 0x2001d8

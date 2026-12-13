@@ -1,3 +1,4 @@
+// 功能：构造 wstring 对象。
 // rea decompile_all
 // name: std::wstring::wstring
 // address: 0x1070d5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strncpy 的调用。
 // rea decompile_all
 // name: splitcmd
 // address: 0x174684

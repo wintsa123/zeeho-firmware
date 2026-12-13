@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ProbeSubtitleStreamFd。
 // rea decompile_all
 // name: <EXTERNAL>::ProbeSubtitleStreamFd
 // address: 0x107a70

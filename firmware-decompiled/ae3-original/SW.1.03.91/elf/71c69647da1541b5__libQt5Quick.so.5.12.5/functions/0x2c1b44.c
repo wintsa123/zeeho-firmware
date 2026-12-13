@@ -1,3 +1,4 @@
+// 功能：调用 QQuickGradient::orientationChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002c1b44
 // address: 0x2c1b44

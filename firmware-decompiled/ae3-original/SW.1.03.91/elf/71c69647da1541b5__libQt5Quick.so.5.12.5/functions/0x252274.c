@@ -1,3 +1,4 @@
+// 功能：QQuickRotationAnimatorJob：写入 Back。
 // rea decompile_all
 // name: QQuickRotationAnimatorJob::writeBack
 // address: 0x252274

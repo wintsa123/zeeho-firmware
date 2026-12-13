@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wtiGetDummy 的调用。
 // rea decompile_all
 // name: FUN_0042deb8
 // address: 0x42deb8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 firstColumn、columnSpan 的调用。
 // rea decompile_all
 // name: QGridLayoutItem::lastColumn
 // address: 0x38113c

@@ -1,3 +1,4 @@
+// 功能：eventfd_select_interrupter：关闭 descriptors。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::close_descriptors
 // address: 0x207840

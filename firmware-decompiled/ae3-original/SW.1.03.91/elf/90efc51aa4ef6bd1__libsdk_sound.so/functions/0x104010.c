@@ -1,3 +1,4 @@
+// 功能：调用 pcm_mmap_begin 并返回其结果。
 // rea decompile_all
 // name: pcm_mmap_begin
 // address: 0x104010

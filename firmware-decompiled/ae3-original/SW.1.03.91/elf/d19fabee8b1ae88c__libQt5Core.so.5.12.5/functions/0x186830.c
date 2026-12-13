@@ -1,3 +1,4 @@
+// 功能：QLibrary：设置 FileName。
 // rea decompile_all
 // name: QLibrary::setFileName
 // address: 0x186830

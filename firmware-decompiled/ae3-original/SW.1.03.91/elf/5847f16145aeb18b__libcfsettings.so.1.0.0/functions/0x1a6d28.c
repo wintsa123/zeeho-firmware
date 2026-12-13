@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::utils::CFPromise<unsigned_char>::getFuturePtr
 // address: 0x1a6d28

@@ -1,3 +1,4 @@
+// 功能：发出 DialogReminder 的 checkDialogReminder 信号。
 // rea decompile_all
 // name: DialogReminder::checkDialogReminder
 // address: 0x6d30f0

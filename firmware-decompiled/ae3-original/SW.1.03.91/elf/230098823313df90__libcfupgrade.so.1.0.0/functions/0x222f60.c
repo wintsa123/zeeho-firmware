@@ -1,3 +1,4 @@
+// 功能：析构 UpgradeService 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::~UpgradeService
 // address: 0x222f60

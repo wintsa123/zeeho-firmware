@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、toMSecsSinceEpoch 的调用。
 // rea decompile_all
 // name: QDateTime::toTime_t
 // address: 0x1d5c6c

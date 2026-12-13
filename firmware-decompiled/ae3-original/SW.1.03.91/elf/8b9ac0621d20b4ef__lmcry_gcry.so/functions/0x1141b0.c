@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cstrAppendChar，不传入参数。
 // rea decompile_all
 // name: cstrAppendChar
 // address: 0x1141b0

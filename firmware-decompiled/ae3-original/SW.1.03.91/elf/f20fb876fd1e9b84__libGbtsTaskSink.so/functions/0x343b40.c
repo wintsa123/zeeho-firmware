@@ -1,3 +1,4 @@
+// 功能：注册 pbap_state_callback。
 // rea decompile_all
 // name: register_pbap_state_callback
 // address: 0x343b40

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 InputSelection。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendInputSelection
 // address: 0x218b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_three_call_open，不传入参数。
 // rea decompile_all
 // name: ap_is_three_call_open
 // address: 0x240a60

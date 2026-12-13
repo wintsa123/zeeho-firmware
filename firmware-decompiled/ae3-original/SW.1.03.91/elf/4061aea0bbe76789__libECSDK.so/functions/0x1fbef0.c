@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 Devices。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryDevices
 // address: 0x1fbef0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_00735128 是否为空。
 // rea decompile_all
 // name: ap_has_ble
 // address: 0x26aca0

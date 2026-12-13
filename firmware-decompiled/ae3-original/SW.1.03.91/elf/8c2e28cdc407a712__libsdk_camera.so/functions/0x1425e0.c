@@ -1,3 +1,4 @@
+// 功能：sp：提供指针式成员访问。
 // rea decompile_all
 // name: android::sp<android::CameraHardware::DoCommandThread>::operator->
 // address: 0x1425e0

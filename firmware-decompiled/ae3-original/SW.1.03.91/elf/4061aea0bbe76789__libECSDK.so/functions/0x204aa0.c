@@ -1,3 +1,4 @@
+// 功能：Mirror：读取 MirrorType。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::getMirrorType
 // address: 0x204aa0

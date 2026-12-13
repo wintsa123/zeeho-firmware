@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mmi::notification::NotificationInfoSerializer::read<unsigned_long>
 // address: 0x17fa10

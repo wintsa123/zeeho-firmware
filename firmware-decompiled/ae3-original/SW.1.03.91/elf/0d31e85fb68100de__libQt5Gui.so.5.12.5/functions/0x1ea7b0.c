@@ -1,3 +1,4 @@
+// 功能：将调用转交给 init。
 // rea decompile_all
 // name: QWindowPrivate::init
 // address: 0x1ea7b0

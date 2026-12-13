@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDebug 的调用。
 // rea decompile_all
 // name: FUN_001bb018
 // address: 0x1bb018

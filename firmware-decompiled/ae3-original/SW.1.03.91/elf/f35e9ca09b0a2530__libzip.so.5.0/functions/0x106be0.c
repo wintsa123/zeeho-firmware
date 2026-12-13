@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_error 的调用。
 // rea decompile_all
 // name: FUN_00106be0
 // address: 0x106be0

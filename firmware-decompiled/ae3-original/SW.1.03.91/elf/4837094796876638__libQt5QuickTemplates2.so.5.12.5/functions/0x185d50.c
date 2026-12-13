@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncCurrentIndex。
 // rea decompile_all
 // name: QQuickTumblerPrivate::syncCurrentIndex
 // address: 0x185d50

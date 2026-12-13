@@ -1,3 +1,4 @@
+// 功能：将调用转交给 posInRect。
 // rea decompile_all
 // name: CarbitECSDK::Util::posInRect
 // address: 0x1e64f0

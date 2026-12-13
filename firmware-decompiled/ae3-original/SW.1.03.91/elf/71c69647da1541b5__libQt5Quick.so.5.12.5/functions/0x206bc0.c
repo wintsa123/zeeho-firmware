@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameSwapped。
 // rea decompile_all
 // name: QQuickWindow::frameSwapped
 // address: 0x206bc0

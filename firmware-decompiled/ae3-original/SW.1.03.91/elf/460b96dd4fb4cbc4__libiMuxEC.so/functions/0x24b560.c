@@ -1,3 +1,4 @@
+// 功能：调用 OBJ_obj2txt 并返回其结果。
 // rea decompile_all
 // name: i2t_ASN1_OBJECT
 // address: 0x24b560

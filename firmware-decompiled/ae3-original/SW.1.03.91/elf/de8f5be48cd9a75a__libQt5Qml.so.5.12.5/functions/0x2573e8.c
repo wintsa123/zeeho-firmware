@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::QJSValue、QV4::Value::toBooleanImpl 的调用。
 // rea decompile_all
 // name: FUN_002573e8
 // address: 0x2573e8

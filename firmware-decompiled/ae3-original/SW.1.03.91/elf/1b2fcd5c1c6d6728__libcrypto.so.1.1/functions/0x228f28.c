@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_copy_ex、EVP_MD_block_size 的调用。
 // rea decompile_all
 // name: HMAC_Init_ex
 // address: 0x228f28

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvRegisterStreamHandleCfm 消息。
 // rea decompile_all
 // name: CsrBtAvRegisterStreamHandleCfmSer
 // address: 0x42c8b0

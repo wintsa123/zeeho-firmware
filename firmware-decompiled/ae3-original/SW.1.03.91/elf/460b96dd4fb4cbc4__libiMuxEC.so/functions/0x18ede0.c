@@ -1,3 +1,4 @@
+// 功能：调用 NCONF_load_bio 并返回其结果。
 // rea decompile_all
 // name: NCONF_load_bio
 // address: 0x18ede0

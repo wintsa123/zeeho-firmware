@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert_null_frame_ver2，不传入参数。
 // rea decompile_all
 // name: insert_null_frame_ver2
 // address: 0x1054d0

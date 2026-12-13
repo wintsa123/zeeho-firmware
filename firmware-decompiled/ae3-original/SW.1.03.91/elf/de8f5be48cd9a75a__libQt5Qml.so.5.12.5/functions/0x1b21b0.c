@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：清除 ContextRecursively。
 // rea decompile_all
 // name: QQmlContextData::clearContextRecursively
 // address: 0x1b21b0

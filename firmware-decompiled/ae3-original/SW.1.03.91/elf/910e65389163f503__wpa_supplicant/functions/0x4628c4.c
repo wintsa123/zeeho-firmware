@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、调整已分配内存的大小的操作。
 // rea decompile_all
 // name: FUN_004628c4
 // address: 0x4628c4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_seek，不传入参数。
 // rea decompile_all
 // name: std::filebuf::_M_seek
 // address: 0x18b2c0

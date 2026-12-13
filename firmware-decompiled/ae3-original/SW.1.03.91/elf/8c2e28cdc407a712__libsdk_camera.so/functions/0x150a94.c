@@ -1,3 +1,4 @@
+// 功能：dvr_factory：设置 AudioOps。
 // rea decompile_all
 // name: dvr_factory::setAudioOps
 // address: 0x150a94

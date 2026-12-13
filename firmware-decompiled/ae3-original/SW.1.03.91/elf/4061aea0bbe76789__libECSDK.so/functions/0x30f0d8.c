@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TokenPos::FindAttrib 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::GetAttribName[abi:cxx11]
 // address: 0x30f0d8

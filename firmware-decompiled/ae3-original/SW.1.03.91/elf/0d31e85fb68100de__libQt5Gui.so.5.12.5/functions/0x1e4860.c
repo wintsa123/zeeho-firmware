@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blockFormat，不传入参数。
 // rea decompile_all
 // name: QTextBlock::blockFormat
 // address: 0x1e4860

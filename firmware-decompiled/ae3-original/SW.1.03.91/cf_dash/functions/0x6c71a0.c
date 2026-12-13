@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 signalGearUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerData::signalGearUpdated
 // address: 0x6c71a0

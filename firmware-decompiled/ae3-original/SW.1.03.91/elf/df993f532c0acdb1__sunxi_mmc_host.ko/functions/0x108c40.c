@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: sunxi_mmc_thld_ctl_for_sdmmc_v4p5x
 // address: 0x108c40

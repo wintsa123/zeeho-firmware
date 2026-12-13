@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 redirection_expand、all_digits 的调用。
 // rea decompile_all
 // name: FUN_0045ed50
 // address: 0x45ed50

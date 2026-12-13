@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::resize、string::_M_leak_hard 的调用。
 // rea decompile_all
 // name: std::money_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::do_get
 // address: 0x10457ec

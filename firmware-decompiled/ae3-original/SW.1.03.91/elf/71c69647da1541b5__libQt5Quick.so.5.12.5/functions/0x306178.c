@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 VAlign。
 // rea decompile_all
 // name: QQuickTextInput::setVAlign
 // address: 0x306178

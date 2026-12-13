@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_THREADID_set_callback 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_THREADID_set_callback
 // address: 0x199160

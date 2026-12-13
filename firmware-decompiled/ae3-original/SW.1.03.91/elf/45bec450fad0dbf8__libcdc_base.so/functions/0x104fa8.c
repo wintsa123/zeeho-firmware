@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、iniparser_load 的调用。
 // rea decompile_all
 // name: CdcIniParserInit
 // address: 0x104fa8

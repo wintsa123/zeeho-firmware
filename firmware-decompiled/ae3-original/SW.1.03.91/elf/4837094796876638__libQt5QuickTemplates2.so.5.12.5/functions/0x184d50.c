@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::isValid
 // address: 0x184d50

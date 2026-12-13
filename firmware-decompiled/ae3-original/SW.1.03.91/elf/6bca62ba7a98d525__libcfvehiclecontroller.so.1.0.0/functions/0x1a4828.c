@@ -1,3 +1,4 @@
+// 功能：CFFuture：处理 Error 事件。
 // rea decompile_all
 // name: mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>::onError
 // address: 0x1a4828

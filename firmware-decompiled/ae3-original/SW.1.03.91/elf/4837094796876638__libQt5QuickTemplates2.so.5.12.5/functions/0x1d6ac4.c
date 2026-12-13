@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x15。
 // rea decompile_all
 // name: QQuickToolSeparator::accessibleRole
 // address: 0x1d6ac4

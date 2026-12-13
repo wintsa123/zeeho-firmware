@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：查找 scontrol。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::find_scontrol
 // address: 0x16ae54

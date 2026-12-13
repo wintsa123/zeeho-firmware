@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSinglePointHandler::pointChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003be434
 // address: 0x3be434

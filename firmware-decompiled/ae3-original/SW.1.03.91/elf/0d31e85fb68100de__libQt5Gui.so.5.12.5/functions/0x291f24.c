@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextLayout::draw。
 // rea decompile_all
 // name: FUN_00291f24
 // address: 0x291f24

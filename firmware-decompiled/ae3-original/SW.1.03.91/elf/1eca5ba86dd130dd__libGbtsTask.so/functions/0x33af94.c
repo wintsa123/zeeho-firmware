@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ad_iterator_init、ad_iterator_has_more 的调用。
 // rea decompile_all
 // name: advertisdatahandle
 // address: 0x33af94

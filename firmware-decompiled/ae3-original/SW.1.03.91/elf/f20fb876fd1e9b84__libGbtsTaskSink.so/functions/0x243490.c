@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppSecurityInCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtSppSecurityInCfmSend
 // address: 0x243490

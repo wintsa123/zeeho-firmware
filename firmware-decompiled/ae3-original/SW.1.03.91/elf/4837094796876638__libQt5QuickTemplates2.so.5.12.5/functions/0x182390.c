@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：设置 WrapBasedOnCount。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setWrapBasedOnCount
 // address: 0x182390

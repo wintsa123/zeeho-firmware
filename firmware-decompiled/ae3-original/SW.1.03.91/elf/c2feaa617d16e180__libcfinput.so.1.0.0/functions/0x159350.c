@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ___ 的调用。
 // rea decompile_all
 // name: (mmi::input::InputManagerService::*&std::__get_helper<0ul,void(mmi::input::InputManagerService::*)(),mmi::input::InputManagerService*>(std::_Tuple_impl<0ul,void(mmi::input::InputManagerService::*)(),mmi::input::InputManagerService*>&))
 // address: 0x159350

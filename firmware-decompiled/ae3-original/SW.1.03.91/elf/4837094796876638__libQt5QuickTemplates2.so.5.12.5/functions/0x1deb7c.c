@@ -1,3 +1,4 @@
+// 功能：QQuickGroupBox：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickGroupBox::qt_metacast
 // address: 0x1deb7c

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSecurityControlCfm 消息。
 // rea decompile_all
 // name: CsrBtAvSecurityControlCfmSer
 // address: 0x4241f0

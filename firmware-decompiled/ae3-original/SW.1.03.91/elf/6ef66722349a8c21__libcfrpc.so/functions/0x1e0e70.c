@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_enqueued。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::is_enqueued
 // address: 0x1e0e70

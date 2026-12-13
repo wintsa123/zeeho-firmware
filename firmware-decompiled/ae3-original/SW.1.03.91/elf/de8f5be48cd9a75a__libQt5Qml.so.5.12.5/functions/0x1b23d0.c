@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::monthName。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::monthName
 // address: 0x1b23d0

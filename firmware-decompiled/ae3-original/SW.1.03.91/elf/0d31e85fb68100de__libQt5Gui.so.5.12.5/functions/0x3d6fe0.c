@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformDialogHelper 的 accept 信号。
 // rea decompile_all
 // name: QPlatformDialogHelper::accept
 // address: 0x3d6fe0

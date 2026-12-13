@@ -1,3 +1,4 @@
+// 功能：QOpenGL2PaintEngineEx：绘制 Image。
 // rea decompile_all
 // name: QOpenGL2PaintEngineEx::drawImage
 // address: 0x3ae500

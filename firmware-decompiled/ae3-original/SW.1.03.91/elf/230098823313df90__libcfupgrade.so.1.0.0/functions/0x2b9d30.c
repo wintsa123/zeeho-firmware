@@ -1,3 +1,4 @@
+// 功能：UDSDeviceUpgrade：读取 UpgradeFileInfo。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::getUpgradeFileInfo
 // address: 0x2b9d30

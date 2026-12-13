@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::setLastScreenPos。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::setLastScreenPos
 // address: 0x213120

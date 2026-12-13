@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsConfigureDecodeExtraDataBuffer。
 // rea decompile_all
 // name: AvsConfigureDecodeExtraDataBuffer
 // address: 0x1025b0

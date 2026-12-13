@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_cipher_to_entry 的调用。
 // rea decompile_all
 // name: gnutls_cipher_get_tag_size
 // address: 0x1e3e8c

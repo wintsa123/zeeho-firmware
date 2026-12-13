@@ -1,3 +1,4 @@
+// 功能：QMetaType：判断是否为 Registered。
 // rea decompile_all
 // name: QMetaType::isRegistered
 // address: 0x2d4920

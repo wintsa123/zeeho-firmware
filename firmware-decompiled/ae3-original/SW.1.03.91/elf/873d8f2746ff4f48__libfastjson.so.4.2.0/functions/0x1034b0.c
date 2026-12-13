@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001063ec。
 // rea decompile_all
 // name: fjson_object_array_bsearch
 // address: 0x1034b0

@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>::destroy<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>
 // address: 0x1b53b0

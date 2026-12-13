@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 ConverterFunction。
 // rea decompile_all
 // name: QMetaType::registerConverterFunction
 // address: 0x2d6d00

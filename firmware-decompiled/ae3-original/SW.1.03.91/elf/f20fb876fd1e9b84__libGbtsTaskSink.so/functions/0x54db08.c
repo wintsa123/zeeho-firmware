@@ -1,3 +1,4 @@
+// 功能：设置 avstart_trigger_max。
 // rea decompile_all
 // name: set_avstart_trigger_max
 // address: 0x54db08

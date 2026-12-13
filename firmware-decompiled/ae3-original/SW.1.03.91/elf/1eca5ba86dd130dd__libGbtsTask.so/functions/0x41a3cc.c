@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtGetPlayStatusCfm 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetPlayStatusCfmSer
 // address: 0x41a3cc

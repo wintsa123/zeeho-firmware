@@ -1,3 +1,4 @@
+// 功能：unique_ptr：提供指针式成员访问。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::DownloadProgressAggregator,std::default_delete<mmi::upgrade::DownloadProgressAggregator>>::operator->
 // address: 0x24f3d8

@@ -1,3 +1,4 @@
+// 功能：读取 QPlatformTheme 的字体。
 // rea decompile_all
 // name: QPlatformTheme::font
 // address: 0x200840

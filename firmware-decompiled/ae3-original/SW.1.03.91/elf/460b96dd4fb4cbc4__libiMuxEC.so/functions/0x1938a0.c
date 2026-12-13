@@ -1,3 +1,4 @@
+// 功能：调用 X509_REQ_get_extensions 并返回其结果。
 // rea decompile_all
 // name: X509_REQ_get_extensions
 // address: 0x1938a0

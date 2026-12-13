@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalAlignmentChanged，不传入参数。
 // rea decompile_all
 // name: QQuickImage::horizontalAlignmentChanged
 // address: 0x207030

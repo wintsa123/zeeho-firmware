@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00409374。
 // rea decompile_all
 // name: CsrBtCmRfcConnectReqExtHandler
 // address: 0x40962c

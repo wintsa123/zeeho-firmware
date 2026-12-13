@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_cmp 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_cmp
 // address: 0x193b80

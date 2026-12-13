@@ -1,3 +1,4 @@
+// 功能：InputManagerService：转换 KeyPressType。
 // rea decompile_all
 // name: mmi::input::InputManagerService::convertKeyPressType
 // address: 0x160a74

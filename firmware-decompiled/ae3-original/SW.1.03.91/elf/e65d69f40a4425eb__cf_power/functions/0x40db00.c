@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerService 日志“RPC initialized.”。
 // rea decompile_all
 // name: FUN_0040db00
 // address: 0x40db00

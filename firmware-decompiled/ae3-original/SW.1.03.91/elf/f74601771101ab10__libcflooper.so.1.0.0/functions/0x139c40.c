@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_cget。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::equal_to<int>,true>::_S_cget
 // address: 0x139c40

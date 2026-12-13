@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visualizeOverdraw。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::visualizeOverdraw
 // address: 0x214150

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 count 的调用。
 // rea decompile_all
 // name: QQmlListModel::rowCount
 // address: 0x33f76c

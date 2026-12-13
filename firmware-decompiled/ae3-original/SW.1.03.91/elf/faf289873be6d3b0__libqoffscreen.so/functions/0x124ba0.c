@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Render 的调用。
 // rea decompile_all
 // name: FT_Outline_Get_Bitmap
 // address: 0x124ba0

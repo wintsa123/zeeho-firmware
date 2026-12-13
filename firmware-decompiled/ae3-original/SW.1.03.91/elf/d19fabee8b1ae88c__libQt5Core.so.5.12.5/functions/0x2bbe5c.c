@@ -1,3 +1,4 @@
+// 功能：构造 QStringListModel 对象。
 // rea decompile_all
 // name: QStringListModel::QStringListModel
 // address: 0x2bbe5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanVolatileMemoryLocations。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::scanVolatileMemoryLocations
 // address: 0x1ada80

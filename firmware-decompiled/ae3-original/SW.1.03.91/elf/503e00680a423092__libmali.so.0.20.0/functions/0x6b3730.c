@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: std::vector<llvm::Bifrost::GNaming::StyleTy,std::allocator<llvm::Bifrost::GNaming::StyleTy>>::_M_emplace_back_aux<llvm::Bifrost::GNaming::StyleTy>
 // address: 0x6b3730

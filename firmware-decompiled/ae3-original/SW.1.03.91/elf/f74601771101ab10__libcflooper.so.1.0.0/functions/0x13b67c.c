@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x40 处的字段。
 // rea decompile_all
 // name: mmi::utils::Message::priority
 // address: 0x13b67c

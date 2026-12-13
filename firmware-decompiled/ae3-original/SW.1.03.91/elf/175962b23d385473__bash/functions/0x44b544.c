@@ -1,3 +1,4 @@
+// 功能：检查 mail。
 // rea decompile_all
 // name: check_mail
 // address: 0x44b544

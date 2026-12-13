@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、attlib_write_req 的调用。
 // rea decompile_all
 // name: CsrBtGattWriteRequestSecurityHandler
 // address: 0x5875a4

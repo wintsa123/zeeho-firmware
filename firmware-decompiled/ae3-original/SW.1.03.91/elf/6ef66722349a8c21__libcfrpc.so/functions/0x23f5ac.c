@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>
 // address: 0x23f5ac

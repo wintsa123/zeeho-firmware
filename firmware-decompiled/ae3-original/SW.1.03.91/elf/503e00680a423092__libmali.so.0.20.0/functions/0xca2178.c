@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar3 != 0。
 // rea decompile_all
 // name: FUN_00ca2178
 // address: 0xca2178

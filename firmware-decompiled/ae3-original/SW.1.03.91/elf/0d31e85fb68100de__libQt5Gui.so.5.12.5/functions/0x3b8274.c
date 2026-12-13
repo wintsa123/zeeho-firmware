@@ -1,3 +1,4 @@
+// 功能：读取 QOpenGLTexture 的高度。
 // rea decompile_all
 // name: QOpenGLTexture::height
 // address: 0x3b8274

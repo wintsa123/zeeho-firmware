@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：移除 Columns。
 // rea decompile_all
 // name: QSortFilterProxyModel::removeColumns
 // address: 0x2b37d8

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScrollView 对象。
 // rea decompile_all
 // name: QQuickScrollView::QQuickScrollView
 // address: 0x1c33cc

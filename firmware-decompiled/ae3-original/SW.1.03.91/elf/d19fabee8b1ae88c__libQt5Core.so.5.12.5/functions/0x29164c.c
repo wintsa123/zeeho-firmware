@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFSFileEngine::flush。
 // rea decompile_all
 // name: FUN_0029164c
 // address: 0x29164c

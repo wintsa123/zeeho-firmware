@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 implicitWidthChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::implicitWidthChanged
 // address: 0x1b73b4

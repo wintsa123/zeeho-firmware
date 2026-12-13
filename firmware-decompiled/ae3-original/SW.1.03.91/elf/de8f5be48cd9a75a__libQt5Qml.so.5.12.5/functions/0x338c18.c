@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstantiator 的 asynchronousChanged 信号。
 // rea decompile_all
 // name: QQmlInstantiator::asynchronousChanged
 // address: 0x338c18

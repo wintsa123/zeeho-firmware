@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sorting。
 // rea decompile_all
 // name: QDir::sorting
 // address: 0x18a7e0

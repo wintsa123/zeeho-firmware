@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSetTimer 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSetTimer
 // address: 0x107ed0

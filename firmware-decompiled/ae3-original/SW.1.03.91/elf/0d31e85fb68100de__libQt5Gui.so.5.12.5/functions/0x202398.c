@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：设置 WindowModified。
 // rea decompile_all
 // name: QPlatformWindow::setWindowModified
 // address: 0x202398

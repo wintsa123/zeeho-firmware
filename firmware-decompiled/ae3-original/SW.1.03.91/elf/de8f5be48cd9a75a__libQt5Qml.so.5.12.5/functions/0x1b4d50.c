@@ -1,3 +1,4 @@
+// 功能：将调用转交给 binding，不传入参数。
 // rea decompile_all
 // name: QQmlPropertyPrivate::binding
 // address: 0x1b4d50

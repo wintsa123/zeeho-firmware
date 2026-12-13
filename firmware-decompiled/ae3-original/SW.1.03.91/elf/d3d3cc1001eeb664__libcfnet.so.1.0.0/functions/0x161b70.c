@@ -1,3 +1,4 @@
+// 功能：NetManagerService：清除 Directory。
 // rea decompile_all
 // name: mmi::net::NetManagerService::clearDirectory
 // address: 0x161b70

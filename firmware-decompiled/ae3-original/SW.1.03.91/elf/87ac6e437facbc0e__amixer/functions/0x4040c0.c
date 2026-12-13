@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_info_get_id。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_info_get_id
 // address: 0x4040c0

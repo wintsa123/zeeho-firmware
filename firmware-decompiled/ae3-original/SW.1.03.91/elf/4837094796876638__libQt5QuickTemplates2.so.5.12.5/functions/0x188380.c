@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actions，不传入参数。
 // rea decompile_all
 // name: QQuickActionGroup::actions
 // address: 0x188380

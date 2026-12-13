@@ -1,3 +1,4 @@
+// 功能：构造 QSurfaceFormat 对象。
 // rea decompile_all
 // name: QSurfaceFormat::QSurfaceFormat
 // address: 0x1e58d0

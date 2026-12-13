@@ -1,3 +1,4 @@
+// 功能：QSGRenderLoop：设置 Instance。
 // rea decompile_all
 // name: QSGRenderLoop::setInstance
 // address: 0x27eab0

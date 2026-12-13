@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metacall，不传入参数。
 // rea decompile_all
 // name: QMetaObject::metacall
 // address: 0x1891b0

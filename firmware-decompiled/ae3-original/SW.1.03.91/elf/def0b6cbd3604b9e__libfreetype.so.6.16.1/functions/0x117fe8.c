@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Done_Glyph 的调用。
 // rea decompile_all
 // name: FT_Glyph_Copy
 // address: 0x117fe8

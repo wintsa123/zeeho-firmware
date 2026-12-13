@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bottomMargin。
 // rea decompile_all
 // name: QQuickFlickable::bottomMargin
 // address: 0x20c2b0

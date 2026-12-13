@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspRegisterUartHandle，不传入参数。
 // rea decompile_all
 // name: Driver_CsrTmBlueCoreRegisterUartHandleBcsp
 // address: 0x1ac9b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00102e04。
 // rea decompile_all
 // name: _nc_Disconnect_Items
 // address: 0x102e54

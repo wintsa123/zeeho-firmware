@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 atomic、std::thread::thread 的调用。
 // rea decompile_all
 // name: FUN_0043049c
 // address: 0x43049c

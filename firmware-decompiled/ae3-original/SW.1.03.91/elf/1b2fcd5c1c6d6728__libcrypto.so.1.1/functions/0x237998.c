@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_REQUEST_get_ext_by_NID、OCSP_REQUEST_get_ext 的调用。
 // rea decompile_all
 // name: OCSP_copy_nonce
 // address: 0x237998

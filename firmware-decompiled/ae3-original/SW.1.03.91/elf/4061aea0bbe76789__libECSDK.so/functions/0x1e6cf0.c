@@ -1,3 +1,4 @@
+// 功能：将调用转交给 start。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::start
 // address: 0x1e6cf0

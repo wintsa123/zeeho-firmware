@@ -1,3 +1,4 @@
+// 功能：RefBase：读取 WeakRefs。
 // rea decompile_all
 // name: android::RefBase::getWeakRefs
 // address: 0x10f7e4

@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 RoundRect。
 // rea decompile_all
 // name: QPainter::drawRoundRect
 // address: 0x33c1e4

@@ -1,3 +1,4 @@
+// 功能：QQuickAccessibleAttached：检查 StateMixedChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::checkStateMixedChanged
 // address: 0x20e8e0

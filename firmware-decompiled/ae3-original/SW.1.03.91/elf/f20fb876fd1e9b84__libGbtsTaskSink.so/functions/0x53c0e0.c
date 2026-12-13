@@ -1,3 +1,4 @@
+// 功能：处理 spp_socket_connected_aosp 事件。
 // rea decompile_all
 // name: on_spp_socket_connected_aosp
 // address: 0x53c0e0

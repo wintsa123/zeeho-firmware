@@ -1,3 +1,4 @@
+// 功能：构造 __shared_ptr 对象。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::ate::AteInputEventListener,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<mmi::ate::AteInputEventListener>,mmi::ate::AteManagerService*>
 // address: 0x174870

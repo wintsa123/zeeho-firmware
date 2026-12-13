@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 leftInsetChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::leftInsetChanged
 // address: 0x1b79b8

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPane::contentHeightChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b6800
 // address: 0x1b6800

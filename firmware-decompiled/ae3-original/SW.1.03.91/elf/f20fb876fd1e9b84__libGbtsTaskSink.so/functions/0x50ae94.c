@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 write、__errno_location 的调用。
 // rea decompile_all
 // name: CsrFileWrite
 // address: 0x50ae94

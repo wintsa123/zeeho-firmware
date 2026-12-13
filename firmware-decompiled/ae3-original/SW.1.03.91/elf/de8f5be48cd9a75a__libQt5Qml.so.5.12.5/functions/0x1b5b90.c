@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lex。
 // rea decompile_all
 // name: QQmlJS::Lexer::lex
 // address: 0x1b5b90

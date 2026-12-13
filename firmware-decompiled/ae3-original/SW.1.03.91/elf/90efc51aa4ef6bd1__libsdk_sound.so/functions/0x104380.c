@@ -1,3 +1,4 @@
+// 功能：AudioCapThread：启动 Thread。
 // rea decompile_all
 // name: AudioCapThread::startThread
 // address: 0x104380

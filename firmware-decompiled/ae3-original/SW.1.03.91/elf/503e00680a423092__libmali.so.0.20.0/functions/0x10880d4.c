@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)((long)puVar6 + 0x14) 分派处理分支。
 // rea decompile_all
 // name: FUN_010880d4
 // address: 0x10880d4

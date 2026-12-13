@@ -1,3 +1,4 @@
+// 功能：QQmlFileSelector：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlFileSelector::metaObject
 // address: 0x319514

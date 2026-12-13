@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_sign_ctx 的调用。
 // rea decompile_all
 // name: X509_CRL_sign_ctx
 // address: 0x2634f0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GetVeOpsS。
 // rea decompile_all
 // name: <EXTERNAL>::GetVeOpsS
 // address: 0x1056a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 svc_getreq_poll。
 // rea decompile_all
 // name: <EXTERNAL>::svc_getreq_poll
 // address: 0x103b20

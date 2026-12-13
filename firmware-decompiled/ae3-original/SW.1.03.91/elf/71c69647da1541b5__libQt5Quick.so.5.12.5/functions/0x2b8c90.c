@@ -1,3 +1,4 @@
+// 功能：调用 QQuickKeyNavigationAttached::leftChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002b8c90
 // address: 0x2b8c90

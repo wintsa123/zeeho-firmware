@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 connectSocket、allocator 的调用。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::attachEvents
 // address: 0x1b5d7c

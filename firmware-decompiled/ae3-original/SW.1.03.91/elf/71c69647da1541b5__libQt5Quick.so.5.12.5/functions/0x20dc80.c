@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incrementCurrentIndex。
 // rea decompile_all
 // name: QQuickListView::incrementCurrentIndex
 // address: 0x20dc80

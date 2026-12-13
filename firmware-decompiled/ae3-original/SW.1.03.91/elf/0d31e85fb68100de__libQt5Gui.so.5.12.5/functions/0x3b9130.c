@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 CompressedData。
 // rea decompile_all
 // name: QOpenGLTexture::setCompressedData
 // address: 0x3b9130

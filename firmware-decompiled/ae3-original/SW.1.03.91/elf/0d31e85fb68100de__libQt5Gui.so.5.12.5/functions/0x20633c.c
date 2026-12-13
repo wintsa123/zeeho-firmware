@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：发送 QWindowEventToQPlatformWindow。
 // rea decompile_all
 // name: QGuiApplicationPrivate::sendQWindowEventToQPlatformWindow
 // address: 0x20633c

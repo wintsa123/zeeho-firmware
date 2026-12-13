@@ -1,3 +1,4 @@
+// 功能：QQuickPath：创建 ShapePath。
 // rea decompile_all
 // name: QQuickPath::createShapePath
 // address: 0x20b400

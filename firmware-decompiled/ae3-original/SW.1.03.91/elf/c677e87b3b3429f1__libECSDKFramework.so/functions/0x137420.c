@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::shared_ptr<ABuffer>,std::allocator<std::shared_ptr<ABuffer>>>::~vector
 // address: 0x137420

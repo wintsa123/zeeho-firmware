@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_free。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_free
 // address: 0x11c3c0

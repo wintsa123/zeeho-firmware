@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 h265PutBits 的调用。
 // rea decompile_all
 // name: h265VlcUE
 // address: 0x13de60

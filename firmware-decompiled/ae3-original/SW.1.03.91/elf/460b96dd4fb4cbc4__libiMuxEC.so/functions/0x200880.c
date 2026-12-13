@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_SESSION_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: d2i_SSL_SESSION
 // address: 0x200880

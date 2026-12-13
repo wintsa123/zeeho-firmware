@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 CloseWait。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setCloseWait
 // address: 0x31b628

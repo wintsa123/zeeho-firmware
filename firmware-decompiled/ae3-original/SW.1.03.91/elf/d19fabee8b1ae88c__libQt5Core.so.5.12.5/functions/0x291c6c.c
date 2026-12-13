@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00277e10、FUN_00293948。
 // rea decompile_all
 // name: QFSFileEngine::mkdir
 // address: 0x291c6c

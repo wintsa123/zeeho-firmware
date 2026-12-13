@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 ToolTipBase。
 // rea decompile_all
 // name: QQuickPalette::setToolTipBase
 // address: 0x1b5aa8

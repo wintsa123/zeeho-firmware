@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0xa8 处的函数指针转发调用。
 // rea decompile_all
 // name: thunk_FUN_001476c0
 // address: 0x1488d8

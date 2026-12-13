@@ -1,3 +1,4 @@
+// 功能：构造 QSocketNotifier 对象。
 // rea decompile_all
 // name: QSocketNotifier::QSocketNotifier
 // address: 0x189880

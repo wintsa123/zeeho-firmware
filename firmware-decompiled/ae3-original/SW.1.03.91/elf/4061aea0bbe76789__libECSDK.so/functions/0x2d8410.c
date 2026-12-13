@@ -1,3 +1,4 @@
+// 功能：_Bvector_base：释放内部存储。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_M_deallocate
 // address: 0x2d8410

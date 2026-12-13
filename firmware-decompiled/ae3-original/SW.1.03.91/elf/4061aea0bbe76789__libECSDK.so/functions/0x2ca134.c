@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sync_ls 的调用。
 // rea decompile_all
 // name: FUN_002ca134
 // address: 0x2ca134

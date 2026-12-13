@@ -1,3 +1,4 @@
+// 功能：QTextTable：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTextTable::metaObject
 // address: 0x3d9364

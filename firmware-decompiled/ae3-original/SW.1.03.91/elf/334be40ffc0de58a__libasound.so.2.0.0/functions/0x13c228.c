@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0013ba60。
 // rea decompile_all
 // name: snd_config_copy
 // address: 0x13c228

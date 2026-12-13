@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformTheme::font。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformTheme::font
 // address: 0x1160e0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickBasePositioner 的 topPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickBasePositioner::topPaddingChanged
 // address: 0x370be8

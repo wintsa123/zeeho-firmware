@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_use_case_mgr_open。
 // rea decompile_all
 // name: FUN_001a69ec
 // address: 0x1a69ec

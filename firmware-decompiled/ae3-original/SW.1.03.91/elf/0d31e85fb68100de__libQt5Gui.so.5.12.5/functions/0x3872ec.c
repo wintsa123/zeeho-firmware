@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderGenerator::createShaderCode。
 // rea decompile_all
 // name: FUN_003872ec
 // address: 0x3872ec

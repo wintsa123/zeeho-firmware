@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::append、QQuickState::setStateGroup 的调用。
 // rea decompile_all
 // name: FUN_00237ffc
 // address: 0x237ffc

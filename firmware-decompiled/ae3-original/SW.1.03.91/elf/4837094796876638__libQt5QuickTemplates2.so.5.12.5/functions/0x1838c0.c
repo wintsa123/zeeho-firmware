@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popupItem。
 // rea decompile_all
 // name: QQuickPopup::popupItem
 // address: 0x1838c0

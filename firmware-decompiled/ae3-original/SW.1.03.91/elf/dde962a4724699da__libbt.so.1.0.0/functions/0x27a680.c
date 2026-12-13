@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：启用 Bt。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::enableBt
 // address: 0x27a680

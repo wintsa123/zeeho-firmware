@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamCacheSetSize。
 // rea decompile_all
 // name: StreamCacheSetSize
 // address: 0x104ad0

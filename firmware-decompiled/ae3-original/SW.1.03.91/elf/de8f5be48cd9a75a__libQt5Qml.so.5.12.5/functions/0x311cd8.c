@@ -1,3 +1,4 @@
+// 功能：QQmlBinding：设置 Target。
 // rea decompile_all
 // name: QQmlBinding::setTarget
 // address: 0x311cd8

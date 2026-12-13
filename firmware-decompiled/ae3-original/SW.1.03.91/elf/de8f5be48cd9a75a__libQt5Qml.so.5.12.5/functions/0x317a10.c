@@ -1,3 +1,4 @@
+// 功能：QQmlTypeWrapper：判断是否为 Singleton。
 // rea decompile_all
 // name: QV4::QQmlTypeWrapper::isSingleton
 // address: 0x317a10

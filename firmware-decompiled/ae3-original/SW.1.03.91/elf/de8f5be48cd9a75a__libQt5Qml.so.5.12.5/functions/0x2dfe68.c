@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlType::SingletonInstanceInfo::setQObjectApi。
 // rea decompile_all
 // name: FUN_002dfe68
 // address: 0x2dfe68

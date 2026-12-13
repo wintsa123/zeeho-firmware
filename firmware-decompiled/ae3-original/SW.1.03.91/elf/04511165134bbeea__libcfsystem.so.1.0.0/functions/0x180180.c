@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::system::SystemCPListener>::shared_ptr<std::allocator<mmi::system::SystemCPListener>,mmi::system::SystemManagerService*>
 // address: 0x180180

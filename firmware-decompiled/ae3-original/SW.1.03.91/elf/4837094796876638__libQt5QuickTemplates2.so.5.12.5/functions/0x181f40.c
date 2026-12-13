@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInput::rightPadding。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInput::rightPadding
 // address: 0x181f40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_read、strtol 的调用。
 // rea decompile_all
 // name: config_read_int
 // address: 0x257158

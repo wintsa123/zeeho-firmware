@@ -1,3 +1,4 @@
+// 功能：构造 QXmlStreamReader 对象。
 // rea decompile_all
 // name: QXmlStreamReader::QXmlStreamReader
 // address: 0x323434

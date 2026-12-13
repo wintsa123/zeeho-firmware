@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BTMusicPage 日志“onStop”。
 // rea decompile_all
 // name: FUN_0069aa74
 // address: 0x69aa74

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_bd_addr、sm_privacy_set_random_address 的调用。
 // rea decompile_all
 // name: sm_handle_set_random_address_req
 // address: 0x4dcb0c

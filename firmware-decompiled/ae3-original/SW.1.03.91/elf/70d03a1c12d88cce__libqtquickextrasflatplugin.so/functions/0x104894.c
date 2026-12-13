@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: qt_quick_controls_style_init
 // address: 0x104894

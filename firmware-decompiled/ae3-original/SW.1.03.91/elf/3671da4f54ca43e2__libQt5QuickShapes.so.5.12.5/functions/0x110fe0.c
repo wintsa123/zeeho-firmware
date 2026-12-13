@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathArc::radiusX。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathArc::radiusX
 // address: 0x110fe0

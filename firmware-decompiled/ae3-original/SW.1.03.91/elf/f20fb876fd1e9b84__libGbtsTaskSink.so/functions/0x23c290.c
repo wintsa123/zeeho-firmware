@@ -1,3 +1,4 @@
+// 功能：发送 tun_data。
 // rea decompile_all
 // name: send_tun_data
 // address: 0x23c290

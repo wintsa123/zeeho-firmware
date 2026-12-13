@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tokenType。
 // rea decompile_all
 // name: QXmlStreamReader::tokenType
 // address: 0x18be60

@@ -1,3 +1,4 @@
+// 功能：读取 config_info。
 // rea decompile_all
 // name: read_config_info
 // address: 0x103110

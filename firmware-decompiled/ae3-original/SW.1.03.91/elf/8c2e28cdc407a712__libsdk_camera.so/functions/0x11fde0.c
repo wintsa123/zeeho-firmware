@@ -1,3 +1,4 @@
+// 功能：调用 allocBuffer 并返回其结果。
 // rea decompile_all
 // name: android::BufferListManager::allocBuffer
 // address: 0x11fde0

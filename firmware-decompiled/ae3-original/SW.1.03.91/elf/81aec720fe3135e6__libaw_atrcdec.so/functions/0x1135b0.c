@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_00128588 的操作。
 // rea decompile_all
 // name: AudioATRCff_check_alignment
 // address: 0x1135b0

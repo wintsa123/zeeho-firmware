@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Atan2、FT_Angle_Diff 的调用。
 // rea decompile_all
 // name: FUN_00119ae4
 // address: 0x119ae4

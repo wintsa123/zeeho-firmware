@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_xts128_encrypt，不传入参数。
 // rea decompile_all
 // name: CRYPTO_xts128_encrypt
 // address: 0x193030

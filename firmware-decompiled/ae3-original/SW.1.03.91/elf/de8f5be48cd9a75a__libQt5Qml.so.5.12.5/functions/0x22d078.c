@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newObject、QV4::Object::setPrototypeUnchecked 的调用。
 // rea decompile_all
 // name: FUN_0022d078
 // address: 0x22d078

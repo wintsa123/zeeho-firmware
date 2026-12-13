@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_id。
 // rea decompile_all
 // name: std::locale::id::_M_id
 // address: 0x196790

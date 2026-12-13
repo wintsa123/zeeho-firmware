@@ -1,3 +1,4 @@
+// 功能：构造 scheduler_thread_info 对象。
 // rea decompile_all
 // name: asio::detail::scheduler_thread_info::scheduler_thread_info
 // address: 0x1e0f30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setup_ignore_patterns。
 // rea decompile_all
 // name: sv_execignore
 // address: 0x43065c

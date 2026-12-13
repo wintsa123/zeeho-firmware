@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bytestream_get_be16 的调用。
 // rea decompile_all
 // name: DtsProbe
 // address: 0x16d7a8

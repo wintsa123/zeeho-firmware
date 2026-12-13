@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QValidator::fixup。
 // rea decompile_all
 // name: <EXTERNAL>::QValidator::fixup
 // address: 0x204fd0

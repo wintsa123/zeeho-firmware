@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_slk_initialize，不传入参数。
 // rea decompile_all
 // name: _nc_slk_initialize
 // address: 0x113aa0

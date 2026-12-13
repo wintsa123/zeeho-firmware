@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_timer_query_hw_open，不传入参数。
 // rea decompile_all
 // name: snd_timer_query_hw_open
 // address: 0x1343e0

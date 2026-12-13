@@ -1,3 +1,4 @@
+// 功能：读取 QClipboard 的文本。
 // rea decompile_all
 // name: QClipboard::text
 // address: 0x21634c

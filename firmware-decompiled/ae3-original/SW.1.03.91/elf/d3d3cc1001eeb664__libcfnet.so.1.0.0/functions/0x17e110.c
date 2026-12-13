@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：取得内部存储指针。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::net::NetRpcClientListener,std::allocator<mmi::net::NetRpcClientListener>,(__gnu_cxx::_Lock_policy)2>::_M_ptr
 // address: 0x17e110

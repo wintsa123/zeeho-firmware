@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*(long *)this + 0x30) + -1 的值。
 // rea decompile_all
 // name: QRegularExpressionMatch::lastCapturedIndex
 // address: 0x228788

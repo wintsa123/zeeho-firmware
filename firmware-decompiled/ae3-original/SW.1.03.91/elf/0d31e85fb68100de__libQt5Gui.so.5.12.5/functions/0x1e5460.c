@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexForFormat。
 // rea decompile_all
 // name: QTextFormatCollection::indexForFormat
 // address: 0x1e5460

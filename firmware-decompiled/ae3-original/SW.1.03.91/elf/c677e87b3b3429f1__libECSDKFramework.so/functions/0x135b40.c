@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidIndex。
 // rea decompile_all
 // name: Json::Value::isValidIndex
 // address: 0x135b40

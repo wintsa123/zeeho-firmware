@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 objGetObjInterface 的调用。
 // rea decompile_all
 // name: tcps_sessClassInit
 // address: 0x1025a4

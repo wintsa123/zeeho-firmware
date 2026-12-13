@@ -1,3 +1,4 @@
+// 功能：QTextBlock：判断是否为 可见性。
 // rea decompile_all
 // name: QTextBlock::isVisible
 // address: 0x29ea74

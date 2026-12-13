@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtPrivate::QByteArrayList_join。
 // rea decompile_all
 // name: <EXTERNAL>::QtPrivate::QByteArrayList_join
 // address: 0x1ee440

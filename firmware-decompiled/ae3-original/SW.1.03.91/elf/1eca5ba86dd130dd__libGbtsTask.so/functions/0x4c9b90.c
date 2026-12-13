@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c9424。
 // rea decompile_all
 // name: LYM_InterrogateController
 // address: 0x4c9b90

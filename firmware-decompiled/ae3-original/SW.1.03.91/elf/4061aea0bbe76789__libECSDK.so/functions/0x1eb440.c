@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreAddDevice，不传入参数。
 // rea decompile_all
 // name: sdkCoreAddDevice
 // address: 0x1eb440

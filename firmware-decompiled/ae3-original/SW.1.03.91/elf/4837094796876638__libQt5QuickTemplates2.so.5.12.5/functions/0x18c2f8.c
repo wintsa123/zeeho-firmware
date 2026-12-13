@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：处理 Release。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::handleRelease
 // address: 0x18c2f8

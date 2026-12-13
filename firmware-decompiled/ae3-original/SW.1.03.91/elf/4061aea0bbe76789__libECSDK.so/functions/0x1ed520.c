@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recvFtpCommandReply。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::recvFtpCommandReply
 // address: 0x1ed520

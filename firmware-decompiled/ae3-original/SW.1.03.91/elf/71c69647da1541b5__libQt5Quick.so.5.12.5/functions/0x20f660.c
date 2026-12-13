@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_color_from_string。
 // rea decompile_all
 // name: qt_color_from_string
 // address: 0x20f660

@@ -1,3 +1,4 @@
+// 功能：构造 __normal_iterator 对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<UDSDevice::OneProgramData*,std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>>::__normal_iterator
 // address: 0x2bd070

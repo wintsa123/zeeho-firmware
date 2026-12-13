@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x44。
 // rea decompile_all
 // name: QMetaType::metaObjectForType
 // address: 0x2d4e00

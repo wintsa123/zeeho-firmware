@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::ExecutionEngine、QV8Engine::QV8Engine 的调用。
 // rea decompile_all
 // name: FUN_0033d728
 // address: 0x33d728

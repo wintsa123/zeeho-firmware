@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pmap_unset 的调用。
 // rea decompile_all
 // name: FUN_001f5094
 // address: 0x1f5094

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、get_device 的调用。
 // rea decompile_all
 // name: sdio_read_func_cis
 // address: 0x1104c0

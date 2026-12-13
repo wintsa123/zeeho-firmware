@@ -1,3 +1,4 @@
+// 功能：QQuickPathArc：设置 XAxisRotation。
 // rea decompile_all
 // name: QQuickPathArc::setXAxisRotation
 // address: 0x259314

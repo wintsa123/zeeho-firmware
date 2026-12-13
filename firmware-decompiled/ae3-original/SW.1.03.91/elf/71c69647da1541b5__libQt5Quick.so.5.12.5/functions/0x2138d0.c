@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QAccessibleActionInterface::~QAccessibleActionInterface。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleActionInterface::~QAccessibleActionInterface
 // address: 0x2138d0

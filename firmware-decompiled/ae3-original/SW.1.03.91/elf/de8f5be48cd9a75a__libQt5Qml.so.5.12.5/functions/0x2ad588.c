@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QV4::String::virtualGetLength
 // address: 0x2ad588

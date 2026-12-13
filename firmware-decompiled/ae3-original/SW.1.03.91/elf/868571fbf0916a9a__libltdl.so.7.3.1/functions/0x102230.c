@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dladvise_destroy，不传入参数。
 // rea decompile_all
 // name: lt_dladvise_destroy
 // address: 0x102230

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 accepted 信号。
 // rea decompile_all
 // name: QQuickDialog::accepted
 // address: 0x1dd1dc

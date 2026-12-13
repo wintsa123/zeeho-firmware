@@ -1,3 +1,4 @@
+// 功能：WiFiHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::wifi::WiFiHandler::onMessageReceived
 // address: 0x190290

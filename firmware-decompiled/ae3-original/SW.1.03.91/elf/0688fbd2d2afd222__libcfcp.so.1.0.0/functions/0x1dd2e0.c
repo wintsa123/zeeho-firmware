@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::cp::CpRpcClientListener>>::destroy<mmi::cp::CpRpcClientListener>
 // address: 0x1dd2e0

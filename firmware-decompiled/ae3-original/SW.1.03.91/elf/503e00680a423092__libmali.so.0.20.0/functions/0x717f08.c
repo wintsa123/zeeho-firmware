@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_add_ref_copy、_M_release 的调用。
 // rea decompile_all
 // name: FUN_00717f08
 // address: 0x717f08

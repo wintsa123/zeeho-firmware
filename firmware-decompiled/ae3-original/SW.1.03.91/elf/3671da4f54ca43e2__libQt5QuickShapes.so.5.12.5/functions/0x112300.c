@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rendererType。
 // rea decompile_all
 // name: QQuickShape::rendererType
 // address: 0x112300

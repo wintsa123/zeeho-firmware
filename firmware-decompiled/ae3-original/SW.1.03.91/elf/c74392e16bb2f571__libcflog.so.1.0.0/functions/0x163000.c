@@ -1,3 +1,4 @@
+// 功能：unique_ptr：交换对象内容。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>::swap
 // address: 0x163000

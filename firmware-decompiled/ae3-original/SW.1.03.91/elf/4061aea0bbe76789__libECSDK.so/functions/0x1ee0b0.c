@@ -1,3 +1,4 @@
+// 功能：PXC：发送 Odometer。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendOdometer
 // address: 0x1ee0b0

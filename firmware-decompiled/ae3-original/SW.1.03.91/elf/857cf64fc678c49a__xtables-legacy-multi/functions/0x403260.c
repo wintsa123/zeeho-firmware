@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_get_references。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_get_references
 // address: 0x403260

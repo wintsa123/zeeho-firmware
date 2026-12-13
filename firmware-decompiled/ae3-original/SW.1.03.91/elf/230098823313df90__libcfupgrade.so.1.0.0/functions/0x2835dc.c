@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__future_base::_Async_state_commonV2::_M_join
 // address: 0x2835dc

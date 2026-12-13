@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_set_accept_state、SSL_do_handshake 的调用。
 // rea decompile_all
 // name: SSL_accept
 // address: 0x1349bc

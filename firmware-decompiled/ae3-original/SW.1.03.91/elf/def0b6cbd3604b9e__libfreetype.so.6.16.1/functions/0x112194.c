@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010e100、FUN_0010e018。
 // rea decompile_all
 // name: FT_Vector_Polarize
 // address: 0x112194

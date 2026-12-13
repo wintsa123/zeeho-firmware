@@ -1,3 +1,4 @@
+// 功能：将调用转交给 empty。
 // rea decompile_all
 // name: Json::Value::empty
 // address: 0x136630

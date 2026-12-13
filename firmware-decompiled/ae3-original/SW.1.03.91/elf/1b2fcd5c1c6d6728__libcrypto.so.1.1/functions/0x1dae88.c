@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EC_KEY_get0_public_key
 // address: 0x1dae88

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_service、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: FUN_004d3c1c
 // address: 0x4d3c1c

@@ -1,3 +1,4 @@
+// 功能：QQuickPixmap：判断是否为 Ready。
 // rea decompile_all
 // name: QQuickPixmap::isReady
 // address: 0x23d8bc

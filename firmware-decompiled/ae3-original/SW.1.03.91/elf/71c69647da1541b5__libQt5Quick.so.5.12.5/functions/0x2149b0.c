@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchEvent::TouchPoint::setStartScenePos。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::setStartScenePos
 // address: 0x2149b0

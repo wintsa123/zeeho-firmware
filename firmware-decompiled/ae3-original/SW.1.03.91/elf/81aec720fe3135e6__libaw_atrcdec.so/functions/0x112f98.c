@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_4 < 1。
 // rea decompile_all
 // name: AudioATRCff_block_permute
 // address: 0x112f98

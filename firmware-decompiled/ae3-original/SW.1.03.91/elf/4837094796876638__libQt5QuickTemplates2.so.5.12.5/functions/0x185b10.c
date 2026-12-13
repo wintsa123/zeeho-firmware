@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromChanged。
 // rea decompile_all
 // name: QQuickSpinBox::fromChanged
 // address: 0x185b10

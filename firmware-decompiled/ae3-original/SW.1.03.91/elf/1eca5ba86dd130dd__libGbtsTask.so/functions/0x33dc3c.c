@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*param_1 + (ulong)*(byte *)(param_1 + 1)) - 2 的值。
 // rea decompile_all
 // name: ad_iterator_get_data_len
 // address: 0x33dc3c

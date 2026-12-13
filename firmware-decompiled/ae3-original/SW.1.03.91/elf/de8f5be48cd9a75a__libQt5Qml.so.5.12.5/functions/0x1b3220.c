@@ -1,3 +1,4 @@
+// 功能：析构 CompilationUnit 对象。
 // rea decompile_all
 // name: QV4::CompiledData::CompilationUnit::~CompilationUnit
 // address: 0x1b3220

@@ -1,3 +1,4 @@
+// 功能：关闭文件流 并返回调用结果。
 // rea decompile_all
 // name: pcap_dump_close
 // address: 0x11c348

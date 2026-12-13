@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextImageHandler::image。
 // rea decompile_all
 // name: <EXTERNAL>::QTextImageHandler::image
 // address: 0x209fd0

@@ -1,3 +1,4 @@
+// 功能：移动可重叠的内存区间。
 // rea decompile_all
 // name: memmove
 // address: 0x17a0c0

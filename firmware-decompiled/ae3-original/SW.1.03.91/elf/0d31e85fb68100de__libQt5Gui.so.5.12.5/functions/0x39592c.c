@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00396f1c。
 // rea decompile_all
 // name: QMatrix4x4::viewport
 // address: 0x39592c

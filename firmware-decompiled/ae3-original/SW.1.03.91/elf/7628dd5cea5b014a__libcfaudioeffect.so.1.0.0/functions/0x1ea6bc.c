@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<std::vector<short,std::allocator<short>>,std::allocator<std::vector<short,std::allocator<short>>>,(__gnu_cxx::_Lock_policy)2>>>::allocate
 // address: 0x1ea6bc

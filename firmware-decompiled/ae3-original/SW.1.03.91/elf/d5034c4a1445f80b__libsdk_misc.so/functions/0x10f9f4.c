@@ -1,3 +1,4 @@
+// 功能：RefBase：处理 FirstRef 事件。
 // rea decompile_all
 // name: android::RefBase::onFirstRef
 // address: 0x10f9f4

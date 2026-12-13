@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_iend。
 // rea decompile_all
 // name: std::string::_M_iend
 // address: 0x195960

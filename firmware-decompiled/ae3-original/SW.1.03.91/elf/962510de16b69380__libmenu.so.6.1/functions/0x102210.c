@@ -1,3 +1,4 @@
+// 功能：设置 menu_back。
 // rea decompile_all
 // name: set_menu_back
 // address: 0x102210

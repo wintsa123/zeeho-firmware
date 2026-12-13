@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：设置 RemainingTime。
 // rea decompile_all
 // name: QDeadlineTimer::setRemainingTime
 // address: 0x18e760

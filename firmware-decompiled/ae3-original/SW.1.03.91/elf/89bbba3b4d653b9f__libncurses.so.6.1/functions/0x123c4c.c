@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tigetflag、init_pair 的调用。
 // rea decompile_all
 // name: assume_default_colors_sp
 // address: 0x123c4c

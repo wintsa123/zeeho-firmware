@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetTailPtr 的调用。
 // rea decompile_all
 // name: FUN_00295344
 // address: 0x295344

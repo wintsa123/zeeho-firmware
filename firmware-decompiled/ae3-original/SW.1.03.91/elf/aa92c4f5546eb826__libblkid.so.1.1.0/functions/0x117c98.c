@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: blkid_partlist_get_table
 // address: 0x117c98

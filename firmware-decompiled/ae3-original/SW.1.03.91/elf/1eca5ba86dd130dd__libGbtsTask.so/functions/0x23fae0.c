@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dofe，不传入参数。
 // rea decompile_all
 // name: dofe
 // address: 0x23fae0

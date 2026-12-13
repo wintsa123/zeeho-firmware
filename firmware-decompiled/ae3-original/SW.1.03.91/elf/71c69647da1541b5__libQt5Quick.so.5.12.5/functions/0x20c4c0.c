@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：查找 InMask。
 // rea decompile_all
 // name: QQuickTextInputPrivate::findInMask
 // address: 0x20c4c0

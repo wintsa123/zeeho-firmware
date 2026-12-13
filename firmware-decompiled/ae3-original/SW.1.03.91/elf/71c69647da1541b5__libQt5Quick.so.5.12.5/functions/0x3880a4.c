@@ -1,3 +1,4 @@
+// 功能：调用 QQuickStochasticEngine::stateChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickSpriteEngine::advance
 // address: 0x3880a4

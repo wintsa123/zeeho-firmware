@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::rotate。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::rotate
 // address: 0x2062a0

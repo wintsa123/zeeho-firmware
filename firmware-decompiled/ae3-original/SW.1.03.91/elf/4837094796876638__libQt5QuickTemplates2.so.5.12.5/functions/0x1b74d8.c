@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 rightMarginChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::rightMarginChanged
 // address: 0x1b74d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rl_unbind_function_in_map
 // address: 0x122c9c

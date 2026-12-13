@@ -1,3 +1,4 @@
+// 功能：VehicleControllerObserver：处理 SpeedInfo 事件。
 // rea decompile_all
 // name: mmi::upgrade::VehicleControllerObserver::onSpeedInfo
 // address: 0x2d1b54

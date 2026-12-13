@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: std::_Any_data::_M_access
 // address: 0x157c28

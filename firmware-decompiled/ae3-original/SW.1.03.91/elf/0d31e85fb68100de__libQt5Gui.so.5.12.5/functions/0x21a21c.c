@@ -1,3 +1,4 @@
+// 功能：析构 TouchPoint 对象。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::~TouchPoint
 // address: 0x21a21c

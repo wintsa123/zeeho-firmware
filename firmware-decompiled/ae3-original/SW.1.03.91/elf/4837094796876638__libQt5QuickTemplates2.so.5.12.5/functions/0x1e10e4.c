@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopupAnchors::centerInChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e10e4
 // address: 0x1e10e4

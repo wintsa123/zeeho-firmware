@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPalette::QPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QPalette::QPalette
 // address: 0x10f6a0

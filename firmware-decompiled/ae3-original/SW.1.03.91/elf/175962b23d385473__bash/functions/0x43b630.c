@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0043b4c8、FUN_004399f8。
 // rea decompile_all
 // name: list_all_jobs
 // address: 0x43b630

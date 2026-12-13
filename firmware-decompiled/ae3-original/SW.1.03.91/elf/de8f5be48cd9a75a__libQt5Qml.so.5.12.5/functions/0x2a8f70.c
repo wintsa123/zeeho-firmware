@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RuntimeHelpers::strictEqual。
 // rea decompile_all
 // name: QV4::Runtime::method_compareStrictEqual
 // address: 0x2a8f70

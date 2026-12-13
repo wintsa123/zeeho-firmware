@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sigaddset。
 // rea decompile_all
 // name: <EXTERNAL>::sigaddset
 // address: 0x4184e0

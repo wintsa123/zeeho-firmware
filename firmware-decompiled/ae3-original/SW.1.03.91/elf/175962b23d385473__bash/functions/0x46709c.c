@@ -1,3 +1,4 @@
+// 功能：解析 and_execute。
 // rea decompile_all
 // name: parse_and_execute
 // address: 0x46709c

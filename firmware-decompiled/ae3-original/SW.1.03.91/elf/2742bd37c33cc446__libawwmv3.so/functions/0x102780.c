@@ -1,3 +1,4 @@
+// 功能：调用 vc1DecSetMaxSize 并返回其结果。
 // rea decompile_all
 // name: vc1DecSetMaxSize
 // address: 0x102780

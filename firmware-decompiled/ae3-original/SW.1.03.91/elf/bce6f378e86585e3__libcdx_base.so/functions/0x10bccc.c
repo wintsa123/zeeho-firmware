@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QueueNodeEntityDecRef、QueueNodeEntityIncRef 的调用。
 // rea decompile_all
 // name: __CdxQueuePop
 // address: 0x10bccc

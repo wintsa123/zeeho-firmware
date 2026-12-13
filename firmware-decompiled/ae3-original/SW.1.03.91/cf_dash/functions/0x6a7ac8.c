@@ -1,3 +1,4 @@
+// 功能：处理 DashboardPage 的 StartPowerChange 槽调用。
 // rea decompile_all
 // name: DashboardPage::slotsStartPowerChange
 // address: 0x6a7ac8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QMimeData::~QMimeData。
 // rea decompile_all
 // name: <EXTERNAL>::QMimeData::~QMimeData
 // address: 0x2117b0

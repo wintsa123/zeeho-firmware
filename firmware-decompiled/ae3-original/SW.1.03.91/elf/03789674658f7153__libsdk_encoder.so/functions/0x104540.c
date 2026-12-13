@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 H265Func。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initH265Func
 // address: 0x104540

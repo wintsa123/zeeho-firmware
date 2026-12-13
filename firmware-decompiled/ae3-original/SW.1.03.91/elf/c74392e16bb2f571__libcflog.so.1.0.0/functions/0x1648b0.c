@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<1ul,mmi::log::FourGMonitor*>
 // address: 0x1648b0

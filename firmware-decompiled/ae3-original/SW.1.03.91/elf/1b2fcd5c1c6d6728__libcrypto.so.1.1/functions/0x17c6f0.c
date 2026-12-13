@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_set 的调用。
 // rea decompile_all
 // name: FUN_0017c6f0
 // address: 0x17c6f0

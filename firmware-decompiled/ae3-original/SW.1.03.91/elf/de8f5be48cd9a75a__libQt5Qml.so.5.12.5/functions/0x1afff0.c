@@ -1,3 +1,4 @@
+// 功能：将调用转交给 growBits。
 // rea decompile_all
 // name: QQmlData::growBits
 // address: 0x1afff0

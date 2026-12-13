@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::toString、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_005dc228
 // address: 0x5dc228

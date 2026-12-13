@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hash。
 // rea decompile_all
 // name: std::_Hash_impl::hash
 // address: 0x139700

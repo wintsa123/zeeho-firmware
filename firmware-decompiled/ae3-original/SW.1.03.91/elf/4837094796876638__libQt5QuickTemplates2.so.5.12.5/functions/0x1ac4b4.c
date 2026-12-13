@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickMenuPrivate::itemAt、QQuickMenuItem::subMenu 的调用。
 // rea decompile_all
 // name: QQuickMenu::menuAt
 // address: 0x1ac4b4

@@ -1,3 +1,4 @@
+// 功能：析构 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::four_g::MaintainInfo>::~shared_ptr
 // address: 0x1b1de8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirroredChanged。
 // rea decompile_all
 // name: QQuickControl::mirrorChange
 // address: 0x19f618

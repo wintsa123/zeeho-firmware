@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bind_variable。
 // rea decompile_all
 // name: <EXTERNAL>::bind_variable
 // address: 0x1008d0

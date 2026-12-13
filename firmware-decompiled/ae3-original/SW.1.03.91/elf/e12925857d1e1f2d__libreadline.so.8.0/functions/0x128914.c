@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_save_prompt、strlen 的调用。
 // rea decompile_all
 // name: FUN_00128914
 // address: 0x128914

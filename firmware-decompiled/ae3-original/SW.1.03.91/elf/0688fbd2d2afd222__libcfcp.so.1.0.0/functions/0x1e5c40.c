@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::cp::AbsCpChannelHandler*>
 // address: 0x1e5c40

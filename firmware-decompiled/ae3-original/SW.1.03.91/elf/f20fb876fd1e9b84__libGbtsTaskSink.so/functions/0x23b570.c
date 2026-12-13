@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CA_ExRawModeReq，不传入参数。
 // rea decompile_all
 // name: L2CA_ExRawModeReq
 // address: 0x23b570

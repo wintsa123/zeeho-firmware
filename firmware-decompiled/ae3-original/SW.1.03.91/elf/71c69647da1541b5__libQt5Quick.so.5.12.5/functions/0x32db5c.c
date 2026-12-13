@@ -1,3 +1,4 @@
+// 功能：QQuickViewPrivate：设置 RootObject。
 // rea decompile_all
 // name: QQuickViewPrivate::setRootObject
 // address: 0x32db5c

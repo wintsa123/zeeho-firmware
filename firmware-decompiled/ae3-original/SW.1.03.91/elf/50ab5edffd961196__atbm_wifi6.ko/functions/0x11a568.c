@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: cfg80211_altmtest_reply
 // address: 0x11a568

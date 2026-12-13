@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHciUnregisterVendorSpecificEventHandlerReq 消息。
 // rea decompile_all
 // name: CsrHciUnregisterVendorSpecificEventHandlerReqSer
 // address: 0x51fba0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)((long)param_1 * (long)param_2) >> 0x20 的值。
 // rea decompile_all
 // name: AudioATRCMULT32
 // address: 0x103f68

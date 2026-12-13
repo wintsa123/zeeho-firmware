@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：移除 ImageHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::removeImageHook
 // address: 0x1ec5f0

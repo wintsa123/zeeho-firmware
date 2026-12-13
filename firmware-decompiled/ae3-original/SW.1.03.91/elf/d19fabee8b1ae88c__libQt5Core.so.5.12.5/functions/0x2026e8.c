@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_4 == 0。
 // rea decompile_all
 // name: QtPrivate::startsWith
 // address: 0x2026e8

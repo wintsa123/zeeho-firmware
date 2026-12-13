@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 printf，用于向标准输出写入格式化内容。
 // rea decompile_all
 // name: <EXTERNAL>::printf
 // address: 0x100b00

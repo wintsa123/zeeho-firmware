@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickSpriteEngine::spriteState、QQuickSpriteEngine::spriteStart 的调用。
 // rea decompile_all
 // name: FUN_00124ebc
 // address: 0x124ebc

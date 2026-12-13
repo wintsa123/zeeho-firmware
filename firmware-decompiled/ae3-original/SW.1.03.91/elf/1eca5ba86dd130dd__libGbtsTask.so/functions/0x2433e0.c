@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCmMsgHandler，不传入参数。
 // rea decompile_all
 // name: ObexUtilCmMsgHandler
 // address: 0x2433e0

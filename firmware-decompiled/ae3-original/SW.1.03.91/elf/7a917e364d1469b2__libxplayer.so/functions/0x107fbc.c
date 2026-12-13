@@ -1,3 +1,4 @@
+// 功能：更新 VideoInfo。
 // rea decompile_all
 // name: updateVideoInfo
 // address: 0x107fbc

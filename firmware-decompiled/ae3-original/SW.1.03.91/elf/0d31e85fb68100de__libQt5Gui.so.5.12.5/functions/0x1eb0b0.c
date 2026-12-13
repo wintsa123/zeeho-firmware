@@ -1,3 +1,4 @@
+// 功能：QFontEngine：添加 BitmapFontToPath。
 // rea decompile_all
 // name: QFontEngine::addBitmapFontToPath
 // address: 0x1eb0b0

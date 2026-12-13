@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __detail::_List_node_base::_M_hook 的调用。
 // rea decompile_all
 // name: std::__cxx11::list<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>::_M_insert<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>const&>
 // address: 0x26e6c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、EVP_sha224 的调用。
 // rea decompile_all
 // name: dsa_builtin_paramgen
 // address: 0x2d95c0

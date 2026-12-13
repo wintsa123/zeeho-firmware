@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 *puVar12 与掩码 0x10 按位与的结果是否为零。
 // rea decompile_all
 // name: AudioAMRD_ACELP_decode_4t
 // address: 0x10abc8

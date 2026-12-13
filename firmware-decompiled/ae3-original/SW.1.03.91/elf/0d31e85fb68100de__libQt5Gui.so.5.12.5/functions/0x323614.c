@@ -1,3 +1,4 @@
+// 功能：QPaintEnginePrivate：绘制 BoxTextItem。
 // rea decompile_all
 // name: QPaintEnginePrivate::drawBoxTextItem
 // address: 0x323614

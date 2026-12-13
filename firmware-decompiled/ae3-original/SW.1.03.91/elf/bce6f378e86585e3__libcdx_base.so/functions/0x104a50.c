@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxUrlFree。
 // rea decompile_all
 // name: CdxUrlFree
 // address: 0x104a50

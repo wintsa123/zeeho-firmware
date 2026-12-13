@@ -1,3 +1,4 @@
+// 功能：UsbTransport：发送 Sock。
 // rea decompile_all
 // name: CarbitECSDK::UsbTransport::sendSock
 // address: 0x1ebfb0

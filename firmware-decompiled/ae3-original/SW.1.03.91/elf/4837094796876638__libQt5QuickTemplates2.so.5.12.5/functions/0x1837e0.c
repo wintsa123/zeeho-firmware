@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delayChanged。
 // rea decompile_all
 // name: QQuickToolTip::delayChanged
 // address: 0x1837e0

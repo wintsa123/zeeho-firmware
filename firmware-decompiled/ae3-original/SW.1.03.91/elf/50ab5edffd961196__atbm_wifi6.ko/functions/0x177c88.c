@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sdio_align_size 的调用。
 // rea decompile_all
 // name: FUN_00177c88
 // address: 0x177c88

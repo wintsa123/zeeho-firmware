@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runningChanged。
 // rea decompile_all
 // name: QQmlTimer::runningChanged
 // address: 0x1acb90

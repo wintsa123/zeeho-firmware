@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、X509_find_by_issuer_and_serial 的调用。
 // rea decompile_all
 // name: PKCS7_dataVerify
 // address: 0x245394

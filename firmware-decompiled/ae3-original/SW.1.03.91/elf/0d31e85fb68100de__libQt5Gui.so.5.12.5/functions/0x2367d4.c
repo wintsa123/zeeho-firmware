@@ -1,3 +1,4 @@
+// 功能：构造 QImageData 对象。
 // rea decompile_all
 // name: QImageData::QImageData
 // address: 0x2367d4

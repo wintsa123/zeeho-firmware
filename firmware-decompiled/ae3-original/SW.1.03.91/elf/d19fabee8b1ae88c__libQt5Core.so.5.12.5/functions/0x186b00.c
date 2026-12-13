@@ -1,3 +1,4 @@
+// 功能：将调用转交给 escape。
 // rea decompile_all
 // name: QRegExp::escape
 // address: 0x186b00

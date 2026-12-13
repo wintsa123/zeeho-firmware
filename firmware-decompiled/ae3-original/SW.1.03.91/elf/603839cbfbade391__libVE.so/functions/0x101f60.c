@@ -1,3 +1,4 @@
+// 功能：调用 VeProcInfoUpdate 并返回其结果。
 // rea decompile_all
 // name: VeProcInfoUpdate
 // address: 0x101f60

@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerView：设置 Path。
 // rea decompile_all
 // name: QQuickTumblerView::setPath
 // address: 0x1225d4

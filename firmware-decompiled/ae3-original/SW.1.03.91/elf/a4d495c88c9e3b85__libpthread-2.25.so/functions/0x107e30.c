@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __free_tcb 的调用。
 // rea decompile_all
 // name: pthread_detach
 // address: 0x107e30

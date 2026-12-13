@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd1_pcm_generic_mmap
 // address: 0x16a050

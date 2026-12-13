@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_avstart_trigger_max。
 // rea decompile_all
 // name: <EXTERNAL>::set_avstart_trigger_max
 // address: 0x11a460

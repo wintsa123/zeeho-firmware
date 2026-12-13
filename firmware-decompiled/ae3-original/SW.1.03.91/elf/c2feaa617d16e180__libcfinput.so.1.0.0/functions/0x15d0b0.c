@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>::_M_valptr
 // address: 0x15d0b0

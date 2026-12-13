@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_fill_info，不传入参数。
 // rea decompile_all
 // name: rtnl_link_fill_info
 // address: 0x11b540

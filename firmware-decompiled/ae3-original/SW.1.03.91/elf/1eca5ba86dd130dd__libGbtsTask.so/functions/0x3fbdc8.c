@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BKV_Scan16Single 的调用。
 // rea decompile_all
 // name: FUN_003fbdc8
 // address: 0x3fbdc8

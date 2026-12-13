@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_chacha_poly1305_update。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_chacha_poly1305_update
 // address: 0x12ed30

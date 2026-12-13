@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：清除 BeforeRendering。
 // rea decompile_all
 // name: QQuickWindow::clearBeforeRendering
 // address: 0x2c4f44

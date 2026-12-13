@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompSetDecodeComp 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompSetDecodeComp
 // address: 0x107860

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getgroups 的调用。
 // rea decompile_all
 // name: group_member
 // address: 0x19e748

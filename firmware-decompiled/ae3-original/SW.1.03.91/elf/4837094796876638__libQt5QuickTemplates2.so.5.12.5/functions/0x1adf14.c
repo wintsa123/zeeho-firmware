@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：移除 Item。
 // rea decompile_all
 // name: QQuickMenu::removeItem
 // address: 0x1adf14

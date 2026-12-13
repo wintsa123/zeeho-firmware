@@ -1,3 +1,4 @@
+// 功能：读取 PortAllocSize。
 // rea decompile_all
 // name: getPortAllocSize
 // address: 0x10259c

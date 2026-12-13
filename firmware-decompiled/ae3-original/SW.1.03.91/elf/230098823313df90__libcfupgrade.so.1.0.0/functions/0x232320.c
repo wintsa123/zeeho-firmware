@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<FirmInfo*,std::vector<FirmInfo,std::allocator<FirmInfo>>>::operator++
 // address: 0x232320

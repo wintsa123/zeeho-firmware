@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaProperty::userType 的调用。
 // rea decompile_all
 // name: FUN_002f75a8
 // address: 0x2f75a8

@@ -1,3 +1,4 @@
+// 功能：QEglFSWindow：设置 不透明度。
 // rea decompile_all
 // name: QEglFSWindow::setOpacity
 // address: 0x12a8e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_save_prompt、strrchr 的调用。
 // rea decompile_all
 // name: _rl_make_prompt_for_search
 // address: 0x128a34

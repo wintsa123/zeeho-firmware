@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtChangePathCfm。
 // rea decompile_all
 // name: handleAvrcpCtChangePathCfm
 // address: 0x2c9a24

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_convert_from_struct_tm，不传入参数。
 // rea decompile_all
 // name: png_convert_from_struct_tm
 // address: 0x104ef0

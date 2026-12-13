@@ -1,3 +1,4 @@
+// 功能：QQuickDialogButtonBoxAttached：设置 ButtonRole。
 // rea decompile_all
 // name: QQuickDialogButtonBoxAttached::setButtonRole
 // address: 0x1a5f00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTextCursor::visualNavigation
 // address: 0x2bdae4

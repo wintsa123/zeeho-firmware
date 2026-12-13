@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_set_lookup_crls。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_set_lookup_crls
 // address: 0x41e650

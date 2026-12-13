@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isDesignable。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isDesignable
 // address: 0x1b5260

@@ -1,3 +1,4 @@
+// 功能：析构 QQmlIncubationController 对象。
 // rea decompile_all
 // name: QQmlIncubationController::~QQmlIncubationController
 // address: 0x2d1d74

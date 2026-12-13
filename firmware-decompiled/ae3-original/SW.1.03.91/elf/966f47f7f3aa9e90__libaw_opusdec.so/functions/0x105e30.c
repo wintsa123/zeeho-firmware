@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_NLSF_del_dec_quant，不传入参数。
 // rea decompile_all
 // name: silk_NLSF_del_dec_quant
 // address: 0x105e30

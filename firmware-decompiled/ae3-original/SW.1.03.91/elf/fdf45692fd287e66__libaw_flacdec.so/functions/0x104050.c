@@ -1,3 +1,4 @@
+// 功能：将调用转交给 raw_parse，不传入参数。
 // rea decompile_all
 // name: raw_parse
 // address: 0x104050

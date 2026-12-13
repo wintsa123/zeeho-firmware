@@ -1,3 +1,4 @@
+// 功能：将调用转交给 viewportSize。
 // rea decompile_all
 // name: QScrollPrepareEvent::viewportSize
 // address: 0x1e95e0

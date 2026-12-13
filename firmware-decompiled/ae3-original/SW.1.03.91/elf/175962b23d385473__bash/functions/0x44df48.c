@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、mbrlen 的调用。
 // rea decompile_all
 // name: unquoted_glob_pattern_p
 // address: 0x44df48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00144eec，不传入参数。
 // rea decompile_all
 // name: sqlite3_create_window_function
 // address: 0x145050

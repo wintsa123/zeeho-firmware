@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handlePress、QQuickScrollBar::setPressed 的调用。
 // rea decompile_all
 // name: FUN_001c181c
 // address: 0x1c181c

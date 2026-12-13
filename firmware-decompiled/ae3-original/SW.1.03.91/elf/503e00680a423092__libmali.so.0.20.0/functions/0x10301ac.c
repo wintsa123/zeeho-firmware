@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_GetLanguageSpecificData、_Unwind_GetIPInfo 的调用。
 // rea decompile_all
 // name: __gxx_personality_v0
 // address: 0x10301ac

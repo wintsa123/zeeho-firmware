@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DomainNameHashValue、CacheGroupForName 的调用。
 // rea decompile_all
 // name: mDNS_StopQuery_internal
 // address: 0x29abc8

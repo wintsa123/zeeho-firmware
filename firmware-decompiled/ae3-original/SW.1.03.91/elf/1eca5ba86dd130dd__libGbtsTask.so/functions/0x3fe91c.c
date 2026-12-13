@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmL2caRestoreRxQueue 的调用。
 // rea decompile_all
 // name: CsrBtCmL2caDataStart
 // address: 0x3fe91c

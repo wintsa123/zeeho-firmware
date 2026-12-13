@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_delete_structure 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_req_deinit
 // address: 0x1c7e24

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00326ab8，不传入参数。
 // rea decompile_all
 // name: QPainterPathStroker::dashPattern
 // address: 0x341c3c

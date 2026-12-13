@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StackController::signalAddDailogReminder、StackController::signalRefreshStateBar 的调用。
 // rea decompile_all
 // name: FUN_006bf150
 // address: 0x6bf150

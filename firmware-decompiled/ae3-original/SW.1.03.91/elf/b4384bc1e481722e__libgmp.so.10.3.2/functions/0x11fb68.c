@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011f9f4。
 // rea decompile_all
 // name: __gmpq_mul_2exp
 // address: 0x11fb68

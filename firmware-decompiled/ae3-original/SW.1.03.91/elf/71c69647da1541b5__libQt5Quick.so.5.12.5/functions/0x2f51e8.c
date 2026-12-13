@@ -1,3 +1,4 @@
+// 功能：调用 QQuickText::contentSizeChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTextPrivate::signalSizeChange
 // address: 0x2f51e8

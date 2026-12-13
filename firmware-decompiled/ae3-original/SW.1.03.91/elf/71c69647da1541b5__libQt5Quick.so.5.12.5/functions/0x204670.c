@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incubationController。
 // rea decompile_all
 // name: QQuickWindow::incubationController
 // address: 0x204670

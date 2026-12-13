@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _pthread_cleanup_push、do_futex_wait_constprop_1 的调用。
 // rea decompile_all
 // name: __new_sem_wait_slow.constprop.0
 // address: 0x10f6e8

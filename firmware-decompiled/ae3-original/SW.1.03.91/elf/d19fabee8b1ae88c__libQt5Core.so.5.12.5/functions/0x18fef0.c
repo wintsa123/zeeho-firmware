@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasFailure。
 // rea decompile_all
 // name: QTextEncoder::hasFailure
 // address: 0x18fef0

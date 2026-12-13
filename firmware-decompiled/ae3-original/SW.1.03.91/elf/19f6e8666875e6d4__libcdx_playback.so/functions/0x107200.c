@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleRenderCompSetVideoOrAudioFirstPts 并返回其结果。
 // rea decompile_all
 // name: SubtitleRenderCompSetVideoOrAudioFirstPts
 // address: 0x107200

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightInsetChanged。
 // rea decompile_all
 // name: QQuickTextArea::rightInsetChanged
 // address: 0x181b70

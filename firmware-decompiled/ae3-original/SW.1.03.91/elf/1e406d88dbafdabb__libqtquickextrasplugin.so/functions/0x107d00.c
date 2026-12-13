@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLinearGradient::setFinalStop。
 // rea decompile_all
 // name: <EXTERNAL>::QLinearGradient::setFinalStop
 // address: 0x107d00

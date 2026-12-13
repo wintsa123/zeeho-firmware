@@ -1,3 +1,4 @@
+// 功能：设置 wifi_path。
 // rea decompile_all
 // name: set_wifi_path
 // address: 0x1711a8

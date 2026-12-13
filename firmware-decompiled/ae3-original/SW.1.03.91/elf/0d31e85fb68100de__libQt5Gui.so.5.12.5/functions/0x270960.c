@@ -1,3 +1,4 @@
+// 功能：QFontEngine：读取 SfntTableData。
 // rea decompile_all
 // name: QFontEngine::getSfntTableData
 // address: 0x270960

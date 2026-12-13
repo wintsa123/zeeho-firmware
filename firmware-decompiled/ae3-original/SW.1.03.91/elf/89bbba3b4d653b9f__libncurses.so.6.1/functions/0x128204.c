@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0014aad0。
 // rea decompile_all
 // name: use_env
 // address: 0x128204

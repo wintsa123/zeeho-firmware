@@ -1,3 +1,4 @@
+// 功能：QBrush：设置 Transform。
 // rea decompile_all
 // name: QBrush::setTransform
 // address: 0x2f179c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVendorInfoRequestMsg。
 // rea decompile_all
 // name: SIFDevice::getVendorInfoRequestMsg
 // address: 0x231240

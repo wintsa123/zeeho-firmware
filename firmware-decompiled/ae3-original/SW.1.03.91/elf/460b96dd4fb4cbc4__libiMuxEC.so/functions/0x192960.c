@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_table_doall，不传入参数。
 // rea decompile_all
 // name: engine_table_doall
 // address: 0x192960

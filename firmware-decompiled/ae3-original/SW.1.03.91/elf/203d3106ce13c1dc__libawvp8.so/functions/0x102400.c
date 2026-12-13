@@ -1,3 +1,4 @@
+// 功能：调用 vp8_request_frame_memory 并返回其结果。
 // rea decompile_all
 // name: vp8_request_frame_memory
 // address: 0x102400

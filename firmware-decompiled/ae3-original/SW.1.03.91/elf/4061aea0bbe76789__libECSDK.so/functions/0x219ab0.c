@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 SetPhoneFtpBandwidth。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendSetPhoneFtpBandwidth
 // address: 0x219ab0

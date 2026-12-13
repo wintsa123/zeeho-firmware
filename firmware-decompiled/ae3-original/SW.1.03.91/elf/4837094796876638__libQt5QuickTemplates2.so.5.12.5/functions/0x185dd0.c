@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCheckable。
 // rea decompile_all
 // name: QQuickAction::isCheckable
 // address: 0x185dd0

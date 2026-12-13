@@ -1,3 +1,4 @@
+// 功能：QIPAddressUtils：解析 Ip6。
 // rea decompile_all
 // name: QIPAddressUtils::parseIp6
 // address: 0x189650

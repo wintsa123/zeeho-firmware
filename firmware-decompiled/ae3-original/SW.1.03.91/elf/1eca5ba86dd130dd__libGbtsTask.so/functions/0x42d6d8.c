@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteClassOfDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtCmWriteClassOfDeviceReqSer
 // address: 0x42d6d8

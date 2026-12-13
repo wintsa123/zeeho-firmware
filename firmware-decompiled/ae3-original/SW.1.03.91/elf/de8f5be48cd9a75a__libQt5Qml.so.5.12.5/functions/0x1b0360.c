@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determineMetaObjectSizes。
 // rea decompile_all
 // name: QQmlPropertyCache::determineMetaObjectSizes
 // address: 0x1b0360

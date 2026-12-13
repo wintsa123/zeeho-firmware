@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_memdup 的调用。
 // rea decompile_all
 // name: FUN_0014ff94
 // address: 0x14ff94

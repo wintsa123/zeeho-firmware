@@ -1,3 +1,4 @@
+// 功能：QShaderGraph：添加 Node。
 // rea decompile_all
 // name: QShaderGraph::addNode
 // address: 0x1e7370

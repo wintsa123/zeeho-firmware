@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_priv_bytes、BN_bin2bn 的调用。
 // rea decompile_all
 // name: SSL_srp_server_param_with_username
 // address: 0x157f68

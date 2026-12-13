@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_save_uint_32，不传入参数。
 // rea decompile_all
 // name: png_save_int_32
 // address: 0x106570

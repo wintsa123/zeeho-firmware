@@ -1,3 +1,4 @@
+// 功能：读取 tag_name。
 // rea decompile_all
 // name: get_tag_name
 // address: 0x1de4f4

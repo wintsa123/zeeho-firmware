@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 颜色。
 // rea decompile_all
 // name: QQuickTextInput::setColor
 // address: 0x20d030

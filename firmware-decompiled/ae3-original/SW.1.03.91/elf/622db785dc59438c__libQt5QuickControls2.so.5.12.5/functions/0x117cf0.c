@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextEdit::hAlign。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextEdit::hAlign
 // address: 0x117cf0

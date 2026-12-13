@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_dup、ASN1_STRING_free 的调用。
 // rea decompile_all
 // name: X509_set_notBefore
 // address: 0x260ae0

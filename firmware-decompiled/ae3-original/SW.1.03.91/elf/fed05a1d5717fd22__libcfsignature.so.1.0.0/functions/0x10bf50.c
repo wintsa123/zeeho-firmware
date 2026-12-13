@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>::operator++
 // address: 0x10bf50

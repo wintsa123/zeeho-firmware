@@ -1,3 +1,4 @@
+// 功能：调用 QTextDocument::contentsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003d8c64
 // address: 0x3d8c64

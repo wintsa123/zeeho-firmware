@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1e8 处的操作。
 // rea decompile_all
 // name: gnutls_x509_privkey_set_pin_function
 // address: 0x1a8b74

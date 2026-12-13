@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHogdAppStartPeripheralRole，不传入参数。
 // rea decompile_all
 // name: CsrBtHogdAppStartPeripheralRole
 // address: 0x239790

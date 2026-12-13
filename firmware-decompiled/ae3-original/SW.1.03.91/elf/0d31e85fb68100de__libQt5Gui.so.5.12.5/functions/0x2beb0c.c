@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextBlock::position 的调用。
 // rea decompile_all
 // name: QTextCursor::atBlockStart
 // address: 0x2beb0c

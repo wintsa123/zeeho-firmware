@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strtof_l、infinity 的调用。
 // rea decompile_all
 // name: std::__convert_to_v<float>
 // address: 0x1cb5a8

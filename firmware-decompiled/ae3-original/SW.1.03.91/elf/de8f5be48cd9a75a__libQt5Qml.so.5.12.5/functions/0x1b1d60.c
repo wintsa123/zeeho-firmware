@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::addMethod。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::addMethod
 // address: 0x1b1d60

@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractListModel 对象。
 // rea decompile_all
 // name: QAbstractListModel::~QAbstractListModel
 // address: 0x18cfc0

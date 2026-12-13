@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_ContentInfo_free。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_ContentInfo_free
 // address: 0x41a6e0

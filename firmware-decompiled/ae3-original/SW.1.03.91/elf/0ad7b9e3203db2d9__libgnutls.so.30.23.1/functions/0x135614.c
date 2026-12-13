@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0xd。
 // rea decompile_all
 // name: gnutls_handshake_description_get_name
 // address: 0x135614

@@ -1,3 +1,4 @@
+// 功能：发送 ancs_data。
 // rea decompile_all
 // name: send_ancs_data
 // address: 0x13eaf0

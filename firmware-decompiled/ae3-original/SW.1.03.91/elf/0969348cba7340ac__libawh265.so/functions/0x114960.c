@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_bits1、HevcGetbitsHardware 的调用。
 // rea decompile_all
 // name: HevcGetOneBitNormal
 // address: 0x114960

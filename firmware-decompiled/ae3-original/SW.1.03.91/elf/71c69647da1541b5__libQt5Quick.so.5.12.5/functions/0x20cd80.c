@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlTableInstanceModel::useImportVersion。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlTableInstanceModel::useImportVersion
 // address: 0x20cd80

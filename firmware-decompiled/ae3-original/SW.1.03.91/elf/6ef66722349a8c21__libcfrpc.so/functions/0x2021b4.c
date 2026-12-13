@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::execution::bad_executor::bad_executor、executor_function 的调用。
 // rea decompile_all
 // name: FUN_002021b4
 // address: 0x2021b4

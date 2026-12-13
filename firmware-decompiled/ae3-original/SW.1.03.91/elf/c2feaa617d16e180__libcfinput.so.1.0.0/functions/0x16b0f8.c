@@ -1,3 +1,4 @@
+// 功能：构造 set 对象。
 // rea decompile_all
 // name: std::set<mmi::input::KeyCode,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::set
 // address: 0x16b0f8

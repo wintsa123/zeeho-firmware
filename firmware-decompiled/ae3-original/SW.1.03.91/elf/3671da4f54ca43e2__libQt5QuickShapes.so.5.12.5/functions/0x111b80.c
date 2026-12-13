@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strokeStyleChanged。
 // rea decompile_all
 // name: QQuickShapePath::strokeStyleChanged
 // address: 0x111b80

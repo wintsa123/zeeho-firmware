@@ -1,3 +1,4 @@
+// 功能：析构 strstreambuf 对象。
 // rea decompile_all
 // name: std::strstreambuf::~strstreambuf
 // address: 0x1a6130

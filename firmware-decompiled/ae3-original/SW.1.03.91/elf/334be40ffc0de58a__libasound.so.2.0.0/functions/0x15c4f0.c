@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_get_mask、snd_pcm_subformat_mask_copy 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_subformat_mask
 // address: 0x15c4f0

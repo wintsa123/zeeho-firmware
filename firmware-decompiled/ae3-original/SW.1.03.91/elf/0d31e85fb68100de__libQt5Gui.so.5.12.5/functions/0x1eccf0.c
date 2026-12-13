@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusWindowChanged。
 // rea decompile_all
 // name: QGuiApplication::focusWindowChanged
 // address: 0x1eccf0

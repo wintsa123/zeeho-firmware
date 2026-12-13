@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compileSourceCode。
 // rea decompile_all
 // name: QOpenGLShader::compileSourceCode
 // address: 0x1e5660

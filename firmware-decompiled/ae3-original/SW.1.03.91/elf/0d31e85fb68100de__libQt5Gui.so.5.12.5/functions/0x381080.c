@@ -1,3 +1,4 @@
+// 功能：构造 QGridLayoutItem 对象。
 // rea decompile_all
 // name: QGridLayoutItem::QGridLayoutItem
 // address: 0x381080

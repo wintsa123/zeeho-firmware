@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 AccCrsTakeOverData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendAccCrsTakeOverData
 // address: 0x182c00

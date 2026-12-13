@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTextInput::metaObject
 // address: 0x3023cc

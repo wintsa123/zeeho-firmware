@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、Util_getStreamDigests 的调用。
 // rea decompile_all
 // name: Util_printHash
 // address: 0x4229cc

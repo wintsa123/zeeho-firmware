@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlTypeLoader::Blob::updateQmldir。
 // rea decompile_all
 // name: FUN_002eec18
 // address: 0x2eec18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_error、strlen 的调用。
 // rea decompile_all
 // name: png_set_sCAL_s
 // address: 0x11943c

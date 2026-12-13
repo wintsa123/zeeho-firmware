@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickIconLabel::setIcon。
 // rea decompile_all
 // name: FUN_0011d158
 // address: 0x11d158

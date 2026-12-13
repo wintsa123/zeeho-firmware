@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: libconfig_yyget_lineno
 // address: 0x105fac

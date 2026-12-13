@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QtPrivate::QStringList_sort。
 // rea decompile_all
 // name: <EXTERNAL>::QtPrivate::QStringList_sort
 // address: 0x1ae1e0

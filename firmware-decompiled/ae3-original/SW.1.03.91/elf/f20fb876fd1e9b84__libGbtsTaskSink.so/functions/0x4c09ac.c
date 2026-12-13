@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sync_find_by_handle、dm_acl_policy_manager_reset 的调用。
 // rea decompile_all
 // name: dm_sync_hci_disconnect_success
 // address: 0x4c09ac

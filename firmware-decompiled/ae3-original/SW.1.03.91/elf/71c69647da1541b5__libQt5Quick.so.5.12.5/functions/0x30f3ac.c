@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、qt_QMetaEnum_debugOperator 的调用。
 // rea decompile_all
 // name: FUN_0030f3ac
 // address: 0x30f3ac

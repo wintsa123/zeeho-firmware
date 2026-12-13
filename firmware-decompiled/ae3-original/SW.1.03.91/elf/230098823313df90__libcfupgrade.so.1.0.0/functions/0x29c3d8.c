@@ -1,3 +1,4 @@
+// 功能：BleUpgrade：处理 Error 事件。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::onError
 // address: 0x29c3d8

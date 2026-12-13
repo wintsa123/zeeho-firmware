@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 Tab。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setTab
 // address: 0x2047f0

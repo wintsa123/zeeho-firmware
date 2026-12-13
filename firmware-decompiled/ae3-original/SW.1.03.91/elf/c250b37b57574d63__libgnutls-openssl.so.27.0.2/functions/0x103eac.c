@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_hash_init、abort 的调用。
 // rea decompile_all
 // name: MD5_Init
 // address: 0x103eac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaType::hasRegisteredConverterFunction、QMetaType::registerConverterFunction 的调用。
 // rea decompile_all
 // name: FUN_00210d68
 // address: 0x210d68

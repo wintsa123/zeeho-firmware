@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QInputDeviceManager::deviceCount。
 // rea decompile_all
 // name: <EXTERNAL>::QInputDeviceManager::deviceCount
 // address: 0x128a20

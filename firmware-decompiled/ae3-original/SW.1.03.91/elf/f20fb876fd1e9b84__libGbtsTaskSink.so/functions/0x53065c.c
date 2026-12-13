@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存、释放内存的操作。
 // rea decompile_all
 // name: CsrUtf16String2XML
 // address: 0x53065c

@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicatorAttached：设置 Vertical。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::setVertical
 // address: 0x1c2b9c

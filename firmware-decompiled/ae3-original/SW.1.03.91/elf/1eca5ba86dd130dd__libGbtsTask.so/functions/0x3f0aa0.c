@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmDmHciQosSetupDirect、CsrBtCmDmLocalQueueHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmDmHciQosSetupReqHandler
 // address: 0x3f0aa0

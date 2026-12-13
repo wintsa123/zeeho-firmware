@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 effectiveLayoutDirection、QQuickFlickable::contentWidth 的调用。
 // rea decompile_all
 // name: QQuickItemView::originX
 // address: 0x356910

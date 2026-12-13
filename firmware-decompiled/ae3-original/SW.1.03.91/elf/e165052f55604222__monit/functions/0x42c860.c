@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StringBuffer_append。
 // rea decompile_all
 // name: FUN_0042c860
 // address: 0x42c860

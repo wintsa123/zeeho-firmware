@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QChar::toUpper。
 // rea decompile_all
 // name: <EXTERNAL>::QChar::toUpper
 // address: 0x1ed7a0

@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 ContentItem。
 // rea decompile_all
 // name: QQuickControl::setContentItem
 // address: 0x1823c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __issignalingf 的调用。
 // rea decompile_all
 // name: canonicalizef
 // address: 0x14dfe8

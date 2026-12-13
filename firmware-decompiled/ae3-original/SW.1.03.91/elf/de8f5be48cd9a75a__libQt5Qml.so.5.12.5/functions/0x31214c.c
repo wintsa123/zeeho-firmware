@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::toVariant、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QQmlBinding::slowWrite
 // address: 0x31214c

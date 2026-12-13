@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“get scanState error”。
 // rea decompile_all
 // name: FUN_0027632c
 // address: 0x27632c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toUrl。
 // rea decompile_all
 // name: QCborValue::toUrl
 // address: 0x18eaf0

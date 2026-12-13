@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_custom_decoder_ctl、silk_InitDecoder 的调用。
 // rea decompile_all
 // name: opus_decoder_ctl
 // address: 0x116298

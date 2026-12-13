@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_frame_crc，不传入参数。
 // rea decompile_all
 // name: rfc_frame_crc
 // address: 0x243ba0

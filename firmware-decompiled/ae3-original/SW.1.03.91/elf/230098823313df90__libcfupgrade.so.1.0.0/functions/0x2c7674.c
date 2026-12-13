@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：接收 CanTpMessage。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::receiveCanTpMessage
 // address: 0x2c7674

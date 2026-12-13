@@ -1,3 +1,4 @@
+// 功能：WiFiManagerClient：注册 Observer。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerClient::registerObserver
 // address: 0x19ea6c

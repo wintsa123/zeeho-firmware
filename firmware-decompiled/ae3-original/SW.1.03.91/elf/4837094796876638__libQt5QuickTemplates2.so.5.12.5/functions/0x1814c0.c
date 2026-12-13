@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientation。
 // rea decompile_all
 // name: QQuickScrollBar::orientation
 // address: 0x1814c0

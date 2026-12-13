@@ -1,3 +1,4 @@
+// 功能：析构 __allocated_ptr 对象。
 // rea decompile_all
 // name: std::__allocated_ptr<std::allocator<std::_List_node<mmi::utils::PendingData>>>::~__allocated_ptr
 // address: 0x21d878

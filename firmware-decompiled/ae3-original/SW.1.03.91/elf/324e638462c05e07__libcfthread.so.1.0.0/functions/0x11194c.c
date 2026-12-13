@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<std::function<void()>**,std::function<void()>**>
 // address: 0x11194c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Runtime::method_destructureRestElement。
 // rea decompile_all
 // name: FUN_002a78d8
 // address: 0x2a78d8

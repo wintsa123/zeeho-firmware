@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDhcpServerCreateCfm 消息。
 // rea decompile_all
 // name: CsrDhcpServerCreateCfmSer
 // address: 0x517c3c

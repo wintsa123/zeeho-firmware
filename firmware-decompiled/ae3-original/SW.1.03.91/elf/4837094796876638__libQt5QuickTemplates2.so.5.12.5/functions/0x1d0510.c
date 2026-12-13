@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTabBarAttached::tabBarChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d0510
 // address: 0x1d0510

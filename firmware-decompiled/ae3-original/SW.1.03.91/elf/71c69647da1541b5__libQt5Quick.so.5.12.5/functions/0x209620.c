@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMovie::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QMovie::isValid
 // address: 0x209620

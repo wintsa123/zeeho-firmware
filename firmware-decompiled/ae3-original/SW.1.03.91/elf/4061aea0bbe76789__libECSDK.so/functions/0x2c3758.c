@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0053f638。
 // rea decompile_all
 // name: adb_set_tcp_name
 // address: 0x2c3758

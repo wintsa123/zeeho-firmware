@@ -1,3 +1,4 @@
+// 功能：构造 _Prime_rehash_policy 对象。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_Prime_rehash_policy
 // address: 0x1823d0

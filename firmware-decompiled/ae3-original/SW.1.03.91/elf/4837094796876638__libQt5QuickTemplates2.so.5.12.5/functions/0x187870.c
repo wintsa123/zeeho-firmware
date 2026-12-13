@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isVisible，不传入参数。
 // rea decompile_all
 // name: QQuickStackViewAttached::isVisible
 // address: 0x187870

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 error_at_line。
 // rea decompile_all
 // name: <EXTERNAL>::error_at_line
 // address: 0x402310

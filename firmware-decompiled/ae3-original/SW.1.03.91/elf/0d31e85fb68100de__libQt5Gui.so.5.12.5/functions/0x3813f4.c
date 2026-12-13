@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QGridLayoutItem::transpose
 // address: 0x3813f4

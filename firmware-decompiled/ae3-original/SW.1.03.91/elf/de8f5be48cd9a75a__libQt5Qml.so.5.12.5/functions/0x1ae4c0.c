@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setupFunction。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::setupFunction
 // address: 0x1ae4c0

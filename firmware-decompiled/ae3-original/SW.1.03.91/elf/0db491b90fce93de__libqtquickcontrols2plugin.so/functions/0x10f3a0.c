@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSelectorPrivate::addStatics。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelectorPrivate::addStatics
 // address: 0x10f3a0

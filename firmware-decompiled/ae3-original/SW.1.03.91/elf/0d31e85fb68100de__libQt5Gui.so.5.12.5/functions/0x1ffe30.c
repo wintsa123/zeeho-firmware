@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPlatformScreen::~QPlatformScreen。
 // rea decompile_all
 // name: FUN_001ffe30
 // address: 0x1ffe30

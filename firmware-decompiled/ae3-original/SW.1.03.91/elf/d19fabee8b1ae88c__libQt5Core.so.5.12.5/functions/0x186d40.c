@@ -1,3 +1,4 @@
+// 功能：将调用转交给 codecForMib。
 // rea decompile_all
 // name: QTextCodec::codecForMib
 // address: 0x186d40

@@ -1,3 +1,4 @@
+// 功能：pair：交换对象内容。
 // rea decompile_all
 // name: std::pair<std::__cxx11::string,std::__cxx11::string>::swap
 // address: 0x109470

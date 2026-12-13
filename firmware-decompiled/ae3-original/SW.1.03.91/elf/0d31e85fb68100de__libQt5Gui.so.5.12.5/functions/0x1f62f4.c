@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFactoryLoader::keyMap、QtPrivate::QStringList_contains 的调用。
 // rea decompile_all
 // name: QGenericPluginFactory::keys
 // address: 0x1f62f4

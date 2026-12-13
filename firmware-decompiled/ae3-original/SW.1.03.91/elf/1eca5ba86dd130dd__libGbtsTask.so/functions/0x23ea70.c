@@ -1,3 +1,4 @@
+// 功能：处理 AvDisconnectInd。
 // rea decompile_all
 // name: handleAvDisconnectInd
 // address: 0x23ea70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nl_addr_put 的调用。
 // rea decompile_all
 // name: rtnl_link_macvlan_set_mode
 // address: 0x131638

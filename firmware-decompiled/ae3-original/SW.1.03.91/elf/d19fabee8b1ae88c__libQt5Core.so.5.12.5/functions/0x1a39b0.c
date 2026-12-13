@@ -1,3 +1,4 @@
+// 功能：QThread：判断是否为 Running。
 // rea decompile_all
 // name: QThread::isRunning
 // address: 0x1a39b0

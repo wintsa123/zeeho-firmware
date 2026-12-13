@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_00494778 + (long)DAT_00494780 * 8 的值。
 // rea decompile_all
 // name: FUN_004566b8
 // address: 0x4566b8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVaw_freep。
 // rea decompile_all
 // name: AudioWAVfree_vlc
 // address: 0x109f78

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: curl_pushheader_byname
 // address: 0x137288

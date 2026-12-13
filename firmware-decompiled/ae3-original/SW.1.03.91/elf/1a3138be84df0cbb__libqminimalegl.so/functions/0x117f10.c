@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThreadStorageData::get。
 // rea decompile_all
 // name: <EXTERNAL>::QThreadStorageData::get
 // address: 0x117f10

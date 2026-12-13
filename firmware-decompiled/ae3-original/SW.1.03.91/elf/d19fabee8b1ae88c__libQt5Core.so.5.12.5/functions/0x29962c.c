@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractItemModel 的 layoutChanged 信号。
 // rea decompile_all
 // name: QAbstractItemModel::layoutChanged
 // address: 0x29962c

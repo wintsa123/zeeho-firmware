@@ -1,3 +1,4 @@
+// 功能：QTextTable：移除 Columns。
 // rea decompile_all
 // name: QTextTable::removeColumns
 // address: 0x1ed4a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tooManyThreadsActive。
 // rea decompile_all
 // name: QThreadPoolPrivate::tooManyThreadsActive
 // address: 0x18b310

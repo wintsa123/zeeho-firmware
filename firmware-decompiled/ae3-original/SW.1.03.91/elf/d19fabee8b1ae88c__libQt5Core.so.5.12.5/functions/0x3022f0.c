@@ -1,3 +1,4 @@
+// 功能：QTextDecoder：检查是否具有 Failure。
 // rea decompile_all
 // name: QTextDecoder::hasFailure
 // address: 0x3022f0

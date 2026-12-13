@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snapshotPackageInfo，不传入参数。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::snapshotPackageInfo
 // address: 0x225d60

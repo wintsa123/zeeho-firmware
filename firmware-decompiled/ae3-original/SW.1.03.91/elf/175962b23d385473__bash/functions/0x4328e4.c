@@ -1,3 +1,4 @@
+// 功能：更新 export_env_inplace。
 // rea decompile_all
 // name: update_export_env_inplace
 // address: 0x4328e4

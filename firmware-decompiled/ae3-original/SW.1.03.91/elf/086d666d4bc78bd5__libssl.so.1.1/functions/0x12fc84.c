@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_2 | uVar1。
 // rea decompile_all
 // name: SSL_CONF_CTX_set_flags
 // address: 0x12fc84

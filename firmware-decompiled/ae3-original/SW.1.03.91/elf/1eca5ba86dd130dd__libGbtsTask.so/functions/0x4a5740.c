@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScAcceptBondReq 消息。
 // rea decompile_all
 // name: CsrBtScAcceptBondReqSer
 // address: 0x4a5740

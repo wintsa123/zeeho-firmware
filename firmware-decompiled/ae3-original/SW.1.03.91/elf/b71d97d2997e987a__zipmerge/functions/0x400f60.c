@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_name_locate。
 // rea decompile_all
 // name: <EXTERNAL>::zip_name_locate
 // address: 0x400f60

@@ -1,3 +1,4 @@
+// 功能：发出 QSGLayer 的 scheduledUpdateCompleted 信号。
 // rea decompile_all
 // name: QSGLayer::scheduledUpdateCompleted
 // address: 0x276704

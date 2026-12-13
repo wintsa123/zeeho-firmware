@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateFramebufferObject。
 // rea decompile_all
 // name: QQuickFramebufferObject::Renderer::invalidateFramebufferObject
 // address: 0x20ebb0

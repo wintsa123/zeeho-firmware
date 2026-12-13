@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 Checked。
 // rea decompile_all
 // name: QQuickAbstractButton::setChecked
 // address: 0x1844f0

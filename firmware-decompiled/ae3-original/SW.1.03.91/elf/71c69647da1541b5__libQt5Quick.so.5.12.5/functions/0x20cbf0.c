@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allocate。
 // rea decompile_all
 // name: QSGAreaAllocator::allocate
 // address: 0x20cbf0

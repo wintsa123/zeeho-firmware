@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rethrow_pending_exception。
 // rea decompile_all
 // name: asio::detail::thread_info_base::rethrow_pending_exception
 // address: 0x1ee870

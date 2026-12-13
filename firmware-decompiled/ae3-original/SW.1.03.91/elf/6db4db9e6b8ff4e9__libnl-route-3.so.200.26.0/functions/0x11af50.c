@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_act_fill，不传入参数。
 // rea decompile_all
 // name: rtnl_act_fill
 // address: 0x11af50

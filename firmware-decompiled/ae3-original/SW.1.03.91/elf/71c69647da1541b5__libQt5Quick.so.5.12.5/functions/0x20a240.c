@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupNodes。
 // rea decompile_all
 // name: QQuickWindowPrivate::cleanupNodes
 // address: 0x20a240

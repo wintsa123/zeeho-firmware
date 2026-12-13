@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileWrite。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileWrite
 // address: 0x1e9260

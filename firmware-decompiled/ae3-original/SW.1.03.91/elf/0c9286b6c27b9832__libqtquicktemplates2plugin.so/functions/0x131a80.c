@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::keyPressEvent
 // address: 0x131a80

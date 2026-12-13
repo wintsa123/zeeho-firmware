@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ETF_Test_is_Start 的调用。
 // rea decompile_all
 // name: atbm_ieee80211_init
 // address: 0x102640

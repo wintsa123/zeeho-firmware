@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、open 的调用。
 // rea decompile_all
 // name: mixer_open
 // address: 0x401cf4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScSspKeypressNotificationInd 消息。
 // rea decompile_all
 // name: CsrBtScSspKeypressNotificationIndSer
 // address: 0x4a9344

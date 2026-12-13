@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_destroy、pthread_mutex_init 的调用。
 // rea decompile_all
 // name: FUN_003a323c
 // address: 0x3a323c

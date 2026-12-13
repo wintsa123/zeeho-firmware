@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractAnimation：设置 DefaultTarget。
 // rea decompile_all
 // name: QQuickAbstractAnimation::setDefaultTarget
 // address: 0x224aa4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTouchDevice::devices。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchDevice::devices
 // address: 0x114be0

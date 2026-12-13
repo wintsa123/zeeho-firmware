@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、LZCOUNT 的调用。
 // rea decompile_all
 // name: logb
 // address: 0x135178

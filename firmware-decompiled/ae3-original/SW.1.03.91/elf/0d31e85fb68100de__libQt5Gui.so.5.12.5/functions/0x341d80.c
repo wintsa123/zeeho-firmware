@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00346930。
 // rea decompile_all
 // name: QPainterPath::elementAt
 // address: 0x341d80

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpCtPasAttIdReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasAttIdReqDes
 // address: 0x4275c8

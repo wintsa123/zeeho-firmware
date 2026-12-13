@@ -1,3 +1,4 @@
+// 功能：析构 QRegularExpressionMatchIterator 对象。
 // rea decompile_all
 // name: QRegularExpressionMatchIterator::~QRegularExpressionMatchIterator
 // address: 0x22a9a8

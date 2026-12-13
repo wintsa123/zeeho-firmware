@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x1010101f。
 // rea decompile_all
 // name: OpenSSL_version_num
 // address: 0x1bf3c8

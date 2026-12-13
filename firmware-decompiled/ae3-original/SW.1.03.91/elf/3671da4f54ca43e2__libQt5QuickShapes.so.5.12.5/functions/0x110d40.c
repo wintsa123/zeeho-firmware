@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_find_ellipse_coords。
 // rea decompile_all
 // name: <EXTERNAL>::qt_find_ellipse_coords
 // address: 0x110d40

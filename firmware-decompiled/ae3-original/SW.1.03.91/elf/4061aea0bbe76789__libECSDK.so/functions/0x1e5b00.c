@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUsbmuxdExisted。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isUsbmuxdExisted
 // address: 0x1e5b00

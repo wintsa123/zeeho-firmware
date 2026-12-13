@@ -1,3 +1,4 @@
+// 功能：QTextDocumentWriter：设置 Device。
 // rea decompile_all
 // name: QTextDocumentWriter::setDevice
 // address: 0x1e2740

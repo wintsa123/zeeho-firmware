@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、getInstance 的调用。
 // rea decompile_all
 // name: std::call_once<App::AppSingleton<App::Dialogmessagemanager>::getInstance()::{lambda()#2}()#1}>(std::once_flag&,App::AppSingleton<App::Dialogmessagemanager>::getInstance()::{lambda()#2}()#1}&&)::{lambda()#2}::_FUN
 // address: 0x5e9930

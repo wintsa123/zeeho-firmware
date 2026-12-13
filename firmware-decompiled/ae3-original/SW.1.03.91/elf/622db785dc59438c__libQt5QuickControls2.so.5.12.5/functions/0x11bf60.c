@@ -1,3 +1,4 @@
+// 功能：QQuickIconImage：设置 来源。
 // rea decompile_all
 // name: QQuickIconImage::setSource
 // address: 0x11bf60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_init、AsfPsrCoreInit 的调用。
 // rea decompile_all
 // name: __AsfPsrInit
 // address: 0x12252c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 conditionally_enabled_mutex::lock、conditionally_enabled_mutex::scoped_lock::scoped_lock 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::descriptor_state::perform_io
 // address: 0x209588

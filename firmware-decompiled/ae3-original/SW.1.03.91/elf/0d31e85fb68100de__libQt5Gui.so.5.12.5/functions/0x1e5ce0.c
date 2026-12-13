@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 NumLevels。
 // rea decompile_all
 // name: QTextureFileData::setNumLevels
 // address: 0x1e5ce0

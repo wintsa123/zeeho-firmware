@@ -1,3 +1,4 @@
+// 功能：vector：在末尾就地构造元素。
 // rea decompile_all
 // name: std::vector<QUrl,std::allocator<QUrl>>::emplace_back<QUrl>
 // address: 0x1b44f0

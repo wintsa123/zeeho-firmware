@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Util_portRequestDescription、Util_portTypeDescription 的调用。
 // rea decompile_all
 // name: Util_portDescription
 // address: 0x424714

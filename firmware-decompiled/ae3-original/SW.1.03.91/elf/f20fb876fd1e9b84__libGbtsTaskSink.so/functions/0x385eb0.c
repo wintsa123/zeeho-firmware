@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: FUN_00385eb0
 // address: 0x385eb0

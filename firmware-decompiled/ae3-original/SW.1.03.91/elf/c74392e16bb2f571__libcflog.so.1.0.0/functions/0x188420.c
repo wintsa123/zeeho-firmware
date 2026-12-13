@@ -1,3 +1,4 @@
+// 功能：FourGMonitor：打开 SerialPort。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::openSerialPort
 // address: 0x188420

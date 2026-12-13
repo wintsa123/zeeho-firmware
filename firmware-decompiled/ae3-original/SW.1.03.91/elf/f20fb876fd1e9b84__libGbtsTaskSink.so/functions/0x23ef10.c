@@ -1,3 +1,4 @@
+// 功能：处理 AvStartCfm。
 // rea decompile_all
 // name: handleAvStartCfm
 // address: 0x23ef10

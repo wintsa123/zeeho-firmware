@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_set_client_disabled、sk_num 的调用。
 // rea decompile_all
 // name: ssl_cipher_list_to_bytes
 // address: 0x1f5408

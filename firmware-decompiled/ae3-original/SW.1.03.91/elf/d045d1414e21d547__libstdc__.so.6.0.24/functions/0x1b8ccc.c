@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b19bc、FUN_001b8cac。
 // rea decompile_all
 // name: std::__num_base::_S_format_float
 // address: 0x1b8ccc

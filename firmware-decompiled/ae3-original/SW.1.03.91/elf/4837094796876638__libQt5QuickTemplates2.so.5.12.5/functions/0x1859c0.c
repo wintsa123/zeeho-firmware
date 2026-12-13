@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibleChanged。
 // rea decompile_all
 // name: QQuickPopup::visibleChanged
 // address: 0x1859c0

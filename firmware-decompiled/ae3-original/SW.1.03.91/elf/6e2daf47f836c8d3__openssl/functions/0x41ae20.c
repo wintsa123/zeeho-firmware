@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NETSCAPE_SPKI_sign。
 // rea decompile_all
 // name: <EXTERNAL>::NETSCAPE_SPKI_sign
 // address: 0x41ae20

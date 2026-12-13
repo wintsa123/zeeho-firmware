@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 ButtonText。
 // rea decompile_all
 // name: QQuickPalette::setButtonText
 // address: 0x185b30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021c914、FUN_001d5fb8。
 // rea decompile_all
 // name: QV4::SimpleArrayData::del
 // address: 0x21caa0

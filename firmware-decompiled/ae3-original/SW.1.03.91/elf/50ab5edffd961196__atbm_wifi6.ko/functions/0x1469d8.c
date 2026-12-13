@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sta_info_get 的调用。
 // rea decompile_all
 // name: ieee80211_key_link
 // address: 0x1469d8

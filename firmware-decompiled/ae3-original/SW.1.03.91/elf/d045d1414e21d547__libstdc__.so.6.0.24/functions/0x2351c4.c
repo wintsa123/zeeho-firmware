@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ios::fill、std::ios::rdbuf 的调用。
 // rea decompile_all
 // name: FUN_002351c4
 // address: 0x2351c4

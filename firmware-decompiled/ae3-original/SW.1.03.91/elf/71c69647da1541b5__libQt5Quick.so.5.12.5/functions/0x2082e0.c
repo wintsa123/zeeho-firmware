@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionAt。
 // rea decompile_all
 // name: QQuickTextEdit::positionAt
 // address: 0x2082e0

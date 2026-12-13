@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: dm_ble_connection_par_update_rsp
 // address: 0x4f7f48

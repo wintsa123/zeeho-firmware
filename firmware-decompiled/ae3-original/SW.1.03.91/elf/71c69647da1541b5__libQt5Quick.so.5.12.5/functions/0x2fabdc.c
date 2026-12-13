@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextPrivate::updateSize，不传入参数。
 // rea decompile_all
 // name: QQuickText::forceLayout
 // address: 0x2fabdc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_inflateInit_，不传入参数。
 // rea decompile_all
 // name: z_inflateInit_
 // address: 0x186330

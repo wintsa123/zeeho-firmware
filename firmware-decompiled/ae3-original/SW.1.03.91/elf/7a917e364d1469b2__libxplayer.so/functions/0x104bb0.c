@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompSetStreamSource 并返回其结果。
 // rea decompile_all
 // name: DemuxCompSetStreamSource
 // address: 0x104bb0

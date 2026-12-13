@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 UpdateInterval。
 // rea decompile_all
 // name: QTimeLine::setUpdateInterval
 // address: 0x18fc00

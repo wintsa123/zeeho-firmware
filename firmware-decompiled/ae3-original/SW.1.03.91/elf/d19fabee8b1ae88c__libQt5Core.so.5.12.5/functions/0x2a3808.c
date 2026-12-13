@@ -1,3 +1,4 @@
+// 功能：QItemSelectionRange：比较两个值的先后次序。
 // rea decompile_all
 // name: QItemSelectionRange::operator<
 // address: 0x2a3808

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPRI，不传入参数。
 // rea decompile_all
 // name: getPRI
 // address: 0x115300

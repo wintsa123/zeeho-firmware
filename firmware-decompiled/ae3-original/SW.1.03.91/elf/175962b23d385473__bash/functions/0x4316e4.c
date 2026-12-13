@@ -1,3 +1,4 @@
+// 功能：查找 variable_nameref_for_assignment。
 // rea decompile_all
 // name: find_variable_nameref_for_assignment
 // address: 0x4316e4

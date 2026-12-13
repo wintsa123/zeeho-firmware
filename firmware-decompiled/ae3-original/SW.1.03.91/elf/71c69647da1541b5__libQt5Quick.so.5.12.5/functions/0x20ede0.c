@@ -1,3 +1,4 @@
+// 功能：构造 QQuickGenericShaderEffect 对象。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::QQuickGenericShaderEffect
 // address: 0x20ede0

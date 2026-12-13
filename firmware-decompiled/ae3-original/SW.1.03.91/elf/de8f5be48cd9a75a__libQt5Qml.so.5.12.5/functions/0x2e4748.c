@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlTypeLoader::Blob::Blob 的调用。
 // rea decompile_all
 // name: FUN_002e4748
 // address: 0x2e4748

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：判断是否为 Empty。
 // rea decompile_all
 // name: QTextDocument::isEmpty
 // address: 0x2a1a2c

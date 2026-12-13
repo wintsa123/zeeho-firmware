@@ -1,3 +1,4 @@
+// 功能：构造 deque 对象。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::deque
 // address: 0x10d7f0

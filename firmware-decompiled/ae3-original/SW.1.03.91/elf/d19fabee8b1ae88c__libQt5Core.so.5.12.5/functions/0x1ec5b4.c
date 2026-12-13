@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QRectF::contains
 // address: 0x1ec5b4

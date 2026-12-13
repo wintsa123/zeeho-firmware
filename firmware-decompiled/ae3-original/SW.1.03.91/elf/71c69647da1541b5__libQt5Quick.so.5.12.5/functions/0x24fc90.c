@@ -1,3 +1,4 @@
+// 功能：QQuickUniformAnimator：创建 Job。
 // rea decompile_all
 // name: QQuickUniformAnimator::createJob
 // address: 0x24fc90

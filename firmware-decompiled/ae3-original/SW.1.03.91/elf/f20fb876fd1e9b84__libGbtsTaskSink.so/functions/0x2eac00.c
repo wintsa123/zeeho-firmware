@@ -1,3 +1,4 @@
+// 功能：读取 send_streaming_by_sbc。
 // rea decompile_all
 // name: get_send_streaming_by_sbc
 // address: 0x2eac00

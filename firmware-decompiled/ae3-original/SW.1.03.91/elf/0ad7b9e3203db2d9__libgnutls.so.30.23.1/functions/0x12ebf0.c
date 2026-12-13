@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_pbkdf2_hmac_sha256。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_pbkdf2_hmac_sha256
 // address: 0x12ebf0

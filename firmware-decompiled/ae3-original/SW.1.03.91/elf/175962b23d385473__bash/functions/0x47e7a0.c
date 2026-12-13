@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xd800。
 // rea decompile_all
 // name: u32toutf16
 // address: 0x47e7a0

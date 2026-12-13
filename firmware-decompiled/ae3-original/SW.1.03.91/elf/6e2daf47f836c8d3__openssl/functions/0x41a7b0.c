@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_OBJECT_get0_X509。
 // rea decompile_all
 // name: <EXTERNAL>::X509_OBJECT_get0_X509
 // address: 0x41a7b0

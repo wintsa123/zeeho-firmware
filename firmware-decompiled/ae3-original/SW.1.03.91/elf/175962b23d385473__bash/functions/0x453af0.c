@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 assoc_flush、array_flush 的调用。
 // rea decompile_all
 // name: assign_compound_array_list
 // address: 0x453af0

@@ -1,3 +1,4 @@
+// 功能：Document：移除 ScriptPragmas。
 // rea decompile_all
 // name: QmlIR::Document::removeScriptPragmas
 // address: 0x1f0570

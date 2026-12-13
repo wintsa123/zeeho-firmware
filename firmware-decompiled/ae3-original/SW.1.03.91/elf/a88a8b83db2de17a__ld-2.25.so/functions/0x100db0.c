@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_lookup_symbol_x 的调用。
 // rea decompile_all
 // name: lookup_doit
 // address: 0x100db0

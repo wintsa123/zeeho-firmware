@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：打开 FtpServer。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::openFtpServer
 // address: 0x176cf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __xstat 的调用。
 // rea decompile_all
 // name: FUN_0015cdb0
 // address: 0x15cdb0

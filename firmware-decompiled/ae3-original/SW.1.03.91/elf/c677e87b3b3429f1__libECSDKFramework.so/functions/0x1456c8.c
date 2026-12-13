@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECThemeAction 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECThemeAction
 // address: 0x1456c8

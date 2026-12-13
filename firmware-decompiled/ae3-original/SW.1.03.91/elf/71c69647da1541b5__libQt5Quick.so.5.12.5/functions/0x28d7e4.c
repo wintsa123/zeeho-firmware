@@ -1,3 +1,4 @@
+// 功能：QSGDefaultNinePatchNode：设置 DevicePixelRatio。
 // rea decompile_all
 // name: QSGDefaultNinePatchNode::setDevicePixelRatio
 // address: 0x28d7e4

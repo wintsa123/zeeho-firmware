@@ -1,3 +1,4 @@
+// 功能：ClassicBtMusicManagerClient：设置 PlayMode。
 // rea decompile_all
 // name: mmi::bt::ClassicBtMusicManagerClient::setPlayMode
 // address: 0x237090

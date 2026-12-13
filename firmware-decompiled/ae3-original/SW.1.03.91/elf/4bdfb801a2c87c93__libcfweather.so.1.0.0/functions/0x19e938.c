@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr 的调用。
 // rea decompile_all
 // name: FUN_0019e938
 // address: 0x19e938

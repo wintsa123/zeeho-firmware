@@ -1,3 +1,4 @@
+// 功能：将调用转交给 name。
 // rea decompile_all
 // name: QQmlApplication::name
 // address: 0x1b6fc0

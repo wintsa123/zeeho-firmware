@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::volumeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069b898
 // address: 0x69b898

@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：读取 Line。
 // rea decompile_all
 // name: QFSFileEngine::readLine
 // address: 0x2761f4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhConnectAcceptReq 消息。
 // rea decompile_all
 // name: CsrBtHidhConnectAcceptReqSer
 // address: 0x485980

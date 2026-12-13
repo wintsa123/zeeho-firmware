@@ -1,3 +1,4 @@
+// 功能：析构 SortedVector 对象。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::~SortedVector
 // address: 0x139788

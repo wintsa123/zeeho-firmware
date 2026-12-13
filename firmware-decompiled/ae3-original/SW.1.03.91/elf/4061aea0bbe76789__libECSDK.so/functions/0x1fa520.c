@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：注册 SimilarSoundingWords。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::registerSimilarSoundingWords
 // address: 0x1fa520

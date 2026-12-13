@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLong。
 // rea decompile_all
 // name: QStringRef::toLong
 // address: 0x1885c0

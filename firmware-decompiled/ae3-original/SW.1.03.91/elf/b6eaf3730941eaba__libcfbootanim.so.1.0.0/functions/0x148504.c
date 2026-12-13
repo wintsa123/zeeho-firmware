@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: stbi_failure_reason
 // address: 0x148504

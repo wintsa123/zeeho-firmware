@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、memcpy 的调用。
 // rea decompile_all
 // name: pcap_list_datalinks
 // address: 0x10e7d4

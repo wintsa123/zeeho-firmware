@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::Persistent::insertMultiAtEnd 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::changePersistentIndexList
 // address: 0x29c288

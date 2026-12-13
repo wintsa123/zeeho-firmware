@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0011266c。
 // rea decompile_all
 // name: FT_List_Finalize
 // address: 0x1150cc

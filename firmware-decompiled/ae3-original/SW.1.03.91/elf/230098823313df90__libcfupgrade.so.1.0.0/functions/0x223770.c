@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__niter_base<cfcp_adv_channel_t_const*>
 // address: 0x223770

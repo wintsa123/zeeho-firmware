@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 Drag。
 // rea decompile_all
 // name: QWindowSystemInterface::handleDrag
 // address: 0x1e6ba0

@@ -1,3 +1,4 @@
+// 功能：wstring：移除末尾元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::pop_back
 // address: 0x232210

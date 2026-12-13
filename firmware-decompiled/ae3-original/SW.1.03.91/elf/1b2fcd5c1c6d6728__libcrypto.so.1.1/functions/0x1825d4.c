@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x90。
 // rea decompile_all
 // name: ASN1_ITEM_get
 // address: 0x1825d4

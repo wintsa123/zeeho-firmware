@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlFileSelector::get。
 // rea decompile_all
 // name: FUN_00319530
 // address: 0x319530

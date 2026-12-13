@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013d968。
 // rea decompile_all
 // name: sf_get_string
 // address: 0x106abc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLFreeLinear、CdcMemPfree 的调用。
 // rea decompile_all
 // name: Vp9ReleaseDecodeBuffer
 // address: 0x106618

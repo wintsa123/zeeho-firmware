@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDbRemove，不传入参数。
 // rea decompile_all
 // name: CsrBtScDbRemove
 // address: 0x2426f0

@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：初始化 CPListener。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::initCPListener
 // address: 0x164aa0

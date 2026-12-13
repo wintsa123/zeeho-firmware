@@ -1,3 +1,4 @@
+// 功能：QMetaEnum：判断是否为 Scoped。
 // rea decompile_all
 // name: QMetaEnum::isScoped
 // address: 0x2d007c

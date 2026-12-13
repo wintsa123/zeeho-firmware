@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 rejected 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::rejected
 // address: 0x1dda34

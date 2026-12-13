@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toNumberImpl、NAN 的调用。
 // rea decompile_all
 // name: FUN_0021c8b0
 // address: 0x21c8b0

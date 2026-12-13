@@ -1,3 +1,4 @@
+// 功能：调用 probeMpeg2SpecificData 并返回其结果。
 // rea decompile_all
 // name: probeMpeg2SpecificData
 // address: 0x10e150

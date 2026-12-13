@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 loadFirstStscAndStts、calcCurrentSttsDtsStco 的调用。
 // rea decompile_all
 // name: seekAudioSample
 // address: 0x132da4

@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_V2::error_category::default_error_condition
 // address: 0x3555c0

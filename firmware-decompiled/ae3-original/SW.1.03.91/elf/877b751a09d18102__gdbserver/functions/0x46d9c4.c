@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getgrgid、strncpy 的调用。
 // rea decompile_all
 // name: FUN_0046d9c4
 // address: 0x46d9c4

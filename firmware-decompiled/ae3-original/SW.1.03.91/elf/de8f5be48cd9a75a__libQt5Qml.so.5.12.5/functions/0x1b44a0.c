@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getHomeObject。
 // rea decompile_all
 // name: QV4::FunctionObject::getHomeObject
 // address: 0x1b44a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfNullStateCmRegisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfNullStateCmRegisterCfmHandler
 // address: 0x244250

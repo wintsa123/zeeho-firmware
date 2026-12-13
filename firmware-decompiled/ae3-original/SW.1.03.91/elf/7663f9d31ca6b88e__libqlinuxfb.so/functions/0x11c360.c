@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformScreen::setOrientationUpdateMask。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformScreen::setOrientationUpdateMask
 // address: 0x11c360

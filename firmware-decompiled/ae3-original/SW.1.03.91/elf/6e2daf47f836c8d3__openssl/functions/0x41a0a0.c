@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_get_builtin_curves。
 // rea decompile_all
 // name: <EXTERNAL>::EC_get_builtin_curves
 // address: 0x41a0a0

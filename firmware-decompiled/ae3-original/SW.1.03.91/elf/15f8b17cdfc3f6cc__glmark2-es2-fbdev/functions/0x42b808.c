@@ -1,3 +1,4 @@
+// 功能：将调用转交给 jpeg_destroy_decompress。
 // rea decompile_all
 // name: FUN_0042b808
 // address: 0x42b808

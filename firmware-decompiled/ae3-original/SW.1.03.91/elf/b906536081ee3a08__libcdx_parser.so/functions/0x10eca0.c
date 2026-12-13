@@ -1,3 +1,4 @@
+// 功能：调用 EraseStringContainer 并返回其结果。
 // rea decompile_all
 // name: EraseStringContainer
 // address: 0x10eca0

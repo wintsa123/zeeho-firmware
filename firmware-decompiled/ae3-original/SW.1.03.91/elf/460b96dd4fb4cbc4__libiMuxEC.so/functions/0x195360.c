@@ -1,3 +1,4 @@
+// 功能：调用 NCONF_get_section 并返回其结果。
 // rea decompile_all
 // name: NCONF_get_section
 // address: 0x195360

@@ -1,3 +1,4 @@
+// 功能：Parser：解析 PseudoPage。
 // rea decompile_all
 // name: QCss::Parser::parsePseudoPage
 // address: 0x2d8260

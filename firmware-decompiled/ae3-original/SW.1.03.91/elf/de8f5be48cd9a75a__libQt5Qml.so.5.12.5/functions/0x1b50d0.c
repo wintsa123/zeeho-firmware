@@ -1,3 +1,4 @@
+// 功能：将调用转交给 symbolForId，不传入参数。
 // rea decompile_all
 // name: QV4::IdentifierTable::symbolForId
 // address: 0x1b50d0

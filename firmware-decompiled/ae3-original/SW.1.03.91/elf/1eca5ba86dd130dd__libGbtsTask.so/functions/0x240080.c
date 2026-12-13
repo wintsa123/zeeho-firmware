@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGapDeviceAddrPresentInKeyList，不传入参数。
 // rea decompile_all
 // name: CsrBtGapDeviceAddrPresentInKeyList
 // address: 0x240080

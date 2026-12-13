@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_unref，不传入参数。
 // rea decompile_all
 // name: snd_config_unref
 // address: 0x135410

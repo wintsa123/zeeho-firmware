@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_history_event，不传入参数。
 // rea decompile_all
 // name: get_history_event
 // address: 0x1158a0

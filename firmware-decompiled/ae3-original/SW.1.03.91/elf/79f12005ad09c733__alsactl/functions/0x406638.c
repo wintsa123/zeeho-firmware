@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_id_get_interface、snd_ctl_elem_id_get_device 的调用。
 // rea decompile_all
 // name: FUN_00406638
 // address: 0x406638

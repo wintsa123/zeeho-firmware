@@ -1,3 +1,4 @@
+// 功能：deque：在末尾添加元素。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::push_back
 // address: 0x2d8db4

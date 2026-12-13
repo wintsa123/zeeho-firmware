@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextList::itemText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextList::itemText
 // address: 0x210f90

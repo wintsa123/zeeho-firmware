@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supported，不传入参数。
 // rea decompile_all
 // name: QSupportedWritingSystems::supported
 // address: 0x1e9410

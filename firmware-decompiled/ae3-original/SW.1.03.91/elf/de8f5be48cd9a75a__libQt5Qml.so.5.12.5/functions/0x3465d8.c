@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlListModel::roleNames。
 // rea decompile_all
 // name: FUN_003465d8
 // address: 0x3465d8

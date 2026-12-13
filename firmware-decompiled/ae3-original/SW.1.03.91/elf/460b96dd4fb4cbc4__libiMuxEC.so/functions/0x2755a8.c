@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _CONF_get_section 的调用。
 // rea decompile_all
 // name: _CONF_get_section_values
 // address: 0x2755a8

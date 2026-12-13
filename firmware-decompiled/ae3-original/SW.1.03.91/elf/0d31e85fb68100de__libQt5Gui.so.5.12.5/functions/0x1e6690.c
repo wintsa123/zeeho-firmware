@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elementCount。
 // rea decompile_all
 // name: QPainterPath::elementCount
 // address: 0x1e6690

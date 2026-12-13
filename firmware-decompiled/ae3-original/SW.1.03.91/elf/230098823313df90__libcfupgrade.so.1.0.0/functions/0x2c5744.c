@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：处理 NegativeResponse。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::handleNegativeResponse
 // address: 0x2c5744

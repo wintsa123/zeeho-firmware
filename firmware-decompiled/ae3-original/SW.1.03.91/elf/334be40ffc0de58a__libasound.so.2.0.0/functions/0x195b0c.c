@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、snd1_pcm_new 的调用。
 // rea decompile_all
 // name: __snd_pcm_mmap_emul_open
 // address: 0x195b0c

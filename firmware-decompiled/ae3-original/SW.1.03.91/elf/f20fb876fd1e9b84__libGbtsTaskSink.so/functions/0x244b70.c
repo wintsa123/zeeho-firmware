@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattReadByUuidCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtGattReadByUuidCfmSend
 // address: 0x244b70

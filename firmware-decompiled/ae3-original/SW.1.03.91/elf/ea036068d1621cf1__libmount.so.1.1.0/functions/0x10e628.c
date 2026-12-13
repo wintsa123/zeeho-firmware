@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、mnt_reset_fs 的调用。
 // rea decompile_all
 // name: mnt_free_fs
 // address: 0x10e628

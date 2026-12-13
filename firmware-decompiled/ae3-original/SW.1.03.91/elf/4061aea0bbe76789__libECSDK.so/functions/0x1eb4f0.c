@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_create，不传入参数。
 // rea decompile_all
 // name: ecQueue_create
 // address: 0x1eb4f0

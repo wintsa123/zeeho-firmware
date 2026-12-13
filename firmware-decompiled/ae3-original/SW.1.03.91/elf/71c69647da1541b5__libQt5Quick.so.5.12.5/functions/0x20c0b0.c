@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::rawFont。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::rawFont
 // address: 0x20c0b0

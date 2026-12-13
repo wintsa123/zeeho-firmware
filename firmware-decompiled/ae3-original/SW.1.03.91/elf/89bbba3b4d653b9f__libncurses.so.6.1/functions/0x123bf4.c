@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_free_and_exit_sp。
 // rea decompile_all
 // name: _nc_free_and_exit
 // address: 0x123bf4

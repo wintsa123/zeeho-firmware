@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_post_process_ssa_ass。
 // rea decompile_all
 // name: sub_post_process_ssa_ass
 // address: 0x1035f0

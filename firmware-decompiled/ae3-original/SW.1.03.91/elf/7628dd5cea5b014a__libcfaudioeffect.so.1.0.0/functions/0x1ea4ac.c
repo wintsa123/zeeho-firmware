@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::audio::Mp3PlayerHandler>>::construct<mmi::audio::Mp3PlayerHandler,mmi::audio::Mp3Player*>
 // address: 0x1ea4ac

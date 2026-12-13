@@ -1,3 +1,4 @@
+// 功能：处理 AvGetCapabilitiesInd。
 // rea decompile_all
 // name: handleAvGetCapabilitiesInd
 // address: 0x239430

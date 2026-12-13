@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 abort、__gnu_profile::__get__S_max_mem 的调用。
 // rea decompile_all
 // name: FUN_0019c364
 // address: 0x19c364

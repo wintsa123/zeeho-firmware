@@ -1,3 +1,4 @@
+// 功能：QIODevice：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QIODevice::metaObject
 // address: 0x25e210

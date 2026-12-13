@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_lock。
 // rea decompile_all
 // name: CRYPTO_lock
 // address: 0x1922e0

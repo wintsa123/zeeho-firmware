@@ -1,3 +1,4 @@
+// 功能：QSGRenderer：移除 NodesToPreprocess。
 // rea decompile_all
 // name: QSGRenderer::removeNodesToPreprocess
 // address: 0x262328

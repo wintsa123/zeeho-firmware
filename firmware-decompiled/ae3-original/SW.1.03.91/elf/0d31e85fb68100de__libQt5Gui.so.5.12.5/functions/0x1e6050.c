@@ -1,3 +1,4 @@
+// 功能：析构 QCursor 对象。
 // rea decompile_all
 // name: QCursor::~QCursor
 // address: 0x1e6050

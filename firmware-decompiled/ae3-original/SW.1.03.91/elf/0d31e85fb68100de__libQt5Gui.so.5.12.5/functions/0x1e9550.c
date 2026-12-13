@@ -1,3 +1,4 @@
+// 功能：QTextInlineObject：设置 宽度。
 // rea decompile_all
 // name: QTextInlineObject::setWidth
 // address: 0x1e9550

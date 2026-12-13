@@ -1,3 +1,4 @@
+// 功能：解析 AdaptationField。
 // rea decompile_all
 // name: parseAdaptationField
 // address: 0x15c9a0

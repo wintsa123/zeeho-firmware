@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_bytes 的调用。
 // rea decompile_all
 // name: FUN_0044510c
 // address: 0x44510c

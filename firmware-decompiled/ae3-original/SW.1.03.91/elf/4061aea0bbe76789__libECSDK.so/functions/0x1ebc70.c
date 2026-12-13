@@ -1,3 +1,4 @@
+// 功能：析构 json_sax_dom_callback_parser 对象。
 // rea decompile_all
 // name: nlohmann::detail::json_sax_dom_callback_parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::~json_sax_dom_callback_parser
 // address: 0x1ebc70

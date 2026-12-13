@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtObexUtilAddApplicationParametersHeaderField、ObexUtilGetRequestEx 的调用。
 // rea decompile_all
 // name: CsrBtMapcGetFolderListingReqHandler
 // address: 0x37902c

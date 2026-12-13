@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::strikeOut。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::strikeOut
 // address: 0x204e00

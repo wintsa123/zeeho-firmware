@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_new_string、fjson_object_object_add 的调用。
 // rea decompile_all
 // name: FUN_0010146c
 // address: 0x10146c

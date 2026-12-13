@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QChar::direction 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::textDirection
 // address: 0x30310c

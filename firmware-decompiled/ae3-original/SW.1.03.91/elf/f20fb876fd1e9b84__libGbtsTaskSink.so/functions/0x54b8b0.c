@@ -1,3 +1,4 @@
+// 功能：设置 leAdvPower。
 // rea decompile_all
 // name: set_leAdvPower
 // address: 0x54b8b0

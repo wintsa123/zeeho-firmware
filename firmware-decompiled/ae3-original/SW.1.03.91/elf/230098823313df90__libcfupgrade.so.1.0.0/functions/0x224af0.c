@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<FirmInfo,std::allocator<FirmInfo>>::back
 // address: 0x224af0

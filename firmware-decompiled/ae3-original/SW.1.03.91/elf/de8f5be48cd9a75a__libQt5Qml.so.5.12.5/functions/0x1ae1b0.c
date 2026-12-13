@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_rowsAboutToBeRemoved。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_rowsAboutToBeRemoved
 // address: 0x1ae1b0

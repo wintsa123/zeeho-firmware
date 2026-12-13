@@ -1,3 +1,4 @@
+// 功能：构造 NotificationManagerService2 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerService2::NotificationManagerService2
 // address: 0x1b3030

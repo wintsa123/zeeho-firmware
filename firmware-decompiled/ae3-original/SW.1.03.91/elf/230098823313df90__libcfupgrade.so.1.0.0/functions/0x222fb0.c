@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<UDSDevice::OneProgramData*,std::vector<UDSDevice::OneProgramData,std::allocator<UDSDevice::OneProgramData>>>::operator*
 // address: 0x222fb0

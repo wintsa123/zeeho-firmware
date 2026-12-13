@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_word、xfree 的调用。
 // rea decompile_all
 // name: dispose_words
 // address: 0x42b190

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_bind_null。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_bind_null
 // address: 0x4044a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fallbackStyle。
 // rea decompile_all
 // name: QQuickStylePrivate::fallbackStyle
 // address: 0x117e10

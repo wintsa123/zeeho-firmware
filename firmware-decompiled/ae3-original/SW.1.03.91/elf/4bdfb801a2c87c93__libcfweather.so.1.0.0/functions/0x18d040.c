@@ -1,3 +1,4 @@
+// 功能：构造 _Optional_payload 对象。
 // rea decompile_all
 // name: std::_Optional_payload<std::vector<unsigned_char,std::allocator<unsigned_char>>,false,false>::_Optional_payload
 // address: 0x18d040

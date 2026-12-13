@@ -1,3 +1,4 @@
+// 功能：析构 SocketListener 对象。
 // rea decompile_all
 // name: SocketListener::~SocketListener
 // address: 0x106e44

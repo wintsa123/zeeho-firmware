@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attributes。
 // rea decompile_all
 // name: QMetaMethod::attributes
 // address: 0x18a5b0

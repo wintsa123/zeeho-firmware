@@ -1,3 +1,4 @@
+// 功能：QIODevice：启动 Transaction。
 // rea decompile_all
 // name: QIODevice::startTransaction
 // address: 0x18bfd0

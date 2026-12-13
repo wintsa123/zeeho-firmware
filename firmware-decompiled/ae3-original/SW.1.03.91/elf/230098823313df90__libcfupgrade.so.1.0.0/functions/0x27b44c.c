@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 SinglePackageModule。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isSinglePackageModule
 // address: 0x27b44c

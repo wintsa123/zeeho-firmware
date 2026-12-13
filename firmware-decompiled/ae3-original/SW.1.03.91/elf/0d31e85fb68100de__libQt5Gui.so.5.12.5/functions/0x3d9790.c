@@ -1,3 +1,4 @@
+// 功能：发出 QValidator 的 changed 信号。
 // rea decompile_all
 // name: QValidator::changed
 // address: 0x3d9790

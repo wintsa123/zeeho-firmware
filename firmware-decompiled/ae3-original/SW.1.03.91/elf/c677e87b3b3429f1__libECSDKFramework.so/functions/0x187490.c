@@ -1,3 +1,4 @@
+// 功能：析构 OurCharReader 对象。
 // rea decompile_all
 // name: Json::OurCharReader::~OurCharReader
 // address: 0x187490

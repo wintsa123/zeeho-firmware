@@ -1,3 +1,4 @@
+// 功能：发送 dm_acl_opened_ind。
 // rea decompile_all
 // name: send_dm_acl_opened_ind
 // address: 0x4c6bd8

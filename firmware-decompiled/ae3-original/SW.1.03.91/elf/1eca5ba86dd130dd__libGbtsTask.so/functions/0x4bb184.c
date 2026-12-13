@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_sync_find_by_handle
 // address: 0x4bb184

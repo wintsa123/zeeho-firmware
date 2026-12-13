@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringMatcher::QStringMatcher、QStringMatcher::indexIn 的调用。
 // rea decompile_all
 // name: QtPrivate::QStringList_filter
 // address: 0x2071c8

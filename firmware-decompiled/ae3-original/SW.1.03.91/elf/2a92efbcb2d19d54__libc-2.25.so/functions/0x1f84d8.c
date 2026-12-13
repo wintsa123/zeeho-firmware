@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xdrstdio_create
 // address: 0x1f84d8

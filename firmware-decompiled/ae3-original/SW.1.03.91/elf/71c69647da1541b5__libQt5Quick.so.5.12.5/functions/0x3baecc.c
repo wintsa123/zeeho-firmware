@@ -1,3 +1,4 @@
+// 功能：QQuickPointerMouseEvent：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPointerMouseEvent::metaObject
 // address: 0x3baecc

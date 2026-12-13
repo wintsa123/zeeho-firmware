@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Attach_Stream 的调用。
 // rea decompile_all
 // name: FT_Attach_File
 // address: 0x1264c4

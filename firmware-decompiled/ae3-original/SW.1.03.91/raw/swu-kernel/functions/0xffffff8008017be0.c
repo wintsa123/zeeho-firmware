@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 DAT_ffffff80089bd890 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff8008017be0
 // address: 0xffffff8008017be0

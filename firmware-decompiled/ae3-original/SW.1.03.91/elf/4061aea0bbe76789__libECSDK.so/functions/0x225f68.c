@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 PageListResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handlePageListResult
 // address: 0x225f68

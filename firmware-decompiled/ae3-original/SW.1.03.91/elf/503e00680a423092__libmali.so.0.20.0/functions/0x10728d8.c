@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_replace_aux。
 // rea decompile_all
 // name: std::string::assign
 // address: 0x10728d8

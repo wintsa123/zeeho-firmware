@@ -1,3 +1,4 @@
+// 功能：读取 av_remote_sink_connected_addr。
 // rea decompile_all
 // name: get_av_remote_sink_connected_addr
 // address: 0x2f09f4

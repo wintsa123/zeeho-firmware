@@ -1,3 +1,4 @@
+// 功能：调用 QQmlPropertyMap::valueChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00380888
 // address: 0x380888

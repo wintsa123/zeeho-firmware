@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::cancelBackground。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::cancelBackground
 // address: 0x10c8e0

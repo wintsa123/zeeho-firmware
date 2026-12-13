@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumbler::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumbler::keyPressEvent
 // address: 0x131520

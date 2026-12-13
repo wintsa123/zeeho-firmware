@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pbap_download_by_offset，不传入参数。
 // rea decompile_all
 // name: pbap_download_by_offset
 // address: 0x239580

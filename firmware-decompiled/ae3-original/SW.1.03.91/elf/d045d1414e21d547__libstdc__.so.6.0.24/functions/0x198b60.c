@@ -1,3 +1,4 @@
+// 功能：返回 auto_ptr 持有的指针。
 // rea decompile_all
 // name: std::auto_ptr<std::Catalog_info>::get
 // address: 0x198b60

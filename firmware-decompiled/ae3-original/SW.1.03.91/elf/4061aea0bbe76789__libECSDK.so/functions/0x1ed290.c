@@ -1,3 +1,4 @@
+// 功能：OTAManager：通知 Downloading。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::notifyDownloading
 // address: 0x1ed290

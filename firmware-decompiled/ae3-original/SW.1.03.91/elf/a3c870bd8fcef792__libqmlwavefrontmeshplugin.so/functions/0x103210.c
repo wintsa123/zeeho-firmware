@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickShaderEffectMesh::geometryChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickShaderEffectMesh::geometryChanged
 // address: 0x103210

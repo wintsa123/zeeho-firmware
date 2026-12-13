@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)*(short *)(param_1 + 8) - 2U < 5 的值。
 // rea decompile_all
 // name: config_setting_is_scalar
 // address: 0x10a738

@@ -1,3 +1,4 @@
+// 功能：构造 IPowerObserver 对象。
 // rea decompile_all
 // name: mmi::power::IPowerObserver::IPowerObserver
 // address: 0x18bdb0

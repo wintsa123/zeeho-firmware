@@ -1,3 +1,4 @@
+// 功能：调用 DSO_set_filename 并返回其结果。
 // rea decompile_all
 // name: DSO_set_filename
 // address: 0x194fe0

@@ -1,3 +1,4 @@
+// 功能：初始化 temporalfilter_ver2。
 // rea decompile_all
 // name: init_temporalfilter_ver2
 // address: 0x105a40

@@ -1,3 +1,4 @@
+// 功能：Blob：判断是否为 Debugging。
 // rea decompile_all
 // name: QQmlTypeLoader::Blob::isDebugging
 // address: 0x2e4420

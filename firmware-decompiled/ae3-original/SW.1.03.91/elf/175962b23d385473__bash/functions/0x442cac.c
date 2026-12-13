@@ -1,3 +1,4 @@
+// 功能：清除 fifo。
 // rea decompile_all
 // name: clear_fifo
 // address: 0x442cac

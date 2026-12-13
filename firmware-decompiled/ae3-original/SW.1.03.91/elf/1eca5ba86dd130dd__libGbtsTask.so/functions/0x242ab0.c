@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSetEventMaskReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSetEventMaskReqSend
 // address: 0x242ab0

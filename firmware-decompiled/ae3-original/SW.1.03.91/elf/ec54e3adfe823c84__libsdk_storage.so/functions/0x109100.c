@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 parseBinaryNetlinkMessage、parseAsciiNetlinkMessage 的调用。
 // rea decompile_all
 // name: NetlinkEvent::decode
 // address: 0x109100

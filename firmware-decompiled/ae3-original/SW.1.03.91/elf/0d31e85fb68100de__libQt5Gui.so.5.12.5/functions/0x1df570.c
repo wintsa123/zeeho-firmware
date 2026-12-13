@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLExtraFunctions 对象。
 // rea decompile_all
 // name: QOpenGLExtraFunctions::QOpenGLExtraFunctions
 // address: 0x1df570

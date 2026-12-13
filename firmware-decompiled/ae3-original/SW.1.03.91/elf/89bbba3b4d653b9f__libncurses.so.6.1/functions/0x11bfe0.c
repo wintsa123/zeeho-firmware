@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_sp。
 // rea decompile_all
 // name: nl
 // address: 0x11bfe0

@@ -1,3 +1,4 @@
+// 功能：释放内存。
 // rea decompile_all
 // name: CsrPmemFree
 // address: 0x236270

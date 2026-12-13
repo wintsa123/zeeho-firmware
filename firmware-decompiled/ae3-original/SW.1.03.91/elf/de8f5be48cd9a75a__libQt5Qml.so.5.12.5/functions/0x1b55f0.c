@@ -1,3 +1,4 @@
+// 功能：将调用转交给 containsRevisionedAttributes。
 // rea decompile_all
 // name: QQmlType::containsRevisionedAttributes
 // address: 0x1b55f0

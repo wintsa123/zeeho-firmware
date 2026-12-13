@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ecc_point_mul_g。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ecc_point_mul_g
 // address: 0x12f0b0

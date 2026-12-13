@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetAuthInfoForName_internal 的调用。
 // rea decompile_all
 // name: GetAuthInfoForQuestion
 // address: 0x285990

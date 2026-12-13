@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex、QHashData::free_helper 的调用。
 // rea decompile_all
 // name: FUN_00251c30
 // address: 0x251c30

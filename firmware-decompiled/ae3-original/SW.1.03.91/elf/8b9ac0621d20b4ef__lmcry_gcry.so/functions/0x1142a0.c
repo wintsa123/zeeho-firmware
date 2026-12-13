@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strmClassInit，不传入参数。
 // rea decompile_all
 // name: strmClassInit
 // address: 0x1142a0

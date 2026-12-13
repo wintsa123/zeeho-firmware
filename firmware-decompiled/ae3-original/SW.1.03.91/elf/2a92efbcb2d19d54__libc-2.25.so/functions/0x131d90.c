@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00247040。
 // rea decompile_all
 // name: __libc_current_sigrtmax_private
 // address: 0x131d90

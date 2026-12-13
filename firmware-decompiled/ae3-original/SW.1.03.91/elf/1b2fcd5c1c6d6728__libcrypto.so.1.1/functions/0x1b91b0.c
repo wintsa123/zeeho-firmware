@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_next、BIO_get_data 的调用。
 // rea decompile_all
 // name: FUN_001b91b0
 // address: 0x1b91b0

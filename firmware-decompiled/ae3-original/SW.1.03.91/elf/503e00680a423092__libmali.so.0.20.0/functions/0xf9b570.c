@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(ushort *)(param_1 + 0xc) & 7 分派处理分支。
 // rea decompile_all
 // name: FUN_00f9b570
 // address: 0xf9b570

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_DigestSignFinal 并返回其结果。
 // rea decompile_all
 // name: EVP_DigestSignFinal
 // address: 0x197df0

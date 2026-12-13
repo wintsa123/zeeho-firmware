@@ -1,3 +1,4 @@
+// 功能：RVMirror：清除 RV。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::clearRV
 // address: 0x1eeba0

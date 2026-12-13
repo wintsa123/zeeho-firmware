@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcPatternDuplicate、FcPatternCreate 的调用。
 // rea decompile_all
 // name: FcPatternFilter
 // address: 0x11cad0

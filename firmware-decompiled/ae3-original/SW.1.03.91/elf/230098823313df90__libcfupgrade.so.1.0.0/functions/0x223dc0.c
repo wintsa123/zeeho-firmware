@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flush。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::flush
 // address: 0x223dc0

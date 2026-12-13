@@ -1,3 +1,4 @@
+// 功能：std：读取 catalogs。
 // rea decompile_all
 // name: std::get_catalogs
 // address: 0x3534a0

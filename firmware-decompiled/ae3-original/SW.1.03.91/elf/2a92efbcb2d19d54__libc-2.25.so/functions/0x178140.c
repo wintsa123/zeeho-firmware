@@ -1,3 +1,4 @@
+// 功能：复制字符串并分配存储空间。
 // rea decompile_all
 // name: strdup
 // address: 0x178140

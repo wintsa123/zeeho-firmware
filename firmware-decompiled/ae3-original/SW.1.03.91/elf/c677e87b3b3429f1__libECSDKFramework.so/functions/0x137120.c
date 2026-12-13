@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTransportInfo，不传入参数。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::getTransportInfo
 // address: 0x137120

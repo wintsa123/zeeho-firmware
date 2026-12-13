@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 GreenBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::setGreenBufferSize
 // address: 0x204c2c

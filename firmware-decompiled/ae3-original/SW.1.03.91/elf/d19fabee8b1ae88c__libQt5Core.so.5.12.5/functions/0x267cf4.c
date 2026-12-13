@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QResource::fileName、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_00267cf4
 // address: 0x267cf4

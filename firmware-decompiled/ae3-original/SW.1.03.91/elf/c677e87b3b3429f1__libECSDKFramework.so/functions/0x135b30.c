@@ -1,3 +1,4 @@
+// 功能：Reader：读取 String。
 // rea decompile_all
 // name: Json::Reader::readString
 // address: 0x135b30

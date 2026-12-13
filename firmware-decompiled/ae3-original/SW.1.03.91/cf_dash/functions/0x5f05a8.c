@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PageManager 日志“addDialogPage: page is already in the list”。
 // rea decompile_all
 // name: FUN_005f05a8
 // address: 0x5f05a8

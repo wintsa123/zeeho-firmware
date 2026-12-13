@@ -1,3 +1,4 @@
+// 功能：析构 QQmlExpression 对象。
 // rea decompile_all
 // name: QQmlExpression::~QQmlExpression
 // address: 0x1b1d30

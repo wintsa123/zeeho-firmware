@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 previewThread 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoPreviewThread::threadLoop
 // address: 0x12d3d0

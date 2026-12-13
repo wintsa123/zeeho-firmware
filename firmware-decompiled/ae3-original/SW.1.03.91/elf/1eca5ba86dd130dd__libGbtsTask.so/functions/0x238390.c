@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdc_fn_disconnected，不传入参数。
 // rea decompile_all
 // name: sdc_fn_disconnected
 // address: 0x238390

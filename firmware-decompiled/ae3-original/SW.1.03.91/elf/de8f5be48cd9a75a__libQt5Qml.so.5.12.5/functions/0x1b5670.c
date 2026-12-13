@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qmlErrorFromDiagnostics。
 // rea decompile_all
 // name: QQmlEnginePrivate::qmlErrorFromDiagnostics
 // address: 0x1b5670

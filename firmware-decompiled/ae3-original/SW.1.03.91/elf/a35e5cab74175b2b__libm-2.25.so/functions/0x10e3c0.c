@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00155e20、FUN_001550b0。
 // rea decompile_all
 // name: __fmodl_finite
 // address: 0x10e3c0

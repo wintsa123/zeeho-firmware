@@ -1,3 +1,4 @@
+// 功能：DoSavePictureThread：停止 Thread。
 // rea decompile_all
 // name: android::CallbackNotifier::DoSavePictureThread::stopThread
 // address: 0x14b320

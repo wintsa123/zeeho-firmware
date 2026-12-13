@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_00529d08 执行掩码为 param_4 的按位或操作。
 // rea decompile_all
 // name: FUN_00467e50
 // address: 0x467e50

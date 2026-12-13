@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_copy。
 // rea decompile_all
 // name: std::__cxx11::string::_S_copy_chars
 // address: 0x408810

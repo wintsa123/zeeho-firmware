@@ -1,3 +1,4 @@
+// 功能：构造 complex 对象。
 // rea decompile_all
 // name: std::complex<long_double>::complex
 // address: 0x1b1b9c

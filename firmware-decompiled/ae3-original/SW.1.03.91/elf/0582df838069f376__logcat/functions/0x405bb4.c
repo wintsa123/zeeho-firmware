@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存。
 // rea decompile_all
 // name: android_log_format_new
 // address: 0x405bb4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canRedo。
 // rea decompile_all
 // name: QQuickTextInput::canRedo
 // address: 0x210ae0

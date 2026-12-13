@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThread::QThread 的调用。
 // rea decompile_all
 // name: FUN_001a440c
 // address: 0x1a440c

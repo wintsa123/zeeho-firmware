@@ -1,3 +1,4 @@
+// 功能：QQuickFramebufferObject：更新 PaintNode。
 // rea decompile_all
 // name: QQuickFramebufferObject::updatePaintNode
 // address: 0x38e7c0

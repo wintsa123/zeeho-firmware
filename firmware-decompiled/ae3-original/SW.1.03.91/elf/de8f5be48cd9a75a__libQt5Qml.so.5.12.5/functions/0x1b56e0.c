@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageLogger::critical。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageLogger::critical
 // address: 0x1b56e0

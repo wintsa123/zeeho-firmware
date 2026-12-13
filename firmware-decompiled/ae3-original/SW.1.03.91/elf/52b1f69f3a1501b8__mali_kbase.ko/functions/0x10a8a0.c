@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__alloc_workqueue_key 的调用。
 // rea decompile_all
 // name: kbase_jd_init
 // address: 0x10a8a0

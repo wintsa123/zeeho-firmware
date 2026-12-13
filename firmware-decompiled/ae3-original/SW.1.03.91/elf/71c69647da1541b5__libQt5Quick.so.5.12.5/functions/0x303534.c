@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 SelectByMouse。
 // rea decompile_all
 // name: QQuickTextInput::setSelectByMouse
 // address: 0x303534

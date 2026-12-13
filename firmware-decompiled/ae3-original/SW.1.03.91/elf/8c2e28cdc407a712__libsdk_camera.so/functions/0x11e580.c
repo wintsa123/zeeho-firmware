@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_ini_value。
 // rea decompile_all
 // name: <EXTERNAL>::set_ini_value
 // address: 0x11e580

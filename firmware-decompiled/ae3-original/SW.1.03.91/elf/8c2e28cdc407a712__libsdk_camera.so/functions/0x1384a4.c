@@ -1,3 +1,4 @@
+// 功能：析构 CameraParameters 对象。
 // rea decompile_all
 // name: android::CameraParameters::~CameraParameters
 // address: 0x1384a4

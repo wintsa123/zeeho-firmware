@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpz_import。
 // rea decompile_all
 // name: nettle_mpz_set_str_256_u
 // address: 0x109a68

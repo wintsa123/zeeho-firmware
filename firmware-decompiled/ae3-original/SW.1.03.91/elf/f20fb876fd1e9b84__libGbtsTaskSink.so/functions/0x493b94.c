@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcRegisterQidReq 消息。
 // rea decompile_all
 // name: CsrBtMapcRegisterQidReqSer
 // address: 0x493b94

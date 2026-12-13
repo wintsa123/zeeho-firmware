@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_str_append、sqlite3_str_appendall 的调用。
 // rea decompile_all
 // name: FUN_0014ed24
 // address: 0x14ed24

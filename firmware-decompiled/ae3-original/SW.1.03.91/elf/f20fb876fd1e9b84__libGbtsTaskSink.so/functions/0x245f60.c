@@ -1,3 +1,4 @@
+// 功能：处理 PacPullVcardEntryInd。
 // rea decompile_all
 // name: handlePacPullVcardEntryInd
 // address: 0x245f60

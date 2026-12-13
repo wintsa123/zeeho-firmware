@@ -1,3 +1,4 @@
+// 功能：function：交换对象内容。
 // rea decompile_all
 // name: std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>::swap
 // address: 0x235340

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 using_history，不传入参数。
 // rea decompile_all
 // name: using_history
 // address: 0x116200

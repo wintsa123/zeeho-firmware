@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformSendWakeupPacket，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformSendWakeupPacket
 // address: 0x1e8a00

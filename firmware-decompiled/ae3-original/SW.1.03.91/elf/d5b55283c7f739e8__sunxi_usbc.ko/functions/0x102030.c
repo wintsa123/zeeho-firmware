@@ -1,3 +1,4 @@
+// 功能：设置 usb_role_ex。
 // rea decompile_all
 // name: set_usb_role_ex
 // address: 0x102030

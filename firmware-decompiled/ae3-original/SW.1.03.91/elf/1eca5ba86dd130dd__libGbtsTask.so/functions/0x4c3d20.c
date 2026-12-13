@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: dm_acl_set_default_link_policy
 // address: 0x4c3d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::property、QVariant::canConvert 的调用。
 // rea decompile_all
 // name: FUN_003b940c
 // address: 0x3b940c

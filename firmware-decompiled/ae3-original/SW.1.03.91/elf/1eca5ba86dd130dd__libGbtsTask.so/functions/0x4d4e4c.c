@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_pairing_failed、sm_acl_from_pairing 的调用。
 // rea decompile_all
 // name: sm_pdu_from_air_p2
 // address: 0x4d4e4c

@@ -1,3 +1,4 @@
+// 功能：构造 QQmlComponent 对象。
 // rea decompile_all
 // name: QQmlComponent::QQmlComponent
 // address: 0x2d0f28

@@ -1,3 +1,4 @@
+// 功能：QPageSize：判断是否为 Valid。
 // rea decompile_all
 // name: QPageSize::isValid
 // address: 0x3202ac

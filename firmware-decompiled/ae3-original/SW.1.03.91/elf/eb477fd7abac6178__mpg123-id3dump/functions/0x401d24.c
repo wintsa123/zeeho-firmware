@@ -1,3 +1,4 @@
+// 功能：调用 memcpy 复制指定字节数的内存；调用 printf 向标准输出写入格式化内容。
 // rea decompile_all
 // name: FUN_00401d24
 // address: 0x401d24

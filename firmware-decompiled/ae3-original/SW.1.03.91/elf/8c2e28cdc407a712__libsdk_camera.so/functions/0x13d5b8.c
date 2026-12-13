@@ -1,3 +1,4 @@
+// 功能：CameraHardware：读取 FrameHeight。
 // rea decompile_all
 // name: android::CameraHardware::getFrameHeight
 // address: 0x13d5b8

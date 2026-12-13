@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gcryCtxNew，不传入参数。
 // rea decompile_all
 // name: gcryCtxNew
 // address: 0x1162f0

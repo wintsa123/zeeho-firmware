@@ -1,3 +1,4 @@
+// 功能：_Hashtable：计算哈希桶索引。
 // rea decompile_all
 // name: std::_Hashtable<mmi::audio::OperateID,std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,std::allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>,std::__detail::_Select1st,std::equal_to<mmi::audio::OperateID>,std::hash<mmi::audio::OperateID>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::_M_bucket_index
 // address: 0x1f1470

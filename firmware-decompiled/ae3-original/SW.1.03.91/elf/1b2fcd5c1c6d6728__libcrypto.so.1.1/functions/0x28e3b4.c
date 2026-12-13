@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_buf2hexstr 的调用。
 // rea decompile_all
 // name: i2s_ASN1_OCTET_STRING
 // address: 0x28e3b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlDelegateModel::_q_dataChanged。
 // rea decompile_all
 // name: FUN_00335cac
 // address: 0x335cac

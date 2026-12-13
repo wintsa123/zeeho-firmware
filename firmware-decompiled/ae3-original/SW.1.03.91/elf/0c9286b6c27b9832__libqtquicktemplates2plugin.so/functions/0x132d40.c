@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::hoverMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::hoverMoveEvent
 // address: 0x132d40

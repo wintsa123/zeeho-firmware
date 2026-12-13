@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 VarProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readVarProperty
 // address: 0x2bc4d8

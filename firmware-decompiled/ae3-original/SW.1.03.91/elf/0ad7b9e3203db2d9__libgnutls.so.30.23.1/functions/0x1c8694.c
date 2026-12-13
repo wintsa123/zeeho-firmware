@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_mac_to_entry、asn1_write_value 的调用。
 // rea decompile_all
 // name: gnutls_ocsp_req_add_cert_id
 // address: 0x1c8694

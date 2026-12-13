@@ -1,3 +1,4 @@
+// 功能：解引用 _Deque_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Deque_iterator<std::function<void()>,std::function<void()>&,std::function<void()>*>::operator*
 // address: 0x10de20

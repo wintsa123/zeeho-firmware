@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_free 的调用。
 // rea decompile_all
 // name: FUN_00454f1c
 // address: 0x454f1c

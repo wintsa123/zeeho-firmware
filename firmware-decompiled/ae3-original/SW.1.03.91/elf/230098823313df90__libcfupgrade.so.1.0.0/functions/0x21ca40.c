@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::*)(),std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>>
 // address: 0x21ca40

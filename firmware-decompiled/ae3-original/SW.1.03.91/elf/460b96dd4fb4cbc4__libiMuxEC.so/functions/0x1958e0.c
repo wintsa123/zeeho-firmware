@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_128_unwrap，不传入参数。
 // rea decompile_all
 // name: CRYPTO_128_unwrap
 // address: 0x1958e0

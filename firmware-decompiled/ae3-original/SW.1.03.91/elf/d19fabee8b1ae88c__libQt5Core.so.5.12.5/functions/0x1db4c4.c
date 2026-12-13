@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：设置 Overshoot。
 // rea decompile_all
 // name: QEasingCurve::setOvershoot
 // address: 0x1db4c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_sa_is_hardexpiry_reached
 // address: 0x10b494

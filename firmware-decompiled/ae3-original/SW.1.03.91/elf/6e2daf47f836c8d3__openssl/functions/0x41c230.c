@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BF_cbc_encrypt。
 // rea decompile_all
 // name: <EXTERNAL>::BF_cbc_encrypt
 // address: 0x41c230

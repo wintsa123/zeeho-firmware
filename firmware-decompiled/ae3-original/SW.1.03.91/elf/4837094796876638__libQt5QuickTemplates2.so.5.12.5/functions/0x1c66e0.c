@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSpinBox::valueChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001c66e0
 // address: 0x1c66e0

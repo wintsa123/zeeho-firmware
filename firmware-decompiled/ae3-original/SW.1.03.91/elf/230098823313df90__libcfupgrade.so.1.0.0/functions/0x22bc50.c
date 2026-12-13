@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::equal_to<std::__cxx11::string>,true>::_Hashtable_ebo_helper<std::equal_to<std::__cxx11::string>const&>
 // address: 0x22bc50

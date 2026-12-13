@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioCOOKra_decode_create2，不传入参数。
 // rea decompile_all
 // name: AudioCOOKra_decode_create2
 // address: 0x102bf0

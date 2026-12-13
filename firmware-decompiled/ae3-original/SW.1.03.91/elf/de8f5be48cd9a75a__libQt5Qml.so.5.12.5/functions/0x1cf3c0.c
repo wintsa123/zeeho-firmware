@@ -1,3 +1,4 @@
+// 功能：Lexer：判断是否为 DecimalDigit。
 // rea decompile_all
 // name: QQmlJS::Lexer::isDecimalDigit
 // address: 0x1cf3c0

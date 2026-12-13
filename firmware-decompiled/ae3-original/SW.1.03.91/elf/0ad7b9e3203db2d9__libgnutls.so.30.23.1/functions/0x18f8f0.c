@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、asn1_read_value 的调用。
 // rea decompile_all
 // name: FUN_0018f8f0
 // address: 0x18f8f0

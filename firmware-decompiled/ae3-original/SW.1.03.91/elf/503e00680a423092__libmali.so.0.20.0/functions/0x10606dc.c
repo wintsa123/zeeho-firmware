@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
 // rea decompile_all
 // name: std::use_facet<std::codecvt<wchar_t,char,__mbstate_t>>
 // address: 0x10606dc

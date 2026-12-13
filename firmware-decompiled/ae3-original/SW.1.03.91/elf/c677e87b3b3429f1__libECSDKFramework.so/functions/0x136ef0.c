@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getOffsetLimit。
 // rea decompile_all
 // name: Json::Value::getOffsetLimit
 // address: 0x136ef0

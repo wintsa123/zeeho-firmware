@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::isValid、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_rowsAboutToBeRemoved
 // address: 0x3511f8

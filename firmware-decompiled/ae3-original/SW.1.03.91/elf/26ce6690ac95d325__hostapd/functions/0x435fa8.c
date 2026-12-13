@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、unlink 的调用。
 // rea decompile_all
 // name: FUN_00435fa8
 // address: 0x435fa8

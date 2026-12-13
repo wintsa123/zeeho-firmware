@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy、SbmBufferWritePointer 的调用。
 // rea decompile_all
 // name: SubmitVideoStreamData
 // address: 0x10e5e8

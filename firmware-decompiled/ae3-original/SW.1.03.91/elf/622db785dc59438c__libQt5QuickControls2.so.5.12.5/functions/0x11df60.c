@@ -1,3 +1,4 @@
+// 功能：构造 QQuickMnemonicLabel 对象。
 // rea decompile_all
 // name: QQuickMnemonicLabel::QQuickMnemonicLabel
 // address: 0x11df60

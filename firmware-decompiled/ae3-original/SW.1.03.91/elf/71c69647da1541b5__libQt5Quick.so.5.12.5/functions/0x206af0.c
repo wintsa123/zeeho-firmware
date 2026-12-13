@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixmapChange。
 // rea decompile_all
 // name: QQuickImageBase::pixmapChange
 // address: 0x206af0

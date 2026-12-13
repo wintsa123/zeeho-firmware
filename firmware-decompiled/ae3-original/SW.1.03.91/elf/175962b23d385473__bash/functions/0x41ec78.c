@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、dequote_string 的调用。
 // rea decompile_all
 // name: decode_prompt_string
 // address: 0x41ec78

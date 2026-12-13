@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTheme::font。
 // rea decompile_all
 // name: QQuickComboBox::defaultFont
 // address: 0x1985e0

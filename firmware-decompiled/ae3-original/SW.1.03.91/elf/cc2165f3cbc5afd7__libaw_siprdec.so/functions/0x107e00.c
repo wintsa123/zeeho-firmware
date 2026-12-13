@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_Extract、Mpy_32_16 的调用。
 // rea decompile_all
 // name: d_gain_code
 // address: 0x107e00

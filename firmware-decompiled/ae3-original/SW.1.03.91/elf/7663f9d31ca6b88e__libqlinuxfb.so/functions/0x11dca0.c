@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::setWindowIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::setWindowIcon
 // address: 0x11dca0

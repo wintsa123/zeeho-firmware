@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_channel_to_frequency 的调用。
 // rea decompile_all
 // name: FUN_0010b1e8
 // address: 0x10b1e8

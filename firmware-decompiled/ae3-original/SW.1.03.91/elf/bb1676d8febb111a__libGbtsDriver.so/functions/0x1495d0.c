@@ -1,3 +1,4 @@
+// 功能：更新 imei_one_step。
 // rea decompile_all
 // name: update_imei_one_step
 // address: 0x1495d0

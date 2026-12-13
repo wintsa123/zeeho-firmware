@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: sm_aes_enc_distribute
 // address: 0x4dd9d0

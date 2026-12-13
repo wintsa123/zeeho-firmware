@@ -1,3 +1,4 @@
+// 功能：构造 wostream 对象。
 // rea decompile_all
 // name: std::wostream::wostream
 // address: 0x2325d8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strtok_r。
 // rea decompile_all
 // name: <EXTERNAL>::strtok_r
 // address: 0x12f0e0

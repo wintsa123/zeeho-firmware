@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable_tempenv、absolute_program 的调用。
 // rea decompile_all
 // name: search_for_command
 // address: 0x45e298

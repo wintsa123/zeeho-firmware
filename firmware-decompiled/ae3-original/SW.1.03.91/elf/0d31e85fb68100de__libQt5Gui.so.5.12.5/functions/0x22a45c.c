@@ -1,3 +1,4 @@
+// 功能：QPlatformColorDialogHelper：设置 Options。
 // rea decompile_all
 // name: QPlatformColorDialogHelper::setOptions
 // address: 0x22a45c

@@ -1,3 +1,4 @@
+// 功能：读取 flow_control。
 // rea decompile_all
 // name: get_flow_control
 // address: 0x18b168

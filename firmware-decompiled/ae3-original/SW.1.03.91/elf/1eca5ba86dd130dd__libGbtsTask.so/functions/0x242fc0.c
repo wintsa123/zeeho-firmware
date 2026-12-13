@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_handle_security_req，不传入参数。
 // rea decompile_all
 // name: sm_handle_security_req
 // address: 0x242fc0

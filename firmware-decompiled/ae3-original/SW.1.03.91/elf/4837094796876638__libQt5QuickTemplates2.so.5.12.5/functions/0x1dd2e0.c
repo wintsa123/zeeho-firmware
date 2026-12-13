@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 implicitFooterWidthChanged 信号。
 // rea decompile_all
 // name: QQuickDialog::implicitFooterWidthChanged
 // address: 0x1dd2e0

@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 resized 信号。
 // rea decompile_all
 // name: QMovie::resized
 // address: 0x260fa8

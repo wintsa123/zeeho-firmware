@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_params_t。
 // rea decompile_all
 // name: gnutls::dh_params::get_params_t
 // address: 0x1086e0

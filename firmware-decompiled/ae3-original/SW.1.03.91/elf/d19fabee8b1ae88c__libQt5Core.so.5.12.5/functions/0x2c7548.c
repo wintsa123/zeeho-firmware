@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：设置 Deadline。
 // rea decompile_all
 // name: QDeadlineTimer::setDeadline
 // address: 0x2c7548

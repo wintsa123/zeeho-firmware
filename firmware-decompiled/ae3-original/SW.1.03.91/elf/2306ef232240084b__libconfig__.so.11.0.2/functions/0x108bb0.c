@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yyget_lineno，不传入参数。
 // rea decompile_all
 // name: libconfig_yyget_lineno
 // address: 0x108bb0

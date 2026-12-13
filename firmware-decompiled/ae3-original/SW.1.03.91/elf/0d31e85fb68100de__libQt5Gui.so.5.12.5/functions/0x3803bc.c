@@ -1,3 +1,4 @@
+// 功能：析构 QRegularExpressionValidator 对象。
 // rea decompile_all
 // name: QRegularExpressionValidator::~QRegularExpressionValidator
 // address: 0x3803bc

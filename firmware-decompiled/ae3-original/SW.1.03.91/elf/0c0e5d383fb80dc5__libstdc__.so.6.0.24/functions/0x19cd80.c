@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_00290e78 的操作。
 // rea decompile_all
 // name: __gnu_cxx::free_list::_M_clear
 // address: 0x19cd80

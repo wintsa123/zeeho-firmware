@@ -1,3 +1,4 @@
+// 功能：调用 Vc1PicWidthMore2048 并返回其结果。
 // rea decompile_all
 // name: Vc1PicWidthMore2048
 // address: 0x1028f0

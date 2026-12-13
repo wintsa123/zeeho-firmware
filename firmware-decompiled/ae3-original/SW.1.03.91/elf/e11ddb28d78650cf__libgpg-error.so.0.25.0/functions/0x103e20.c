@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 funlockfile。
 // rea decompile_all
 // name: <EXTERNAL>::funlockfile
 // address: 0x103e20

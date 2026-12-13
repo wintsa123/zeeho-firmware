@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable、maybe_make_export_env 的调用。
 // rea decompile_all
 // name: chkexport
 // address: 0x433e0c

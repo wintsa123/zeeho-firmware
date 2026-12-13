@@ -1,3 +1,4 @@
+// 功能：PXC：发送 ConnectedBTAddress。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendConnectedBTAddress
 // address: 0x20bdc8

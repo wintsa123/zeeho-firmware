@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、memcpy 的调用。
 // rea decompile_all
 // name: yyparse
 // address: 0x44beec

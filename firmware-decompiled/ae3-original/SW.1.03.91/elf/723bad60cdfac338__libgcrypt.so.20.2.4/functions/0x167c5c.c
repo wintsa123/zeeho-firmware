@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 s__aarch64_mpih_add1_S_aarch64_mpi_001aa5dc + 1。
 // rea decompile_all
 // name: FUN_00167c5c
 // address: 0x167c5c

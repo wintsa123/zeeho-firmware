@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tree_find_sk，不传入参数。
 // rea decompile_all
 // name: tree_find_sk
 // address: 0x199290

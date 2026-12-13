@@ -1,3 +1,4 @@
+// 功能：QDate：添加 Months。
 // rea decompile_all
 // name: QDate::addMonths
 // address: 0x1886e0

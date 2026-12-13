@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCWriteBitstream，不传入参数。
 // rea decompile_all
 // name: AudioAACENCWriteBitstream
 // address: 0x104970

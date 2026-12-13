@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_decode_simple_ber。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_decode_simple_ber
 // address: 0x12e6b0

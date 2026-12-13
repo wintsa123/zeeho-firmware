@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 WiFiService。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeWiFiService
 // address: 0x1fd5f8

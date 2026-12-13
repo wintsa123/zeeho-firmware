@@ -1,3 +1,4 @@
+// 功能：Object：初始化 SparseArray。
 // rea decompile_all
 // name: QV4::Object::initSparseArray
 // address: 0x1ae1d0

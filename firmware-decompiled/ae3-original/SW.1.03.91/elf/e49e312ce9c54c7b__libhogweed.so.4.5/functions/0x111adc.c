@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_cnd_sub_n、__gmpn_submul_1 的调用。
 // rea decompile_all
 // name: FUN_00111adc
 // address: 0x111adc

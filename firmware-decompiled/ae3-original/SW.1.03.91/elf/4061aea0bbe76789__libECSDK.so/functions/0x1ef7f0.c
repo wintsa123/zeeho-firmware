@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 EnableDownloadPhoneHud。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendEnableDownloadPhoneHud
 // address: 0x1ef7f0

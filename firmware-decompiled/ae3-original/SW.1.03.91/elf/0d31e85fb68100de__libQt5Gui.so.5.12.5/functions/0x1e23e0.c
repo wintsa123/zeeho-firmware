@@ -1,3 +1,4 @@
+// 功能：将调用转交给 brushValue。
 // rea decompile_all
 // name: QCss::Declaration::brushValue
 // address: 0x1e23e0

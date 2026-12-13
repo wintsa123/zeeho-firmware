@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pbap_set_pac_max_obex_packet_size。
 // rea decompile_all
 // name: <EXTERNAL>::pbap_set_pac_max_obex_packet_size
 // address: 0x11b150

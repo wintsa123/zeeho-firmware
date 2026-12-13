@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::asprintf。
 // rea decompile_all
 // name: <EXTERNAL>::QString::asprintf
 // address: 0x1e91d0

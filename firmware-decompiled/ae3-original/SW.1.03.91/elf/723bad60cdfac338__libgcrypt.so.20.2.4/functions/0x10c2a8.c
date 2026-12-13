@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001117e8。
 // rea decompile_all
 // name: gcry_sexp_car
 // address: 0x10c2a8

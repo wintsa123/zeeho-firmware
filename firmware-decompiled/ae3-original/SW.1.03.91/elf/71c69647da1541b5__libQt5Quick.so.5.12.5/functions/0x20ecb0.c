@@ -1,3 +1,4 @@
+// 功能：将调用转交给 easing，不传入参数。
 // rea decompile_all
 // name: QQuickPropertyAnimation::easing
 // address: 0x20ecb0

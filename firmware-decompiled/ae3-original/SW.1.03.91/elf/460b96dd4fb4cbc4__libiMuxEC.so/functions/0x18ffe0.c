@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKEY_asn1_find 并返回其结果。
 // rea decompile_all
 // name: EVP_PKEY_asn1_find
 // address: 0x18ffe0

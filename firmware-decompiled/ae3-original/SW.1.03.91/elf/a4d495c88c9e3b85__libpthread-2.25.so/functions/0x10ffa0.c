@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __GI___pthread_cleanup_upto
 // address: 0x10ffa0

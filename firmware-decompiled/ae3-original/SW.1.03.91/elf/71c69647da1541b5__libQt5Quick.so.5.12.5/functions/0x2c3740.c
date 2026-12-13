@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：隐藏 Event。
 // rea decompile_all
 // name: QQuickWindow::hideEvent
 // address: 0x2c3740

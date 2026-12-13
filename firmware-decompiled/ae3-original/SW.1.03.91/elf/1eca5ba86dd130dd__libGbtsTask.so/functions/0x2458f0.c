@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_paired_answer_by_ap，不传入参数。
 // rea decompile_all
 // name: ap_is_paired_answer_by_ap
 // address: 0x2458f0

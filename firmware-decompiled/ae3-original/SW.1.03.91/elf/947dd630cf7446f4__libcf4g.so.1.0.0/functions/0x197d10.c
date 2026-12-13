@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getBasicHttps。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerService::getBasicHttps
 // address: 0x197d10

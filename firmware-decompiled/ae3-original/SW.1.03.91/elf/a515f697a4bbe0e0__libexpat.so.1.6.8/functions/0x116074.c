@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001155ac。
 // rea decompile_all
 // name: XmlParseXmlDecl
 // address: 0x116074

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、mmi::mmi_strerror 的调用。
 // rea decompile_all
 // name: mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(mmi::mmi_error_t)#2}::operator()
 // address: 0x16c61c

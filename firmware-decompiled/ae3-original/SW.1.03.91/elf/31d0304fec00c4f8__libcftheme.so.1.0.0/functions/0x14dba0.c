@@ -1,3 +1,4 @@
+// 功能：move_iterator：执行递增操作。
 // rea decompile_all
 // name: std::move_iterator<std::weak_ptr<mmi::theme::IThemeObserver>*>::operator++
 // address: 0x14dba0

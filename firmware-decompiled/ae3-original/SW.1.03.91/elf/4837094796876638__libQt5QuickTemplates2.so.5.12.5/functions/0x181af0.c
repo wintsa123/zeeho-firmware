@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delegate。
 // rea decompile_all
 // name: QQuickMenu::delegate
 // address: 0x181af0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SparseArray::findNode 的调用。
 // rea decompile_all
 // name: QV4::SparseArrayData::get
 // address: 0x21cc1c

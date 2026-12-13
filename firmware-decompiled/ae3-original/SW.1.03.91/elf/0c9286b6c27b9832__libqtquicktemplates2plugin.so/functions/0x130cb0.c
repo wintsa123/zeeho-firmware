@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::metaObject
 // address: 0x130cb0

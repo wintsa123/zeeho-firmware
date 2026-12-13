@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 RpmInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleRpmInfoNotification
 // address: 0x1824f0

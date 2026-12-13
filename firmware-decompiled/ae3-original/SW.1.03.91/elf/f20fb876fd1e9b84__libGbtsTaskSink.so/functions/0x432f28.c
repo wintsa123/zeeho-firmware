@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadClockReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadClockReqSer
 // address: 0x432f28

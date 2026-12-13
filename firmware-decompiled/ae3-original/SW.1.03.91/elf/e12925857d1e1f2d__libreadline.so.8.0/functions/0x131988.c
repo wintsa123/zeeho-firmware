@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_insert_char。
 // rea decompile_all
 // name: rl_tab_insert
 // address: 0x131988

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QClipboard::text。
 // rea decompile_all
 // name: <EXTERNAL>::QClipboard::text
 // address: 0x215e20

@@ -1,3 +1,4 @@
+// 功能：构造 _Hashtable_ebo_helper 对象。
 // rea decompile_all
 // name: std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>,false>>,true>::_Hashtable_ebo_helper
 // address: 0x1387f4

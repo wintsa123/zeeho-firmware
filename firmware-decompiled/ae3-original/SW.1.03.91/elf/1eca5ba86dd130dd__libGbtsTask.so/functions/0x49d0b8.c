@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrConverterUcs2ByteStrLen 的调用。
 // rea decompile_all
 // name: CsrBtPacSetFolderReqSizeof
 // address: 0x49d0b8

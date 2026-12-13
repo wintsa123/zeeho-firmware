@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAMING_AUTHORITY_free 的调用。
 // rea decompile_all
 // name: PROFESSION_INFO_set0_namingAuthority
 // address: 0x285024

@@ -1,3 +1,4 @@
+// 功能：调用 BN_num_bits 并返回其结果。
 // rea decompile_all
 // name: ec_GFp_simple_group_get_degree
 // address: 0x2e13f8

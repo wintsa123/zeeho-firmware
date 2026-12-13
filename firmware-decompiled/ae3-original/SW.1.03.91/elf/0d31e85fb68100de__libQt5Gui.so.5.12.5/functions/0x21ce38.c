@@ -1,3 +1,4 @@
+// 功能：QInputMethod：判断是否为 Animating。
 // rea decompile_all
 // name: QInputMethod::isAnimating
 // address: 0x21ce38

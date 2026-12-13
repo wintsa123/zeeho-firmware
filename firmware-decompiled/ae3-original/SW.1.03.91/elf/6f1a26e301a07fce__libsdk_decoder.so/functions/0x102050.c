@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFrameBitSize，不传入参数。
 // rea decompile_all
 // name: awvideodecoder::AWVideoDecoderImpl::getFrameBitSize
 // address: 0x102050

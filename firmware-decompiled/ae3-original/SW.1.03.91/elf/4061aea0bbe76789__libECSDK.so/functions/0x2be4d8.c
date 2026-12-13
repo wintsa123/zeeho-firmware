@@ -1,3 +1,4 @@
+// 功能：ECHIDTouchDevice：读取 DeviceId。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTouchDevice::getDeviceId
 // address: 0x2be4d8

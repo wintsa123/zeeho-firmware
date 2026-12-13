@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::createCursor。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::createCursor
 // address: 0x103ac0

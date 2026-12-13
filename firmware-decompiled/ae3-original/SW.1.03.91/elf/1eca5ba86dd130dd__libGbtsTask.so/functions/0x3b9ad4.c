@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendHfgSubscriberNumberInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgAtCnumExec
 // address: 0x3b9ad4

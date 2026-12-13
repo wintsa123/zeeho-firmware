@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popup。
 // rea decompile_all
 // name: QQuickComboBox::popup
 // address: 0x1859a0

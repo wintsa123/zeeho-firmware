@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_leak_hard。
 // rea decompile_all
 // name: std::wstring::_M_leak_hard
 // address: 0x1ebd90

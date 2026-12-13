@@ -1,3 +1,4 @@
+// 功能：调用第二个参数中保存的回调函数，将同一结构的首个字段作为回调参数。
 // rea decompile_all
 // name: FUN_ffffff8008379580
 // address: 0xffffff8008379580

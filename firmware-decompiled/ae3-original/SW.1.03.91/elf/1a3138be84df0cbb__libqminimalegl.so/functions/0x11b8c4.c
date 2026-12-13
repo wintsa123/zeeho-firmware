@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Char_Index、FT_Set_Charmap 的调用。
 // rea decompile_all
 // name: FUN_0011b8c4
 // address: 0x11b8c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 1。
 // rea decompile_all
 // name: nfnl_exp_get_icmp_id
 // address: 0x10fe20

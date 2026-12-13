@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 SDC_CONFIG_CFM_T 消息。
 // rea decompile_all
 // name: SDC_CONFIG_CFM_TDes
 // address: 0x4aa4a4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 register_tm_clones，不传入参数。
 // rea decompile_all
 // name: frame_dummy
 // address: 0x400f90

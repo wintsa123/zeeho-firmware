@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closed。
 // rea decompile_all
 // name: QQuickPopup::closed
 // address: 0x1861e0

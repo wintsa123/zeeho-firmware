@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elementName，不传入参数。
 // rea decompile_all
 // name: QQmlType::elementName
 // address: 0x1af2b0

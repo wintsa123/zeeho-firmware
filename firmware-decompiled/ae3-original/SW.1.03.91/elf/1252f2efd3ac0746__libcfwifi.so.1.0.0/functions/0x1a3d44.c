@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy<std::weak_ptr<mmi::wifi::IWiFiEventObserver>*,std::weak_ptr<mmi::wifi::IWiFiEventObserver>>
 // address: 0x1a3d44

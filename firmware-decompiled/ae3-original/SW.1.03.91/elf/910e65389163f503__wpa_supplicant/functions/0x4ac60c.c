@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、open64 的调用。
 // rea decompile_all
 // name: FUN_004ac60c
 // address: 0x4ac60c

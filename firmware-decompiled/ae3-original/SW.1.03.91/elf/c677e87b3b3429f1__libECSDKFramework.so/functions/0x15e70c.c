@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_0015e70c
 // address: 0x15e70c

@@ -1,3 +1,4 @@
+// 功能：_Node：读取 Ref。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::getRef
 // address: 0x104de0

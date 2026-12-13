@@ -1,3 +1,4 @@
+// 功能：QSGGeometryNode：设置 Material。
 // rea decompile_all
 // name: QSGGeometryNode::setMaterial
 // address: 0x20ce90

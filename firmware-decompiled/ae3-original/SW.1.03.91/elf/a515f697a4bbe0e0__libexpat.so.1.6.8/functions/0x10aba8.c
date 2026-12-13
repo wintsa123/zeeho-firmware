@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XML_ParserCreate_MM。
 // rea decompile_all
 // name: XML_ParserCreate
 // address: 0x10aba8

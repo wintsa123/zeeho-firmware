@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0025c130、FUN_001f36c8。
 // rea decompile_all
 // name: QIconLoader::fallbackThemeName
 // address: 0x25c988

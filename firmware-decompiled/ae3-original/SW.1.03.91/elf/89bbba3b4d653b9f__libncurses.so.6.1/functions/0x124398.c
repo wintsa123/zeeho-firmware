@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_term_resized_sp、slk_clear 的调用。
 // rea decompile_all
 // name: resizeterm_sp
 // address: 0x124398

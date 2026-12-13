@@ -1,3 +1,4 @@
+// 功能：QDir：设置 Path。
 // rea decompile_all
 // name: QDir::setPath
 // address: 0x253048

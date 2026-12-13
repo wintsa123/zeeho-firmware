@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDspmOperatorStopCfm 消息。
 // rea decompile_all
 // name: CsrDspmOperatorStopCfmSer
 // address: 0x520574

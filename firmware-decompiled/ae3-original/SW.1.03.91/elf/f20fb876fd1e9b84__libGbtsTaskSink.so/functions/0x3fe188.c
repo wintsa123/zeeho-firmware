@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_lp_write_always_master_devices_req 的调用。
 // rea decompile_all
 // name: CsrBtCmAlwaysMasterDevicesReqHandler
 // address: 0x3fe188

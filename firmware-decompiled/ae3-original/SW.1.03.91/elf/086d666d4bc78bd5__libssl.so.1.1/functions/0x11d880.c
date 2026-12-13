@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CONF_parse_list。
 // rea decompile_all
 // name: <EXTERNAL>::CONF_parse_list
 // address: 0x11d880

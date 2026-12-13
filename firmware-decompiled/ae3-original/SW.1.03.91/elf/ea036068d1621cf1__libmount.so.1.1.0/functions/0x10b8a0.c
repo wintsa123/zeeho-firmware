@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 blkid_probe_enable_superblocks。
 // rea decompile_all
 // name: <EXTERNAL>::blkid_probe_enable_superblocks
 // address: 0x10b8a0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsSetBackFolderInd 消息。
 // rea decompile_all
 // name: CsrBtMapsSetBackFolderIndSer
 // address: 0x49dc44

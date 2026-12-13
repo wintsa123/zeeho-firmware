@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 _DAT_007350c0 是否为空。
 // rea decompile_all
 // name: ap_is_log_file_overwrite
 // address: 0x2695f4

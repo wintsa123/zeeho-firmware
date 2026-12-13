@@ -1,3 +1,4 @@
+// 功能：将调用转交给 level_add_node，不传入参数。
 // rea decompile_all
 // name: level_add_node
 // address: 0x190300

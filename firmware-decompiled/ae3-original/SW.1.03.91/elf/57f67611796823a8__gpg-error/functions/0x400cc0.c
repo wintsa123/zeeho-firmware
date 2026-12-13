@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpg_strsource。
 // rea decompile_all
 // name: <EXTERNAL>::gpg_strsource
 // address: 0x400cc0

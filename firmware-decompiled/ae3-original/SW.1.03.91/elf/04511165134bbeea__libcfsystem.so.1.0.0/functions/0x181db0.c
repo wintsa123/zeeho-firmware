@@ -1,3 +1,4 @@
+// 功能：构造 VcdmInternalVersion 对象。
 // rea decompile_all
 // name: mmi::system::VcdmInternalVersion::VcdmInternalVersion
 // address: 0x181db0

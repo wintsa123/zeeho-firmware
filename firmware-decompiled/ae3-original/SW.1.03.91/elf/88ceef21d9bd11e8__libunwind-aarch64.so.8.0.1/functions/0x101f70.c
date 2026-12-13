@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _Uaarch64_get_exe_image_path，不传入参数。
 // rea decompile_all
 // name: _Uaarch64_get_exe_image_path
 // address: 0x101f70

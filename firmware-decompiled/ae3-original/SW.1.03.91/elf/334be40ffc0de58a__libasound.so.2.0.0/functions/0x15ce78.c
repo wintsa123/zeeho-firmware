@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_set。
 // rea decompile_all
 // name: snd_pcm_hw_params_test_buffer_size
 // address: 0x15ce78

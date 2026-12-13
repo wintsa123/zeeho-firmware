@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：设置 ClassName。
 // rea decompile_all
 // name: QMetaObjectBuilder::setClassName
 // address: 0x2da4c8

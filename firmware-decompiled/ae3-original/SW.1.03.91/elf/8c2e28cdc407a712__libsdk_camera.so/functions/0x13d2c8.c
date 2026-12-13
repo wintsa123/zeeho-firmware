@@ -1,3 +1,4 @@
+// 功能：CameraHardware：启动 Recording。
 // rea decompile_all
 // name: android::CameraHardware::startRecording
 // address: 0x13d2c8

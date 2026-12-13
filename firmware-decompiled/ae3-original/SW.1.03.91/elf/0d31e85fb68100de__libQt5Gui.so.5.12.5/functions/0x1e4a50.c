@@ -1,3 +1,4 @@
+// 功能：将调用转交给 documentMargin。
 // rea decompile_all
 // name: QTextDocument::documentMargin
 // address: 0x1e4a50

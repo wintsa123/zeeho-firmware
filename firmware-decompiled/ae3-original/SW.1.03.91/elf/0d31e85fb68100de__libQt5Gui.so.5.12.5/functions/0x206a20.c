@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStyleHints::QStyleHints 的调用。
 // rea decompile_all
 // name: QGuiApplication::styleHints
 // address: 0x206a20

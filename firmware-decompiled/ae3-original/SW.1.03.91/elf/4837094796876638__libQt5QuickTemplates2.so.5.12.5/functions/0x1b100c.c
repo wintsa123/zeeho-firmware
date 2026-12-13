@@ -1,3 +1,4 @@
+// 功能：调用 QQuickMenuItem::menuChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b100c
 // address: 0x1b100c

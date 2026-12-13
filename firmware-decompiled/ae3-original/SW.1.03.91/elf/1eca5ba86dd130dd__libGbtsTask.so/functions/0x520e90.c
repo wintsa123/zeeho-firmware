@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrHqDeregisterReq 消息。
 // rea decompile_all
 // name: CsrHqDeregisterReqSer
 // address: 0x520e90

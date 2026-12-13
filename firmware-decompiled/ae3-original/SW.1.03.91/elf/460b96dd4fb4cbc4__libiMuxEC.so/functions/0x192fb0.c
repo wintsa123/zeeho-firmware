@@ -1,3 +1,4 @@
+// 功能：查找 Device。
 // rea decompile_all
 // name: findDevice
 // address: 0x192fb0

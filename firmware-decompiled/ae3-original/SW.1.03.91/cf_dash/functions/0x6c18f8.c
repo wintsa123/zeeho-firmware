@@ -1,3 +1,4 @@
+// 功能：发出 BtPhoneData 的 callDurationChanged 信号。
 // rea decompile_all
 // name: BtPhoneData::callDurationChanged
 // address: 0x6c18f8

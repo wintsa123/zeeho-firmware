@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preeditTextChanged。
 // rea decompile_all
 // name: QQuickTextEdit::preeditTextChanged
 // address: 0x213060

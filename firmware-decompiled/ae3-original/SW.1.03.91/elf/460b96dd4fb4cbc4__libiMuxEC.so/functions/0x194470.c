@@ -1,3 +1,4 @@
+// 功能：调用 ERR_pop_to_mark 并返回其结果。
 // rea decompile_all
 // name: ERR_pop_to_mark
 // address: 0x194470

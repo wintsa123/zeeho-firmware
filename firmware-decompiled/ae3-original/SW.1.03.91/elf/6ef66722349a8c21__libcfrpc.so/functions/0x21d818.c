@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate 的调用。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::_M_get_node
 // address: 0x21d818

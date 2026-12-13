@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、yy_scan_buffer 的调用。
 // rea decompile_all
 // name: cnfParseBuffer
 // address: 0x44d2e8

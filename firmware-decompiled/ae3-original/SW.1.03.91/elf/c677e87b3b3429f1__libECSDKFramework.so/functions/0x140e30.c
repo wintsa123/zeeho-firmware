@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECStopAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::handleECStopAudio
 // address: 0x140e30

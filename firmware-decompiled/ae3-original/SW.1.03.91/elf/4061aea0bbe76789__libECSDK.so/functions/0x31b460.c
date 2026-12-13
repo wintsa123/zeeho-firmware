@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 Reuseable。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setReuseable
 // address: 0x31b460

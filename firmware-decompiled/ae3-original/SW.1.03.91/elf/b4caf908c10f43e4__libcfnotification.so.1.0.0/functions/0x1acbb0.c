@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_assign 的调用。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::notification::NotificationManager2>::_M_weak_assign<mmi::notification::NotificationManager2>
 // address: 0x1acbb0

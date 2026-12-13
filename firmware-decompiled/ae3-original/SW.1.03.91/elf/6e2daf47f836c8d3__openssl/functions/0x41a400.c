@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_ATTRIBUTE_get0_type。
 // rea decompile_all
 // name: <EXTERNAL>::X509_ATTRIBUTE_get0_type
 // address: 0x41a400

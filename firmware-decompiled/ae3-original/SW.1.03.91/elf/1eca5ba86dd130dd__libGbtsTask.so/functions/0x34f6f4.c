@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtOpenDir
 // address: 0x34f6f4

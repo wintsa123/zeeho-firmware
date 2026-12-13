@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e26a0。
 // rea decompile_all
 // name: gnutls_srp_base64_encode2
 // address: 0x1e2a04

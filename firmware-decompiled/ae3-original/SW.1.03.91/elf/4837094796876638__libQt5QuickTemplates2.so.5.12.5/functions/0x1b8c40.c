@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Margins。
 // rea decompile_all
 // name: QQuickPopup::setMargins
 // address: 0x1b8c40

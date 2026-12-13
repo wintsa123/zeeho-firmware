@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0xd4) != 1 的值。
 // rea decompile_all
 // name: mnt_context_helper_executed
 // address: 0x11e89c

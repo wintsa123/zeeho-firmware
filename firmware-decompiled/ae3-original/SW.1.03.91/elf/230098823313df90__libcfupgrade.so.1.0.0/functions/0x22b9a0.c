@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::upgrade::RS485DeviceUpgrade*,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>::tuple<mmi::upgrade::RS485DeviceUpgrade*,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>,true>
 // address: 0x22b9a0

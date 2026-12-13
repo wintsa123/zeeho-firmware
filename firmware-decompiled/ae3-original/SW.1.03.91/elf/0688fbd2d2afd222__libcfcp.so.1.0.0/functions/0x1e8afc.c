@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：设置 Property。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::setProperty
 // address: 0x1e8afc

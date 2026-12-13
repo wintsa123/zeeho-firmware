@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_elem_get_callback_private、bag_del 的调用。
 // rea decompile_all
 // name: snd_mixer_elem_detach
 // address: 0x14e298

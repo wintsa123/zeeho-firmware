@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libconfig_yyalloc、libconfig_yy_switch_to_buffer 的调用。
 // rea decompile_all
 // name: libconfig_yy_scan_buffer
 // address: 0x10bd40

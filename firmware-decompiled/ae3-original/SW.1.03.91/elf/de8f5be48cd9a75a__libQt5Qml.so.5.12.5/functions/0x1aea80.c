@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVariant::save。
 // rea decompile_all
 // name: <EXTERNAL>::QVariant::save
 // address: 0x1aea80

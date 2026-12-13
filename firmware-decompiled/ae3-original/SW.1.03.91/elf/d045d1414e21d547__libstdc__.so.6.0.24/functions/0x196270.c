@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replace，不传入参数。
 // rea decompile_all
 // name: std::string::replace
 // address: 0x196270

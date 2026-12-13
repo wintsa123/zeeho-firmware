@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverMatchingPointsToItem。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverMatchingPointsToItem
 // address: 0x20ddf0

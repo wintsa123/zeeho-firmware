@@ -1,3 +1,4 @@
+// 功能：QAbstractEventDispatcher：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QAbstractEventDispatcher::qt_metacall
 // address: 0x2c66e4

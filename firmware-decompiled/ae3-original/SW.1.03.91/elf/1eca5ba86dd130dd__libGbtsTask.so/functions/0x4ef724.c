@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_timer_expired、crank_channel_fsm 的调用。
 // rea decompile_all
 // name: rfc_mux_shutdown_timer_event
 // address: 0x4ef724

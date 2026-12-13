@@ -1,3 +1,4 @@
+// 功能：QQmlVME：禁用 ComponentComplete。
 // rea decompile_all
 // name: QQmlVME::disableComponentComplete
 // address: 0x2d54ec

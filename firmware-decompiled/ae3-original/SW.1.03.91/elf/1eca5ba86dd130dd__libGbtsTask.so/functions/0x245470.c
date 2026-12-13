@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_FlushTxqe，不传入参数。
 // rea decompile_all
 // name: CH_FlushTxqe
 // address: 0x245470

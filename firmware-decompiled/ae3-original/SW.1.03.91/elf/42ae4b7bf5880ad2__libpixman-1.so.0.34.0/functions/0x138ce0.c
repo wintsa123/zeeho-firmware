@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_region32_init 的调用。
 // rea decompile_all
 // name: FUN_00138ce0
 // address: 0x138ce0

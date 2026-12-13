@@ -1,3 +1,4 @@
+// 功能：构造 __atomic_base 对象。
 // rea decompile_all
 // name: std::__atomic_base<bool>::__atomic_base
 // address: 0x144cfc

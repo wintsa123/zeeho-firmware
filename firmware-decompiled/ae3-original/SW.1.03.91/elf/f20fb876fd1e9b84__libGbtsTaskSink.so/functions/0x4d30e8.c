@@ -1,3 +1,4 @@
+// 功能：返回表达式 (*(ushort *)(param_1 + 0x1e) & 0x18) != 0 的值。
 // rea decompile_all
 // name: dm_acl_is_ble
 // address: 0x4d30e8

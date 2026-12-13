@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickProgressBar::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickProgressBar::qt_metacast
 // address: 0x1306a0

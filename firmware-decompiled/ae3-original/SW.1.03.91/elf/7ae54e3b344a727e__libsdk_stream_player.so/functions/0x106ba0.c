@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop_front。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::pop_front
 // address: 0x106ba0

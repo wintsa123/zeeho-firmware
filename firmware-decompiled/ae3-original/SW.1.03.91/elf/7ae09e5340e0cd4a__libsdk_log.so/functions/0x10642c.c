@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get8LE、snprintf 的调用。
 // rea decompile_all
 // name: android_log_printBinaryEvent
 // address: 0x10642c

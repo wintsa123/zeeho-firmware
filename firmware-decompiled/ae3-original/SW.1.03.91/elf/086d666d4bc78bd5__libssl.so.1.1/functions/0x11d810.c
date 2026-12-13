@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EC_curve_nist2nid。
 // rea decompile_all
 // name: <EXTERNAL>::EC_curve_nist2nid
 // address: 0x11d810

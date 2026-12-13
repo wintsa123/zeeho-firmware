@@ -1,3 +1,4 @@
+// 功能：处理 PowerController 的 DelayCatOffTimer 槽调用。
 // rea decompile_all
 // name: PowerController::slotsDelayCatOffTimer
 // address: 0x5f9a80

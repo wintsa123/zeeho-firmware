@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::detach、QQmlType::QQmlType 的调用。
 // rea decompile_all
 // name: FUN_002c8d28
 // address: 0x2c8d28

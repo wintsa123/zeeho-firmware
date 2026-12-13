@@ -1,3 +1,4 @@
+// 功能：将调用转交给 versionString，不传入参数。
 // rea decompile_all
 // name: QQmlImports::versionString
 // address: 0x1b4340

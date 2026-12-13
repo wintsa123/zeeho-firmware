@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022a350。
 // rea decompile_all
 // name: IDEA_set_decrypt_key
 // address: 0x22a524

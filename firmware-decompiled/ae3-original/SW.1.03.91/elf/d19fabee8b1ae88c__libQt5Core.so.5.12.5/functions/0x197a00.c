@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::property、QVariant::userType 的调用。
 // rea decompile_all
 // name: FUN_00197a00
 // address: 0x197a00

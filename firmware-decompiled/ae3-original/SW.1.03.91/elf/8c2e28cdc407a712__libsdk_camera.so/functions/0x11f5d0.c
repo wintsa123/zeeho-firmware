@@ -1,3 +1,4 @@
+// 功能：调用 minExposureCompensationValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::minExposureCompensationValue
 // address: 0x11f5d0

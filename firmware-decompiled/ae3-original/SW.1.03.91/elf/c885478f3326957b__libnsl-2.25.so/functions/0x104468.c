@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_bool、xdr_ypresp_key_val 的调用。
 // rea decompile_all
 // name: xdr_ypresp_all
 // address: 0x104468

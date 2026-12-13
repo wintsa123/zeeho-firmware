@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iptc_free，不传入参数。
 // rea decompile_all
 // name: iptc_free
 // address: 0x1018c0

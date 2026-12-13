@@ -1,3 +1,4 @@
+// 功能：调用 d2i_PKCS8PrivateKey_bio 并返回其结果。
 // rea decompile_all
 // name: d2i_PKCS8PrivateKey_bio
 // address: 0x18eff0

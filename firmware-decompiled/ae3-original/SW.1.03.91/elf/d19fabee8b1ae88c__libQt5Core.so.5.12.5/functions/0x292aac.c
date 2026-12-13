@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSystemError::string 的调用。
 // rea decompile_all
 // name: FUN_00292aac
 // address: 0x292aac

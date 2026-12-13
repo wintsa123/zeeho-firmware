@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 dVar4 < dVar2。
 // rea decompile_all
 // name: QRectF::intersects
 // address: 0x1ec930

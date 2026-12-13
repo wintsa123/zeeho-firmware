@@ -1,3 +1,4 @@
+// 功能：处理 GapEncryptionCfm。
 // rea decompile_all
 // name: handleGapEncryptionCfm
 // address: 0x3389a8

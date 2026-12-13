@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::setVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::setVisible
 // address: 0x109a20

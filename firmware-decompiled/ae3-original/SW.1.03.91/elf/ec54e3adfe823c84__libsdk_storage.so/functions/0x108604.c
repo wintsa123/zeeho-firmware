@@ -1,3 +1,4 @@
+// 功能：构造 NetlinkListener 对象。
 // rea decompile_all
 // name: NetlinkListener::NetlinkListener
 // address: 0x108604

@@ -1,3 +1,4 @@
+// 功能：DoSmartPictureThread：停止 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoSmartPictureThread::stopThread
 // address: 0x11f720

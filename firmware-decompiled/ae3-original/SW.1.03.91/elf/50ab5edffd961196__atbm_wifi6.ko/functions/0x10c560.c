@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_channel_to_frequency 的调用。
 // rea decompile_all
 // name: ieee80211_sta_process_chanswitch
 // address: 0x10c560

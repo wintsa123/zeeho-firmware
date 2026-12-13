@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grow。
 // rea decompile_all
 // name: QQuickParticleDataHeap::grow
 // address: 0x11d390

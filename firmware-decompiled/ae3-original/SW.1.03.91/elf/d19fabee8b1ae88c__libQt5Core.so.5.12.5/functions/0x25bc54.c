@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 Root。
 // rea decompile_all
 // name: QFileInfo::isRoot
 // address: 0x25bc54

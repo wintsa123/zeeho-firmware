@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 layoutDirectionChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::layoutDirectionChanged
 // address: 0x2055d8

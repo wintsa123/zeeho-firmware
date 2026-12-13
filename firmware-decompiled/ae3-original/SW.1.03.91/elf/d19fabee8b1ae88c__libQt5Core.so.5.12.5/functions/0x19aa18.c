@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnect、QHashData::nextNode 的调用。
 // rea decompile_all
 // name: FUN_0019aa18
 // address: 0x19aa18

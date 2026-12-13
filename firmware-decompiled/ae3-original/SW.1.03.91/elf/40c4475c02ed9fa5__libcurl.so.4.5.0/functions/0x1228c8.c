@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 lVar1 偏移 0x1150 处的操作。
 // rea decompile_all
 // name: curl_easy_pause
 // address: 0x1228c8

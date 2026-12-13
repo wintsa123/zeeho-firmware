@@ -1,3 +1,4 @@
+// 功能：检查 lmtp。
 // rea decompile_all
 // name: check_lmtp
 // address: 0x43badc

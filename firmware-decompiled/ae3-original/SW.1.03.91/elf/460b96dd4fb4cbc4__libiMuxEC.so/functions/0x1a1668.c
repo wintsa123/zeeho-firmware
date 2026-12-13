@@ -1,3 +1,4 @@
+// 功能：imuxClient：更新 client_info。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::update_client_info
 // address: 0x1a1668

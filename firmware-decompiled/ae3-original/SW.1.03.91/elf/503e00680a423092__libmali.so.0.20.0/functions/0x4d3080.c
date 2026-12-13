@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 300 写入 puVar3 偏移 9 处的操作。
 // rea decompile_all
 // name: FUN_004d3080
 // address: 0x4d3080

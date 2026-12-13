@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00282898
 // address: 0x282898

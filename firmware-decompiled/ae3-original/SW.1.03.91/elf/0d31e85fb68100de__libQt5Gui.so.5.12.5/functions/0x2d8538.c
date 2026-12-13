@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Prio。
 // rea decompile_all
 // name: QCss::Parser::parsePrio
 // address: 0x2d8538

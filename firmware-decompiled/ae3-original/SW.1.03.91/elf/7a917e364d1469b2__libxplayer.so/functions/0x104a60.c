@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerHasAudio。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerHasAudio
 // address: 0x104a60

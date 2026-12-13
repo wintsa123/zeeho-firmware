@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 VirtualInstStateChanged 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onVirtualInstStateChanged
 // address: 0x140ee0

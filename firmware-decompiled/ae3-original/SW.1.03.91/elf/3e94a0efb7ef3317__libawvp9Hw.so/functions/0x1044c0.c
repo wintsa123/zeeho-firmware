@@ -1,3 +1,4 @@
+// 功能：调用 DWLMapRegisters 并返回其结果。
 // rea decompile_all
 // name: DWLMapRegisters
 // address: 0x1044c0

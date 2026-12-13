@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar4 == 0。
 // rea decompile_all
 // name: __gmpz_divisible_2exp_p
 // address: 0x1147cc

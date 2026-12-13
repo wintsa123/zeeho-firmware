@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::locale::_Impl::_M_install_cache。
 // rea decompile_all
 // name: FUN_001b555c
 // address: 0x1b555c

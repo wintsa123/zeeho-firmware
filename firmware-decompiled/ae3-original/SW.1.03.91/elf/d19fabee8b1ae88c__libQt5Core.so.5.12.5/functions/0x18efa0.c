@@ -1,3 +1,4 @@
+// 功能：QMetaPropertyBuilder：设置 User。
 // rea decompile_all
 // name: QMetaPropertyBuilder::setUser
 // address: 0x18efa0

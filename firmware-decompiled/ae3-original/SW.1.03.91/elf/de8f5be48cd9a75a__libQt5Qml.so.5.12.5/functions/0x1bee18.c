@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 this 偏移 0x50 处的字段。
 // rea decompile_all
 // name: QQmlAdaptorModel::useImportVersion
 // address: 0x1bee18

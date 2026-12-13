@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 textEdited 信号。
 // rea decompile_all
 // name: QQuickTextInput::textEdited
 // address: 0x3024f0

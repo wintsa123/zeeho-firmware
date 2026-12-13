@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_CIPHER_CTX_init。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_init
 // address: 0x18fd70

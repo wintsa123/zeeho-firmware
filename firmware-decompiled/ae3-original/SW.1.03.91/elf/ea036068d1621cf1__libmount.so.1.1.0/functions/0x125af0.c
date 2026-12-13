@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_context_is_nohelpers、mnt_fs_get_user_options 的调用。
 // rea decompile_all
 // name: FUN_00125af0
 // address: 0x125af0

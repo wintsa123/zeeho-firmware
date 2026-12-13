@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：判断是否为 CursorVisible。
 // rea decompile_all
 // name: QQuickTextEdit::isCursorVisible
 // address: 0x312ec4

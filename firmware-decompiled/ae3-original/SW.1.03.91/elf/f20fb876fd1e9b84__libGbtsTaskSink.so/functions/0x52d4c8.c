@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTlsConfigCompressionCfm 消息。
 // rea decompile_all
 // name: CsrTlsConfigCompressionCfmDes
 // address: 0x52d4c8

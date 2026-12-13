@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 InputCancel 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onInputCancel
 // address: 0x140138

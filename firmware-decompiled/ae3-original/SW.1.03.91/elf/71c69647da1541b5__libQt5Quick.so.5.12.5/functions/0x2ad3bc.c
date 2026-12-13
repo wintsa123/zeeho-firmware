@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 VerticalCenterOffset。
 // rea decompile_all
 // name: QQuickAnchors::setVerticalCenterOffset
 // address: 0x2ad3bc

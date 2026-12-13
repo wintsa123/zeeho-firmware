@@ -1,3 +1,4 @@
+// 功能：QPaintDeviceWindow：绘制 Engine。
 // rea decompile_all
 // name: QPaintDeviceWindow::paintEngine
 // address: 0x22ca54

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::locale::locale。
 // rea decompile_all
 // name: <EXTERNAL>::std::locale::locale
 // address: 0x11b920

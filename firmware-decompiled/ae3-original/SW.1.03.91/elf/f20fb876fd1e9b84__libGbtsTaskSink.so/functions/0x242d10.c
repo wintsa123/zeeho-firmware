@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcCloseReqSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcCloseReqSend
 // address: 0x242d10

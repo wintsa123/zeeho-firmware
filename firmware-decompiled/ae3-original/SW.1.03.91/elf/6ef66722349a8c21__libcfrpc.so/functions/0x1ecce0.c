@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strerror_result。
 // rea decompile_all
 // name: asio::detail::system_category::strerror_result
 // address: 0x1ecce0

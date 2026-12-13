@@ -1,3 +1,4 @@
+// 功能：启动仪表图形应用，注册 QML 资源并进入 Qt 事件循环。
 // rea decompile_all
 // name: main
 // address: 0x42fd38

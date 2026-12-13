@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNS_snprintf、mDNSPlatformSetAllowSleep 的调用。
 // rea decompile_all
 // name: FUN_00299e94
 // address: 0x299e94

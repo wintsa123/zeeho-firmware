@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryTime。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::queryTime
 // address: 0x1ed3f0

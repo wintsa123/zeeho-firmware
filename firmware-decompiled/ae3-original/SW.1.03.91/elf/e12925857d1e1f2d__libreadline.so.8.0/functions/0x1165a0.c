@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_restore_prompt，不传入参数。
 // rea decompile_all
 // name: rl_restore_prompt
 // address: 0x1165a0

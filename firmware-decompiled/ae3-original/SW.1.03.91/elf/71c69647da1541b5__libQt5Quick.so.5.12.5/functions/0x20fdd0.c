@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QAccessibleEvent::~QAccessibleEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessibleEvent::~QAccessibleEvent
 // address: 0x20fdd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见分配内存的操作。
 // rea decompile_all
 // name: CsrBtUtilBllCreateNewEntry
 // address: 0x4fedfc

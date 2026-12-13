@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OpenSSLDie、EVP_MD_CTX_md 的调用。
 // rea decompile_all
 // name: do_dtls1_write
 // address: 0x21a230

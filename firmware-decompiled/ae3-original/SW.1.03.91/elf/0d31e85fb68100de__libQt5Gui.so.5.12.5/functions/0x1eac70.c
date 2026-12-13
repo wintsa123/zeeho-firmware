@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelSize。
 // rea decompile_all
 // name: QRawFont::pixelSize
 // address: 0x1eac70

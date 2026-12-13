@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、QOpenGLContext::doneCurrent 的调用。
 // rea decompile_all
 // name: QOpenGLWindow::doneCurrent
 // address: 0x235360

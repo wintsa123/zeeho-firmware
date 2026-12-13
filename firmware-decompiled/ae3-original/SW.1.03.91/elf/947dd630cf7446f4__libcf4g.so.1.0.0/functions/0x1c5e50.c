@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::four_g::MaintainInfo>::optional
 // address: 0x1c5e50

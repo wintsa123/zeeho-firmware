@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ecc_ecdsa_verify_itch，不传入参数。
 // rea decompile_all
 // name: nettle_ecc_ecdsa_verify_itch
 // address: 0x107700

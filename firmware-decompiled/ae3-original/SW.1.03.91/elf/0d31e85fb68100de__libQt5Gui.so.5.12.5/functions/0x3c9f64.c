@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x40) 的值。
 // rea decompile_all
 // name: QVulkanInstance::functions
 // address: 0x3c9f64

@@ -1,3 +1,4 @@
+// 功能：QQuickImage：设置 Mipmap。
 // rea decompile_all
 // name: QQuickImage::setMipmap
 // address: 0x206e40

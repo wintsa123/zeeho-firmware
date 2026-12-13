@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tryShortcut。
 // rea decompile_all
 // name: QShortcutMap::tryShortcut
 // address: 0x1e3e40

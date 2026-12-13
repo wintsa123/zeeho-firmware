@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcGetMasInstanceInformationCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcGetMasInstanceInformationCfmSer
 // address: 0x498e58

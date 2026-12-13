@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 RegExp。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerRegExp
 // address: 0x1b5820

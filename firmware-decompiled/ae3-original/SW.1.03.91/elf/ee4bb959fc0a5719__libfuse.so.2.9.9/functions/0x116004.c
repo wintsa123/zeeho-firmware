@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、fuse_session_process 的调用。
 // rea decompile_all
 // name: fuse_session_process_buf
 // address: 0x116004

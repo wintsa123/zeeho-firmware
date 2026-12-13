@@ -1,3 +1,4 @@
+// 功能：QQmlInstanceModel：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQmlInstanceModel::qt_metacall
 // address: 0x1b6680

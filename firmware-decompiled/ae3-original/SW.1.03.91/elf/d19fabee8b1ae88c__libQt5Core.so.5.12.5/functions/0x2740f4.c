@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：设置 QueryItems。
 // rea decompile_all
 // name: QUrlQuery::setQueryItems
 // address: 0x2740f4

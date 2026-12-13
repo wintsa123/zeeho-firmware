@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentChanged。
 // rea decompile_all
 // name: QItemSelectionModel::currentChanged
 // address: 0x18db60

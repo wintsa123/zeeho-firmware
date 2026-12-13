@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见检查独占访问条件、读取独占访问状态的操作。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::datalink::IDataLinkHandler>,std::allocator<std::weak_ptr<mmi::datalink::IDataLinkHandler>>>::_M_erase
 // address: 0x109520

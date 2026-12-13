@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Security access failed”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::initialize
 // address: 0x2c0854

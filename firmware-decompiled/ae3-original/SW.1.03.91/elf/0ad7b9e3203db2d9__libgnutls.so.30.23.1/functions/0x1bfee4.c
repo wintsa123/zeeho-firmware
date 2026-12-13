@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001bf92c。
 // rea decompile_all
 // name: gnutls_subject_alt_names_deinit
 // address: 0x1bfee4

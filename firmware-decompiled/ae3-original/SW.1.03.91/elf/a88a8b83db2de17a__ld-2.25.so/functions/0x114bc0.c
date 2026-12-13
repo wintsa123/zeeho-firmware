@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_dprintf、_exit 的调用。
 // rea decompile_all
 // name: __assert_fail
 // address: 0x114bc0

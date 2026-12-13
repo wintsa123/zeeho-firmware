@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ReleaseAllocInputBuffer。
 // rea decompile_all
 // name: <EXTERNAL>::ReleaseAllocInputBuffer
 // address: 0x102ac0

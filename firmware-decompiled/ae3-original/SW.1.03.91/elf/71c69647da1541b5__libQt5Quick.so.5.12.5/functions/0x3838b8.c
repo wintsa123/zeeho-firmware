@@ -1,3 +1,4 @@
+// 功能：调用 QQuickOpenGLShaderEffectNode::logAndStatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003838b8
 // address: 0x3838b8

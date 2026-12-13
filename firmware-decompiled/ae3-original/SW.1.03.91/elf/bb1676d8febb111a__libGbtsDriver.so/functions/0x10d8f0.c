@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspInit，不传入参数。
 // rea decompile_all
 // name: CsrAbcspInit
 // address: 0x10d8f0

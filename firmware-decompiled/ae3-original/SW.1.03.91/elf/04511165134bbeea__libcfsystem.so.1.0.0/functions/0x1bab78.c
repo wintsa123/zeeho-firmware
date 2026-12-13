@@ -1,3 +1,4 @@
+// 功能：system：读取 AppVersion。
 // rea decompile_all
 // name: mmi::system::getAppVersion
 // address: 0x1bab78

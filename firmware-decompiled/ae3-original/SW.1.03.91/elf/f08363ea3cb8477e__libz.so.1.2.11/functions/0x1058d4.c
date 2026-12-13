@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deflateInit2_。
 // rea decompile_all
 // name: deflateInit_
 // address: 0x1058d4

@@ -1,3 +1,4 @@
+// 功能：MmiStorage：读取 Int32。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::getInt32
 // address: 0x11e308

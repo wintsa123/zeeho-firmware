@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 TabStopDistance。
 // rea decompile_all
 // name: QQuickTextEdit::setTabStopDistance
 // address: 0x2115d0

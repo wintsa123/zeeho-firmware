@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcShowShortRefPicSetInfoDebug。
 // rea decompile_all
 // name: HevcShowShortRefPicSetInfoDebug
 // address: 0x102ed0

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickContentItem 对象。
 // rea decompile_all
 // name: QQuickContentItem::QQuickContentItem
 // address: 0x19db28

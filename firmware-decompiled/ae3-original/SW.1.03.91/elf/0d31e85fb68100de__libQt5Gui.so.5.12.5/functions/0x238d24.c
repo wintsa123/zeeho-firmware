@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023f324。
 // rea decompile_all
 // name: QImage::colorTable
 // address: 0x238d24

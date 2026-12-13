@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyReleaseEvent。
 // rea decompile_all
 // name: QQuickItem::keyReleaseEvent
 // address: 0x207660

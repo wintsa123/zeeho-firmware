@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 reader_loop。
 // rea decompile_all
 // name: <EXTERNAL>::reader_loop
 // address: 0x100e20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_free_device_list。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_free_device_list
 // address: 0x1e5fa0

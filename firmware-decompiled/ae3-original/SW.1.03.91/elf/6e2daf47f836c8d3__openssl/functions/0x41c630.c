@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_meth_free。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_meth_free
 // address: 0x41c630

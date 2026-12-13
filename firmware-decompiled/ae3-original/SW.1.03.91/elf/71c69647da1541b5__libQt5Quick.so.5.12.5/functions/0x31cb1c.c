@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImageBase 的调用。
 // rea decompile_all
 // name: FUN_0031cb1c
 // address: 0x31cb1c

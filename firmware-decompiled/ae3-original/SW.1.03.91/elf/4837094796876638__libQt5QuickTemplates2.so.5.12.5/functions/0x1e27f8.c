@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollBar 的 interactiveChanged 信号。
 // rea decompile_all
 // name: QQuickScrollBar::interactiveChanged
 // address: 0x1e27f8

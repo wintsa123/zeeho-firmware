@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_privkey_import_ext2，不传入参数。
 // rea decompile_all
 // name: gnutls_privkey_import_ext
 // address: 0x16534c

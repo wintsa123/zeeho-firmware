@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentTable。
 // rea decompile_all
 // name: QTextCursor::currentTable
 // address: 0x1e3c70

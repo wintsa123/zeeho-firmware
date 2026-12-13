@@ -1,3 +1,4 @@
+// 功能：构造 QTextTableCellFormat 对象。
 // rea decompile_all
 // name: QTextTableCellFormat::QTextTableCellFormat
 // address: 0x299444

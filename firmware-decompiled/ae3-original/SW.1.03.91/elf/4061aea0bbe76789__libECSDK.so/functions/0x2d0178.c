@@ -1,3 +1,4 @@
+// 功能：注册 socket_transport。
 // rea decompile_all
 // name: register_socket_transport
 // address: 0x2d0178

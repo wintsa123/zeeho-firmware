@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 FarLongAntiTheftInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendFarLongAntiTheftInfo
 // address: 0x182a30

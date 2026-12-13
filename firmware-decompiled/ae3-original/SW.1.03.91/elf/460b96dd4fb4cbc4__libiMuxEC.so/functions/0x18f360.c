@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_VERIFY_PARAM_set_depth。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set_depth
 // address: 0x18f360

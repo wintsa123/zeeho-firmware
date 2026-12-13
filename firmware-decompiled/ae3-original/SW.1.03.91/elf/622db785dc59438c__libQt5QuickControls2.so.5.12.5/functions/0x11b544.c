@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemPrivate::dirty。
 // rea decompile_all
 // name: QQuickClippedText::markClipDirty
 // address: 0x11b544

@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：按下标访问元素。
 // rea decompile_all
 // name: QJsonDocument::operator[]
 // address: 0x3124e0

@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 Right。
 // rea decompile_all
 // name: QQuickSwipe::setRight
 // address: 0x1cc8b8

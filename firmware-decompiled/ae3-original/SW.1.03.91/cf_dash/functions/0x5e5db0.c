@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BaseApplication 日志“inputEvent to CallFloatPage”。
 // rea decompile_all
 // name: FUN_005e5db0
 // address: 0x5e5db0

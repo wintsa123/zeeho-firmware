@@ -1,3 +1,4 @@
+// 功能：QMetaType：执行赋值操作。
 // rea decompile_all
 // name: QMetaType::operator=
 // address: 0x2d3b84

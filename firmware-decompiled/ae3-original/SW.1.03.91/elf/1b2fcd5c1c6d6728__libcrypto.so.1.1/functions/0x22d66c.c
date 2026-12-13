@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MD4_Init、MD4_Update 的调用。
 // rea decompile_all
 // name: MD4
 // address: 0x22d66c

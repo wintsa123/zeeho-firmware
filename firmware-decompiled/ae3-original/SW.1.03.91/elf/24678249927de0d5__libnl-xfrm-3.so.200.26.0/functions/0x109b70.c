@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_get_first、nl_addr_cmp 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_get
 // address: 0x109b70

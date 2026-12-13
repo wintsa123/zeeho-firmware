@@ -1,3 +1,4 @@
+// 功能：将调用转交给 read。
 // rea decompile_all
 // name: QIODevicePrivate::peek
 // address: 0x25f070

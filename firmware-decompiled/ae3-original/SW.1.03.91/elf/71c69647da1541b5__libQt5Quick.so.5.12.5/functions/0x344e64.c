@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindowAttached 的 widthChanged 信号。
 // rea decompile_all
 // name: QQuickWindowAttached::widthChanged
 // address: 0x344e64

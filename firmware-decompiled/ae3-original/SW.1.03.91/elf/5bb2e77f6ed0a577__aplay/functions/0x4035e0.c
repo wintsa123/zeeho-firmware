@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strlen，用于计算字符串长度。
 // rea decompile_all
 // name: <EXTERNAL>::strlen
 // address: 0x4035e0

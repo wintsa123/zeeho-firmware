@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filtersInstall，不传入参数。
 // rea decompile_all
 // name: filtersInstall
 // address: 0x23e940

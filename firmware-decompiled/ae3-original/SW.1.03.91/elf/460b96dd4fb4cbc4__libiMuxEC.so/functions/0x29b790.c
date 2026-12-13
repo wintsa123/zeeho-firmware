@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_rand、BN_mod_word 的调用。
 // rea decompile_all
 // name: FUN_0029b790
 // address: 0x29b790

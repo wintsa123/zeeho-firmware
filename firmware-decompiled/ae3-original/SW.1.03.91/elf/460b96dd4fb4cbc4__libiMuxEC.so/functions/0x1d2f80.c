@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vasprintf、time 的调用。
 // rea decompile_all
 // name: debug_info_real
 // address: 0x1d2f80

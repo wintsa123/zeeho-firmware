@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sysfs_unmerge_group 的调用。
 // rea decompile_all
 // name: usb_remove_sysfs_dev_files
 // address: 0x115f80

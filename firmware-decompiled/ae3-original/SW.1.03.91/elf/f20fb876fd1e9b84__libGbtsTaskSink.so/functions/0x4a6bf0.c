@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
 // rea decompile_all
 // name: RFC_TEST_REQ_TSerFree
 // address: 0x4a6bf0

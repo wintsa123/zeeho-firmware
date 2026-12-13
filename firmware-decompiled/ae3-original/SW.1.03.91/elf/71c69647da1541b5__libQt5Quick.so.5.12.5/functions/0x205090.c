@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scheduleUpdate。
 // rea decompile_all
 // name: QQuickShaderEffectSource::scheduleUpdate
 // address: 0x205090

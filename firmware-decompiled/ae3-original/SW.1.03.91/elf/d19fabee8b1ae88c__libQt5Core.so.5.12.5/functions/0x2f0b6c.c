@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QMetaType::typeName。
 // rea decompile_all
 // name: QVariant::typeToName
 // address: 0x2f0b6c

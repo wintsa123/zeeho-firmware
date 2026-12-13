@@ -1,3 +1,4 @@
+// 功能：Config：读取 Option。
 // rea decompile_all
 // name: libconfig::Config::getOption
 // address: 0x10d804

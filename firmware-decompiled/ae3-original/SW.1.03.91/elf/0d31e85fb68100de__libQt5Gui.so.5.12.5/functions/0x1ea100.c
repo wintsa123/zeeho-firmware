@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alert。
 // rea decompile_all
 // name: QWindow::alert
 // address: 0x1ea100

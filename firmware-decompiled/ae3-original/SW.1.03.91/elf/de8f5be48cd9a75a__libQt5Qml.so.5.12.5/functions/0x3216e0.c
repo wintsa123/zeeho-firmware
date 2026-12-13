@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::isNull、QLoggingCategory::QLoggingCategory 的调用。
 // rea decompile_all
 // name: FUN_003216e0
 // address: 0x3216e0

@@ -1,3 +1,4 @@
+// 功能：构造 timer_queue_set 对象。
 // rea decompile_all
 // name: asio::detail::timer_queue_set::timer_queue_set
 // address: 0x1e75f0

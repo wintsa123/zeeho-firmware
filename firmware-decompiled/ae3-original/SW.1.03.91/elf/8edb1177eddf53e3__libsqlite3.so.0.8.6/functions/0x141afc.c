@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001419dc，不传入参数。
 // rea decompile_all
 // name: sqlite3_bind_text
 // address: 0x141afc

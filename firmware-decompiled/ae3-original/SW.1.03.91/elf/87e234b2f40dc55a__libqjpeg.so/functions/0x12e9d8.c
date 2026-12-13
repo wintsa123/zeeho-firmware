@@ -1,3 +1,4 @@
+// 功能：分配堆内存（malloc）。
 // rea decompile_all
 // name: FUN_0012e9d8
 // address: 0x12e9d8

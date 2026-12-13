@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 RightPadding。
 // rea decompile_all
 // name: QQuickIconLabel::setRightPadding
 // address: 0x11d8d4

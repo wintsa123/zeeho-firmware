@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、entry 的调用。
 // rea decompile_all
 // name: ecVarCast<std::__cxx11::string>
 // address: 0x1553a8

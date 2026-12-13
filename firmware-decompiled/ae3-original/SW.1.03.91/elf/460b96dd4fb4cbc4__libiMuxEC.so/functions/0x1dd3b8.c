@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、std::__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_reallocate_map
 // address: 0x1dd3b8

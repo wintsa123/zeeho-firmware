@@ -1,3 +1,4 @@
+// 功能：调用 AviReadSequence 并返回其结果。
 // rea decompile_all
 // name: AviReadSequence
 // address: 0x10e750

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHiddDeactivateCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtHiddDeactivateCfmSend
 // address: 0x23be70

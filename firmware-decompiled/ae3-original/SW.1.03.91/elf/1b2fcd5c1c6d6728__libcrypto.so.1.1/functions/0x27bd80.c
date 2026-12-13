@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_CRL_get_issuer、X509_NAME_cmp 的调用。
 // rea decompile_all
 // name: X509_CRL_diff
 // address: 0x27bd80

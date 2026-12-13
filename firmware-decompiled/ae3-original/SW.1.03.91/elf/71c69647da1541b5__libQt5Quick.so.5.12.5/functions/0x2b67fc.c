@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickItemPrivate::nextPrevItemInTabFocusChain。
 // rea decompile_all
 // name: QQuickItem::nextItemInFocusChain
 // address: 0x2b67fc

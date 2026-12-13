@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractAnimationJob::setLoopCount、QAbstractAnimationJob::setDisableUserControl 的调用。
 // rea decompile_all
 // name: FUN_0022fa64
 // address: 0x22fa64

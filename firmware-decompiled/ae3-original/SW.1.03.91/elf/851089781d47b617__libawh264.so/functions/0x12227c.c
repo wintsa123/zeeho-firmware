@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcVeReset、H264InitFuncCtrlRegister 的调用。
 // rea decompile_all
 // name: H264DecoderDecodeSbmStream
 // address: 0x12227c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegrationPlugin::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegrationPlugin::qt_metacall
 // address: 0x102940

@@ -1,3 +1,4 @@
+// 功能：析构 QPdfWriter 对象。
 // rea decompile_all
 // name: QPdfWriter::~QPdfWriter
 // address: 0x358370

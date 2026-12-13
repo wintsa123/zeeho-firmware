@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x271b。
 // rea decompile_all
 // name: curl_multi_setopt
 // address: 0x126878

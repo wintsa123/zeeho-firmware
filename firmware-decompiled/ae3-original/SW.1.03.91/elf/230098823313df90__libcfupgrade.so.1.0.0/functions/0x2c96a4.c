@@ -1,3 +1,4 @@
+// 功能：vector：按下标访问元素。
 // rea decompile_all
 // name: std::vector<S19Segment,std::allocator<S19Segment>>::operator[]
 // address: 0x2c96a4

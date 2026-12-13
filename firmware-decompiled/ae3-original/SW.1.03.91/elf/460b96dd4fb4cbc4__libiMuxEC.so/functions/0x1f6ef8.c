@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_pop、BIO_free 的调用。
 // rea decompile_all
 // name: ssl_free_wbio_buffer
 // address: 0x1f6ef8

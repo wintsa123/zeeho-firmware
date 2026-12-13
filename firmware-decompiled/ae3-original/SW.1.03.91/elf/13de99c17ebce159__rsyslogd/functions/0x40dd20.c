@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_object_get_int。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_object_get_int
 // address: 0x40dd20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_lookup、X509_VERIFY_PARAM_inherit 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_set_default
 // address: 0x27c6c0

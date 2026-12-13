@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找字符串中的字符的操作。
 // rea decompile_all
 // name: gpgrt_write_sanitized
 // address: 0x10c5d8

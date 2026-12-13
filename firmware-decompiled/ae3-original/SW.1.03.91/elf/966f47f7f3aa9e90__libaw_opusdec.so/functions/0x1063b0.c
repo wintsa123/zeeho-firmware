@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_pitch_xcorr_c，不传入参数。
 // rea decompile_all
 // name: celt_pitch_xcorr_c
 // address: 0x1063b0

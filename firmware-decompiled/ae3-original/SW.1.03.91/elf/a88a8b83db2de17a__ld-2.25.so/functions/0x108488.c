@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_debug_printf、check_match 的调用。
 // rea decompile_all
 // name: do_lookup_x
 // address: 0x108488

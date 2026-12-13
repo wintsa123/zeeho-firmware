@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QTextCharFormat::QTextCharFormat 的调用。
 // rea decompile_all
 // name: FUN_0030c9c4
 // address: 0x30c9c4

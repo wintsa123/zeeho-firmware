@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::methodCount。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::methodCount
 // address: 0x1b60a0

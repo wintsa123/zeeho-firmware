@@ -1,3 +1,4 @@
+// 功能：QQuickOpacityAnimatorJob：更新 CurrentTime。
 // rea decompile_all
 // name: QQuickOpacityAnimatorJob::updateCurrentTime
 // address: 0x25176c

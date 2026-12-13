@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_init_functor 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_init_functor
 // address: 0x286450

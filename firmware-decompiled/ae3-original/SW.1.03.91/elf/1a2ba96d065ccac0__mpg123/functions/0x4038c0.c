@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_meta_free。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_meta_free
 // address: 0x4038c0

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启动 Mirror。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::startMirror
 // address: 0x1f8c50

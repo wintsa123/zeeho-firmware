@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::weak_ptr<mmi::four_g::IFourGListener>*>,std::weak_ptr<mmi::four_g::IFourGListener>*>
 // address: 0x1a69e0

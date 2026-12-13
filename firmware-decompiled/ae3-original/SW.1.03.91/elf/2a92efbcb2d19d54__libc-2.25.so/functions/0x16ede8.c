@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _IO_iter_begin
 // address: 0x16ede8

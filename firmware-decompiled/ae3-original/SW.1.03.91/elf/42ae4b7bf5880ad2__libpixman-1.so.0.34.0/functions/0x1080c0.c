@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_edge_step，不传入参数。
 // rea decompile_all
 // name: pixman_edge_step
 // address: 0x1080c0

@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformSessionManager 对象。
 // rea decompile_all
 // name: QPlatformSessionManager::~QPlatformSessionManager
 // address: 0x1e4a10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003067b8、FUN_001be5ec。
 // rea decompile_all
 // name: QQmlEngine::importPlugin
 // address: 0x2c0148

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: QQuickStackView::initialItem
 // address: 0x1c8cb4

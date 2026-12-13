@@ -1,3 +1,4 @@
+// 功能：QPainter：初始化 From。
 // rea decompile_all
 // name: QPainter::initFrom
 // address: 0x334c78

@@ -1,3 +1,4 @@
+// 功能：调用 strstrip 并返回其结果。
 // rea decompile_all
 // name: strstrip
 // address: 0x102560

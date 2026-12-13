@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinButton 的 implicitIndicatorWidthChanged 信号。
 // rea decompile_all
 // name: QQuickSpinButton::implicitIndicatorWidthChanged
 // address: 0x1e421c

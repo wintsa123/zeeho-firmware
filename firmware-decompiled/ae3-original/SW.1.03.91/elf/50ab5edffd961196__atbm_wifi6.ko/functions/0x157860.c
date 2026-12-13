@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、down 的调用。
 // rea decompile_all
 // name: wsm_set_chantype_func
 // address: 0x157860

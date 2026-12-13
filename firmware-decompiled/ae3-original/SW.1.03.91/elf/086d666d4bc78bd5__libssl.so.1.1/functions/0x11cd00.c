@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 d2i_X509_NAME。
 // rea decompile_all
 // name: <EXTERNAL>::d2i_X509_NAME
 // address: 0x11cd00

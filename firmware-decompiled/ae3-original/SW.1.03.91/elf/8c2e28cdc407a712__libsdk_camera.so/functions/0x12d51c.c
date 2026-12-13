@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pictureThread 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoPictureThread::threadLoop
 // address: 0x12d51c

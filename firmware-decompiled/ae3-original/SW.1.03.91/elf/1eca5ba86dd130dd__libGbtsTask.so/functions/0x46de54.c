@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmBnepConnectReq 消息。
 // rea decompile_all
 // name: CsrBtCmBnepConnectReqDes
 // address: 0x46de54

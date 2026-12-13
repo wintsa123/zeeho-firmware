@@ -1,3 +1,4 @@
+// 功能：QFileDevice：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QFileDevice::qt_metacall
 // address: 0x186dc0

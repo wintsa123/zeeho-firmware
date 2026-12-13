@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: libusb_free_ss_usb_device_capability_descriptor
 // address: 0x109cd8

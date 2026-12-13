@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qNormalizeRadii。
 // rea decompile_all
 // name: qNormalizeRadii
 // address: 0x1e3800

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 batchRootInfo。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::batchRootInfo
 // address: 0x211cd0

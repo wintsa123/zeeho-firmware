@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_ENUMERATED_to_BN、ERR_put_error 的调用。
 // rea decompile_all
 // name: i2s_ASN1_ENUMERATED
 // address: 0x28fb24

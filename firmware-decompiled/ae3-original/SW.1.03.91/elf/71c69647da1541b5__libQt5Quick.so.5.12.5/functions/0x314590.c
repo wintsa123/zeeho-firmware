@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 RenderType。
 // rea decompile_all
 // name: QQuickTextEdit::setRenderType
 // address: 0x314590

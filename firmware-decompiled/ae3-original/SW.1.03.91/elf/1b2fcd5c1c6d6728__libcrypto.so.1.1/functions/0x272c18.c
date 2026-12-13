@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 WHIRLPOOL_Init、WHIRLPOOL_Update 的调用。
 // rea decompile_all
 // name: WHIRLPOOL
 // address: 0x272c18

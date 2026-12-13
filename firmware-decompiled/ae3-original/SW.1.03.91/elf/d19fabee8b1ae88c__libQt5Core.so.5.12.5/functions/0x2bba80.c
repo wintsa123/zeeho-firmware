@@ -1,3 +1,4 @@
+// 功能：QStringListModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QStringListModel::metaObject
 // address: 0x2bba80

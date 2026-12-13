@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbmuxd_get_device_by_udid、__strdup 的调用。
 // rea decompile_all
 // name: idevice_new
 // address: 0x1cc258

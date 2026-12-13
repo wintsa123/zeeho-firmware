@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 blkid_devno_to_devname。
 // rea decompile_all
 // name: FUN_00136568
 // address: 0x136568

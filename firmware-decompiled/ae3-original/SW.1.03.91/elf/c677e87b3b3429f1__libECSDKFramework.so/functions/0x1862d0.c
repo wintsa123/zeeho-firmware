@@ -1,3 +1,4 @@
+// 功能：vector：重新分配存储空间并插入元素。
 // rea decompile_all
 // name: std::vector<Json::Reader::StructuredError,std::allocator<Json::Reader::StructuredError>>::_M_realloc_insert<Json::Reader::StructuredError_const&>
 // address: 0x1862d0

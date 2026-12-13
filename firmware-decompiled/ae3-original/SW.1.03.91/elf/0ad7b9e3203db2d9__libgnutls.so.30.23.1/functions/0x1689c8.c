@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_pubkey_export_ecc_raw2，不传入参数。
 // rea decompile_all
 // name: gnutls_pubkey_export_ecc_raw
 // address: 0x1689c8

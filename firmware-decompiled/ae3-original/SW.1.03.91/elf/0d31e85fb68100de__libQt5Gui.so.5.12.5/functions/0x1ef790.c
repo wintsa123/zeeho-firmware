@@ -1,3 +1,4 @@
+// 功能：QKeySequence：比较两个值的先后次序。
 // rea decompile_all
 // name: QKeySequence::operator<
 // address: 0x1ef790

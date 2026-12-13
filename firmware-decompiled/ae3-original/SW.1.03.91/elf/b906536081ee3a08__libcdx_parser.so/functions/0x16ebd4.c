@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getbits8、getbits16 的调用。
 // rea decompile_all
 // name: vc1_decode_sequence_header
 // address: 0x16ebd4

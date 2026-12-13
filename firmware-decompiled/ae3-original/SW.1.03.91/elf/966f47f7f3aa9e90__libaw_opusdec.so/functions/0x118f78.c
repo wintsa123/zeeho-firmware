@@ -1,3 +1,4 @@
+// 功能：检查 control_input。
 // rea decompile_all
 // name: check_control_input
 // address: 0x118f78

@@ -1,3 +1,4 @@
+// 功能：vector：清除内容。
 // rea decompile_all
 // name: std::vector<UpgradeStatus,std::allocator<UpgradeStatus>>::clear
 // address: 0x295210

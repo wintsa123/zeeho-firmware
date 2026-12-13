@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_GENCB_new、BN_new 的调用。
 // rea decompile_all
 // name: FUN_0042c828
 // address: 0x42c828

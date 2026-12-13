@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：更新 PaintNode。
 // rea decompile_all
 // name: QQuickPaddedRectangle::updatePaintNode
 // address: 0x11eac4

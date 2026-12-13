@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciReadAfhChannelAssesModeCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciReadAfhChannelAssesModeCompleteHandler
 // address: 0x245660

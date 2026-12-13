@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f058。
 // rea decompile_all
 // name: gcry_strdup
 // address: 0x10d9ec

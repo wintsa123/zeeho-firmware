@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_next。
 // rea decompile_all
 // name: std::__detail::_Hash_node<mmi::notification::NotificationID2,false>::_M_next
 // address: 0x1805a0

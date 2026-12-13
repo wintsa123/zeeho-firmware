@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_lock、std::__shared_ptr::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: mmi::system::SystemManager::getSystemConfig
 // address: 0x189d28

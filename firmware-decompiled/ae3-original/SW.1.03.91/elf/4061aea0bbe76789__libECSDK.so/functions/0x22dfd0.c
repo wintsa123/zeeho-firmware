@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AcqueireBlueTooth。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAcqueireBlueTooth
 // address: 0x22dfd0

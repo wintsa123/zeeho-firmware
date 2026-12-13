@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterMouseEvent。
 // rea decompile_all
 // name: QQuickFlickable::filterMouseEvent
 // address: 0x206bf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtSubUnitInfoCmdCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtSubUnitInfoCmdReqHandler
 // address: 0x3a0dc0

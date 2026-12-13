@@ -1,3 +1,4 @@
+// 功能：析构 QFontInfo 对象。
 // rea decompile_all
 // name: QFontInfo::~QFontInfo
 // address: 0x1e87e0

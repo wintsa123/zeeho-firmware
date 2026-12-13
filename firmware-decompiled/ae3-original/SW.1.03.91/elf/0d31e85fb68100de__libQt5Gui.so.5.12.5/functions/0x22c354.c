@@ -1,3 +1,4 @@
+// 功能：调用 QMetaObject::activate 分发 Qt 信号。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::contextMenuRequested
 // address: 0x22c354

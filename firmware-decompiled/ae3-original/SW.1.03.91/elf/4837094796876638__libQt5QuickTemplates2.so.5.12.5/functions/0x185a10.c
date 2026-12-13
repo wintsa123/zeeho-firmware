@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 ParentItem。
 // rea decompile_all
 // name: QQuickPopup::resetParentItem
 // address: 0x185a10

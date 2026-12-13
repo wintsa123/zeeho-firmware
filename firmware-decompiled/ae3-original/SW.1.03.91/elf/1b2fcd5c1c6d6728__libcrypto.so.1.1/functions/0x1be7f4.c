@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SCT_set_log_entry_type 的调用。
 // rea decompile_all
 // name: SCT_set_source
 // address: 0x1be7f4

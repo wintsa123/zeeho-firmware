@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：重置 DragMargin。
 // rea decompile_all
 // name: QQuickDrawer::resetDragMargin
 // address: 0x1a85f4

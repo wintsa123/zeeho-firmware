@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _INIT_3。
 // rea decompile_all
 // name: FUN_00420d34
 // address: 0x420d34

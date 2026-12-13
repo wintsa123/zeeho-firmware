@@ -1,3 +1,4 @@
+// 功能：QRawFont：比较两个值是否相等。
 // rea decompile_all
 // name: QRawFont::operator==
 // address: 0x2cbe9c

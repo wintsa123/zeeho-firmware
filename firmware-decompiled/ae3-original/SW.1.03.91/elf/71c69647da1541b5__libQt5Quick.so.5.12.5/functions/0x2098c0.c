@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 HighlightRangeMode。
 // rea decompile_all
 // name: QQuickItemView::setHighlightRangeMode
 // address: 0x2098c0

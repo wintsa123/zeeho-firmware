@@ -1,3 +1,4 @@
+// 功能：将调用转交给 margin。
 // rea decompile_all
 // name: QQuickPointerHandler::margin
 // address: 0x2073d0

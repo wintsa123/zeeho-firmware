@@ -1,3 +1,4 @@
+// 功能：启动 color。
 // rea decompile_all
 // name: start_color
 // address: 0x115ea8

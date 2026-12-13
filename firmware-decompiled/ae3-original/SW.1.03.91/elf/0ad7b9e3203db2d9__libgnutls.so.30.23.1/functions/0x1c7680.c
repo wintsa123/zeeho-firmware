@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_ntop、_gnutls_log 的调用。
 // rea decompile_all
 // name: _gnutls_ip_to_string
 // address: 0x1c7680

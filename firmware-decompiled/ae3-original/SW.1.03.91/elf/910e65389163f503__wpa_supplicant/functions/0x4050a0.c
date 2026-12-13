@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_CIPHER_CTX_free。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_CIPHER_CTX_free
 // address: 0x4050a0

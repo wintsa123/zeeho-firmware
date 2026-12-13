@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_acl_send_to_hci，不传入参数。
 // rea decompile_all
 // name: dm_acl_send_to_hci
 // address: 0x242a30

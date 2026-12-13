@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLoading。
 // rea decompile_all
 // name: QQmlComponent::isLoading
 // address: 0x1b05a0

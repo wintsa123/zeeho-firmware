@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_session_process_buf，不传入参数。
 // rea decompile_all
 // name: fuse_session_process_buf
 // address: 0x107f50

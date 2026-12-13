@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_MD_CTX_set_flags。
 // rea decompile_all
 // name: EVP_MD_CTX_set_flags
 // address: 0x195aa0

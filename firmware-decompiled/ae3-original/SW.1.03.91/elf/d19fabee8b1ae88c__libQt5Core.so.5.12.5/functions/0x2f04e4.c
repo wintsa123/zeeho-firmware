@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qcoreVariantHandler
 // address: 0x2f04e4

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickRectangle::radiusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002c25ac
 // address: 0x2c25ac

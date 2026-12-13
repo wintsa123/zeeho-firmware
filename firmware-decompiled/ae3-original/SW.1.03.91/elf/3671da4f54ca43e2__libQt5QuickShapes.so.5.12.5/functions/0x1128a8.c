@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QArrayData::deallocate、QQuickItemPrivate 的调用。
 // rea decompile_all
 // name: FUN_001128a8
 // address: 0x1128a8

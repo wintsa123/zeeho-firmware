@@ -1,3 +1,4 @@
+// 功能：将调用转交给 source，不传入参数。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::source
 // address: 0x1e7e00

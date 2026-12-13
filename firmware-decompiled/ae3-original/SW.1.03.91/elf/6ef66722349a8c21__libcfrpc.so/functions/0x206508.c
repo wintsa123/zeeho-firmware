@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 == 0 的值。
 // rea decompile_all
 // name: asio::operator!
 // address: 0x206508

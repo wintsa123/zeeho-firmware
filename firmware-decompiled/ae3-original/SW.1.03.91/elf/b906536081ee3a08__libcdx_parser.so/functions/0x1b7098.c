@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamSize、Flac_GetInfo_GetBsInByte 的调用。
 // rea decompile_all
 // name: FlacInit
 // address: 0x1b7098

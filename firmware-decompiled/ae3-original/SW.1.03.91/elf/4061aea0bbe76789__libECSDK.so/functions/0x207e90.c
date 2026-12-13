@@ -1,3 +1,4 @@
+// 功能：CtrlService：发送 TouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::sendTouchEvent
 // address: 0x207e90

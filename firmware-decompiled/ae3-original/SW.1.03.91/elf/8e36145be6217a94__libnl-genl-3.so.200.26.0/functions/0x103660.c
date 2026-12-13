@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genlmsg_valid_hdr、nlmsg_data 的调用。
 // rea decompile_all
 // name: genlmsg_validate
 // address: 0x103660

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::layoutAboutToBeChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::layoutAboutToBeChanged
 // address: 0x1067c0

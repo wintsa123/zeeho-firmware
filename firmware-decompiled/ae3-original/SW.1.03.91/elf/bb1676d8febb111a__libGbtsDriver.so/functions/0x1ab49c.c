@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001aab28，不传入参数。
 // rea decompile_all
 // name: CsrTmBlueCoreBcspDeliverMsg
 // address: 0x1ab49c

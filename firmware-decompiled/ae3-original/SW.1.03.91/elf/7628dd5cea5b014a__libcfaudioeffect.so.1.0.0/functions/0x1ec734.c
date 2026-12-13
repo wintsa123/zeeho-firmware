@@ -1,3 +1,4 @@
+// 功能：vector：判断是否为空。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::empty
 // address: 0x1ec734

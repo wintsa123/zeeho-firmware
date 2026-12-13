@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _nettle_mpn_get_base256_le
 // address: 0x110b04

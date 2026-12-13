@@ -1,3 +1,4 @@
+// 功能：读取 AWChipSerial。
 // rea decompile_all
 // name: getAWChipSerial
 // address: 0x1024a4

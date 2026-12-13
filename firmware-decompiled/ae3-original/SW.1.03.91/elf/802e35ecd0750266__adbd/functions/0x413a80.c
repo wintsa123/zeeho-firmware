@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_00413a80
 // address: 0x413a80

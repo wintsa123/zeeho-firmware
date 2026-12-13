@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：检查 OTAUpdate。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::checkOTAUpdate
 // address: 0x1ff1e0

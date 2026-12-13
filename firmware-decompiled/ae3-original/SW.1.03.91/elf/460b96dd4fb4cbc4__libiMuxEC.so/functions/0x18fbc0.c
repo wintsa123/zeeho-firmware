@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SEED_decrypt。
 // rea decompile_all
 // name: SEED_decrypt
 // address: 0x18fbc0

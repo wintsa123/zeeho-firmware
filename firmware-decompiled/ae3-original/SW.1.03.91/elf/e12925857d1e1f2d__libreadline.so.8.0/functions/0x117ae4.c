@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _setjmp、_rl_reset_argument 的调用。
 // rea decompile_all
 // name: readline_internal_char
 // address: 0x117ae4

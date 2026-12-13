@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRasterPaintEngine::init。
 // rea decompile_all
 // name: FUN_00333770
 // address: 0x333770

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: std::unique_ptr<SocketClient,std::default_delete<SocketClient>>::reset
 // address: 0x10d010

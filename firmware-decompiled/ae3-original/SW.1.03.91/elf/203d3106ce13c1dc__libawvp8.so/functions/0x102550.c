@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_vbv_update_read_pointer。
 // rea decompile_all
 // name: vp8_vbv_update_read_pointer
 // address: 0x102550

@@ -1,3 +1,4 @@
+// 功能：解引用 _Rb_tree_iterator 以访问所指对象。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::operator*
 // address: 0x22e3b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 write_abi_cxx11_。
 // rea decompile_all
 // name: Json::StyledWriter::write[abi:cxx11]
 // address: 0x1eafd0

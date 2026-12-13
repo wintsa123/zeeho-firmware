@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStackView::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStackView::metaObject
 // address: 0x1332a0

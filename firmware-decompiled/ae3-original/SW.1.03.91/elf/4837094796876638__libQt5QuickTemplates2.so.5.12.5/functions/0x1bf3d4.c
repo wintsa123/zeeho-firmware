@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::focusInEvent、QQuickItem::nextItemInFocusChain 的调用。
 // rea decompile_all
 // name: QQuickRangeSlider::focusInEvent
 // address: 0x1bf3d4

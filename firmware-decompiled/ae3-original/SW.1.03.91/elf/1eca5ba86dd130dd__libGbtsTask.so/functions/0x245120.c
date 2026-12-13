@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_pair_at_link_setup，不传入参数。
 // rea decompile_all
 // name: dm_sm_pair_at_link_setup
 // address: 0x245120

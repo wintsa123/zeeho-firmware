@@ -1,3 +1,4 @@
+// 功能：调用 d2i_ECParameters 并返回其结果。
 // rea decompile_all
 // name: d2i_ECParameters
 // address: 0x1957f0

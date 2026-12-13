@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_MutexUnlock 并返回其结果。
 // rea decompile_all
 // name: OSAL_MutexUnlock
 // address: 0x11dc10

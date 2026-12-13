@@ -1,3 +1,4 @@
+// 功能：析构 ifstream 对象。
 // rea decompile_all
 // name: std::ifstream::~ifstream
 // address: 0x20cfcc

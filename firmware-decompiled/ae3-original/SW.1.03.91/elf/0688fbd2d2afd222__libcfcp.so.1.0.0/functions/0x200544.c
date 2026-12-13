@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<std::__cxx11::string,unsigned_int>>>::construct<std::pair<std::__cxx11::string,unsigned_int>,std::pair<std::__cxx11::string,unsigned_int>>
 // address: 0x200544

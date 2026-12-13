@@ -1,3 +1,4 @@
+// 功能：设置 flow_control。
 // rea decompile_all
 // name: set_flow_control
 // address: 0x18b000

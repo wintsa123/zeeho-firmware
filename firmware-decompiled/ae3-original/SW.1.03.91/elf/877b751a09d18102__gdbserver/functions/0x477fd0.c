@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00476d94。
 // rea decompile_all
 // name: ps_pglobal_lookup
 // address: 0x477fd0

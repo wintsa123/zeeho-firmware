@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CIDME_GetCidcbWithHandle，不传入参数。
 // rea decompile_all
 // name: CIDME_GetCidcbWithHandle
 // address: 0x242700

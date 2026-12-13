@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_des_encrypt、nettle_des_decrypt 的调用。
 // rea decompile_all
 // name: nettle_des3_encrypt
 // address: 0x112250

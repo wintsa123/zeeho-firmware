@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 argz_insert。
 // rea decompile_all
 // name: <EXTERNAL>::argz_insert
 // address: 0x102280

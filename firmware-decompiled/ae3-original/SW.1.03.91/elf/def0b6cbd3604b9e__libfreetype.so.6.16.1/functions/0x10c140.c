@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Atan2，不传入参数。
 // rea decompile_all
 // name: FT_Atan2
 // address: 0x10c140

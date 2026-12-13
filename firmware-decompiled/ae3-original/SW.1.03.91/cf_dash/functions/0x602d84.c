@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtConnectData 日志“Bluetooth disabled for OTA upgrade”。
 // rea decompile_all
 // name: FUN_00602d84
 // address: 0x602d84

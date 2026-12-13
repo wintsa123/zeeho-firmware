@@ -1,3 +1,4 @@
+// 功能：PXC：查询 GPS。
 // rea decompile_all
 // name: CarbitECSDK::PXC::queryGPS
 // address: 0x20c088

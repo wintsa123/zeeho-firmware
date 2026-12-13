@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DM_SendBDADDRCommandComplete。
 // rea decompile_all
 // name: DM_SendStandardCommandComplete
 // address: 0x4cbf68

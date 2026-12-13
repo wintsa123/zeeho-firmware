@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 bind_textdomain_codeset。
 // rea decompile_all
 // name: <EXTERNAL>::bind_textdomain_codeset
 // address: 0x1e5a20

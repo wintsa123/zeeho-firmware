@@ -1,3 +1,4 @@
+// 功能：QQuickActionGroup：移除 Action。
 // rea decompile_all
 // name: QQuickActionGroup::removeAction
 // address: 0x1900c8

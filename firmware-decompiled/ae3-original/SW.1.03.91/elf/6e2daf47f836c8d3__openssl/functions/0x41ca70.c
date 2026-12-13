@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_bn2hex。
 // rea decompile_all
 // name: <EXTERNAL>::BN_bn2hex
 // address: 0x41ca70

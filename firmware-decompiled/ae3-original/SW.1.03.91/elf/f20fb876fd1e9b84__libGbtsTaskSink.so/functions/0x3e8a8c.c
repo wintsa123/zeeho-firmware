@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListDeinit、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtSdGattDbDeallocateInstance
 // address: 0x3e8a8c

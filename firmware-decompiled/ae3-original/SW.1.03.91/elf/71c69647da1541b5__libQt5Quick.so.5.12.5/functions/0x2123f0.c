@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isExplicit。
 // rea decompile_all
 // name: QQuickPropertyChanges::isExplicit
 // address: 0x2123f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Outline_Decompose，不传入参数。
 // rea decompile_all
 // name: FT_Outline_Decompose
 // address: 0x10c2f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doSetPortMarkBuffer。
 // rea decompile_all
 // name: doSetPortMarkBuffer
 // address: 0x102280

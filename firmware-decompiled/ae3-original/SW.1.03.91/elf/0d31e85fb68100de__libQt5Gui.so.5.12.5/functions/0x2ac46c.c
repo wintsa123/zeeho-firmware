@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rootFrame、clearFrame 的调用。
 // rea decompile_all
 // name: QTextDocumentPrivate::scan_frames
 // address: 0x2ac46c

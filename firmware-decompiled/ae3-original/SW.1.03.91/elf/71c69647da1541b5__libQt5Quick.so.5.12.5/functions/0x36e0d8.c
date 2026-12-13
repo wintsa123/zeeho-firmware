@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：重置 PathItemCount。
 // rea decompile_all
 // name: QQuickPathView::resetPathItemCount
 // address: 0x36e0d8

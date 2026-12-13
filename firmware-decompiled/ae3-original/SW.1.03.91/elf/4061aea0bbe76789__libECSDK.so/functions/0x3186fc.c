@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECSDK_MARKUP::CMarkup::EscapeText_abi_cxx11_、ECSDK_MARKUP::TokenPos::FindAttrib 的调用。
 // rea decompile_all
 // name: FUN_003186fc
 // address: 0x3186fc

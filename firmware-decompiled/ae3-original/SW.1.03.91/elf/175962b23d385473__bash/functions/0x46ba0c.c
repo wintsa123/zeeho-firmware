@@ -1,3 +1,4 @@
+// 功能：读取 dirstack_from_string。
 // rea decompile_all
 // name: get_dirstack_from_string
 // address: 0x46ba0c

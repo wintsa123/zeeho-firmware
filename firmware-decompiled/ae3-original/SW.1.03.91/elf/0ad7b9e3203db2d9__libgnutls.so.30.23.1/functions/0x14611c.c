@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_priority_init。
 // rea decompile_all
 // name: FUN_0014611c
 // address: 0x14611c

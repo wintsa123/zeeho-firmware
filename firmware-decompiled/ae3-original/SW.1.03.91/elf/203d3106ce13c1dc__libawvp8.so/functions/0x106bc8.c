@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_dc_quant、vp8_dc2quant 的调用。
 // rea decompile_all
 // name: vp8_init_de_quantizer
 // address: 0x106bc8

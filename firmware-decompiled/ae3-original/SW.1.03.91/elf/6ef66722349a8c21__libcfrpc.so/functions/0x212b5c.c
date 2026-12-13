@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execution_context::service::key::key、do_use_service 的调用。
 // rea decompile_all
 // name: asio::detail::service_registry::use_service<asio::config_service>
 // address: 0x212b5c

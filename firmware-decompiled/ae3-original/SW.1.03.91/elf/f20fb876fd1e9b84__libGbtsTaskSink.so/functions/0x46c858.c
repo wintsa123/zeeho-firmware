@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattAdvertiseCfm 消息。
 // rea decompile_all
 // name: CsrBtGattAdvertiseCfmSer
 // address: 0x46c858

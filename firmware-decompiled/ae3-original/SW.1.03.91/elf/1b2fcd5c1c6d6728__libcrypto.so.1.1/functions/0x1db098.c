@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_set_point_conversion_form 的调用。
 // rea decompile_all
 // name: EC_KEY_set_conv_form
 // address: 0x1db098

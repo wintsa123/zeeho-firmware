@@ -1,3 +1,4 @@
+// 功能：QDistanceField：判断是否为 Null。
 // rea decompile_all
 // name: QDistanceField::isNull
 // address: 0x2ce08c

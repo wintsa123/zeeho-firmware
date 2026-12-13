@@ -1,3 +1,4 @@
+// 功能：构造 QSortFilterProxyModel 对象。
 // rea decompile_all
 // name: QSortFilterProxyModel::QSortFilterProxyModel
 // address: 0x2b0924

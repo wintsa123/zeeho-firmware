@@ -1,3 +1,4 @@
+// 功能：构造 _Node_const_iterator 对象。
 // rea decompile_all
 // name: std::__detail::_Node_const_iterator<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>,false,false>::_Node_const_iterator
 // address: 0x1a1694

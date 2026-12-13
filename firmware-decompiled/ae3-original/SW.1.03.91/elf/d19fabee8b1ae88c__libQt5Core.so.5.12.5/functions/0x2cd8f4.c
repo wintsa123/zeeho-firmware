@@ -1,3 +1,4 @@
+// 功能：析构 QDeferredDeleteEvent 对象。
 // rea decompile_all
 // name: QDeferredDeleteEvent::~QDeferredDeleteEvent
 // address: 0x2cd8f4

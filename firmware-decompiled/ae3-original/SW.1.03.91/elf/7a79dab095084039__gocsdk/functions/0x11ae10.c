@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 dm_acl_find_by_bd_addr。
 // rea decompile_all
 // name: <EXTERNAL>::dm_acl_find_by_bd_addr
 // address: 0x11ae10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickMenuBar::addMenu。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::menus_append
 // address: 0x1af9a0

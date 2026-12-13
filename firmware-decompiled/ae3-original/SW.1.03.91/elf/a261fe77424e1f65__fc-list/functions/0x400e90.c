@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcFontList。
 // rea decompile_all
 // name: <EXTERNAL>::FcFontList
 // address: 0x400e90

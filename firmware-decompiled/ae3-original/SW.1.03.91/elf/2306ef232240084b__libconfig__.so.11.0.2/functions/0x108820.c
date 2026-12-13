@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanctx_next_include_file，不传入参数。
 // rea decompile_all
 // name: scanctx_next_include_file
 // address: 0x108820

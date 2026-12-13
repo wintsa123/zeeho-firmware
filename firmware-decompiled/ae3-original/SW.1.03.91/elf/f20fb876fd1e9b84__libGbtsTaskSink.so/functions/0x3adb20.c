@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementAddFirst、CsrSchedTimerSet 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilMsgQueueAdd
 // address: 0x3adb20

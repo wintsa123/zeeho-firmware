@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromLocal8Bit_helper。
 // rea decompile_all
 // name: QString::fromLocal8Bit_helper
 // address: 0x187f80

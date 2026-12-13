@@ -1,3 +1,4 @@
+// 功能：返回全局数据 PTR_PTR_0030d870。
 // rea decompile_all
 // name: EC_KEY_get_default_method
 // address: 0x1db478

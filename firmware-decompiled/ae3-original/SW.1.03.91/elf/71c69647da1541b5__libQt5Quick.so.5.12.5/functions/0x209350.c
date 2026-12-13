@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 Bottom。
 // rea decompile_all
 // name: QQuickAnchors::setBottom
 // address: 0x209350

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CIDME_RegistrationContext
 // address: 0x4e0d4c

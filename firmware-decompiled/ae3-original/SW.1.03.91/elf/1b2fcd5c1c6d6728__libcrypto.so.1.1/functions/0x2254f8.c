@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_new、CMAC_CTX_new 的调用。
 // rea decompile_all
 // name: EVP_PKEY_new_CMAC_key
 // address: 0x2254f8

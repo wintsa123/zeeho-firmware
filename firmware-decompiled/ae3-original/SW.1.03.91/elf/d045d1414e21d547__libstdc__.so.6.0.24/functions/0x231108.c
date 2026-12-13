@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::widen、ostream::put 的调用。
 // rea decompile_all
 // name: std::endl<char,std::char_traits<char>>
 // address: 0x231108

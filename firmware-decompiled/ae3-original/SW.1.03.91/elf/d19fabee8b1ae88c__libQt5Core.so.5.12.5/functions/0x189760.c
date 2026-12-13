@@ -1,3 +1,4 @@
+// 功能：构造 QProcess 对象。
 // rea decompile_all
 // name: QProcess::QProcess
 // address: 0x189760

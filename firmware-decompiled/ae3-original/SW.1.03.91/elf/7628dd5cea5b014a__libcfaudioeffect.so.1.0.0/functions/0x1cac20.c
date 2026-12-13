@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：发送 StrongPkg。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::sendStrongPkg
 // address: 0x1cac20

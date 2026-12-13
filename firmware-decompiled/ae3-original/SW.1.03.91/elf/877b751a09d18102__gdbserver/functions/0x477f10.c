@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 ps_lgetregs。
 // rea decompile_all
 // name: FUN_00477f10
 // address: 0x477f10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::deleteLater。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::deleteLater
 // address: 0x1ad290

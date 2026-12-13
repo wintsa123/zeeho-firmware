@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_resampler_private_up2_HQ 的调用。
 // rea decompile_all
 // name: silk_resampler_private_IIR_FIR
 // address: 0x123560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 using_history、_rl_free_history_entry 的调用。
 // rea decompile_all
 // name: _rl_start_using_history
 // address: 0x1340e4

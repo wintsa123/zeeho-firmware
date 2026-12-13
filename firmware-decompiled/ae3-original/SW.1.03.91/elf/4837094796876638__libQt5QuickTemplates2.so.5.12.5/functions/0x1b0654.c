@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickContainer::itemRemoved、menusChanged 的调用。
 // rea decompile_all
 // name: QQuickMenuBar::itemMoved
 // address: 0x1b0654

@@ -1,3 +1,4 @@
+// 功能：QQuickShapeRadialGradient：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::metaObject
 // address: 0x11258c

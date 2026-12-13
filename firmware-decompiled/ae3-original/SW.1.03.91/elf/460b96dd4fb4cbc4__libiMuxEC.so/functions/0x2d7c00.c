@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_new 的调用。
 // rea decompile_all
 // name: ec_GFp_nist_field_sqr
 // address: 0x2d7c00

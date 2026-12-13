@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::isVisible。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::isVisible
 // address: 0x1146e0

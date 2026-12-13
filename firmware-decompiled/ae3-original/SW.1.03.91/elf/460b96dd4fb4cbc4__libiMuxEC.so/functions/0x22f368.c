@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_add_lock、EC_POINT_clear_free 的调用。
 // rea decompile_all
 // name: FUN_0022f368
 // address: 0x22f368

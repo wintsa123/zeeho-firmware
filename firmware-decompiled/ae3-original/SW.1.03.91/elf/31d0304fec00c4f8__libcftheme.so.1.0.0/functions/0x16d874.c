@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DownloadTask 日志“Download stopped and resources cleaned”。
 // rea decompile_all
 // name: DownloadTask::stop
 // address: 0x16d874

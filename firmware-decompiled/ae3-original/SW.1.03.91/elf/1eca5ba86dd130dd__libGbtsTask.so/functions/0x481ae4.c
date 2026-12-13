@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhControlInd 消息。
 // rea decompile_all
 // name: CsrBtHidhControlIndSer
 // address: 0x481ae4

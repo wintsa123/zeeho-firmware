@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_type_get。
 // rea decompile_all
 // name: gnutls::session::get_certificate_type
 // address: 0x109510

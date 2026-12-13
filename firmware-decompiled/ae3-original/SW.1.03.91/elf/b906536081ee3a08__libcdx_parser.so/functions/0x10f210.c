@@ -1,3 +1,4 @@
+// 功能：调用 IsIndxChunkId 并返回其结果。
 // rea decompile_all
 // name: IsIndxChunkId
 // address: 0x10f210

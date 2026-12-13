@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 Aligned。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setAligned
 // address: 0x27aa0c

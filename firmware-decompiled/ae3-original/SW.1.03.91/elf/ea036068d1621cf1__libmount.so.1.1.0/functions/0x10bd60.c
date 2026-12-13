@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_table_find_target，不传入参数。
 // rea decompile_all
 // name: mnt_table_find_target
 // address: 0x10bd60

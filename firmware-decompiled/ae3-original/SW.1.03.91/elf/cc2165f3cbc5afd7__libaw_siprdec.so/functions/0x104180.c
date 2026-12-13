@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d_isp，不传入参数。
 // rea decompile_all
 // name: d_isp
 // address: 0x104180

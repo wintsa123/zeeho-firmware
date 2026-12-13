@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfDisconnectInd，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendHfDisconnectInd
 // address: 0x23f3b0

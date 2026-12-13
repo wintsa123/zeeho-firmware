@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*(long *)(this + 8) + 0x80) != 0 的值。
 // rea decompile_all
 // name: QQuickTransition::running
 // address: 0x23a194

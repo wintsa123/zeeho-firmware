@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OTHERNAME_cmp、ASN1_STRING_cmp 的调用。
 // rea decompile_all
 // name: GENERAL_NAME_cmp
 // address: 0x28a5dc

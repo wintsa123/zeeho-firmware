@@ -1,3 +1,4 @@
+// 功能：_Reuse_or_alloc_node：执行函数调用运算。
 // rea decompile_all
 // name: std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,UpgradeStatus>,std::_Select1st<std::pair<std::__cxx11::string_const,UpgradeStatus>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::_Reuse_or_alloc_node::operator()
 // address: 0x227350

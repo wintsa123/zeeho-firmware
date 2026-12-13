@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_use_case_set。
 // rea decompile_all
 // name: FUN_001a6f40
 // address: 0x1a6f40

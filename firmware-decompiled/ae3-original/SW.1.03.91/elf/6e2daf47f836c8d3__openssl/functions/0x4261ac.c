@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、X509_LOOKUP_file 的调用。
 // rea decompile_all
 // name: FUN_004261ac
 // address: 0x4261ac

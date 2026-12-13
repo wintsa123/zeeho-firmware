@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpUtilGetConnFromL2caCid，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpUtilGetConnFromL2caCid
 // address: 0x236460

@@ -1,3 +1,4 @@
+// 功能：调用 ::connect 并返回其结果。
 // rea decompile_all
 // name: asio::detail::socket_ops::call_connect<unsigned_int>
 // address: 0x20f488

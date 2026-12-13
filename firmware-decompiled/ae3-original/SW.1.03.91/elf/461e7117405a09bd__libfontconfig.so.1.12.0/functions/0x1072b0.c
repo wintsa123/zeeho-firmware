@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FT_Get_Sfnt_Table。
 // rea decompile_all
 // name: <EXTERNAL>::FT_Get_Sfnt_Table
 // address: 0x1072b0

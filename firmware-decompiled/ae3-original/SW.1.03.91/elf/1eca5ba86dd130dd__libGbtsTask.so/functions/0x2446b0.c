@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sds_cid_match，不传入参数。
 // rea decompile_all
 // name: sds_cid_match
 // address: 0x2446b0

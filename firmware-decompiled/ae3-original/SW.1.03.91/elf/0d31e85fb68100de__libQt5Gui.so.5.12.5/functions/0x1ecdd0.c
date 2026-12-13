@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hovered。
 // rea decompile_all
 // name: QPlatformMenuItem::hovered
 // address: 0x1ecdd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e21b4、FUN_001e1ad8。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::failure
 // address: 0x1e1d28

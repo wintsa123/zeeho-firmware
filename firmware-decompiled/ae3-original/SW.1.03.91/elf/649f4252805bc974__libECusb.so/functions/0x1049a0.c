@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_error_name，不传入参数。
 // rea decompile_all
 // name: libusb_error_name
 // address: 0x1049a0

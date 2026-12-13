@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4ReadDmvLength。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4ReadDmvLength
 // address: 0x1032e0

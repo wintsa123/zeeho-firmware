@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_family_add_grp，不传入参数。
 // rea decompile_all
 // name: genl_family_add_grp
 // address: 0x102330

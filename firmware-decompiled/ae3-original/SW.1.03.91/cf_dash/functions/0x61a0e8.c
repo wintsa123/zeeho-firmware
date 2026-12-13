@@ -1,3 +1,4 @@
+// 功能：析构 BtPhoneData 对象。
 // rea decompile_all
 // name: BtPhoneData::~BtPhoneData
 // address: 0x61a0e8

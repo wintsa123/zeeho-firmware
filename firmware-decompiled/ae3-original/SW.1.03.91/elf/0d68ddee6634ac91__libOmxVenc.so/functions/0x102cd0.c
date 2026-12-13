@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: omx_venc_align
 // address: 0x102cd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRFfshowByte、AudioAMRFfread 的调用。
 // rea decompile_all
 // name: AudioAMRAMRDec_main
 // address: 0x1040d0

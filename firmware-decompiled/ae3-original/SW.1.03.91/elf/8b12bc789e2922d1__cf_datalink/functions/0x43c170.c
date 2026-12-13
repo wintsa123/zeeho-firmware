@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DataLinkService 日志“MSG without propertyId, drop”。
 // rea decompile_all
 // name: FUN_0043c170
 // address: 0x43c170

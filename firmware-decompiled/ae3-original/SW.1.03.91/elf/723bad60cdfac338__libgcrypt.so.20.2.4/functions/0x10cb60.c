@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00116f00。
 // rea decompile_all
 // name: gcry_cipher_get_algo_blklen
 // address: 0x10cb60

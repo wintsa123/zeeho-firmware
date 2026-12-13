@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MaximumLevelOfDetail。
 // rea decompile_all
 // name: QOpenGLTexture::setMaximumLevelOfDetail
 // address: 0x3b9404

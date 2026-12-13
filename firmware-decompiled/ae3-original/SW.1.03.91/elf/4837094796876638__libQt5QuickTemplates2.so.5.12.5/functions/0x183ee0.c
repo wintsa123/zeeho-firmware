@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasVisualFocus。
 // rea decompile_all
 // name: QQuickControl::hasVisualFocus
 // address: 0x183ee0

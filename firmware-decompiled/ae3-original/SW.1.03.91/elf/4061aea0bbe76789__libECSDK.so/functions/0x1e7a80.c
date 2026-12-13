@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getListenerParam。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::getListenerParam
 // address: 0x1e7a80

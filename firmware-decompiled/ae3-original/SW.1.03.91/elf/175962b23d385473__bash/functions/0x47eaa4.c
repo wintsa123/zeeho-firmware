@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、mbrlen 的调用。
 // rea decompile_all
 // name: mbsmbchar
 // address: 0x47eaa4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 V4L2CameraDevice::setTakePictureState 的调用。
 // rea decompile_all
 // name: android::CameraHardware::cancelPicture
 // address: 0x13e4a4

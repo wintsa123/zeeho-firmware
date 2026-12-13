@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmiSqlite 日志“Storage is not initialized”。
 // rea decompile_all
 // name: mmi::utils::CfSqliteStorage::containKey
 // address: 0x12839c

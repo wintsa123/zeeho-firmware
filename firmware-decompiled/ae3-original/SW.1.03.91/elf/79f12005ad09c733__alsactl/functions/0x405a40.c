@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_tlv_parse_dB_info。
 // rea decompile_all
 // name: <EXTERNAL>::snd_tlv_parse_dB_info
 // address: 0x405a40

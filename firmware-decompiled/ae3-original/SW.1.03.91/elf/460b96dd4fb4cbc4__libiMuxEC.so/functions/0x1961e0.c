@@ -1,3 +1,4 @@
+// 功能：调用 SSL_do_handshake 并返回其结果。
 // rea decompile_all
 // name: SSL_do_handshake
 // address: 0x1961e0

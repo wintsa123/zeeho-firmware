@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveType，不传入参数。
 // rea decompile_all
 // name: QQmlImports::resolveType
 // address: 0x1b5030

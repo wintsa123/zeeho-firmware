@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSmoothlyScalable。
 // rea decompile_all
 // name: QFontDatabase::isSmoothlyScalable
 // address: 0x1e5620

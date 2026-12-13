@@ -1,3 +1,4 @@
+// 功能：将 0xff 写入 param_1 偏移 0x14 处的字段。
 // rea decompile_all
 // name: snd_midi_event_reset_decode
 // address: 0x1a29a8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_function_dumper。
 // rea decompile_all
 // name: <EXTERNAL>::rl_function_dumper
 // address: 0x418140

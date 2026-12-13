@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_wsm_set_rate_power 的调用。
 // rea decompile_all
 // name: atbm_ladder_txpower_init
 // address: 0x1643d8

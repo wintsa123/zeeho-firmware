@@ -1,3 +1,4 @@
+// 功能：sp：比较两个值是否不同。
 // rea decompile_all
 // name: android::sp<AutAudioEnc::AudioEncThread>::operator!=
 // address: 0x1038d0

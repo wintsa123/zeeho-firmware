@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、init_wait_entry 的调用。
 // rea decompile_all
 // name: FUN_00136b54
 // address: 0x136b54

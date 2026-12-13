@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextAreaAttached::flickableChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e8050
 // address: 0x1e8050

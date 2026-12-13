@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：判断是否为 ScriptLoaded。
 // rea decompile_all
 // name: QQmlTypeLoader::isScriptLoaded
 // address: 0x2e5cec

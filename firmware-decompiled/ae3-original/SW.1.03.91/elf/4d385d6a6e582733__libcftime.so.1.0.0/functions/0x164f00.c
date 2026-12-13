@@ -1,3 +1,4 @@
+// 功能：TimeManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::time::TimeManager::onRpcNotify
 // address: 0x164f00

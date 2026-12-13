@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_data_append。
 // rea decompile_all
 // name: <EXTERNAL>::nl_data_append
 // address: 0x11aae0

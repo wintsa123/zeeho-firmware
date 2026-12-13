@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_key_length、EVP_CIPHER_CTX_cipher 的调用。
 // rea decompile_all
 // name: cms_RecipientInfo_kari_encrypt
 // address: 0x27f828

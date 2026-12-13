@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpressionMatch::QRegularExpressionMatch。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpressionMatch::QRegularExpressionMatch
 // address: 0x1ec650

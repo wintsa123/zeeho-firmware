@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sigismember。
 // rea decompile_all
 // name: <EXTERNAL>::sigismember
 // address: 0x1137c0

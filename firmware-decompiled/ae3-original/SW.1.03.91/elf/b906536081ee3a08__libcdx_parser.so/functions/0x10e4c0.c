@@ -1,3 +1,4 @@
+// 功能：调用 AvNewStream 并返回其结果。
 // rea decompile_all
 // name: AvNewStream
 // address: 0x10e4c0

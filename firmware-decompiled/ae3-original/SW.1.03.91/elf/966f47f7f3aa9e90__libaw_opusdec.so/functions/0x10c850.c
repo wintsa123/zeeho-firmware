@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 frac_div32 的调用。
 // rea decompile_all
 // name: _celt_lpc
 // address: 0x10c850

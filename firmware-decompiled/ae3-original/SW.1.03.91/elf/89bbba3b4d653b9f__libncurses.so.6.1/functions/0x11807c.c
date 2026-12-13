@@ -1,3 +1,4 @@
+// 功能：判断是否为 scrollok。
 // rea decompile_all
 // name: is_scrollok
 // address: 0x11807c

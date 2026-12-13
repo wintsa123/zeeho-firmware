@@ -1,3 +1,4 @@
+// 功能：unordered_map：返回起始迭代器。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::VcdmInternalModuleEnum,char_const*,std::hash<mmi::system::VcdmInternalModuleEnum>,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>>::begin
 // address: 0x24fddc

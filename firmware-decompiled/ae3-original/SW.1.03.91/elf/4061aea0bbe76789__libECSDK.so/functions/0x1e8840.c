@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_StartQuery，不传入参数。
 // rea decompile_all
 // name: mDNS_StartQuery
 // address: 0x1e8840

@@ -1,3 +1,4 @@
+// 功能：ECHIDDevice：注册 Hid。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDDevice::registerHid
 // address: 0x1ed2c0

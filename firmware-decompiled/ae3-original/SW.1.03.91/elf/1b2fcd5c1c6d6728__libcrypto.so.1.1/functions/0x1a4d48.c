@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BN_ucmp
 // address: 0x1a4d48

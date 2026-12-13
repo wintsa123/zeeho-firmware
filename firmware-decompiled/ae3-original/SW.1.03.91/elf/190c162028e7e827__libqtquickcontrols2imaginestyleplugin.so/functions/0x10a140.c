@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGGeometry::QSGGeometry。
 // rea decompile_all
 // name: <EXTERNAL>::QSGGeometry::QSGGeometry
 // address: 0x10a140

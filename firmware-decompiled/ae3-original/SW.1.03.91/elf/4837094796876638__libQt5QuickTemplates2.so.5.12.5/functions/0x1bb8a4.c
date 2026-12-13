@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x78) 的值。
 // rea decompile_all
 // name: QQuickPopupAnchors::centerIn
 // address: 0x1bb8a4

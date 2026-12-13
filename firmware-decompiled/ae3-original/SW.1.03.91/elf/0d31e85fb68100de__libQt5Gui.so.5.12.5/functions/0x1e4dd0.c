@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processWindowSystemEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processWindowSystemEvent
 // address: 0x1e4dd0

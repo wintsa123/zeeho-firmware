@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_param_get_max。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_period_time_max
 // address: 0x15c8f4

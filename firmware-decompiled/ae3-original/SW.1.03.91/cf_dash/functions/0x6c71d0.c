@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 signalGearPoseBinkUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerData::signalGearPoseBinkUpdated
 // address: 0x6c71d0

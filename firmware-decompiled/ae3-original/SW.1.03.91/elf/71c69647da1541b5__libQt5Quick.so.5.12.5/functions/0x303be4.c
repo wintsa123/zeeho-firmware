@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickTextInputPrivate::copy。
 // rea decompile_all
 // name: QQuickTextInput::copy
 // address: 0x303be4

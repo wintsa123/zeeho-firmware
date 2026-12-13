@@ -1,3 +1,4 @@
+// 功能：ClassicBtManagerClient：解析 AddressStringToArray。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::parseAddressStringToArray
 // address: 0x233950

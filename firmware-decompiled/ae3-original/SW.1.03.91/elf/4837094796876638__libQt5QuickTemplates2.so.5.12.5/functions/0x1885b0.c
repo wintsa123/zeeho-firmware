@@ -1,3 +1,4 @@
+// 功能：QQuickPanePrivate：更新 ContentHeight。
 // rea decompile_all
 // name: QQuickPanePrivate::updateContentHeight
 // address: 0x1885b0

@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：判断是否为 启用状态。
 // rea decompile_all
 // name: QQuickMouseArea::isEnabled
 // address: 0x31f158

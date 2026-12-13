@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_REQ_print_ex。
 // rea decompile_all
 // name: <EXTERNAL>::X509_REQ_print_ex
 // address: 0x41cb70

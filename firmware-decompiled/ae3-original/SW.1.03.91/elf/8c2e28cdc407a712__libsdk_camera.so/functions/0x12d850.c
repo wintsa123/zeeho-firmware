@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：判断是否为 MessageEnabled。
 // rea decompile_all
 // name: android::CallbackNotifier::isMessageEnabled
 // address: 0x12d850

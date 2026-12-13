@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalImageNode：设置 Antialiasing。
 // rea decompile_all
 // name: QSGBasicInternalImageNode::setAntialiasing
 // address: 0x27d230

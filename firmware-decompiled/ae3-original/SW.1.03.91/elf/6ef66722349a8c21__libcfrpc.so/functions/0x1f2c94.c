@@ -1,3 +1,4 @@
+// 功能：service_registry：销毁 services。
 // rea decompile_all
 // name: asio::detail::service_registry::destroy_services
 // address: 0x1f2c94

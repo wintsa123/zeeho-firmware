@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：移除 block。
 // rea decompile_all
 // name: QTextDocumentPrivate::remove_block
 // address: 0x2ac284

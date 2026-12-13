@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_0011578c
 // address: 0x11578c

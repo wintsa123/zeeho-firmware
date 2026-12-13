@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromUtf16。
 // rea decompile_all
 // name: QString::fromUtf16
 // address: 0x18a710

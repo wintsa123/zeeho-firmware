@@ -1,3 +1,4 @@
+// 功能：构造 QStrokerOps 对象。
 // rea decompile_all
 // name: QStrokerOps::QStrokerOps
 // address: 0x1e24b0

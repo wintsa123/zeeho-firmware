@@ -1,3 +1,4 @@
+// 功能：保存 server_database。
 // rea decompile_all
 // name: save_server_database
 // address: 0x10d750

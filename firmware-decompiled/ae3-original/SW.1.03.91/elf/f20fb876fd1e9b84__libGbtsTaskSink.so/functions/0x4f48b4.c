@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、rfc_precalc_fcs_values 的调用。
 // rea decompile_all
 // name: rfc_mux_new
 // address: 0x4f48b4

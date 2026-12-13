@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_ip6mask_to_cidr，不传入参数。
 // rea decompile_all
 // name: xtables_ip6mask_to_cidr
 // address: 0x1034f0

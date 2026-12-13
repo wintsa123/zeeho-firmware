@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUndefined。
 // rea decompile_all
 // name: QJSValue::isUndefined
 // address: 0x1b5920

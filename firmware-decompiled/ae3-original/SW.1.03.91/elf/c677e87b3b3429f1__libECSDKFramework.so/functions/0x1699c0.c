@@ -1,3 +1,4 @@
+// 功能：析构 ECSDKFrameworkImpl 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::~ECSDKFrameworkImpl
 // address: 0x1699c0

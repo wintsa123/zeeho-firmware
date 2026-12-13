@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextLayout::boundingRect。
 // rea decompile_all
 // name: FUN_0029800c
 // address: 0x29800c

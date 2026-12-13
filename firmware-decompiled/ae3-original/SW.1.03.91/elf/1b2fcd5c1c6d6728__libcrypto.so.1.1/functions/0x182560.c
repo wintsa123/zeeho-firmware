@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_parse_list 的调用。
 // rea decompile_all
 // name: ASN1_str2mask
 // address: 0x182560

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_dlclose 的调用。
 // rea decompile_all
 // name: __unwind_freeres
 // address: 0x113190

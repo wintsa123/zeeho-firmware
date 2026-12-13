@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEglFSDeviceIntegration::platformInit。
 // rea decompile_all
 // name: <EXTERNAL>::QEglFSDeviceIntegration::platformInit
 // address: 0x1029d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxDumpThreadStack。
 // rea decompile_all
 // name: CdxDumpThreadStack
 // address: 0x104780

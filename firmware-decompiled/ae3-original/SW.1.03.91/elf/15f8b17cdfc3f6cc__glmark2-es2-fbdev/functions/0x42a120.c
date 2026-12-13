@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::_M_assign 的调用。
 // rea decompile_all
 // name: FUN_0042a120
 // address: 0x42a120

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、SUB84 的调用。
 // rea decompile_all
 // name: CsrBtCmBnepExtendedDataReq_struct
 // address: 0x40276c

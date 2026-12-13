@@ -1,3 +1,4 @@
+// 功能：构造 StrategyFactory 对象。
 // rea decompile_all
 // name: mmi::audio::StrategyFactory::StrategyFactory
 // address: 0x1a9e60

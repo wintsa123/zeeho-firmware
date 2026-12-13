@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_ip_to_string、_gnutls_cidr_to_string 的调用。
 // rea decompile_all
 // name: FUN_001bbd9c
 // address: 0x1bbd9c

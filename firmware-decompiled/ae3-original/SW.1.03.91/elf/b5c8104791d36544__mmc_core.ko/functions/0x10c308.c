@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_sd_get_cid 的调用。
 // rea decompile_all
 // name: FUN_0010c308
 // address: 0x10c308

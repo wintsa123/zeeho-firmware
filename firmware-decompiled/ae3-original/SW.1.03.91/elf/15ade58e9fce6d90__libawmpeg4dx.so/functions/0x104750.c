@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetVopHdr311 并返回其结果。
 // rea decompile_all
 // name: Mp4GetVopHdr311
 // address: 0x104750

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completeCreateItem。
 // rea decompile_all
 // name: QQuickMenuPrivate::completeCreateItem
 // address: 0x188390

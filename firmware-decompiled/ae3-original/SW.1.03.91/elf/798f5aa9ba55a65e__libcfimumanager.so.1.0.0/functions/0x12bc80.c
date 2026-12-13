@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios_base::Init::Init。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios_base::Init::Init
 // address: 0x12bc80

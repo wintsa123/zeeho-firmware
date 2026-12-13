@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TpSensorLearnStatus。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTpSensorLearnStatus
 // address: 0x1817c0

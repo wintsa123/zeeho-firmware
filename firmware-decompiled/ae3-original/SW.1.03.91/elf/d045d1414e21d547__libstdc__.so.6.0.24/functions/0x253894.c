@@ -1,3 +1,4 @@
+// 功能：wstring：访问内部长度字段。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_length
 // address: 0x253894

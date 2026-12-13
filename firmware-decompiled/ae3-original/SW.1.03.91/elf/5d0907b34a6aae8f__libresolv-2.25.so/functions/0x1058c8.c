@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __fp_nquery。
 // rea decompile_all
 // name: __fp_query
 // address: 0x1058c8

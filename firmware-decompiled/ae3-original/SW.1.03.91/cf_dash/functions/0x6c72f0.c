@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 arctencalStateChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::arctencalStateChanged
 // address: 0x6c72f0

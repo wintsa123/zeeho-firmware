@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_drop、snd_pcm_hw_free 的调用。
 // rea decompile_all
 // name: snd_pcm_close
 // address: 0x105384

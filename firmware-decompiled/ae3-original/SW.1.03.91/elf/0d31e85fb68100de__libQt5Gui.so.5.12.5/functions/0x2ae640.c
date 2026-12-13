@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：删除 Object。
 // rea decompile_all
 // name: QTextDocumentPrivate::deleteObject
 // address: 0x2ae640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAppVersion。
 // rea decompile_all
 // name: mmi::system::getAppVersion
 // address: 0x181560

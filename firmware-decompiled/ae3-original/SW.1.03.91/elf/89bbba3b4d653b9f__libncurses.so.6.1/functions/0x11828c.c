@@ -1,3 +1,4 @@
+// 功能：读取 escdelay_sp。
 // rea decompile_all
 // name: get_escdelay_sp
 // address: 0x11828c

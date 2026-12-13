@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 CarCmdNotified 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onCarCmdNotified
 // address: 0x1437c0

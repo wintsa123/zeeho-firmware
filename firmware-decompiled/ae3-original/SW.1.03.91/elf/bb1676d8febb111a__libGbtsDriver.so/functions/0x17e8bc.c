@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 syscall、driver_get_log_level 的调用。
 // rea decompile_all
 // name: hw_Send_HCI_Disconnect
 // address: 0x17e8bc

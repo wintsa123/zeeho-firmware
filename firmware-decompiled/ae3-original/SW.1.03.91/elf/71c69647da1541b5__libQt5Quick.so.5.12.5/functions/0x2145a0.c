@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVector2D::lengthSquared。
 // rea decompile_all
 // name: <EXTERNAL>::QVector2D::lengthSquared
 // address: 0x2145a0

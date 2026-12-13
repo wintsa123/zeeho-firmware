@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、gpiod_get_raw_value_cansleep 的调用。
 // rea decompile_all
 // name: mmc_gpio_get_ro
 // address: 0x111d60

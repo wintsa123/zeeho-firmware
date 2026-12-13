@@ -1,3 +1,4 @@
+// 功能：析构 QQmlScriptString 对象。
 // rea decompile_all
 // name: QQmlScriptString::~QQmlScriptString
 // address: 0x3006f4

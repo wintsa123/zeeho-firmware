@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_strnequal、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_004051bc
 // address: 0x4051bc

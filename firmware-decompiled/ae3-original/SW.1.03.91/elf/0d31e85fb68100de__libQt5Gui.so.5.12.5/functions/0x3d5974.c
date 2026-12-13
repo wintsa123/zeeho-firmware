@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 orientationChanged 信号。
 // rea decompile_all
 // name: QScreen::orientationChanged
 // address: 0x3d5974

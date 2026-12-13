@@ -1,3 +1,4 @@
+// 功能：FourGManager：处理 RpcNotify 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGManager::onRpcNotify
 // address: 0x191660

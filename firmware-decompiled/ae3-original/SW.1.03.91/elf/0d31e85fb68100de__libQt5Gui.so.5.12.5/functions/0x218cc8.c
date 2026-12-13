@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 0x78) + 4) 的值。
 // rea decompile_all
 // name: QTabletEvent::buttons
 // address: 0x218cc8

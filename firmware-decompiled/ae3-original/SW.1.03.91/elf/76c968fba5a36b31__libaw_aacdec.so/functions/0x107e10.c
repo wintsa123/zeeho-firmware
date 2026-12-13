@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SetBitstreamPointer、GetBits 的调用。
 // rea decompile_all
 // name: aw_npackADTSHeader
 // address: 0x107e10

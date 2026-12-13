@@ -1,3 +1,4 @@
+// 功能：将调用转交给 model，不传入参数。
 // rea decompile_all
 // name: QQuickTableView::model
 // address: 0x212a50

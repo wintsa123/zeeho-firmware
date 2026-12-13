@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGAbstractSoftwareRenderer::addNodeMapping。
 // rea decompile_all
 // name: FUN_00296de0
 // address: 0x296de0

@@ -1,3 +1,4 @@
+// 功能：调用 QRasterPaintEngine::brushChanged 处理状态变化。
 // rea decompile_all
 // name: QBlitterPaintEngine::brushChanged
 // address: 0x3278b8

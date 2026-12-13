@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_trust_list_add_trust_dir 的调用。
 // rea decompile_all
 // name: gnutls_certificate_set_x509_trust_dir
 // address: 0x161dc8

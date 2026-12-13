@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined2 *)(*(long *)(this + 8) + 0xac) 的值。
 // rea decompile_all
 // name: QTextStream::padChar
 // address: 0x31aeb8

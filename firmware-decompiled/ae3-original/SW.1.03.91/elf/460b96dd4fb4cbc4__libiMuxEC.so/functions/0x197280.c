@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbmuxd_recv_timeout，不传入参数。
 // rea decompile_all
 // name: usbmuxd_recv_timeout
 // address: 0x197280

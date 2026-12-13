@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilServActivateStartEx，不传入参数。
 // rea decompile_all
 // name: ObexUtilServActivateStartEx
 // address: 0x23cfd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREADID_hash 的调用。
 // rea decompile_all
 // name: FUN_0023dc84
 // address: 0x23dc84

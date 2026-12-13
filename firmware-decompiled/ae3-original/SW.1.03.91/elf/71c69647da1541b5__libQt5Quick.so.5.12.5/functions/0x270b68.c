@@ -1,3 +1,4 @@
+// 功能：QSGSimpleTextureNode：设置 TextureCoordinatesTransform。
 // rea decompile_all
 // name: QSGSimpleTextureNode::setTextureCoordinatesTransform
 // address: 0x270b68

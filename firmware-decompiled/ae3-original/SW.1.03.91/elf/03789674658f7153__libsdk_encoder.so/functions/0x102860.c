@@ -1,3 +1,4 @@
+// 功能：析构 AWVideoEncoderImpl 对象。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::~AWVideoEncoderImpl
 // address: 0x102860

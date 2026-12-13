@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sm_aes_irk_distribute。
 // rea decompile_all
 // name: FUN_004dd2a0
 // address: 0x4dd2a0

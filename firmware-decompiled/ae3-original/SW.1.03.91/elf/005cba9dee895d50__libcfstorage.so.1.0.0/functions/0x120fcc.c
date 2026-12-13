@@ -1,3 +1,4 @@
+// 功能：构造 _Save_errno 对象。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<double,double,char>(double(*)(char_const*,char**),char_const*,char_const*,unsigned_long*)::_Save_errno::_Save_errno
 // address: 0x120fcc

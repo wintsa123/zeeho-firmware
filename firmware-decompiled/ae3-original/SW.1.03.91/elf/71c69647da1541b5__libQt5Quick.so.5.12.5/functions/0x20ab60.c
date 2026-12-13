@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 TextureMirroring。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setTextureMirroring
 // address: 0x20ab60

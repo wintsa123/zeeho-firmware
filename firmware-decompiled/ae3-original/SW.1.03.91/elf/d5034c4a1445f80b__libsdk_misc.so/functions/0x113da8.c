@@ -1,3 +1,4 @@
+// 功能：析构 DebugLevelThread 对象。
 // rea decompile_all
 // name: DebugLevelThread::~DebugLevelThread
 // address: 0x113da8

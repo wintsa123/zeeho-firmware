@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mbrtowc。
 // rea decompile_all
 // name: <EXTERNAL>::mbrtowc
 // address: 0x2092a0

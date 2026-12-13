@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<1ul,std::default_delete<mmi::wifi::WiFiRpcRequestHandler>>
 // address: 0x186630

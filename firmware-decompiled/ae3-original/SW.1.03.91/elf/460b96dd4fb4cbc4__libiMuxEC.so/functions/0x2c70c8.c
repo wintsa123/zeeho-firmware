@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_nid、OBJ_nid2sn 的调用。
 // rea decompile_all
 // name: PEM_X509_INFO_write_bio
 // address: 0x2c70c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 httpBigPost。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::httpBigPost
 // address: 0x1e8bb0

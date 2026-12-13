@@ -1,3 +1,4 @@
+// 功能：发出 QQuickProgressBar 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickProgressBar::positionChanged
 // address: 0x1e13f8

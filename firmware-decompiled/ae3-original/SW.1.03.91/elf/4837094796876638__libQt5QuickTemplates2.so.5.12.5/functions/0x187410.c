@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 From。
 // rea decompile_all
 // name: QQuickDial::setFrom
 // address: 0x187410

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AppendDNSNameString 的调用。
 // rea decompile_all
 // name: MakeDomainNameFromDNSNameString
 // address: 0x28b9a0

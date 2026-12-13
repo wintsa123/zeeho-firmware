@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eventDispatcher。
 // rea decompile_all
 // name: QThread::eventDispatcher
 // address: 0x18fb70

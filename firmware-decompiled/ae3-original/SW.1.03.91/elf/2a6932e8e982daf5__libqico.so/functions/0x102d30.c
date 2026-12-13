@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOHandler::setFormat。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOHandler::setFormat
 // address: 0x102d30

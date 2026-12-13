@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::now、time_since_epoch 的调用。
 // rea decompile_all
 // name: mmi::log::LogUpload::generateTimestamp[abi:cxx11]
 // address: 0x1748f4

@@ -1,3 +1,4 @@
+// 功能：QIcon：设置 ThemeSearchPaths。
 // rea decompile_all
 // name: QIcon::setThemeSearchPaths
 // address: 0x2582a4

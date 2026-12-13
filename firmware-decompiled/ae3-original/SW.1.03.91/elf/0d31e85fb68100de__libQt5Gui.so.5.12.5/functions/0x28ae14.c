@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::documentLayout、QTextBlock::position 的调用。
 // rea decompile_all
 // name: QTextEngine::shape
 // address: 0x28ae14

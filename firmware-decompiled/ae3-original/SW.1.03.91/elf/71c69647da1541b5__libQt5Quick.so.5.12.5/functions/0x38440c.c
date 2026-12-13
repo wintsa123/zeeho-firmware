@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGMaterialShader::activate、QOpenGLContext::currentContext 的调用。
 // rea decompile_all
 // name: FUN_0038440c
 // address: 0x38440c

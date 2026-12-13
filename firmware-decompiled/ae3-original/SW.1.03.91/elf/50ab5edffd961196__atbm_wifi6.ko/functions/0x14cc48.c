@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_direct_read_reg_32 的调用。
 // rea decompile_all
 // name: atbm_get_chiptype
 // address: 0x14cc48

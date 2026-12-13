@@ -1,3 +1,4 @@
+// 功能：AWStreamPlayerImpl：重置 PPS。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::resetPPS
 // address: 0x1078f4

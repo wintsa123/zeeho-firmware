@@ -1,3 +1,4 @@
+// 功能：析构 _Result 对象。
 // rea decompile_all
 // name: std::__future_base::_Result<void>::~_Result
 // address: 0x289718

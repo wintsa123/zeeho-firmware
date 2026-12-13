@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: snd_mixer_selem_id_free
 // address: 0x1513c4

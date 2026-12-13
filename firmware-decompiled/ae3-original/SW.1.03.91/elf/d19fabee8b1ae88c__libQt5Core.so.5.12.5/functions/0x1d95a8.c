@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 currentTime 的调用。
 // rea decompile_all
 // name: QTime::start
 // address: 0x1d95a8

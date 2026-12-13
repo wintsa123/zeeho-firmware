@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::AEvent、std::__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKCarInfoManagerImpl::uploadTirePressure
 // address: 0x15f808

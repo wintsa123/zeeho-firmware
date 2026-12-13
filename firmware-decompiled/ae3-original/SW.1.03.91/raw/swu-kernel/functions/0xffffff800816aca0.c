@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点的操作。
 // rea decompile_all
 // name: switchD_ffffff80080ea234::caseD_85
 // address: 0xffffff800816aca0

@@ -1,3 +1,4 @@
+// 功能：wstring：访问内部数据指针。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_data
 // address: 0x3ce810

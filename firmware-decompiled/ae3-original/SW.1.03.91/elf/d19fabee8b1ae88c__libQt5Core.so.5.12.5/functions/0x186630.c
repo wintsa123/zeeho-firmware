@@ -1,3 +1,4 @@
+// 功能：QSaveFile：设置 DirectWriteFallback。
 // rea decompile_all
 // name: QSaveFile::setDirectWriteFallback
 // address: 0x186630

@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x18] 的值。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::_M_is_engaged
 // address: 0x268cfc

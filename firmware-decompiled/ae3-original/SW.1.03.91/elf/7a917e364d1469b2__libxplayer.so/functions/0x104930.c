@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetDiscardAudio。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetDiscardAudio
 // address: 0x104930

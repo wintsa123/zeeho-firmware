@@ -1,3 +1,4 @@
+// 功能：ECHIDTransfer：发送 HidDescriptor。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTransfer::sendHidDescriptor
 // address: 0x2bf980

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xc 处的字段。
 // rea decompile_all
 // name: FUN_0031e5cc
 // address: 0x31e5cc

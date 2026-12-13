@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_mpi_ec_sub。
 // rea decompile_all
 // name: FUN_0016a144
 // address: 0x16a144

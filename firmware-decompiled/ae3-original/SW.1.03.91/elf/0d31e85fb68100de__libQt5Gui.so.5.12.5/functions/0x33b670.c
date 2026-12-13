@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 Arc。
 // rea decompile_all
 // name: QPainter::drawArc
 // address: 0x33b670

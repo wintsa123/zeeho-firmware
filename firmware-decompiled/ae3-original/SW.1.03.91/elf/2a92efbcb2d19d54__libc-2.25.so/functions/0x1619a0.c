@@ -1,3 +1,4 @@
+// 功能：向标准输出写入字符串和换行符。
 // rea decompile_all
 // name: puts
 // address: 0x1619a0

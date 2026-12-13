@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_errcode。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_errcode
 // address: 0x403ce0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getenv。
 // rea decompile_all
 // name: <EXTERNAL>::getenv
 // address: 0x10cce0

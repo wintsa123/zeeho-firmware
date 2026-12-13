@@ -1,3 +1,4 @@
+// 功能：构造 QMatrix 对象。
 // rea decompile_all
 // name: QMatrix::QMatrix
 // address: 0x319ccc

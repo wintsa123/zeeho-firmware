@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dsd_read_raw 的调用。
 // rea decompile_all
 // name: dsf_read
 // address: 0x103b80

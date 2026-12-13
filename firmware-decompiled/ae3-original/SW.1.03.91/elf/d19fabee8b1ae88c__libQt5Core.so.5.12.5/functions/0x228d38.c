@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QRegularExpressionMatch::isValid。
 // rea decompile_all
 // name: QRegularExpressionMatchIterator::isValid
 // address: 0x228d38

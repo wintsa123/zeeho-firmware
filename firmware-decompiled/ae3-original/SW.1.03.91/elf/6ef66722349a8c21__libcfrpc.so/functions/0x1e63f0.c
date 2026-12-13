@@ -1,3 +1,4 @@
+// 功能：将调用转交给 eq。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::eq
 // address: 0x1e63f0

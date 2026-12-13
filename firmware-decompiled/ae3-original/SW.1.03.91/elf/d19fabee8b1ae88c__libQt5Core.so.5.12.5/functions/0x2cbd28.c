@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：发送 PostedEvents。
 // rea decompile_all
 // name: QCoreApplicationPrivate::sendPostedEvents
 // address: 0x2cbd28

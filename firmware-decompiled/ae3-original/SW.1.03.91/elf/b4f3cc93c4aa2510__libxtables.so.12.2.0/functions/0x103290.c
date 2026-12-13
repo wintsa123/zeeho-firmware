@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_parse_val_mask，不传入参数。
 // rea decompile_all
 // name: xtables_parse_val_mask
 // address: 0x103290

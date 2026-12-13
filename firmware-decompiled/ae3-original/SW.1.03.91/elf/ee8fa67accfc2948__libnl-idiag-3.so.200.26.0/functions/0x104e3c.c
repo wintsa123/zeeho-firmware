@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存；调用 strdup 复制字符串并分配存储空间。
 // rea decompile_all
 // name: idiagnl_msg_set_cong
 // address: 0x104e3c

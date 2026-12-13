@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getbits8、cdx_read_golomb 的调用。
 // rea decompile_all
 // name: h264_parse_vui
 // address: 0x16e13c

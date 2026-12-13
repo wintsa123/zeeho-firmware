@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 ProcessChannelMode。
 // rea decompile_all
 // name: QProcess::setProcessChannelMode
 // address: 0x18c160

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::wheelEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::wheelEvent
 // address: 0x1300f0

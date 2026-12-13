@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_zero 的调用。
 // rea decompile_all
 // name: _nettle_mpn_set_base256_le
 // address: 0x110a14

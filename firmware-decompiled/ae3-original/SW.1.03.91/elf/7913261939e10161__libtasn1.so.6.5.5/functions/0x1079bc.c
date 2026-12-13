@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 asn1_der_decoding2。
 // rea decompile_all
 // name: FUN_001079bc
 // address: 0x1079bc

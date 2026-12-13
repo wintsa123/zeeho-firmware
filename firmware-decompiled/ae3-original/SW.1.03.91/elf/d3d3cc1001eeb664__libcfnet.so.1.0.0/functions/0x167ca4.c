@@ -1,3 +1,4 @@
+// 功能：NetLooperHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::net::NetLooperHandler::onMessageReceived
 // address: 0x167ca4

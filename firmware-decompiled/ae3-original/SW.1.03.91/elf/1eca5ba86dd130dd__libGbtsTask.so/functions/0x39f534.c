@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AvrcpImagingClientSendConnectCfm、CsrBtUtilBllFreeLinkedList 的调用。
 // rea decompile_all
 // name: AvrcpImgCliObexUtilCallback
 // address: 0x39f534

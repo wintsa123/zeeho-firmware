@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrBtCml2caModeChangeReq_struct 的调用。
 // rea decompile_all
 // name: FUN_00385c44
 // address: 0x385c44

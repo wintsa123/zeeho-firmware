@@ -1,3 +1,4 @@
+// 功能：QFileDialogOptions：设置 MimeTypeFilters。
 // rea decompile_all
 // name: QFileDialogOptions::setMimeTypeFilters
 // address: 0x22aa90

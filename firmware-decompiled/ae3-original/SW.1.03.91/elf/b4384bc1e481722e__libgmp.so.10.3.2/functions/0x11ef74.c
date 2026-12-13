@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011ec78。
 // rea decompile_all
 // name: __gmpq_cmp_z
 // address: 0x11ef74

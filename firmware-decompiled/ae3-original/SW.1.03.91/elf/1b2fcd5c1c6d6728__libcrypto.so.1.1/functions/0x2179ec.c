@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_CTX_set_flags 的调用。
 // rea decompile_all
 // name: EVP_Digest
 // address: 0x2179ec

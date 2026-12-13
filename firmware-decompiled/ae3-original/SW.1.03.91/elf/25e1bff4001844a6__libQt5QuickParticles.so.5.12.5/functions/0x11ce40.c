@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAffectedConnected。
 // rea decompile_all
 // name: QQuickParticleAffector::isAffectedConnected
 // address: 0x11ce40

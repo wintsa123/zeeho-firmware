@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allPropertyNames。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::allPropertyNames
 // address: 0x20abb0

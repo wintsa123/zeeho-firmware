@@ -1,3 +1,4 @@
+// 功能：WeatherManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerRpcClientListener::onNotify
 // address: 0x187474

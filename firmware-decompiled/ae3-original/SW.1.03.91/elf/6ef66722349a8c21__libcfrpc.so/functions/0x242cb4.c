@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
 // address: 0x242cb4

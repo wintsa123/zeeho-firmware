@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug 的调用。
 // rea decompile_all
 // name: QMessageLogger::debug
 // address: 0x1a0560

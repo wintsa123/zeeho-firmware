@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_work_type_switch 的调用。
 // rea decompile_all
 // name: FUN_00113644
 // address: 0x113644

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
 // rea decompile_all
 // name: FUN_001e127c
 // address: 0x1e127c

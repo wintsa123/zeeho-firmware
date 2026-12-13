@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isStaticString。
 // rea decompile_all
 // name: Json::Value::CZString::isStaticString
 // address: 0x1eea00

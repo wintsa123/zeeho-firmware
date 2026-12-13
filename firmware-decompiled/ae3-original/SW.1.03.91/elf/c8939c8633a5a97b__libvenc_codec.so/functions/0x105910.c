@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _RCInitQuene，不传入参数。
 // rea decompile_all
 // name: _RCInitQuene
 // address: 0x105910

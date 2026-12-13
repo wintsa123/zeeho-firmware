@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
 // rea decompile_all
 // name: snd1_pcm_hw_param_set_min
 // address: 0x1630c0

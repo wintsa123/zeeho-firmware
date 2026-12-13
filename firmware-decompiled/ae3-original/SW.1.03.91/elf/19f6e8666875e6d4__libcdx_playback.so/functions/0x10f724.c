@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ReturnPicture、sem_getvalue 的调用。
 // rea decompile_all
 // name: VideoDecCompReturnPicture
 // address: 0x10f724

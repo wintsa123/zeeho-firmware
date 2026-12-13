@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nss_dns_gethostbyname3_r 的调用。
 // rea decompile_all
 // name: _nss_dns_gethostbyname_r
 // address: 0x1023f8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::updateOrAddItemChangeListener。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::updateOrAddItemChangeListener
 // address: 0x188720

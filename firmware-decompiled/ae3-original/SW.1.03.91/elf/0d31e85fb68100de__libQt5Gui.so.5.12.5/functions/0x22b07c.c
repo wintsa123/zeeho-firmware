@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontDialogOptions 的调用。
 // rea decompile_all
 // name: QFontDialogOptions::create
 // address: 0x22b07c

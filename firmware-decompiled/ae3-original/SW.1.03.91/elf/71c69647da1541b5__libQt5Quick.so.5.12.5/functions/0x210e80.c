@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 HAlign。
 // rea decompile_all
 // name: QQuickTextEdit::setHAlign
 // address: 0x210e80

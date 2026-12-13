@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、QEglFSDeviceIntegrationPlugin::qt_metacast 的调用。
 // rea decompile_all
 // name: FUN_00102c5c
 // address: 0x102c5c

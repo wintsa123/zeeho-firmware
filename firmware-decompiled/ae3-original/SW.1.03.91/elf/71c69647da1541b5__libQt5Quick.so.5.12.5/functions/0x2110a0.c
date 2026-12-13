@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalAlignmentChanged，不传入参数。
 // rea decompile_all
 // name: QQuickTextInput::verticalAlignmentChanged
 // address: 0x2110a0

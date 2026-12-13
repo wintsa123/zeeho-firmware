@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glProgramUniform4fv。
 // rea decompile_all
 // name: FUN_00297c00
 // address: 0x297c00

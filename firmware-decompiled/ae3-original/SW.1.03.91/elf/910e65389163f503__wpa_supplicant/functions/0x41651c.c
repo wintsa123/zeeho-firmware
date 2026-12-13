@@ -1,3 +1,4 @@
+// 功能：调用 setvbuf 并返回其结果。
 // rea decompile_all
 // name: FUN_0041651c
 // address: 0x41651c

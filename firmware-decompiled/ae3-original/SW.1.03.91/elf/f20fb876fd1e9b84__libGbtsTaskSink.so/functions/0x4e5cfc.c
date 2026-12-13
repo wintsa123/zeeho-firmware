@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_DisconnectCfm、CID_StandardDestroy 的调用。
 // rea decompile_all
 // name: CID_FsmDisconnectCfm
 // address: 0x4e5cfc

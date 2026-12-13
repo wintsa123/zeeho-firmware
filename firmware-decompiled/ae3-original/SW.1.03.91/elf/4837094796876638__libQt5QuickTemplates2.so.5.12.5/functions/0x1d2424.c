@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d2134。
 // rea decompile_all
 // name: QQuickTextArea::background
 // address: 0x1d2424

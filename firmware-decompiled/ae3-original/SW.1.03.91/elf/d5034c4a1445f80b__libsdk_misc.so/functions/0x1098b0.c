@@ -1,3 +1,4 @@
+// 功能：VectorImpl：判断是否为 Empty。
 // rea decompile_all
 // name: android::VectorImpl::isEmpty
 // address: 0x1098b0

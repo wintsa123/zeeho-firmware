@@ -1,3 +1,4 @@
+// 功能：调用 Avs2InitDecoderParams 并返回其结果。
 // rea decompile_all
 // name: Avs2InitDecoderParams
 // address: 0x102190

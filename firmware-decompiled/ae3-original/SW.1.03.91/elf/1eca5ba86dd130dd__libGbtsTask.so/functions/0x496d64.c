@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsActivateCfm 消息。
 // rea decompile_all
 // name: CsrBtMapsActivateCfmDes
 // address: 0x496d64

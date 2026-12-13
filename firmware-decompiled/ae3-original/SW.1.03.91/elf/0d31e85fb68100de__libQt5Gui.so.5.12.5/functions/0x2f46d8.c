@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toRgb、rgb 的调用。
 // rea decompile_all
 // name: QColor::rgb
 // address: 0x2f46d8

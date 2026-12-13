@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度；调用 strncmp 在给定长度内比较字符串。
 // rea decompile_all
 // name: FUN_0042b1d4
 // address: 0x42b1d4

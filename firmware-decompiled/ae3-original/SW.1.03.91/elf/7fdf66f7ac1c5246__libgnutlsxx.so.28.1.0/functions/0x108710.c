@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_prf_raw。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_prf_raw
 // address: 0x108710

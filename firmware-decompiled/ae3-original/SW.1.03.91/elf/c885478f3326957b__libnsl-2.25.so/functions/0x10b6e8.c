@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001094c8、FUN_00108bf0。
 // rea decompile_all
 // name: nis_mkdir
 // address: 0x10b6e8

@@ -1,3 +1,4 @@
+// 功能：逐字节比较两段内存 并返回调用结果。
 // rea decompile_all
 // name: FUN_00464aa0
 // address: 0x464aa0

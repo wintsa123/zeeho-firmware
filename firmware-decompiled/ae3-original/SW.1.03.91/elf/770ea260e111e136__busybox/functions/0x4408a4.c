@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 geteuid、openlog 的调用。
 // rea decompile_all
 // name: FUN_004408a4
 // address: 0x4408a4

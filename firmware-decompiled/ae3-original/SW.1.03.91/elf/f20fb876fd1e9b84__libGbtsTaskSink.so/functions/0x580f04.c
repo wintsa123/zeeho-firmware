@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListElementRemove 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmParamFailed
 // address: 0x580f04

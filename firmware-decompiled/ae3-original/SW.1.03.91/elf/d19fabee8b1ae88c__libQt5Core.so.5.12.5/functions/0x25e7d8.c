@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0025b328、FUN_00260ca4。
 // rea decompile_all
 // name: QIODevice::bytesAvailable
 // address: 0x25e7d8

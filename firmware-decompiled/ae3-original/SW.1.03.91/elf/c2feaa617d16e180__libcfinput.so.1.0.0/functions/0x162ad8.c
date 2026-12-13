@@ -1,3 +1,4 @@
+// 功能：构造 thread 对象。
 // rea decompile_all
 // name: std::thread::thread<void(mmi::input::InputManagerService::*)(),mmi::input::InputManagerService*>
 // address: 0x162ad8

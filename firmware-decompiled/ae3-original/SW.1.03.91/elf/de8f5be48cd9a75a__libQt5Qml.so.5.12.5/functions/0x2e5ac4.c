@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002ee2c4。
 // rea decompile_all
 // name: QQmlDataBlob::allDependenciesDone
 // address: 0x2e5ac4

@@ -1,3 +1,4 @@
+// 功能：QSGTexture：设置 Filtering。
 // rea decompile_all
 // name: QSGTexture::setFiltering
 // address: 0x270fec

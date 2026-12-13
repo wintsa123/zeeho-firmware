@@ -1,3 +1,4 @@
+// 功能：构造 _Alloc_hider 对象。
 // rea decompile_all
 // name: std::__cxx11::string::_Alloc_hider::_Alloc_hider
 // address: 0x403694

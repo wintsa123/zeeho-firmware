@@ -1,3 +1,4 @@
+// 功能：构造 QAssociativeIterable 对象。
 // rea decompile_all
 // name: QAssociativeIterable::QAssociativeIterable
 // address: 0x2f2648

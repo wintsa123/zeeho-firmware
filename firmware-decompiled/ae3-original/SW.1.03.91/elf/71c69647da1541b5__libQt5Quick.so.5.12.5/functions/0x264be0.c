@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00264b84。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::releaseCachedResources
 // address: 0x264be0

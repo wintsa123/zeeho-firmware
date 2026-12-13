@@ -1,3 +1,4 @@
+// 功能：调用 SSL_set_session 并返回其结果。
 // rea decompile_all
 // name: SSL_set_session
 // address: 0x18fd20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModelPrivate::QAbstractItemModelPrivate。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModelPrivate::QAbstractItemModelPrivate
 // address: 0x10cb30

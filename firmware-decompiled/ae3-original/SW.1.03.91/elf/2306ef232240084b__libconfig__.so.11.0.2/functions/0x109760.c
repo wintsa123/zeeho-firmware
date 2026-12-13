@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 config_setting_set_int_elem。
 // rea decompile_all
 // name: FUN_00109760
 // address: 0x109760

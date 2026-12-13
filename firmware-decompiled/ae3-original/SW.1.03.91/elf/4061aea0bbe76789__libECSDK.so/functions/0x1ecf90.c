@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getQuestion，不传入参数。
 // rea decompile_all
 // name: getQuestion
 // address: 0x1ecf90

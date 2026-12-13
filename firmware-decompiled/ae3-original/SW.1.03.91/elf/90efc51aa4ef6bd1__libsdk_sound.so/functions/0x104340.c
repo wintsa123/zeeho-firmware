@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alsa_pcm_exit。
 // rea decompile_all
 // name: AudioCapThread::alsa_pcm_exit
 // address: 0x104340

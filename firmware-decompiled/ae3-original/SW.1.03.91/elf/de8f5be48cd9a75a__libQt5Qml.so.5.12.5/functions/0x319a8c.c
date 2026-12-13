@@ -1,3 +1,4 @@
+// 功能：QQmlFileSelector：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQmlFileSelector::qt_metacast
 // address: 0x319a8c

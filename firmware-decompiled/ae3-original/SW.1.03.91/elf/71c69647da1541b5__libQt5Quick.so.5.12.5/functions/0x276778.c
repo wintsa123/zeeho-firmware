@@ -1,3 +1,4 @@
+// 功能：发出 QSGGuiThreadShaderEffectManager 的 logAndStatusChanged 信号。
 // rea decompile_all
 // name: QSGGuiThreadShaderEffectManager::logAndStatusChanged
 // address: 0x276778

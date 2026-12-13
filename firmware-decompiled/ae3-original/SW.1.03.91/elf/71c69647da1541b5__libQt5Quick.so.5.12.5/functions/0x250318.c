@@ -1,3 +1,4 @@
+// 功能：QQuickAnimator：设置 TargetItem。
 // rea decompile_all
 // name: QQuickAnimator::setTargetItem
 // address: 0x250318

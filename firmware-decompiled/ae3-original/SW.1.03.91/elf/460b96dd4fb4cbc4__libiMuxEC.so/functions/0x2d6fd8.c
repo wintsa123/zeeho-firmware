@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: BN_GF2m_mod_exp
 // address: 0x2d6fd8

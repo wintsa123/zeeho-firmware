@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 String。
 // rea decompile_all
 // name: QJSValue::isString
 // address: 0x212d20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 defaultStyleHint 的调用。
 // rea decompile_all
 // name: QPlatformDialogHelper::styleHint
 // address: 0x229c58

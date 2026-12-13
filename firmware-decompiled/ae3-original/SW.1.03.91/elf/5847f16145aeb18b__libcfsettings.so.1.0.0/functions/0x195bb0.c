@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 TcsFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseTcsFeedback
 // address: 0x195bb0

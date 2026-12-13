@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<mmi::bt::SoundChannel>::operator=
 // address: 0x2303b0

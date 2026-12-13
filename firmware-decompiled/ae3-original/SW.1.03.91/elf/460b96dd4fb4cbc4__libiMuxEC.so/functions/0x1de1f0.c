@@ -1,3 +1,4 @@
+// 功能：构造 CommentInfo 对象。
 // rea decompile_all
 // name: Json::Value::CommentInfo::CommentInfo
 // address: 0x1de1f0

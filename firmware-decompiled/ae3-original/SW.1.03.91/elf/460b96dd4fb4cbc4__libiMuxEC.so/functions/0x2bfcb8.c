@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_write、BIO_indent 的调用。
 // rea decompile_all
 // name: X509_signature_dump
 // address: 0x2bfcb8

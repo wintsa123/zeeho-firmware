@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 EmergencyBrakeFlashSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyEmergencyBrakeFlashSettingChanged
 // address: 0x181b40

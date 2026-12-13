@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::qt_metacast
 // address: 0x2144f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: mpg123_decoders
 // address: 0x10b57c

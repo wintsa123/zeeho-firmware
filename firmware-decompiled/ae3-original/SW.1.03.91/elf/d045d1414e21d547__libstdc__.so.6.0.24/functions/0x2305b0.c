@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios::rdbuf、streambuf::pubsync 的调用。
 // rea decompile_all
 // name: std::ostream::flush
 // address: 0x2305b0

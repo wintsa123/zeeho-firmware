@@ -1,3 +1,4 @@
+// 功能：QQuickAction：过滤 Qt 事件。
 // rea decompile_all
 // name: QQuickAction::eventFilter
 // address: 0x18ded4

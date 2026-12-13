@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_init_crypto。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_init_crypto
 // address: 0x11df90

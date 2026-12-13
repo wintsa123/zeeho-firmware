@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getSeatInfo response”。
 // rea decompile_all
 // name: FUN_0019eff8
 // address: 0x19eff8

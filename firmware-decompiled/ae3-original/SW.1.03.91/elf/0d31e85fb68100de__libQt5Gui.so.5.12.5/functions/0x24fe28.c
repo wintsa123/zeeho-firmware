@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 boundingRect、qt_defaultDpiX 的调用。
 // rea decompile_all
 // name: QPicture::metric
 // address: 0x24fe28

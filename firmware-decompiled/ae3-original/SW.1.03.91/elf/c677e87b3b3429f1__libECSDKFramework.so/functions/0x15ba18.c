@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 ConnectStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleConnectStatus
 // address: 0x15ba18

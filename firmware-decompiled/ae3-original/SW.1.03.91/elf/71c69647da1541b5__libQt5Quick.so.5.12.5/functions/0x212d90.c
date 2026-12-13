@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQml_addValueTypeProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQml_addValueTypeProvider
 // address: 0x212d90

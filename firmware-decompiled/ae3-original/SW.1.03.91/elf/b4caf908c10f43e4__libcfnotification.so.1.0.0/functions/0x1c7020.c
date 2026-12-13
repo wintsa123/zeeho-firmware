@@ -1,3 +1,4 @@
+// 功能：NotificationRpcListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::notification::NotificationRpcListenHandler::handleClientListening
 // address: 0x1c7020

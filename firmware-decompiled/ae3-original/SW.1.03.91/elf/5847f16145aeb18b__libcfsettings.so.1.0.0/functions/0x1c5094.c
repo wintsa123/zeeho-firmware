@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：读取 CustomKey1。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getCustomKey1
 // address: 0x1c5094

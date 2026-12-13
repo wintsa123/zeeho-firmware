@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::toAffine、QMatrix::QMatrix 的调用。
 // rea decompile_all
 // name: QPaintEngineState::matrix
 // address: 0x336404

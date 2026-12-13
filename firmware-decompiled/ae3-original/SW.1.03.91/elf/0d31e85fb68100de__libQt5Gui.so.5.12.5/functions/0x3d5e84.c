@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 keyboardInputIntervalChanged 信号。
 // rea decompile_all
 // name: QStyleHints::keyboardInputIntervalChanged
 // address: 0x3d5e84

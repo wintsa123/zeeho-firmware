@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、strcmp 的调用。
 // rea decompile_all
 // name: ip6tc_set_policy
 // address: 0x1034cc

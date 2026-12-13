@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_db_remove_session。
 // rea decompile_all
 // name: gnutls::server_session::db_remove
 // address: 0x109630

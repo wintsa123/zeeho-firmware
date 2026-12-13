@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wait_for。
 // rea decompile_all
 // name: <EXTERNAL>::wait_for
 // address: 0x100f40

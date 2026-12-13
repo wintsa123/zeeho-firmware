@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：判断是否为 ComponentComplete。
 // rea decompile_all
 // name: QQuickPopup::isComponentComplete
 // address: 0x1bb0d8

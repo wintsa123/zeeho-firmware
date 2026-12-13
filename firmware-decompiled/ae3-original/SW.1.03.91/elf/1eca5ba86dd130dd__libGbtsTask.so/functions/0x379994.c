@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilAbortRequestEx。
 // rea decompile_all
 // name: CsrBtMapcAbortReqHandler
 // address: 0x379994

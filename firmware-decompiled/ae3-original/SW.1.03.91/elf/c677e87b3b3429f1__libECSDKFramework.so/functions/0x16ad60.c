@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：重置 ECConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::resetECConfig
 // address: 0x16ad60

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 iptc_zero_entries。
 // rea decompile_all
 // name: <EXTERNAL>::iptc_zero_entries
 // address: 0x403390

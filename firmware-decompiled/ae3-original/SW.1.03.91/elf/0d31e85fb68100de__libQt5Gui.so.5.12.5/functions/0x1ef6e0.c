@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QCoreApplication::~QCoreApplication。
 // rea decompile_all
 // name: <EXTERNAL>::QCoreApplication::~QCoreApplication
 // address: 0x1ef6e0

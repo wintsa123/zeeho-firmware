@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitBackgroundHeightChanged。
 // rea decompile_all
 // name: QQuickLabel::implicitBackgroundHeightChanged
 // address: 0x1827a0

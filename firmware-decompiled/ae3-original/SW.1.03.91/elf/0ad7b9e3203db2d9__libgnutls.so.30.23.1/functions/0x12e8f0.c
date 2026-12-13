@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_privkey_import_x509_raw，不传入参数。
 // rea decompile_all
 // name: gnutls_privkey_import_x509_raw
 // address: 0x12e8f0

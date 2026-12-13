@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentLayout::QTextDocumentLayout、QTextDocumentPrivate::setLayout 的调用。
 // rea decompile_all
 // name: QTextDocument::documentLayout
 // address: 0x2a1f84

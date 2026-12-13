@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_mallocz、AudioATRCav_set_pts_info 的调用。
 // rea decompile_all
 // name: AudioATRCav_new_stream
 // address: 0x115948

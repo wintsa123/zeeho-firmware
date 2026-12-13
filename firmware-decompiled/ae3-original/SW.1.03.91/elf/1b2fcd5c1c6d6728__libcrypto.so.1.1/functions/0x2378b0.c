@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00237638 并返回其结果。
 // rea decompile_all
 // name: OCSP_request_add1_nonce
 // address: 0x2378b0

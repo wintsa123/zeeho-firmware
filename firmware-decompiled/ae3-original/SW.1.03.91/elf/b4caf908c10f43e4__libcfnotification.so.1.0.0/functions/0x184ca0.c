@@ -1,3 +1,4 @@
+// 功能：NotificationManagerService2：清除 Special。
 // rea decompile_all
 // name: mmi::notification::NotificationManagerService2::clearSpecial
 // address: 0x184ca0

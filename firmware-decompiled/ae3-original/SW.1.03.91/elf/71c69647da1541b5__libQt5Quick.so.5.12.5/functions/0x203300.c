@@ -1,3 +1,4 @@
+// 功能：将调用转交给 passwordCharacterChanged。
 // rea decompile_all
 // name: QQuickTextInput::passwordCharacterChanged
 // address: 0x203300

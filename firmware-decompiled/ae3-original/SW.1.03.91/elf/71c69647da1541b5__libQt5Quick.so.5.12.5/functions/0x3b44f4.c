@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportItems：停止 UnifiedTimer。
 // rea decompile_all
 // name: QQuickDesignerSupportItems::stopUnifiedTimer
 // address: 0x3b44f4

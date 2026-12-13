@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciSniffSubRatingIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciSniffSubRatingIndHandler
 // address: 0x2411e0

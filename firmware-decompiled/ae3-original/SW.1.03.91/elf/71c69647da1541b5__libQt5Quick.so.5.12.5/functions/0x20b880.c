@@ -1,3 +1,4 @@
+// 功能：将调用转交给 areChildrenAnchoredTo。
 // rea decompile_all
 // name: QQuickDesignerSupport::areChildrenAnchoredTo
 // address: 0x20b880

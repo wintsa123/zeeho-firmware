@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(param_1 + (long)param_2 * 0x18 + 0x78) 的值。
 // rea decompile_all
 // name: egl_color_buffer_get_mapped_address
 // address: 0x306160

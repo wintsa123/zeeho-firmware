@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 posix_spawn_file_actions_init。
 // rea decompile_all
 // name: <EXTERNAL>::posix_spawn_file_actions_init
 // address: 0x209460

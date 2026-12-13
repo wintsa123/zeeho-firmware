@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QRegExp::QRegExp 的调用。
 // rea decompile_all
 // name: FUN_005dc754
 // address: 0x5dc754

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmWriteLpSettingsCompletel2capHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmWriteLpSettingsCompletel2capHandler
 // address: 0x236120

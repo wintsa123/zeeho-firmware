@@ -1,3 +1,4 @@
+// 功能：读取 tty_modified。
 // rea decompile_all
 // name: read_tty_modified
 // address: 0x46d0f8

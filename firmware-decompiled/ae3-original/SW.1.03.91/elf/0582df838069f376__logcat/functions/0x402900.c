@@ -1,3 +1,4 @@
+// 功能：android：清除 Log。
 // rea decompile_all
 // name: android::clearLog
 // address: 0x402900

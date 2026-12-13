@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fd、read 的调用。
 // rea decompile_all
 // name: std::__basic_file<char>::xsgetn
 // address: 0x1b1f58

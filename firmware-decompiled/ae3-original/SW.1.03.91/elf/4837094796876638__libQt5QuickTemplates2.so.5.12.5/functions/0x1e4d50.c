@@ -1,3 +1,4 @@
+// 功能：QQuickStackViewAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickStackViewAttached::metaObject
 // address: 0x1e4d50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromInstId、CsrBtHfHsDeactivateHandler 的调用。
 // rea decompile_all
 // name: CsrBtHfDeactivateStateCmCancelAcceptConnectCfmHandler
 // address: 0x3b10d4

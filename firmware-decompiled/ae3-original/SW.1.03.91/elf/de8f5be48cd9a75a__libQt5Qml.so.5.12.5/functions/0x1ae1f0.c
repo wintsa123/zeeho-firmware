@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：设置 TriggeredOnStart。
 // rea decompile_all
 // name: QQmlTimer::setTriggeredOnStart
 // address: 0x1ae1f0

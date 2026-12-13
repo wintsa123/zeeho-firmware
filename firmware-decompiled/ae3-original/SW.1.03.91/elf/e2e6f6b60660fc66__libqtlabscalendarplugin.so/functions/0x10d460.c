@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDate::addMonths。
 // rea decompile_all
 // name: <EXTERNAL>::QDate::addMonths
 // address: 0x10d460

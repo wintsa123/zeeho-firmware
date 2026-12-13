@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 startConnecting 的调用。
 // rea decompile_all
 // name: avAppConnectReqHandler
 // address: 0x2e6dc4

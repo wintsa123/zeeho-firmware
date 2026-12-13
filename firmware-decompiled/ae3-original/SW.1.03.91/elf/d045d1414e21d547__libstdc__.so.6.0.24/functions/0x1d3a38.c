@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::c_str、std::string::length 的调用。
 // rea decompile_all
 // name: std::_V2::error_category::_M_message
 // address: 0x1d3a38

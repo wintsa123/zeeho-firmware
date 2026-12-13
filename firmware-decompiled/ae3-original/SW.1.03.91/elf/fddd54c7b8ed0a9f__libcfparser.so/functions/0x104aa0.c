@@ -1,3 +1,4 @@
+// 功能：string：取得分配器。
 // rea decompile_all
 // name: std::__cxx11::string::_M_get_allocator
 // address: 0x104aa0

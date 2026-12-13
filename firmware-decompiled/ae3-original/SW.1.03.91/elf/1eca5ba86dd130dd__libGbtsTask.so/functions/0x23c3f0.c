@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_map_list_subfolders_fail，不传入参数。
 // rea decompile_all
 // name: ap_send_map_list_subfolders_fail
 // address: 0x23c3f0

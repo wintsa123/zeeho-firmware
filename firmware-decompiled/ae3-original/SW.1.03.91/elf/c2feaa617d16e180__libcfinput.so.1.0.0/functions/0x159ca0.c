@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__invoke_impl<void,void(mmi::input::InputManagerService::*)(),mmi::input::InputManagerService*>
 // address: 0x159ca0

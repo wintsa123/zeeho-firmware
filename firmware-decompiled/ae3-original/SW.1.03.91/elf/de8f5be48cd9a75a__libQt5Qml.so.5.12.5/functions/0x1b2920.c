@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertSorted。
 // rea decompile_all
 // name: QmlIR::Object::insertSorted
 // address: 0x1b2920

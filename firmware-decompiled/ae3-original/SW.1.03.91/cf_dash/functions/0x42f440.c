@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileInfo::fileName。
 // rea decompile_all
 // name: <EXTERNAL>::QFileInfo::fileName
 // address: 0x42f440

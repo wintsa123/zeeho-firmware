@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlType::QQmlType、std::__throw_bad_function_call 的调用。
 // rea decompile_all
 // name: FUN_002d9ff0
 // address: 0x2d9ff0

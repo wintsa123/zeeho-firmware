@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_M_widen_init 的调用。
 // rea decompile_all
 // name: std::__pad<char,std::char_traits<char>>::_S_pad
 // address: 0x3a4640

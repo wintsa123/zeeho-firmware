@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __popcountdi2 的调用。
 // rea decompile_all
 // name: FUN_009c7ac0
 // address: 0x9c7ac0

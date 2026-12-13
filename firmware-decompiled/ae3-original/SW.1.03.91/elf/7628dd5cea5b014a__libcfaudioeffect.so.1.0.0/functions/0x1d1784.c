@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::chrono::duration<long,std::ratio<1l,1000l>>::count
 // address: 0x1d1784

@@ -1,3 +1,4 @@
+// 功能：调用 matroska_parse_seekhead 并返回其结果。
 // rea decompile_all
 // name: matroska_parse_seekhead
 // address: 0x10e730

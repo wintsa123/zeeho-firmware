@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0x80 - iVar3。
 // rea decompile_all
 // name: FUN_00100c8c
 // address: 0x100c8c

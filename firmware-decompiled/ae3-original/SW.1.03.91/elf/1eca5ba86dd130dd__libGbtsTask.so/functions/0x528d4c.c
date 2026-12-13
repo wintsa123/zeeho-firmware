@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTlsSessionCreateCfm 消息。
 // rea decompile_all
 // name: CsrTlsSessionCreateCfmDes
 // address: 0x528d4c

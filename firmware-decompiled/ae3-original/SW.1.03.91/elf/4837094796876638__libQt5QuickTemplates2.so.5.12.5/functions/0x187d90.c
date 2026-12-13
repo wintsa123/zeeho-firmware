@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 尺寸。
 // rea decompile_all
 // name: QQuickScrollBar::setSize
 // address: 0x187d90

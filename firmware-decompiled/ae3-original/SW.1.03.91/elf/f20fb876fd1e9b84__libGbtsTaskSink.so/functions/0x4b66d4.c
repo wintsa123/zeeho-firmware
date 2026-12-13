@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppGetInstancesQidCfm 消息。
 // rea decompile_all
 // name: CsrBtSppGetInstancesQidCfmSer
 // address: 0x4b66d4

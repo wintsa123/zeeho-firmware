@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cnfexprEval 的调用。
 // rea decompile_all
 // name: cnfexprEvalCollection
 // address: 0x4538b8

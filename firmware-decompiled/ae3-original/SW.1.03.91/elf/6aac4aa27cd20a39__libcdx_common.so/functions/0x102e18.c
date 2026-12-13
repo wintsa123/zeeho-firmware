@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IniParserInit、iniparser_find_entry 的调用。
 // rea decompile_all
 // name: IniParserFindEntry
 // address: 0x102e18

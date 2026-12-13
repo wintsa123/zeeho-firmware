@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AEvent::AEvent、AEvent::setVariant 的调用。
 // rea decompile_all
 // name: FUN_001605dc
 // address: 0x1605dc

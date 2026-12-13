@@ -1,3 +1,4 @@
+// 功能：返回表达式 0 < *(int *)(this + 0x10) 的值。
 // rea decompile_all
 // name: std::string::_Rep::_M_is_shared
 // address: 0x369168

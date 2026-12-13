@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mallinfo。
 // rea decompile_all
 // name: <EXTERNAL>::mallinfo
 // address: 0x209bb0

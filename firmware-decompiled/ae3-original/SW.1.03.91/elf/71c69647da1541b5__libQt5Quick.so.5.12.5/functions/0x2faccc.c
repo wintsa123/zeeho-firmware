@@ -1,3 +1,4 @@
+// 功能：调用 QQuickText::textChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002faccc
 // address: 0x2faccc

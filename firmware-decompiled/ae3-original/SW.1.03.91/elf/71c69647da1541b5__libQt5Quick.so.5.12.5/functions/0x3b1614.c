@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickDesignerSupportProperties::hasValidResetBinding。
 // rea decompile_all
 // name: FUN_003b1614
 // address: 0x3b1614

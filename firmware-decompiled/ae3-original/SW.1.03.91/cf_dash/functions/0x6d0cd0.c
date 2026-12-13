@@ -1,3 +1,4 @@
+// 功能：发出 BTMusicPage 的 durationChanged 信号。
 // rea decompile_all
 // name: BTMusicPage::durationChanged
 // address: 0x6d0cd0

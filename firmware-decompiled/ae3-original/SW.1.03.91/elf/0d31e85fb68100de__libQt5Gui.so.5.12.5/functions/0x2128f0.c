@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 disconnectFromScreen 的调用。
 // rea decompile_all
 // name: QWindowPrivate::connectToScreen
 // address: 0x2128f0

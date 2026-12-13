@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_num_bits 的调用。
 // rea decompile_all
 // name: BN_mod_exp2_mont
 // address: 0x2d4460

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QVariant::toReal。
 // rea decompile_all
 // name: QQuickRotationAnimation::from
 // address: 0x225714

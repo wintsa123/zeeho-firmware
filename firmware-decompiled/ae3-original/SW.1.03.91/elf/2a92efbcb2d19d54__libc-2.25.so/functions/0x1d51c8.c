@@ -1,3 +1,4 @@
+// 功能：将调用转交给 argp_state_help。
 // rea decompile_all
 // name: argp_usage
 // address: 0x1d51c8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_wait_for_cmd 的调用。
 // rea decompile_all
 // name: mmc_send_relative_addr
 // address: 0x10d068

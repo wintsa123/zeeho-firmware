@@ -1,3 +1,4 @@
+// 功能：将调用转交给 document。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::document
 // address: 0x1edae0

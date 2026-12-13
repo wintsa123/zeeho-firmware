@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SRP_Calc_B。
 // rea decompile_all
 // name: <EXTERNAL>::SRP_Calc_B
 // address: 0x11ce30

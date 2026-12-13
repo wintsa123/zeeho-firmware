@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertRows。
 // rea decompile_all
 // name: QTextTable::insertRows
 // address: 0x1eafd0

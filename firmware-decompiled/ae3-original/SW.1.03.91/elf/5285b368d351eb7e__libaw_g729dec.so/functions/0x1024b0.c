@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Lsp_decw_reset，不传入参数。
 // rea decompile_all
 // name: Lsp_decw_reset
 // address: 0x1024b0

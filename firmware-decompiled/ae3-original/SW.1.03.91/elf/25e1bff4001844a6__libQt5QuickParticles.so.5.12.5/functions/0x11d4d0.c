@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QArrayData::deallocate。
 // rea decompile_all
 // name: <EXTERNAL>::QArrayData::deallocate
 // address: 0x11d4d0

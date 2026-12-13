@@ -1,3 +1,4 @@
+// 功能：构造 CpMcuHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::CpMcuHandler
 // address: 0x22c7ec

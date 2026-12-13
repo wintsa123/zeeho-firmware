@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x3e 处的操作。
 // rea decompile_all
 // name: idiagnl_msg_set_dport
 // address: 0x104c84

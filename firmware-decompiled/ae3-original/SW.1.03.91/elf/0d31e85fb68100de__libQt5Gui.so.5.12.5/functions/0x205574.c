@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 focusWindowChanged 信号。
 // rea decompile_all
 // name: QGuiApplication::focusWindowChanged
 // address: 0x205574

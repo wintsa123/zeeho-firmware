@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 CurveThreshold。
 // rea decompile_all
 // name: QPainterPathStroker::setCurveThreshold
 // address: 0x341b38

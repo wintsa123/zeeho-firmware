@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_class_get_private、snd_dlclose 的调用。
 // rea decompile_all
 // name: FUN_00153dc4
 // address: 0x153dc4

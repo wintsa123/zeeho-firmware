@@ -1,3 +1,4 @@
+// 功能：构造 ICpManager 对象。
 // rea decompile_all
 // name: mmi::cp::ICpManager::ICpManager
 // address: 0x21a740

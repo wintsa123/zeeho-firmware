@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_detach 的调用。
 // rea decompile_all
 // name: FUN_00347ff0
 // address: 0x347ff0

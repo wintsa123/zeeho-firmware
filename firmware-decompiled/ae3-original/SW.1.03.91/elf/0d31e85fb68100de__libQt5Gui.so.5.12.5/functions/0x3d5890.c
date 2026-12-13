@@ -1,3 +1,4 @@
+// 功能：发出 QScreen 的 physicalSizeChanged 信号。
 // rea decompile_all
 // name: QScreen::physicalSizeChanged
 // address: 0x3d5890

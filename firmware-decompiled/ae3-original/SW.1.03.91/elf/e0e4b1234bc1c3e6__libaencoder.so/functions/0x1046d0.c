@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FWRITEBS，不传入参数。
 // rea decompile_all
 // name: FWRITEBS
 // address: 0x1046d0

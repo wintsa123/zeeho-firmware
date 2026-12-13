@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：设置 VelocityFromMovement。
 // rea decompile_all
 // name: QQuickParticleEmitter::setVelocityFromMovement
 // address: 0x11e810

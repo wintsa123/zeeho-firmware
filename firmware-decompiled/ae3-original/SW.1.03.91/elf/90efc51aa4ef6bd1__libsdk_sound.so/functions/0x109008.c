@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_prepare、snd_strerror 的调用。
 // rea decompile_all
 // name: AudioCapThread::alsa_recovery
 // address: 0x109008

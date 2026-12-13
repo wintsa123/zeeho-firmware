@@ -1,3 +1,4 @@
+// 功能：QQuickYAnimator：创建 Job。
 // rea decompile_all
 // name: QQuickYAnimator::createJob
 // address: 0x24f938

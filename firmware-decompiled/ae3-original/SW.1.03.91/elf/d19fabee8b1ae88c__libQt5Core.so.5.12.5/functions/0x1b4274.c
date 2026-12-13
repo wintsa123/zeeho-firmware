@@ -1,3 +1,4 @@
+// 功能：QByteArrayMatcher：设置 Pattern。
 // rea decompile_all
 // name: QByteArrayMatcher::setPattern
 // address: 0x1b4274

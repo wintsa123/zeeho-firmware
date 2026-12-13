@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_char_const,std::shared_ptr<mmi::password::IVerifyCallback>>::pair<int&,std::shared_ptr<mmi::password::IVerifyCallback>&,true>
 // address: 0x132220

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deleter。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::cfmonitor::MonitorManagerImpl,std::default_delete<mmi::cfmonitor::MonitorManagerImpl>>::_M_deleter
 // address: 0x10cf10

@@ -1,3 +1,4 @@
+// 功能：析构 QDragEnterEvent 对象。
 // rea decompile_all
 // name: QDragEnterEvent::~QDragEnterEvent
 // address: 0x217df0

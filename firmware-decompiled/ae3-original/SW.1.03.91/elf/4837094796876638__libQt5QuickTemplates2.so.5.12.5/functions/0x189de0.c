@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 WheelEnabled。
 // rea decompile_all
 // name: QQuickControl::setWheelEnabled
 // address: 0x189de0

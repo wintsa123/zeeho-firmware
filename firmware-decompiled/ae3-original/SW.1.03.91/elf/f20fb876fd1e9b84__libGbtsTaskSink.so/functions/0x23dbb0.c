@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_check_sm_response，不传入参数。
 // rea decompile_all
 // name: rfc_check_sm_response
 // address: 0x23dbb0

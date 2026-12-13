@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::delegateChanged
 // address: 0x36a004

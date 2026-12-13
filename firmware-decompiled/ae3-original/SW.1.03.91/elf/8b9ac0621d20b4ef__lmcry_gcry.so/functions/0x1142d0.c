@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpConstructFinalize，不传入参数。
 // rea decompile_all
 // name: wtpConstructFinalize
 // address: 0x1142d0

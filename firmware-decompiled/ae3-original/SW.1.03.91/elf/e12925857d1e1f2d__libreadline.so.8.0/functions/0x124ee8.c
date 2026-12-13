@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcasecmp、rl_get_keymap_name_from_edit_mode 的调用。
 // rea decompile_all
 // name: FUN_00124ee8
 // address: 0x124ee8

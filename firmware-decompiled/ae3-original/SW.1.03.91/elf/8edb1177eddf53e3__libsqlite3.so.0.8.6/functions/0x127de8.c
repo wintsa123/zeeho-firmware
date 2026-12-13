@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x4010 写入 piVar1 偏移 2 处的操作。
 // rea decompile_all
 // name: sqlite3_result_zeroblob
 // address: 0x127de8

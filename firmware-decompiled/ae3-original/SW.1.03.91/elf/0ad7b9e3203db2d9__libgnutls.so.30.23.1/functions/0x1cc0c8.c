@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_ocsp_resp_get_status、gnutls_strerror 的调用。
 // rea decompile_all
 // name: FUN_001cc0c8
 // address: 0x1cc0c8

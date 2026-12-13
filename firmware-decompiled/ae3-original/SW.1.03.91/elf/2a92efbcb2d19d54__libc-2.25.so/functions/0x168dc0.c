@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、_obstack_newchunk 的调用。
 // rea decompile_all
 // name: FUN_00168dc0
 // address: 0x168dc0

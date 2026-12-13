@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 颜色。
 // rea decompile_all
 // name: QQuickIconLabel::setColor
 // address: 0x11d5fc

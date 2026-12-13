@@ -1,3 +1,4 @@
+// 功能：析构 NotificationInfo 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationInfo::~NotificationInfo
 // address: 0x19b984

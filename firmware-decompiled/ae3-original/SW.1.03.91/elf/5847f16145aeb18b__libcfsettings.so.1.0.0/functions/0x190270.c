@@ -1,3 +1,4 @@
+// 功能：构造 SettingsRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::settings::SettingsRpcClientListener::SettingsRpcClientListener
 // address: 0x190270

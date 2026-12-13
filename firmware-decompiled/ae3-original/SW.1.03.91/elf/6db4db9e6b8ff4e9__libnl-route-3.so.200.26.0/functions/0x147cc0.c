@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_object_get、nl_data_clone 的调用。
 // rea decompile_all
 // name: rtnl_tc_clone
 // address: 0x147cc0

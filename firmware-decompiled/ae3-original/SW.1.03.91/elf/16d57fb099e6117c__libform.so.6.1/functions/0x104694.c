@@ -1,3 +1,4 @@
+// 功能：设置 field_opts。
 // rea decompile_all
 // name: set_field_opts
 // address: 0x104694

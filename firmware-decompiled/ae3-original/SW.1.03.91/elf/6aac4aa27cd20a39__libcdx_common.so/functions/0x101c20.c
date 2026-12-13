@@ -1,3 +1,4 @@
+// 功能：调用 iniparser_getstring 并返回其结果。
 // rea decompile_all
 // name: iniparser_getstring
 // address: 0x101c20

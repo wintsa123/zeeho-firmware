@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x148) 的值。
 // rea decompile_all
 // name: QQuickOverlay::modal
 // address: 0x1b1e8c

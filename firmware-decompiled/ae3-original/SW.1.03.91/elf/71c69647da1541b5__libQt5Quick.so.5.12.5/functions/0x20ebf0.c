@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorRectangleChanged。
 // rea decompile_all
 // name: QQuickTextEdit::cursorRectangleChanged
 // address: 0x20ebf0

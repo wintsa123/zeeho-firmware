@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmDmModeSettingsReq 消息。
 // rea decompile_all
 // name: CsrBtCmDmModeSettingsReqDes
 // address: 0x448ac4

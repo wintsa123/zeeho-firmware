@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_install。
 // rea decompile_all
 // name: fdevent_install
 // address: 0x1e6840

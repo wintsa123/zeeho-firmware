@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：设置 VerticalHeaderItem。
 // rea decompile_all
 // name: QStandardItemModel::setVerticalHeaderItem
 // address: 0x1e8000

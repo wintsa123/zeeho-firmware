@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：读取 AutoFocusStatus。
 // rea decompile_all
 // name: android::V4L2CameraDevice::getAutoFocusStatus
 // address: 0x12bfa8

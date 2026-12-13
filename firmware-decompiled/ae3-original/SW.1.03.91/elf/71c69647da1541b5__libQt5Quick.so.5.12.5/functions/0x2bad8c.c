@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 removeFromDirtyList、QQuickWindowPrivate::removeGrabber 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::derefWindow
 // address: 0x2bad8c

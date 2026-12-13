@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::begin。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::begin
 // address: 0x20c100

@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 CurRecordStat。
 // rea decompile_all
 // name: RecordCamera::setCurRecordStat
 // address: 0x143658

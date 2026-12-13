@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 validCacheNum、memcpy 的调用。
 // rea decompile_all
 // name: CacheManagerRequestData
 // address: 0x112e1c

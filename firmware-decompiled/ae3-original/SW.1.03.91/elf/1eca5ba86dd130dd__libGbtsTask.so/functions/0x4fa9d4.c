@@ -1,3 +1,4 @@
+// 功能：构造 set_event_filter 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_set_event_filter
 // address: 0x4fa9d4

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 flickStarted 信号。
 // rea decompile_all
 // name: QQuickPathView::flickStarted
 // address: 0x36a11c

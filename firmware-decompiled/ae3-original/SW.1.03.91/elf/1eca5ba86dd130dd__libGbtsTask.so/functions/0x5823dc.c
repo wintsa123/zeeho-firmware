@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、attlib_read_multi_req 的调用。
 // rea decompile_all
 // name: FUN_005823dc
 // address: 0x5823dc

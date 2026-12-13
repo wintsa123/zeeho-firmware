@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitionObject，不传入参数。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::transitionObject
 // address: 0x204130

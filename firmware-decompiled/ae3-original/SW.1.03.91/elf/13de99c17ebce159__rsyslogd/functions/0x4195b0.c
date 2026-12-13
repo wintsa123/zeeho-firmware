@@ -1,3 +1,4 @@
+// 功能：读取 PRI。
 // rea decompile_all
 // name: getPRI
 // address: 0x4195b0

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrMessageCsrUint8 消息。
 // rea decompile_all
 // name: CsrMessageCsrUint8Des
 // address: 0x5333d0

@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储地址。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<std::pair<cfcp_adv_channel_t_const,bool>>::_M_addr
 // address: 0x214af0

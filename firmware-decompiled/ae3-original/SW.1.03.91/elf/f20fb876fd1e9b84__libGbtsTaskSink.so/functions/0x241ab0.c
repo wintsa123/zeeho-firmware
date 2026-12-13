@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetIndexForServiceUuid128，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetIndexForServiceUuid128
 // address: 0x241ab0

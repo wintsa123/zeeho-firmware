@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegularExpressionMatch::capturedLength。
 // rea decompile_all
 // name: <EXTERNAL>::QRegularExpressionMatch::capturedLength
 // address: 0x1eabd0

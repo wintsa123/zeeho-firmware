@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::compare、std::system_category 的调用。
 // rea decompile_all
 // name: FUN_010083a4
 // address: 0x10083a4

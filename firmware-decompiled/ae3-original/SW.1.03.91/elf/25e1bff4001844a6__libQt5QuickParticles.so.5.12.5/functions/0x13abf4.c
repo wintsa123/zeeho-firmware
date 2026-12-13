@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、stillAlive 的调用。
 // rea decompile_all
 // name: QQuickParticleData::debugDump
 // address: 0x13abf4

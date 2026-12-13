@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_set_current，不传入参数。
 // rea decompile_all
 // name: ssl_cert_set_current
 // address: 0x199280

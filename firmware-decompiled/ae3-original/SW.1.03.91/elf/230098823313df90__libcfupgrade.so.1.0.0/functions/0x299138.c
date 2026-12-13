@@ -1,3 +1,4 @@
+// 功能：vector：返回元素数量。
 // rea decompile_all
 // name: std::vector<UpgradeStatus,std::allocator<UpgradeStatus>>::size
 // address: 0x299138

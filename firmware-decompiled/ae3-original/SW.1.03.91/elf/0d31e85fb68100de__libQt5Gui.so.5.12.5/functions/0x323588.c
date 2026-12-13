@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::QRegion 的调用。
 // rea decompile_all
 // name: QPaintEngine::systemClip
 // address: 0x323588

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlOpenMetaObjectType::QQmlOpenMetaObjectType。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlOpenMetaObjectType::QQmlOpenMetaObjectType
 // address: 0x208930

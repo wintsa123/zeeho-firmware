@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exit 的调用。
 // rea decompile_all
 // name: pthread_exit
 // address: 0x1d5688

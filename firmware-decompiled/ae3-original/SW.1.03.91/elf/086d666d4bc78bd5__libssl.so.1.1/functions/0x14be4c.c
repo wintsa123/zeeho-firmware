@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TLS_method、DTLS_method 的调用。
 // rea decompile_all
 // name: FUN_0014be4c
 // address: 0x14be4c

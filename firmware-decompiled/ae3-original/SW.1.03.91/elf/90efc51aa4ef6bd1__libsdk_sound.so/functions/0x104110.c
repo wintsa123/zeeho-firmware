@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 systemTime。
 // rea decompile_all
 // name: <EXTERNAL>::systemTime
 // address: 0x104110

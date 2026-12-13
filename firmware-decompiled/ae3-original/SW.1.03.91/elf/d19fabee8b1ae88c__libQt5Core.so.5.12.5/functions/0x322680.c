@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 ProcessingInstruction。
 // rea decompile_all
 // name: QXmlStreamWriter::writeProcessingInstruction
 // address: 0x322680

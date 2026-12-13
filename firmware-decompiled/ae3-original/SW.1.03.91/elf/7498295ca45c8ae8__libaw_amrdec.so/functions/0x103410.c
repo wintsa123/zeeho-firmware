@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_ACELP_phase_dispersion，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_ACELP_phase_dispersion
 // address: 0x103410

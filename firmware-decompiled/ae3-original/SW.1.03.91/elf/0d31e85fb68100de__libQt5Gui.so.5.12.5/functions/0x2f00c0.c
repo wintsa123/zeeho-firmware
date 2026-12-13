@@ -1,3 +1,4 @@
+// 功能：QGradient：设置 InterpolationMode。
 // rea decompile_all
 // name: QGradient::setInterpolationMode
 // address: 0x2f00c0

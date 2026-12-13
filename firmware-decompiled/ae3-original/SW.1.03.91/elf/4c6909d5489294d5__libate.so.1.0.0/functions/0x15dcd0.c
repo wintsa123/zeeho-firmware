@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_end_addr。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_Bvector_impl::_M_end_addr
 // address: 0x15dcd0

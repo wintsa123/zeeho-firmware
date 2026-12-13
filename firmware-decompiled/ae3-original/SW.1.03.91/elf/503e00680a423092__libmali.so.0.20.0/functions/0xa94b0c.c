@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_00a94b0c
 // address: 0xa94b0c

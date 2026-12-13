@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMessagesFileOverSize，不传入参数。
 // rea decompile_all
 // name: mmi::log::LogUpload::isMessagesFileOverSize
 // address: 0x163db0

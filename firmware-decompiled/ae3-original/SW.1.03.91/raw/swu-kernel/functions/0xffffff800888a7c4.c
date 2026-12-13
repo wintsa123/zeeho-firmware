@@ -1,3 +1,4 @@
+// 功能：返回表达式 DAT_ffffff80089e4e50 + (param_1 >> 0x1e & 0x1ff) * 8 的值。
 // rea decompile_all
 // name: FUN_ffffff800888a7c4
 // address: 0xffffff800888a7c4

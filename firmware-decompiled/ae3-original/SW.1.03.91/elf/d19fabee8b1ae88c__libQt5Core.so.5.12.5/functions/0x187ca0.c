@@ -1,3 +1,4 @@
+// 功能：析构 QSettings 对象。
 // rea decompile_all
 // name: QSettings::~QSettings
 // address: 0x187ca0

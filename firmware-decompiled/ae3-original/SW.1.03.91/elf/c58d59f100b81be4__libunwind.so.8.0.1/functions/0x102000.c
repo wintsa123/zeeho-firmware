@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpagesize。
 // rea decompile_all
 // name: <EXTERNAL>::getpagesize
 // address: 0x102000

@@ -1,3 +1,4 @@
+// 功能：LicenseManager：构建 PubKey。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::buildPubKey
 // address: 0x250c00

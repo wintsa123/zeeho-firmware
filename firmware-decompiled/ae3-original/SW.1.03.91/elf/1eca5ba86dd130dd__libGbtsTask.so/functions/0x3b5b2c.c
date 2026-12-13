@@ -1,3 +1,4 @@
+// 功能：发送 HfSupportedHfInd。
 // rea decompile_all
 // name: sendHfSupportedHfInd
 // address: 0x3b5b2c

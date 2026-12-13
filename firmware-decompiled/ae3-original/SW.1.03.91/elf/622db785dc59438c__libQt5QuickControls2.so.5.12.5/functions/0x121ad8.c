@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001209ac，不传入参数。
 // rea decompile_all
 // name: QQuickStyleSelector::selectors
 // address: 0x121ad8

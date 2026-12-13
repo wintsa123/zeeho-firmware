@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTimer::singleShotImpl、qt_metatype_id 的调用。
 // rea decompile_all
 // name: FUN_006a6698
 // address: 0x6a6698

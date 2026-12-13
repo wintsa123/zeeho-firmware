@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: vp9_tx_counts_to_branch_counts_8x8
 // address: 0x10aadc

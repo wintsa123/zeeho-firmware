@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waitForFinished。
 // rea decompile_all
 // name: QFutureInterfaceBase::waitForFinished
 // address: 0x18c1f0

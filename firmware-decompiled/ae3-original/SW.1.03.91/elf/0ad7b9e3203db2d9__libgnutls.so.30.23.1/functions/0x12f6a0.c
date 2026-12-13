@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_set_x509_key，不传入参数。
 // rea decompile_all
 // name: gnutls_certificate_set_x509_key
 // address: 0x12f6a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mem_calloc、Str_dup 的调用。
 // rea decompile_all
 // name: FUN_004166f4
 // address: 0x4166f4

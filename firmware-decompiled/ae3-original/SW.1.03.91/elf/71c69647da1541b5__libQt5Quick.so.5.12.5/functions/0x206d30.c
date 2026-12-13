@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMatrix::translate。
 // rea decompile_all
 // name: <EXTERNAL>::QMatrix::translate
 // address: 0x206d30

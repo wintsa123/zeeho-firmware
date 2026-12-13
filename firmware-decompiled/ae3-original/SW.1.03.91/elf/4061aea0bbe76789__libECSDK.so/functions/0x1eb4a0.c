@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isInt。
 // rea decompile_all
 // name: Json::Value::isInt
 // address: 0x1eb4a0

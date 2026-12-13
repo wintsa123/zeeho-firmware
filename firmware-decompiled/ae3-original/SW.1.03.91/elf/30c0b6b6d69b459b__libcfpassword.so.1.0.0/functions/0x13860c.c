@@ -1,3 +1,4 @@
+// 功能：PasswordRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::password::PasswordRpcClientListener::onNotify
 // address: 0x13860c

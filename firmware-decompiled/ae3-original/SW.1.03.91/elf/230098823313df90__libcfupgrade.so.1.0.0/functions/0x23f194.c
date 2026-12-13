@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 UpgradeCondition。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkUpgradeCondition
 // address: 0x23f194

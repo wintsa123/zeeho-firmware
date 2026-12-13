@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickSpinButton::setIndicator。
 // rea decompile_all
 // name: FUN_001c547c
 // address: 0x1c547c

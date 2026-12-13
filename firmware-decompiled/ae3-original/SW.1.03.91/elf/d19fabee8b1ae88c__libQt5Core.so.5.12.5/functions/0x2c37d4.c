@@ -1,3 +1,4 @@
+// 功能：构造 QLibrary 对象。
 // rea decompile_all
 // name: QLibrary::QLibrary
 // address: 0x2c37d4

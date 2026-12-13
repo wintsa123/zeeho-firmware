@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x98 处的字段。
 // rea decompile_all
 // name: X509_STORE_CTX_get0_chain
 // address: 0x27c0c0

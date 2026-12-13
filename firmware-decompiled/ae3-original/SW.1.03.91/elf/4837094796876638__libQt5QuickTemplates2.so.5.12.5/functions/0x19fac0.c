@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPalette::QPalette、QPalette::resolve 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::inheritPalette
 // address: 0x19fac0

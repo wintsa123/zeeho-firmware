@@ -1,3 +1,4 @@
+// 功能：读取 base_dir。
 // rea decompile_all
 // name: get_base_dir
 // address: 0x11e3e4

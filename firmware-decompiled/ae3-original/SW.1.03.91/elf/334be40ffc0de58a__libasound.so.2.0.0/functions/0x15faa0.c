@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hw_params_set_subformat_first 的调用。
 // rea decompile_all
 // name: __old_snd_pcm_hw_params_set_subformat_first
 // address: 0x15faa0

@@ -1,3 +1,4 @@
+// 功能：读取 audio。
 // rea decompile_all
 // name: get_audio
 // address: 0x1122d0

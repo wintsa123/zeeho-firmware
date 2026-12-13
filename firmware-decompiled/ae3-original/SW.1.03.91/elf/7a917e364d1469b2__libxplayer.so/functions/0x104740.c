@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerConfigVideoRotateDegree。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerConfigVideoRotateDegree
 // address: 0x104740

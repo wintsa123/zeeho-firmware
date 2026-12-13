@@ -1,3 +1,4 @@
+// 功能：构造 ProgressControlInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::ProgressControlInfo::ProgressControlInfo
 // address: 0x2b45a0

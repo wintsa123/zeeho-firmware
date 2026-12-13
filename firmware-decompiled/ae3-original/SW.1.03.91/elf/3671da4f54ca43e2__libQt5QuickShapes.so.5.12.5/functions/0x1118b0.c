@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPath::classBegin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPath::classBegin
 // address: 0x1118b0

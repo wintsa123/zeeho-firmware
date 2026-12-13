@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStandardItem::takeChild 的调用。
 // rea decompile_all
 // name: QStandardItemModel::takeItem
 // address: 0x3c2270

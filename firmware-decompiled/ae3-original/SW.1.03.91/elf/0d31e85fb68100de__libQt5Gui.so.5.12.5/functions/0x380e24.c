@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGridLayoutEngine::ensureGeometries。
 // rea decompile_all
 // name: FUN_00380e24
 // address: 0x380e24

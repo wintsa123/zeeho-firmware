@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SHA224_Init。
 // rea decompile_all
 // name: <EXTERNAL>::SHA224_Init
 // address: 0x11cd50

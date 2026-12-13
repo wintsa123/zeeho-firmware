@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_encrypt1 的调用。
 // rea decompile_all
 // name: DES_ofb_encrypt
 // address: 0x1c47b0

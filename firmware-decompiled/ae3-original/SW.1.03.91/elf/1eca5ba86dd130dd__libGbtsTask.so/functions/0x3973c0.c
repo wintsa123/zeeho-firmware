@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、分配内存的操作。
 // rea decompile_all
 // name: CsrBtAvrcpSdpGenerateServiceRecord
 // address: 0x3973c0

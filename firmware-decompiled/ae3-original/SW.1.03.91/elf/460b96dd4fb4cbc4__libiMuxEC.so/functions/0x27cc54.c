@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cms_get0_enveloped 的调用。
 // rea decompile_all
 // name: FUN_0027cc54
 // address: 0x27cc54

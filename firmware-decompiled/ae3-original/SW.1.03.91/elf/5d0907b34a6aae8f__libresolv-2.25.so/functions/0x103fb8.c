@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __p_cdnname。
 // rea decompile_all
 // name: __p_cdname
 // address: 0x103fb8

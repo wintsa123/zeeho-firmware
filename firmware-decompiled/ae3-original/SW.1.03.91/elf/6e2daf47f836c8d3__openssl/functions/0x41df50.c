@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_asc2uni。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_asc2uni
 // address: 0x41df50

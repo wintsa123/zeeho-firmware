@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00318a60、FUN_00319930。
 // rea decompile_all
 // name: QJsonDocument::fromJson
 // address: 0x3122c4

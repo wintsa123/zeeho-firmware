@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_carplay_on，不传入参数。
 // rea decompile_all
 // name: is_carplay_on
 // address: 0x23ab50

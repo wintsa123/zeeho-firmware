@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemAt。
 // rea decompile_all
 // name: QQuickMenuPrivate::itemAt
 // address: 0x1870b0

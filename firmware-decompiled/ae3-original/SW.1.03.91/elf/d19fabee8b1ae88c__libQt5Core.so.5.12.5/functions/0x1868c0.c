@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasException。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::hasException
 // address: 0x1868c0

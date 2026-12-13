@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_file_open、strstr 的调用。
 // rea decompile_all
 // name: _IO_file_fopen
 // address: 0x16c440

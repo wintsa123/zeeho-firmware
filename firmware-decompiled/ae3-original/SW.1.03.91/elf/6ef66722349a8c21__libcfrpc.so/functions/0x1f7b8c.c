@@ -1,3 +1,4 @@
+// 功能：析构 addrinfo_category 对象。
 // rea decompile_all
 // name: asio::error::detail::addrinfo_category::~addrinfo_category
 // address: 0x1f7b8c

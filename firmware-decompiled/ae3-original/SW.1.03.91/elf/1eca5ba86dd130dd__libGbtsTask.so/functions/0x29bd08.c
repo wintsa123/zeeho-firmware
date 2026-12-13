@@ -1,3 +1,4 @@
+// 功能：处理 BslDataCfm。
 // rea decompile_all
 // name: handleBslDataCfm
 // address: 0x29bd08

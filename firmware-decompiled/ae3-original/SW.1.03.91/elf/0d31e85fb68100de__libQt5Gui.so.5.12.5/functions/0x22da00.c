@@ -1,3 +1,4 @@
+// 功能：QInputDeviceManager：设置 CursorPos。
 // rea decompile_all
 // name: QInputDeviceManager::setCursorPos
 // address: 0x22da00

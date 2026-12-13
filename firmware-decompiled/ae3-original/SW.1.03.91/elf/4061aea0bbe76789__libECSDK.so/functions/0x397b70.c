@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::locale、locale 的调用。
 // rea decompile_all
 // name: std::ws<char,std::char_traits<char>>
 // address: 0x397b70

@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 NativePath。
 // rea decompile_all
 // name: QFileInfo::isNativePath
 // address: 0x25ba5c

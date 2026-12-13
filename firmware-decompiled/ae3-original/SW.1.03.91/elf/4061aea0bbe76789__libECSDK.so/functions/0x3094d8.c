@@ -1,3 +1,4 @@
+// 功能：析构 SignalEvent 对象。
 // rea decompile_all
 // name: CarbitECSDK::SignalEvent::~SignalEvent
 // address: 0x3094d8

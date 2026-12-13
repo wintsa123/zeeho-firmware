@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS8_pkey_get0_attrs。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS8_pkey_get0_attrs
 // address: 0x41c010

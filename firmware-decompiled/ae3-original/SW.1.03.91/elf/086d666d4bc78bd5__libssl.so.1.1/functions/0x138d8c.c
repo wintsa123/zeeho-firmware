@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00138b08。
 // rea decompile_all
 // name: SSL_SESSION_dup
 // address: 0x138d8c

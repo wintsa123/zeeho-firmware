@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_d2i 的调用。
 // rea decompile_all
 // name: d2i_ISSUING_DIST_POINT
 // address: 0x289fc8

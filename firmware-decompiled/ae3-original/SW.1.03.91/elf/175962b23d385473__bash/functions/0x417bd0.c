@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_reset_terminal。
 // rea decompile_all
 // name: <EXTERNAL>::rl_reset_terminal
 // address: 0x417bd0

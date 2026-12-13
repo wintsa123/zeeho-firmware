@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processThemeChanged。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processThemeChanged
 // address: 0x1e0ce0

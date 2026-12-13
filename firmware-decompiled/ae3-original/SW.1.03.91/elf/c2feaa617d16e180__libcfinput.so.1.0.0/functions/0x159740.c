@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_node。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_char>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_char>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::_M_destroy_node
 // address: 0x159740

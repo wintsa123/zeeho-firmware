@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00457638。
 // rea decompile_all
 // name: sd_booted
 // address: 0x436ca4

@@ -1,3 +1,4 @@
+// 功能：创建 Thread。
 // rea decompile_all
 // name: createThread
 // address: 0x10e410

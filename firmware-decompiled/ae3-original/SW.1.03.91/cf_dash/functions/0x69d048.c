@@ -1,3 +1,4 @@
+// 功能：处理 StateBarPage 的 VolmeHideTimer 槽调用。
 // rea decompile_all
 // name: StateBarPage::slotVolmeHideTimer
 // address: 0x69d048

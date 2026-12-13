@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_module、rtl_get_local_addr 的调用。
 // rea decompile_all
 // name: driver_getLocalAddr
 // address: 0x110ce4

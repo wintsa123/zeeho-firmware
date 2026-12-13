@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::wstring::wstring、allocator 的调用。
 // rea decompile_all
 // name: std::__cxx11::collate<wchar_t>::do_transform
 // address: 0x2071ac

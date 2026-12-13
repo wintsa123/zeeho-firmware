@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setCurrentAnimation、QAbstractAnimationJob::setCurrentTime 的调用。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::rewindForwards
 // address: 0x331690

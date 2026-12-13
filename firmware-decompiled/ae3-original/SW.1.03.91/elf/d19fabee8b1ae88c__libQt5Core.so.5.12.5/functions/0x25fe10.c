@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 Char。
 // rea decompile_all
 // name: QIODevice::getChar
 // address: 0x25fe10

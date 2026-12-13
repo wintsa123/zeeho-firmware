@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::eback、streambuf::gptr 的调用。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::pbackfail
 // address: 0x235d54

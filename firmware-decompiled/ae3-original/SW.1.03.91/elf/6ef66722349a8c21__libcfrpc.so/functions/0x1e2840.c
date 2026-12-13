@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>::~allocator
 // address: 0x1e2840

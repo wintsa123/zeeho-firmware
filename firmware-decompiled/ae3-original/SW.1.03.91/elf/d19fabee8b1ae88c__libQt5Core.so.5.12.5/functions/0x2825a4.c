@@ -1,3 +1,4 @@
+// 功能：调用 QProcess::stateChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002825a4
 // address: 0x2825a4

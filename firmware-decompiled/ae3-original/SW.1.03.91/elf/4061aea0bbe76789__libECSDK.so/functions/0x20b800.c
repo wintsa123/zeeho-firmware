@@ -1,3 +1,4 @@
+// 功能：PXC：发送 EnvironmentStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendEnvironmentStatus
 // address: 0x20b800

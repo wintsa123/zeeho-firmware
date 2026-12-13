@@ -1,3 +1,4 @@
+// 功能：QSGRenderer：判断是否为 Mirrored。
 // rea decompile_all
 // name: QSGRenderer::isMirrored
 // address: 0x261c98

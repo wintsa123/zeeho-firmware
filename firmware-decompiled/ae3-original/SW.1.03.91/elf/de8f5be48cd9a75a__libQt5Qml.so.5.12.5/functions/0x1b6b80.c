@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::nativeCountryName。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::nativeCountryName
 // address: 0x1b6b80

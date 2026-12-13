@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QTransform::QTransform 的调用。
 // rea decompile_all
 // name: QPlatformScreen::transformBetween
 // address: 0x1ff098

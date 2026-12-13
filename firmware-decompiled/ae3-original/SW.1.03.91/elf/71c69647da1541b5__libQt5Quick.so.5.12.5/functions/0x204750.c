@@ -1,3 +1,4 @@
+// 功能：将调用转交给 highlightItemChanged。
 // rea decompile_all
 // name: QQuickPathView::highlightItemChanged
 // address: 0x204750

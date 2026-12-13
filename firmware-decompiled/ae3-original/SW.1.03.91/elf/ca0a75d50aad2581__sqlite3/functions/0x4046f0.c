@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zlibVersion。
 // rea decompile_all
 // name: <EXTERNAL>::zlibVersion
 // address: 0x4046f0

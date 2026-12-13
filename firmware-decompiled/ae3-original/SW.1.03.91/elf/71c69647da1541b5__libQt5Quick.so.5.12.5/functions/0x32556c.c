@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 LeftMargin。
 // rea decompile_all
 // name: QQuickFlickable::setLeftMargin
 // address: 0x32556c

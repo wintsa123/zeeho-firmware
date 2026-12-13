@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_mem_pool_mark_dying 的调用。
 // rea decompile_all
 // name: kbase_mem_pool_group_mark_dying
 // address: 0x105a10

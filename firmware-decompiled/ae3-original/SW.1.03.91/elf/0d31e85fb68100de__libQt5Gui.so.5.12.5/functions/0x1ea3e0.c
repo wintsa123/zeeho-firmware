@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkBeginCommandBuffer。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkBeginCommandBuffer
 // address: 0x1ea3e0

@@ -1,3 +1,4 @@
+// 功能：发出 QNonContiguousByteDevice 的 readyRead 信号。
 // rea decompile_all
 // name: QNonContiguousByteDevice::readyRead
 // address: 0x2625fc

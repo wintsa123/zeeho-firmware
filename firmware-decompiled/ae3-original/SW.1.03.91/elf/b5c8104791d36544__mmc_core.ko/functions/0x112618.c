@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、module_put 的调用。
 // rea decompile_all
 // name: mmc_pwrseq_free
 // address: 0x112618

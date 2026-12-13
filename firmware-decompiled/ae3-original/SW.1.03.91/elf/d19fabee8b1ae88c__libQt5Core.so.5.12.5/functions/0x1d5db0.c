@@ -1,3 +1,4 @@
+// 功能：QDateTime：比较两个值的先后次序。
 // rea decompile_all
 // name: QDateTime::operator<
 // address: 0x1d5db0

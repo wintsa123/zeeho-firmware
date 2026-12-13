@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putChar。
 // rea decompile_all
 // name: QIODevice::putChar
 // address: 0x18ccd0

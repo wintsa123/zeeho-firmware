@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxx11::string::c_str。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::_M_convert_to_char
 // address: 0x1fec5c

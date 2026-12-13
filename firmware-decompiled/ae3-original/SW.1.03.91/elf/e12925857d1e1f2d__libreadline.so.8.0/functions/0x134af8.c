@@ -1,3 +1,4 @@
+// 功能：添加 history_time。
 // rea decompile_all
 // name: add_history_time
 // address: 0x134af8

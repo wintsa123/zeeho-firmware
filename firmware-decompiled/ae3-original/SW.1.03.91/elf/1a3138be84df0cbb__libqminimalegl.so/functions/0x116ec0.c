@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::weightFromInteger。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::weightFromInteger
 // address: 0x116ec0

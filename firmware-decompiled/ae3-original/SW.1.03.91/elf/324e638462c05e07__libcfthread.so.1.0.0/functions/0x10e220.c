@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reserve_map_at_back。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_reserve_map_at_back
 // address: 0x10e220

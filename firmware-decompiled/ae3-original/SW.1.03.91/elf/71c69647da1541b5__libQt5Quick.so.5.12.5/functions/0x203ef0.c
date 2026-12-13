@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnSpacing。
 // rea decompile_all
 // name: QQuickTableView::columnSpacing
 // address: 0x203ef0

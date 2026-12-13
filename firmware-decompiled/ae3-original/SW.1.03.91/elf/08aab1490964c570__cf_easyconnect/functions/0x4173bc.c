@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::default_delete<Json::CharReader>>::_Tuple_impl
 // address: 0x4173bc

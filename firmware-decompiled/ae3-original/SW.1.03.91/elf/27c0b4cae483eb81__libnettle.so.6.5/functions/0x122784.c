@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xe0 处的字段。
 // rea decompile_all
 // name: nettle_yarrow256_is_seeded
 // address: 0x122784

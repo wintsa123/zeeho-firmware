@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::time::TimeCalibrationStatus_const&)>,std::allocator<std::function<void(mmi::time::TimeCalibrationStatus_const&)>>>::begin
 // address: 0x16be1c

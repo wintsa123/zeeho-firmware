@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizeIncrement。
 // rea decompile_all
 // name: QWindow::sizeIncrement
 // address: 0x1e3d60

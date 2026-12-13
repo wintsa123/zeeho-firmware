@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvSuspendRes 消息。
 // rea decompile_all
 // name: CsrBtAvSuspendResSer
 // address: 0x425e1c

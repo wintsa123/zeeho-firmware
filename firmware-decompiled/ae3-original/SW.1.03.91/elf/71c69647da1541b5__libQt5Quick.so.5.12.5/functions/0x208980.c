@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQmlColorProvider::~QQmlColorProvider。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlColorProvider::~QQmlColorProvider
 // address: 0x208980

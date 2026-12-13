@@ -1,3 +1,4 @@
+// 功能：按字节填充内存（memset）。
 // rea decompile_all
 // name: snd_ctl_card_info_clear
 // address: 0x14803c

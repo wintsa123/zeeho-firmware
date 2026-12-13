@@ -1,3 +1,4 @@
+// 功能：将调用转交给 callUnsetStatus，不传入参数。
 // rea decompile_all
 // name: callUnsetStatus
 // address: 0x244fc0

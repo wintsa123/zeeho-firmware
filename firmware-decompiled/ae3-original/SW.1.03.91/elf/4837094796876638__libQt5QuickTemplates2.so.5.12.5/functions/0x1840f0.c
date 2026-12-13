@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spacingChange。
 // rea decompile_all
 // name: QQuickControl::spacingChange
 // address: 0x1840f0

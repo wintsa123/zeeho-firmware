@@ -1,3 +1,4 @@
+// 功能：调用 string 并返回其结果。
 // rea decompile_all
 // name: android::String8::string
 // address: 0x11fc80

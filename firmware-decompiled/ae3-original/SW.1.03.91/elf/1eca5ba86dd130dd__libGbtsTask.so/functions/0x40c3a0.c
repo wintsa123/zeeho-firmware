@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmFreeDownstreamMessageContents、dm_hci_ulp_clear_white_list_req 的调用。
 // rea decompile_all
 // name: CsrBtCmLeWhitelistSetReqHandler
 // address: 0x40c3a0

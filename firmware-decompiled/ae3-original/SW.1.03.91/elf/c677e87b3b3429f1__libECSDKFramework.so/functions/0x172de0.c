@@ -1,3 +1,4 @@
+// 功能：ECSDKOTAManagerImpl：停止 OTAUpdate。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKOTAManagerImpl::stopOTAUpdate
 // address: 0x172de0

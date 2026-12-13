@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_unpack_authsafes。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_unpack_authsafes
 // address: 0x41d3c0

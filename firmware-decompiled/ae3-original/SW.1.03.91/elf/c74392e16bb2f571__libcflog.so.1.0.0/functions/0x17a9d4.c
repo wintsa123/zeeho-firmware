@@ -1,3 +1,4 @@
+// 功能：_Deleter：执行函数调用运算。
 // rea decompile_all
 // name: std::__future_base::_Result_base::_Deleter::operator()
 // address: 0x17a9d4

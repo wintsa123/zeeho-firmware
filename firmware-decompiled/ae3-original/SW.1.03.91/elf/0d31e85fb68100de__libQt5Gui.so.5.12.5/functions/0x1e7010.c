@@ -1,3 +1,4 @@
+// 功能：构造 QKeySequence 对象。
 // rea decompile_all
 // name: QKeySequence::QKeySequence
 // address: 0x1e7010

@@ -1,3 +1,4 @@
+// 功能：析构 socket_holder 对象。
 // rea decompile_all
 // name: asio::detail::socket_holder::~socket_holder
 // address: 0x20b790

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickParticleEmitter::groupChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001326d8
 // address: 0x1326d8

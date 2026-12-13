@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Copy_Argument，不传入参数。
 // rea decompile_all
 // name: _nc_Copy_Argument
 // address: 0x1034f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00118cc4。
 // rea decompile_all
 // name: mnt_table_parse_mtab
 // address: 0x1191fc

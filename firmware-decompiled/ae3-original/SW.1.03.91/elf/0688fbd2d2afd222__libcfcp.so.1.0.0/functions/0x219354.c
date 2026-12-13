@@ -1,3 +1,4 @@
+// 功能：CpManager：通知 ChannelWriteError。
 // rea decompile_all
 // name: mmi::cp::CpManager::notifyChannelWriteError
 // address: 0x219354

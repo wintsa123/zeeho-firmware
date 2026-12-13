@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winch。
 // rea decompile_all
 // name: inch
 // address: 0x116eb0

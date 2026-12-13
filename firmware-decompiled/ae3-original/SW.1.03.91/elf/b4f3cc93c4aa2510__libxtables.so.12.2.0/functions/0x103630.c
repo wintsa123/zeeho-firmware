@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xtables_print_mac，不传入参数。
 // rea decompile_all
 // name: xtables_print_mac
 // address: 0x103630

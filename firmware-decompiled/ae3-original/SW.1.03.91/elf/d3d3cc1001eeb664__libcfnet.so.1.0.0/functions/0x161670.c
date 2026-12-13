@@ -1,3 +1,4 @@
+// 功能：less：执行函数调用运算。
 // rea decompile_all
 // name: std::less<UpgradeFailedCode>::operator()
 // address: 0x161670

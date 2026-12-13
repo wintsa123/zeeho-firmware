@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lrint 的调用。
 // rea decompile_all
 // name: FUN_00131274
 // address: 0x131274

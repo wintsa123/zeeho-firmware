@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 weakref_impl::printRefs 的调用。
 // rea decompile_all
 // name: android::RefBase::weakref_type::printRefs
 // address: 0x10f764

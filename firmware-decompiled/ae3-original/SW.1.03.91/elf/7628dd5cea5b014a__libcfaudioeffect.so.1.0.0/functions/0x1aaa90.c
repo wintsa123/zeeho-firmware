@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelPlay。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::cancelPlay
 // address: 0x1aaa90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tumbler。
 // rea decompile_all
 // name: QQuickTumblerAttached::tumbler
 // address: 0x1867c0

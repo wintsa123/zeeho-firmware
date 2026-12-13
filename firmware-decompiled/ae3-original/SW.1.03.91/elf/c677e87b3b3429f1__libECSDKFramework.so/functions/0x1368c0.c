@@ -1,3 +1,4 @@
+// 功能：构造 ECCustomProtocolImp 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCustomProtocolImp::ECCustomProtocolImp
 // address: 0x1368c0

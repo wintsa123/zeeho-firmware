@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::transformed。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::transformed
 // address: 0x116090

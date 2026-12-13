@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglDestroyContext、QSurfaceFormat 的调用。
 // rea decompile_all
 // name: FUN_001892c8
 // address: 0x1892c8

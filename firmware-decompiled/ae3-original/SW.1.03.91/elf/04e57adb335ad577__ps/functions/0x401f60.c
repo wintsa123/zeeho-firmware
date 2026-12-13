@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lookup_wchan。
 // rea decompile_all
 // name: <EXTERNAL>::lookup_wchan
 // address: 0x401f60

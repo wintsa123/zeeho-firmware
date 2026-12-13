@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_item_opts 的调用。
 // rea decompile_all
 // name: item_opts_on
 // address: 0x103b7c

@@ -1,3 +1,4 @@
+// 功能：关闭 fd_bitmap。
 // rea decompile_all
 // name: close_fd_bitmap
 // address: 0x42bad4

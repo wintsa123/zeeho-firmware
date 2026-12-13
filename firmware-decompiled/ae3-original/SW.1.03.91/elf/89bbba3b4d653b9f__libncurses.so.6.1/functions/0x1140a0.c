@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_mvcur_init，不传入参数。
 // rea decompile_all
 // name: _nc_mvcur_init
 // address: 0x1140a0

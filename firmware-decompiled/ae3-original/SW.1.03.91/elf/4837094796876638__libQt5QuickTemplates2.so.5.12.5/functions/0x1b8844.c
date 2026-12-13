@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::availableWidth。
 // rea decompile_all
 // name: QQuickPopup::availableWidth
 // address: 0x1b8844

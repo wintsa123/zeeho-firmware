@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_bad_cast、_M_widen_init 的调用。
 // rea decompile_all
 // name: std::istream::get
 // address: 0x1f9908

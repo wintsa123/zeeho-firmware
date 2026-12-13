@@ -1,3 +1,4 @@
+// 功能：QQuickPropertyAnimation：创建 TransitionActions。
 // rea decompile_all
 // name: QQuickPropertyAnimation::createTransitionActions
 // address: 0x228220

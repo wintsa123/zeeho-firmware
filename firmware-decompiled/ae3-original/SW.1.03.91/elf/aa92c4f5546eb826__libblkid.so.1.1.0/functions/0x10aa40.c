@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 waitpid。
 // rea decompile_all
 // name: <EXTERNAL>::waitpid
 // address: 0x10aa40

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 LeftPadding。
 // rea decompile_all
 // name: QQuickPopup::setLeftPadding
 // address: 0x1b8dfc

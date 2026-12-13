@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 audio_service 日志“Received exit message”。
 // rea decompile_all
 // name: FUN_0040a4f8
 // address: 0x40a4f8

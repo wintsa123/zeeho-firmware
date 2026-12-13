@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 lVar1 偏移 0x24 处的操作。
 // rea decompile_all
 // name: rtnl_htb_set_quantum
 // address: 0x1408b4

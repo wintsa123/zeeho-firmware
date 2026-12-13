@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DownloadTask 日志“curl_easy_init failed”。
 // rea decompile_all
 // name: FUN_0016cea0
 // address: 0x16cea0

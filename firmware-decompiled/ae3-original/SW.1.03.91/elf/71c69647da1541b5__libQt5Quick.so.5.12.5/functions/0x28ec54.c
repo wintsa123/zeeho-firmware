@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：更新 Texture。
 // rea decompile_all
 // name: QSGDefaultLayer::updateTexture
 // address: 0x28ec54

@@ -1,3 +1,4 @@
+// 功能：查找 path_file。
 // rea decompile_all
 // name: find_path_file
 // address: 0x45e290

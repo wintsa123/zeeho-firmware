@@ -1,3 +1,4 @@
+// 功能：构造 QAnimationGroup 对象。
 // rea decompile_all
 // name: QAnimationGroup::QAnimationGroup
 // address: 0x18fe20

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winsch，不传入参数。
 // rea decompile_all
 // name: winsch
 // address: 0x113270

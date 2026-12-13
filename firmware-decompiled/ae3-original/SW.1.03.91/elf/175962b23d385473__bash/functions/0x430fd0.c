@@ -1,3 +1,4 @@
+// 功能：查找 global_variable_last_nameref。
 // rea decompile_all
 // name: find_global_variable_last_nameref
 // address: 0x430fd0

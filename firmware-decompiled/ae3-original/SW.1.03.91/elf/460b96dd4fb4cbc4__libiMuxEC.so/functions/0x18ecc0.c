@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_ex_new 并返回其结果。
 // rea decompile_all
 // name: ASN1_item_ex_new
 // address: 0x18ecc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_free_list 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_refill
 // address: 0x19d380

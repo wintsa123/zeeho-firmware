@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SODBtoRBSP，不传入参数。
 // rea decompile_all
 // name: SODBtoRBSP
 // address: 0x105fa0

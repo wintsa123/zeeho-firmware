@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformNativeInterface::windowProperties。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformNativeInterface::windowProperties
 // address: 0x11bdd0

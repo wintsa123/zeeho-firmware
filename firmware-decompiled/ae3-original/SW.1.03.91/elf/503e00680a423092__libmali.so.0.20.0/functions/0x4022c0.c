@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 == 0xe。
 // rea decompile_all
 // name: FUN_004022c0
 // address: 0x4022c0

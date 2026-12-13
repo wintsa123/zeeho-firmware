@@ -1,3 +1,4 @@
+// 功能：构建 AgServiceTagList。
 // rea decompile_all
 // name: buildAgServiceTagList
 // address: 0x237a50

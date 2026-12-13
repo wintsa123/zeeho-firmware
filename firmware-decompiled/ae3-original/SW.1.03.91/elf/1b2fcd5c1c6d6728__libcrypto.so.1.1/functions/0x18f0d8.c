@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: BIO_ADDR_family
 // address: 0x18f0d8

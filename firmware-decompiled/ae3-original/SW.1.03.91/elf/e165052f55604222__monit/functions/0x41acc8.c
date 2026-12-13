@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mem_free、regfree 的调用。
 // rea decompile_all
 // name: FUN_0041acc8
 // address: 0x41acc8

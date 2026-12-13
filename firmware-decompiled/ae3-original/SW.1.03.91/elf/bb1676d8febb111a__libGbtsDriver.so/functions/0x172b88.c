@@ -1,3 +1,4 @@
+// 功能：读取 app_wifi_status。
 // rea decompile_all
 // name: get_app_wifi_status
 // address: 0x172b88

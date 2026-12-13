@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hfg_get_connection_by_addr、callGetStatus 的调用。
 // rea decompile_all
 // name: hfg_incomingTohold
 // address: 0x329fb0

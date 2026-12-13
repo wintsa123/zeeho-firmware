@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sendmsg 的调用。
 // rea decompile_all
 // name: ancil_send_fds_with_buffer
 // address: 0x2baf50

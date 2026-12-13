@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 array_create_element、array_dispose_element 的调用。
 // rea decompile_all
 // name: array_insert
 // address: 0x452248

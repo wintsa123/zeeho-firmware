@@ -1,3 +1,4 @@
+// 功能：构造 QMetaType 对象。
 // rea decompile_all
 // name: QMetaType::QMetaType
 // address: 0x2d3b20

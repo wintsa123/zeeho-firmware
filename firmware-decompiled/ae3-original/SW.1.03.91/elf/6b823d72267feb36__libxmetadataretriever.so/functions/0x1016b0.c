@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxKeyedVectorGetSize。
 // rea decompile_all
 // name: <EXTERNAL>::CdxKeyedVectorGetSize
 // address: 0x1016b0

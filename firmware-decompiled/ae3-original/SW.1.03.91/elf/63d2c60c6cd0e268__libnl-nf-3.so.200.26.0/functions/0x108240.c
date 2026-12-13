@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_log_msg_set_hwaddr，不传入参数。
 // rea decompile_all
 // name: nfnl_log_msg_set_hwaddr
 // address: 0x108240

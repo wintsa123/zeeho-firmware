@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cb_alloc、memcpy 的调用。
 // rea decompile_all
 // name: nl_cb_clone
 // address: 0x10f834

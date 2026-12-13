@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __safe_gbump。
 // rea decompile_all
 // name: std::wstreambuf::__safe_gbump
 // address: 0x199270

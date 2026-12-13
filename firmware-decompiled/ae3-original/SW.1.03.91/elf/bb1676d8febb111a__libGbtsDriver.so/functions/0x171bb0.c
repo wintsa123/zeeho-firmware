@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 print_step_time、access 的调用。
 // rea decompile_all
 // name: wifi_genrate_addr_by_serial
 // address: 0x171bb0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001079a4。
 // rea decompile_all
 // name: png_get_pixel_aspect_ratio_fixed
 // address: 0x109e68

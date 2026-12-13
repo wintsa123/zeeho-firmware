@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(this + 8) / 1000000 + *(long *)this * 1000 的值。
 // rea decompile_all
 // name: QElapsedTimer::msecsSinceReference
 // address: 0x2fefa8

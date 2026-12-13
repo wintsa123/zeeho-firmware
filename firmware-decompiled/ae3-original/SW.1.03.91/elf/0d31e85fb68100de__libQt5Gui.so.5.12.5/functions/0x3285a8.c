@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 TiledPixmap。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawTiledPixmap
 // address: 0x3285a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasAcceptableInput。
 // rea decompile_all
 // name: QQuickComboBox::hasAcceptableInput
 // address: 0x185190

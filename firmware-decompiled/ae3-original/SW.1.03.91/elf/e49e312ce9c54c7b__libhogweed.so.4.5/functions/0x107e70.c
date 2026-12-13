@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpn_sec_powm。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpn_sec_powm
 // address: 0x107e70

@@ -1,3 +1,4 @@
+// 功能：构造 ECSDKConfigPrivate 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfigPrivate::ECSDKConfigPrivate
 // address: 0x163a78

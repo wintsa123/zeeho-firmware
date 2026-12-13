@@ -1,3 +1,4 @@
+// 功能：QImage：判断是否为 Null。
 // rea decompile_all
 // name: QImage::isNull
 // address: 0x236c3c

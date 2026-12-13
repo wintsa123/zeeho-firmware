@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvCloseReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvCloseReqHandler
 // address: 0x23a450

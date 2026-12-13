@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 timer_settime。
 // rea decompile_all
 // name: <EXTERNAL>::timer_settime
 // address: 0x2449e0

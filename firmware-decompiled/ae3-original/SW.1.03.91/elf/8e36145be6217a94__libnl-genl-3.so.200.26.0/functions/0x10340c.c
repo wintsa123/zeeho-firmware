@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genl_family_add_op、genl_family_add_grp 的调用。
 // rea decompile_all
 // name: FUN_0010340c
 // address: 0x10340c

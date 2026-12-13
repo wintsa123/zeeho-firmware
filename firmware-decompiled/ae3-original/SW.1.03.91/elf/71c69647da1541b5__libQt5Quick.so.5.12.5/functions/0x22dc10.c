@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hex、dec 的调用。
 // rea decompile_all
 // name: FUN_0022dc10
 // address: 0x22dc10

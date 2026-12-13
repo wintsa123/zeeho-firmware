@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_get_emulator_console_port，不传入参数。
 // rea decompile_all
 // name: adb_get_emulator_console_port
 // address: 0x1e4f00

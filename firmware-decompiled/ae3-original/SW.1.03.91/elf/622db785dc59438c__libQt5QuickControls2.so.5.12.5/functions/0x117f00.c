@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 Alignment。
 // rea decompile_all
 // name: QQuickIconLabel::setAlignment
 // address: 0x117f00

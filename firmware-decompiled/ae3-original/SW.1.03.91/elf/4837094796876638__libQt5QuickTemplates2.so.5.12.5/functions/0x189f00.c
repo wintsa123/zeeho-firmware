@@ -1,3 +1,4 @@
+// 功能：QQuickRoundButton：重置 Radius。
 // rea decompile_all
 // name: QQuickRoundButton::resetRadius
 // address: 0x189f00

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::swapBuffers。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::swapBuffers
 // address: 0x116ea0

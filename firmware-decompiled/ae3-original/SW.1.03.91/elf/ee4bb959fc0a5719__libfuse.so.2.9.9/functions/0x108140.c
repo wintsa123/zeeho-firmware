@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_session_destroy，不传入参数。
 // rea decompile_all
 // name: fuse_session_destroy
 // address: 0x108140

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、L2CA_UnregisterCfm 的调用。
 // rea decompile_all
 // name: MCB_UnregisterProtocol
 // address: 0x4db310

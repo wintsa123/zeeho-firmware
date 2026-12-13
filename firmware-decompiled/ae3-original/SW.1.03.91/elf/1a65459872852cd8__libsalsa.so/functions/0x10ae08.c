@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_find_elem、add_elem_list 的调用。
 // rea decompile_all
 // name: snd_hctl_elem_add
 // address: 0x10ae08

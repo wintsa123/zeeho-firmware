@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_bmap、fuse_reply_bmap 的调用。
 // rea decompile_all
 // name: FUN_0010f3bc
 // address: 0x10f3bc

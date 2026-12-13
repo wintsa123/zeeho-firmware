@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::newArrayObject、QV4::Object::setProtoFromNewTarget 的调用。
 // rea decompile_all
 // name: FUN_0021e660
 // address: 0x21e660

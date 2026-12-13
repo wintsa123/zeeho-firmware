@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentItem。
 // rea decompile_all
 // name: QQuickPopup::parentItem
 // address: 0x185120

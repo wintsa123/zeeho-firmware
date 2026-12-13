@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_cipher_get_block_size
 // address: 0x1e3e58

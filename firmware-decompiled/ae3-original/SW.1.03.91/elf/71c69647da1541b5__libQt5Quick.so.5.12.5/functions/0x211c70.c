@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 HighlightResizeVelocity。
 // rea decompile_all
 // name: QQuickListView::setHighlightResizeVelocity
 // address: 0x211c70

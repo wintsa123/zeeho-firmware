@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_new__、CCameraConfig::CCameraConfig 的调用。
 // rea decompile_all
 // name: dvr_factory::add360Hardware
 // address: 0x14c5e8

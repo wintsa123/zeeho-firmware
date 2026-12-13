@@ -1,3 +1,4 @@
+// 功能：multimap：返回起始迭代器。
 // rea decompile_all
 // name: std::multimap<int,mmi::upgrade::PackageFileInfo,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::begin
 // address: 0x2b4948

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScReadLocalOobDataReq 消息。
 // rea decompile_all
 // name: CsrBtScReadLocalOobDataReqSer
 // address: 0x4a8d50

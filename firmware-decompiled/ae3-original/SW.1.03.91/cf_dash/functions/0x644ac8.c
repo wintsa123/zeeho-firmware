@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerSettingData::seatSensorSettingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00644ac8
 // address: 0x644ac8

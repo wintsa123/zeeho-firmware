@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeWrapper：初始化 Proto。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::initProto
 // address: 0x1b1df0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDrawer::childMouseEventFilter。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDrawer::childMouseEventFilter
 // address: 0x132e30

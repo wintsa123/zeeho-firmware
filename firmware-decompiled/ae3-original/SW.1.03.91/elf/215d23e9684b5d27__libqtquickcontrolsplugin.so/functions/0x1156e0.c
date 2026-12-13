@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::endsWith。
 // rea decompile_all
 // name: <EXTERNAL>::QString::endsWith
 // address: 0x1156e0

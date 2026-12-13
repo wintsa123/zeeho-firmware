@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x1405。
 // rea decompile_all
 // name: FUN_0027d13c
 // address: 0x27d13c

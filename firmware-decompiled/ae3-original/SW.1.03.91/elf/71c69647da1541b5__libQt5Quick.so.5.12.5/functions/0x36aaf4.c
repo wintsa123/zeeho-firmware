@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 HighlightMoveDuration。
 // rea decompile_all
 // name: QQuickPathView::setHighlightMoveDuration
 // address: 0x36aaf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ttyname_r、memchr 的调用。
 // rea decompile_all
 // name: FUN_00100ff0
 // address: 0x100ff0

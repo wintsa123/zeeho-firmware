@@ -1,3 +1,4 @@
+// 功能：将 FUN_00437870(0x1000) 写入 DAT_00529f80。
 // rea decompile_all
 // name: FUN_00460240
 // address: 0x460240

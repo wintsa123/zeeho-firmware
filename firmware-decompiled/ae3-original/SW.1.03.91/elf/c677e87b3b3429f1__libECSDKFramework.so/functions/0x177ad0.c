@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：发送 HardwareAuthState。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::sendHardwareAuthState
 // address: 0x177ad0

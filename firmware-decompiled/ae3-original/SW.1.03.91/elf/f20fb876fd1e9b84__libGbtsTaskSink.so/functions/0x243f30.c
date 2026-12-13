@@ -1,3 +1,4 @@
+// 功能：将调用转交给 polyPhaseAnalysisSB8，不传入参数。
 // rea decompile_all
 // name: polyPhaseAnalysisSB8
 // address: 0x243f30

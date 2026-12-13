@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 LeftMargin。
 // rea decompile_all
 // name: QQuickPopup::resetLeftMargin
 // address: 0x187460

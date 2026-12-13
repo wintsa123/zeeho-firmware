@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gmtime64_r，不传入参数。
 // rea decompile_all
 // name: gmtime64_r
 // address: 0x1939f0

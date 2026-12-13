@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 keybound_sp、strcmp 的调用。
 // rea decompile_all
 // name: keyname_sp
 // address: 0x127404

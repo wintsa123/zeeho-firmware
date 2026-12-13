@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLTextureBlitter 对象。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::~QOpenGLTextureBlitter
 // address: 0x3b63d0

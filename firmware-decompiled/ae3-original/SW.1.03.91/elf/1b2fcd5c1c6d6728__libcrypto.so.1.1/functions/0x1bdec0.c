@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CTLOG_STORE_get0_log_by_id、BIO_printf 的调用。
 // rea decompile_all
 // name: SCT_print
 // address: 0x1bdec0

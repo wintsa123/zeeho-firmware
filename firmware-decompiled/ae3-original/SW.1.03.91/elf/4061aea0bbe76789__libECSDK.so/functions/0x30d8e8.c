@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::reserve 的调用。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::UnescapeText[abi:cxx11]
 // address: 0x30d8e8

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)this 的值。
 // rea decompile_all
 // name: QCborStreamWriter::device
 // address: 0x3051a0

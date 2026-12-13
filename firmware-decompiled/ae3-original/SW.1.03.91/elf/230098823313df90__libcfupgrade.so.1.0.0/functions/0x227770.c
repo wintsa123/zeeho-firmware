@@ -1,3 +1,4 @@
+// 功能：构造 default_delete 对象。
 // rea decompile_all
 // name: std::default_delete<mmi::upgrade::IUpgradeComponent>::default_delete<mmi::upgrade::SIFDeviceUpgrade,void>
 // address: 0x227770

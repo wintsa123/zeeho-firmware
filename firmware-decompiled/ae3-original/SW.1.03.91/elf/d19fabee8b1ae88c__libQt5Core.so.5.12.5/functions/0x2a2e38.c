@@ -1,3 +1,4 @@
+// 功能：发出 QItemSelectionModel 的 currentRowChanged 信号。
 // rea decompile_all
 // name: QItemSelectionModel::currentRowChanged
 // address: 0x2a2e38

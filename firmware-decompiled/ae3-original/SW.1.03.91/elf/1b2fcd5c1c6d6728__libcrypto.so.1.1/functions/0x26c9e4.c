@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OBJ_dup 的调用。
 // rea decompile_all
 // name: TS_RESP_CTX_add_policy
 // address: 0x26c9e4

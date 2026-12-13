@@ -1,3 +1,4 @@
+// 功能：QMetaStringTable：写入 Blob。
 // rea decompile_all
 // name: QMetaStringTable::writeBlob
 // address: 0x2dab10

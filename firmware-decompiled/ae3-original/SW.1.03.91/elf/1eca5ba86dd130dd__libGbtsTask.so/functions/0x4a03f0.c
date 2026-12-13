@@ -1,3 +1,4 @@
+// 功能：按字段序列化 RFC_L2CA_MOVE_CHANNEL_IND_T 消息。
 // rea decompile_all
 // name: RFC_L2CA_MOVE_CHANNEL_IND_TSer
 // address: 0x4a03f0

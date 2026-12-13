@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((uint)(*param_1 >> 0xc) & 0xff) == 0x5b 的值。
 // rea decompile_all
 // name: FUN_002fa0e0
 // address: 0x2fa0e0

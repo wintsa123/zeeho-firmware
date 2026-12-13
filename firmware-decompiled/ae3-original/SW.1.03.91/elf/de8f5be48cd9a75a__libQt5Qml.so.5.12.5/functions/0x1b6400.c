@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_createdItem。
 // rea decompile_all
 // name: QQmlInstantiatorPrivate::_q_createdItem
 // address: 0x1b6400

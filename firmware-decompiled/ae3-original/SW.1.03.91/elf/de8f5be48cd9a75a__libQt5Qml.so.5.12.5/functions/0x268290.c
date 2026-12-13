@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Object::setProtoFromNewTarget、QV4::MemoryManager::registerWeakMap 的调用。
 // rea decompile_all
 // name: FUN_00268290
 // address: 0x268290

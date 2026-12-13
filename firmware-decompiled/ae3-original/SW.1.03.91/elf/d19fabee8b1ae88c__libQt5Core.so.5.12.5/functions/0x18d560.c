@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationNameChanged。
 // rea decompile_all
 // name: QCoreApplication::applicationNameChanged
 // address: 0x18d560

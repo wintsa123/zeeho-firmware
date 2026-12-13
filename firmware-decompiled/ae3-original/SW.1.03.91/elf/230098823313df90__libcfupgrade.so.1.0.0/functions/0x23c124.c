@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“UpgradeService::query4GIsHaveUpgradeTask”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::query4GIsHaveUpgradeTask
 // address: 0x23c124

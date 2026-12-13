@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a64_TBL、NEON_umull 的调用。
 // rea decompile_all
 // name: FUN_003d1888
 // address: 0x3d1888

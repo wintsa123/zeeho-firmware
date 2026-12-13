@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_GROUP_free、EC_GROUP_dup 的调用。
 // rea decompile_all
 // name: EC_KEY_set_group
 // address: 0x2318b0

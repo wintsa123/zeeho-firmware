@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__gmp_get_memory_functions 的调用。
 // rea decompile_all
 // name: _nettle_gmp_alloc_limbs
 // address: 0x110b88

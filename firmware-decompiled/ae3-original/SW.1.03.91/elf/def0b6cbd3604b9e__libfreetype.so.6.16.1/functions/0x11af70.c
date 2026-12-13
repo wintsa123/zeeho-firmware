@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Stroker_ExportBorder 的调用。
 // rea decompile_all
 // name: FT_Stroker_Export
 // address: 0x11af70

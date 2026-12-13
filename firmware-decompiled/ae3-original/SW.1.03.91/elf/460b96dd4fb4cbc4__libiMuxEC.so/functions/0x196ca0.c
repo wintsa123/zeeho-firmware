@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_get_index_by_OBJ 并返回其结果。
 // rea decompile_all
 // name: X509_NAME_get_index_by_OBJ
 // address: 0x196ca0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_seq_set_bit
 // address: 0x1a1e50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finalStop。
 // rea decompile_all
 // name: QLinearGradient::finalStop
 // address: 0x1e1a10

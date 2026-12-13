@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAppInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAppInfo
 // address: 0x147258

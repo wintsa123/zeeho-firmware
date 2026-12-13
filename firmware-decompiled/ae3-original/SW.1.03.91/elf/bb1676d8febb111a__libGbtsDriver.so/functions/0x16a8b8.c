@@ -1,3 +1,4 @@
+// 功能：检查 goodocom_auth_by_param。
 // rea decompile_all
 // name: check_goodocom_auth_by_param
 // address: 0x16a8b8

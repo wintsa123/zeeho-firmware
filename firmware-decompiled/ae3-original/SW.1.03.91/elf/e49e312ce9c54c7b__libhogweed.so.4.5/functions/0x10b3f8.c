@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_clear 的调用。
 // rea decompile_all
 // name: nettle_rsa_public_key_clear
 // address: 0x10b3f8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 PageFactory::~PageFactory。
 // rea decompile_all
 // name: FUN_005ef8f8
 // address: 0x5ef8f8

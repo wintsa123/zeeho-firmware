@@ -1,3 +1,4 @@
+// 功能：QQuickOverlay：设置 Modal。
 // rea decompile_all
 // name: QQuickOverlay::setModal
 // address: 0x1b1e98

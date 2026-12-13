@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_client_CA_list、ENGINE_load_ssl_client_cert 的调用。
 // rea decompile_all
 // name: FUN_00148828
 // address: 0x148828

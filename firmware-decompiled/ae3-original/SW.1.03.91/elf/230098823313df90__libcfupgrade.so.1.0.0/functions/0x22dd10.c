@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>::destroy<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>>
 // address: 0x22dd10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickContainer::count。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::menus_count
 // address: 0x1af5d0

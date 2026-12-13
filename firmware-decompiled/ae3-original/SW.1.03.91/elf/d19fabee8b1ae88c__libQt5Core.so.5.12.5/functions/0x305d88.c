@@ -1,3 +1,4 @@
+// 功能：QCborStreamWriter：启动 Array。
 // rea decompile_all
 // name: QCborStreamWriter::startArray
 // address: 0x305d88

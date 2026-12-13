@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 multiLineChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::multiLineChanged
 // address: 0x336184

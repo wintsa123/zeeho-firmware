@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264SetPicBufferInfoToVbvParams。
 // rea decompile_all
 // name: H264SetPicBufferInfoToVbvParams
 // address: 0x103e70

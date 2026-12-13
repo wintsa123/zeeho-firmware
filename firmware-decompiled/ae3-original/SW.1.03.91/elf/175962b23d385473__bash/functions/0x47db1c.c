@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fileno、ioctl 的调用。
 // rea decompile_all
 // name: get_new_window_size
 // address: 0x47db1c

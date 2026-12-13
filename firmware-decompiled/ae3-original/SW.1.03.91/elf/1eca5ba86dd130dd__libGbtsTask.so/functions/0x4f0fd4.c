@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_create_ctrl_frame、rfc_timer_start 的调用。
 // rea decompile_all
 // name: rfc_af_protocol_disconnect_connecting
 // address: 0x4f0fd4

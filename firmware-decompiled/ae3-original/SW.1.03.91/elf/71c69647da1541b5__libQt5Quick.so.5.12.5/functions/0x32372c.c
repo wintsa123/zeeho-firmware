@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 contentYChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::contentYChanged
 // address: 0x32372c

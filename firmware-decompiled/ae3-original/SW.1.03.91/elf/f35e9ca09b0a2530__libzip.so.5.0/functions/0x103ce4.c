@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_dir_add。
 // rea decompile_all
 // name: zip_add_dir
 // address: 0x103ce4

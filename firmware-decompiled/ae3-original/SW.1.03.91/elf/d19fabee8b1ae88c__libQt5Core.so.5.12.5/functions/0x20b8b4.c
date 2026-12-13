@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper、fromString 的调用。
 // rea decompile_all
 // name: QVersionNumber::fromString
 // address: 0x20b8b4

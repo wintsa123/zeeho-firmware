@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalRenameReq 消息。
 // rea decompile_all
 // name: CsrFsalRenameReqSer
 // address: 0x51e184

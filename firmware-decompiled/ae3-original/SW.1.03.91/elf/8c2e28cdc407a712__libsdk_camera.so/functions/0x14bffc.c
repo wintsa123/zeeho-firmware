@@ -1,3 +1,4 @@
+// 功能：dvr_factory：停止 Record。
 // rea decompile_all
 // name: dvr_factory::stopRecord
 // address: 0x14bffc

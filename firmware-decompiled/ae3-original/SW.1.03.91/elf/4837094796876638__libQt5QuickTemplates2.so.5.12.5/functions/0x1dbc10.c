@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 verticalPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickControl::verticalPaddingChanged
 // address: 0x1dbc10

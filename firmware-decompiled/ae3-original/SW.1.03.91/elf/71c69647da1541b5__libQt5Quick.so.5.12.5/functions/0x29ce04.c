@@ -1,3 +1,4 @@
+// 功能：QSGSoftwareRenderableNode：设置 Transform。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::setTransform
 // address: 0x29ce04

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 State_dirty、Str_vcat 的调用。
 // rea decompile_all
 // name: Event_post
 // address: 0x4186b8

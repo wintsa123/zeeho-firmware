@@ -1,3 +1,4 @@
+// 功能：读取 NewSubInst。
 // rea decompile_all
 // name: getNewSubInst
 // address: 0x3738e0

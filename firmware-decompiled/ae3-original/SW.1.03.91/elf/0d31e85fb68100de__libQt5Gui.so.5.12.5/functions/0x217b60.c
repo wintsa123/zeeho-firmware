@@ -1,3 +1,4 @@
+// 功能：析构 QScrollPrepareEvent 对象。
 // rea decompile_all
 // name: QScrollPrepareEvent::~QScrollPrepareEvent
 // address: 0x217b60

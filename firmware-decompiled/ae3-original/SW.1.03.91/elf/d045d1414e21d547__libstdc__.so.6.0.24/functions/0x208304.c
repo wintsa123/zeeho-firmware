@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0xb。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_find<wchar_t>
 // address: 0x208304

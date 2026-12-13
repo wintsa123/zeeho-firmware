@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtPrivate::ResultStoreBase::count 的调用。
 // rea decompile_all
 // name: QFutureInterfaceBase::resultCount
 // address: 0x1aa9fc

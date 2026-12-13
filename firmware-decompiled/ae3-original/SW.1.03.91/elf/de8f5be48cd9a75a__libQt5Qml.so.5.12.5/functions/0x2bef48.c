@@ -1,3 +1,4 @@
+// 功能：QQmlData：判断是否为 SignalConnected。
 // rea decompile_all
 // name: QQmlData::isSignalConnected
 // address: 0x2bef48

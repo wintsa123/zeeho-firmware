@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_enc_null。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_enc_null
 // address: 0x11d5f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnl_parse_attr，不传入参数。
 // rea decompile_all
 // name: nfnl_parse_attr
 // address: 0x101790

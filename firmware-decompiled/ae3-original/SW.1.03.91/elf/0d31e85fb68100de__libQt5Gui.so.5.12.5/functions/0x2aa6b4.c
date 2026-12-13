@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::invalidate 的调用。
 // rea decompile_all
 // name: FUN_002aa6b4
 // address: 0x2aa6b4

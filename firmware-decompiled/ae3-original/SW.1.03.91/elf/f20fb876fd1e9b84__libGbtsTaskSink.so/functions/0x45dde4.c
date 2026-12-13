@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_HCI_REMOTE_NAME_REQ_CANCEL_CFM_T 消息。
 // rea decompile_all
 // name: DM_HCI_REMOTE_NAME_REQ_CANCEL_CFM_TSer
 // address: 0x45dde4

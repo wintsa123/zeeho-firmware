@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtPacSetRootFolderCfm 消息。
 // rea decompile_all
 // name: CsrBtPacSetRootFolderCfmDes
 // address: 0x49ead4

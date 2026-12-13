@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_Calc_u，不传入参数。
 // rea decompile_all
 // name: SRP_Calc_u
 // address: 0x190fa0

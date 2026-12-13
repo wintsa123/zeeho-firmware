@@ -1,3 +1,4 @@
+// 功能：BaseService：设置 PowerState。
 // rea decompile_all
 // name: mmi::utils::BaseService::setPowerState
 // address: 0x13c1f8

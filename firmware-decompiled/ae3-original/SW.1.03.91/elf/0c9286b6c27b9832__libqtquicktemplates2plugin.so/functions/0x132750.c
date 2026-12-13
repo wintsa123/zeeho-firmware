@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::defaultPalette
 // address: 0x132750

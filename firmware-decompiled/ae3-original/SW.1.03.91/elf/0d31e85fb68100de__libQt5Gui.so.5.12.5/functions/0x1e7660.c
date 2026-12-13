@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontUnderline。
 // rea decompile_all
 // name: QTextCharFormat::fontUnderline
 // address: 0x1e7660

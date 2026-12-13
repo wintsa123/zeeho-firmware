@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_shutdown、SSL_get_error 的调用。
 // rea decompile_all
 // name: idevice_connection_disable_ssl
 // address: 0x1ccf18

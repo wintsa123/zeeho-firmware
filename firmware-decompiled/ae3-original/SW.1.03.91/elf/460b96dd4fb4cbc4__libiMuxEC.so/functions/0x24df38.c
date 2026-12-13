@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_new、BN_bin2bn 的调用。
 // rea decompile_all
 // name: FUN_0024df38
 // address: 0x24df38

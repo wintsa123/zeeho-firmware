@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_id、snd_config_imake_integer 的调用。
 // rea decompile_all
 // name: snd_func_card_inum
 // address: 0x13f7d8

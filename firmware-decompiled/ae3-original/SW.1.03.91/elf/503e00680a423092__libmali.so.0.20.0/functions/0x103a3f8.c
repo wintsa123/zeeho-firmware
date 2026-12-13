@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 textdomain 的调用。
 // rea decompile_all
 // name: std::messages<char>::do_open
 // address: 0x103a3f8

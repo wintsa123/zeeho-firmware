@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime64_r、asctime64_r 的调用。
 // rea decompile_all
 // name: ctime64_r
 // address: 0x1b83c0

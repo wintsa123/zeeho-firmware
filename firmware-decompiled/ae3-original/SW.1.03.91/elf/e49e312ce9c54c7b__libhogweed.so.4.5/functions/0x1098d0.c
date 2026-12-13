@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_init、__gmpz_com 的调用。
 // rea decompile_all
 // name: nettle_mpz_sizeinbase_256_s
 // address: 0x1098d0

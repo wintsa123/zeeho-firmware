@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00622570。
 // rea decompile_all
 // name: __gnu_cxx::__to_xstring<std::__cxx11::string,char>
 // address: 0x626170

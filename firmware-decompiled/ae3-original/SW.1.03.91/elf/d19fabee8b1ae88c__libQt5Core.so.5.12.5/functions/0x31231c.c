@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：判断是否为 Empty。
 // rea decompile_all
 // name: QJsonDocument::isEmpty
 // address: 0x31231c

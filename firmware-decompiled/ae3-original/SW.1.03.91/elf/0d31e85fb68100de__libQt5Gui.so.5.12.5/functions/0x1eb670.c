@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformChanged。
 // rea decompile_all
 // name: QRasterPaintEngine::transformChanged
 // address: 0x1eb670

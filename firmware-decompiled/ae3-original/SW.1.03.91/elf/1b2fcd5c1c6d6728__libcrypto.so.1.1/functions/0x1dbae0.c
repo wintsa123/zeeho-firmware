@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x18 处的字段。
 // rea decompile_all
 // name: EC_GROUP_get0_cofactor
 // address: 0x1dbae0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f7b0。
 // rea decompile_all
 // name: mpg123_icy2utf8
 // address: 0x10ed60

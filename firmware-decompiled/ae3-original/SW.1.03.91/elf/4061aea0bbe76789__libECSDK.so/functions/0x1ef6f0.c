@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformSetDNSConfig，不传入参数。
 // rea decompile_all
 // name: mDNSPlatformSetDNSConfig
 // address: 0x1ef6f0

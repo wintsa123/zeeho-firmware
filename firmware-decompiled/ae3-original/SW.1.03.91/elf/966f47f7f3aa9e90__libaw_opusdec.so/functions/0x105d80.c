@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_dec_icdf，不传入参数。
 // rea decompile_all
 // name: ec_dec_icdf
 // address: 0x105d80

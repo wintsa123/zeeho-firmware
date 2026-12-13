@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpConnectCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpConnectCfmSend
 // address: 0x246040

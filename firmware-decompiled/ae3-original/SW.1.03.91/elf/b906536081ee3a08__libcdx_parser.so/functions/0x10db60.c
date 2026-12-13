@@ -1,3 +1,4 @@
+// 功能：调用 VobCheckStartPts 并返回其结果。
 // rea decompile_all
 // name: VobCheckStartPts
 // address: 0x10db60

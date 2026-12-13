@@ -1,3 +1,4 @@
+// 功能：_AllocNode：执行函数调用运算。
 // rea decompile_all
 // name: std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>>::operator()
 // address: 0x12a3f0

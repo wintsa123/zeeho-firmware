@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 PopulateTransition。
 // rea decompile_all
 // name: QQuickItemView::setPopulateTransition
 // address: 0x210130

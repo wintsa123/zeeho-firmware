@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTextModeEnabled。
 // rea decompile_all
 // name: QIODevice::isTextModeEnabled
 // address: 0x186890

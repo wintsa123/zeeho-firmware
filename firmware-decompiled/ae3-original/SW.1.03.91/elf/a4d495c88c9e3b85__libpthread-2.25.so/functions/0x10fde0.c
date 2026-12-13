@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_GetCFA、__libc_longjmp 的调用。
 // rea decompile_all
 // name: unwind_stop
 // address: 0x10fde0

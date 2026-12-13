@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 4 处的字段。
 // rea decompile_all
 // name: opus_repacketizer_get_nb_frames
 // address: 0x117b10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iniparser_freedict。
 // rea decompile_all
 // name: iniparser_freedict
 // address: 0x101d30

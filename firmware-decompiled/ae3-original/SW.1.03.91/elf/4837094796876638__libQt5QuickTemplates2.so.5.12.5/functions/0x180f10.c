@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentSubMenu。
 // rea decompile_all
 // name: QQuickMenuPrivate::currentSubMenu
 // address: 0x180f10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tireAlarmLightInform。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::tireAlarmLightInform
 // address: 0x1827f0

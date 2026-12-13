@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlPropertyCache::appendEnum。
 // rea decompile_all
 // name: FUN_002fbe6c
 // address: 0x2fbe6c

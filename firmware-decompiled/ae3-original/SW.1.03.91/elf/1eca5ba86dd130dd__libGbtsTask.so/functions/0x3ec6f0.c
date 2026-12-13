@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_write_voice_setting 的调用。
 // rea decompile_all
 // name: CsrBtCmWriteVoiceSettingsReqHandler
 // address: 0x3ec6f0

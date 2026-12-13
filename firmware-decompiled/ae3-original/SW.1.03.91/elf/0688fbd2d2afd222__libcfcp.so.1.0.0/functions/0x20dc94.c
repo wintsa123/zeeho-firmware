@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base 的调用。
 // rea decompile_all
 // name: std::__niter_base<mmi::cp::CpWaitItem*,std::vector<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>>
 // address: 0x20dc94

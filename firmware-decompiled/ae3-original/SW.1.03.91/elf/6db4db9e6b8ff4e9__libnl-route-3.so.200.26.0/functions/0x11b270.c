@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_ticks2us。
 // rea decompile_all
 // name: <EXTERNAL>::nl_ticks2us
 // address: 0x11b270

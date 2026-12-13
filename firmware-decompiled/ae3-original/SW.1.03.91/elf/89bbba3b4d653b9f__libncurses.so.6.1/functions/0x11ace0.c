@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: _nc_msec_cost_sp
 // address: 0x11ace0

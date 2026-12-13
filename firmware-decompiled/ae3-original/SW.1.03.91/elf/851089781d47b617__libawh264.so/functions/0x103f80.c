@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FbmValidPictureNum。
 // rea decompile_all
 // name: <EXTERNAL>::FbmValidPictureNum
 // address: 0x103f80

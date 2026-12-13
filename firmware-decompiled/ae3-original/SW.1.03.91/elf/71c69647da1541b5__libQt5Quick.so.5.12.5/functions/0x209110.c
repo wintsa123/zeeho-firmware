@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectWord。
 // rea decompile_all
 // name: QQuickTextEdit::selectWord
 // address: 0x209110

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ancs_uninit。
 // rea decompile_all
 // name: <EXTERNAL>::ancs_uninit
 // address: 0x11af60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string 的调用。
 // rea decompile_all
 // name: FUN_01017a04
 // address: 0x1017a04

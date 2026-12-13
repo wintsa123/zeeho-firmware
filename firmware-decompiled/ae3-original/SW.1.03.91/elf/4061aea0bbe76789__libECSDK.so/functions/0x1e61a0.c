@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RDataHashValue，不传入参数。
 // rea decompile_all
 // name: RDataHashValue
 // address: 0x1e61a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderMergedBatch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::renderMergedBatch
 // address: 0x20d000

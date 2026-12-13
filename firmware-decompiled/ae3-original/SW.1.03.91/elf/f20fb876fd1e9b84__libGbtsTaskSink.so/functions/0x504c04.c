@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetDataPointerEx、CsrBtUtilBllCreateNewEntry 的调用。
 // rea decompile_all
 // name: FUN_00504c04
 // address: 0x504c04

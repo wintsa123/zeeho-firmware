@@ -1,3 +1,4 @@
+// 功能：析构 NotificationManager2 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::~NotificationManager2
 // address: 0x1867fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmp_tmp_reentrant_alloc、__gmpn_sqr 的调用。
 // rea decompile_all
 // name: FUN_00124868
 // address: 0x124868

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 RAND_poll。
 // rea decompile_all
 // name: <EXTERNAL>::RAND_poll
 // address: 0x41a420

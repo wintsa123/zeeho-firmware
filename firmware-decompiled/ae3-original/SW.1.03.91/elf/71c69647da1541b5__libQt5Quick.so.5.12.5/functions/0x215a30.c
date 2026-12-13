@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sectionsChanged。
 // rea decompile_all
 // name: QQuickViewSection::sectionsChanged
 // address: 0x215a30

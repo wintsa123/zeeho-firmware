@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_increment、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_00d70ff8
 // address: 0xd70ff8

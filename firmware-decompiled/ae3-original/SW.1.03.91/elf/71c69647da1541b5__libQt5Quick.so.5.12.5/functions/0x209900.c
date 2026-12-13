@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldGlyphCache：更新 Texture。
 // rea decompile_all
 // name: QSGDistanceFieldGlyphCache::updateTexture
 // address: 0x209900

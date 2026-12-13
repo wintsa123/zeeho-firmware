@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sds_unregister_req 的调用。
 // rea decompile_all
 // name: CsrBtCmSdsUnRegisterReqHandler
 // address: 0x40eff8

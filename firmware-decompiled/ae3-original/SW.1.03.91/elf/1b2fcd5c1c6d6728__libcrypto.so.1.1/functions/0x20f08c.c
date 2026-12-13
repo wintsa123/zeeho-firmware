@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CONF_module_add。
 // rea decompile_all
 // name: ENGINE_add_conf_module
 // address: 0x20f08c

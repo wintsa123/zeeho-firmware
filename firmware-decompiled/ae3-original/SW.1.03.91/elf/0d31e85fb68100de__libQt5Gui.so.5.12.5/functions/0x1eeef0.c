@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xored。
 // rea decompile_all
 // name: QRegion::xored
 // address: 0x1eeef0

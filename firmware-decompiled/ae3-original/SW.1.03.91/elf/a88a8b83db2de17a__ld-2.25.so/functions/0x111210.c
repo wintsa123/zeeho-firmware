@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_signal_error、_dl_debug_initialize 的调用。
 // rea decompile_all
 // name: _dl_open
 // address: 0x111210

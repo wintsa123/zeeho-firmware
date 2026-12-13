@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：检查 ProgIntegrity。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::checkProgIntegrity
 // address: 0x2c39f8

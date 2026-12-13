@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_kx_get。
 // rea decompile_all
 // name: gnutls::session::get_kx
 // address: 0x1094f8

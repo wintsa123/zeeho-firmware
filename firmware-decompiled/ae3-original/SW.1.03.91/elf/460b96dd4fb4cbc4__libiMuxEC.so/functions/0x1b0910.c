@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 node_list_remove、node_destroy 的调用。
 // rea decompile_all
 // name: node_destroy
 // address: 0x1b0910

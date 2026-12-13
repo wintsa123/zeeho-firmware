@@ -1,3 +1,4 @@
+// 功能：析构 dvr_factory 对象。
 // rea decompile_all
 // name: dvr_factory::~dvr_factory
 // address: 0x14d4e8

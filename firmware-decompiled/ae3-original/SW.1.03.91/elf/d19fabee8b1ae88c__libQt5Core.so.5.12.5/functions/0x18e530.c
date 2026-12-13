@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toDateTime。
 // rea decompile_all
 // name: QCborValue::toDateTime
 // address: 0x18e530

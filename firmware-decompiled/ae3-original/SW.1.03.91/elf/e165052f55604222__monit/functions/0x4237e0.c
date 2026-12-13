@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogCritical、abort 的调用。
 // rea decompile_all
 // name: Util_getPid
 // address: 0x4237e0

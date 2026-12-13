@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::destroyExtended。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::destroyExtended
 // address: 0x1b3b30

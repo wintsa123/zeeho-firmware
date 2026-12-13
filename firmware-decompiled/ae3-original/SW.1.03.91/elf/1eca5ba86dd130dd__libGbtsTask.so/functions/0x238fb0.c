@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spp_is_server，不传入参数。
 // rea decompile_all
 // name: spp_is_server
 // address: 0x238fb0

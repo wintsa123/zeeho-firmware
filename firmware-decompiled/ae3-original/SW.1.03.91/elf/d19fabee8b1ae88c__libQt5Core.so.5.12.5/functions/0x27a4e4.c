@@ -1,3 +1,4 @@
+// 功能：QLoggingCategory：设置 FilterRules。
 // rea decompile_all
 // name: QLoggingCategory::setFilterRules
 // address: 0x27a4e4

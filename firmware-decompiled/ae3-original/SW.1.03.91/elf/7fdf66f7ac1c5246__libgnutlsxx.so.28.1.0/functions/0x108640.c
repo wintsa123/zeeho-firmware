@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_db_set_cache_expiration。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_db_set_cache_expiration
 // address: 0x108640

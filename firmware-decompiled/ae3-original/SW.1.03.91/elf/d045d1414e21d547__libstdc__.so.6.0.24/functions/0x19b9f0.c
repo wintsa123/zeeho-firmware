@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_length_and_sharable。
 // rea decompile_all
 // name: std::string::_Rep::_M_set_length_and_sharable
 // address: 0x19b9f0

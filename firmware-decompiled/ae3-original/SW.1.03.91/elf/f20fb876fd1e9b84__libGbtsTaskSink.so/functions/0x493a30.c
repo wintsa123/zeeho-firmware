@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcUpdateInboxCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcUpdateInboxCfmSer
 // address: 0x493a30

@@ -1,3 +1,4 @@
+// 功能：imuxClient：发送 plist_pkt。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::send_plist_pkt
 // address: 0x1a1d70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPainterPath::toFillPolygons。
 // rea decompile_all
 // name: FUN_00346c78
 // address: 0x346c78

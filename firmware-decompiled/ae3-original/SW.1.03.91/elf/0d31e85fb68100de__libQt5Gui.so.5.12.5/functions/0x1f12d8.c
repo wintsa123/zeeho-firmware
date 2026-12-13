@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTextRemoveEvent 对象。
 // rea decompile_all
 // name: QAccessibleTextRemoveEvent::~QAccessibleTextRemoveEvent
 // address: 0x1f12d8

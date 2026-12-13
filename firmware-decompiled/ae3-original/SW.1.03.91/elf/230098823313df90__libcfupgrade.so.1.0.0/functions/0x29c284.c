@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BleUpgrade 日志“Activating new BLE firmware...”。
 // rea decompile_all
 // name: mmi::upgrade::BleUpgrade::activate
 // address: 0x29c284

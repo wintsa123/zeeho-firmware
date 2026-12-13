@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：重置 OnGadget。
 // rea decompile_all
 // name: QMetaProperty::resetOnGadget
 // address: 0x2d08b0

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: ASN1_STRING_get0_data
 // address: 0x182cc8

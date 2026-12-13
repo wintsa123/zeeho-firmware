@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_get_uint_31、png_set_IHDR 的调用。
 // rea decompile_all
 // name: FUN_0011548c
 // address: 0x11548c

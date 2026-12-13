@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 Base。
 // rea decompile_all
 // name: QQuickPalette::resetBase
 // address: 0x1b5498

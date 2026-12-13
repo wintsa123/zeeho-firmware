@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、test_and_clear_bit 的调用。
 // rea decompile_all
 // name: usb_stor_stop_transport
 // address: 0x102218

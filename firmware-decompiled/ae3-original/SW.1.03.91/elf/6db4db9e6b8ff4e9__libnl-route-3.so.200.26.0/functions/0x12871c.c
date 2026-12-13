@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_enslave_ifindex。
 // rea decompile_all
 // name: rtnl_link_release_ifindex
 // address: 0x12871c

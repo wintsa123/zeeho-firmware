@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 DashOffset。
 // rea decompile_all
 // name: QQuickShapePath::setDashOffset
 // address: 0x1112b0

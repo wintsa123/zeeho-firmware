@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e42a8。
 // rea decompile_all
 // name: gnutls_cipher_suite_get_name
 // address: 0x1e42f4

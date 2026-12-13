@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRangeSlider::to、QQuickRangeSlider::from 的调用。
 // rea decompile_all
 // name: FUN_001be7f8
 // address: 0x1be7f8

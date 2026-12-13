@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_composite_trapezoids 的调用。
 // rea decompile_all
 // name: pixman_composite_triangles
 // address: 0x1432e8

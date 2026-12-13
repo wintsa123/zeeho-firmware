@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
 // rea decompile_all
 // name: FUN_006b9820
 // address: 0x6b9820

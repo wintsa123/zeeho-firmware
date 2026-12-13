@@ -1,3 +1,4 @@
+// 功能：QBuffer：设置 Buffer。
 // rea decompile_all
 // name: QBuffer::setBuffer
 // address: 0x24f020

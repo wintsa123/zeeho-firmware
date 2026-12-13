@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QOpenGLFramebufferObject::bind、QOpenGLPaintDevice::QOpenGLPaintDevice 的调用。
 // rea decompile_all
 // name: FUN_003a5d84
 // address: 0x3a5d84

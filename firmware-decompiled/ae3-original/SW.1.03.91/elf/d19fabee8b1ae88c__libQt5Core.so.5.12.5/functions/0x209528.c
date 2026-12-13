@@ -1,3 +1,4 @@
+// 功能：QTimeLine：启动 Frame。
 // rea decompile_all
 // name: QTimeLine::startFrame
 // address: 0x209528

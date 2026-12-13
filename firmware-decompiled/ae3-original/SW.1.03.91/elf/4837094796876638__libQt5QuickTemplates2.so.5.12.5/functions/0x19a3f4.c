@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：处理按键按下事件。
 // rea decompile_all
 // name: QQuickComboBox::keyPressEvent
 // address: 0x19a3f4

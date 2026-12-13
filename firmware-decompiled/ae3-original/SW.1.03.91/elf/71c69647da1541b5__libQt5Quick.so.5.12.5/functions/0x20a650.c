@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadMergedElement。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::uploadMergedElement
 // address: 0x20a650

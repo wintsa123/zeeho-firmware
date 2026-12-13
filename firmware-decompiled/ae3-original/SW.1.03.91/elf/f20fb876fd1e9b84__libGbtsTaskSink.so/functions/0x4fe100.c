@@ -1,3 +1,4 @@
+// 功能：构造 enable_device_ut_mode 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_enable_device_ut_mode
 // address: 0x4fe100

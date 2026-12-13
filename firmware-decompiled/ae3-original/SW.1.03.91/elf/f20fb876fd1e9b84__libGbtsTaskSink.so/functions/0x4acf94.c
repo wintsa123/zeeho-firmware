@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScUpdateDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtScUpdateDeviceReqSer
 // address: 0x4acf94

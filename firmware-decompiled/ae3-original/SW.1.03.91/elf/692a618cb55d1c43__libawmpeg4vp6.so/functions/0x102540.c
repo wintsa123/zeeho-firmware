@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Vp6InitDecodeParams。
 // rea decompile_all
 // name: Mp4Vp6InitDecodeParams
 // address: 0x102540

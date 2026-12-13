@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::weight。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::weight
 // address: 0x2167a0

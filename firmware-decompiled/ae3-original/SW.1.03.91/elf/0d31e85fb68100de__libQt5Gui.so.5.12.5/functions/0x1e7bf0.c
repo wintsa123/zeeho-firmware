@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemsInvalidated。
 // rea decompile_all
 // name: QPlatformSharedGraphicsCache::itemsInvalidated
 // address: 0x1e7bf0

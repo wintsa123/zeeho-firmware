@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setg。
 // rea decompile_all
 // name: std::wstreambuf::setg
 // address: 0x19bba0

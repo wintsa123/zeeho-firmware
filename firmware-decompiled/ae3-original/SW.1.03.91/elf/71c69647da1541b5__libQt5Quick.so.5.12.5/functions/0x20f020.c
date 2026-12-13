@@ -1,3 +1,4 @@
+// 功能：将调用转交给 drag。
 // rea decompile_all
 // name: QQuickMouseArea::drag
 // address: 0x20f020

@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::time::TimeCalibrationStatus_const&)>,std::allocator<std::function<void(mmi::time::TimeCalibrationStatus_const&)>>>::swap
 // address: 0x16bdcc

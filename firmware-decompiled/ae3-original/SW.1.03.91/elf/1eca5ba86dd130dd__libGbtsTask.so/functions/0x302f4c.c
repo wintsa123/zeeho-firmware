@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: hfp_get_connection_addr_by_index
 // address: 0x302f4c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scan_not。
 // rea decompile_all
 // name: std::ctype<char>::scan_not
 // address: 0x19b3c0

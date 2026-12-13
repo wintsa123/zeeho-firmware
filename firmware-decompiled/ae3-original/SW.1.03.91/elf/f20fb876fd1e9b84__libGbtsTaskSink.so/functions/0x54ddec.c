@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_lock 获取互斥锁；调用 pthread_mutex_unlock 释放互斥锁。
 // rea decompile_all
 // name: sbc_queue_init
 // address: 0x54ddec

@@ -1,3 +1,4 @@
+// 功能：构造 DownloadProgressAggregator 对象。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::DownloadProgressAggregator
 // address: 0x21d6e0

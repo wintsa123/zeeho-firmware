@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lock。
 // rea decompile_all
 // name: asio::detail::scoped_lock<asio::detail::posix_mutex>::lock
 // address: 0x1ec900

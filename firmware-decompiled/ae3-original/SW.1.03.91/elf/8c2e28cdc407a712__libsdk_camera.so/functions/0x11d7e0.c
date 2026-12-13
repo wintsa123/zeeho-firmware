@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: android::sp<android::V4L2CameraDevice::DoContinuousPictureThread>::clear
 // address: 0x11d7e0

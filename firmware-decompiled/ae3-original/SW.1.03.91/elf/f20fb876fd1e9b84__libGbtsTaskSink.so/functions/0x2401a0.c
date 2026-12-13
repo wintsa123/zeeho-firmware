@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmControlReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmControlReq_struct
 // address: 0x2401a0

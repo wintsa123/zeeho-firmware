@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eaccess。
 // rea decompile_all
 // name: <EXTERNAL>::eaccess
 // address: 0x10baa0

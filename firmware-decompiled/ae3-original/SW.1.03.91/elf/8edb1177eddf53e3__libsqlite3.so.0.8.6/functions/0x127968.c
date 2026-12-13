@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001275c4、FUN_0011c490。
 // rea decompile_all
 // name: sqlite3_result_error_nomem
 // address: 0x127968

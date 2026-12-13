@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::imbue、locale 的调用。
 // rea decompile_all
 // name: std::ios::imbue
 // address: 0x215138

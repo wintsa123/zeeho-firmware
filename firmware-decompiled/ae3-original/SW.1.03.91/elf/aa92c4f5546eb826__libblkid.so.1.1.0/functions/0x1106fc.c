@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ulong *)(param_1 + 0x10) >> 9 的值。
 // rea decompile_all
 // name: blkid_probe_get_sectors
 // address: 0x1106fc

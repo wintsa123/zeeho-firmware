@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sungetc。
 // rea decompile_all
 // name: std::streambuf::sungetc
 // address: 0x19aae0

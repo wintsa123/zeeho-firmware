@@ -1,3 +1,4 @@
+// 功能：ArrayPattern：判断是否为 ValidArrayLiteral。
 // rea decompile_all
 // name: QQmlJS::AST::ArrayPattern::isValidArrayLiteral
 // address: 0x1ca8c4

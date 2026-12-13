@@ -1,3 +1,4 @@
+// 功能：Socket：处理 Disconnect 事件。
 // rea decompile_all
 // name: CarbitECSDK::Socket::onDisconnect
 // address: 0x26f9b8

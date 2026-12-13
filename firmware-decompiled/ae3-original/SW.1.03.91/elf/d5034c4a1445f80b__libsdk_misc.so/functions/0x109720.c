@@ -1,3 +1,4 @@
+// 功能：调用 merge 并返回其结果。
 // rea decompile_all
 // name: android::SortedVectorImpl::merge
 // address: 0x109720

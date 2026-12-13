@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wheelEvent。
 // rea decompile_all
 // name: QQuickControl::wheelEvent
 // address: 0x186d60

@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：设置 EncParam。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::setEncParam
 // address: 0x102bb0

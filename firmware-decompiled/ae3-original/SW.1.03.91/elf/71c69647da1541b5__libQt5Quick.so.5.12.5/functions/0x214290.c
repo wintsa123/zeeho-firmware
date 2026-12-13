@@ -1,3 +1,4 @@
+// 功能：QQuickPath：启动 XChanged。
 // rea decompile_all
 // name: QQuickPath::startXChanged
 // address: 0x214290

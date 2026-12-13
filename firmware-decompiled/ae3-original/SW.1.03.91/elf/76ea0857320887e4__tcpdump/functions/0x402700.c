@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_list_tstamp_types。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_list_tstamp_types
 // address: 0x402700

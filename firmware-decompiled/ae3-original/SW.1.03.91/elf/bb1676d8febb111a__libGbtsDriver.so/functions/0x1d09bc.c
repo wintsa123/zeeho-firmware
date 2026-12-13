@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bt_vendor_tx_mct、driver_CsrPmemFree 的调用。
 // rea decompile_all
 // name: FUN_001d09bc
 // address: 0x1d09bc

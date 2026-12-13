@@ -1,3 +1,4 @@
+// 功能：Util：读取 DirFreeSpace。
 // rea decompile_all
 // name: CarbitECSDK::Util::getDirFreeSpace
 // address: 0x279078

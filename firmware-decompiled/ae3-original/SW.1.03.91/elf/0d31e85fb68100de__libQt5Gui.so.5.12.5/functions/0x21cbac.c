@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 localeChanged 信号。
 // rea decompile_all
 // name: QInputMethod::localeChanged
 // address: 0x21cbac

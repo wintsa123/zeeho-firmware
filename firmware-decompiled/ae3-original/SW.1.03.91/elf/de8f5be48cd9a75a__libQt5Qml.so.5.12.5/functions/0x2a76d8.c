@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QV4::Runtime::method_popScriptContext
 // address: 0x2a76d8

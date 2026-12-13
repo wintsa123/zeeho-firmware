@@ -1,3 +1,4 @@
+// 功能：CameraHardware：处理 CameraDeviceError 事件。
 // rea decompile_all
 // name: android::CameraHardware::onCameraDeviceError
 // address: 0x13cd88

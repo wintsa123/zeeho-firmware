@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::pointer_traits<char_const*>::pointer_to
 // address: 0x40bbe0

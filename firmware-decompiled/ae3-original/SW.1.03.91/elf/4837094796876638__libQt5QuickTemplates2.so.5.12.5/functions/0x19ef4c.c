@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Hovered。
 // rea decompile_all
 // name: QQuickControl::setHovered
 // address: 0x19ef4c

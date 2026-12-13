@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：禁用 AttributeArray。
 // rea decompile_all
 // name: QOpenGLShaderProgram::disableAttributeArray
 // address: 0x3a24d8

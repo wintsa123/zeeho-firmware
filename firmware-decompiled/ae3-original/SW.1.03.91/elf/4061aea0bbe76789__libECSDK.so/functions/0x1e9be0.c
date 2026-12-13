@@ -1,3 +1,4 @@
+// 功能：OTAManager：显示 Lists。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::showLists
 // address: 0x1e9be0

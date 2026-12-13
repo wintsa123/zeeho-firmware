@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sincosf、QVector3D::normalized 的调用。
 // rea decompile_all
 // name: QQuaternion::fromAxisAndAngle
 // address: 0x3975c0

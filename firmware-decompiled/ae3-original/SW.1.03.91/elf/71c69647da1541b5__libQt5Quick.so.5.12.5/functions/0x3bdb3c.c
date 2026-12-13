@@ -1,3 +1,4 @@
+// 功能：QQuickPointerHandler：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPointerHandler::metaObject
 // address: 0x3bdb3c

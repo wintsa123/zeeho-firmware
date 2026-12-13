@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSmUserPasskeyRequestRes 消息。
 // rea decompile_all
 // name: CsrBtCmSmUserPasskeyRequestResSer
 // address: 0x42bb9c

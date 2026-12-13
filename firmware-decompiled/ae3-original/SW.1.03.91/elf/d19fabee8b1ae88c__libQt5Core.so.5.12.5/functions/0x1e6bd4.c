@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86d8、FUN_001e6b58。
 // rea decompile_all
 // name: QLocale::toUShort
 // address: 0x1e6bd4

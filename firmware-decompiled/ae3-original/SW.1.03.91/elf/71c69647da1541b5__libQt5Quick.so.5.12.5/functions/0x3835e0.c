@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preprocess。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::preprocess
 // address: 0x3835e0

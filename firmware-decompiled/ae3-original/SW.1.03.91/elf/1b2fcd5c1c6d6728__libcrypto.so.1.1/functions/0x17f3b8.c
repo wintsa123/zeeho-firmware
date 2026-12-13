@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strtoul 的调用。
 // rea decompile_all
 // name: ASN1_STRING_set_default_mask_asc
 // address: 0x17f3b8

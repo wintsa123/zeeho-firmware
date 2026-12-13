@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_get_default_cert_dir
 // address: 0x2c7c78

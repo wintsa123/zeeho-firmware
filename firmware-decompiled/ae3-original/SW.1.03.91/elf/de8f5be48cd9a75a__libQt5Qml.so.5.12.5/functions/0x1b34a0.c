@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release，不传入参数。
 // rea decompile_all
 // name: QQmlTableInstanceModel::release
 // address: 0x1b34a0

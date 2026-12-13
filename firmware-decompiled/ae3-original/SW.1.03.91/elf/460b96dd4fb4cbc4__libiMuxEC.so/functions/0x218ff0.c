@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dtls1_get_timeout 的调用。
 // rea decompile_all
 // name: dtls1_is_timer_expired
 // address: 0x218ff0

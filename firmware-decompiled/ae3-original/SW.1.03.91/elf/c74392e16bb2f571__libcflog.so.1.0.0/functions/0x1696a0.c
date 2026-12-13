@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: std::future<bool>::get
 // address: 0x1696a0

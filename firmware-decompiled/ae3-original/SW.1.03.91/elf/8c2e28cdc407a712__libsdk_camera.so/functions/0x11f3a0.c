@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dataCallback。
 // rea decompile_all
 // name: RecordCamera::dataCallback
 // address: 0x11f3a0

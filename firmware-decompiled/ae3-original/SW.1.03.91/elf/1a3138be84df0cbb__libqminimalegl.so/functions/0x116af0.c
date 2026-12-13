@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_MulDiv，不传入参数。
 // rea decompile_all
 // name: FT_MulDiv
 // address: 0x116af0

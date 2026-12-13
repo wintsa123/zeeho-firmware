@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattCompareWhiteList，不传入参数。
 // rea decompile_all
 // name: CsrBtGattCompareWhiteList
 // address: 0x245540

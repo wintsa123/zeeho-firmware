@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_get_configuration。
 // rea decompile_all
 // name: FUN_0010cb38
 // address: 0x10cb38

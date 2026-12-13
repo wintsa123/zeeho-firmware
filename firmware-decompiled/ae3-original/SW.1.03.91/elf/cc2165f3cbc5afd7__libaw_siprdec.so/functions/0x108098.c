@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_add、L_mult 的调用。
 // rea decompile_all
 // name: d_isp
 // address: 0x108098

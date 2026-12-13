@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppHud。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppHud
 // address: 0x1ea2e0

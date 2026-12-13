@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::deque<apacket*,std::allocator<apacket*>>::_M_push_back_aux<apacket*const&>
 // address: 0x2d1dd8

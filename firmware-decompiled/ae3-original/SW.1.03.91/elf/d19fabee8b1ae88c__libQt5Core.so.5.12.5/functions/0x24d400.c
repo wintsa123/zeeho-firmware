@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、NAN 的调用。
 // rea decompile_all
 // name: FUN_0024d400
 // address: 0x24d400

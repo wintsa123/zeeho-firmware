@@ -1,3 +1,4 @@
+// 功能：QOpenGLCustomShaderStage：设置 来源。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::setSource
 // address: 0x3b164c

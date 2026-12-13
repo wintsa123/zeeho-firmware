@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBdAddrEq。
 // rea decompile_all
 // name: CsrBtSdUtilCompareBdaddr
 // address: 0x3e4050

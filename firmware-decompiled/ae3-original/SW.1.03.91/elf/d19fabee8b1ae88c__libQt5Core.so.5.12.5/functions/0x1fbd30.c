@@ -1,3 +1,4 @@
+// 功能：将字符数据转换为 Qt 字符串数据。
 // rea decompile_all
 // name: QString::fromAscii_helper
 // address: 0x1fbd30

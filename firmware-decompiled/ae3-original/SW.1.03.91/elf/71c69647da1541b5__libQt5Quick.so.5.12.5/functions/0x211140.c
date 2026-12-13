@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 AcceptHoverEvents。
 // rea decompile_all
 // name: QQuickItem::setAcceptHoverEvents
 // address: 0x211140

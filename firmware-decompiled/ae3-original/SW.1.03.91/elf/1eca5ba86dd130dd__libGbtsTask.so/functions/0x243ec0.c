@@ -1,3 +1,4 @@
+// 功能：设置 threePartyCallEnable。
 // rea decompile_all
 // name: set_threePartyCallEnable
 // address: 0x243ec0

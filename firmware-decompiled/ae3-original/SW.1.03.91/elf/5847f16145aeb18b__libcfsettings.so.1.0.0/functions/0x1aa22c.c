@@ -1,3 +1,4 @@
+// 功能：vector：返回尾后迭代器。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::settings::InstrumentUnitSetting_const&)>,std::allocator<std::function<void(mmi::settings::InstrumentUnitSetting_const&)>>>::end
 // address: 0x1aa22c

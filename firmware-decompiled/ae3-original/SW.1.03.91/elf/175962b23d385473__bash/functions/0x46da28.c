@@ -1,3 +1,4 @@
+// 功能：重置 shell_options。
 // rea decompile_all
 // name: reset_shell_options
 // address: 0x46da28

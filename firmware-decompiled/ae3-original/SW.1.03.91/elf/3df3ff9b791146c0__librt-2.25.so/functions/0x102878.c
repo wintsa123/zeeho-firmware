@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_001161e8 的操作。
 // rea decompile_all
 // name: aio_init
 // address: 0x102878

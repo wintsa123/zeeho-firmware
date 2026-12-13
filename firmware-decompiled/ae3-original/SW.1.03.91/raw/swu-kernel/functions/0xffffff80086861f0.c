@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DataMemoryBarrier、DC_IVAC 的调用。
 // rea decompile_all
 // name: FUN_ffffff80086861f0
 // address: 0xffffff80086861f0

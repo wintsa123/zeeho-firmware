@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompSetTimer 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompSetTimer
 // address: 0x1074a0

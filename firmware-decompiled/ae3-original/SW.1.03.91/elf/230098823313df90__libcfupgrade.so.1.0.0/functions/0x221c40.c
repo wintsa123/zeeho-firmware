@@ -1,3 +1,4 @@
+// 功能：构造 AddmUpgradeResult 对象。
 // rea decompile_all
 // name: mmi::upgrade::AddmUpgradeResult::AddmUpgradeResult
 // address: 0x221c40

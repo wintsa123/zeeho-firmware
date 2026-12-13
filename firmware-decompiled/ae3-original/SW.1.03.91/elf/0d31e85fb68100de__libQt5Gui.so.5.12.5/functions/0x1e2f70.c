@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rows。
 // rea decompile_all
 // name: QTextTable::rows
 // address: 0x1e2f70

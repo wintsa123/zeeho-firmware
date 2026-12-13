@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListDeinit、CsrSchedMessageGet 的调用。
 // rea decompile_all
 // name: CsrBtLeBrowserAppDeinit
 // address: 0x55341c

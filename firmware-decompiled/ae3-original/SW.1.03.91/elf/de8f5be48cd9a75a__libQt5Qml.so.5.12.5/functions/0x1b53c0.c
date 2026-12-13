@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：追加 Enum。
 // rea decompile_all
 // name: QQmlPropertyCache::appendEnum
 // address: 0x1b53c0

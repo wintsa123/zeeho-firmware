@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 Wrap。
 // rea decompile_all
 // name: QQuickSpinBox::setWrap
 // address: 0x1c61a4

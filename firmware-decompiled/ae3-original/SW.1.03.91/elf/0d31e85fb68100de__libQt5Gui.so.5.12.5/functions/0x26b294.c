@@ -1,3 +1,4 @@
+// 功能：QFont：设置 RawMode。
 // rea decompile_all
 // name: QFont::setRawMode
 // address: 0x26b294

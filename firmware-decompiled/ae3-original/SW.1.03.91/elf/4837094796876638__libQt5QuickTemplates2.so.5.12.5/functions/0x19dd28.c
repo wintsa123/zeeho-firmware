@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::textDirection 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::mirrorChange
 // address: 0x19dd28

@@ -1,3 +1,4 @@
+// 功能：调用 PEM_ASN1_write_bio 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS8_PRIV_KEY_INFO
 // address: 0x2c75d0

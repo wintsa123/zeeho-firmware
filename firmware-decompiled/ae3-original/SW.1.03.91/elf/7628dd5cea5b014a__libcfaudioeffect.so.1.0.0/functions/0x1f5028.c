@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_get 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<mmi::audio::OperateID_const,std::shared_ptr<mmi::audio::EffectStrategy>>,false>>>::_M_node_allocator
 // address: 0x1f5028

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PEM_read_bio_ex、ERR_peek_error 的调用。
 // rea decompile_all
 // name: FUN_0023d334
 // address: 0x23d334

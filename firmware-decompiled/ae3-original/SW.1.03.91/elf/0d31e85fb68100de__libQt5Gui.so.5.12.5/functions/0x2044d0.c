@@ -1,3 +1,4 @@
+// 功能：QSessionManager：设置 ManagerProperty。
 // rea decompile_all
 // name: QSessionManager::setManagerProperty
 // address: 0x2044d0

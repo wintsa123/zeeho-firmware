@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar2 & 0xffffffff。
 // rea decompile_all
 // name: gnutls_priority_ecc_curve_list
 // address: 0x147a04

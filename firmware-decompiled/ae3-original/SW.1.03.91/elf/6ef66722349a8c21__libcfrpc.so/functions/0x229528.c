@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])param_1 的值。
 // rea decompile_all
 // name: asio::detail::buffer_sequence_adapter<asio::mutable_buffer,asio::mutable_buffer>::first
 // address: 0x229528

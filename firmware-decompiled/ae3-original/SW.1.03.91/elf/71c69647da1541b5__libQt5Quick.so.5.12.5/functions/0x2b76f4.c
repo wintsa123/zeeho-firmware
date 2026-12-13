@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItem::implicitWidthChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickItemPrivate::implicitWidthChanged
 // address: 0x2b76f4

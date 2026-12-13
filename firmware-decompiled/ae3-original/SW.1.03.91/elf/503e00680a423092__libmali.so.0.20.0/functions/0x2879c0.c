@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 glUniform2f。
 // rea decompile_all
 // name: FUN_002879c0
 // address: 0x2879c0

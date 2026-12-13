@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QOpenGLContext::supportsThreadedOpenGL
 // address: 0x23211c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringSerLen 的调用。
 // rea decompile_all
 // name: CsrBtGattReadUserDescriptionCfmSizeof
 // address: 0x46a4c0

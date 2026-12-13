@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0047e9d0。
 // rea decompile_all
 // name: driver_set_has_mmc
 // address: 0x1169d0

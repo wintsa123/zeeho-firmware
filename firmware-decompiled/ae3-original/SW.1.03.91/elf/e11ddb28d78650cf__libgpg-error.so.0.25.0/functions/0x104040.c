@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memrchr。
 // rea decompile_all
 // name: <EXTERNAL>::memrchr
 // address: 0x104040

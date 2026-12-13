@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_msnprintf、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_001343a8
 // address: 0x1343a8

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x70 处的字段。
 // rea decompile_all
 // name: X509_STORE_CTX_get_check_policy
 // address: 0x27c688

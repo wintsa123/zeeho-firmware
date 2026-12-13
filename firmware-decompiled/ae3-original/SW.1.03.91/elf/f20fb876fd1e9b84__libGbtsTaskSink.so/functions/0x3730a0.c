@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHidhConnectCfmSend、CsrBtCml2caConnectReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHidhCmSdcCloseInd
 // address: 0x3730a0

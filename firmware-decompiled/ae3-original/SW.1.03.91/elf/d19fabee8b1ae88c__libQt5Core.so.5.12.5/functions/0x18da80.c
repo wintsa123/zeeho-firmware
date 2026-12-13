@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qgetenv。
 // rea decompile_all
 // name: qgetenv
 // address: 0x18da80

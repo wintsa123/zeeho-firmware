@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 KeepTouchGrab。
 // rea decompile_all
 // name: QQuickItem::setKeepTouchGrab
 // address: 0x20f200

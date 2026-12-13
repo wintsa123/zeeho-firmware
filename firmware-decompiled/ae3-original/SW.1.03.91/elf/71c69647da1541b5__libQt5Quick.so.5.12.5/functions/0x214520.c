@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QCursor::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QCursor::operator=
 // address: 0x214520

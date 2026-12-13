@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimation::event。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimation::event
 // address: 0x11e0b0

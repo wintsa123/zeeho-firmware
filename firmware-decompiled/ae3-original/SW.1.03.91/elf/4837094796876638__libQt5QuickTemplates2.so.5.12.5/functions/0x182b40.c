@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overlap。
 // rea decompile_all
 // name: QQuickMenu::overlap
 // address: 0x182b40

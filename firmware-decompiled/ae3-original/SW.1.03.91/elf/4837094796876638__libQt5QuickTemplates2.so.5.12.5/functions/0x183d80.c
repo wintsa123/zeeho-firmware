@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arrowChanged。
 // rea decompile_all
 // name: QQuickMenuItem::arrowChanged
 // address: 0x183d80

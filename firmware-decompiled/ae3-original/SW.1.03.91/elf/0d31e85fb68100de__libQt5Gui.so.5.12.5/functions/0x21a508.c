@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 StartPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setStartPos
 // address: 0x21a508

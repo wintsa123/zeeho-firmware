@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Focus。
 // rea decompile_all
 // name: QQuickPopup::setFocus
 // address: 0x1b93f8

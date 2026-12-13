@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPrint。
 // rea decompile_all
 // name: QChar::isPrint
 // address: 0x185910

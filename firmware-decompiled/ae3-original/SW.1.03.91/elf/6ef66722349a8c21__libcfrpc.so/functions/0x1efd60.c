@@ -1,3 +1,4 @@
+// 功能：将调用转交给 value，不传入参数。
 // rea decompile_all
 // name: asio::traits::static_query<asio::io_context::basic_executor_type<std::allocator<void>,0ul>,asio::execution::detail::outstanding_work::tracked_t<0>,void>::value
 // address: 0x1efd60

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgInformBatteryStatusInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgInformBatteryStatusIndSer
 // address: 0x42844c

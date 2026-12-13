@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWritePagescanTypeReq 消息。
 // rea decompile_all
 // name: CsrBtCmWritePagescanTypeReqSer
 // address: 0x4421fc

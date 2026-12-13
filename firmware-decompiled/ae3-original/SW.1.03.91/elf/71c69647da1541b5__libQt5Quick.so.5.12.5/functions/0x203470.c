@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusNextPrev。
 // rea decompile_all
 // name: QQuickItemPrivate::focusNextPrev
 // address: 0x203470

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001f1b80，不传入参数。
 // rea decompile_all
 // name: QAccessibleActionInterface::pressAction
 // address: 0x1f1ce0

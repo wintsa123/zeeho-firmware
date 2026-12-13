@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::FileUtil::createDirPath。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::FileUtil::createDirPath
 // address: 0x1b2260

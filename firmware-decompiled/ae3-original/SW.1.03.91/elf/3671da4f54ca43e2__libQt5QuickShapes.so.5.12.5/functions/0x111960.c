@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillColorChanged。
 // rea decompile_all
 // name: QQuickShapePath::fillColorChanged
 // address: 0x111960

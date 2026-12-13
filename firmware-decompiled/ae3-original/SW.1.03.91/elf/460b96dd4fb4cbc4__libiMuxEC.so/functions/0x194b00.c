@@ -1,3 +1,4 @@
+// 功能：调用 sk_set 并返回其结果。
 // rea decompile_all
 // name: sk_set
 // address: 0x194b00

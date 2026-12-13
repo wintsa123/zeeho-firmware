@@ -1,3 +1,4 @@
+// 功能：调用 X509_REQ_new 并返回其结果。
 // rea decompile_all
 // name: X509_REQ_new
 // address: 0x197840

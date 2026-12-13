@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::player::VideoPlayerRpcClientListener,std::allocator<mmi::player::VideoPlayerRpcClientListener>,mmi::player::VideoPlayer*>
 // address: 0x114fe0

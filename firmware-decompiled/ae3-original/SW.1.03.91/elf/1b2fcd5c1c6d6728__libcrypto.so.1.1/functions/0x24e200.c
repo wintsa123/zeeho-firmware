@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RIPEMD160_Init、RIPEMD160_Update 的调用。
 // rea decompile_all
 // name: RIPEMD160
 // address: 0x24e200

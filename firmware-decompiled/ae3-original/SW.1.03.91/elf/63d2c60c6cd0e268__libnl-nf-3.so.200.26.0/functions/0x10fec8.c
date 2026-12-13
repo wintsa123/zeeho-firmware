@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_new_line、nfnl_exp_test_src 的调用。
 // rea decompile_all
 // name: FUN_0010fec8
 // address: 0x10fec8

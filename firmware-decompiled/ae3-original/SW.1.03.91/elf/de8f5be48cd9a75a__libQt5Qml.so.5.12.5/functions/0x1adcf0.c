@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getForProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getForProperty
 // address: 0x1adcf0

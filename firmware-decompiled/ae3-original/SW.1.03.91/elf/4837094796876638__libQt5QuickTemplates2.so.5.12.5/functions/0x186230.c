@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 AlternateBase。
 // rea decompile_all
 // name: QQuickPalette::setAlternateBase
 // address: 0x186230

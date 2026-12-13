@@ -1,3 +1,4 @@
+// 功能：将调用转交给 headerPositioningChanged。
 // rea decompile_all
 // name: QQuickListView::headerPositioningChanged
 // address: 0x204250

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 cascadeChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::cascadeChanged
 // address: 0x1abb74

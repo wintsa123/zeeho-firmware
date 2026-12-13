@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexOf。
 // rea decompile_all
 // name: QRingBuffer::indexOf
 // address: 0x187800

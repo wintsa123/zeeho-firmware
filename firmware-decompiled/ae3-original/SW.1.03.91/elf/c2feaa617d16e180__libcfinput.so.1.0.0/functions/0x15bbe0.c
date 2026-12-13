@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_int>>*&>
 // address: 0x15bbe0

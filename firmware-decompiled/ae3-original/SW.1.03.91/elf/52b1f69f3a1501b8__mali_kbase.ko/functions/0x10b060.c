@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__sw_hweight64 的调用。
 // rea decompile_all
 // name: kbase_gpuprops_set
 // address: 0x10b060

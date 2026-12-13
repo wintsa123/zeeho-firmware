@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeRemoved。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeRemoved
 // address: 0x20a190

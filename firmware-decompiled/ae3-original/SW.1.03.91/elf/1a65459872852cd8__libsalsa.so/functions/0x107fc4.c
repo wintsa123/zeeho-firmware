@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 interval_check_empty 的调用。
 // rea decompile_all
 // name: snd_interval_refine_max
 // address: 0x107fc4

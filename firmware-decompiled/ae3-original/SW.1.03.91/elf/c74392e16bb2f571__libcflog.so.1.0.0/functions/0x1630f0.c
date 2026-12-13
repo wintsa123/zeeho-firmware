@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::ios::operator.cast.to.bool。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::operator.cast.to.bool
 // address: 0x1630f0

@@ -1,3 +1,4 @@
+// 功能：析构 QDateTimeParser 对象。
 // rea decompile_all
 // name: QDateTimeParser::~QDateTimeParser
 // address: 0x2251d0

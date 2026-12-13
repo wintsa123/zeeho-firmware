@@ -1,3 +1,4 @@
+// 功能：将调用转交给 noCreationReason，不传入参数。
 // rea decompile_all
 // name: QQmlType::noCreationReason
 // address: 0x1b0120

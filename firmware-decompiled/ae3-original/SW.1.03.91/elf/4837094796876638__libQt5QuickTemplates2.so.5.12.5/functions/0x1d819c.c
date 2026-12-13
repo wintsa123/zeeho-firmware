@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：设置 当前索引。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setCurrentIndex
 // address: 0x1d819c

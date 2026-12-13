@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qCalculateGrowingBlockSize、realloc 的调用。
 // rea decompile_all
 // name: QListData::realloc_grow
 // address: 0x1df3f8

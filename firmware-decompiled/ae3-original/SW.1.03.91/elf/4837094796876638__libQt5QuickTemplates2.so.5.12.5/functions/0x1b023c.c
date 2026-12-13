@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarPrivate：处理 MenuAboutToHide 事件。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::onMenuAboutToHide
 // address: 0x1b023c

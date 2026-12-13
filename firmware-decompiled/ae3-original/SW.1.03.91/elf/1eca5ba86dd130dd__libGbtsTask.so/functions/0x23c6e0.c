@@ -1,3 +1,4 @@
+// 功能：停止 Stream。
 // rea decompile_all
 // name: stopStream
 // address: 0x23c6e0

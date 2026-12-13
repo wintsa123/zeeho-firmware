@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::setBackgroundMode、QBrush::QBrush 的调用。
 // rea decompile_all
 // name: FUN_0033b860
 // address: 0x33b860

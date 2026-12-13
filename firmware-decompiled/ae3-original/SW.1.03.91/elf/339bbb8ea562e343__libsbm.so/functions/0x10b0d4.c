@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cdc_calloc、SbmFrameGetBufferSize 的调用。
 // rea decompile_all
 // name: SbmFrameUpdateDebugInfo
 // address: 0x10b0d4

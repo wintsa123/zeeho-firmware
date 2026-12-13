@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickEventPoint::exclusiveGrabber、QQuickEventPoint::grabberPointerHandler 的调用。
 // rea decompile_all
 // name: QQuickPointerHandler::approveGrabTransition
 // address: 0x3af1b8

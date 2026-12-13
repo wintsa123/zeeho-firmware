@@ -1,3 +1,4 @@
+// 功能：AudioEffectHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::audio::AudioEffectHandler::onMessageReceived
 // address: 0x1cedf4

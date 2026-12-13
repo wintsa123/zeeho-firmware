@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CRYPTO_get_mem_ex_functions
 // address: 0x21e300

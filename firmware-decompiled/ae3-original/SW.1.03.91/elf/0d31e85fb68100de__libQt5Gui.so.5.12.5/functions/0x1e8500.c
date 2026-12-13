@@ -1,3 +1,4 @@
+// 功能：析构 QPaintEvent 对象。
 // rea decompile_all
 // name: QPaintEvent::~QPaintEvent
 // address: 0x1e8500

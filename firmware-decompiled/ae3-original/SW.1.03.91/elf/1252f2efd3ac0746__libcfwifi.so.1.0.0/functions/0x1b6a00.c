@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：判断是否为 InterfaceAvailable。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::isInterfaceAvailable
 // address: 0x1b6a00

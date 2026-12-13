@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickMouseArea::hoverMoveEvent。
 // rea decompile_all
 // name: FUN_0031e600
 // address: 0x31e600

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickFlickable::viewportMoved、QQuickFlickable::yflick 的调用。
 // rea decompile_all
 // name: QQuickListView::viewportMoved
 // address: 0x360bd0

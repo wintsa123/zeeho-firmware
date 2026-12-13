@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_add_n、__gmpn_sub_n 的调用。
 // rea decompile_all
 // name: __gmpn_toom3_sqr
 // address: 0x1374e4

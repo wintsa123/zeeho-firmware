@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdrGetServiceUuid32AndResult，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdrGetServiceUuid32AndResult
 // address: 0x244f10

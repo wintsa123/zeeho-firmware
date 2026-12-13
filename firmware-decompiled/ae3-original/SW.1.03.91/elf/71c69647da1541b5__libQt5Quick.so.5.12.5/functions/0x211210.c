@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointHandler：处理 GrabChanged 事件。
 // rea decompile_all
 // name: QQuickSinglePointHandler::onGrabChanged
 // address: 0x211210

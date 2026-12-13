@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 steeringLockStateChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::steeringLockStateChanged
 // address: 0x6c77b8

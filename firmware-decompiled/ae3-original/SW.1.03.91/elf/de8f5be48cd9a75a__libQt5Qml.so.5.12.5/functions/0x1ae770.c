@@ -1,3 +1,4 @@
+// 功能：将调用转交给 refreshExpressions。
 // rea decompile_all
 // name: QQmlContextData::refreshExpressions
 // address: 0x1ae770

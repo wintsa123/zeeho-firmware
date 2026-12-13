@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_STRING_get0_data、ASN1_STRING_length 的调用。
 // rea decompile_all
 // name: ASN1_TYPE_get_octetstring
 // address: 0x186514

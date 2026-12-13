@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_pm_get_dvfs_metrics 的调用。
 // rea decompile_all
 // name: FUN_0012b208
 // address: 0x12b208

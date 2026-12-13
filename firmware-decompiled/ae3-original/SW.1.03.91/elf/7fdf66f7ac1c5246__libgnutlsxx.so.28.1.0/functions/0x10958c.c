@@ -1,3 +1,4 @@
+// 功能：session：读取 peers_certificate。
 // rea decompile_all
 // name: gnutls::session::get_peers_certificate
 // address: 0x10958c

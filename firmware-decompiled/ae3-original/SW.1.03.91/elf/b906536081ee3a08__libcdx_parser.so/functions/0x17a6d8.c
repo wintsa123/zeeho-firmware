@@ -1,3 +1,4 @@
+// 功能：解析 MetaData。
 // rea decompile_all
 // name: parseMetaData
 // address: 0x17a6d8

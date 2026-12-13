@@ -1,3 +1,4 @@
+// 功能：将调用转交给 touchPointById。
 // rea decompile_all
 // name: QQuickPointerTouchEvent::touchPointById
 // address: 0x207180

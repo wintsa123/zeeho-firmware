@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QListData::append 的调用。
 // rea decompile_all
 // name: FUN_0012da48
 // address: 0x12da48

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_chmod 的调用。
 // rea decompile_all
 // name: FUN_00119da8
 // address: 0x119da8

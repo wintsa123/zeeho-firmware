@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_dataChanged。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_dataChanged
 // address: 0x1ad810

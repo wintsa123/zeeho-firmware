@@ -1,3 +1,4 @@
+// 功能：析构 ECBTCallData 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECBTCallData::~ECBTCallData
 // address: 0x155690

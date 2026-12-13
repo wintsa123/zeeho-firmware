@@ -1,3 +1,4 @@
+// 功能：调用 UdpSocketCreate 并返回其结果。
 // rea decompile_all
 // name: UdpSocketCreate
 // address: 0x103860

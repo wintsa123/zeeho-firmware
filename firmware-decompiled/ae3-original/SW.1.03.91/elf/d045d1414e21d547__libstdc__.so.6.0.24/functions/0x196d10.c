@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_destroy_c_locale。
 // rea decompile_all
 // name: std::locale::facet::_S_destroy_c_locale
 // address: 0x196d10

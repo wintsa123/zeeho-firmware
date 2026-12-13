@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_format_to_bits 的调用。
 // rea decompile_all
 // name: pcm_frames_to_bytes
 // address: 0x403874

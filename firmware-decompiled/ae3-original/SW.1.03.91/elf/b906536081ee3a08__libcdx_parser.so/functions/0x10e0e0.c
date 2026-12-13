@@ -1,3 +1,4 @@
+// 功能：调用 cdx_codec_get_id 并返回其结果。
 // rea decompile_all
 // name: cdx_codec_get_id
 // address: 0x10e0e0

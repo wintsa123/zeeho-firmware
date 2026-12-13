@@ -1,3 +1,4 @@
+// 功能：调用 SbmFrameBufferSizeCalculate 并返回其结果。
 // rea decompile_all
 // name: SbmFrameBufferSizeCalculate
 // address: 0x101d80

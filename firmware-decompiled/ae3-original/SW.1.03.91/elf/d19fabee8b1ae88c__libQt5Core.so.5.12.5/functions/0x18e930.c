@@ -1,3 +1,4 @@
+// 功能：将调用转交给 platformSelectors。
 // rea decompile_all
 // name: QFileSelectorPrivate::platformSelectors
 // address: 0x18e930

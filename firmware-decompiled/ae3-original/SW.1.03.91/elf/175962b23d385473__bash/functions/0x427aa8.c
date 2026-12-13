@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bash_tilde_expand、strlen 的调用。
 // rea decompile_all
 // name: full_pathname
 // address: 0x427aa8

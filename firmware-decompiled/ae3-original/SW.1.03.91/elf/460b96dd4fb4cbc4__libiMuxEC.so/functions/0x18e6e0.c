@@ -1,3 +1,4 @@
+// 功能：调用 X509_VERIFY_PARAM_inherit 并返回其结果。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_inherit
 // address: 0x18e6e0

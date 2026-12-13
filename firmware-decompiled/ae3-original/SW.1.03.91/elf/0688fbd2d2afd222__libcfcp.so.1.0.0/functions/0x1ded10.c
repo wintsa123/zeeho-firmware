@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::cp::CpLoopHandler,std::allocator<mmi::cp::CpLoopHandler>,mmi::cp::CpManagerService*>
 // address: 0x1ded10

@@ -1,3 +1,4 @@
+// 功能：DownloadProgressAggregator：停止 Reporting。
 // rea decompile_all
 // name: mmi::upgrade::DownloadProgressAggregator::stopReporting
 // address: 0x2d8508

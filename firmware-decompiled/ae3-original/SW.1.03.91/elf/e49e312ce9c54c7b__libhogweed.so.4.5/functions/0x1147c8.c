@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc_limbs、_nettle_gmp_free_limbs 的调用。
 // rea decompile_all
 // name: nettle_ecc_point_mul
 // address: 0x1147c8

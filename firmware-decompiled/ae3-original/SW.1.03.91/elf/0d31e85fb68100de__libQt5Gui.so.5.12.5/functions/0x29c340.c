@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextFormat::hasProperty。
 // rea decompile_all
 // name: FUN_0029c340
 // address: 0x29c340

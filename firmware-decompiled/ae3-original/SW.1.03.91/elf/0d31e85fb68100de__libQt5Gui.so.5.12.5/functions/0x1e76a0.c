@@ -1,3 +1,4 @@
+// 功能：析构 QSessionManager 对象。
 // rea decompile_all
 // name: QSessionManager::~QSessionManager
 // address: 0x1e76a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mprotect 的调用。
 // rea decompile_all
 // name: change_stack_perm
 // address: 0x105be0

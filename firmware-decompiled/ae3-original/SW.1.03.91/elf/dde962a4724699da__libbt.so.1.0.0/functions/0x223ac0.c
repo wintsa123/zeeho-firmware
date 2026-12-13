@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFFuture<unsigned_int>>::~allocator
 // address: 0x223ac0

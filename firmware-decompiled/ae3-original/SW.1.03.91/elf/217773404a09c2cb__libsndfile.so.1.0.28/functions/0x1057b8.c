@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sf_error_number、__fprintf_chk 的调用。
 // rea decompile_all
 // name: sf_perror
 // address: 0x1057b8

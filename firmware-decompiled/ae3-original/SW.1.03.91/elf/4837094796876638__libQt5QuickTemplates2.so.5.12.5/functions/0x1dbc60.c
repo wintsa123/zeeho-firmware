@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 implicitBackgroundHeightChanged 信号。
 // rea decompile_all
 // name: QQuickControl::implicitBackgroundHeightChanged
 // address: 0x1dbc60

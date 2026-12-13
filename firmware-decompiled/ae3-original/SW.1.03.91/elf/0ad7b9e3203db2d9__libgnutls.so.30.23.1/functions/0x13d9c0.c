@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dtls_set_timeouts 的调用。
 // rea decompile_all
 // name: gnutls_handshake_set_timeout
 // address: 0x13d9c0

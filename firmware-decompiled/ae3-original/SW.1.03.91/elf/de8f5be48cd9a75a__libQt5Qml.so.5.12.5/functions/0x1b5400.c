@@ -1,3 +1,4 @@
+// 功能：将调用转交给 populateDeferredProperties。
 // rea decompile_all
 // name: QQmlObjectCreator::populateDeferredProperties
 // address: 0x1b5400

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Destroy_aux<false>::__destroy<std::function<void(unsigned_int_const&)>*>
 // address: 0x1b3d5c

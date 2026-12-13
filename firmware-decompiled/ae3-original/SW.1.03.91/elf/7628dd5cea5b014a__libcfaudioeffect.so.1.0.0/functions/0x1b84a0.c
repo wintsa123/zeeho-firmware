@@ -1,3 +1,4 @@
+// 功能：AudioEffectManager：判断是否为 AudioEffectEnabled。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::isAudioEffectEnabled
 // address: 0x1b84a0

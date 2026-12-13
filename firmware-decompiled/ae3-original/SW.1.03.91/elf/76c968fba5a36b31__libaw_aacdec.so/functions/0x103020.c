@@ -1,3 +1,4 @@
+// 功能：将调用转交给 R4_FFT，不传入参数。
 // rea decompile_all
 // name: R4_FFT
 // address: 0x103020

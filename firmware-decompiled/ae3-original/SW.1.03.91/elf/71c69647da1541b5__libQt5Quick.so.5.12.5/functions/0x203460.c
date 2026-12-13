@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFrameFormat::rightMargin。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFrameFormat::rightMargin
 // address: 0x203460

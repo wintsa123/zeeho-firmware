@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_enum 的调用。
 // rea decompile_all
 // name: xdr_union
 // address: 0x1f7660

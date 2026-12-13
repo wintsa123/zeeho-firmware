@@ -1,3 +1,4 @@
+// 功能：将调用转交给 png_handle_as_unknown，不传入参数。
 // rea decompile_all
 // name: png_handle_as_unknown
 // address: 0x105000

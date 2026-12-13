@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xd0) 的值。
 // rea decompile_all
 // name: QMovie::cacheMode
 // address: 0x26175c

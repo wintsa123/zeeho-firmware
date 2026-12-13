@@ -1,3 +1,4 @@
+// 功能：调用 VobCheckEndPts 并返回其结果。
 // rea decompile_all
 // name: VobCheckEndPts
 // address: 0x10dcd0

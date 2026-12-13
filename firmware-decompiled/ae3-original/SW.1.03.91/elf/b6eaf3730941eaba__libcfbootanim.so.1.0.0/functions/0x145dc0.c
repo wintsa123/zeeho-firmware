@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::boot_animation::BootAnimationManagerRpcClientListener>>::construct<mmi::boot_animation::BootAnimationManagerRpcClientListener,mmi::boot_animation::BootAnimationClient*>
 // address: 0x145dc0

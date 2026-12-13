@@ -1,3 +1,4 @@
+// 功能：QPainter：检查是否具有 Clipping。
 // rea decompile_all
 // name: QPainter::hasClipping
 // address: 0x33528c

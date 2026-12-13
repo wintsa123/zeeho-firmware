@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blockFormat、QTextFormat::intProperty 的调用。
 // rea decompile_all
 // name: QTextBlock::textDirection
 // address: 0x29f4f4

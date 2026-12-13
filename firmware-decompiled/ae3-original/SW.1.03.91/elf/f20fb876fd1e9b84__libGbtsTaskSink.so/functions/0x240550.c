@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_MapFixedCidInd，不传入参数。
 // rea decompile_all
 // name: MCB_MapFixedCidInd
 // address: 0x240550

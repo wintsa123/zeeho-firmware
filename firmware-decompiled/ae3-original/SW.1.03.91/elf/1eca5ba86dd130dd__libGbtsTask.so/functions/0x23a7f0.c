@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgInitializeConnInstance，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgInitializeConnInstance
 // address: 0x23a7f0

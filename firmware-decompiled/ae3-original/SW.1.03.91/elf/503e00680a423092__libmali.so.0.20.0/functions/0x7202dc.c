@@ -1,3 +1,4 @@
+// 功能：直接返回常量 8。
 // rea decompile_all
 // name: FUN_007202dc
 // address: 0x7202dc

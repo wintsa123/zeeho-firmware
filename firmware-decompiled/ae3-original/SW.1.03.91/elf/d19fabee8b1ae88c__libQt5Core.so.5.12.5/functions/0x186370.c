@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capturedTexts。
 // rea decompile_all
 // name: QRegExp::capturedTexts
 // address: 0x186370

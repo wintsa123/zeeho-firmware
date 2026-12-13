@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changePersistentIndex。
 // rea decompile_all
 // name: QAbstractItemModel::changePersistentIndex
 // address: 0x18f660

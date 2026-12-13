@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetQuickReduceSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetQuickReduceSetting
 // address: 0x1825a0

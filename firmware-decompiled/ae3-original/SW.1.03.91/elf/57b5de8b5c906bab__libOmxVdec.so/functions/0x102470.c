@@ -1,3 +1,4 @@
+// 功能：调用 OmxReleaseMutex 并返回其结果。
 // rea decompile_all
 // name: OmxReleaseMutex
 // address: 0x102470

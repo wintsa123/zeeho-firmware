@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001ebd34。
 // rea decompile_all
 // name: QV4::Runtime::method_shr
 // address: 0x2a7db8

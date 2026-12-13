@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defult_setting_oob_mode，不传入参数。
 // rea decompile_all
 // name: defult_setting_oob_mode
 // address: 0x244ae0

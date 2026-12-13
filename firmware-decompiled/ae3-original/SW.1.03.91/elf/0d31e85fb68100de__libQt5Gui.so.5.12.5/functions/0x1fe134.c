@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：发出 AnimatingChanged。
 // rea decompile_all
 // name: QPlatformInputContext::emitAnimatingChanged
 // address: 0x1fe134

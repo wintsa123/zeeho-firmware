@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractListModel::flags 的调用。
 // rea decompile_all
 // name: QStringListModel::flags
 // address: 0x2bc7a0

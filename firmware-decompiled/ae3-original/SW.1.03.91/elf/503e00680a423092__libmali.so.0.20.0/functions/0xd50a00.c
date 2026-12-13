@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、std::string::swap 的调用。
 // rea decompile_all
 // name: FUN_00d50a00
 // address: 0xd50a00

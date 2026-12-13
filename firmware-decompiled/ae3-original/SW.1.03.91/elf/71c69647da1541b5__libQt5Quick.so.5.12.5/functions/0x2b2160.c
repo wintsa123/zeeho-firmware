@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ImplicitSize。
 // rea decompile_all
 // name: QQuickItem::setImplicitSize
 // address: 0x2b2160

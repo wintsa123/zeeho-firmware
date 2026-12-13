@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmFreeUpstreamMessageContents、CsrBtSppFreeDownstreamMessageContents 的调用。
 // rea decompile_all
 // name: releaseMessage
 // address: 0x3c6f2c

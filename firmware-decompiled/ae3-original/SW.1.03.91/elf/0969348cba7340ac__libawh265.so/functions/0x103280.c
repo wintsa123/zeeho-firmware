@@ -1,3 +1,4 @@
+// 功能：调用 HevcOutputFrame 并返回其结果。
 // rea decompile_all
 // name: HevcOutputFrame
 // address: 0x103280

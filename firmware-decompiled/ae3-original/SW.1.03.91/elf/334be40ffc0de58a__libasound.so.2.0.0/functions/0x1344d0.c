@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_config_delete_compound_members，不传入参数。
 // rea decompile_all
 // name: snd_config_delete_compound_members
 // address: 0x1344d0

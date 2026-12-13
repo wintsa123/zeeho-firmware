@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_lookup、config_setting_get_bool 的调用。
 // rea decompile_all
 // name: config_lookup_bool
 // address: 0x10aed8

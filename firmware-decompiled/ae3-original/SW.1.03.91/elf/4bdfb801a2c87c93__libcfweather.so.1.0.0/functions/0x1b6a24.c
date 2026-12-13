@@ -1,3 +1,4 @@
+// 功能：vector：在末尾添加元素。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::weather::LocationInfo_const&)>,std::allocator<std::function<void(mmi::weather::LocationInfo_const&)>>>::push_back
 // address: 0x1b6a24

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IService::IService、mmi::utils::BaseService::BaseService 的调用。
 // rea decompile_all
 // name: FUN_00408f2c
 // address: 0x408f2c

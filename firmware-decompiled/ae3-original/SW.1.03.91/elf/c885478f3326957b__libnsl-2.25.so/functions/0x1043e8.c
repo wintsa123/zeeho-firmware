@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_enum、xdr_string 的调用。
 // rea decompile_all
 // name: xdr_ypresp_master
 // address: 0x1043e8

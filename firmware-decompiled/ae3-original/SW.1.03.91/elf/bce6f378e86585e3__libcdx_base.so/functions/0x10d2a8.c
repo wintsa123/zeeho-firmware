@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxSockIsBlocking、select 的调用。
 // rea decompile_all
 // name: CdxSockAsynRecv
 // address: 0x10d2a8

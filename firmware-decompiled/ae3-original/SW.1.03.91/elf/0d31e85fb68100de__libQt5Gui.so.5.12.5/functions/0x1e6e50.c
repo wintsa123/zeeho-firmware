@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveShapedPixmapWindow。
 // rea decompile_all
 // name: QBasicDrag::moveShapedPixmapWindow
 // address: 0x1e6e50

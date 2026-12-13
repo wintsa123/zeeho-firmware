@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ExecutionEngine::newIdentifier、defineReadonlyConfigurableProperty 的调用。
 // rea decompile_all
 // name: QV4::Object::defineReadonlyConfigurableProperty
 // address: 0x238e44

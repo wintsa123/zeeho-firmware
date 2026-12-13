@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toTableFormat，不传入参数。
 // rea decompile_all
 // name: QTextFormat::toTableFormat
 // address: 0x1ecfc0

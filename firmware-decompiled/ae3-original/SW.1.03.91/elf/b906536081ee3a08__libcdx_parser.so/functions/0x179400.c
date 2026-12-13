@@ -1,3 +1,4 @@
+// 功能：调用 malloc 分配堆内存；调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: creatAString
 // address: 0x179400

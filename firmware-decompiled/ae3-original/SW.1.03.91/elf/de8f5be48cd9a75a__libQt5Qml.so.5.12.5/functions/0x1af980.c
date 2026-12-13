@@ -1,3 +1,4 @@
+// 功能：将调用转交给 versionChanged。
 // rea decompile_all
 // name: QQmlApplication::versionChanged
 // address: 0x1af980

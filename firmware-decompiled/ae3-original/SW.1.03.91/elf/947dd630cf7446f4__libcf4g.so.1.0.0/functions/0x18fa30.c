@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::four_g::FourGHandler,std::allocator<mmi::four_g::FourGHandler>,mmi::four_g::FourGManagerService*>
 // address: 0x18fa30

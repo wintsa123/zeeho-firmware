@@ -1,3 +1,4 @@
+// 功能：QContinuingAnimationGroupJob：更新 状态。
 // rea decompile_all
 // name: QContinuingAnimationGroupJob::updateState
 // address: 0x33241c

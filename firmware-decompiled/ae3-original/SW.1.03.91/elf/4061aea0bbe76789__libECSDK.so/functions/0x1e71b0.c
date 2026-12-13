@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: std::condition_variable::wait
 // address: 0x1e71b0

@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 Fill。
 // rea decompile_all
 // name: QQuickAnchors::resetFill
 // address: 0x2ac198

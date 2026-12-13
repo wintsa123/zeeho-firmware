@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 restore_default_signal。
 // rea decompile_all
 // name: FUN_0044bc14
 // address: 0x44bc14

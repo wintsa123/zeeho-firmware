@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_set_default_priority。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_set_default_priority
 // address: 0x102610

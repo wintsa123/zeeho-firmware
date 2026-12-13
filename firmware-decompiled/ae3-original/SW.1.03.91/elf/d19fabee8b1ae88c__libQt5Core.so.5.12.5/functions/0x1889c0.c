@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 ApplicationName。
 // rea decompile_all
 // name: QCoreApplication::setApplicationName
 // address: 0x1889c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabBar。
 // rea decompile_all
 // name: QQuickTabBarAttached::tabBar
 // address: 0x189760

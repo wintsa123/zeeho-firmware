@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2InitFrameQuantParam。
 // rea decompile_all
 // name: Avs2InitFrameQuantParam
 // address: 0x101ef0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::window、QQuickItemPrivate::derefWindow 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::propertyChanged
 // address: 0x380630

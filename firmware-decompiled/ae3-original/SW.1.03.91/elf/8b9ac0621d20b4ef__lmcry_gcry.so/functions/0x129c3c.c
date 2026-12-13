@@ -1,3 +1,4 @@
+// 功能：重置 ErrMsgsFlag。
 // rea decompile_all
 // name: resetErrMsgsFlag
 // address: 0x129c3c

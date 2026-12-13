@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_sso_shim。
 // rea decompile_all
 // name: std::locale::facet::_M_sso_shim
 // address: 0x1ea7c0

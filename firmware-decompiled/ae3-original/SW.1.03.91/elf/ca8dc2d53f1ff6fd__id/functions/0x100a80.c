@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_group_array。
 // rea decompile_all
 // name: <EXTERNAL>::get_group_array
 // address: 0x100a80

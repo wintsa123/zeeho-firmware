@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transform。
 // rea decompile_all
 // name: MD5::transform
 // address: 0x1e4ed0

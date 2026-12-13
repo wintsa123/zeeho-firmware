@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 buttonLayoutChanged 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::buttonLayoutChanged
 // address: 0x1ddb18

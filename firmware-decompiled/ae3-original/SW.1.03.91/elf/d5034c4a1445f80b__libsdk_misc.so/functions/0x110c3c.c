@@ -1,3 +1,4 @@
+// 功能：String8：读取 Utf32Length。
 // rea decompile_all
 // name: android::String8::getUtf32Length
 // address: 0x110c3c

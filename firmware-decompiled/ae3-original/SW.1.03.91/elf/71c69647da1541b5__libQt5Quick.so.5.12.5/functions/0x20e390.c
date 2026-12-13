@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabTouchPoints。
 // rea decompile_all
 // name: QQuickItem::grabTouchPoints
 // address: 0x20e390

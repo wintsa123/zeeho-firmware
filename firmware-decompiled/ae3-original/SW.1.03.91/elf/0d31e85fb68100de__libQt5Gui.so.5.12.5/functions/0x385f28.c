@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGridLayoutEngine::transpose。
 // rea decompile_all
 // name: FUN_00385f28
 // address: 0x385f28

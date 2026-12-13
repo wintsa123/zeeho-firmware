@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickRadioDelegate::QQuickRadioDelegate 的调用。
 // rea decompile_all
 // name: FUN_001358e0
 // address: 0x1358e0

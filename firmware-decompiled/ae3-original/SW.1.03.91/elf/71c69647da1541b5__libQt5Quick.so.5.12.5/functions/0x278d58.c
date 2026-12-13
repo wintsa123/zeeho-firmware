@@ -1,3 +1,4 @@
+// 功能：析构 QSGRenderContext 对象。
 // rea decompile_all
 // name: QSGRenderContext::~QSGRenderContext
 // address: 0x278d58

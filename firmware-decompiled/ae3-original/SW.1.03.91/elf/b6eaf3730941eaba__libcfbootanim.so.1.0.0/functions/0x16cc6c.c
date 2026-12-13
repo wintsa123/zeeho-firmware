@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_head 的调用。
 // rea decompile_all
 // name: (mmi::boot_animation::BootAnimationService::*&std::__get_helper<0ul,void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>(std::_Tuple_impl<0ul,void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>&))
 // address: 0x16cc6c

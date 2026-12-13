@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ios_base::precision、__num_base::_S_format_float 的调用。
 // rea decompile_all
 // name: std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_insert_float<long_double>
 // address: 0x24d79c

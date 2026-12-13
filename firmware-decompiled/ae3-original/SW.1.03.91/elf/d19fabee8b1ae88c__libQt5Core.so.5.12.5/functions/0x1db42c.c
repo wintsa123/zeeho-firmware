@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：设置 Amplitude。
 // rea decompile_all
 // name: QEasingCurve::setAmplitude
 // address: 0x1db42c

@@ -1,3 +1,4 @@
+// 功能：查找 StreamByMediaType。
 // rea decompile_all
 // name: findStreamByMediaType
 // address: 0x15cf78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002535ac。
 // rea decompile_all
 // name: _INIT_13
 // address: 0x253854

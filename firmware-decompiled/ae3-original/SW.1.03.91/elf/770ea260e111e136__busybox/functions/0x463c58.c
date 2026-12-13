@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SBORROW8、strcmp 的调用。
 // rea decompile_all
 // name: FUN_00463c58
 // address: 0x463c58

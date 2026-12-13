@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_ENTRY_create_by_txt、X509_NAME_add_entry 的调用。
 // rea decompile_all
 // name: FUN_002615dc
 // address: 0x2615dc

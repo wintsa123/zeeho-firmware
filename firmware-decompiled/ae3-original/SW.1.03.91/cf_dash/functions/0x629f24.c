@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 Notifidata 日志“dash slotsShutDown”。
 // rea decompile_all
 // name: FUN_00629f24
 // address: 0x629f24

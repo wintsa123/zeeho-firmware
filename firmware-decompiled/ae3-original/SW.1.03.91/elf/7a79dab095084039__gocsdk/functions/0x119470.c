@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gn340_sned_hci_ota_crc_reboot。
 // rea decompile_all
 // name: <EXTERNAL>::gn340_sned_hci_ota_crc_reboot
 // address: 0x119470

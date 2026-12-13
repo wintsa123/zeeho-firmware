@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_invoking_keyseqs_in_map、strlen 的调用。
 // rea decompile_all
 // name: rl_invoking_keyseqs_in_map
 // address: 0x1259e0

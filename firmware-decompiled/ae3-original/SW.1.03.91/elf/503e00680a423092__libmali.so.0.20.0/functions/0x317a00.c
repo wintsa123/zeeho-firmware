@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_early_display、egl_color_buffer_get_non_thread_safe 的调用。
 // rea decompile_all
 // name: FUN_00317a00
 // address: 0x317a00

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QFontDatabase::supportsThreadedFontRendering
 // address: 0x27ed14

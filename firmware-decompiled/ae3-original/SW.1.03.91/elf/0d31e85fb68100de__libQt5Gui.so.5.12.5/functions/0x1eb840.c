@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValid。
 // rea decompile_all
 // name: QOpenGLContext::isValid
 // address: 0x1eb840

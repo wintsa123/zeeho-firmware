@@ -1,3 +1,4 @@
+// 功能：调用 RAND_egd_bytes 并返回其结果。
 // rea decompile_all
 // name: RAND_egd
 // address: 0x2db968

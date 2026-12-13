@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<llvm::Bifrost::SpecialPurposeRegs,std::pair<llvm::Bifrost::SpecialPurposeRegs_const,unsigned_int>,std::_Select1st<std::pair<llvm::Bifrost::SpecialPurposeRegs_const,unsigned_int>>,std::less<llvm::Bifrost::SpecialPurposeRegs>,std::allocator<std::pair<llvm::Bifrost::SpecialPurposeRegs_const,unsigned_int>>>::_M_erase
 // address: 0x5be874

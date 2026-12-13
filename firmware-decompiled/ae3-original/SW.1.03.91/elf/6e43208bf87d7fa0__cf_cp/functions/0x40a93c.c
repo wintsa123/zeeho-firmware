@@ -1,3 +1,4 @@
+// 功能：type_info：比较两个值是否相等。
 // rea decompile_all
 // name: std::type_info::operator==
 // address: 0x40a93c

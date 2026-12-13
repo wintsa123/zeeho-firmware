@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdBuildReadDeviceListCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtSdBuildReadDeviceListCfm
 // address: 0x238c60

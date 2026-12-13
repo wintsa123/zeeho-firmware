@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_STATUS_INFO_new。
 // rea decompile_all
 // name: <EXTERNAL>::TS_STATUS_INFO_new
 // address: 0x41a7e0

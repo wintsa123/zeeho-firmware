@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010298c、FUN_001033b8。
 // rea decompile_all
 // name: uuid_generate_md5
 // address: 0x102064

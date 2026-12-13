@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_maybe_init、res_gethostbyname2 的调用。
 // rea decompile_all
 // name: res_gethostbyname
 // address: 0x10dd88

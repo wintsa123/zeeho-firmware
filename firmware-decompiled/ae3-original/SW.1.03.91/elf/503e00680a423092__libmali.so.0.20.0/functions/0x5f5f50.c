@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 psVar2 != psVar1。
 // rea decompile_all
 // name: FUN_005f5f50
 // address: 0x5f5f50

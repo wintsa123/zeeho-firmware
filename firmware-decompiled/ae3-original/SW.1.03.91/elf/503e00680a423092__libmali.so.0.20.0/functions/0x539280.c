@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_lock、free 的调用。
 // rea decompile_all
 // name: osup_deregister_unload_callback
 // address: 0x539280

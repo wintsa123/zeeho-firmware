@@ -1,3 +1,4 @@
+// 功能：unordered_map：插入元素。
 // rea decompile_all
 // name: std::unordered_map<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion,std::hash<mmi::system::VcdmInternalModuleEnum>,std::equal_to<mmi::system::VcdmInternalModuleEnum>,std::allocator<std::pair<mmi::system::VcdmInternalModuleEnum_const,mmi::system::VcdmInternalVersion>>>::insert<std::pair<mmi::system::VcdmInternalModuleEnum,mmi::system::VcdmInternalVersion>>
 // address: 0x1b0ac4

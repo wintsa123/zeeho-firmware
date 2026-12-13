@@ -1,3 +1,4 @@
+// 功能：发送 hci_le_set_advertising_data。
 // rea decompile_all
 // name: send_hci_le_set_advertising_data
 // address: 0x5693a8

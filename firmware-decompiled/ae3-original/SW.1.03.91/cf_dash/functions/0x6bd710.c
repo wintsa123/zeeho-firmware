@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 signalStartDelayCarOff 信号。
 // rea decompile_all
 // name: PowerController::signalStartDelayCarOff
 // address: 0x6bd710

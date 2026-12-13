@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUcs2ByteStrLen 的调用。
 // rea decompile_all
 // name: obexUtilHeaderLength
 // address: 0x38115c

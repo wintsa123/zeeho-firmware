@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_wq_add，不传入参数。
 // rea decompile_all
 // name: att_wq_add
 // address: 0x237f10

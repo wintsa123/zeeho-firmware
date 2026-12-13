@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end、insert 的调用。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::push_back
 // address: 0x108268

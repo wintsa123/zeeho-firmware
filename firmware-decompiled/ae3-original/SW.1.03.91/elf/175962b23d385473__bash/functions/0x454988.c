@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_search 的调用。
 // rea decompile_all
 // name: assoc_reference
 // address: 0x454988

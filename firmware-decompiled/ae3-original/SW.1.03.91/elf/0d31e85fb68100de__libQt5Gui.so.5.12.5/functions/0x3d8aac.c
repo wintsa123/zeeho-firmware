@@ -1,3 +1,4 @@
+// 功能：QTextFrame：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QTextFrame::qt_metacall
 // address: 0x3d8aac

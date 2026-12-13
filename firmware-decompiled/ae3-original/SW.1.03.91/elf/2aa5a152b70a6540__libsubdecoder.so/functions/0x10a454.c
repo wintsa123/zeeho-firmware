@@ -1,3 +1,4 @@
+// 功能：移除 strim_blank。
 // rea decompile_all
 // name: remove_strim_blank
 // address: 0x10a454

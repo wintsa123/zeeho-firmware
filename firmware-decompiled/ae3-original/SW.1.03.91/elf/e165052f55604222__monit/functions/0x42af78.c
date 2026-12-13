@@ -1,3 +1,4 @@
+// 功能：调用 Str_isEqual 并返回其结果。
 // rea decompile_all
 // name: FUN_0042af78
 // address: 0x42af78

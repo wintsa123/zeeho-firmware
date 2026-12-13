@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::settings::InstrumentUnitSetting>::_M_construct<mmi::settings::InstrumentUnitSetting>
 // address: 0x1ad7a4

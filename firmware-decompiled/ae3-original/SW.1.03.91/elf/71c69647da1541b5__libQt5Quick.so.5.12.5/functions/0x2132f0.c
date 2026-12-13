@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObjectFormat::samples。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObjectFormat::samples
 // address: 0x2132f0

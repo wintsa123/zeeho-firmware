@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 selectByMouseChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::selectByMouseChanged
 // address: 0x311e8c

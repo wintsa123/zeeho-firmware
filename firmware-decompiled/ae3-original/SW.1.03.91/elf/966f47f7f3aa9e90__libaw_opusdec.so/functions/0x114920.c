@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 celt_sqrt、celt_rcp 的调用。
 // rea decompile_all
 // name: stereo_itheta
 // address: 0x114920

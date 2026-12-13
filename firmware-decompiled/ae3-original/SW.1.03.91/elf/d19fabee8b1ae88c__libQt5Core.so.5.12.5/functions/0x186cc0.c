@@ -1,3 +1,4 @@
+// 功能：析构 QDebug 对象。
 // rea decompile_all
 // name: QDebug::~QDebug
 // address: 0x186cc0

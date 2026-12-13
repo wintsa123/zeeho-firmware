@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_get_context，不传入参数。
 // rea decompile_all
 // name: fuse_get_context
 // address: 0x107be0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 release。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::release
 // address: 0x1ea0b0

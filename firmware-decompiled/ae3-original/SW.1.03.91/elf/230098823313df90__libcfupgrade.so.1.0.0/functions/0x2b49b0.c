@@ -1,3 +1,4 @@
+// 功能：_Rb_tree_iterator：执行递增操作。
 // rea decompile_all
 // name: std::_Rb_tree_iterator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>::operator++
 // address: 0x2b49b0

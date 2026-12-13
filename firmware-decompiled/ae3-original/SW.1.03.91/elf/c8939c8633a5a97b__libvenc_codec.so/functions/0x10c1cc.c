@@ -1,3 +1,4 @@
+// 功能：发出 marker。
 // rea decompile_all
 // name: emit_marker
 // address: 0x10c1cc

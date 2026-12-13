@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 StepSize。
 // rea decompile_all
 // name: QQuickDial::setStepSize
 // address: 0x185830

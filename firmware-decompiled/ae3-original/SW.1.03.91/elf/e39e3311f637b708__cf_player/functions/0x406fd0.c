@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 awstreamplayer::AWStreamPlayer::destroy。
 // rea decompile_all
 // name: <EXTERNAL>::awstreamplayer::AWStreamPlayer::destroy
 // address: 0x406fd0

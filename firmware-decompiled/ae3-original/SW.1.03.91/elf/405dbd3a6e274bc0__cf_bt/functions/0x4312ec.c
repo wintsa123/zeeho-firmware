@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::rejectCall”。
 // rea decompile_all
 // name: FUN_004312ec
 // address: 0x4312ec

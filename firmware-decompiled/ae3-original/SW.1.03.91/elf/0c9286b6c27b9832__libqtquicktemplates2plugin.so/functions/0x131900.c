@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControl::hoverEnterEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControl::hoverEnterEvent
 // address: 0x131900

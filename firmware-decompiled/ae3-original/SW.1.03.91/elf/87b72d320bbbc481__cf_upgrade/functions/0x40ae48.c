@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“Upgrade service failed to start.”。
 // rea decompile_all
 // name: FUN_0040ae48
 // address: 0x40ae48

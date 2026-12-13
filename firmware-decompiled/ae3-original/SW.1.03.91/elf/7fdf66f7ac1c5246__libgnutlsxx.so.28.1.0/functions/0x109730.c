@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 verify_limits。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_verify_limits
 // address: 0x109730

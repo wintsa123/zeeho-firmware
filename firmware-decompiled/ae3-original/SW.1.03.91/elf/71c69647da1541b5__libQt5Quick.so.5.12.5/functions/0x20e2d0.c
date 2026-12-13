@@ -1,3 +1,4 @@
+// 功能：QQuickListView：设置 Orientation。
 // rea decompile_all
 // name: QQuickListView::setOrientation
 // address: 0x20e2d0

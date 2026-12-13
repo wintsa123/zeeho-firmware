@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_has_matching_session_id。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_has_matching_session_id
 // address: 0x41b7e0

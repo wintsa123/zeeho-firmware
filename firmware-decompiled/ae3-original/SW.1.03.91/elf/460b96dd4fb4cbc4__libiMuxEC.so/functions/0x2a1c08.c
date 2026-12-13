@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_wNAF_precompute_mult，不传入参数。
 // rea decompile_all
 // name: ec_GF2m_precompute_mult
 // address: 0x2a1c08

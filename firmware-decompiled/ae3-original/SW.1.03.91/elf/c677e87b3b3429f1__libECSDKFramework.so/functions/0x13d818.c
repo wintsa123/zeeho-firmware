@@ -1,3 +1,4 @@
+// 功能：ECAudioDataArray：读取 Buffer。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::getBuffer
 // address: 0x13d818

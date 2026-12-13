@@ -1,3 +1,4 @@
+// 功能：QXmlStreamReader：设置 EntityResolver。
 // rea decompile_all
 // name: QXmlStreamReader::setEntityResolver
 // address: 0x31e0ac

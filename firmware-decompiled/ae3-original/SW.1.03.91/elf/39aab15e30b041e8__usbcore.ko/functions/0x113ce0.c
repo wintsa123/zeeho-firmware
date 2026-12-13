@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、down_write 的调用。
 // rea decompile_all
 // name: usb_deregister_dev
 // address: 0x113ce0

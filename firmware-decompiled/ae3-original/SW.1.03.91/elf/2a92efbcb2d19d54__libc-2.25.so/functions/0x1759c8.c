@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、fwrite 的调用。
 // rea decompile_all
 // name: malloc_stats
 // address: 0x1759c8

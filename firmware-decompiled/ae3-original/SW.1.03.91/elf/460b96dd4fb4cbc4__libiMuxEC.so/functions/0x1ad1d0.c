@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::devices_cnt
 // address: 0x1ad1d0

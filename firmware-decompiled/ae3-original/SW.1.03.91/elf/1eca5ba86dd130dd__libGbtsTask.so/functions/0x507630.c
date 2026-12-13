@@ -1,3 +1,4 @@
+// 功能：获取互斥锁 并返回调用结果。
 // rea decompile_all
 // name: CsrGlobalMutexLock
 // address: 0x507630

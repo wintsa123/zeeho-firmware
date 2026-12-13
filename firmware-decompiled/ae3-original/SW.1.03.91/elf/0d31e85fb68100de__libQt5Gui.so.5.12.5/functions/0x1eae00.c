@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWaitCondition::wakeOne。
 // rea decompile_all
 // name: <EXTERNAL>::QWaitCondition::wakeOne
 // address: 0x1eae00

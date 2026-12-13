@@ -1,3 +1,4 @@
+// 功能：QQuickShapeLinearGradient：设置 X1。
 // rea decompile_all
 // name: QQuickShapeLinearGradient::setX1
 // address: 0x111410

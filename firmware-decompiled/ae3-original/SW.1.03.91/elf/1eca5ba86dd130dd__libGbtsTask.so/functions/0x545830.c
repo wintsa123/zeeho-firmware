@@ -1,3 +1,4 @@
+// 功能：设置 autoConnectMode。
 // rea decompile_all
 // name: set_autoConnectMode
 // address: 0x545830

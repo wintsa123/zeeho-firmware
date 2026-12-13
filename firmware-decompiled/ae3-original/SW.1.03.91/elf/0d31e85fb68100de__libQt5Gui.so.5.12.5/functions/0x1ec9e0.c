@@ -1,3 +1,4 @@
+// 功能：QTextLayout：绘制 Cursor。
 // rea decompile_all
 // name: QTextLayout::drawCursor
 // address: 0x1ec9e0

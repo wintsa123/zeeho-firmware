@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenAdded。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenAdded
 // address: 0x1e1e90

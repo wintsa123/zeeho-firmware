@@ -1,3 +1,4 @@
+// 功能：构造 QQuickDial 对象。
 // rea decompile_all
 // name: QQuickDial::QQuickDial
 // address: 0x1a3b50

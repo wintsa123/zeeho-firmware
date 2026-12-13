@@ -1,3 +1,4 @@
+// 功能：读取 QRasterPaintEngine 的尺寸。
 // rea decompile_all
 // name: QRasterPaintEngine::size
 // address: 0x329c90

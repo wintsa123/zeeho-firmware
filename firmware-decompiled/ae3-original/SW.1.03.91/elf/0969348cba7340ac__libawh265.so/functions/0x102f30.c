@@ -1,3 +1,4 @@
+// 功能：调用 HevcSetNewRef 并返回其结果。
 // rea decompile_all
 // name: HevcSetNewRef
 // address: 0x102f30

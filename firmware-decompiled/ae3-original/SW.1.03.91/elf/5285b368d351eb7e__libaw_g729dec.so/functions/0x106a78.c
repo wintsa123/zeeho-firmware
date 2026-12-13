@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x260 处的操作。
 // rea decompile_all
 // name: Lsp_decw_reset
 // address: 0x106a78

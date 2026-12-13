@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：绘制 Path。
 // rea decompile_all
 // name: QPaintEngine::drawPath
 // address: 0x322cac

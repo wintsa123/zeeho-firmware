@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __AwPoolCreate、AwPalloc 的调用。
 // rea decompile_all
 // name: __CdxBufferCreate
 // address: 0x107608

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ps_pdwrite。
 // rea decompile_all
 // name: <EXTERNAL>::ps_pdwrite
 // address: 0x101720

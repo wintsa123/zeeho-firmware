@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSdcAttributeRangeReqSend 的调用。
 // rea decompile_all
 // name: CsrBtBslSendCmSdcAttributeReq
 // address: 0x40f2d8

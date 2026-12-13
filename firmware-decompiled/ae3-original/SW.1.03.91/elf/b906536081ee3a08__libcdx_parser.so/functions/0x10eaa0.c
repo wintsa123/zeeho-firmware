@@ -1,3 +1,4 @@
+// 功能：调用 VobJudgePosValid 并返回其结果。
 // rea decompile_all
 // name: VobJudgePosValid
 // address: 0x10eaa0

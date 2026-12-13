@@ -1,3 +1,4 @@
+// 功能：调用 IniParserFindEntry 并返回其结果。
 // rea decompile_all
 // name: IniParserFindEntry
 // address: 0x101cb0

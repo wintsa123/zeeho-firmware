@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_acl_from_pairing、sm_xor_128 的调用。
 // rea decompile_all
 // name: sm_aes_generate_confirm_rand_xor_p1
 // address: 0x4d5824

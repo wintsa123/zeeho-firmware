@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 AutoFocusRange。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setAutoFocusRange
 // address: 0x12ba4c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nfnlmsg_queue_msg_parse、nfnl_queue_msg_put 的调用。
 // rea decompile_all
 // name: FUN_0010d210
 // address: 0x10d210

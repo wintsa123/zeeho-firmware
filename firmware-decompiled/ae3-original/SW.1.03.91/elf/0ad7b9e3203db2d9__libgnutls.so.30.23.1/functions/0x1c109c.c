@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0014df1c。
 // rea decompile_all
 // name: gnutls_x509_aki_set_id
 // address: 0x1c109c

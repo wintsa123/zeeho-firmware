@@ -1,3 +1,4 @@
+// 功能：构造 QShaderGraphLoader 对象。
 // rea decompile_all
 // name: QShaderGraphLoader::QShaderGraphLoader
 // address: 0x38da7c

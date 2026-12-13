@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_salsa20_core、nettle_memxor3 的调用。
 // rea decompile_all
 // name: nettle_salsa20_crypt
 // address: 0x119534

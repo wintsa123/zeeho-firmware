@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::itemDestroyed、removeItem 的调用。
 // rea decompile_all
 // name: QQuickContainerPrivate::itemDestroyed
 // address: 0x19d1d0

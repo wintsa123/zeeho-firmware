@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::QMetaObjectWrapper::create、QJSValue::QJSValue 的调用。
 // rea decompile_all
 // name: QJSEngine::newQMetaObject
 // address: 0x211d60

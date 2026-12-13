@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt__zalloc 的调用。
 // rea decompile_all
 // name: lt_dladvise_init
 // address: 0x103db0

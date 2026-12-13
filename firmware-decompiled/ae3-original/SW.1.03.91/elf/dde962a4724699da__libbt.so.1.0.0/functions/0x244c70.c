@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::PlayMode>::_M_construct<mmi::bt::PlayMode>
 // address: 0x244c70

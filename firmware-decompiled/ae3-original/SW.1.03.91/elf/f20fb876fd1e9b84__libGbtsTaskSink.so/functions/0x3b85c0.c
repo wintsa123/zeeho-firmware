@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtHfSendHfInBandRingToneInd
 // address: 0x3b85c0

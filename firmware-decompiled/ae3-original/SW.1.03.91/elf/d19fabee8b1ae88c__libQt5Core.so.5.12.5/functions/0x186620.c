@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapDropCoordinatesToSource。
 // rea decompile_all
 // name: QAbstractProxyModelPrivate::mapDropCoordinatesToSource
 // address: 0x186620

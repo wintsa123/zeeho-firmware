@@ -1,3 +1,4 @@
+// 功能：ADDMUpgrade：发送 DataAndRetry。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::sendDataAndRetry
 // address: 0x2a9b6c

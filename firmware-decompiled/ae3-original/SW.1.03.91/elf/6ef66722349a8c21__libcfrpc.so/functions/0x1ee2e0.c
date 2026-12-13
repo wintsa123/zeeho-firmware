@@ -1,3 +1,4 @@
+// 功能：构造 endpoint 对象。
 // rea decompile_all
 // name: asio::local::detail::endpoint::endpoint
 // address: 0x1ee2e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 compress2。
 // rea decompile_all
 // name: <EXTERNAL>::compress2
 // address: 0x40dfe0

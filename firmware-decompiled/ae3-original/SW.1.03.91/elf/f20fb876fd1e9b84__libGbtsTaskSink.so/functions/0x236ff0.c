@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilCombineTags，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilCombineTags
 // address: 0x236ff0

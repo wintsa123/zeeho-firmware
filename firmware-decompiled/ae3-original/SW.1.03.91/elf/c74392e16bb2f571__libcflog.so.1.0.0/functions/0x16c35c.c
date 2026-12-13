@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_service 日志“LogService::triggerLogUpload.”。
 // rea decompile_all
 // name: mmi::log::LogService::triggerLogUpload
 // address: 0x16c35c

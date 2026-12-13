@@ -1,3 +1,4 @@
+// 功能：system：读取 BootVersion。
 // rea decompile_all
 // name: mmi::system::getBootVersion
 // address: 0x1bb8bc

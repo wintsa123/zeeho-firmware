@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::mmiGetDefaultLooper。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::mmiGetDefaultLooper
 // address: 0x1dc270

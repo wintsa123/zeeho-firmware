@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 param_2 - 1 & 0xffffffff 分派处理分支。
 // rea decompile_all
 // name: nl_hash_any
 // address: 0x1154c0

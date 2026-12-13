@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_log、usbi_parse_descriptor 的调用。
 // rea decompile_all
 // name: libusb_get_ss_usb_device_capability_descriptor
 // address: 0x109c00

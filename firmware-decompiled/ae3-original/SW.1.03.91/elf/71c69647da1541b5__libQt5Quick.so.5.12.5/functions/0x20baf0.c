@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTransform::operator==。
 // rea decompile_all
 // name: <EXTERNAL>::QTransform::operator==
 // address: 0x20baf0

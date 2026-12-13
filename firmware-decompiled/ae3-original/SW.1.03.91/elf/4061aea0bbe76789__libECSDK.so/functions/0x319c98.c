@@ -1,3 +1,4 @@
+// 功能：析构 TextEncoding 对象。
 // rea decompile_all
 // name: ECSDK_MARKUP::TextEncoding::~TextEncoding
 // address: 0x319c98

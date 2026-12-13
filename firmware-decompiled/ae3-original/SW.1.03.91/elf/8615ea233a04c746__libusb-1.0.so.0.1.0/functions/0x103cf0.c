@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_event_handler_active，不传入参数。
 // rea decompile_all
 // name: libusb_event_handler_active
 // address: 0x103cf0

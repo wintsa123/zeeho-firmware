@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyPressed。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::keyPressed
 // address: 0x2bab14

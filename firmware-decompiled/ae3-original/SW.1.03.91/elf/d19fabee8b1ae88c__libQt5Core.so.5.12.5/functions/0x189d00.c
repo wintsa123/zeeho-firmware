@@ -1,3 +1,4 @@
+// 功能：将调用转交给 movePersistentIndexes，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::movePersistentIndexes
 // address: 0x189d00

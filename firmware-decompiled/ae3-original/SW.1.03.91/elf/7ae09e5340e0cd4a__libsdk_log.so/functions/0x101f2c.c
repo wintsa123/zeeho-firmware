@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calloc、open 的调用。
 // rea decompile_all
 // name: android_openEventTagMap
 // address: 0x101f2c

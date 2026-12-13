@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1DecPicLayerInitScaleMV。
 // rea decompile_all
 // name: Vc1DecPicLayerInitScaleMV
 // address: 0x102910

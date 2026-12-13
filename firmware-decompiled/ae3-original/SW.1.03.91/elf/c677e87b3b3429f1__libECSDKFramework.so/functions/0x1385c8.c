@@ -1,3 +1,4 @@
+// 功能：析构 ABuffer 对象。
 // rea decompile_all
 // name: ABuffer::~ABuffer
 // address: 0x1385c8

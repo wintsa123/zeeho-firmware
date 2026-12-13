@@ -1,3 +1,4 @@
+// 功能：WeatherManagerService：显示 DisasterAlarm。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerService::showDisasterAlarm
 // address: 0x180010

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: eglp_find_unterminated_state
 // address: 0x316060

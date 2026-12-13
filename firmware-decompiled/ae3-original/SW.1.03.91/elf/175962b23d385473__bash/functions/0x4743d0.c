@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 progcomp_search、builtin_error 的调用。
 // rea decompile_all
 // name: FUN_004743d0
 // address: 0x4743d0

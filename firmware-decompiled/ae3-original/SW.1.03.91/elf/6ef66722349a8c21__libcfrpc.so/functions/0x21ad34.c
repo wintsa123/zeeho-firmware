@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::epoll_reactor::descriptor_state>>::destroy<asio::detail::epoll_reactor::descriptor_state>
 // address: 0x21ad34

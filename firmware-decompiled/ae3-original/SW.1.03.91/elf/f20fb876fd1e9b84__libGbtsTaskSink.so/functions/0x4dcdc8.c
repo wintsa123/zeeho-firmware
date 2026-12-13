@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_get_diversifier、sm_send_csrk_div_request 的调用。
 // rea decompile_all
 // name: sm_data_sign_stage1
 // address: 0x4dcdc8

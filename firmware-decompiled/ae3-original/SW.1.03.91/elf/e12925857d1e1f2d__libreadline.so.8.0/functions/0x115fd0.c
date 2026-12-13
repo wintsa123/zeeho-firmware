@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_vi_append_mode，不传入参数。
 // rea decompile_all
 // name: rl_vi_append_mode
 // address: 0x115fd0

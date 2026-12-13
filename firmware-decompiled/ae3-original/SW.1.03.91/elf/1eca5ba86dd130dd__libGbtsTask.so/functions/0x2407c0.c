@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattSaveActiveWhiteList，不传入参数。
 // rea decompile_all
 // name: CsrBtGattSaveActiveWhiteList
 // address: 0x2407c0

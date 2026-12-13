@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::log::LogRpcClientListener,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::log::LogRpcClientListener,mmi::log::LogRpcClientListener>
 // address: 0x1646b0

@@ -1,3 +1,4 @@
+// 功能：将 0 写入 this 偏移 0x1c 处的字段。
 // rea decompile_all
 // name: QTextBoundaryFinder::toStart
 // address: 0x208a30

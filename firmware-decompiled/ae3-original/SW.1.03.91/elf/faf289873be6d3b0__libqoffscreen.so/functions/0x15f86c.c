@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见比较两个字符串、复制指定字节数的内存的操作。
 // rea decompile_all
 // name: FUN_0015f86c
 // address: 0x15f86c

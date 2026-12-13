@@ -1,3 +1,4 @@
+// 功能：调用 defaultFocusModeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::defaultFocusModeValue
 // address: 0x11ec80

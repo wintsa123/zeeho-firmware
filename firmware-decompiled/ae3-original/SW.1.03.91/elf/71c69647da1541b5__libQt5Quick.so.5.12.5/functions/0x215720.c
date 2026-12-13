@@ -1,3 +1,4 @@
+// 功能：构造 QQuickImageProvider 对象。
 // rea decompile_all
 // name: QQuickImageProvider::QQuickImageProvider
 // address: 0x215720

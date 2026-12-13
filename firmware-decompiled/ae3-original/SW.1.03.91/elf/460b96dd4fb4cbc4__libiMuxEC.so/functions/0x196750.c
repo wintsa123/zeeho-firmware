@@ -1,3 +1,4 @@
+// 功能：调用 AES_set_encrypt_key 并返回其结果。
 // rea decompile_all
 // name: AES_set_encrypt_key
 // address: 0x196750

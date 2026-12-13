@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __cxa_guard_abort，不传入参数。
 // rea decompile_all
 // name: __cxa_guard_abort
 // address: 0x1e9e10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_00d9210c
 // address: 0xd9210c

@@ -1,3 +1,4 @@
+// 功能：Arg：解析 uint_hex。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_uint_hex
 // address: 0x10542c

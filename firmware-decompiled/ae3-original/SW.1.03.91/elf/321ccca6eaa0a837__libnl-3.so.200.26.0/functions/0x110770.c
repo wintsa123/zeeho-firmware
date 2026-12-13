@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: nl_str2nlmsgtype
 // address: 0x110770

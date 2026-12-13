@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_004b28a8。
 // rea decompile_all
 // name: dollar_vars_changed
 // address: 0x464054

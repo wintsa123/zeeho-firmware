@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gattWriteValue。
 // rea decompile_all
 // name: <EXTERNAL>::gattWriteValue
 // address: 0x119700

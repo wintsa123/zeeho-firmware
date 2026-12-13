@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asQQmlContextPrivate。
 // rea decompile_all
 // name: QQmlContextData::asQQmlContextPrivate
 // address: 0x1b43a0

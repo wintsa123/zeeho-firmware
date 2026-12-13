@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TireInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTireInfo
 // address: 0x1aede0

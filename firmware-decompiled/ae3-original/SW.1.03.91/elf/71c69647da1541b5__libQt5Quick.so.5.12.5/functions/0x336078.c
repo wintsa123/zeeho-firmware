@@ -1,3 +1,4 @@
+// 功能：QQuickAccessibleAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAccessibleAttached::metaObject
 // address: 0x336078

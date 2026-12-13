@@ -1,3 +1,4 @@
+// 功能：QSGSimpleRectNode：设置 Rect。
 // rea decompile_all
 // name: QSGSimpleRectNode::setRect
 // address: 0x2091c0

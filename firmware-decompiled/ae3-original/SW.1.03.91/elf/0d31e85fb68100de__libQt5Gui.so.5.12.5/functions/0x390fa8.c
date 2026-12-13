@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 指向的值。
 // rea decompile_all
 // name: QShaderNodesLoader::status
 // address: 0x390fa8

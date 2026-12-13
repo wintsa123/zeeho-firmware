@@ -1,3 +1,4 @@
+// 功能：析构 ConverterState 对象。
 // rea decompile_all
 // name: QTextCodec::ConverterState::~ConverterState
 // address: 0x301cb0

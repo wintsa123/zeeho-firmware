@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcDataWriteCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcDataWriteCfmHandler
 // address: 0x241480

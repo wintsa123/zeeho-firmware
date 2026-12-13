@@ -1,3 +1,4 @@
+// 功能：将调用转交给 atXEndChanged。
 // rea decompile_all
 // name: QQuickFlickable::atXEndChanged
 // address: 0x20a860

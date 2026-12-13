@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_dlclose 的调用。
 // rea decompile_all
 // name: snd1_dlobj_cache_cleanup
 // address: 0x141d70

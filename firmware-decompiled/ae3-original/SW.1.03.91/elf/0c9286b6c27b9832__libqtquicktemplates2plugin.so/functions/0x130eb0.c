@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickStackView::~QQuickStackView。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStackView::~QQuickStackView
 // address: 0x130eb0

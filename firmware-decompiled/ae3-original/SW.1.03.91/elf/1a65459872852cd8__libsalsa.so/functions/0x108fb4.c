@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、hw_param_set_minmax 的调用。
 // rea decompile_all
 // name: _snd_pcm_hw_param_set_minmax
 // address: 0x108fb4

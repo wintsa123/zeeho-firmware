@@ -1,3 +1,4 @@
+// 功能：QColor：设置 Cmyk。
 // rea decompile_all
 // name: QColor::setCmyk
 // address: 0x1e7ee0

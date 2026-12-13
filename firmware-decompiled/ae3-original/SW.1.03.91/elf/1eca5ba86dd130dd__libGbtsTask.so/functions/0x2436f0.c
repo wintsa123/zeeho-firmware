@@ -1,3 +1,4 @@
+// 功能：将调用转交给 av_has_other_connection，不传入参数。
 // rea decompile_all
 // name: av_has_other_connection
 // address: 0x2436f0

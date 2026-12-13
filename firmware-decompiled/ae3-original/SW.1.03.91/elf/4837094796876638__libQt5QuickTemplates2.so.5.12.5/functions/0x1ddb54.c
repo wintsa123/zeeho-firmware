@@ -1,3 +1,4 @@
+// 功能：调用 QQuickDialogButtonBox::positionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001ddb54
 // address: 0x1ddb54

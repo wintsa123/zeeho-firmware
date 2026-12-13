@@ -1,3 +1,4 @@
+// 功能：调用 scan_picture 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::scan_picture
 // address: 0x11d640

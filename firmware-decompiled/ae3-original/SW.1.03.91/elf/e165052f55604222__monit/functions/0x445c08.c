@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、__errno_location 的调用。
 // rea decompile_all
 // name: Str_parseInt
 // address: 0x445c08

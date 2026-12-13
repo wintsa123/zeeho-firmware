@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlListModel::removeElements。
 // rea decompile_all
 // name: FUN_00346b9c
 // address: 0x346b9c

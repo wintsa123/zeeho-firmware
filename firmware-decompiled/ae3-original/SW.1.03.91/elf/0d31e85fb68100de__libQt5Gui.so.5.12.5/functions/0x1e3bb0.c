@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qvsnprintf。
 // rea decompile_all
 // name: <EXTERNAL>::qvsnprintf
 // address: 0x1e3bb0

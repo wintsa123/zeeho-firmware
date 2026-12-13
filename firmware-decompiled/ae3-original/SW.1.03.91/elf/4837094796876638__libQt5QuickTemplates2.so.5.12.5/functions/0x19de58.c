@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：处理 Release。
 // rea decompile_all
 // name: QQuickControlPrivate::handleRelease
 // address: 0x19de58

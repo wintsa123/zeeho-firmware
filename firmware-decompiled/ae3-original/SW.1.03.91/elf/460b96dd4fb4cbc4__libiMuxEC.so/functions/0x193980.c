@@ -1,3 +1,4 @@
+// 功能：调用 SSL_pending 并返回其结果。
 // rea decompile_all
 // name: SSL_pending
 // address: 0x193980

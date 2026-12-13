@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 String8::compare 的调用。
 // rea decompile_all
 // name: android::compare_type
 // address: 0x139564

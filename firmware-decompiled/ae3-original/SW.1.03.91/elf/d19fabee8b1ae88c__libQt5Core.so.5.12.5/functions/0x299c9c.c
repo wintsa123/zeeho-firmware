@@ -1,3 +1,4 @@
+// 功能：QAbstractTableModel：检查是否具有 Children。
 // rea decompile_all
 // name: QAbstractTableModel::hasChildren
 // address: 0x299c9c

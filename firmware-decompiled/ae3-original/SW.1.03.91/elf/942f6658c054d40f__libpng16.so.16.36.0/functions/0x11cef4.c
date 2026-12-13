@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_image_free 的调用。
 // rea decompile_all
 // name: png_image_write_to_stdio
 // address: 0x11cef4

@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::__detail::_Mod_range_hashing_const&>
 // address: 0x223bd0

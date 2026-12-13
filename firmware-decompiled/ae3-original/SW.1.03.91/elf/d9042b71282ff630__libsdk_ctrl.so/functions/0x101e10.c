@@ -1,3 +1,4 @@
+// 功能：调用 ls_cp_file 并返回其结果。
 // rea decompile_all
 // name: ls_cp_file
 // address: 0x101e10

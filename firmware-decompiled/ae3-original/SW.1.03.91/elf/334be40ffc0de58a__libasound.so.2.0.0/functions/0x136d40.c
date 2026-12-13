@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_add_mixer，不传入参数。
 // rea decompile_all
 // name: tplg_add_mixer
 // address: 0x136d40

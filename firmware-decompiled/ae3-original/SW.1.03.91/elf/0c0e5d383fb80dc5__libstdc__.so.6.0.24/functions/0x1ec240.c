@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x40 处的字段。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::file
 // address: 0x1ec240

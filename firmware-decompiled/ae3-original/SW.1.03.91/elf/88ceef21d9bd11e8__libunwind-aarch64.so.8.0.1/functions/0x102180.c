@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _U_dyn_info_list_addr。
 // rea decompile_all
 // name: <EXTERNAL>::_U_dyn_info_list_addr
 // address: 0x102180

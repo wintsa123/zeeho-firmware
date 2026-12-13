@@ -1,3 +1,4 @@
+// 功能：QHighDpiScaling：更新 HighDpiScaling。
 // rea decompile_all
 // name: QHighDpiScaling::updateHighDpiScaling
 // address: 0x22e5fc

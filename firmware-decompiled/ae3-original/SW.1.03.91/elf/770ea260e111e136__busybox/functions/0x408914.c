@@ -1,3 +1,4 @@
+// 功能：调用 tcsetattr 并返回其结果。
 // rea decompile_all
 // name: FUN_00408914
 // address: 0x408914

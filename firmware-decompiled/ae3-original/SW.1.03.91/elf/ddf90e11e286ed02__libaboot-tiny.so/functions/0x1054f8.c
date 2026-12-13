@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001050ac。
 // rea decompile_all
 // name: aboot_tiny_download_file
 // address: 0x1054f8

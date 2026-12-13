@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reparse。
 // rea decompile_all
 // name: QCborStreamReader::reparse
 // address: 0x1890e0

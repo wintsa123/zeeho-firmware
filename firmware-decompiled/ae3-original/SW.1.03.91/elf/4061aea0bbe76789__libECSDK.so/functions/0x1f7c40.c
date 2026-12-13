@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：注册 CarCmds。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::registerCarCmds
 // address: 0x1f7c40

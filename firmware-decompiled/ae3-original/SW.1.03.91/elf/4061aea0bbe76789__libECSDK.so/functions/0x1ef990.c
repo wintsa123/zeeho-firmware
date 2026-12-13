@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CarStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCarStatus
 // address: 0x1ef990

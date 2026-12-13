@@ -1,3 +1,4 @@
+// 功能：调用 ECPKParameters_print 并返回其结果。
 // rea decompile_all
 // name: ECPKParameters_print
 // address: 0x195220

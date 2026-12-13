@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nla_put_u32、nla_nest_start 的调用。
 // rea decompile_all
 // name: FUN_00454b28
 // address: 0x454b28

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextEdit 的 textFormatChanged 信号。
 // rea decompile_all
 // name: QQuickTextEdit::textFormatChanged
 // address: 0x311cf4

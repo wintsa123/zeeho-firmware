@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 3。
 // rea decompile_all
 // name: OSSL_STORE_INFO_get0_PKEY
 // address: 0x2696dc

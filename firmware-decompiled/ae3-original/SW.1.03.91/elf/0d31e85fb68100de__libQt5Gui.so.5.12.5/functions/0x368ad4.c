@@ -1,3 +1,4 @@
+// 功能：QTransform：执行赋值操作。
 // rea decompile_all
 // name: QTransform::operator=
 // address: 0x368ad4

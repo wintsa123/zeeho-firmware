@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCreated。
 // rea decompile_all
 // name: QOpenGLVertexArrayObject::isCreated
 // address: 0x1e9260

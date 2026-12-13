@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rfc_validate_msc_params
 // address: 0x4f7ab8

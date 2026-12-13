@@ -1,3 +1,4 @@
+// 功能：构造 QQuickBusyIndicator 对象。
 // rea decompile_all
 // name: QQuickBusyIndicator::QQuickBusyIndicator
 // address: 0x194960

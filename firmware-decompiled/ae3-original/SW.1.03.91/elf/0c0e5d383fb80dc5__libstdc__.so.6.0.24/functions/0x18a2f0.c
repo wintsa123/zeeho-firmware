@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize_timepunct。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_initialize_timepunct
 // address: 0x18a2f0

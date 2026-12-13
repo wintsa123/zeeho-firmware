@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVector3D::normalized、QVector3D::crossProduct 的调用。
 // rea decompile_all
 // name: QQuaternion::fromDirection
 // address: 0x397ff4

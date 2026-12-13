@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qsgnode_set_description。
 // rea decompile_all
 // name: qsgnode_set_description
 // address: 0x20a640

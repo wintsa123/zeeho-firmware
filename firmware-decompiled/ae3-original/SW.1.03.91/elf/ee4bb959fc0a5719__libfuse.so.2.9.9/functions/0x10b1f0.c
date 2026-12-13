@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00109df4，不传入参数。
 // rea decompile_all
 // name: fuse_get_context
 // address: 0x10b1f0

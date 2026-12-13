@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 moovGetBe16 的调用。
 // rea decompile_all
 // name: MoovGetBe24
 // address: 0x126a64

@@ -1,3 +1,4 @@
+// 功能：关闭文件描述符。
 // rea decompile_all
 // name: close
 // address: 0x1bd640

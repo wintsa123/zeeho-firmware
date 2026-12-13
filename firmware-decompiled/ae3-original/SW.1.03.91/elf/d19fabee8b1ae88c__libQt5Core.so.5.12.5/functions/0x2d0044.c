@@ -1,3 +1,4 @@
+// 功能：QMetaEnum：判断是否为 Flag。
 // rea decompile_all
 // name: QMetaEnum::isFlag
 // address: 0x2d0044

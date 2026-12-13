@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QFontEngine::getGlyphBearings。
 // rea decompile_all
 // name: FUN_00276860
 // address: 0x276860

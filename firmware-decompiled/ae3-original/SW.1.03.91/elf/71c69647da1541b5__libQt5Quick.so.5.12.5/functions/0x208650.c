@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBackingStore::paintDevice。
 // rea decompile_all
 // name: <EXTERNAL>::QBackingStore::paintDevice
 // address: 0x208650

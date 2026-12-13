@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Goc_MD5Init、Goc_MD5Update 的调用。
 // rea decompile_all
 // name: FACTORY_ADDR_MD5
 // address: 0x110ac8

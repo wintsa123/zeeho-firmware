@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_handle_user_confirmation_request_rsp、sm_handle_user_confirmation_request_neg_rsp 的调用。
 // rea decompile_all
 // name: dm_sm_convert_to_hci
 // address: 0x4d3ee8

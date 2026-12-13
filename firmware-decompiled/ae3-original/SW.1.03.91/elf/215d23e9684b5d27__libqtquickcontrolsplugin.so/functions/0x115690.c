@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDoubleValidator::setNotation。
 // rea decompile_all
 // name: <EXTERNAL>::QDoubleValidator::setNotation
 // address: 0x115690

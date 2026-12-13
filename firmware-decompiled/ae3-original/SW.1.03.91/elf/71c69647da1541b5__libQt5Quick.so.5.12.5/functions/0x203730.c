@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fixup。
 // rea decompile_all
 // name: QQuickTextInputPrivate::fixup
 // address: 0x203730

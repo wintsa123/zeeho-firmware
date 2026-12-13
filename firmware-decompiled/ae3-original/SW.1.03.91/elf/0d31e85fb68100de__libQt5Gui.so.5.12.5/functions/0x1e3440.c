@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationDisplayName。
 // rea decompile_all
 // name: QGuiApplication::applicationDisplayName
 // address: 0x1e3440

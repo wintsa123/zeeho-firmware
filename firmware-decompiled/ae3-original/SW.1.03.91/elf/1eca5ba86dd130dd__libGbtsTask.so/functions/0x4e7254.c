@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_conn_find、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: att_connect_rsp
 // address: 0x4e7254

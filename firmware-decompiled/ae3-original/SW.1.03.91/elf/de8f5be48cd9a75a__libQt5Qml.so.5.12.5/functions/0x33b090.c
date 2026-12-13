@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：设置 Delegate。
 // rea decompile_all
 // name: QQmlTableInstanceModel::setDelegate
 // address: 0x33b090

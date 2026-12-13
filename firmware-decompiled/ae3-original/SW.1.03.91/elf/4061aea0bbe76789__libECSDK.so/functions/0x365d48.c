@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __dynamic_cast、_M_initialize_numpunct 的调用。
 // rea decompile_all
 // name: std::locale::facet::_M_cow_shim
 // address: 0x365d48

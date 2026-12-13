@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_set_curve_GFp 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_set_curve_GFp
 // address: 0x191830

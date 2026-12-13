@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9AllocateProbCoutSeg、Vp9AllocateSegmentMap 的调用。
 // rea decompile_all
 // name: Vp9AsicAllocateMem
 // address: 0x1070d0

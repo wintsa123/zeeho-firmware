@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mmc_pwrseq_pre_power_on 的调用。
 // rea decompile_all
 // name: FUN_00103f78
 // address: 0x103f78

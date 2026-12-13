@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketTcpNewCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketTcpNewCfmDes
 // address: 0x523d3c

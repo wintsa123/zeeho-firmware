@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_get_server_send_pkey、ssl3_output_cert_chain 的调用。
 // rea decompile_all
 // name: ssl3_send_server_certificate
 // address: 0x2067c0

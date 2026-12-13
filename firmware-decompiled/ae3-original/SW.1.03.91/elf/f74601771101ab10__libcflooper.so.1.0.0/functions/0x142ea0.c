@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x18 处的字段。
 // rea decompile_all
 // name: mmi::utils::Handler::id
 // address: 0x142ea0

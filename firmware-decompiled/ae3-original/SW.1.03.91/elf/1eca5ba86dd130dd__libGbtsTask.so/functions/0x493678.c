@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSetNotificationFilterReq 消息。
 // rea decompile_all
 // name: CsrBtMapcSetNotificationFilterReqSer
 // address: 0x493678

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buildSignParamString_abi_cxx11_。
 // rea decompile_all
 // name: mmi::log::LogUpload::buildSignParamString[abi:cxx11]
 // address: 0x169690

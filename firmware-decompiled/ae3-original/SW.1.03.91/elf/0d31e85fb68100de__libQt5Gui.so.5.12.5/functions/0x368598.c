@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 qt_scaleForTransform。
 // rea decompile_all
 // name: FUN_00368598
 // address: 0x368598

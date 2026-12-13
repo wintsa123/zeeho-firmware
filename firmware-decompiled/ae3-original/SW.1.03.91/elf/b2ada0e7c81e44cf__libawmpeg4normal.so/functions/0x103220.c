@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calc_affine_transforms_3point。
 // rea decompile_all
 // name: calc_affine_transforms_3point
 // address: 0x103220

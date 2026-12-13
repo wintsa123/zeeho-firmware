@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PreviewWindow::isPreviewEnabled、V4L2CameraDevice::isStarted 的调用。
 // rea decompile_all
 // name: android::CameraHardware::doStopPreview
 // address: 0x141518

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThreadPool::setMaxThreadCount。
 // rea decompile_all
 // name: <EXTERNAL>::QThreadPool::setMaxThreadCount
 // address: 0x111f60

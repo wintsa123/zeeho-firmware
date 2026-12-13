@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIncludeDir。
 // rea decompile_all
 // name: libconfig::Config::getIncludeDir
 // address: 0x108500

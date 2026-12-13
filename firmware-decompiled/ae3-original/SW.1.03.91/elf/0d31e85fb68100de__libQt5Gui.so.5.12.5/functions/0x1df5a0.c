@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qtInitializeVertexArrayObjectHelper。
 // rea decompile_all
 // name: qtInitializeVertexArrayObjectHelper
 // address: 0x1df5a0

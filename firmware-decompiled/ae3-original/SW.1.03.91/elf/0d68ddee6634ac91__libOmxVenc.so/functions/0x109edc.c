@@ -1,3 +1,4 @@
+// 功能：初始化 h265_param。
 // rea decompile_all
 // name: init_h265_param
 // address: 0x109edc

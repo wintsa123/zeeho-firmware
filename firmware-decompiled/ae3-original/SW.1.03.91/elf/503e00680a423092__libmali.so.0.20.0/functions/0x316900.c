@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_mutex_static_get、osup_thread_data_set 的调用。
 // rea decompile_all
 // name: FUN_00316900
 // address: 0x316900

@@ -1,3 +1,4 @@
+// 功能：调用 s2i_ASN1_OCTET_STRING 并返回其结果。
 // rea decompile_all
 // name: s2i_ASN1_OCTET_STRING
 // address: 0x193f00

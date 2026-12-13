@@ -1,3 +1,4 @@
+// 功能：将调用转交给 designerMode，不传入参数。
 // rea decompile_all
 // name: QQmlEnginePrivate::designerMode
 // address: 0x1aff30

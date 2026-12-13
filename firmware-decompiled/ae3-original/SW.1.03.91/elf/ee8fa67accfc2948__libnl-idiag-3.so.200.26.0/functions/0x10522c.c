@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 idiagnl_msg_parse、idiagnl_msg_put 的调用。
 // rea decompile_all
 // name: FUN_0010522c
 // address: 0x10522c

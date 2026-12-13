@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy_a<unsigned_int_const*,unsigned_int*,unsigned_int>
 // address: 0x413fd8

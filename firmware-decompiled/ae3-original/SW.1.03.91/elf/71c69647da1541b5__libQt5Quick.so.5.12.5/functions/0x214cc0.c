@@ -1,3 +1,4 @@
+// 功能：QSGTexture：设置 VerticalWrapMode。
 // rea decompile_all
 // name: QSGTexture::setVerticalWrapMode
 // address: 0x214cc0

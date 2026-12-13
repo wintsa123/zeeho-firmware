@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hidd_data_send。
 // rea decompile_all
 // name: <EXTERNAL>::hidd_data_send
 // address: 0x119f70

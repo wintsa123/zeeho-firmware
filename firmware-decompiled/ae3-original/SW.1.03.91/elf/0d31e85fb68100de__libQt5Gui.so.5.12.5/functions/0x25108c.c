@@ -1,3 +1,4 @@
+// 功能：构造 QPictureFormatPlugin 对象。
 // rea decompile_all
 // name: QPictureFormatPlugin::QPictureFormatPlugin
 // address: 0x25108c

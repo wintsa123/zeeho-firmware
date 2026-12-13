@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGpack_read、AudioOGGaw_v_info_clear 的调用。
 // rea decompile_all
 // name: _vorbis_unpack_info
 // address: 0x107e68

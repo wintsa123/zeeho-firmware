@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 CBSize。
 // rea decompile_all
 // name: android::CallbackNotifier::setCBSize
 // address: 0x11fb20

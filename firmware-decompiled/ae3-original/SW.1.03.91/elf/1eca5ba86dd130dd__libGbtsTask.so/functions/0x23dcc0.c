@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrFpConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrFpConverterInit
 // address: 0x23dcc0

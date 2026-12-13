@@ -1,3 +1,4 @@
+// 功能：UpgradeService：检查 IsBootMode。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::checkIsBootMode
 // address: 0x23e630

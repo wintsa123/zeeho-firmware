@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SubInternalReqeustSubItem 的调用。
 // rea decompile_all
 // name: SubIdxsubReqeustSubItem
 // address: 0x1125b8

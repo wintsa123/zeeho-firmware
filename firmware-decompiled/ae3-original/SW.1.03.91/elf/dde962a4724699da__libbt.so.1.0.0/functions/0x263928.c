@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<bool>::optional<bool,true>
 // address: 0x263928

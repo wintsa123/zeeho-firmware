@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_num、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: FUN_002817dc
 // address: 0x2817dc

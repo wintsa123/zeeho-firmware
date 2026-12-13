@@ -1,3 +1,4 @@
+// 功能：server_session：设置 certificate_request。
 // rea decompile_all
 // name: gnutls::server_session::set_certificate_request
 // address: 0x1096d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_available_local_transport_index，不传入参数。
 // rea decompile_all
 // name: get_available_local_transport_index
 // address: 0x1e9580

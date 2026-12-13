@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、std::_Rb_tree_insert_and_rebalance 的调用。
 // rea decompile_all
 // name: FUN_00b2f320
 // address: 0xb2f320

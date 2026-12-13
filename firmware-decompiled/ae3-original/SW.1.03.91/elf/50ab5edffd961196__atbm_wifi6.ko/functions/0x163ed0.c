@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_efuse_read_byte 的调用。
 // rea decompile_all
 // name: atbm_efuse_read_chip_flag
 // address: 0x163ed0

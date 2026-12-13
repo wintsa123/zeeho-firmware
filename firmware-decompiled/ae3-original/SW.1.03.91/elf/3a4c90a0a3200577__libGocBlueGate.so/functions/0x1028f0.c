@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LocalDeviceInfo_Cb，不传入参数。
 // rea decompile_all
 // name: LocalDeviceInfo_Cb
 // address: 0x1028f0

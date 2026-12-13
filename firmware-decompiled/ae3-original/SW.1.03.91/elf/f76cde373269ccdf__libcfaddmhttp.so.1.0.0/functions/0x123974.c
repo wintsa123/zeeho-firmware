@@ -1,3 +1,4 @@
+// 功能：析构 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::unordered_map<std::__cxx11::string,std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>,std::__cxx11::string>::~_Tuple_impl
 // address: 0x123974

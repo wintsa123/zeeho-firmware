@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>>>::construct<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x1c5afc

@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：移除 WindowSystemEventhandler。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::removeWindowSystemEventhandler
 // address: 0x1e2010

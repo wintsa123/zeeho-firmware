@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gethostname。
 // rea decompile_all
 // name: <EXTERNAL>::gethostname
 // address: 0x40acb0

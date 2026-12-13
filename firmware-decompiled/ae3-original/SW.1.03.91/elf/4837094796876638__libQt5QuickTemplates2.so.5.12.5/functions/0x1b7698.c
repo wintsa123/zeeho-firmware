@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 enterChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::enterChanged
 // address: 0x1b7698

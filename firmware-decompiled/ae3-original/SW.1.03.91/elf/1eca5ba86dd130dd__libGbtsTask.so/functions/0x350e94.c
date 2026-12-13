@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sc_regiter_oob_cb
 // address: 0x350e94

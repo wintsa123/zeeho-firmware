@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、__libc_fatal 的调用。
 // rea decompile_all
 // name: __pthread_once_slow
 // address: 0x10e8a0

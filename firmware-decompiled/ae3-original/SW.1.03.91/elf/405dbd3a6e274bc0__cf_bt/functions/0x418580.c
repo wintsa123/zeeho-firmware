@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_HFP_Answer。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_HFP_Answer
 // address: 0x418580

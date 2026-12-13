@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4H263SetIvopMbinfo。
 // rea decompile_all
 // name: mp4H263SetIvopMbinfo
 // address: 0x103470

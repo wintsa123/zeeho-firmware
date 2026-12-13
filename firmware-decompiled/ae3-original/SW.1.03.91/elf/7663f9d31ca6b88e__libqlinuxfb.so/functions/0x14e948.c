@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Transform、FT_Outline_Translate 的调用。
 // rea decompile_all
 // name: FUN_0014e948
 // address: 0x14e948

@@ -1,3 +1,4 @@
+// 功能：QQuickItem：重置 Antialiasing。
 // rea decompile_all
 // name: QQuickItem::resetAntialiasing
 // address: 0x20ca10

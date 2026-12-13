@@ -1,3 +1,4 @@
+// 功能：将调用转交给 custom_ext_add，不传入参数。
 // rea decompile_all
 // name: custom_ext_add
 // address: 0x196a40

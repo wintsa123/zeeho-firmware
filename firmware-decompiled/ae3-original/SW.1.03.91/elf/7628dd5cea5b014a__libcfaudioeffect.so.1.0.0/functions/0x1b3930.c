@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回尾后迭代器。
 // rea decompile_all
 // name: std::initializer_list<cfcp_adv_channel_t>::end
 // address: 0x1b3930

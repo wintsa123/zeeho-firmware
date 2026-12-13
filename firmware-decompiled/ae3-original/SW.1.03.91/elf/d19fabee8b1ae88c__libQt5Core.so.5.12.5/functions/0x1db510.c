@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：添加 CubicBezierSegment。
 // rea decompile_all
 // name: QEasingCurve::addCubicBezierSegment
 // address: 0x1db510

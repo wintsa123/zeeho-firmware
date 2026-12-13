@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_add_bytes_object，不传入参数。
 // rea decompile_all
 // name: tplg_add_bytes_object
 // address: 0x1342a0

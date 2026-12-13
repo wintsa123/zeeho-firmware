@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickCheckLabel::QQuickCheckLabel。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickCheckLabel::QQuickCheckLabel
 // address: 0x110060

@@ -1,3 +1,4 @@
+// 功能：调用 prob_mpg 并返回其结果。
 // rea decompile_all
 // name: prob_mpg
 // address: 0x10e940

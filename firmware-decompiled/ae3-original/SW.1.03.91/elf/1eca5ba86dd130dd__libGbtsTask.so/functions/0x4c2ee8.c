@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c2e6c。
 // rea decompile_all
 // name: dm_sm_get_diversifier
 // address: 0x4c2ee8

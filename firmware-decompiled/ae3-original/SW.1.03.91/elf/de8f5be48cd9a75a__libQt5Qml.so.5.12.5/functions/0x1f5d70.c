@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QmlIR::Document::removeScriptPragmas。
 // rea decompile_all
 // name: FUN_001f5d70
 // address: 0x1f5d70

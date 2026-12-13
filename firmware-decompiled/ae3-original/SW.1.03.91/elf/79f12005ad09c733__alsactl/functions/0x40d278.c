@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncasecmp、snd_ctl_card_info_get_card 的调用。
 // rea decompile_all
 // name: FUN_0040d278
 // address: 0x40d278

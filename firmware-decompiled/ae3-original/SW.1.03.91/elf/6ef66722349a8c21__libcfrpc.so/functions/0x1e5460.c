@@ -1,3 +1,4 @@
+// 功能：将调用转交给 native_handle。
 // rea decompile_all
 // name: asio::detail::reactive_socket_service<asio::local::stream_protocol>::native_handle
 // address: 0x1e5460

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__detail::__distance_fw<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>const*>
 // address: 0x261d5c

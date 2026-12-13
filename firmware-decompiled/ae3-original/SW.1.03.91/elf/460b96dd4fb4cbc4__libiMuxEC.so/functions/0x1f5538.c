@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、ERR_put_error 的调用。
 // rea decompile_all
 // name: ssl_bytes_to_cipher_list
 // address: 0x1f5538

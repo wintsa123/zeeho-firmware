@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgAtCmdReq 消息。
 // rea decompile_all
 // name: CsrBtHfgAtCmdReqSer
 // address: 0x47c400

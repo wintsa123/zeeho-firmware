@@ -1,3 +1,4 @@
+// 功能：QQuickAction：判断是否为 Checkable。
 // rea decompile_all
 // name: QQuickAction::isCheckable
 // address: 0x18d5cc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 plVar1[1] + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: __nisbind_destroy
 // address: 0x1083c8

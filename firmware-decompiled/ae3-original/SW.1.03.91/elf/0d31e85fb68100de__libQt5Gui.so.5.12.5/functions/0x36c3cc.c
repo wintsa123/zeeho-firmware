@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、sqrtf 的调用。
 // rea decompile_all
 // name: FUN_0036c3cc
 // address: 0x36c3cc

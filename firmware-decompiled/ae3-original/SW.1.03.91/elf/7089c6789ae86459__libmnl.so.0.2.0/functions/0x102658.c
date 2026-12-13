@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 0x10) == 0 的值。
 // rea decompile_all
 // name: mnl_nlmsg_batch_is_empty
 // address: 0x102658

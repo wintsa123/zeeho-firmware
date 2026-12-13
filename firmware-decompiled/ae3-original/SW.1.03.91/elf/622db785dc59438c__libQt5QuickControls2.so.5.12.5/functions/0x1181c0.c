@@ -1,3 +1,4 @@
+// 功能：QQuickIconLabel：设置 Spacing。
 // rea decompile_all
 // name: QQuickIconLabel::setSpacing
 // address: 0x1181c0

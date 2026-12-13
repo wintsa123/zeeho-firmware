@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_sm_is_device_present 的调用。
 // rea decompile_all
 // name: sm_fixed_cid_mapped
 // address: 0x4d9b8c

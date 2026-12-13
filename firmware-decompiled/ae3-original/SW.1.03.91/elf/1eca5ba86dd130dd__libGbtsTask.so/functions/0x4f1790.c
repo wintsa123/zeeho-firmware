@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkMallocCreate、CsrPanic 的调用。
 // rea decompile_all
 // name: FUN_004f1790
 // address: 0x4f1790

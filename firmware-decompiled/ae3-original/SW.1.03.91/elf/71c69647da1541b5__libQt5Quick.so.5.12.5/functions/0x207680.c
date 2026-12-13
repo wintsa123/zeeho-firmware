@@ -1,3 +1,4 @@
+// 功能：构造 QQuickImplicitSizeItem 对象。
 // rea decompile_all
 // name: QQuickImplicitSizeItem::QQuickImplicitSizeItem
 // address: 0x207680

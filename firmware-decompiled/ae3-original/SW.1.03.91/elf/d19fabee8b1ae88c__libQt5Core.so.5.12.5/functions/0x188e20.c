@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toCurrencyString。
 // rea decompile_all
 // name: QLocale::toCurrencyString
 // address: 0x188e20

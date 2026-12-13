@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 this。
 // rea decompile_all
 // name: std::complex<float>::real
 // address: 0x1b1ab8

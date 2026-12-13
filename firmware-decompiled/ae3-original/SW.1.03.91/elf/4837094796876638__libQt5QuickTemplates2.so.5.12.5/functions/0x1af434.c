@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：过滤 Qt 事件。
 // rea decompile_all
 // name: QQuickMenuBar::eventFilter
 // address: 0x1af434

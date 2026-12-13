@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clnttcp_create、clntudp_bufcreate 的调用。
 // rea decompile_all
 // name: __libc_rpc_getport
 // address: 0x1f4a18

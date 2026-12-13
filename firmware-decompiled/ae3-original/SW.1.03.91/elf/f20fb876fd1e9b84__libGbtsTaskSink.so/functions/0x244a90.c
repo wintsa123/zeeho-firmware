@@ -1,3 +1,4 @@
+// 功能：处理 MapcUpdateInboxCfm。
 // rea decompile_all
 // name: handleMapcUpdateInboxCfm
 // address: 0x244a90

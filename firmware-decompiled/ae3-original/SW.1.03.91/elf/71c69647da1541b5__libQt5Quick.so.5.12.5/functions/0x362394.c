@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickTableView::setRowSpacing。
 // rea decompile_all
 // name: FUN_00362394
 // address: 0x362394

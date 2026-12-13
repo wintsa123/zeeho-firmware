@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxSemUpUnique、pthread_join 的调用。
 // rea decompile_all
 // name: DeinitFsCacheThreadContext
 // address: 0x103f60

@@ -1,3 +1,4 @@
+// 功能：构造 MemoryManager 对象。
 // rea decompile_all
 // name: QV4::MemoryManager::MemoryManager
 // address: 0x1c4cd0

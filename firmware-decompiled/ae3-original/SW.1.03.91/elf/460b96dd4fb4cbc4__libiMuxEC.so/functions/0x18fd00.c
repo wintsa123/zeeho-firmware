@@ -1,3 +1,4 @@
+// 功能：调用 EVP_add_cipher 并返回其结果。
 // rea decompile_all
 // name: EVP_add_cipher
 // address: 0x18fd00

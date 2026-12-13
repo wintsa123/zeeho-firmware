@@ -1,3 +1,4 @@
+// 功能：QQmlDirParser：设置 TypeNamespace。
 // rea decompile_all
 // name: QQmlDirParser::setTypeNamespace
 // address: 0x31ee28

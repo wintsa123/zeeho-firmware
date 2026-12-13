@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_THREAD_init_local 的调用。
 // rea decompile_all
 // name: FUN_00249e20
 // address: 0x249e20

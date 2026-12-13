@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: snd1_pcm_direct_hw_free
 // address: 0x18db48

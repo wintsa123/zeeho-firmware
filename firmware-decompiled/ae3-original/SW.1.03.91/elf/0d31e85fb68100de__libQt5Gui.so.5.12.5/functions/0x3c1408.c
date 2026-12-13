@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Tristate。
 // rea decompile_all
 // name: QStandardItem::setTristate
 // address: 0x3c1408

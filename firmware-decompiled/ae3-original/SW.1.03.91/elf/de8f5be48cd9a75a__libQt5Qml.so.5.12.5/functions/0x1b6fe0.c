@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginCreate。
 // rea decompile_all
 // name: QQmlComponentPrivate::beginCreate
 // address: 0x1b6fe0

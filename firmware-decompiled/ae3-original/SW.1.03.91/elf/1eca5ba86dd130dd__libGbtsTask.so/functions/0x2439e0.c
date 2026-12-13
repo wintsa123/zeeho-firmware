@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_drop_link，不传入参数。
 // rea decompile_all
 // name: sm_drop_link
 // address: 0x2439e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __ctype_get_mb_cur_max、_rl_block_sigint 的调用。
 // rea decompile_all
 // name: rl_redisplay
 // address: 0x12a164

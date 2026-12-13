@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::red。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::red
 // address: 0x11e1c0

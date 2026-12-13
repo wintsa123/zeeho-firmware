@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setZ。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setZ
 // address: 0x185ef0

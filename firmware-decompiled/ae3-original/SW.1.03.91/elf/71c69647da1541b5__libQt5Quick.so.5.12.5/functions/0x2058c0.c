@@ -1,3 +1,4 @@
+// 功能：将调用转交给 children_clear。
 // rea decompile_all
 // name: QQuickItemPrivate::children_clear
 // address: 0x2058c0

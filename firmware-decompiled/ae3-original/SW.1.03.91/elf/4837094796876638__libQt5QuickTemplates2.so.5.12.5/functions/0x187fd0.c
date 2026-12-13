@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：设置 Handle。
 // rea decompile_all
 // name: QQuickSlider::setHandle
 // address: 0x187fd0

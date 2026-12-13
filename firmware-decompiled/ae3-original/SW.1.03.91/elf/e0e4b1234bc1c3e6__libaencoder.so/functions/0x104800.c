@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCSortForGrouping，不传入参数。
 // rea decompile_all
 // name: AudioAACENCSortForGrouping
 // address: 0x104800

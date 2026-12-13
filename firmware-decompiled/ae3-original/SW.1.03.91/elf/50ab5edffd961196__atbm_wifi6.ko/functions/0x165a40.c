@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_ladder_txpower_15 的调用。
 // rea decompile_all
 // name: atbm_internal_wsm_txpwr
 // address: 0x165a40

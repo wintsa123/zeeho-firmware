@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x168) 的值。
 // rea decompile_all
 // name: QQuickDrawer::edge
 // address: 0x1a80f8

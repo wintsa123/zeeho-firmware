@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::mutex::lock。
 // rea decompile_all
 // name: FUN_00197ffc
 // address: 0x197ffc

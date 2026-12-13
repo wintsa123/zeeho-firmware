@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdcVerifyCmMsg 的调用。
 // rea decompile_all
 // name: CsrBtUtilRfcConVerifyCmMsg
 // address: 0x506750

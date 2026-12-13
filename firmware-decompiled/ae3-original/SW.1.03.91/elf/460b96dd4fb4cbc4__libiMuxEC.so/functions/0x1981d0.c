@@ -1,3 +1,4 @@
+// 功能：调用 EVP_VerifyFinal 并返回其结果。
 // rea decompile_all
 // name: EVP_VerifyFinal
 // address: 0x1981d0

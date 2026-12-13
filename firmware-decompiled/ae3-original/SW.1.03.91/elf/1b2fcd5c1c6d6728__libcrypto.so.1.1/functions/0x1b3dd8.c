@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_d2i_bio 并返回其结果。
 // rea decompile_all
 // name: d2i_CMS_bio
 // address: 0x1b3dd8

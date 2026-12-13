@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_ctrl_cmd_string 并返回其结果。
 // rea decompile_all
 // name: ENGINE_ctrl_cmd_string
 // address: 0x198710

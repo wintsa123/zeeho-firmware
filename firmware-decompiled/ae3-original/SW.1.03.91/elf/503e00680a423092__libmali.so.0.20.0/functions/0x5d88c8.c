@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_copy 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<unsigned_int,unsigned_int,std::_Identity<unsigned_int>,std::less<unsigned_int>,std::allocator<unsigned_int>>::_M_copy
 // address: 0x5d88c8

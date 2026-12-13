@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pop_front。
 // rea decompile_all
 // name: std::deque<mmi::upgrade::DownloadProgressAggregator::Sample,std::allocator<mmi::upgrade::DownloadProgressAggregator::Sample>>::pop_front
 // address: 0x2212f0

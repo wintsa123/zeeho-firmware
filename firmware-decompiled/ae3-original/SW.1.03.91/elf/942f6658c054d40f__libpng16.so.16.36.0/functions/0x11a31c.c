@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_malloc、memcpy 的调用。
 // rea decompile_all
 // name: png_set_keep_unknown_chunks
 // address: 0x11a31c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acceptedMouseButtons。
 // rea decompile_all
 // name: QQuickItem::acceptedMouseButtons
 // address: 0x210500

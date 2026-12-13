@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_NLSF_VQ_weights_laroia
 // address: 0x11e810

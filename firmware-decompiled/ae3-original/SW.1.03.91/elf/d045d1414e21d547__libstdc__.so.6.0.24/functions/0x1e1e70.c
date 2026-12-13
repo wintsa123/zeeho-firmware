@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runtime_error::what。
 // rea decompile_all
 // name: std::ios_base::failure[abi:cxx11]::what
 // address: 0x1e1e70

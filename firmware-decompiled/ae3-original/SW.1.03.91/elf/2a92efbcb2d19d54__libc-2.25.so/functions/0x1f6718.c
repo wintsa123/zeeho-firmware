@@ -1,3 +1,4 @@
+// 功能：调用 svcudp_bufcreate 并返回其结果。
 // rea decompile_all
 // name: svcudp_create
 // address: 0x1f6718

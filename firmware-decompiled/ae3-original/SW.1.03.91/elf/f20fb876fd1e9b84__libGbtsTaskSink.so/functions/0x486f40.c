@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhRegisterUserReq 消息。
 // rea decompile_all
 // name: CsrBtHidhRegisterUserReqSer
 // address: 0x486f40

@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_num_locks 并返回其结果。
 // rea decompile_all
 // name: CRYPTO_num_locks
 // address: 0x194440

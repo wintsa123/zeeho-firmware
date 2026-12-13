@@ -1,3 +1,4 @@
+// 功能：构造 config_from_concurrency_hint_service 对象。
 // rea decompile_all
 // name: asio::detail::config_from_concurrency_hint_service::config_from_concurrency_hint_service
 // address: 0x1ea9d0

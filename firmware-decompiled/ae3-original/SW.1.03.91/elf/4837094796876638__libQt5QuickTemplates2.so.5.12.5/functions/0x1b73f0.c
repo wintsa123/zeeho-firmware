@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 contentHeightChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::contentHeightChanged
 // address: 0x1b73f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00394aa0、FUN_003947c0。
 // rea decompile_all
 // name: egl_color_buffer_rgb_format_get_bpp
 // address: 0x305240

@@ -1,3 +1,4 @@
+// 功能：析构 initiate_post_with_executor 对象。
 // rea decompile_all
 // name: asio::detail::initiate_post_with_executor<asio::any_io_executor>::~initiate_post_with_executor
 // address: 0x21f6b4

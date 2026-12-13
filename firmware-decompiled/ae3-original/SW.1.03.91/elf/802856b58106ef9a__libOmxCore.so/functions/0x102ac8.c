@@ -1,3 +1,4 @@
+// 功能：检查 LibUnload。
 // rea decompile_all
 // name: checkLibUnload
 // address: 0x102ac8

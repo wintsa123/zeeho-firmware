@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::wifi::WiFiHandler,std::allocator<mmi::wifi::WiFiHandler>,mmi::wifi::WiFiManagerService*>
 // address: 0x193750

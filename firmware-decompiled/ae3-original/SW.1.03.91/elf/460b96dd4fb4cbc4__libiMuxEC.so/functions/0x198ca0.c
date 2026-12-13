@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ECDH_KDF_X9_62，不传入参数。
 // rea decompile_all
 // name: ECDH_KDF_X9_62
 // address: 0x198ca0

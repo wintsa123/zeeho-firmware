@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextFormat::intProperty。
 // rea decompile_all
 // name: FUN_002bc088
 // address: 0x2bc088

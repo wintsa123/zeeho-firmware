@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformMessageDialogHelper::setOptions。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformMessageDialogHelper::setOptions
 // address: 0x10a7f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、if_nametoindex 的调用。
 // rea decompile_all
 // name: FUN_004c2cfc
 // address: 0x4c2cfc

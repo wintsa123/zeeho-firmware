@@ -1,3 +1,4 @@
+// 功能：构造 Size 对象。
 // rea decompile_all
 // name: android::Size::Size
 // address: 0x1396b8

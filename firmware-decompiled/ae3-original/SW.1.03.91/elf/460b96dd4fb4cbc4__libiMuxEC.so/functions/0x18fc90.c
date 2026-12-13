@@ -1,3 +1,4 @@
+// 功能：调用 SHA512_Final 并返回其结果。
 // rea decompile_all
 // name: SHA512_Final
 // address: 0x18fc90

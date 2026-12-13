@@ -1,3 +1,4 @@
+// 功能：构造 QQmlFile 对象。
 // rea decompile_all
 // name: QQmlFile::QQmlFile
 // address: 0x310d8c

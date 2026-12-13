@@ -1,3 +1,4 @@
+// 功能：将调用转交给 multiArg。
 // rea decompile_all
 // name: QString::multiArg
 // address: 0x188f50

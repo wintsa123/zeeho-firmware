@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：重置 ECU。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::resetECU
 // address: 0x2c2ac8

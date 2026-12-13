@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTftpDeactivateReq 消息。
 // rea decompile_all
 // name: CsrTftpDeactivateReqSer
 // address: 0x52b874

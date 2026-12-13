@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1[0x188] 的值。
 // rea decompile_all
 // name: usb_is_tbox
 // address: 0x2e2b18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_time_s、driver_get_module 的调用。
 // rea decompile_all
 // name: driver_watch_goodocom_value
 // address: 0x117b64

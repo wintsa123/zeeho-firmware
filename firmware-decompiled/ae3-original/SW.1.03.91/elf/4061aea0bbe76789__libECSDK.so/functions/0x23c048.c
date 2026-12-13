@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 AppSupportFunction。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setAppSupportFunction
 // address: 0x23c048

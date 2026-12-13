@@ -1,3 +1,4 @@
+// 功能：QOpenGLShaderProgram：设置 AttributeArray。
 // rea decompile_all
 // name: QOpenGLShaderProgram::setAttributeArray
 // address: 0x3a238c

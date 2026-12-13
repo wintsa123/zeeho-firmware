@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickParticleData::extendLife、QQuickParticleDataHeap::insertTimed 的调用。
 // rea decompile_all
 // name: QQuickParticleGroupData::prepareRecycler
 // address: 0x13bb5c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_value_set_byte，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_value_set_byte
 // address: 0x1352b0

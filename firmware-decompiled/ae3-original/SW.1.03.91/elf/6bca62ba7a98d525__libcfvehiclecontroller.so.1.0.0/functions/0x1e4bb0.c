@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：设置 AbsSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::setAbsSetting
 // address: 0x1e4bb0

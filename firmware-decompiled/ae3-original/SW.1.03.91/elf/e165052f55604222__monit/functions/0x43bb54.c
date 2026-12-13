@@ -1,3 +1,4 @@
+// 功能：检查 memcache。
 // rea decompile_all
 // name: check_memcache
 // address: 0x43bb54

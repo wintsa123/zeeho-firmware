@@ -1,3 +1,4 @@
+// 功能：将调用转交给 merge。
 // rea decompile_all
 // name: QTextFormat::merge
 // address: 0x1df8a0

@@ -1,3 +1,4 @@
+// 功能：读取 bits_long。
 // rea decompile_all
 // name: get_bits_long
 // address: 0x114470

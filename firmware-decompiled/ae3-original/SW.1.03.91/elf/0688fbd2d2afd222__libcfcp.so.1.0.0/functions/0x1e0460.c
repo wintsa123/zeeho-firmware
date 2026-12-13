@@ -1,3 +1,4 @@
+// 功能：CpMcuHandler：关闭 Device。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::closeDevice
 // address: 0x1e0460

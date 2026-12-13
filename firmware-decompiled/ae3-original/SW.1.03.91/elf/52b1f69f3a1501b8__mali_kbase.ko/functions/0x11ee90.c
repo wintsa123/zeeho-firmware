@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbasep_mem_profile_debugfs_remove 的调用。
 // rea decompile_all
 // name: FUN_0011ee90
 // address: 0x11ee90

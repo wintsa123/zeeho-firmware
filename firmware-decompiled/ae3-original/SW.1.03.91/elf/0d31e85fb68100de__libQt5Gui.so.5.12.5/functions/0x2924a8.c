@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)this + 0x90) >> 1 & 1 的值。
 // rea decompile_all
 // name: QTextLayout::cacheEnabled
 // address: 0x2924a8

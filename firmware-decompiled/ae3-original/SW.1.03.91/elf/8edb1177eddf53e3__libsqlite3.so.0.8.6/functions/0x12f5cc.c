@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_001cb780 是否为空。
 // rea decompile_all
 // name: sqlite3_initialize
 // address: 0x12f5cc

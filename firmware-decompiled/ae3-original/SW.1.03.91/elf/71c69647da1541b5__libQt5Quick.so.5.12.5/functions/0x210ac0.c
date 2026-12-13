@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyChanged。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffect::propertyChanged
 // address: 0x210ac0

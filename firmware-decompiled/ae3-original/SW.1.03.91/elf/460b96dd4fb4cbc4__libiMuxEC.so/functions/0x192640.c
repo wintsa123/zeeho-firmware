@@ -1,3 +1,4 @@
+// 功能：调用 PEM_read_bio_RSAPrivateKey 并返回其结果。
 // rea decompile_all
 // name: PEM_read_bio_RSAPrivateKey
 // address: 0x192640

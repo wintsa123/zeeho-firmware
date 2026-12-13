@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 4 写入 lVar1 偏移 0x18 处的操作。
 // rea decompile_all
 // name: cJSON_CreateString
 // address: 0x53e4bc

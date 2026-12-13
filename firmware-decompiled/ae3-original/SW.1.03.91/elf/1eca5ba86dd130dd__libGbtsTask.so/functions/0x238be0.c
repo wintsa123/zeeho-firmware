@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCancelQueuedAuthoriseReq，不传入参数。
 // rea decompile_all
 // name: CsrBtScCancelQueuedAuthoriseReq
 // address: 0x238be0

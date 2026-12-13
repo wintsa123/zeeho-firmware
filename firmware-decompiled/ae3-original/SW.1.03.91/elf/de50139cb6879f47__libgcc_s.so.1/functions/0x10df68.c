@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_RaiseException、memcpy 的调用。
 // rea decompile_all
 // name: _Unwind_Resume_or_Rethrow
 // address: 0x10df68

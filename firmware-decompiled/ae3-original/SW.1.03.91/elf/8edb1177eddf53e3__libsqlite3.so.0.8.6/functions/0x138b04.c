@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00138a04，不传入参数。
 // rea decompile_all
 // name: sqlite3_result_text
 // address: 0x138b04

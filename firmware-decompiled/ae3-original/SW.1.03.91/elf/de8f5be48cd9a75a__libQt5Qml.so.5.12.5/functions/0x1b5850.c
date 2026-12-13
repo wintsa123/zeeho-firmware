@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSignalPropertyName。
 // rea decompile_all
 // name: QmlIR::IRBuilder::isSignalPropertyName
 // address: 0x1b5850

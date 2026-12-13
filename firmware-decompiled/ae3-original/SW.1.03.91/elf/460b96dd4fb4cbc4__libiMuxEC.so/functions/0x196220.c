@@ -1,3 +1,4 @@
+// 功能：调用 BN_ucmp 并返回其结果。
 // rea decompile_all
 // name: BN_ucmp
 // address: 0x196220

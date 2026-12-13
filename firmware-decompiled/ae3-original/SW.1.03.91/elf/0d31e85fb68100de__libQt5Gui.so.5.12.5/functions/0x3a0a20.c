@@ -1,3 +1,4 @@
+// 功能：QOpenGLBuffer：设置 UsagePattern。
 // rea decompile_all
 // name: QOpenGLBuffer::setUsagePattern
 // address: 0x3a0a20

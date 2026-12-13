@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::handlePointerEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::handlePointerEvent
 // address: 0x1187d0

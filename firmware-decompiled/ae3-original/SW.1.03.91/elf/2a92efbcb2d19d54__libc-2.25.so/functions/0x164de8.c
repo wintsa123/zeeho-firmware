@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_switch_to_wget_mode 的调用。
 // rea decompile_all
 // name: _IO_init_wmarker
 // address: 0x164de8

@@ -1,3 +1,4 @@
+// 功能：调用 Vp9RequestBitstreamData 并返回其结果。
 // rea decompile_all
 // name: Vp9RequestBitstreamData
 // address: 0x105030

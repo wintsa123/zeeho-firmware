@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x18) 的值。
 // rea decompile_all
 // name: QTextDocumentWriter::codec
 // address: 0x2c824c

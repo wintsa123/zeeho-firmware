@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_CTX_set_cert_cb。
 // rea decompile_all
 // name: FUN_004584a4
 // address: 0x4584a4

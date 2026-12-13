@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_OBJECT_get0_X509_CRL
 // address: 0x2769bc

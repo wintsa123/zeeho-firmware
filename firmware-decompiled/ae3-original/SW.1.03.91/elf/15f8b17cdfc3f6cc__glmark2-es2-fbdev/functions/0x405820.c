@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glActiveTexture。
 // rea decompile_all
 // name: <EXTERNAL>::glActiveTexture
 // address: 0x405820

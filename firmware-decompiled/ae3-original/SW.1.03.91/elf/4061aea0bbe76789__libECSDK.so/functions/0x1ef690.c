@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_with_aoa。
 // rea decompile_all
 // name: usb_with_aoa
 // address: 0x1ef690

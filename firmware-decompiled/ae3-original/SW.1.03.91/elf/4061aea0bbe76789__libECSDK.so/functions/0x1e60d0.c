@@ -1,3 +1,4 @@
+// 功能：ECContext：解析 Str2ConfigEC。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::parseStr2ConfigEC
 // address: 0x1e60d0

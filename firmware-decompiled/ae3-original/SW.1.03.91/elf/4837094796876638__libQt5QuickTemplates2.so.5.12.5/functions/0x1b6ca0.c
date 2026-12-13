@@ -1,3 +1,4 @@
+// 功能：QQuickPanePrivate：读取 ContentItem。
 // rea decompile_all
 // name: QQuickPanePrivate::getContentItem
 // address: 0x1b6ca0

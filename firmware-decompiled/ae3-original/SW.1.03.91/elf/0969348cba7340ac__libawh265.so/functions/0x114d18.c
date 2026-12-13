@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HevcGetNBitsNormal、HevcGetOneBitNormal 的调用。
 // rea decompile_all
 // name: HevcParsePTL
 // address: 0x114d18

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recvfrom、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_004308e0
 // address: 0x4308e0

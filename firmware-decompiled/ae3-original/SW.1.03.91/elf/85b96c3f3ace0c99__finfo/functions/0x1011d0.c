@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 make_builtin_argv。
 // rea decompile_all
 // name: <EXTERNAL>::make_builtin_argv
 // address: 0x1011d0

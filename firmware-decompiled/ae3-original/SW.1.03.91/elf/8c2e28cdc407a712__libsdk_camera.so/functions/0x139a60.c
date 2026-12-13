@@ -1,3 +1,4 @@
+// 功能：构造 KeyedVector 对象。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::KeyedVector
 // address: 0x139a60

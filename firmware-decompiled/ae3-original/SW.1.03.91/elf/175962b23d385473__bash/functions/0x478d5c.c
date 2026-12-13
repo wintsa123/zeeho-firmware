@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchrnul、mbsnrtowcs 的调用。
 // rea decompile_all
 // name: xdupmbstowcs
 // address: 0x478d5c

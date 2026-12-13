@@ -1,3 +1,4 @@
+// 功能：构造 initiate_async_write 对象。
 // rea decompile_all
 // name: asio::detail::initiate_async_write<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>>::initiate_async_write
 // address: 0x1e3d80

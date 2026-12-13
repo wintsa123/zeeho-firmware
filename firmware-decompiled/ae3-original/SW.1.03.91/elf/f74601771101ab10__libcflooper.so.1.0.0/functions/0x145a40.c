@@ -1,3 +1,4 @@
+// 功能：构造 reverse_iterator 对象。
 // rea decompile_all
 // name: std::reverse_iterator<std::_List_iterator<mmi::utils::Looper::Event>>::reverse_iterator
 // address: 0x145a40

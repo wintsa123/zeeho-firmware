@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_data_sigining_deinit，不传入参数。
 // rea decompile_all
 // name: sm_data_sigining_deinit
 // address: 0x23bee0

@@ -1,3 +1,4 @@
+// 功能：发出 QFutureWatcherBase 的 paused 信号。
 // rea decompile_all
 // name: QFutureWatcherBase::paused
 // address: 0x1ac644

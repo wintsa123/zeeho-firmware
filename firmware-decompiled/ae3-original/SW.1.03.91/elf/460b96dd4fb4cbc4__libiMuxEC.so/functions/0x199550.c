@@ -1,3 +1,4 @@
+// 功能：调用 X509_supported_extension 并返回其结果。
 // rea decompile_all
 // name: X509_supported_extension
 // address: 0x199550

@@ -1,3 +1,4 @@
+// 功能：QQuickPane：设置 ContentWidth。
 // rea decompile_all
 // name: QQuickPane::setContentWidth
 // address: 0x1b66dc

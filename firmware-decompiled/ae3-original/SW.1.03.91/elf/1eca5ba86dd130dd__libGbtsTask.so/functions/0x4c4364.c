@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_004c3a8c、FUN_004c3b34。
 // rea decompile_all
 // name: dm_acl_exit_park_mode
 // address: 0x4c4364

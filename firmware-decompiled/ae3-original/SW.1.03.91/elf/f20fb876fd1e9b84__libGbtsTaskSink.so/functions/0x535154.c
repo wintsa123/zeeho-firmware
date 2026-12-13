@@ -1,3 +1,4 @@
+// 功能：设置 databasepath。
 // rea decompile_all
 // name: set_databasepath
 // address: 0x535154

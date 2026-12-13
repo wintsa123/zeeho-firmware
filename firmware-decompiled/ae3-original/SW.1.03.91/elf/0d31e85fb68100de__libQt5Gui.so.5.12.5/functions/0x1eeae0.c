@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glyphIndexesForString。
 // rea decompile_all
 // name: QRawFont::glyphIndexesForString
 // address: 0x1eeae0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryForwardList。
 // rea decompile_all
 // name: queryForwardList
 // address: 0x197330

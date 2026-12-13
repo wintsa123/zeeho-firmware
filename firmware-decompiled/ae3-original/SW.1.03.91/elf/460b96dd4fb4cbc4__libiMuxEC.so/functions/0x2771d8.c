@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CONF_imodule_set_usr_data
 // address: 0x2771d8

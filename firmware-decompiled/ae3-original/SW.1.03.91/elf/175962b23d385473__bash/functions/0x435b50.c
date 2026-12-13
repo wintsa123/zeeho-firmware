@@ -1,3 +1,4 @@
+// 功能：设置 pipestatus_from_exit。
 // rea decompile_all
 // name: set_pipestatus_from_exit
 // address: 0x435b50

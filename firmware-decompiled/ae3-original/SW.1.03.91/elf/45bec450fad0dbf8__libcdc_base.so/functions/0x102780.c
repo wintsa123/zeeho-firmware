@@ -1,3 +1,4 @@
+// 功能：调用 SemTimedWait 并返回其结果。
 // rea decompile_all
 // name: SemTimedWait
 // address: 0x102780

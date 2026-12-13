@@ -1,3 +1,4 @@
+// 功能：将调用转交给 generate。
 // rea decompile_all
 // name: QmlIR::QmlUnitGenerator::generate
 // address: 0x1b1d70

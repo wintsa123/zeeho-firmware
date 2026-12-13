@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_singular。
 // rea decompile_all
 // name: __gnu_debug::_Safe_iterator_base::_M_singular
 // address: 0x18bd40

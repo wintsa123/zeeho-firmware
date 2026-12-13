@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_mutex_unlock_usercnt、__condvar_cancel_waiting 的调用。
 // rea decompile_all
 // name: pthread_cond_timedwait
 // address: 0x10d0f8

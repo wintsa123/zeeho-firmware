@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickBasePositioner::setBottomPadding
 // address: 0x20ee60

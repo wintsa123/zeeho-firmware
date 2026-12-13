@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtPasAttTxtReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasAttTxtReqSer
 // address: 0x4235a4

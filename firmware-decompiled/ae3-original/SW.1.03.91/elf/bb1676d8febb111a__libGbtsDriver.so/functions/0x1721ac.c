@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 driver_get_time_ms、wifi_genrate_addr_by_serial 的调用。
 // rea decompile_all
 // name: GetWifiLocalBtAddr
 // address: 0x1721ac

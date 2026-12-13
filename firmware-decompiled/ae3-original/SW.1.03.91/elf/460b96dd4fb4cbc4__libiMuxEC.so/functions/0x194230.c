@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_handle_events。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_handle_events
 // address: 0x194230

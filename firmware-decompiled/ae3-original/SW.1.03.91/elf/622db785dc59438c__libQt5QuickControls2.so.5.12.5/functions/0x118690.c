@@ -1,3 +1,4 @@
+// 功能：QQuickPaddedRectangle：设置 RightPadding。
 // rea decompile_all
 // name: QQuickPaddedRectangle::setRightPadding
 // address: 0x118690

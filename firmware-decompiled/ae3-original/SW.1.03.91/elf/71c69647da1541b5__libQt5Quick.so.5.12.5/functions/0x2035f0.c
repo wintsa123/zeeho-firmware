@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 Left。
 // rea decompile_all
 // name: QQuickAnchors::resetLeft
 // address: 0x2035f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 3000。
 // rea decompile_all
 // name: FUN_0049a17c
 // address: 0x49a17c

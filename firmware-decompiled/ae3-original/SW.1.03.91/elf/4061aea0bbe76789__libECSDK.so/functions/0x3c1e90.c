@@ -1,3 +1,4 @@
+// 功能：构造 messages_byname 对象。
 // rea decompile_all
 // name: std::messages_byname<wchar_t>::messages_byname
 // address: 0x3c1e90

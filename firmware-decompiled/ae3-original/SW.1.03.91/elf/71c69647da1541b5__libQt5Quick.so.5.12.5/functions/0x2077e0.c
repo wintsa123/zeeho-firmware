@@ -1,3 +1,4 @@
+// 功能：将调用转交给 renderTypeChanged。
 // rea decompile_all
 // name: QQuickTextEdit::renderTypeChanged
 // address: 0x2077e0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickApplicationWindow 的 activeFocusControlChanged 信号。
 // rea decompile_all
 // name: QQuickApplicationWindow::activeFocusControlChanged
 // address: 0x190e74

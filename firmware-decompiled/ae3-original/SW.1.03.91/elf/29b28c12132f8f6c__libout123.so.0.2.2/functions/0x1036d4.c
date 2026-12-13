@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: out123_driver_info
 // address: 0x1036d4

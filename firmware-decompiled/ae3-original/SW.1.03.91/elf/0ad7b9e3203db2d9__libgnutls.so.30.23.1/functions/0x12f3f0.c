@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_ext_export_name_constraints，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_ext_export_name_constraints
 // address: 0x12f3f0

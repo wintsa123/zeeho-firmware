@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertColumns。
 // rea decompile_all
 // name: QTextTable::insertColumns
 // address: 0x1e7f40

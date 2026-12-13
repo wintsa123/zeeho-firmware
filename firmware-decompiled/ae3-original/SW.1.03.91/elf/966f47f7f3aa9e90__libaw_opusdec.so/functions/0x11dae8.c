@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_NLSF_del_dec_quant
 // address: 0x11dae8

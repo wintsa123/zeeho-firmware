@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhDisconnectInd 消息。
 // rea decompile_all
 // name: CsrBtHidhDisconnectIndSer
 // address: 0x480fac

@@ -1,3 +1,4 @@
+// 功能：析构 num_get 对象。
 // rea decompile_all
 // name: std::num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::~num_get
 // address: 0x247a54

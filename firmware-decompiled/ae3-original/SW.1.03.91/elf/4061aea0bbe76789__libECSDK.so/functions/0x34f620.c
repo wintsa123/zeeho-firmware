@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 lVar2 偏移 8 处的操作。
 // rea decompile_all
 // name: std::_Rb_tree_rotate_right
 // address: 0x34f620

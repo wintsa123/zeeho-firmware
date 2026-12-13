@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_config_coeff_probs_decoding。
 // rea decompile_all
 // name: vp8_config_coeff_probs_decoding
 // address: 0x102560

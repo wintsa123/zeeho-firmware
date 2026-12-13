@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：处理 ScreenChanged。
 // rea decompile_all
 // name: QQuickWindow::handleScreenChanged
 // address: 0x2c570c

@@ -1,3 +1,4 @@
+// 功能：QQuickDefaultClipNode：设置 Rect。
 // rea decompile_all
 // name: QQuickDefaultClipNode::setRect
 // address: 0x210a30

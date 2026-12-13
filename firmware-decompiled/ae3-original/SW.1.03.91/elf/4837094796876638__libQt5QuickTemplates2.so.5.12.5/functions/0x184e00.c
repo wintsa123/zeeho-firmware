@@ -1,3 +1,4 @@
+// 功能：将调用转交给 index。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::index
 // address: 0x184e00

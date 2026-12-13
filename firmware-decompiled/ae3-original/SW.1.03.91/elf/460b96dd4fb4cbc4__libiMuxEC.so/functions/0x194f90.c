@@ -1,3 +1,4 @@
+// 功能：将调用转交给 PKCS7_SIGNER_INFO_get0_algs。
 // rea decompile_all
 // name: PKCS7_SIGNER_INFO_get0_algs
 // address: 0x194f90

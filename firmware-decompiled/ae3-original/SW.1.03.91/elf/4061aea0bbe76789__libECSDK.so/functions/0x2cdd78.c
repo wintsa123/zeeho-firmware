@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见在给定长度内比较字符串、查找字符串中的字符的操作。
 // rea decompile_all
 // name: skip_host_serial
 // address: 0x2cdd78

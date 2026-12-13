@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__alloc_on_move<std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>
 // address: 0x1d7fd0

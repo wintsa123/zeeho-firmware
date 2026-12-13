@@ -1,3 +1,4 @@
+// 功能：QObjectPrivate：设置 ThreadData_helper。
 // rea decompile_all
 // name: QObjectPrivate::setThreadData_helper
 // address: 0x185390

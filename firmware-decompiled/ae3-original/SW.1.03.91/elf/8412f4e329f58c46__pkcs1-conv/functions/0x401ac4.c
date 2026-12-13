@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_rsa_public_key_init、nettle_rsa_private_key_init 的调用。
 // rea decompile_all
 // name: FUN_00401ac4
 // address: 0x401ac4

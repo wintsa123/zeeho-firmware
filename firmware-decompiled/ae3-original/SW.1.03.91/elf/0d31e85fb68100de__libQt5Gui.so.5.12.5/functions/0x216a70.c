@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::QPixmap 的调用。
 // rea decompile_all
 // name: QCursor::pixmap
 // address: 0x216a70

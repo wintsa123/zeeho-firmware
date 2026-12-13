@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 SecsSinceEpoch。
 // rea decompile_all
 // name: QDateTime::setSecsSinceEpoch
 // address: 0x1d8cd4

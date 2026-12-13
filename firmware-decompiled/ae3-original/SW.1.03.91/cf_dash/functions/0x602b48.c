@@ -1,3 +1,4 @@
+// 功能：调用 BtConnectData::connectDeviceNameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00602b48
 // address: 0x602b48

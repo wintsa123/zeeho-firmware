@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x12c1d0。
 // rea decompile_all
 // name: vfork_ifunc
 // address: 0x110498

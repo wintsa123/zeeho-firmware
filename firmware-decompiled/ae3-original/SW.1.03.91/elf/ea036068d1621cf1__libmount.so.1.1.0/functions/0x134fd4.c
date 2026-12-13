@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mnt_pretty_path。
 // rea decompile_all
 // name: FUN_00134fd4
 // address: 0x134fd4

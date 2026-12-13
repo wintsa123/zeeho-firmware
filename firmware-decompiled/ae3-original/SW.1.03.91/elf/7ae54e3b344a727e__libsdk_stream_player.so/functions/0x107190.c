@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 g2dRotate。
 // rea decompile_all
 // name: <EXTERNAL>::g2dRotate
 // address: 0x107190

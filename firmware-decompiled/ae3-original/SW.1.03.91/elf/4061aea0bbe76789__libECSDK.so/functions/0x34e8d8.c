@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_terminate、__cxxabiv1::__terminate 的调用。
 // rea decompile_all
 // name: std::terminate
 // address: 0x34e8d8

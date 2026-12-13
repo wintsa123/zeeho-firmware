@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：读取 ECFuncHandle。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::getECFuncHandle
 // address: 0x1fbdb8

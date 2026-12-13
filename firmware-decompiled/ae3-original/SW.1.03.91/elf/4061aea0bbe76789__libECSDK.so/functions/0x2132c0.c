@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 FtpServiceRequest。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendFtpServiceRequest
 // address: 0x2132c0

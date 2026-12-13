@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xstrmatch 的调用。
 // rea decompile_all
 // name: strmatch
 // address: 0x476888

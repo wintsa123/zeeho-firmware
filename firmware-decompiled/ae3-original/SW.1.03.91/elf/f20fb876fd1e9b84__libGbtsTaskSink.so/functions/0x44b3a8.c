@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmRemoveDeviceReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmRemoveDeviceReqDes
 // address: 0x44b3a8

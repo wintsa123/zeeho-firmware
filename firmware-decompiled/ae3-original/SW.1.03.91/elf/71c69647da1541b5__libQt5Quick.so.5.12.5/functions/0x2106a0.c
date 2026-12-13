@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureDoc。
 // rea decompile_all
 // name: QQuickTextPrivate::ensureDoc
 // address: 0x2106a0

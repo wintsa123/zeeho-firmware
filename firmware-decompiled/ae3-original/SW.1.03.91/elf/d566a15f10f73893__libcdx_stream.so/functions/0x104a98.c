@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、WaitIdleAndSetState 的调用。
 // rea decompile_all
 // name: __FileStreamRead
 // address: 0x104a98

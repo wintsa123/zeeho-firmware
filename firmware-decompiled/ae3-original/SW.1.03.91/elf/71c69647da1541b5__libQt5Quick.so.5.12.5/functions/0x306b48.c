@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 HAlign。
 // rea decompile_all
 // name: QQuickTextInput::resetHAlign
 // address: 0x306b48

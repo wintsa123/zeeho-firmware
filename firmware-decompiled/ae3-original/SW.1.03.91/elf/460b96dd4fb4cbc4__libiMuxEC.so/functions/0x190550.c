@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_device_record_path_abi_cxx11_。
 // rea decompile_all
 // name: get_device_record_path[abi:cxx11]
 // address: 0x190550

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_read_line、sub_stristr 的调用。
 // rea decompile_all
 // name: probe_smi_language
 // address: 0x105f58

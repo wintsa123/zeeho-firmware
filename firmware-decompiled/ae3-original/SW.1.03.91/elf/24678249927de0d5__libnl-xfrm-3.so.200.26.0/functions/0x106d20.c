@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cache_move。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cache_move
 // address: 0x106d20

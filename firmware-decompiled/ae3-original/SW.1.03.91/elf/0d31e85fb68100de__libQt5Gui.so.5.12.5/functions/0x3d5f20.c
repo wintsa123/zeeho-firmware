@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 startDragDistanceChanged 信号。
 // rea decompile_all
 // name: QStyleHints::startDragDistanceChanged
 // address: 0x3d5f20

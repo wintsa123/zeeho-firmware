@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00158098、FUN_001573e0。
 // rea decompile_all
 // name: snd_pcm_avail_update
 // address: 0x15a930

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 velocityFromMovementChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::velocityFromMovementChanged
 // address: 0x11d220

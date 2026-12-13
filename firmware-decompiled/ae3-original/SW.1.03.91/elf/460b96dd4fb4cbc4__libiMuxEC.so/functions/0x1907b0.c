@@ -1,3 +1,4 @@
+// 功能：将调用转交给 byte_array_grow，不传入参数。
 // rea decompile_all
 // name: byte_array_grow
 // address: 0x1907b0

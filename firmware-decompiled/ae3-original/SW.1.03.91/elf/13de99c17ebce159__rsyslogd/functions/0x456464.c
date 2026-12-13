@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、cstrPrint 的调用。
 // rea decompile_all
 // name: FUN_00456464
 // address: 0x456464

@@ -1,3 +1,4 @@
+// 功能：WiFiManagerService：读取 模式。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::getMode
 // address: 0x18d820

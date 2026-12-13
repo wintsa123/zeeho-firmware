@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_str_init。
 // rea decompile_all
 // name: _nc_str_null
 // address: 0x12c194

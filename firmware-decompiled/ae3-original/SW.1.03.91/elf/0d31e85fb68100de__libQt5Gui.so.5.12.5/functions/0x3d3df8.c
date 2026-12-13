@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x170 处的函数指针转发调用。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkGetPipelineCacheData
 // address: 0x3d3df8

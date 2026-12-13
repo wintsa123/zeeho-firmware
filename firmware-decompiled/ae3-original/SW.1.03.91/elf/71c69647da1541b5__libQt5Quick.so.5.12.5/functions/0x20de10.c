@@ -1,3 +1,4 @@
+// 功能：将调用转交给 originX。
 // rea decompile_all
 // name: QQuickFlickable::originX
 // address: 0x20de10

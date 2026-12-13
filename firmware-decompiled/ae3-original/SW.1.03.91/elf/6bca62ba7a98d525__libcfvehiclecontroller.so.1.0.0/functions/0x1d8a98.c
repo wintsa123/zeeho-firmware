@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManager：通知 SettingsObservers。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManager::notifySettingsObservers<mmi::vehicle_controller::DrivingRecordCardFormatSetting>
 // address: 0x1d8a98

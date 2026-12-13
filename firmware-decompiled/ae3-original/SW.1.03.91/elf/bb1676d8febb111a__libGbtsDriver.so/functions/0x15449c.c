@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strstr、syscall 的调用。
 // rea decompile_all
 // name: FUN_0015449c
 // address: 0x15449c

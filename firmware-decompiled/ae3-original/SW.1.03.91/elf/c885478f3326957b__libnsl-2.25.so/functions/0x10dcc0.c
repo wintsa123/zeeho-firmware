@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __libc_rpc_getport，不传入参数。
 // rea decompile_all
 // name: FUN_0010dcc0
 // address: 0x10dcc0

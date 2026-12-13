@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __uuid_generate_time，不传入参数。
 // rea decompile_all
 // name: __uuid_generate_time
 // address: 0x1014e0

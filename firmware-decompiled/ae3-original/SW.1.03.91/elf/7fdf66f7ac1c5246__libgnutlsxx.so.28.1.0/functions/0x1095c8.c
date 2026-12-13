@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_certificate_expiration_time_peers。
 // rea decompile_all
 // name: gnutls::session::get_peers_certificate_expiration_time
 // address: 0x1095c8

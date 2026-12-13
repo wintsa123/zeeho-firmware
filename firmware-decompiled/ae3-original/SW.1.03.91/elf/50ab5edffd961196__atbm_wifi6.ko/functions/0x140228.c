@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、memcmp 的调用。
 // rea decompile_all
 // name: ieee80211_crypto_aes_cmac_decrypt
 // address: 0x140228

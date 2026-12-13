@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_rbio、SSL_get_wbio 的调用。
 // rea decompile_all
 // name: SSL_set_bio
 // address: 0x131458

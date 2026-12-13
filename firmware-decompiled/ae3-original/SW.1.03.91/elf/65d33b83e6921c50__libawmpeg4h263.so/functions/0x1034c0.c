@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4H263SetRotatedInfo。
 // rea decompile_all
 // name: Mp4H263SetRotatedInfo
 // address: 0x1034c0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 autoRepeatDelayChanged 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::autoRepeatDelayChanged
 // address: 0x1d9dd0

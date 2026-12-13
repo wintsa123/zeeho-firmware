@@ -1,3 +1,4 @@
+// 功能：构造 _Hash_node 对象。
 // rea decompile_all
 // name: std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>::_Hash_node
 // address: 0x185ae0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::preeditAreaText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::preeditAreaText
 // address: 0x20c500

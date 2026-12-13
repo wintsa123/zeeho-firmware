@@ -1,3 +1,4 @@
+// 功能：QQuickToolTip：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickToolTip::metaObject
 // address: 0x1e9298

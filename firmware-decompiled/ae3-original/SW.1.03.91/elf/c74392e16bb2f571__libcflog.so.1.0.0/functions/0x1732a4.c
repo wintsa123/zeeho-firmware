@@ -1,3 +1,4 @@
+// 功能：析构 LogUpload 对象。
 // rea decompile_all
 // name: mmi::log::LogUpload::~LogUpload
 // address: 0x1732a4

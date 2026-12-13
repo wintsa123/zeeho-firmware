@@ -1,3 +1,4 @@
+// 功能：将 *(undefined8 *)*param_1 写入 DAT_0012bce0。
 // rea decompile_all
 // name: _dl_var_init
 // address: 0x1137d0

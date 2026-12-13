@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileCheckRaggedEnd。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileCheckRaggedEnd
 // address: 0x1ed4b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFile。
 // rea decompile_all
 // name: QFileInfo::isFile
 // address: 0x18b130

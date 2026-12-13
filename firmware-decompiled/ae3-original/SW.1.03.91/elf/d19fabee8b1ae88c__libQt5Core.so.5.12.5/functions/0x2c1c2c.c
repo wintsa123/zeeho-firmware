@@ -1,3 +1,4 @@
+// 功能：QUuid：创建 UuidV3。
 // rea decompile_all
 // name: QUuid::createUuidV3
 // address: 0x2c1c2c

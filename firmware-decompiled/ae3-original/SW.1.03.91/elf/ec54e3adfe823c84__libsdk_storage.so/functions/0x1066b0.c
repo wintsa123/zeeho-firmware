@@ -1,3 +1,4 @@
+// 功能：AutEvent：发送 Event。
 // rea decompile_all
 // name: AutEvent::sendEvent
 // address: 0x1066b0

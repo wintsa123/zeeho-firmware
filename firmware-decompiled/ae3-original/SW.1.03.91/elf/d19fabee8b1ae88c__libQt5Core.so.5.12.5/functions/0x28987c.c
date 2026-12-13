@@ -1,3 +1,4 @@
+// 功能：QSettings：设置 UserIniPath。
 // rea decompile_all
 // name: QSettings::setUserIniPath
 // address: 0x28987c

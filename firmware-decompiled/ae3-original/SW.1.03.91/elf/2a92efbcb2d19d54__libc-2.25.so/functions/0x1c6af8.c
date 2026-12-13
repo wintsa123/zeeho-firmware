@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hdestroy_r。
 // rea decompile_all
 // name: hdestroy
 // address: 0x1c6af8

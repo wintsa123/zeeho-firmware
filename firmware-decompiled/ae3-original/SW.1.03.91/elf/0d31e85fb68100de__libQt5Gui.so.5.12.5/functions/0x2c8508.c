@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QListData::append 的调用。
 // rea decompile_all
 // name: QTextDocumentWriter::supportedDocumentFormats
 // address: 0x2c8508

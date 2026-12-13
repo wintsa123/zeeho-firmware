@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_tell_frac，不传入参数。
 // rea decompile_all
 // name: ec_tell_frac
 // address: 0x105fb0

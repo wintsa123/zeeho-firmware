@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x224) 的值。
 // rea decompile_all
 // name: QQuickTumbler::count
 // address: 0x1d7ce8

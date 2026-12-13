@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 值。
 // rea decompile_all
 // name: QQuickDial::setValue
 // address: 0x1888e0

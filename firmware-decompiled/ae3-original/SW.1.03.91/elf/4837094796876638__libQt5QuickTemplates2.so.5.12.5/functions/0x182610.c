@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isChecked。
 // rea decompile_all
 // name: QQuickAction::isChecked
 // address: 0x182610

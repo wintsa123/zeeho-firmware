@@ -1,3 +1,4 @@
+// 功能：将调用转交给 green。
 // rea decompile_all
 // name: QColor::green
 // address: 0x1e1900

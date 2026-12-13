@@ -1,3 +1,4 @@
+// 功能：将实参转换为右值引用以支持移动操作。
 // rea decompile_all
 // name: std::move<std::unique_ptr<mmi::upgrade::UpgradeRpcRequestHandler,std::default_delete<mmi::upgrade::UpgradeRpcRequestHandler>>&>
 // address: 0x22ea60

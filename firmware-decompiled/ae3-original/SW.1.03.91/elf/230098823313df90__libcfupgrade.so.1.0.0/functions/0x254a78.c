@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::FourGUpgrade,std::default_delete<mmi::upgrade::FourGUpgrade>>::release
 // address: 0x254a78

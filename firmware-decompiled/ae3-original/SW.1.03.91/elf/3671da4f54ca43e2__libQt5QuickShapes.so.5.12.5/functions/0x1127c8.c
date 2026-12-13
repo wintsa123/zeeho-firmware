@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 dashOffsetChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::dashOffsetChanged
 // address: 0x1127c8

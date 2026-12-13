@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 secure_getenv、CTLOG_STORE_load_file 的调用。
 // rea decompile_all
 // name: CTLOG_STORE_load_default_file
 // address: 0x1bd0f0

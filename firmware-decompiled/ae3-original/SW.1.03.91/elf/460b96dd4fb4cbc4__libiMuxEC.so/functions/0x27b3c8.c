@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_block_size 的调用。
 // rea decompile_all
 // name: PKCS12_key_gen_uni
 // address: 0x27b3c8

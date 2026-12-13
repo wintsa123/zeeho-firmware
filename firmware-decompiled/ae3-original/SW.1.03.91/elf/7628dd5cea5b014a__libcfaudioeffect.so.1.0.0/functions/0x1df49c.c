@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>::pair<mmi::audio::AudioEffectType,char_const(&)[24],true>
 // address: 0x1df49c

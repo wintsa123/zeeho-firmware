@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verbosedebugf_，不传入参数。
 // rea decompile_all
 // name: verbosedebugf_
 // address: 0x1e4c10

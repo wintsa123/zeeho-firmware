@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_selem_is_capture_mono。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_selem_is_capture_mono
 // address: 0x4038b0

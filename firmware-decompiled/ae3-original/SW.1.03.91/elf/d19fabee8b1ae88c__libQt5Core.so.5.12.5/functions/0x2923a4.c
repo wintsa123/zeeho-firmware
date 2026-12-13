@@ -1,3 +1,4 @@
+// 功能：QFSFileEngine：设置 尺寸。
 // rea decompile_all
 // name: QFSFileEngine::setSize
 // address: 0x2923a4

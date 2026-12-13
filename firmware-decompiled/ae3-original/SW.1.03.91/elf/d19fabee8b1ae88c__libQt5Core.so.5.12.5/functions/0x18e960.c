@@ -1,3 +1,4 @@
+// 功能：将调用转交给 debug。
 // rea decompile_all
 // name: QMessageLogger::debug
 // address: 0x18e960

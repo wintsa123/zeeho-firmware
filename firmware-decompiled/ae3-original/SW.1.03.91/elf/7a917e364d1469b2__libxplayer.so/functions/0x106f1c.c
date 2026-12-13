@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DemuxCompGetLiveMode、XPlayerGetCurrentPosition 的调用。
 // rea decompile_all
 // name: XPlayerSeekTo
 // address: 0x106f1c

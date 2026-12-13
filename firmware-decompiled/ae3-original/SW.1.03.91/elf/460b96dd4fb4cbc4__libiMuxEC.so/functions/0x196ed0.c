@@ -1,3 +1,4 @@
+// 功能：调用 EVP_SignFinal 并返回其结果。
 // rea decompile_all
 // name: EVP_SignFinal
 // address: 0x196ed0

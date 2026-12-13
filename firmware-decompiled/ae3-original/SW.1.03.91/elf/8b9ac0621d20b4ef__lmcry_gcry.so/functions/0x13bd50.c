@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ratelimitMsg、submitMsg2 的调用。
 // rea decompile_all
 // name: ratelimitAddMsg
 // address: 0x13bd50

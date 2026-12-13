@@ -1,3 +1,4 @@
+// 功能：将调用转交给 placeholderText，不传入参数。
 // rea decompile_all
 // name: QQuickTextField::placeholderText
 // address: 0x187f00

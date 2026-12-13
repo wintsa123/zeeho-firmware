@@ -1,3 +1,4 @@
+// 功能：将调用转交给 android_closeEventTagMap。
 // rea decompile_all
 // name: android_closeEventTagMap
 // address: 0x101ac0

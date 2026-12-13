@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fontKey、qHash 的调用。
 // rea decompile_all
 // name: QSGDefaultRenderContext::distanceFieldGlyphCache
 // address: 0x28a0a8

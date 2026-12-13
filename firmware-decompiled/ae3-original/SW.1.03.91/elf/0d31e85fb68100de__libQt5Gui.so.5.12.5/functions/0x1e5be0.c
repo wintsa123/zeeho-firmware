@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaInformation，不传入参数。
 // rea decompile_all
 // name: QTextDocument::metaInformation
 // address: 0x1e5be0

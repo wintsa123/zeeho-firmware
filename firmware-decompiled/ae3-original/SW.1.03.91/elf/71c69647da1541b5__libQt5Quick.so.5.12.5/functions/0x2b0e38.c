@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::computeTransformOrigin 的调用。
 // rea decompile_all
 // name: QQuickItem::transformOriginPoint
 // address: 0x2b0e38

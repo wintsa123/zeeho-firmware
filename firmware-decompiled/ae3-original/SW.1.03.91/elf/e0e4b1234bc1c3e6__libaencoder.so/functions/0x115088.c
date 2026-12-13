@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioMP3ENCmuls6 的调用。
 // rea decompile_all
 // name: quantize_xrpow_ISO
 // address: 0x115088

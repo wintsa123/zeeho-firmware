@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::loadKerningPairs。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::loadKerningPairs
 // address: 0x117770

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_build_change_request、nl_send_auto_complete 的调用。
 // rea decompile_all
 // name: rtnl_link_change
 // address: 0x127878

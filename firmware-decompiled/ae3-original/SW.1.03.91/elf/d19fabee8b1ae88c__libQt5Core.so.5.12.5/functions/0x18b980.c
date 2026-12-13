@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flags。
 // rea decompile_all
 // name: QAbstractItemModel::flags
 // address: 0x18b980

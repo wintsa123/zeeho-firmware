@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_move_a<short*,short*,std::allocator<short>>
 // address: 0x1ae8a0

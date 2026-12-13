@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: CsrBtCmDmL2caModeSettingsReqSerFree
 // address: 0x44493c

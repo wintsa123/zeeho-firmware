@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::Condition::wait。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::Condition::wait
 // address: 0x41a0b0

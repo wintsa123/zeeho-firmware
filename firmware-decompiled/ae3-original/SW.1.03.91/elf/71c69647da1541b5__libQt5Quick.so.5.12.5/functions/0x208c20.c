@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusItem。
 // rea decompile_all
 // name: QQuickWindow::activeFocusItem
 // address: 0x208c20

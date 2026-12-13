@@ -1,3 +1,4 @@
+// 功能：QQmlMetaType：注册 CustomStringConverter。
 // rea decompile_all
 // name: QQmlMetaType::registerCustomStringConverter
 // address: 0x2db250

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00196b10，不传入参数。
 // rea decompile_all
 // name: QVariantAnimation::keyValues
 // address: 0x195a40

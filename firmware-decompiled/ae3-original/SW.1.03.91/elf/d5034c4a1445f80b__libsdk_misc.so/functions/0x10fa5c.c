@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::RefBase::moveReferences
 // address: 0x10fa5c

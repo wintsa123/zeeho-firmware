@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mergePointerTargets。
 // rea decompile_all
 // name: QQuickWindowPrivate::mergePointerTargets
 // address: 0x20e860

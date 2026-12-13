@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_fixed_top 的调用。
 // rea decompile_all
 // name: BN_mul
 // address: 0x298f78

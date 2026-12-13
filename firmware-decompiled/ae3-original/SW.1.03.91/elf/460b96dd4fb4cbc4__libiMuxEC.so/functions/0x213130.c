@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_memcmp 的调用。
 // rea decompile_all
 // name: ssl3_get_finished
 // address: 0x213130

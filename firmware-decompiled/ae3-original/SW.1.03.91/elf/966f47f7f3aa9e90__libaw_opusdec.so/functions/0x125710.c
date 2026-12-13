@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar3 与掩码 0xc0000000 按位与的结果是否为零。
 // rea decompile_all
 // name: silk_sum_sqr_shift
 // address: 0x125710

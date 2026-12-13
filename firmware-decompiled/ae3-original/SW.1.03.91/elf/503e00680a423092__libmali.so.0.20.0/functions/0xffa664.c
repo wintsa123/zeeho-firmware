@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: std::vector<char_const*,std::allocator<char_const*>>::_M_emplace_back_aux<char_const*>
 // address: 0xffa664

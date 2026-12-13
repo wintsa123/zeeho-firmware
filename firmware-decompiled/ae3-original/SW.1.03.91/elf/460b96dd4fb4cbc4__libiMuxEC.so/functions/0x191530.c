@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_is_at_infinity 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_is_at_infinity
 // address: 0x191530

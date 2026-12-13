@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 NETSCAPE_CERT_SEQUENCE_free。
 // rea decompile_all
 // name: <EXTERNAL>::NETSCAPE_CERT_SEQUENCE_free
 // address: 0x41e9d0

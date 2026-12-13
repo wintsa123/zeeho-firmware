@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolSeparator::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolSeparator::defaultPalette
 // address: 0x132230

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtiClassExit，不传入参数。
 // rea decompile_all
 // name: wtiClassExit
 // address: 0x114e10

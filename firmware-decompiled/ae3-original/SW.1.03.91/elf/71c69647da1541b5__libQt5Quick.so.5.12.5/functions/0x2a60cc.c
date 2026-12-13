@@ -1,3 +1,4 @@
+// 功能：析构 QQuickPointerEvent 对象。
 // rea decompile_all
 // name: QQuickPointerEvent::~QQuickPointerEvent
 // address: 0x2a60cc

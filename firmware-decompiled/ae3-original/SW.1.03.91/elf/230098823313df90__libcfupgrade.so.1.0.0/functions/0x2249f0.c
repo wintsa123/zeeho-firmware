@@ -1,3 +1,4 @@
+// 功能：构造 IVehicleControllerObserver 对象。
 // rea decompile_all
 // name: mmi::vehicle_controller::IVehicleControllerObserver::IVehicleControllerObserver
 // address: 0x2249f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_delay、snd_pcm_rewind 的调用。
 // rea decompile_all
 // name: FUN_0017ec70
 // address: 0x17ec70

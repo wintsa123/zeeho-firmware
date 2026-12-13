@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x80。
 // rea decompile_all
 // name: FcUcs4ToUtf8
 // address: 0x11e000

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、std::_Rb_tree_increment 的调用。
 // rea decompile_all
 // name: FUN_00f73498
 // address: 0xf73498

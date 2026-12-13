@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x30。
 // rea decompile_all
 // name: QQuickProgressBar::accessibleRole
 // address: 0x1bd858

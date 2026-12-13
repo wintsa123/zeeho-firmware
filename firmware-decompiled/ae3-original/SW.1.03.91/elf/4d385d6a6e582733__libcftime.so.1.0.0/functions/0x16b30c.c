@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::time::TimeRpcClientListener>::~allocator
 // address: 0x16b30c

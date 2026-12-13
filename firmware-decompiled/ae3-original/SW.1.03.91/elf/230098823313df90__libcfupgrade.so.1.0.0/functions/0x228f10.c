@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<mmi::upgrade::PackageBucketFileInfo,mmi::upgrade::PackageBucketFileInfo_const&>
 // address: 0x228f10

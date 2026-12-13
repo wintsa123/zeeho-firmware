@@ -1,3 +1,4 @@
+// 功能：将 4 写入 DAT_00283038。
 // rea decompile_all
 // name: _gnutls_lib_simulate_error
 // address: 0x16d844

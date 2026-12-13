@@ -1,3 +1,4 @@
+// 功能：调用 Mp4GetVsoHdr 并返回其结果。
 // rea decompile_all
 // name: Mp4GetVsoHdr
 // address: 0x1033e0

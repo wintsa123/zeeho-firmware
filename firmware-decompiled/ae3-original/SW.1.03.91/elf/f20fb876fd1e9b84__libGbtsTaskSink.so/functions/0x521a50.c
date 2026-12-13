@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrFsalRenameCfm 消息。
 // rea decompile_all
 // name: CsrFsalRenameCfmDes
 // address: 0x521a50

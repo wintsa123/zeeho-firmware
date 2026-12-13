@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setsockopt、__errno_location 的调用。
 // rea decompile_all
 // name: nl_socket_set_buffer_size
 // address: 0x113ba0

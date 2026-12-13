@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::geometry、QWindow::parent 的调用。
 // rea decompile_all
 // name: FUN_001221f8
 // address: 0x1221f8

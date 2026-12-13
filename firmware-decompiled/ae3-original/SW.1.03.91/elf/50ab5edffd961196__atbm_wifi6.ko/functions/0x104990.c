@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_twt_sta_deinit 的调用。
 // rea decompile_all
 // name: FUN_00104990
 // address: 0x104990

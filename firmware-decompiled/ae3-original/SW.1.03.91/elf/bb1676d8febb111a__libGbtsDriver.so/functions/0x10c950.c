@@ -1,3 +1,4 @@
+// 功能：处理 HciEvtBeken 事件。
 // rea decompile_all
 // name: onHciEvtBeken
 // address: 0x10c950

@@ -1,3 +1,4 @@
+// 功能：QTextBlock：判断是否为 Valid。
 // rea decompile_all
 // name: QTextBlock::isValid
 // address: 0x29e69c

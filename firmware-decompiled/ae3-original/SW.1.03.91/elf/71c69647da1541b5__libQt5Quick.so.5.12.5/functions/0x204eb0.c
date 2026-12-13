@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flickableChildren，不传入参数。
 // rea decompile_all
 // name: QQuickFlickable::flickableChildren
 // address: 0x204eb0

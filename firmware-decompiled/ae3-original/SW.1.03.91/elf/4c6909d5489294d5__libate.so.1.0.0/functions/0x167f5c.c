@@ -1,3 +1,4 @@
+// 功能：构造 AteManagerService 对象。
 // rea decompile_all
 // name: mmi::ate::AteManagerService::AteManagerService
 // address: 0x167f5c

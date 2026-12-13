@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inflateInit2_、inflateEnd 的调用。
 // rea decompile_all
 // name: FT_Stream_OpenGzip
 // address: 0x156b30

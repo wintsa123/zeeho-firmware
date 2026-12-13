@@ -1,3 +1,4 @@
+// 功能：调用 QQuickControl::implicitBackgroundWidthChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickControlPrivate::itemDestroyed
 // address: 0x19e5cc

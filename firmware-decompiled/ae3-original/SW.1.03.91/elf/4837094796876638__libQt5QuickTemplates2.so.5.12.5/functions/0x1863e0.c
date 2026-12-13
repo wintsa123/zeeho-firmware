@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isExclusive。
 // rea decompile_all
 // name: QQuickButtonGroup::isExclusive
 // address: 0x1863e0

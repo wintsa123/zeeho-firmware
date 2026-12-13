@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_4 != 0x3b。
 // rea decompile_all
 // name: sqlite3_keyword_check
 // address: 0x1242e8

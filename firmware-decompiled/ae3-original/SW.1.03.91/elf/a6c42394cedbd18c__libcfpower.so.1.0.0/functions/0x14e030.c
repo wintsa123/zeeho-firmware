@@ -1,3 +1,4 @@
+// 功能：CFSharedState：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>::setValue
 // address: 0x14e030

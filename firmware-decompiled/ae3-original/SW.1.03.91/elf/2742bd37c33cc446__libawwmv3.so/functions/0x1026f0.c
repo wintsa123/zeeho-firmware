@@ -1,3 +1,4 @@
+// 功能：调用 Vc1DecScHeaderNon3 并返回其结果。
 // rea decompile_all
 // name: Vc1DecScHeaderNon3
 // address: 0x1026f0

@@ -1,3 +1,4 @@
+// 功能：调用 tcflush 并返回其结果。
 // rea decompile_all
 // name: fw_upload_Flush_Linux
 // address: 0x1ef484

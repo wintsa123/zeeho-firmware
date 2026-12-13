@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 wmove。
 // rea decompile_all
 // name: <EXTERNAL>::wmove
 // address: 0x401c20

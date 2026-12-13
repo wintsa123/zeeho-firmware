@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visibility。
 // rea decompile_all
 // name: QQuickWindowAttached::visibility
 // address: 0x204920

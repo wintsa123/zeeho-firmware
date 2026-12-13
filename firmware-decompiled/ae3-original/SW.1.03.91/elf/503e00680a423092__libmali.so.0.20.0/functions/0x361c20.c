@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_2 & 0xffffffff) << 8 的值。
 // rea decompile_all
 // name: FUN_00361c20
 // address: 0x361c20

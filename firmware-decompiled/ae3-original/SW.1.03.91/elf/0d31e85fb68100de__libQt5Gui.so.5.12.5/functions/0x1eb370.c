@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processGeometryChangeEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processGeometryChangeEvent
 // address: 0x1eb370

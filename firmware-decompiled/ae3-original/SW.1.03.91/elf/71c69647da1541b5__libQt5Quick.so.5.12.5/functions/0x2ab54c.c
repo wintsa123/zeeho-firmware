@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 topChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::topChanged
 // address: 0x2ab54c

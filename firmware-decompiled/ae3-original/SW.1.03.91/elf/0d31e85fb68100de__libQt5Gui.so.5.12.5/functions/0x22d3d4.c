@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QPlatformGraphicsBuffer::bindToTexture
 // address: 0x22d3d4

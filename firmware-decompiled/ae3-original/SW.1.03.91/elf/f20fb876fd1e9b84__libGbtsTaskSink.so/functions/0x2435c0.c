@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Nvs_PutHidInfo，不传入参数。
 // rea decompile_all
 // name: Nvs_PutHidInfo
 // address: 0x2435c0

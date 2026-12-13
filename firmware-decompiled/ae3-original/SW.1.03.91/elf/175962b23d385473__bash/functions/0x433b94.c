@@ -1,3 +1,4 @@
+// 功能：设置 var_read_only。
 // rea decompile_all
 // name: set_var_read_only
 // address: 0x433b94

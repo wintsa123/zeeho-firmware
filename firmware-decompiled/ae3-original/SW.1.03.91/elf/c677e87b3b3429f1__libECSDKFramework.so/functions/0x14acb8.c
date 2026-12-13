@@ -1,3 +1,4 @@
+// 功能：IECAPPManagerListener：处理 InputSelection 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAPPManagerListener::onInputSelection
 // address: 0x14acb8

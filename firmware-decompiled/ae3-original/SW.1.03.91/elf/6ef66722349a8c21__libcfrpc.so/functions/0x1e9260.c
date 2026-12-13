@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flushPendingData。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::flushPendingData
 // address: 0x1e9260

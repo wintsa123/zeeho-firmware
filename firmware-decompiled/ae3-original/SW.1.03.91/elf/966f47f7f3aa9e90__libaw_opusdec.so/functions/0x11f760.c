@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、silk_LPC_analysis_filter 的调用。
 // rea decompile_all
 // name: silk_NSQ_del_dec
 // address: 0x11f760

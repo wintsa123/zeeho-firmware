@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x107 写入 param_2 偏移 0xac 处的操作。
 // rea decompile_all
 // name: rgb2yuv_fixpoint_overlay
 // address: 0x1095a8

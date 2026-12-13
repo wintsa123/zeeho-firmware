@@ -1,3 +1,4 @@
+// 功能：调用 QQuickRoundButton::radiusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e2584
 // address: 0x1e2584

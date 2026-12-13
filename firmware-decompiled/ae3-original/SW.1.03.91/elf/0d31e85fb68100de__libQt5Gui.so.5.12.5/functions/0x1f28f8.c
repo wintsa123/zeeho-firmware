@@ -1,3 +1,4 @@
+// 功能：QAccessible：查询 AccessibleInterface。
 // rea decompile_all
 // name: QAccessible::queryAccessibleInterface
 // address: 0x1f28f8

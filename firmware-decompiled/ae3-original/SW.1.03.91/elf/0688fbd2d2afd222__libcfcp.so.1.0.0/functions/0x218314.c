@@ -1,3 +1,4 @@
+// 功能：CpManager：读取 Property。
 // rea decompile_all
 // name: mmi::cp::CpManager::getProperty
 // address: 0x218314

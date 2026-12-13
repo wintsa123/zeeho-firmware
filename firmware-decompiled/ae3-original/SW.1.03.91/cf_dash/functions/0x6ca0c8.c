@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 ebaEmergencyBrakeAssistChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::ebaEmergencyBrakeAssistChanged
 // address: 0x6ca0c8

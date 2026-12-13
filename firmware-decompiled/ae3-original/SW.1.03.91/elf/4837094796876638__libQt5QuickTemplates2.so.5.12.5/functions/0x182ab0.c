@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapChanged。
 // rea decompile_all
 // name: QQuickTumbler::wrapChanged
 // address: 0x182ab0

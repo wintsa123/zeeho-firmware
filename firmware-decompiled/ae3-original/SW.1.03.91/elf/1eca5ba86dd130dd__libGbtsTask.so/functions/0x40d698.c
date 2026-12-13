@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SdsRoleRegister、StateChange 的调用。
 // rea decompile_all
 // name: CsrBtBslSdsRegisterStateCmSdsRegisterCfmHandler
 // address: 0x40d698

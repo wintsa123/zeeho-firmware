@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getsockname、snprintf 的调用。
 // rea decompile_all
 // name: __netlink_assert_response
 // address: 0x1e5850

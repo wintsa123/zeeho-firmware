@@ -1,3 +1,4 @@
+// 功能：析构 PackageBucketFileInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::PackageBucketFileInfo::~PackageBucketFileInfo
 // address: 0x2654c4

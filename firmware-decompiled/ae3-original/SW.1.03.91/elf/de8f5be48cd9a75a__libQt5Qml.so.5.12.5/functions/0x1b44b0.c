@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isResettable。
 // rea decompile_all
 // name: QQmlProperty::isResettable
 // address: 0x1b44b0

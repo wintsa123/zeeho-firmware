@@ -1,3 +1,4 @@
+// 功能：构造 QValidator 对象。
 // rea decompile_all
 // name: QValidator::QValidator
 // address: 0x1e9ac0

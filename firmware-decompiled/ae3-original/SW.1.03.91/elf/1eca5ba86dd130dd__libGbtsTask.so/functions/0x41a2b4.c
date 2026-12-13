@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgSetBrowsedPlayerInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetBrowsedPlayerIndSer
 // address: 0x41a2b4

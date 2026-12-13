@@ -1,3 +1,4 @@
+// 功能：QQmlJavaScriptExpression：重置 NotifyOnValueChanged。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::resetNotifyOnValueChanged
 // address: 0x30d814

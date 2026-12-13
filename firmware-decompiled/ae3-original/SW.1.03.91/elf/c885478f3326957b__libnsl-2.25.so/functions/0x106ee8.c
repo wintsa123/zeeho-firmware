@@ -1,3 +1,4 @@
+// 功能：写入 ColdStartFile。
 // rea decompile_all
 // name: writeColdStartFile
 // address: 0x106ee8

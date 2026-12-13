@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 piVar1 != piVar4。
 // rea decompile_all
 // name: FUN_00b5c024
 // address: 0xb5c024

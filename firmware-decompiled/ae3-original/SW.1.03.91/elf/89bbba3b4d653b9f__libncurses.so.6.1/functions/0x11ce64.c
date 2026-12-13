@@ -1,3 +1,4 @@
+// 功能：将调用转交给 restartterm_sp。
 // rea decompile_all
 // name: restartterm
 // address: 0x11ce64

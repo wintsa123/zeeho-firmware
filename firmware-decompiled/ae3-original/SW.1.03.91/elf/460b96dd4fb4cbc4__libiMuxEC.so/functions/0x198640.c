@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BUF_reverse。
 // rea decompile_all
 // name: BUF_reverse
 // address: 0x198640

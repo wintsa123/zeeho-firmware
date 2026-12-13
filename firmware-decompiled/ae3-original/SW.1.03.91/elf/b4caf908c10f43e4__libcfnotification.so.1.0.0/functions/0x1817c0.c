@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __floatunditf。
 // rea decompile_all
 // name: <EXTERNAL>::__floatunditf
 // address: 0x1817c0

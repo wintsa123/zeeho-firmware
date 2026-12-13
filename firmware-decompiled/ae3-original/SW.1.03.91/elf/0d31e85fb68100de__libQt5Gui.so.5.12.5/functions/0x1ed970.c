@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lengthValue。
 // rea decompile_all
 // name: QCss::ValueExtractor::lengthValue
 // address: 0x1ed970

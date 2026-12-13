@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<1ul,mmi::upgrade::UDSDeviceUpgrade*,std::default_delete<mmi::upgrade::UDSDeviceUpgrade>>
 // address: 0x223990

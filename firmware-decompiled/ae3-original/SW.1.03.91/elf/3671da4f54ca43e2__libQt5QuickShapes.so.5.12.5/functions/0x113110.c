@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x178) 的值。
 // rea decompile_all
 // name: QQuickShape::containsMode
 // address: 0x113110

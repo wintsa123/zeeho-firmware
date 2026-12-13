@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qdeclarativeelement_destructor、QQuickApplicationWindow 的调用。
 // rea decompile_all
 // name: FUN_00134e54
 // address: 0x134e54

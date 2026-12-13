@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：重置 Palette。
 // rea decompile_all
 // name: QQuickApplicationWindow::resetPalette
 // address: 0x189450

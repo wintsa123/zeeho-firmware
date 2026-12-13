@@ -1,3 +1,4 @@
+// 功能：析构 deque 对象。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<AEvent>,std::allocator<std::shared_ptr<AEvent>>>::~deque
 // address: 0x137d40

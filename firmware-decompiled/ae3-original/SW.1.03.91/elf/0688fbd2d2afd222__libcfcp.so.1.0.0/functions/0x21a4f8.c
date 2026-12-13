@@ -1,3 +1,4 @@
+// 功能：CpLooperHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::cp::CpLooperHandler::onMessageReceived
 // address: 0x21a4f8

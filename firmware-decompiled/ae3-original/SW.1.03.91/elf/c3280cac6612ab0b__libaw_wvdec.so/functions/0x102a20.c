@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_metadata_buff、process_metadata 的调用。
 // rea decompile_all
 // name: unpack_init
 // address: 0x102a20

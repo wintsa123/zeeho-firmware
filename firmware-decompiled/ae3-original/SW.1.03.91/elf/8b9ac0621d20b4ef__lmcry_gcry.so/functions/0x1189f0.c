@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 create_hashtable、dbgprintf 的调用。
 // rea decompile_all
 // name: dnscacheInit
 // address: 0x1189f0

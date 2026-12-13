@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::weak_ptr<mmi::power::IPowerObserver>*,std::vector<std::weak_ptr<mmi::power::IPowerObserver>,std::allocator<std::weak_ptr<mmi::power::IPowerObserver>>>>::operator+
 // address: 0x15bf80

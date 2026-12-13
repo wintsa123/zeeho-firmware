@@ -1,3 +1,4 @@
+// 功能：写入 PtrValue。
 // rea decompile_all
 // name: writePtrValue
 // address: 0x4bcb54

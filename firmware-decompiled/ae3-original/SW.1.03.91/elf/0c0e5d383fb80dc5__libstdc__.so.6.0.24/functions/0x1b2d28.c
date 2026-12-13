@@ -1,3 +1,4 @@
+// 功能：string：插入元素。
 // rea decompile_all
 // name: std::__cxx11::string::insert<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // address: 0x1b2d28

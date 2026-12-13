@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextureFileData::setData。
 // rea decompile_all
 // name: FUN_00393288
 // address: 0x393288

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 floatingPointPrecision。
 // rea decompile_all
 // name: QDataStream::floatingPointPrecision
 // address: 0x186f40

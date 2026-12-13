@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fragment，不传入参数。
 // rea decompile_all
 // name: QTextBlock::iterator::fragment
 // address: 0x1e6cc0

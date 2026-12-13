@@ -1,3 +1,4 @@
+// 功能：调用 AES_wrap_key 并返回其结果。
 // rea decompile_all
 // name: AES_wrap_key
 // address: 0x199460

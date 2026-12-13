@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformNativeInterface::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformNativeInterface::metaObject
 // address: 0x126620

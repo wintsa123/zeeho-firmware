@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 init_yy_io、fcntl 的调用。
 // rea decompile_all
 // name: pop_stream
 // address: 0x41e4a4

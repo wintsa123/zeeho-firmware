@@ -1,3 +1,4 @@
+// 功能：析构 ChargeManagerService 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeManagerService::~ChargeManagerService
 // address: 0x1886ec

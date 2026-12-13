@@ -1,3 +1,4 @@
+// 功能：QSGContextPlugin：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGContextPlugin::metaObject
 // address: 0x279c94

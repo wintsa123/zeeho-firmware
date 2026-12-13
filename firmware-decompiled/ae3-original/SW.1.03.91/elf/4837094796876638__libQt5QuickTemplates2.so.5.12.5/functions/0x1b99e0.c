@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Scale。
 // rea decompile_all
 // name: QQuickPopup::setScale
 // address: 0x1b99e0

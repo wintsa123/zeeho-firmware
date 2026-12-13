@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientCancelUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientCancelUpgrade
 // address: 0x23a47c

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: __gnu_cxx::__alloc_traits<std::allocator<unsigned_char>>::_S_always_equal
 // address: 0x120aec

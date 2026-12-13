@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、__gmpz_init 的调用。
 // rea decompile_all
 // name: _dsa_generate_dss_pq
 // address: 0x1f9fd0

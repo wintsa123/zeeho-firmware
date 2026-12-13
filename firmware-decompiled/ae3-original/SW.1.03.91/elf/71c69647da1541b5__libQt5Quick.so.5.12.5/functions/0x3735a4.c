@@ -1,3 +1,4 @@
+// 功能：调用 QQuickBasePositioner::spacingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003735a4
 // address: 0x3735a4

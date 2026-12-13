@@ -1,3 +1,4 @@
+// 功能：将调用转交给 location，不传入参数。
 // rea decompile_all
 // name: QLibraryInfo::location
 // address: 0x18d940

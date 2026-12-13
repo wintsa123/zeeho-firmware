@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_forward_byte、rl_ding 的调用。
 // rea decompile_all
 // name: rl_backward_byte
 // address: 0x1307d0

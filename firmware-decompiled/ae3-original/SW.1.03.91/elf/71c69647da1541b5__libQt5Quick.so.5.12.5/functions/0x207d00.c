@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRegion::intersected。
 // rea decompile_all
 // name: <EXTERNAL>::QRegion::intersected
 // address: 0x207d00

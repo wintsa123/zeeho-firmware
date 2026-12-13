@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 lookupDestroyCnf。
 // rea decompile_all
 // name: FUN_0043475c
 // address: 0x43475c

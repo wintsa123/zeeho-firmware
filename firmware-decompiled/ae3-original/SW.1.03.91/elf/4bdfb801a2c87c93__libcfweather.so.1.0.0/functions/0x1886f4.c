@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 data 的调用。
 // rea decompile_all
 // name: mmi::weather::WeatherInfoSerializer::read<bool>
 // address: 0x1886f4

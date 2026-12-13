@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: GetBytePlus
 // address: 0x1032d0

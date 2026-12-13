@@ -1,3 +1,4 @@
+// 功能：IRBuilder：判断是否为 StatementNodeScript。
 // rea decompile_all
 // name: QmlIR::IRBuilder::isStatementNodeScript
 // address: 0x1f08b4

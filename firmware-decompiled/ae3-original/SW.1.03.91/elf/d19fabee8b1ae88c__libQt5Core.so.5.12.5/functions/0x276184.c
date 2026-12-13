@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thunk_FUN_00276f04。
 // rea decompile_all
 // name: QFSFileEngine::pos
 // address: 0x276184

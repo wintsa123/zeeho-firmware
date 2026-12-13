@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmStoreDownstreamEScoParms，不传入参数。
 // rea decompile_all
 // name: CsrBtCmStoreDownstreamEScoParms
 // address: 0x239700

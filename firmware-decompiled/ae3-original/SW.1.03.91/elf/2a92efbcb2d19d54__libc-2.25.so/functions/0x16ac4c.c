@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_switch_to_get_mode、_IO_doallocbuf 的调用。
 // rea decompile_all
 // name: FUN_0016ac4c
 // address: 0x16ac4c

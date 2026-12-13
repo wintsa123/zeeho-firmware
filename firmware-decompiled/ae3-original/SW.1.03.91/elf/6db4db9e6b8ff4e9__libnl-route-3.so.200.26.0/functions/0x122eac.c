@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_tc_handle2str、nl_dump 的调用。
 // rea decompile_all
 // name: FUN_00122eac
 // address: 0x122eac

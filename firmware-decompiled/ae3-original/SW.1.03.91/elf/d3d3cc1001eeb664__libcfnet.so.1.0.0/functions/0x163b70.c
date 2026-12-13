@@ -1,3 +1,4 @@
+// 功能：NetManagerService：初始化 RpcService。
 // rea decompile_all
 // name: mmi::net::NetManagerService::initRpcService
 // address: 0x163b70

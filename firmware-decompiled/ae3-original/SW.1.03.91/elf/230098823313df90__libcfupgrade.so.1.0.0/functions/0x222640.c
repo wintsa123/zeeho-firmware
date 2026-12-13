@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__get_helper<0ul,mmi::upgrade::IUpgradeComponent*,std::default_delete<mmi::upgrade::IUpgradeComponent>>
 // address: 0x222640

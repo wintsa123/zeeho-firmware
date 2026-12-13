@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioALACFpointer 的调用。
 // rea decompile_all
 // name: ALACDecExit
 // address: 0x101cb0

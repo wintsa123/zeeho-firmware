@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformDragQtResponse 对象。
 // rea decompile_all
 // name: QPlatformDragQtResponse::QPlatformDragQtResponse
 // address: 0x1e1140

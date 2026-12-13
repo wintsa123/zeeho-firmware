@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adjustPosition，不传入参数。
 // rea decompile_all
 // name: QTextCursorPrivate::adjustPosition
 // address: 0x1e6460

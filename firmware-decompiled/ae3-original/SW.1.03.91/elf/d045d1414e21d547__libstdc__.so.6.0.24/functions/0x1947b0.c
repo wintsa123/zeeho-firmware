@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setp。
 // rea decompile_all
 // name: std::wstreambuf::setp
 // address: 0x1947b0

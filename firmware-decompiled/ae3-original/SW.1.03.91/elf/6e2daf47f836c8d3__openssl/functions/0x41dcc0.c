@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_BytesToKey。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_BytesToKey
 // address: 0x41dcc0

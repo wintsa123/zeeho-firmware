@@ -1,3 +1,4 @@
+// 功能：调用 vp8_get_empty_frm_buf 并返回其结果。
 // rea decompile_all
 // name: vp8_get_empty_frm_buf
 // address: 0x1025a0

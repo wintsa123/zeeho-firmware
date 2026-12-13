@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPropertyCache::findProperty 的调用。
 // rea decompile_all
 // name: QQmlPropertyCache::property<QString>
 // address: 0x3829a0

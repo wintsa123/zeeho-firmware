@@ -1,3 +1,4 @@
+// 功能：将调用转交给 targetChanged。
 // rea decompile_all
 // name: QQuickPointerHandler::targetChanged
 // address: 0x2065f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasRelativeY。
 // rea decompile_all
 // name: QQuickCurve::hasRelativeY
 // address: 0x20ced0

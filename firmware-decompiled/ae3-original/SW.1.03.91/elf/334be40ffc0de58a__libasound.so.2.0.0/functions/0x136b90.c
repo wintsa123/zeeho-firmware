@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uc_mgr_free_verb，不传入参数。
 // rea decompile_all
 // name: uc_mgr_free_verb
 // address: 0x136b90

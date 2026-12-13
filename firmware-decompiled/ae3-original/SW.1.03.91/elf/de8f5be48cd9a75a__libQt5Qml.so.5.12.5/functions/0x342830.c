@@ -1,3 +1,4 @@
+// 功能：调用 QQmlListModel::emitItemsChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00342830
 // address: 0x342830

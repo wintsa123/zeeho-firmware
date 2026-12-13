@@ -1,3 +1,4 @@
+// 功能：设置 content_type。
 // rea decompile_all
 // name: set_content_type
 // address: 0x435250

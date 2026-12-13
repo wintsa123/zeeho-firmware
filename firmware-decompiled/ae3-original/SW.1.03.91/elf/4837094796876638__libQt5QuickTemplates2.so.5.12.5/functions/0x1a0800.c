@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 RightInset。
 // rea decompile_all
 // name: QQuickControl::resetRightInset
 // address: 0x1a0800

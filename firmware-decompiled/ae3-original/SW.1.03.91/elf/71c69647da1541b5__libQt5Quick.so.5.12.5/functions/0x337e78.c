@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::isSignalConnected、QAccessibleActionInterface::pressAction 的调用。
 // rea decompile_all
 // name: QQuickAccessibleAttached::availableActions
 // address: 0x337e78

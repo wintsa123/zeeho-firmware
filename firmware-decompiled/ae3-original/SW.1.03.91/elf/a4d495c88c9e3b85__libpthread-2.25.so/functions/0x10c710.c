@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: pthread_rwlock_unlock
 // address: 0x10c710

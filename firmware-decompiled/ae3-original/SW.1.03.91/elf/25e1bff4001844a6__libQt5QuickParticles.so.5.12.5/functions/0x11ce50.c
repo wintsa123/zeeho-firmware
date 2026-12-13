@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickOpenGLShaderEffectCommon::clearSignalMappers。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickOpenGLShaderEffectCommon::clearSignalMappers
 // address: 0x11ce50

@@ -1,3 +1,4 @@
+// 功能：QTextStream：读取 LineInto。
 // rea decompile_all
 // name: QTextStream::readLineInto
 // address: 0x18eb20

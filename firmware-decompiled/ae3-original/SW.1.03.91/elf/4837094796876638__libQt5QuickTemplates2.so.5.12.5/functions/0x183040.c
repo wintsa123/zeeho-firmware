@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeChanged。
 // rea decompile_all
 // name: QQuickScrollBar::activeChanged
 // address: 0x183040

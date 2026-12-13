@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_new、X509_CRL_sign_ctx 的调用。
 // rea decompile_all
 // name: FUN_004385d8
 // address: 0x4385d8

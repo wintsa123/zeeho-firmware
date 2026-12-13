@@ -1,3 +1,4 @@
+// 功能：将调用转交给 elapsed。
 // rea decompile_all
 // name: QUnifiedTimer::elapsed
 // address: 0x186300

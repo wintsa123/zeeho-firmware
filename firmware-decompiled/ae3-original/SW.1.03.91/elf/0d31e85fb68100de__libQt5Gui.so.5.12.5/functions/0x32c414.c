@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRasterPaintEngine::setClipRectInDeviceCoords。
 // rea decompile_all
 // name: FUN_0032c414
 // address: 0x32c414

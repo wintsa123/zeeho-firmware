@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、func 的调用。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>,std::allocator<void>,asio::detail::scheduler::thread_function&,std::allocator<void>const&>
 // address: 0x217038

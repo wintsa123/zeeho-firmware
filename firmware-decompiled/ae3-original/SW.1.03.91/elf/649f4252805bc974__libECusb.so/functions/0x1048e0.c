@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_has_capability，不传入参数。
 // rea decompile_all
 // name: libusb_has_capability
 // address: 0x1048e0

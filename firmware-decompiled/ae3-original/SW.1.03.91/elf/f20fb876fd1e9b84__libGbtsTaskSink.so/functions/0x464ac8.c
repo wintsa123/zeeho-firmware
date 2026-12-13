@@ -1,3 +1,4 @@
+// 功能：按字段序列化 DM_DATA_TO_HCI_IND_T 消息。
 // rea decompile_all
 // name: DM_DATA_TO_HCI_IND_TSer
 // address: 0x464ac8

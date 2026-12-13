@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_opt_add_arg、fuse_lowlevel_new 的调用。
 // rea decompile_all
 // name: fuse_lowlevel_new_compat
 // address: 0x114f8c

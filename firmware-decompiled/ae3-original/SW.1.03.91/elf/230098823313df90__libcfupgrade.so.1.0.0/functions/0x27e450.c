@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 DownloadPaused。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isDownloadPaused
 // address: 0x27e450

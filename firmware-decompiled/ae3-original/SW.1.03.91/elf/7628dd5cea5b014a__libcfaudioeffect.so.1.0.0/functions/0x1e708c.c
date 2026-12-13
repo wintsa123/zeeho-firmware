@@ -1,3 +1,4 @@
+// 功能：vector：返回当前容量。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::capacity
 // address: 0x1e708c

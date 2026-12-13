@@ -1,3 +1,4 @@
+// 功能：ICustomDataReceiverImpl：处理 Receive 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ICustomDataReceiverImpl::onReceive
 // address: 0x17afb8

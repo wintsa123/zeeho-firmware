@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_cipher_to_entry、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_00157cc4
 // address: 0x157cc4

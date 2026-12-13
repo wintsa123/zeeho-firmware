@@ -1,3 +1,4 @@
+// 功能：QBezier：添加 IfClose。
 // rea decompile_all
 // name: QBezier::addIfClose
 // address: 0x1deed0

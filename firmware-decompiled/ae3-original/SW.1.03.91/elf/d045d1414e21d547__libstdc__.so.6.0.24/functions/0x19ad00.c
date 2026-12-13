@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_rep。
 // rea decompile_all
 // name: std::string::_M_rep
 // address: 0x19ad00

@@ -1,3 +1,4 @@
+// 功能：调用 utf8_to_utf32_length 并返回其结果。
 // rea decompile_all
 // name: utf8_to_utf32_length
 // address: 0x10a410

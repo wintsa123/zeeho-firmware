@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toSubpathPolygons、QArrayData::allocate 的调用。
 // rea decompile_all
 // name: QPainterPath::toFillPolygons
 // address: 0x345a94

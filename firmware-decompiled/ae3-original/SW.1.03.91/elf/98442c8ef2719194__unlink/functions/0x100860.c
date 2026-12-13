@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 builtin_usage。
 // rea decompile_all
 // name: <EXTERNAL>::builtin_usage
 // address: 0x100860

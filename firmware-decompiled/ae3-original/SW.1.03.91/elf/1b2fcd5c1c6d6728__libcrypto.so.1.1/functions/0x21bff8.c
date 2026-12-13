@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_CIPHER *)&DAT_002ee160 的值。
 // rea decompile_all
 // name: EVP_camellia_128_ofb
 // address: 0x21bff8

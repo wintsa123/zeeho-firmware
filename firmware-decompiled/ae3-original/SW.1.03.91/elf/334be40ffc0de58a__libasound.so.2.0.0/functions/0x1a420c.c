@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_string、find_component_dev 的调用。
 // rea decompile_all
 // name: FUN_001a420c
 // address: 0x1a420c

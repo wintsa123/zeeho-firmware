@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bubbleDown。
 // rea decompile_all
 // name: QQuickParticleDataHeap::bubbleDown
 // address: 0x11e700

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecdh_check 的调用。
 // rea decompile_all
 // name: ECDH_compute_key
 // address: 0x236b08

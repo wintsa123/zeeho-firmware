@@ -1,3 +1,4 @@
+// 功能：读取 passkey。
 // rea decompile_all
 // name: read_passkey
 // address: 0x23f180

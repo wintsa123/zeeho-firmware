@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScSspPairingRes 消息。
 // rea decompile_all
 // name: CsrBtScSspPairingResDes
 // address: 0x4a8a00

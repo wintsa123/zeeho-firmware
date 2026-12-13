@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 OTAFtpServiceRequest。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendOTAFtpServiceRequest
 // address: 0x217978

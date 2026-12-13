@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,UpgradeStatus>>*&>
 // address: 0x26a2b8

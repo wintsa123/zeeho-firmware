@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_get_d 的调用。
 // rea decompile_all
 // name: __gmpf_get_d
 // address: 0x1100b0

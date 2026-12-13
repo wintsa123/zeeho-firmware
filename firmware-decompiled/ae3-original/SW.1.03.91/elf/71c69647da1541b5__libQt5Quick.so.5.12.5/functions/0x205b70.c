@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glVertexAttribPointer。
 // rea decompile_all
 // name: QOpenGLFunctions::glVertexAttribPointer
 // address: 0x205b70

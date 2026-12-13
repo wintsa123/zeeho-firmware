@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 probeStartCode、decodeWmv3SequenceHeader 的调用。
 // rea decompile_all
 // name: probeWmv3SpecificData
 // address: 0x112bc0

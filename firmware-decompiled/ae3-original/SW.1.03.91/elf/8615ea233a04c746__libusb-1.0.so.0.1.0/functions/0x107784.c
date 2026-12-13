@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[2] == 4。
 // rea decompile_all
 // name: libusb_get_container_id_descriptor
 // address: 0x107784

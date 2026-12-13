@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::easy::EasyConnectRpcClientListener,(__gnu_cxx::_Lock_policy)2>::reset
 // address: 0x120300

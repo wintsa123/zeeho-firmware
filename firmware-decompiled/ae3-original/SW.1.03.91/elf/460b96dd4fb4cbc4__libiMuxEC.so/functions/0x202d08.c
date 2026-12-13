@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_ctx_ctrl。
 // rea decompile_all
 // name: SSL_CTX_set_srp_cb_arg
 // address: 0x202d08

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SbmRequestStream、AvsReleaseBitstreamData 的调用。
 // rea decompile_all
 // name: AvsRequestBitstreamData
 // address: 0x108cc4

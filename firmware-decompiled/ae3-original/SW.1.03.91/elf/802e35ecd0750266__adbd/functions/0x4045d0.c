@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、strtol 的调用。
 // rea decompile_all
 // name: FUN_004045d0
 // address: 0x4045d0

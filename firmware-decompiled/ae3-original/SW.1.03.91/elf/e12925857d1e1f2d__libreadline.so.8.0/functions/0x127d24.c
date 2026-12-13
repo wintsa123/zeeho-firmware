@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、strcpy 的调用。
 // rea decompile_all
 // name: rl_on_new_line_with_prompt
 // address: 0x127d24

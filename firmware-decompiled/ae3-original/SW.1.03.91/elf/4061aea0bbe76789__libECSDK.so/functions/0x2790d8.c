@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ::access。
 // rea decompile_all
 // name: CarbitECSDK::Util::access
 // address: 0x2790d8

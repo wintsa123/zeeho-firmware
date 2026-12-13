@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)&DAT_00290eb0 + (param_1 + 7 & 0xfffffffffffffff8) 的值。
 // rea decompile_all
 // name: __gnu_cxx::__pool_alloc_base::_M_get_free_list
 // address: 0x19d0c8

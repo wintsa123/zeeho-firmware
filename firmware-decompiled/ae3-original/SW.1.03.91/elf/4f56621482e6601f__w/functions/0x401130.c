@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getutent。
 // rea decompile_all
 // name: <EXTERNAL>::getutent
 // address: 0x401130

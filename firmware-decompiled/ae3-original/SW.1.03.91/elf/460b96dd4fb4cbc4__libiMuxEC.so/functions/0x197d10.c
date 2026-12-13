@@ -1,3 +1,4 @@
+// 功能：调用 EVP_PKCS82PKEY 并返回其结果。
 // rea decompile_all
 // name: EVP_PKCS82PKEY
 // address: 0x197d10

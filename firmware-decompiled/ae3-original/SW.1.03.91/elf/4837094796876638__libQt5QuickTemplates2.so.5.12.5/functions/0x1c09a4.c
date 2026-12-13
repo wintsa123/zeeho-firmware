@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：判断是否为 Interactive。
 // rea decompile_all
 // name: QQuickScrollBar::isInteractive
 // address: 0x1c09a4

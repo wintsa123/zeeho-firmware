@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、pthread_attr_init 的调用。
 // rea decompile_all
 // name: FUN_002b83f4
 // address: 0x2b83f4

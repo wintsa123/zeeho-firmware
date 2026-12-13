@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_set_x509_trust_mem。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_set_x509_trust_mem
 // address: 0x109020

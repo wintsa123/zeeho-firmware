@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS8_pkey_get0、X509_ALGOR_get0 的调用。
 // rea decompile_all
 // name: FUN_001c9b10
 // address: 0x1c9b10

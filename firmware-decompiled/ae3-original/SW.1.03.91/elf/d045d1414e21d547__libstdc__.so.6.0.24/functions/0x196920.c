@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_extract_name，不传入参数。
 // rea decompile_all
 // name: std::__cxx11::time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_extract_name
 // address: 0x196920

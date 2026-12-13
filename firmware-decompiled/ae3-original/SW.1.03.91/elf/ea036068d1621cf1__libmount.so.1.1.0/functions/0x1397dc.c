@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnu_dev_makedev 的调用。
 // rea decompile_all
 // name: FUN_001397dc
 // address: 0x1397dc

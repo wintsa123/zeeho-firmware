@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：检查是否具有 StdCppSet。
 // rea decompile_all
 // name: QMetaProperty::hasStdCppSet
 // address: 0x2d0768

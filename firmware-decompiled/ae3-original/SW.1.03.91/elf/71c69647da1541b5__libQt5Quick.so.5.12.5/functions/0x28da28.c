@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 Recursive。
 // rea decompile_all
 // name: QSGDefaultLayer::setRecursive
 // address: 0x28da28

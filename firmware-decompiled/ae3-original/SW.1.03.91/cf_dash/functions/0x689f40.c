@@ -1,3 +1,4 @@
+// 功能：调用 BaseSettingsPage::currentItemIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00689f40
 // address: 0x689f40

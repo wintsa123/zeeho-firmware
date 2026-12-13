@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlObjectModel::clear，不传入参数。
 // rea decompile_all
 // name: QQuickContainerPrivate::contentChildren_clear
 // address: 0x19b7e8

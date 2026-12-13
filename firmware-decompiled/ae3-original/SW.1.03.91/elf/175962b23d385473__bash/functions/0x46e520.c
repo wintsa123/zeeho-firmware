@@ -1,3 +1,4 @@
+// 功能：设置 var_attribute。
 // rea decompile_all
 // name: set_var_attribute
 // address: 0x46e520

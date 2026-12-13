@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 PowerController::slotsShowPowerOffPage。
 // rea decompile_all
 // name: FUN_005fb0c8
 // address: 0x5fb0c8

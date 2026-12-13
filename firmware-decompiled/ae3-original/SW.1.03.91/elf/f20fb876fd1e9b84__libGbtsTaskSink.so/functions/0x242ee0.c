@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_gattId_by_connid，不传入参数。
 // rea decompile_all
 // name: get_gattId_by_connid
 // address: 0x242ee0

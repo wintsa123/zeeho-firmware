@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QProcessEnvironment::keys。
 // rea decompile_all
 // name: FUN_002815e8
 // address: 0x2815e8

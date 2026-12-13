@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_privkey_get_pk_algorithm 的调用。
 // rea decompile_all
 // name: gnutls_pubkey_import_privkey
 // address: 0x16800c

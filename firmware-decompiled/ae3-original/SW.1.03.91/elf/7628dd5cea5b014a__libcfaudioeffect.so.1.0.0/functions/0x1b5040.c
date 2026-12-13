@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_default_initialize。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_default_initialize
 // address: 0x1b5040

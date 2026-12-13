@@ -1,3 +1,4 @@
+// 功能：读取 parameter。
 // rea decompile_all
 // name: get_parameter
 // address: 0x4352e0

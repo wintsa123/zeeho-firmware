@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 log_service 日志“send ADV_PID_LOG_SOC_NOTIFY_MCU_UPLOAD_DONE message.”。
 // rea decompile_all
 // name: mmi::log::LogService::sentLogUploadDoneToMCU
 // address: 0x16a8c8

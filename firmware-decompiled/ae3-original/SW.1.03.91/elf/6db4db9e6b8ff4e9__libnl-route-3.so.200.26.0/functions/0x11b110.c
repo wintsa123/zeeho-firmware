@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_addr_build_delete_request，不传入参数。
 // rea decompile_all
 // name: rtnl_addr_build_delete_request
 // address: 0x11b110

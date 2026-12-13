@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
 // rea decompile_all
 // name: FUN_10031f78
 // address: 0x10031f78

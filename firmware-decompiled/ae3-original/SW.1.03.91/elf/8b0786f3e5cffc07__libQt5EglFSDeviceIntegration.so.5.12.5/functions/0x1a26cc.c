@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向文件流写入数据的操作。
 // rea decompile_all
 // name: FUN_001a26cc
 // address: 0x1a26cc

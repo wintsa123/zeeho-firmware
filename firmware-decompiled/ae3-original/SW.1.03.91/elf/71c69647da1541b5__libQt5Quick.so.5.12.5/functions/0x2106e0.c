@@ -1,3 +1,4 @@
+// 功能：将调用转交给 synchronousDragChanged。
 // rea decompile_all
 // name: QQuickFlickable::synchronousDragChanged
 // address: 0x2106e0

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 BaseUrl。
 // rea decompile_all
 // name: QQuickTextEdit::setBaseUrl
 // address: 0x210250

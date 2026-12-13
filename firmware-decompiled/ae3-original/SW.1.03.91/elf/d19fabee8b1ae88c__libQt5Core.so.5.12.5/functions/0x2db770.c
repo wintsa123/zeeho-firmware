@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：设置 IsFlag。
 // rea decompile_all
 // name: QMetaEnumBuilder::setIsFlag
 // address: 0x2db770

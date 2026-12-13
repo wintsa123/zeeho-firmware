@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_realloc 的调用。
 // rea decompile_all
 // name: OPENSSL_LH_delete
 // address: 0x22ca34

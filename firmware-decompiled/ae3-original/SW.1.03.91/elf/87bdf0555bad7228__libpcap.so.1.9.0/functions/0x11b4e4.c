@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcpy、fopen64 的调用。
 // rea decompile_all
 // name: pcap_open_offline_with_tstamp_precision
 // address: 0x11b4e4

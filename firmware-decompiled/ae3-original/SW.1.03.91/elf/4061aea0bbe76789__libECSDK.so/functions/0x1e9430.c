@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update。
 // rea decompile_all
 // name: MD5::update
 // address: 0x1e9430

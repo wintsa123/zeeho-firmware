@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、fgets 的调用。
 // rea decompile_all
 // name: FUN_0010dc6c
 // address: 0x10dc6c

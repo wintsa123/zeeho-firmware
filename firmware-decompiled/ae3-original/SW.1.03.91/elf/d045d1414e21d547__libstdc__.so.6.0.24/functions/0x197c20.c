@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_destroy_pback。
 // rea decompile_all
 // name: std::wfilebuf::_M_destroy_pback
 // address: 0x197c20

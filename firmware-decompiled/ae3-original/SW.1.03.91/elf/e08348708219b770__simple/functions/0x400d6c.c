@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lzo_align_gap、exit 的调用。
 // rea decompile_all
 // name: FUN_00400d6c
 // address: 0x400d6c

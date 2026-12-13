@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: slk_attr_sp
 // address: 0x11f2d0

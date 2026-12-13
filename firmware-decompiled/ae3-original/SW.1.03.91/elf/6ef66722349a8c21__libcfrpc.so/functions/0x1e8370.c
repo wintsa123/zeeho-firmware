@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_descriptor_state。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::free_descriptor_state
 // address: 0x1e8370

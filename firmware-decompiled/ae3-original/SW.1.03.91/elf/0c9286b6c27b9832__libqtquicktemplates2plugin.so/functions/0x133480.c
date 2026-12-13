@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolBar::QQuickToolBar。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolBar::QQuickToolBar
 // address: 0x133480

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AEventItem_assign
 // address: 0x2b4790

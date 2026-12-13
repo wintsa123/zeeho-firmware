@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 writex、close 的调用。
 // rea decompile_all
 // name: sync_quit
 // address: 0x2c9fa8

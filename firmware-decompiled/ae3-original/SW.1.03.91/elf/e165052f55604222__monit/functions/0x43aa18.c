@@ -1,3 +1,4 @@
+// 功能：检查 gps。
 // rea decompile_all
 // name: check_gps
 // address: 0x43aa18

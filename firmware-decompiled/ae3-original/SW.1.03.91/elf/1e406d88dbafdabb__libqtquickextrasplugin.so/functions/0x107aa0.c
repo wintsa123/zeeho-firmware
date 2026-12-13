@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::dragMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::dragMoveEvent
 // address: 0x107aa0

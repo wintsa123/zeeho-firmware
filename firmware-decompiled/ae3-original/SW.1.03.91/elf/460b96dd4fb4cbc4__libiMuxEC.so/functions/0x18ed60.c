@@ -1,3 +1,4 @@
+// 功能：调用 BIO_free 并返回其结果。
 // rea decompile_all
 // name: BIO_free
 // address: 0x18ed60

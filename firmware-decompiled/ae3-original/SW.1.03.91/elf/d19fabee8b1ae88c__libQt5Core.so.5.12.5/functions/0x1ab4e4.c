@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 ProgressValue。
 // rea decompile_all
 // name: QFutureInterfaceBase::setProgressValue
 // address: 0x1ab4e4

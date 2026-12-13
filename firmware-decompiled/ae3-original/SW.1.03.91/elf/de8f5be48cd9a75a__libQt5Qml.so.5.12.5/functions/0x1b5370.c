@@ -1,3 +1,4 @@
+// 功能：将调用转交给 totalDuration。
 // rea decompile_all
 // name: QAbstractAnimationJob::totalDuration
 // address: 0x1b5370

@@ -1,3 +1,4 @@
+// 功能：析构 __forced_unwind 对象。
 // rea decompile_all
 // name: __cxxabiv1::__forced_unwind::~__forced_unwind
 // address: 0x107dcf4

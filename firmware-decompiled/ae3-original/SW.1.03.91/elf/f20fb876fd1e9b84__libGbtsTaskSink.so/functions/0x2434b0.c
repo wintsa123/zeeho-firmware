@@ -1,3 +1,4 @@
+// 功能：处理 HfAudioAcceptConnectInd。
 // rea decompile_all
 // name: handleHfAudioAcceptConnectInd
 // address: 0x2434b0

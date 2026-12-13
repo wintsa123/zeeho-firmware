@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::Object::internalDefineOwnProperty。
 // rea decompile_all
 // name: FUN_0021a0dc
 // address: 0x21a0dc

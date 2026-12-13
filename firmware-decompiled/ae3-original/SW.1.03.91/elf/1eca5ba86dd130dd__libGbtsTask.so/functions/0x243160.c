@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpCtNotiPlaybackPosInd。
 // rea decompile_all
 // name: handleAvrcpCtNotiPlaybackPosInd
 // address: 0x243160

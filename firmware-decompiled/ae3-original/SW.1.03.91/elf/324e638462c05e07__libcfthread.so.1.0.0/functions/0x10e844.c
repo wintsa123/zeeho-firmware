@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 load、function 的调用。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::workerLoop
 // address: 0x10e844

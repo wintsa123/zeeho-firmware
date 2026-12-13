@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVersionNumber::compare。
 // rea decompile_all
 // name: <EXTERNAL>::QVersionNumber::compare
 // address: 0x1e3b30

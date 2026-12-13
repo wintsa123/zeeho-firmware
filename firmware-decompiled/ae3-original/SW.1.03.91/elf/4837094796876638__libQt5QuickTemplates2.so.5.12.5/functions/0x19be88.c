@@ -1,3 +1,4 @@
+// 功能：构造 QQuickContainer 对象。
 // rea decompile_all
 // name: QQuickContainer::QQuickContainer
 // address: 0x19be88

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathView 的 pathItemCountChanged 信号。
 // rea decompile_all
 // name: QQuickPathView::pathItemCountChanged
 // address: 0x36a018

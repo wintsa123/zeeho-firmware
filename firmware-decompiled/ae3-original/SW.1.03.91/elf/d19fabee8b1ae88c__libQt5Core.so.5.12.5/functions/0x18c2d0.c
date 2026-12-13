@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clear。
 // rea decompile_all
 // name: QObjectCleanupHandler::clear
 // address: 0x18c2d0

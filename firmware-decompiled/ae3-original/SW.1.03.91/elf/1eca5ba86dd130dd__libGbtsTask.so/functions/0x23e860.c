@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHqInsertSubscriber，不传入参数。
 // rea decompile_all
 // name: CsrHqInsertSubscriber
 // address: 0x23e860

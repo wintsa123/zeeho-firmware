@@ -1,3 +1,4 @@
+// 功能：NotificationInfo：读取 ConfigForID。
 // rea decompile_all
 // name: mmi::notification::NotificationInfo::getConfigForID
 // address: 0x19b1d8

@@ -1,3 +1,4 @@
+// 功能：QRegExp：设置 Pattern。
 // rea decompile_all
 // name: QRegExp::setPattern
 // address: 0x1f1b60

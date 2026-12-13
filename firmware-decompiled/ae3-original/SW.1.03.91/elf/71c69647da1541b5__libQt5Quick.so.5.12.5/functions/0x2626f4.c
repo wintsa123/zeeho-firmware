@@ -1,3 +1,4 @@
+// 功能：析构 QSGRenderNode 对象。
 // rea decompile_all
 // name: QSGRenderNode::~QSGRenderNode
 // address: 0x2626f4

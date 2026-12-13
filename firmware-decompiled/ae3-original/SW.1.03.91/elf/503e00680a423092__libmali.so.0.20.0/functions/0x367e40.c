@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(int *)(param_1 + 0x3c) 分派处理分支。
 // rea decompile_all
 // name: FUN_00367e40
 // address: 0x367e40

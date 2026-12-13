@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 < 3。
 // rea decompile_all
 // name: FUN_00bed038
 // address: 0xbed038

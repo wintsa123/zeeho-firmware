@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回尾后迭代器。
 // rea decompile_all
 // name: std::initializer_list<std::pair<std::__cxx11::string_const,std::__cxx11::string>>::end
 // address: 0x11e410

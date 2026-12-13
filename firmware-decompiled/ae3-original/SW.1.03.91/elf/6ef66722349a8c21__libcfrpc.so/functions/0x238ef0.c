@@ -1,3 +1,4 @@
+// 功能：构造 basic_socket_acceptor 对象。
 // rea decompile_all
 // name: asio::basic_socket_acceptor<asio::local::stream_protocol,asio::any_io_executor>::basic_socket_acceptor<asio::io_context>
 // address: 0x238ef0

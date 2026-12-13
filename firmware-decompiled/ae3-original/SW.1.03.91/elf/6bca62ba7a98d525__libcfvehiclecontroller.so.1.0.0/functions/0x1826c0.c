@@ -1,3 +1,4 @@
+// 功能：将调用转交给 triggleCustomerKey1。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::triggleCustomerKey1
 // address: 0x1826c0

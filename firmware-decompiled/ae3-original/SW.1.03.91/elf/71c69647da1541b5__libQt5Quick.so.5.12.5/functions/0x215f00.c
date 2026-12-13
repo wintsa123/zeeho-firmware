@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlComponent::progress。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlComponent::progress
 // address: 0x215f00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureScaleRotateRegister。
 // rea decompile_all
 // name: H264ConfigureScaleRotateRegister
 // address: 0x104170

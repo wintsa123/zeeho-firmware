@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOpenGLShaderEffectNode 的 logAndStatusChanged 信号。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::logAndStatusChanged
 // address: 0x3830a4

@@ -1,3 +1,4 @@
+// 功能：调用 strdup 复制字符串并分配存储空间。
 // rea decompile_all
 // name: snd_pcm_scope_set_name
 // address: 0x1819e8

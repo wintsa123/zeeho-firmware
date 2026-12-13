@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 cf_monitor 日志“RPC initialized.”。
 // rea decompile_all
 // name: FUN_0041a834
 // address: 0x41a834

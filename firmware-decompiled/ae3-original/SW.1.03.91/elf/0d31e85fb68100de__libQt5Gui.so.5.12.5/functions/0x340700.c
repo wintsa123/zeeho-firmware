@@ -1,3 +1,4 @@
+// 功能：QTransform：判断是否为 Affine。
 // rea decompile_all
 // name: QTransform::isAffine
 // address: 0x340700

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xdc。
 // rea decompile_all
 // name: snd_hwdep_info_sizeof
 // address: 0x19bc44

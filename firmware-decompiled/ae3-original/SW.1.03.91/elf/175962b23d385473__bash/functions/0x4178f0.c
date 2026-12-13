@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_parse_and_bind。
 // rea decompile_all
 // name: <EXTERNAL>::rl_parse_and_bind
 // address: 0x4178f0

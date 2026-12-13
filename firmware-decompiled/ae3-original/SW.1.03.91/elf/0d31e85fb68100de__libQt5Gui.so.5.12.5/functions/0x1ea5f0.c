@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resized。
 // rea decompile_all
 // name: QMovie::resized
 // address: 0x1ea5f0

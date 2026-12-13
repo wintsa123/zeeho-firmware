@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmove、__throw_length_error 的调用。
 // rea decompile_all
 // name: std::vector<std::array<unsigned_int,6ul>,std::allocator<std::array<unsigned_int,6ul>>>::_M_fill_insert
 // address: 0x5e4b90

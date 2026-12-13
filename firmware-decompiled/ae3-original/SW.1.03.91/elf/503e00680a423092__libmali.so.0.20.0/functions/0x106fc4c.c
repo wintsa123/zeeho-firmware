@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: std::wstring::_S_construct_aux_2
 // address: 0x106fc4c

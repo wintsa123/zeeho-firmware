@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTabBarAttached::tabBarChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e720c
 // address: 0x1e720c

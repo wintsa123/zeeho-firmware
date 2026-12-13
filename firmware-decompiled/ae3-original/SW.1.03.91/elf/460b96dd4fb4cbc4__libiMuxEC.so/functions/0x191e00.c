@@ -1,3 +1,4 @@
+// 功能：调用 i2d_ECPrivateKey 并返回其结果。
 // rea decompile_all
 // name: i2d_ECPrivateKey
 // address: 0x191e00

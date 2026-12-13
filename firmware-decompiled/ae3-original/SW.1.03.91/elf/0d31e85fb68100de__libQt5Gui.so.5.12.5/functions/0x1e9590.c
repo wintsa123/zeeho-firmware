@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rotate。
 // rea decompile_all
 // name: QMatrix4x4::rotate
 // address: 0x1e9590

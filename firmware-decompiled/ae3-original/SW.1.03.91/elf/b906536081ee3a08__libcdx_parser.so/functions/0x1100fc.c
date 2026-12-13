@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamGetMetaData、CdxStreamGetProbeData 的调用。
 // rea decompile_all
 // name: CdxParserCreate
 // address: 0x1100fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_cls_alloc、rtnl_tc_set_ifindex 的调用。
 // rea decompile_all
 // name: rtnl_class_foreach_cls
 // address: 0x11f7b4

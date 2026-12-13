@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resize。
 // rea decompile_all
 // name: QWindow::resize
 // address: 0x1eaa20

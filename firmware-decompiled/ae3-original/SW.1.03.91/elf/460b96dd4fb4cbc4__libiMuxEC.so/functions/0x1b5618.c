@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sysconf_get_config_dir_abi_cxx11_、__xstat 的调用。
 // rea decompile_all
 // name: FUN_001b5618
 // address: 0x1b5618

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImage::bits。
 // rea decompile_all
 // name: <EXTERNAL>::QImage::bits
 // address: 0x102170

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_1 与掩码 0x7c00 按位与的结果是否为零。
 // rea decompile_all
 // name: thunk_FUN_00e63084
 // address: 0xdb96f0

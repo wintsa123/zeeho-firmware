@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_get_basis_type 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_get_basis_type
 // address: 0x196040

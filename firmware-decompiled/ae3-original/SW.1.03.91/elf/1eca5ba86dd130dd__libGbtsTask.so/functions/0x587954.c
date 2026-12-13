@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattNewReqHandler 的调用。
 // rea decompile_all
 // name: CsrBtGattReadMultiReqHandler
 // address: 0x587954

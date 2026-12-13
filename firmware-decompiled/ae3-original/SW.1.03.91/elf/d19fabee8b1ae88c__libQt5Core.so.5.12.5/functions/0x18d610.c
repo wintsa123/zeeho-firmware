@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentTime。
 // rea decompile_all
 // name: QTimeLine::currentTime
 // address: 0x18d610

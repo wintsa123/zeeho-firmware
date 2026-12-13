@@ -1,3 +1,4 @@
+// 功能：发送 CallHoldStatus。
 // rea decompile_all
 // name: sendCallHoldStatus
 // address: 0x3b9ac8

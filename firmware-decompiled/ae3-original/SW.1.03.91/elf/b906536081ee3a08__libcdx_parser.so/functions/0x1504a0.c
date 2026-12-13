@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SearchNextIdx1IndexEntry、SearchNextODMLIndexEntry 的调用。
 // rea decompile_all
 // name: TryToGetNextChunkEntry
 // address: 0x1504a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf 的调用。
 // rea decompile_all
 // name: BIO_hex_string
 // address: 0x18fce8

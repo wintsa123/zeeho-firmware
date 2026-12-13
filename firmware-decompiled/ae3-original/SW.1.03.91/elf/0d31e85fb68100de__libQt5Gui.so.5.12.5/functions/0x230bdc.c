@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDrag::pixmap、QPixmap 的调用。
 // rea decompile_all
 // name: QBasicDrag::recreateShapedPixmapWindow
 // address: 0x230bdc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见等待线程结束的操作。
 // rea decompile_all
 // name: aboot_tiny_exit
 // address: 0x105528

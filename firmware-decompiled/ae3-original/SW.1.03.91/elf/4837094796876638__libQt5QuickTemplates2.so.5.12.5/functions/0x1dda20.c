@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialogButtonBox 的 accepted 信号。
 // rea decompile_all
 // name: QQuickDialogButtonBox::accepted
 // address: 0x1dda20

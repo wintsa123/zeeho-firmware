@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_patch_done，不传入参数。
 // rea decompile_all
 // name: is_patch_done
 // address: 0x23dcf0

@@ -1,3 +1,4 @@
+// 功能：析构 QDataStream 对象。
 // rea decompile_all
 // name: QDataStream::~QDataStream
 // address: 0x18c400

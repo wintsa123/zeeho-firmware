@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_open、fopen64 的调用。
 // rea decompile_all
 // name: std::__basic_file<char>::open
 // address: 0x107f598

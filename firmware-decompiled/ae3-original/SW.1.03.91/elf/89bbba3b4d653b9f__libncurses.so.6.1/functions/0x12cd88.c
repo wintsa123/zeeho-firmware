@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_remove_string、has_key_sp 的调用。
 // rea decompile_all
 // name: define_key_sp
 // address: 0x12cd88

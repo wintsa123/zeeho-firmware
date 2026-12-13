@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extract_l，不传入参数。
 // rea decompile_all
 // name: extract_l
 // address: 0x103e00

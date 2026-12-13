@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAnimating。
 // rea decompile_all
 // name: QInputMethod::isAnimating
 // address: 0x1ebd90

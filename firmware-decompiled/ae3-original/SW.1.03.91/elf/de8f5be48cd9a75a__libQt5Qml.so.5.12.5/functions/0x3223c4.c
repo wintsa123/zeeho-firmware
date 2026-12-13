@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale::uiLanguages、QV4::ExecutionEngine::newArrayObject 的调用。
 // rea decompile_all
 // name: FUN_003223c4
 // address: 0x3223c4

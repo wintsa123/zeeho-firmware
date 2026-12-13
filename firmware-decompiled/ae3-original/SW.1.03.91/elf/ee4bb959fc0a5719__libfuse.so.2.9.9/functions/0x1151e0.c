@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_get_session、fuse_session_next_chan 的调用。
 // rea decompile_all
 // name: fuse_loop_mt_proc
 // address: 0x1151e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getXSign。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::getXSign
 // address: 0x1edd30

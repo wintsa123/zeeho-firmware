@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<std::weak_ptr<mmi::boot_animation::IBootAnimationListener>*>,std::weak_ptr<mmi::boot_animation::IBootAnimationListener>*>
 // address: 0x1474f0

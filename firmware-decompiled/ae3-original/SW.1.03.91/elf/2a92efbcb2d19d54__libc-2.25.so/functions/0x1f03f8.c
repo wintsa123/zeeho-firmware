@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdrrec_endofrecord、xdrrec_skiprecord 的调用。
 // rea decompile_all
 // name: FUN_001f03f8
 // address: 0x1f03f8

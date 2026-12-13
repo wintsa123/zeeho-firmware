@@ -1,3 +1,4 @@
+// 功能：调用空例程后返回 param_1 < 4。
 // rea decompile_all
 // name: FUN_ffffff8008638138
 // address: 0xffffff8008638138

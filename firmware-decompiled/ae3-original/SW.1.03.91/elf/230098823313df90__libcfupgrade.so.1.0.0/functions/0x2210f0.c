@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWriteFingerprintMsg。
 // rea decompile_all
 // name: UDSDevice::getWriteFingerprintMsg
 // address: 0x2210f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_vi_end_word、rl_complete 的调用。
 // rea decompile_all
 // name: rl_vi_complete
 // address: 0x119d1c

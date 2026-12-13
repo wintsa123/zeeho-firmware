@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_00f92540
 // address: 0xf92540

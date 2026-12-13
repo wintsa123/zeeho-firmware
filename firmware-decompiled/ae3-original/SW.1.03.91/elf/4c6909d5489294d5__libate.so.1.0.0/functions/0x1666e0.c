@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::mmi_error_t>::get
 // address: 0x1666e0

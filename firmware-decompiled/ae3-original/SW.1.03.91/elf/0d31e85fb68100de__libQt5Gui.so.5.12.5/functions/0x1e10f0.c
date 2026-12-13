@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shouldQuitInternal。
 // rea decompile_all
 // name: QGuiApplicationPrivate::shouldQuitInternal
 // address: 0x1e10f0

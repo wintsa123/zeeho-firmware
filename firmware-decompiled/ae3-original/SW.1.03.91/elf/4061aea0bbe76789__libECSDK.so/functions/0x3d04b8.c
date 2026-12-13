@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_append。
 // rea decompile_all
 // name: std::__cxx11::wstring::operator+=
 // address: 0x3d04b8

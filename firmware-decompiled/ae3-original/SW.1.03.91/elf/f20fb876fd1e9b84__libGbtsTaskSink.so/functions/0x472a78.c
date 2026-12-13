@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattParamScanCfm 消息。
 // rea decompile_all
 // name: CsrBtGattParamScanCfmSer
 // address: 0x472a78

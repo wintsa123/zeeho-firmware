@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mousemask_sp。
 // rea decompile_all
 // name: mousemask
 // address: 0x119ea4

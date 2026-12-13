@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBarPrivate：读取 ContentWidth。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::getContentWidth
 // address: 0x1af438

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::uninitialized_copy<std::move_iterator<unsigned_int*>,unsigned_int*>
 // address: 0x1ea700

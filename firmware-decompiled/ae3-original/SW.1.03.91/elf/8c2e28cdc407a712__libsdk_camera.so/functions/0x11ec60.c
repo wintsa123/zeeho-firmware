@@ -1,3 +1,4 @@
+// 功能：调用 DiHandleUnInit 并返回其结果。
 // rea decompile_all
 // name: DiHandle::DiHandleUnInit
 // address: 0x11ec60

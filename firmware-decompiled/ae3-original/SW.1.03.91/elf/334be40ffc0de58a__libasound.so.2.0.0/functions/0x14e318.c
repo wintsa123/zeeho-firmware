@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bag_empty。
 // rea decompile_all
 // name: snd_mixer_elem_empty
 // address: 0x14e318

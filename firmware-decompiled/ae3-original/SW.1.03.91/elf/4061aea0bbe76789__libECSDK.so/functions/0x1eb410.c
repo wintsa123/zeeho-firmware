@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValidUUID。
 // rea decompile_all
 // name: CarbitECSDK::Util::isValidUUID
 // address: 0x1eb410

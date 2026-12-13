@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、strncpy 的调用。
 // rea decompile_all
 // name: rl_copy_text
 // address: 0x12c6e8

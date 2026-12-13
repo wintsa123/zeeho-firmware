@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DecodeSegmentationData。
 // rea decompile_all
 // name: DecodeSegmentationData
 // address: 0x104dc0

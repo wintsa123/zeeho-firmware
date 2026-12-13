@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QTextDocumentPrivate::objectForFormat。
 // rea decompile_all
 // name: QTextDocument::objectForFormat
 // address: 0x2a2330

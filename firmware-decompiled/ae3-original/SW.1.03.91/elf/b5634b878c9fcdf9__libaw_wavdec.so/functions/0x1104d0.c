@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gsm610Decode 的调用。
 // rea decompile_all
 // name: gsm610decodeframe
 // address: 0x1104d0

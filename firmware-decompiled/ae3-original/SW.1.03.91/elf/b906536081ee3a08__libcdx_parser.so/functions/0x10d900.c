@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MpgStatusInitStatusTitleChange。
 // rea decompile_all
 // name: MpgStatusInitStatusTitleChange
 // address: 0x10d900

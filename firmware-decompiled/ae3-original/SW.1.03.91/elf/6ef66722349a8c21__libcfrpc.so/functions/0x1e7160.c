@@ -1,3 +1,4 @@
+// 功能：析构 config_from_concurrency_hint 对象。
 // rea decompile_all
 // name: asio::config_from_concurrency_hint::~config_from_concurrency_hint
 // address: 0x1e7160

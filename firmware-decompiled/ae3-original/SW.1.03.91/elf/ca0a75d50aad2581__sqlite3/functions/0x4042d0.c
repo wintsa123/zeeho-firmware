@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_aggregate_context。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_aggregate_context
 // address: 0x4042d0

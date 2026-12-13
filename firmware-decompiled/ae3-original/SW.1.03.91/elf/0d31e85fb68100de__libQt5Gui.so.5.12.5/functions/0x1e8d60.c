@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportedImageFormats。
 // rea decompile_all
 // name: QImageWriter::supportedImageFormats
 // address: 0x1e8d60

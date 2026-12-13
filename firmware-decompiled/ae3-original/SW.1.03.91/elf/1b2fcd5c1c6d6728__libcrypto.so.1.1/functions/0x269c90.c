@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x20 处的字段。
 // rea decompile_all
 // name: OSSL_STORE_SEARCH_get0_string
 // address: 0x269c90

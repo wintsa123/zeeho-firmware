@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyname_sp，不传入参数。
 // rea decompile_all
 // name: keyname_sp
 // address: 0x1131d0

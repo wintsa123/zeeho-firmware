@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scAppInitInstanceData，不传入参数。
 // rea decompile_all
 // name: scAppInitInstanceData
 // address: 0x2427c0

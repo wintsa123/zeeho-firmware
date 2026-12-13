@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGShaderSourceBuilder::removeVersion。
 // rea decompile_all
 // name: FUN_002759b8
 // address: 0x2759b8

@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 OpenAppPage。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendOpenAppPage
 // address: 0x1e7040

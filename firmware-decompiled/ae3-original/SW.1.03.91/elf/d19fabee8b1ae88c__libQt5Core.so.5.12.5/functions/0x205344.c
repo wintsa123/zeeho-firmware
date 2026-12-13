@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QString::toUcs4_helper。
 // rea decompile_all
 // name: FUN_00205344
 // address: 0x205344

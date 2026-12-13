@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGfuntion，不传入参数。
 // rea decompile_all
 // name: AudioOGGfuntion
 // address: 0x1039f0

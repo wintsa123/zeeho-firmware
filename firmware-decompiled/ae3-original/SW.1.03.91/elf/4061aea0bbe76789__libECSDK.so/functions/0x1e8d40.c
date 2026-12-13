@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 DownloadCarUuidLicenseResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleDownloadCarUuidLicenseResult
 // address: 0x1e8d40

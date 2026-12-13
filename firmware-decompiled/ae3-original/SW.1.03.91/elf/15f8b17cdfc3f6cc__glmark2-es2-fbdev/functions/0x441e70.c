@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glUseProgram。
 // rea decompile_all
 // name: FUN_00441e70
 // address: 0x441e70

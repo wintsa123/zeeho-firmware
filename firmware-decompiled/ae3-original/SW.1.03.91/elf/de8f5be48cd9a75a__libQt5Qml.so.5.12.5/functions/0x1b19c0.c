@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonObject::size。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonObject::size
 // address: 0x1b19c0

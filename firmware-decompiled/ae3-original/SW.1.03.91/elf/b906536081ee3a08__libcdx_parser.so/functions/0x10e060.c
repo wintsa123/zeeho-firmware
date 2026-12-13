@@ -1,3 +1,4 @@
+// 功能：调用 AsfPsrCoreRead 并返回其结果。
 // rea decompile_all
 // name: AsfPsrCoreRead
 // address: 0x10e060

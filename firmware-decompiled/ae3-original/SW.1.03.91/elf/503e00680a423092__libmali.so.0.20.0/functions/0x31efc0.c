@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: egl_winsys_get_implementation_linux
 // address: 0x31efc0

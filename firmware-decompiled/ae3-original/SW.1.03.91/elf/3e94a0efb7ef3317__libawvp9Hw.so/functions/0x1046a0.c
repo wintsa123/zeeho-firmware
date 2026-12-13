@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9GetProbs。
 // rea decompile_all
 // name: Vp9GetProbs
 // address: 0x1046a0

@@ -1,3 +1,4 @@
+// 功能：list：判断是否为空。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::empty
 // address: 0x145504

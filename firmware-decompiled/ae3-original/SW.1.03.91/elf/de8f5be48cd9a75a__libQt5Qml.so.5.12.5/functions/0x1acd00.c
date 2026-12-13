@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectRemoved。
 // rea decompile_all
 // name: QQmlInstantiator::objectRemoved
 // address: 0x1acd00

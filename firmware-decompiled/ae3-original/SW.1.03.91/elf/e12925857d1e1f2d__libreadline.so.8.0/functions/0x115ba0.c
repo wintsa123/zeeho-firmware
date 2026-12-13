@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_output_character_function，不传入参数。
 // rea decompile_all
 // name: _rl_output_character_function
 // address: 0x115ba0

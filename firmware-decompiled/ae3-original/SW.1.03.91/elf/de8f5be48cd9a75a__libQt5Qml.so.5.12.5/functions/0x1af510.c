@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destructureElementList。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::destructureElementList
 // address: 0x1af510

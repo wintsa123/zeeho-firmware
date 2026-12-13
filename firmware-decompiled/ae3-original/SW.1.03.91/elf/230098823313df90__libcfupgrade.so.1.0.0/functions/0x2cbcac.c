@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<S19Segment,std::allocator<S19Segment>>>::destroy<std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x2cbcac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 uVar27 与掩码 1 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_00175984
 // address: 0x175984

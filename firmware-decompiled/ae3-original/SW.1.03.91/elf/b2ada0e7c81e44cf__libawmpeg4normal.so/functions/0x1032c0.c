@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4GetUsrHdr。
 // rea decompile_all
 // name: Mp4GetUsrHdr
 // address: 0x1032c0

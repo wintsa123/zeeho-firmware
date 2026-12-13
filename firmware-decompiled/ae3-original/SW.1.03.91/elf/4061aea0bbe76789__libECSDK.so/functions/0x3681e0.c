@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __throw_length_error 的调用。
 // rea decompile_all
 // name: std::string::_M_check_length
 // address: 0x3681e0

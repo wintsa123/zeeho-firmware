@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecQueue_flush_complete、pthread_mutex_destroy 的调用。
 // rea decompile_all
 // name: ecQueue_destroy_complete
 // address: 0x2b60e8

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTmBluecoreCmPingIntervalSetCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmPingIntervalSetCfmDes
 // address: 0x529460

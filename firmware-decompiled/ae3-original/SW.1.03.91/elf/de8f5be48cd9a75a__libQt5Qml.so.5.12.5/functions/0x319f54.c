@@ -1,3 +1,4 @@
+// 功能：QQmlObjectCreator：创建 QmlContext。
 // rea decompile_all
 // name: QQmlObjectCreator::createQmlContext
 // address: 0x319f54

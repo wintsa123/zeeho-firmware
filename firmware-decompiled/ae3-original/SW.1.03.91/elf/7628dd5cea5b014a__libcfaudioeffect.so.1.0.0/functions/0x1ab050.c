@@ -1,3 +1,4 @@
+// 功能：SimpleMixer：查找 scontrol。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::find_scontrol
 // address: 0x1ab050

@@ -1,3 +1,4 @@
+// 功能：解析 integer。
 // rea decompile_all
 // name: parse_integer
 // address: 0x1079cc

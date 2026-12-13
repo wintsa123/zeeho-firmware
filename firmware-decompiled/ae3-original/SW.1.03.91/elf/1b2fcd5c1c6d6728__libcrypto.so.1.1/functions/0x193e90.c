@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0 < iVar1。
 // rea decompile_all
 // name: BIO_read_ex
 // address: 0x193e90

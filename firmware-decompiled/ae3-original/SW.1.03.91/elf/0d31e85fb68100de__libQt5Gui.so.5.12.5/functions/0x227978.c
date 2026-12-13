@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find、QKeyEvent::modifiers 的调用。
 // rea decompile_all
 // name: QShortcutMap::nextState
 // address: 0x227978

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 BulkDataToPhone。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendBulkDataToPhone
 // address: 0x1f4950

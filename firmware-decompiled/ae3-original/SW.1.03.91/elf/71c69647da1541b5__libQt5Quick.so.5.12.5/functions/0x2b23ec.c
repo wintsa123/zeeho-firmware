@@ -1,3 +1,4 @@
+// 功能：QQuickItem：判断是否为 FocusScope。
 // rea decompile_all
 // name: QQuickItem::isFocusScope
 // address: 0x2b23ec

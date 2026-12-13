@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x90] 的值。
 // rea decompile_all
 // name: std::_Optional_base<mmi::bt::MusicInfo>::_M_is_engaged
 // address: 0x2460c4

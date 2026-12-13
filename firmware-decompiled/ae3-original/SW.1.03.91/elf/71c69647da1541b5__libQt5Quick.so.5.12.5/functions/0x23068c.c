@@ -1,3 +1,4 @@
+// 功能：QQuickState：设置 名称。
 // rea decompile_all
 // name: QQuickState::setName
 // address: 0x23068c

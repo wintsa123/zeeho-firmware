@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::input::InputRpcClientListener,std::allocator<mmi::input::InputRpcClientListener>,mmi::input::InputManagerClient*>
 // address: 0x16dd7c

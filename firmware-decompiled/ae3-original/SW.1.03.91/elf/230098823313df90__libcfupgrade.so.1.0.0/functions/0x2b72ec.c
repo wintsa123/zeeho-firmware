@@ -1,3 +1,4 @@
+// 功能：构造 UpgradeSubFileInfo 对象。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeSubFileInfo::UpgradeSubFileInfo
 // address: 0x2b72ec

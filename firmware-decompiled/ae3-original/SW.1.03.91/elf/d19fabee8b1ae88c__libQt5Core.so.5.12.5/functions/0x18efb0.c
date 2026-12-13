@@ -1,3 +1,4 @@
+// 功能：构造 Connection 对象。
 // rea decompile_all
 // name: QMetaObject::Connection::Connection
 // address: 0x18efb0

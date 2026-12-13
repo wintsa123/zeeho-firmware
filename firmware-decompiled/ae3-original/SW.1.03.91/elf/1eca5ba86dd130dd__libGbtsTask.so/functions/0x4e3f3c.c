@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CH_FlushCidcbData、CIDME_FreeCidcb 的调用。
 // rea decompile_all
 // name: dm_acl_client_deinit_l2cap
 // address: 0x4e3f3c

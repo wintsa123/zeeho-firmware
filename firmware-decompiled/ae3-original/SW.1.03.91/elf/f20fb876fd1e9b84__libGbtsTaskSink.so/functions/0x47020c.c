@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattFindInclServicesReq 消息。
 // rea decompile_all
 // name: CsrBtGattFindInclServicesReqSer
 // address: 0x47020c

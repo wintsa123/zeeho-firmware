@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrTlsConfigCipherReq 消息。
 // rea decompile_all
 // name: CsrTlsConfigCipherReqDes
 // address: 0x528874

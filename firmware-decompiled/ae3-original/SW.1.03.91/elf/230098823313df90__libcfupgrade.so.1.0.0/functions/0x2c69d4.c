@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 CanTpSingleFrame。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendCanTpSingleFrame
 // address: 0x2c69d4

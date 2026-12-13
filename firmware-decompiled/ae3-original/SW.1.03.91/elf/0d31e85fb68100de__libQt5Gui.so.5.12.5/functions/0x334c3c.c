@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isActive 的调用。
 // rea decompile_all
 // name: QPainter::device
 // address: 0x334c3c

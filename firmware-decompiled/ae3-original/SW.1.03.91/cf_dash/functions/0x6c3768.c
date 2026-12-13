@@ -1,3 +1,4 @@
+// 功能：发出 NotifyData 的 signalRemovePairedDevice 信号。
 // rea decompile_all
 // name: NotifyData::signalRemovePairedDevice
 // address: 0x6c3768

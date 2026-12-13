@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QImageIOHandler::device、QImageIOHandler::setFormat 的调用。
 // rea decompile_all
 // name: FUN_00264bd8
 // address: 0x264bd8

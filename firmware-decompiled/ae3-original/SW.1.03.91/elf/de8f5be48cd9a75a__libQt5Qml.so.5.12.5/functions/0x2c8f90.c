@@ -1,3 +1,4 @@
+// 功能：发出 QQmlExpression 的 valueChanged 信号。
 // rea decompile_all
 // name: QQmlExpression::valueChanged
 // address: 0x2c8f90

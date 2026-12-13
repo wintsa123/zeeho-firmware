@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toBool 的调用。
 // rea decompile_all
 // name: QJsonValue::fromVariant
 // address: 0x3177b8

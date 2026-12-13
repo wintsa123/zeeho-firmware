@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cascade。
 // rea decompile_all
 // name: QQuickMenu::cascade
 // address: 0x184150

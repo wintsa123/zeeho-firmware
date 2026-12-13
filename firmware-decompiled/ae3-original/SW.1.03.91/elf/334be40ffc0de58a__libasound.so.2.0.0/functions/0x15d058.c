@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 0。
 // rea decompile_all
 // name: snd_pcm_hw_params_test_tick_time
 // address: 0x15d058

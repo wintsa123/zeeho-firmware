@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::__cxx11::list<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>,std::allocator<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>>::_M_insert<std::shared_ptr<CarbitECSDK::OTAManager::OTAResult>>
 // address: 0x26ecf8

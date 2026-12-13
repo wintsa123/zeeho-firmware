@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toEncoded，不传入参数。
 // rea decompile_all
 // name: QUrl::toEncoded
 // address: 0x186580

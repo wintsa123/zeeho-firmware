@@ -1,3 +1,4 @@
+// 功能：发出 QQmlApplication 的 organizationChanged 信号。
 // rea decompile_all
 // name: QQmlApplication::organizationChanged
 // address: 0x30f000

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_forward_word、rl_backward_word 的调用。
 // rea decompile_all
 // name: rl_transpose_words
 // address: 0x132298

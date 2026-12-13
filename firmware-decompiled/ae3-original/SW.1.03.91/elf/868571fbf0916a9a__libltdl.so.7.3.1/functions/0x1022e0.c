@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_strlcpy，不传入参数。
 // rea decompile_all
 // name: lt_strlcpy
 // address: 0x1022e0

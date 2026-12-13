@@ -1,3 +1,4 @@
+// 功能：析构 EasyConnectData 对象。
 // rea decompile_all
 // name: EasyConnectData::~EasyConnectData
 // address: 0x5b9428

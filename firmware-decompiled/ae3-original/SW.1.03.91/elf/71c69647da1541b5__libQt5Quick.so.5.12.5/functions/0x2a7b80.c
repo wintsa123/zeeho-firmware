@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 removePassiveGrabber、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QQuickEventPoint::cancelPassiveGrab
 // address: 0x2a7b80

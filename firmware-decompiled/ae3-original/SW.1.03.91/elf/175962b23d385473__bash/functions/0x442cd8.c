@@ -1,3 +1,4 @@
+// 功能：清除 fifo_list。
 // rea decompile_all
 // name: clear_fifo_list
 // address: 0x442cd8

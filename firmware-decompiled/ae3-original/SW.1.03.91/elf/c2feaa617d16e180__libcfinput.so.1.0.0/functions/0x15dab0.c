@@ -1,3 +1,4 @@
+// 功能：vector：访问末尾元素。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::input::IInputEventListener>,std::allocator<std::weak_ptr<mmi::input::IInputEventListener>>>::back
 // address: 0x15dab0

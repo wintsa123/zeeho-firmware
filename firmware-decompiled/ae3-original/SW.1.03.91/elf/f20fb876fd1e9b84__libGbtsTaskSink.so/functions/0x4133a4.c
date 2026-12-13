@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBslFindIdIndex、CsrBtBslSendBslDisconnectInd 的调用。
 // rea decompile_all
 // name: CsrBtBslXStateCmBnepDisconnectIndHandler
 // address: 0x4133a4

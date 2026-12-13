@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：停止 PhoneNavigation。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::stopPhoneNavigation
 // address: 0x1f6700

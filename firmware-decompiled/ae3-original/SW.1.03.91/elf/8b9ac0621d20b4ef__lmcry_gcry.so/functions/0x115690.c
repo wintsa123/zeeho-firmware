@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtiSetState，不传入参数。
 // rea decompile_all
 // name: wtiSetState
 // address: 0x115690

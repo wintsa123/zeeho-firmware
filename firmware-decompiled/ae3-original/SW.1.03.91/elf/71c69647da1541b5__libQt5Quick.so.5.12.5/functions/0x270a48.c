@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x150 处的字段。
 // rea decompile_all
 // name: QSGSimpleTextureNode::texture
 // address: 0x270a48

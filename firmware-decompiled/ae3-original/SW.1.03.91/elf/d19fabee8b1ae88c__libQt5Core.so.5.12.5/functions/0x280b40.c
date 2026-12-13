@@ -1,3 +1,4 @@
+// 功能：QProcess：设置 StandardInputFile。
 // rea decompile_all
 // name: QProcess::setStandardInputFile
 // address: 0x280b40

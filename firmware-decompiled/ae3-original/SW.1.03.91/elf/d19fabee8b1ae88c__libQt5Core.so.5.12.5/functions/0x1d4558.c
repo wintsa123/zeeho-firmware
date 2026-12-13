@@ -1,3 +1,4 @@
+// 功能：QDate：添加 Years。
 // rea decompile_all
 // name: QDate::addYears
 // address: 0x1d4558

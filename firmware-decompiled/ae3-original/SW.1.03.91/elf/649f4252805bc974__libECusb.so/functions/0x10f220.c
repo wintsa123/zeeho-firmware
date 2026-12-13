@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_get_config_descriptor_by_value。
 // rea decompile_all
 // name: FUN_0010f220
 // address: 0x10f220

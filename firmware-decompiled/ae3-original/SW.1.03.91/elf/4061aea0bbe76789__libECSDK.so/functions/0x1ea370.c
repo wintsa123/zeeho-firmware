@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLaunched。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isLaunched
 // address: 0x1ea370

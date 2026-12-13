@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureColumnAndRowData，不传入参数。
 // rea decompile_all
 // name: QGridLayoutEngine::ensureColumnAndRowData
 // address: 0x1e1940

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioATRCff_wmv2_idct_c
 // address: 0x1131e8

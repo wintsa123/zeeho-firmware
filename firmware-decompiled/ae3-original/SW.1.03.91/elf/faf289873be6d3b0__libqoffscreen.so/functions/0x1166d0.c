@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_GlyphSlot_Own_Bitmap，不传入参数。
 // rea decompile_all
 // name: FT_GlyphSlot_Own_Bitmap
 // address: 0x1166d0

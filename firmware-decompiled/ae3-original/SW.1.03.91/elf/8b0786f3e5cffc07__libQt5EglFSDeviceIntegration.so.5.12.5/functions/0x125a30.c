@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QProcess::startDetached。
 // rea decompile_all
 // name: <EXTERNAL>::QProcess::startDetached
 // address: 0x125a30

@@ -1,3 +1,4 @@
+// 功能：调用 PEM_def_callback 并返回其结果。
 // rea decompile_all
 // name: PEM_def_callback
 // address: 0x193e00

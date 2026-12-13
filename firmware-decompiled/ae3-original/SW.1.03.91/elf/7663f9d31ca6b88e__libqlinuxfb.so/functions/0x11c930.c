@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractConcatenable::appendLatin1To。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractConcatenable::appendLatin1To
 // address: 0x11c930

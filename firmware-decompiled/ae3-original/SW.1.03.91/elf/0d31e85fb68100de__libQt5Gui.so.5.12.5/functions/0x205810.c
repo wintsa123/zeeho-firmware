@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint 的调用。
 // rea decompile_all
 // name: FUN_00205810
 // address: 0x205810

@@ -1,3 +1,4 @@
+// 功能：QTextEngine：重置 FontEngineCache。
 // rea decompile_all
 // name: QTextEngine::resetFontEngineCache
 // address: 0x289680

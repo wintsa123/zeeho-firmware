@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_decrypt_set1_key。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_decrypt_set1_key
 // address: 0x419f20

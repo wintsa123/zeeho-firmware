@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime_r、dbgprintf 的调用。
 // rea decompile_all
 // name: FUN_0043f730
 // address: 0x43f730

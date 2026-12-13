@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::keepTouchGrab。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::keepTouchGrab
 // address: 0x183820

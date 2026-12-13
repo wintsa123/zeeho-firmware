@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：清除 Diagnostics。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::clearDiagnostics
 // address: 0x2c3c20

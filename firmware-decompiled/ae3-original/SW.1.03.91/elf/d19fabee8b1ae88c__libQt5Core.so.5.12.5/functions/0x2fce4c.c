@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 markPendingSocketNotifiers、QEvent::QEvent 的调用。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::activateSocketNotifiers
 // address: 0x2fce4c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 device_version_input。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::device_version_input
 // address: 0x197c00

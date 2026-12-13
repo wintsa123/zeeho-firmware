@@ -1,3 +1,4 @@
+// 功能：将 *(undefined8 *)(param_1 + 0x10) 写入 *param_2。
 // rea decompile_all
 // name: EVP_PKEY_meth_get_copy
 // address: 0x2496c8

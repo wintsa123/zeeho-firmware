@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 KeyNavigationEnabled。
 // rea decompile_all
 // name: QQuickItemView::setKeyNavigationEnabled
 // address: 0x34f90c

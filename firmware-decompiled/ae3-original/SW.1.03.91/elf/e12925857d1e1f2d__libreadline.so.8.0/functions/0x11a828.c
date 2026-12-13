@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_dispatch、_rl_vi_domove_motion_cleanup 的调用。
 // rea decompile_all
 // name: FUN_0011a828
 // address: 0x11a828

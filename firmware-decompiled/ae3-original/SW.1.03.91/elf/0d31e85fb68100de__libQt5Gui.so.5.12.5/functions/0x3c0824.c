@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVector4D::operator_cast_to_QVariant 的调用。
 // rea decompile_all
 // name: FUN_003c0824
 // address: 0x3c0824

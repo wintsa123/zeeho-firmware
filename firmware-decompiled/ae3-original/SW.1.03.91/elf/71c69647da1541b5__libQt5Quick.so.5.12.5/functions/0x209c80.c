@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixelAlignedChanged。
 // rea decompile_all
 // name: QQuickFlickable::pixelAlignedChanged
 // address: 0x209c80

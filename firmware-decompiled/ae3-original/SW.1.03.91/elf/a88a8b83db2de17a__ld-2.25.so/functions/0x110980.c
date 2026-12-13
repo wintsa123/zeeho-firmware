@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CallSupervisor、strlen 的调用。
 // rea decompile_all
 // name: _dl_get_origin
 // address: 0x110980

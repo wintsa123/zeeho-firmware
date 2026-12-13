@@ -1,3 +1,4 @@
+// 功能：调用 POLICYQUALINFO_new 并返回其结果。
 // rea decompile_all
 // name: POLICYQUALINFO_new
 // address: 0x197480

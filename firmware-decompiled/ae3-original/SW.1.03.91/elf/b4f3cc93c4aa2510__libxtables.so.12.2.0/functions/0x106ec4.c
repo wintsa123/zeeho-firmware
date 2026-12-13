@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xt_xlate_get_comment
 // address: 0x106ec4

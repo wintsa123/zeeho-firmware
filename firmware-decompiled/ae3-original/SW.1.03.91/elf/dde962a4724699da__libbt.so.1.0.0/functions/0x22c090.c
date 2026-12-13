@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFFuture<std::__cxx11::string>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::utils::CFFuture<std::__cxx11::string>,mmi::utils::CFFuture<std::__cxx11::string>>
 // address: 0x22c090

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_mpi_log，不传入参数。
 // rea decompile_all
 // name: _gnutls_mpi_log
 // address: 0x130ff0

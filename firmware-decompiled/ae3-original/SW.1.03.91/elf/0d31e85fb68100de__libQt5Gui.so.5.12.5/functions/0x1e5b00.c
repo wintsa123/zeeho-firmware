@@ -1,3 +1,4 @@
+// 功能：将调用转交给 formatIndex。
 // rea decompile_all
 // name: QTextEngine::formatIndex
 // address: 0x1e5b00

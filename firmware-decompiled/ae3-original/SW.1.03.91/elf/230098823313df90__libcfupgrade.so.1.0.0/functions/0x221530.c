@@ -1,3 +1,4 @@
+// 功能：upgrade：写入 Basic。
 // rea decompile_all
 // name: mmi::upgrade::writeBasic<bool>
 // address: 0x221530

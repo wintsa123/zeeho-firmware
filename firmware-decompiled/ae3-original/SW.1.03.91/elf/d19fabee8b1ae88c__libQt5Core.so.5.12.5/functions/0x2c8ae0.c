@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：移除 NativeEventFilter。
 // rea decompile_all
 // name: QCoreApplication::removeNativeEventFilter
 // address: 0x2c8ae0

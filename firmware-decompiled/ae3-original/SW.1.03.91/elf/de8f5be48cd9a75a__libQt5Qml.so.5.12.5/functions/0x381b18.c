@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant、QObject 的调用。
 // rea decompile_all
 // name: FUN_00381b18
 // address: 0x381b18

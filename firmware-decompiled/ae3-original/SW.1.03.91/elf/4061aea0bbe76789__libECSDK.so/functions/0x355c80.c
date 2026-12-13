@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__codecvt_utf8_utf16_base<wchar_t>::do_max_length
 // address: 0x355c80

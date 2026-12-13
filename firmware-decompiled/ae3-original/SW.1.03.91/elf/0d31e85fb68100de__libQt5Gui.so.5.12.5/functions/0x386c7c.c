@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)this 的值。
 // rea decompile_all
 // name: QShaderFormat::api
 // address: 0x386c7c

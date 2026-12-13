@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilSdcSearchCancel 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpSdpSearchCancel
 // address: 0x397a78

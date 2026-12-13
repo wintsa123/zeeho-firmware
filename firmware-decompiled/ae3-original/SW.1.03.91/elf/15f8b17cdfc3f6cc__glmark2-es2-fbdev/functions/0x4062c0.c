@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glFinish。
 // rea decompile_all
 // name: <EXTERNAL>::glFinish
 // address: 0x4062c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUndoRedoEnabled。
 // rea decompile_all
 // name: QTextDocument::isUndoRedoEnabled
 // address: 0x1e9090

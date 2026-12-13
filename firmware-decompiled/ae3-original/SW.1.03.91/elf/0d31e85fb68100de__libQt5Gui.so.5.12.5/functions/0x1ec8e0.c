@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Modality。
 // rea decompile_all
 // name: QWindow::setModality
 // address: 0x1ec8e0

@@ -1,3 +1,4 @@
+// 功能：读取 QQuickScrollIndicator 的尺寸。
 // rea decompile_all
 // name: QQuickScrollIndicator::size
 // address: 0x1c2150

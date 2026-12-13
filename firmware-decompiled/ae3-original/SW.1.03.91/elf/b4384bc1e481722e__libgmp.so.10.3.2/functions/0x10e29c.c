@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、__gmp_tmp_reentrant_alloc 的调用。
 // rea decompile_all
 // name: __gmpf_out_str
 // address: 0x10e29c

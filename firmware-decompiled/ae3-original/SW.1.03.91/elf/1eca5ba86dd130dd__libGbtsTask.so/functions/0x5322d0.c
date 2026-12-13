@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_00718f88 是否为空。
 // rea decompile_all
 // name: profile_set_wifi_path
 // address: 0x5322d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 DAT_0035eb18 + 0x20 处的函数指针间接调用。
 // rea decompile_all
 // name: ERR_unload_strings
 // address: 0x23e918

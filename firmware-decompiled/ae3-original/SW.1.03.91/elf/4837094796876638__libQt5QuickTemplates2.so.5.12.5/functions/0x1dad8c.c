@@ -1,3 +1,4 @@
+// 功能：发出 QQuickComboBox 的 acceptableInputChanged 信号。
 // rea decompile_all
 // name: QQuickComboBox::acceptableInputChanged
 // address: 0x1dad8c

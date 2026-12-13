@@ -1,3 +1,4 @@
+// 功能：将调用转交给 up_mb_rc_coef，不传入参数。
 // rea decompile_all
 // name: up_mb_rc_coef
 // address: 0x105b50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BIO_lookup_ex，不传入参数。
 // rea decompile_all
 // name: BIO_lookup
 // address: 0x18fa10

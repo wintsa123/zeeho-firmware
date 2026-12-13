@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _ULaarch64_get_reg，不传入参数。
 // rea decompile_all
 // name: _ULaarch64_get_reg
 // address: 0x102110

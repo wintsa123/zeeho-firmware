@@ -1,3 +1,4 @@
+// 功能：将调用转交给 put_apacket。
 // rea decompile_all
 // name: put_apacket
 // address: 0x1e7820

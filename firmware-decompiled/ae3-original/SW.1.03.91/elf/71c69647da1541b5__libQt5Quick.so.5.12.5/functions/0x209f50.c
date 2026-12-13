@@ -1,3 +1,4 @@
+// 功能：将调用转交给 priority。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::priority
 // address: 0x209f50

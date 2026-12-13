@@ -1,3 +1,4 @@
+// 功能：将调用转交给 downloadOTAFile。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::downloadOTAFile
 // address: 0x1ef250

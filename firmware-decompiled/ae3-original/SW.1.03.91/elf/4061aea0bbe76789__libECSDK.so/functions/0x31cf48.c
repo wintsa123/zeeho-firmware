@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StatisticsManager::getInstance、StatisticsManager::getRet 的调用。
 // rea decompile_all
 // name: CarbitECSDK::StatisticsTool::getRet
 // address: 0x31cf48

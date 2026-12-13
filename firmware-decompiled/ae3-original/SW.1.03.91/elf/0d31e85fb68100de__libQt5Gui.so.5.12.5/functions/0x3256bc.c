@@ -1,3 +1,4 @@
+// 功能：构造 QPaintEngineEx 对象。
 // rea decompile_all
 // name: QPaintEngineEx::QPaintEngineEx
 // address: 0x3256bc

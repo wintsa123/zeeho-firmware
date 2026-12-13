@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Bcm_Send_HCI_High_priority_Connection，不传入参数。
 // rea decompile_all
 // name: Bcm_Send_HCI_High_priority_Connection
 // address: 0x23f1d0

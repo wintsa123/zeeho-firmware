@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_alphabetic，不传入参数。
 // rea decompile_all
 // name: alphabetic
 // address: 0x139aac

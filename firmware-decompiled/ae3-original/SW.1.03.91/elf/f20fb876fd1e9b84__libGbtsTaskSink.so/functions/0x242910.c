@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_time_ms，不传入参数。
 // rea decompile_all
 // name: get_time_ms
 // address: 0x242910

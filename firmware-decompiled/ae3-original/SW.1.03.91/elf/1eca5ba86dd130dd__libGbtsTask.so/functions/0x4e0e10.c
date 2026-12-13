@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMemDup、L2CA_PingCfm 的调用。
 // rea decompile_all
 // name: FUN_004e0e10
 // address: 0x4e0e10

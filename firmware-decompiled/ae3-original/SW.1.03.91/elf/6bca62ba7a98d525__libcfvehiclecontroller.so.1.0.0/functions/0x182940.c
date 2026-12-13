@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 McuFaultInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleMcuFaultInfo
 // address: 0x182940

@@ -1,3 +1,4 @@
+// 功能：析构 RecordCamera 对象。
 // rea decompile_all
 // name: RecordCamera::~RecordCamera
 // address: 0x14342c

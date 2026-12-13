@@ -1,3 +1,4 @@
+// 功能：将调用转交给 crc32_z，不传入参数。
 // rea decompile_all
 // name: crc32_z
 // address: 0x102040

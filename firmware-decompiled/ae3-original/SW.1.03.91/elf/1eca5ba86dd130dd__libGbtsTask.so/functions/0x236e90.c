@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmWriteLpSettingsReqMsgSendExt，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmWriteLpSettingsReqMsgSendExt
 // address: 0x236e90

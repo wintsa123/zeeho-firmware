@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy、BN_set_word 的调用。
 // rea decompile_all
 // name: BN_RECP_CTX_set
 // address: 0x29c858

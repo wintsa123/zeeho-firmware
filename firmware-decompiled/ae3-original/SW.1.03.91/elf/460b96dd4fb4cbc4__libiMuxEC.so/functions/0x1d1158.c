@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real、userpref_get_config_dir 的调用。
 // rea decompile_all
 // name: userpref_get_paired_udids
 // address: 0x1d1158

@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractNativeEventFilter 对象。
 // rea decompile_all
 // name: QAbstractNativeEventFilter::QAbstractNativeEventFilter
 // address: 0x2c6c3c

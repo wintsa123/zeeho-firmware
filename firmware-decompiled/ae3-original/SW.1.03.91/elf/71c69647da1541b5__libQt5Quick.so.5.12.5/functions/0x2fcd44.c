@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：添加 TextLayout。
 // rea decompile_all
 // name: QQuickTextNode::addTextLayout
 // address: 0x2fcd44

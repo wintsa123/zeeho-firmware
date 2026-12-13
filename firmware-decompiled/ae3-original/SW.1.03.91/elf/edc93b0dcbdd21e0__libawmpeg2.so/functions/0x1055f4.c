@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Mpeg2ComputeAspectRatio
 // address: 0x1055f4

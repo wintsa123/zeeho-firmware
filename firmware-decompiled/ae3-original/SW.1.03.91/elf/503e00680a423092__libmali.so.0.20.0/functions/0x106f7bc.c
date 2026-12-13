@@ -1,3 +1,4 @@
+// 功能：wstring：执行赋值操作。
 // rea decompile_all
 // name: std::wstring::operator=
 // address: 0x106f7bc

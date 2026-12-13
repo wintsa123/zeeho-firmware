@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。
 // rea decompile_all
 // name: FUN_00517610
 // address: 0x517610

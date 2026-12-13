@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、test_and_set_bit 的调用。
 // rea decompile_all
 // name: usb_serial_generic_write_start
 // address: 0x1024e8

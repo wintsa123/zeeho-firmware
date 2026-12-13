@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnimator 的 targetItemChanged 信号。
 // rea decompile_all
 // name: QQuickAnimator::targetItemChanged
 // address: 0x24faf8

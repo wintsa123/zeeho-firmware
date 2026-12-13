@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::isFinished。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::isFinished
 // address: 0x1b2400

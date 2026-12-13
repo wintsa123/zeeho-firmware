@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_header 对象。
 // rea decompile_all
 // name: std::_Rb_tree_header::_Rb_tree_header
 // address: 0x21a19c

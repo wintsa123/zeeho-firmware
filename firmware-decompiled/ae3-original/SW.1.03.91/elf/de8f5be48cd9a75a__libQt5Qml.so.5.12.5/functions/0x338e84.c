@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：判断是否为 Async。
 // rea decompile_all
 // name: QQmlInstantiator::isAsync
 // address: 0x338e84

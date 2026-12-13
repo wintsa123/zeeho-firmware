@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::onMessageReceived
 // address: 0x158f60

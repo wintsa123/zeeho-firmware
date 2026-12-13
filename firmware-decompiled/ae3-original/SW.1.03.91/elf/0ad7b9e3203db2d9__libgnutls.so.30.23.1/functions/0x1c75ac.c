@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _gnutls_cidr_to_string。
 // rea decompile_all
 // name: FUN_001c75ac
 // address: 0x1c75ac

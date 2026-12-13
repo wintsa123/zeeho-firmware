@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspUartBytesSend，不传入参数。
 // rea decompile_all
 // name: CsrAbcspUartBytesSend
 // address: 0x10dc60

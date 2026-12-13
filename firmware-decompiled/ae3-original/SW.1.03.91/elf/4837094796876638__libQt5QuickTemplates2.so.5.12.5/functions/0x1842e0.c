@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDown。
 // rea decompile_all
 // name: QQuickComboBox::isDown
 // address: 0x1842e0

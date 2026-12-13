@@ -1,3 +1,4 @@
+// 功能：QQuickDial：处理 Changed。
 // rea decompile_all
 // name: QQuickDial::handleChanged
 // address: 0x18a780

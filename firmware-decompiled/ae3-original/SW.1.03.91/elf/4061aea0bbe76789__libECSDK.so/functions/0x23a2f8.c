@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 Pubkey。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPubkey
 // address: 0x23a2f8

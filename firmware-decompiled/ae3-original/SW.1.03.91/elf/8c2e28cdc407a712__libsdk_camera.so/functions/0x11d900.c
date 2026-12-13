@@ -1,3 +1,4 @@
+// 功能：调用 disconnectDevice 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::disconnectDevice
 // address: 0x11d900

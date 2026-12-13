@@ -1,3 +1,4 @@
+// 功能：调用 probeAvs2SpecificData 并返回其结果。
 // rea decompile_all
 // name: probeAvs2SpecificData
 // address: 0x10e560

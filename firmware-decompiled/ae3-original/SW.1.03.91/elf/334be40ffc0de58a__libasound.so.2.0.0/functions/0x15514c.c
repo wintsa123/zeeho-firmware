@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_output_printf 的调用。
 // rea decompile_all
 // name: snd1_interval_print
 // address: 0x15514c

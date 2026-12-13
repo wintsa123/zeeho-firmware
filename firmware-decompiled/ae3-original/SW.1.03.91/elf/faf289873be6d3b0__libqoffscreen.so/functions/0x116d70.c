@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::raise。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::raise
 // address: 0x116d70

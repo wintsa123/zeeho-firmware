@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eback、gptr 的调用。
 // rea decompile_all
 // name: std::streambuf::sputbackc
 // address: 0x23c1dc

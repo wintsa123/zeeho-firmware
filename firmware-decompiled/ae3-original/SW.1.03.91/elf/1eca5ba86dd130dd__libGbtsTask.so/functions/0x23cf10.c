@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScDmSmLinkKeyRequestIndLocalBondingS，不传入参数。
 // rea decompile_all
 // name: CsrBtScDmSmLinkKeyRequestIndLocalBondingS
 // address: 0x23cf10

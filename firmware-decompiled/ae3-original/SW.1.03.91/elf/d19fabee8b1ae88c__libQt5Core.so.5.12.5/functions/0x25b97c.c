@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 Executable。
 // rea decompile_all
 // name: QFileInfo::isExecutable
 // address: 0x25b97c

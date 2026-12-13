@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subtractDirtyRegion。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::subtractDirtyRegion
 // address: 0x20dad0

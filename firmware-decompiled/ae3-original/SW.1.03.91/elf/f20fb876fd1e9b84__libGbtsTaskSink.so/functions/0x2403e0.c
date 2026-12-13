@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdUtilSaveMessage，不传入参数。
 // rea decompile_all
 // name: CsrBtSdUtilSaveMessage
 // address: 0x2403e0

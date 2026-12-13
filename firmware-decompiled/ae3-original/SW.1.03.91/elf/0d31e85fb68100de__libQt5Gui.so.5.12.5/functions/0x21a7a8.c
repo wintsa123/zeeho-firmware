@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 SceneRect。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setSceneRect
 // address: 0x21a7a8

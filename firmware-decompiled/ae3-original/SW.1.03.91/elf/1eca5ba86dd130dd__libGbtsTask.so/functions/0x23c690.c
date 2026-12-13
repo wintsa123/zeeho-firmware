@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtPasAttTxtCfmBuild，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtPasAttTxtCfmBuild
 // address: 0x23c690

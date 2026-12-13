@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 exeCommand、trimString 的调用。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::adbCheckStatus
 // address: 0x236df8

@@ -1,3 +1,4 @@
+// 功能：调用 thread_once 并返回其结果。
 // rea decompile_all
 // name: _FINI_2
 // address: 0x199c38

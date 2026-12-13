@@ -1,3 +1,4 @@
+// 功能：QIntValidator：设置 Top。
 // rea decompile_all
 // name: QIntValidator::setTop
 // address: 0x1e5dd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alsa_lib_resampler_get_ratio 的调用。
 // rea decompile_all
 // name: FUN_00101430
 // address: 0x101430

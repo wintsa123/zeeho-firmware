@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509V3_set_nconf。
 // rea decompile_all
 // name: X509V3_set_nconf
 // address: 0x195590

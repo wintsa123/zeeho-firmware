@@ -1,3 +1,4 @@
+// 功能：QTranslator：判断是否为 Empty。
 // rea decompile_all
 // name: QTranslator::isEmpty
 // address: 0x2ed5c0

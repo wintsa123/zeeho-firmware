@@ -1,3 +1,4 @@
+// 功能：读取 OneBufferFromList。
 // rea decompile_all
 // name: getOneBufferFromList
 // address: 0x1090b0

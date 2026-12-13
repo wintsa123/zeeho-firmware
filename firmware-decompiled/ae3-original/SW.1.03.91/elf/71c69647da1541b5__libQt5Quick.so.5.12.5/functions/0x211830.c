@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QValidator::locale。
 // rea decompile_all
 // name: <EXTERNAL>::QValidator::locale
 // address: 0x211830

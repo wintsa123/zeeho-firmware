@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::drawTiledPixmap。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::drawTiledPixmap
 // address: 0x210dc0

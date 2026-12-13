@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Scriptable。
 // rea decompile_all
 // name: QMetaProperty::isScriptable
 // address: 0x2d0b8c

@@ -1,3 +1,4 @@
+// 功能：QEglFSScreen：处理 CursorMove。
 // rea decompile_all
 // name: QEglFSScreen::handleCursorMove
 // address: 0x126e10

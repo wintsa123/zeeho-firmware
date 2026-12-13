@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_packet_get_nb_samples。
 // rea decompile_all
 // name: opus_decoder_get_nb_samples
 // address: 0x116bd8

@@ -1,3 +1,4 @@
+// 功能：CpManagerService：清除 CachedProperty。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::clearCachedProperty
 // address: 0x1e4c80

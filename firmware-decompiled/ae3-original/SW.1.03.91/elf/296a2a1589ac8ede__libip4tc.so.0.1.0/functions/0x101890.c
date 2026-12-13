@@ -1,3 +1,4 @@
+// 功能：将调用转交给 iptc_get_references，不传入参数。
 // rea decompile_all
 // name: iptc_get_references
 // address: 0x101890

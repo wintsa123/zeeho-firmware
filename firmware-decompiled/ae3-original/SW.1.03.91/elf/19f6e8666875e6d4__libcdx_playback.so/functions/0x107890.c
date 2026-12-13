@@ -1,3 +1,4 @@
+// 功能：调用 FramerateEstimaterGetFrameDuration 并返回其结果。
 // rea decompile_all
 // name: FramerateEstimaterGetFrameDuration
 // address: 0x107890

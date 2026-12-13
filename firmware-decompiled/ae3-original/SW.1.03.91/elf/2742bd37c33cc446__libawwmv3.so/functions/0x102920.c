@@ -1,3 +1,4 @@
+// 功能：调用 vc1DEC_DecodeField 并返回其结果。
 // rea decompile_all
 // name: vc1DEC_DecodeField
 // address: 0x102920

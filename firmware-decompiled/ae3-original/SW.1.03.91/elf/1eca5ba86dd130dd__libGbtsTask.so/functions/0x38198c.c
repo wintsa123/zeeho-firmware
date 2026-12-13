@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003801a0。
 // rea decompile_all
 // name: ObexUtilServConnectableStart
 // address: 0x38198c

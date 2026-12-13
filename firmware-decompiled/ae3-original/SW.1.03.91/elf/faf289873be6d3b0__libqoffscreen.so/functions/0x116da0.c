@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformFontDatabase::fontsAlwaysScalable。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformFontDatabase::fontsAlwaysScalable
 // address: 0x116da0

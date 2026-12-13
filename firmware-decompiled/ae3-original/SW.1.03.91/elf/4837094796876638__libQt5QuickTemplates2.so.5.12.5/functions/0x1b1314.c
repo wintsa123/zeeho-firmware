@@ -1,3 +1,4 @@
+// 功能：构造 QQuickMenuItem 对象。
 // rea decompile_all
 // name: QQuickMenuItem::QQuickMenuItem
 // address: 0x1b1314

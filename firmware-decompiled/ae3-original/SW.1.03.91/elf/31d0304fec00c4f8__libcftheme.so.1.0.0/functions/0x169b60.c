@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<DownloadTask,std::allocator<DownloadTask>,(__gnu_cxx::_Lock_policy)2>>::allocator<DownloadTask>
 // address: 0x169b60

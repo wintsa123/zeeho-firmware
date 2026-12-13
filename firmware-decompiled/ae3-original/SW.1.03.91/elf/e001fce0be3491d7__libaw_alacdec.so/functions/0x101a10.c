@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACBitBufferByteAlign，不传入参数。
 // rea decompile_all
 // name: AudioALACBitBufferByteAlign
 // address: 0x101a10

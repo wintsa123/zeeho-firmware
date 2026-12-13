@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见使用内存屏障、发起系统调用或异常请求的操作。
 // rea decompile_all
 // name: __kernel_gettimeofday
 // address: 0x100300

@@ -1,3 +1,4 @@
+// 功能：读取 Question。
 // rea decompile_all
 // name: getQuestion
 // address: 0x28e9d8

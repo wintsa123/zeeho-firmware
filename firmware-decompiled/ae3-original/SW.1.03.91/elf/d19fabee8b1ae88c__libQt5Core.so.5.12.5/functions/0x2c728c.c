@@ -1,3 +1,4 @@
+// 功能：QDeadlineTimer：设置 TimerType。
 // rea decompile_all
 // name: QDeadlineTimer::setTimerType
 // address: 0x2c728c

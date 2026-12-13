@@ -1,3 +1,4 @@
+// 功能：初始化 job_control。
 // rea decompile_all
 // name: initialize_job_control
 // address: 0x43cd34

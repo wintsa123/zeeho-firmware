@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (undefined4)local_10 分派处理分支。
 // rea decompile_all
 // name: FUN_0010cba4
 // address: 0x10cba4

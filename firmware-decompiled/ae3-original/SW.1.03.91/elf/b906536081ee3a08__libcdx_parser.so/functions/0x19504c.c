@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 avcodec_get_context_defaults2 的调用。
 // rea decompile_all
 // name: avcodec_alloc_context2
 // address: 0x19504c

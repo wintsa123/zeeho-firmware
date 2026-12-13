@@ -1,3 +1,4 @@
+// 功能：构造 Exception 对象。
 // rea decompile_all
 // name: Json::Exception::Exception
 // address: 0x1ddf08

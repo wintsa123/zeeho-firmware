@@ -1,3 +1,4 @@
+// 功能：析构 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>>::~new_allocator
 // address: 0x1e3a30

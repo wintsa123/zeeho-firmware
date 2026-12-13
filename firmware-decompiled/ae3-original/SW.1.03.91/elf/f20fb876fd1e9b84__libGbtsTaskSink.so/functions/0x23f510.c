@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcServiceAttributeCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcServiceAttributeCfmHandler
 // address: 0x23f510

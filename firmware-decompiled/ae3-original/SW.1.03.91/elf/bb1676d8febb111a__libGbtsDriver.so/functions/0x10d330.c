@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTransportBcspStop，不传入参数。
 // rea decompile_all
 // name: CsrTransportBcspStop
 // address: 0x10d330

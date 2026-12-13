@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::scanLine。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::scanLine
 // address: 0x208a50

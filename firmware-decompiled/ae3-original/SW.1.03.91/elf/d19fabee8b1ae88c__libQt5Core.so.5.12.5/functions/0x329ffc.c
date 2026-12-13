@@ -1,3 +1,4 @@
+// 功能：QXmlUtils：判断是否为 EncName。
 // rea decompile_all
 // name: QXmlUtils::isEncName
 // address: 0x329ffc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_init、eglp_check_attribute_present 的调用。
 // rea decompile_all
 // name: FUN_00313860
 // address: 0x313860

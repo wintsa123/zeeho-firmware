@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 listen、get_last_error 的调用。
 // rea decompile_all
 // name: asio::detail::socket_ops::listen
 // address: 0x237de8

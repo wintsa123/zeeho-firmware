@@ -1,3 +1,4 @@
+// 功能：将调用转交给 userControlDisabled。
 // rea decompile_all
 // name: QAbstractAnimationJob::userControlDisabled
 // address: 0x1b7150

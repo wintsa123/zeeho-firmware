@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameRateChanged。
 // rea decompile_all
 // name: QQuickSprite::frameRateChanged
 // address: 0x216520

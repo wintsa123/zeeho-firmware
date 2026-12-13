@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_yuva_comp_sizes 的调用。
 // rea decompile_all
 // name: config_compatible_with_format
 // address: 0x31a140

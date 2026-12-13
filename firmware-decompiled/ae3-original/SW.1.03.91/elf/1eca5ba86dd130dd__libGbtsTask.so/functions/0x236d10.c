@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrDhcpServerConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrDhcpServerConverterInit
 // address: 0x236d10

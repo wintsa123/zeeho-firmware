@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmModeChangeConfigCfm 消息。
 // rea decompile_all
 // name: CsrBtCmModeChangeConfigCfmSer
 // address: 0x4351dc

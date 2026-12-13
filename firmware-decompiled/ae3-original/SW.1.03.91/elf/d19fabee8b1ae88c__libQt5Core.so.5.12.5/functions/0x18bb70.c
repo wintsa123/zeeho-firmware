@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stdString。
 // rea decompile_all
 // name: QSystemError::stdString
 // address: 0x18bb70

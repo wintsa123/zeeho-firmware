@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enumeratorOffset。
 // rea decompile_all
 // name: QMetaObject::enumeratorOffset
 // address: 0x185f80

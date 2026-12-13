@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 Token。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setToken
 // address: 0x23a028

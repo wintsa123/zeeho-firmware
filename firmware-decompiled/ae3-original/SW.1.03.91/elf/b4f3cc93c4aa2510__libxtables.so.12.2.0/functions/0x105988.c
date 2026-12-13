@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ipmask_to_cidr、xtables_ipaddr_to_numeric 的调用。
 // rea decompile_all
 // name: xtables_ipmask_to_numeric
 // address: 0x105988

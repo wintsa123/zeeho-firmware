@@ -1,3 +1,4 @@
+// 功能：将调用转交给 es_newStrFromSubStr。
 // rea decompile_all
 // name: FUN_00450954
 // address: 0x450954

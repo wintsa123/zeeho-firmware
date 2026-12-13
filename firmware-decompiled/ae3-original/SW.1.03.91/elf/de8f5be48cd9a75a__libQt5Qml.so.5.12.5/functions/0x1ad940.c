@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getForSignal。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getForSignal
 // address: 0x1ad940

@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 ForwardToPhone。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleForwardToPhone
 // address: 0x1743c0

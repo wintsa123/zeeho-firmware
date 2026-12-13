@@ -1,3 +1,4 @@
+// 功能：调用 d2i_ASN1_TYPE 并返回其结果。
 // rea decompile_all
 // name: d2i_ASN1_TYPE
 // address: 0x196610

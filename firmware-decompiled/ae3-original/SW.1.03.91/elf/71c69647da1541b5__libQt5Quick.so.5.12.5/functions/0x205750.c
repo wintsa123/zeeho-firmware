@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 VerticalScroll。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateVerticalScroll
 // address: 0x205750

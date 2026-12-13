@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0021ca5c。
 // rea decompile_all
 // name: QObject::dynamicPropertyNames
 // address: 0x2e2798

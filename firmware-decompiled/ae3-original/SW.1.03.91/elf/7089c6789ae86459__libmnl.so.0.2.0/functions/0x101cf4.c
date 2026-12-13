@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: mnl_socket_get_fd
 // address: 0x101cf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_cbc128_decrypt、memcpy 的调用。
 // rea decompile_all
 // name: CRYPTO_nistcts128_decrypt_block
 // address: 0x2314fc

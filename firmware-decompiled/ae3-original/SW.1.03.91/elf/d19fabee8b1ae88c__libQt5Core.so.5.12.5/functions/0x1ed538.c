@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x14) 的值。
 // rea decompile_all
 // name: QRegExp::caseSensitivity
 // address: 0x1ed538

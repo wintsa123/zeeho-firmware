@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_setcancelstate。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_setcancelstate
 // address: 0x40dbd0

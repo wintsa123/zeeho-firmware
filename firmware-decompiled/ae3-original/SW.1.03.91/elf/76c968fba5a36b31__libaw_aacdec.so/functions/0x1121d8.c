@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 == 1。
 // rea decompile_all
 // name: DWOShortNoClip
 // address: 0x1121d8

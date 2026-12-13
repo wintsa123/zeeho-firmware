@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gatt_advertisdatahandle、update_pairlist_name_by_addr 的调用。
 // rea decompile_all
 // name: le_search_resault
 // address: 0x578738

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRoundButton::QQuickRoundButton。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRoundButton::QQuickRoundButton
 // address: 0x132de0

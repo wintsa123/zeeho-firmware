@@ -1,3 +1,4 @@
+// 功能：检查 rdate。
 // rea decompile_all
 // name: check_rdate
 // address: 0x43d940

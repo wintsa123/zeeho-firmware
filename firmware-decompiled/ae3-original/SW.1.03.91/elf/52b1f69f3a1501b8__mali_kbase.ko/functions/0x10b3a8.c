@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、of_property_read_variable_u8_array 的调用。
 // rea decompile_all
 // name: kbase_gpuprops_update_l2_features
 // address: 0x10b3a8

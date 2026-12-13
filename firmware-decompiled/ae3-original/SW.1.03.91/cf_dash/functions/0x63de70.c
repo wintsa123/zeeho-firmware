@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::bsdLcaLeftWarningChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063de70
 // address: 0x63de70

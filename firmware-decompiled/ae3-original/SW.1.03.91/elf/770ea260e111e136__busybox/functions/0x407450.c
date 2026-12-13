@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getlogin_r。
 // rea decompile_all
 // name: <EXTERNAL>::getlogin_r
 // address: 0x407450

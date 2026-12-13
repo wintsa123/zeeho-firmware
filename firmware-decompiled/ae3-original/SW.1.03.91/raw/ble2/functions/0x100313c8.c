@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 func_0x100340c0 的调用。
 // rea decompile_all
 // name: FUN_100313c8
 // address: 0x100313c8

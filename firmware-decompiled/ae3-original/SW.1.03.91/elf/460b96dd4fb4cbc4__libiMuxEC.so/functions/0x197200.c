@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cipher_id_cmp，不传入参数。
 // rea decompile_all
 // name: ssl_cipher_id_cmp
 // address: 0x197200

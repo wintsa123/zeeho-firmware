@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 cf_monitor 日志“Failed to get ILogManagerClient instance.”。
 // rea decompile_all
 // name: FUN_00427c50
 // address: 0x427c50

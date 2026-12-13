@@ -1,3 +1,4 @@
+// 功能：读取 ini_value。
 // rea decompile_all
 // name: get_ini_value
 // address: 0x102aec

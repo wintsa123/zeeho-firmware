@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_generate_key 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_generate_key
 // address: 0x1970c0

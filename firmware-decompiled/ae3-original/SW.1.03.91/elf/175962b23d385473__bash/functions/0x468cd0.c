@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 printable_filename 的调用。
 // rea decompile_all
 // name: FUN_00468cd0
 // address: 0x468cd0

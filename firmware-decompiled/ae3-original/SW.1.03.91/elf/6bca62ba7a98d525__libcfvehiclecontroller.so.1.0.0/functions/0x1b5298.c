@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 AlarmStatus。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleAlarmStatus
 // address: 0x1b5298

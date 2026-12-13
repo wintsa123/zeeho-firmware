@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcap_datalink_val_to_description 的调用。
 // rea decompile_all
 // name: FUN_00113384
 // address: 0x113384

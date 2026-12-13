@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x10) 的值。
 // rea decompile_all
 // name: QMessageDialogOptions::icon
 // address: 0x22a014

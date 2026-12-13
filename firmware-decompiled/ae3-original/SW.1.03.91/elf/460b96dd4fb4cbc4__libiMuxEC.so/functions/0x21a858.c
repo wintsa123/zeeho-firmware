@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_setup_buffers、ERR_put_error 的调用。
 // rea decompile_all
 // name: dtls1_read_bytes
 // address: 0x21a858

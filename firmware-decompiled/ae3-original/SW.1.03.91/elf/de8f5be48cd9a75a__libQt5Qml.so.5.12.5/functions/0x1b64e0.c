@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asArrayLength。
 // rea decompile_all
 // name: QV4::Value::asArrayLength
 // address: 0x1b64e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_get_signed_attribute、OBJ_nid2obj 的调用。
 // rea decompile_all
 // name: PKCS7_add_attrib_content_type
 // address: 0x27b048

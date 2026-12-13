@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<mmi::time::TimeCalibrationStatus>::optional<mmi::time::TimeCalibrationStatus,true>
 // address: 0x16bcf4

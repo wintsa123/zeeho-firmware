@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rdstate 的调用。
 // rea decompile_all
 // name: std::wios::bad
 // address: 0x2157e4

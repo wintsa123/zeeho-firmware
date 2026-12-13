@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 tcgetpgrp。
 // rea decompile_all
 // name: <EXTERNAL>::tcgetpgrp
 // address: 0x113600

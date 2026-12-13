@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sf_error_number、snprintf 的调用。
 // rea decompile_all
 // name: sf_error_str
 // address: 0x10584c

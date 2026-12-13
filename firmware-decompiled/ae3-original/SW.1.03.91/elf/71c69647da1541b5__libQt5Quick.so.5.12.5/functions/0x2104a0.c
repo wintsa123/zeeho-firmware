@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pathArc。
 // rea decompile_all
 // name: QQuickSvgParser::pathArc
 // address: 0x2104a0

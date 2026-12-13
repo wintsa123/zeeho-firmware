@@ -1,3 +1,4 @@
+// 功能：QQmlOpenMetaObject：设置 Cached。
 // rea decompile_all
 // name: QQmlOpenMetaObject::setCached
 // address: 0x2ba138

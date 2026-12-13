@@ -1,3 +1,4 @@
+// 功能：判断是否为 leaveok。
 // rea decompile_all
 // name: is_leaveok
 // address: 0x118020

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAmFreeOperationMessageAndQueuedMessages，不传入参数。
 // rea decompile_all
 // name: CsrAmFreeOperationMessageAndQueuedMessages
 // address: 0x2445e0

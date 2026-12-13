@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentPrivate::setCharFormat、QTextFormat 的调用。
 // rea decompile_all
 // name: QTextTable::insertRows
 // address: 0x2c4fd0

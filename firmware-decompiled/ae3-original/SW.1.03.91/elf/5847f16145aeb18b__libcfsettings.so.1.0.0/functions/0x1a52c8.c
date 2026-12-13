@@ -1,3 +1,4 @@
+// 功能：SettingsRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::settings::SettingsRpcClientListener::onNotify
 // address: 0x1a52c8

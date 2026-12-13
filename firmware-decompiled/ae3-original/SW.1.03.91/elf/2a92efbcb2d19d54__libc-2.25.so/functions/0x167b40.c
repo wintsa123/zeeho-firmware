@@ -1,3 +1,4 @@
+// 功能：检查文件流错误标志。
 // rea decompile_all
 // name: ferror
 // address: 0x167b40

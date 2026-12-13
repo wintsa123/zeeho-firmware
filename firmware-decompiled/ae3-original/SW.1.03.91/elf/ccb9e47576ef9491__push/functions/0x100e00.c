@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 cleanup_the_pipeline。
 // rea decompile_all
 // name: <EXTERNAL>::cleanup_the_pipeline
 // address: 0x100e00

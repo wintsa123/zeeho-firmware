@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_divisible_p 的调用。
 // rea decompile_all
 // name: __gmpz_divisible_p
 // address: 0x11470c

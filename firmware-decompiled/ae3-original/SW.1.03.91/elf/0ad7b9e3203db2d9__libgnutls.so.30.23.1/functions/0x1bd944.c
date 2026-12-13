@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_get_subject_key_id、memcmp 的调用。
 // rea decompile_all
 // name: FUN_001bd944
 // address: 0x1bd944

@@ -1,3 +1,4 @@
+// 功能：析构 SettingNameException 对象。
 // rea decompile_all
 // name: libconfig::SettingNameException::~SettingNameException
 // address: 0x1086c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wbkgdset、werase 的调用。
 // rea decompile_all
 // name: _nc_Draw_Menu
 // address: 0x10477c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_verify_result、SSL_get0_peername 的调用。
 // rea decompile_all
 // name: FUN_004587d0
 // address: 0x4587d0

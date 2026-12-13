@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_write。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_write
 // address: 0x403ea0

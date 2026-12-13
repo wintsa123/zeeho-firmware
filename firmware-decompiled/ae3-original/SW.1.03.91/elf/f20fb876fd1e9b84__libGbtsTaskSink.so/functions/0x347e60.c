@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pbap_disconnect、pbap_get_vcard_decode_type 的调用。
 // rea decompile_all
 // name: pbap_disconnect_all
 // address: 0x347e60

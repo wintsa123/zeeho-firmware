@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、legal_number 的调用。
 // rea decompile_all
 // name: adjust_shell_level
 // address: 0x433690

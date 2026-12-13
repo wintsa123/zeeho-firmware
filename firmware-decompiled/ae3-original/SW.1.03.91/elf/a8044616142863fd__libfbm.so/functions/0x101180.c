@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcIonGetMemType。
 // rea decompile_all
 // name: <EXTERNAL>::CdcIonGetMemType
 // address: 0x101180

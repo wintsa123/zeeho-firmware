@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x1fU & 0xfffffffffffffff8 的值。
 // rea decompile_all
 // name: fuse_dirent_size
 // address: 0x112618

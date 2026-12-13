@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 NaviStatus。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleNaviStatus
 // address: 0x22dd00

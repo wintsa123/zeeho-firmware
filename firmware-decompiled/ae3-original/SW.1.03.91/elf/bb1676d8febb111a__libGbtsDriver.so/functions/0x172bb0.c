@@ -1,3 +1,4 @@
+// 功能：检查 wifi。
 // rea decompile_all
 // name: check_wifi
 // address: 0x172bb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fatal_errno。
 // rea decompile_all
 // name: fatal_errno
 // address: 0x1e72c0

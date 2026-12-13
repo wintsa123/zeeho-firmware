@@ -1,3 +1,4 @@
+// 功能：调用 SHA512_Update 并返回其结果。
 // rea decompile_all
 // name: SHA384_Update
 // address: 0x227628

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、strlen 的调用。
 // rea decompile_all
 // name: Time_incron
 // address: 0x441c0c

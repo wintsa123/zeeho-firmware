@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_copy、EVP_CIPHER_CTX_block_size 的调用。
 // rea decompile_all
 // name: CMAC_CTX_copy
 // address: 0x1b13f8

@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::default_delete<mmi::upgrade::IUpgradeComponent>>::_Tuple_impl<std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>
 // address: 0x265910

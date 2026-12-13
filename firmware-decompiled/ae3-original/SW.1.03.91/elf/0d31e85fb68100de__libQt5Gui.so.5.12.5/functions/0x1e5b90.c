@@ -1,3 +1,4 @@
+// 功能：析构 QGlyphRun 对象。
 // rea decompile_all
 // name: QGlyphRun::~QGlyphRun
 // address: 0x1e5b90

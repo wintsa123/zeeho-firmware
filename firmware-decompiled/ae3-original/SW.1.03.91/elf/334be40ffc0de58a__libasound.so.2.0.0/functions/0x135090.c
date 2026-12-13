@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_format_cpu_endian，不传入参数。
 // rea decompile_all
 // name: snd_pcm_format_cpu_endian
 // address: 0x135090

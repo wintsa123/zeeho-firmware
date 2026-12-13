@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：判断是否为 ECMirrorConfigSame。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::isECMirrorConfigSame
 // address: 0x169278

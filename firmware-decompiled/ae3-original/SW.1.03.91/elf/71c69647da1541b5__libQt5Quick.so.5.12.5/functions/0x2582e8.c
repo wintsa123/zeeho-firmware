@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：设置 X。
 // rea decompile_all
 // name: QQuickCurve::setX
 // address: 0x2582e8

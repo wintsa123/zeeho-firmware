@@ -1,3 +1,4 @@
+// 功能：QQuickShape：更新 PaintNode。
 // rea decompile_all
 // name: QQuickShape::updatePaintNode
 // address: 0x1136ac

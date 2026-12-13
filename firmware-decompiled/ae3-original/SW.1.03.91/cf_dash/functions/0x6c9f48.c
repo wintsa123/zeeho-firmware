@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 electronicBrakeSettingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::electronicBrakeSettingChanged
 // address: 0x6c9f48

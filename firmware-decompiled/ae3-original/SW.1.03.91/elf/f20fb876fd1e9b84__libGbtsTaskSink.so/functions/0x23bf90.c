@@ -1,3 +1,4 @@
+// 功能：将调用转交给 numberOfSecurityRegister，不传入参数。
 // rea decompile_all
 // name: numberOfSecurityRegister
 // address: 0x23bf90

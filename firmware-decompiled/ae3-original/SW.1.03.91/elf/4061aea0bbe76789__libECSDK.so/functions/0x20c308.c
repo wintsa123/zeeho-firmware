@@ -1,3 +1,4 @@
+// 功能：PXC：发送 OTAFile。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendOTAFile
 // address: 0x20c308

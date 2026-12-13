@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined2 *)(param_2 + 1) 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff800859bcf8
 // address: 0xffffff800859bcf8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCreatable。
 // rea decompile_all
 // name: QQmlType::isCreatable
 // address: 0x1af640

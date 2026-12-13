@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x230) >> 7 的值。
 // rea decompile_all
 // name: QQuickTextEdit::selectByMouse
 // address: 0x313190

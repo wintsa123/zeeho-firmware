@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTransform 对象。
 // rea decompile_all
 // name: QQuickTransform::QQuickTransform
 // address: 0x20c690

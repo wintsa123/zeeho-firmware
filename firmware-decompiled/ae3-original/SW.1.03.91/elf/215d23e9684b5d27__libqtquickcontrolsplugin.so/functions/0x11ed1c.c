@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 plVar6 != plVar5。
 // rea decompile_all
 // name: FUN_0011ed1c
 // address: 0x11ed1c

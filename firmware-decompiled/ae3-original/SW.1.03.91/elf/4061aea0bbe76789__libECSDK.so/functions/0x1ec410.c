@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__facet_shims::__time_get_dateorder<char>
 // address: 0x1ec410

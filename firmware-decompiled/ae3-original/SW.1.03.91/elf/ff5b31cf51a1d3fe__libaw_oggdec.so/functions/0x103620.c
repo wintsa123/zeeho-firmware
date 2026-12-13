@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGpack_readinit，不传入参数。
 // rea decompile_all
 // name: AudioOGGpack_readinit
 // address: 0x103620

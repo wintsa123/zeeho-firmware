@@ -1,3 +1,4 @@
+// 功能：OTAManager：创建 Dir。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::createDir
 // address: 0x1e4340

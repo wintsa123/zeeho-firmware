@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_chunk_error、png_set_tIME 的调用。
 // rea decompile_all
 // name: FUN_001170ec
 // address: 0x1170ec

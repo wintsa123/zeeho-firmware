@@ -1,3 +1,4 @@
+// 功能：QQuickShape：更新 Polish。
 // rea decompile_all
 // name: QQuickShape::updatePolish
 // address: 0x1148dc

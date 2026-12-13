@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsParsAssignString，不传入参数。
 // rea decompile_all
 // name: rsParsAssignString
 // address: 0x1159f0

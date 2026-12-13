@@ -1,3 +1,4 @@
+// 功能：DoContinuousPictureThread：停止 Thread。
 // rea decompile_all
 // name: android::V4L2CameraDevice::DoContinuousPictureThread::stopThread
 // address: 0x12d648

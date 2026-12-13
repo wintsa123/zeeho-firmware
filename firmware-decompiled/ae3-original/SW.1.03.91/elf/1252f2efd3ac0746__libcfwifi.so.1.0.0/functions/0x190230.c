@@ -1,3 +1,4 @@
+// 功能：构造 WiFiHandler 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiHandler::WiFiHandler
 // address: 0x190230

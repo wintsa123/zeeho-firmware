@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_CNG_Reset，不传入参数。
 // rea decompile_all
 // name: silk_CNG_Reset
 // address: 0x105c40

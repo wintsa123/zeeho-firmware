@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerData 的 accAdaptiveCruiseFollowingDistanceChanged 信号。
 // rea decompile_all
 // name: VehicleControllerData::accAdaptiveCruiseFollowingDistanceChanged
 // address: 0x6c7680

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkPmallocNew 的调用。
 // rea decompile_all
 // name: CsrMblkMallocCreate
 // address: 0x52c6e8

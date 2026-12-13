@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpControlDataSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpControlDataSend
 // address: 0x23a3b0

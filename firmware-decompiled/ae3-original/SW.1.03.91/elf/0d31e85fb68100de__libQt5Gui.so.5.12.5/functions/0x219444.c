@@ -1,3 +1,4 @@
+// 功能：QScrollPrepareEvent：启动 Pos。
 // rea decompile_all
 // name: QScrollPrepareEvent::startPos
 // address: 0x219444

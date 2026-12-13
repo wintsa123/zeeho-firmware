@@ -1,3 +1,4 @@
+// 功能：读取 ue_golomb_long。
 // rea decompile_all
 // name: get_ue_golomb_long
 // address: 0x1145ac

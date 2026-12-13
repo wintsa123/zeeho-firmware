@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node、asn1_delete_structure 的调用。
 // rea decompile_all
 // name: asn1_delete_element
 // address: 0x109f8c

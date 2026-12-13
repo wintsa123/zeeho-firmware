@@ -1,3 +1,4 @@
+// 功能：构造 future_error 对象。
 // rea decompile_all
 // name: std::future_error::future_error
 // address: 0x164c70

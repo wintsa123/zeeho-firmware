@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_cond_wait、terminate 的调用。
 // rea decompile_all
 // name: std::condition_variable::wait
 // address: 0x37c338

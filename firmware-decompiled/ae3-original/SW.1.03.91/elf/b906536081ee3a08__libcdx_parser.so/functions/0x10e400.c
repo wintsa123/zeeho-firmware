@@ -1,3 +1,4 @@
+// 功能：调用 OggParserClrForceStop 并返回其结果。
 // rea decompile_all
 // name: OggParserClrForceStop
 // address: 0x10e400

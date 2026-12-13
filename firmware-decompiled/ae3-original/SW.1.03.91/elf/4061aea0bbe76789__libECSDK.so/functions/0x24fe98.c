@@ -1,3 +1,4 @@
+// 功能：LicenseManager：写入 License。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::writeLicense
 // address: 0x24fe98

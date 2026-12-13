@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dispose_word、dispose_command 的调用。
 // rea decompile_all
 // name: dispose_function_def_contents
 // address: 0x42b430

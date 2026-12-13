@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_digest 并返回其结果。
 // rea decompile_all
 // name: X509_digest
 // address: 0x263a18

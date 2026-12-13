@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nftw。
 // rea decompile_all
 // name: <EXTERNAL>::nftw
 // address: 0x14cf50

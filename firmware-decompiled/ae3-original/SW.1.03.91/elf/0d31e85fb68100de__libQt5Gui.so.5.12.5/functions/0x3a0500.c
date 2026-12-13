@@ -1,3 +1,4 @@
+// 功能：QOpenGLPaintDevice：绘制 Engine。
 // rea decompile_all
 // name: QOpenGLPaintDevice::paintEngine
 // address: 0x3a0500

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QVariantAnimation::event。
 // rea decompile_all
 // name: QPropertyAnimation::event
 // address: 0x197e68

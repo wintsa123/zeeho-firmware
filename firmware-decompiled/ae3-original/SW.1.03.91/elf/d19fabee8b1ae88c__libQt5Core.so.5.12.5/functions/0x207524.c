@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegularExpression::pattern、QRegularExpression::patternOptions 的调用。
 // rea decompile_all
 // name: QtPrivate::QStringList_lastIndexOf
 // address: 0x207524

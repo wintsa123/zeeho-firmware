@@ -1,3 +1,4 @@
+// 功能：析构 FirmInfo 对象。
 // rea decompile_all
 // name: FirmInfo::~FirmInfo
 // address: 0x2265c0

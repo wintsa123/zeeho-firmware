@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 copy_TM64_to_tm、mktime 的调用。
 // rea decompile_all
 // name: FUN_001b79b4
 // address: 0x1b79b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_midi_event_reset_decode、memcpy 的调用。
 // rea decompile_all
 // name: snd_midi_event_decode
 // address: 0x1a2cb8

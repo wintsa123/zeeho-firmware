@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 CarNavigatorName。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setCarNavigatorName
 // address: 0x1e6690

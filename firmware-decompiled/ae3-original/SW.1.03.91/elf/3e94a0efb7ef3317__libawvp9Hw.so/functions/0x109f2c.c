@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ConvertDistribution、GetBinaryProb 的调用。
 // rea decompile_all
 // name: ConvertDistribution
 // address: 0x109f2c

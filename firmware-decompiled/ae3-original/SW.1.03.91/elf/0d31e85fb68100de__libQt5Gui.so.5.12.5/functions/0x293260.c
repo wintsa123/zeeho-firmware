@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00290884。
 // rea decompile_all
 // name: QTextLayout::formats
 // address: 0x293260

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 ReadyUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setReadyUpgrade
 // address: 0x28e864

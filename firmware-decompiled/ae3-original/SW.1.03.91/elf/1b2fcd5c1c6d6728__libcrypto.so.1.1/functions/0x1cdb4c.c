@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、DSO_ctrl 的调用。
 // rea decompile_all
 // name: DSO_load
 // address: 0x1cdb4c

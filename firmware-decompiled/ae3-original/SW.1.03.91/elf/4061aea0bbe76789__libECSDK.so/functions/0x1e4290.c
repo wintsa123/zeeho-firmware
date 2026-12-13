@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Encode。
 // rea decompile_all
 // name: CarbitECSDK::Base64::Encode
 // address: 0x1e4290

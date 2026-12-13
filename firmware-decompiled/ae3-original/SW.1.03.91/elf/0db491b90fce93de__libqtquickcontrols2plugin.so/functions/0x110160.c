@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnimatedNode::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnimatedNode::qt_metacall
 // address: 0x110160

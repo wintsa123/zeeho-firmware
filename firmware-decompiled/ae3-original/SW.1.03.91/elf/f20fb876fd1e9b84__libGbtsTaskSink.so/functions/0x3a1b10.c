@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpCtResetPendingMsg、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetPlayStatusCmdSend
 // address: 0x3a1b10

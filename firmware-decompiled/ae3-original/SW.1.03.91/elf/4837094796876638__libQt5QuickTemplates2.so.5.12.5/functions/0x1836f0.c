@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitionChanged。
 // rea decompile_all
 // name: QQuickDelayButton::transitionChanged
 // address: 0x1836f0

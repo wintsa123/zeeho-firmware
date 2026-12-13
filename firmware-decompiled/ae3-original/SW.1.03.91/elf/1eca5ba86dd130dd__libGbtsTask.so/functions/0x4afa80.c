@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppModeChangeInd 消息。
 // rea decompile_all
 // name: CsrBtSppModeChangeIndSer
 // address: 0x4afa80

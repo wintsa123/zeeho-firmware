@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd1_pcm_write_mmap。
 // rea decompile_all
 // name: FUN_00168ae4
 // address: 0x168ae4

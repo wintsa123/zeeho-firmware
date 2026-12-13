@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QGuiApplicationPrivate::mouseEventFlags。
 // rea decompile_all
 // name: QMouseEvent::flags
 // address: 0x2182f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::__norm::_List_node_base::swap。
 // rea decompile_all
 // name: FUN_0019d944
 // address: 0x19d944

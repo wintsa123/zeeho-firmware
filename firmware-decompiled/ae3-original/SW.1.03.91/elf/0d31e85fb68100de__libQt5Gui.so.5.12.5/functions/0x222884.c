@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::setRgb、QColor::light 的调用。
 // rea decompile_all
 // name: qt_fusionPalette
 // address: 0x222884

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_find_node、asn1_der_decoding 的调用。
 // rea decompile_all
 // name: asn1_der_decoding_startEnd
 // address: 0x1073ec

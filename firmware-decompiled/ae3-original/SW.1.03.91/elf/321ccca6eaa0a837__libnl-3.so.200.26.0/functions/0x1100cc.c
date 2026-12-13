@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_total_size 的调用。
 // rea decompile_all
 // name: nlmsg_set_default_size
 // address: 0x1100cc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_set_default_link_policy_req，不传入参数。
 // rea decompile_all
 // name: dm_set_default_link_policy_req
 // address: 0x23a0b0

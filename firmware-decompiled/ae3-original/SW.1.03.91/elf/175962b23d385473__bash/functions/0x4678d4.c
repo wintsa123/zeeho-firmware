@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 begin_unwind_frame、unwind_protect_mem 的调用。
 // rea decompile_all
 // name: evalstring
 // address: 0x4678d4

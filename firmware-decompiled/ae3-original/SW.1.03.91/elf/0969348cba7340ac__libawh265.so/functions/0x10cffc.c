@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见打开文件流、向文件流写入数据的操作。
 // rea decompile_all
 // name: HevcSaveDecoderSliceData
 // address: 0x10cffc

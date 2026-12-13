@@ -1,3 +1,4 @@
+// 功能：调用 VideoEncodeCompStart 并返回其结果。
 // rea decompile_all
 // name: VideoEncodeCompStart
 // address: 0x102520

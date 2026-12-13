@@ -1,3 +1,4 @@
+// 功能：将调用转交给 passwordEditChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::passwordEditChanged
 // address: 0x208b90

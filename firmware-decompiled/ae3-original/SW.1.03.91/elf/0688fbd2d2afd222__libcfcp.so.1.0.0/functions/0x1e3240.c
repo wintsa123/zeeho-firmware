@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>>::tuple<mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>const&,std::_Placeholder<2>const&,std::_Placeholder<3>const&,true>
 // address: 0x1e3240

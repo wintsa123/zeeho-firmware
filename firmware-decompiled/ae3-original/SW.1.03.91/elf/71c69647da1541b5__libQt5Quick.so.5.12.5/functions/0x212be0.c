@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureFollowsItemSize。
 // rea decompile_all
 // name: QQuickFramebufferObject::textureFollowsItemSize
 // address: 0x212be0

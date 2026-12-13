@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 auVar3._8_8_ + auVar3._0_8_ 处的函数指针间接调用。
 // rea decompile_all
 // name: __once_proxy
 // address: 0x3d1b40

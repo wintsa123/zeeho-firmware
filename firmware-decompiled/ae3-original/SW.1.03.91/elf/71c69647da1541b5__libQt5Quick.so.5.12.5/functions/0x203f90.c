@@ -1,3 +1,4 @@
+// 功能：QQuickItem：重置 宽度。
 // rea decompile_all
 // name: QQuickItem::resetWidth
 // address: 0x203f90

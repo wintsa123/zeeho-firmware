@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgFindLinkWithAddr，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgFindLinkWithAddr
 // address: 0x23dcf0

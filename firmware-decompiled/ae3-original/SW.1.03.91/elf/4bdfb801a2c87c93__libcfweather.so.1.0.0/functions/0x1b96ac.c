@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::__detail::_Mod<unsigned_long,0ul,1ul,0ul,true,false>::__calc
 // address: 0x1b96ac

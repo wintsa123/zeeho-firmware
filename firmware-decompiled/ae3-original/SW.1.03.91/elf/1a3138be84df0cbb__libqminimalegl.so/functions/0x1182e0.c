@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEventDispatcherUNIX::processEvents。
 // rea decompile_all
 // name: <EXTERNAL>::QEventDispatcherUNIX::processEvents
 // address: 0x1182e0

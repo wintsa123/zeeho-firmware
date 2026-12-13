@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finishedTransition。
 // rea decompile_all
 // name: QQuickItemViewTransitioner::finishedTransition
 // address: 0x2037b0

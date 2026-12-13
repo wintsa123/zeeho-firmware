@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattDbAllocReq，不传入参数。
 // rea decompile_all
 // name: ancs_gattDbAllocReq
 // address: 0x23b4f0

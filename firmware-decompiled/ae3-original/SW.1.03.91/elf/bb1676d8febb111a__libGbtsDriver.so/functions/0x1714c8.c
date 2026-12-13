@@ -1,3 +1,4 @@
+// 功能：读取 addr_from_random。
 // rea decompile_all
 // name: get_addr_from_random
 // address: 0x1714c8

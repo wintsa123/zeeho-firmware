@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_keyword_name。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_keyword_name
 // address: 0x404640

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopup::accessibilityActiveChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickDialog::accessibilityActiveChanged
 // address: 0x1a524c

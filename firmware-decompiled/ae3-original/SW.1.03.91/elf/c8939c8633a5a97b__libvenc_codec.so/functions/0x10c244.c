@@ -1,3 +1,4 @@
+// 功能：发出 JFIF_info。
 // rea decompile_all
 // name: emit_JFIF_info
 // address: 0x10c244

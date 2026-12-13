@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 _ULaarch64_get_proc_info。
 // rea decompile_all
 // name: FUN_0010748c
 // address: 0x10748c

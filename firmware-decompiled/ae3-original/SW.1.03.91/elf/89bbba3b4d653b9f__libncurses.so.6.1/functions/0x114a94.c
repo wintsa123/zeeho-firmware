@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001143f8。
 // rea decompile_all
 // name: _nc_make_oldhash_sp
 // address: 0x114a94

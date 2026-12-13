@@ -1,3 +1,4 @@
+// 功能：QSaveFile：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSaveFile::metaObject
 // address: 0x269bb0

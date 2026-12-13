@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 - 0x30 < 5 的值。
 // rea decompile_all
 // name: FUN_0044ec08
 // address: 0x44ec08

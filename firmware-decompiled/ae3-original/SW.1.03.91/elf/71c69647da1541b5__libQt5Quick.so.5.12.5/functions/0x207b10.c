@@ -1,3 +1,4 @@
+// 功能：Renderer：删除 RemovedElements。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::deleteRemovedElements
 // address: 0x207b10

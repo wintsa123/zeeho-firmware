@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>::_M_not_empty_function<std::__future_base::_State_baseV2::_Setter<bool,bool&&>>
 // address: 0x230df0

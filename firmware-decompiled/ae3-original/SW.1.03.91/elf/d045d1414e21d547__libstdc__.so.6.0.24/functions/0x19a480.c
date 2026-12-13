@@ -1,3 +1,4 @@
+// 功能：构造 collate 对象。
 // rea decompile_all
 // name: std::collate<wchar_t>::collate
 // address: 0x19a480

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Modal。
 // rea decompile_all
 // name: QQuickPopup::setModal
 // address: 0x1b97d4

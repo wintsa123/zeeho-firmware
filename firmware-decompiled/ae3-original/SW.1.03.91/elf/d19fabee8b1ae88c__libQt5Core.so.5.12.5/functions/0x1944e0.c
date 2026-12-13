@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAnimationGroup::indexOfAnimation。
 // rea decompile_all
 // name: FUN_001944e0
 // address: 0x1944e0

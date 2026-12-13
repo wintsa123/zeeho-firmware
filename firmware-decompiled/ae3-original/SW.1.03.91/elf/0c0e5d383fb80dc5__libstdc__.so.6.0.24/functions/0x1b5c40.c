@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _ITM_RU8、_ITM_addUserCommitAction 的调用。
 // rea decompile_all
 // name: FUN_001b5c40
 // address: 0x1b5c40

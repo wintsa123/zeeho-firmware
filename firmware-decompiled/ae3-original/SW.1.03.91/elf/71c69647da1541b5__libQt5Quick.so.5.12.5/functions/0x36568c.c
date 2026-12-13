@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJSValue::isUndefined、QJSValue::isCallable 的调用。
 // rea decompile_all
 // name: FUN_0036568c
 // address: 0x36568c

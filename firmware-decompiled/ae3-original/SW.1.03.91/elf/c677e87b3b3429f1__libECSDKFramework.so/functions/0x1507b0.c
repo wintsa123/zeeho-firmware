@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：启用 DownloadPhoneAppHud。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::enableDownloadPhoneAppHud
 // address: 0x1507b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_read_bits、CdcMemFlushCache 的调用。
 // rea decompile_all
 // name: vp8_kfread_modes
 // address: 0x1038f8

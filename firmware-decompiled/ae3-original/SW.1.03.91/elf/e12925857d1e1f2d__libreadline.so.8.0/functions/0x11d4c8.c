@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_unix_line_discard、rl_unix_word_rubout 的调用。
 // rea decompile_all
 // name: FUN_0011d4c8
 // address: 0x11d4c8

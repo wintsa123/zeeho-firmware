@@ -1,3 +1,4 @@
+// 功能：析构 execution_context_service_base 对象。
 // rea decompile_all
 // name: asio::detail::execution_context_service_base<asio::detail::scheduler>::~execution_context_service_base
 // address: 0x1ec670

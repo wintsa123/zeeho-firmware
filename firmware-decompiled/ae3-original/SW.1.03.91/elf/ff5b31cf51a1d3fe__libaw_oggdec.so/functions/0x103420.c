@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGG_get_next_page，不传入参数。
 // rea decompile_all
 // name: AudioOGG_get_next_page
 // address: 0x103420

@@ -1,3 +1,4 @@
+// 功能：初始化 pid_buf。
 // rea decompile_all
 // name: init_pid_buf
 // address: 0x174634

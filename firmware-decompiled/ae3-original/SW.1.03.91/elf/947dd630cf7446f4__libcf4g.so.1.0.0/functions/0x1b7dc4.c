@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::four_g::BasicSimDateInfo,std::allocator<mmi::four_g::BasicSimDateInfo>,mmi::four_g::BasicSimDateInfo_const&>
 // address: 0x1b7dc4

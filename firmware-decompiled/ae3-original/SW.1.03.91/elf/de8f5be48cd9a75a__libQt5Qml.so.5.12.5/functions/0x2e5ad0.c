@@ -1,3 +1,4 @@
+// 功能：QQmlDataBlob：添加 Dependency。
 // rea decompile_all
 // name: QQmlDataBlob::addDependency
 // address: 0x2e5ad0

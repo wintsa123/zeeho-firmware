@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enabledChanged。
 // rea decompile_all
 // name: QQuickMouseArea::enabledChanged
 // address: 0x208e10

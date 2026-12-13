@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select、read 的调用。
 // rea decompile_all
 // name: thunk_FUN_00105ec8
 // address: 0x106188

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_sqr_fixed_top 的调用。
 // rea decompile_all
 // name: FUN_0029c76c
 // address: 0x29c76c

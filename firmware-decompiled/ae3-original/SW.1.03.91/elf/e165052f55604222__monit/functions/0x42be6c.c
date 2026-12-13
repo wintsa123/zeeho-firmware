@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、Mem_calloc 的调用。
 // rea decompile_all
 // name: encode_base64
 // address: 0x42be6c

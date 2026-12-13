@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::error_code::error_code、detail::scheduler::run 的调用。
 // rea decompile_all
 // name: asio::io_context::run
 // address: 0x20a824

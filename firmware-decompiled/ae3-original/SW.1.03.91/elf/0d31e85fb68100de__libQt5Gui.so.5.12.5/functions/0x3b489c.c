@@ -1,3 +1,4 @@
+// 功能：QOpenGLDebugMessage：创建 ApplicationMessage。
 // rea decompile_all
 // name: QOpenGLDebugMessage::createApplicationMessage
 // address: 0x3b489c

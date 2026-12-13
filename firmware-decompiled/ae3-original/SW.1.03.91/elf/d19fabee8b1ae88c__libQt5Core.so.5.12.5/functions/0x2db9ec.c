@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：移除 Method。
 // rea decompile_all
 // name: QMetaObjectBuilder::removeMethod
 // address: 0x2db9ec

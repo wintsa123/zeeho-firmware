@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkCreateImageView。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkCreateImageView
 // address: 0x1ef760

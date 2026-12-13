@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmScoConnectCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmDmScoConnectReqHandler
 // address: 0x4072b0

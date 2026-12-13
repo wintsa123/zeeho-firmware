@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_access_mask_any、snd_pcm_access_mask_reset 的调用。
 // rea decompile_all
 // name: FUN_0017dba0
 // address: 0x17dba0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reallocate。
 // rea decompile_all
 // name: QTextEngine::LayoutData::reallocate
 // address: 0x1df160

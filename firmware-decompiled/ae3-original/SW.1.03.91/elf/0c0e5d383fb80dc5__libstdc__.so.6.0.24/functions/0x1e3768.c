@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_Resume、operator_new__ 的调用。
 // rea decompile_all
 // name: std::__cxx11::collate<wchar_t>::do_transform
 // address: 0x1e3768

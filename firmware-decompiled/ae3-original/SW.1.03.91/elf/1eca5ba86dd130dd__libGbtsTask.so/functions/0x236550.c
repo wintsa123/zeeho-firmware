@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScUpdateAssocModel，不传入参数。
 // rea decompile_all
 // name: CsrBtScUpdateAssocModel
 // address: 0x236550

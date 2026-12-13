@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__const_get<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>
 // address: 0x1aba30

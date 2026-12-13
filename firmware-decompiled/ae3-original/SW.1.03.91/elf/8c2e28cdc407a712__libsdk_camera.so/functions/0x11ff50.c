@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 availSize。
 // rea decompile_all
 // name: <EXTERNAL>::availSize
 // address: 0x11ff50

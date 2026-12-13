@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ulong *)(param_1 + 0x30) >> 0x21 & 1 的值。
 // rea decompile_all
 // name: rtnl_link_has_vf_list
 // address: 0x128e74

@@ -1,3 +1,4 @@
+// 功能：析构 QJSValueIterator 对象。
 // rea decompile_all
 // name: QJSValueIterator::~QJSValueIterator
 // address: 0x21555c

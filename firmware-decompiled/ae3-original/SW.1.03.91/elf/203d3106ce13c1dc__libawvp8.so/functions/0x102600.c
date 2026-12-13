@@ -1,3 +1,4 @@
+// 功能：调用 vp8_parse_keyFrame_info 并返回其结果。
 // rea decompile_all
 // name: vp8_parse_keyFrame_info
 // address: 0x102600

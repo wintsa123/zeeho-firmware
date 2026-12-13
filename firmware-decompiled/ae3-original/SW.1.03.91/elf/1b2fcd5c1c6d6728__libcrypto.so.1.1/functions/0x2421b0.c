@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_MAC_DATA_free、PKCS12_MAC_DATA_new 的调用。
 // rea decompile_all
 // name: PKCS12_setup_mac
 // address: 0x2421b0

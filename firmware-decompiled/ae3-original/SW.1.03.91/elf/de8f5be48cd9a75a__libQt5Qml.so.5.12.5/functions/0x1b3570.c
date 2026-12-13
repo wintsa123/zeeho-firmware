@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaObjectForType。
 // rea decompile_all
 // name: QQmlEnginePrivate::metaObjectForType
 // address: 0x1b3570

@@ -1,3 +1,4 @@
+// 功能：QQuickApplicationWindow：设置 字体。
 // rea decompile_all
 // name: QQuickApplicationWindow::setFont
 // address: 0x18a140

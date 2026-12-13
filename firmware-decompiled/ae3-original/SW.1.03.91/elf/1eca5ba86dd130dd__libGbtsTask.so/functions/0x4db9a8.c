@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MCB_FindProtocol、CIDME_GetCidcbRemoteWithHandle 的调用。
 // rea decompile_all
 // name: MCB_ConnectInd
 // address: 0x4db9a8

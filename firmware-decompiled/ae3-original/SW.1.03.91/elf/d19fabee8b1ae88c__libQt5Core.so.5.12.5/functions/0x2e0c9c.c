@@ -1,3 +1,4 @@
+// 功能：QMimeData：设置 Urls。
 // rea decompile_all
 // name: QMimeData::setUrls
 // address: 0x2e0c9c

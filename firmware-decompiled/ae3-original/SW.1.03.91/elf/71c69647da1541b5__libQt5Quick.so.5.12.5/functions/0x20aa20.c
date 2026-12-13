@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlError::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlError::isValid
 // address: 0x20aa20

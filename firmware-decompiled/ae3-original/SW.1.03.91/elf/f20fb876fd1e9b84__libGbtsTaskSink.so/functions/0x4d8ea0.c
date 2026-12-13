@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_is_ble 的调用。
 // rea decompile_all
 // name: dm_amp_get_fc_type
 // address: 0x4d8ea0

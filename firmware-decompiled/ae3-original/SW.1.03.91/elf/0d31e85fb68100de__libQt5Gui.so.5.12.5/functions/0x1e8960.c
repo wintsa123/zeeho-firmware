@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offscreenSurface。
 // rea decompile_all
 // name: QPlatformOffscreenSurface::offscreenSurface
 // address: 0x1e8960

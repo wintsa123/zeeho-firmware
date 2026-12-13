@@ -1,3 +1,4 @@
+// 功能：返回表达式 (int)(((double)param_1 * (double)param_2) / 1000000.0) 的值。
 // rea decompile_all
 // name: rtnl_tc_calc_bufsize
 // address: 0x147358

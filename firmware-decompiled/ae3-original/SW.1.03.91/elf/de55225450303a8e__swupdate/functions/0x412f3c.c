@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 config_setting_lookup、config_setting_get_int 的调用。
 // rea decompile_all
 // name: FUN_00412f3c
 // address: 0x412f3c

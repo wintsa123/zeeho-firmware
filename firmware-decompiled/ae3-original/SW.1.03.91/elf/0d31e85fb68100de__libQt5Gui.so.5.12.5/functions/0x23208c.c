@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：设置 QGLContextHandle。
 // rea decompile_all
 // name: QOpenGLContext::setQGLContextHandle
 // address: 0x23208c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFormatCollection::format、QTextFormat::toBlockFormat 的调用。
 // rea decompile_all
 // name: FUN_002ae6cc
 // address: 0x2ae6cc

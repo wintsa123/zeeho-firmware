@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_prime_check。
 // rea decompile_all
 // name: FUN_00123c60
 // address: 0x123c60

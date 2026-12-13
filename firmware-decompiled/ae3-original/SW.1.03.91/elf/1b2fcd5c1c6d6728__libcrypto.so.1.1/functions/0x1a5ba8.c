@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_new、BN_free 的调用。
 // rea decompile_all
 // name: BN_lebin2bn
 // address: 0x1a5ba8

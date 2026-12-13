@@ -1,3 +1,4 @@
+// 功能：调用 QQuickIconImage::nameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00123788
 // address: 0x123788

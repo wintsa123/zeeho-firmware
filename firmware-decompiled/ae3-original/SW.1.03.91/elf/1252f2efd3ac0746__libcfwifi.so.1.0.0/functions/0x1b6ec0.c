@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：启动 WpaSupplicant。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::startWpaSupplicant
 // address: 0x1b6ec0

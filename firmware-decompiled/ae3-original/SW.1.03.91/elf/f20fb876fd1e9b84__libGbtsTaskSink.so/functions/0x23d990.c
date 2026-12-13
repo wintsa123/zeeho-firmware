@@ -1,3 +1,4 @@
+// 功能：处理 HfConnectInd。
 // rea decompile_all
 // name: handleHfConnectInd
 // address: 0x23d990

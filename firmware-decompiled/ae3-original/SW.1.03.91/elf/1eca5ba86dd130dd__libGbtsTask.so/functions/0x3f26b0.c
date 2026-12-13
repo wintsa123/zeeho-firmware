@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_authenticate_req、CsrBtCmDmLocalQueueHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmSmAuthenticateReqHandler
 // address: 0x3f26b0

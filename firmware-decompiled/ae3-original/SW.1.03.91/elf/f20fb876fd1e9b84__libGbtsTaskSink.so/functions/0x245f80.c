@@ -1,3 +1,4 @@
+// 功能：将调用转交给 acl_activity，不传入参数。
 // rea decompile_all
 // name: acl_activity
 // address: 0x245f80

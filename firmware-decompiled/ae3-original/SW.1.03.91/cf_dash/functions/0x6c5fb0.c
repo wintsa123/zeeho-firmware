@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalMileageUnitUpdated 信号。
 // rea decompile_all
 // name: VehichleData::signalMileageUnitUpdated
 // address: 0x6c5fb0

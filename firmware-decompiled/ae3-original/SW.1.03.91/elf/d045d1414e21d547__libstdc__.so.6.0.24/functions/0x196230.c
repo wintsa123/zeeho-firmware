@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Unwind_DeleteException。
 // rea decompile_all
 // name: <EXTERNAL>::_Unwind_DeleteException
 // address: 0x196230

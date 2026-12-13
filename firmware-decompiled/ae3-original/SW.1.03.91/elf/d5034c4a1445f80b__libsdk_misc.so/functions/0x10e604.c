@@ -1,3 +1,4 @@
+// 功能：创建 Timer。
 // rea decompile_all
 // name: createTimer
 // address: 0x10e604

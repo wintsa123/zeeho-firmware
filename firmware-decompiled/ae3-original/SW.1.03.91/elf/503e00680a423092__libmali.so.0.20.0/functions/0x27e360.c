@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0x8ca9。
 // rea decompile_all
 // name: FUN_0027e360
 // address: 0x27e360

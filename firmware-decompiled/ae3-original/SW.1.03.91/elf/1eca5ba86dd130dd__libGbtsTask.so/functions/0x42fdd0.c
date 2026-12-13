@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadLocalBdAddrCfm 消息。
 // rea decompile_all
 // name: CsrBtCmReadLocalBdAddrCfmSer
 // address: 0x42fdd0

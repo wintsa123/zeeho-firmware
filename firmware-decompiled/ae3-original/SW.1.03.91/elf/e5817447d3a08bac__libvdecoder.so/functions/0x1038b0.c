@@ -1,3 +1,4 @@
+// 功能：添加 FramePic。
 // rea decompile_all
 // name: addFramePic
 // address: 0x1038b0

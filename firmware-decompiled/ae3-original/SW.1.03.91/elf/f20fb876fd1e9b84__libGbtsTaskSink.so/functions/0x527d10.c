@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpIfconfigUpdateInd 消息。
 // rea decompile_all
 // name: CsrIpIfconfigUpdateIndSer
 // address: 0x527d10

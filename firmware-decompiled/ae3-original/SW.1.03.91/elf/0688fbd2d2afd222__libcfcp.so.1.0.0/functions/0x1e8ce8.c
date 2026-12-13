@@ -1,3 +1,4 @@
+// 功能：AbsCpChannelHandler：设置 MessageHandler。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::setMessageHandler
 // address: 0x1e8ce8

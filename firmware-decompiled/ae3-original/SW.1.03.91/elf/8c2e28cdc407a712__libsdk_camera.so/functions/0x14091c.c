@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 WaterMarkMultiple。
 // rea decompile_all
 // name: android::CameraHardware::setWaterMarkMultiple
 // address: 0x14091c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BackdDoorPage 日志“setTimeBLE2”。
 // rea decompile_all
 // name: FUN_0064caec
 // address: 0x64caec

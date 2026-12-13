@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_eq 的调用。
 // rea decompile_all
 // name: FUN_0058e6c0
 // address: 0x58e6c0

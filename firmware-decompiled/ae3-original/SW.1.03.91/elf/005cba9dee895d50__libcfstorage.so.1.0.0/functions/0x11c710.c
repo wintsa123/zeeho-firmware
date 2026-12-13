@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_assign。
 // rea decompile_all
 // name: std::__cxx11::string::_S_assign
 // address: 0x11c710

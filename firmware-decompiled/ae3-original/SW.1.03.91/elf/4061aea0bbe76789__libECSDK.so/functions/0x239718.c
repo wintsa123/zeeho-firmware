@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 Authentication。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAuthentication
 // address: 0x239718

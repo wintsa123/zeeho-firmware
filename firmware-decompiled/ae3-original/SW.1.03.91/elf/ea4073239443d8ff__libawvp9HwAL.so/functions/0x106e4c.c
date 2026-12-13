@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VP9Align、DWLMallocLinear 的调用。
 // rea decompile_all
 // name: Vp9AllocateProbCoutSeg
 // address: 0x106e4c

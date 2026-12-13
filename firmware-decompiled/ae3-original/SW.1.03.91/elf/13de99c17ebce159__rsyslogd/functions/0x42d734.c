@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 msgDestruct、dbgoprint 的调用。
 // rea decompile_all
 // name: FUN_0042d734
 // address: 0x42d734

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvClearStream、CsrBtAvIsCleanUpFinished 的调用。
 // rea decompile_all
 // name: CsrBtAvCmL2caCancelConnectAcceptCfmHandlerCleanup
 // address: 0x3900d4

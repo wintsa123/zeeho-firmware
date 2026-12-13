@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_av_remote_sink，不传入参数。
 // rea decompile_all
 // name: is_av_remote_sink
 // address: 0x236a30

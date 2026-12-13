@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _txnal_cow_string_C1_for_exceptions。
 // rea decompile_all
 // name: _txnal_cow_string_C1_for_exceptions
 // address: 0x1ee1c0

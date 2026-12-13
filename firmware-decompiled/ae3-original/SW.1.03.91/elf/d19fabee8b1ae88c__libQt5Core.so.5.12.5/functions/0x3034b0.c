@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextCodec::codecForHtml。
 // rea decompile_all
 // name: FUN_003034b0
 // address: 0x3034b0

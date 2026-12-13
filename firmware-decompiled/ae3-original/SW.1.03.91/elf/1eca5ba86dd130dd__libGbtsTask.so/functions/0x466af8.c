@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattDisconnectReq 消息。
 // rea decompile_all
 // name: CsrBtGattDisconnectReqSer
 // address: 0x466af8

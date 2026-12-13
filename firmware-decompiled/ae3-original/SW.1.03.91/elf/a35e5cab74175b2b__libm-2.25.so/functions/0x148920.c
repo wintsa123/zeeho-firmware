@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS 的调用。
 // rea decompile_all
 // name: expm1f
 // address: 0x148920

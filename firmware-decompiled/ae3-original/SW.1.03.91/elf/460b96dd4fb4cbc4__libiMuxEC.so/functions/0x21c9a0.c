@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pqueue_iterator、pqueue_next 的调用。
 // rea decompile_all
 // name: dtls1_retransmit_buffered_messages
 // address: 0x21c9a0

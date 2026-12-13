@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gcry_mpi_get_nbits。
 // rea decompile_all
 // name: <EXTERNAL>::gcry_mpi_get_nbits
 // address: 0x400ff0

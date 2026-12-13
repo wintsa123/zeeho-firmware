@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_unwind、CallSupervisor 的调用。
 // rea decompile_all
 // name: FUN_001048c8
 // address: 0x1048c8

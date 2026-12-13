@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00304cf0。
 // rea decompile_all
 // name: QQmlImports::resolveType
 // address: 0x305254

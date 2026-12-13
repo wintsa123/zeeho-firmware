@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_REQ_set_policy_id。
 // rea decompile_all
 // name: <EXTERNAL>::TS_REQ_set_policy_id
 // address: 0x41d300

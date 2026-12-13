@@ -1,3 +1,4 @@
+// 功能：QAbstractOpenGLFunctions：初始化 OpenGLFunctions。
 // rea decompile_all
 // name: QAbstractOpenGLFunctions::initializeOpenGLFunctions
 // address: 0x1e5260

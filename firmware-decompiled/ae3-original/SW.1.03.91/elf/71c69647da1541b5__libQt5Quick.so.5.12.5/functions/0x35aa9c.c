@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x738) 的值。
 // rea decompile_all
 // name: QQuickListView::snapMode
 // address: 0x35aa9c

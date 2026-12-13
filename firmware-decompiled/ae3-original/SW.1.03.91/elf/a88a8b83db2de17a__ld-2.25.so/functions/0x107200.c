@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、fillin_rpath 的调用。
 // rea decompile_all
 // name: decompose_rpath
 // address: 0x107200

@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: QOpenGLSharedResource::free
 // address: 0x1eb0d0

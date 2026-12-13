@@ -1,3 +1,4 @@
+// 功能：将调用转交给 id。
 // rea decompile_all
 // name: QOpenGLDebugMessage::id
 // address: 0x1ef4e0

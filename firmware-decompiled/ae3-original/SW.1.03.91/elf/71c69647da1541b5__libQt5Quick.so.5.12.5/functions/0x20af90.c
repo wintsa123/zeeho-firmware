@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isLinkHoveredConnected。
 // rea decompile_all
 // name: QQuickTextPrivate::isLinkHoveredConnected
 // address: 0x20af90

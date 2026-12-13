@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwipe 的 completed 信号。
 // rea decompile_all
 // name: QQuickSwipe::completed
 // address: 0x1e59cc

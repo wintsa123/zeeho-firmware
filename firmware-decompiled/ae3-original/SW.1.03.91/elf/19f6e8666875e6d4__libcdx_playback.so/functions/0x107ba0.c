@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompSetDecodeKeyFrameOnly 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompSetDecodeKeyFrameOnly
 // address: 0x107ba0

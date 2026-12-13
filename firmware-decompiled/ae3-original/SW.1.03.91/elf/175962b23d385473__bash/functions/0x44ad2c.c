@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hash_string、strcmp 的调用。
 // rea decompile_all
 // name: hash_search
 // address: 0x44ad2c

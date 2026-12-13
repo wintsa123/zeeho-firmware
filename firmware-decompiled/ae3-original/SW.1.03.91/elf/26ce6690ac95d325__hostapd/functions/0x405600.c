@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rtnl_link_alloc。
 // rea decompile_all
 // name: <EXTERNAL>::rtnl_link_alloc
 // address: 0x405600

@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 HttpUpgradeInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setHttpUpgradeInfo
 // address: 0x2732f0

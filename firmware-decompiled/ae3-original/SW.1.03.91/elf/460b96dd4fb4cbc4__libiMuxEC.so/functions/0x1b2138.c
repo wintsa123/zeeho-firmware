@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_access_pathv 的调用。
 // rea decompile_all
 // name: plist_access_path
 // address: 0x1b2138

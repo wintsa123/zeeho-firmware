@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFPromise<int>,std::allocator<mmi::utils::CFPromise<int>>>
 // address: 0x16fd88

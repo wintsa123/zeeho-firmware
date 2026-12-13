@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPaintedItem::QQuickPaintedItem、QPalette::QPalette 的调用。
 // rea decompile_all
 // name: FUN_00107aec
 // address: 0x107aec

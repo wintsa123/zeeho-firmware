@@ -1,3 +1,4 @@
+// 功能：IECAPPManagerListener：处理 ParallelWorldAudioSource 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAPPManagerListener::onParallelWorldAudioSource
 // address: 0x14ad08

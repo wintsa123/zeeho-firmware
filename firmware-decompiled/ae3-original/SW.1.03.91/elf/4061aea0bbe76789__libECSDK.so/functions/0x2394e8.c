@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 TransportLoop。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getTransportLoop
 // address: 0x2394e8

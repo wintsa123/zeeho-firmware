@@ -1,3 +1,4 @@
+// 功能：查找 next_pts。
 // rea decompile_all
 // name: find_next_pts
 // address: 0x18c60c

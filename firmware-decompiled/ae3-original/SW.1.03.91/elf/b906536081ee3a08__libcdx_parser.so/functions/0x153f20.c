@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free、memset 的调用。
 // rea decompile_all
 // name: DeinitialPsrIdx1TableReader
 // address: 0x153f20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isatty、fileno_unlocked 的调用。
 // rea decompile_all
 // name: FUN_00449854
 // address: 0x449854

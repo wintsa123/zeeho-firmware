@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blockLayout。
 // rea decompile_all
 // name: QTextCursorPrivate::blockLayout
 // address: 0x1e3360

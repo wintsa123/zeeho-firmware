@@ -1,3 +1,4 @@
+// 功能：读取 reset_status。
 // rea decompile_all
 // name: read_reset_status
 // address: 0x255008

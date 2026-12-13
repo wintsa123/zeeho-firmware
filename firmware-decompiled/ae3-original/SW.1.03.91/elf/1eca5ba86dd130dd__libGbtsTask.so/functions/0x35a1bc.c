@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、sprintf 的调用。
 // rea decompile_all
 // name: CsrBtSppAppStartDeactivateExt
 // address: 0x35a1bc

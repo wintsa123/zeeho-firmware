@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::executeBackground。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::executeBackground
 // address: 0x10c9f0

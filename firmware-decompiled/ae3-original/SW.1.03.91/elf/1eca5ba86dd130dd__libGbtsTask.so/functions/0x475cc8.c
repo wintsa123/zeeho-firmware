@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgNoiseEchoInd 消息。
 // rea decompile_all
 // name: CsrBtHfgNoiseEchoIndSer
 // address: 0x475cc8

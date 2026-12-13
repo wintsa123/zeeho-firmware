@@ -1,3 +1,4 @@
+// 功能：析构 QQuickTransform 对象。
 // rea decompile_all
 // name: QQuickTransform::~QQuickTransform
 // address: 0x2bab24

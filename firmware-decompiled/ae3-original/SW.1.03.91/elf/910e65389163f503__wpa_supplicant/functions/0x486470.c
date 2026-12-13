@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AES_set_encrypt_key、AES_wrap_key 的调用。
 // rea decompile_all
 // name: FUN_00486470
 // address: 0x486470

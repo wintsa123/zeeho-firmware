@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::wifi::WiFiPowerObserver>::shared_ptr<std::allocator<mmi::wifi::WiFiPowerObserver>,mmi::wifi::WiFiManagerService*>
 // address: 0x19511c

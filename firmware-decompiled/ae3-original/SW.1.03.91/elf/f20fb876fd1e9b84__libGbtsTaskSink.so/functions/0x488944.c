@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHoghTimeoutReq 消息。
 // rea decompile_all
 // name: CsrBtHoghTimeoutReqSer
 // address: 0x488944

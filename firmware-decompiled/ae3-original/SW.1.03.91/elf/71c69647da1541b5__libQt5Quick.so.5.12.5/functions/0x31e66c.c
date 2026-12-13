@@ -1,3 +1,4 @@
+// 功能：析构 QQuickMouseArea 对象。
 // rea decompile_all
 // name: QQuickMouseArea::~QQuickMouseArea
 // address: 0x31e66c

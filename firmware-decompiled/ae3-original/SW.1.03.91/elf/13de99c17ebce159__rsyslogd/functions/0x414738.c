@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 0x30) != 0 的值。
 // rea decompile_all
 // name: rsconfNeedDropPriv
 // address: 0x414738

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 topInsetChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::topInsetChanged
 // address: 0x1df0ec

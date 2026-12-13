@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecReturnAllSbmStreamsUnflush 并返回其结果。
 // rea decompile_all
 // name: HevcDecReturnAllSbmStreamsUnflush
 // address: 0x1031b0

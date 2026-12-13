@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::system_error::system_error、system_error 的调用。
 // rea decompile_all
 // name: asio::detail::do_throw_error
 // address: 0x2052b8

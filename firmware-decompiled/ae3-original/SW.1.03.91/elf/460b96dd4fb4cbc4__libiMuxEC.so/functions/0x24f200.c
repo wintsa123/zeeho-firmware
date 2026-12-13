@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_i2d 并返回其结果。
 // rea decompile_all
 // name: i2d_X509_CERT_AUX
 // address: 0x24f200

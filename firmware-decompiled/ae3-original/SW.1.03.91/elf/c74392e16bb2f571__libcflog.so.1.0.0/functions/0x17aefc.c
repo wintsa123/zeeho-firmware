@@ -1,3 +1,4 @@
+// 功能：ValueIteratorBase：比较两个值是否不同。
 // rea decompile_all
 // name: Json::ValueIteratorBase::operator!=
 // address: 0x17aefc

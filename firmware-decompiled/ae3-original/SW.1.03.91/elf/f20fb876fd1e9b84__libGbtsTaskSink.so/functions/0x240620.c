@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvOpenCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvOpenCfmSend
 // address: 0x240620

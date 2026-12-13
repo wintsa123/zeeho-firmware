@@ -1,3 +1,4 @@
+// 功能：QTextFormat：设置 ObjectIndex。
 // rea decompile_all
 // name: QTextFormat::setObjectIndex
 // address: 0x29b82c

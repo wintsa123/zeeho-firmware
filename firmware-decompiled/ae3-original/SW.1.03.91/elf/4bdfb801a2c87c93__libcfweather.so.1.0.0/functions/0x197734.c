@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::weather::WeatherManager>>::destroy<mmi::weather::WeatherManager>
 // address: 0x197734

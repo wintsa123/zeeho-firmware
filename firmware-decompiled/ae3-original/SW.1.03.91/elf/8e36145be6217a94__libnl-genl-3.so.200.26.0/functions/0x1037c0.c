@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genlmsg_hdr、genlmsg_user_hdr 的调用。
 // rea decompile_all
 // name: FUN_001037c0
 // address: 0x1037c0

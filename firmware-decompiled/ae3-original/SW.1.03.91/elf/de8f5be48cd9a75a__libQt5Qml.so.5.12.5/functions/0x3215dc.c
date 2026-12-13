@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUtf8_helper、QtQml::qmlWarning 的调用。
 // rea decompile_all
 // name: FUN_003215dc
 // address: 0x3215dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioALACSwap32BtoN、AudioALACSwap16BtoN 的调用。
 // rea decompile_all
 // name: AudioALACInit
 // address: 0x104c00

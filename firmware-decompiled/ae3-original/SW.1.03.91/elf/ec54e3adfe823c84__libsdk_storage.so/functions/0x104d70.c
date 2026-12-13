@@ -1,3 +1,4 @@
+// 功能：_Node：读取 Prev。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::_Node::getPrev
 // address: 0x104d70

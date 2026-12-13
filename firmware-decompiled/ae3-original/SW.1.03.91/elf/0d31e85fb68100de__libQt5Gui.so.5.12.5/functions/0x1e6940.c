@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dataChanged。
 // rea decompile_all
 // name: QClipboard::dataChanged
 // address: 0x1e6940

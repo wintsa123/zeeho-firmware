@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_ccm_digest。
 // rea decompile_all
 // name: nettle_ccm_aes256_digest
 // address: 0x10f710

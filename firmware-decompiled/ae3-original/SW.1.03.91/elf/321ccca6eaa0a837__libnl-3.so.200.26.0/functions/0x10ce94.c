@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_cache_mngr_add_cache 的调用。
 // rea decompile_all
 // name: nl_cache_mngr_add_cache_v2
 // address: 0x10ce94

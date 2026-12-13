@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QAbstractAnimation::group 的调用。
 // rea decompile_all
 // name: QAnimationGroup::event
 // address: 0x1990e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_get_default_cert_dir_env
 // address: 0x276180

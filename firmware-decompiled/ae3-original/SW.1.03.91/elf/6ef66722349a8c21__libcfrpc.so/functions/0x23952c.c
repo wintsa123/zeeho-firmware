@@ -1,3 +1,4 @@
+// 功能：unordered_map：清除内容。
 // rea decompile_all
 // name: std::unordered_map<std::__cxx11::string,std::shared_ptr<mmi::utils::FrameParser>,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::shared_ptr<mmi::utils::FrameParser>>>>::clear
 // address: 0x23952c

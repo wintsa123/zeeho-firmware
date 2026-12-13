@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libusb_lock_event_waiters，不传入参数。
 // rea decompile_all
 // name: libusb_lock_event_waiters
 // address: 0x104830

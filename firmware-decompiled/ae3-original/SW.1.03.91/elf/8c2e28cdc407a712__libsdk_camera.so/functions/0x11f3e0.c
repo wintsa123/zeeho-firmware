@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：判断是否为 Connected。
 // rea decompile_all
 // name: android::V4L2CameraDevice::isConnected
 // address: 0x11f3e0

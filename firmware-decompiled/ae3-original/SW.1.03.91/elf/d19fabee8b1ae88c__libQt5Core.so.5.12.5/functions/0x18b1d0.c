@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNull，不传入参数。
 // rea decompile_all
 // name: QDateTime::isNull
 // address: 0x18b1d0

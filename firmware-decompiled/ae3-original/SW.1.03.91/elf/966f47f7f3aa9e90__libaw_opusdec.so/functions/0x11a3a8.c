@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_init_decoder 的调用。
 // rea decompile_all
 // name: silk_InitDecoder
 // address: 0x11a3a8

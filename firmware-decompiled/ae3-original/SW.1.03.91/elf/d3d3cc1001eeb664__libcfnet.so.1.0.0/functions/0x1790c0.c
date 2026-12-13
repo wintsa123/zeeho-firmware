@@ -1,3 +1,4 @@
+// 功能：optional：将对象转换为布尔值。
 // rea decompile_all
 // name: std::optional::operator.cast.to.bool
 // address: 0x1790c0

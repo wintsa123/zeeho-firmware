@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 freeaddrinfo、CdxListDel 的调用。
 // rea decompile_all
 // name: SDSPollWrap
 // address: 0x10ed28

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strtoul、asn1_get_tag_der 的调用。
 // rea decompile_all
 // name: FUN_001061e4
 // address: 0x1061e4

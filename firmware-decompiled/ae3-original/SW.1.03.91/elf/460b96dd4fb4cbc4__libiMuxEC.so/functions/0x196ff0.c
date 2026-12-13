@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gettimeVal。
 // rea decompile_all
 // name: tihmstar::gettimeVal
 // address: 0x196ff0

@@ -1,3 +1,4 @@
+// 功能：QPictureIO：设置 状态。
 // rea decompile_all
 // name: QPictureIO::setStatus
 // address: 0x24d0a4

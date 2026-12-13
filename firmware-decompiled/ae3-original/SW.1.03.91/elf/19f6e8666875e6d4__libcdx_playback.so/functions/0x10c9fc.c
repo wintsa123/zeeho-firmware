@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BaseCompSetEos 的调用。
 // rea decompile_all
 // name: AudioRenderCompSetEOS
 // address: 0x10c9fc

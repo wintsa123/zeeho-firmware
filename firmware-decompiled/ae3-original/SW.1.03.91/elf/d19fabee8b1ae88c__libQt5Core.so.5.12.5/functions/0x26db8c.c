@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QUrl::scheme、QUrl::path 的调用。
 // rea decompile_all
 // name: FUN_0026db8c
 // address: 0x26db8c

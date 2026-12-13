@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_set_key_unchecked 的调用。
 // rea decompile_all
 // name: DES_fcrypt
 // address: 0x1c3790

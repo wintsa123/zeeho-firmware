@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPictureIO::inputFormats 的调用。
 // rea decompile_all
 // name: QPicture::inputFormats
 // address: 0x24e49c

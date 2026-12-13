@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 filebuf 的调用。
 // rea decompile_all
 // name: FUN_00208da0
 // address: 0x208da0

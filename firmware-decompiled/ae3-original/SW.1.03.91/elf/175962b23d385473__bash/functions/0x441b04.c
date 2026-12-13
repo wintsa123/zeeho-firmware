@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 make_bare_word、make_word_list 的调用。
 // rea decompile_all
 // name: list_rest_of_args
 // address: 0x441b04

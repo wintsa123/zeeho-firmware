@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _IO_putc。
 // rea decompile_all
 // name: <EXTERNAL>::_IO_putc
 // address: 0x10b530

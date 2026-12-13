@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_result、reset 的调用。
 // rea decompile_all
 // name: FUN_001a4a58
 // address: 0x1a4a58

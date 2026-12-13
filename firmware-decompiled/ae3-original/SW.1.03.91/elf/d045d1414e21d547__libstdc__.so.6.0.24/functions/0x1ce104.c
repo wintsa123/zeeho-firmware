@@ -1,3 +1,4 @@
+// 功能：wstring：插入元素。
 // rea decompile_all
 // name: std::__cxx11::wstring::insert<__gnu_cxx::__normal_iterator<wchar_t*,std::__cxx11::wstring>>
 // address: 0x1ce104

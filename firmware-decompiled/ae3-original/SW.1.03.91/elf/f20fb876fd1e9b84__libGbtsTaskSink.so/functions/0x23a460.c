@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScoGetNextNegotiateParms，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScoGetNextNegotiateParms
 // address: 0x23a460

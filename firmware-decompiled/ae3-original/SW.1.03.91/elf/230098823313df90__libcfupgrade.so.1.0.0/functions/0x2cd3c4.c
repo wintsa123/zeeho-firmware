@@ -1,3 +1,4 @@
+// 功能：UpgradeManager：启动 Upgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeManager::startUpgrade
 // address: 0x2cd3c4

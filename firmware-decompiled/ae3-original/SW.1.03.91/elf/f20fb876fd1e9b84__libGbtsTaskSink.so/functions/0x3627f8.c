@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcmp、CsrBtSppAppStartActivate 的调用。
 // rea decompile_all
 // name: spp_activate_callback
 // address: 0x3627f8

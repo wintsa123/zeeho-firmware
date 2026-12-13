@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 c32rtomb 的调用。
 // rea decompile_all
 // name: wctomb
 // address: 0x134290

@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：设置 当前索引。
 // rea decompile_all
 // name: QQuickMenu::setCurrentIndex
 // address: 0x1ad5ec

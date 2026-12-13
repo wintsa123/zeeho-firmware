@@ -1,3 +1,4 @@
+// 功能：QQuickMenuBar：判断是否为 Content。
 // rea decompile_all
 // name: QQuickMenuBar::isContent
 // address: 0x1afe78

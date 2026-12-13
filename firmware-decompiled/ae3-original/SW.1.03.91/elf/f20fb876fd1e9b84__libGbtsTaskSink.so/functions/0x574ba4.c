@@ -1,3 +1,4 @@
+// 功能：注册 app_le_callback。
 // rea decompile_all
 // name: register_app_le_callback
 // address: 0x574ba4

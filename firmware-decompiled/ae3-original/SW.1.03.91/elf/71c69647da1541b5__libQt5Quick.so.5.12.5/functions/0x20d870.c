@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offsetChanged。
 // rea decompile_all
 // name: QQuickPathView::offsetChanged
 // address: 0x20d870

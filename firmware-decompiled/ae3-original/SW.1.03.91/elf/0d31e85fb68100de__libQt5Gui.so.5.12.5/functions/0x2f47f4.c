@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toRgb、redF 的调用。
 // rea decompile_all
 // name: QColor::redF
 // address: 0x2f47f4

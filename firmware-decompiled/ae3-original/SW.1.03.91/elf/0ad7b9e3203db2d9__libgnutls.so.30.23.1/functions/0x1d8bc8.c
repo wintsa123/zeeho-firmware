@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_pubkey_get_pk_algorithm、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001d8bc8
 // address: 0x1d8bc8

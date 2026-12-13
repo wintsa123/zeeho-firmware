@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mutex::Autolock::Autolock、list_add_tail 的调用。
 // rea decompile_all
 // name: android::BufferListManager::push
 // address: 0x137364

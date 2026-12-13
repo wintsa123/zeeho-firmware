@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDecodeBufLen。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::getDecodeBufLen
 // address: 0x1069c0

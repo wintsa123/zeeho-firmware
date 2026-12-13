@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 GPSLongitude。
 // rea decompile_all
 // name: android::CallbackNotifier::setGPSLongitude
 // address: 0x11d7b0

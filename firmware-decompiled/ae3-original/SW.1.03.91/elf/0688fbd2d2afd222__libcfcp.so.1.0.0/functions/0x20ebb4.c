@@ -1,3 +1,4 @@
+// 功能：获取对象的实际地址。
 // rea decompile_all
 // name: std::addressof<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,false>>
 // address: 0x20ebb4

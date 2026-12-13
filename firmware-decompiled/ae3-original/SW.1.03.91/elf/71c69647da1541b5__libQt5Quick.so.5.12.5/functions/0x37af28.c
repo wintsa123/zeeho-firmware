@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 fragmentShaderChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::fragmentShaderChanged
 // address: 0x37af28

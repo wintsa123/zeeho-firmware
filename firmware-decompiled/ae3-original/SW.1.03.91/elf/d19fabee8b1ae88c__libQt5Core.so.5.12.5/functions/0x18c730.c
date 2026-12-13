@@ -1,3 +1,4 @@
+// 功能：将调用转交给 end。
 // rea decompile_all
 // name: QSequentialIterable::const_iterator::end
 // address: 0x18c730

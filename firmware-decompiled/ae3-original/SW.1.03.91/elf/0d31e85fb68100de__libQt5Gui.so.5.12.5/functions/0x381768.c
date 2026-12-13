@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*(long *)this + 0xc) - *(int *)(*(long *)this + 8) 的值。
 // rea decompile_all
 // name: QGridLayoutEngine::itemCount
 // address: 0x381768

@@ -1,3 +1,4 @@
+// 功能：析构 QSGNode 对象。
 // rea decompile_all
 // name: QSGNode::~QSGNode
 // address: 0x260284

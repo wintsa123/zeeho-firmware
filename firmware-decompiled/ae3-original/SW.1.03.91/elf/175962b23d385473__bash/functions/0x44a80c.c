@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00449e40。
 // rea decompile_all
 // name: expand_words_shellexp
 // address: 0x44a80c

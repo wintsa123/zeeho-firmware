@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_backward_char、_rl_vi_done_inserting 的调用。
 // rea decompile_all
 // name: rl_vi_movement_mode
 // address: 0x11a3d0

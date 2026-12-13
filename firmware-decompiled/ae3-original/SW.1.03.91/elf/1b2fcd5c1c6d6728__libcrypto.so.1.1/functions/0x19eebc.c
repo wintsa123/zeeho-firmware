@@ -1,3 +1,4 @@
+// 功能：调用 BN_BLINDING_invert_ex 并返回其结果。
 // rea decompile_all
 // name: BN_BLINDING_invert
 // address: 0x19eebc

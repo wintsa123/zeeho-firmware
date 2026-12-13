@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 AllDownloadSuccessIfNeeded。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyAllDownloadSuccessIfNeeded
 // address: 0x28caa8

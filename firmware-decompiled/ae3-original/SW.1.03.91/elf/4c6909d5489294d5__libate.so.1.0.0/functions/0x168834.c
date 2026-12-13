@@ -1,3 +1,4 @@
+// 功能：AteManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::ate::AteManagerService::onRpcRequest
 // address: 0x168834

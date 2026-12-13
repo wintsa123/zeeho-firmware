@@ -1,3 +1,4 @@
+// 功能：QQuickParticleAffector：判断是否为 Colliding。
 // rea decompile_all
 // name: QQuickParticleAffector::isColliding
 // address: 0x12f560

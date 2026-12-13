@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::setData。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::setData
 // address: 0x105290

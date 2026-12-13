@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、EVP_CIPHER_type 的调用。
 // rea decompile_all
 // name: PKCS7_set_cipher
 // address: 0x2786c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickStackView::replace。
 // rea decompile_all
 // name: FUN_001cac80
 // address: 0x1cac80

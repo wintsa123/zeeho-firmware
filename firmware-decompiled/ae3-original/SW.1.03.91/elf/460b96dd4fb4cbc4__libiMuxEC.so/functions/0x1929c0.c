@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREADID_set_pointer。
 // rea decompile_all
 // name: CRYPTO_THREADID_set_pointer
 // address: 0x1929c0

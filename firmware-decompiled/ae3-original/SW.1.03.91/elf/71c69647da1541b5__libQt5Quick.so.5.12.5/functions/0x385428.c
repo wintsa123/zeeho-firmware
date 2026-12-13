@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticEngine 的 stateChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticEngine::stateChanged
 // address: 0x385428

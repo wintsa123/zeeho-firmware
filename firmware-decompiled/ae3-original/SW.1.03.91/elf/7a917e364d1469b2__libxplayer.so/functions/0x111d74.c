@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: StreamCacheIsMpeg12KeyFrame
 // address: 0x111d74

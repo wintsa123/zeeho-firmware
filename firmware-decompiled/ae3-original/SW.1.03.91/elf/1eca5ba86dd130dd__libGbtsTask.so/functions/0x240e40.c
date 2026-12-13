@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdcRfcSearchReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdcRfcSearchReq_struct
 // address: 0x240e40

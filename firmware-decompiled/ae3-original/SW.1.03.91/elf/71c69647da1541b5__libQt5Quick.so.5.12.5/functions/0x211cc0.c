@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isRightToLeft。
 // rea decompile_all
 // name: QQuickTextEdit::isRightToLeft
 // address: 0x211cc0

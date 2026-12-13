@@ -1,3 +1,4 @@
+// 功能：将调用转交给 markDirtyNodesForRange。
 // rea decompile_all
 // name: QQuickTextEdit::markDirtyNodesForRange
 // address: 0x210e70

@@ -1,3 +1,4 @@
+// 功能：QGuiApplication：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QGuiApplication::metaObject
 // address: 0x205470

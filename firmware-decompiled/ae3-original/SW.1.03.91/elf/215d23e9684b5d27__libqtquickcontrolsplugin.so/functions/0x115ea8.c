@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromAscii_helper、QQuickImageProvider::QQuickImageProvider 的调用。
 // rea decompile_all
 // name: FUN_00115ea8
 // address: 0x115ea8

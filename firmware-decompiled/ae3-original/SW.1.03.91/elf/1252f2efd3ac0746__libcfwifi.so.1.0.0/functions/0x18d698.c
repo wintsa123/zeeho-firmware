@@ -1,3 +1,4 @@
+// 功能：WiFiManagerService：设置 模式。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::setMode
 // address: 0x18d698

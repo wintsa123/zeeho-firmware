@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、sbc_debug_config 的调用。
 // rea decompile_all
 // name: FUN_002ebdc8
 // address: 0x2ebdc8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase 的调用。
 // rea decompile_all
 // name: std::vector<std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>,std::allocator<std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>>>::_M_emplace_back_aux<std::set<void_const*,std::less<void_const*>,std::allocator<void_const*>>>
 // address: 0x713cd8

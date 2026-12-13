@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sincos。
 // rea decompile_all
 // name: <EXTERNAL>::sincos
 // address: 0x4054f0

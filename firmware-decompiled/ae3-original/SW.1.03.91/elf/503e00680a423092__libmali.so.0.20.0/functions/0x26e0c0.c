@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1bc 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glPrimitiveBoundingBoxEXT
 // address: 0x26e0c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tls12_get_sigid、EC_KEY_get0_group 的调用。
 // rea decompile_all
 // name: tls12_check_peer_sigalg
 // address: 0x1eea10

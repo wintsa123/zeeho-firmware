@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、__gmpn_modexact_1c_odd 的调用。
 // rea decompile_all
 // name: __gmpz_si_kronecker
 // address: 0x118408

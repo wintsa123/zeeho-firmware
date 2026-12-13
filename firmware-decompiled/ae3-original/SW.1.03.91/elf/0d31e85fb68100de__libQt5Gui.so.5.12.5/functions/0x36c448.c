@@ -1,3 +1,4 @@
+// 功能：构造 QDashedStrokeProcessor 对象。
 // rea decompile_all
 // name: QDashedStrokeProcessor::QDashedStrokeProcessor
 // address: 0x36c448

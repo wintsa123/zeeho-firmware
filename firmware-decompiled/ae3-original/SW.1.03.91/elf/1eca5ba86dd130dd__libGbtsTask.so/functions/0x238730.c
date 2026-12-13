@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ad_iterator_get_data_len，不传入参数。
 // rea decompile_all
 // name: ad_iterator_get_data_len
 // address: 0x238730

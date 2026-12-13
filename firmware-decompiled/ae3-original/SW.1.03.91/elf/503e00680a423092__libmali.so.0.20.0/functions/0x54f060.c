@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __floatunditf、__trunctfdf2 的调用。
 // rea decompile_all
 // name: FUN_0054f060
 // address: 0x54f060

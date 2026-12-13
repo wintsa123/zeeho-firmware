@@ -1,3 +1,4 @@
+// 功能：QQuickTextField：更新 PaintNode。
 // rea decompile_all
 // name: QQuickTextField::updatePaintNode
 // address: 0x1d596c

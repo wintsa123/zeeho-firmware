@@ -1,3 +1,4 @@
+// 功能：list：返回元素数量。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::size
 // address: 0x1450f4

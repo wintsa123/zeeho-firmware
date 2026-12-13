@@ -1,3 +1,4 @@
+// 功能：将 (_Optional_base<bool>)0x0 写入 this[1]。
 // rea decompile_all
 // name: std::_Optional_base<bool>::_M_destruct
 // address: 0x1be904

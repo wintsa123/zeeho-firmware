@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemView::geometryChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickListView::geometryChanged
 // address: 0x3614b8

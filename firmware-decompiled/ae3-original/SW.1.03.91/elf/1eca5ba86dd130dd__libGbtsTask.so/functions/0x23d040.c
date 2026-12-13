@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListSearchOffsetUint32，不传入参数。
 // rea decompile_all
 // name: CsrCmnListSearchOffsetUint32
 // address: 0x23d040

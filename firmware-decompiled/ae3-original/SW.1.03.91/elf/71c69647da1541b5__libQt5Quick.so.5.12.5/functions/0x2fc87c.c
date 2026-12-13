@@ -1,3 +1,4 @@
+// 功能：QQuickTextNode：添加 Image。
 // rea decompile_all
 // name: QQuickTextNode::addImage
 // address: 0x2fc87c

@@ -1,3 +1,4 @@
+// 功能：QInternalMimeData：检查是否具有 格式。
 // rea decompile_all
 // name: QInternalMimeData::hasFormat
 // address: 0x21db28

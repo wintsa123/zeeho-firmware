@@ -1,3 +1,4 @@
+// 功能：构造 codecvt 对象。
 // rea decompile_all
 // name: std::codecvt<wchar_t,char,__mbstate_t>::codecvt
 // address: 0x1e72b0

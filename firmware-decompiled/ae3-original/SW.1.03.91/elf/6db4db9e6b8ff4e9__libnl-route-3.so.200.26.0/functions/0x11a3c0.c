@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_put_nested。
 // rea decompile_all
 // name: <EXTERNAL>::nla_put_nested
 // address: 0x11a3c0

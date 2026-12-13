@@ -1,3 +1,4 @@
+// 功能：解析 shellopts。
 // rea decompile_all
 // name: parse_shellopts
 // address: 0x46d964

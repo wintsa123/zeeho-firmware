@@ -1,3 +1,4 @@
+// 功能：返回全局数据 PTR_DAT_005252f0。
 // rea decompile_all
 // name: FUN_00432b70
 // address: 0x432b70

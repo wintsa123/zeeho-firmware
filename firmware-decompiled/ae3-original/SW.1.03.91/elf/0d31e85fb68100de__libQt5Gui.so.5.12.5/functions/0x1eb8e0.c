@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalize。
 // rea decompile_all
 // name: QVector3D::normalize
 // address: 0x1eb8e0

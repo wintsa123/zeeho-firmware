@@ -1,3 +1,4 @@
+// 功能：QQuickPath：启动 X。
 // rea decompile_all
 // name: QQuickPath::startX
 // address: 0x20fa40

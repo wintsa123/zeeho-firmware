@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance、std::string::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: FUN_00f367a8
 // address: 0xf367a8

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrDataStoreDeleteCfm 消息。
 // rea decompile_all
 // name: CsrDataStoreDeleteCfmSer
 // address: 0x51be30

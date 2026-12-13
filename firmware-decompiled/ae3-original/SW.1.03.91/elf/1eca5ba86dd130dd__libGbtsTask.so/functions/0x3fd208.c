@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_dual_mode、has_other_connection 的调用。
 // rea decompile_all
 // name: FUN_003fd208
 // address: 0x3fd208

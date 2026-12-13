@@ -1,3 +1,4 @@
+// 功能：将调用转交给 combine。
 // rea decompile_all
 // name: QGridLayoutBox::combine
 // address: 0x1deef0

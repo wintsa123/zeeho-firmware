@@ -1,3 +1,4 @@
+// 功能：QQuickPathQuad：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathQuad::addToPath
 // address: 0x258b6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applyDownloadResultsBack。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::applyDownloadResultsBack
 // address: 0x21f3c0

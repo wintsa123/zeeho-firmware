@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 expm1。
 // rea decompile_all
 // name: <EXTERNAL>::expm1
 // address: 0x1b2930

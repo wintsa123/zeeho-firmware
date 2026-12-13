@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0024bbe0。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::combinedMatrix
 // address: 0x25f188

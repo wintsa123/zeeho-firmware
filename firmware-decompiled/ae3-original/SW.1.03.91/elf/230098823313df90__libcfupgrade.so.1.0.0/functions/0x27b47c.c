@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 MultiPackageModule。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isMultiPackageModule
 // address: 0x27b47c

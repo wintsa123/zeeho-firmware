@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::supportsRollback
 // address: 0x2c1754

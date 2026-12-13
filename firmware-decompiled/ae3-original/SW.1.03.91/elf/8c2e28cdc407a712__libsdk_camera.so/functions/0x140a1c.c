@@ -1,3 +1,4 @@
+// 功能：CameraHardware：发送 Command。
 // rea decompile_all
 // name: android::CameraHardware::sendCommand
 // address: 0x140a1c

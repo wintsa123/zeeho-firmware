@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_pbump。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::_M_pbump
 // address: 0x18a070

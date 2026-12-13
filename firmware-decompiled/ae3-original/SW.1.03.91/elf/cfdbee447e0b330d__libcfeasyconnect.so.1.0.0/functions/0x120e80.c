@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::weak_ptr<mmi::easy::IEasyConnectObserver>>::construct<std::weak_ptr<mmi::easy::IEasyConnectObserver>,std::weak_ptr<mmi::easy::IEasyConnectObserver>>
 // address: 0x120e80

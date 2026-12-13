@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKEY_CTX_ctrl。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKEY_CTX_ctrl
 // address: 0x41e5c0

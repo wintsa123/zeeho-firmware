@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 LeaveEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleLeaveEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fbe94

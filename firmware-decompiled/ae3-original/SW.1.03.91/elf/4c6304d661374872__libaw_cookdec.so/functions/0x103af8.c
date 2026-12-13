@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: AudioCOOKrm_stream_get_preroll
 // address: 0x103af8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::upgrade::UpgradeUtils::fileExists。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::upgrade::UpgradeUtils::fileExists
 // address: 0x1610c0

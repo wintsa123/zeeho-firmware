@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查函数指针 DAT_004ae5c8 是否为空。
 // rea decompile_all
 // name: driver_onHciEvtBtVendor
 // address: 0x19e0c0

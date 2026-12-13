@@ -1,3 +1,4 @@
+// 功能：析构 HandlerInfo 对象。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::HandlerInfo::~HandlerInfo
 // address: 0x147050

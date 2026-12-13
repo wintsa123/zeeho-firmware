@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __flags2str。
 // rea decompile_all
 // name: idiagnl_tcpopts2str
 // address: 0x1057b8

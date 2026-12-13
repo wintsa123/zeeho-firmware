@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_elem_new_common，不传入参数。
 // rea decompile_all
 // name: tplg_elem_new_common
 // address: 0x135dc0

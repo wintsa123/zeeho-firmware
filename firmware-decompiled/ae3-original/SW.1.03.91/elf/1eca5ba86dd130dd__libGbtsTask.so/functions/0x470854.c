@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: DM_SM_READ_DEVICE_CFM_TSer
 // address: 0x470854

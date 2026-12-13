@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_create_cert、X509_alias_get0 的调用。
 // rea decompile_all
 // name: PKCS12_add_cert
 // address: 0x240994

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003187ac。
 // rea decompile_all
 // name: QQuickTextEdit::leftPadding
 // address: 0x314144

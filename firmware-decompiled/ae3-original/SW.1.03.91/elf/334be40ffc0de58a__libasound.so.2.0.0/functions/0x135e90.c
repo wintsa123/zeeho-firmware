@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_client_id，不传入参数。
 // rea decompile_all
 // name: snd_seq_client_id
 // address: 0x135e90

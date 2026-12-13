@@ -1,3 +1,4 @@
+// 功能：iterator：执行赋值操作。
 // rea decompile_all
 // name: QTextFrame::iterator::operator=
 // address: 0x29e620

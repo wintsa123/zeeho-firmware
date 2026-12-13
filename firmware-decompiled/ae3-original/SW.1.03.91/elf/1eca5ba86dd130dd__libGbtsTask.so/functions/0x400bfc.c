@@ -1,3 +1,4 @@
+// 功能：更新 LogicalChannelTypeMaskAndNumber。
 // rea decompile_all
 // name: updateLogicalChannelTypeMaskAndNumber
 // address: 0x400bfc

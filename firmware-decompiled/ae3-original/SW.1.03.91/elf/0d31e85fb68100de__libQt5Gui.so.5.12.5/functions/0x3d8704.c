@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QOpenGLWindow::qt_metacast
 // address: 0x3d8704

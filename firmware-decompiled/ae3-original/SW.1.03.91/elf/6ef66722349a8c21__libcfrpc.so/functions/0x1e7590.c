@@ -1,3 +1,4 @@
+// 功能：析构 AsioWaitData 对象。
 // rea decompile_all
 // name: mmi::utils::AsioWaitData::~AsioWaitData
 // address: 0x1e7590

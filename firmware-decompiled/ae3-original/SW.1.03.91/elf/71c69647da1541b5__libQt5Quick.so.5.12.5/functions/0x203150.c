@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoScrollChanged。
 // rea decompile_all
 // name: QQuickTextInput::autoScrollChanged
 // address: 0x203150

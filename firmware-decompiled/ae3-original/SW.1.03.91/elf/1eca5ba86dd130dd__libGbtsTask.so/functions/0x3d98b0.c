@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUuidCompare。
 // rea decompile_all
 // name: CsrBtSdGattDbCompareServiceUuid
 // address: 0x3d98b0

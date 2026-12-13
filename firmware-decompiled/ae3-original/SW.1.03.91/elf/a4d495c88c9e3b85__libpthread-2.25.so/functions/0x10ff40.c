@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_ForcedUnwind、abort 的调用。
 // rea decompile_all
 // name: __pthread_unwind
 // address: 0x10ff40

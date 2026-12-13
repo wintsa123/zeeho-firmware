@@ -1,3 +1,4 @@
+// 功能：调用 sub_ssa_ass_convert_colorValue 并返回其结果。
 // rea decompile_all
 // name: sub_ssa_ass_convert_colorValue
 // address: 0x1037f0

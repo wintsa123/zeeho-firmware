@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::pixelSize。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::pixelSize
 // address: 0x20cea0

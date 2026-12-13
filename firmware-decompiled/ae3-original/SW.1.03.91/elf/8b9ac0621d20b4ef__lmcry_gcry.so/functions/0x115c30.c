@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propConstruct，不传入参数。
 // rea decompile_all
 // name: propConstruct
 // address: 0x115c30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHiddFreeUpstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtHiddFreeUpstreamMessageContents
 // address: 0x23d090

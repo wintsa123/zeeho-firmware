@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompRequestReleasePicture 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompRequestReleasePicture
 // address: 0x1077c0

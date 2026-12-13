@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00117780，不传入参数。
 // rea decompile_all
 // name: fuse_setup
 // address: 0x1179d4

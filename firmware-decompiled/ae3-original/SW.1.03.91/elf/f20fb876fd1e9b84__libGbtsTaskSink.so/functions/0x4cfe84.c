@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_exists、dm_acl_is_ble 的调用。
 // rea decompile_all
 // name: FUN_004cfe84
 // address: 0x4cfe84

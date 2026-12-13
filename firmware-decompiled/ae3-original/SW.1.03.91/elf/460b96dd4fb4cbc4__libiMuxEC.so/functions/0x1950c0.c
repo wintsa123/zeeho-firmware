@@ -1,3 +1,4 @@
+// 功能：调用 _CONF_new_data 并返回其结果。
 // rea decompile_all
 // name: _CONF_new_data
 // address: 0x1950c0

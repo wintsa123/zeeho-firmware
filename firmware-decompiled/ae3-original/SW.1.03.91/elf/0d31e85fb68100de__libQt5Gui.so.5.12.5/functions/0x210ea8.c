@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 frameMargins 的调用。
 // rea decompile_all
 // name: QWindow::frameGeometry
 // address: 0x210ea8

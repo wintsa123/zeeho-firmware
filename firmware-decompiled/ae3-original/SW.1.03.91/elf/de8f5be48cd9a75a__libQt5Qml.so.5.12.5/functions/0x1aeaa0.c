@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isComposite。
 // rea decompile_all
 // name: QQmlType::isComposite
 // address: 0x1aeaa0

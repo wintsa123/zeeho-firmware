@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheCreate 并返回其结果。
 // rea decompile_all
 // name: StreamCacheCreate
 // address: 0x104330

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dcgettext。
 // rea decompile_all
 // name: gettext
 // address: 0x12b2e0

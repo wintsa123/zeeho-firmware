@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar3 + 1。
 // rea decompile_all
 // name: callGetCount
 // address: 0x328f8c

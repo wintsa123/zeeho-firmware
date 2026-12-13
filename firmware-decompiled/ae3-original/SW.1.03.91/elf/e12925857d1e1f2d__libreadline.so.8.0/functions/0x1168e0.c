@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_move_vert，不传入参数。
 // rea decompile_all
 // name: _rl_move_vert
 // address: 0x1168e0

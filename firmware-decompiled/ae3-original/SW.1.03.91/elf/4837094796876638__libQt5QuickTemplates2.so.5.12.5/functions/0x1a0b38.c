@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 BaselineOffset。
 // rea decompile_all
 // name: QQuickControlPrivate::updateBaselineOffset
 // address: 0x1a0b38

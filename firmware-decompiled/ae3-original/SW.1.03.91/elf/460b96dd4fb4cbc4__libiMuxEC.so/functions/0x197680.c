@@ -1,3 +1,4 @@
+// 功能：调用 BN_usub 并返回其结果。
 // rea decompile_all
 // name: BN_usub
 // address: 0x197680

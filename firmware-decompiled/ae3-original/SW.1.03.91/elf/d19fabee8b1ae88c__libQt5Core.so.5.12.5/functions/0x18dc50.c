@@ -1,3 +1,4 @@
+// 功能：QSocketNotifier：设置 启用状态。
 // rea decompile_all
 // name: QSocketNotifier::setEnabled
 // address: 0x18dc50

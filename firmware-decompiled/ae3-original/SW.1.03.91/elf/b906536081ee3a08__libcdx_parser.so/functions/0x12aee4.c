@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MoovGetBe32、MoovGetBe64 的调用。
 // rea decompile_all
 // name: _MovParseMdhd
 // address: 0x12aee4

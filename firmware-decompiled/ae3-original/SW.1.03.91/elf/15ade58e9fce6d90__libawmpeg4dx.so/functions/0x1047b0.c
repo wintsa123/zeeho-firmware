@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wmvPredictAC。
 // rea decompile_all
 // name: wmvPredictAC
 // address: 0x1047b0

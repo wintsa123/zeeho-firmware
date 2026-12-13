@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 path、QString::endsWith 的调用。
 // rea decompile_all
 // name: QAbstractFileEngineIterator::currentFilePath
 // address: 0x24dd20

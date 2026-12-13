@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IonDmaSync、SunxiMemFlushCache 的调用。
 // rea decompile_all
 // name: flushCache
 // address: 0x101908

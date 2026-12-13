@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTextDocument::~QTextDocument。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::~QTextDocument
 // address: 0x20eaa0

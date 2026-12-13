@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 screenChanged 信号。
 // rea decompile_all
 // name: QWindow::screenChanged
 // address: 0x20f874

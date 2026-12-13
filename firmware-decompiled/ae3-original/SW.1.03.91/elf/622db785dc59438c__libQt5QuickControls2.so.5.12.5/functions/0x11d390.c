@@ -1,3 +1,4 @@
+// 功能：析构 QQuickIconLabel 对象。
 // rea decompile_all
 // name: QQuickIconLabel::~QQuickIconLabel
 // address: 0x11d390

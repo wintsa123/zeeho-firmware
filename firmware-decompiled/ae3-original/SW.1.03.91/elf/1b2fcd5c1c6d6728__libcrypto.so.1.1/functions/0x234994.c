@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_strlcpy 的调用。
 // rea decompile_all
 // name: OPENSSL_strlcat
 // address: 0x234994

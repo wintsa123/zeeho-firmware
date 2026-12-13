@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Link。
 // rea decompile_all
 // name: QQuickPalette::setLink
 // address: 0x184420

@@ -1,3 +1,4 @@
+// 功能：返回表达式 LZCOUNT(param_1) 的值。
 // rea decompile_all
 // name: __clzdi2
 // address: 0x102ff8

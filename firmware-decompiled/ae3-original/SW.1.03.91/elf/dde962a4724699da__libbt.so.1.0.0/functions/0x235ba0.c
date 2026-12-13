@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<std::__cxx11::string>::setValue
 // address: 0x235ba0

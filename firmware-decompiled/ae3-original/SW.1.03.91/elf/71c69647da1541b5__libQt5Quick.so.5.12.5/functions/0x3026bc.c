@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 validatorChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::validatorChanged
 // address: 0x3026bc

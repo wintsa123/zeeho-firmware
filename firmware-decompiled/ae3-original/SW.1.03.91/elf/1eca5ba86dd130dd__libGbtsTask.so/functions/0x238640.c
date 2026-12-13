@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHcishimInsertLengthByOpcode，不传入参数。
 // rea decompile_all
 // name: CsrBtHcishimInsertLengthByOpcode
 // address: 0x238640

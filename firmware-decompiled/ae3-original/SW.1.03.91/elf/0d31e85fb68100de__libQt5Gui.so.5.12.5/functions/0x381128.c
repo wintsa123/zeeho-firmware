@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(this + ((ulong)(param_2 == 1) + 4) * 4) 的值。
 // rea decompile_all
 // name: QGridLayoutItem::columnSpan
 // address: 0x381128

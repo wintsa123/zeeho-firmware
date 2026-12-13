@@ -1,3 +1,4 @@
+// 功能：调用 calloc 分配清零的内存。
 // rea decompile_all
 // name: FUN_002b47d4
 // address: 0x2b47d4

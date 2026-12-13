@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>::allocator<void>
 // address: 0x22445c

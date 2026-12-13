@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Mid。
 // rea decompile_all
 // name: QQuickPalette::setMid
 // address: 0x1b58e8

@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：设置 Pos。
 // rea decompile_all
 // name: QEglFSCursor::setPos
 // address: 0x12f63c

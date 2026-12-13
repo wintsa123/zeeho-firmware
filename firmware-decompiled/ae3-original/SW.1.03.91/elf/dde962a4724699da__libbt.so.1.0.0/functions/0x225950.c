@@ -1,3 +1,4 @@
+// 功能：构造 _Vector_base 对象。
 // rea decompile_all
 // name: std::_Vector_base<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>::_Vector_base
 // address: 0x225950

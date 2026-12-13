@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_003101cc。
 // rea decompile_all
 // name: QQuickTextEdit::preeditText
 // address: 0x3124f8

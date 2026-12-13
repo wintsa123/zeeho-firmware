@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,void(mmi::log::FourGMonitor::*)(),mmi::log::FourGMonitor*>::_M_tail
 // address: 0x189628

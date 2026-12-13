@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vswscanf 的调用。
 // rea decompile_all
 // name: swscanf
 // address: 0x163f70

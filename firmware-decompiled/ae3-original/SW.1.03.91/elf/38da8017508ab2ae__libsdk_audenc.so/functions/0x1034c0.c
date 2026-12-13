@@ -1,3 +1,4 @@
+// 功能：AutAudioEnc：设置 AudioEncDataCb。
 // rea decompile_all
 // name: AutAudioEnc::setAudioEncDataCb
 // address: 0x1034c0

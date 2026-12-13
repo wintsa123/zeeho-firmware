@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_48 != 0。
 // rea decompile_all
 // name: FUN_00eb95b8
 // address: 0xeb95b8

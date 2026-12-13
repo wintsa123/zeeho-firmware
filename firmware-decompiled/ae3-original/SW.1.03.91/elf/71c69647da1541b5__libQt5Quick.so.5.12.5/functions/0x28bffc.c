@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 PreferredRenderTarget。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setPreferredRenderTarget
 // address: 0x28bffc

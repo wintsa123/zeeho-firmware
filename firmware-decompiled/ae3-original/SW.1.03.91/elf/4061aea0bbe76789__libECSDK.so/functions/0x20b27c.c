@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::Socket::Socket 的调用。
 // rea decompile_all
 // name: FUN_0020b27c
 // address: 0x20b27c

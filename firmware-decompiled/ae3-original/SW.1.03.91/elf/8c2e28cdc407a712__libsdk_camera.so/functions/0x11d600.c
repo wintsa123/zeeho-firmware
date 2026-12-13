@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 FlashMode。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setFlashMode
 // address: 0x11d600

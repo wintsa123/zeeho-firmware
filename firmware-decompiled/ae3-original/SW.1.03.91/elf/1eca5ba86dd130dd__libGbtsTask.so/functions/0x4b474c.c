@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_control_conftab、L2CA_AutoConnectReq 的调用。
 // rea decompile_all
 // name: FUN_004b474c
 // address: 0x4b474c

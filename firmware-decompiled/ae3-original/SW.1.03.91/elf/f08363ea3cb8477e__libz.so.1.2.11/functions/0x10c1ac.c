@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gzputc。
 // rea decompile_all
 // name: FUN_0010c1ac
 // address: 0x10c1ac

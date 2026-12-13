@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sched_get_priority_min、sched_get_priority_max 的调用。
 // rea decompile_all
 // name: FUN_001a4b3c
 // address: 0x1a4b3c

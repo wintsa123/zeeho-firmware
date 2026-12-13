@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_invert。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_invert
 // address: 0x107e10

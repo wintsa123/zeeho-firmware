@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_fdiv_r_2exp。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_fdiv_r_2exp
 // address: 0x131060

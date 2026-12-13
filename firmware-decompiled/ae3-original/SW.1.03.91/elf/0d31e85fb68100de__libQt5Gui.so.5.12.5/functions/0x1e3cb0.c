@@ -1,3 +1,4 @@
+// 功能：将调用转交给 previousLogicalPosition。
 // rea decompile_all
 // name: QTextEngine::previousLogicalPosition
 // address: 0x1e3cb0

@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<mmi::wifi::WiFiMode>::operator=
 // address: 0x18ad00

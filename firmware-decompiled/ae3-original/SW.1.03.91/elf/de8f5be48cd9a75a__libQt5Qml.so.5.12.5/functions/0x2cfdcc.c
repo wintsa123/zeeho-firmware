@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：设置 数据。
 // rea decompile_all
 // name: QQmlComponent::setData
 // address: 0x2cfdcc

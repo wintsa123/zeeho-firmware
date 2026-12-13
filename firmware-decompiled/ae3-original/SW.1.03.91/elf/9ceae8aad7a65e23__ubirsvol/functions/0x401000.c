@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getopt_long、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00401000
 // address: 0x401000

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_response_get1_basic。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_response_get1_basic
 // address: 0x11c710

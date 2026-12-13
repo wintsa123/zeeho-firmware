@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 end 的调用。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_erase
 // address: 0x1fd028

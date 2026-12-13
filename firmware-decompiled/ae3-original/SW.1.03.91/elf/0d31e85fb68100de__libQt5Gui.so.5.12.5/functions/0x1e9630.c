@@ -1,3 +1,4 @@
+// 功能：将调用转交给 squareToQuad。
 // rea decompile_all
 // name: QTransform::squareToQuad
 // address: 0x1e9630

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectPrivate::signal。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectPrivate::signal
 // address: 0x1aff70

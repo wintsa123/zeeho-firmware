@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 d2i_SSL_SESSION。
 // rea decompile_all
 // name: <EXTERNAL>::d2i_SSL_SESSION
 // address: 0x41c1c0

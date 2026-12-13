@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getpid、opendir 的调用。
 // rea decompile_all
 // name: FUN_0012df78
 // address: 0x12df78

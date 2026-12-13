@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::imu::IMURpcListener,std::allocator<mmi::imu::IMURpcListener>,std::weak_ptr<mmi::imu::IMUManager>&>
 // address: 0x1347d8

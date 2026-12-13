@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPixmap::width、QPixmap::height 的调用。
 // rea decompile_all
 // name: FUN_00253518
 // address: 0x253518

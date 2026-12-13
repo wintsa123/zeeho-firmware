@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logicalDotsPerInch，不传入参数。
 // rea decompile_all
 // name: QScreen::logicalDotsPerInch
 // address: 0x1ecfa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilInitEx，不传入参数。
 // rea decompile_all
 // name: ObexUtilInitEx
 // address: 0x235880

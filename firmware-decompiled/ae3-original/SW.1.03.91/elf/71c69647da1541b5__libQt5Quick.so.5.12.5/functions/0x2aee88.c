@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 heightChanged 信号。
 // rea decompile_all
 // name: QQuickItem::heightChanged
 // address: 0x2aee88

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 backgroundBrush，不传入参数。
 // rea decompile_all
 // name: QPaintEngineState::backgroundBrush
 // address: 0x1ece80

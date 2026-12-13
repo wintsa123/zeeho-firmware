@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x102560.c",
-      "sha256": "f6e2afec847abb0181df8bb273ced342de07c6542cf7f943bc198f479f6f34c1",
+      "sha256": "d5bd3aa3107bdeae3cc4a641a5b5472f0505de114eae391f4843da7759562b50",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00102580",
       "status": "written",
       "relative_path": "functions/0x102580.c",
-      "sha256": "fc3cf594cf016f6354ef76b6543d78f4102c854f0c53fb039b370fa5376f9748",
+      "sha256": "bb9a7b03ec24c1d389345316961adae0316b5f763b5eff14658608c4c99b2f86",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::unlink",
       "status": "written",
       "relative_path": "functions/0x1025a0.c",
-      "sha256": "e121916249718dca76b36edb4fb9bd5c741157a3f69c309daa07b50cd8adacc2",
+      "sha256": "19e69951c4b5c1b3a498cce117db87bf2b6964550b1e6a06ccce0ef8a7054937",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "HFP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x1025b0.c",
-      "sha256": "99850505c2510be07209457ca40baa6c0dc53612faf9901f9013b2f3f72ebeb9",
+      "sha256": "6b20a61546b40d46806437af6585037ba41d968a7abe89e43b5a7b5800669212",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "<EXTERNAL>::dlclose",
       "status": "written",
       "relative_path": "functions/0x1025c0.c",
-      "sha256": "57386a3028da7039bd618b137519fd105e161177e2b202dc8a94f0189d291d85",
+      "sha256": "850e2422145492079acc894e9708cf954be1e383184e7cfbc516dd82baeff15c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "InquiryStates_Cb",
       "status": "written",
       "relative_path": "functions/0x1025d0.c",
-      "sha256": "180a57d21ffdc882f7cadd18b7d2557add2f67c9ea5cd9b8753652740f4f2e9e",
+      "sha256": "d0bfe327d86610face648e429e669acad45be14e958bdf952c8aab2201322737",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "<EXTERNAL>::localtime",
       "status": "written",
       "relative_path": "functions/0x1025e0.c",
-      "sha256": "fb2e42b01488987ed2abb8628fba807fe3ff99baa8b04ee375e1e085aec42f68",
+      "sha256": "8505af2c350cd77c12a5644751a8370c7279f5c2a416207de3e6f24d93ac74cc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x1025f0.c",
-      "sha256": "ff52adf9697dbc56e35c22561260018f73d052ba77059447b8a90544e122fd37",
+      "sha256": "21acc8af85283d9fff5069441f51080d31efa810bf972370044b772bd207144e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x102600.c",
-      "sha256": "2ccc527295378a0a0b3ef2ab5d36120a79997c0c21fadc65d4e8b53d112e85a5",
+      "sha256": "e1bc6c9ec2ed3b8a5ab08e97b7d4e826f3943a8edc65af4bf27dd5d160c689db",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "HFG_BatteryLevel_Cb",
       "status": "written",
       "relative_path": "functions/0x102610.c",
-      "sha256": "41002381e15e3149ea1431d881d2f77734edefc3de3a769bed109336bdb96267",
+      "sha256": "adb65aaee294a24aa863daa8f2b0781929d8cb5e3f886d82c285cda89d953fe0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "AVRCP_ElementAttribute_Cb",
       "status": "written",
       "relative_path": "functions/0x102620.c",
-      "sha256": "5f01c63a971268440b146371e3ccc25982da2650a83fe46c06d06a83be461c61",
+      "sha256": "18d23775dabdef3a10bc7f5dfb41e895418fc9daa0d9d919ee7d99af64b1dc35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::socket",
       "status": "written",
       "relative_path": "functions/0x102630.c",
-      "sha256": "cf9e4befc09f5426ac44648a9f11ba06ecaeb14834ab7ef0fd333b1b91a14e20",
+      "sha256": "335d81b679b7303e773457f33e2b87abbc13691a9888d60f19a4785ef5cbcdde",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "<EXTERNAL>::snprintf",
       "status": "written",
       "relative_path": "functions/0x102640.c",
-      "sha256": "0c2b6dad1153151142557204d657d29a8e53411c6d5fcddfbff7ebe69c8783e5",
+      "sha256": "511d79b9fddd49091aa2a32dc0ee085a8902b6611e1d0f9531bd58dcab0d1048",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "AVRCP_PlayStates_Cb",
       "status": "written",
       "relative_path": "functions/0x102650.c",
-      "sha256": "fdcacf829646b314380eed4fa6c3b34224acdde5a7a0a8e9bfcdc138b40244b6",
+      "sha256": "2526a99747a92b0b51cebaae4e384bf0082532a3879eaad5c9d5b7d4ca135849",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "bluegate_command_start",
       "status": "written",
       "relative_path": "functions/0x102660.c",
-      "sha256": "5108453a3453b322f6d473be116c18f7ba9f33202dfd12f55c86fa156dbd6c6b",
+      "sha256": "e7f5283b0d1a9b16278039f90eb6ad965a8b5b701d18ba08a74f742c29a3c071",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "PB_ContactsInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x102670.c",
-      "sha256": "acbbefc908e0aa28ae24b9d1a669f32c428395380eb9ad0632efbd8d41d92365",
+      "sha256": "20313337e08612eeba238379d1c784887b76b946441e505fdb4f09d99776a415",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "get_log_level",
       "status": "written",
       "relative_path": "functions/0x102680.c",
-      "sha256": "fd1fc0cae4d3f7aff67951fd0c9dbd1574ae60cb75fb4e1a678075cc871a80c0",
+      "sha256": "e3ffc453b959ddab68e4f629bec5578faedeb5aa4be818afbb89ee74a210ae62",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x102690.c",
-      "sha256": "c653296a762f4279caed42058d5d969f36d7fa33d01bfac892b4b3d53cead2be",
+      "sha256": "cc79e2c8bf11735b3aaec47686f15f17e7a2371a6c7876fe8aec6b0a03a01710",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "get_connction_index",
       "status": "written",
       "relative_path": "functions/0x1026a0.c",
-      "sha256": "bc49aa540d5333b377fc041b983669701e1edef11655c9f97812171006659515",
+      "sha256": "a3509ac3a78e297c70df49563100a8fd90f2ced9affd5cda79bf24e5aab733d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x1026b0.c",
-      "sha256": "df83f892eafa7756086d250f6dc3550e7857b37037330c644a373e037d7de955",
+      "sha256": "cb7c00f4188aca8fc835037fc496723d2f2f14bfa199f303911695f30f9abcc5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "on_char",
       "status": "written",
       "relative_path": "functions/0x1026c0.c",
-      "sha256": "056449acea0f1c68e93bfc08b3f0f903fca2beed6a56a152e2eaa8560464f487",
+      "sha256": "7d1eb6d58daec85256ed42a434a6df7a43036fa75073454e16b7206c20c44207",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "register_goc_callback",
       "status": "written",
       "relative_path": "functions/0x1026d0.c",
-      "sha256": "64009792e8eae191781d9bee6606106d969694447c17c93fe13b7ac2838013f3",
+      "sha256": "d7461df92f4d4369d1dd1a3cf02697a623c229f82d9d0dbb2a578a6186b5a4b1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::strftime",
       "status": "written",
       "relative_path": "functions/0x1026e0.c",
-      "sha256": "b7b1408b863cfbce66aa493aa331c2765505fc61b526c79659be5e78356d2971",
+      "sha256": "51e02ea11a3e18ada748b5390113476e2b891bfa6001150e7f6d7395ad6141a3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "<EXTERNAL>::select",
       "status": "written",
       "relative_path": "functions/0x1026f0.c",
-      "sha256": "f893cf6bf84940f2a5fea61fe4644bcb2782527f6646000979c0ab92ad663854",
+      "sha256": "dc48cd172c37423c33244a3648ff0d0f7a09c1965ab5d02088573f319df301e7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x102700.c",
-      "sha256": "3b083b1614951a889ea15b7803e9769b486e62f25e4e74de805cb818ec8fb3a3",
+      "sha256": "ae6d5fe7f1412bf4cae9d7e1561b9ec54d28cf02d6a73edf3e5a7b378131dd11",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "<EXTERNAL>::sleep",
       "status": "written",
       "relative_path": "functions/0x102710.c",
-      "sha256": "78af238e904695a5df98ad9401f45e7cbdf828140e7c94112fed08a4c9e9a17d",
+      "sha256": "3d3ffca8b50a869d75fa76dbcf2da3b46af5827505f4f52c4783d44b3e0eb75e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "PairedDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x102720.c",
-      "sha256": "8b16775356287452e1dc899556fb0d0579f2d46078137e6bd935d68ee92969e4",
+      "sha256": "6756544289b44420864c80c1c261fe0899b78f269352ba980bbce10f63308883",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "HFP_AudioStates_Cb",
       "status": "written",
       "relative_path": "functions/0x102730.c",
-      "sha256": "cb27e3f295feeda86f89193e8762af2c79316bd25f14f32b3491bbde24150586",
+      "sha256": "78c84a86d5e4e0d459ec17fff5e141e31e1d857e76ec7737ff26bcf2c09981bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "PairStates_Cb",
       "status": "written",
       "relative_path": "functions/0x102740.c",
-      "sha256": "01c160b8fa79b0088ebf9823d7e46c0839f709d443539cabed613ec57dffb103",
+      "sha256": "d8201a4a617fb7f9c1fa373098215f55d0b4755ca8de9b84086dc17eb711141d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "<EXTERNAL>::access",
       "status": "written",
       "relative_path": "functions/0x102750.c",
-      "sha256": "55b4ea38df1447d80f32eaf7e1871f42aff1c6a454b6dac8ab5bbab02bb21fd1",
+      "sha256": "77aceae7382cec87114d64354b78b60a33a202121a08c7b6f347b8614a195851",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "bt_info_init",
       "status": "written",
       "relative_path": "functions/0x102760.c",
-      "sha256": "84ff63b77e68d27bae90f8cf7f4cd3126eac1d4821709f155b176132ab3cb368",
+      "sha256": "e19c504fbc6a0719f77bc6e66138c6369a12f5a9ca376d4f6f2c4bed14b346cd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "BtEnableState_Cb",
       "status": "written",
       "relative_path": "functions/0x102770.c",
-      "sha256": "44cb12c13fa922016e9eac605f811d4b9c826bf582daab3e02c68d1537ddbcdc",
+      "sha256": "0bacca9f46f998b24480ee4afc9ab569af0beef0706f34067531f3e37640d4e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x102780.c",
-      "sha256": "2888fcc66b8bbc445f562bc16fe371b5a71af63e550dcd0f3aad11d6e671e993",
+      "sha256": "4379b5a01485ef928c8bd683954257cd7465268c5394dbd2b23923e21ebd2c3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "<EXTERNAL>::fflush",
       "status": "written",
       "relative_path": "functions/0x102790.c",
-      "sha256": "ceb22b8d66c6288952a52bf6a00742199eb4a1b8f72b210a185a55ebdd38980f",
+      "sha256": "d2b38ab90579392982671fd345bb058793bf0a823a1963c4a55f2650f26f5f06",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x1027a0.c",
-      "sha256": "2b8093bbbee1ff9f00f2314411f5ab7c6384eac6e714d2ca913ff7a190fb7dcf",
+      "sha256": "add05cf7d46fd0c891101573c72980b8a1e0d7be61019117d0b20dca233f3d7f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "<EXTERNAL>::prctl",
       "status": "written",
       "relative_path": "functions/0x1027b0.c",
-      "sha256": "a46c53be354ed2e40bc86970e9b17ae97bcbdcaf89ceb0a444016b95083f3862",
+      "sha256": "c98b804d32b542478f65e007abd31e7818c83035612d68e37cab38a97ec99105",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "<EXTERNAL>::read",
       "status": "written",
       "relative_path": "functions/0x1027c0.c",
-      "sha256": "c6e6b18759b6105c4ee8b1090cd955a27d507294ebb993f84baa8968c15b5e45",
+      "sha256": "84b6d719625752a4eae05b828a96f9e37111cb2dff6177c47f4350a18bc84b94",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::__xstat",
       "status": "written",
       "relative_path": "functions/0x1027d0.c",
-      "sha256": "9c8d424b94609fe4d645e8f69598c2e4afaee4d8345e55edee616f88290f2924",
+      "sha256": "11ffcbe6756eefd5c5a0f01174d0870042d08815db2a3472a1869f117aac85f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "<EXTERNAL>::fopen",
       "status": "written",
       "relative_path": "functions/0x1027e0.c",
-      "sha256": "60069da893de2da20332ac4a5bfe1f657f7e87f91576b623d23e243bba30b28c",
+      "sha256": "2b6a00378bc574df8c430f8043f9bf9e33cb35383e0c9654d0151920281517c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "<EXTERNAL>::__stack_chk_fail",
       "status": "written",
       "relative_path": "functions/0x1027f0.c",
-      "sha256": "3ab2a598006edee2b85c4edf6e8532e2d82d02f1c74f6aa539552f4ede346ab8",
+      "sha256": "f716dc848e0b538cdd12f3466ca9cffff427d32f0976c7d58d63a2cbb36cf329",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "serial_socket_open",
       "status": "written",
       "relative_path": "functions/0x102800.c",
-      "sha256": "7d2a838ea5f50b52a03ebab9d3db4d2db0a54b0ca5b60b00d2bb15f291ef42af",
+      "sha256": "33fa1f2e24d7ca7ab41325292b6327cbffc1b3955de54dd14568fb6b7969160a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x102810.c",
-      "sha256": "0c97fab726a234d17f0391b2de39c5ee64a243020d19ff639f18766b5b53ce76",
+      "sha256": "bc140fe7b6738598ba44d6b1aa1dab8420def98f112e79c279421c342cf67acc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x102820.c",
-      "sha256": "72293f2eb028c60877648fff49d4e5d25f3f9956f96e477d76bd35c23eff1f21",
+      "sha256": "b2f0c9f490140c9efd1572e0510171980c9f33d31e3f3fcee664c4553fe9d417",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "PB_DownloadStates_Cb",
       "status": "written",
       "relative_path": "functions/0x102830.c",
-      "sha256": "cefff779ea3825650999c726e0619d96f32be81a716f15e1820e7bb65d96ab08",
+      "sha256": "ed9bb8caca636e1965734099cdcb879a02ce3247a99728c23c8ba7415a48e84c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x102840.c",
-      "sha256": "0019fe026a67ddf7b8a3c199c8a1bdeb614242a5287d3b701861603eeb6c91b9",
+      "sha256": "82ee4c64b1c7d58e31623ba1d9c94c4090968f40993b2b6889cd61807f17d5e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "AclConnectionState_Cb",
       "status": "written",
       "relative_path": "functions/0x102850.c",
-      "sha256": "d7be6a8c387c3ca79bd7b437987be795109dba2507211e2fd7aa86b09c7ea7cc",
+      "sha256": "262df798079a6207939dff4c0f36f8f98777cdd905678448bee46cf7d55b68cd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::dlsym",
       "status": "written",
       "relative_path": "functions/0x102860.c",
-      "sha256": "623694173de4e6fc97eeffef8c4ffb854e648f7649ad6c2caea4057a97239d76",
+      "sha256": "cfaf53eadee4ec9f7fa9506bcd02f50516ecec1ea39e48a1b9d33631a117d3cb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "<EXTERNAL>::dlerror",
       "status": "written",
       "relative_path": "functions/0x102870.c",
-      "sha256": "c78c8a10e324f64f6cd0a34364c7adb0844d5d889ed9d13c8f46b967ffbfe506",
+      "sha256": "0a01376eabbcae85d14c7c3483d3f4644b3e6eebaa8444f929551756002165bd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x102880.c",
-      "sha256": "76643c518bb1ac08cde4275c871d18d9a2309022d44f92349f1c43dab5ee3806",
+      "sha256": "711d76028408b74cfeccc5d61ff037538e703eaab2f47e2e76f8670e83bf17ad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "<EXTERNAL>::pthread_create",
       "status": "written",
       "relative_path": "functions/0x102890.c",
-      "sha256": "b5c489cf731a40684f939361b3037c42fc08fbc33f3e674e33a9cfa0e2804491",
+      "sha256": "c506b9bc143466fed6555e25ad938e4abe8ba25a148d236e750f00e95649a32a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "cmd_write",
       "status": "written",
       "relative_path": "functions/0x1028a0.c",
-      "sha256": "01bee704016aef42dbdfa020f845adbdcf0ee690484d21c024b45dee87203bf7",
+      "sha256": "93b302273742a3a5c2b9bc97cce727d51157e3714b436fb986985f00fb224a47",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::strtol",
       "status": "written",
       "relative_path": "functions/0x1028b0.c",
-      "sha256": "4fcc52310fa09e76d445aac6ef9f67670729aba74245c242b5ff702480f13c9d",
+      "sha256": "a654cf2c7292b20b96ddf2842c6a62bbace41c70cc78229d22df39a4747bc37f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "HFP_DeviceNotification_Cb",
       "status": "written",
       "relative_path": "functions/0x1028c0.c",
-      "sha256": "0e587031deb2466d0cafff938f48fcf933e45b09dead32de2026da1150e74b96",
+      "sha256": "6fc9a0baac7ddd1679b15906615db55043b581c1c72dfbad1679a014ad216b57",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "A2DP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x1028d0.c",
-      "sha256": "5605444aef9f89f6734360438ff7d941d257403ce2e360ac7b45e428f1183b40",
+      "sha256": "83ccd271981f7be9b7d6987572bdc5599dfb90008f24cc50aafe847fca55906b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "<EXTERNAL>::strchr",
       "status": "written",
       "relative_path": "functions/0x1028e0.c",
-      "sha256": "c06830b8de54ee312411b1800ee782c625e1e63d9a0f4134c6f8d85b7e14083c",
+      "sha256": "ce00001f81249f96083a4b1bb4a820303fe38ad9b33324d6d4be0529c53f28c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "LocalDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x1028f0.c",
-      "sha256": "fd33d7a23f4c5c47c4d6e765877d0c32690a12ea0291422fbcddd7e9769c15e8",
+      "sha256": "9c33e1ada54c113a554926b860a56d3ab7588eb7b4d3ed783b81f85a69209c59",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "get_unused_connection",
       "status": "written",
       "relative_path": "functions/0x102900.c",
-      "sha256": "b71d861aa4e7167746aa17e86a10544bb3219d632ebe44cf96cf7d336a3b1ae7",
+      "sha256": "fce14ca91808d09251bd8f8a385c46688cba8c7a93a673cfa6388ab6d9471564",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "<EXTERNAL>::accept",
       "status": "written",
       "relative_path": "functions/0x102910.c",
-      "sha256": "fc5b5db0e4c08c51b654b134dbdd40e50670d0ad0a2be99633f7b9de6d317944",
+      "sha256": "837512390f58ace3e944cb31845f571e451dcf27d45ac3e8edde8b3f5bbaf6af",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "AVRCP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x102920.c",
-      "sha256": "b4cec9a71dd603dee04c5db998c8c0a20f82eff3170b5e7115c1788d4a044dcb",
+      "sha256": "c64c19f5810a75b9376c3533b488fe16b9bb3a70caa8ddbc3beaea6d0e6593d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x102930.c",
-      "sha256": "a175ea83425078b0b992a255719904744695131e8ca9b34d7471e958c6ca7a82",
+      "sha256": "0479bbdc6755903a3be5a0b70ef30aae4d8b5c69beacfd7a1172d7517055abfa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x102940.c",
-      "sha256": "54a1d6ed42c9b54d06ee3f09c6e5387009fff0e01ec7a281e779322a297bf6d3",
+      "sha256": "4a480e0455a3b81d256275925b930dfdcc41355594793ea0fd46a6083dd99d6b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "<EXTERNAL>::sprintf",
       "status": "written",
       "relative_path": "functions/0x102950.c",
-      "sha256": "2cd9e2af95baf184a53f4fc828a7ff178692eb17b1bfe3c9bf38afe0c5d6a056",
+      "sha256": "c11ea4fe84d633d815501133385b0e4f1d8640be59dafcc7ccc000cc98a6eb5c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "HFP_CallStatus_Cb",
       "status": "written",
       "relative_path": "functions/0x102960.c",
-      "sha256": "885760f8ecefbf1b40263c27359ed29b7f8aecc82025f11d1312e8b0e2271b8f",
+      "sha256": "2aeaec9e4b3c482475f9fdee2a06b933d29647a40bcb009bfe9f5a077b636f2c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "<EXTERNAL>::dlopen",
       "status": "written",
       "relative_path": "functions/0x102970.c",
-      "sha256": "e5f2fe43569404326ad223254501e15c3e9c082a9505bbe3c6de023f82b6df6e",
+      "sha256": "51a82e1910bf7852b6d57da944876150a8212298d51ce1e939a0f006cd4f9955",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x102980.c",
-      "sha256": "891c6eedd43719e0a443176c5498af1287df188fa43b5a6d8ef537b90a025fb2",
+      "sha256": "b60a5012f3d834396a1e1447f42b0eea7cce8dc0784bcf1ea716faf4845968bf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "clear_connection",
       "status": "written",
       "relative_path": "functions/0x102990.c",
-      "sha256": "97fe1799805dee6525c9c59abe3072c6b8aceaabdab12be842eb581aca74d1e5",
+      "sha256": "c92ae42e581dadd27f13b8d3c8615f7e64a6d502ead997e07d1fe23b6ae56e84",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "InquiryDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x1029a0.c",
-      "sha256": "895781f05b363ef9aeddb8328ecbf39ef3390b56e8a68c185afdb64d1f5c435f",
+      "sha256": "95f1c8a07ad278405828b8cf2a7a5eab8ad7d1f0e08c1d195e7ff583b0b3fde0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "get_call_state_by_bt",
       "status": "written",
       "relative_path": "functions/0x1029b0.c",
-      "sha256": "e49dd87eb78d8e69660a5fb4ba2cfb7cb3fbbba8df817dc59fd85d7abfac2bb7",
+      "sha256": "e3e4f5c7463f8b3325b63c7094cdab9bd207cd82c471d457b991ded1e8189216",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "AVRCP_GetImagePath",
       "status": "written",
       "relative_path": "functions/0x1029c0.c",
-      "sha256": "a7c996cb325c6c3b4ea53282fdeebcd5eb96f4bddad60656eaa048492c37b123",
+      "sha256": "cee7a11d679bb8460e7053d0a05a757ba30948f1d125dd7625c0ba8078c698f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "<EXTERNAL>::connect",
       "status": "written",
       "relative_path": "functions/0x1029d0.c",
-      "sha256": "784efc68045608adc2e5d384d79b73622a38313c1c6c650f4f394c8ad6806654",
+      "sha256": "df8056b9ca64312496f33c01d01f0ba71beb82bd4ed336b983f347b64ef59583",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "AVRCP_ListPlayerAppAttrValue",
       "status": "written",
       "relative_path": "functions/0x1029e0.c",
-      "sha256": "1760fe53b6a192249f0b51565e3c5093bf9367a40b17881061dffa1566fdf7d6",
+      "sha256": "d2412f14a36f44ab99938da171a10762558b510c848f22d86c23fcb4a63fbb1f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "GOCBT_DeletePairedDevice",
       "status": "written",
       "relative_path": "functions/0x1029f0.c",
-      "sha256": "a7c57031410abc510245cee19a23c31eb24cab3e9f9a6f23e57c504ed93b1895",
+      "sha256": "4c135fd06bd7f5e4e714105d7ef2a742eab066cbf9869d8c9692a9182de51f6e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x102a00.c",
-      "sha256": "e51616911a4b8a010ddd975884f7aa23f7cde5a209d346367bf7a48b2367f97d",
+      "sha256": "18b995289bf4091348e2d45c28a100a63c2e077aac4d1cdfe841192bcf50580b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "<EXTERNAL>::fcntl",
       "status": "written",
       "relative_path": "functions/0x102a10.c",
-      "sha256": "e2ef6b42dca962b0047795aa2a4376fb34e7a444059b283f6da05b224a994516",
+      "sha256": "70e093e038adeb9ce74ae2a54cd2b7df28a0ef10a3105402d234ef700591d4f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "AVRCP_Notification_Cb",
       "status": "written",
       "relative_path": "functions/0x102a20.c",
-      "sha256": "470e894144115a7a3a12c718f097ac0065fcec3d96de23cbc0e634b02da7e073",
+      "sha256": "d8836cd591d67474a5d928373651e0939bb1f8220206e34ca0355f1cadd0ba67",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x102a30.c",
-      "sha256": "aab4efb2d0eed15b1d4769e4bf82e101ddc17679ef7227c04e553917db9de731",
+      "sha256": "e196778688a1b13e375282c2c22220eb19ad2faece8f459517aa5c02ffa95bc1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "entry",
       "status": "written",
       "relative_path": "functions/0x102a60.c",
-      "sha256": "8c8646b2ed290ace8b411587a80612e60382f1ad5b3bdb7636d20211fc6f2b59",
+      "sha256": "1c7a8b292739a4dd5fda929bafbce450f74a705e1e83a1e51210c5cb43a9a09d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "FUN_00102a74",
       "status": "written",
       "relative_path": "functions/0x102a74.c",
-      "sha256": "8767873c674fe5b257f0e56831bb9e21332c1684682b3faf968d6a54b270d003",
+      "sha256": "d86b8b4f691340289d6e8d0f182f65571fe5b1b335644b041797f9f88d550630",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2533,7 +2533,7 @@
       "name": "FUN_00102aa8",
       "status": "written",
       "relative_path": "functions/0x102aa8.c",
-      "sha256": "88ef4b73a1d807d17fc2012b7a923501b16b76ea789e6e5de62a7794f7879792",
+      "sha256": "7d2de8dd503e46755a29e4cbbb8bb846f79b4f50d5d28bc18cde641795074f19",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2565,7 +2565,7 @@
       "name": "_FINI_0",
       "status": "written",
       "relative_path": "functions/0x102ae0.c",
-      "sha256": "67f7274eef55c0435ba29ae4c074d10c6c77fccf200cde2442b74cbdf8679743",
+      "sha256": "1e991e74d9afeeb1b06689976f622cccf7cb1391b8da67a71f6e385c4ca81ba9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2596,7 +2596,7 @@
       "name": "_INIT_0",
       "status": "written",
       "relative_path": "functions/0x102b28.c",
-      "sha256": "8063d16ff09e8ff710354424a190864137fa7eb31c0383aa3005c2e5bedb026f",
+      "sha256": "41cb83605a8b9aa6e9ee9a6be9f0c83673b97356cd914e933b3c3695112445f5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2628,7 +2628,7 @@
       "name": "load_gocsdk_lib",
       "status": "written",
       "relative_path": "functions/0x102b5c.c",
-      "sha256": "00f2ced30b2e01f764746dc181af11734d74b8c7c57d97e3ecd6e9de4a20f7f0",
+      "sha256": "e560cb85b2d3fe018817edcf2888285f8a963098933ab4248f8f8960d48bbef7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2660,7 +2660,7 @@
       "name": "unload_gocsdk_lib",
       "status": "written",
       "relative_path": "functions/0x102df0.c",
-      "sha256": "32d8404655691a830e9644507144c9d69eaddb8ad7a1e98ec219aacbc28c0f7f",
+      "sha256": "da6249041a394119e3ad7b5e02ea9a18d26dc343f1c318c44dd653c62957e713",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2692,7 +2692,7 @@
       "name": "GOCBT_GetBtVersion",
       "status": "written",
       "relative_path": "functions/0x102ed8.c",
-      "sha256": "35148e43a24da4e54f2dba77fd8dd9333c5b38bbd5dc868fb6ce39d683cc1e52",
+      "sha256": "958260d877a61c6e9cf14ac1391767137a659004a54e366f4ff1338baa1a28a3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2724,7 +2724,7 @@
       "name": "GOCBT_SetBtLogFile",
       "status": "written",
       "relative_path": "functions/0x102fb4.c",
-      "sha256": "524c135bca61c559ecf13ff9909d802a5f6225482b5595f4708d559e15dbc9ae",
+      "sha256": "3400a3d3a6cefe7bb4b2136f9f03cbf61f349ee530c0f940351794364f4c77df",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2756,7 +2756,7 @@
       "name": "GOCBT_Init",
       "status": "written",
       "relative_path": "functions/0x1030c4.c",
-      "sha256": "1e1a0bb73f912eb9c9f67905e1cf5a5a3fe51fe44c60f9a572ee43ab0c843c04",
+      "sha256": "269a5e0a5362ed5813f7dbc9810abfabed8c4f0818f8a25521cfd2d8be486185",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2788,7 +2788,7 @@
       "name": "GOCBT_GetAddr",
       "status": "written",
       "relative_path": "functions/0x10323c.c",
-      "sha256": "29eafebd17d1413918c75e68ad84537b73ac445aa72eab0ff096836682295283",
+      "sha256": "e45d4b16b0a40474400f6907ac6b41d8634905d09bf788492563c36d57fea941",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2820,7 +2820,7 @@
       "name": "GOCBT_Enable",
       "status": "written",
       "relative_path": "functions/0x1033b8.c",
-      "sha256": "e9515e77646cbd626641eecd0c302f57b4595186c804f5a8f43519847a33117c",
+      "sha256": "db259cc199ff9729a5ce735d72754d4234af82a1faaca84f1aec75f0bff3cd0c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2852,7 +2852,7 @@
       "name": "GOCBT_Disable",
       "status": "written",
       "relative_path": "functions/0x1034b0.c",
-      "sha256": "c55b4c93647637050667f5adfd273bfdb3470ab423099ca0a894faae9f77f872",
+      "sha256": "93eecf00c38bf01fbe7dfd6cd83e5921fb4571709c9de8494708be4f3a65184e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2884,7 +2884,7 @@
       "name": "GOCBT_Reset",
       "status": "written",
       "relative_path": "functions/0x103598.c",
-      "sha256": "3ed72a4fb177e22abef72a2f04354a8f6d5a76d403f3dc4d5551bea0d19ea234",
+      "sha256": "4c9c82a453b556d69c9fe7f5043e1b7e7baa66d3b6c298294322406f5a3f565a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2916,7 +2916,7 @@
       "name": "GOCBT_SetLocalDeviceName",
       "status": "written",
       "relative_path": "functions/0x103680.c",
-      "sha256": "d6d33278e53837191630f01a199ed600aa6fdd213cdd9ccff21acf03b337ee5b",
+      "sha256": "ff4b77e4e7ab954a52410675047d9312dbb9970d2295294d53e8b3a847bbda97",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2948,7 +2948,7 @@
       "name": "GOCBT_InquiryDevice",
       "status": "written",
       "relative_path": "functions/0x103774.c",
-      "sha256": "83ebeab7adac1eff33d3563051722e3bd011f785c0a9f7fd7e456102983576b4",
+      "sha256": "d97000d3a4367c9565ba82d76aea539f2f0e35d0172865cf85d417e2b5c15feb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2980,7 +2980,7 @@
       "name": "GOCBT_GetPairedDeviceInfo",
       "status": "written",
       "relative_path": "functions/0x103890.c",
-      "sha256": "dee616abb9f6a828c3ab49aca0c52ff2023732d22c1674e74811b6f67751e4ca",
+      "sha256": "60468d5ab051519d54d89cf3ac1d9519b8f4ead6d376361c9e994201f5c41d26",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3012,7 +3012,7 @@
       "name": "GOCBT_DeletePairedDevice",
       "status": "written",
       "relative_path": "functions/0x103a00.c",
-      "sha256": "ad6a554e9d2adeb2af6090ad531cf3a5dce05f6dc4968714f12dc5615793c067",
+      "sha256": "1fb02bae8ae612b704d76f52753a5593e492e1323972b5f89b9c77053437c043",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3044,7 +3044,7 @@
       "name": "GOCBT_DeleteAllPairedDevice",
       "status": "written",
       "relative_path": "functions/0x103af4.c",
-      "sha256": "95962726c35b380ff1cb026b43ca4b83bfff747a04b5a45073ed7b9939b08222",
+      "sha256": "3e8f8e7a6d007ed883d29463a258b034467573444349f08292961b59fbcdac8a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3076,7 +3076,7 @@
       "name": "GOCBT_ConnectDevice",
       "status": "written",
       "relative_path": "functions/0x103c38.c",
-      "sha256": "737e82f277cb8919c58c35ffcb480786d6e4e05dfc20aeaea8ff23fd87f5be0e",
+      "sha256": "510518cf4cd53c1f6b0ae28e13cb22024a1c4c87189e456ed68e6b9aeffb394e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3108,7 +3108,7 @@
       "name": "GOCBT_ConnectHeadsetDevice",
       "status": "written",
       "relative_path": "functions/0x103d2c.c",
-      "sha256": "aa5a3d94300f3ac4d0abeea336994e29f75c4c8292f0a527951c00fccdfa735f",
+      "sha256": "64f6606a0306fc18ee456fa1af6370cdeefac5b8e6190cee13f07efc02c41ccf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3140,7 +3140,7 @@
       "name": "GOCBT_DisonnectDevice",
       "status": "written",
       "relative_path": "functions/0x103e20.c",
-      "sha256": "ba80f44317b2bb648c54e443fa24f1b466afc6906497355e8b7438ac9eb9c81d",
+      "sha256": "6e933cb4ee4abf61cb847244b3b0f3c33f79b6f6b3a56b312a893fd831ad8a83",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3172,7 +3172,7 @@
       "name": "GOCBT_DisconnectHeadsetDevice",
       "status": "written",
       "relative_path": "functions/0x103f14.c",
-      "sha256": "24b47f2d4fc7988d8d42dd8c5ceb95a75192b3bc73098a8c8bccc714e1164667",
+      "sha256": "be095997d0ee4e4b5c6830c027d6601da282931979b27890031802984fffa17e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3204,7 +3204,7 @@
       "name": "GOCBT_GetConnectDevice",
       "status": "written",
       "relative_path": "functions/0x104008.c",
-      "sha256": "f5ee651e2032cc2aaadb75ed3352124c87507cfbaa1eae15a6cf50199e76a5df",
+      "sha256": "6c2f0a340eaf7024076b724b3e6943e64389cae251ae851c36e118064bf931bd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3236,7 +3236,7 @@
       "name": "GOCBT_StartAutoConnect",
       "status": "written",
       "relative_path": "functions/0x104294.c",
-      "sha256": "7fe2c27932493de7b8ed5fe11af3cb40530ab74e45f902e8622486b674a83dbd",
+      "sha256": "be4a0d4766ba6a5dcc7d327b1fee8c6414cf277ef67b605ea3996b2a162dd667",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3268,7 +3268,7 @@
       "name": "GOCBT_HFP_Answer",
       "status": "written",
       "relative_path": "functions/0x10437c.c",
-      "sha256": "d8336f2a19f097c53f92c82c59d2c93ff3ea6836adb116ee49ce9d61f7411f50",
+      "sha256": "44e0d3620b1006cf10781c5ea5145674a3ed7cb7946c0de88e05dcd5bd7c518b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3301,7 +3301,7 @@
       "name": "GOCBT_HFP_Reject",
       "status": "written",
       "relative_path": "functions/0x10450c.c",
-      "sha256": "28474a81ff645fd0026ba3f18d18bb82b506eb9e23ecc8adefa9ad5e8163c695",
+      "sha256": "13df3b62fcaa121c2efd15d6f6f1fd4107d440abccf9c0972f56a157dfce61c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3334,7 +3334,7 @@
       "name": "GOCBT_HFP_Dial",
       "status": "written",
       "relative_path": "functions/0x10469c.c",
-      "sha256": "a1f30b6e2b2b2dc51ba0b9fb76e65e93c7003d23fca20bdcf28f7cb0b20d171f",
+      "sha256": "372506a37265aff3c5132b21847fc5243e1d79106b6c5f7a761bf68e6fe6c371",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3367,7 +3367,7 @@
       "name": "GOCBT_HFP_Terminate",
       "status": "written",
       "relative_path": "functions/0x104870.c",
-      "sha256": "17e4b154aa086290cdc12a578ec1a9787b4177abfd54ee895892455e8bce4bc0",
+      "sha256": "d182d085b7b268a7c4939e25a925cc0734acdc386c32f13ed7ec503a6e2b1fa1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3400,7 +3400,7 @@
       "name": "GOCBT_HFP_Reject_ThrParty",
       "status": "written",
       "relative_path": "functions/0x104a00.c",
-      "sha256": "c3e757a9e19e358256b7dd56be08ad0cc37d00d6cb9af2382a7c2c49ed196079",
+      "sha256": "3295df5785e7aee0629d51c60c685b14a89856041eb0eb88b123639f55254ccc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3433,7 +3433,7 @@
       "name": "GOCBT_HFP_Accept_ThrParty",
       "status": "written",
       "relative_path": "functions/0x104b90.c",
-      "sha256": "159dc5d7916b24515ea11b4e5444aa7cc54f66d0b16a2627e9320b7b1cfc5d2f",
+      "sha256": "792663276a668d06084c9b53cfdc28b1be1f118571b97aa007da23be9dc5f8af",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3466,7 +3466,7 @@
       "name": "GOCBT_HFP_AudioTransfer",
       "status": "written",
       "relative_path": "functions/0x104d20.c",
-      "sha256": "76b80d1beca2f55506effc01e040b21b8c2206434cf48669cb1bafc167c5a71d",
+      "sha256": "3448738ef9d3fa16ad1a7830a49c8c0b8fb918371a43339ce99cb70c2a5877f5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3498,7 +3498,7 @@
       "name": "GOCBT_HFP_GetCallState",
       "status": "written",
       "relative_path": "functions/0x104ee0.c",
-      "sha256": "22df4e0569d14dae7cf3312c196878a09007bbefa2714039b632775616f6340e",
+      "sha256": "d70ca4e81418dca0a7a1e840158c3bcda5132c95ee86d72edac532d2ea49fb3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3530,7 +3530,7 @@
       "name": "GOCBT_HFP_GetBattchg",
       "status": "written",
       "relative_path": "functions/0x104f1c.c",
-      "sha256": "e66e49461cffcc3008ed32a4f416840c75b5e946232964a4f738b57d547ccb46",
+      "sha256": "823863c77521feeb55473292005ebabe206af6c08b6d4e0a887ceeaa2c4c7e5d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3563,7 +3563,7 @@
       "name": "GOCBT_A2DP_SwitchStream",
       "status": "written",
       "relative_path": "functions/0x1050b4.c",
-      "sha256": "312eef58bcc21e0cf192943f6ac08f92f273f71508c17ec55234e35e37cbd2e6",
+      "sha256": "05c1da5f3f3134fe242e374df6332ee728b8d12e0b1404000439ab2bc83180ec",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3595,7 +3595,7 @@
       "name": "GOCBT_A2DP_GetAudioStreamState",
       "status": "written",
       "relative_path": "functions/0x1051e0.c",
-      "sha256": "55276e85ed84a54dc2060e64cba555095b8241efcb5c50a0ba922b0e2776f960",
+      "sha256": "72e6735b539131acf5264124af1739ba7ec4be7babcc455bb1317cca4494406e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3627,7 +3627,7 @@
       "name": "GOCBT_AVRCP_SetPlayerAPPValue",
       "status": "written",
       "relative_path": "functions/0x10522c.c",
-      "sha256": "069fa00626f456e850b19c1c781f0829f5e76fcf66f303ad31663bcbd03f17b5",
+      "sha256": "1c05004b2a83a2d211da47daafce79e1259a03703a9b09f72776de9a5f46a621",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3659,7 +3659,7 @@
       "name": "GOCBT_AVRCP_ControlCmd",
       "status": "written",
       "relative_path": "functions/0x10535c.c",
-      "sha256": "6c9f2f7108c3ed5c44d48faa86735973932345ab34aea6e41dc7d4e94d1f950c",
+      "sha256": "2fbfe9403853b7621055d1247a78787f6aeb476fd953abec8c3d363c03aa5f54",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3691,7 +3691,7 @@
       "name": "GOCBT_PB_Download",
       "status": "written",
       "relative_path": "functions/0x105534.c",
-      "sha256": "a83c6979b532a5dced93124a2e68742ff4da1913c388cf7d6fe5ff91f8a64817",
+      "sha256": "1bc54a76dd083c0c2f69d74a7d29d381269ff064f77eec6eb2681cd5e41cc56e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3723,7 +3723,7 @@
       "name": "GOCBT_PB_DownloadStop",
       "status": "written",
       "relative_path": "functions/0x105700.c",
-      "sha256": "9e878d7b50fb200ef401829522fa91ab223cdcb529bd0fc3841a6aded9900734",
+      "sha256": "45d2526edc5a2428c9239d4729f34b0d6926ae5947a7a5c64c95ade5a77f4ebb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3755,7 +3755,7 @@
       "name": "FUN_001057f0",
       "status": "written",
       "relative_path": "functions/0x1057f0.c",
-      "sha256": "96d38dd79b7f8558d49c0facf041f6cf0d2a68c4dfc542a3d4e4cf2dd441976b",
+      "sha256": "cbbfd4b0432597c7e3dd573d2589f35ec24747eb1b69d4ea57340006ed6a0bf0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3787,7 +3787,7 @@
       "name": "get_log_level",
       "status": "written",
       "relative_path": "functions/0x105898.c",
-      "sha256": "6fbe27a0f82ecea18544e630ced872690f475f3980948e610790da14a2c28bb0",
+      "sha256": "89e9085282fd3315e43b7f12186a3605416d8b47e75915f49920e2f8a9485a01",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3819,7 +3819,7 @@
       "name": "FUN_001058d4",
       "status": "written",
       "relative_path": "functions/0x1058d4.c",
-      "sha256": "c363d0918cb6f2ee0aa0c3a816f49f605bd68813da6eb0762544d4b63f7252b8",
+      "sha256": "a29ead2cfb9c58c495f2cad81b1bcff18e362caedc81ac12ae796ca45a8b67ad",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3851,7 +3851,7 @@
       "name": "ipc_sdk_socket_connector",
       "status": "written",
       "relative_path": "functions/0x105b58.c",
-      "sha256": "40ded5c8abff09c62832b7fd4768c8831dd7e81373d4be828a3d3f74d178c57e",
+      "sha256": "0758a9a74473cee2c2ae5998b3b62c7820d940166b0a2810f2892801ee889507",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3883,7 +3883,7 @@
       "name": "print_hex",
       "status": "written",
       "relative_path": "functions/0x105ca4.c",
-      "sha256": "74c642bfc2b206fadd9c1780bedaad7de0246f3b3f8d82f2bde69fc04926cdf4",
+      "sha256": "93d3d3b713e2f670d042f9b80fa5274d11a270d540362fc3dd6645ce5b927044",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3916,7 +3916,7 @@
       "name": "str_to_uuid",
       "status": "written",
       "relative_path": "functions/0x105f20.c",
-      "sha256": "16b9c797cb5a08ea0551b8ab32f656f18585061a9e951a9b14fefdc3c0e6b3be",
+      "sha256": "fa8aa78df0ee2f5bcf82642ba4b9f9360b69d7f3d22269a1196a77c272d6f43c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3948,7 +3948,7 @@
       "name": "get_call_state_by_bt",
       "status": "written",
       "relative_path": "functions/0x10650c.c",
-      "sha256": "6c592290303b76517ecc8e8b8f62d913fdfc5f13feb48dd51ca2e618d91462e8",
+      "sha256": "250dec2522a58b24c55299c3a7eb455fbf553ef115768a82930177edd39eeddb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3980,7 +3980,7 @@
       "name": "get_unused_connection",
       "status": "written",
       "relative_path": "functions/0x106568.c",
-      "sha256": "9c2c675540ffa70eb29e25ac718aac61709a899699d81d415f7ab89bcfd171f6",
+      "sha256": "f90ce72abed57fda8a504ca8be683bd3819829be9962e325b6444ef377bb27b2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4012,7 +4012,7 @@
       "name": "get_connction_index",
       "status": "written",
       "relative_path": "functions/0x106608.c",
-      "sha256": "072a16c25ff3094514ee36111262e180df3a8e8b001e414234bf757be78f07f5",
+      "sha256": "bd45229e573fbbd1aa28f8468091c212c8281ec2dc3832dbd696179ded5b9fd7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4044,7 +4044,7 @@
       "name": "clear_connection",
       "status": "written",
       "relative_path": "functions/0x1066a4.c",
-      "sha256": "489ef35608a99b59e997013593449f3cd377bf618e1078240db9e478ffd51f65",
+      "sha256": "9588875eccc7f880c9c947c417324a81eb6a324a47002c01a933bb4edf3e953d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4077,7 +4077,7 @@
       "name": "FUN_00106780",
       "status": "written",
       "relative_path": "functions/0x106780.c",
-      "sha256": "99e3c054a336c09d91a311e99882a1489334f5c96ae49a6c662beaeff3ac5efb",
+      "sha256": "677761001145eb3aa8752b042a7490b4373470fefce8c926f938c560c8dcee2d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4109,7 +4109,7 @@
       "name": "on_char",
       "status": "written",
       "relative_path": "functions/0x108c58.c",
-      "sha256": "9b1384b10b9d7ccaf00dc6fee6695ebee883843ed64c18ef9105ee8e440cf32e",
+      "sha256": "422cbab7bc2196eb5355545beabe4966972539786a5de205c2382781b169ef7a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4141,7 +4141,7 @@
       "name": "serial_socket_open",
       "status": "written",
       "relative_path": "functions/0x108cf8.c",
-      "sha256": "4ce3aa9d8b2a8fa14d44818c89ec2bfd538cce8bf85b192a00f041004863c20b",
+      "sha256": "f061687f855b7102b8c8dcd15622ef16ff5f4e6f86031be50b4cd3d7a92cc36d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4173,7 +4173,7 @@
       "name": "serial_socket_stop",
       "status": "written",
       "relative_path": "functions/0x1095b8.c",
-      "sha256": "dfb5e39efa26c8b6e564b6c79dfe96cfe0964dbf4d77e117f500bd8915b30697",
+      "sha256": "cf0f65c234d90020344f48f86af8ba5d94a12f0de38f866a540dec7bb76b7096",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4205,7 +4205,7 @@
       "name": "bluegate_command_start",
       "status": "written",
       "relative_path": "functions/0x10968c.c",
-      "sha256": "e468b9fa3acb59684dc1ce3d37136161c6cc17780b1db3bec15ed73d5a843adc",
+      "sha256": "ee11c2b4e73ba521c8dfbfb4c284d6856608eef813d3e5e4d2c20f9847dbd062",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4237,7 +4237,7 @@
       "name": "cmd_write",
       "status": "written",
       "relative_path": "functions/0x109a80.c",
-      "sha256": "61013e1d62dfe92007f578e9a6ed8f3dfb4e36686a0605d17e16c8e1aa05b389",
+      "sha256": "81e09d096cbc3c832e98c1481216e6879da4faff3ba67c532b2b4ba00592ea3f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4269,7 +4269,7 @@
       "name": "ipc_sdk_socket_reader",
       "status": "written",
       "relative_path": "functions/0x109ee0.c",
-      "sha256": "380133c486e131cb6b4add36eea350c15df079430f62c99a2be477dbd99deb74",
+      "sha256": "37d4a32a3673863794f17d6db66202a204bfeb644a6f360d6e2845a589e5ad4b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4301,7 +4301,7 @@
       "name": "creat_local_socket",
       "status": "written",
       "relative_path": "functions/0x10a0e8.c",
-      "sha256": "be4691c83e5fc4a19b7e1fa7df2856dc5da70ee590a65c72c2458a894c231496",
+      "sha256": "782ee1bdf791f9a52414575e0b5758d298a94836c70752b05edfb057011356b9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4333,7 +4333,7 @@
       "name": "api_write_log",
       "status": "written",
       "relative_path": "functions/0x10a4c8.c",
-      "sha256": "cf875604c8a36aede80eb126049f37545192e66c309bbd5f43031aa3a34f1963",
+      "sha256": "a2186546c47588f32b55d4878c74d66334ed3df0d1df6b7422c6b98d22a9629c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4365,7 +4365,7 @@
       "name": "FUN_0010a5e4",
       "status": "written",
       "relative_path": "functions/0x10a5e4.c",
-      "sha256": "cae1f07a7e056e22ec90d20b3f6b0d2eeff3a3b7403c5ca3a8f226591f47bd1b",
+      "sha256": "f8894e61fb90f0b06b6bd2b70d63dc1a18efb880baf74961e27df391ad94fbb4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4397,7 +4397,7 @@
       "name": "register_goc_callback",
       "status": "written",
       "relative_path": "functions/0x10a698.c",
-      "sha256": "691a2f8c6f99d75abd9bdf82e22eaa0cc40b8aa2cdffedb5330e5bda4fc4df7e",
+      "sha256": "2ee587416469e4027ea308c20d6d7ba054657e6a6a0f3e2c701d2589b085f0b0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4429,7 +4429,7 @@
       "name": "bt_info_init",
       "status": "written",
       "relative_path": "functions/0x10a6d8.c",
-      "sha256": "062f7e5c2bfa55e4d087b52c2c07bbe4a9e741770cb12fcc40eb13a881a610e1",
+      "sha256": "419cfe7aab6eb6f93b99041614c1f65f452c6fe8965eb43f02ca8f322802fae6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4462,7 +4462,7 @@
       "name": "bt_info_deinit",
       "status": "written",
       "relative_path": "functions/0x10a758.c",
-      "sha256": "be16d14a3c32f07fd21b22ef05fa5d37cd501bae44a5b50f9dc2964c45e852b3",
+      "sha256": "1e991bb71760b9ec74413a9c701d6e6d55d30b2ad5a700179871c1d59d5bcf73",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4494,7 +4494,7 @@
       "name": "BtEnableState_Cb",
       "status": "written",
       "relative_path": "functions/0x10a7b4.c",
-      "sha256": "df45daa936c3bf87b6f0fe1cdb3156635db54eb60dccd53c2bbff10cd9092bd2",
+      "sha256": "bc8ba56072155b36128b92ed85e1d33d8fd27f8ab17915d148ebb864f28d28fb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4526,7 +4526,7 @@
       "name": "LocalDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x10a9d0.c",
-      "sha256": "005bbcc00a107e18ddc35b47415b430eacfbc903ce6537796339143bdc967a65",
+      "sha256": "d5efe9cac6c32451fd5eca8a59aa886689cefb8d527c5eaefa2b2edb09daa2a0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4558,7 +4558,7 @@
       "name": "PairStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10ab50.c",
-      "sha256": "2e72213eb1c89ed029e2e412bbd4c7c37b3fd58e380b04f8552ac31ddc443383",
+      "sha256": "da9748868813bafce9162d9eba7f2e0cf8b0a6275ec8b20b0248f66521ca222e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4590,7 +4590,7 @@
       "name": "PairedDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x10acdc.c",
-      "sha256": "6d1e1971df81e616d833bc218e13ed017317640aa070957b7647c6973fc9da51",
+      "sha256": "77cab9711102aea7e6861fd6f3893d6a808765104c16d16efbdad96caba81c42",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4622,7 +4622,7 @@
       "name": "InquiryStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10ae6c.c",
-      "sha256": "cb8e5cda9496e1f6e2a95c9cf9195f0b4ca097efcd1c3d5d1fd305b373b3392d",
+      "sha256": "d91c7a362a84c2fb2365a9a740b877fef57d8e79e1124c2649218126b86f3da7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4654,7 +4654,7 @@
       "name": "InquiryDeviceInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x10afe8.c",
-      "sha256": "a4eda1ff89c00ef96e6912ad439fb6070f107673dfb3af3353657e96fd07cfcf",
+      "sha256": "d0b089e1772caa93a396c9731eb51a5313afe3dabc5312f52443152dcd99d18a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4686,7 +4686,7 @@
       "name": "AclConnectionState_Cb",
       "status": "written",
       "relative_path": "functions/0x10b0cc.c",
-      "sha256": "8cb3a60ded737437fbf87dacf56c08c7cd014366c3d850221d047bd1e1d20087",
+      "sha256": "e410dec2a7ea908ced89f7ff6452e65c0ecea6588f9edd04ca49a3c0a192d534",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4719,7 +4719,7 @@
       "name": "HFP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10b164.c",
-      "sha256": "41c3313721cf15d18c800222ea1f2beadd86642036c21f365390658c5f6a8967",
+      "sha256": "6bc098e8b025301691e0221bd19b3279acd4fa1eedb73e5f7f4353fd7f47c515",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4751,7 +4751,7 @@
       "name": "HFP_DeviceNotification_Cb",
       "status": "written",
       "relative_path": "functions/0x10b33c.c",
-      "sha256": "917d07d5f2ff7d4b8f3062e9b28b86368bfaa5c699e550efeb535a5ca9027256",
+      "sha256": "441b1bbc7c49ca50e564812b1741a82594e31a75d4b49b7c0b1ba5386ad26031",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4783,7 +4783,7 @@
       "name": "HFP_CallStatus_Cb",
       "status": "written",
       "relative_path": "functions/0x10b420.c",
-      "sha256": "77808ac68c11810691aadd975d3d8a492e39231eac59d6104bf7c7c0af371f4f",
+      "sha256": "f50287f7637d9c3956772df42fdfaeac064c4d2d2eda5dc649bad0591b684cea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4815,7 +4815,7 @@
       "name": "HFP_AudioStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10b504.c",
-      "sha256": "96ff79202c37a4d4516680f738b5df0266ae6c4e7137dc8b82f3c69712c20bdf",
+      "sha256": "fb6bdf73402fa5c1a68e1bafdbd091987702315bf6320518c200f644aba21949",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4847,7 +4847,7 @@
       "name": "A2DP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10b698.c",
-      "sha256": "407f7417a87c090e3df3fc15cb8d8a130328b47b90c5ca18ae1faa74e7ba7ef3",
+      "sha256": "64d905c97911354999199f5ffd774803a54c8a557d24cd4af745e5b8f9f304d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4879,7 +4879,7 @@
       "name": "AVRCP_ConnectStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10b858.c",
-      "sha256": "ec1aaefea57a7ee1ffaab7781a3589015a789a98ab12cc3310db34a25a28568e",
+      "sha256": "f5be2ea82a7e135f74930cd402e6b84fc2012b5fcdd0327ac8da2c42253369ea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4911,7 +4911,7 @@
       "name": "AVRCP_PlayStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10ba18.c",
-      "sha256": "efc31d4d8fc9b4d71d34734294859e37fa4725b5404608423605ca203a77d6fb",
+      "sha256": "c31d3dc11c417a3e024a5b726e2b2e4a2fe97796f012bd2e327a18a7d685990a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4943,7 +4943,7 @@
       "name": "AVRCP_Notification_Cb",
       "status": "written",
       "relative_path": "functions/0x10baf8.c",
-      "sha256": "d1942adc304ed811407d60bdcf81e9b27b4e49dd1be3a06f524a28367bf00e0e",
+      "sha256": "d0eb2928ba59750e519fc4b828cbb83479dc7e8ddd5f983e93cf97943f5a9c4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4975,7 +4975,7 @@
       "name": "AVRCP_ElementAttribute_Cb",
       "status": "written",
       "relative_path": "functions/0x10bbd8.c",
-      "sha256": "0514b6541ba8f60413e620fb09d4e75c2f0c9d71b960b0b08dffd7f5a3f61105",
+      "sha256": "90808d0619d57a77bd01d7c47755f6d60887984f01b069ff24a548e0956f7cc3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5007,7 +5007,7 @@
       "name": "AVRCP_ListPlayerAppAttrValue",
       "status": "written",
       "relative_path": "functions/0x10bcb8.c",
-      "sha256": "88f6d42cbed338247e10de99acf5ee91b6e5e2dc7e1ab60db0b3a5e9af8da07d",
+      "sha256": "92ab902c57c0f479295a162fe0633e74952ffd301782c5a8974277118cb9291f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5039,7 +5039,7 @@
       "name": "AVRCP_GetImagePath",
       "status": "written",
       "relative_path": "functions/0x10bd98.c",
-      "sha256": "6004bf84572131bd4eb6701d54f87ecb97f1a0f6df7bf7b9f54ddb06fc2ba157",
+      "sha256": "15a5b2d37c3364452e83b91a57b5f05aaa704ce20c78d980b6913314945bdeed",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5071,7 +5071,7 @@
       "name": "PB_DownloadStates_Cb",
       "status": "written",
       "relative_path": "functions/0x10be78.c",
-      "sha256": "747c1cec9b83865d49e1a19159c720ab35cd29b25a8d3e45110af25148194561",
+      "sha256": "7c4990220ed85eda7a8f8cbd60808d6cae1a8fd03935f999e3f6ca4002b87393",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5103,7 +5103,7 @@
       "name": "PB_ContactsInfo_Cb",
       "status": "written",
       "relative_path": "functions/0x10c00c.c",
-      "sha256": "5d839ae5876fbda540d5d44de15c4515df6f9c49c1e0c0e3feee41d4f0553e67",
+      "sha256": "31d2a1aaea6b058109b76178476534fc012f271780e12f82cb512e22e9b5c71c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5135,7 +5135,7 @@
       "name": "HFG_BatteryLevel_Cb",
       "status": "written",
       "relative_path": "functions/0x10c0ec.c",
-      "sha256": "94b193f6a47d41ffb0a6d0eb33567422fe8b6cad1818aea2baee2d12377f857b",
+      "sha256": "2a7f783cb24e81db54779a82bef8fd20d2439d2ffc548e9ca341a20ff5673b93",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5167,7 +5167,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x10d1cc.c",
-      "sha256": "1ed5fad77f9bd4c4d9d0da7b7a475b5cd610bba5a4fcf567350efd8d05300258",
+      "sha256": "56aa87dd96820db6fb1e550abc49692f6e2e5e2d46b920f7a7a1b24620fedfc6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5198,7 +5198,7 @@
       "name": "<EXTERNAL>::unlink",
       "status": "written",
       "relative_path": "functions/0x111000.c",
-      "sha256": "c6b891f8d35580eb7b1b3cf0a7f00c9d3c19c5839d7b61987f135a6deb6dbda6",
+      "sha256": "c3aaf5e840e255b7de3746b93ae045ad26bcc1426f94cfc617132af7b7ae03c8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5229,7 +5229,7 @@
       "name": "<EXTERNAL>::dlclose",
       "status": "written",
       "relative_path": "functions/0x111008.c",
-      "sha256": "76b1aac94818dd0c3a0c651b1684458d54dee5ea46d3b45cb35a4fd03d38a5d8",
+      "sha256": "3f24eb89a308101da0efc3279bdb71e2f5b2255245783750bc0e70de2950f1f3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5260,7 +5260,7 @@
       "name": "<EXTERNAL>::localtime",
       "status": "written",
       "relative_path": "functions/0x111010.c",
-      "sha256": "82428419d9a16421e5179ab65a547b9c25d6346a8864eec405b04902b0012644",
+      "sha256": "65408186a304bf13b961a93bf26309aeebbe0be5f9def4dabe797c1085799e76",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5291,7 +5291,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x111018.c",
-      "sha256": "8c98d2aa6a6e64e13afe7d816dd16e5b4f1f7b2bc1819c0460f624560ada4c8e",
+      "sha256": "3e8e1f5ae12d6e8f1e0ebc9647de589ff99f2e42a5db6689edc5d0c91260c838",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5322,7 +5322,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x111020.c",
-      "sha256": "785d0a3616f28ef170354a342922257f51a1afd46f90e7b5fb0af45b1091ab13",
+      "sha256": "0c2f7a530bdb80c7247be146959f4b4b77d108ebda475d1eeed01ed0b54b4a79",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5353,7 +5353,7 @@
       "name": "<EXTERNAL>::_Jv_RegisterClasses",
       "status": "written",
       "relative_path": "functions/0x111028.c",
-      "sha256": "10cea45a5f89b5d9695ce21af8e62c177eee40e61f08713f371aa7065a46c672",
+      "sha256": "43826017471909274f9ea06701d803e77d3caebd4683b6dcdced6e68fd99104c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5384,7 +5384,7 @@
       "name": "<EXTERNAL>::socket",
       "status": "written",
       "relative_path": "functions/0x111030.c",
-      "sha256": "c95475d6be11019a8dc8d20248e9c6b1284bed32695077c1efa75a94a4db3227",
+      "sha256": "772b388f8350a0a1221e3f48164a0b7ca76da665a4414fe8c79c56579b896a22",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5415,7 +5415,7 @@
       "name": "<EXTERNAL>::snprintf",
       "status": "written",
       "relative_path": "functions/0x111038.c",
-      "sha256": "353974bde3137a28d740de84561cda63b6d6332a8b3ce3d8d380c09f150b2a07",
+      "sha256": "01a5de8371f86cd386beca12e66636a34a45bb7a75fbbfbb12cba698bc985511",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5446,7 +5446,7 @@
       "name": "<EXTERNAL>::fprintf",
       "status": "written",
       "relative_path": "functions/0x111048.c",
-      "sha256": "2f34930d268c0fdc47221081c3338181e338629bf9b771dcd02d16677fa89519",
+      "sha256": "950e3f2d4f00c9c4073397329d7bf5194053f3c904985109bae68b8692c377fc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5477,7 +5477,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x111058.c",
-      "sha256": "b18e816f376f76dc52bf426939645bc938d45b794e460180f8274fd6b231a350",
+      "sha256": "007cd2fc5c826f2b58d60e8421d78c040f1b3a39fa62d691fbf89e9f07b45749",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5508,7 +5508,7 @@
       "name": "<EXTERNAL>::strftime",
       "status": "written",
       "relative_path": "functions/0x111060.c",
-      "sha256": "a0cf86931f1d13ee8b2df3ee153b28c3796b94a598200a24e4bdb56db4a41c5a",
+      "sha256": "226aea46b84d7db3c9849910ea6f26e5eda74f33d8d01210e0120bb6d837d84d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5539,7 +5539,7 @@
       "name": "<EXTERNAL>::select",
       "status": "written",
       "relative_path": "functions/0x111068.c",
-      "sha256": "38e8d590ef4e8f986aa53f4e33db8cf73447bbde6f895b878b4f6cefda8949d3",
+      "sha256": "09f059684d4503ca1bd35727fae6eff76b33c46c43d332d2f43f3dbcd3875dd8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5570,7 +5570,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x111070.c",
-      "sha256": "e87db61f08dbca494ae7a242434b63560ba83c64a20a61268e4e336151ce8d7d",
+      "sha256": "cc42c4086a25787f0b3aaf3a2f4ddc6ef7c7e02da1c633f9bd9793cc5d76160a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5601,7 +5601,7 @@
       "name": "<EXTERNAL>::sleep",
       "status": "written",
       "relative_path": "functions/0x111078.c",
-      "sha256": "1a384bb2b26b35a8cb086e26645147d25604aa13879f53f05cf8099fe0ffe1db",
+      "sha256": "e685114b84747a7e1c83c658e28550aa75406bafefe5529621efcab26a765f22",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5632,7 +5632,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x111080.c",
-      "sha256": "48e73d645aedf14c570dbceae439d63c264fcf8daa0b70b270c7018bae6af05a",
+      "sha256": "103dd94f92957f5437e5a790e1b1af31f4b2e67fd6d156ad49ce21d0ff47251b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5663,7 +5663,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x111088.c",
-      "sha256": "cb760aa73463361dff35836d5199cfd3c9877464b78e35b671f9db3a3aedbb47",
+      "sha256": "f86cd0e3f898ee48c5ed76dbad987096e8c9272859ccb85e8ea21d7b9aa88250",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5694,7 +5694,7 @@
       "name": "<EXTERNAL>::access",
       "status": "written",
       "relative_path": "functions/0x111090.c",
-      "sha256": "db51860bdf0eb48f897dc1b9309c2ce4a5036039c928dd4075de442b23a75ad5",
+      "sha256": "01a782377eb615d997fc5ab347805c9e6d8001e27d4161076e2c90e768e64e62",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5725,7 +5725,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x1110a0.c",
-      "sha256": "331b291ce320620f4fb67d2dc97eaf6ed8a03400db15fbaada83ceb3c1cff18d",
+      "sha256": "c693b9b31cb20010c3d25ece0bf09e4f945e4793118a6a7ef91d1ebeec7beb65",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5756,7 +5756,7 @@
       "name": "<EXTERNAL>::fflush",
       "status": "written",
       "relative_path": "functions/0x1110a8.c",
-      "sha256": "8944f7a12baac6ff0e614c6a90405ec5f34b529304c735d405e87ffee3c3b166",
+      "sha256": "7ea33c404006d3d210ee45f130029d19606ad05f07808fcd069a14a281de0fe4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5787,7 +5787,7 @@
       "name": "<EXTERNAL>::__errno_location",
       "status": "written",
       "relative_path": "functions/0x1110b0.c",
-      "sha256": "ac25383cc0d5129d274ccda6729ff5f8f5a6502228f47a160d0fe26f2c35f3b1",
+      "sha256": "67dd06c6ec2c72ba04710e1a1204a8222bc2a0d3843dd69a8f16fd28a3f1aa88",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5818,7 +5818,7 @@
       "name": "<EXTERNAL>::prctl",
       "status": "written",
       "relative_path": "functions/0x1110b8.c",
-      "sha256": "7577e8ef99fb4cbcad54b9ef8f19dfd208c546075d9a20c92cb564794a6cd5cf",
+      "sha256": "c11c5a43f152fa0d9cea70a38704739b5970bb7624094f4afb3a5db4de08ea35",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5849,7 +5849,7 @@
       "name": "<EXTERNAL>::read",
       "status": "written",
       "relative_path": "functions/0x1110c0.c",
-      "sha256": "6378e9fff14bb9aba767b1292c53bae6857033f68dd9290a0e606a0765ab1b68",
+      "sha256": "dac27a43837d888916c2ea97ee883c4a49e7bc30f7fe282660fb0705e9ef5926",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5880,7 +5880,7 @@
       "name": "<EXTERNAL>::__xstat",
       "status": "written",
       "relative_path": "functions/0x1110c8.c",
-      "sha256": "d850fdc3a4d169edc9cf2924ee7eb53e9aa060f1f431ddcad67cc5b1fc40d2f5",
+      "sha256": "91be89aca678e732da75f55b8a3c3a232901ad889dbb759ea7634cd87e0c25e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5911,7 +5911,7 @@
       "name": "<EXTERNAL>::fopen",
       "status": "written",
       "relative_path": "functions/0x1110d0.c",
-      "sha256": "1bd896d94c7e68579f02b140823f315c307cf04f96978a77c6c1d6c6cb7c1bfc",
+      "sha256": "b4a8dfdc085b92632e9d8ac29cb10c3559cdae4087eba3cfbcc11ea21d6bac5b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5942,7 +5942,7 @@
       "name": "<EXTERNAL>::__stack_chk_fail",
       "status": "written",
       "relative_path": "functions/0x1110d8.c",
-      "sha256": "a71979a31faa0de37ccb7d367a60574bfa963c64b3d08e9b5a29fce29460851d",
+      "sha256": "f37c47cc29e2f40602337f6b6bffe232698d60f8d8b1b73e4a8e0de9aedbca8e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5973,7 +5973,7 @@
       "name": "<EXTERNAL>::write",
       "status": "written",
       "relative_path": "functions/0x1110e0.c",
-      "sha256": "289155c4b5bd007b1f9e8cb2067b7c9adbee75c2cf5b12c2dd892dae57423465",
+      "sha256": "a76461d8dcb6ef00f2dfa974e795e40e7a6ab2aa1c147687558f3be9652d1277",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6004,7 +6004,7 @@
       "name": "<EXTERNAL>::memcmp",
       "status": "written",
       "relative_path": "functions/0x1110e8.c",
-      "sha256": "737e826c9ffc4f97c3997a40d02955450c4286ce2303bf7d95e6b92bdc6b9b17",
+      "sha256": "fa4138aedb2f8c8e49f0510cb63bf6a64d6037895ccfdea6163159cbd5b6697f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6035,7 +6035,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x1110f0.c",
-      "sha256": "259b8108e135fca978f869a32be99b40431ca4c7b5d4b6b569025458f0ef0dd1",
+      "sha256": "242536d675a346f0acc4492da2700fd138c2afc1a9e06a1194828698471710c0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6066,7 +6066,7 @@
       "name": "<EXTERNAL>::dlsym",
       "status": "written",
       "relative_path": "functions/0x1110f8.c",
-      "sha256": "76fe963826d23fa721f6273b9da2f4bda2f10d39f85bfb0f93a0e7528c50e433",
+      "sha256": "43c0852b5482f5ca20f0304b8b7eb7add5e3ac1eee520f31770042d960b39703",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6097,7 +6097,7 @@
       "name": "<EXTERNAL>::dlerror",
       "status": "written",
       "relative_path": "functions/0x111100.c",
-      "sha256": "936d164d682e8c5fc28ca19fda6b40d00f410afe219d20ee9d096d3026ea087c",
+      "sha256": "22e871e030f1fd3ab22e4da031b14ba8e6cf99bae7bd0bf4e14912851e53fd0b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6128,7 +6128,7 @@
       "name": "<EXTERNAL>::fclose",
       "status": "written",
       "relative_path": "functions/0x111108.c",
-      "sha256": "80f9dd5b2ef4fc5c852df98448a74267a196d8e8adab27a9f8ee33cf60dc2c03",
+      "sha256": "eda38ab5aacd50936b236df46b9eab33bf8cea7af09bcf36ba0b4866dbc1c18c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6159,7 +6159,7 @@
       "name": "<EXTERNAL>::pthread_create",
       "status": "written",
       "relative_path": "functions/0x111110.c",
-      "sha256": "5295fe720bf3b939e5a25f1146501b9fdc5544c33b5c3005215ff41a88406dad",
+      "sha256": "f31494e4bbe75a8c544d1bab48adc170eef7118bd6462ecf435cba34f52b5bd1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6190,7 +6190,7 @@
       "name": "<EXTERNAL>::strtol",
       "status": "written",
       "relative_path": "functions/0x111118.c",
-      "sha256": "86f10c06581b228651d5178a85fc1a86939b20f45997eb07dd0a352e1d2df2ca",
+      "sha256": "18fb2b80584454dc43283ce1823b9b428d3bdd07a6205d86755a175cad73ddfa",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6221,7 +6221,7 @@
       "name": "<EXTERNAL>::strchr",
       "status": "written",
       "relative_path": "functions/0x111120.c",
-      "sha256": "4b87b453661c6e398f46fcdd32826e04003849387596fa12127bbbf64d36cf89",
+      "sha256": "79389165f0c00af24387f2c5ab354691d8f8d60983d8c35354b7d8b5e7426c90",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6252,7 +6252,7 @@
       "name": "<EXTERNAL>::accept",
       "status": "written",
       "relative_path": "functions/0x111128.c",
-      "sha256": "d26271e3812728428e8ec1d39994f1fa2f886964ed93bf1114ae410a06454a72",
+      "sha256": "505647171e0a69496a16d7c0fd1c209e18275b709d2a43dd4f54ffffb8234fef",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6283,7 +6283,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x111130.c",
-      "sha256": "18d2602c5020e2f06361e107d1db4df352aaf428d55a6f22de8e7a406e256ef0",
+      "sha256": "9d438abd6b8d0b2ae1bc20fbd32ae4bd34fa4471317553dd124c86b525375dc2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6314,7 +6314,7 @@
       "name": "<EXTERNAL>::strerror",
       "status": "written",
       "relative_path": "functions/0x111138.c",
-      "sha256": "690fe1c13788b0220ede03636f0cd8994c08482b22f869c61baf1ba8ffdf54c3",
+      "sha256": "cec8cdffd18fc507b665e61314d0c537db1ec15402c4ab0002de6c957c4f5d7b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6345,7 +6345,7 @@
       "name": "<EXTERNAL>::sprintf",
       "status": "written",
       "relative_path": "functions/0x111140.c",
-      "sha256": "22c70daa72dfb9457fd7d6e0f09e7afadf7ef68717505681fe8dd868e5efa557",
+      "sha256": "f0988421d75d3022c38bd91812d0a1c1f132bd1785cefae9395edad7f693f0af",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6376,7 +6376,7 @@
       "name": "<EXTERNAL>::dlopen",
       "status": "written",
       "relative_path": "functions/0x111148.c",
-      "sha256": "db30211c66df905513f8edd8960c7c7cb85afa2eebf0717991c4847d9d5c2dff",
+      "sha256": "915b7511e0b65241ba0e8ad583d8a7c9ed5373834e4c1719b1bd8e95aba82d07",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6407,7 +6407,7 @@
       "name": "<EXTERNAL>::close",
       "status": "written",
       "relative_path": "functions/0x111150.c",
-      "sha256": "582244cbb78aac8e4aaa6fe8aa582e9d1d87d5b6dfc95a024b04010ad29215ac",
+      "sha256": "d0986ffac803535ab0c36732aee4c2b90b4da1c5211079e3b1a0415dd67403ea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6438,7 +6438,7 @@
       "name": "<EXTERNAL>::connect",
       "status": "written",
       "relative_path": "functions/0x111158.c",
-      "sha256": "ecc56009606420bf81e2f4b82d5082de4cc127e3291077ff5414e598ca68269a",
+      "sha256": "195e0e1f40db7d7d0d5beacae6f114176d174295b11412b84104d43ee9654af3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6469,7 +6469,7 @@
       "name": "<EXTERNAL>::strlen",
       "status": "written",
       "relative_path": "functions/0x111160.c",
-      "sha256": "d9d8a2a1b9c4cf693bc75812689a32b44b0ee133791bf18471e8640117689298",
+      "sha256": "11f2fa29a8343fd3c843bdaae5d20a316f8bdb5e7b81f9f40e545bd74bc72813",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6500,7 +6500,7 @@
       "name": "<EXTERNAL>::fcntl",
       "status": "written",
       "relative_path": "functions/0x111168.c",
-      "sha256": "4cb37fe183faf58254f4fda98559e135d446adb40e3e694093ba509c2f233da8",
+      "sha256": "e56502aa828acc70846575a2210ba2fb823894644388fc5d64a12320a45542f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6531,7 +6531,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x111170.c",
-      "sha256": "f1c607979a0fb8a54c3b0e8c5402ad583da3448658aa77664e66f0645247e47d",
+      "sha256": "1e561543d3762e03aa5124dda370c0b33c60ccb853231a8d1540b84da2b814cf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

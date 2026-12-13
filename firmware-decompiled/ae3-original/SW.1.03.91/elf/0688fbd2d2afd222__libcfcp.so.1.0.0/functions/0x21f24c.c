@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::cp::CpRpcClientEventListener>::shared_ptr<std::allocator<mmi::cp::CpRpcClientEventListener>,std::weak_ptr<mmi::cp::CpManager>&>
 // address: 0x21f24c

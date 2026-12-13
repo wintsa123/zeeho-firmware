@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(int,int,unsigned_int,std::__cxx11::string_const&)>::~function
 // address: 0x22ba50

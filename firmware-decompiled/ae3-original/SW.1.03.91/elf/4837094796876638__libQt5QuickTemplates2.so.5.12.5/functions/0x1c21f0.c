@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：设置 位置。
 // rea decompile_all
 // name: QQuickScrollIndicator::setPosition
 // address: 0x1c21f0

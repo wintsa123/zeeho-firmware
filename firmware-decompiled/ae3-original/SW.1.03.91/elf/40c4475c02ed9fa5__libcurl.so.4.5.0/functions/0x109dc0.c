@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_print。
 // rea decompile_all
 // name: <EXTERNAL>::BN_print
 // address: 0x109dc0

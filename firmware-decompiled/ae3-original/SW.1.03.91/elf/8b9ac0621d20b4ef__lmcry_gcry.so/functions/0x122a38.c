@@ -1,3 +1,4 @@
+// 功能：读取 RcvFrom。
 // rea decompile_all
 // name: getRcvFrom
 // address: 0x122a38

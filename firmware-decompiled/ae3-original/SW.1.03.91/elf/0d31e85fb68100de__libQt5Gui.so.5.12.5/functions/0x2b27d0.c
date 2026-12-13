@@ -1,3 +1,4 @@
+// 功能：构造 QTextDocumentLayout 对象。
 // rea decompile_all
 // name: QTextDocumentLayout::QTextDocumentLayout
 // address: 0x2b27d0

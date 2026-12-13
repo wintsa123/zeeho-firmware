@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_copyi、__gmpn_add_n 的调用。
 // rea decompile_all
 // name: __gmpn_gcdext_hook
 // address: 0x12b35c

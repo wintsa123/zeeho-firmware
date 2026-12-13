@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moduleClassInit，不传入参数。
 // rea decompile_all
 // name: moduleClassInit
 // address: 0x1145a0

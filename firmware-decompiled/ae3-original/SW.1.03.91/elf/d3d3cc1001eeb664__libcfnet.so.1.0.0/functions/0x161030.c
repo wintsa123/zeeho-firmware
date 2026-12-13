@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::enable_shared_from_this<mmi::net::NetManager>::_M_weak_assign<mmi::net::NetManager>
 // address: 0x161030

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcConfigGetSysRoot、strdup 的调用。
 // rea decompile_all
 // name: FcDirCacheLoad
 // address: 0x109c4c

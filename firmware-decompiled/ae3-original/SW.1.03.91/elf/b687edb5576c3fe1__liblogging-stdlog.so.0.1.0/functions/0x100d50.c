@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stdlog_init，不传入参数。
 // rea decompile_all
 // name: stdlog_init
 // address: 0x100d50

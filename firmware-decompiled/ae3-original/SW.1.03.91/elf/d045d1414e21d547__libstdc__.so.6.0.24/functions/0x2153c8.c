@@ -1,3 +1,4 @@
+// 功能：将调用转交给 move。
 // rea decompile_all
 // name: std::ios::move
 // address: 0x2153c8

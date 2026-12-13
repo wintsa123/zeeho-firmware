@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getVendorInfo。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::getVendorInfo
 // address: 0x2234a0

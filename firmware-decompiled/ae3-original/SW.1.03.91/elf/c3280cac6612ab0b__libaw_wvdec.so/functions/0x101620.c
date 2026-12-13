@@ -1,3 +1,4 @@
+// 功能：读取 decorr_weights。
 // rea decompile_all
 // name: read_decorr_weights
 // address: 0x101620

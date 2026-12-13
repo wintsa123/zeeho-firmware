@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ALGOR_set0、CRYPTO_free 的调用。
 // rea decompile_all
 // name: X509_PUBKEY_set0_param
 // address: 0x280800

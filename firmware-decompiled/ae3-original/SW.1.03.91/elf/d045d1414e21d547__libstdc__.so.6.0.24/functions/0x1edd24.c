@@ -1,3 +1,4 @@
+// 功能：析构 stringbuf 对象。
 // rea decompile_all
 // name: std::stringbuf::~stringbuf
 // address: 0x1edd24

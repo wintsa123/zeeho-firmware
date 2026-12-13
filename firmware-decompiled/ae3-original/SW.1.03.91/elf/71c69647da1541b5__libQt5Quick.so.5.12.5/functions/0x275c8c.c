@@ -1,3 +1,4 @@
+// 功能：构造 QSGShaderSourceBuilder 对象。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::QSGShaderSourceBuilder
 // address: 0x275c8c

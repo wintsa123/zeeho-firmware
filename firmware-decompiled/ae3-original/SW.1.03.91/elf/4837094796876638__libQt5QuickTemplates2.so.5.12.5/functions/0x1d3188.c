@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 字体。
 // rea decompile_all
 // name: QQuickTextArea::setFont
 // address: 0x1d3188

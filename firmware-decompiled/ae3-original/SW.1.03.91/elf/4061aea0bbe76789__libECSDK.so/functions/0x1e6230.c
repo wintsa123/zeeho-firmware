@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLicenseContent。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getLicenseContent
 // address: 0x1e6230

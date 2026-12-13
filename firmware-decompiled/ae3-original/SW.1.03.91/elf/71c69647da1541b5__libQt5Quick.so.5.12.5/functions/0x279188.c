@@ -1,3 +1,4 @@
+// 功能：QSGRenderContext：注册 FontengineForCleanup。
 // rea decompile_all
 // name: QSGRenderContext::registerFontengineForCleanup
 // address: 0x279188

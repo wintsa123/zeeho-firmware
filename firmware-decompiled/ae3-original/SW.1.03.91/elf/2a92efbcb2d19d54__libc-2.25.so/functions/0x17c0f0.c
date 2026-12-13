@@ -1,3 +1,4 @@
+// 功能：按分隔符拆分字符串并追加到 argz 列表。
 // rea decompile_all
 // name: argz_add_sep
 // address: 0x17c0f0

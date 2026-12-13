@@ -1,3 +1,4 @@
+// 功能：QDataStream：读取 RawData。
 // rea decompile_all
 // name: QDataStream::readRawData
 // address: 0x18e7d0

@@ -1,3 +1,4 @@
+// 功能：QPlatformInputContext：发出 InputDirectionChanged。
 // rea decompile_all
 // name: QPlatformInputContext::emitInputDirectionChanged
 // address: 0x1fe1b8

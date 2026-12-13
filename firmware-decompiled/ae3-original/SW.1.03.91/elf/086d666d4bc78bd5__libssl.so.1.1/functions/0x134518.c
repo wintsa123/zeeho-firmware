@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x1810 处的字段。
 // rea decompile_all
 // name: SSL_get_record_padding_callback_arg
 // address: 0x134518

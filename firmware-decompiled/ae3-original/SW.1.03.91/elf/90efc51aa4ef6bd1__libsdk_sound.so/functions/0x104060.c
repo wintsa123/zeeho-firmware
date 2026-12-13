@@ -1,3 +1,4 @@
+// 功能：调用 pcm_params_get_min 并返回其结果。
 // rea decompile_all
 // name: pcm_params_get_min
 // address: 0x104060

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 currentProgram。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::currentProgram
 // address: 0x1e6ce0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QShaderNodesLoader::nodes。
 // rea decompile_all
 // name: FUN_0038ec70
 // address: 0x38ec70

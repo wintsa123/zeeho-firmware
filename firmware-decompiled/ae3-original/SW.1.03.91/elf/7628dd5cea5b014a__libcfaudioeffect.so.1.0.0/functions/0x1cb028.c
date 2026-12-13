@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 AudioEffect 日志“Receive 4G message,and del suc.”。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::delCustomizeAudioEffect
 // address: 0x1cb028

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 SpeedInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handleSpeedInfoNotification
 // address: 0x19c8d0

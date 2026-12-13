@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 Spacing。
 // rea decompile_all
 // name: QQuickControl::setSpacing
 // address: 0x185c90

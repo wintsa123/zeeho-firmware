@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ComputeAspectRatio。
 // rea decompile_all
 // name: Mpeg2ComputeAspectRatio
 // address: 0x102b10

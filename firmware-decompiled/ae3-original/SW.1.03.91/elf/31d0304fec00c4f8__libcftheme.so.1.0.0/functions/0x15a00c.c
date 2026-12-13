@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：读取 FolderStorageSizeNFTW。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::getFolderStorageSizeNFTW
 // address: 0x15a00c

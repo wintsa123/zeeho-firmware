@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_deleter 的调用。
 // rea decompile_all
 // name: FUN_004162d4
 // address: 0x4162d4

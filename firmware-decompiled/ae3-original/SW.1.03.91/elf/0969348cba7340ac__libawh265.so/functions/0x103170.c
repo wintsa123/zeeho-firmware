@@ -1,3 +1,4 @@
+// 功能：调用 HevcDecRequestOneFrameStream2 并返回其结果。
 // rea decompile_all
 // name: HevcDecRequestOneFrameStream2
 // address: 0x103170

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_act_build_add_request，不传入参数。
 // rea decompile_all
 // name: rtnl_act_build_add_request
 // address: 0x11b280

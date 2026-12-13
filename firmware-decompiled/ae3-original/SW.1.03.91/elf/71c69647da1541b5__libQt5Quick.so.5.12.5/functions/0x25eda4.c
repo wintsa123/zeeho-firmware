@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：更新 TexturedRectGeometry。
 // rea decompile_all
 // name: QSGGeometry::updateTexturedRectGeometry
 // address: 0x25eda4

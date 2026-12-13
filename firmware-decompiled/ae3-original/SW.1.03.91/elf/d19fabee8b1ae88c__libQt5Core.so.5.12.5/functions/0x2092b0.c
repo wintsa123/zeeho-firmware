@@ -1,3 +1,4 @@
+// 功能：发出 QTimeLine 的 valueChanged 信号。
 // rea decompile_all
 // name: QTimeLine::valueChanged
 // address: 0x2092b0

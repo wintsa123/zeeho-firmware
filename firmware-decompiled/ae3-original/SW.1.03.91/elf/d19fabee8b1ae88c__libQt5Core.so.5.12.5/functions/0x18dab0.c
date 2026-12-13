@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qFreeAligned。
 // rea decompile_all
 // name: qFreeAligned
 // address: 0x18dab0

@@ -1,3 +1,4 @@
+// 功能：_Bvector_base：分配内部存储。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_M_allocate
 // address: 0x1671fc

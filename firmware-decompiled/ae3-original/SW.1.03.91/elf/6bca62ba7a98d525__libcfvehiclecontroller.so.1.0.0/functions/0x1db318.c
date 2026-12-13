@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::vehicle_controller::VehicleControllerSettingManager::setSetting<mmi::vehicle_controller::EmergencyBrakeFlashSetting>(unsigned_int,mmi::vehicle_controller::EmergencyBrakeFlashSetting_const&,unsigned_int)::{lambda(mmi::mmi_error_t)#2}>::_M_manager
 // address: 0x1db318

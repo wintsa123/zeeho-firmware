@@ -1,3 +1,4 @@
+// 功能：发出 QQuickGradient 的 orientationChanged 信号。
 // rea decompile_all
 // name: QQuickGradient::orientationChanged
 // address: 0x2c168c

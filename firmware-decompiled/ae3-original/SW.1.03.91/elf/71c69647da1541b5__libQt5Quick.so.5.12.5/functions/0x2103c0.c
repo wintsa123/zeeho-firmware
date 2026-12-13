@@ -1,3 +1,4 @@
+// 功能：将调用转交给 persistentSelectionChanged。
 // rea decompile_all
 // name: QQuickTextInput::persistentSelectionChanged
 // address: 0x2103c0

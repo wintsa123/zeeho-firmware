@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 memset，用于按字节填充内存。
 // rea decompile_all
 // name: <EXTERNAL>::memset
 // address: 0x103ed0

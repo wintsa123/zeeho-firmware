@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_free_upstream_primitive、sdp_free_downstream_primitive 的调用。
 // rea decompile_all
 // name: sdp_free_primitive
 // address: 0x4f9a2c

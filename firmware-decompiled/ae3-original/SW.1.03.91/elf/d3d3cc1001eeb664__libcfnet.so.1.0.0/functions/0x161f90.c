@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::allocator<std::_Sp_counted_ptr_inplace<mmi::net::NetRpcClientListener,std::allocator<mmi::net::NetRpcClientListener>,(__gnu_cxx::_Lock_policy)2>>>
 // address: 0x161f90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 android::Mutex::Mutex 的调用。
 // rea decompile_all
 // name: __static_initialization_and_destruction_0
 // address: 0x14ddd8

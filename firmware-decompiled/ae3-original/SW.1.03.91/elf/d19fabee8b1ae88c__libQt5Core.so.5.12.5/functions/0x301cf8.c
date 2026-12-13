@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QTextCodec::fromUnicode
 // address: 0x301cf8

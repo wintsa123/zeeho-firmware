@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 HardwatePermissionStateChanged。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleHardwatePermissionStateChanged
 // address: 0x227e80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QT_DISTANCEFIELD_SCALE。
 // rea decompile_all
 // name: QT_DISTANCEFIELD_SCALE
 // address: 0x1e4750

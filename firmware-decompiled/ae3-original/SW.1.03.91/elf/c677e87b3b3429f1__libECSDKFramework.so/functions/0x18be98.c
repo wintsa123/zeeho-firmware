@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 type、ValueIterator::ValueIterator 的调用。
 // rea decompile_all
 // name: Json::Value::begin
 // address: 0x18be98

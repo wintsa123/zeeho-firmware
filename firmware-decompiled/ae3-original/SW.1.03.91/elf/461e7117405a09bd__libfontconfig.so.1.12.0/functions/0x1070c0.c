@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snprintf，用于向有长度限制的缓冲区写入格式化文本。
 // rea decompile_all
 // name: <EXTERNAL>::snprintf
 // address: 0x1070c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlDelegateModel::setWatchedRoles。
 // rea decompile_all
 // name: FUN_00354a28
 // address: 0x354a28

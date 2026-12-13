@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 StartScreenPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setStartScreenPos
 // address: 0x21a598

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 calcHoverEnabled。
 // rea decompile_all
 // name: QQuickControlPrivate::calcHoverEnabled
 // address: 0x181dc0

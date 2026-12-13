@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Unwind_GetLanguageSpecificData、_Unwind_GetRegionStart 的调用。
 // rea decompile_all
 // name: __gcc_personality_v0
 // address: 0x110038

@@ -1,3 +1,4 @@
+// 功能：BuiltStyledStreamWriter：写入 ArrayValue。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::writeArrayValue
 // address: 0x1102f0

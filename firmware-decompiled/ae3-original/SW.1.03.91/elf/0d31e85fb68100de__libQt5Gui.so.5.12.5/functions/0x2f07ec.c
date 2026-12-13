@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QBrush::QBrush。
 // rea decompile_all
 // name: FUN_002f07ec
 // address: 0x2f07ec

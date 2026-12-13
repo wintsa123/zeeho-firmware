@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_getvalue、sem_trywait 的调用。
 // rea decompile_all
 // name: CdcMessageQueueFlush
 // address: 0x1032b4

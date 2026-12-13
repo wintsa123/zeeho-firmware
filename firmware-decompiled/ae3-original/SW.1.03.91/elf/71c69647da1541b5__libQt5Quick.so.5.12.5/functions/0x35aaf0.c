@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x73c) 的值。
 // rea decompile_all
 // name: QQuickListView::headerPositioning
 // address: 0x35aaf0

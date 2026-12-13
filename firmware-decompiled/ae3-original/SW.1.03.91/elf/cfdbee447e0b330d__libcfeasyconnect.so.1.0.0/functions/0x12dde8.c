@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 move_iterator 的调用。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>,std::move_iterator<std::function<void(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)>*>>
 // address: 0x12dde8

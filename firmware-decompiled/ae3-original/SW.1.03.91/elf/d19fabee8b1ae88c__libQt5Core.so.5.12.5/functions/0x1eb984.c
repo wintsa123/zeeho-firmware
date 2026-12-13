@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCryptographicHash::QCryptographicHash、QCryptographicHash::addData 的调用。
 // rea decompile_all
 // name: FUN_001eb984
 // address: 0x1eb984

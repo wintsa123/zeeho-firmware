@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsGetInstanceIdsReq 消息。
 // rea decompile_all
 // name: CsrBtMapsGetInstanceIdsReqSer
 // address: 0x49638c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNS_Lock_ 的调用。
 // rea decompile_all
 // name: mDNSCoreMachineSleep
 // address: 0x2ae298

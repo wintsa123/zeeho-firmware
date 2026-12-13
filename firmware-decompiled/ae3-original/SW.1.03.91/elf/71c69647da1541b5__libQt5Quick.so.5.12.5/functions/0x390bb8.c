@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::window、QString::compare 的调用。
 // rea decompile_all
 // name: FUN_00390bb8
 // address: 0x390bb8

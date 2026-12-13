@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DemuxCompGetCacheSize 的调用。
 // rea decompile_all
 // name: XPlayerGetCacheSize
 // address: 0x10c7a0

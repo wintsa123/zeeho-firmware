@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMessageDialogOptions::setWindowTitle。
 // rea decompile_all
 // name: <EXTERNAL>::QMessageDialogOptions::setWindowTitle
 // address: 0x10b2f0

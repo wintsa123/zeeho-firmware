@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerPrivate：设置 Wrap。
 // rea decompile_all
 // name: QQuickTumblerPrivate::setWrap
 // address: 0x1d8b9c

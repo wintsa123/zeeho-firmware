@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::easy::EasyConnectManagerClient*>
 // address: 0x120040

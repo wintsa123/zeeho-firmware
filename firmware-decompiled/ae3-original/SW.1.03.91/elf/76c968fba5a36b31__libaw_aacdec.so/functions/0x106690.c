@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AdvanceBitstream。
 // rea decompile_all
 // name: ByteAlignBitstream
 // address: 0x106690

@@ -1,3 +1,4 @@
+// 功能：调用 __wcstoll_internal 并返回其结果。
 // rea decompile_all
 // name: wcstoimax
 // address: 0x13fe00

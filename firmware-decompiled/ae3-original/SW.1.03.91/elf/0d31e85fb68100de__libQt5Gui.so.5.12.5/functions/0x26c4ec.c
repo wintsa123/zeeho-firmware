@@ -1,3 +1,4 @@
+// 功能：析构 QFontPrivate 对象。
 // rea decompile_all
 // name: QFontPrivate::~QFontPrivate
 // address: 0x26c4ec

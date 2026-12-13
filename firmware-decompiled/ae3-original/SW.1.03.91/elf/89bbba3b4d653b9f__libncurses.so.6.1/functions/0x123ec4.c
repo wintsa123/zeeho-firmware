@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mcprint_sp。
 // rea decompile_all
 // name: mcprint
 // address: 0x123ec4

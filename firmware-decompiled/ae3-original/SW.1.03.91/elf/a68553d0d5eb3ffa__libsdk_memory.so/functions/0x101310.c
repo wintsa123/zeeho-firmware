@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IonAllocOpen、GetMemAdapterOpsS 的调用。
 // rea decompile_all
 // name: allocOpen
 // address: 0x101310

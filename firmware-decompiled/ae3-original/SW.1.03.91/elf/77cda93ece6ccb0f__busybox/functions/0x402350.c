@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CallSupervisor。
 // rea decompile_all
 // name: FUN_00402350
 // address: 0x402350

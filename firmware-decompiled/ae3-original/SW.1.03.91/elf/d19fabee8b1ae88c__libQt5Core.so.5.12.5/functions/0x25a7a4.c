@@ -1,3 +1,4 @@
+// 功能：读取 QFileDevice 的尺寸。
 // rea decompile_all
 // name: QFileDevice::size
 // address: 0x25a7a4

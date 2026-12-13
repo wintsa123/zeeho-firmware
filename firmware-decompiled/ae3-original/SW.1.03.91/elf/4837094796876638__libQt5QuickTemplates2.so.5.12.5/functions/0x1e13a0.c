@@ -1,3 +1,4 @@
+// 功能：QQuickProgressBar：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickProgressBar::metaObject
 // address: 0x1e13a0

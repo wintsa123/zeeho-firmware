@@ -1,3 +1,4 @@
+// 功能：QPlatformAccessibility：设置 RootObject。
 // rea decompile_all
 // name: QPlatformAccessibility::setRootObject
 // address: 0x1f5b10

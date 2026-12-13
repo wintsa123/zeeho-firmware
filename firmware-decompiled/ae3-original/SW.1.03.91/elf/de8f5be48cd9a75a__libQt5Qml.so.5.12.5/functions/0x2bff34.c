@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：设置 ImportPathList。
 // rea decompile_all
 // name: QQmlEngine::setImportPathList
 // address: 0x2bff34

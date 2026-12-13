@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ogg_page_checksum_set
 // address: 0x101f7c

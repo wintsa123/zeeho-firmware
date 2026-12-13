@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileDialogOptions::nameFilters、QFileDialogOptions::setNameFilters 的调用。
 // rea decompile_all
 // name: FUN_00112d2c
 // address: 0x112d2c

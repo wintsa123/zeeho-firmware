@@ -1,3 +1,4 @@
+// 功能：析构 QQmlTableInstanceModel 对象。
 // rea decompile_all
 // name: QQmlTableInstanceModel::~QQmlTableInstanceModel
 // address: 0x33c2c8

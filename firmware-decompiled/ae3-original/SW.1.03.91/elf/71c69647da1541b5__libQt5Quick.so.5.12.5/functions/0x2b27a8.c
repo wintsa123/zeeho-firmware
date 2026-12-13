@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 KeepMouseGrab。
 // rea decompile_all
 // name: QQuickItem::setKeepMouseGrab
 // address: 0x2b27a8

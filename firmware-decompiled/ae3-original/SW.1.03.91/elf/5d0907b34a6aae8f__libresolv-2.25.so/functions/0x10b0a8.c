@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ns_samename、ns_format_ttl 的调用。
 // rea decompile_all
 // name: ns_sprintrrf
 // address: 0x10b0a8

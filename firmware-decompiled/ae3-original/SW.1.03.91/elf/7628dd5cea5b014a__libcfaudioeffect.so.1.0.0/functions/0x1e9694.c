@@ -1,3 +1,4 @@
+// 功能：将 *param_1 + param_2 * 2 写入 *param_1。
 // rea decompile_all
 // name: std::__advance<short*,long>
 // address: 0x1e9694

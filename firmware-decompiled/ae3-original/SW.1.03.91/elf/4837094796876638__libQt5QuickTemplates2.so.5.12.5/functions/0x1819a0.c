@@ -1,3 +1,4 @@
+// 功能：将调用转交给 font。
 // rea decompile_all
 // name: QQuickPopup::font
 // address: 0x1819a0

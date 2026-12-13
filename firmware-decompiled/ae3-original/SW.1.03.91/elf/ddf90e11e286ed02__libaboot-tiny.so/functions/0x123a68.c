@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见等待条件变量的操作。
 // rea decompile_all
 // name: FUN_00123a68
 // address: 0x123a68

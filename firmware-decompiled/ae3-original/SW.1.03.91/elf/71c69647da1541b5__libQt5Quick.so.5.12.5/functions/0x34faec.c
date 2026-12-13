@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x719) >> 1 & 1 的值。
 // rea decompile_all
 // name: QQuickItemView::highlightFollowsCurrentItem
 // address: 0x34faec

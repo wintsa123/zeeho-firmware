@@ -1,3 +1,4 @@
+// 功能：清除 once_control。
 // rea decompile_all
 // name: clear_once_control
 // address: 0x10e9b8

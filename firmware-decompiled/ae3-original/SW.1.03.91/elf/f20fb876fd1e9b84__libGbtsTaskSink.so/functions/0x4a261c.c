@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtPacSetFolderReq 消息。
 // rea decompile_all
 // name: CsrBtPacSetFolderReqSer
 // address: 0x4a261c

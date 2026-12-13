@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
 // rea decompile_all
 // name: rtnl_link_set_ifalias
 // address: 0x127e78

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdUtilUuid32Check、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtSdRegisterAvailableServiceReqAllState
 // address: 0x3d2b6c

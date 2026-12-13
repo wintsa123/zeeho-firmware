@@ -1,3 +1,4 @@
+// 功能：QImage：设置 PixelColor。
 // rea decompile_all
 // name: QImage::setPixelColor
 // address: 0x239df0

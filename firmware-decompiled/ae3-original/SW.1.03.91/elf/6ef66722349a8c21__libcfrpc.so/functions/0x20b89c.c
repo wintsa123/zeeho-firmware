@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_ops::non_blocking_connect 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_connect_op_base::do_perform
 // address: 0x20b89c

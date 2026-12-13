@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceCanUpgrade 日志“Encryption key derived from security access”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::performSecurityAccess
 // address: 0x2c3694

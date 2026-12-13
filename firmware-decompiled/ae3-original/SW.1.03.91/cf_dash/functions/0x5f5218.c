@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_function_call、UndefinedInstructionException 的调用。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_do_set
 // address: 0x5f5218

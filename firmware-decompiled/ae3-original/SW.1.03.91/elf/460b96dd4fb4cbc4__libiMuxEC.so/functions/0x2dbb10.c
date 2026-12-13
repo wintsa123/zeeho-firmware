@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_print_errors_cb。
 // rea decompile_all
 // name: ERR_print_errors_fp
 // address: 0x2dbb10

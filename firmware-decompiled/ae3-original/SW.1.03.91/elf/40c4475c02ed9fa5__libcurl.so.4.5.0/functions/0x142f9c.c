@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_first、ENGINE_get_id 的调用。
 // rea decompile_all
 // name: FUN_00142f9c
 // address: 0x142f9c

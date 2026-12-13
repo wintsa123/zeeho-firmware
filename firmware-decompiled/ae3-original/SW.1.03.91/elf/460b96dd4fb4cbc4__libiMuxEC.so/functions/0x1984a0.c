@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ECPARAMETERS_free，不传入参数。
 // rea decompile_all
 // name: ECPARAMETERS_free
 // address: 0x1984a0

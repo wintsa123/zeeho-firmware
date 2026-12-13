@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerClient 日志“getConnectedDevice”。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::getConnectedDevice
 // address: 0x2784ac

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：更新 HorizontalScroll。
 // rea decompile_all
 // name: QQuickTextInputPrivate::updateHorizontalScroll
 // address: 0x305234

@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 OTADownloadFromRemote。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendOTADownloadFromRemote
 // address: 0x1fb858

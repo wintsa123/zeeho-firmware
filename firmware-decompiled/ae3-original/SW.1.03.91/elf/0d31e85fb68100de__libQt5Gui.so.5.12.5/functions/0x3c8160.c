@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStandardItem::clearData。
 // rea decompile_all
 // name: FUN_003c8160
 // address: 0x3c8160

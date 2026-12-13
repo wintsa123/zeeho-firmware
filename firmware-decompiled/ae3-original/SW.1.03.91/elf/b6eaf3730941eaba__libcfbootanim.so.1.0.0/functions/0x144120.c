@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_get_image_height。
 // rea decompile_all
 // name: <EXTERNAL>::png_get_image_height
 // address: 0x144120

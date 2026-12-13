@@ -1,3 +1,4 @@
+// 功能：QSessionManager：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSessionManager::metaObject
 // address: 0x3d57ac

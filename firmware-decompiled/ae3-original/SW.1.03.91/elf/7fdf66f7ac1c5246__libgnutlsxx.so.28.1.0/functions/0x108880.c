@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_set_x509_crl。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_set_x509_crl
 // address: 0x108880

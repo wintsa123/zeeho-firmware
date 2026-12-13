@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlPrivate::qdeclarativeelement_destructor 的调用。
 // rea decompile_all
 // name: FUN_00222e44
 // address: 0x222e44

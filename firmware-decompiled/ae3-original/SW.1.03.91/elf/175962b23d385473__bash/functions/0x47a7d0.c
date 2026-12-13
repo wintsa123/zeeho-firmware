@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addtimeval 的调用。
 // rea decompile_all
 // name: timeval_to_cpu
 // address: 0x47a7d0

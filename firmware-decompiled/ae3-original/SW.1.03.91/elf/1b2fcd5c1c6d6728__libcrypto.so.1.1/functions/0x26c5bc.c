@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ESS_CERT_ID_V2_new、EVP_sha256 的调用。
 // rea decompile_all
 // name: FUN_0026c5bc
 // address: 0x26c5bc

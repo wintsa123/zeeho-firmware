@@ -1,3 +1,4 @@
+// 功能：构造 QSGSimpleRectNode 对象。
 // rea decompile_all
 // name: QSGSimpleRectNode::QSGSimpleRectNode
 // address: 0x2704ec

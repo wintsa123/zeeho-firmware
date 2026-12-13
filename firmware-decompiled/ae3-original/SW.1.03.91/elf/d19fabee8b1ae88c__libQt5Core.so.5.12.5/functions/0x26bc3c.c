@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::startsWith、QString::mid 的调用。
 // rea decompile_all
 // name: QUrl::host
 // address: 0x26bc3c

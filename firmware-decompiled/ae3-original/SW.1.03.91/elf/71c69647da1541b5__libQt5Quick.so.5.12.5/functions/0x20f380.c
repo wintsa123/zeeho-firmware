@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rightMargin。
 // rea decompile_all
 // name: QQuickFlickable::rightMargin
 // address: 0x20f380

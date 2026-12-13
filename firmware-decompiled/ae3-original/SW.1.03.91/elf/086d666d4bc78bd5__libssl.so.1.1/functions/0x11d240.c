@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 d2i_PUBKEY。
 // rea decompile_all
 // name: <EXTERNAL>::d2i_PUBKEY
 // address: 0x11d240

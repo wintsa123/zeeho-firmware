@@ -1,3 +1,4 @@
+// 功能：QRegularExpressionMatch：判断是否为 Valid。
 // rea decompile_all
 // name: QRegularExpressionMatch::isValid
 // address: 0x228ce0

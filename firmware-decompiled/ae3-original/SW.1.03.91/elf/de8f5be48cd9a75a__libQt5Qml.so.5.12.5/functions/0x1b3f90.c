@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incubateObject。
 // rea decompile_all
 // name: QQmlComponent::incubateObject
 // address: 0x1b3f90

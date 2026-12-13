@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Cor_h_X，不传入参数。
 // rea decompile_all
 // name: Cor_h_X
 // address: 0x102380

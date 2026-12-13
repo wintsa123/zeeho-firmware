@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unpack_init、unpack_samples 的调用。
 // rea decompile_all
 // name: WavpackUnpackSamples
 // address: 0x105558

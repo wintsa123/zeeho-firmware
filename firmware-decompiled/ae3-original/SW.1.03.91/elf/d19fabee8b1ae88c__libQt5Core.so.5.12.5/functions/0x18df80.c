@@ -1,3 +1,4 @@
+// 功能：将调用转交给 easingCurve，不传入参数。
 // rea decompile_all
 // name: QVariantAnimation::easingCurve
 // address: 0x18df80

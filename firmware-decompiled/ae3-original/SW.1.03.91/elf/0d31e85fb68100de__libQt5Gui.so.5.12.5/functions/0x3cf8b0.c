@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QVulkanWindow::supportedDeviceExtensions。
 // rea decompile_all
 // name: FUN_003cf8b0
 // address: 0x3cf8b0

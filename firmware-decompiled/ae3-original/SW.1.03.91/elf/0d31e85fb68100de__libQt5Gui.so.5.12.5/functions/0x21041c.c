@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0xd4) 的值。
 // rea decompile_all
 // name: QWindow::contentOrientation
 // address: 0x21041c

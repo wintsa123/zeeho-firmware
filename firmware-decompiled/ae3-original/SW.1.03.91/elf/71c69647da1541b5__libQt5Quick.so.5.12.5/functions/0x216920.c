@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontEngine::setGlyphCache。
 // rea decompile_all
 // name: <EXTERNAL>::QFontEngine::setGlyphCache
 // address: 0x216920

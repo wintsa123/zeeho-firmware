@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::operator!=。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::operator!=
 // address: 0x182090

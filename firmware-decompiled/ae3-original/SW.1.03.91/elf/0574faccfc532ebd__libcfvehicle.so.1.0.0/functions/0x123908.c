@@ -1,3 +1,4 @@
+// 功能：构造 VehicleInfoManager 对象。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::VehicleInfoManager
 // address: 0x123908

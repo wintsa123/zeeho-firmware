@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RBSPtoEBSP，不传入参数。
 // rea decompile_all
 // name: RBSPtoEBSP
 // address: 0x105880

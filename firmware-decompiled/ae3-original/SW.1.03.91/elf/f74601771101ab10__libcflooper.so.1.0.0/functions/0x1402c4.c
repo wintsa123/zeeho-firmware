@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>>>::construct<std::pair<std::__cxx11::string_const,mmi::utils::Message::Data>,std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // address: 0x1402c4

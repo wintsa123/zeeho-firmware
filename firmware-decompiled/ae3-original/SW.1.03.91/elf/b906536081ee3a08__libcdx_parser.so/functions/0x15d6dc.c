@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 findStreamByPID、SetStream 的调用。
 // rea decompile_all
 // name: ProgramParsePID
 // address: 0x15d6dc

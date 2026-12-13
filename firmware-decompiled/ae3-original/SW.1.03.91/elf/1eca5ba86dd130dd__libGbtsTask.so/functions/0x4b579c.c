@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Send_SDC_opensearch_Cfm、L2CA_DisconnectReq 的调用。
 // rea decompile_all
 // name: sdc_fn_connect_cfm_pos
 // address: 0x4b579c

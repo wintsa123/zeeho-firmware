@@ -1,3 +1,4 @@
+// 功能：返回 __shared_ptr 持有的指针。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>,(__gnu_cxx::_Lock_policy)2>::get
 // address: 0x12b950

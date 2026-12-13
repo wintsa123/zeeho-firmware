@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 AwMessageQueueGetCount。
 // rea decompile_all
 // name: <EXTERNAL>::AwMessageQueueGetCount
 // address: 0x107d10

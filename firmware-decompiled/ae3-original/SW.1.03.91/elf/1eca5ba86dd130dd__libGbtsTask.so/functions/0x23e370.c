@@ -1,3 +1,4 @@
+// 功能：将调用转交给 attlib_exchange_mtu_rsp，不传入参数。
 // rea decompile_all
 // name: attlib_exchange_mtu_rsp
 // address: 0x23e370

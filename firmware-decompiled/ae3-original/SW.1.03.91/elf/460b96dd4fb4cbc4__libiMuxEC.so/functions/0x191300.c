@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_enc_free。
 // rea decompile_all
 // name: asn1_enc_free
 // address: 0x191300

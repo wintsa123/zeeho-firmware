@@ -1,3 +1,4 @@
+// 功能：调用 QQuickImageBase::progressChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_003483a0
 // address: 0x3483a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_easy_unescape。
 // rea decompile_all
 // name: curl_unescape
 // address: 0x11d008

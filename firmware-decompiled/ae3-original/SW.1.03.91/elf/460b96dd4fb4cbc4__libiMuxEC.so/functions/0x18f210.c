@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_set_type 并返回其结果。
 // rea decompile_all
 // name: PKCS7_set_type
 // address: 0x18f210

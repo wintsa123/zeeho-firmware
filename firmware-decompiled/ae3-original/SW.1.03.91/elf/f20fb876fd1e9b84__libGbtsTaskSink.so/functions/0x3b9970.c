@@ -1,3 +1,4 @@
+// 功能：发送 CindSupport。
 // rea decompile_all
 // name: sendCindSupport
 // address: 0x3b9970

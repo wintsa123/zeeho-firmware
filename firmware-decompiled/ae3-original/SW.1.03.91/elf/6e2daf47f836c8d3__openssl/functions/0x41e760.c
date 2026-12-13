@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_ReceiptRequest_free。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_ReceiptRequest_free
 // address: 0x41e760

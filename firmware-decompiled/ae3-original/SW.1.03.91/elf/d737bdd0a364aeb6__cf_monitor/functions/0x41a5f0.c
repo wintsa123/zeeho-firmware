@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::log::defaultLogManager。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::log::defaultLogManager
 // address: 0x41a5f0

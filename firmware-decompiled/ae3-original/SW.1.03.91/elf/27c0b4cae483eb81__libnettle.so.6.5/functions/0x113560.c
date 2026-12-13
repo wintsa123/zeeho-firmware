@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_gcm_encrypt。
 // rea decompile_all
 // name: nettle_gcm_aes128_encrypt
 // address: 0x113560

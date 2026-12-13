@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、__isoc99_sscanf 的调用。
 // rea decompile_all
 // name: FUN_004a9884
 // address: 0x4a9884

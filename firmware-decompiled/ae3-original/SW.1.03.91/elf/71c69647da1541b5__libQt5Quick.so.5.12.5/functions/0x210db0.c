@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 RenderType。
 // rea decompile_all
 // name: QQuickTextInput::setRenderType
 // address: 0x210db0

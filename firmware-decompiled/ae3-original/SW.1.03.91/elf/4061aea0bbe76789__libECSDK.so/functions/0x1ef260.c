@@ -1,3 +1,4 @@
+// 功能：PXC：发送 PhoneControlCarResult。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendPhoneControlCarResult
 // address: 0x1ef260

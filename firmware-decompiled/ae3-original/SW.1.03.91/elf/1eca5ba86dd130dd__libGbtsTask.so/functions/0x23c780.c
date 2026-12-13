@@ -1,3 +1,4 @@
+// 功能：处理 MapcSetFolderCfm。
 // rea decompile_all
 // name: handleMapcSetFolderCfm
 // address: 0x23c780

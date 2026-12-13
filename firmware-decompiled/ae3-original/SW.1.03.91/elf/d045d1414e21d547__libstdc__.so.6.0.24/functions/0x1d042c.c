@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001cfc24。
 // rea decompile_all
 // name: std::__codecvt_utf8_base<char16_t>::do_length
 // address: 0x1d042c

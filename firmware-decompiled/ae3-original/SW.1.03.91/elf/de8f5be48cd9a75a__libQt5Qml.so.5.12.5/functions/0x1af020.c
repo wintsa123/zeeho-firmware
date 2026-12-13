@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classify。
 // rea decompile_all
 // name: QQmlJS::Lexer::classify
 // address: 0x1af020

@@ -1,3 +1,4 @@
+// 功能：QPixmap：绘制 Engine。
 // rea decompile_all
 // name: QPixmap::paintEngine
 // address: 0x251120

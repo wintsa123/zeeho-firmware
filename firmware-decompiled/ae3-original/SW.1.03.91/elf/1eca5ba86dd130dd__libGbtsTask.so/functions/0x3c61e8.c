@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrZero、CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: CsrBtScAddAcl2List
 // address: 0x3c61e8

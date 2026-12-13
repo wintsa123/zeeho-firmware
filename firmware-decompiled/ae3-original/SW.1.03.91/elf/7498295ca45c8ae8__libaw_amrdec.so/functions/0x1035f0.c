@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRFfshowByte，不传入参数。
 // rea decompile_all
 // name: AudioAMRFfshowByte
 // address: 0x1035f0

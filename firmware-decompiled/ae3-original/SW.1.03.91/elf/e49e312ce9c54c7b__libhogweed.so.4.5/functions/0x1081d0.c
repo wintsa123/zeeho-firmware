@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_eddsa_decompress，不传入参数。
 // rea decompile_all
 // name: _nettle_eddsa_decompress
 // address: 0x1081d0

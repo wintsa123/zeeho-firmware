@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::processMouseEvent。
 // rea decompile_all
 // name: FUN_001faa14
 // address: 0x1faa14

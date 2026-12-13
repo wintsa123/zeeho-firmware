@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offlineStoragePath，不传入参数。
 // rea decompile_all
 // name: QQmlEngine::offlineStoragePath
 // address: 0x1b5360

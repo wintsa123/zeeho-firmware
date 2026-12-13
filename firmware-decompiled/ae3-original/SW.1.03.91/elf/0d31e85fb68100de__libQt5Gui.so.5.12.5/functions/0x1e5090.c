@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineSpacing。
 // rea decompile_all
 // name: QFontMetrics::lineSpacing
 // address: 0x1e5090

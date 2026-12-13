@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Json::Value::isString。
 // rea decompile_all
 // name: <EXTERNAL>::Json::Value::isString
 // address: 0x129270

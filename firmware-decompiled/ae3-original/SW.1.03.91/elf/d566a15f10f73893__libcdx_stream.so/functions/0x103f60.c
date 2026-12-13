@@ -1,3 +1,4 @@
+// 功能：调用 GetEstBandwidthKbps 并返回其结果。
 // rea decompile_all
 // name: GetEstBandwidthKbps
 // address: 0x103f60

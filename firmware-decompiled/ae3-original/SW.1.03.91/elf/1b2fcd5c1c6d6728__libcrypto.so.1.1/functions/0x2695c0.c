@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 1。
 // rea decompile_all
 // name: OSSL_STORE_INFO_get0_NAME_description
 // address: 0x2695c0

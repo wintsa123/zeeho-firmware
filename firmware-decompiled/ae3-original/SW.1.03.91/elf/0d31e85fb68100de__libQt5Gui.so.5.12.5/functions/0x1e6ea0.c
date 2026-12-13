@@ -1,3 +1,4 @@
+// 功能：将调用转交给 depth。
 // rea decompile_all
 // name: QPixmap::depth
 // address: 0x1e6ea0

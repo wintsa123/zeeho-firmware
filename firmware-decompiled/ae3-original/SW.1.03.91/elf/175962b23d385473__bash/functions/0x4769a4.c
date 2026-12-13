@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcsncmp 的调用。
 // rea decompile_all
 // name: FUN_004769a4
 // address: 0x4769a4

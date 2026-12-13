@@ -1,3 +1,4 @@
+// 功能：调用 uninitializeDev 并返回其结果。
 // rea decompile_all
 // name: dvr_factory::uninitializeDev
 // address: 0x11fd40

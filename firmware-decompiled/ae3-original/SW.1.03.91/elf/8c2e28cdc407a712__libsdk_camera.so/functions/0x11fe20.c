@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::VectorImpl::finish_vector。
 // rea decompile_all
 // name: <EXTERNAL>::android::VectorImpl::finish_vector
 // address: 0x11fe20

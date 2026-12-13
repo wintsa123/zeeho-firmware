@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>,mmi::utils::CFSharedState<mmi::utils::HttpResponseBinary>>
 // address: 0x1367ec

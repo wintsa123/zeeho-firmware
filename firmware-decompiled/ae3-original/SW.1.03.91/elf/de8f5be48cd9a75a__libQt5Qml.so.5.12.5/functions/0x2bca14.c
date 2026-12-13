@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00259ff8、FUN_002beaf4。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getForMethod
 // address: 0x2bca14

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decodeSyslogName，不传入参数。
 // rea decompile_all
 // name: decodeSyslogName
 // address: 0x1148d0

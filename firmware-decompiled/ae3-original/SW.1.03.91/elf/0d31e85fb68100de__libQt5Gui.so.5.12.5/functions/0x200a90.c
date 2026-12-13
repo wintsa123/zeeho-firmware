@@ -1,3 +1,4 @@
+// 功能：构造 QPlatformTheme 对象。
 // rea decompile_all
 // name: QPlatformTheme::QPlatformTheme
 // address: 0x200a90

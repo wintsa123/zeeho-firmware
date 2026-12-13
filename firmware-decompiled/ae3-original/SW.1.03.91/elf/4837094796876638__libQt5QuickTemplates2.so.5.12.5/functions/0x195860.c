@@ -1,3 +1,4 @@
+// 功能：QQuickButtonGroupAttached：设置 Group。
 // rea decompile_all
 // name: QQuickButtonGroupAttached::setGroup
 // address: 0x195860

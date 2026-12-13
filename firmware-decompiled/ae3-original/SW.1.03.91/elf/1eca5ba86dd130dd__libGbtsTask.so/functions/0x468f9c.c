@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattReadProfileDefinedDescriptorCfm 消息。
 // rea decompile_all
 // name: CsrBtGattReadProfileDefinedDescriptorCfmSer
 // address: 0x468f9c

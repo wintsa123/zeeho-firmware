@@ -1,3 +1,4 @@
+// 功能：QVectorPath：添加 CacheData。
 // rea decompile_all
 // name: QVectorPath::addCacheData
 // address: 0x1e9c70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_POINT_set_compressed_coordinates_GF2m，不传入参数。
 // rea decompile_all
 // name: EC_POINT_set_compressed_coordinates_GF2m
 // address: 0x1994f0

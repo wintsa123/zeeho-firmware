@@ -1,3 +1,4 @@
+// 功能：将调用转交给 duration。
 // rea decompile_all
 // name: QTimeLine::duration
 // address: 0x18b4e0

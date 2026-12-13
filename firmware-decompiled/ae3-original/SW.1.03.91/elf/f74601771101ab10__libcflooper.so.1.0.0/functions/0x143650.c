@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、std::atomic::operator_cast_to_bool 的调用。
 // rea decompile_all
 // name: mmi::utils::Looper::stop
 // address: 0x143650

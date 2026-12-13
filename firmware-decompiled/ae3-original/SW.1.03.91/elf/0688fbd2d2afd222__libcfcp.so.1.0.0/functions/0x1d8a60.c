@@ -1,3 +1,4 @@
+// 功能：CpManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::onRpcRequest
 // address: 0x1d8a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_lock_device_for_reset 的调用。
 // rea decompile_all
 // name: FUN_0010e1c0
 // address: 0x10e1c0

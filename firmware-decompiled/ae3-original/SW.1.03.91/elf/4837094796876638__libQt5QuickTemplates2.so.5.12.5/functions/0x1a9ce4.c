@@ -1,3 +1,4 @@
+// 功能：QQuickIcon：设置 来源。
 // rea decompile_all
 // name: QQuickIcon::setSource
 // address: 0x1a9ce4

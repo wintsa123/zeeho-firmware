@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completed。
 // rea decompile_all
 // name: QQuickState::completed
 // address: 0x2062f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isVertical。
 // rea decompile_all
 // name: QQuickSwipeView::isVertical
 // address: 0x184df0

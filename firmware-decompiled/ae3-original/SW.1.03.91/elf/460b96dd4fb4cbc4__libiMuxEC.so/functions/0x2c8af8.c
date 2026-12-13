@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ATTRIBUTE_count、sk_value 的调用。
 // rea decompile_all
 // name: X509_ATTRIBUTE_get0_type
 // address: 0x2c8af8

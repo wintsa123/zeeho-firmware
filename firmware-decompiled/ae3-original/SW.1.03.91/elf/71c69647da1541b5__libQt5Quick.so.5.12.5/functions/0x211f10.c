@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::underline。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::underline
 // address: 0x211f10

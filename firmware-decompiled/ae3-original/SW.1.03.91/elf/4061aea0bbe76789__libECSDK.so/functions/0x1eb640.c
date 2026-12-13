@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::push
 // address: 0x1eb640

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 returnReserveScoIndexToThisAddress，不传入参数。
 // rea decompile_all
 // name: returnReserveScoIndexToThisAddress
 // address: 0x237b70

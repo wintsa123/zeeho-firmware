@@ -1,3 +1,4 @@
+// 功能：DeviceManager：检查 Device。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::checkDevice
 // address: 0x2372a8

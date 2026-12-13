@@ -1,3 +1,4 @@
+// 功能：string：查找指定内容。
 // rea decompile_all
 // name: std::__cxx11::string::find
 // address: 0x40e428

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x34) 分派处理分支。
 // rea decompile_all
 // name: snd1_pcm_channel_info_shm
 // address: 0x16902c

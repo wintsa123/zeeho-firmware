@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fsm_16bit_run 的调用。
 // rea decompile_all
 // name: SDC_Terminate_Primative_Request
 // address: 0x4b52b4

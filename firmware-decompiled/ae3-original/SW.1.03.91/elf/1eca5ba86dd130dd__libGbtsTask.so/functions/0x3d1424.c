@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmSmSendRepairRes 的调用。
 // rea decompile_all
 // name: CsrBtCmSmSendRepairResNoAccept
 // address: 0x3d1424

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 msgSetFromSockinfo。
 // rea decompile_all
 // name: <EXTERNAL>::msgSetFromSockinfo
 // address: 0x1019c0

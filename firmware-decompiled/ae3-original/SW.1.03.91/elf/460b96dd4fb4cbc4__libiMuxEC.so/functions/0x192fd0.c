@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_free_util，不传入参数。
 // rea decompile_all
 // name: engine_free_util
 // address: 0x192fd0

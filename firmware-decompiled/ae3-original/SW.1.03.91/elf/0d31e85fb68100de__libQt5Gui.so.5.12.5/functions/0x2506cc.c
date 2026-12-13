@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFile::QFile、QFile::setFileName 的调用。
 // rea decompile_all
 // name: QPictureIO::read
 // address: 0x2506cc

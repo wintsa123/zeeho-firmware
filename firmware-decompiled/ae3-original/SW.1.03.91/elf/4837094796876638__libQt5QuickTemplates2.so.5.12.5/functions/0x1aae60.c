@@ -1,3 +1,4 @@
+// 功能：析构 QQuickLabel 对象。
 // rea decompile_all
 // name: QQuickLabel::~QQuickLabel
 // address: 0x1aae60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cook_CategorizeAndExpand，不传入参数。
 // rea decompile_all
 // name: cook_CategorizeAndExpand
 // address: 0x102be0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gap_stop_search，不传入参数。
 // rea decompile_all
 // name: gap_stop_search
 // address: 0x242770

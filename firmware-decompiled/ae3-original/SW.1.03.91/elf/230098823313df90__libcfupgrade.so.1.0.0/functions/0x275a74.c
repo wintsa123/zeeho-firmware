@@ -1,3 +1,4 @@
+// 功能：UpgradeService：发送 RequestForFirmsInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::sendRequestForFirmsInfo
 // address: 0x275a74

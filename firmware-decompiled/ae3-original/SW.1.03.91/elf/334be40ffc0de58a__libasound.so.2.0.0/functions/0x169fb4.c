@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_avail_update。
 // rea decompile_all
 // name: snd1_pcm_generic_avail_update
 // address: 0x169fb4

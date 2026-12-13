@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 GOCBT_A2DP_GetAudioStreamState。
 // rea decompile_all
 // name: <EXTERNAL>::GOCBT_A2DP_GetAudioStreamState
 // address: 0x4182b0

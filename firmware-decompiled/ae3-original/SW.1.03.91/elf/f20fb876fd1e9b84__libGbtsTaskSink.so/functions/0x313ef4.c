@@ -1,3 +1,4 @@
+// 功能：处理 HfAudioDisconnectInd。
 // rea decompile_all
 // name: handleHfAudioDisconnectInd
 // address: 0x313ef4

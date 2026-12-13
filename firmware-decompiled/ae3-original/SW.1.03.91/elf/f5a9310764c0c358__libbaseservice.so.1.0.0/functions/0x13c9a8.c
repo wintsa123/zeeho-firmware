@@ -1,3 +1,4 @@
+// 功能：BaseService：移除 Messages。
 // rea decompile_all
 // name: mmi::utils::BaseService::removeMessages
 // address: 0x13c9a8

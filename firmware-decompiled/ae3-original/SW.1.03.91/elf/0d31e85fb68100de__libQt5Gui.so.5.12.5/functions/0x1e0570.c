@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ensureEngineAt。
 // rea decompile_all
 // name: QFontEngineMulti::ensureEngineAt
 // address: 0x1e0570

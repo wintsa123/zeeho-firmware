@@ -1,3 +1,4 @@
+// 功能：QStorageInfo：判断是否为 Valid。
 // rea decompile_all
 // name: QStorageInfo::isValid
 // address: 0x2636bc

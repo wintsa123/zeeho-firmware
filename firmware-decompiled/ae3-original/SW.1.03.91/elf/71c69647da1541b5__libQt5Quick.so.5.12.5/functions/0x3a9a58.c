@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainter::scale、QPainter::worldTransform 的调用。
 // rea decompile_all
 // name: FUN_003a9a58
 // address: 0x3a9a58

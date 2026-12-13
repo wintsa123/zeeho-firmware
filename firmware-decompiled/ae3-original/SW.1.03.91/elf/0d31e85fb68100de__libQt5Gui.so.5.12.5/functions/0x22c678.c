@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QGuiApplicationPrivate::saveState。
 // rea decompile_all
 // name: QPlatformSessionManager::appSaveState
 // address: 0x22c678

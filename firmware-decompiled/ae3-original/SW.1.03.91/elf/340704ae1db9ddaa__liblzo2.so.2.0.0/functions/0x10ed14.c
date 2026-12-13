@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_3 < 0x801。
 // rea decompile_all
 // name: FUN_0010ed14
 // address: 0x10ed14

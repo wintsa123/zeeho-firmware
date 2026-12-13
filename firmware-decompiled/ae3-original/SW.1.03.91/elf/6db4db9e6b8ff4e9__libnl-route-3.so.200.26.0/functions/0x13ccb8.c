@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_netconf_get_by_idx。
 // rea decompile_all
 // name: rtnl_netconf_get_all
 // address: 0x13ccb8

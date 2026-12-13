@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_free、X509_policy_tree_free 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_cleanup
 // address: 0x27c2bc

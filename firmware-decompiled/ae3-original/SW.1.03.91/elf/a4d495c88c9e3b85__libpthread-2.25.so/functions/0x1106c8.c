@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 do_fcntl、__pthread_enable_asynccancel 的调用。
 // rea decompile_all
 // name: fcntl
 // address: 0x1106c8

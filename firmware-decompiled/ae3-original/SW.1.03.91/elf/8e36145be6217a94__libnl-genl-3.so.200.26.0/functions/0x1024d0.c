@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genl_ctrl_search_by_name，不传入参数。
 // rea decompile_all
 // name: genl_ctrl_search_by_name
 // address: 0x1024d0

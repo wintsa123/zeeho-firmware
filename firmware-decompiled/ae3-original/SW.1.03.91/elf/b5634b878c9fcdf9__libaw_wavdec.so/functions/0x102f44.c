@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gsm610Init、pcm_dvd_decode_init 的调用。
 // rea decompile_all
 // name: FUN_00102f44
 // address: 0x102f44

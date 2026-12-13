@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_chan_destroy 的调用。
 // rea decompile_all
 // name: fuse_unmount
 // address: 0x11769c

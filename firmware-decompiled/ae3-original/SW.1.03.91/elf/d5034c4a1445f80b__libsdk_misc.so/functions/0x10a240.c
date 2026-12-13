@@ -1,3 +1,4 @@
+// 功能：调用 strlen16 并返回其结果。
 // rea decompile_all
 // name: strlen16
 // address: 0x10a240

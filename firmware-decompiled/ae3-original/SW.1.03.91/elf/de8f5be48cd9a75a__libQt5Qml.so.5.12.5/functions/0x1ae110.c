@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEasingCurve::setType。
 // rea decompile_all
 // name: <EXTERNAL>::QEasingCurve::setType
 // address: 0x1ae110

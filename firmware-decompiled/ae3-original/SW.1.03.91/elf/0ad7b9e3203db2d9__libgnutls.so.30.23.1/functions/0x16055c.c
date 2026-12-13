@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_certificate_send_x509_rdn_sequence
 // address: 0x16055c

@@ -1,3 +1,4 @@
+// 功能：QEglFSWindow：设置 可见性。
 // rea decompile_all
 // name: QEglFSWindow::setVisible
 // address: 0x12ac5c

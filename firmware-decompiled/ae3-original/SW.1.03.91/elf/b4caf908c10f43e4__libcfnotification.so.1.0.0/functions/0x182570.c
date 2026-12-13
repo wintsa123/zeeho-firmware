@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getConfigForID，不传入参数。
 // rea decompile_all
 // name: mmi::notification::NotificationInfo::getConfigForID
 // address: 0x182570

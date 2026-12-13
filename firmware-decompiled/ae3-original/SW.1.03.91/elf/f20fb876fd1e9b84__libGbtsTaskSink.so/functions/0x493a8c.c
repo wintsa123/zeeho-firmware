@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapcUpdateInboxCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcUpdateInboxCfmDes
 // address: 0x493a8c

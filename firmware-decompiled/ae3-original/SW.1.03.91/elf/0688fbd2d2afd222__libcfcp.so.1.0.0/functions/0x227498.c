@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::destroy<std::shared_ptr<mmi::cp::ICPPropertyListener>>
 // address: 0x227498

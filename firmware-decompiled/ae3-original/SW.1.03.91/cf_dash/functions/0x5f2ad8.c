@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PageManager 日志“removeDialogPage: nPage is null”。
 // rea decompile_all
 // name: FUN_005f2ad8
 // address: 0x5f2ad8

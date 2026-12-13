@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：设置 Active。
 // rea decompile_all
 // name: QQmlInstantiator::setActive
 // address: 0x339458

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 contentOrientationChanged 的调用。
 // rea decompile_all
 // name: QWindow::reportContentOrientationChange
 // address: 0x2103b4

@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：启动 SessionKeepAlive。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::startSessionKeepAlive
 // address: 0x22ebf0

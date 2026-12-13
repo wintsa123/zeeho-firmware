@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTextDocument 对象。
 // rea decompile_all
 // name: QQuickTextDocument::QQuickTextDocument
 // address: 0x20f300

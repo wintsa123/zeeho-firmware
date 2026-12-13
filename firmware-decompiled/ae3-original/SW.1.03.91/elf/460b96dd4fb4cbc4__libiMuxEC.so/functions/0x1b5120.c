@@ -1,3 +1,4 @@
+// 功能：写入 PlistToFile。
 // rea decompile_all
 // name: writePlistToFile
 // address: 0x1b5120

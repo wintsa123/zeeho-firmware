@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _adb_connect。
 // rea decompile_all
 // name: _adb_connect
 // address: 0x1ec070

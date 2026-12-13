@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_004b9b70。
 // rea decompile_all
 // name: uart_data_tx_has_package
 // address: 0x1a5548

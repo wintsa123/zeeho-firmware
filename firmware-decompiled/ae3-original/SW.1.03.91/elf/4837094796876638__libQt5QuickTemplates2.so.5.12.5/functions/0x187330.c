@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::mouseReleaseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::mouseReleaseEvent
 // address: 0x187330

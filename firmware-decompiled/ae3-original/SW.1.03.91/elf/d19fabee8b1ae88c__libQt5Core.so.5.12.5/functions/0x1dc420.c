@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NEON_shl 的调用。
 // rea decompile_all
 // name: FUN_001dc420
 // address: 0x1dc420

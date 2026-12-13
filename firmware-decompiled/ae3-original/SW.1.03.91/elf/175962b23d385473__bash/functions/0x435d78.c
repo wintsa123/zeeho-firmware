@@ -1,3 +1,4 @@
+// 功能：复制 command。
 // rea decompile_all
 // name: copy_command
 // address: 0x435d78

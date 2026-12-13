@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ioctl。
 // rea decompile_all
 // name: IonFlushCacheAll
 // address: 0x102a50

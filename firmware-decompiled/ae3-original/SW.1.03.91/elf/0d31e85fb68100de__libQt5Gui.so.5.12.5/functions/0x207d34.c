@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_window_private 的调用。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processSafeAreaMarginsChangedEvent
 // address: 0x207d34

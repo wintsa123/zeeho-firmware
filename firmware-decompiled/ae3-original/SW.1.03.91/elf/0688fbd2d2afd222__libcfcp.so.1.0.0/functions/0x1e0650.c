@@ -1,3 +1,4 @@
+// 功能：析构 CpLoopHandler 对象。
 // rea decompile_all
 // name: mmi::cp::CpLoopHandler::~CpLoopHandler
 // address: 0x1e0650

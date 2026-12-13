@@ -1,3 +1,4 @@
+// 功能：DoAutoFocusThread：启动 Thread。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::startThread
 // address: 0x142248

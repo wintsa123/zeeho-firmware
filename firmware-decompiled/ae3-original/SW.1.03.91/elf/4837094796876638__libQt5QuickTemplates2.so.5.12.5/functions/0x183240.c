@@ -1,3 +1,4 @@
+// 功能：QQuickTumbler：设置 Wrap。
 // rea decompile_all
 // name: QQuickTumbler::setWrap
 // address: 0x183240

@@ -1,3 +1,4 @@
+// 功能：NetlinkHandler：处理 Event 事件。
 // rea decompile_all
 // name: NetlinkHandler::onEvent
 // address: 0x106500

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontDatabase::writingSystemSample。
 // rea decompile_all
 // name: <EXTERNAL>::QFontDatabase::writingSystemSample
 // address: 0x1055d0

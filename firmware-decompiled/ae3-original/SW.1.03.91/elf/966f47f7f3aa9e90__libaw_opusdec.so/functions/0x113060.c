@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_dec_bits 的调用。
 // rea decompile_all
 // name: unquant_fine_energy
 // address: 0x113060

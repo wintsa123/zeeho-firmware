@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 TSForceStop、CdxStreamClose 的调用。
 // rea decompile_all
 // name: TSClose
 // address: 0x166110

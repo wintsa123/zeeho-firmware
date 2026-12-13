@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetEasyRideSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetEasyRideSetting
 // address: 0x181e80

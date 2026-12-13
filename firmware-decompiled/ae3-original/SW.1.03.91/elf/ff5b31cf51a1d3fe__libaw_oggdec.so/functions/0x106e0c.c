@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGG_sync_create、alib_calloc 的调用。
 // rea decompile_all
 // name: FUN_00106e0c
 // address: 0x106e0c

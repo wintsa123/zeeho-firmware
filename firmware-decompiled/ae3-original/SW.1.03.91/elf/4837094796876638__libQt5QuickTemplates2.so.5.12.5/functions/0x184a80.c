@@ -1,3 +1,4 @@
+// 功能：QQuickControl：设置 字体。
 // rea decompile_all
 // name: QQuickControl::setFont
 // address: 0x184a80

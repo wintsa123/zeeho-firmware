@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs 的调用。
 // rea decompile_all
 // name: fuse_remove_signal_handlers
 // address: 0x1163bc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_load_file、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_004512f8
 // address: 0x4512f8

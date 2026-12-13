@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 signalLastPowerConUpdated 信号。
 // rea decompile_all
 // name: VehichleData::signalLastPowerConUpdated
 // address: 0x6c5f08

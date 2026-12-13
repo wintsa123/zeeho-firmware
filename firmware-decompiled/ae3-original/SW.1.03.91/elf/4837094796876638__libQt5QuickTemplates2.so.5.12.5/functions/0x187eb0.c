@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentItemChanged。
 // rea decompile_all
 // name: QQuickControl::contentItemChanged
 // address: 0x187eb0

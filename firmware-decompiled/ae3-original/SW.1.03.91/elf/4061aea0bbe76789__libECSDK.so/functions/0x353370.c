@@ -1,3 +1,4 @@
+// 功能：Catalogs：访问内部保存的值。
 // rea decompile_all
 // name: std::Catalogs::_M_get
 // address: 0x353370

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeRemainingSeconds。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::computeRemainingSeconds
 // address: 0x22f0a0

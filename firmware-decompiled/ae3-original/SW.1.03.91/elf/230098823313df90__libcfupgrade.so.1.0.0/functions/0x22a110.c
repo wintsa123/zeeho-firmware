@@ -1,3 +1,4 @@
+// 功能：选取较小的值。
 // rea decompile_all
 // name: std::min<unsigned_int>
 // address: 0x22a110

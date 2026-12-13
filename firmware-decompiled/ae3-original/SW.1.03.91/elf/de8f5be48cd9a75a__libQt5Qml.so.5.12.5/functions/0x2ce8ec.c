@@ -1,3 +1,4 @@
+// 功能：QQmlComponent：判断是否为 Loading。
 // rea decompile_all
 // name: QQmlComponent::isLoading
 // address: 0x2ce8ec

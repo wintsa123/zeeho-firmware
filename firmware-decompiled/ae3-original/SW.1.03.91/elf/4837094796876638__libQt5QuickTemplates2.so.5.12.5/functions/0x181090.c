@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolve。
 // rea decompile_all
 // name: QQuickIcon::resolve
 // address: 0x181090

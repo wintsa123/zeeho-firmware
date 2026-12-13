@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QOpenGLSharedResource::~QOpenGLSharedResource。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLSharedResource::~QOpenGLSharedResource
 // address: 0x110bc0

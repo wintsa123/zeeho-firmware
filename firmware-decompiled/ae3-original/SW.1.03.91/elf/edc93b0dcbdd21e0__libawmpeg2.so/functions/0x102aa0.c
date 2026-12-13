@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2SearchNextPicStartcode 并返回其结果。
 // rea decompile_all
 // name: Mpeg2SearchNextPicStartcode
 // address: 0x102aa0

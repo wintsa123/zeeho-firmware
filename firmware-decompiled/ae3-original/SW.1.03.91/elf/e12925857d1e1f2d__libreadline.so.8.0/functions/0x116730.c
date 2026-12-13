@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_disable_meta_key，不传入参数。
 // rea decompile_all
 // name: _rl_disable_meta_key
 // address: 0x116730

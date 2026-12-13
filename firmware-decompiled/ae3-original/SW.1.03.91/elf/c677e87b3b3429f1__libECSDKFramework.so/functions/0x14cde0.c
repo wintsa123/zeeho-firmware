@@ -1,3 +1,4 @@
+// 功能：ECCustomProtocolImp：注册 CustomDataReceiver。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCustomProtocolImp::registerCustomDataReceiver
 // address: 0x14cde0

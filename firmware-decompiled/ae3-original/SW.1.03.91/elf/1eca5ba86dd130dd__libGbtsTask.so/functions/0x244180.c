@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_handle_server_connect_rsp，不传入参数。
 // rea decompile_all
 // name: rfc_handle_server_connect_rsp
 // address: 0x244180

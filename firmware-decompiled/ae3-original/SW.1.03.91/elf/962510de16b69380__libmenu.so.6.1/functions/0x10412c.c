@@ -1,3 +1,4 @@
+// 功能：设置 menu_pad。
 // rea decompile_all
 // name: set_menu_pad
 // address: 0x10412c

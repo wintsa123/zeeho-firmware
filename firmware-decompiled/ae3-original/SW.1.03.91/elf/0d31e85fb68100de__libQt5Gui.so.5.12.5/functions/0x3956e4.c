@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、sincosf 的调用。
 // rea decompile_all
 // name: QMatrix4x4::perspective
 // address: 0x3956e4

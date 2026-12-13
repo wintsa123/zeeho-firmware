@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::spriteStart。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::spriteStart
 // address: 0x11e200

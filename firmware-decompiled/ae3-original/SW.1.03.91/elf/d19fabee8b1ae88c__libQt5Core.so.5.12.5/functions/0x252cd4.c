@@ -1,3 +1,4 @@
+// 功能：构造 QDir 对象。
 // rea decompile_all
 // name: QDir::QDir
 // address: 0x252cd4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_ex_d2i、BUF_MEM_grow 的调用。
 // rea decompile_all
 // name: FUN_0027fd38
 // address: 0x27fd38

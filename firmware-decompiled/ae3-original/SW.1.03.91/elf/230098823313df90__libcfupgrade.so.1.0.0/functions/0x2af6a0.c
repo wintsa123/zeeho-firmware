@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：删除 AllFilesIfCheckFailed。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::deleteAllFilesIfCheckFailed
 // address: 0x2af6a0

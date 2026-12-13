@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreate。
 // rea decompile_all
 // name: SIG_SignalCreateDisconnectReq
 // address: 0x4da0e8

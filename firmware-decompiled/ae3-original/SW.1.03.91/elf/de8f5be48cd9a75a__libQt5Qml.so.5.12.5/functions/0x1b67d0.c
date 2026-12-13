@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQml_removeValueTypeProvider。
 // rea decompile_all
 // name: QQml_removeValueTypeProvider
 // address: 0x1b67d0

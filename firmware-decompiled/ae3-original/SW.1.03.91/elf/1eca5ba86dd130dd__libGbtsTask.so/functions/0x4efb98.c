@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_validate_msc_params、rfc_send_client_connect_cfm 的调用。
 // rea decompile_all
 // name: rfc_handle_client_connect_req
 // address: 0x4efb98

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0035e930。
 // rea decompile_all
 // name: CRYPTO_dbg_get_options
 // address: 0x21ef08

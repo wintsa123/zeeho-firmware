@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resolveDelegate。
 // rea decompile_all
 // name: QQmlTableInstanceModel::resolveDelegate
 // address: 0x1b2f80

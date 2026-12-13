@@ -1,3 +1,4 @@
+// 功能：分配清零的内存（calloc）。
 // rea decompile_all
 // name: FUN_0012ae0c
 // address: 0x12ae0c

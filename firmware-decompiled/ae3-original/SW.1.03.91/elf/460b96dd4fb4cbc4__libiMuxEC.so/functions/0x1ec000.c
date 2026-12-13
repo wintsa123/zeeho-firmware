@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、tls1_ec_curve_id2nid 的调用。
 // rea decompile_all
 // name: tls1_shared_curve
 // address: 0x1ec000

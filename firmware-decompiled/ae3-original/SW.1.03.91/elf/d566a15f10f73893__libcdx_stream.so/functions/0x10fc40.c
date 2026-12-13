@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxHttpGetFieldFromSearchPos、ParseCookie 的调用。
 // rea decompile_all
 // name: ProcessCookies
 // address: 0x10fc40

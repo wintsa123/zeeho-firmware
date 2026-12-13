@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hidd_connect，不传入参数。
 // rea decompile_all
 // name: hidd_connect
 // address: 0x238240

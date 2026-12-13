@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sbc_encode、gettimeofday 的调用。
 // rea decompile_all
 // name: hfp_msbc_encoder
 // address: 0x31f3e0

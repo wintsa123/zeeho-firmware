@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L40_shl 的调用。
 // rea decompile_all
 // name: L40_shr
 // address: 0x10add8

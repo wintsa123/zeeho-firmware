@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextObject::docHandle 的调用。
 // rea decompile_all
 // name: QTextTableCell::lastPosition
 // address: 0x2c48ac

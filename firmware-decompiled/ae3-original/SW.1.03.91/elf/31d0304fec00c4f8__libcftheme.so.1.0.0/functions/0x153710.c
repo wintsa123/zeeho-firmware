@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::theme::ThemeManager,std::allocator<mmi::theme::ThemeManager>>
 // address: 0x153710

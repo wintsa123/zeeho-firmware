@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Divx311InitDecodeParams。
 // rea decompile_all
 // name: Mp4Divx311InitDecodeParams
 // address: 0x104b40

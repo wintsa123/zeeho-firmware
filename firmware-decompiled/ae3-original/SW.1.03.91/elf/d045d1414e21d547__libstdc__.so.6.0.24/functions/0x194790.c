@@ -1,3 +1,4 @@
+// 功能：wstringbuf：交换对象内容。
 // rea decompile_all
 // name: std::wstringbuf::swap
 // address: 0x194790

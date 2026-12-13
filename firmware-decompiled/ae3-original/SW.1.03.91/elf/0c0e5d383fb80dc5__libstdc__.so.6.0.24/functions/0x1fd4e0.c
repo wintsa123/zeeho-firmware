@@ -1,3 +1,4 @@
+// 功能：sentry：将对象转换为布尔值。
 // rea decompile_all
 // name: std::wistream::sentry::operator.cast.to.bool
 // address: 0x1fd4e0

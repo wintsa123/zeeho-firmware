@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__throw_length_error 的调用。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::getECVersion[abi:cxx11]
 // address: 0x1685c0

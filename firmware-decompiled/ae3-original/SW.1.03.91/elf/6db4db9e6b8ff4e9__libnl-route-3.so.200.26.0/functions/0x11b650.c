@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __nl_read_num_str_file。
 // rea decompile_all
 // name: <EXTERNAL>::__nl_read_num_str_file
 // address: 0x11b650

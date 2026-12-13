@@ -1,3 +1,4 @@
+// 功能：将调用转交给 availableWidth。
 // rea decompile_all
 // name: QQuickControl::availableWidth
 // address: 0x185f60

@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::onVehiclePowerStatus
 // address: 0x1457b4

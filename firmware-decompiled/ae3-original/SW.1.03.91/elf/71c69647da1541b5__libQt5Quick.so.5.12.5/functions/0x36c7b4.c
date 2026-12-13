@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::setKeepMouseGrab、QElapsedTimer::invalidate 的调用。
 // rea decompile_all
 // name: QQuickPathView::mouseUngrabEvent
 // address: 0x36c7b4

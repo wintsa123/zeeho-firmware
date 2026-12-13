@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_u32_add_key 的调用。
 // rea decompile_all
 // name: rtnl_u32_add_key_uint16
 // address: 0x123b30

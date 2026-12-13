@@ -1,3 +1,4 @@
+// 功能：调用 pthread_mutex_unlock 释放互斥锁。
 // rea decompile_all
 // name: android::Mutex::unlock
 // address: 0x112930

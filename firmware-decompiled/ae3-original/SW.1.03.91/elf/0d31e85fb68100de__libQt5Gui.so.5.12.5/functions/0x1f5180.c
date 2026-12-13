@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::realloc、QHashData::nextNode 的调用。
 // rea decompile_all
 // name: FUN_001f5180
 // address: 0x1f5180

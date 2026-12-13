@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ebml_peek_id、ebml_read_master 的调用。
 // rea decompile_all
 // name: matroska_parse_seekhead
 // address: 0x1865c4

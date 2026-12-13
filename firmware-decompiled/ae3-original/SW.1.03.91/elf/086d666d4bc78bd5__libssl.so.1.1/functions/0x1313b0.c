@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0012b498。
 // rea decompile_all
 // name: SSL_certs_clear
 // address: 0x1313b0

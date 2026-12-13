@@ -1,3 +1,4 @@
+// 功能：QByteArray：清除内容。
 // rea decompile_all
 // name: QByteArray::clear
 // address: 0x1afc9c

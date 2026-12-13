@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setBrush。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setBrush
 // address: 0x111470

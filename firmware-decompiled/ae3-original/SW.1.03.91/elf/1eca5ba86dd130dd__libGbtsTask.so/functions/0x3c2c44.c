@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003c2468。
 // rea decompile_all
 // name: CsrBtSppIdleStateSppDeactivateReqHandler
 // address: 0x3c2c44

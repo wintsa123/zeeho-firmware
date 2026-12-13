@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMatrix4x4::translate、QMatrix4x4::scale 的调用。
 // rea decompile_all
 // name: FUN_0032bd68
 // address: 0x32bd68

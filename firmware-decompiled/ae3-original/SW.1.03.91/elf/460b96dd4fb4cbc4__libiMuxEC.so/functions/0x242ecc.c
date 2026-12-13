@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DES_ncbc_encrypt 的调用。
 // rea decompile_all
 // name: FUN_00242ecc
 // address: 0x242ecc

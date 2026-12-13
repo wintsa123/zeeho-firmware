@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::keepMouseGrab、QQuickWindowPrivate::dragOverThreshold 的调用。
 // rea decompile_all
 // name: QQuickSwitch::mouseMoveEvent
 // address: 0x1cf574

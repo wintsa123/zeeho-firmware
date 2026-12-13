@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memmem、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_x509_crl_list_import
 // address: 0x18993c

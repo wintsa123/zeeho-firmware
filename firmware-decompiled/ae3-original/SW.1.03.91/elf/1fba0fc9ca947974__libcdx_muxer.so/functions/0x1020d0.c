@@ -1,3 +1,4 @@
+// 功能：调用 FileWriter 并返回其结果。
 // rea decompile_all
 // name: FileWriter
 // address: 0x1020d0

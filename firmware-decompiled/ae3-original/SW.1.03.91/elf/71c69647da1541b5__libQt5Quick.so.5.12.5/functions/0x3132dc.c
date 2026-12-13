@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 SelectByKeyboard。
 // rea decompile_all
 // name: QQuickTextEdit::setSelectByKeyboard
 // address: 0x3132dc

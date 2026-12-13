@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getopt_long_only。
 // rea decompile_all
 // name: <EXTERNAL>::getopt_long_only
 // address: 0x4064e0

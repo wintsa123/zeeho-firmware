@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::compare、QQmlEngine::contextForObject 的调用。
 // rea decompile_all
 // name: FUN_0035d8a0
 // address: 0x35d8a0

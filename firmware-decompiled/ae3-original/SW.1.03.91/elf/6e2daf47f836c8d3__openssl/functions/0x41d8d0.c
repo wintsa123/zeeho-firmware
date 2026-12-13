@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_write_bio_DSAparams。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_write_bio_DSAparams
 // address: 0x41d8d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxListDel、DestroyStreams 的调用。
 // rea decompile_all
 // name: DestroyProgram
 // address: 0x15c050

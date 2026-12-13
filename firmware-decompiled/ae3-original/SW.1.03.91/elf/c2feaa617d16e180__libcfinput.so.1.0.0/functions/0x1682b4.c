@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_lock、erase 的调用。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::unRegisterDoubleClickEvent
 // address: 0x1682b4

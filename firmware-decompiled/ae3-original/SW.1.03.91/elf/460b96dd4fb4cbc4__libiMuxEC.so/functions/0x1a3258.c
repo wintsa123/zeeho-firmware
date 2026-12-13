@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readData、imux_log 的调用。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::recv_data
 // address: 0x1a3258

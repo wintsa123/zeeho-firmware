@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioATRCav_new_packet 的调用。
 // rea decompile_all
 // name: FUN_0011579c
 // address: 0x11579c

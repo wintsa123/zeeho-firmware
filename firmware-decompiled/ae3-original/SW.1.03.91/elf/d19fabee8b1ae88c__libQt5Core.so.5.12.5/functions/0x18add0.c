@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allSelectors，不传入参数。
 // rea decompile_all
 // name: QFileSelector::allSelectors
 // address: 0x18add0

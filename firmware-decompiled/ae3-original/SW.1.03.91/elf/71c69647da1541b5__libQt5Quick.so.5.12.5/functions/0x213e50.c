@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QScreen::availableVirtualSize。
 // rea decompile_all
 // name: <EXTERNAL>::QScreen::availableVirtualSize
 // address: 0x213e50

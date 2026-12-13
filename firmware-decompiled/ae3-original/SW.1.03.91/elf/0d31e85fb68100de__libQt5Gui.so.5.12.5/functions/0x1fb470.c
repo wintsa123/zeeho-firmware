@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 WindowScreenChanged。
 // rea decompile_all
 // name: QWindowSystemInterface::handleWindowScreenChanged<QWindowSystemInterface::AsynchronousDelivery>
 // address: 0x1fb470

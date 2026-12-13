@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_get_nid 的调用。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_get0_p8inf
 // address: 0x242b1c

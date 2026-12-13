@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
 // rea decompile_all
 // name: switchD_0032eb64::caseD_8000
 // address: 0x32eaf8

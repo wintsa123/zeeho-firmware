@@ -1,3 +1,4 @@
+// 功能：ChargeCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeCPListener::onPropertyUpdate
 // address: 0x17ebb8

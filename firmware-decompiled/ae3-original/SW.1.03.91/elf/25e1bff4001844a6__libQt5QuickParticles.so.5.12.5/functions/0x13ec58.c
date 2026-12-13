@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 std::vector::_M_fill_insert。
 // rea decompile_all
 // name: FUN_0013ec58
 // address: 0x13ec58

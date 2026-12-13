@@ -1,3 +1,4 @@
+// 功能：处理 ScSspPassPrims。
 // rea decompile_all
 // name: handleScSspPassPrims
 // address: 0x23a140

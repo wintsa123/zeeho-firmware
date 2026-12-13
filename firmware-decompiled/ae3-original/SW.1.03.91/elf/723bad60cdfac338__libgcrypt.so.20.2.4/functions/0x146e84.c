@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gpg_err_code_from_syserror、stpcpy 的调用。
 // rea decompile_all
 // name: FUN_00146e84
 // address: 0x146e84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::transientParent、QWindow::isVisible 的调用。
 // rea decompile_all
 // name: FUN_00122bb4
 // address: 0x122bb4

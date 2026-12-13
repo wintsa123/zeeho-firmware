@@ -1,3 +1,4 @@
+// 功能：调用 memmove 移动可重叠的内存区间。
 // rea decompile_all
 // name: android::move_backward_type<android::key_value_pair_t<android::String8,_android::String8>_>
 // address: 0x13a0a4

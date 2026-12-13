@@ -1,3 +1,4 @@
+// 功能：将调用转交给 drop，不传入参数。
 // rea decompile_all
 // name: QBasicDrag::drop
 // address: 0x1e3cc0

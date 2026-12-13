@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_read_line、stristr 的调用。
 // rea decompile_all
 // name: sub_parse_smi_lang_index
 // address: 0x10ba30

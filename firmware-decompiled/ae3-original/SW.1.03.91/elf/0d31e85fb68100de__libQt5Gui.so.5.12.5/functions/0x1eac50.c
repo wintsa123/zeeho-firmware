@@ -1,3 +1,4 @@
+// 功能：将调用转交给 jumpToNextFrame。
 // rea decompile_all
 // name: QMovie::jumpToNextFrame
 // address: 0x1eac50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrMblkGetLength 的调用。
 // rea decompile_all
 // name: SIGH_DuplicateSetResponse
 // address: 0x4e1688

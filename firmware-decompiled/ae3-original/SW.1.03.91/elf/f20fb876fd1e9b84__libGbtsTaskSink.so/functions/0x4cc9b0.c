@@ -1,3 +1,4 @@
+// 功能：处理 cc_autogen。
 // rea decompile_all
 // name: handle_cc_autogen
 // address: 0x4cc9b0

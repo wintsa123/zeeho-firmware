@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“getVehiclePowerStatus”。
 // rea decompile_all
 // name: mmi::power::PowerManager::getVehiclePowerStatus
 // address: 0x15507c

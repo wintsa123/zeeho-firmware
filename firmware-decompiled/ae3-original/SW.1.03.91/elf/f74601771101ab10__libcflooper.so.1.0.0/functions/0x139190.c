@@ -1,3 +1,4 @@
+// 功能：取得对象地址。
 // rea decompile_all
 // name: std::__addressof<std::allocator<std::_List_node<mmi::utils::Looper::Event>>>
 // address: 0x139190

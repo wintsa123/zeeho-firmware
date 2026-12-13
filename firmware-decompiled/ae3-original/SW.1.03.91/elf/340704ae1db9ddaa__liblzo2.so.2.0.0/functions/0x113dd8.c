@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 lzo1z_999_compress_internal。
 // rea decompile_all
 // name: FUN_00113dd8
 // address: 0x113dd8

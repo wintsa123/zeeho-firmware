@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 canceled 信号。
 // rea decompile_all
 // name: QQuickMouseArea::canceled
 // address: 0x31e954

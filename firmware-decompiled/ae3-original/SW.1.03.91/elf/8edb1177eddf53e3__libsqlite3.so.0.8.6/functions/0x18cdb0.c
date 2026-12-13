@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_malloc64、sqlite3_exec 的调用。
 // rea decompile_all
 // name: sqlite3_get_table
 // address: 0x18cdb0

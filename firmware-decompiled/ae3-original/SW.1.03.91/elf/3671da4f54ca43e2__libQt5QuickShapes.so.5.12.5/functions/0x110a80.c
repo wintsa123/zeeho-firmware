@@ -1,3 +1,4 @@
+// 功能：将调用转交给 capStyle。
 // rea decompile_all
 // name: QQuickShapePath::capStyle
 // address: 0x110a80

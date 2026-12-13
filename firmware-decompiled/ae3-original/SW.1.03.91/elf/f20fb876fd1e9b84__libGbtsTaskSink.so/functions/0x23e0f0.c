@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SDS_create_pdu_header，不传入参数。
 // rea decompile_all
 // name: SDS_create_pdu_header
 // address: 0x23e0f0

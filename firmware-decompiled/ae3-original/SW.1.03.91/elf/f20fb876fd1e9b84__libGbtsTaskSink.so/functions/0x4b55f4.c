@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppPortnegRes 消息。
 // rea decompile_all
 // name: CsrBtSppPortnegResSer
 // address: 0x4b55f4

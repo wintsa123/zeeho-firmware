@@ -1,3 +1,4 @@
+// 功能：调用 enc_parm_destory 并返回其结果。
 // rea decompile_all
 // name: RecordCamera::enc_parm_destory
 // address: 0x11f920

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::methodSignature。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::methodSignature
 // address: 0x20d7d0

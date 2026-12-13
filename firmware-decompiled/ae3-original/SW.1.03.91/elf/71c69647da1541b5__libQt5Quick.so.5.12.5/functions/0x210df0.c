@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMethodHints，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::inputMethodHints
 // address: 0x210df0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gattGetGattDb，不传入参数。
 // rea decompile_all
 // name: gattGetGattDb
 // address: 0x241730

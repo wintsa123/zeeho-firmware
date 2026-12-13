@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickImageProvider::requestPixmap。
 // rea decompile_all
 // name: QQuickImageProviderWithOptions::requestPixmap
 // address: 0x247c00

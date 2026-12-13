@@ -1,3 +1,4 @@
+// 功能：QLoggingCategory：设置 启用状态。
 // rea decompile_all
 // name: QLoggingCategory::setEnabled
 // address: 0x18fb40

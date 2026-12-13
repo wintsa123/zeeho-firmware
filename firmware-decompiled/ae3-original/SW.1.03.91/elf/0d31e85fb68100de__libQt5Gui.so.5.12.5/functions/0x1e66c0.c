@@ -1,3 +1,4 @@
+// 功能：将调用转交给 show。
 // rea decompile_all
 // name: QWindow::show
 // address: 0x1e66c0

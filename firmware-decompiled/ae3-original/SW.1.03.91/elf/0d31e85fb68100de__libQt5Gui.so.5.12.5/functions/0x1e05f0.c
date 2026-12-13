@@ -1,3 +1,4 @@
+// 功能：构造 QFont 对象。
 // rea decompile_all
 // name: QFont::QFont
 // address: 0x1e05f0

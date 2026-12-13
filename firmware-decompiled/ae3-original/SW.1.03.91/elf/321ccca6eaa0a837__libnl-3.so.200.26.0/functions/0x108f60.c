@@ -1,3 +1,4 @@
+// 功能：返回表达式 1 < *(int *)(param_1 + 0x10) 的值。
 // rea decompile_all
 // name: nl_addr_shared
 // address: 0x108f60

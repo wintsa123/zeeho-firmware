@@ -1,3 +1,4 @@
+// 功能：QWindow：显示 FullScreen。
 // rea decompile_all
 // name: QWindow::showFullScreen
 // address: 0x2118b4

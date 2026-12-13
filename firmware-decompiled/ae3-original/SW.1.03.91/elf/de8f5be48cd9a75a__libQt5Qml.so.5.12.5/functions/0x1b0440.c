@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDynamicMetaObject。
 // rea decompile_all
 // name: QQmlPropertyCache::isDynamicMetaObject
 // address: 0x1b0440

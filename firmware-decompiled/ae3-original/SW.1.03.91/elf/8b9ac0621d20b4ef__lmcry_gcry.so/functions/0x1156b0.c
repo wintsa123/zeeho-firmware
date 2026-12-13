@@ -1,3 +1,4 @@
+// 功能：将调用转交给 llFindAndDelete，不传入参数。
 // rea decompile_all
 // name: llFindAndDelete
 // address: 0x1156b0

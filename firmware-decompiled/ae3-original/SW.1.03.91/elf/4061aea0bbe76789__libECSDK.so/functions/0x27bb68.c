@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog 的调用。
 // rea decompile_all
 // name: CarbitECSDK::xHttp::httpBigPost
 // address: 0x27bb68

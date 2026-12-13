@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::muteChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069b900
 // address: 0x69b900

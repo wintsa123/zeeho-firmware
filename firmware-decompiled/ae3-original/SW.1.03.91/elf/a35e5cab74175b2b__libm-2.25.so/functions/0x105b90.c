@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __strtof_nan。
 // rea decompile_all
 // name: <EXTERNAL>::__strtof_nan
 // address: 0x105b90

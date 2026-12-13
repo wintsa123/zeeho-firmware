@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：移除 Translator。
 // rea decompile_all
 // name: QCoreApplication::removeTranslator
 // address: 0x18e9c0

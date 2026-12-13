@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_ulp_set_scan_response_data_req，不传入参数。
 // rea decompile_all
 // name: dm_hci_ulp_set_scan_response_data_req
 // address: 0x239070

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sysconf_remove_device_record。
 // rea decompile_all
 // name: sysconf_remove_device_record
 // address: 0x195b80

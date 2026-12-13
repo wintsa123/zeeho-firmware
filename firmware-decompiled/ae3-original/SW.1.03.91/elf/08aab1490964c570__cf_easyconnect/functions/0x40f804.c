@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 EasyConnect 日志“notifyWifiStateChanged: fail”。
 // rea decompile_all
 // name: FUN_0040f804
 // address: 0x40f804

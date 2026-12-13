@@ -1,3 +1,4 @@
+// 功能：刷新流缓冲区。
 // rea decompile_all
 // name: fflush
 // address: 0x15f830

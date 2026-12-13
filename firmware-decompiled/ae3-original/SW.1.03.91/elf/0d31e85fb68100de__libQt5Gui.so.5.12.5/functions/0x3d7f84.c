@@ -1,3 +1,4 @@
+// 功能：QRasterWindow：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QRasterWindow::metaObject
 // address: 0x3d7f84

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigfillset、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_00ff8b7c
 // address: 0xff8b7c

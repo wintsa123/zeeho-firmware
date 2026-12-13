@@ -1,3 +1,4 @@
+// 功能：QObjectCleanupHandler：判断是否为 Empty。
 // rea decompile_all
 // name: QObjectCleanupHandler::isEmpty
 // address: 0x2eac1c

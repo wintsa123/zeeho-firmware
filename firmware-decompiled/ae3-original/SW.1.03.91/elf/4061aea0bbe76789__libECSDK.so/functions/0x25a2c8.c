@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、LicenseManager::getEncryptedBase64String 的调用。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::decodeHttpRequest
 // address: 0x25a2c8

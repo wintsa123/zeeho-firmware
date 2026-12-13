@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
 // rea decompile_all
 // name: CsrBtSdHandler
 // address: 0x3d9214

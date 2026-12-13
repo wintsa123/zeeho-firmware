@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 skipsubscript、unbind_variable 的调用。
 // rea decompile_all
 // name: unbind_array_element
 // address: 0x453f0c

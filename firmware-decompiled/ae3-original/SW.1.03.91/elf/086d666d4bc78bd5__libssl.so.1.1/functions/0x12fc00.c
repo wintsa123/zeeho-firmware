@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、OPENSSL_sk_pop_free 的调用。
 // rea decompile_all
 // name: SSL_CONF_CTX_free
 // address: 0x12fc00

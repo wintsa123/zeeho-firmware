@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：初始化 VideoSignal。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::initVideoSignal
 // address: 0x103fa4

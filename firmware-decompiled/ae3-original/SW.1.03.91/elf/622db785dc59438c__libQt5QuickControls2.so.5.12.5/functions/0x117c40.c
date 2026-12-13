@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::chop。
 // rea decompile_all
 // name: <EXTERNAL>::QString::chop
 // address: 0x117c40

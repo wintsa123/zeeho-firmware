@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattEventSendCfm 消息。
 // rea decompile_all
 // name: CsrBtGattEventSendCfmDes
 // address: 0x467d98

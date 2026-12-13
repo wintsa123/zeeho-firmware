@@ -1,3 +1,4 @@
+// 功能：构造 QTabletEvent 对象。
 // rea decompile_all
 // name: QTabletEvent::QTabletEvent
 // address: 0x218bb4

@@ -1,3 +1,4 @@
+// 功能：读取 server_addr。
 // rea decompile_all
 // name: get_server_addr
 // address: 0x13bd48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 busyChanged。
 // rea decompile_all
 // name: QQuickStackView::busyChanged
 // address: 0x1857c0

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00299d80 的值。
 // rea decompile_all
 // name: mmi::utils::rpcGetMyAppName[abi:cxx11]
 // address: 0x1f08f0

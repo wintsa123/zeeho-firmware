@@ -1,3 +1,4 @@
+// 功能：析构 RecordFileThread 对象。
 // rea decompile_all
 // name: RecordCamera::RecordFileThread::~RecordFileThread
 // address: 0x147c00

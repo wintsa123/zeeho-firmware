@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattUtilCreateDbEntryFromUuid16，不传入参数。
 // rea decompile_all
 // name: CsrBtGattUtilCreateDbEntryFromUuid16
 // address: 0x2352f0

@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：设置 Platform。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::setPlatform
 // address: 0x1a7f98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_get_server_certificate，不传入参数。
 // rea decompile_all
 // name: ssl3_get_server_certificate
 // address: 0x1925b0

@@ -1,3 +1,4 @@
+// 功能：QQmlTimer：判断是否为 Repeating。
 // rea decompile_all
 // name: QQmlTimer::isRepeating
 // address: 0x357088

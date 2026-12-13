@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_value_one 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_point_get_affine_coordinates
 // address: 0x2a05c0

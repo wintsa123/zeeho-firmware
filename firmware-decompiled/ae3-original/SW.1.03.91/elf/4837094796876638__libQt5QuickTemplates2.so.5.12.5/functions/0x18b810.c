@@ -1,3 +1,4 @@
+// 功能：将调用转交给 setChecked。
 // rea decompile_all
 // name: QQuickAbstractButton::toggle
 // address: 0x18b810

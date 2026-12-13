@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientationChanged，不传入参数。
 // rea decompile_all
 // name: QScreen::orientationChanged
 // address: 0x1e3650

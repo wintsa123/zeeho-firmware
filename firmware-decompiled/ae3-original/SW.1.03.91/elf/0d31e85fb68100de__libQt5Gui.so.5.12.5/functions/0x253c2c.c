@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002537e8、FUN_00253a70。
 // rea decompile_all
 // name: QPixmapCache::flushDetachedPixmaps
 // address: 0x253c2c

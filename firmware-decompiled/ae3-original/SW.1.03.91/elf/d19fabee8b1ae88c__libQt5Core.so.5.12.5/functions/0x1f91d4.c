@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Mark。
 // rea decompile_all
 // name: QChar::isMark
 // address: 0x1f91d4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasQuery。
 // rea decompile_all
 // name: QUrl::hasQuery
 // address: 0x18f190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar1 != 0。
 // rea decompile_all
 // name: SSL_CTX_has_client_custom_ext
 // address: 0x13fe30

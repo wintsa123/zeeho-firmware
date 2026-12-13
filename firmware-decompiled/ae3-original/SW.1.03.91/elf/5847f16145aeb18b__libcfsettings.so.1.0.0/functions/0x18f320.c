@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_swap_data。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(unsigned_int_const&)>,std::allocator<std::function<void(unsigned_int_const&)>>>::_Vector_impl::_M_swap_data
 // address: 0x18f320

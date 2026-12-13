@@ -1,3 +1,4 @@
+// 功能：调用 QQmlTableInstanceModel::incubatorStatusChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0033bb14
 // address: 0x33bb14

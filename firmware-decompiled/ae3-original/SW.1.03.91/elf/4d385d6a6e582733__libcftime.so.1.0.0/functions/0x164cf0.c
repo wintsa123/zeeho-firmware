@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::thread::detach。
 // rea decompile_all
 // name: <EXTERNAL>::std::thread::detach
 // address: 0x164cf0

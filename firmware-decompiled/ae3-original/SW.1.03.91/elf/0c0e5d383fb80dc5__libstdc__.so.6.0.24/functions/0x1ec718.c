@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB41 的调用。
 // rea decompile_all
 // name: std::filebuf::pbackfail
 // address: 0x1ec718

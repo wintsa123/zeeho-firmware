@@ -1,3 +1,4 @@
+// 功能：QScrollPrepareEvent：设置 ViewportSize。
 // rea decompile_all
 // name: QScrollPrepareEvent::setViewportSize
 // address: 0x219498

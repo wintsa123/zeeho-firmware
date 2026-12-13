@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocumentFragment::toPlainText。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocumentFragment::toPlainText
 // address: 0x203930

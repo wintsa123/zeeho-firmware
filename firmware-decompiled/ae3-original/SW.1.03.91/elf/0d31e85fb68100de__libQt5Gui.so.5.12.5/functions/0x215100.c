@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QWindow::geometry。
 // rea decompile_all
 // name: FUN_00215100
 // address: 0x215100

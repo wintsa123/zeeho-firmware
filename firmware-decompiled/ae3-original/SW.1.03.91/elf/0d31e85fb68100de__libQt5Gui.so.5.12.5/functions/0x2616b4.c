@@ -1,3 +1,4 @@
+// 功能：QMovie：设置 速度。
 // rea decompile_all
 // name: QMovie::setSpeed
 // address: 0x2616b4

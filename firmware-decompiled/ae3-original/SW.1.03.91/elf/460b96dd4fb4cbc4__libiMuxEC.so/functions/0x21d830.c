@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x29。
 // rea decompile_all
 // name: CRYPTO_num_locks
 // address: 0x21d830

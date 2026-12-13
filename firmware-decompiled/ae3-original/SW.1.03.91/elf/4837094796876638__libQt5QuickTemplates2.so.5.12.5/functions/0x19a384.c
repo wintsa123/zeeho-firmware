@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::focusOutEvent、QGuiApplication::focusObject 的调用。
 // rea decompile_all
 // name: QQuickComboBox::focusOutEvent
 // address: 0x19a384

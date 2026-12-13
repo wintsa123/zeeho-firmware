@@ -1,3 +1,4 @@
+// 功能：调用 i2d_ASN1_SET 并返回其结果。
 // rea decompile_all
 // name: i2d_ASN1_SET
 // address: 0x190480

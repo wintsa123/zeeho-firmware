@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 argz_append。
 // rea decompile_all
 // name: <EXTERNAL>::argz_append
 // address: 0x1022f0

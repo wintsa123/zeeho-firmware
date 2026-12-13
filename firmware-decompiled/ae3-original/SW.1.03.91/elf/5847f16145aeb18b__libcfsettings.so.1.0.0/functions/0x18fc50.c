@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::optional<mmi::settings::DepartureShutdownSetting>::operator*
 // address: 0x18fc50

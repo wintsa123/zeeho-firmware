@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_mad_bit_read 的调用。
 // rea decompile_all
 // name: aw_mad_bit_crc
 // address: 0x103330

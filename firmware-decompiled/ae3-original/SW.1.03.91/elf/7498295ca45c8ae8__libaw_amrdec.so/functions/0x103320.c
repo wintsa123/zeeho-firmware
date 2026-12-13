@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRDecoderMMS，不传入参数。
 // rea decompile_all
 // name: AudioAMRDecoderMMS
 // address: 0x103320

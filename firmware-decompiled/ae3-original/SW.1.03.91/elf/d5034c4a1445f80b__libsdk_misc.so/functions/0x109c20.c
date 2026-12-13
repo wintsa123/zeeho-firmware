@@ -1,3 +1,4 @@
+// 功能：sp：执行赋值操作。
 // rea decompile_all
 // name: android::sp<android::Thread>::operator=
 // address: 0x109c20

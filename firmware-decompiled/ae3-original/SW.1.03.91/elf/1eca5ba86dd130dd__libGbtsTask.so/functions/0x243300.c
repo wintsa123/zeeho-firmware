@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtConvertHciCommand，不传入参数。
 // rea decompile_all
 // name: CsrBtConvertHciCommand
 // address: 0x243300

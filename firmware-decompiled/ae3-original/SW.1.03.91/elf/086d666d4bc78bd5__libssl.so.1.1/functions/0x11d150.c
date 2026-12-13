@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_ASN1_read。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_ASN1_read
 // address: 0x11d150

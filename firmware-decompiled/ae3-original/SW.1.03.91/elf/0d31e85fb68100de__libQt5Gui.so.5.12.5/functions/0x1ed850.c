@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compositionMode。
 // rea decompile_all
 // name: QPainter::compositionMode
 // address: 0x1ed850

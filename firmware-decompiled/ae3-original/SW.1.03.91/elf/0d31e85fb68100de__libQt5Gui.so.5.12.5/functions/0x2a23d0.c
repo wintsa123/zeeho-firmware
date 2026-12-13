@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 documentLayout 的调用。
 // rea decompile_all
 // name: QTextDocument::pageCount
 // address: 0x2a23d0

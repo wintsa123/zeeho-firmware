@@ -1,3 +1,4 @@
+// 功能：string：访问首元素。
 // rea decompile_all
 // name: std::string::front
 // address: 0x3684f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、strcpy 的调用。
 // rea decompile_all
 // name: FUN_001e5c50
 // address: 0x1e5c50

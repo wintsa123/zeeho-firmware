@@ -1,3 +1,4 @@
+// 功能：析构 RS485DeviceUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::~RS485DeviceUpgrade
 // address: 0x2a2b60

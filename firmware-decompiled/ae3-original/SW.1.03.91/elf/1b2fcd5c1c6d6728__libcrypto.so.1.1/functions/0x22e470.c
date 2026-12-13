@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MDC2_Init、MDC2_Update 的调用。
 // rea decompile_all
 // name: MDC2
 // address: 0x22e470

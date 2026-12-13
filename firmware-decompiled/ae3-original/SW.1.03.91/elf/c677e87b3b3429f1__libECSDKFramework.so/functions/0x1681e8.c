@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：读取 ECVersionCode。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::getECVersionCode
 // address: 0x1681e8

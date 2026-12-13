@@ -1,3 +1,4 @@
+// 功能：析构 __codecvt_utf16_base 对象。
 // rea decompile_all
 // name: std::__codecvt_utf16_base<char32_t>::~__codecvt_utf16_base
 // address: 0x19bda0

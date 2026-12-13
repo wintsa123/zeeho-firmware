@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_hash_deinit 的调用。
 // rea decompile_all
 // name: MD5_Final
 // address: 0x103ed8

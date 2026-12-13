@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get 的调用。
 // rea decompile_all
 // name: mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>::get
 // address: 0x21bb74

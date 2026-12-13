@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __sigsetjmp、xtrace_init 的调用。
 // rea decompile_all
 // name: main
 // address: 0x41b6f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_parse_data_refs，不传入参数。
 // rea decompile_all
 // name: tplg_parse_data_refs
 // address: 0x137360

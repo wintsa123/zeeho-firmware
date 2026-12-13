@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_exif_info、write_APP1_marker_and_TIFF_header 的调用。
 // rea decompile_all
 // name: WriteExifInfo
 // address: 0x114b70

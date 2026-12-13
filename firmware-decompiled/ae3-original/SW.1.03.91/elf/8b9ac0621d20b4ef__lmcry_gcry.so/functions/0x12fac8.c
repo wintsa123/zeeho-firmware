@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hashtable_search、dbgprintf 的调用。
 // rea decompile_all
 // name: statsRecordSender
 // address: 0x12fac8

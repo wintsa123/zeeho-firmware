@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Antialiasing。
 // rea decompile_all
 // name: QQuickItem::setAntialiasing
 // address: 0x20fbf0

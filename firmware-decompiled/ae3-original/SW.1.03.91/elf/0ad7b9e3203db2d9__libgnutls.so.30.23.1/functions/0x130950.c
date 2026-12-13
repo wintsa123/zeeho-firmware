@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _gnutls_record_overhead，不传入参数。
 // rea decompile_all
 // name: _gnutls_record_overhead
 // address: 0x130950

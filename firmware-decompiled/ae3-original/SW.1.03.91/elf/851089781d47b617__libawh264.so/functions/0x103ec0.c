@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264ConfigureQuantMatrixRegister。
 // rea decompile_all
 // name: H264ConfigureQuantMatrixRegister
 // address: 0x103ec0

@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateChoice 的 indexChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateChoice::indexChanged
 // address: 0x3812f4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_vxlan_set_rsc。
 // rea decompile_all
 // name: rtnl_link_vxlan_disable_rsc
 // address: 0x13969c

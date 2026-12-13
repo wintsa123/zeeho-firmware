@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_create_element。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_create_element
 // address: 0x401390

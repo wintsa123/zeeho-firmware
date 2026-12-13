@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wnoutrefresh 的调用。
 // rea decompile_all
 // name: slk_noutrefresh_sp
 // address: 0x11f734

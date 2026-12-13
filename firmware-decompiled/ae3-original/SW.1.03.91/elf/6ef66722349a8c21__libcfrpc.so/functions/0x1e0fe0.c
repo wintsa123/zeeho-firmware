@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getsockopt。
 // rea decompile_all
 // name: asio::detail::socket_ops::getsockopt
 // address: 0x1e0fe0

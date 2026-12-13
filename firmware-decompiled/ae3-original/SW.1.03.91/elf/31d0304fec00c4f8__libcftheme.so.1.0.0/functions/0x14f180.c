@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 statvfs。
 // rea decompile_all
 // name: <EXTERNAL>::statvfs
 // address: 0x14f180

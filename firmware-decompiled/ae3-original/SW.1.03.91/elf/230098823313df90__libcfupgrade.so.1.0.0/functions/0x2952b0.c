@@ -1,3 +1,4 @@
+// 功能：解引用 unique_ptr 以访问所指对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>::operator*
 // address: 0x2952b0

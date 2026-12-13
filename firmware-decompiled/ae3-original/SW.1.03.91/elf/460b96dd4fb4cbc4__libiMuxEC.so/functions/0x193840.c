@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_sort。
 // rea decompile_all
 // name: sk_sort
 // address: 0x193840

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 numpunct 的调用。
 // rea decompile_all
 // name: FUN_001dfa2c
 // address: 0x1dfa2c

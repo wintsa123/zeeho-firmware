@@ -1,3 +1,4 @@
+// 功能：unique_ptr：执行赋值操作。
 // rea decompile_all
 // name: std::unique_ptr<mmi::utils::CFThreadPool,std::default_delete<mmi::utils::CFThreadPool>>::operator=
 // address: 0x14cd20

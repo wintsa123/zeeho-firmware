@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_RoundFix 的调用。
 // rea decompile_all
 // name: FUN_00136d0c
 // address: 0x136d0c

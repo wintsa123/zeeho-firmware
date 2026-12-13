@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 itemSize、memcpy 的调用。
 // rea decompile_all
 // name: android::VectorImpl::_do_copy
 // address: 0x10cbe4

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickBasePositioner::bottomPaddingChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0037335c
 // address: 0x37335c

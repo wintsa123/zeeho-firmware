@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>::weak_ptr<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>,void>
 // address: 0x1a3014

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextField::rightInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d50a8
 // address: 0x1d50a8

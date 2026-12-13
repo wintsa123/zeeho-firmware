@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: RSA_generate_multi_prime_key
 // address: 0x2509e8

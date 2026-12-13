@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_params_get_mask、pcm_mask_to_string 的调用。
 // rea decompile_all
 // name: pcm_params_to_string
 // address: 0x1076a4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002a050c、FUN_002a061c。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::invalidatePersistentIndexes
 // address: 0x29aaf8

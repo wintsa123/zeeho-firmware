@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlwc、dictionary_get 的调用。
 // rea decompile_all
 // name: iniparser_getstring
 // address: 0x1039e4

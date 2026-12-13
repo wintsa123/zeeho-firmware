@@ -1,3 +1,4 @@
+// 功能：调用 SSL_CTX_callback_ctrl 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_callback_ctrl
 // address: 0x1971e0

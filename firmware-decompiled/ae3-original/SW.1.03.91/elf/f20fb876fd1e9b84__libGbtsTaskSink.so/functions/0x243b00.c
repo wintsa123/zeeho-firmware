@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clccok_numberlist_rehandle，不传入参数。
 // rea decompile_all
 // name: clccok_numberlist_rehandle
 // address: 0x243b00

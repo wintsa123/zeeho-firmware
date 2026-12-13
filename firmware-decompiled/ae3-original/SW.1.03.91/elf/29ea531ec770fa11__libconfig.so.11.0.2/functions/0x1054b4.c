@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_setting_lookup。
 // rea decompile_all
 // name: config_lookup
 // address: 0x1054b4

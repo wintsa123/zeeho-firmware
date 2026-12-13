@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stops，不传入参数。
 // rea decompile_all
 // name: QGradient::stops
 // address: 0x1ee080

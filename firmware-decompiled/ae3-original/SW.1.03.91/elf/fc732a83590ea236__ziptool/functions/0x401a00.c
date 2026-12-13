@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_file_extra_fields_count_by_id。
 // rea decompile_all
 // name: <EXTERNAL>::zip_file_extra_fields_count_by_id
 // address: 0x401a00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<mmi::bt::CallRecord_const*,std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>,mmi::bt::CallRecord*>
 // address: 0x225b80

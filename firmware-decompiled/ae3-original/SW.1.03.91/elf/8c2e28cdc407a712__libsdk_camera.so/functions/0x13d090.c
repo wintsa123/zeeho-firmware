@@ -1,3 +1,4 @@
+// 功能：CameraHardware：禁用 MsgType。
 // rea decompile_all
 // name: android::CameraHardware::disableMsgType
 // address: 0x13d090

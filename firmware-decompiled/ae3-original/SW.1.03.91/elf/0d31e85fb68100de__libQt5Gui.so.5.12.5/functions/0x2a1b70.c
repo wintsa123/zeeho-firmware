@@ -1,3 +1,4 @@
+// 功能：QTextDocument：设置 UndoRedoEnabled。
 // rea decompile_all
 // name: QTextDocument::setUndoRedoEnabled
 // address: 0x2a1b70

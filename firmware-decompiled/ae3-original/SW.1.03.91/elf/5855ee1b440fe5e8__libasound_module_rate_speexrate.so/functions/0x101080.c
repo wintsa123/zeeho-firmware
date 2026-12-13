@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alsa_lib_resampler_destroy，不传入参数。
 // rea decompile_all
 // name: alsa_lib_resampler_destroy
 // address: 0x101080

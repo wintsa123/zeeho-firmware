@@ -1,3 +1,4 @@
+// 功能：将调用转交给 beginLayout。
 // rea decompile_all
 // name: QTextLayout::beginLayout
 // address: 0x1ed4d0

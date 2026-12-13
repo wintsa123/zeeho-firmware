@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、att_conn_find 的调用。
 // rea decompile_all
 // name: att_l2cap_handler
 // address: 0x4e72fc

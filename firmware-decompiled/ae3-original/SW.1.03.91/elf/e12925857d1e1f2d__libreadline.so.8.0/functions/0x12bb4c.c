@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_move_vert、fflush 的调用。
 // rea decompile_all
 // name: _rl_clean_up_for_exit
 // address: 0x12bb4c

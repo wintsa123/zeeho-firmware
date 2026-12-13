@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stod。
 // rea decompile_all
 // name: std::__cxx11::stod
 // address: 0x11c920

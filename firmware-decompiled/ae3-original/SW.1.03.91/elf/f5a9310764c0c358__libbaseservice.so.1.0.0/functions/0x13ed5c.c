@@ -1,3 +1,4 @@
+// 功能：BaseServiceListenHandler：处理 ClientListening。
 // rea decompile_all
 // name: mmi::utils::BaseServiceListenHandler::handleClientListening
 // address: 0x13ed5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
 // rea decompile_all
 // name: tpbdaddr_copy_from_bd_addr
 // address: 0x4b9a9c

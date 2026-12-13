@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::isLocalFile。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::isLocalFile
 // address: 0x1e6fd0

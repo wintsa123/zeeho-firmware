@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathQuad::controlX。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathQuad::controlX
 // address: 0x1110c0

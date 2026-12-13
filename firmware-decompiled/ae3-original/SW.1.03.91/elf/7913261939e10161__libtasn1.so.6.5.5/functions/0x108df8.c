@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_length_der、asn1_octet_der 的调用。
 // rea decompile_all
 // name: FUN_00108df8
 // address: 0x108df8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shutdown。
 // rea decompile_all
 // name: mmi::utils::CFThreadPool::shutdown
 // address: 0x10d6f0

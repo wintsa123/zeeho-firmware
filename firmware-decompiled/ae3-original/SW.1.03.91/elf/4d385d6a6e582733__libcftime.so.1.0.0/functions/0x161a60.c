@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStampTime，不传入参数。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::getStampTime
 // address: 0x161a60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、class_find_device 的调用。
 // rea decompile_all
 // name: ieee80211_ble_device_find_by_devt
 // address: 0x149ce8

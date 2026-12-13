@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::endsWith 的调用。
 // rea decompile_all
 // name: QDir::filePath
 // address: 0x2531f0

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhHandshakeInd 消息。
 // rea decompile_all
 // name: CsrBtHidhHandshakeIndSer
 // address: 0x480ed0

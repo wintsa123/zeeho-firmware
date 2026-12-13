@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 creat64。
 // rea decompile_all
 // name: <EXTERNAL>::creat64
 // address: 0x4009d0

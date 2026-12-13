@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 find_variable。
 // rea decompile_all
 // name: <EXTERNAL>::find_variable
 // address: 0x1009e0

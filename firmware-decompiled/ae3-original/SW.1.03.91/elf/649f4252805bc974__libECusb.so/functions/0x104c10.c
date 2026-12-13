@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usbi_get_device_by_session_id，不传入参数。
 // rea decompile_all
 // name: usbi_get_device_by_session_id
 // address: 0x104c10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dragMarginChanged。
 // rea decompile_all
 // name: QQuickDrawer::dragMarginChanged
 // address: 0x185380

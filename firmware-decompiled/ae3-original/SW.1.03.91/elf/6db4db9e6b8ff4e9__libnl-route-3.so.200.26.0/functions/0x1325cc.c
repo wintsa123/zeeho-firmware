@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_alloc、rtnl_link_set_type 的调用。
 // rea decompile_all
 // name: rtnl_link_ppp_alloc
 // address: 0x1325cc

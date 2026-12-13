@@ -1,3 +1,4 @@
+// 功能：调用 InitFsSimpleCache 并返回其结果。
 // rea decompile_all
 // name: InitFsSimpleCache
 // address: 0x101f60

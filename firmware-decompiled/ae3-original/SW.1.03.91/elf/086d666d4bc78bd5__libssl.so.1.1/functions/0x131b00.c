@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASYNC_WAIT_CTX_get_changed_fds 的调用。
 // rea decompile_all
 // name: SSL_get_changed_async_fds
 // address: 0x131b00

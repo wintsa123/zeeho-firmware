@@ -1,3 +1,4 @@
+// 功能：处理 SppServiceNameInd。
 // rea decompile_all
 // name: handleSppServiceNameInd
 // address: 0x366724

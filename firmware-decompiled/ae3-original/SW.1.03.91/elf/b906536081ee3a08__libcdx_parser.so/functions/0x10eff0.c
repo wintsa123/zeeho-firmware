@@ -1,3 +1,4 @@
+// 功能：调用 AsfPsrCoreOpen 并返回其结果。
 // rea decompile_all
 // name: AsfPsrCoreOpen
 // address: 0x10eff0

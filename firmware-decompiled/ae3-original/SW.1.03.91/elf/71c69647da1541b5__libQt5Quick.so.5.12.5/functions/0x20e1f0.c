@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overwriteModeChanged。
 // rea decompile_all
 // name: QQuickTextInput::overwriteModeChanged
 // address: 0x20e1f0

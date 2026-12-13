@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_acl_find_by_tbdaddr_acl_type 的调用。
 // rea decompile_all
 // name: sm_check_smp_timeout
 // address: 0x4d9848

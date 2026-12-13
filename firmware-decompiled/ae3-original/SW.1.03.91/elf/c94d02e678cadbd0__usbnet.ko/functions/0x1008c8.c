@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、netdev_info 的调用。
 // rea decompile_all
 // name: usbnet_disconnect
 // address: 0x1008c8

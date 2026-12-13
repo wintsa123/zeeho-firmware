@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textDocument。
 // rea decompile_all
 // name: QQuickTextEdit::textDocument
 // address: 0x208840

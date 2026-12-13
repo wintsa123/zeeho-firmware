@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __libc_sa_len
 // address: 0x1ca670

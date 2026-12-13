@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_current_cipher 并返回其结果。
 // rea decompile_all
 // name: SSL_get_current_cipher
 // address: 0x193bc0

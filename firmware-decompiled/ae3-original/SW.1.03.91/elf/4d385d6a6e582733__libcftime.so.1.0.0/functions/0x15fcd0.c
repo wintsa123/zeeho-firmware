@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::time::TimeRpcRequestHandler>::shared_ptr<std::allocator<mmi::time::TimeRpcRequestHandler>,mmi::time::TimeManagerService*>
 // address: 0x15fcd0

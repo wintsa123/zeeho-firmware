@@ -1,3 +1,4 @@
+// 功能：QParallelAnimationGroup：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QParallelAnimationGroup::metaObject
 // address: 0x19a8e4

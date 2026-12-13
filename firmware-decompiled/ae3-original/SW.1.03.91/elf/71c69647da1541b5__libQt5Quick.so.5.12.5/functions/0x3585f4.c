@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewTransitionableItem：停止 Transition。
 // rea decompile_all
 // name: QQuickItemViewTransitionableItem::stopTransition
 // address: 0x3585f4

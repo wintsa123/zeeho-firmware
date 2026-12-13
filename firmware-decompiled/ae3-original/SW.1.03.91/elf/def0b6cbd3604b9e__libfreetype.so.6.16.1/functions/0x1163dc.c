@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、FT_Remove_Module 的调用。
 // rea decompile_all
 // name: FT_Add_Module
 // address: 0x1163dc

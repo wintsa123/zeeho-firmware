@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpriteEngine::spriteDuration。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpriteEngine::spriteDuration
 // address: 0x11e2b0

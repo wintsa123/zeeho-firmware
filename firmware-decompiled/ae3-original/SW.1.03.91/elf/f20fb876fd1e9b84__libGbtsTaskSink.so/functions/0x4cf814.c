@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LYM_Set_BT_Version_CFM、sm_init 的调用。
 // rea decompile_all
 // name: LYM_ULP_Interrogate_Controller
 // address: 0x4cf814

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaType::typeName、strlen 的调用。
 // rea decompile_all
 // name: FUN_00201a38
 // address: 0x201a38

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_destruct 的调用。
 // rea decompile_all
 // name: std::_Optional_base<bool>::_M_reset
 // address: 0x1ae870

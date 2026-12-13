@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、EVP_MD_CTX_create 的调用。
 // rea decompile_all
 // name: tls1_change_cipher_state
 // address: 0x1f17c8

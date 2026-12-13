@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mp4_cal_scaledown_picture_pts。
 // rea decompile_all
 // name: mp4_cal_scaledown_picture_pts
 // address: 0x103360

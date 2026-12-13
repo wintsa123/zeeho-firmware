@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPane::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPane::accessibleRole
 // address: 0x131220

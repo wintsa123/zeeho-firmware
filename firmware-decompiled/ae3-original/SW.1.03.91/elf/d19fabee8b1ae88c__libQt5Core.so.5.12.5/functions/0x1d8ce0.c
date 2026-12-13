@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 Time_t。
 // rea decompile_all
 // name: QDateTime::setTime_t
 // address: 0x1d8ce0

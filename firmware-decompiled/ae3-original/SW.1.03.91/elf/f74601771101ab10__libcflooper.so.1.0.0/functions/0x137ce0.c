@@ -1,3 +1,4 @@
+// 功能：Message：查找 Int32。
 // rea decompile_all
 // name: mmi::utils::Message::findInt32
 // address: 0x137ce0

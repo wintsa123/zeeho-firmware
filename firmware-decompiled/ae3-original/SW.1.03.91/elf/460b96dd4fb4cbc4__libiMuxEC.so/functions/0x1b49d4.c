@@ -1,3 +1,4 @@
+// 功能：将调用转交给 send。
 // rea decompile_all
 // name: FUN_001b49d4
 // address: 0x1b49d4

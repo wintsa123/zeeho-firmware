@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::HwDisplay::hwd_other_screen。
 // rea decompile_all
 // name: <EXTERNAL>::android::HwDisplay::hwd_other_screen
 // address: 0x106ed0

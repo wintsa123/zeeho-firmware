@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closed。
 // rea decompile_all
 // name: QQuickSwipe::closed
 // address: 0x1866b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 idea_encrypt。
 // rea decompile_all
 // name: idea_encrypt
 // address: 0x18f470

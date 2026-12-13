@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、nlmsg_hdr 的调用。
 // rea decompile_all
 // name: FUN_0010f268
 // address: 0x10f268

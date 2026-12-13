@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickItem::window 的调用。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::propertyChanged
 // address: 0x37d3bc

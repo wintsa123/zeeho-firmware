@@ -1,3 +1,4 @@
+// 功能：析构 QPalette 对象。
 // rea decompile_all
 // name: QPalette::~QPalette
 // address: 0x22164c

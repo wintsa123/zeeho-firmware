@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_priv_bytes、BN_bin2bn 的调用。
 // rea decompile_all
 // name: SRP_Calc_A_param
 // address: 0x158638

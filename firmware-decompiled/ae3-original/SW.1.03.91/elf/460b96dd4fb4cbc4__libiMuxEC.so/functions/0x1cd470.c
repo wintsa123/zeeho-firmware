@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 property_list_service_send_xml_plist 的调用。
 // rea decompile_all
 // name: lockdownd_send
 // address: 0x1cd470

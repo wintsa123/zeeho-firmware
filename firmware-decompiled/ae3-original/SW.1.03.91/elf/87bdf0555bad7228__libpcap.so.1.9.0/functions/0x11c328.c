@@ -1,3 +1,4 @@
+// 功能：调用 ftello64 并返回其结果。
 // rea decompile_all
 // name: pcap_dump_ftell64
 // address: 0x11c328

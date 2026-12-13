@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_item_dup 并返回其结果。
 // rea decompile_all
 // name: X509_ATTRIBUTE_dup
 // address: 0x24dd40

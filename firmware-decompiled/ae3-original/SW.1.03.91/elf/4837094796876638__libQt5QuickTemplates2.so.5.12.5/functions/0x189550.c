@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueFromTextChanged。
 // rea decompile_all
 // name: QQuickSpinBox::valueFromTextChanged
 // address: 0x189550

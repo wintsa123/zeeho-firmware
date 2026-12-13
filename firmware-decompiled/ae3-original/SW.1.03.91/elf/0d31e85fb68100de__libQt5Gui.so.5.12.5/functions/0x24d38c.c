@@ -1,3 +1,4 @@
+// 功能：QPicture：判断是否为 Detached。
 // rea decompile_all
 // name: QPicture::isDetached
 // address: 0x24d38c

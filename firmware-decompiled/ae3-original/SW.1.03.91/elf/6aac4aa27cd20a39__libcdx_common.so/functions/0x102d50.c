@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IniParserInit、iniparser_getdouble 的调用。
 // rea decompile_all
 // name: IniparserGetDouble
 // address: 0x102d50

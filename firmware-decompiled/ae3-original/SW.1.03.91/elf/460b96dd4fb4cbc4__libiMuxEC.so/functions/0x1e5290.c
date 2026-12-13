@@ -1,3 +1,4 @@
+// 功能：StyledStreamWriter：写入 Indent。
 // rea decompile_all
 // name: Json::StyledStreamWriter::writeIndent
 // address: 0x1e5290

@@ -1,3 +1,4 @@
+// 功能：QTextDocument：判断是否为 RedoAvailable。
 // rea decompile_all
 // name: QTextDocument::isRedoAvailable
 // address: 0x2a1f00

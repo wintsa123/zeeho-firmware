@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0xf8) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQmlTimer::triggeredOnStart
 // address: 0x357098

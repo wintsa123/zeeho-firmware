@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvGetChannelInfoCfm 消息。
 // rea decompile_all
 // name: CsrBtAvGetChannelInfoCfmSer
 // address: 0x424fe4

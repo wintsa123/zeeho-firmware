@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度的操作。
 // rea decompile_all
 // name: FUN_0032da68
 // address: 0x32da68

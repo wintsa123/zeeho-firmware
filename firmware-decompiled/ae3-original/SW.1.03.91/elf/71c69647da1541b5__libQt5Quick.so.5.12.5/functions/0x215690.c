@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fontInfoChanged。
 // rea decompile_all
 // name: QQuickText::fontInfoChanged
 // address: 0x215690

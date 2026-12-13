@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrFileRead、CsrFileClose 的调用。
 // rea decompile_all
 // name: CsrBtScDbReadNext
 // address: 0x50c49c

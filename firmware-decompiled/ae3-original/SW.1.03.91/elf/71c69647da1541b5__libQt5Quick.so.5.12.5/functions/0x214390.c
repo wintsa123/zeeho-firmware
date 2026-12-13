@@ -1,3 +1,4 @@
+// 功能：析构 PositionedItem 对象。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::~PositionedItem
 // address: 0x214390

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_lock、EC_EX_DATA_get_data 的调用。
 // rea decompile_all
 // name: EC_KEY_insert_key_method_data
 // address: 0x231c00

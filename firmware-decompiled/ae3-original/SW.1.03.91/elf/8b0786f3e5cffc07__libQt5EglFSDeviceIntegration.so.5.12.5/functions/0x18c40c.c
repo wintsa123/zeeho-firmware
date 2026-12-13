@@ -1,3 +1,4 @@
+// 功能：返回表达式 10000 < param_1 - 95000U 的值。
 // rea decompile_all
 // name: FUN_0018c40c
 // address: 0x18c40c

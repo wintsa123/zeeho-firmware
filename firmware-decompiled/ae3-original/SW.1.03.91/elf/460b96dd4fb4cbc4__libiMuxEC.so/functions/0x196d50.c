@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RSA_blinding_off。
 // rea decompile_all
 // name: RSA_blinding_off
 // address: 0x196d50

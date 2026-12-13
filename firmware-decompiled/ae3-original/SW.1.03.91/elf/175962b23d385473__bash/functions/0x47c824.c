@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: sh_contains_quotes
 // address: 0x47c824

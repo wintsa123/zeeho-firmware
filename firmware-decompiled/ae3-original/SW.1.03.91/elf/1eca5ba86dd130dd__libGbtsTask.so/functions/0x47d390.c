@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSetCallWaitingNotificationReq 消息。
 // rea decompile_all
 // name: CsrBtHfSetCallWaitingNotificationReqSer
 // address: 0x47d390

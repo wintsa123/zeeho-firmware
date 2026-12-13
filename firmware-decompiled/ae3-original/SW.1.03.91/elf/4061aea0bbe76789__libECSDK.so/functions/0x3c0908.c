@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,false>::neg_format
 // address: 0x3c0908

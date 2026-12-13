@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 ImplicitWidth。
 // rea decompile_all
 // name: QQuickPopup::setImplicitWidth
 // address: 0x1b87f0

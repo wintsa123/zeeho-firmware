@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 scandir64。
 // rea decompile_all
 // name: <EXTERNAL>::scandir64
 // address: 0x406270

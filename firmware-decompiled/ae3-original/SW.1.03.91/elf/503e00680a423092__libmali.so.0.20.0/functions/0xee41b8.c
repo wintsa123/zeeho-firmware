@@ -1,3 +1,4 @@
+// 功能：析构 unordered_set 对象。
 // rea decompile_all
 // name: std::unordered_set<std::string,std::hash<std::string>,std::equal_to<std::string>,std::allocator<std::string>>::~unordered_set
 // address: 0xee41b8

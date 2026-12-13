@@ -1,3 +1,4 @@
+// 功能：析构 QTextEncoder 对象。
 // rea decompile_all
 // name: QTextEncoder::~QTextEncoder
 // address: 0x302044

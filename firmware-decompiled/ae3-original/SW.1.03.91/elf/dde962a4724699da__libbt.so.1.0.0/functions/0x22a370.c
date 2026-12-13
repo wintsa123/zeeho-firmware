@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSharedState，不传入参数。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::MusicInfo>::getSharedState
 // address: 0x22a370

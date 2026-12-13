@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 300 写入 param_1 偏移 1 处的操作。
 // rea decompile_all
 // name: FUN_001013dc
 // address: 0x1013dc

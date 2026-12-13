@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_poll_descriptors。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_poll_descriptors
 // address: 0x405c00

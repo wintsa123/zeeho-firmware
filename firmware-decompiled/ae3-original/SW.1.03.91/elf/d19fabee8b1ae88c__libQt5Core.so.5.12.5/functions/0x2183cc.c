@@ -1,3 +1,4 @@
+// 功能：QTimeZone：判断是否为 Valid。
 // rea decompile_all
 // name: QTimeZone::isValid
 // address: 0x2183cc

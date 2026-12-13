@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lzo1y_999_compress_level，不传入参数。
 // rea decompile_all
 // name: FUN_0040404c
 // address: 0x40404c

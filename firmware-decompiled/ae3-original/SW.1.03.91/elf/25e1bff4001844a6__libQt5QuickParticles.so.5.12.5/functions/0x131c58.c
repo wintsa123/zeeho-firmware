@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：发出 Window。
 // rea decompile_all
 // name: QQuickParticleEmitter::emitWindow
 // address: 0x131c58

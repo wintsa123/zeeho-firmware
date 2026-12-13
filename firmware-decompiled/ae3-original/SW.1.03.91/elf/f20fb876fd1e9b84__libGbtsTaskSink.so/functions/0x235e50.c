@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfgSendAtBvra，不传入参数。
 // rea decompile_all
 // name: CsrBtHfgSendAtBvra
 // address: 0x235e50

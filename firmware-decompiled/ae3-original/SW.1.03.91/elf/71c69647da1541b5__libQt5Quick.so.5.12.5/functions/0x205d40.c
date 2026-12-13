@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlExpression::evaluate。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlExpression::evaluate
 // address: 0x205d40

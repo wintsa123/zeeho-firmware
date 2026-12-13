@@ -1,3 +1,4 @@
+// 功能：QTextDocumentWriter：设置 格式。
 // rea decompile_all
 // name: QTextDocumentWriter::setFormat
 // address: 0x2c80d4

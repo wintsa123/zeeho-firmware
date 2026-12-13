@@ -1,3 +1,4 @@
+// 功能：构造 get_link_quality 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_get_link_quality
 // address: 0x4f8998

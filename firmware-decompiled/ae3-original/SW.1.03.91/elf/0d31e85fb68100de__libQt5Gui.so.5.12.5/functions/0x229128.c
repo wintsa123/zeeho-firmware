@@ -1,3 +1,4 @@
+// 功能：构造 QTouchDevice 对象。
 // rea decompile_all
 // name: QTouchDevice::QTouchDevice
 // address: 0x229128

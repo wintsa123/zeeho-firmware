@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0x30] == 0。
 // rea decompile_all
 // name: FUN_004318ac
 // address: 0x4318ac

@@ -1,3 +1,4 @@
+// 功能：停止 Timer。
 // rea decompile_all
 // name: stopTimer
 // address: 0x10e7fc

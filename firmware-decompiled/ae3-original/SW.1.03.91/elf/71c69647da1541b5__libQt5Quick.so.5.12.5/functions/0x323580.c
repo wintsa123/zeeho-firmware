@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickFlickable::setContentX。
 // rea decompile_all
 // name: FUN_00323580
 // address: 0x323580

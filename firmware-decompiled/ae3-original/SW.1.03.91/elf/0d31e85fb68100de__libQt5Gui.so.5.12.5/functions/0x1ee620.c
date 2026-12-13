@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shear。
 // rea decompile_all
 // name: QTransform::shear
 // address: 0x1ee620

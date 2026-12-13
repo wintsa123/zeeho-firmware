@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：执行递增操作。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<cfcp_adv_channel_t_const,bool>,false,false>::operator++
 // address: 0x1fc5d0

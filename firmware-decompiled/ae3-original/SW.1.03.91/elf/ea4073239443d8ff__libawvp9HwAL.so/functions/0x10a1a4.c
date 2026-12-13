@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9InitAfbcInfo 的调用。
 // rea decompile_all
 // name: Vp9MetadataConfig
 // address: 0x10a1a4

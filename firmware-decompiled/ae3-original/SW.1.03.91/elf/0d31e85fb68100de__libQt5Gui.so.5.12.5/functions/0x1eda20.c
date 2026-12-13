@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressure。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::pressure
 // address: 0x1eda20

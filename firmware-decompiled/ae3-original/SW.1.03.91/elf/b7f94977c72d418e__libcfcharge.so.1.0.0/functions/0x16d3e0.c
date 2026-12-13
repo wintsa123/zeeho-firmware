@@ -1,3 +1,4 @@
+// 功能：ChargeRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::charge::ChargeRpcClientListener::onNotify
 // address: 0x16d3e0

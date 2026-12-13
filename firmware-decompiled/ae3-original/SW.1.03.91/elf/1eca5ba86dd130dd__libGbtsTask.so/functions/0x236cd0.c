@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrIsSpace，不传入参数。
 // rea decompile_all
 // name: CsrIsSpace
 // address: 0x236cd0

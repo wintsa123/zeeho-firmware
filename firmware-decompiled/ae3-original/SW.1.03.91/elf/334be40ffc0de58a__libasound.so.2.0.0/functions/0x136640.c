@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _snd_conf_generic_id，不传入参数。
 // rea decompile_all
 // name: _snd_conf_generic_id
 // address: 0x136640

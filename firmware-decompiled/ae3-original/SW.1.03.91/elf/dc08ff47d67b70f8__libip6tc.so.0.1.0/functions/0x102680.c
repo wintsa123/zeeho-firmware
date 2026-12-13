@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ip6tc_next_chain
 // address: 0x102680

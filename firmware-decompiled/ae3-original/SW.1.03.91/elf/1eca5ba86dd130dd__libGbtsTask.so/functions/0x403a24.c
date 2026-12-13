@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sync_register_req、CsrBtCmRfcRegisterCfmHandler 的调用。
 // rea decompile_all
 // name: CsrBtCmRfcArrivalHandler
 // address: 0x403a24

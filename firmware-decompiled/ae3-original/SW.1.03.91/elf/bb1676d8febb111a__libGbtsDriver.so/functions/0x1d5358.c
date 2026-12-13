@@ -1,3 +1,4 @@
+// 功能：设置 pcm_routing_brcm_by_profile。
 // rea decompile_all
 // name: set_pcm_routing_brcm_by_profile
 // address: 0x1d5358

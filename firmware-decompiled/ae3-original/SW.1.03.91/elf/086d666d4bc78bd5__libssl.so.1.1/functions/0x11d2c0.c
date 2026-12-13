@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 d2i_OCSP_RESPID。
 // rea decompile_all
 // name: <EXTERNAL>::d2i_OCSP_RESPID
 // address: 0x11d2c0

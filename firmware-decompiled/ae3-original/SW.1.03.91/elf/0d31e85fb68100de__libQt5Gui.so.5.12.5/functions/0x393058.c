@@ -1,3 +1,4 @@
+// 功能：QTextureFileData：设置 LogName。
 // rea decompile_all
 // name: QTextureFileData::setLogName
 // address: 0x393058

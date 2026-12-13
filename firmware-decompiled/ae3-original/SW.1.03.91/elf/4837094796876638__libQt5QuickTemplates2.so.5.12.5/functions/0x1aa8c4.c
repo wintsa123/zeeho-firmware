@@ -1,3 +1,4 @@
+// 功能：调用 QQuickLabel::fontChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001aa8c4
 // address: 0x1aa8c4

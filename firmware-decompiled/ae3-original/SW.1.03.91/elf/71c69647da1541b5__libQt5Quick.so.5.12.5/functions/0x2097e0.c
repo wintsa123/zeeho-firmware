@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gatherAttributes。
 // rea decompile_all
 // name: QQuickPath::gatherAttributes
 // address: 0x2097e0

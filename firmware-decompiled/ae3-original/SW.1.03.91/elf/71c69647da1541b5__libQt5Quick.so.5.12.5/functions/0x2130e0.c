@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentWidth。
 // rea decompile_all
 // name: QQuickTextEdit::contentWidth
 // address: 0x2130e0

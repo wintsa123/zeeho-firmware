@@ -1,3 +1,4 @@
+// 功能：构造 QDrag 对象。
 // rea decompile_all
 // name: QDrag::QDrag
 // address: 0x22f1b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SQRT、__log_finite 的调用。
 // rea decompile_all
 // name: __acosh_finite
 // address: 0x129ee0

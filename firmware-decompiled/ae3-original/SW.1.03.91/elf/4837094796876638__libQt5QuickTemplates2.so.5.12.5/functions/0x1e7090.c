@@ -1,3 +1,4 @@
+// 功能：QQuickTabBar：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTabBar::metaObject
 // address: 0x1e7090

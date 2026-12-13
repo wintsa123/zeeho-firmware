@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_pgp_put_header、nettle_buffer_grow 的调用。
 // rea decompile_all
 // name: nettle_pgp_put_rsa_sha1_signature
 // address: 0x10f418

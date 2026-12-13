@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 GyroscopeStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendGyroscopeStatus
 // address: 0x1e4470

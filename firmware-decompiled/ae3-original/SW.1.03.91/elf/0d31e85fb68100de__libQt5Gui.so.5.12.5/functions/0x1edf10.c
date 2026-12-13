@@ -1,3 +1,4 @@
+// 功能：将调用转交给 disconnectFromScreen。
 // rea decompile_all
 // name: QWindowPrivate::disconnectFromScreen
 // address: 0x1edf10

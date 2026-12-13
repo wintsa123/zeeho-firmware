@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_hash_map_sp。
 // rea decompile_all
 // name: _nc_hash_map
 // address: 0x114a84

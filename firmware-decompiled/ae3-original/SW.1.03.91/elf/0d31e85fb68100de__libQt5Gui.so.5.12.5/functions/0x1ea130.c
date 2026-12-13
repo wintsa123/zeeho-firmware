@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processNativeEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processNativeEvent
 // address: 0x1ea130

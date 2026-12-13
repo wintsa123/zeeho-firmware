@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fsync。
 // rea decompile_all
 // name: <EXTERNAL>::fsync
 // address: 0x101ae0

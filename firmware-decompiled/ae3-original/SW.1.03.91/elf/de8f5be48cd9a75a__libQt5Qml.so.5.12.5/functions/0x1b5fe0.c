@@ -1,3 +1,4 @@
+// 功能：将调用转交给 typeName，不传入参数。
 // rea decompile_all
 // name: QQmlType::typeName
 // address: 0x1b5fe0

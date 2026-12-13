@@ -1,3 +1,4 @@
+// 功能：QQmlImports：设置 DesignerSupportRequired。
 // rea decompile_all
 // name: QQmlImports::setDesignerSupportRequired
 // address: 0x301ac4

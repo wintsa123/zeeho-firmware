@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asn1_find_node，不传入参数。
 // rea decompile_all
 // name: asn1_find_node
 // address: 0x1028f0

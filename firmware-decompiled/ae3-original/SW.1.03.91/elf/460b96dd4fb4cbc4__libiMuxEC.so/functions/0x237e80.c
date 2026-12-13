@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_new_ex_data、CRYPTO_free_ex_data 的调用。
 // rea decompile_all
 // name: BIO_set
 // address: 0x237e80

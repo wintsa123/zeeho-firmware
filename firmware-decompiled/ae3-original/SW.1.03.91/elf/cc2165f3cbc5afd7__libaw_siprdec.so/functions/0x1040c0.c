@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dec_ACB_27，不传入参数。
 // rea decompile_all
 // name: dec_ACB_27
 // address: 0x1040c0

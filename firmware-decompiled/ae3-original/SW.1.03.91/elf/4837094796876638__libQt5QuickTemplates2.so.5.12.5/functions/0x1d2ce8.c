@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickTextArea::mouseReleaseEvent
 // address: 0x1d2ce8

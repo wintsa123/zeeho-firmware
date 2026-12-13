@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert_p_skip，不传入参数。
 // rea decompile_all
 // name: insert_p_skip
 // address: 0x106010

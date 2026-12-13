@@ -1,3 +1,4 @@
+// 功能：QPen：设置 Style。
 // rea decompile_all
 // name: QPen::setStyle
 // address: 0x3598b0

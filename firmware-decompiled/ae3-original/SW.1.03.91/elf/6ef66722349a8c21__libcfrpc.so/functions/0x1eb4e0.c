@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：发送 DataAsync。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::sendDataAsync
 // address: 0x1eb4e0

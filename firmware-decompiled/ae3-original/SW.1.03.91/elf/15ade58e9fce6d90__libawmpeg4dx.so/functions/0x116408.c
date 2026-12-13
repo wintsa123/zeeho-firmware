@@ -1,3 +1,4 @@
+// 功能：读取 short_311。
 // rea decompile_all
 // name: get_short_311
 // address: 0x116408

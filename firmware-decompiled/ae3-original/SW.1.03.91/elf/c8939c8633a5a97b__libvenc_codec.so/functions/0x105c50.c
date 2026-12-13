@@ -1,3 +1,4 @@
+// 功能：将调用转交给 UnInitExif，不传入参数。
 // rea decompile_all
 // name: UnInitExif
 // address: 0x105c50

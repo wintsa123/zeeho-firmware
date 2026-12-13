@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsRemoveNotiReq 消息。
 // rea decompile_all
 // name: CsrBtMapsRemoveNotiReqSer
 // address: 0x49da14

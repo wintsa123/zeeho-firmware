@@ -1,3 +1,4 @@
+// 功能：读取 se_golomb。
 // rea decompile_all
 // name: get_se_golomb
 // address: 0x114610

@@ -1,3 +1,4 @@
+// 功能：析构 AutoPlayResult 对象。
 // rea decompile_all
 // name: mmi::audio::AutoPlayResult::~AutoPlayResult
 // address: 0x1ad290

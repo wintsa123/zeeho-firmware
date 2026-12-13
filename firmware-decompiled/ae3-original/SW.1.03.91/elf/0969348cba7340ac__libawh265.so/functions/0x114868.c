@@ -1,3 +1,4 @@
+// 功能：读取 bits_count。
 // rea decompile_all
 // name: get_bits_count
 // address: 0x114868

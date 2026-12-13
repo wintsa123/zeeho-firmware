@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterfacePrivate：移除 WindowSystemEvent。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::removeWindowSystemEvent
 // address: 0x1f8500

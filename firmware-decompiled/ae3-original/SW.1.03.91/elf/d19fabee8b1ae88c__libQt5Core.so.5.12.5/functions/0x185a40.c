@@ -1,3 +1,4 @@
+// 功能：将调用转交给 z_deflateReset，不传入参数。
 // rea decompile_all
 // name: z_deflateReset
 // address: 0x185a40

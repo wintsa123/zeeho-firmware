@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_srp_free_client_credentials
 // address: 0x17cef8

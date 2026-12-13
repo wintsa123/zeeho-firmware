@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9SetupPicToOutput。
 // rea decompile_all
 // name: Vp9SetupPicToOutput
 // address: 0x1043c0

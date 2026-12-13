@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 PropertyAsSizeF。
 // rea decompile_all
 // name: QQmlVMEMetaObject::readPropertyAsSizeF
 // address: 0x1b3980

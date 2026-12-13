@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::codecvt<char,char,__mbstate_t>::do_out
 // address: 0x19e698

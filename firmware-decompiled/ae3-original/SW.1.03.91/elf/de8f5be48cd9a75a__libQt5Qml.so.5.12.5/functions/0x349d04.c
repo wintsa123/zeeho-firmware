@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::propertyCount 的调用。
 // rea decompile_all
 // name: FUN_00349d04
 // address: 0x349d04

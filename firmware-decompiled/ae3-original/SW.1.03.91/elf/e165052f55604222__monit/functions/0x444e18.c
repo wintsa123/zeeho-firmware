@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、Link_getBytesOutPerSecond 的调用。
 // rea decompile_all
 // name: Link_getSaturationOutPerSecond
 // address: 0x444e18

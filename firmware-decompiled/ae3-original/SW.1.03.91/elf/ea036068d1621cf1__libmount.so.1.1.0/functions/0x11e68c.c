@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0xc4) & 0x200000 的值。
 // rea decompile_all
 // name: mnt_context_tab_applied
 // address: 0x11e68c

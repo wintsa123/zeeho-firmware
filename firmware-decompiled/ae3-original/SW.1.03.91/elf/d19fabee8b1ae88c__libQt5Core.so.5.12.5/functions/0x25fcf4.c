@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::write 的调用。
 // rea decompile_all
 // name: QIODevicePrivate::putCharHelper
 // address: 0x25fcf4

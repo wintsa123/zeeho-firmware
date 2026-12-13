@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 posix_spawn_file_actions_adddup2。
 // rea decompile_all
 // name: <EXTERNAL>::posix_spawn_file_actions_adddup2
 // address: 0x209510

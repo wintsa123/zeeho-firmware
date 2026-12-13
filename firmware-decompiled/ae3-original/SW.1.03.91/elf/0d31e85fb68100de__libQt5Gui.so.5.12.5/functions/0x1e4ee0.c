@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lengthSquared。
 // rea decompile_all
 // name: QVector3D::lengthSquared
 // address: 0x1e4ee0

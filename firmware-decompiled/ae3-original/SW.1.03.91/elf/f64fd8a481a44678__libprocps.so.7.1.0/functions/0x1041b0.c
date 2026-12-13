@@ -1,3 +1,4 @@
+// 功能：将调用转交给 escape_command，不传入参数。
 // rea decompile_all
 // name: escape_command
 // address: 0x1041b0

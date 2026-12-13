@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::bt::CallState>,std::allocator<mmi::utils::CFFuture<mmi::bt::CallState>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::bt::CallState>>&>
 // address: 0x266510

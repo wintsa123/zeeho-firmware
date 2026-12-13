@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_from_bd_addr 的调用。
 // rea decompile_all
 // name: FUN_004c35b4
 // address: 0x4c35b4

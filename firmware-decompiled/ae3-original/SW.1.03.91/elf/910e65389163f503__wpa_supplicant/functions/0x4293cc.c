@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 param_1[0x76] 与掩码 0x2400 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_004293cc
 // address: 0x4293cc

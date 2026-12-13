@@ -1,3 +1,4 @@
+// 功能：将调用转交给 translate。
 // rea decompile_all
 // name: QTransform::translate
 // address: 0x1dedb0

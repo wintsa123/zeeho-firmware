@@ -1,3 +1,4 @@
+// 功能：调用 d2i_RSAPrivateKey_bio 并返回其结果。
 // rea decompile_all
 // name: d2i_RSAPrivateKey_bio
 // address: 0x1946b0

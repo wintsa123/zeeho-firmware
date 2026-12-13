@@ -1,3 +1,4 @@
+// 功能：QAbstractItemModelPrivate：移除 PersistentIndexData。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::removePersistentIndexData
 // address: 0x18c4d0

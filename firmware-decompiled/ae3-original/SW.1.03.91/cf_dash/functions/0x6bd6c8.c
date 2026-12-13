@@ -1,3 +1,4 @@
+// 功能：发出 PowerController 的 screenOffTimeChanged 信号。
 // rea decompile_all
 // name: PowerController::screenOffTimeChanged
 // address: 0x6bd6c8

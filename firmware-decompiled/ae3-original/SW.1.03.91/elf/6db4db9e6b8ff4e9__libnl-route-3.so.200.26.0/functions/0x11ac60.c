@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_msec2str。
 // rea decompile_all
 // name: <EXTERNAL>::nl_msec2str
 // address: 0x11ac60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_keypad，不传入参数。
 // rea decompile_all
 // name: _nc_keypad
 // address: 0x1131f0

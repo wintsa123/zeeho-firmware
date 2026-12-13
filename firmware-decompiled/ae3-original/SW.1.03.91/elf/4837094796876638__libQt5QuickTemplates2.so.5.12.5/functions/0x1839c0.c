@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueAt。
 // rea decompile_all
 // name: QQuickSlider::valueAt
 // address: 0x1839c0

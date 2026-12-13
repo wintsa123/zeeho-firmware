@@ -1,3 +1,4 @@
+// 功能：OTAManager：通知 FtpServiceResult。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::notifyFtpServiceResult
 // address: 0x261428

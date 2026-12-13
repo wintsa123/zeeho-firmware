@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QXmlStreamWriter::writeCurrentToken。
 // rea decompile_all
 // name: FUN_00327e9c
 // address: 0x327e9c

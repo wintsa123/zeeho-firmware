@@ -1,3 +1,4 @@
+// 功能：将调用转交给 system_category，不传入参数。
 // rea decompile_all
 // name: std::_V2::system_category
 // address: 0x19a0e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flushWindowSystemEvents，不传入参数。
 // rea decompile_all
 // name: QWindowSystemInterface::flushWindowSystemEvents
 // address: 0x1e9de0

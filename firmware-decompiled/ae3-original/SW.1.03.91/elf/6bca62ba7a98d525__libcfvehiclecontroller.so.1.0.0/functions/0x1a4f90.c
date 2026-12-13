@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：检查 FarLongAlertAntiTheft。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::checkFarLongAlertAntiTheft
 // address: 0x1a4f90

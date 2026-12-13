@@ -1,3 +1,4 @@
+// 功能：TabletEvent：设置 PlatformSynthesizesMouse。
 // rea decompile_all
 // name: QWindowSystemInterfacePrivate::TabletEvent::setPlatformSynthesizesMouse
 // address: 0x1f69a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asio::multiple_exceptions::multiple_exceptions、std::__exception_ptr::exception_ptr::exception_ptr 的调用。
 // rea decompile_all
 // name: std::make_exception_ptr<asio::multiple_exceptions>
 // address: 0x20d808

@@ -1,3 +1,4 @@
+// 功能：检查 App::AppPost 单例的初始化标志并登记退出清理函数。
 // rea decompile_all
 // name: _INIT_32
 // address: 0x4874b0

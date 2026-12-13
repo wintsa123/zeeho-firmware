@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getnetbyname。
 // rea decompile_all
 // name: <EXTERNAL>::getnetbyname
 // address: 0x103550

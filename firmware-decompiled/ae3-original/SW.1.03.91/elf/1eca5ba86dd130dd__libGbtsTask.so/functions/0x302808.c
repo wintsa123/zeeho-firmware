@@ -1,3 +1,4 @@
+// 功能：判断是否为 hfp_reconnect。
 // rea decompile_all
 // name: is_hfp_reconnect
 // address: 0x302808

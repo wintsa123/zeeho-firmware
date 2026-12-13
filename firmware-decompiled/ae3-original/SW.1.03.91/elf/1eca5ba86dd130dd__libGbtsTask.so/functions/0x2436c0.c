@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getDeviceIdFromBdAddr，不传入参数。
 // rea decompile_all
 // name: getDeviceIdFromBdAddr
 // address: 0x2436c0

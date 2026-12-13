@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_auto_accept_just_works，不传入参数。
 // rea decompile_all
 // name: dm_sm_auto_accept_just_works
 // address: 0x2427b0

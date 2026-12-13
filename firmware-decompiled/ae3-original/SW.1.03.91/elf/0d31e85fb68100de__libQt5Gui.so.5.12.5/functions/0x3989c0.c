@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dotProduct、length 的调用。
 // rea decompile_all
 // name: QVector2D::distanceToLine
 // address: 0x3989c0

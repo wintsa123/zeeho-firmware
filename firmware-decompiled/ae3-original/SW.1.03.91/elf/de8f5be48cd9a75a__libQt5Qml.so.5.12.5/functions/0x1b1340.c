@@ -1,3 +1,4 @@
+// 功能：将调用转交给 organization。
 // rea decompile_all
 // name: QQmlApplication::organization
 // address: 0x1b1340

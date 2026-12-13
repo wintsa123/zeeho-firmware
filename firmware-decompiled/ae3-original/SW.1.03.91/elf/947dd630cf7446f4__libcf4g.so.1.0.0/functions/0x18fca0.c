@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<mmi::four_g::BasicSimDateInfo>>::construct<mmi::utils::CFFuture<mmi::four_g::BasicSimDateInfo>,std::shared_ptr<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>>&>
 // address: 0x18fca0

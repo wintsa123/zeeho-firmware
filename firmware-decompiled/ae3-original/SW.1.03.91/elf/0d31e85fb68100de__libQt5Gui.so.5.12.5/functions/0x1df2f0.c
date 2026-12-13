@@ -1,3 +1,4 @@
+// 功能：将调用转交给 imageCount。
 // rea decompile_all
 // name: QImageReader::imageCount
 // address: 0x1df2f0

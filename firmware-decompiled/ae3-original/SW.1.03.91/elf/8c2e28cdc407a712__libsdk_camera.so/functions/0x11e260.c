@@ -1,3 +1,4 @@
+// 功能：构造 DefaultKeyedVector 对象。
 // rea decompile_all
 // name: android::DefaultKeyedVector<android::String8,_android::String8>::DefaultKeyedVector
 // address: 0x11e260

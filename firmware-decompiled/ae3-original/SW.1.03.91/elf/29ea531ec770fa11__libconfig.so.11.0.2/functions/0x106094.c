@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 param_2 偏移 0x7c 处的字段。
 // rea decompile_all
 // name: libconfig_yyset_debug
 // address: 0x106094

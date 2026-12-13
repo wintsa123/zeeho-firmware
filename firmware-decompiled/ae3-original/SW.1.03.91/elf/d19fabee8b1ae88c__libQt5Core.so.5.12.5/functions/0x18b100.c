@@ -1,3 +1,4 @@
+// 功能：QObject：删除 Later。
 // rea decompile_all
 // name: QObject::deleteLater
 // address: 0x18b100

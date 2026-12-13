@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemPrivate::transformChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemPrivate::transformChanged
 // address: 0x10d3d0

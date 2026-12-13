@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek64、pthread_getspecific 的调用。
 // rea decompile_all
 // name: State_restore
 // address: 0x421a90

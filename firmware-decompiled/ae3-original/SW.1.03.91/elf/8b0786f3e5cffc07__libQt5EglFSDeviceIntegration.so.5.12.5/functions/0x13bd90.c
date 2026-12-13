@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFontEngine::loadKerningPairs、QFontEngine::doKerning 的调用。
 // rea decompile_all
 // name: FUN_0013bd90
 // address: 0x13bd90

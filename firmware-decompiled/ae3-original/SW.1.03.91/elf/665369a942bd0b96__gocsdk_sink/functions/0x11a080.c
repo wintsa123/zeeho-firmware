@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_pbap_state_addr_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_pbap_state_addr_callback
 // address: 0x11a080

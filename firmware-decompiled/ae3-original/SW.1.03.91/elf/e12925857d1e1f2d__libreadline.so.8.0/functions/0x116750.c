@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_get_keymap_by_name，不传入参数。
 // rea decompile_all
 // name: rl_get_keymap_by_name
 // address: 0x116750

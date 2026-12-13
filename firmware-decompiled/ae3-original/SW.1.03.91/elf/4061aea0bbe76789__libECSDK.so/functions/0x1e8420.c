@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSCoreHaveAdvertisedMulticastServices，不传入参数。
 // rea decompile_all
 // name: mDNSCoreHaveAdvertisedMulticastServices
 // address: 0x1e8420

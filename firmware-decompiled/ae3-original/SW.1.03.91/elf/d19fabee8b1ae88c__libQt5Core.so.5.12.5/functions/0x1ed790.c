@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::pattern、QRegExp::caseSensitivity 的调用。
 // rea decompile_all
 // name: operator<<
 // address: 0x1ed790

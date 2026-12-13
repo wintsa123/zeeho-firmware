@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,UpgradeStatus>>>::~allocator
 // address: 0x24c560

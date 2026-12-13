@@ -1,3 +1,4 @@
+// 功能：构造 new_allocator 对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::new_allocator
 // address: 0x2312e0

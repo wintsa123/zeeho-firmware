@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAndAddInputBuffer。
 // rea decompile_all
 // name: getAndAddInputBuffer
 // address: 0x102960

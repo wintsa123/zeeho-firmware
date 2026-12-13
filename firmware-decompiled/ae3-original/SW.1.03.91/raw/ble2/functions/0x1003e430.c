@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xff 写入 piVar1 偏移 7 处的操作。
 // rea decompile_all
 // name: FUN_1003e430
 // address: 0x1003e430

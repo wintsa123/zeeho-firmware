@@ -1,3 +1,4 @@
+// 功能：查找 Cluster。
 // rea decompile_all
 // name: findCluster
 // address: 0x18d374

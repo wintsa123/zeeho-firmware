@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 av_mallocz、avcodec_alloc_context 的调用。
 // rea decompile_all
 // name: av_new_stream
 // address: 0x195474

@@ -1,3 +1,4 @@
+// 功能：分配内存。
 // rea decompile_all
 // name: CsrPmemAlloc
 // address: 0x5039c4

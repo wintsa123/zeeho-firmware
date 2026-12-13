@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_extension_flags、X509_get_signature_info 的调用。
 // rea decompile_all
 // name: FUN_00155f1c
 // address: 0x155f1c

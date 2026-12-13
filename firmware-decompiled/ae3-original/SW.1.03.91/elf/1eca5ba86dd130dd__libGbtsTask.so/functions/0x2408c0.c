@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattConnFsmAttConnectInitiating，不传入参数。
 // rea decompile_all
 // name: CsrBtGattConnFsmAttConnectInitiating
 // address: 0x2408c0

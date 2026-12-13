@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reset。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function_view,std::allocator<void>,asio::detail::scheduler_operation>::ptr::reset
 // address: 0x1e20c0

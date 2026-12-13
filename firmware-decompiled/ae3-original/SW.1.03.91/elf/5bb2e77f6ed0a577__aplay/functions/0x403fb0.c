@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_format_name。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_format_name
 // address: 0x403fb0

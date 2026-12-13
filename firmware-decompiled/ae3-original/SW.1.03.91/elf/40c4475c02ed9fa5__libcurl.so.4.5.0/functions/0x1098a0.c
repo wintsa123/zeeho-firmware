@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_post_handshake_auth。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_post_handshake_auth
 // address: 0x1098a0

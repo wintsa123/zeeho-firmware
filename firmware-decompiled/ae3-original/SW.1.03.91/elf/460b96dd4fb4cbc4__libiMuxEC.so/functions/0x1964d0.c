@@ -1,3 +1,4 @@
+// 功能：调用 UI_get_input_flags 并返回其结果。
 // rea decompile_all
 // name: UI_get_input_flags
 // address: 0x1964d0

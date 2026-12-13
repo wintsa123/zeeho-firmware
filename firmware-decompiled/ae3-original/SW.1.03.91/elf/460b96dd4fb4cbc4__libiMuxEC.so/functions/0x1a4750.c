@@ -1,3 +1,4 @@
+// 功能：imuxTcp：发送 data。
 // rea decompile_all
 // name: CarbitECSDK::imuxTcp::send_data
 // address: 0x1a4750

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFinal。
 // rea decompile_all
 // name: QMetaProperty::isFinal
 // address: 0x190000

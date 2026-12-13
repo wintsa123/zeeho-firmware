@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DWLmemcpy、Vp9AdaptCoefProbs 的调用。
 // rea decompile_all
 // name: Vp9UpdateProbabilities
 // address: 0x10c648

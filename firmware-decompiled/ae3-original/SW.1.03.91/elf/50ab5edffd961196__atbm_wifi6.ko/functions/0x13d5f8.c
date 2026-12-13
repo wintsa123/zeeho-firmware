@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: atbm_efuse_deltagain_copy2_array
 // address: 0x13d5f8

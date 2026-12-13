@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 EventDispatcher。
 // rea decompile_all
 // name: QEglFSIntegration::createEventDispatcher
 // address: 0x12db4c

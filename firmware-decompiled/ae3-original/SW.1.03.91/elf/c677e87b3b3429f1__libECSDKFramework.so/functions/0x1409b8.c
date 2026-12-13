@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 InputSelection 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onInputSelection
 // address: 0x1409b8

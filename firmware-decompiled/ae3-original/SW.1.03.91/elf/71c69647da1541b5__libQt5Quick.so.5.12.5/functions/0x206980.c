@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exclude，不传入参数。
 // rea decompile_all
 // name: QQuickPropertyAnimation::exclude
 // address: 0x206980

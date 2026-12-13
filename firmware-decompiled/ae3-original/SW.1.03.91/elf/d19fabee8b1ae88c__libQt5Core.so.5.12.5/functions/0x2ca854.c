@@ -1,3 +1,4 @@
+// 功能：析构 QCoreApplication 对象。
 // rea decompile_all
 // name: QCoreApplication::~QCoreApplication
 // address: 0x2ca854

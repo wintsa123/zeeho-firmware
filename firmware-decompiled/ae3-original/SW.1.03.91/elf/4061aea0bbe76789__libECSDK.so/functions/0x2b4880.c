@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecMap_find 的调用。
 // rea decompile_all
 // name: aevent_findInt32
 // address: 0x2b4880

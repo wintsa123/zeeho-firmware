@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_buf_copy，不传入参数。
 // rea decompile_all
 // name: fuse_buf_copy
 // address: 0x108520

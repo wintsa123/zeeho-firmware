@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002ee1a0，不传入参数。
 // rea decompile_all
 // name: QQmlDirParser::components
 // address: 0x31f0f8

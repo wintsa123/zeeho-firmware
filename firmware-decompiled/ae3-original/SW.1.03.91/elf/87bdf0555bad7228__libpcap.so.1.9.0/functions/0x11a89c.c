@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getnetbyname_r 的调用。
 // rea decompile_all
 // name: pcap_nametonetaddr
 // address: 0x11a89c

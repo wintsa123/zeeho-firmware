@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: gnutls_fips140_mode_enabled
 // address: 0x16d838

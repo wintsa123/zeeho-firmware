@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 yyalloc、yy_switch_to_buffer 的调用。
 // rea decompile_all
 // name: yy_scan_buffer
 // address: 0x44cfbc

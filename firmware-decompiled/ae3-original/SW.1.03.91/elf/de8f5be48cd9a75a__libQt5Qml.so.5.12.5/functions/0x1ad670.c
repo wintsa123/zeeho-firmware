@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method_iteratorNext。
 // rea decompile_all
 // name: QV4::Runtime::method_iteratorNext
 // address: 0x1ad670

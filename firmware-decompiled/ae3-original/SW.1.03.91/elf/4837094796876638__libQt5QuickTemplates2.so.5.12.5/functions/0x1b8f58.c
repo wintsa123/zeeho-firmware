@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 ParentItem。
 // rea decompile_all
 // name: QQuickPopup::setParentItem
 // address: 0x1b8f58

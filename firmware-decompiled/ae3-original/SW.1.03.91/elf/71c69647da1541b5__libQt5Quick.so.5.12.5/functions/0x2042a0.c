@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectByMouseChanged。
 // rea decompile_all
 // name: QQuickTextEdit::selectByMouseChanged
 // address: 0x2042a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 spriteHeight。
 // rea decompile_all
 // name: QQuickSpriteEngine::spriteHeight
 // address: 0x20a3b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_find_dso_for_object 的调用。
 // rea decompile_all
 // name: _dl_addr
 // address: 0x1fec98

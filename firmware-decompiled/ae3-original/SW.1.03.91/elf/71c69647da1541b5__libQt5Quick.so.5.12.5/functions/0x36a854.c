@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPathView::highlightItemChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0036a854
 // address: 0x36a854

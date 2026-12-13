@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: RSA_set_default_method
 // address: 0x253e28

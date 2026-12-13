@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b0b30。
 // rea decompile_all
 // name: QByteArray::toLower_helper
 // address: 0x1b0c38

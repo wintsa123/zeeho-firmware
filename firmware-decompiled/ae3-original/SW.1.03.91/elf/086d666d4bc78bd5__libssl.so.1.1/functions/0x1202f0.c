@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00120184 并返回其结果。
 // rea decompile_all
 // name: SSL_CTX_set_tlsext_use_srtp
 // address: 0x1202f0

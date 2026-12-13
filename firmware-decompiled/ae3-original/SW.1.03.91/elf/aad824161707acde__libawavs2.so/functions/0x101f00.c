@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2UpdateAlfWqmParam。
 // rea decompile_all
 // name: Avs2UpdateAlfWqmParam
 // address: 0x101f00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_disable_ssl，不传入参数。
 // rea decompile_all
 // name: service_disable_ssl
 // address: 0x1978a0

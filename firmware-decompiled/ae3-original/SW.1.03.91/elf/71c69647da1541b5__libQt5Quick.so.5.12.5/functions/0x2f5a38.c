@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 LinkColor。
 // rea decompile_all
 // name: QQuickText::setLinkColor
 // address: 0x2f5a38

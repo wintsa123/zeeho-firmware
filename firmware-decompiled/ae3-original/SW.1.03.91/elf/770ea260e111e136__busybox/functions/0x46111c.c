@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 puts、free 的调用。
 // rea decompile_all
 // name: FUN_0046111c
 // address: 0x46111c

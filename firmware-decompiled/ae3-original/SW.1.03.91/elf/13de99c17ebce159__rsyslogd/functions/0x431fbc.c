@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rulesetDestruct 的调用。
 // rea decompile_all
 // name: rulesetDestructForLinkedList
 // address: 0x431fbc

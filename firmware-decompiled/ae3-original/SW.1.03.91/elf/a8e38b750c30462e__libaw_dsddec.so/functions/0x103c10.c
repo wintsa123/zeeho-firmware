@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见从文件流读取数据的操作。
 // rea decompile_all
 // name: awfread
 // address: 0x103c10

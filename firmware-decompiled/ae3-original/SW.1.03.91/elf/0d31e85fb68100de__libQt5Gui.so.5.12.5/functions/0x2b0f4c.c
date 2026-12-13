@@ -1,3 +1,4 @@
+// 功能：QAbstractTextDocumentLayout：注销 Handler。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::unregisterHandler
 // address: 0x2b0f4c

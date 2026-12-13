@@ -1,3 +1,4 @@
+// 功能：将调用转交给 regCfSysLineHdlr，不传入参数。
 // rea decompile_all
 // name: regCfSysLineHdlr
 // address: 0x1147a0

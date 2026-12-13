@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<Json::CharReader,std::default_delete<Json::CharReader>>::get_deleter
 // address: 0x193930

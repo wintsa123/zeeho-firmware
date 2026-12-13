@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00718f58。
 // rea decompile_all
 // name: CsrSchedRegisterExternalSend
 // address: 0x513834

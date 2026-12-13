@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromRgb。
 // rea decompile_all
 // name: QColor::fromRgb
 // address: 0x1ec930

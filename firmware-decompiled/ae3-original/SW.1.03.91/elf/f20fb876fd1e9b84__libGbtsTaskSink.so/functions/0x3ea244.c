@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrMblkDestroy 的调用。
 // rea decompile_all
 // name: CsrBtCmBnepExtendedDataIndHandler
 // address: 0x3ea244

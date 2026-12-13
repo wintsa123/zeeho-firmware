@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmEnableDutModeReq 消息。
 // rea decompile_all
 // name: CsrBtCmEnableDutModeReqSer
 // address: 0x439d0c

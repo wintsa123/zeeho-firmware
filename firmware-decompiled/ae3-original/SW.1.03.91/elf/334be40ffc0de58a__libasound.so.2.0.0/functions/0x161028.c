@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_interval_mulkdiv、snd1_interval_refine 的调用。
 // rea decompile_all
 // name: FUN_00161028
 // address: 0x161028

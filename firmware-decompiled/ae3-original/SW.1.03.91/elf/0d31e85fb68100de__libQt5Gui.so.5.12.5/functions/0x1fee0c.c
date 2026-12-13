@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qgetenv、qstrcmp 的调用。
 // rea decompile_all
 // name: QPlatformScreen::subpixelAntialiasingTypeHint
 // address: 0x1fee0c

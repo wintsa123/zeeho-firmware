@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 zip_file_extra_field_delete。
 // rea decompile_all
 // name: <EXTERNAL>::zip_file_extra_field_delete
 // address: 0x401d90

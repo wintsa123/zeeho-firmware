@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、transform 的调用。
 // rea decompile_all
 // name: MD5::update
 // address: 0x31e2e0

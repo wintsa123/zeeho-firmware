@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、bus_for_each_dev 的调用。
 // rea decompile_all
 // name: usb_for_each_dev
 // address: 0x100308

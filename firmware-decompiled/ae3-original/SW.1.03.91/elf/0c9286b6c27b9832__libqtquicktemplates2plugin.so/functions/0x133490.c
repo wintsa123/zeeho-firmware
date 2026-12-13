@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDelayButton::QQuickDelayButton。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDelayButton::QQuickDelayButton
 // address: 0x133490

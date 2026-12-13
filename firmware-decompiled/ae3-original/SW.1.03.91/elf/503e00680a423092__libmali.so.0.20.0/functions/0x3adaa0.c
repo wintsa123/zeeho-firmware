@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_sync_object_init、memcpy 的调用。
 // rea decompile_all
 // name: FUN_003adaa0
 // address: 0x3adaa0

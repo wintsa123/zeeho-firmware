@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 UI_ctrl。
 // rea decompile_all
 // name: <EXTERNAL>::UI_ctrl
 // address: 0x41aca0

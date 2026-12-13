@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolSeparator::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolSeparator::accessibleRole
 // address: 0x133000

@@ -1,3 +1,4 @@
+// 功能：QDate：判断是否为 LeapYear。
 // rea decompile_all
 // name: QDate::isLeapYear
 // address: 0x1d4164

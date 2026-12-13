@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_find_ellipse_coords、moveTo 的调用。
 // rea decompile_all
 // name: QPainterPath::arcMoveTo
 // address: 0x344cf4

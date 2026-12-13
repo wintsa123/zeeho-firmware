@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_stringbuf_init，不传入参数。
 // rea decompile_all
 // name: std::stringbuf::_M_stringbuf_init
 // address: 0x194580

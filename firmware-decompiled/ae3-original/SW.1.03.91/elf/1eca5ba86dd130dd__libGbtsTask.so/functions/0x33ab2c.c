@@ -1,3 +1,4 @@
+// 功能：处理 GapRebondInd。
 // rea decompile_all
 // name: handleGapRebondInd
 // address: 0x33ab2c

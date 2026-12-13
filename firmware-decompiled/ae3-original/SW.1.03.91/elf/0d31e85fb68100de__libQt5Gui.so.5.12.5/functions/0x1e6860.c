@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 字体。
 // rea decompile_all
 // name: QPainter::setFont
 // address: 0x1e6860

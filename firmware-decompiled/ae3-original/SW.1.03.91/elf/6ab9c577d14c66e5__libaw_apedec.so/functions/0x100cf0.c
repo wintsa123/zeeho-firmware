@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ape_freep，不传入参数。
 // rea decompile_all
 // name: ape_freep
 // address: 0x100cf0

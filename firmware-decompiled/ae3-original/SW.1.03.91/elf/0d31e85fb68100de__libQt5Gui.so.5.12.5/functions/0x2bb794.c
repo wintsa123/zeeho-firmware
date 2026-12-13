@@ -1,3 +1,4 @@
+// 功能：调用 QAbstractTextDocumentLayout::documentSizeChanged 处理状态变化。
 // rea decompile_all
 // name: QTextDocumentLayout::documentChanged
 // address: 0x2bb794

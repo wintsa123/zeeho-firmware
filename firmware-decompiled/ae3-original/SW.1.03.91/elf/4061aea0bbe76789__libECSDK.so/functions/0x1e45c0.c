@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::deque<std::shared_ptr<CarbitECSDK::AEvent>,std::allocator<std::shared_ptr<CarbitECSDK::AEvent>>>::_M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent>const&>
 // address: 0x1e45c0

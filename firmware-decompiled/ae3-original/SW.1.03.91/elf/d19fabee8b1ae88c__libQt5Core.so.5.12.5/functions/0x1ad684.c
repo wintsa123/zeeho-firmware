@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(this + 8) + 1 < *(int *)(*(long *)this + 0x20) 的值。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::canIncrementVectorIndex
 // address: 0x1ad684

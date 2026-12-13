@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __acoshf_finite 的调用。
 // rea decompile_all
 // name: acoshf
 // address: 0x10b6b8

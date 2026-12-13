@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QGridLayoutItem::controlTypes
 // address: 0x380e6c

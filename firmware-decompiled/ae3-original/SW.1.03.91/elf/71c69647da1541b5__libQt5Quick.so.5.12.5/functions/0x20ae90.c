@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnWidthProviderChanged。
 // rea decompile_all
 // name: QQuickTableView::columnWidthProviderChanged
 // address: 0x20ae90

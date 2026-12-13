@@ -1,3 +1,4 @@
+// 功能：QShaderGraph：移除 Node。
 // rea decompile_all
 // name: QShaderGraph::removeNode
 // address: 0x38b058

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 useRtlExtensions，不传入参数。
 // rea decompile_all
 // name: QStyleHints::useRtlExtensions
 // address: 0x1e5240

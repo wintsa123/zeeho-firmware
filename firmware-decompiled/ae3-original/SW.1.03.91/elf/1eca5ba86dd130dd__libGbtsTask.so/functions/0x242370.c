@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrDirFindNext，不传入参数。
 // rea decompile_all
 // name: CsrDirFindNext
 // address: 0x242370

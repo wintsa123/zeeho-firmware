@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_ctl_elem_value_get_bytes。
 // rea decompile_all
 // name: <EXTERNAL>::snd_ctl_elem_value_get_bytes
 // address: 0x405ce0

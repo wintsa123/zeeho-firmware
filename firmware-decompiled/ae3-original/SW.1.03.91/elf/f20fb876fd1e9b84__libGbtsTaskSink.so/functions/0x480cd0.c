@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfGetCurrentOperatorSelectionReq 消息。
 // rea decompile_all
 // name: CsrBtHfGetCurrentOperatorSelectionReqSer
 // address: 0x480cd0

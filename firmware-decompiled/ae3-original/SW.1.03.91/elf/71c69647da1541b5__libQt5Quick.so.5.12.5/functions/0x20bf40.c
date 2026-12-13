@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shaderEffectManager。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::shaderEffectManager
 // address: 0x20bf40

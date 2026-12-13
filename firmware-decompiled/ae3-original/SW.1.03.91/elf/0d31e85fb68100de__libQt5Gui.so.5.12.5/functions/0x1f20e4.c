@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QAccessible::setActive。
 // rea decompile_all
 // name: FUN_001f20e4
 // address: 0x1f20e4

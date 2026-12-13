@@ -1,3 +1,4 @@
+// 功能：将调用转交给 split。
 // rea decompile_all
 // name: QItemSelection::split
 // address: 0x18e0d0

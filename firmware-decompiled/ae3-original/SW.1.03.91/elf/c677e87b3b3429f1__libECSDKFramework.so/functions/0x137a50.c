@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：启动 Connect。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::startConnect
 // address: 0x137a50

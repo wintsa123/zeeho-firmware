@@ -1,3 +1,4 @@
+// 功能：析构 QFactoryLoader 对象。
 // rea decompile_all
 // name: QFactoryLoader::~QFactoryLoader
 // address: 0x2bf61c

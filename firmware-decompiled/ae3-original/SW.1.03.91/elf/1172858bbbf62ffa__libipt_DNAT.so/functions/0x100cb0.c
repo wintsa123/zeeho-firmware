@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_numeric_to_ipaddr。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_numeric_to_ipaddr
 // address: 0x100cb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 L2CA_GetInfoCfm，不传入参数。
 // rea decompile_all
 // name: L2CA_GetInfoCfm
 // address: 0x243880

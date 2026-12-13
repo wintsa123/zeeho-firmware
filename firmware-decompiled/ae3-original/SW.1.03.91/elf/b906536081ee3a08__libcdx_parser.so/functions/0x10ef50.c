@@ -1,3 +1,4 @@
+// 功能：调用 MoovGetLe32 并返回其结果。
 // rea decompile_all
 // name: MoovGetLe32
 // address: 0x10ef50

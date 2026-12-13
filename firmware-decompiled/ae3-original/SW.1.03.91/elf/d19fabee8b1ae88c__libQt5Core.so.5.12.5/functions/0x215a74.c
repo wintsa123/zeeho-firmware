@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00213de4。
 // rea decompile_all
 // name: z_inflateCodesUsed
 // address: 0x215a74

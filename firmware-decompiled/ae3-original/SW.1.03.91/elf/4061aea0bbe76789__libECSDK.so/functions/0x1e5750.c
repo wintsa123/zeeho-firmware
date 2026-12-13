@@ -1,3 +1,4 @@
+// 功能：NetworkLicense：发送 CheckCarUuid。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::sendCheckCarUuid
 // address: 0x1e5750

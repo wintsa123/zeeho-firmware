@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mdiaGetMinfTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: mdiaWriteMinfTag
 // address: 0x10b034

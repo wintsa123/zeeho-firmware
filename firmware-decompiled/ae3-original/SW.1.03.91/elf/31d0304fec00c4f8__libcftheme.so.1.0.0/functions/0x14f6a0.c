@@ -1,3 +1,4 @@
+// 功能：_Vector_base：返回容器使用的分配器。
 // rea decompile_all
 // name: std::_Vector_base<mmi::theme::FileInfo,std::allocator<mmi::theme::FileInfo>>::get_allocator
 // address: 0x14f6a0

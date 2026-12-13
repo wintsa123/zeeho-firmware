@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetOwnerStatusCfm。
 // rea decompile_all
 // name: handleMapcGetOwnerStatusCfm
 // address: 0x2771e0

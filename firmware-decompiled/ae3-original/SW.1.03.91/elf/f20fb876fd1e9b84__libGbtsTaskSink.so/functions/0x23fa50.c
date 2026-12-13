@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhCmL2caConnectAcceptCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhCmL2caConnectAcceptCfm
 // address: 0x23fa50

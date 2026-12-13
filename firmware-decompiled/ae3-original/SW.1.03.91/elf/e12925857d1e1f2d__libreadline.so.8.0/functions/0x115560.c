@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_unix_line_discard，不传入参数。
 // rea decompile_all
 // name: rl_unix_line_discard
 // address: 0x115560

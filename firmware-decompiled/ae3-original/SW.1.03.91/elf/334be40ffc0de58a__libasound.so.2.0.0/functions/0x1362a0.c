@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd1_pcm_hw_open_fd，不传入参数。
 // rea decompile_all
 // name: snd1_pcm_hw_open_fd
 // address: 0x1362a0

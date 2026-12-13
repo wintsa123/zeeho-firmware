@@ -1,3 +1,4 @@
+// 功能：将调用转交给 service_match，不传入参数。
 // rea decompile_all
 // name: service_match
 // address: 0x238e40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preeditAreaText，不传入参数。
 // rea decompile_all
 // name: QTextLayout::preeditAreaText
 // address: 0x1ea0f0

@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecCompSetSubtitleStreamInfo 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecCompSetSubtitleStreamInfo
 // address: 0x107a80

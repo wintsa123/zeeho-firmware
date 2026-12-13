@@ -1,3 +1,4 @@
+// 功能：调用 pcm_prepare 并返回其结果。
 // rea decompile_all
 // name: pcm_prepare
 // address: 0x1042a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSppAppStartDeactivateExt 的调用。
 // rea decompile_all
 // name: spp_deactive
 // address: 0x362c10

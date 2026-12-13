@@ -1,3 +1,4 @@
+// 功能：_Node_iterator：提供指针式成员访问。
 // rea decompile_all
 // name: std::__detail::_Node_iterator<std::pair<int_const,std::shared_ptr<void>>,false,false>::operator->
 // address: 0x14db40

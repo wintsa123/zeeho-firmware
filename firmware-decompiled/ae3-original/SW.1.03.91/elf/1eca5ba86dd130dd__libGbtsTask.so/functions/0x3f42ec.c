@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmScoRenegotiateCfmMsgSend 发送确认消息。
 // rea decompile_all
 // name: CsrBtCmDmSyncRenegotiateCfmHandler
 // address: 0x3f42ec

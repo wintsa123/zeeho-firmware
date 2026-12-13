@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_cert_inst，不传入参数。
 // rea decompile_all
 // name: ssl_cert_inst
 // address: 0x1904d0

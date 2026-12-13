@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtUtilSdrCreateServiceHandleEntryFromUuid32 的调用。
 // rea decompile_all
 // name: CsrBtMapcConnectReqHandler
 // address: 0x37da64

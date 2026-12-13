@@ -1,3 +1,4 @@
+// 功能：QQuickTransition：设置 ToState。
 // rea decompile_all
 // name: QQuickTransition::setToState
 // address: 0x214210

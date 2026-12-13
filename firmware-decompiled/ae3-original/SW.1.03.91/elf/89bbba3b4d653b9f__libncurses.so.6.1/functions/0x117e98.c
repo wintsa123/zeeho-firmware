@@ -1,3 +1,4 @@
+// 功能：将调用转交给 winchnstr。
 // rea decompile_all
 // name: winchstr
 // address: 0x117e98

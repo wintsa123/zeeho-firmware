@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_find_chan_by_dlci，不传入参数。
 // rea decompile_all
 // name: rfc_find_chan_by_dlci
 // address: 0x235440

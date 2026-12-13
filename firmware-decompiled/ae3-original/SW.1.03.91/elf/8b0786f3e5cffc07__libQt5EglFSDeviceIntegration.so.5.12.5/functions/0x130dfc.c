@@ -1,3 +1,4 @@
+// 功能：构造 QEglFSContext 对象。
 // rea decompile_all
 // name: QEglFSContext::QEglFSContext
 // address: 0x130dfc

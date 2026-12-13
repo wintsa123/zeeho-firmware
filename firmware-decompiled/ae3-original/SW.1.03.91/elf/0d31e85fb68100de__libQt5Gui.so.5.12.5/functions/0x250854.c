@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 detach、QIODevice::readAll 的调用。
 // rea decompile_all
 // name: QPicture::load
 // address: 0x250854

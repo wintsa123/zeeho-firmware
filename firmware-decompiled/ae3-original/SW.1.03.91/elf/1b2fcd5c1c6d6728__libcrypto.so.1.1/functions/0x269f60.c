@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: OSSL_STORE_LOADER_get0_scheme
 // address: 0x269f60

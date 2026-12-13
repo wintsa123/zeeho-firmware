@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lh_doall_arg。
 // rea decompile_all
 // name: lh_doall_arg
 // address: 0x196d80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB82、SUB86 的调用。
 // rea decompile_all
 // name: xtables_ip6addr_to_anyname
 // address: 0x105fb4

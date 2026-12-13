@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexFormats。
 // rea decompile_all
 // name: QTextEngine::indexFormats
 // address: 0x1e6ef0

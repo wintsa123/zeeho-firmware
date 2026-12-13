@@ -1,3 +1,4 @@
+// 功能：调用 i2d_DHparams 并返回其结果。
 // rea decompile_all
 // name: i2d_DHparams
 // address: 0x195170

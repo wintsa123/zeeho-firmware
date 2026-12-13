@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_gains_dequant，不传入参数。
 // rea decompile_all
 // name: silk_gains_dequant
 // address: 0x105db0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 def_prog_mode_sp。
 // rea decompile_all
 // name: def_prog_mode
 // address: 0x12ae1c

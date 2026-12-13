@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 CrsSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyCrsSettingChanged
 // address: 0x1fe958

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 i2d_ASN1_BIT_STRING、ASN1_object_size 的调用。
 // rea decompile_all
 // name: i2d_ASN1_bytes
 // address: 0x2c5b90

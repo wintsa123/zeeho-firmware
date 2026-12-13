@@ -1,3 +1,4 @@
+// 功能：QPlatformTextureList：判断是否为 Locked。
 // rea decompile_all
 // name: QPlatformTextureList::isLocked
 // address: 0x378268

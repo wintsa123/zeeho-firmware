@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaEnum::keyCount。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaEnum::keyCount
 // address: 0x1b7190

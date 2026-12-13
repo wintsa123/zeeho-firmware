@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickButton::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickButton::metaObject
 // address: 0x1328d0

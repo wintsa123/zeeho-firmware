@@ -1,3 +1,4 @@
+// 功能：调用 StreamCacheSeekTo 并返回其结果。
 // rea decompile_all
 // name: StreamCacheSeekTo
 // address: 0x1047b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ASN1_OBJECT_free 的调用。
 // rea decompile_all
 // name: X509_NAME_ENTRY_set_object
 // address: 0x27d928

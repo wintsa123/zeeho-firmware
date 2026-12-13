@@ -1,3 +1,4 @@
+// 功能：通知条件变量的等待者 并返回调用结果。
 // rea decompile_all
 // name: FUN_001d30f4
 // address: 0x1d30f4

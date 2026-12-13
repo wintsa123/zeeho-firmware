@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 register_audio_ring_callback。
 // rea decompile_all
 // name: <EXTERNAL>::register_audio_ring_callback
 // address: 0x119c70

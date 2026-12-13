@@ -1,3 +1,4 @@
+// 功能：打开 by_handle_at。
 // rea decompile_all
 // name: open_by_handle_at
 // address: 0x1c9a80

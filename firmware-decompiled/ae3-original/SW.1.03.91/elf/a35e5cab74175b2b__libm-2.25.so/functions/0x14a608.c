@@ -1,3 +1,4 @@
+// 功能：返回表达式 (float)(*param_1 & 0x3fffff) 的值。
 // rea decompile_all
 // name: getpayloadf
 // address: 0x14a608

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LogMsgWithLevel、CountLabels 的调用。
 // rea decompile_all
 // name: uDNS_GetNextSearchDomain
 // address: 0x28abc8

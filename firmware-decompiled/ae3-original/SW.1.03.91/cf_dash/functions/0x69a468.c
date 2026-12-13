@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 时长。
 // rea decompile_all
 // name: BTMusicPage::setDuration
 // address: 0x69a468

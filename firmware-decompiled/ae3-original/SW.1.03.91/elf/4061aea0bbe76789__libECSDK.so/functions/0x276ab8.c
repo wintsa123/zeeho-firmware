@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: utf8codepointsize
 // address: 0x276ab8

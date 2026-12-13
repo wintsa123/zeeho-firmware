@@ -1,3 +1,4 @@
+// 功能：FileInfo：执行赋值操作。
 // rea decompile_all
 // name: mmi::theme::FileInfo::operator=
 // address: 0x1609b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_aes128_set_encrypt_key、_nettle_umac_l2_init 的调用。
 // rea decompile_all
 // name: _nettle_umac_set_key
 // address: 0x120e74

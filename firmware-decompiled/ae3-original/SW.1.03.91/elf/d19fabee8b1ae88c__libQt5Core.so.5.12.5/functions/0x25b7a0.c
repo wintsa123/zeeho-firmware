@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0027847c、FUN_0019e71c。
 // rea decompile_all
 // name: QFileInfo::completeBaseName
 // address: 0x25b7a0

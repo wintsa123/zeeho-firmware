@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：重置 BottomInset。
 // rea decompile_all
 // name: QQuickTextArea::resetBottomInset
 // address: 0x1d3178

@@ -1,3 +1,4 @@
+// 功能：QSGNode：设置 Flag。
 // rea decompile_all
 // name: QSGNode::setFlag
 // address: 0x216380

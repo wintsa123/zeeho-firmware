@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729norm_l、AudioG729div_s 的调用。
 // rea decompile_all
 // name: Az_lsp
 // address: 0x106300

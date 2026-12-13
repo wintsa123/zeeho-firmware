@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvDiscoverReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtAvDiscoverReqHandler
 // address: 0x238b90

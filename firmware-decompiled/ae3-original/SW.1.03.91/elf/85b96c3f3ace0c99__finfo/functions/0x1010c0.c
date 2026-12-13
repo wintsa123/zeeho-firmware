@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 base_pathname。
 // rea decompile_all
 // name: <EXTERNAL>::base_pathname
 // address: 0x1010c0

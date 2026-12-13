@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hw_param_set_min、hw_param_set_max 的调用。
 // rea decompile_all
 // name: hw_param_set_minmax
 // address: 0x108f10

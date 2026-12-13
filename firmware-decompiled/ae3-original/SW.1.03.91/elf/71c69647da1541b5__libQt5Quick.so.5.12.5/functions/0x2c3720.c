@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：显示 Event。
 // rea decompile_all
 // name: QQuickWindow::showEvent
 // address: 0x2c3720

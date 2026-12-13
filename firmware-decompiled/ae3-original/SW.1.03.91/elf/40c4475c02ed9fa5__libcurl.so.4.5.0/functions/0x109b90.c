@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ENGINE_set_default。
 // rea decompile_all
 // name: <EXTERNAL>::ENGINE_set_default
 // address: 0x109b90

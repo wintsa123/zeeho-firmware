@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、ssl_cert_inst 的调用。
 // rea decompile_all
 // name: FUN_001fe1d4
 // address: 0x1fe1d4

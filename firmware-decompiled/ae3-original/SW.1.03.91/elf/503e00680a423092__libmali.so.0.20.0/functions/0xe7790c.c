@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见逐字节比较两段内存、移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: FUN_00e7790c
 // address: 0xe7790c

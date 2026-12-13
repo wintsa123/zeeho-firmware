@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wstring::_Rep::_M_clone、wstring::append 的调用。
 // rea decompile_all
 // name: std::operator+
 // address: 0x1070890

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRgbF。
 // rea decompile_all
 // name: QColor::getRgbF
 // address: 0x1edbd0

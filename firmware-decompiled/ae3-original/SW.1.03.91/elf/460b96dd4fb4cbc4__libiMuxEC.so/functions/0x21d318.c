@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dtls1_get_ccs_header
 // address: 0x21d318

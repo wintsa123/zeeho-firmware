@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_singular 的调用。
 // rea decompile_all
 // name: __gnu_debug::_Safe_iterator_base::_M_can_compare
 // address: 0x1d58bc

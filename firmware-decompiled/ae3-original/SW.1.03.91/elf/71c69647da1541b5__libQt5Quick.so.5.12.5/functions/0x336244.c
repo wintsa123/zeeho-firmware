@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 pressedChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::pressedChanged
 // address: 0x336244

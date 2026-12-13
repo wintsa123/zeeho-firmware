@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_reserve_map_at_back、_M_allocate_node 的调用。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_M_push_back_aux<awstreamplayer::AWStreamPlayerImpl::videoData_const&>
 // address: 0x10b294

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlDelegateModelGroup::create。
 // rea decompile_all
 // name: FUN_00354a70
 // address: 0x354a70

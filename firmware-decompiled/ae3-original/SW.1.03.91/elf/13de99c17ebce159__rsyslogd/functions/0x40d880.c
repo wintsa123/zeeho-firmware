@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_cond_signal，用于通知条件变量的等待者。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_cond_signal
 // address: 0x40d880

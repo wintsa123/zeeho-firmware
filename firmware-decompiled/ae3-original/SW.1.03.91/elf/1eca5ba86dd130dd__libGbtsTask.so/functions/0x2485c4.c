@@ -1,3 +1,4 @@
+// 功能：读取 obd_addr。
 // rea decompile_all
 // name: read_obd_addr
 // address: 0x2485c4

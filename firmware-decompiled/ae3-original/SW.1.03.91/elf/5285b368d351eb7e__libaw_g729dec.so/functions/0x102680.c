@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Lsp_prev_extract，不传入参数。
 // rea decompile_all
 // name: Lsp_prev_extract
 // address: 0x102680

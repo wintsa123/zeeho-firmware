@@ -1,3 +1,4 @@
+// 功能：析构 QSupportedWritingSystems 对象。
 // rea decompile_all
 // name: QSupportedWritingSystems::~QSupportedWritingSystems
 // address: 0x2d3a24

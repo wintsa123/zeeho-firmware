@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：显示 ModalWindow。
 // rea decompile_all
 // name: QGuiApplicationPrivate::showModalWindow
 // address: 0x2098a8

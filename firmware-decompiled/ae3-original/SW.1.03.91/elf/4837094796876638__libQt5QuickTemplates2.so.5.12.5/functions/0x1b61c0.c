@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x10。
 // rea decompile_all
 // name: QQuickPane::accessibleRole
 // address: 0x1b61c0

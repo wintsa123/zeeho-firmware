@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_resolve_path、mnt_reset_iter 的调用。
 // rea decompile_all
 // name: mnt_resolve_target
 // address: 0x10e050

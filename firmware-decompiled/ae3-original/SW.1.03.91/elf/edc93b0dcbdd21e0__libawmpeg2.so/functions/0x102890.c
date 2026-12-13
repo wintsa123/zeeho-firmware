@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ConfigMafRegisters。
 // rea decompile_all
 // name: Mpeg2ConfigMafRegisters
 // address: 0x102890

@@ -1,3 +1,4 @@
+// 功能：QKeySequence：设置 Key。
 // rea decompile_all
 // name: QKeySequence::setKey
 // address: 0x21ef98

@@ -1,3 +1,4 @@
+// 功能：QQuickSinglePointEvent：检查是否具有 ExclusiveGrabber。
 // rea decompile_all
 // name: QQuickSinglePointEvent::hasExclusiveGrabber
 // address: 0x2a78f4

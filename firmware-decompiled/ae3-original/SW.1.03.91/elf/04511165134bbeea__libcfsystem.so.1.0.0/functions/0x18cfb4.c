@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 SystemPersistSettings。
 // rea decompile_all
 // name: mmi::system::SystemManager::getSystemPersistSettings
 // address: 0x18cfb4

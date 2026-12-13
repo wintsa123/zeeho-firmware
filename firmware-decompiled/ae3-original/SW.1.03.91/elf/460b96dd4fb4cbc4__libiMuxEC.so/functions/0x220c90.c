@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_NAME_init、lh_retrieve 的调用。
 // rea decompile_all
 // name: OBJ_NAME_get
 // address: 0x220c90

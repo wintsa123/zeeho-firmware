@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectAll。
 // rea decompile_all
 // name: QQuickTextInput::selectAll
 // address: 0x20e9e0

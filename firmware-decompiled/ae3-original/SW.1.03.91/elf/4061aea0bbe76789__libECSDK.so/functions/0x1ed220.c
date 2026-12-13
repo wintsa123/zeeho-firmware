@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cal_chksum。
 // rea decompile_all
 // name: cal_chksum
 // address: 0x1ed220

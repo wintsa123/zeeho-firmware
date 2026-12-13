@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_cbc128_encrypt、memcpy 的调用。
 // rea decompile_all
 // name: CRYPTO_cts128_encrypt_block
 // address: 0x2310e8

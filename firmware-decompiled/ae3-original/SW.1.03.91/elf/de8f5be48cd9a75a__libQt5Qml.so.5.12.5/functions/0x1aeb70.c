@@ -1,3 +1,4 @@
+// 功能：QQmlListModel：发出 ItemsAboutToBeInserted。
 // rea decompile_all
 // name: QQmlListModel::emitItemsAboutToBeInserted
 // address: 0x1aeb70

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _nc_panelhook_sp。
 // rea decompile_all
 // name: <EXTERNAL>::_nc_panelhook_sp
 // address: 0x100c80

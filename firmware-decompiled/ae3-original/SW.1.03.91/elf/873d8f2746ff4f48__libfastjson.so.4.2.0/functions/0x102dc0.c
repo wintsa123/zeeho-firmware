@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 == 4。
 // rea decompile_all
 // name: fjson_object_object_get_ex
 // address: 0x102dc0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_maybe_save_line、_rl_signal_handler 的调用。
 // rea decompile_all
 // name: FUN_0011d9a0
 // address: 0x11d9a0

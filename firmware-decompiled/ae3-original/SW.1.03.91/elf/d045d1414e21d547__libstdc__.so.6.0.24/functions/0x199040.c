@@ -1,3 +1,4 @@
+// 功能：将调用转交给 width。
 // rea decompile_all
 // name: std::ios_base::width
 // address: 0x199040

@@ -1,3 +1,4 @@
+// 功能：QSequentialAnimationGroup：更新 Direction。
 // rea decompile_all
 // name: QSequentialAnimationGroup::updateDirection
 // address: 0x199364

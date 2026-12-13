@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTableViewAttached 的 pooled 信号。
 // rea decompile_all
 // name: QQuickTableViewAttached::pooled
 // address: 0x3624dc

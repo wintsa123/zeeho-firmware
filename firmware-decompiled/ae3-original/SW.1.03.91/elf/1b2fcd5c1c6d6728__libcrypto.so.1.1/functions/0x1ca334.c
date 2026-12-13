@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSA_SIG_new、d2i_DSA_SIG 的调用。
 // rea decompile_all
 // name: DSA_verify
 // address: 0x1ca334

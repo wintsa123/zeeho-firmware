@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegExp::exactMatch 的调用。
 // rea decompile_all
 // name: QtPrivate::QStringList_indexOf
 // address: 0x207154

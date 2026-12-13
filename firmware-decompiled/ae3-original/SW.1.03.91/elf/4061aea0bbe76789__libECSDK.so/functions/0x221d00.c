@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppAdbShellCmd。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppAdbShellCmd
 // address: 0x221d00

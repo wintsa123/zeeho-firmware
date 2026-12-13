@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 syscall。
 // rea decompile_all
 // name: <EXTERNAL>::syscall
 // address: 0x4024c0

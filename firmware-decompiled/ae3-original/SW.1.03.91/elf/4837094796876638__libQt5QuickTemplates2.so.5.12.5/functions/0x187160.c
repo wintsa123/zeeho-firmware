@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 LeftInset。
 // rea decompile_all
 // name: QQuickPopup::resetLeftInset
 // address: 0x187160

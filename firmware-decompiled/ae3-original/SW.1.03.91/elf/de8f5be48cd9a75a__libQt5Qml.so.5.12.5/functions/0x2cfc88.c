@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlDataBlob::finalUrl、QUrl 的调用。
 // rea decompile_all
 // name: QQmlComponentPrivate::fromTypeData
 // address: 0x2cfc88

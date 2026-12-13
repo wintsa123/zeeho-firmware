@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：移除 string。
 // rea decompile_all
 // name: QTextDocumentPrivate::remove_string
 // address: 0x2ac158

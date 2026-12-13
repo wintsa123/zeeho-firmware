@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_generic_hw_free 的调用。
 // rea decompile_all
 // name: FUN_00181cd4
 // address: 0x181cd4

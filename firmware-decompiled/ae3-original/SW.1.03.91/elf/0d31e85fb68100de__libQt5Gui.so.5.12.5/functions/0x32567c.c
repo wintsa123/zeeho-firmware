@@ -1,3 +1,4 @@
+// 功能：QPaintEngineExPrivate：检查是否具有 ClipOperations。
 // rea decompile_all
 // name: QPaintEngineExPrivate::hasClipOperations
 // address: 0x32567c

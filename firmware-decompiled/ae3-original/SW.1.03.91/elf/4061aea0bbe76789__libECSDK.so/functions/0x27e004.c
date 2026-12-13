@@ -1,3 +1,4 @@
+// 功能：将调用转交给 time。
 // rea decompile_all
 // name: FUN_0027e004
 // address: 0x27e004

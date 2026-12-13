@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGov_raw_seek，不传入参数。
 // rea decompile_all
 // name: AudioOGGov_raw_seek
 // address: 0x103650

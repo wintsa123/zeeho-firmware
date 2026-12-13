@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 psk_auth_elf。
 // rea decompile_all
 // name: FUN_001778b0
 // address: 0x1778b0

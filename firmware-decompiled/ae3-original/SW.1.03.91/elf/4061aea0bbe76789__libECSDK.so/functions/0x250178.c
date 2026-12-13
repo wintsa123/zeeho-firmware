@@ -1,3 +1,4 @@
+// 功能：LicenseManager：读取 EncryptedBase64String。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getEncryptedBase64String
 // address: 0x250178

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x2d3。
 // rea decompile_all
 // name: EC_curve_nid2nist
 // address: 0x230b98

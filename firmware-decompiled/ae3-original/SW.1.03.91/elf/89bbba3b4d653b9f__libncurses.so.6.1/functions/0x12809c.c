@@ -1,3 +1,4 @@
+// 功能：将调用转交给 noqiflush_sp。
 // rea decompile_all
 // name: noqiflush
 // address: 0x12809c

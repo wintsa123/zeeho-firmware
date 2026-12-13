@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAbstractButton 的 toggled 信号。
 // rea decompile_all
 // name: QQuickAbstractButton::toggled
 // address: 0x1d9d80

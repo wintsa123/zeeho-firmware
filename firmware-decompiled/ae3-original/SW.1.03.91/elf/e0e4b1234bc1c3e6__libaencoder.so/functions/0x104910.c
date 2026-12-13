@@ -1,3 +1,4 @@
+// 功能：复制 buffer。
 // rea decompile_all
 // name: copy_buffer
 // address: 0x104910

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerProbeSubtitleStreamInfoFd。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerProbeSubtitleStreamInfoFd
 // address: 0x104840

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::initBasic、__assert_fail 的调用。
 // rea decompile_all
 // name: FUN_002f45a4
 // address: 0x2f45a4

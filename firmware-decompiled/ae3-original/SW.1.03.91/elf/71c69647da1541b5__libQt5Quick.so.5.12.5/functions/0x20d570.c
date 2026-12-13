@@ -1,3 +1,4 @@
+// 功能：将调用转交给 height。
 // rea decompile_all
 // name: QQuickPixmap::height
 // address: 0x20d570

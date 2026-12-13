@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x300c 写入 plVar2 偏移 3 处的操作。
 // rea decompile_all
 // name: egl_register_gles_blob_cache_callbacks
 // address: 0x31a540

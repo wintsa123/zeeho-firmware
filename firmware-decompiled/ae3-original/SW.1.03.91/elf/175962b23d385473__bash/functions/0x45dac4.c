@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、builtin_strncpy 的调用。
 // rea decompile_all
 // name: mk_msgstr
 // address: 0x45dac4

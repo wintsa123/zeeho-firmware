@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：重置 Down。
 // rea decompile_all
 // name: QQuickComboBox::resetDown
 // address: 0x198018

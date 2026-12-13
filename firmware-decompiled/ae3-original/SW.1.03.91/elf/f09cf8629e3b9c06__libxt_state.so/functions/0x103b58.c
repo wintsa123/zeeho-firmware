@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ipaddr_to_anyname、xtables_ipaddr_to_numeric 的调用。
 // rea decompile_all
 // name: FUN_00103b58
 // address: 0x103b58

@@ -1,3 +1,4 @@
+// 功能：注册 le_client_scan_register_callback。
 // rea decompile_all
 // name: register_le_client_scan_register_callback
 // address: 0x55f9c4

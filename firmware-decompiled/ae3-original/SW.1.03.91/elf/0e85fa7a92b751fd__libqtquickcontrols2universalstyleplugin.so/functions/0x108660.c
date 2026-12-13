@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::contains。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::contains
 // address: 0x108660

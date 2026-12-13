@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MsgGetProp，不传入参数。
 // rea decompile_all
 // name: MsgGetProp
 // address: 0x116230

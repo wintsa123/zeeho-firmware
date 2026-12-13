@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractAnimation::direction、QAbstractAnimation::currentLoopTime 的调用。
 // rea decompile_all
 // name: FUN_001925f4
 // address: 0x1925f4

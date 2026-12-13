@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_read_n，不传入参数。
 // rea decompile_all
 // name: ssl3_read_n
 // address: 0x192790

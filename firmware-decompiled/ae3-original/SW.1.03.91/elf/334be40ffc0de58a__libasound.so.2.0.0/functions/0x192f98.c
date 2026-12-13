@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_hw_free 的调用。
 // rea decompile_all
 // name: FUN_00192f98
 // address: 0x192f98

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 connect_to_remote。
 // rea decompile_all
 // name: connect_to_remote
 // address: 0x1eeeb0

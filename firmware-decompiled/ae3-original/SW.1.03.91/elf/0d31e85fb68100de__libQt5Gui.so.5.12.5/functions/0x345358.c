@@ -1,3 +1,4 @@
+// 功能：QPainterPath：添加 RoundRect。
 // rea decompile_all
 // name: QPainterPath::addRoundRect
 // address: 0x345358

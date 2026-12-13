@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __concat_size_t。
 // rea decompile_all
 // name: __gnu_cxx::__concat_size_t
 // address: 0x1e7e40

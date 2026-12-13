@@ -1,3 +1,4 @@
+// 功能：析构 QParallelAnimationGroupJob 对象。
 // rea decompile_all
 // name: QParallelAnimationGroupJob::~QParallelAnimationGroupJob
 // address: 0x331b44

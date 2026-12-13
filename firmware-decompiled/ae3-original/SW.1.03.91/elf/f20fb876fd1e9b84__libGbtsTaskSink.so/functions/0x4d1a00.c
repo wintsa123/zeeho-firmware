@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timer_cancel、timer_start 的调用。
 // rea decompile_all
 // name: acl_af_send_hci_connect_cancel
 // address: 0x4d1a00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_camellia_absorb 的调用。
 // rea decompile_all
 // name: nettle_camellia128_set_encrypt_key
 // address: 0x10c95c

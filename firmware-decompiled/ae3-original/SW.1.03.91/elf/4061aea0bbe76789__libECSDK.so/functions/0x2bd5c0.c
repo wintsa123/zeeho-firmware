@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ECContext::getPhoneInfo、ECContext::isDisableAoaHID 的调用。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDConsumerDevice::permitSendHIDControlEvent
 // address: 0x2bd5c0

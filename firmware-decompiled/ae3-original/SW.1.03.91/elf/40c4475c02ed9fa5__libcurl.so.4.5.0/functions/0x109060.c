@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sendto。
 // rea decompile_all
 // name: <EXTERNAL>::sendto
 // address: 0x109060

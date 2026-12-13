@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_aes_256_cbc_hmac_sha1。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_aes_256_cbc_hmac_sha1
 // address: 0x11dc80

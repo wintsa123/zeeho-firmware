@@ -1,3 +1,4 @@
+// 功能：调用 CdxUtf32toUtf8Length 并返回其结果。
 // rea decompile_all
 // name: CdxUtf32toUtf8Length
 // address: 0x10ec00

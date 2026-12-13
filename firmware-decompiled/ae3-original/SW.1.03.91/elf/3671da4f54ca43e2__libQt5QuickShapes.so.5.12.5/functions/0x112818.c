@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShape 的 vendorExtensionsEnabledChanged 信号。
 // rea decompile_all
 // name: QQuickShape::vendorExtensionsEnabledChanged
 // address: 0x112818

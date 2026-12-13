@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见复制指定字节数的内存的操作。
 // rea decompile_all
 // name: pthread_attr_getaffinity_np
 // address: 0x111dc8

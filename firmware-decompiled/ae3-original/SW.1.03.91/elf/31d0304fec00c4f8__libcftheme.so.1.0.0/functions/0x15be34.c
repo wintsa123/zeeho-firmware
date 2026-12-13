@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::onRpcRequest
 // address: 0x15be34

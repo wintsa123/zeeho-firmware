@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS8_decrypt。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS8_decrypt
 // address: 0x419ef0

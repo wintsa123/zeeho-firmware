@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrFileWrite，不传入参数。
 // rea decompile_all
 // name: CsrFileWrite
 // address: 0x240b90

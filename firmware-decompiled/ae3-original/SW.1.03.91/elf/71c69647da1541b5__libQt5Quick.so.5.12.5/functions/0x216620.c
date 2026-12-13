@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGlyphRun::QGlyphRun。
 // rea decompile_all
 // name: <EXTERNAL>::QGlyphRun::QGlyphRun
 // address: 0x216620

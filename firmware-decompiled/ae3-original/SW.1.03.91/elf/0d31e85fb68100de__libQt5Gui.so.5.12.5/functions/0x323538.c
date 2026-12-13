@@ -1,3 +1,4 @@
+// 功能：QPaintEngine：设置 SystemClip。
 // rea decompile_all
 // name: QPaintEngine::setSystemClip
 // address: 0x323538

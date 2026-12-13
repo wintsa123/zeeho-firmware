@@ -1,3 +1,4 @@
+// 功能：unordered_set：移除指定元素。
 // rea decompile_all
 // name: std::unordered_set<mmi::notification::NotificationID2,std::hash<mmi::notification::NotificationID2>,std::equal_to<mmi::notification::NotificationID2>,std::allocator<mmi::notification::NotificationID2>>::erase
 // address: 0x181220

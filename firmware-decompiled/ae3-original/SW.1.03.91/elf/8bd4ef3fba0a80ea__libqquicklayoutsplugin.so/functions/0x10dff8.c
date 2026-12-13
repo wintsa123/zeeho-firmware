@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qmlRegisterModule 的调用。
 // rea decompile_all
 // name: FUN_0010dff8
 // address: 0x10dff8

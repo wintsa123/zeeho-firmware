@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_abort。
 // rea decompile_all
 // name: sm_handle_user_confirmation_request_neg_rsp
 // address: 0x4dc0bc

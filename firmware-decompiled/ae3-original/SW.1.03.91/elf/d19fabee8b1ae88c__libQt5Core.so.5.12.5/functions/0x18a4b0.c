@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selection，不传入参数。
 // rea decompile_all
 // name: QItemSelectionModel::selection
 // address: 0x18a4b0

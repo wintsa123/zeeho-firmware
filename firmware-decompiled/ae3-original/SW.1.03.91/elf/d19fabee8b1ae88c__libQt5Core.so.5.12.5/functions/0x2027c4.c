@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e86d8、FUN_00205bb0。
 // rea decompile_all
 // name: QStringRef::endsWith
 // address: 0x2027c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_working_directory、make_absolute 的调用。
 // rea decompile_all
 // name: FUN_00463224
 // address: 0x463224

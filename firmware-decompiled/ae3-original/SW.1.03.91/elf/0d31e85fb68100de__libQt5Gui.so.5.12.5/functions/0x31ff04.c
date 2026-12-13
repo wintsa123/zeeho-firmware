@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_pixelMultiplier 的调用。
 // rea decompile_all
 // name: FUN_0031ff04
 // address: 0x31ff04

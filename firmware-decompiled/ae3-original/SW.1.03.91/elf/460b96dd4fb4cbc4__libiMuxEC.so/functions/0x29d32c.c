@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
 // rea decompile_all
 // name: FUN_0029d32c
 // address: 0x29d32c

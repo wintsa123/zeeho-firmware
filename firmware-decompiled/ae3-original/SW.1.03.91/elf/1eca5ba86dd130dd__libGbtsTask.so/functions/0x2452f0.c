@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilSdcSearchCancel，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilSdcSearchCancel
 // address: 0x2452f0

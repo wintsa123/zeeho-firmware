@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_ltime_cfg_put、xfrmnl_ltime_cfg_get 的调用。
 // rea decompile_all
 // name: xfrmnl_sa_set_lifetime_cfg
 // address: 0x10a8dc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::wstring::wstring、__cxx11::wstring::size 的调用。
 // rea decompile_all
 // name: std::operator+
 // address: 0x25829c

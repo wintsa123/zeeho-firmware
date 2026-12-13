@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDataStream::QDataStream、QDataStream::setDevice 的调用。
 // rea decompile_all
 // name: operator>>
 // address: 0x24d550

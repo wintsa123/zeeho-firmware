@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_des_ede3_wrap，不传入参数。
 // rea decompile_all
 // name: EVP_des_ede3_wrap
 // address: 0x1945d0

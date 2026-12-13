@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::changePersistentIndexList。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::changePersistentIndexList
 // address: 0x1e3f70

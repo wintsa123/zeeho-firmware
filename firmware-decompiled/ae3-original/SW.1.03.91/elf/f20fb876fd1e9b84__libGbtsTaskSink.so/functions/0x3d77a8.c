@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScDbRead 的调用。
 // rea decompile_all
 // name: CsrBtScLookupPairedType
 // address: 0x3d77a8

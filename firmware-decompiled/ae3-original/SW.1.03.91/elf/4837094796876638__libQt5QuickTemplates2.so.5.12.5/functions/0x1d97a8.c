@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTumblerPrivate::_q_onViewCountChanged 处理状态变化。
 // rea decompile_all
 // name: QQuickTumbler::componentComplete
 // address: 0x1d97a8

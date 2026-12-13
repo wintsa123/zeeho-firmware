@@ -1,3 +1,4 @@
+// 功能：发出 QMovie 的 stateChanged 信号。
 // rea decompile_all
 // name: QMovie::stateChanged
 // address: 0x260ff8

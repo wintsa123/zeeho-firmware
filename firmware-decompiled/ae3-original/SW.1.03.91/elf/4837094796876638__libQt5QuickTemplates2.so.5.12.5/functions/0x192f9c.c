@@ -1,3 +1,4 @@
+// 功能：构造 QQuickApplicationWindowAttached 对象。
 // rea decompile_all
 // name: QQuickApplicationWindowAttached::QQuickApplicationWindowAttached
 // address: 0x192f9c

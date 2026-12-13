@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientRequestUpgradeInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientRequestUpgradeInfo
 // address: 0x239a50

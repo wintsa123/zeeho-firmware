@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x31。
 // rea decompile_all
 // name: QQuickDial::accessibleRole
 // address: 0x1a40ec

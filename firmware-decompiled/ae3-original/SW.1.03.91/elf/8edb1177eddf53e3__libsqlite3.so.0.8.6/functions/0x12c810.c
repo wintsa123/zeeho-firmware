@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x201e 写入 plVar5 偏移 8 处的操作。
 // rea decompile_all
 // name: FUN_0012c810
 // address: 0x12c810

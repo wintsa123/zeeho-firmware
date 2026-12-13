@@ -1,3 +1,4 @@
+// 功能：QTime：添加 MSecs。
 // rea decompile_all
 // name: QTime::addMSecs
 // address: 0x18abf0

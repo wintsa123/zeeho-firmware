@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FlushDecRegisters。
 // rea decompile_all
 // name: FlushDecRegisters
 // address: 0x1044e0

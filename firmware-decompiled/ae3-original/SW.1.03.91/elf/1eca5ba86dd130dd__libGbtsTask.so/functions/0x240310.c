@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtRequestAbortContinuationCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtRequestAbortContinuationCmdSend
 // address: 0x240310

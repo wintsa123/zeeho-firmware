@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010eecc。
 // rea decompile_all
 // name: gpgrt_log_clock
 // address: 0x10d170

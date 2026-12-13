@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_card_info、snd_strerror 的调用。
 // rea decompile_all
 // name: snd_func_card_name
 // address: 0x13fa18

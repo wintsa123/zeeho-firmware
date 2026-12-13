@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 local_7 与掩码 0xe 按位与的结果是否为零。
 // rea decompile_all
 // name: FUN_ffffff80086081bc
 // address: 0xffffff80086081bc

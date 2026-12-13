@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rl_internal_char_cleanup，不传入参数。
 // rea decompile_all
 // name: _rl_internal_char_cleanup
 // address: 0x115630

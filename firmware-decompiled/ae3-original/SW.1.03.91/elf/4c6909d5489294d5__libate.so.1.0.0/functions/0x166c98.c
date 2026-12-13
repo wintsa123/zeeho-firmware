@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Bvector_base<std::allocator<bool>>::_Bvector_impl::_M_end_addr
 // address: 0x166c98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CircBufferInit 的调用。
 // rea decompile_all
 // name: CsrBtResamplingInit
 // address: 0x417ff8

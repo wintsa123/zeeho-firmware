@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>::unique_ptr<mmi::upgrade::RS485DeviceUpgrade,std::default_delete<mmi::upgrade::RS485DeviceUpgrade>,void>
 // address: 0x21c200

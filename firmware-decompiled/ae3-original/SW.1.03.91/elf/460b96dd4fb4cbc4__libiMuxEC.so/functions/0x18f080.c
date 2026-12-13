@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509_OBJECT_free_contents。
 // rea decompile_all
 // name: X509_OBJECT_free_contents
 // address: 0x18f080

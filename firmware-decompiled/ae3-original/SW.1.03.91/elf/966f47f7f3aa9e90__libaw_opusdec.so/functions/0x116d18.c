@@ -1,3 +1,4 @@
+// 功能：读取 mono_channel。
 // rea decompile_all
 // name: get_mono_channel
 // address: 0x116d18

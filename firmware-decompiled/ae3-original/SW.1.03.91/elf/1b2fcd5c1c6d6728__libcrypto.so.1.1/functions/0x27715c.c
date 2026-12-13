@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_get_issuer_name 的调用。
 // rea decompile_all
 // name: X509_STORE_CTX_get1_issuer
 // address: 0x27715c

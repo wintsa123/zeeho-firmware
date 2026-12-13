@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pwd_set_bt_addr，不传入参数。
 // rea decompile_all
 // name: pwd_set_bt_addr
 // address: 0x10cb20

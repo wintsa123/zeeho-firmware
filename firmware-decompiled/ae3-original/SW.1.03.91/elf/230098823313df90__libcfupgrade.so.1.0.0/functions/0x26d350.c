@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 - param_1 >> 4 的值。
 // rea decompile_all
 // name: std::__distance<std::pair<mmi::system::VcdmInternalModuleEnum_const,char_const*>const*>
 // address: 0x26d350

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
 // rea decompile_all
 // name: FUN_0029da3c
 // address: 0x29da3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __class_type_info::__do_upcast 的调用。
 // rea decompile_all
 // name: __cxxabiv1::__si_class_type_info::__do_upcast
 // address: 0x1030ff0

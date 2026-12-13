@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_set、i2d_ASN1_INTEGER 的调用。
 // rea decompile_all
 // name: ASN1_TYPE_set_int_octetstring
 // address: 0x258598

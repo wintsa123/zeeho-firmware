@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<unsigned_int(unsigned_int,unsigned_int)>::operator()
 // address: 0x8779b0

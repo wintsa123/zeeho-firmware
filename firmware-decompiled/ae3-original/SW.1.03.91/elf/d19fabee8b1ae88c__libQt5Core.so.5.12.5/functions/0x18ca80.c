@@ -1,3 +1,4 @@
+// 功能：构造 QLocale 对象。
 // rea decompile_all
 // name: QLocale::QLocale
 // address: 0x18ca80

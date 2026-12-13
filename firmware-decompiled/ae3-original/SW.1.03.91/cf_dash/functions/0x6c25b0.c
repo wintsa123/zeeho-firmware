@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 chargeElectricChanged 信号。
 // rea decompile_all
 // name: ChargeData::chargeElectricChanged
 // address: 0x6c25b0

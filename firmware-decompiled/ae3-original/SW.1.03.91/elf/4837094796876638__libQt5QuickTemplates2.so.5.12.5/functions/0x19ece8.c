@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::window、QMetaObject::cast 的调用。
 // rea decompile_all
 // name: QQuickControlPrivate::calcLocale
 // address: 0x19ece8

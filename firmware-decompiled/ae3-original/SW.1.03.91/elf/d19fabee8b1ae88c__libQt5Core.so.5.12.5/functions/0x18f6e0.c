@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cast。
 // rea decompile_all
 // name: QMetaObject::cast
 // address: 0x18f6e0

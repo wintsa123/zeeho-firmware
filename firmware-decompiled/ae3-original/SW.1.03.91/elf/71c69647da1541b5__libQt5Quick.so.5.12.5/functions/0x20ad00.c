@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 BoundsBehavior。
 // rea decompile_all
 // name: QQuickFlickable::setBoundsBehavior
 // address: 0x20ad00

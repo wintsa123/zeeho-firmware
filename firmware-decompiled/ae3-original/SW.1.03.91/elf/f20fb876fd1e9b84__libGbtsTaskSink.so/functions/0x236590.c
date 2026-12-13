@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmRfcServerConnectIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmRfcServerConnectIndHandler
 // address: 0x236590

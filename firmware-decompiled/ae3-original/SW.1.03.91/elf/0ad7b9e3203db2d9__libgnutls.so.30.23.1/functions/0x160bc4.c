@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gnutls_certificate_set_x509_key。
 // rea decompile_all
 // name: FUN_00160bc4
 // address: 0x160bc4

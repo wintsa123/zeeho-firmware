@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 100) 的值。
 // rea decompile_all
 // name: QOpenGLTexture::comparisonFunction
 // address: 0x3b924c

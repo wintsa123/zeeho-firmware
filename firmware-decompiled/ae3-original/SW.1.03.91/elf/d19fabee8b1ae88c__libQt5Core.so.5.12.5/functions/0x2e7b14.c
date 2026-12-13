@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QMetaObject::Connection::Connection 的调用。
 // rea decompile_all
 // name: QObject::connectImpl
 // address: 0x2e7b14

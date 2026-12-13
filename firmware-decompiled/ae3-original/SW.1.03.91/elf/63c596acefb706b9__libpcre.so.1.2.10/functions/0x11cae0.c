@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcre_get_stringnumber、pcre_copy_substring 的调用。
 // rea decompile_all
 // name: pcre_copy_named_substring
 // address: 0x11cae0

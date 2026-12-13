@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeoutChanged。
 // rea decompile_all
 // name: QQuickToolTipAttached::timeoutChanged
 // address: 0x1850b0

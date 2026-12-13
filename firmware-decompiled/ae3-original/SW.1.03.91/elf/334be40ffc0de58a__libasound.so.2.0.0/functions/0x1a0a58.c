@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x60。
 // rea decompile_all
 // name: snd_seq_queue_timer_sizeof
 // address: 0x1a0a58

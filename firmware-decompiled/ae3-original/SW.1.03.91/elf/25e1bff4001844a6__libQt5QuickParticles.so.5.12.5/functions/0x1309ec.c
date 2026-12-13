@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 extruderChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::extruderChanged
 // address: 0x1309ec

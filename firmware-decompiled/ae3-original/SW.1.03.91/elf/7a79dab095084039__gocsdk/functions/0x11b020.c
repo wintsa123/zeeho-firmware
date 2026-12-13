@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2dp_get_addr_by_index。
 // rea decompile_all
 // name: <EXTERNAL>::a2dp_get_addr_by_index
 // address: 0x11b020

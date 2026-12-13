@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 PropagateComposedEvents。
 // rea decompile_all
 // name: QQuickMouseArea::setPropagateComposedEvents
 // address: 0x31f620

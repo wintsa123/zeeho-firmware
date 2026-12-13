@@ -1,3 +1,4 @@
+// 功能：保存 token_state。
 // rea decompile_all
 // name: save_token_state
 // address: 0x41e618

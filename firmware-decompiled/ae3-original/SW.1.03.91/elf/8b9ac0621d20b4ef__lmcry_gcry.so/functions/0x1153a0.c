@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getHOSTNAMELen，不传入参数。
 // rea decompile_all
 // name: getHOSTNAMELen
 // address: 0x1153a0

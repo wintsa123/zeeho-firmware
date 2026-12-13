@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0050eb4c。
 // rea decompile_all
 // name: CsrHciCommandReqHandler
 // address: 0x50f6a0

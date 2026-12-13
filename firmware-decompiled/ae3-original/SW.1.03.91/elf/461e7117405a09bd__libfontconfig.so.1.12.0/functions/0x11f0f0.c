@@ -1,3 +1,4 @@
+// 功能：将 0 写入 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: FcStrListFirst
 // address: 0x11f0f0

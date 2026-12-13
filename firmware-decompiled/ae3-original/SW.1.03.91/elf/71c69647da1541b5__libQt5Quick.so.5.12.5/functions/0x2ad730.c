@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 Right。
 // rea decompile_all
 // name: QQuickAnchors::setRight
 // address: 0x2ad730

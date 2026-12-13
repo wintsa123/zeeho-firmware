@@ -1,3 +1,4 @@
+// 功能：QStyleHints：启动 DragTimeChanged。
 // rea decompile_all
 // name: QStyleHints::startDragTimeChanged
 // address: 0x1e5420

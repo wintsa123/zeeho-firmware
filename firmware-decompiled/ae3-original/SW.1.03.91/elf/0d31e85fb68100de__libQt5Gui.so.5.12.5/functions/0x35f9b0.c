@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0035f404。
 // rea decompile_all
 // name: qt_region_strictContains
 // address: 0x35f9b0

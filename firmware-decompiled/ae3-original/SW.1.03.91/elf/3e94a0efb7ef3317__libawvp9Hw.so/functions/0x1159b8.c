@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: DWLReleaseHw
 // address: 0x1159b8

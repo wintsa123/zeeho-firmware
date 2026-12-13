@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLVertexArrayObject::bind。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLVertexArrayObject::bind
 // address: 0x2085c0

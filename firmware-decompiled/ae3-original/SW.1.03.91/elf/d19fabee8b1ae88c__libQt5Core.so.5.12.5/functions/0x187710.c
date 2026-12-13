@@ -1,3 +1,4 @@
+// 功能：将调用转交给 selectionChanged。
 // rea decompile_all
 // name: QItemSelectionModel::selectionChanged
 // address: 0x187710

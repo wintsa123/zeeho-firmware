@@ -1,3 +1,4 @@
+// 功能：设置 field_just。
 // rea decompile_all
 // name: set_field_just
 // address: 0x1042b0

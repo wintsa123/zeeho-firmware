@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: CsrBtAvrcpImagingDeinit
 // address: 0x3a06b8

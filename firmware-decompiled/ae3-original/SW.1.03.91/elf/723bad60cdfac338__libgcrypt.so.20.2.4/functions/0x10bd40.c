@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gpg_err_code_from_syserror。
 // rea decompile_all
 // name: <EXTERNAL>::gpg_err_code_from_syserror
 // address: 0x10bd40

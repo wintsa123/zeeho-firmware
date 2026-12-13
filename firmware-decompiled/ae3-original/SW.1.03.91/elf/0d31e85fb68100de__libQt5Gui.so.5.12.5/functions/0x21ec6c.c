@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeySequence、QString::indexOf 的调用。
 // rea decompile_all
 // name: QKeySequence::mnemonic
 // address: 0x21ec6c

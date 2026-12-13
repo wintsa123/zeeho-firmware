@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fmtumax。
 // rea decompile_all
 // name: inttostr
 // address: 0x479a14

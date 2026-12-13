@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RC2_ofb64_encrypt。
 // rea decompile_all
 // name: RC2_ofb64_encrypt
 // address: 0x18f510

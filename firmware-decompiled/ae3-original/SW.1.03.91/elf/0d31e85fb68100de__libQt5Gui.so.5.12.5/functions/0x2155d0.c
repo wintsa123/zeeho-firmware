@@ -1,3 +1,4 @@
+// 功能：将调用转交给 surfaceHandle。
 // rea decompile_all
 // name: QOffscreenSurface::surfaceHandle
 // address: 0x2155d0

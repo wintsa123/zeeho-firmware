@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_msg_combination，不传入参数。
 // rea decompile_all
 // name: ancs_msg_combination
 // address: 0x2444b0

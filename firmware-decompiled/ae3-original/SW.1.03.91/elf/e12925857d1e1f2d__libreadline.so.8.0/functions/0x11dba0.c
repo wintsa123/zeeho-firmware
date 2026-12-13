@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_get_previous_history 的调用。
 // rea decompile_all
 // name: rl_history_search_backward
 // address: 0x11dba0

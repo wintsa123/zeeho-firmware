@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fwrite、abort 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__verbose_terminate_handler
 // address: 0x107dfe4

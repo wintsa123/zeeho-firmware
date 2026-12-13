@@ -1,3 +1,4 @@
+// 功能：optional：执行赋值操作。
 // rea decompile_all
 // name: std::optional<mmi::four_g::FourGInfo>::operator=
 // address: 0x1964d0

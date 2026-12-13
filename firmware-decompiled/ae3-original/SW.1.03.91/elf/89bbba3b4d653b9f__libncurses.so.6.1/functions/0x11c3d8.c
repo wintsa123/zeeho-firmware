@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 derwin 的调用。
 // rea decompile_all
 // name: subpad
 // address: 0x11c3d8

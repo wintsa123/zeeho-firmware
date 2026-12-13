@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_setupscreen_sp 的调用。
 // rea decompile_all
 // name: _nc_setupscreen
 // address: 0x11ebf8

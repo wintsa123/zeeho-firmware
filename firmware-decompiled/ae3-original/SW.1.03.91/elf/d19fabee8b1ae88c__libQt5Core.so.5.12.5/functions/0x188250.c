@@ -1,3 +1,4 @@
+// 功能：QIODevice：读取 ChannelFinished。
 // rea decompile_all
 // name: QIODevice::readChannelFinished
 // address: 0x188250

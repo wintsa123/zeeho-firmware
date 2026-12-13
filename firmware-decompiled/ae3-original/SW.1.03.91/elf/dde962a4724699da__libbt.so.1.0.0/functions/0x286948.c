@@ -1,3 +1,4 @@
+// 功能：析构 optional 对象。
 // rea decompile_all
 // name: std::optional<std::__cxx11::string>::~optional
 // address: 0x286948

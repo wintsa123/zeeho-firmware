@@ -1,3 +1,4 @@
+// 功能：发出 QQmlPropertyMap 的 valueChanged 信号。
 // rea decompile_all
 // name: QQmlPropertyMap::valueChanged
 // address: 0x38085c

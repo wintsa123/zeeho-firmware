@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScCmEncryptionKeySizeCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtScCmEncryptionKeySizeCfmHandler
 // address: 0x236a20

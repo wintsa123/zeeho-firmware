@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_pkcs1_signature_prefix，不传入参数。
 // rea decompile_all
 // name: _nettle_pkcs1_signature_prefix
 // address: 0x1076e0

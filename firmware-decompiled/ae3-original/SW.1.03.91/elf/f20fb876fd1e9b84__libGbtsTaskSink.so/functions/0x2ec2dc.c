@@ -1,3 +1,4 @@
+// 功能：读取 sbc_zero。
 // rea decompile_all
 // name: get_sbc_zero
 // address: 0x2ec2dc

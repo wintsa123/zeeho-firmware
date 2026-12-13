@@ -1,3 +1,4 @@
+// 功能：QDragManager：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QDragManager::qt_metacall
 // address: 0x3d843c

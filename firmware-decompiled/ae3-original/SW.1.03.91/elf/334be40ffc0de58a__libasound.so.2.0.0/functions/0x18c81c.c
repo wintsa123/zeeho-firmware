@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 semop、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0018c81c
 // address: 0x18c81c

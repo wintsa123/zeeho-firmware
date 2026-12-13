@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 deflateParams。
 // rea decompile_all
 // name: FUN_00102bc8
 // address: 0x102bc8

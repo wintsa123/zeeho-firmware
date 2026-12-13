@@ -1,3 +1,4 @@
+// 功能：dh_params：读取 params_t。
 // rea decompile_all
 // name: gnutls::dh_params::get_params_t
 // address: 0x10a070

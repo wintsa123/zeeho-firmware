@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normal。
 // rea decompile_all
 // name: QVector3D::normal
 // address: 0x1e8c90

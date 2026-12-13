@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deregister_descriptor。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::deregister_descriptor
 // address: 0x1e2690

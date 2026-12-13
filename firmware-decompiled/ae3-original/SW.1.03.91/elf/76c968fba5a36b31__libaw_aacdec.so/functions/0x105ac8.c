@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_lushCodec、aw_lushCodecSBR 的调用。
 // rea decompile_all
 // name: AACFlushCodec
 // address: 0x105ac8

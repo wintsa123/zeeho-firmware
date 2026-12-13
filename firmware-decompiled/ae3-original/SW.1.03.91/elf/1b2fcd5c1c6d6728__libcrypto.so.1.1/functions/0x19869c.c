@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00303c58 的值。
 // rea decompile_all
 // name: BIO_s_secmem
 // address: 0x19869c

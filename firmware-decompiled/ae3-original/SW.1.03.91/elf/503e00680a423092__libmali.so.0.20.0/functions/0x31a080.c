@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_mutex_static_get 的调用。
 // rea decompile_all
 // name: egl_check_display_valid_and_retain
 // address: 0x31a080

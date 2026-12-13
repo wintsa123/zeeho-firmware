@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: BIO_sock_init
 // address: 0x1914ac

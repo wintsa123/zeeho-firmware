@@ -1,3 +1,4 @@
+// 功能：构造 ChargeHandler 对象。
 // rea decompile_all
 // name: mmi::charge::ChargeHandler::ChargeHandler
 // address: 0x164840

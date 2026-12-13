@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002d4208、FUN_002d940c。
 // rea decompile_all
 // name: QMetaType::compare
 // address: 0x2d6edc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newpad_sp，不传入参数。
 // rea decompile_all
 // name: newpad_sp
 // address: 0x1139f0

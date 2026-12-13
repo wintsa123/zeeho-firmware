@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _S_value 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,mmi::input::KeyCode,std::_Identity<mmi::input::KeyCode>,std::less<mmi::input::KeyCode>,std::allocator<mmi::input::KeyCode>>::_S_key
 // address: 0x170eb8

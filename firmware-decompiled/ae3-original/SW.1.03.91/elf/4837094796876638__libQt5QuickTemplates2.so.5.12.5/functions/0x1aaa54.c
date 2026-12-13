@@ -1,3 +1,4 @@
+// 功能：调用 QQuickLabel::paletteChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001aaa54
 // address: 0x1aaa54

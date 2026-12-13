@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHoverEvent::QHoverEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QHoverEvent::QHoverEvent
 // address: 0x2134e0

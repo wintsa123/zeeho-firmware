@@ -1,3 +1,4 @@
+// 功能：将 UTF-8 数据转换为 Qt 字符串数据。
 // rea decompile_all
 // name: QString::fromUtf8_helper
 // address: 0x18ca30

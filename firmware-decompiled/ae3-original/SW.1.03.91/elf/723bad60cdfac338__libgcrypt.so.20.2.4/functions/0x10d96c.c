@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010e05c。
 // rea decompile_all
 // name: gcry_log_debughex
 // address: 0x10d96c

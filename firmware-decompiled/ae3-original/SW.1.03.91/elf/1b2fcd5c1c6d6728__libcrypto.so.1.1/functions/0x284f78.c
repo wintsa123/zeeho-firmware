@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 8 处的字段。
 // rea decompile_all
 // name: ADMISSIONS_get0_namingAuthority
 // address: 0x284f78

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlock。
 // rea decompile_all
 // name: QBlittable::unlock
 // address: 0x1eaf20

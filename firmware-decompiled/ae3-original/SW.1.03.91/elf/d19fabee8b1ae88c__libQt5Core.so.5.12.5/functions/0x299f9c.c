@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QPersistentModelIndex::row
 // address: 0x299f9c

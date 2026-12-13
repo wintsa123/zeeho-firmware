@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 wrapModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::wrapModeChanged
 // address: 0x3025d0

@@ -1,3 +1,4 @@
+// 功能：调用 SSL_use_certificate 并返回其结果。
 // rea decompile_all
 // name: SSL_use_certificate
 // address: 0x198080

@@ -1,3 +1,4 @@
+// 功能：调用 fail 并返回其结果。
 // rea decompile_all
 // name: std::wios::operator!
 // address: 0x2155d4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPainterPath::contains。
 // rea decompile_all
 // name: FUN_00341118
 // address: 0x341118

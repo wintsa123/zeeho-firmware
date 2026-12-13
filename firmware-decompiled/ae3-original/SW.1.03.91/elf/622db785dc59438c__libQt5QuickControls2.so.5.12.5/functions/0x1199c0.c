@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageBase::setMirror。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageBase::setMirror
 // address: 0x1199c0

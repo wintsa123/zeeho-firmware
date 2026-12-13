@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlIncubator::forceCompletion。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlIncubator::forceCompletion
 // address: 0x2127f0

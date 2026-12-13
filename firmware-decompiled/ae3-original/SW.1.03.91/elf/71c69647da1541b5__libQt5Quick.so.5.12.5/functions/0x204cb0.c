@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemToParentTransform。
 // rea decompile_all
 // name: QQuickItemPrivate::itemToParentTransform
 // address: 0x204cb0

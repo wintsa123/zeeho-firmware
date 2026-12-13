@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 confstr、xmalloc 的调用。
 // rea decompile_all
 // name: conf_standard_path
 // address: 0x427d28

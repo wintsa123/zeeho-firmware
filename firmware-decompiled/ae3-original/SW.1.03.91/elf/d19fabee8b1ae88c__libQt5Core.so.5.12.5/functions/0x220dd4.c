@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTimeZone::QTimeZone。
 // rea decompile_all
 // name: FUN_00220dd4
 // address: 0x220dd4

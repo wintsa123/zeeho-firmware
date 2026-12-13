@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、mutex::lock 的调用。
 // rea decompile_all
 // name: std::unique_lock<std::mutex>::lock
 // address: 0x17a914

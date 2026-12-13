@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_3 == 1。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<std::_Bind<int(CarbitECSDK::ECHandler::*(CarbitECSDK::ECHandler*,std::_Placeholder<1>))(void*)>>::_M_manager
 // address: 0x303640

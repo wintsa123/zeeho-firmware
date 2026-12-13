@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、rate_index_to_wsm_rate_mode 的调用。
 // rea decompile_all
 // name: FUN_001431fc
 // address: 0x1431fc

@@ -1,3 +1,4 @@
+// 功能：QQuickImage：设置 VerticalAlignment。
 // rea decompile_all
 // name: QQuickImage::setVerticalAlignment
 // address: 0x31c3b8

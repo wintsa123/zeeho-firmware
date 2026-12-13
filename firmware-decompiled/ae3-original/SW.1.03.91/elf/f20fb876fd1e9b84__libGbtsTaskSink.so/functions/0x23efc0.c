@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_tun_data_ok，不传入参数。
 // rea decompile_all
 // name: get_tun_data_ok
 // address: 0x23efc0

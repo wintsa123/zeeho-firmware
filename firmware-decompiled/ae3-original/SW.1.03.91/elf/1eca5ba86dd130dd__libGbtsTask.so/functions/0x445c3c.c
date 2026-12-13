@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSetEventFilterBdaddrCfm 消息。
 // rea decompile_all
 // name: CsrBtCmSetEventFilterBdaddrCfmSer
 // address: 0x445c3c

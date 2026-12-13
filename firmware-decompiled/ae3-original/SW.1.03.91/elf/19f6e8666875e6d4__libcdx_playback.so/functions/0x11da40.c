@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoRenderVideoHide 的调用。
 // rea decompile_all
 // name: PlayerVideoShow
 // address: 0x11da40

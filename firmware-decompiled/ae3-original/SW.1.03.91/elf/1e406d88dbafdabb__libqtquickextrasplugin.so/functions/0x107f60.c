@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractAnimation::setLoopCount。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractAnimation::setLoopCount
 // address: 0x107f60

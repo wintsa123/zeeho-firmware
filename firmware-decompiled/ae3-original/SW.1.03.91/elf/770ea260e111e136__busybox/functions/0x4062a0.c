@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getresuid。
 // rea decompile_all
 // name: <EXTERNAL>::getresuid
 // address: 0x4062a0

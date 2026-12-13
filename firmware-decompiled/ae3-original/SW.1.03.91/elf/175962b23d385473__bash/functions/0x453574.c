@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 extract_array_assignment_list、parse_string_to_word_list 的调用。
 // rea decompile_all
 // name: expand_compound_array_assignment
 // address: 0x453574

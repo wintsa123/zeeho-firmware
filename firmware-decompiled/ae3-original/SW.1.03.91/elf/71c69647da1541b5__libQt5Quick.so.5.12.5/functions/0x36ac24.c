@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x2dc) 的值。
 // rea decompile_all
 // name: QQuickPathView::cacheItemCount
 // address: 0x36ac24

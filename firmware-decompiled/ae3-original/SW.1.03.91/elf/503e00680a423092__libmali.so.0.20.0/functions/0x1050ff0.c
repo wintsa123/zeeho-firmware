@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wios::clear、wcslen 的调用。
 // rea decompile_all
 // name: std::operator<<
 // address: 0x1050ff0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dlopen。
 // rea decompile_all
 // name: FUN_00106ce4
 // address: 0x106ce4

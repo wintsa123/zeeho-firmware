@@ -1,3 +1,4 @@
+// 功能：QQmlVMEMetaObject：读取 QObjectGuardForProperty。
 // rea decompile_all
 // name: QQmlVMEMetaObject::getQObjectGuardForProperty
 // address: 0x2bca8c

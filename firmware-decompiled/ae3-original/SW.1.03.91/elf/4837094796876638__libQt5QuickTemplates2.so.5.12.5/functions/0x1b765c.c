@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 opacityChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::opacityChanged
 // address: 0x1b765c

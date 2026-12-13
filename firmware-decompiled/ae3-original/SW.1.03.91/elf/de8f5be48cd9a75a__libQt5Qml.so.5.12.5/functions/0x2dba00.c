@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002d7458、FUN_002db8e4。
 // rea decompile_all
 // name: QQmlMetaType::protectNamespace
 // address: 0x2dba00

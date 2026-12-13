@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4x8SetVbvInfo。
 // rea decompile_all
 // name: Mp4x8SetVbvInfo
 // address: 0x104b00

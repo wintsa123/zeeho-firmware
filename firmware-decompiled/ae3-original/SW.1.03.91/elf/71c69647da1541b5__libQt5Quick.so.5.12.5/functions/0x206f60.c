@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processKeyEvent。
 // rea decompile_all
 // name: QQuickTextInputPrivate::processKeyEvent
 // address: 0x206f60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0038ecb0，不传入参数。
 // rea decompile_all
 // name: QShaderGraphLoader::prototypes
 // address: 0x38db1c

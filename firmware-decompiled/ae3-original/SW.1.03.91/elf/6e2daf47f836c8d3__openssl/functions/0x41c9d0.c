@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_verify_mac。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_verify_mac
 // address: 0x41c9d0

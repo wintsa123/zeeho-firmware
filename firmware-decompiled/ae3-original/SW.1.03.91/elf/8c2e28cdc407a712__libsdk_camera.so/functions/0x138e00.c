@@ -1,3 +1,4 @@
+// 功能：CameraParameters：设置 VideoSize。
 // rea decompile_all
 // name: android::CameraParameters::setVideoSize
 // address: 0x138e00

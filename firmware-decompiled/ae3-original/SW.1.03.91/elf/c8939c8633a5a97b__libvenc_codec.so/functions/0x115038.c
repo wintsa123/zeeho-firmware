@@ -1,3 +1,4 @@
+// 功能：初始化 VUI。
 // rea decompile_all
 // name: initVUI
 // address: 0x115038

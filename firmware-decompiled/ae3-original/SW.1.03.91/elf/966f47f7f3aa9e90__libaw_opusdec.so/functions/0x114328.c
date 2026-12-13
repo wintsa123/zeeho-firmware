@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 celt_rcp、LZCOUNT 的调用。
 // rea decompile_all
 // name: alg_quant
 // address: 0x114328

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::focalRadius
 // address: 0x113c3c

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwitch 的 visualPositionChanged 信号。
 // rea decompile_all
 // name: QQuickSwitch::visualPositionChanged
 // address: 0x1e6bb0

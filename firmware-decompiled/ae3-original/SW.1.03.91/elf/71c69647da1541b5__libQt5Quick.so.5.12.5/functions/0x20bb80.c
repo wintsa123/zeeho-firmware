@@ -1,3 +1,4 @@
+// 功能：构造 QSGDefaultNinePatchNode 对象。
 // rea decompile_all
 // name: QSGDefaultNinePatchNode::QSGDefaultNinePatchNode
 // address: 0x20bb80

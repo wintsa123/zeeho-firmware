@@ -1,3 +1,4 @@
+// 功能：CFPromise：设置 值。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::bt::PlayMode>::setValue
 // address: 0x22cf10

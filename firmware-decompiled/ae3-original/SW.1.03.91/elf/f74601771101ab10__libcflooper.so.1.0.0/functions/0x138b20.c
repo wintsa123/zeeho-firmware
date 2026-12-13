@@ -1,3 +1,4 @@
+// 功能：构造 Looper 对象。
 // rea decompile_all
 // name: mmi::utils::Looper::Looper
 // address: 0x138b20

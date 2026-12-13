@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQmlEnginePrivate::activateDesignerMode，不传入参数。
 // rea decompile_all
 // name: QQuickDesignerSupport::activateDesignerMode
 // address: 0x3b34b4

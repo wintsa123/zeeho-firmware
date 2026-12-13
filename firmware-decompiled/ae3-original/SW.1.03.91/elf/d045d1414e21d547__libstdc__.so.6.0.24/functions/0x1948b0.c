@@ -1,3 +1,4 @@
+// 功能：将调用转交给 open。
 // rea decompile_all
 // name: std::__cxx11::messages<char>::open
 // address: 0x1948b0

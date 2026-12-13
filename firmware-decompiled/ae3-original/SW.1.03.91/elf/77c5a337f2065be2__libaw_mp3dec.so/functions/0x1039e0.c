@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmp3_AwSetBitstreamPointer、xmp3_AwGetBits 的调用。
 // rea decompile_all
 // name: UnpackSideInfo
 // address: 0x1039e0

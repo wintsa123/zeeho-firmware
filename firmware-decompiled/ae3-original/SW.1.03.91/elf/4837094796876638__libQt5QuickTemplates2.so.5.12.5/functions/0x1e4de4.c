@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStackView 的 pushExitChanged 信号。
 // rea decompile_all
 // name: QQuickStackView::pushExitChanged
 // address: 0x1e4de4

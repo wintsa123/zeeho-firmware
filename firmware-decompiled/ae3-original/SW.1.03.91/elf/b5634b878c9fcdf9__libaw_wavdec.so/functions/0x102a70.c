@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioWAVaw_log2_16bit，不传入参数。
 // rea decompile_all
 // name: AudioWAVaw_log2_16bit
 // address: 0x102a70

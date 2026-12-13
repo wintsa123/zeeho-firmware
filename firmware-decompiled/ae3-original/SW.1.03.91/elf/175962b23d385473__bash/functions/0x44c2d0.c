@@ -1,3 +1,4 @@
+// 功能：设置 error_trap。
 // rea decompile_all
 // name: set_error_trap
 // address: 0x44c2d0

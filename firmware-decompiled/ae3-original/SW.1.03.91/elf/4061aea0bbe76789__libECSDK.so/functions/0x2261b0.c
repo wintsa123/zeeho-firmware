@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 PageIconResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handlePageIconResult
 // address: 0x2261b0

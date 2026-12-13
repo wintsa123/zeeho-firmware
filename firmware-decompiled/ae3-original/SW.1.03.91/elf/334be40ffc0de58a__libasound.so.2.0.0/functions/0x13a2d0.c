@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、snd_config_iterator_first 的调用。
 // rea decompile_all
 // name: snd_config_set_id
 // address: 0x13a2d0

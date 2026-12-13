@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertFragment。
 // rea decompile_all
 // name: QTextCursor::insertFragment
 // address: 0x1ecf90

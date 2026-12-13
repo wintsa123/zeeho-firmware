@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_nodes。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,false>>>::_M_deallocate_nodes
 // address: 0x1e81d0

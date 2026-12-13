@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：检查 DragonHeadError。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::checkDragonHeadError
 // address: 0x1a4ba0

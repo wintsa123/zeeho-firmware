@@ -1,3 +1,4 @@
+// 功能：HttpClientUtil：读取 IntFromJson。
 // rea decompile_all
 // name: mmi::utils::HttpClientUtil::getIntFromJson
 // address: 0x12c110

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 FuelSatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendFuelSatus
 // address: 0x1eeb70

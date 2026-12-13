@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSyncRenegotiateInd 消息。
 // rea decompile_all
 // name: CsrBtCmSyncRenegotiateIndSer
 // address: 0x442e70

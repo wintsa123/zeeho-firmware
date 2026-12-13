@@ -1,3 +1,4 @@
+// 功能：AsioRpcClient：判断是否为 ServiceAvailable。
 // rea decompile_all
 // name: mmi::utils::AsioRpcClient::isServiceAvailable
 // address: 0x1ff3a4

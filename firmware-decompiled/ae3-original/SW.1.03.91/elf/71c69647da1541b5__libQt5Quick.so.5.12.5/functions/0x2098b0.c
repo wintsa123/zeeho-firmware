@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextTabChildItem。
 // rea decompile_all
 // name: QQuickItemPrivate::nextTabChildItem
 // address: 0x2098b0

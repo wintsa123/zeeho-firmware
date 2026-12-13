@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 horizontalAdvance 的调用。
 // rea decompile_all
 // name: QFontMetrics::width
 // address: 0x27c9f8

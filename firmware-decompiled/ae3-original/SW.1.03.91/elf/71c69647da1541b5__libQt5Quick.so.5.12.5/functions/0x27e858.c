@@ -1,3 +1,4 @@
+// 功能：析构 QSGBasicGlyphNode 对象。
 // rea decompile_all
 // name: QSGBasicGlyphNode::~QSGBasicGlyphNode
 // address: 0x27e858

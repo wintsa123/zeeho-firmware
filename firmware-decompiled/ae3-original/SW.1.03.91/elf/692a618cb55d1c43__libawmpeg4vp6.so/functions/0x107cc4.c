@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Vp6SetVopInfo、CdcVeWaitInterrupt 的调用。
 // rea decompile_all
 // name: mp4_decode_stream_vp6
 // address: 0x107cc4

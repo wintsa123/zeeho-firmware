@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 AcceptedMouseButtons。
 // rea decompile_all
 // name: QQuickItem::setAcceptedMouseButtons
 // address: 0x2b3688

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Vector_Unit、FT_DivFix 的调用。
 // rea decompile_all
 // name: FT_Tan
 // address: 0x125fb8

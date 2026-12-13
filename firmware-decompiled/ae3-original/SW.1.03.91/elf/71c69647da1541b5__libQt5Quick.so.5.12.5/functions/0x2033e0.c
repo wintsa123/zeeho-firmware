@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indexAt。
 // rea decompile_all
 // name: QQuickPathView::indexAt
 // address: 0x2033e0

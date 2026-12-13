@@ -1,3 +1,4 @@
+// 功能：QGridLayoutEngine：设置 Spacing。
 // rea decompile_all
 // name: QGridLayoutEngine::setSpacing
 // address: 0x381938

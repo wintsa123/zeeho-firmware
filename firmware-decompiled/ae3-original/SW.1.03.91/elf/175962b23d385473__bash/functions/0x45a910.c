@@ -1,3 +1,4 @@
+// 功能：启用 hostname_completion。
 // rea decompile_all
 // name: enable_hostname_completion
 // address: 0x45a910

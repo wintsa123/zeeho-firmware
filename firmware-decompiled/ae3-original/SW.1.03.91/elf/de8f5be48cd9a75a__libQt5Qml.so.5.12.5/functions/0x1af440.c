@@ -1,3 +1,4 @@
+// 功能：QQmlData：添加 Notify。
 // rea decompile_all
 // name: QQmlData::addNotify
 // address: 0x1af440

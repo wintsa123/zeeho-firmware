@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::indexOfProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::indexOfProperty
 // address: 0x2112d0

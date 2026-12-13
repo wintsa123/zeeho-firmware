@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_zero。
 // rea decompile_all
 // name: sk_zero
 // address: 0x192820

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 == 0x4c。
 // rea decompile_all
 // name: blkid_partition_is_logical
 // address: 0x117f60

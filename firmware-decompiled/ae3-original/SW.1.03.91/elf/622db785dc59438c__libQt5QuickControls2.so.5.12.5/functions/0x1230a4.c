@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickClippedText::metaObject
 // address: 0x1230a4

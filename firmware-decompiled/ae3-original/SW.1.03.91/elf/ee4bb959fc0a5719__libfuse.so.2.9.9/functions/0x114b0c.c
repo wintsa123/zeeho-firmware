@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + 0x48 的值。
 // rea decompile_all
 // name: fuse_req_ctx
 // address: 0x114b0c

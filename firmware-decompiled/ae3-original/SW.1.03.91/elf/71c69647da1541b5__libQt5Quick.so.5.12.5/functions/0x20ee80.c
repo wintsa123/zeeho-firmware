@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputMask，不传入参数。
 // rea decompile_all
 // name: QQuickTextInput::inputMask
 // address: 0x20ee80

@@ -1,3 +1,4 @@
+// 功能：调用 memcmp 逐字节比较两段内存。
 // rea decompile_all
 // name: mDNSPlatformMemSame
 // address: 0x27df58

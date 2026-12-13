@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_reset_line_state，不传入参数。
 // rea decompile_all
 // name: rl_reset_line_state
 // address: 0x115640

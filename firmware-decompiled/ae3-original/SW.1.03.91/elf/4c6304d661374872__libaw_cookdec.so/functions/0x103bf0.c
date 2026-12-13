@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioCOOKrm_stream_is_realaudio_mimetype 的调用。
 // rea decompile_all
 // name: AudioCOOKrm_stream_is_realaudio
 // address: 0x103bf0

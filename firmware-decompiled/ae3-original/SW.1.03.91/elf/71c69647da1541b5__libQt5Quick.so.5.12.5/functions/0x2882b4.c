@@ -1,3 +1,4 @@
+// 功能：QSGDistanceFieldStyledTextMaterial：设置 StyleColor。
 // rea decompile_all
 // name: QSGDistanceFieldStyledTextMaterial::setStyleColor
 // address: 0x2882b4

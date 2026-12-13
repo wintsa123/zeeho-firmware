@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、BUF_MEM_new_ex 的调用。
 // rea decompile_all
 // name: FUN_001980e8
 // address: 0x1980e8

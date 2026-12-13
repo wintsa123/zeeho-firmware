@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、_Rb_tree_decrement 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_get_insert_hint_unique_pos
 // address: 0x300aa8

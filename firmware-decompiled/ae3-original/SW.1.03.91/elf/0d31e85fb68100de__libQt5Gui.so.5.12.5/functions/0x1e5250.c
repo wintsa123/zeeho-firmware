@@ -1,3 +1,4 @@
+// 功能：将调用转交给 optimize。
 // rea decompile_all
 // name: QMatrix4x4::optimize
 // address: 0x1e5250

@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：读取 StorageInfo。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::getStorageInfo
 // address: 0x15a6f8

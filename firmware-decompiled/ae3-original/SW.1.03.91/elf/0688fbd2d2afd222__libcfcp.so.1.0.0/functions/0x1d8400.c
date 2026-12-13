@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<cfcp_adv_channel_t_const,unsigned_long>>>::destroy<std::pair<cfcp_adv_channel_t_const,unsigned_long>>
 // address: 0x1d8400

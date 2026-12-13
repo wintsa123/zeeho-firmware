@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::scaledSize。
 // rea decompile_all
 // name: QMovie::scaledSize
 // address: 0x261744

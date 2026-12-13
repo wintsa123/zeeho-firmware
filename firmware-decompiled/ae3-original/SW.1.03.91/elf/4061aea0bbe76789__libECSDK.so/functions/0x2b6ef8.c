@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、pthread_cond_broadcast 的调用。
 // rea decompile_all
 // name: handler_stop
 // address: 0x2b6ef8

@@ -1,3 +1,4 @@
+// 功能：basic_executor_type：处理 work_finished 事件。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,0ul>::on_work_finished
 // address: 0x20f844

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_link_register_info 的调用。
 // rea decompile_all
 // name: _INIT_33
 // address: 0x11c344

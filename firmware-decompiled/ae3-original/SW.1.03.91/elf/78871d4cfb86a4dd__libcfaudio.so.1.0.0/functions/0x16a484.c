@@ -1,3 +1,4 @@
+// 功能：构造 AlsaVolumeController 对象。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::AlsaVolumeController
 // address: 0x16a484

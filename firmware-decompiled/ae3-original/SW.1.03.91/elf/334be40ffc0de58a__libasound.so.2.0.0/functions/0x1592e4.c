@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 5。
 // rea decompile_all
 // name: snd_pcm_access_name
 // address: 0x1592e4

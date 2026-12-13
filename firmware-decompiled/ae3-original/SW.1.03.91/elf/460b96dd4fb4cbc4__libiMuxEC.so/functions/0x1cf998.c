@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real、property_list_service_receive_plist_with_timeout 的调用。
 // rea decompile_all
 // name: np_notifier
 // address: 0x1cf998

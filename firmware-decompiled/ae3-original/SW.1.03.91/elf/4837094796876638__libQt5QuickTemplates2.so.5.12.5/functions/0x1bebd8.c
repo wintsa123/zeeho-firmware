@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：设置 Handle。
 // rea decompile_all
 // name: QQuickRangeSliderNode::setHandle
 // address: 0x1bebd8

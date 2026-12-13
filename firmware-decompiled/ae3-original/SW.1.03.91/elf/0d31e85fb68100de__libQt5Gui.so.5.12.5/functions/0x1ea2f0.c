@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqrtf。
 // rea decompile_all
 // name: <EXTERNAL>::sqrtf
 // address: 0x1ea2f0

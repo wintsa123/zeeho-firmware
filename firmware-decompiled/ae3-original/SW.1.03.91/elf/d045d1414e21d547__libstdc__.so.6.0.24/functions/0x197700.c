@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_setstate，不传入参数。
 // rea decompile_all
 // name: std::ios::_M_setstate
 // address: 0x197700

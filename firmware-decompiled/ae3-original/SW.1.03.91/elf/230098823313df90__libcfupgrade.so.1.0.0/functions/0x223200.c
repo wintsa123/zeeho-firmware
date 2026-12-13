@@ -1,3 +1,4 @@
+// 功能：析构 ADDMUpgrade 对象。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::~ADDMUpgrade
 // address: 0x223200

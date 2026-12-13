@@ -1,3 +1,4 @@
+// 功能：QPlatformTextureList：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformTextureList::metaObject
 // address: 0x3d95a4

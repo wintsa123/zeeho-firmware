@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_get_frame_length，不传入参数。
 // rea decompile_all
 // name: sbc_get_frame_length
 // address: 0x2376e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toValue，不传入参数。
 // rea decompile_all
 // name: QJsonValueRef::toValue
 // address: 0x18e1c0

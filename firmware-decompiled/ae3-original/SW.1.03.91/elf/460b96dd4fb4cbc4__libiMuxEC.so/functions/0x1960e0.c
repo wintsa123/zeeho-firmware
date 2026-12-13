@@ -1,3 +1,4 @@
+// 功能：调用 DH_compute_key 并返回其结果。
 // rea decompile_all
 // name: DH_compute_key
 // address: 0x1960e0

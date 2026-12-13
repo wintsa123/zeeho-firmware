@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlay 的 modalChanged 信号。
 // rea decompile_all
 // name: QQuickOverlay::modalChanged
 // address: 0x1dfe48

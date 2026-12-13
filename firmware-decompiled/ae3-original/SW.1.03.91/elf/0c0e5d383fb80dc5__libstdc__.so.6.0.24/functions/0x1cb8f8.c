@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::stringbuf::_M_update_egptr
 // address: 0x1cb8f8

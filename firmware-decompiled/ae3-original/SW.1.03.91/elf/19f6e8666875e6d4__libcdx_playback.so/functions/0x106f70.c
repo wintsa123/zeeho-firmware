@@ -1,3 +1,4 @@
+// 功能：调用 SubtitleDecComptStreamIndexValid 并返回其结果。
 // rea decompile_all
 // name: SubtitleDecComptStreamIndexValid
 // address: 0x106f70

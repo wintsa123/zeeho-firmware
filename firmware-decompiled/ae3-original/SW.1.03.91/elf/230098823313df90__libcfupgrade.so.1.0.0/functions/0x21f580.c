@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RpcClientStartUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRpcClientStartUpgrade
 // address: 0x21f580

@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：读取 MetaObjectForMetaType。
 // rea decompile_all
 // name: QQmlValueTypeProvider::getMetaObjectForMetaType
 // address: 0x30ee80

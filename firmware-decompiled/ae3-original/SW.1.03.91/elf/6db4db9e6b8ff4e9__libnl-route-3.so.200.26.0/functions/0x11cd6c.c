@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: flnl_request_get_scope
 // address: 0x11cd6c

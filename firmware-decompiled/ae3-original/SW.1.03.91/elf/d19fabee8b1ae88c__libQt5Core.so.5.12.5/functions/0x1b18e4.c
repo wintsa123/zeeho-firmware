@@ -1,3 +1,4 @@
+// 功能：QByteArray：调整元素数量。
 // rea decompile_all
 // name: QByteArray::resize
 // address: 0x1b18e4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vHeight。
 // rea decompile_all
 // name: QQuickFlickable::vHeight
 // address: 0x204350

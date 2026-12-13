@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PutBits、PutVlcUE 的调用。
 // rea decompile_all
 // name: ref_recording_list0
 // address: 0x11610c

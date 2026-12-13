@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_change_baudrate_by_bandrate_parity，不传入参数。
 // rea decompile_all
 // name: driver_change_baudrate_by_bandrate_parity
 // address: 0x10d1e0

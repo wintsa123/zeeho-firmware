@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRingBuffer::reserveFront。
 // rea decompile_all
 // name: FUN_001f6d48
 // address: 0x1f6d48

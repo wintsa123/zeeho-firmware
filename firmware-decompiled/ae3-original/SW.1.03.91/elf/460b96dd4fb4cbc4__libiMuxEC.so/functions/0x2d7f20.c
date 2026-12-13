@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_point2oct、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: EC_POINT_point2hex
 // address: 0x2d7f20

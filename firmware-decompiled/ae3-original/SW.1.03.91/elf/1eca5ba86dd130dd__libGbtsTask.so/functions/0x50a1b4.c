@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sprintf、print_hex 的调用。
 // rea decompile_all
 // name: print_acl_hex
 // address: 0x50a1b4

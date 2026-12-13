@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003b7f34。
 // rea decompile_all
 // name: QOpenGLTexture::wrapMode
 // address: 0x3b92a0

@@ -1,3 +1,4 @@
+// 功能：通过函数指针 PTR_calloc_004f1850 转发调用。
 // rea decompile_all
 // name: FUN_0034ade8
 // address: 0x34ade8

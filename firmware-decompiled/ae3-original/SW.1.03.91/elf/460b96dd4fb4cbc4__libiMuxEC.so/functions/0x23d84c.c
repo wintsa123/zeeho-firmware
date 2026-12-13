@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_set_rand_method、ENGINE_init 的调用。
 // rea decompile_all
 // name: FUN_0023d84c
 // address: 0x23d84c

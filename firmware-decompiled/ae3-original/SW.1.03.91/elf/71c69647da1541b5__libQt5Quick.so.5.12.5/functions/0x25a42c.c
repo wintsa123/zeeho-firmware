@@ -1,3 +1,4 @@
+// 功能：QQuickPathCatmullRomCurve：添加 ToPath。
 // rea decompile_all
 // name: QQuickPathCatmullRomCurve::addToPath
 // address: 0x25a42c

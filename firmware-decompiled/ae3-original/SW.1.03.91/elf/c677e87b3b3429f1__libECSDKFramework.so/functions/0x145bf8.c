@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECSmallScreenWindowAction 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECSmallScreenWindowAction
 // address: 0x145bf8

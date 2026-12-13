@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<std::__cxx11::string_const,std::shared_ptr<void>>>::_M_valptr
 // address: 0x166fa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rowSpacingChanged。
 // rea decompile_all
 // name: QQuickTableView::rowSpacingChanged
 // address: 0x203140

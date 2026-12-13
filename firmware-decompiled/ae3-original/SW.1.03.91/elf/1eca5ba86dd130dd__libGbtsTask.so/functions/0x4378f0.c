@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmSwitchRoleReq 消息。
 // rea decompile_all
 // name: CsrBtCmSwitchRoleReqSer
 // address: 0x4378f0

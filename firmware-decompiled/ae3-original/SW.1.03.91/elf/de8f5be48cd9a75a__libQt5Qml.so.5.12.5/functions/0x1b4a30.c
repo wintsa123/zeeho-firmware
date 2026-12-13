@@ -1,3 +1,4 @@
+// 功能：将调用转交给 query。
 // rea decompile_all
 // name: QQmlTypeNameCache::query
 // address: 0x1b4a30

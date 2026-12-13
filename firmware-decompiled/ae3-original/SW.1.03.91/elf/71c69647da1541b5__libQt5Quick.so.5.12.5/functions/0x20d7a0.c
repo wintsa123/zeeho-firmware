@@ -1,3 +1,4 @@
+// 功能：QQuickPathAngleArc：设置 CenterY。
 // rea decompile_all
 // name: QQuickPathAngleArc::setCenterY
 // address: 0x20d7a0

@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：解析 SpeedLimitFeedback。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::parseSpeedLimitFeedback
 // address: 0x196000

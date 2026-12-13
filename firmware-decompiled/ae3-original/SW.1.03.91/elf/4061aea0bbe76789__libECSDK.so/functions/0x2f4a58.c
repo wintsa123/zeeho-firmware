@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNull。
 // rea decompile_all
 // name: Json::Value::operator!
 // address: 0x2f4a58

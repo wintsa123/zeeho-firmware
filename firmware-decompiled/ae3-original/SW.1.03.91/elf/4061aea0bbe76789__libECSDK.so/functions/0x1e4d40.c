@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_unref_device。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_unref_device
 // address: 0x1e4d40

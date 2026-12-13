@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processLeaveEvent。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processLeaveEvent
 // address: 0x1df880

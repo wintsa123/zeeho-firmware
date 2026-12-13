@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyValueAt。
 // rea decompile_all
 // name: QVariantAnimation::keyValueAt
 // address: 0x1862f0

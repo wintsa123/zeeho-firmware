@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapSetting。
 // rea decompile_all
 // name: libconfig::Setting::wrapSetting
 // address: 0x108a30

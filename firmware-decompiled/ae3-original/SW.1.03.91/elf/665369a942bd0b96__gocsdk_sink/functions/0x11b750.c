@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mapc_set_folder_down。
 // rea decompile_all
 // name: <EXTERNAL>::mapc_set_folder_down
 // address: 0x11b750

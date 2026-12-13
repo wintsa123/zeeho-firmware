@@ -1,3 +1,4 @@
+// 功能：调用 TsWriteTrailer 并返回其结果。
 // rea decompile_all
 // name: TsWriteTrailer
 // address: 0x101fd0

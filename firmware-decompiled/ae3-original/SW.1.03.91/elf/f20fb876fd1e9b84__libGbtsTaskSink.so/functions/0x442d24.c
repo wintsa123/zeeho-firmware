@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeConnparamCfm 消息。
 // rea decompile_all
 // name: CsrBtCmLeConnparamCfmSer
 // address: 0x442d24

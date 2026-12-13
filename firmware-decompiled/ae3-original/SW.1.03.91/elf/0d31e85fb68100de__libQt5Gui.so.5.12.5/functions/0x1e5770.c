@@ -1,3 +1,4 @@
+// 功能：TouchPoint：设置 Rotation。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::setRotation
 // address: 0x1e5770

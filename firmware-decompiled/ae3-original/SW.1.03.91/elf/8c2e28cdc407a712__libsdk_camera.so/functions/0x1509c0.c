@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioCapThread::AudioCapThread、sp 的调用。
 // rea decompile_all
 // name: AudioInit
 // address: 0x1509c0

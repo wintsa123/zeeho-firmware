@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromVariant。
 // rea decompile_all
 // name: QJsonValue::fromVariant
 // address: 0x18db90

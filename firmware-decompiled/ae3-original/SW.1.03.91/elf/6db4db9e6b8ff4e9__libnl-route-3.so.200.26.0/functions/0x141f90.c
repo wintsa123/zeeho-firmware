@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_append 的调用。
 // rea decompile_all
 // name: FUN_00141f90
 // address: 0x141f90

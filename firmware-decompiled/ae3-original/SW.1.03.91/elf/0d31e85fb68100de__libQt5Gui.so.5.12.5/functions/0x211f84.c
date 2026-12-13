@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::parent 的调用。
 // rea decompile_all
 // name: QWindowPrivate::topLevelWindow
 // address: 0x211f84

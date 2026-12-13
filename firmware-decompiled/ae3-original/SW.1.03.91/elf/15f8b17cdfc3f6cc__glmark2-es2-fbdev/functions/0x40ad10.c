@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eglChooseConfig、eglGetError 的调用。
 // rea decompile_all
 // name: FUN_0040ad10
 // address: 0x40ad10

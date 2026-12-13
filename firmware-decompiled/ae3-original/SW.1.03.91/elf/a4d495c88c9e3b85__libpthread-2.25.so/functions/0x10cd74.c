@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __condvar_dec_grefs、__condvar_cancel_waiting 的调用。
 // rea decompile_all
 // name: FUN_0010cd74
 // address: 0x10cd74

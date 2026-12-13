@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QChar::toLower。
 // rea decompile_all
 // name: FUN_001e82fc
 // address: 0x1e82fc

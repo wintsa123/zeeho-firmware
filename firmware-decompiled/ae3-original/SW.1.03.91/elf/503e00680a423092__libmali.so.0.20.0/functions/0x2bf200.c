@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0x190a。
 // rea decompile_all
 // name: FUN_002bf200
 // address: 0x2bf200

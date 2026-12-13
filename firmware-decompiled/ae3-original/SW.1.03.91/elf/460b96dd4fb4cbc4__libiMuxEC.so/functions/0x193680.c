@@ -1,3 +1,4 @@
+// 功能：调用 EC_KEY_set_private_key 并返回其结果。
 // rea decompile_all
 // name: EC_KEY_set_private_key
 // address: 0x193680

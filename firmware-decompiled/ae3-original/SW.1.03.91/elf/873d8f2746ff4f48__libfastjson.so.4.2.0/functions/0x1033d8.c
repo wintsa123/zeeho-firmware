@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_to_json_string 的调用。
 // rea decompile_all
 // name: fjson_object_get_string
 // address: 0x1033d8

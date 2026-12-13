@@ -1,3 +1,4 @@
+// 功能：将调用转交给 derefWindow。
 // rea decompile_all
 // name: QQuickItemPrivate::derefWindow
 // address: 0x20a3d0

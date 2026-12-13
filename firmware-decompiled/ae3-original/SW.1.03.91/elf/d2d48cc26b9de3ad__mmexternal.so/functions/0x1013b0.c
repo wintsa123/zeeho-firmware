@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sigprocmask。
 // rea decompile_all
 // name: <EXTERNAL>::sigprocmask
 // address: 0x1013b0

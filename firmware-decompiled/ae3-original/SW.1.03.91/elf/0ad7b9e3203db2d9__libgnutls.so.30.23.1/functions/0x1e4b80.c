@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0014836c、FUN_00148024。
 // rea decompile_all
 // name: gnutls_priority_get_cipher_suite_index
 // address: 0x1e4b80

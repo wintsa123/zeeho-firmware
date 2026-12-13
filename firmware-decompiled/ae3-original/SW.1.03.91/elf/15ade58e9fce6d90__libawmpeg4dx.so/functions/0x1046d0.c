@@ -1,3 +1,4 @@
+// 功能：调用 Mp4DecodeFrame311 并返回其结果。
 // rea decompile_all
 // name: Mp4DecodeFrame311
 // address: 0x1046d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfp_msbc_is_init，不传入参数。
 // rea decompile_all
 // name: hfp_msbc_is_init
 // address: 0x243580

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gsm610Encode。
 // rea decompile_all
 // name: FUN_0010dd40
 // address: 0x10dd40

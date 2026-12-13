@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PatternMatch、AmplitudeMatch 的调用。
 // rea decompile_all
 // name: Msbc_PLC_bad_frame
 // address: 0x59e8ec

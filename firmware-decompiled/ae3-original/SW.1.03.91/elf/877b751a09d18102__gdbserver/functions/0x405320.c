@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 openat。
 // rea decompile_all
 // name: <EXTERNAL>::openat
 // address: 0x405320

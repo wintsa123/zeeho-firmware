@@ -1,3 +1,4 @@
+// 功能：Message：查找 Pointer。
 // rea decompile_all
 // name: mmi::utils::Message::findPointer
 // address: 0x13bac8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreStart，不传入参数。
 // rea decompile_all
 // name: sdkCoreStart
 // address: 0x1ec880

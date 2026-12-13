@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPathClipper::handleCrossingEdges。
 // rea decompile_all
 // name: FUN_003487e8
 // address: 0x3487e8

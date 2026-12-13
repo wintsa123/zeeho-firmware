@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_hctl_get_callback_private、snd_hctl_elem_set_callback 的调用。
 // rea decompile_all
 // name: hctl_event_handler
 // address: 0x10bf44

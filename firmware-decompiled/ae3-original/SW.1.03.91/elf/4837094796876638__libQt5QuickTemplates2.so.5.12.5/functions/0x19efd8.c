@@ -1,3 +1,4 @@
+// 功能：QQuickControl：判断是否为 HoverEnabled。
 // rea decompile_all
 // name: QQuickControl::isHoverEnabled
 // address: 0x19efd8

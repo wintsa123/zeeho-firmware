@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextField 的 implicitBackgroundHeightChanged 信号。
 // rea decompile_all
 // name: QQuickTextField::implicitBackgroundHeightChanged
 // address: 0x1e858c

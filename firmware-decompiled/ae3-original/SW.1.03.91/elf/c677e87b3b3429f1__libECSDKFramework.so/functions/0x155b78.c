@@ -1,3 +1,4 @@
+// 功能：析构 IECAudioPlayer 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECAudioPlayer::~IECAudioPlayer
 // address: 0x155b78

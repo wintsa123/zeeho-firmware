@@ -1,3 +1,4 @@
+// 功能：初始化 SoundDevice。
 // rea decompile_all
 // name: initSoundDevice
 // address: 0x10d4e0

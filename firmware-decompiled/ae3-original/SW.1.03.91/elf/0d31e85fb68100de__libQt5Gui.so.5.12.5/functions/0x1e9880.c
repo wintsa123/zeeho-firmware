@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert_string，不传入参数。
 // rea decompile_all
 // name: QTextDocumentPrivate::insert_string
 // address: 0x1e9880

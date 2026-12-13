@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHiddStatusIndSend、CsrBtHiddDeactivateCfmSend 的调用。
 // rea decompile_all
 // name: CsrBtHiddCmCancelConnectAcceptConnectingHandler
 // address: 0x376774

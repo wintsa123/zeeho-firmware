@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：打开 GLModuleType。
 // rea decompile_all
 // name: QOpenGLContext::openGLModuleType
 // address: 0x2320d4

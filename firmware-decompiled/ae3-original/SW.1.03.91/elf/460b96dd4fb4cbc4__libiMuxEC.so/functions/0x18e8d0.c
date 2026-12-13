@@ -1,3 +1,4 @@
+// 功能：调用 BN_uadd 并返回其结果。
 // rea decompile_all
 // name: BN_uadd
 // address: 0x18e8d0

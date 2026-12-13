@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapcGetMasInstanceInformationReq 消息。
 // rea decompile_all
 // name: CsrBtMapcGetMasInstanceInformationReqDes
 // address: 0x4944f8

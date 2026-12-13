@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureChanged。
 // rea decompile_all
 // name: QSGTextureProvider::textureChanged
 // address: 0x20d710

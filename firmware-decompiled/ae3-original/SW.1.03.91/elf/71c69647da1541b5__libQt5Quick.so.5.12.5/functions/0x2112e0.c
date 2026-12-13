@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orientation。
 // rea decompile_all
 // name: QQuickListView::orientation
 // address: 0x2112e0

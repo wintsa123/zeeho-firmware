@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0050c1e4。
 // rea decompile_all
 // name: CsrBccmdResetResHandler
 // address: 0x50c4b0

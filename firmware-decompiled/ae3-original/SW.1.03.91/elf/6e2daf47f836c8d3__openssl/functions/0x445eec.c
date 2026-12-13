@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_Init_ex、HMAC_Update 的调用。
 // rea decompile_all
 // name: FUN_00445eec
 // address: 0x445eec

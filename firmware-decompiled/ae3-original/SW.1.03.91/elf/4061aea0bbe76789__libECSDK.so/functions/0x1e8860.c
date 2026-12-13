@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_download。
 // rea decompile_all
 // name: adb_download
 // address: 0x1e8860

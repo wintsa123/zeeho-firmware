@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PlayerHasVideo、PlayerGetValidPictureNum 的调用。
 // rea decompile_all
 // name: PlayerBufferUnderflow
 // address: 0x11c9d0

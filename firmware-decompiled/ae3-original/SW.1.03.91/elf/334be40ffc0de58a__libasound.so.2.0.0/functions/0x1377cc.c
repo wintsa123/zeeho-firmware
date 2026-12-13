@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_value_get_id、snd_ctl_elem_info_get_count 的调用。
 // rea decompile_all
 // name: FUN_001377cc
 // address: 0x1377cc

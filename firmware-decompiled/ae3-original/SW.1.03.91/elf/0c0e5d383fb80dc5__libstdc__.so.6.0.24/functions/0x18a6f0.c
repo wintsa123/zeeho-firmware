@@ -1,3 +1,4 @@
+// 功能：wios：清除内容。
 // rea decompile_all
 // name: std::wios::clear
 // address: 0x18a6f0

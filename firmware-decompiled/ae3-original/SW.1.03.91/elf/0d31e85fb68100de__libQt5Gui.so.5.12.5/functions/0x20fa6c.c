@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 maximumWidthChanged 信号。
 // rea decompile_all
 // name: QWindow::maximumWidthChanged
 // address: 0x20fa6c

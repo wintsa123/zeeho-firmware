@@ -1,3 +1,4 @@
+// 功能：检查 fw_update。
 // rea decompile_all
 // name: check_fw_update
 // address: 0x10c6c0

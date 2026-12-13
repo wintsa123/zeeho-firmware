@@ -1,3 +1,4 @@
+// 功能：调用 X509_digest 并返回其结果。
 // rea decompile_all
 // name: X509_digest
 // address: 0x197970

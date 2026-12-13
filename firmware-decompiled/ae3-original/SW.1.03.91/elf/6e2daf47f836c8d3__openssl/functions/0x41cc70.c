@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_TST_INFO_print_bio。
 // rea decompile_all
 // name: <EXTERNAL>::TS_TST_INFO_print_bio
 // address: 0x41cc70

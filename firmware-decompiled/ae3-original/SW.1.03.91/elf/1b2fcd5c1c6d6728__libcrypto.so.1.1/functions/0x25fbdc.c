@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SHA512_Init、SHA512_Update 的调用。
 // rea decompile_all
 // name: SHA512
 // address: 0x25fbdc

@@ -1,3 +1,4 @@
+// 功能：list：清除内容。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::clear
 // address: 0x144ff4

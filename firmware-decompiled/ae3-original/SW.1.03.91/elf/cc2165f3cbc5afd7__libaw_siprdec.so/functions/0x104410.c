@@ -1,3 +1,4 @@
+// 功能：调用 round 并返回其结果。
 // rea decompile_all
 // name: round
 // address: 0x104410

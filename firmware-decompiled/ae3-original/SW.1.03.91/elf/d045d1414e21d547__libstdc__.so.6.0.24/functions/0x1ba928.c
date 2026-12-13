@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::string::c_str。
 // rea decompile_all
 // name: std::logic_error::what
 // address: 0x1ba928

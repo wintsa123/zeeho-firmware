@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 copyPayload、dupMeta 的调用。
 // rea decompile_all
 // name: Json::Value::copy
 // address: 0x18e920

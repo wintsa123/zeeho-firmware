@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_uri_parameter，不传入参数。
 // rea decompile_all
 // name: sqlite3_uri_parameter
 // address: 0x10e4a0

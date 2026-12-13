@@ -1,3 +1,4 @@
+// 功能：调用 AvsHwGetSeVal 并返回其结果。
 // rea decompile_all
 // name: AvsHwGetSeVal
 // address: 0x1024c0

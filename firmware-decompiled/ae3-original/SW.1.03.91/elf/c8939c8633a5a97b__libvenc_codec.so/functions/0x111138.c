@@ -1,3 +1,4 @@
+// 功能：写入 exif_byte。
 // rea decompile_all
 // name: write_exif_byte
 // address: 0x111138

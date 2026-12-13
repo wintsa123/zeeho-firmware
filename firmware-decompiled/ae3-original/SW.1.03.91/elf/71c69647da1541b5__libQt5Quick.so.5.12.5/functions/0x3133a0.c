@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0030f1e0。
 // rea decompile_all
 // name: QQuickTextEdit::overwriteMode
 // address: 0x3133a0

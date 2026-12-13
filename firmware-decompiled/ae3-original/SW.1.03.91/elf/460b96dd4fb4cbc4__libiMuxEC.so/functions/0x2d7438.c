@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_GFp_simple_group_init 的调用。
 // rea decompile_all
 // name: ec_GFp_mont_group_init
 // address: 0x2d7438

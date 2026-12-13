@@ -1,3 +1,4 @@
+// 功能：QPen：设置 JoinStyle。
 // rea decompile_all
 // name: QPen::setJoinStyle
 // address: 0x3597b0

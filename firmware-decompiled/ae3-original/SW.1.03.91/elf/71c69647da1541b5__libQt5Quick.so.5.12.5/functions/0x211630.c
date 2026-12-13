@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNull。
 // rea decompile_all
 // name: QQuickPixmap::isNull
 // address: 0x211630

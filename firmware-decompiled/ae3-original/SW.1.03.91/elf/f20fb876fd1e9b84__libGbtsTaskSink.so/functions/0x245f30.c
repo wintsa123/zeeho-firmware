@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetMPEG12SpecificConfig，不传入参数。
 // rea decompile_all
 // name: GetMPEG12SpecificConfig
 // address: 0x245f30

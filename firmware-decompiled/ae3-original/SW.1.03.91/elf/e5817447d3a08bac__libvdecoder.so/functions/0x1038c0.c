@@ -1,3 +1,4 @@
+// 功能：调用 FbmUpdateProcInfo 并返回其结果。
 // rea decompile_all
 // name: FbmUpdateProcInfo
 // address: 0x1038c0

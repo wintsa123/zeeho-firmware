@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneModel。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneModel
 // address: 0x1ed5c0

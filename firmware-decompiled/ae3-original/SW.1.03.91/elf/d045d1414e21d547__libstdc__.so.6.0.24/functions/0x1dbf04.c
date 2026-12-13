@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_V2::generic_category 的调用。
 // rea decompile_all
 // name: FUN_001dbf04
 // address: 0x1dbf04

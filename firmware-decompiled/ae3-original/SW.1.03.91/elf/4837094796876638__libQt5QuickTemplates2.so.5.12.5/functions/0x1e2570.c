@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRoundButton 的 radiusChanged 信号。
 // rea decompile_all
 // name: QQuickRoundButton::radiusChanged
 // address: 0x1e2570

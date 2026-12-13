@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ExposeEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleExposeEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1fc0bc

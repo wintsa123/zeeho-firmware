@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NAN、ABS 的调用。
 // rea decompile_all
 // name: printf_size
 // address: 0x14b360

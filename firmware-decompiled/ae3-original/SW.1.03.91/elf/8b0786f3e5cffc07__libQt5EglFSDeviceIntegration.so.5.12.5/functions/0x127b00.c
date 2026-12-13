@@ -1,3 +1,4 @@
+// 功能：QEglFSCursor：初始化 CursorAtlas。
 // rea decompile_all
 // name: QEglFSCursor::initCursorAtlas
 // address: 0x127b00

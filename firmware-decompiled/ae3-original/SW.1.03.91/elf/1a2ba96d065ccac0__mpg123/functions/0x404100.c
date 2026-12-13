@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_geteq。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_geteq
 // address: 0x404100

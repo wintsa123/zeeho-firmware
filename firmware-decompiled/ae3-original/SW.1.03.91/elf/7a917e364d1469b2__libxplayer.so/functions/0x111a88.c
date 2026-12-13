@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 StreamCacheIsWMV3KeyFrame、StreamCacheIsMpeg12KeyFrame 的调用。
 // rea decompile_all
 // name: StreamCacheIsKeyFrame
 // address: 0x111a88

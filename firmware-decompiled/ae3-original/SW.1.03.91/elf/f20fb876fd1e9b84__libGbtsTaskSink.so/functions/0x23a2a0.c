@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmServiceManagerCancelAcceptConnectProvider，不传入参数。
 // rea decompile_all
 // name: CsrBtCmServiceManagerCancelAcceptConnectProvider
 // address: 0x23a2a0

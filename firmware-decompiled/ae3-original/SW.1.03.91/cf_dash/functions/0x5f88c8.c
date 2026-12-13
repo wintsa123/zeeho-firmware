@@ -1,3 +1,4 @@
+// 功能：析构 PowerController 对象。
 // rea decompile_all
 // name: PowerController::~PowerController
 // address: 0x5f88c8

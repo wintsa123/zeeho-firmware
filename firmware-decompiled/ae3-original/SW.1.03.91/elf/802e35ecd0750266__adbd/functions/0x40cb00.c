@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、向有长度限制的缓冲区写入格式化文本的操作。
 // rea decompile_all
 // name: FUN_0040cb00
 // address: 0x40cb00

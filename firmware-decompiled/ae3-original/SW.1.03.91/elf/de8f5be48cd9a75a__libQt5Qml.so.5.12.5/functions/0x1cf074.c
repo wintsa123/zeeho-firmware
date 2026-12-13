@@ -1,3 +1,4 @@
+// 功能：Lexer：判断是否为 IdentLetter。
 // rea decompile_all
 // name: QQmlJS::Lexer::isIdentLetter
 // address: 0x1cf074

@@ -1,3 +1,4 @@
+// 功能：QSignalMapper：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QSignalMapper::qt_metacall
 // address: 0x2ebc94

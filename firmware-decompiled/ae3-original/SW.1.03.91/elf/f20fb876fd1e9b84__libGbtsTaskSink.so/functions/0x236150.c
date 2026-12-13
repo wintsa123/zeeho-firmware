@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CH_EmptyAbortQueue，不传入参数。
 // rea decompile_all
 // name: CH_EmptyAbortQueue
 // address: 0x236150

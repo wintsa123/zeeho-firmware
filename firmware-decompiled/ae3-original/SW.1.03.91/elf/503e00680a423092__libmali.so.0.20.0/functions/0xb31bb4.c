@@ -1,3 +1,4 @@
+// 功能：将 param_3 写入 *param_2。
 // rea decompile_all
 // name: FUN_00b31bb4
 // address: 0xb31bb4

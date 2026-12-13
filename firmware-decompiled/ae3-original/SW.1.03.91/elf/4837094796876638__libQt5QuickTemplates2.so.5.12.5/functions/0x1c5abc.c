@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x200) 的值。
 // rea decompile_all
 // name: QQuickSpinBox::up
 // address: 0x1c5abc

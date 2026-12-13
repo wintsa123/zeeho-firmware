@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00294490、FUN_00278024。
 // rea decompile_all
 // name: QFSFileEngine::currentPath
 // address: 0x291d84

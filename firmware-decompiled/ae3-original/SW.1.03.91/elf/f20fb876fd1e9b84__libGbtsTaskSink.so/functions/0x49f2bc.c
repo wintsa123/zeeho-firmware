@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtOpcGetHeaderCfm 消息。
 // rea decompile_all
 // name: CsrBtOpcGetHeaderCfmSer
 // address: 0x49f2bc

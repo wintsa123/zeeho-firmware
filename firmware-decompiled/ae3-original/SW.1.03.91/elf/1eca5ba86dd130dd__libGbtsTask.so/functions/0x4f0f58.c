@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_queue_server_connect_cfm、rfc_channel_destroy 的调用。
 // rea decompile_all
 // name: rfc_af_protocol_disconnect_cfg
 // address: 0x4f0f58

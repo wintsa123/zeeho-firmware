@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_002c24fc。
 // rea decompile_all
 // name: QUuid::fromString
 // address: 0x2c26fc

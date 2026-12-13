@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QQuickActionGroup::~QQuickActionGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickActionGroup::~QQuickActionGroup
 // address: 0x132830

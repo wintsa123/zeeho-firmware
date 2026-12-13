@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 类型。
 // rea decompile_all
 // name: QMetaType::registerType
 // address: 0x18d3f0

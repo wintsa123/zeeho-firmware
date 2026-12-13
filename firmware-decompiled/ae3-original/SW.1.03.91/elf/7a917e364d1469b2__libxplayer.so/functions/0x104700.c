@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerGetVideoFrameDuration。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerGetVideoFrameDuration
 // address: 0x104700

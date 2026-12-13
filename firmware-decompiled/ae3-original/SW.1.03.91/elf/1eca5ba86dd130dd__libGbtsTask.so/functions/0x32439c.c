@@ -1,3 +1,4 @@
+// 功能：读取 NumActive。
 // rea decompile_all
 // name: getNumActive
 // address: 0x32439c

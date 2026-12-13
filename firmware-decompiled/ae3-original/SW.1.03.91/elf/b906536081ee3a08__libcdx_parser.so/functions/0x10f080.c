@@ -1,3 +1,4 @@
+// 功能：调用 GetNextFrame 并返回其结果。
 // rea decompile_all
 // name: GetNextFrame
 // address: 0x10f080

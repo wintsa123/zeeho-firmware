@@ -1,3 +1,4 @@
+// 功能：ExecutionContext：删除 Property。
 // rea decompile_all
 // name: QV4::ExecutionContext::deleteProperty
 // address: 0x1b4c60

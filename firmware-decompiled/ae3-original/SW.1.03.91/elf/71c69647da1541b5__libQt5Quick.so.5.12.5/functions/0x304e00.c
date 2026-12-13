@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：更新 PaintNode。
 // rea decompile_all
 // name: QQuickTextInput::updatePaintNode
 // address: 0x304e00

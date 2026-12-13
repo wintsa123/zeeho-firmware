@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_Init，不传入参数。
 // rea decompile_all
 // name: mDNS_Init
 // address: 0x1ed330

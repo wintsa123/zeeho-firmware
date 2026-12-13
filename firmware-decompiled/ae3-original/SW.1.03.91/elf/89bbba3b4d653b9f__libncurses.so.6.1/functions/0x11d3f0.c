@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clearerr、fgetc 的调用。
 // rea decompile_all
 // name: FUN_0011d3f0
 // address: 0x11d3f0

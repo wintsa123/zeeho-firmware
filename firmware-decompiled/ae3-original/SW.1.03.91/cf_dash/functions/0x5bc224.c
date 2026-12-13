@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 OtaData 日志“setOtaCheckState: started checking timeout timer”。
 // rea decompile_all
 // name: FUN_005bc224
 // address: 0x5bc224

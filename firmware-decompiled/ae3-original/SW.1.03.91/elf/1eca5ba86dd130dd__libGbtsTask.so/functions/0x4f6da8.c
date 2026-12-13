@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: dm_sync_disconnect_req
 // address: 0x4f6da8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemPfree、cdc_free 的调用。
 // rea decompile_all
 // name: FbmFreePictureBuffer
 // address: 0x104d4c

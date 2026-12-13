@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsCStrAppendStrWithLen。
 // rea decompile_all
 // name: cstrAppendCStr
 // address: 0x127154

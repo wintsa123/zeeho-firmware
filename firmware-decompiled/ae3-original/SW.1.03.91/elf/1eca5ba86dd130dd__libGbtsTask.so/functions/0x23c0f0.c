@@ -1,3 +1,4 @@
+// 功能：读取 autoanswer。
 // rea decompile_all
 // name: read_autoanswer
 // address: 0x23c0f0

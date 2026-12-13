@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItemViewTransitioner::resetTargetLists。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItemViewTransitioner::resetTargetLists
 // address: 0x187ce0

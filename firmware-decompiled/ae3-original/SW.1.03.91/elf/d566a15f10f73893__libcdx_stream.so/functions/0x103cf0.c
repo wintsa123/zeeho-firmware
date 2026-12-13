@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dlPrintCacheState。
 // rea decompile_all
 // name: dlPrintCacheState
 // address: 0x103cf0

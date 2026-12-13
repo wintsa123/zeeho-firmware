@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 crypt_r。
 // rea decompile_all
 // name: FUN_00103470
 // address: 0x103470

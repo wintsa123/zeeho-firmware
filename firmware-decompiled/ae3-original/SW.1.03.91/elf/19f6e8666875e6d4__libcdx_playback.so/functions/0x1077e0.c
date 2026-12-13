@@ -1,3 +1,4 @@
+// 功能：将调用转交给 StreamManagerDestroy。
 // rea decompile_all
 // name: StreamManagerDestroy
 // address: 0x1077e0

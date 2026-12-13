@@ -1,3 +1,4 @@
+// 功能：读取 spp_fifo_size。
 // rea decompile_all
 // name: get_spp_fifo_size
 // address: 0x367e7c

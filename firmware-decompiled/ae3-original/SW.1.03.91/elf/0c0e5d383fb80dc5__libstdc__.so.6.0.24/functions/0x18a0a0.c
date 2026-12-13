@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_widen_init。
 // rea decompile_all
 // name: std::ctype<char>::_M_widen_init
 // address: 0x18a0a0

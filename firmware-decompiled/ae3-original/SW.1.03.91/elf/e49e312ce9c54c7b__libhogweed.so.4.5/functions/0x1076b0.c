@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_random_prime，不传入参数。
 // rea decompile_all
 // name: nettle_random_prime
 // address: 0x1076b0

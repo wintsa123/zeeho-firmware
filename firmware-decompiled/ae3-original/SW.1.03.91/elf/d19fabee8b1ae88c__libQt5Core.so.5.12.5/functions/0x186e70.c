@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eventfd_write。
 // rea decompile_all
 // name: <EXTERNAL>::eventfd_write
 // address: 0x186e70

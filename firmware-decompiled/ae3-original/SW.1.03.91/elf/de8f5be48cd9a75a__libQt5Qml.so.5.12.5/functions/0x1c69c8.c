@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c5fa0。
 // rea decompile_all
 // name: QV4::MemoryManager::runGC
 // address: 0x1c69c8

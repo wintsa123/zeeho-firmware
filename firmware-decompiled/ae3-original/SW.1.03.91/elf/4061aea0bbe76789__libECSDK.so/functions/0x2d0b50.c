@@ -1,3 +1,4 @@
+// 功能：检查 header。
 // rea decompile_all
 // name: check_header
 // address: 0x2d0b50

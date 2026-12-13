@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ptr_array_new、hash_table_new 的调用。
 // rea decompile_all
 // name: plist_to_bin
 // address: 0x19c780

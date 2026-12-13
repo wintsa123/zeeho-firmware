@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QLocale::toInt。
 // rea decompile_all
 // name: <EXTERNAL>::QLocale::toInt
 // address: 0x1dfe80

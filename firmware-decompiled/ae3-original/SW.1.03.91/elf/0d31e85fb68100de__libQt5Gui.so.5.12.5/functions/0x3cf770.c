@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::event 的调用。
 // rea decompile_all
 // name: QVulkanWindow::event
 // address: 0x3cf770

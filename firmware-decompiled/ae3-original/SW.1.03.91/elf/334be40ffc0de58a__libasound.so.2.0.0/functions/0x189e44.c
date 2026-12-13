@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_direct_timer_stop 的调用。
 // rea decompile_all
 // name: FUN_00189e44
 // address: 0x189e44

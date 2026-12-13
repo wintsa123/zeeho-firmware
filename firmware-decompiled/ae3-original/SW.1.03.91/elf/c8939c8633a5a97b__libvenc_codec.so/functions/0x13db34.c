@@ -1,3 +1,4 @@
+// 功能：检查 RegValueH265。
 // rea decompile_all
 // name: checkRegValueH265
 // address: 0x13db34

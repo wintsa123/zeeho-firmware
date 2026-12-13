@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strerror、std::__cxx11::string::c_str 的调用。
 // rea decompile_all
 // name: FUN_0045e2e0
 // address: 0x45e2e0

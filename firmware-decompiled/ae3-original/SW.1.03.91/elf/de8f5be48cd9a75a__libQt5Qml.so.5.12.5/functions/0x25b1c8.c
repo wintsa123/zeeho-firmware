@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocObjectWithMemberData 的调用。
 // rea decompile_all
 // name: QV4::MemoryManager::allocateObject<QV4::QObjectWrapper>
 // address: 0x25b1c8

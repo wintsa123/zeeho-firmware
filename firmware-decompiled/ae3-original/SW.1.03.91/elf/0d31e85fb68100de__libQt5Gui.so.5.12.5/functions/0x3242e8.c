@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 PixmapFragments。
 // rea decompile_all
 // name: QPaintEngineEx::drawPixmapFragments
 // address: 0x3242e8

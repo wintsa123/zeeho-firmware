@@ -1,3 +1,4 @@
+// 功能：将调用转交给 settings。
 // rea decompile_all
 // name: QQuickStylePrivate::settings
 // address: 0x1191e0

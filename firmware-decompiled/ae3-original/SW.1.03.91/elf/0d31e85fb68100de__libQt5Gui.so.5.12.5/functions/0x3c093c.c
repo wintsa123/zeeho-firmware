@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::red、QColor::green 的调用。
 // rea decompile_all
 // name: FUN_003c093c
 // address: 0x3c093c

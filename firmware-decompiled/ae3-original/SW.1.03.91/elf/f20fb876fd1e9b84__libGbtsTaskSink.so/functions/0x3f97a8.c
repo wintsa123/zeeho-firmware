@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmScoRenegotiateIndMsgSend 发送指示消息。
 // rea decompile_all
 // name: CsrBtCmDmSyncRenegotiateIndHandler
 // address: 0x3f97a8

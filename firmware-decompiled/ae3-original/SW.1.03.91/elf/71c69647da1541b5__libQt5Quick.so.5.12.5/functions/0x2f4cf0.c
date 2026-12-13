@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 elideModeChanged 信号。
 // rea decompile_all
 // name: QQuickText::elideModeChanged
 // address: 0x2f4cf0

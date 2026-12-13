@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_usb_speed。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::get_usb_speed
 // address: 0x199440

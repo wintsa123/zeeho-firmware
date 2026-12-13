@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L_sub、L_Extract 的调用。
 // rea decompile_all
 // name: isp2a
 // address: 0x10b608

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __libc_dynarray_emplace_enlarge。
 // rea decompile_all
 // name: <EXTERNAL>::__libc_dynarray_emplace_enlarge
 // address: 0x102230

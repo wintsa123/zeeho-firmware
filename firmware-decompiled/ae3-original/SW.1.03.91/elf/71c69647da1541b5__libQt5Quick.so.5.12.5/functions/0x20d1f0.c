@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dump。
 // rea decompile_all
 // name: QSGNodeDumper::dump
 // address: 0x20d1f0

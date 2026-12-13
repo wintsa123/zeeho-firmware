@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 UploadNightModeStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleUploadNightModeStatus
 // address: 0x14e4e0

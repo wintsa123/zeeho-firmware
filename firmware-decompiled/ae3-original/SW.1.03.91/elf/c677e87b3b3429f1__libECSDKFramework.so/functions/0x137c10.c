@@ -1,3 +1,4 @@
+// 功能：ECSDKAudioManagerImpl：处理 EnableSystemAudio。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAudioManagerImpl::handleEnableSystemAudio
 // address: 0x137c10

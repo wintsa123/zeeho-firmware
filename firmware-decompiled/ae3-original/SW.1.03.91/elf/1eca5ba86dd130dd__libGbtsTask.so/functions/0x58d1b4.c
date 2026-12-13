@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(ushort *)(param_1 + 0x10) == (ushort)*param_2 的值。
 // rea decompile_all
 // name: CsrBtGattConnInstFindFromState
 // address: 0x58d1b4

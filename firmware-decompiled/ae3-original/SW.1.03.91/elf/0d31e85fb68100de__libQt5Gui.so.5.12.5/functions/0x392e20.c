@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0039311c。
 // rea decompile_all
 // name: QTextureFileData::clear
 // address: 0x392e20

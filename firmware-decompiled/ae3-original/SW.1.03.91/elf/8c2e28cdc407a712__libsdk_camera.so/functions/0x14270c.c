@@ -1,3 +1,4 @@
+// 功能：sp：比较两个值是否不同。
 // rea decompile_all
 // name: android::sp<android::CameraHardware::DoAutoFocusThread>::operator!=
 // address: 0x14270c

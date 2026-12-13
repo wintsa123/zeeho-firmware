@@ -1,3 +1,4 @@
+// 功能：将调用转交给 extractVersion，不传入参数。
 // rea decompile_all
 // name: QmlIR::IRBuilder::extractVersion
 // address: 0x1ae7c0

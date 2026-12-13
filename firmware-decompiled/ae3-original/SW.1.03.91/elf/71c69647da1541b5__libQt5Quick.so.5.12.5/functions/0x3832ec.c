@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *plVar6 + 0x60 处的函数指针间接调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::compare
 // address: 0x3832ec

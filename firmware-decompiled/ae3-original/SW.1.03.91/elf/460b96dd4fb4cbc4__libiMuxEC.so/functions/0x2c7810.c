@@ -1,3 +1,4 @@
+// 功能：调用 FUN_002c7618 并返回其结果。
 // rea decompile_all
 // name: PEM_write_bio_PKCS8PrivateKey_nid
 // address: 0x2c7810

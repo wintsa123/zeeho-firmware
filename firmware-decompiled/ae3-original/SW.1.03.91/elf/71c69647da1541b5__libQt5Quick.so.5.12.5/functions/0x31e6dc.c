@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMouseArea 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickMouseArea::enabledChanged
 // address: 0x31e6dc

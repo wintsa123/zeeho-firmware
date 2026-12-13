@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00214ad8、FUN_0023dbbc。
 // rea decompile_all
 // name: QV4::Value::sameValue
 // address: 0x2ae410

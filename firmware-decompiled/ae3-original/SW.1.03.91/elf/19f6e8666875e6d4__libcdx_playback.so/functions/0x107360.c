@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompSetTimer 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompSetTimer
 // address: 0x107360

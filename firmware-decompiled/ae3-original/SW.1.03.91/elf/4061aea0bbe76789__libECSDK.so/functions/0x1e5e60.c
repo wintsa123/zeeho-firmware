@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTransportType。
 // rea decompile_all
 // name: CarbitECSDK::PXC::getTransportType
 // address: 0x1e5e60

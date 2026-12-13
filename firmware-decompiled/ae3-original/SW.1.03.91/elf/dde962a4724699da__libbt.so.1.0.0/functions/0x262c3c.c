@@ -1,3 +1,4 @@
+// 功能：构造 optional 对象。
 // rea decompile_all
 // name: std::optional<std::vector<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>>::optional
 // address: 0x262c3c

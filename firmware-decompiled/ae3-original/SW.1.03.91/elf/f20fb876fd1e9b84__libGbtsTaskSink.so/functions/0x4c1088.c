@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sync_hci_conn_request 的调用。
 // rea decompile_all
 // name: FUN_004c1088
 // address: 0x4c1088

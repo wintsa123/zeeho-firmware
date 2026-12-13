@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 HMAC_CTX_init、HMAC_Init_ex 的调用。
 // rea decompile_all
 // name: FUN_00227acc
 // address: 0x227acc

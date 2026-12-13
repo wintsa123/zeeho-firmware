@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 asn1_parser2tree。
 // rea decompile_all
 // name: FUN_00109128
 // address: 0x109128

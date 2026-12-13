@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_copy_chars，不传入参数。
 // rea decompile_all
 // name: std::wstring::_S_copy_chars
 // address: 0x19b170

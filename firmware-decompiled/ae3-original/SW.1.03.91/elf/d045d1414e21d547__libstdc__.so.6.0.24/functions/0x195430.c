@@ -1,3 +1,4 @@
+// 功能：将调用转交给 str。
 // rea decompile_all
 // name: std::wstringbuf::str
 // address: 0x195430

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strrchr、rl_forced_update_display 的调用。
 // rea decompile_all
 // name: rl_redraw_prompt_last_line
 // address: 0x1289a4

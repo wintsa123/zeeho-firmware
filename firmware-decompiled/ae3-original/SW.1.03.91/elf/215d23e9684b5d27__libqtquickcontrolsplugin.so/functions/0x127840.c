@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModel::beginResetModel、QAbstractItemModel::endResetModel 的调用。
 // rea decompile_all
 // name: FUN_00127840
 // address: 0x127840

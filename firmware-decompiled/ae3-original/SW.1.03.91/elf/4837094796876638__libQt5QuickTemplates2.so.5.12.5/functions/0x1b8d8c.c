@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 BottomMargin。
 // rea decompile_all
 // name: QQuickPopup::setBottomMargin
 // address: 0x1b8d8c

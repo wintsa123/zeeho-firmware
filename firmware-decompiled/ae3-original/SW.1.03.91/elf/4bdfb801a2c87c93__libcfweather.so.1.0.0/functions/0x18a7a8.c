@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::weather::WeatherManagerRpcClientListener,std::allocator<mmi::weather::WeatherManagerRpcClientListener>,mmi::weather::WeatherManager*>
 // address: 0x18a7a8

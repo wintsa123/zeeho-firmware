@@ -1,3 +1,4 @@
+// 功能：调用 EC_GROUP_set_generator 并返回其结果。
 // rea decompile_all
 // name: EC_GROUP_set_generator
 // address: 0x195710

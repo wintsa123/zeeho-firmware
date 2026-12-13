@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 operator_delete、SoftwareBreakpoint 的调用。
 // rea decompile_all
 // name: FUN_00bb8ad0
 // address: 0xbb8ad0

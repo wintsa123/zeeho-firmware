@@ -1,3 +1,4 @@
+// 功能：功能未能确认；反编译遇到无效指令，控制流可能截断。
 // rea decompile_all
 // name: <EXTERNAL>::std::time_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
 // address: 0x1d4668

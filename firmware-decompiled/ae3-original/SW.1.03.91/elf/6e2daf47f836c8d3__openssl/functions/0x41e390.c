@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 a2i_GENERAL_NAME。
 // rea decompile_all
 // name: <EXTERNAL>::a2i_GENERAL_NAME
 // address: 0x41e390

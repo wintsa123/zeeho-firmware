@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 FocusReason。
 // rea decompile_all
 // name: QQuickTextArea::setFocusReason
 // address: 0x1d25a0

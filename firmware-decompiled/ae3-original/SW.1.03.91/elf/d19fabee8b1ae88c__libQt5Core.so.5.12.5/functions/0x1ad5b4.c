@@ -1,3 +1,4 @@
+// 功能：构造 ResultIteratorBase 对象。
 // rea decompile_all
 // name: QtPrivate::ResultIteratorBase::ResultIteratorBase
 // address: 0x1ad5b4

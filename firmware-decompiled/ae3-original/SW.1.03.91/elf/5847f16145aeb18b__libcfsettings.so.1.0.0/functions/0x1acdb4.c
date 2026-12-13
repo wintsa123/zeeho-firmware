@@ -1,3 +1,4 @@
+// 功能：_Optional_base：构造内部数据。
 // rea decompile_all
 // name: std::_Optional_base<unsigned_char>::_M_construct<unsigned_char>
 // address: 0x1acdb4

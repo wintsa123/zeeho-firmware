@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_SignalCreateConnectRsp，不传入参数。
 // rea decompile_all
 // name: SIG_SignalCreateConnectRsp
 // address: 0x239980

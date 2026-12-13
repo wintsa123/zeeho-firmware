@@ -1,3 +1,4 @@
+// 功能：调用 CacheManagerGetProbeData 并返回其结果。
 // rea decompile_all
 // name: CacheManagerGetProbeData
 // address: 0x103e30

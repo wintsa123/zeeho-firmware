@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010ea2c、FUN_0011f4a8。
 // rea decompile_all
 // name: gcry_md_write
 // address: 0x10d3c8

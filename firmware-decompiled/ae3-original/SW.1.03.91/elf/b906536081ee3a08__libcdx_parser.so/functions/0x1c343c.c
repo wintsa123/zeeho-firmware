@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamClose、CdxStreamControl 的调用。
 // rea decompile_all
 // name: __AacParserControl
 // address: 0x1c343c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtPacConnectCfmSend，不传入参数。
 // rea decompile_all
 // name: CsrBtPacConnectCfmSend
 // address: 0x240d10

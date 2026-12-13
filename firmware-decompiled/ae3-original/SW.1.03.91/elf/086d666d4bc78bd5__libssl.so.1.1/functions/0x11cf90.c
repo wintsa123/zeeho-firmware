@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OPENSSL_sk_insert。
 // rea decompile_all
 // name: <EXTERNAL>::OPENSSL_sk_insert
 // address: 0x11cf90

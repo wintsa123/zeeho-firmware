@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignDataToBoundary。
 // rea decompile_all
 // name: mmi::audio::Mp3ToHexExecutor::alignDataToBoundary
 // address: 0x1b29b0

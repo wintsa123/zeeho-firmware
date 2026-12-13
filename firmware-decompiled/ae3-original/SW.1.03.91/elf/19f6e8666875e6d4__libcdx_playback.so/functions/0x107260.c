@@ -1,3 +1,4 @@
+// 功能：调用 AudioDecCompReset 并返回其结果。
 // rea decompile_all
 // name: AudioDecCompReset
 // address: 0x107260

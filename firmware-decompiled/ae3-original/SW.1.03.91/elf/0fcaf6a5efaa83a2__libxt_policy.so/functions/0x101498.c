@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getprotobynumber、xtables_ip6addr_to_numeric 的调用。
 // rea decompile_all
 // name: FUN_00101498
 // address: 0x101498

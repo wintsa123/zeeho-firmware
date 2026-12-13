@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __j0l_finite、__j1l_finite 的调用。
 // rea decompile_all
 // name: __jnl_finite
 // address: 0x113798

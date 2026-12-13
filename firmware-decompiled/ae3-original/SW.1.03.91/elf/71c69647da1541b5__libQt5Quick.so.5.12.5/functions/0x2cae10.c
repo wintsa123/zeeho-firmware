@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromScene、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverHoverEvent
 // address: 0x2cae10

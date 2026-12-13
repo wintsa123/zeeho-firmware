@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_valptr 的调用。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::_M_set_size
 // address: 0x145f70

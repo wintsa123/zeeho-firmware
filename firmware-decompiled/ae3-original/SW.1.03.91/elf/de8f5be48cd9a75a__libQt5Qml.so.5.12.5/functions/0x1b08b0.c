@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incubationMode。
 // rea decompile_all
 // name: QQmlIncubator::incubationMode
 // address: 0x1b08b0

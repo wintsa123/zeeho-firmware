@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSurfaceFormat 的调用。
 // rea decompile_all
 // name: QSurfaceFormat::defaultFormat
 // address: 0x2048c4

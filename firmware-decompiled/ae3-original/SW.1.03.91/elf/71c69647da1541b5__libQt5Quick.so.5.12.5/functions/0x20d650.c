@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelFlick。
 // rea decompile_all
 // name: QQuickFlickable::cancelFlick
 // address: 0x20d650

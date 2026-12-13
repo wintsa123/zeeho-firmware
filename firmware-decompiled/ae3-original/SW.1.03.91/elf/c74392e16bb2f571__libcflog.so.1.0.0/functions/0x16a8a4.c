@@ -1,3 +1,4 @@
+// 功能：调用 system 并返回其结果。
 // rea decompile_all
 // name: mmi::log::LogService::forceExecuteLogrotate
 // address: 0x16a8a4

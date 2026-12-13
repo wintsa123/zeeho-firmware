@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_0014aad1。
 // rea decompile_all
 // name: nofilter
 // address: 0x11b658

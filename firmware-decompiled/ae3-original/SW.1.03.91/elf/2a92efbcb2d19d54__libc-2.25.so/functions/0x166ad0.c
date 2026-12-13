@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _IO_wdoallocbuf、_IO_doallocbuf 的调用。
 // rea decompile_all
 // name: _IO_wfile_overflow
 // address: 0x166ad0

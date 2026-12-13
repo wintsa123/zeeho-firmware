@@ -1,3 +1,4 @@
+// 功能：QQuickSwipe：设置 Behind。
 // rea decompile_all
 // name: QQuickSwipe::setBehind
 // address: 0x184bf0

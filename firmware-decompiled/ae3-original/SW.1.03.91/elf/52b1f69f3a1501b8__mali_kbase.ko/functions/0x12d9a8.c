@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_ipa_vinstr_common_model_init 的调用。
 // rea decompile_all
 // name: FUN_0012d9a8
 // address: 0x12d9a8

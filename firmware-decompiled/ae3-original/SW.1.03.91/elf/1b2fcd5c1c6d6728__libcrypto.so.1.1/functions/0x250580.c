@@ -1,3 +1,4 @@
+// 功能：调用 RSA_check_key_ex 并返回其结果。
 // rea decompile_all
 // name: RSA_check_key
 // address: 0x250580

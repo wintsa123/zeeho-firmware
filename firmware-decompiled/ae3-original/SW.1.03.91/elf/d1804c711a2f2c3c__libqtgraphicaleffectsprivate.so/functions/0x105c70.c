@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLContext::currentContext。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLContext::currentContext
 // address: 0x105c70

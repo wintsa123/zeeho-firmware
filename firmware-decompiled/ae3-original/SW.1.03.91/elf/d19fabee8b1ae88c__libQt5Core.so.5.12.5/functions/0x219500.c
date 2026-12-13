@@ -1,3 +1,4 @@
+// 功能：QTimeZone：判断是否为 TimeZoneIdAvailable。
 // rea decompile_all
 // name: QTimeZone::isTimeZoneIdAvailable
 // address: 0x219500

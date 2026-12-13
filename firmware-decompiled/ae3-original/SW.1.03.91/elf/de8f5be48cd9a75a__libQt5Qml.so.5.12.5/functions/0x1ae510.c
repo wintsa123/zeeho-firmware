@@ -1,3 +1,4 @@
+// 功能：将调用转交给 injectModule。
 // rea decompile_all
 // name: QV4::ExecutionEngine::injectModule
 // address: 0x1ae510

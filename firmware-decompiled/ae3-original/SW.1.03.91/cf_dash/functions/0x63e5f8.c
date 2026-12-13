@@ -1,3 +1,4 @@
+// 功能：调用 VehicleControllerData::mtcWarnLampChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0063e5f8
 // address: 0x63e5f8

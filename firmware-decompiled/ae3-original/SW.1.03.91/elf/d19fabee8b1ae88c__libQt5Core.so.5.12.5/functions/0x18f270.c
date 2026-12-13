@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：设置 StaticMetacallFunction。
 // rea decompile_all
 // name: QMetaObjectBuilder::setStaticMetacallFunction
 // address: 0x18f270

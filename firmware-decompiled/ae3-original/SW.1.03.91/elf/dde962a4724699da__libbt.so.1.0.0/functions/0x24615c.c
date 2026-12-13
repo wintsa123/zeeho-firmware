@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::bt::MusicInfo_const&)>,std::allocator<std::function<void(mmi::bt::MusicInfo_const&)>>>::_Vector_impl::_M_swap_data
 // address: 0x24615c

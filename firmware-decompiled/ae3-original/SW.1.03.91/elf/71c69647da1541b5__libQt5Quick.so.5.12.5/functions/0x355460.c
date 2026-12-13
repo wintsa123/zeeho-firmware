@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：设置 当前索引。
 // rea decompile_all
 // name: QQuickItemView::setCurrentIndex
 // address: 0x355460

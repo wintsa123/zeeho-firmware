@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmAclDetachCfm 消息。
 // rea decompile_all
 // name: CsrBtCmAclDetachCfmSer
 // address: 0x4424f0

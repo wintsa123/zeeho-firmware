@@ -1,3 +1,4 @@
+// 功能：构造 ComponentCompleteDisabler 对象。
 // rea decompile_all
 // name: ComponentCompleteDisabler::ComponentCompleteDisabler
 // address: 0x3b34cc

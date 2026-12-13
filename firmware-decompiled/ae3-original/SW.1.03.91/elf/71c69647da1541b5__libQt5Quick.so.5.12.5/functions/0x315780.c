@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 BottomPadding。
 // rea decompile_all
 // name: QQuickTextEdit::setBottomPadding
 // address: 0x315780

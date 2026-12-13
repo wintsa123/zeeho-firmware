@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nfnl_fill_hdr。
 // rea decompile_all
 // name: <EXTERNAL>::nfnl_fill_hdr
 // address: 0x400dd0

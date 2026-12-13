@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerSetFlag。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerSetFlag
 // address: 0x1046e0

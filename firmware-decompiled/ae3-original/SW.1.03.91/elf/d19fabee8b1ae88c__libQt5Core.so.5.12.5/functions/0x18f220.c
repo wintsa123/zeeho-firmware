@@ -1,3 +1,4 @@
+// 功能：将调用转交给 find，不传入参数。
 // rea decompile_all
 // name: QCborMap::find
 // address: 0x18f220

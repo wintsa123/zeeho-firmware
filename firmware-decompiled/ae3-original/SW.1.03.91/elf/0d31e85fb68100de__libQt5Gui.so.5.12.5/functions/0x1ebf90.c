@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alignmentValue。
 // rea decompile_all
 // name: QCss::Declaration::alignmentValue
 // address: 0x1ebf90

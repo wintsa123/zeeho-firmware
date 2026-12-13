@@ -1,3 +1,4 @@
+// 功能：将调用转交给 box，不传入参数。
 // rea decompile_all
 // name: QGridLayoutItem::box
 // address: 0x1e1b70

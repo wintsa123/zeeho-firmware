@@ -1,3 +1,4 @@
+// 功能：登记退出时的清理函数。
 // rea decompile_all
 // name: __cxa_atexit
 // address: 0x133d68

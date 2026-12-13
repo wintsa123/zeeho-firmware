@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_area_copy、snd_pcm_format_physical_width 的调用。
 // rea decompile_all
 // name: FUN_001895e8
 // address: 0x1895e8

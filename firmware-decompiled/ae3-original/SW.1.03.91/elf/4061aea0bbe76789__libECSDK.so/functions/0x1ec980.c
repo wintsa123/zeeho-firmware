@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getTimestamp，不传入参数。
 // rea decompile_all
 // name: CarbitECSDK::Util::getTimestamp
 // address: 0x1ec980

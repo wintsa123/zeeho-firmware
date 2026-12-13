@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DAT_0013118a 执行掩码为 1 的按位或操作。
 // rea decompile_all
 // name: mp4Divx311SetPvopMbinfo
 // address: 0x113b28

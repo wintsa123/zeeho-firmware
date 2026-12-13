@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x5c 处的字段。
 // rea decompile_all
 // name: rtnl_link_get_mtu
 // address: 0x127d54

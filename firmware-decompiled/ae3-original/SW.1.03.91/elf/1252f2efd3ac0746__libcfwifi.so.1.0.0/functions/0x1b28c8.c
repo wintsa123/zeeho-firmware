@@ -1,3 +1,4 @@
+// 功能：__aligned_buffer：取得内部存储指针。
 // rea decompile_all
 // name: __gnu_cxx::__aligned_buffer<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>::_M_ptr
 // address: 0x1b28c8

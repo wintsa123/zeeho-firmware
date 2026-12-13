@@ -1,3 +1,4 @@
+// 功能：QSGSimpleRectNode：设置 颜色。
 // rea decompile_all
 // name: QSGSimpleRectNode::setColor
 // address: 0x213dd0

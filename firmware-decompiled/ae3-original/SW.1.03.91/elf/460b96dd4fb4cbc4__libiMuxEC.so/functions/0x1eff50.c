@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、ssl_cert_set_default_md 的调用。
 // rea decompile_all
 // name: tls1_set_server_sigalgs
 // address: 0x1eff50

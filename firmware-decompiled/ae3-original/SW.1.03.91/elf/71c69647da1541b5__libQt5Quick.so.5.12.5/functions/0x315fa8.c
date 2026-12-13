@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：设置 颜色。
 // rea decompile_all
 // name: QQuickTextEdit::setColor
 // address: 0x315fa8

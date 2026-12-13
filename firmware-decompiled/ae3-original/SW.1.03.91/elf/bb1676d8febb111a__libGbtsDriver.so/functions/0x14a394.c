@@ -1,3 +1,4 @@
+// 功能：启动 auth_from_server_supper。
 // rea decompile_all
 // name: start_auth_from_server_supper
 // address: 0x14a394

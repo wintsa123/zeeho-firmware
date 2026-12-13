@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002375c8。
 // rea decompile_all
 // name: QQuickAnimator::targetItem
 // address: 0x25030c

@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_00723a30。
 // rea decompile_all
 // name: unmute
 // address: 0x35b61c

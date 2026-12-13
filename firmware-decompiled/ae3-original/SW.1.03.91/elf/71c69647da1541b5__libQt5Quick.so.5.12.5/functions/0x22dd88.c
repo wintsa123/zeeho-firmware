@@ -1,3 +1,4 @@
+// 功能：调用 QObject::connect 连接 Qt 信号与接收端。
 // rea decompile_all
 // name: FUN_0022dd88
 // address: 0x22dd88

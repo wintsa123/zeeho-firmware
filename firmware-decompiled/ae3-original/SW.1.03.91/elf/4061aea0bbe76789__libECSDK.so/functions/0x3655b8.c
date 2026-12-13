@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x10 处的函数指针转发调用。
 // rea decompile_all
 // name: std::__facet_shims::__time_get_dateorder<wchar_t>
 // address: 0x3655b8

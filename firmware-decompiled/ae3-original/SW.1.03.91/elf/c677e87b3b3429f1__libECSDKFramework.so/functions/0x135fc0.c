@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throwLogicError。
 // rea decompile_all
 // name: Json::throwLogicError
 // address: 0x135fc0

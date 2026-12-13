@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、getpid 的调用。
 // rea decompile_all
 // name: FUN_00136254
 // address: 0x136254

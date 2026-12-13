@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 localtime_r。
 // rea decompile_all
 // name: <EXTERNAL>::localtime_r
 // address: 0x11ac90

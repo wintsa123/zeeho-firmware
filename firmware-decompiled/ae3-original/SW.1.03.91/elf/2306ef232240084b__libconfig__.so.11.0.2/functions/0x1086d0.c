@@ -1,3 +1,4 @@
+// 功能：析构 FileIOException 对象。
 // rea decompile_all
 // name: libconfig::FileIOException::~FileIOException
 // address: 0x1086d0

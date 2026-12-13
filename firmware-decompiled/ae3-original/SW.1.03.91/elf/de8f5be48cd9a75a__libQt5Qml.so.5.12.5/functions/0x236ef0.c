@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0023a0fc、FUN_0021b0e8。
 // rea decompile_all
 // name: QV4::Object::getProperty
 // address: 0x236ef0

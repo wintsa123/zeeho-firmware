@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::Attribute::createWithAttributeType 的调用。
 // rea decompile_all
 // name: FUN_0027d18c
 // address: 0x27d18c

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextField::paletteChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d4740
 // address: 0x1d4740

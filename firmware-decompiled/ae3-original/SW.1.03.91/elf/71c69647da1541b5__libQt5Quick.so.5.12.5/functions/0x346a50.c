@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObject::disconnectImpl、QEvent::QEvent 的调用。
 // rea decompile_all
 // name: QQuickItemGrabResult::setup
 // address: 0x346a50

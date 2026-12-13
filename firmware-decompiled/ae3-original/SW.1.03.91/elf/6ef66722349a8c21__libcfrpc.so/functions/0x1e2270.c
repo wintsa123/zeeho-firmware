@@ -1,3 +1,4 @@
+// 功能：构造 consuming_buffers 对象。
 // rea decompile_all
 // name: asio::detail::consuming_buffers<asio::const_buffer,asio::mutable_buffer,asio::mutable_buffer_const*>::consuming_buffers
 // address: 0x1e2270

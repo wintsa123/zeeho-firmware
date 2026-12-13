@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ios_base::ios_base、std::ios::init 的调用。
 // rea decompile_all
 // name: nlohmann::detail::lexer<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::get_token_string
 // address: 0x1be5a0

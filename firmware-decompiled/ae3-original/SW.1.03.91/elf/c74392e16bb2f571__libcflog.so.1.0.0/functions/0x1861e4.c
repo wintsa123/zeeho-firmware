@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 - param_1 >> 5 的值。
 // rea decompile_all
 // name: std::__distance<std::__cxx11::string_const*>
 // address: 0x1861e4

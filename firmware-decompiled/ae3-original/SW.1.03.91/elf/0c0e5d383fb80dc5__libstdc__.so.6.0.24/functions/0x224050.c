@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::numpunct<wchar_t>::thousands_sep
 // address: 0x224050

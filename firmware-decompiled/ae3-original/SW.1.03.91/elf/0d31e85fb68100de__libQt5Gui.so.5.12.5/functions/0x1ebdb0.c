@@ -1,3 +1,4 @@
+// 功能：QMatrix：设置 Matrix。
 // rea decompile_all
 // name: QMatrix::setMatrix
 // address: 0x1ebdb0

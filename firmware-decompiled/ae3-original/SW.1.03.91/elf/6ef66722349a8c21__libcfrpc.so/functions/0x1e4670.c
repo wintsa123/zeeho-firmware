@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::deallocate_object<asio::execution_context::allocator<void>,asio::detail::config_from_concurrency_hint_service>
 // address: 0x1e4670

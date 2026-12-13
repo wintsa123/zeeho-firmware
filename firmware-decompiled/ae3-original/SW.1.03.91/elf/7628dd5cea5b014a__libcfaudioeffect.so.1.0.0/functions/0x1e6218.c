@@ -1,3 +1,4 @@
+// 功能：vector：插入元素。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::insert<short*,void>
 // address: 0x1e6218

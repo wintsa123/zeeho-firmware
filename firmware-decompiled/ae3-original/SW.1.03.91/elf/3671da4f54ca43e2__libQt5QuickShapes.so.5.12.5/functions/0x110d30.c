@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：设置 DashPattern。
 // rea decompile_all
 // name: QQuickShapePath::setDashPattern
 // address: 0x110d30

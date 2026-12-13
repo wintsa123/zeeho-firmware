@@ -1,3 +1,4 @@
+// 功能：将 0xffffffff 写入 this 偏移 0x10 处的字段。
 // rea decompile_all
 // name: std::string::_Rep::_M_set_leaked
 // address: 0x1d3900

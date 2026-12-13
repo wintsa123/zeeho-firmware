@@ -1,3 +1,4 @@
+// 功能：将调用转交给 passwordMaskDelay。
 // rea decompile_all
 // name: QQuickTextInput::passwordMaskDelay
 // address: 0x215770

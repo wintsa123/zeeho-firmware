@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PlayerStreamIndexValid。
 // rea decompile_all
 // name: <EXTERNAL>::PlayerStreamIndexValid
 // address: 0x104c60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 BtPhoneData::clearRecordList。
 // rea decompile_all
 // name: FUN_0060cc18
 // address: 0x60cc18

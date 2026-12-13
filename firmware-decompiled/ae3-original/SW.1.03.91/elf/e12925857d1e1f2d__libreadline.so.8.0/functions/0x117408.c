@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_keyseq_cxt_dispose 的调用。
 // rea decompile_all
 // name: _rl_keyseq_chain_dispose
 // address: 0x117408

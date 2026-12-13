@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 stateChanged 信号。
 // rea decompile_all
 // name: QQuickItem::stateChanged
 // address: 0x2aebd0

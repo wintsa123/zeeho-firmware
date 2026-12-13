@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_hmac_set_key。
 // rea decompile_all
 // name: nettle_hmac_sha256_set_key
 // address: 0x114e6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_LH_retrieve、OPENSSL_LH_insert 的调用。
 // rea decompile_all
 // name: TXT_DB_insert
 // address: 0x26f944

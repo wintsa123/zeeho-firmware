@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmReadEncryptionStatusReq 消息。
 // rea decompile_all
 // name: CsrBtCmReadEncryptionStatusReqSer
 // address: 0x43fa4c

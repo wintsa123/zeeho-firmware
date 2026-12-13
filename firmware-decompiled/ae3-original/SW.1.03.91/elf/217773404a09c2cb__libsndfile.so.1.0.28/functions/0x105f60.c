@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sf_version_string、sf_seek 的调用。
 // rea decompile_all
 // name: sf_command
 // address: 0x105f60

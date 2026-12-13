@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0015469c。
 // rea decompile_all
 // name: snd1_interval_muldivk
 // address: 0x154f28

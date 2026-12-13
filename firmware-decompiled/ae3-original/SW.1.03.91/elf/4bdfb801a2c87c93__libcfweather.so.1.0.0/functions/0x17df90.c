@@ -1,3 +1,4 @@
+// 功能：析构 CFPromise 对象。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::weather::LocationInfo>::~CFPromise
 // address: 0x17df90

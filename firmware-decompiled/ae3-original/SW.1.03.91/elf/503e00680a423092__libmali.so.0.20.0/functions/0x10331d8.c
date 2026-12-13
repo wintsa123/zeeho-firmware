@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstringbuf::seekpos
 // address: 0x10331d8

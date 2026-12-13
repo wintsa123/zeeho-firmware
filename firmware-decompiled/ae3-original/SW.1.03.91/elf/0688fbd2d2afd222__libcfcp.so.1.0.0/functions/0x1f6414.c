@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 3。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::emergencyModeToChannel
 // address: 0x1f6414

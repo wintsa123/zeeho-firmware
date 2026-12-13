@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::indexOf、QByteArray::left 的调用。
 // rea decompile_all
 // name: QQmlCustomParser::evaluateEnum
 // address: 0x2d4b84

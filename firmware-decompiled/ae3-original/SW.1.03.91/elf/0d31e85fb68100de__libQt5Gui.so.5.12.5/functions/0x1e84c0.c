@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scan。
 // rea decompile_all
 // name: QCss::Scanner::scan
 // address: 0x1e84c0

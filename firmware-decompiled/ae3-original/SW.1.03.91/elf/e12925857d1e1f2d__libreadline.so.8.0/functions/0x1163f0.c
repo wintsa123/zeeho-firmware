@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sh_get_home_dir，不传入参数。
 // rea decompile_all
 // name: sh_get_home_dir
 // address: 0x1163f0

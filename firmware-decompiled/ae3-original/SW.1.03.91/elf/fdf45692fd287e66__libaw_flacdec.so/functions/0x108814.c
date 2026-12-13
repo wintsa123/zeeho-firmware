@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioFLAC_bitreader_read_raw_uint32 的调用。
 // rea decompile_all
 // name: FUN_00108814
 // address: 0x108814

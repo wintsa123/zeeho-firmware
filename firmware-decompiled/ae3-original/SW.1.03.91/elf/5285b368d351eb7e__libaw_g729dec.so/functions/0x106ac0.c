@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Lsp_get_quant、Lsp_prev_extract 的调用。
 // rea decompile_all
 // name: D_lsp
 // address: 0x106ac0

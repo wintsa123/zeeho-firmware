@@ -1,3 +1,4 @@
+// 功能：调用 QQuickScrollBar::visualSizeChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001c0234
 // address: 0x1c0234

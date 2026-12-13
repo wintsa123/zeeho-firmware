@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nextPageAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::nextPageAction
 // address: 0x214010

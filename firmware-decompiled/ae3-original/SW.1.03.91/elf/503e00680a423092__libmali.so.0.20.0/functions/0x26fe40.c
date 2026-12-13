@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x210 写入 lVar2 偏移 0x1c 处的操作。
 // rea decompile_all
 // name: glTexBuffer
 // address: 0x26fe40

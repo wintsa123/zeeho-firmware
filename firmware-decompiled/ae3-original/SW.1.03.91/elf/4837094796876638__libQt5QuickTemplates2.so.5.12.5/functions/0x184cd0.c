@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeView：设置 Orientation。
 // rea decompile_all
 // name: QQuickSwipeView::setOrientation
 // address: 0x184cd0

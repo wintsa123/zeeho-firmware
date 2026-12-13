@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 shmat。
 // rea decompile_all
 // name: <EXTERNAL>::shmat
 // address: 0x100c90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScoDisconnectReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScoDisconnectReq_struct
 // address: 0x2405b0

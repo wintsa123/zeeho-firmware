@@ -1,3 +1,4 @@
+// 功能：调用 Avs2BsUsedBytes 并返回其结果。
 // rea decompile_all
 // name: Avs2BsUsedBytes
 // address: 0x101f50

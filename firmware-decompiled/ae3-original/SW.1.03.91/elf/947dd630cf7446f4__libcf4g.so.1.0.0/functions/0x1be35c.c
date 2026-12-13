@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::four_g::BasicSimDateInfo,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::four_g::BasicSimDateInfo,mmi::four_g::BasicSimDateInfo>
 // address: 0x1be35c

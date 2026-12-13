@@ -1,3 +1,4 @@
+// 功能：将调用转交给 regularExpressionChanged。
 // rea decompile_all
 // name: QRegularExpressionValidator::regularExpressionChanged
 // address: 0x1efd50

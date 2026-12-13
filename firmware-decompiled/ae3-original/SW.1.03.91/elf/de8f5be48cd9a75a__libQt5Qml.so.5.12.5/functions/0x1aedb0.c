@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qIsFinite。
 // rea decompile_all
 // name: <EXTERNAL>::qIsFinite
 // address: 0x1aedb0

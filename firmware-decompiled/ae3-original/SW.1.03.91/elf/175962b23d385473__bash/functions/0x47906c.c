@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iswupper、towlower 的调用。
 // rea decompile_all
 // name: match_pattern_wchar
 // address: 0x47906c

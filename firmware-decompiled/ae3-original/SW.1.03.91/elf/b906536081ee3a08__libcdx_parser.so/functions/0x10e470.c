@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DeinitialPsrIndxTableReader。
 // rea decompile_all
 // name: DeinitialPsrIndxTableReader
 // address: 0x10e470

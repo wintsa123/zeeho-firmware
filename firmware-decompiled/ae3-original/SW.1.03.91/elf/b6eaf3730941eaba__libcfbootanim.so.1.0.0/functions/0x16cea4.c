@@ -1,3 +1,4 @@
+// 功能：BootAnimationManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationManagerRpcClientListener::onNotify
 // address: 0x16cea4

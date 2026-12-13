@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Bool。
 // rea decompile_all
 // name: Json::Value::isBool
 // address: 0x119878

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: bn_sqr_comba8
 // address: 0x22c550

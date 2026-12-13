@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS12_BAGS_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS12_item_pack_safebag
 // address: 0x24003c

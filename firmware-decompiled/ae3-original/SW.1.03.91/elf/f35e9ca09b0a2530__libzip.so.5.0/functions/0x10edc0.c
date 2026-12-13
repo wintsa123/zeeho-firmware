@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_unchange_archive 的调用。
 // rea decompile_all
 // name: zip_unchange_all
 // address: 0x10edc0

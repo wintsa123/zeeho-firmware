@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QSessionManager::sessionKey
 // address: 0x204380

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__nss_database_lookup 的调用。
 // rea decompile_all
 // name: FUN_00199a30
 // address: 0x199a30

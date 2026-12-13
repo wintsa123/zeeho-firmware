@@ -1,3 +1,4 @@
+// 功能：QMimeData：设置 文本。
 // rea decompile_all
 // name: QMimeData::setText
 // address: 0x2e0df0

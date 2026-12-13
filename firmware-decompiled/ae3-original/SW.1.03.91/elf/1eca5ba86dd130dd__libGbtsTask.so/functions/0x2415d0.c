@@ -1,3 +1,4 @@
+// 功能：启动 Disconnect。
 // rea decompile_all
 // name: startDisconnect
 // address: 0x2415d0

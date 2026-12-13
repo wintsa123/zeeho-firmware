@@ -1,3 +1,4 @@
+// 功能：返回表达式 (NotificationID2 *)param_1 的值。
 // rea decompile_all
 // name: std::__pair_get<0ul>::__get<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>
 // address: 0x43ad80

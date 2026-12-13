@@ -1,3 +1,4 @@
+// 功能：将调用转交给 columnCount。
 // rea decompile_all
 // name: QQmlAdaptorModel::columnCount
 // address: 0x1b5b40

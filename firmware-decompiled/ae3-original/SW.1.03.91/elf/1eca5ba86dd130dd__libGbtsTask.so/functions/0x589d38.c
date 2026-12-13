@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_2 == *(int *)(param_1 + 0x10) && *param_2 != 0 的值。
 // rea decompile_all
 // name: CsrBtGattQueueFindBtConnId
 // address: 0x589d38

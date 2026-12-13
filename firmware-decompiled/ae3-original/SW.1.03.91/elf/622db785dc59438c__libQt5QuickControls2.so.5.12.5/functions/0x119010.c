@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickText::setVAlign。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickText::setVAlign
 // address: 0x119010

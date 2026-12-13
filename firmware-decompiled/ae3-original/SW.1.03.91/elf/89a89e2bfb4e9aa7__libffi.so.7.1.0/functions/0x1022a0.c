@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ffi_java_raw_size、ffi_java_ptrarray_to_raw 的调用。
 // rea decompile_all
 // name: FUN_001022a0
 // address: 0x1022a0

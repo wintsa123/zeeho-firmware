@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 VerticalMovementX。
 // rea decompile_all
 // name: QTextCursor::setVerticalMovementX
 // address: 0x2c074c

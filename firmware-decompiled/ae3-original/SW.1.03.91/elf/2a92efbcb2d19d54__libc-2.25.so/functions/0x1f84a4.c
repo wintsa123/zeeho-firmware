@@ -1,3 +1,4 @@
+// 功能：调用 fread 从文件流读取数据。
 // rea decompile_all
 // name: FUN_001f84a4
 // address: 0x1f84a4

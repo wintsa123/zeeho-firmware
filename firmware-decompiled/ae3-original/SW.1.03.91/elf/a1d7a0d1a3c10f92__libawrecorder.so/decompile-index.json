@@ -38,7 +38,7 @@
       "name": "_init",
       "status": "written",
       "relative_path": "functions/0x102138.c",
-      "sha256": "be2ea6e4497d9f9561b7200c26a2ba112ea0990e8f2798b15b20b6f736df9755",
+      "sha256": "e5eb329ee5034d94947a424ec4a7aabdb9138658ba7509b554eaa551b771cde6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -69,7 +69,7 @@
       "name": "FUN_00102150",
       "status": "written",
       "relative_path": "functions/0x102150.c",
-      "sha256": "c4e58a439e9bb72e5d88a2e9cd4555cfd40ac2b685896fa2f81448b18ff5f649",
+      "sha256": "f43480bd24fb1547adfb2d73d6aba614772424080f999b3685c771ab93571ef7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -101,7 +101,7 @@
       "name": "<EXTERNAL>::AddOneInputBuffer",
       "status": "written",
       "relative_path": "functions/0x102170.c",
-      "sha256": "f7b623979b24ec483cf06c266821d68ce78f9bcfa0e494d6515efa266f9a1de0",
+      "sha256": "85181e3e69e376cac916cd47504cd062fdee457e5fd37906610a25b81983aafd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -133,7 +133,7 @@
       "name": "EncDataCompInit",
       "status": "written",
       "relative_path": "functions/0x102180.c",
-      "sha256": "311a9a183f10a294e7e166c0a1fc3553261859260052fbc86129fbe0abe37a41",
+      "sha256": "58edab823a6060f8c2dc3673474e5f46d7f9f3c085b1a8400d1799d3501d1177",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -165,7 +165,7 @@
       "name": "<EXTERNAL>::ReturnAudioFrameBuffer",
       "status": "written",
       "relative_path": "functions/0x102190.c",
-      "sha256": "316fdbc75711e749cfd5617de86e4d7e3f9d4d02f22a68070b8594f630bef2a6",
+      "sha256": "f9032b316f8e3c7d8bc9a3e471338bcc1688b7eb088aa2f495a165ce8bd7f4b5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -197,7 +197,7 @@
       "name": "VideoEncodeCompInputBuffer",
       "status": "written",
       "relative_path": "functions/0x1021a0.c",
-      "sha256": "574b589f538c997bec1722f2a37251ee08c6eb99b333293baaf5499c78dd7c0f",
+      "sha256": "74b48c8ff9328029757ec8ca1c0e9d1bb88c2daa33f38fb13e860cf4089684a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -229,7 +229,7 @@
       "name": "EncDataCompStart",
       "status": "written",
       "relative_path": "functions/0x1021b0.c",
-      "sha256": "88fc002fc0324ee208554fb24429ce66270b30aef012f37774f52672a818ad58",
+      "sha256": "bb3e8d3df2957b7df2ca008c4b01f8f7b65e97564beb4aa86622ab910979067e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -261,7 +261,7 @@
       "name": "AudioEncodeCompRequestBuffer",
       "status": "written",
       "relative_path": "functions/0x1021c0.c",
-      "sha256": "f8383b8989e1016056fe60b8ef6df052cb064e4836f766fb16953c3537537162",
+      "sha256": "8ec764e50c3c85b6c8a2be46509d78c736ec41422c26a2e87736304b0c176f99",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -293,7 +293,7 @@
       "name": "<EXTERNAL>::ReturnOneAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x1021d0.c",
-      "sha256": "b251d8f66450d22edddf25ae00335810c9f296837e6890f2b45b12baeef811b1",
+      "sha256": "912fa2a965ba93e0b80e5531e9be518d5e04aad91f48676888f70b6f5056e23f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -325,7 +325,7 @@
       "name": "VideoEncodeCompStop",
       "status": "written",
       "relative_path": "functions/0x1021e0.c",
-      "sha256": "73316b038563eeb7cb0a0677b173a391ad6d6a1049a7e6403a46d916a3c747b1",
+      "sha256": "d76df46bae0c89eedcf749142e255b1f1140b6fddbdab97513a33ff8a7e6f233",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -357,7 +357,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x1021f0.c",
-      "sha256": "66cb581d1e2c714cb2070370bbfcbd2d76a371f2d88d63e1284118834e306d6d",
+      "sha256": "4a255b12535f6c3870c06caeeb725c6bd872a0adc1c1fcb0c422d378de69dd69",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -389,7 +389,7 @@
       "name": "<EXTERNAL>::FlushCacheAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x102200.c",
-      "sha256": "098c0f8eddb3029a1fe7127bf8a7aab03d69a8a9bcb091cbe12b9fe02e95bbd1",
+      "sha256": "5c10a1e092b9ba076bb613dd6a7acaea7d34fc9a9c32b141d980e2ef87e0506f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -421,7 +421,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x102210.c",
-      "sha256": "aa71d5d953f62f7cdc70accaea1c5acd07eb458782ac4f825e985aad446b58dd",
+      "sha256": "7a92e253c3fd8e3379a63e8dffe4dce41fab74f028edc6b2ea63dfc5f8c4ad4b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -453,7 +453,7 @@
       "name": "<EXTERNAL>::VideoEncInit",
       "status": "written",
       "relative_path": "functions/0x102220.c",
-      "sha256": "e4d23ba3d7fb0d3b105779a36558e2bcc807decd53e6dcb1e9bee7970d103696",
+      "sha256": "bbc8732dc71c57c53d1017f9dcdb55b615f6e9dfcf8ca8a68bf6f9843d50a6e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -485,7 +485,7 @@
       "name": "VideoEncodeCompSetBitRate",
       "status": "written",
       "relative_path": "functions/0x102230.c",
-      "sha256": "66fe2a1fa78686a398f4a6a64661b4815c6de42386d45e4226974dcfa051ec22",
+      "sha256": "dd760bab4edb05eff993dea65cbcd9456ed97d19993aec0679583117285498ba",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -517,7 +517,7 @@
       "name": "<EXTERNAL>::AwMessageQueuePostMessage",
       "status": "written",
       "relative_path": "functions/0x102240.c",
-      "sha256": "787d3fed2bbcdf39e374659a9cb73ecc61972f6903138ad1ecd8dbb331f8fd6b",
+      "sha256": "3446c882a2e97a847292d1c9ae6fa579dbaff970386ad100ed57833493b19ff9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -549,7 +549,7 @@
       "name": "AudioEncodeCompReturnBuffer",
       "status": "written",
       "relative_path": "functions/0x102250.c",
-      "sha256": "239380dc5862481cc9ff6cc54ec80a556639545e8ff75e15407e606fb6652291",
+      "sha256": "023dcee88e9de895b64eaae8e562f659ec6ad70802c260baa10121b97c884315",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -581,7 +581,7 @@
       "name": "<EXTERNAL>::FreeOneBitStreamFrame",
       "status": "written",
       "relative_path": "functions/0x102260.c",
-      "sha256": "d293e4a28908f708e1ab117cbe60a4e6a2b601b8289f1dedd77e34a5879948aa",
+      "sha256": "6eb3b3c96375bbd4be48dd3214d4cc3386c114c78bdb2f7d8ceceb41e8c773f7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -613,7 +613,7 @@
       "name": "AudioEncodeCompInit",
       "status": "written",
       "relative_path": "functions/0x102270.c",
-      "sha256": "9e6f61ee43813a5743b6081003528cd189eb7fb87de48b605b1269eda37c657e",
+      "sha256": "763578fbe1725fbd1d55e708d0ac4105cd2080528c8b18db24d4c4fb6dc705b3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -645,7 +645,7 @@
       "name": "<EXTERNAL>::EncodeAudioStream",
       "status": "written",
       "relative_path": "functions/0x102280.c",
-      "sha256": "d37cf1727aee7fd2c578b6a7fb8a1edd433ae813f6a08306e79c64fa229b2f14",
+      "sha256": "e5a2fcc73fcb26af86d75a8021c9fb39bffe6b4aa321a46cc04e38555082bf3b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -677,7 +677,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x102290.c",
-      "sha256": "910f4c8aa5c1291f45fe23c0881be1efe0c0d1a562c9aa2276af8e7bc15a4318",
+      "sha256": "0e8552ce315a0e4d09ef038945ec643f54bf9256ed969c342fab4b3d2e82dd80",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -709,7 +709,7 @@
       "name": "<EXTERNAL>::WriteAudioStreamBuffer",
       "status": "written",
       "relative_path": "functions/0x1022a0.c",
-      "sha256": "3f2f991c92edc3db792467252c8f632486fa0ff0356b06579dcbc523973f9d58",
+      "sha256": "83abaa22efc406d7a9cb317824a184b2a236d5ba42eb1c8bb6237dfcfc6449ce",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -741,7 +741,7 @@
       "name": "<EXTERNAL>::ResetAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x1022b0.c",
-      "sha256": "b7893ac53a2595cb5bc9ffc7a26763392e66f5b6fdb747883d931bdd16239bfb",
+      "sha256": "ea59bb4e323c45523641656eb56521caf01cc15f602e2a3d2f161a1c9a1ff690",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -773,7 +773,7 @@
       "name": "EncDataCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x1022c0.c",
-      "sha256": "80b9c49d6183af75986b7edd53569a25d5aa4f5e074ee697c32c8a837bf78fa7",
+      "sha256": "0ebe9dab063119eb581faa7b0af9f9f6afd47d268bf48eedabe2dfc83a7cd0c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -805,7 +805,7 @@
       "name": "<EXTERNAL>::VideoEncGetParameter",
       "status": "written",
       "relative_path": "functions/0x1022d0.c",
-      "sha256": "88ce67d5e5fd4e68e7b76ff35a1c0ffd3e759b46de1c8fbce1bb400078f662bd",
+      "sha256": "615ceb063ca4e88d4e0d60608a958b99973b5968e4677b1e389ad0da277f56f2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -837,7 +837,7 @@
       "name": "AudioEncodeCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x1022e0.c",
-      "sha256": "c686a040d1a193619152aab35fc094c0836090fcb6efdc1dbd4e8a0d52b72039",
+      "sha256": "9e3031f23ec79a9a76732c734634e3681df4c3f65d6a9f265918e3dbc9b06153",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -869,7 +869,7 @@
       "name": "<EXTERNAL>::VideoEncDestroy",
       "status": "written",
       "relative_path": "functions/0x1022f0.c",
-      "sha256": "b670bfff24de096ae9beba1851461c7cb8aa325b07e2d0b3a3c48e5a6cd2cb06",
+      "sha256": "a0db656842c1692ba0020f9ab0618be88dac0091ca9b8d620810db5273c18c3e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -901,7 +901,7 @@
       "name": "<EXTERNAL>::SemTimedWait",
       "status": "written",
       "relative_path": "functions/0x102300.c",
-      "sha256": "2f604617f3e5beaa5fe41620cadca35dda98d55878f4bd7e92d8c3a988063a5e",
+      "sha256": "ad2c95c11adc7d8c8bf4aeabe02f585dba28d169acdf16144b00c87c7f75d737",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -933,7 +933,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x102310.c",
-      "sha256": "8dc609b9ad09bc2e8960d73c344857aa0905dc4b998abe9030f93504e3cf27bd",
+      "sha256": "85d43c240f529652c1dba967cae630567bffb623b2d58caf29f16861c72deaf0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -965,7 +965,7 @@
       "name": "AudioEncodeCompStop",
       "status": "written",
       "relative_path": "functions/0x102320.c",
-      "sha256": "196107874b50cd403abf778a2c98a12ff9ca827f5ff16a88bd2bf87011329a3d",
+      "sha256": "80d2634932403777dcc7cb3251fe5a73f6d6d5a390022806c7d4edd2fcb4afa7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -997,7 +997,7 @@
       "name": "<EXTERNAL>::VideoEncCreate",
       "status": "written",
       "relative_path": "functions/0x102330.c",
-      "sha256": "01a59a87569fa07add04ac76a21d8517e33994576c7963a3248943b9dce81ea0",
+      "sha256": "4210df6a40bfd4d6e85da4b8d074ad5bafe0fd1ea3c6e62c97d19b1aa8ab8635",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1029,7 +1029,7 @@
       "name": "<EXTERNAL>::sem_destroy",
       "status": "written",
       "relative_path": "functions/0x102340.c",
-      "sha256": "3fd5e8f0bcad237905f43fe3b2bcc4a0fabc870add7557af677472a427756043",
+      "sha256": "f8481db1cedccb5c04e47069fe0efdd8411e9f760a92fcc49e863e0b53ab8708",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1061,7 +1061,7 @@
       "name": "<EXTERNAL>::GetOneBitstreamFrame",
       "status": "written",
       "relative_path": "functions/0x102350.c",
-      "sha256": "ee803abb3ee87516906bdf43b20e63a24fc5ad1db6ac357b84d1f4fa9e3274c3",
+      "sha256": "655facbc5365e5209a39088ed4b5dfe0f5ca9198fb823d80477fc52d17cf18bf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1093,7 +1093,7 @@
       "name": "AudioEncodeCompReset",
       "status": "written",
       "relative_path": "functions/0x102360.c",
-      "sha256": "8a5b4fd9eb660e925f18e87fe39bd271a915be8129326967bf0c99b95741e599",
+      "sha256": "f483d33f7a19c9f4c2adbd1255085b0e845eb4c4668fb3bd17975df64f76e953",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1125,7 +1125,7 @@
       "name": "VideoEncodeCompReturnVideoFrame",
       "status": "written",
       "relative_path": "functions/0x102370.c",
-      "sha256": "243898681fa1c4ed192d6193be116af9f4989aef6bfcf8cdf9bd01cfab6e2c27",
+      "sha256": "6506fe823a13141cc29a4752918ca1bce5d6f3f9cc988979ad5d974d6e79a836",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1157,7 +1157,7 @@
       "name": "<EXTERNAL>::CreateAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x102380.c",
-      "sha256": "710e6d64dcb3a3717f10a93a5233f4a6cc33fa0023e962bdd7099653da1ed956",
+      "sha256": "f9e812faadb6ab952a9364be65bd1b1c2b8d87f002c120f74b2fd2bc1fea2595",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1189,7 +1189,7 @@
       "name": "AudioEncodeCompInputBuffer",
       "status": "written",
       "relative_path": "functions/0x102390.c",
-      "sha256": "34c15bce0ff60ea52c5fb5e15261a38dcb4db3d86fc4bb1990e94ea1ce130cb0",
+      "sha256": "1349d13018609a386bddc8c6104c3600e6a119e4db6841cab4dbdbbdf8c3dd9d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1221,7 +1221,7 @@
       "name": "<EXTERNAL>::abort",
       "status": "written",
       "relative_path": "functions/0x1023a0.c",
-      "sha256": "924c6fc6d65d89c76b5be5a621a414029c122b7b77923548a99bbab5d0d3af8e",
+      "sha256": "c26620ea23e729d181f9f773f0bb7885662e3721b6c10208f38d4d273333b22f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1253,7 +1253,7 @@
       "name": "<EXTERNAL>::pthread_join",
       "status": "written",
       "relative_path": "functions/0x1023b0.c",
-      "sha256": "87f09930e7dfee88a83c736b3527da93145307c5ceeb43dadfbaef2d8cbe7ca1",
+      "sha256": "8d758674361941886d37afe8ebf2cdeefeb819871cd88fce3a0854bf10e203d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1285,7 +1285,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x1023c0.c",
-      "sha256": "4e41fd6e69d3c086f9eb1b7bbcc49ced419f32a9e6742252e7fdcf7b841c1efc",
+      "sha256": "0770eec7c50dc020f4d20a1ad83c6f83ef666ea622c931037120c5ac5975c18c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1317,7 +1317,7 @@
       "name": "VideoEncodeCompDestory",
       "status": "written",
       "relative_path": "functions/0x1023d0.c",
-      "sha256": "76831de769ef22c139fd64c085b40c17d49018689b102a07e568533e11abe709",
+      "sha256": "a790ea085e6b87cd80108bb8fff706a5c2cd0b5700c9577b02aad3651d6c5f4e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1349,7 +1349,7 @@
       "name": "EncDataCompDestory",
       "status": "written",
       "relative_path": "functions/0x1023e0.c",
-      "sha256": "90e5c3c23eb8542afa298ecfc6af47d145e6aee8ec2349bfd141790beefefd9b",
+      "sha256": "8b4763ce45a5d9f2ca3349fb0917d63eb06f723be9d196da2fa47786b16e17c2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1381,7 +1381,7 @@
       "name": "<EXTERNAL>::DestroyAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x1023f0.c",
-      "sha256": "252b4af225629cef697c89f1f48527e2275759c336e6ba8d32ebf6ba836e649a",
+      "sha256": "2889a1da9f2fd95023f05c81d509bf59499f8d0ce64d3007881abb199826cbfb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1413,7 +1413,7 @@
       "name": "AudioEncodeCompDestory",
       "status": "written",
       "relative_path": "functions/0x102400.c",
-      "sha256": "775383b1eab89bb612fa34504ab208119eea8e17f8e7f1059b8337c7050c47b8",
+      "sha256": "f07b4ae1784f5a1379b671fe9434af9212d67a736985643208b97876f197a41a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1445,7 +1445,7 @@
       "name": "AudioEncodeCompCreate",
       "status": "written",
       "relative_path": "functions/0x102410.c",
-      "sha256": "cc4411464c839f3cac25e03e6d86e2a59e02bcaf3387b97ebb1a74b8078ba485",
+      "sha256": "51f08a9961b17e1394ec61d6abf5150eb87e1ecef0e6da98193e5277c4ca49ea",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1477,7 +1477,7 @@
       "name": "<EXTERNAL>::VideoEncodeOneFrame",
       "status": "written",
       "relative_path": "functions/0x102420.c",
-      "sha256": "60e2aa30aa09d88456e936cae8d5851a5b47b22152daf978138628cb4f32a454",
+      "sha256": "0c50f4261106b9c2e2d6af822e49cd0978a505f7e6eb1e798d2148b8b3ca9837",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1509,7 +1509,7 @@
       "name": "<EXTERNAL>::VideoEncUnInit",
       "status": "written",
       "relative_path": "functions/0x102430.c",
-      "sha256": "30a26338f2aeefd2653d0cab4f2d5dc129d393c73aa028794a69d4691a9acbd8",
+      "sha256": "e2f180b56e1ed9e1eec1b2f8a053c0e0d0059a7412f033402ef7a772f6bd81e7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1541,7 +1541,7 @@
       "name": "EncDataCompStop",
       "status": "written",
       "relative_path": "functions/0x102440.c",
-      "sha256": "4b8d42aaa7408e08d44be4a256c5a377e1a6b15e95a991b83e208cdc9263f1d4",
+      "sha256": "5e083e6621a7eb4eaed79b3f8f2735a5e539c769144d0def87143e4118154fcc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1573,7 +1573,7 @@
       "name": "VideoEncodeCompInit",
       "status": "written",
       "relative_path": "functions/0x102450.c",
-      "sha256": "f28b187059078a0f0cbe45056c7b0b3f407de2e07ddb5286d96b1444d60d1769",
+      "sha256": "15fd98e53e0da93b44771e4097b6c62f8f978b4bb851c1ffe4b12d8c31b7a14a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1605,7 +1605,7 @@
       "name": "VideoEncodeCompCreate",
       "status": "written",
       "relative_path": "functions/0x102460.c",
-      "sha256": "269290bc2b16bbc86cc3542c550c323ff4c4f7a10784a0328d28fb77c141349f",
+      "sha256": "84eb0f9d11e4d092549ec7e4b23df0082cfdc1ad4405f030a21ccda98201843b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1637,7 +1637,7 @@
       "name": "VideoEncodeCompSetFrameRate",
       "status": "written",
       "relative_path": "functions/0x102470.c",
-      "sha256": "5358d052541019f989b974ed987fe5ce054b36cf538d9029927f20720e6297e6",
+      "sha256": "26ddc7ad1dba6741bdaf14dd1fc9a93c55dcf80b82160c9efdfcd6cfeaa21d7d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1669,7 +1669,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x102480.c",
-      "sha256": "c03698ceafe0b38b07c7d250f7fcd63455c5f8af23af5c735414afbe7d504712",
+      "sha256": "5852a14fb44ab6b9d7ad82933434398f89d6264534007341145dd41aa9a14905",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1701,7 +1701,7 @@
       "name": "AudioEncodeCompStart",
       "status": "written",
       "relative_path": "functions/0x102490.c",
-      "sha256": "dc71c758bcf8ceb2c4db5eed09392714fe66cf8296bef336c5bdfba0a5b2e6f4",
+      "sha256": "42fc9880b50ee5c5222e713dc3d0129171df6351603e224a81c8b73a609fc145",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1733,7 +1733,7 @@
       "name": "<EXTERNAL>::sem_init",
       "status": "written",
       "relative_path": "functions/0x1024a0.c",
-      "sha256": "e19059241d7ca46f8e77dbc23fff01d8685dd02e53691bbe333ed44bc58640c8",
+      "sha256": "897a9cb2fa19e2ed9ea7d6cce32d26081d9c888154e8358acd5c26f1f0b1dd85",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1765,7 +1765,7 @@
       "name": "<EXTERNAL>::MemAdapterGetOpsS",
       "status": "written",
       "relative_path": "functions/0x1024b0.c",
-      "sha256": "5f0e8a19275179f989dd6754e87a6d650dcbfb4e95712bd686770a68c450ac7b",
+      "sha256": "f058865cdfaa046a910e9afec07abcec048c938d9a5feff56b171fb5d7a17a97",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1797,7 +1797,7 @@
       "name": "<EXTERNAL>::sem_post",
       "status": "written",
       "relative_path": "functions/0x1024c0.c",
-      "sha256": "86f82f6209a1b14b066033bdf80084a3ee519836169477947a5dc933cbb8ce01",
+      "sha256": "cb1d9028737cd73fd46d200f7c04177c697bbb40f7bad24cec83909ccaa16ce5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1829,7 +1829,7 @@
       "name": "<EXTERNAL>::pthread_create",
       "status": "written",
       "relative_path": "functions/0x1024d0.c",
-      "sha256": "58efdd506811a1eba1b6d14448f0f891a549db2519b01db1fac3b2bd3bf7eda4",
+      "sha256": "caeff10a54fc98ab3fe743a15f27b4824492b175c542fd55f9773cae75bd9150",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1861,7 +1861,7 @@
       "name": "EncDataCompReset",
       "status": "written",
       "relative_path": "functions/0x1024e0.c",
-      "sha256": "c0be416e65ffcf29a82962879494c87330fd30b821ab6020f0c5e5eed615c7e9",
+      "sha256": "faa83c73150c7a9c3232e30a70f7e1b391a94053b23c893b64c193ae1eab826b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1893,7 +1893,7 @@
       "name": "<EXTERNAL>::AwMessageQueueGetMessage",
       "status": "written",
       "relative_path": "functions/0x1024f0.c",
-      "sha256": "eeaef0e58e4f402311e1f3ab5166fda43dbd57b40168f16d156ea69c6c56b1ac",
+      "sha256": "5d294e1c68266f7973100cff073db62696d0a8b6ce82ea7fdc1d23eb66837990",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1925,7 +1925,7 @@
       "name": "<EXTERNAL>::VideoEncSetParameter",
       "status": "written",
       "relative_path": "functions/0x102500.c",
-      "sha256": "5d508699dc28456a28e3d635e71b6389e89439730fe25f11d1fce37b6d161874",
+      "sha256": "2cdc6e602c1837299873f58a852332c5ab0e683f60149a2d95bce86b379ea355",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1957,7 +1957,7 @@
       "name": "<EXTERNAL>::GetOneAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x102510.c",
-      "sha256": "eb54fe05f290431350416fbfd470deac3dc1d892c761e4e4f2c06ddda51f5bfd",
+      "sha256": "8646aae193b07fee253790a54b04ecd0a13d0060d599f858fc94f495249d3f8c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -1989,7 +1989,7 @@
       "name": "VideoEncodeCompStart",
       "status": "written",
       "relative_path": "functions/0x102520.c",
-      "sha256": "aa138c439fcfec54b1119b4e4db96456b0c8867c5cb58c308cd4a37419d9b8fc",
+      "sha256": "a4dbdfb9b9a606c2611d136d6019e6545baf6489cfe97810e09a7ea794293e2c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2021,7 +2021,7 @@
       "name": "VideoEncodeCompReset",
       "status": "written",
       "relative_path": "functions/0x102530.c",
-      "sha256": "a4b1defe1598b0ad4838d0a3e5c84ed61699f2ab1c3d7c8fb10a20bf69f4c0c1",
+      "sha256": "14b5bbfa94dc7880f331d6139ec16efe5963e81fb2c3258084d6d04518b502e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2053,7 +2053,7 @@
       "name": "<EXTERNAL>::AwMessageQueueGetCount",
       "status": "written",
       "relative_path": "functions/0x102540.c",
-      "sha256": "c8c512caa712af7fc69679fc3c88e8e2569f5102f4a5c706ee2cb953a5f199f0",
+      "sha256": "180ce40bc55bec6c80ae4022b02703f57229ae4a8c774a9a3400666b992b167d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2085,7 +2085,7 @@
       "name": "<EXTERNAL>::AllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x102550.c",
-      "sha256": "1fb43c56cc734a99720fc730f4969f4f9a5e4418648b62ab9237492aa4a22b04",
+      "sha256": "ba279a055a446902fc0cb957190aa68f2505e98626cb0834f1fcec4c01e2bebb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2117,7 +2117,7 @@
       "name": "EncDataCompSetVideoEncodeComp",
       "status": "written",
       "relative_path": "functions/0x102560.c",
-      "sha256": "9f2268faf86657d5d823f597dc3f9e026200586d81172840537adfa462fedba3",
+      "sha256": "128aa0fabf83d88f2213fe0f294335e4086fd525189b4cbd20018b31f6d2a98d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2149,7 +2149,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x102570.c",
-      "sha256": "9fb8cd9d4312f797067eed4eb2b2b9f2a02ec0ccb682674520c2a3dde373aff7",
+      "sha256": "5516d94b68ad038a6f8c0d8702433f96165a0e2acce465c65679384cea8254b3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2181,7 +2181,7 @@
       "name": "<EXTERNAL>::puts",
       "status": "written",
       "relative_path": "functions/0x102580.c",
-      "sha256": "01859542de0d0c8d8d31c9bfe2b9d5ecc29ef2c9012b0c37bb04f0ca73a2d39c",
+      "sha256": "d0199ddabce24470242aefe6b8f52782c48080b2241d53ee712be58e978e3070",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2213,7 +2213,7 @@
       "name": "VideoEncodeCompGetExtradata",
       "status": "written",
       "relative_path": "functions/0x102590.c",
-      "sha256": "e4b097371825bf93bc9d24f238dafb96105f25b58d32baeda1bd571e3fba3e4d",
+      "sha256": "3cc77a09ad47aa19c91c0154b5ae577596dc8c1fedefc4739b5a1de699ecbf6b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2245,7 +2245,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x1025a0.c",
-      "sha256": "cdc7ab747ced2dde4ed1ef7b475ef67ee531f93e76335c6cfd2c530db47bb556",
+      "sha256": "65fbc88a74805f878481e82876ba22f5c51440d558835367be03a0b5d583d7f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2277,7 +2277,7 @@
       "name": "VideoEncodeCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x1025b0.c",
-      "sha256": "6d8fcc07bee06c4b7a1e82959e4c8eff7cb39a3b1bd0dc6507cd5c16893e96d8",
+      "sha256": "a8ea4891b50324796f2c30dc967887b61d07b1b1342439d374bff2769a1036e8",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2309,7 +2309,7 @@
       "name": "EncDataCompSetAudioEncodeComp",
       "status": "written",
       "relative_path": "functions/0x1025c0.c",
-      "sha256": "a8940b6d1ff1d35121d3b01fb38ce7ec1bcc5a9ccd054197f64bce6ec0fbfeb9",
+      "sha256": "57af97a0c2869a61d00cb2208084ccbac091aeda33ccf87f5b4f2439fe17c877",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2341,7 +2341,7 @@
       "name": "<EXTERNAL>::ValidBitstreamFrameNum",
       "status": "written",
       "relative_path": "functions/0x1025d0.c",
-      "sha256": "b17fb2e5615b373592b465cd6980e691d7c3e4fc295d2d01e77cf2801c5a861c",
+      "sha256": "dc667013e627c8c21b51692b9468763651e495cb8a5bf48cf96eee1f28cdf370",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2373,7 +2373,7 @@
       "name": "<EXTERNAL>::AlreadyUsedInputBuffer",
       "status": "written",
       "relative_path": "functions/0x1025e0.c",
-      "sha256": "b452d4f65fa1dad0470e88e8bb5686b4ab7d147a98c2ca0e34aec3196928e775",
+      "sha256": "6b9891db657b553db059736dae295797a43ae1ba7dbdd6b58c0a08c99adedb67",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2405,7 +2405,7 @@
       "name": "<EXTERNAL>::RequestAudioFrameBuffer",
       "status": "written",
       "relative_path": "functions/0x1025f0.c",
-      "sha256": "51cae13960eeac61d140b1ccedc1032a2edfc46bb3e6f479547767f563c55cf7",
+      "sha256": "a87f2e1ed0870f258c0c955dfda70d97154f017700953969c5d73fd548073c6b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2437,7 +2437,7 @@
       "name": "EncDataCompCreate",
       "status": "written",
       "relative_path": "functions/0x102600.c",
-      "sha256": "4acf801d3ed071cfd9826bbbb2a7428a9189849cc312c4fa48555c2b307596ad",
+      "sha256": "2d39ad9ab9f4cb63c6608ae05ee1e051326b8ef65040071b542da2c065063866",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2469,7 +2469,7 @@
       "name": "VideoEncodeCompRequestVideoFrame",
       "status": "written",
       "relative_path": "functions/0x102610.c",
-      "sha256": "fad013e5c3460d6e50755354291080d2318c6ec12e243cec4607284af71f3cdd",
+      "sha256": "cad5a539f526ff83bc00e8e6708f93fbfd794bfafb60b19d210c7228e0642462",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2501,7 +2501,7 @@
       "name": "<EXTERNAL>::InitializeAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x102620.c",
-      "sha256": "0ae0a9e7821e40fbd255e59e239a51e5409781d692c4245fce85d737b5e8b368",
+      "sha256": "4bbfd3655b45c2b0bef15963397f9650f4ce8713e542447946746725f50a959f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2533,7 +2533,7 @@
       "name": "<EXTERNAL>::AwMessageQueueDestroy",
       "status": "written",
       "relative_path": "functions/0x102630.c",
-      "sha256": "8aa06f6693501a9f9e52964c07661f56ecd3d1ec12e07bbc8189c2880574c5fc",
+      "sha256": "18e29ad11261603bb9177f025926f95f81b78f067c977217a70c78c773395960",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2565,7 +2565,7 @@
       "name": "<EXTERNAL>::AwMessageQueueCreate__",
       "status": "written",
       "relative_path": "functions/0x102640.c",
-      "sha256": "fe97de64e11599e1c078344230744389cabefee98067ea9fb916ba654701fb58",
+      "sha256": "463e3f3a53bd3c7e988a2c1a5c8b894d789459b699ece48e1553d031ca8ee5d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2597,7 +2597,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x102650.c",
-      "sha256": "dbc530680173fd7d47916648b872d1b6cffc5076de62b21a44b983b296429798",
+      "sha256": "0dd8ccb8a3d3a5651dd62ee936ab0b60bb3717a87ed2125795d117d7d59488a2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2629,7 +2629,7 @@
       "name": "call_weak_fn",
       "status": "written",
       "relative_path": "functions/0x102660.c",
-      "sha256": "ebeffe11c996998a3f8cccc93bfddd1fb5cead8d93b87f970b86bf6b6905aadb",
+      "sha256": "fcf4e026940d227e33261e855ac89082f51f4ab626ddca2709bfa43473a47632",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2661,7 +2661,7 @@
       "name": "deregister_tm_clones",
       "status": "written",
       "relative_path": "functions/0x102678.c",
-      "sha256": "41f41a89d43927b4f732e3eaf5347979f9d47e1edb0051ae786873a3e7b6a2cb",
+      "sha256": "4f7e5af4f69e7934bc02852e8438af6be16ea6fa5f60af40102abfa5e8988fb6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2693,7 +2693,7 @@
       "name": "register_tm_clones",
       "status": "written",
       "relative_path": "functions/0x1026a8.c",
-      "sha256": "25f5f871c9318cd3f5e87d313c5a52750dd16c4ec15bd445d3d70f8c801d642e",
+      "sha256": "ab6b41ad92d7ad68000293e2ad402154adf3defe85df88aa7040f2afd2817976",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2725,7 +2725,7 @@
       "name": "__do_global_dtors_aux",
       "status": "written",
       "relative_path": "functions/0x1026e0.c",
-      "sha256": "f7a9672147b7b5afc97677967f73dc8e6a554fa2e21fc5ce01aa320c115e9971",
+      "sha256": "1b4a8d43d7bfc07100407e1912b31420edadf77872beb34b48a8b2185b9972c7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2756,7 +2756,7 @@
       "name": "frame_dummy",
       "status": "written",
       "relative_path": "functions/0x102728.c",
-      "sha256": "169880e14b053bdba586c0f0f6f9f2111ab018d3ccbfde7970d15a266ba1b193",
+      "sha256": "a59df685674d1c035d4cf2160c24b52051ad80e198c641f91114fbc15240b262",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2787,7 +2787,7 @@
       "name": "PostEncodeMessage",
       "status": "written",
       "relative_path": "functions/0x10272c.c",
-      "sha256": "1675a29995cfbf7d4ba278e0607f59994fe6ea1a120091f26151ff905b63d709",
+      "sha256": "f45cb508e61f511caed44de21a34c1be4b58f75206c168c1a83270b8bf20612b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2819,7 +2819,7 @@
       "name": "AudioEncodeThread",
       "status": "written",
       "relative_path": "functions/0x1027d4.c",
-      "sha256": "b7554cef35e4495028f27e8013eaff641f5b2b6bddeb36a51c8ce8ec7ebf29eb",
+      "sha256": "f8a64dda6d94d8dba96905322f45ddef2804fcd6b4cf2da5585f1e84fbb8b874",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2850,7 +2850,7 @@
       "name": "AudioEncodeCompCreate",
       "status": "written",
       "relative_path": "functions/0x102de8.c",
-      "sha256": "c389c2e4c0b0dd5711ada9df5feacfc3cebd8b5ff1a123566c87d66483baf335",
+      "sha256": "58a86679ef38bf75218320b087edc2005109c9cd547d9f0f4e0467c1bcb4f085",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2881,7 +2881,7 @@
       "name": "AudioEncodeCompInit",
       "status": "written",
       "relative_path": "functions/0x102fa4.c",
-      "sha256": "a17ea3f3dd81cc8e6240b406b560bd33454278c65dc21b2f189169706b1c02b2",
+      "sha256": "94909ab8037cbf32b222b3d536ebf81d8d2ef3ef2c91dbe302e8c91f27ebcb00",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2912,7 +2912,7 @@
       "name": "AudioEncodeCompDestory",
       "status": "written",
       "relative_path": "functions/0x103194.c",
-      "sha256": "85d2d98fecbcc3ca11d8116ddeaf5498eac39a5f05304726815a0c3bde51559b",
+      "sha256": "1928f93fac70d81680115d7f174943cb6d4ddefeb779eafb801f2136cc02ae5c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2943,7 +2943,7 @@
       "name": "AudioEncodeCompStart",
       "status": "written",
       "relative_path": "functions/0x103298.c",
-      "sha256": "35b891097b450040b50236bdd8ba743396da97aeffe2cef566a6e972151fa727",
+      "sha256": "19c618bbec9d8c5d5833446dbe60bdb46424b68f93ce3cee1c29e7cf3e0c845b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -2974,7 +2974,7 @@
       "name": "AudioEncodeCompStop",
       "status": "written",
       "relative_path": "functions/0x103358.c",
-      "sha256": "a15fc7a1254d194bc9836a3bb4c237fedc994fe1eda35b2a1d6bb8e22d471ab2",
+      "sha256": "e6e4a0d090337a718174e78ba4e322fdc6e762a70b14cffc295814f6a6f770e7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3005,7 +3005,7 @@
       "name": "AudioEncodeCompReset",
       "status": "written",
       "relative_path": "functions/0x103418.c",
-      "sha256": "30e47c2a92ada3faf0ff5121358cc5ab40ad464224398cb85f795e189ff6f6aa",
+      "sha256": "f62f2883db0cd19726fdec75079a9a576d7d8b795efb69c0debb0d53701daffd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3036,7 +3036,7 @@
       "name": "AudioEncodeCompPause",
       "status": "written",
       "relative_path": "functions/0x1034d8.c",
-      "sha256": "61f827320a6d795af38c7849726f5c25927949f08783ed5f5fbdc661f9cdb3eb",
+      "sha256": "0e282480ee46b630bcd6548eaf517708d2904a080e0292475966e2255f81292b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3067,7 +3067,7 @@
       "name": "AudioEncodeCompInputBuffer",
       "status": "written",
       "relative_path": "functions/0x103598.c",
-      "sha256": "82e10a98c11e826c6eee47a4e7c52cff72150bd2b72e3d9a4018b3803b157523",
+      "sha256": "95b101c203cc1f9145b48fc415c1c4e64d2355679d6aefbbf366b4c8014072bb",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3098,7 +3098,7 @@
       "name": "AudioEncodeCompRequestBuffer",
       "status": "written",
       "relative_path": "functions/0x1035dc.c",
-      "sha256": "0716f5543d25e27d9c256ccca5b57f393b40738440842cc03a939fcdc2fe6529",
+      "sha256": "758762931a467130b69ef0da39159347c02d2481417f78522c345cf6d6799e15",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3129,7 +3129,7 @@
       "name": "AudioEncodeCompReturnBuffer",
       "status": "written",
       "relative_path": "functions/0x10362c.c",
-      "sha256": "75425cf1e456df3d70f378fef068dccb46763a637c8dc1229c62d1a2b7106afa",
+      "sha256": "c5501a8b5bbe7309b8ccdc7f25bf6d2309d64cae010419131d4551d56d8919f5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3160,7 +3160,7 @@
       "name": "AudioEncodeCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x103680.c",
-      "sha256": "1982df3abc057aafe7c522dbbd7bb1fccccb6d2b7b99ff78e3be989cd86542d8",
+      "sha256": "c03de59bd75d2df266d30464020c37b8016552e3205d46187b92a0fef1c19bc3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3191,7 +3191,7 @@
       "name": "ComponentCallbackProcess",
       "status": "written",
       "relative_path": "functions/0x1036bc.c",
-      "sha256": "e96c88cb5ab85f24e4653fd7fb3fd82df274dbe18811c895f60470c7b2447fd4",
+      "sha256": "d6212b1e20e03e84bd7fc8b922688912602f970221470ab5c56e390285226cf6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3222,7 +3222,7 @@
       "name": "AwEncoderCreate",
       "status": "written",
       "relative_path": "functions/0x1037f8.c",
-      "sha256": "9ed2c298eebc280a5d3f753ac5bf8ebb64f0c5a08344d80430cf1982847afe93",
+      "sha256": "81ee5ef498e4f0da69412b8dd6bca6c2c72c0235035d99a1094a887c4b03593e",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3253,7 +3253,7 @@
       "name": "AwEncoderDestory",
       "status": "written",
       "relative_path": "functions/0x10388c.c",
-      "sha256": "954ef3510502a5322235615801d6782ed3f850b66151a1903a17bf7de720319e",
+      "sha256": "4f8c50a036bb2cd6f592bbab027188921a01911def8e3e4465669af4d902e12a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3284,7 +3284,7 @@
       "name": "AwEncoderInit",
       "status": "written",
       "relative_path": "functions/0x103908.c",
-      "sha256": "24ce20c67d302d28c7a47e9a0cac03b92aae86ddf5da919181aebd9372b8dcf2",
+      "sha256": "23a5fc4315a6f417634e05f1d9703dd7c2d01bef738c54409f67c941b519025f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3315,7 +3315,7 @@
       "name": "AwEncoderGetExtradata",
       "status": "written",
       "relative_path": "functions/0x10396c.c",
-      "sha256": "f6ebea61a672060d30568fa7571c03fcfe55877e43582bbf59bfab26cddfa367",
+      "sha256": "2616021a01384e476dfe5b8831a6a902cff2e2618c4bd8d5d6c6d48461261e39",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3346,7 +3346,7 @@
       "name": "AwEncoderSetParamete",
       "status": "written",
       "relative_path": "functions/0x103a08.c",
-      "sha256": "d58cb8653f52a099f702bcad18145d6940707ed63ea741e482cad8fe9bd06b14",
+      "sha256": "695ce262965a42a2a20eaf5db9124a59cb627214371d61cc1fde76c456e3cced",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3377,7 +3377,7 @@
       "name": "AwEncoderStart",
       "status": "written",
       "relative_path": "functions/0x103a88.c",
-      "sha256": "410c32f894f9f6f6294b39f5c20e71714017798e262b22cb4bd584c5d0613c65",
+      "sha256": "5b7be29553ca2ace99b314ab48383385c9e2869e66426a1799d10e6ae97934cf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3408,7 +3408,7 @@
       "name": "AwEncoderStop",
       "status": "written",
       "relative_path": "functions/0x103e08.c",
-      "sha256": "b8662e18dfb09ba3443b930e1af4147a5163ee3aa5a2cf6a1478ce57e0aec5aa",
+      "sha256": "4afd94fa692fa1723094a03c27b139fc2281a7b0ef273152c59393addc9c200d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3439,7 +3439,7 @@
       "name": "AwEncoderReset",
       "status": "written",
       "relative_path": "functions/0x103e7c.c",
-      "sha256": "3d5dd924f0bb43982b0aa118d6b770424d3fd008758145b092b3901d53824184",
+      "sha256": "c973252693deb9c15ff9bd8fd7bdab15244c28dfbd06d7c71ccf4a3f6260ebcf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3470,7 +3470,7 @@
       "name": "AwEncoderWriteYUVdata",
       "status": "written",
       "relative_path": "functions/0x103f00.c",
-      "sha256": "a36f911b8be461b792ed2c3e75b4c577bf1ff7f6b162cfdc4e6850a9ddd1fb66",
+      "sha256": "5b9a9dad57995c084bcdec49ba157117d48765776a5f0e5b28206f70050d9474",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3501,7 +3501,7 @@
       "name": "AwEncoderWritePCMdata",
       "status": "written",
       "relative_path": "functions/0x103fe4.c",
-      "sha256": "cb7fe650d7e8059247bc550ec4a7594194699d751e20a607128f4955c97c6528",
+      "sha256": "5dc7c015922a744c64b82beab0c55d74f59ab33b9b5bb2343ed17439184f959f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3532,7 +3532,7 @@
       "name": "AwEncoderSetNotifyCallback",
       "status": "written",
       "relative_path": "functions/0x1040c8.c",
-      "sha256": "af9434f88410a749f6b6a8aaaafdef238bb57c3ebd4e25592b6b2ce9d9a6c60a",
+      "sha256": "2a81b6c04bf9fdf827ac45c3b982fbb895f6e51323cae59dd438b52e39790e06",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3563,7 +3563,7 @@
       "name": "PostMuxerMessage",
       "status": "written",
       "relative_path": "functions/0x104104.c",
-      "sha256": "3bb24e02eb7f9012dc9e8366b6bd16a2d427c6d0fcfee2ae2f20b5c125244523",
+      "sha256": "de5e2ae03958ef1c6430043e1d86132e54cec6ffcedcdcb61c45e82b348a313b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3595,7 +3595,7 @@
       "name": "AudioEncDataThread",
       "status": "written",
       "relative_path": "functions/0x1041ac.c",
-      "sha256": "1295b0e6d34f374a72d19d9bc791f4b4658e33a4c9f4d25fae080171b7d412b2",
+      "sha256": "acebebbea64e83601286e9bac775fce6fc751013baedac35226a0d74bbd4110f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3626,7 +3626,7 @@
       "name": "EncDataThread",
       "status": "written",
       "relative_path": "functions/0x104748.c",
-      "sha256": "e5df79279f0ffa8caed2b4786695dc1f453e4cfc822a2bef6db8c7871d337f45",
+      "sha256": "a53677d6a93bd732e501cdcbe07a3e50e9f0ab5a37fdea3b7db00cd2dbd39c4d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3657,7 +3657,7 @@
       "name": "EncDataCompCreate",
       "status": "written",
       "relative_path": "functions/0x104ccc.c",
-      "sha256": "aabe9e920a1cffa6cbd3acd29fb78f0ea206544e6004a8fc2fcb8ffb087e0d56",
+      "sha256": "315e5a13c581fda7c7eefb347b372a4c20e0dbbec3b8fbfeed4f5b5002f03799",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3688,7 +3688,7 @@
       "name": "EncDataCompInit",
       "status": "written",
       "relative_path": "functions/0x105100.c",
-      "sha256": "968cebddc8f6a56499814c89cdbb4b2fa01a8ca7c038be6b2f006c39e1ed1b55",
+      "sha256": "37967d0290a785775734b2f5012284514c081b1b211fe272ea038526323accb2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3719,7 +3719,7 @@
       "name": "EncDataCompDestory",
       "status": "written",
       "relative_path": "functions/0x10514c.c",
-      "sha256": "81454b73708d218d51738cf726d9176d4906c2ba2497619c2ad8d1c9bb58e341",
+      "sha256": "82d45ba2ad38bdac47afc2facb6498b6991a9902dcfbe3bd33be7bb2cb10fc81",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3750,7 +3750,7 @@
       "name": "EncDataCompStart",
       "status": "written",
       "relative_path": "functions/0x105304.c",
-      "sha256": "26f7e2d6237c038e786ca43ccdbda835d677a4c72ce68d3c3af65a73fe8c3890",
+      "sha256": "18ee02ed9c19985c8b7b3824f6c4c0ff47dbe93ad228e567c42aa47420f881c1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3781,7 +3781,7 @@
       "name": "EncDataCompStop",
       "status": "written",
       "relative_path": "functions/0x105420.c",
-      "sha256": "8fa48e578bfa88861b17caa01cb5ad87aca1f7641102397a1732a8c3ea5dd27c",
+      "sha256": "fcc96c2f8bd898075804f4bdae7db5aa1eabcac9f2e5959eee750c747c97d4e0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3812,7 +3812,7 @@
       "name": "EncDataCompReset",
       "status": "written",
       "relative_path": "functions/0x10553c.c",
-      "sha256": "024ea53603124832aa34a508f717b78664ff81e5575276dec447b0e6269e05ef",
+      "sha256": "7dd2ca5d5ae962c3e53ec6808be6d2601971f78ac6babd4bf1622c7d4d76278c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3843,7 +3843,7 @@
       "name": "EncDataCompSetAudioEncodeComp",
       "status": "written",
       "relative_path": "functions/0x105658.c",
-      "sha256": "ac24a0230785b87961e434ab27e0a9ff297d06eee96add6717b2fb097e93168b",
+      "sha256": "420675d065e24fa5b7244d8dbce51b61a62c61d44739b0d4146c20c9d1684c91",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3874,7 +3874,7 @@
       "name": "EncDataCompSetVideoEncodeComp",
       "status": "written",
       "relative_path": "functions/0x105684.c",
-      "sha256": "539d93bdc67632282712ac1b5c47cfb3955d9b7b68a880d5bc1f54462f585f24",
+      "sha256": "ba58c1390c16881a624b693f61dde53b0e19ab84091b3bffa9e1e8e6d1939821",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3905,7 +3905,7 @@
       "name": "EncDataCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x1056b0.c",
-      "sha256": "3bd3ef7a54be6d2d1cee0f3fbb33f64cb5c664b754e3085cb9227ead5213e98a",
+      "sha256": "49ffec7b2c948c884d880898eb43871fbf6417bf4b1da6a2d8a7bfaf55d33de6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3936,7 +3936,7 @@
       "name": "CdcMemOpen",
       "status": "written",
       "relative_path": "functions/0x1056ec.c",
-      "sha256": "4019fdc31d9c2c14d90f4548034be5df34e729e8ed4c5267354ca57cf8fb1579",
+      "sha256": "0a0797a022b574f434718647ee519caae6bb827874fd9fa53c73a60acea09b33",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3967,7 +3967,7 @@
       "name": "CdcMemClose",
       "status": "written",
       "relative_path": "functions/0x10570c.c",
-      "sha256": "84cfbdf9aee5b1815d51b63ac7ed164e517d34e9da2b1a20c086706219ca71c2",
+      "sha256": "8833d3c843a8140b8c55bace710fa2fda9c2cc138dfebe09e3a574c8ccce61d9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -3998,7 +3998,7 @@
       "name": "setFrameRateControl",
       "status": "written",
       "relative_path": "functions/0x105730.c",
-      "sha256": "e920b33332a297081ce0c2ac1df6f8943f7566d1156ffe1fd1fdec279f5d3cb2",
+      "sha256": "b0c61f35f79e7dd83f591505067541f45c29239e3b2da68366d843824e1a94bc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4029,7 +4029,7 @@
       "name": "PostEncodeMessage",
       "status": "written",
       "relative_path": "functions/0x105a34.c",
-      "sha256": "75bc9937e038978669e592baded737798c1bc2cec3418dd9719117714a28288c",
+      "sha256": "687d42f74f03868968030d8b9b348d773355df3317a0563487b1a324cb44fd4a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4061,7 +4061,7 @@
       "name": "encodeThread",
       "status": "written",
       "relative_path": "functions/0x105adc.c",
-      "sha256": "73c92a40c55dd411799d9596052badd4cddfdee2c0fbf67c93a8ceda9a4ec9f2",
+      "sha256": "72fb2b03db90961595f748742f486da256c689716c0f92ce4148c2bcc450a8c9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4092,7 +4092,7 @@
       "name": "setEncodeType",
       "status": "written",
       "relative_path": "functions/0x10611c.c",
-      "sha256": "5cd6fe3fc08b5029065a5ec588e0b2e774f87d28c752c85bd27569493135e5e5",
+      "sha256": "ef2b06aed1d2cc24f561dd2d02e706e9b23db687c3a45aed29319f6e265e51df",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4123,7 +4123,7 @@
       "name": "VideoEncodeCompCreate",
       "status": "written",
       "relative_path": "functions/0x1067b4.c",
-      "sha256": "0faa21d34f1833b26f5f6e94dddc61c93d22ffd99e387ee30a70ca98e12237d2",
+      "sha256": "147da05e34676ae3fd196db4cead82e4cd2498acff65f3c16b3bd212b34543c4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4154,7 +4154,7 @@
       "name": "VideoEncodeCompInit",
       "status": "written",
       "relative_path": "functions/0x106a14.c",
-      "sha256": "3e1dc8c584174c0ec6350a284d496baa153d8f8c80590dc53eaa520d892b2824",
+      "sha256": "725d4b485b9d3ab6bf3c148ab9e9f184b812b239a2ed5e479486ae41d51913e5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4185,7 +4185,7 @@
       "name": "VideoEncodeCompDestory",
       "status": "written",
       "relative_path": "functions/0x106a94.c",
-      "sha256": "cdbc2bab6f80139ec2bbe516a55a30176fa67378ee29e72251b1048c0ae45e40",
+      "sha256": "9eb912ac7d48658e11e7874bed92e10f03433f8581bd702227ef679ec46a1c10",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4216,7 +4216,7 @@
       "name": "VideoEncodeCompGetExtradata",
       "status": "written",
       "relative_path": "functions/0x106c08.c",
-      "sha256": "324030bd4f5d2669c076ea3b37ec043a20a6ada45dd787a2693cf48fa677833f",
+      "sha256": "6d0485fcb1879b423548e3b71f419beed38a44f623995922b3babaf893e0af4f",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4247,7 +4247,7 @@
       "name": "VideoEncodeCompSetFrameRate",
       "status": "written",
       "relative_path": "functions/0x106c88.c",
-      "sha256": "9b043d60f9705eaef6ee4dfcd649972c18dc9920131f51c9b6d8877b43df15eb",
+      "sha256": "1a88df8a785f60e11c0e0c0c370dcebbb70c636ecad65419b4a98dc3f203126d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4278,7 +4278,7 @@
       "name": "VideoEncodeCompSetBitRate",
       "status": "written",
       "relative_path": "functions/0x106d44.c",
-      "sha256": "d51d5c644ad0c02a53e28b59e9d60c515aacf7dd022cb2a0c4037363c66c6969",
+      "sha256": "9c388d28f97137f8060e5764429261d57488b423d3d61cc3c019fa63414a6d5c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4309,7 +4309,7 @@
       "name": "VideoEncodeCompStart",
       "status": "written",
       "relative_path": "functions/0x106dec.c",
-      "sha256": "3ec073af413efb4230ff45c35e6fb3f89f1fc728e6499297b18e769339f83575",
+      "sha256": "f78f49a8e7203fb487461d216645e3742eddafe86f73ab02e15082371792aca1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4340,7 +4340,7 @@
       "name": "VideoEncodeCompStop",
       "status": "written",
       "relative_path": "functions/0x106eac.c",
-      "sha256": "721ed512cbb906f4867413edd51f2040100785faa7b304fe5c8c2c5626f1486b",
+      "sha256": "d83af2284b20696d6084a242bcc4fe3edf2165c7257ac1aa07f609d40a5fc252",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4371,7 +4371,7 @@
       "name": "VideoEncodeCompPause",
       "status": "written",
       "relative_path": "functions/0x106f6c.c",
-      "sha256": "6c246cc962fc89816e34290627ad5efc293fb683c4ea314a70235e0e7fc6e8de",
+      "sha256": "7c9c93d1800700a1ac5c71c60d4b23dfc3673a6957d1787fcb84ff65e3eba780",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4402,7 +4402,7 @@
       "name": "VideoEncodeCompReset",
       "status": "written",
       "relative_path": "functions/0x10702c.c",
-      "sha256": "e5222e81ee3ea2043670dc4d9ccdd206f6ef34744f9bc3a05fd612c959465309",
+      "sha256": "b540adf32f03a5ded1579e437e63981af97eb44ec777937145da43b6418ab1d3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4433,7 +4433,7 @@
       "name": "VideoEncodeCompInputBuffer",
       "status": "written",
       "relative_path": "functions/0x1070ec.c",
-      "sha256": "df6da2d5191327629bb8ff8758f5a657cd08852f4cb3d80d8d8633fae2f50f39",
+      "sha256": "1addc4ff5133ea716095c6ffe9185c994db7b47e1b11b16b6f892fb844f92b7c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4464,7 +4464,7 @@
       "name": "VideoEncodeCompRequestVideoFrame",
       "status": "written",
       "relative_path": "functions/0x107524.c",
-      "sha256": "7a687e595695f22bae23a9838c3cd0fa13e47675496b72340b804688b41a6224",
+      "sha256": "5653b2baefd976e3278d8fa595b0ce2306359af9cc0207da5be89b117de2f8b2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4495,7 +4495,7 @@
       "name": "VideoEncodeCompReturnVideoFrame",
       "status": "written",
       "relative_path": "functions/0x1075f8.c",
-      "sha256": "ccf6b76eed6cba0e6583bade04ee2d5f6292727111c27a2c082be08a92f07c6f",
+      "sha256": "c9f48d50a765144ec98664f0364177ed54f07a99c8b68eb1a9b29601ca98a0f1",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4526,7 +4526,7 @@
       "name": "VideoEncodeCompSetCallback",
       "status": "written",
       "relative_path": "functions/0x107644.c",
-      "sha256": "7cabb1bc9b3513119c719c4a257d0df608eec1ac36ec61f5a8704892f237e1dd",
+      "sha256": "2ac2ad3a7c211d749730d24a984c67f20b915b1257a43ef29fbd17858a9dc6b7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4557,7 +4557,7 @@
       "name": "_fini",
       "status": "written",
       "relative_path": "functions/0x107680.c",
-      "sha256": "0467eb6e6045f4633d053bf458526f86e749f3691cb1681f7745157ffd081c04",
+      "sha256": "56742a823e5cc5774a7d1599be63438fe4bacaed9e2cab774896cd2caa7b328b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4588,7 +4588,7 @@
       "name": "<EXTERNAL>::AddOneInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a000.c",
-      "sha256": "a00e6a149f8cfb415df489efc6df2b589bf13425eff91e9ef7652fe78e7f9ab9",
+      "sha256": "bb2d19a7e612a906334743da26e734192cac7bdaeb958ceaa487da2d4bab8c3d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4619,7 +4619,7 @@
       "name": "<EXTERNAL>::ReturnAudioFrameBuffer",
       "status": "written",
       "relative_path": "functions/0x11a008.c",
-      "sha256": "39d4105558feb2198394d7773d572d7e67f4b40c25ae9585d9faaea69dfcc2e5",
+      "sha256": "b3ed4f229465fb5739545508a0dd45e777709c120a03c3c22acfcbf8852e3a27",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4650,7 +4650,7 @@
       "name": "<EXTERNAL>::ReturnOneAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a010.c",
-      "sha256": "9a7b4e7c391d6060b72f79c4a3552c6eb95753565dafa783663c2c07e89c350b",
+      "sha256": "75e70c284eacd02fa5f3c6228f8216a95e3262d98c1c75e7b597b655638d4816",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4681,7 +4681,7 @@
       "name": "<EXTERNAL>::time",
       "status": "written",
       "relative_path": "functions/0x11a018.c",
-      "sha256": "5c2bdc294456be2cc76cae59d8d2a5ed9b18e70ef4b2e4a7a3dec3a6b685c05c",
+      "sha256": "450177274aa52fd1875caaaa095c60081d9dc90280c41452366d39c6fc93a28a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4712,7 +4712,7 @@
       "name": "<EXTERNAL>::FlushCacheAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a020.c",
-      "sha256": "8d813f86f22c3a96b16d490e6a4ca664c5197abbc3fee5d3d90867583766ac5d",
+      "sha256": "720ee108a357d9ee1a72d443d7f9776a598eed78aad2b500b9f8d9a13766f4d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4743,7 +4743,7 @@
       "name": "<EXTERNAL>::__gmon_start__",
       "status": "written",
       "relative_path": "functions/0x11a028.c",
-      "sha256": "262813a312e51d626f292c64430fa8c3bf88fd7eb4038664987fd5f1054a180e",
+      "sha256": "60c0c24a66a9afd574e42a402ff41413559ab41fbcb2674fb21ec7bc5375d287",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4774,7 +4774,7 @@
       "name": "<EXTERNAL>::VideoEncInit",
       "status": "written",
       "relative_path": "functions/0x11a030.c",
-      "sha256": "7613bfdceb62f967f152e55ecd3aa764edde3990380e6860b766ef20a0290891",
+      "sha256": "8f8c4447df95d12b97ac854b838a95007e27c77699ea91f016d9c4b1c7eb71e6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4805,7 +4805,7 @@
       "name": "<EXTERNAL>::AwMessageQueuePostMessage",
       "status": "written",
       "relative_path": "functions/0x11a038.c",
-      "sha256": "556b9e4dc54f3c90d38ced1fd4b994932e107b969cf6c23f87d16a367d41de5f",
+      "sha256": "8f250b66bc08523079180d981b5d9c987c631b08954febfa367f70e26eb01408",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4836,7 +4836,7 @@
       "name": "<EXTERNAL>::FreeOneBitStreamFrame",
       "status": "written",
       "relative_path": "functions/0x11a040.c",
-      "sha256": "04234a8752169f1739c55678a9bc5033977d7d5509dc4b68000692788693f6b6",
+      "sha256": "be43b71fd31887a7a56909d6524c84611c913d0a5a4b40195de04a7ea1800e22",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4867,7 +4867,7 @@
       "name": "<EXTERNAL>::EncodeAudioStream",
       "status": "written",
       "relative_path": "functions/0x11a050.c",
-      "sha256": "e931e60cda5a888b31888eb30aded011f355f1eaaa851c2624ff65a787d10f0f",
+      "sha256": "ce4309473d68c30089b28a56b45bb86a2e51cc2eb3248db8d3abf70064c35a29",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4898,7 +4898,7 @@
       "name": "<EXTERNAL>::memcpy",
       "status": "written",
       "relative_path": "functions/0x11a058.c",
-      "sha256": "b5d720cac9738edce1b583944a84f37bb46542368257a9f3bde15950f72d37cd",
+      "sha256": "bc057edcf479dc495781f50c06662aaf46f85a69250e04e90f9d455733609dd2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4929,7 +4929,7 @@
       "name": "<EXTERNAL>::WriteAudioStreamBuffer",
       "status": "written",
       "relative_path": "functions/0x11a060.c",
-      "sha256": "bdd23ecb556279f1273d78e165132426e2277ddaf462db64aaebc6be98c45329",
+      "sha256": "157bb3c5b3cf9ce8a264426416d9eaf79015622c667d0df7bac45faf49a941f9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4960,7 +4960,7 @@
       "name": "<EXTERNAL>::ResetAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x11a068.c",
-      "sha256": "25cb9ecf3d7d9c67242fdba908e5249cf237c079b5b1cfaae1e8baf4528b1fef",
+      "sha256": "73c832ba8660d36aec9e869e2f0163363579e1af4f2049706542ab9bdb76c1fd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -4991,7 +4991,7 @@
       "name": "<EXTERNAL>::VideoEncGetParameter",
       "status": "written",
       "relative_path": "functions/0x11a070.c",
-      "sha256": "b176f8df10e0d5cae28c731be28689cfc3607991130cfb5555c3479b60768c5e",
+      "sha256": "a0d97ef5016c8fe85ce490dbf5c98088d21c9ab3ce02d0c85ef6bdf4332d3de7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5022,7 +5022,7 @@
       "name": "<EXTERNAL>::VideoEncDestroy",
       "status": "written",
       "relative_path": "functions/0x11a078.c",
-      "sha256": "d166d7e3ce9624b9c5429c6d69bab333f95a7166dd6e6979da4d216f73e7ee6d",
+      "sha256": "fdc26d25a53caf35bade3401f3c177b11a1d658fb37ba1eccadf3dd7582a15e3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5053,7 +5053,7 @@
       "name": "<EXTERNAL>::SemTimedWait",
       "status": "written",
       "relative_path": "functions/0x11a080.c",
-      "sha256": "214813bc79ce1b0249c446e6b4b0b64d67ee0525275129efe2994a721fb5c00c",
+      "sha256": "0a430124f68f1170bf7c189e8a5772ce70261e9b4c6884981b5df288862514e9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5084,7 +5084,7 @@
       "name": "<EXTERNAL>::__cxa_finalize",
       "status": "written",
       "relative_path": "functions/0x11a088.c",
-      "sha256": "c9b5d586077dbe46fdc3ee283017d42e4789f28258e1962f49d4af18c3a5a15e",
+      "sha256": "5624689d58f355bc59f2479489e267f9bf36dc77cb6a4d89d98b06faab7ae0b2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5115,7 +5115,7 @@
       "name": "<EXTERNAL>::_ITM_deregisterTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11a090.c",
-      "sha256": "1d9733427c3eb0b3b83e4cb31e0f110f45809b518078212c4c26dfc8afc392bc",
+      "sha256": "b3ac3341b85feaa2bcf76564623d834740bb5fdeb8e82e547209cf021e213042",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5146,7 +5146,7 @@
       "name": "<EXTERNAL>::VideoEncCreate",
       "status": "written",
       "relative_path": "functions/0x11a098.c",
-      "sha256": "a86679d3fb15f35c57fc83636b3557b0ce45df8680453d534a7d8c410194784a",
+      "sha256": "49d3d86b7926fa4a33a4433659a6c3bd6ce4cd059904fb8ee87f5020d87795bf",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5177,7 +5177,7 @@
       "name": "<EXTERNAL>::sem_destroy",
       "status": "written",
       "relative_path": "functions/0x11a0a0.c",
-      "sha256": "01fbb8c90f241fdeca508219ec9d12a53f0e400af750b0be819198d6360bdb12",
+      "sha256": "3d5e3715c7b47a507a53426c704415b6c7b65f6bd2ab91223fcb26b27db8e132",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5208,7 +5208,7 @@
       "name": "<EXTERNAL>::GetOneBitstreamFrame",
       "status": "written",
       "relative_path": "functions/0x11a0a8.c",
-      "sha256": "b10ae886e54b054224f26625b9ea7e0aadabdab4da1ea3fd7b12e8f5ce5890b3",
+      "sha256": "d4d9135030f9882c41f635af57656147f16e6a824714cffcfd52e0770b388289",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5239,7 +5239,7 @@
       "name": "<EXTERNAL>::CreateAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x11a0b0.c",
-      "sha256": "448d126a15832ac263b7c14539889e3126bf298f795d10ef876a28577b756c38",
+      "sha256": "5f62d3601f0cb86daeba273cc5b1c6a1775d7373fa1b3ff1467af6a5f50d2dee",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5270,7 +5270,7 @@
       "name": "<EXTERNAL>::_ITM_registerTMCloneTable",
       "status": "written",
       "relative_path": "functions/0x11a0b8.c",
-      "sha256": "e46c2671636a54fcdf50b04bc235a9191d6300f1ee3db650368cfb8c9ac76024",
+      "sha256": "9f1f506194986be147da8af8fe2735b1bb087e571880e9bed3be3dbe6afadc1a",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5301,7 +5301,7 @@
       "name": "<EXTERNAL>::abort",
       "status": "written",
       "relative_path": "functions/0x11a0c8.c",
-      "sha256": "c3b87232ea40b7c96958676e84b915fa9fcce006c5b020746167f8488429f19a",
+      "sha256": "cc979199d8af77a47e6b67b157c0d3ff316af312050046a27bf00508ac93bea9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5332,7 +5332,7 @@
       "name": "<EXTERNAL>::pthread_join",
       "status": "written",
       "relative_path": "functions/0x11a0d0.c",
-      "sha256": "614f030f88fa58894796eab2a63af322cb5e178c0e2989b596d5c73b4208a6ba",
+      "sha256": "bbc4cf57224a1b07da85292a6b7fadc363678aa2a0acab896ff81b44697936c4",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5363,7 +5363,7 @@
       "name": "<EXTERNAL>::usleep",
       "status": "written",
       "relative_path": "functions/0x11a0d8.c",
-      "sha256": "981c2945d7541f07abc7ae6821d8d34d7ec2067773622fcaf173943edb389c79",
+      "sha256": "4d307ad93b5ac7a0b72809ec5bdaad38896c16ee71eff7ae81e12a63f85b960c",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5394,7 +5394,7 @@
       "name": "<EXTERNAL>::DestroyAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x11a0e0.c",
-      "sha256": "07f9e9051bf14e1f468d33413c22cfc1b1568fa73e43cc6a57c0273f392278a9",
+      "sha256": "b3fdd1c7841d863d7140f6c543357620fe16e95867d4dce6b0f9537acbc2e14b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5425,7 +5425,7 @@
       "name": "<EXTERNAL>::VideoEncodeOneFrame",
       "status": "written",
       "relative_path": "functions/0x11a0e8.c",
-      "sha256": "fab665c7b2a03d53dddd710b28b212e7c65347809d47c9b1a23d8c3db2ae4902",
+      "sha256": "3201df2e44b3780f04ffeac65d848f630fbcaad553533bb874dda5614b5d6ff9",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5456,7 +5456,7 @@
       "name": "<EXTERNAL>::VideoEncUnInit",
       "status": "written",
       "relative_path": "functions/0x11a0f0.c",
-      "sha256": "e631afe0ac3cdb9051ca0883f7b284e3c7d7c0701424f26d2f63dd0470c2e804",
+      "sha256": "611acbe5e4e0527823aa68982aead4bf27c83b9d0fa6dfb113fdba6d306b356b",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5487,7 +5487,7 @@
       "name": "<EXTERNAL>::malloc",
       "status": "written",
       "relative_path": "functions/0x11a0f8.c",
-      "sha256": "080d91ea22e5421e4e9ddc82bc6ecc4af274cffb50a39bf293a346a39fc66bd2",
+      "sha256": "e7a69b190709d3a1325ae5f0e18c399b309eb67767a6b331c9507f3a506c68d5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5518,7 +5518,7 @@
       "name": "<EXTERNAL>::sem_init",
       "status": "written",
       "relative_path": "functions/0x11a100.c",
-      "sha256": "29ebe9256e63ebc9bd36dad0717d3223df5a21a339573e7c0363c9f3dba6425d",
+      "sha256": "dc1e70cd1fb8cce48d5135396035d5ae1fe56e0e6a2265ff41cd6b1f3d575c43",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5549,7 +5549,7 @@
       "name": "<EXTERNAL>::MemAdapterGetOpsS",
       "status": "written",
       "relative_path": "functions/0x11a108.c",
-      "sha256": "953f61582be59013fcbbc92527897d0b6667517832a0917fbd3be9ff5471fb19",
+      "sha256": "ac830fd46ce2df7c4a2eb971ff373b00eea181fa5333b88f2f73daef0e071ba7",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5580,7 +5580,7 @@
       "name": "<EXTERNAL>::sem_post",
       "status": "written",
       "relative_path": "functions/0x11a110.c",
-      "sha256": "cf5b2d66815627a2ae6d13004a405e9b73522673b0ad15f3076ed79a01b32db4",
+      "sha256": "a1b6d5b6e7bdae6d05358382c67e2e70a343e321e9cc222d56d0ee2d311127f0",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5611,7 +5611,7 @@
       "name": "<EXTERNAL>::pthread_create",
       "status": "written",
       "relative_path": "functions/0x11a118.c",
-      "sha256": "876ce3726191ccbc42bf6b160295e493372d71b3b644096b112c889f7e420484",
+      "sha256": "6e6472a5aee298f5ea11fd365aeeac49e2a8205f98960c8040e1c560de1618c5",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5642,7 +5642,7 @@
       "name": "<EXTERNAL>::AwMessageQueueGetMessage",
       "status": "written",
       "relative_path": "functions/0x11a120.c",
-      "sha256": "4eab0af41d1a268faa85c78b2c4375c2a50c495ac0d88ae3c31557644b6f22b1",
+      "sha256": "6f7bb5e15c1a236c44784cc6c1fc06ae83ff9793f1ad74ae2385c32ca74e4dcd",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5673,7 +5673,7 @@
       "name": "<EXTERNAL>::VideoEncSetParameter",
       "status": "written",
       "relative_path": "functions/0x11a128.c",
-      "sha256": "4741cb175ec19e03bd85d38f22021aebedbcb247b17113c60ce287e9d75775e4",
+      "sha256": "8f375b46284dae46383b2e1c14856b2656e5ea5d7fdfff75ab395863a802e8a3",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5704,7 +5704,7 @@
       "name": "<EXTERNAL>::GetOneAllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a130.c",
-      "sha256": "85e1794fb5028f88588d7eb9bc14871523d47b4ea3b2e29604a27f75417ce47b",
+      "sha256": "92bf8490fc8b7ade9352b53de35a04b2ecb9f9d4584e54cab5e8133053e744ac",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5735,7 +5735,7 @@
       "name": "<EXTERNAL>::AwMessageQueueGetCount",
       "status": "written",
       "relative_path": "functions/0x11a138.c",
-      "sha256": "b259940527e74177abec03edc817a66ee659979b5698b9896f6d0baa21b0e16a",
+      "sha256": "df80609f5c27944706f7204bd2648cced89c592b651f0496aa17a6de6f72f597",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5766,7 +5766,7 @@
       "name": "<EXTERNAL>::AllocInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a140.c",
-      "sha256": "f2dc4df4dc5f2d5f0e1d61b34be27a2172560de60465fb922172b2300ff188a1",
+      "sha256": "9dff0b5fb0c97095be1e50062548655bfd53147d101bca7b33f8131f047aa20d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5797,7 +5797,7 @@
       "name": "<EXTERNAL>::free",
       "status": "written",
       "relative_path": "functions/0x11a148.c",
-      "sha256": "663d90fdcd9c6daec2b2a3194afd8773ccc0ae518f7a1abdbed15629dfc87958",
+      "sha256": "865b2027e6ecac40b034b15d8b3e15c8b68e40502a4d24718631baeae98833cc",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5828,7 +5828,7 @@
       "name": "<EXTERNAL>::puts",
       "status": "written",
       "relative_path": "functions/0x11a150.c",
-      "sha256": "68327460e039685bdf25a0a4c24b41b81cb9fe4bcac31dda3415b0dd05eaf77e",
+      "sha256": "e0e70813f3b212e180f65fa69fb8ef106cfae5df1ea711e4b106c9ad95c4fa02",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5859,7 +5859,7 @@
       "name": "<EXTERNAL>::printf",
       "status": "written",
       "relative_path": "functions/0x11a158.c",
-      "sha256": "b08cb5457e461678829bdb6c41965ce2fa74255e86824a4a544ad6f1308d89a8",
+      "sha256": "b627650f2b035999556ad6a5c836f5f410f2d993f57f36f16ccdcce2053e9756",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5890,7 +5890,7 @@
       "name": "<EXTERNAL>::ValidBitstreamFrameNum",
       "status": "written",
       "relative_path": "functions/0x11a160.c",
-      "sha256": "69bfb105d6e9f88d8f4dc050fc3cecad311d45f6334cd0b148b4e14afe262b90",
+      "sha256": "e01b9235dcc20e63539e0bc8103b4f9f82f92965b9dddbb30f3366cf42ce0eef",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5921,7 +5921,7 @@
       "name": "<EXTERNAL>::AlreadyUsedInputBuffer",
       "status": "written",
       "relative_path": "functions/0x11a168.c",
-      "sha256": "c1126a8645de388f522bc261319ac8ad98f9c26b7d107f6e1336f37bde1324d2",
+      "sha256": "4c57c78a395ab92914527668df5c529656882ba81b65efb52606ef97e89a3712",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5952,7 +5952,7 @@
       "name": "<EXTERNAL>::RequestAudioFrameBuffer",
       "status": "written",
       "relative_path": "functions/0x11a170.c",
-      "sha256": "532073b0d2506086a52d18b7b5db9970e29c51f3a274dfcec51bca572fcb058c",
+      "sha256": "d218ef663acf91e1f3753040f0b884b507b14a3f18c7905ff14295801f19e1d2",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -5983,7 +5983,7 @@
       "name": "<EXTERNAL>::InitializeAudioEncoder",
       "status": "written",
       "relative_path": "functions/0x11a178.c",
-      "sha256": "5b96f3a14534ab73a208397ee1d581a53a8ca989693099f072b86a50988eebbb",
+      "sha256": "a70a40f46b0336140446e55f4aeb634fd25f34b9ae380669f7a93cfebed758be",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6014,7 +6014,7 @@
       "name": "<EXTERNAL>::AwMessageQueueDestroy",
       "status": "written",
       "relative_path": "functions/0x11a180.c",
-      "sha256": "b4337af7716b2f3d0b37d00acf4994ba0b3e5a8edd66e86638375d1f928d62ce",
+      "sha256": "232ad783d6a20cdece23f80ccc91dd2bb7a674db309a858c5e1d5773721dcfe6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6045,7 +6045,7 @@
       "name": "<EXTERNAL>::AwMessageQueueCreate__",
       "status": "written",
       "relative_path": "functions/0x11a188.c",
-      "sha256": "34e21f08bf5a29261eb9b50ef4484c24b0891b4247223a7f57a52b5510bbcdd1",
+      "sha256": "f68d73feaa94e3c67d2fa31115d904af97b132a45926a25e6aa8cb386565939d",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"
@@ -6076,7 +6076,7 @@
       "name": "<EXTERNAL>::memset",
       "status": "written",
       "relative_path": "functions/0x11a190.c",
-      "sha256": "81d97b7a6c4ca66df75e6b8c76229aa6c90a4581f136cde6e10fdf5cb40c7545",
+      "sha256": "62be15fdf54119d0591c6ffaa928a29d8b3f0d79cab1e5aed29a01e3d85fa7d6",
       "provider_source": {
         "status": "unknown",
         "reason": "source_not_available"

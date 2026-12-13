@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wait。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::wait
 // address: 0x22e900

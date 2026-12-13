@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、operator_new__ 的调用。
 // rea decompile_all
 // name: CarbitECSDK::EC_ParseH264Header
 // address: 0x300d28

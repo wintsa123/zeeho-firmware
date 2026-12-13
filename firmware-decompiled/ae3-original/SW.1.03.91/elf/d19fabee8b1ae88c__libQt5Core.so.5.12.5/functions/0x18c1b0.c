@@ -1,3 +1,4 @@
+// 功能：QIODevice：设置 CurrentReadChannel。
 // rea decompile_all
 // name: QIODevice::setCurrentReadChannel
 // address: 0x18c1b0

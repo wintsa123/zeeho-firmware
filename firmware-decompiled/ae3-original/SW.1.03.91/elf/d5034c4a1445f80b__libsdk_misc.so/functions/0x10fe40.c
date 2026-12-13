@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getEmptyString、utf32_to_utf8_length 的调用。
 // rea decompile_all
 // name: android::allocFromUTF32
 // address: 0x10fe40

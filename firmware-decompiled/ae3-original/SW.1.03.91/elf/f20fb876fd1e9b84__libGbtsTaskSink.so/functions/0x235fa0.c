@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetHvxcSpecificConfig，不传入参数。
 // rea decompile_all
 // name: GetHvxcSpecificConfig
 // address: 0x235fa0

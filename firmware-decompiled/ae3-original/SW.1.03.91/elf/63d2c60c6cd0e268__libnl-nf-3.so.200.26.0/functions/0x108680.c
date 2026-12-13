@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnlmsg_ct_parse，不传入参数。
 // rea decompile_all
 // name: nfnlmsg_ct_parse
 // address: 0x108680

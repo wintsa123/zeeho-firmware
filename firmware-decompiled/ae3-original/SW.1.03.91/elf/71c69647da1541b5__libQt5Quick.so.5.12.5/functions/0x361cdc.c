@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::height 的调用。
 // rea decompile_all
 // name: FUN_00361cdc
 // address: 0x361cdc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_get_fieldbuffer，不传入参数。
 // rea decompile_all
 // name: _nc_get_fieldbuffer
 // address: 0x103510

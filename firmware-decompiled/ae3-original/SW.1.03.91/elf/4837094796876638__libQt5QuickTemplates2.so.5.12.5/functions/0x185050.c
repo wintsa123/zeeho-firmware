@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 文本。
 // rea decompile_all
 // name: QQuickPalette::setText
 // address: 0x185050

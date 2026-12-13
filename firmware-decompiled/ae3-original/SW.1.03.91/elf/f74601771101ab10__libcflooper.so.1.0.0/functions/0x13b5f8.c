@@ -1,3 +1,4 @@
+// 功能：Message：设置 Target。
 // rea decompile_all
 // name: mmi::utils::Message::setTarget
 // address: 0x13b5f8

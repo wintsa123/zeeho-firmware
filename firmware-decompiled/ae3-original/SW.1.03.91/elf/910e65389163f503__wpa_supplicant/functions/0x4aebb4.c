@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 if_nametoindex、nla_put 的调用。
 // rea decompile_all
 // name: FUN_004aebb4
 // address: 0x4aebb4

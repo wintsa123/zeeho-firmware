@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_credentials_clear，不传入参数。
 // rea decompile_all
 // name: gnutls_credentials_clear
 // address: 0x12e6e0

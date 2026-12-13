@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathAngleArc 的 radiusYChanged 信号。
 // rea decompile_all
 // name: QQuickPathAngleArc::radiusYChanged
 // address: 0x257b98

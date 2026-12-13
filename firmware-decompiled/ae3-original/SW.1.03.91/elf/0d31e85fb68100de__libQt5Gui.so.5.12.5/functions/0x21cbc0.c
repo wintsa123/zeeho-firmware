@@ -1,3 +1,4 @@
+// 功能：发出 QInputMethod 的 inputDirectionChanged 信号。
 // rea decompile_all
 // name: QInputMethod::inputDirectionChanged
 // address: 0x21cbc0

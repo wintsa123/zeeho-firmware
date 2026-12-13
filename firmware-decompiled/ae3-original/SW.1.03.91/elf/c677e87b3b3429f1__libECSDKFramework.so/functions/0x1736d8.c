@@ -1,3 +1,4 @@
+// 功能：IECToolKitListener：处理 QueryGPS 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::IECToolKitListener::onQueryGPS
 // address: 0x1736d8

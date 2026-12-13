@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickItemView::preferredHighlightBegin
 // address: 0x34fba0

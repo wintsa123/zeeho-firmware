@@ -1,3 +1,4 @@
+// 功能：构造 QQuickKeyNavigationAttached 对象。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::QQuickKeyNavigationAttached
 // address: 0x2b39dc

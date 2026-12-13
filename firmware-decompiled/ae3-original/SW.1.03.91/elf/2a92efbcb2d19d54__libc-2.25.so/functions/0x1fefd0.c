@@ -1,3 +1,4 @@
+// 功能：功能未能确认；间接跳转在伪代码中表示为通过 _DAT_0024d0e0 的调用。
 // rea decompile_all
 // name: _dl_mcount_wrapper
 // address: 0x1fefd0

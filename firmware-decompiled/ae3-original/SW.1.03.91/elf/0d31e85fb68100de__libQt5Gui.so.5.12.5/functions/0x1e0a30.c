@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTimer::singleShot。
 // rea decompile_all
 // name: <EXTERNAL>::QTimer::singleShot
 // address: 0x1e0a30

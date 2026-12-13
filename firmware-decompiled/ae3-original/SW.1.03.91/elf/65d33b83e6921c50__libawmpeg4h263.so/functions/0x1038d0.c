@@ -1,3 +1,4 @@
+// 功能：调用 Mp4BlockInter 并返回其结果。
 // rea decompile_all
 // name: Mp4BlockInter
 // address: 0x1038d0

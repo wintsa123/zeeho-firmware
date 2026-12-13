@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CHME_GetConHandleBdAddr，不传入参数。
 // rea decompile_all
 // name: CHME_GetConHandleBdAddr
 // address: 0x23fb30

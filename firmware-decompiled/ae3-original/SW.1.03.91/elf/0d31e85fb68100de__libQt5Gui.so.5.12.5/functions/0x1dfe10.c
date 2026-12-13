@@ -1,3 +1,4 @@
+// 功能：将调用转交给 requested。
 // rea decompile_all
 // name: QPlatformInputContextFactory::requested
 // address: 0x1dfe10

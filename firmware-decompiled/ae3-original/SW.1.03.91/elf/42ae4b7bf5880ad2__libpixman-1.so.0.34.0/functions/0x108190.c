@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_region_intersect，不传入参数。
 // rea decompile_all
 // name: pixman_region_intersect
 // address: 0x108190

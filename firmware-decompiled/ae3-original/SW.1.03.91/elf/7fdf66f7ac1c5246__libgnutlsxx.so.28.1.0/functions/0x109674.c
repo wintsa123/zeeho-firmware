@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_psk_server_get_username。
 // rea decompile_all
 // name: gnutls::server_session::get_psk_username
 // address: 0x109674

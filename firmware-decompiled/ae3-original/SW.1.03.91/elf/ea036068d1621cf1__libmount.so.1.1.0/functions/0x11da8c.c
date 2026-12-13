@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011d740。
 // rea decompile_all
 // name: mnt_context_enable_rdonly_umount
 // address: 0x11da8c

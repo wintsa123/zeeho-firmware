@@ -1,3 +1,4 @@
+// 功能：调用 HevcConstuctFrameRps 并返回其结果。
 // rea decompile_all
 // name: HevcConstuctFrameRps
 // address: 0x103260

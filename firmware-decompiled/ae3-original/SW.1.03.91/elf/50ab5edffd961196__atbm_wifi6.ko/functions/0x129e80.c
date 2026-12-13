@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、atbm_send_deauth_disossicate 的调用。
 // rea decompile_all
 // name: atbm_ioctl_send_deauth
 // address: 0x129e80

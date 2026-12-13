@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_bwexpander，不传入参数。
 // rea decompile_all
 // name: silk_bwexpander
 // address: 0x106180

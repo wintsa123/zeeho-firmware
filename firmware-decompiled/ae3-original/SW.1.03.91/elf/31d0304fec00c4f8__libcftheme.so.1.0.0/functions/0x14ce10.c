@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<Json::StreamWriter*,std::default_delete<Json::StreamWriter>>::tuple<Json::StreamWriter*,std::default_delete<Json::StreamWriter>,true>
 // address: 0x14ce10

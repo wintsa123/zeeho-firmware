@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 execution::bad_executor::bad_executor 的调用。
 // rea decompile_all
 // name: asio::detail::throw_exception<asio::execution::bad_executor>
 // address: 0x20d8b8

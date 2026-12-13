@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nla_len。
 // rea decompile_all
 // name: <EXTERNAL>::nla_len
 // address: 0x11a350

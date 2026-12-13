@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AACGetNextFrame，不传入参数。
 // rea decompile_all
 // name: AACGetNextFrame
 // address: 0x238d90

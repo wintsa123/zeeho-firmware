@@ -1,3 +1,4 @@
+// 功能：重置 DateTime。
 // rea decompile_all
 // name: resetDateTime
 // address: 0x10cf34

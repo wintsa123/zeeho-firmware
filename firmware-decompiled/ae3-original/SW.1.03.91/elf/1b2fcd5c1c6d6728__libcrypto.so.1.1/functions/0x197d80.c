@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen64、strchr 的调用。
 // rea decompile_all
 // name: BIO_new_file
 // address: 0x197d80

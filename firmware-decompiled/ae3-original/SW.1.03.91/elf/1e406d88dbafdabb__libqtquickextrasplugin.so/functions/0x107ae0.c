@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPicture::load。
 // rea decompile_all
 // name: <EXTERNAL>::QPicture::load
 // address: 0x107ae0

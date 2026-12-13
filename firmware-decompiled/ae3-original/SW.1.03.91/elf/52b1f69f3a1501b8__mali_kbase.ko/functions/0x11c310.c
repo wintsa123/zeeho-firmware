@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、vunmap 的调用。
 // rea decompile_all
 // name: kbase_vunmap
 // address: 0x11c310

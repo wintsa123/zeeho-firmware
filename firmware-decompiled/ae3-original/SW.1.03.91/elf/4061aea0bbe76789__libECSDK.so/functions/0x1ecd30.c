@@ -1,3 +1,4 @@
+// 功能：将调用转交给 makeEvent。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::makeEvent
 // address: 0x1ecd30

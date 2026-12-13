@@ -1,3 +1,4 @@
+// 功能：QPen：比较两个值是否相等。
 // rea decompile_all
 // name: QPen::operator==
 // address: 0x358fb0

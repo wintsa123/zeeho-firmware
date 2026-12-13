@@ -1,3 +1,4 @@
+// 功能：将调用转交给 harm_code，不传入参数。
 // rea decompile_all
 // name: harm_code
 // address: 0x1043b0

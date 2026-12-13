@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoEncUnInit。
 // rea decompile_all
 // name: <EXTERNAL>::VideoEncUnInit
 // address: 0x102430

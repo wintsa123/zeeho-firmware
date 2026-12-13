@@ -1,3 +1,4 @@
+// 功能：析构 QInputMethodQueryEvent 对象。
 // rea decompile_all
 // name: QInputMethodQueryEvent::~QInputMethodQueryEvent
 // address: 0x21a1b0

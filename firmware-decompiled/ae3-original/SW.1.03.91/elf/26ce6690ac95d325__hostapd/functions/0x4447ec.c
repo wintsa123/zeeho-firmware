@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 == 3 || param_1 == 9 的值。
 // rea decompile_all
 // name: FUN_004447ec
 // address: 0x4447ec

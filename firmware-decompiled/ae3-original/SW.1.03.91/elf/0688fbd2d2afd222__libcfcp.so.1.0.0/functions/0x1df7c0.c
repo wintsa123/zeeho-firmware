@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncPropertiesToServer。
 // rea decompile_all
 // name: mmi::cp::CpManager::syncPropertiesToServer
 // address: 0x1df7c0

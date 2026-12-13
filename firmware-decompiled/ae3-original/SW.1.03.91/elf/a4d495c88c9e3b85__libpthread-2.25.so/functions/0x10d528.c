@@ -1,3 +1,4 @@
+// 功能：通知条件变量的等待者。
 // rea decompile_all
 // name: pthread_cond_signal
 // address: 0x10d528

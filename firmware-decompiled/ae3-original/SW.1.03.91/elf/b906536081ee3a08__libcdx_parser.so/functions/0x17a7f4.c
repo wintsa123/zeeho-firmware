@@ -1,3 +1,4 @@
+// 功能：解析 ByteRange。
 // rea decompile_all
 // name: parseByteRange
 // address: 0x17a7f4

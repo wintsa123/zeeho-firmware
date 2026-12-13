@@ -1,3 +1,4 @@
+// 功能：将调用转交给 descent。
 // rea decompile_all
 // name: QRawFont::descent
 // address: 0x1ed1e0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_pcm_hw_params_get_channels。
 // rea decompile_all
 // name: <EXTERNAL>::snd_pcm_hw_params_get_channels
 // address: 0x1ac790

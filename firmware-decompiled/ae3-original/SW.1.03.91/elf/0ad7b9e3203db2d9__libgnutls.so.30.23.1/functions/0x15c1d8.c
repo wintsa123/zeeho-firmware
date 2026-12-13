@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffb1e。
 // rea decompile_all
 // name: gnutls_x509_trust_list_add_system_trust
 // address: 0x15c1d8

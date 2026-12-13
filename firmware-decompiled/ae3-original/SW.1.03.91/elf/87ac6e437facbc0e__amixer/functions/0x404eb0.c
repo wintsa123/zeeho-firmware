@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_ascii_elem_id_get 的调用。
 // rea decompile_all
 // name: FUN_00404eb0
 // address: 0x404eb0

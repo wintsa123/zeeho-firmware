@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessible::isActive。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessible::isActive
 // address: 0x2132a0

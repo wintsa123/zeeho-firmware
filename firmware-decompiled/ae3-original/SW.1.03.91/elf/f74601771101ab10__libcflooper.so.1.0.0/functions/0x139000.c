@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_clear。
 // rea decompile_all
 // name: std::__cxx11::_List_base<mmi::utils::Looper::Event,std::allocator<mmi::utils::Looper::Event>>::_M_clear
 // address: 0x139000

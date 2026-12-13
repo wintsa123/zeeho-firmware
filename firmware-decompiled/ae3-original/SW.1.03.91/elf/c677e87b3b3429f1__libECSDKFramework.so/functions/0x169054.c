@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
 // rea decompile_all
 // name: FUN_00169054
 // address: 0x169054

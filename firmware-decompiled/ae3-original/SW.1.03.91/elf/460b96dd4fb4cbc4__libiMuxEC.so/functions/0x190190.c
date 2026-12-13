@@ -1,3 +1,4 @@
+// 功能：调用 BUF_strlcpy 并返回其结果。
 // rea decompile_all
 // name: BUF_strlcpy
 // address: 0x190190

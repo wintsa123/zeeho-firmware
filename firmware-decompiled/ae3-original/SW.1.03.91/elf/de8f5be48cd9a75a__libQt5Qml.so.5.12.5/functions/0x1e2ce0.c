@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001e2b70。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::visit
 // address: 0x1e2ce0

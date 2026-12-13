@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 phash_create、hash_insert 的调用。
 // rea decompile_all
 // name: phash_insert
 // address: 0x44a900

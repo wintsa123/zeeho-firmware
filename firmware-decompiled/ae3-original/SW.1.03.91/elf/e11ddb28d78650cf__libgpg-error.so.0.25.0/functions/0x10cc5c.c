@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strchr、unsetenv 的调用。
 // rea decompile_all
 // name: gpgrt_setenv
 // address: 0x10cc5c

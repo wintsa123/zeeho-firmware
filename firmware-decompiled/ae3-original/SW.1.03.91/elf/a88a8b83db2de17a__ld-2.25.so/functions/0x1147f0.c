@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 pcVar1 + 3。
 // rea decompile_all
 // name: _dl_next_ld_env_entry
 // address: 0x1147f0

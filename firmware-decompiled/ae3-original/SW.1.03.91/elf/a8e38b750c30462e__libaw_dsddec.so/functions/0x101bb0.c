@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsd_sample_frequency，不传入参数。
 // rea decompile_all
 // name: dsd_sample_frequency
 // address: 0x101bb0

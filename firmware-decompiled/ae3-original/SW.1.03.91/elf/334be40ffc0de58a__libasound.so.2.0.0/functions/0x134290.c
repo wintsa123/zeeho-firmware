@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_sw_params_get_sleep_min，不传入参数。
 // rea decompile_all
 // name: snd_pcm_sw_params_get_sleep_min
 // address: 0x134290

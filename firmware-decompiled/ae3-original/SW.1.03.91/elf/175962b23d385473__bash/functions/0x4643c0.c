@@ -1,3 +1,4 @@
+// 功能：读取 working_directory。
 // rea decompile_all
 // name: get_working_directory
 // address: 0x4643c0

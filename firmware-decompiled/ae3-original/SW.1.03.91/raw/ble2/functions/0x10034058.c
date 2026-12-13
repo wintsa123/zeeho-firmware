@@ -1,3 +1,4 @@
+// 功能：功能未能确认；间接跳转在伪代码中表示为通过 DAT_1003405c 的调用。
 // rea decompile_all
 // name: thunk_FUN_1002ac44
 // address: 0x10034058

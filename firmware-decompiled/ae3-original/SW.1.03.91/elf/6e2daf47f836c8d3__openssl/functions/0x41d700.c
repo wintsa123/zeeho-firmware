@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_meth_set_destroy。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_meth_set_destroy
 // address: 0x41d700

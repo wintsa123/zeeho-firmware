@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::onMessageReceived
 // address: 0x1456c8

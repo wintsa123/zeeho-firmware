@@ -1,3 +1,4 @@
+// 功能：将调用转交给 absoluteDir。
 // rea decompile_all
 // name: QFileInfo::absoluteDir
 // address: 0x187f30

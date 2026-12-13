@@ -1,3 +1,4 @@
+// 功能：QOpenGLCustomShaderStage：设置 Inactive。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::setInactive
 // address: 0x1dff90

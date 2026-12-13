@@ -1,3 +1,4 @@
+// 功能：将调用转交给 socket。
 // rea decompile_all
 // name: QSocketNotifier::socket
 // address: 0x18b560

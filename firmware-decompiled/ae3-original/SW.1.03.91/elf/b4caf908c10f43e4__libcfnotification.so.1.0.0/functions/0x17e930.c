@@ -1,3 +1,4 @@
+// 功能：构造 lock_guard 对象。
 // rea decompile_all
 // name: std::lock_guard<std::mutex>::lock_guard
 // address: 0x17e930

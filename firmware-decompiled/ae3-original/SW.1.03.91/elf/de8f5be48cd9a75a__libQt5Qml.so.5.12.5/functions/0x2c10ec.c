@@ -1,3 +1,4 @@
+// 功能：QQmlEnginePrivate：注册 FinalizeCallback。
 // rea decompile_all
 // name: QQmlEnginePrivate::registerFinalizeCallback
 // address: 0x2c10ec

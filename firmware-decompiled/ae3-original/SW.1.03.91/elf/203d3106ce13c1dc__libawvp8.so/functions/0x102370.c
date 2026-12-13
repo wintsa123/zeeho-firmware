@@ -1,3 +1,4 @@
+// 功能：调用 vp8_dc_uv_quant 并返回其结果。
 // rea decompile_all
 // name: vp8_dc_uv_quant
 // address: 0x102370

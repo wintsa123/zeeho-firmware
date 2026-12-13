@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Uncouple_SBREnvelope，不传入参数。
 // rea decompile_all
 // name: Uncouple_SBREnvelope
 // address: 0x1030f0

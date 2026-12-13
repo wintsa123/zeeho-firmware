@@ -1,3 +1,4 @@
+// 功能：BaseService：初始化 RpcServer。
 // rea decompile_all
 // name: mmi::utils::BaseService::initRpcServer
 // address: 0x13ca3c

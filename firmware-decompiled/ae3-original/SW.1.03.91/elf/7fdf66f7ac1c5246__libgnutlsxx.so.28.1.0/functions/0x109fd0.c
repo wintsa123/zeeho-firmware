@@ -1,3 +1,4 @@
+// 功能：exception：读取 code。
 // rea decompile_all
 // name: gnutls::exception::get_code
 // address: 0x109fd0

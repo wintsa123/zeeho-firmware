@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtBslHouseCleaning 消息。
 // rea decompile_all
 // name: CsrBtBslHouseCleaningSer
 // address: 0x4305a4

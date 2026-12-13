@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 particleSizeChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::particleSizeChanged
 // address: 0x130a1c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_Prime_rehash_policy::_M_next_bkt 的调用。
 // rea decompile_all
 // name: FUN_001996a0
 // address: 0x1996a0

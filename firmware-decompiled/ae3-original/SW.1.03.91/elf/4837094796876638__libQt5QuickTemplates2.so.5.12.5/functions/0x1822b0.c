@@ -1,3 +1,4 @@
+// 功能：将调用转交给 standardButtonsChanged。
 // rea decompile_all
 // name: QQuickDialog::standardButtonsChanged
 // address: 0x1822b0

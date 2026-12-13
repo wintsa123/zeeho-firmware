@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4Divx311SetBuffer。
 // rea decompile_all
 // name: Mp4Divx311SetBuffer
 // address: 0x1048c0

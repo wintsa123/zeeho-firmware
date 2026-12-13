@@ -1,3 +1,4 @@
+// 功能：NetManagerService：停止 RpcService。
 // rea decompile_all
 // name: mmi::net::NetManagerService::stopRpcService
 // address: 0x163cf0

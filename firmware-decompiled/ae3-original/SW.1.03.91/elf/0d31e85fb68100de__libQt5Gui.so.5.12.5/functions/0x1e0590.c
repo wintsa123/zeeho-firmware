@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arcPoints。
 // rea decompile_all
 // name: QTriangulatingStroker::arcPoints
 // address: 0x1e0590

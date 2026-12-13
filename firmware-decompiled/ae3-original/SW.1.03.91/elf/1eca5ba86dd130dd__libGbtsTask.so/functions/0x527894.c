@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTlsConnectionCreateCfm 消息。
 // rea decompile_all
 // name: CsrTlsConnectionCreateCfmSer
 // address: 0x527894

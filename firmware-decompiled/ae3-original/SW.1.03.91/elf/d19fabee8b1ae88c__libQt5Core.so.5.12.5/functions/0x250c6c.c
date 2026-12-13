@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00250b2c。
 // rea decompile_all
 // name: QDir::exists
 // address: 0x250c6c

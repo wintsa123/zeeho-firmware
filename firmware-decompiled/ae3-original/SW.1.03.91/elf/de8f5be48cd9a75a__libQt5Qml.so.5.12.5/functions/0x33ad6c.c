@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlTableInstanceModel::metaObject
 // address: 0x33ad6c

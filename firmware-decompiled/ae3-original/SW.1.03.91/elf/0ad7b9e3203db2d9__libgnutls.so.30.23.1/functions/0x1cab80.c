@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、gnutls_ocsp_resp_get_signature_algorithm 的调用。
 // rea decompile_all
 // name: FUN_001cab80
 // address: 0x1cab80

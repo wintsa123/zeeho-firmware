@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 discarded 信号。
 // rea decompile_all
 // name: QQuickDialog::discarded
 // address: 0x1dd27c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pan_disconnect，不传入参数。
 // rea decompile_all
 // name: pan_disconnect
 // address: 0x235f20

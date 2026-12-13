@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_hctl_ctl。
 // rea decompile_all
 // name: <EXTERNAL>::snd_hctl_ctl
 // address: 0x4058a0

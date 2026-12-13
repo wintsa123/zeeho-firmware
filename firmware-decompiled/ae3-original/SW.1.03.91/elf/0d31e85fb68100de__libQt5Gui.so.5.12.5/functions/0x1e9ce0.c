@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasAlpha。
 // rea decompile_all
 // name: QSurfaceFormat::hasAlpha
 // address: 0x1e9ce0

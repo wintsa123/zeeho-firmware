@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_cipher_get_name。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_cipher_get_name
 // address: 0x102f80

@@ -1,3 +1,4 @@
+// 功能：析构 QQuickActionGroup 对象。
 // rea decompile_all
 // name: QQuickActionGroup::~QQuickActionGroup
 // address: 0x185410

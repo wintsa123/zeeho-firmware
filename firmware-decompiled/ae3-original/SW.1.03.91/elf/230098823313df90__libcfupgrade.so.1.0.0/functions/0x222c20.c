@@ -1,3 +1,4 @@
+// 功能：upgrade：写入 String。
 // rea decompile_all
 // name: mmi::upgrade::writeString
 // address: 0x222c20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxStreamControl、AwMessageQueuePostMessage 的调用。
 // rea decompile_all
 // name: httpStreamPause
 // address: 0x10a4dc

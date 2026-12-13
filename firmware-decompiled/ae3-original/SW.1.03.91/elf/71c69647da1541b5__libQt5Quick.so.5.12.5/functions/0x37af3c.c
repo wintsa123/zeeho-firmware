@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 vertexShaderChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::vertexShaderChanged
 // address: 0x37af3c

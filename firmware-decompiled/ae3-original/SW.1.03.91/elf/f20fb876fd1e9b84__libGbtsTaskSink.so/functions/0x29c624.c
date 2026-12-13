@@ -1,3 +1,4 @@
+// 功能：处理 BslConnectInd。
 // rea decompile_all
 // name: handleBslConnectInd
 // address: 0x29c624

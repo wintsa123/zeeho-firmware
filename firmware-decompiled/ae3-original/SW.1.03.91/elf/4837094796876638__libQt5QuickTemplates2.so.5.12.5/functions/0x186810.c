@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::toInt。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::toInt
 // address: 0x186810

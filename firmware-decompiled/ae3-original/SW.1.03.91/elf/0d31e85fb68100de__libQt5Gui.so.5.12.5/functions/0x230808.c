@@ -1,3 +1,4 @@
+// 功能：析构 QBasicDrag 对象。
 // rea decompile_all
 // name: QBasicDrag::~QBasicDrag
 // address: 0x230808

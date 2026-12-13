@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：设置 Env。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::setEnv
 // address: 0x224280

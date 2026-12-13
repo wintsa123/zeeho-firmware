@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspTxMsgInitRead、CsrAbcspTxMsgLength 的调用。
 // rea decompile_all
 // name: FUN_001acc70
 // address: 0x1acc70

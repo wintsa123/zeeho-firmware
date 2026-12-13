@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qvsnprintf、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_0035810c
 // address: 0x35810c

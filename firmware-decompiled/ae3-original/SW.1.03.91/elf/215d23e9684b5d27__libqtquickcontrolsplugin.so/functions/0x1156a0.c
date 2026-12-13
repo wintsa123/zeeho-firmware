@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setPosition。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setPosition
 // address: 0x1156a0

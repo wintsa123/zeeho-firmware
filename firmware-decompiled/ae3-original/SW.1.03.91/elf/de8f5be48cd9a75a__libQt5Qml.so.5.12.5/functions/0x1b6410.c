@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare。
 // rea decompile_all
 // name: QHashedString::compare
 // address: 0x1b6410

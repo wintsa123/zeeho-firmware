@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_sm_remote_ssp_controller_support 的调用。
 // rea decompile_all
 // name: dm_acl_hci_remote_supported_features
 // address: 0x4d0eb0

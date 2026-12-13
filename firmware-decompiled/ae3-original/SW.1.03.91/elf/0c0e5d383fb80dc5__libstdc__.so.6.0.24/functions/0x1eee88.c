@@ -1,3 +1,4 @@
+// 功能：ofstream：交换对象内容。
 // rea decompile_all
 // name: std::ofstream::swap
 // address: 0x1eee88

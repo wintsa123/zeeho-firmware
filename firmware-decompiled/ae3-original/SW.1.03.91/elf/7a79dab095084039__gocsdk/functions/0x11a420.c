@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Bcm_Send_HCI_High_priority_Connection。
 // rea decompile_all
 // name: <EXTERNAL>::Bcm_Send_HCI_High_priority_Connection
 // address: 0x11a420

@@ -1,3 +1,4 @@
+// 功能：更新 RCModel。
 // rea decompile_all
 // name: updateRCModel
 // address: 0x105fc0

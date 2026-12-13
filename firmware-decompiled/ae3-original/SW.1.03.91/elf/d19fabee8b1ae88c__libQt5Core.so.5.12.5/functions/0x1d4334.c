@@ -1,3 +1,4 @@
+// 功能：QDate：判断是否为 Valid。
 // rea decompile_all
 // name: QDate::isValid
 // address: 0x1d4334

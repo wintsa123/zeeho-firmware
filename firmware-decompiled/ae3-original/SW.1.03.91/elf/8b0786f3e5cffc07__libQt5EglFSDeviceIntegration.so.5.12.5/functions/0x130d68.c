@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformSurface::surface、QSurface::surfaceClass 的调用。
 // rea decompile_all
 // name: QEglFSContext::eglSurfaceForPlatformSurface
 // address: 0x130d68

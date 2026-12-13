@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 bsdBlindSpotMonitoringChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::bsdBlindSpotMonitoringChanged
 // address: 0x6ca008

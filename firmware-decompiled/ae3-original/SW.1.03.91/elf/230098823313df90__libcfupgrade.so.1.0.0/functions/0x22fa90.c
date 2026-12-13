@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::upgrade::IOtaObserver>>>::destroy<std::weak_ptr<mmi::upgrade::IOtaObserver>>
 // address: 0x22fa90

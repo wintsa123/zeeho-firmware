@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1 + ((ulong)(*param_1 + 3) & 0x1fffc) 的值。
 // rea decompile_all
 // name: mnl_attr_next
 // address: 0x102794

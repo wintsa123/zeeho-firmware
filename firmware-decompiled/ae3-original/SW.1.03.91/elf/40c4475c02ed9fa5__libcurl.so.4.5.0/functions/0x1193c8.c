@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_multi_remove_handle、curl_multi_cleanup 的调用。
 // rea decompile_all
 // name: FUN_001193c8
 // address: 0x1193c8

@@ -1,3 +1,4 @@
+// 功能：取得父进程标识。
 // rea decompile_all
 // name: getppid
 // address: 0x19e5e0

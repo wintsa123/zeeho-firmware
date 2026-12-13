@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_3 写入 lVar2 偏移 0x290 处的操作。
 // rea decompile_all
 // name: dtls1_set_message_header
 // address: 0x21bf60

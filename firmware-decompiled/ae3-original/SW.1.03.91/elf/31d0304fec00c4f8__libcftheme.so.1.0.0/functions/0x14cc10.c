@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：解析 LedJson。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::parseLedJson
 // address: 0x14cc10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 overline。
 // rea decompile_all
 // name: QFont::overline
 // address: 0x1ed3a0

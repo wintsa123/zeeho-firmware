@@ -1,3 +1,4 @@
+// 功能：判断是否为 CharDigit。
 // rea decompile_all
 // name: isCharDigit
 // address: 0x1022e4

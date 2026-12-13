@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::operator=。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::operator=
 // address: 0x1866e0

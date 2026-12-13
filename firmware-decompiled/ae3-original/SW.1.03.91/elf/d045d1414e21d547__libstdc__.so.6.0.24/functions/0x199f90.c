@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstring::_S_construct<wchar_t_const*>
 // address: 0x199f90

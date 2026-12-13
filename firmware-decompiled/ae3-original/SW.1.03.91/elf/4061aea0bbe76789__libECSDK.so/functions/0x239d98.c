@@ -1,3 +1,4 @@
+// 功能：ECContext：读取 AoaInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getAoaInfo
 // address: 0x239d98

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 osup_get_number_of_cpu_cores、pthread_mutex_init 的调用。
 // rea decompile_all
 // name: FUN_00354f00
 // address: 0x354f00

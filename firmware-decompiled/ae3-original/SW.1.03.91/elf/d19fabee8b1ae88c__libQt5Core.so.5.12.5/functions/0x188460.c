@@ -1,3 +1,4 @@
+// 功能：析构 QTextCodec 对象。
 // rea decompile_all
 // name: QTextCodec::~QTextCodec
 // address: 0x188460

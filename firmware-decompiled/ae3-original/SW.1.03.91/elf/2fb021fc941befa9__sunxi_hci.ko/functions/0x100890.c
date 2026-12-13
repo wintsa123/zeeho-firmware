@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、regulator_put 的调用。
 // rea decompile_all
 // name: exit_sunxi_hci
 // address: 0x100890

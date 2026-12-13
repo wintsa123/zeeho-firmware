@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 ContinuousPictureCnt。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setContinuousPictureCnt
 // address: 0x128a34

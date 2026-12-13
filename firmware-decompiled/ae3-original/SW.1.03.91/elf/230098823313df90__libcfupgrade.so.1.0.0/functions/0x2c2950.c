@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 TesterPresent。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendTesterPresent
 // address: 0x2c2950

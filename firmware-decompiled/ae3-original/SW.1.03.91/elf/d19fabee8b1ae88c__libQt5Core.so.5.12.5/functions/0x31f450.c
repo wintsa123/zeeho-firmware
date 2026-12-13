@@ -1,3 +1,4 @@
+// 功能：析构 QXmlStreamNotationDeclaration 对象。
 // rea decompile_all
 // name: QXmlStreamNotationDeclaration::~QXmlStreamNotationDeclaration
 // address: 0x31f450

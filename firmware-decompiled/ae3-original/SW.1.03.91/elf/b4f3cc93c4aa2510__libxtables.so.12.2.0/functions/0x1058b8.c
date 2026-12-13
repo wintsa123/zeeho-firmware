@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getnameinfo、getnetbyaddr 的调用。
 // rea decompile_all
 // name: xtables_ipaddr_to_anyname
 // address: 0x1058b8

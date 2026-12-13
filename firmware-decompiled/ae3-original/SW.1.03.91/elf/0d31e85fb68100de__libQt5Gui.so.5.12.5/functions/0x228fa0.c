@@ -1,3 +1,4 @@
+// 功能：QStyleHints：设置 WheelScrollLines。
 // rea decompile_all
 // name: QStyleHints::setWheelScrollLines
 // address: 0x228fa0

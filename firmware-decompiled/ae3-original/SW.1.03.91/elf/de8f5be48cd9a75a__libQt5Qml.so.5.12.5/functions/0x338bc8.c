@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstantiator 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQmlInstantiator::delegateChanged
 // address: 0x338bc8

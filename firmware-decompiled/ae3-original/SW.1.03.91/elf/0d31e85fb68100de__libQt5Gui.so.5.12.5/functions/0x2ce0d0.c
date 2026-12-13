@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x18) 的值。
 // rea decompile_all
 // name: QDistanceField::constBits
 // address: 0x2ce0d0

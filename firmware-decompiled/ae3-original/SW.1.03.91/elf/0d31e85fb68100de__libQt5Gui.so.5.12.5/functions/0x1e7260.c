@@ -1,3 +1,4 @@
+// 功能：将调用转交给 error。
 // rea decompile_all
 // name: QImageReader::error
 // address: 0x1e7260

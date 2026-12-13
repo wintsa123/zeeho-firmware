@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 afterAnimating 信号。
 // rea decompile_all
 // name: QQuickWindow::afterAnimating
 // address: 0x2c38d0

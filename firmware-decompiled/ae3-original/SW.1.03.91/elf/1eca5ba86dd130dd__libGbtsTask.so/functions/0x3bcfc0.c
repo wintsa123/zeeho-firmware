@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgOccupiedServerChannel、CsrBtCmConnectAcceptReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHfgConnectionUpdate
 // address: 0x3bcfc0

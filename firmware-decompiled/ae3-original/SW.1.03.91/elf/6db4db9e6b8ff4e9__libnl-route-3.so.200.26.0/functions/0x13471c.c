@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_2 == 1。
 // rea decompile_all
 // name: rtnl_link_vf_set_rate
 // address: 0x13471c

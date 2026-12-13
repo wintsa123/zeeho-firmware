@@ -1,3 +1,4 @@
+// 功能：调用 msmpeg4_decode_picture_header 并返回其结果。
 // rea decompile_all
 // name: msmpeg4_decode_picture_header
 // address: 0x104b60

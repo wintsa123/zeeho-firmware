@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPath::componentComplete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPath::componentComplete
 // address: 0x111db0

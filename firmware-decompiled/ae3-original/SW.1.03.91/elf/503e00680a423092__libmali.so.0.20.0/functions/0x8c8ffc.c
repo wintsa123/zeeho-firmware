@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、operator_delete__ 的调用。
 // rea decompile_all
 // name: FUN_008c8ffc
 // address: 0x8c8ffc

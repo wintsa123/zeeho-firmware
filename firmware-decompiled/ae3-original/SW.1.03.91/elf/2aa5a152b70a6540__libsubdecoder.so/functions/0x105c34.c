@@ -1,3 +1,4 @@
+// 功能：移除 first_strim_blank。
 // rea decompile_all
 // name: remove_first_strim_blank
 // address: 0x105c34

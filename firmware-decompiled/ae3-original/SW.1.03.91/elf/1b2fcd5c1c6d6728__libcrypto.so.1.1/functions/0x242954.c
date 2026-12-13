@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS5_pbe2_set、EVP_PBE_find 的调用。
 // rea decompile_all
 // name: PKCS8_encrypt
 // address: 0x242954

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、Send_HCI_Disconnect 的调用。
 // rea decompile_all
 // name: dm_acl_disconnect_by_addr
 // address: 0x4cdb4c

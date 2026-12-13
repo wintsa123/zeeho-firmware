@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: spp_get_connecting_connection_by_addr
 // address: 0x35cdc4

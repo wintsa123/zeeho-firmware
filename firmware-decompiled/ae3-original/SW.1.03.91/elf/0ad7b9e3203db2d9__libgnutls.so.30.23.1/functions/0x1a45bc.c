@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 asn1_create_element、asn1_write_value 的调用。
 // rea decompile_all
 // name: FUN_001a45bc
 // address: 0x1a45bc

@@ -1,3 +1,4 @@
+// 功能：Iterator：执行赋值操作。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::Iterator::operator=
 // address: 0x216914

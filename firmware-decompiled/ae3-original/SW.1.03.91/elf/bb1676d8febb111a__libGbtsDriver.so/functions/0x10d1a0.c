@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_day_of_month，不传入参数。
 // rea decompile_all
 // name: get_day_of_month
 // address: 0x10d1a0

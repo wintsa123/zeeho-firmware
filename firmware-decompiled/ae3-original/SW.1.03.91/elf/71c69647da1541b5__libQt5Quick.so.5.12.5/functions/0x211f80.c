@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeGeometryUpdated。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeGeometryUpdated
 // address: 0x211f80

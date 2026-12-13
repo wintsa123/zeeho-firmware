@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 glFinish 的调用。
 // rea decompile_all
 // name: eglWaitClient
 // address: 0x314aa0

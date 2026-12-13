@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_check_private_key、ERR_put_error 的调用。
 // rea decompile_all
 // name: CMS_add1_signer
 // address: 0x2d0068

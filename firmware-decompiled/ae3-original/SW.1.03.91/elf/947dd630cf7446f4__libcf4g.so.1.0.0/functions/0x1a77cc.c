@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::four_g::IFourGListener>,std::weak_ptr<mmi::four_g::IFourGListener>>
 // address: 0x1a77cc

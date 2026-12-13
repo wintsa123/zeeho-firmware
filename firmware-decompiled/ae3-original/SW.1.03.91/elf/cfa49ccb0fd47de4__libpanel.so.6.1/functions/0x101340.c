@@ -1,3 +1,4 @@
+// 功能：隐藏 panel。
 // rea decompile_all
 // name: hide_panel
 // address: 0x101340

@@ -1,3 +1,4 @@
+// 功能：SystemManager：读取 SystemIds。
 // rea decompile_all
 // name: mmi::system::SystemManager::getSystemIds
 // address: 0x18a64c

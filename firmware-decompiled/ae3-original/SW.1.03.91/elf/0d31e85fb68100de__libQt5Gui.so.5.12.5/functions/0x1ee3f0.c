@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalize。
 // rea decompile_all
 // name: QGridLayoutBox::normalize
 // address: 0x1ee3f0

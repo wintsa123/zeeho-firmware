@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciSetAfhChannelClassCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciSetAfhChannelClassCompleteHandler
 // address: 0x2376d0

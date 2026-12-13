@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RfcDisconnectReqSend、CsrHciDeRegisterScoHandle 的调用。
 // rea decompile_all
 // name: CsrBtCmDmSyncDisconnectRfcHandler
 // address: 0x40c71c

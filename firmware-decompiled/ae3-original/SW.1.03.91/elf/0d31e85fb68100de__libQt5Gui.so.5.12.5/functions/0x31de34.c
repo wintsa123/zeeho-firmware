@@ -1,3 +1,4 @@
+// 功能：QPagedPaintDevice：设置 PageOrientation。
 // rea decompile_all
 // name: QPagedPaintDevice::setPageOrientation
 // address: 0x31de34

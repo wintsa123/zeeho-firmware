@@ -1,3 +1,4 @@
+// 功能：FourGCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGCPListener::onPropertyUpdate
 // address: 0x1b17bc

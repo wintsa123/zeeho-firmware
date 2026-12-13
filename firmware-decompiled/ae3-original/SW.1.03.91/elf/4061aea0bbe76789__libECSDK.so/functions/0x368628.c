@@ -1,3 +1,4 @@
+// 功能：string：获取底层数据的指针。
 // rea decompile_all
 // name: std::string::data
 // address: 0x368628

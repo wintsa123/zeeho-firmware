@@ -1,3 +1,4 @@
+// 功能：构造 QSGDistanceFieldShiftedStyleTextMaterial 对象。
 // rea decompile_all
 // name: QSGDistanceFieldShiftedStyleTextMaterial::QSGDistanceFieldShiftedStyleTextMaterial
 // address: 0x2886d4

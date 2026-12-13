@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sh_stat、find_variable_noref 的调用。
 // rea decompile_all
 // name: unary_test
 // address: 0x450668

@@ -1,3 +1,4 @@
+// 功能：构造 QXmlStreamNotationDeclaration 对象。
 // rea decompile_all
 // name: QXmlStreamNotationDeclaration::QXmlStreamNotationDeclaration
 // address: 0x18a2b0

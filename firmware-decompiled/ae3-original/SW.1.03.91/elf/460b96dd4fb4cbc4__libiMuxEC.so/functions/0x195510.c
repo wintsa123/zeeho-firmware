@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_load_ERR_strings，不传入参数。
 // rea decompile_all
 // name: ERR_load_ERR_strings
 // address: 0x195510

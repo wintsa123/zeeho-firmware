@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、mapToItem 的调用。
 // rea decompile_all
 // name: QQuickItem::mapToItem
 // address: 0x2b81cc

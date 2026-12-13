@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetBuffer。
 // rea decompile_all
 // name: Mp4SetBuffer
 // address: 0x103050

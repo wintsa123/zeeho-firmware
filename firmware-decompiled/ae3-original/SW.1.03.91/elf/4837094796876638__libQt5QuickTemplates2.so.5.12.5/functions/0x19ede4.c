@@ -1,3 +1,4 @@
+// 功能：QQuickControl：判断是否为 Mirrored。
 // rea decompile_all
 // name: QQuickControl::isMirrored
 // address: 0x19ede4

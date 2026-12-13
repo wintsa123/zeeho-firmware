@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_read_default_quantizers。
 // rea decompile_all
 // name: vp8_read_default_quantizers
 // address: 0x102570

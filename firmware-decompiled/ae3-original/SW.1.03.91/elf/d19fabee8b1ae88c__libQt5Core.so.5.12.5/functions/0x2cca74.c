@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCoreApplication::postEvent。
 // rea decompile_all
 // name: FUN_002cca74
 // address: 0x2cca74

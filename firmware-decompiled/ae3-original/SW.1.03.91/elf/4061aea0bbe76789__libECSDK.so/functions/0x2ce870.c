@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usb_with_aoa、usb_is_tbox 的调用。
 // rea decompile_all
 // name: FUN_002ce870
 // address: 0x2ce870

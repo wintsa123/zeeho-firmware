@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isIndeterminate。
 // rea decompile_all
 // name: QQuickProgressBar::isIndeterminate
 // address: 0x188520

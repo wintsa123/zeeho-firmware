@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FillJpegHuffmanTablePlus、CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: InitJpegHwPlus
 // address: 0x107510

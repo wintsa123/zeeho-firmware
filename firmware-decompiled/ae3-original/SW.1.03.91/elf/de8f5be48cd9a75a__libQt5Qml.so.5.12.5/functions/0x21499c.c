@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 QObject。
 // rea decompile_all
 // name: QJSValue::isQObject
 // address: 0x21499c

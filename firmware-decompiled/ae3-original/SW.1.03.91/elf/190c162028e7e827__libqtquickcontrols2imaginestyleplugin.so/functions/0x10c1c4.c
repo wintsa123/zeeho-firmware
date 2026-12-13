@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*param_1 + 0xc) - *(int *)(*param_1 + 8) 的值。
 // rea decompile_all
 // name: FUN_0010c1c4
 // address: 0x10c1c4

@@ -1,3 +1,4 @@
+// 功能：QFont：设置 Underline。
 // rea decompile_all
 // name: QFont::setUnderline
 // address: 0x1e5b70

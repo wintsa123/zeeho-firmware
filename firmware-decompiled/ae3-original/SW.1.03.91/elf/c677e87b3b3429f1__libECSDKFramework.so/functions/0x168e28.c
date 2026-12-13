@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：关闭 MirrorConnection。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::closeMirrorConnection
 // address: 0x168e28

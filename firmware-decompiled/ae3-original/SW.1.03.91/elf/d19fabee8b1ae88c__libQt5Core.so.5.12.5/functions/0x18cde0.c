@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasDaylightTime。
 // rea decompile_all
 // name: QTimeZone::hasDaylightTime
 // address: 0x18cde0

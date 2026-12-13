@@ -1,3 +1,4 @@
+// 功能：将调用转交给 thisObject。
 // rea decompile_all
 // name: QV4::CppStackFrame::thisObject
 // address: 0x1af7d0

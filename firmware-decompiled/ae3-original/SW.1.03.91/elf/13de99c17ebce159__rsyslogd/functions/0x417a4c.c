@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_iter_begin、fjson_object_iter_end 的调用。
 // rea decompile_all
 // name: FUN_00417a4c
 // address: 0x417a4c

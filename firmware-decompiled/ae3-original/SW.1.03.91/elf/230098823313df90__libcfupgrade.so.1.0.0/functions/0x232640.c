@@ -1,3 +1,4 @@
+// 功能：将输入区间的元素复制到目标区间。
 // rea decompile_all
 // name: std::copy<mmi::upgrade::SubFileInfo*,mmi::upgrade::SubFileInfo*>
 // address: 0x232640

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xff 写入 *DAT_00028710 的操作。
 // rea decompile_all
 // name: FUN_000286b8
 // address: 0x286b8

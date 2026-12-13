@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::filePath、QFileInfo::canonicalFilePath 的调用。
 // rea decompile_all
 // name: FUN_00256838
 // address: 0x256838

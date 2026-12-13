@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrBtCmLeReadLocalSupportedFeaturesReq_struct
 // address: 0x4088cc

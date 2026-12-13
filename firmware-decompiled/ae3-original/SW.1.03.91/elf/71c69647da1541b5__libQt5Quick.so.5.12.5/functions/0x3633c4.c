@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 RowSpacing。
 // rea decompile_all
 // name: QQuickTableView::setRowSpacing
 // address: 0x3633c4

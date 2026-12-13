@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppAppDataIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtSppAppDataIndHandler
 // address: 0x238120

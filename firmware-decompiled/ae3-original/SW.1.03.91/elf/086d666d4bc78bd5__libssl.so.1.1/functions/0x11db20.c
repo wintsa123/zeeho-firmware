@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_f_buffer。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_f_buffer
 // address: 0x11db20

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isResettable。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isResettable
 // address: 0x1b53f0

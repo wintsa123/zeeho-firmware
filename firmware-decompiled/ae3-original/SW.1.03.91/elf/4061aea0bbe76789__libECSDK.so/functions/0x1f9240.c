@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：关闭 AppPage。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::closeAppPage
 // address: 0x1f9240

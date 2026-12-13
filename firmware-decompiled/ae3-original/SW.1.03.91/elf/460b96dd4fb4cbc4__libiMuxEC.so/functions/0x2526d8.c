@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_TYPE_new、ASN1_TYPE_free 的调用。
 // rea decompile_all
 // name: asn1_ex_c2i
 // address: 0x2526d8

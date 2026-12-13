@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AuthGroupForName。
 // rea decompile_all
 // name: AuthGroupForRecord
 // address: 0x298638

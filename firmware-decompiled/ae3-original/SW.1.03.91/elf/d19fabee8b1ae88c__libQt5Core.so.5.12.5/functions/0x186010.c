@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 StartElement。
 // rea decompile_all
 // name: QXmlStreamWriter::writeStartElement
 // address: 0x186010

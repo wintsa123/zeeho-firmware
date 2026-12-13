@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_EncryptedContent_init，不传入参数。
 // rea decompile_all
 // name: cms_EncryptedContent_init
 // address: 0x18f430

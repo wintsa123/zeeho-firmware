@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002bb30c。
 // rea decompile_all
 // name: QTextDocumentLayout::ensureLayouted
 // address: 0x2bb5e8

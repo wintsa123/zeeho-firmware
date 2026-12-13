@@ -1,3 +1,4 @@
+// 功能：QQuickTheme：设置 Palette。
 // rea decompile_all
 // name: QQuickTheme::setPalette
 // address: 0x1d655c

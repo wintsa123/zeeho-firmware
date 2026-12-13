@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpImagingClientConnectReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpImagingClientConnectReqSer
 // address: 0x4172d8

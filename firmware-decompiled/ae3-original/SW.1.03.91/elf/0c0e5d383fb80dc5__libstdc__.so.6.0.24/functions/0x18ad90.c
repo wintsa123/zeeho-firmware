@@ -1,3 +1,4 @@
+// 功能：构造 Init 对象。
 // rea decompile_all
 // name: std::ios_base::Init::Init
 // address: 0x18ad90

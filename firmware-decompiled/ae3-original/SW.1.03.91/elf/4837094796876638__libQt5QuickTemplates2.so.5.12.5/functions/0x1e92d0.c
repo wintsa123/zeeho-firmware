@@ -1,3 +1,4 @@
+// 功能：发出 QQuickToolTip 的 textChanged 信号。
 // rea decompile_all
 // name: QQuickToolTip::textChanged
 // address: 0x1e92d0

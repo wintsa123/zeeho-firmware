@@ -1,3 +1,4 @@
+// 功能：将调用转交给 forward。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::forward
 // address: 0x1ebd20

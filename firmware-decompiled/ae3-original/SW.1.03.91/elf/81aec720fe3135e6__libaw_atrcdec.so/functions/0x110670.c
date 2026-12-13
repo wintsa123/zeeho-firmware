@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 AudioATRCff_avg_qpel16_mc11_old_c。
 // rea decompile_all
 // name: FUN_00110670
 // address: 0x110670

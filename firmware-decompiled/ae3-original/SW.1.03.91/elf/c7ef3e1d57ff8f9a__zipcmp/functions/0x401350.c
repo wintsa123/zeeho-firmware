@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fts64_read。
 // rea decompile_all
 // name: <EXTERNAL>::fts64_read
 // address: 0x401350

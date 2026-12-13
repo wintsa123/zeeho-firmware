@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sqlite3_column_double。
 // rea decompile_all
 // name: <EXTERNAL>::sqlite3_column_double
 // address: 0x4041c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 blkid_dev_has_tag 的调用。
 // rea decompile_all
 // name: blkid_dev_next
 // address: 0x10c080

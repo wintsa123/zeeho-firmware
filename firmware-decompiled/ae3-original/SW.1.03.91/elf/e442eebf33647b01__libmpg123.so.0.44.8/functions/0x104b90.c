@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_add_string，不传入参数。
 // rea decompile_all
 // name: mpg123_add_string
 // address: 0x104b90

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mpg123_getformat2，不传入参数。
 // rea decompile_all
 // name: mpg123_getformat
 // address: 0x10e500

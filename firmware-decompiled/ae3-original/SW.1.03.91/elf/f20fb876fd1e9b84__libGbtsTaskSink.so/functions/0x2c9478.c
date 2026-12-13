@@ -1,3 +1,4 @@
+// 功能：处理 AvrcpImagingClientGetCoverartCfm。
 // rea decompile_all
 // name: handleAvrcpImagingClientGetCoverartCfm
 // address: 0x2c9478

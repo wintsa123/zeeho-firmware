@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 8 处的字段。
 // rea decompile_all
 // name: std::logic_error::what
 // address: 0x1a5758

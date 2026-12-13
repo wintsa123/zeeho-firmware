@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：重置 RightInset。
 // rea decompile_all
 // name: QQuickLabel::resetRightInset
 // address: 0x184c00

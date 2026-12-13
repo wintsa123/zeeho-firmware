@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_menu_complete。
 // rea decompile_all
 // name: <EXTERNAL>::rl_menu_complete
 // address: 0x417e90

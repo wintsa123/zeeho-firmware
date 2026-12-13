@@ -1,3 +1,4 @@
+// 功能：QQuickDial：设置 InputMode。
 // rea decompile_all
 // name: QQuickDial::setInputMode
 // address: 0x189480

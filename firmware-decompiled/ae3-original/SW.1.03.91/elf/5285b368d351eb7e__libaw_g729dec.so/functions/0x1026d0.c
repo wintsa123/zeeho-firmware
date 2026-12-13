@@ -1,3 +1,4 @@
+// 功能：将调用转交给 G729ADec_main，不传入参数。
 // rea decompile_all
 // name: G729ADec_main
 // address: 0x1026d0

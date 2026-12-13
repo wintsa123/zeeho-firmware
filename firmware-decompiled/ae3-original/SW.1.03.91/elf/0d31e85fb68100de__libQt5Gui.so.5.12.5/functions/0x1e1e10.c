@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkDestroyCommandPool。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkDestroyCommandPool
 // address: 0x1e1e10

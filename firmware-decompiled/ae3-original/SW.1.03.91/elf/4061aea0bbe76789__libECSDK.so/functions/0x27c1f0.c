@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 3。
 // rea decompile_all
 // name: mDNSInterface_setLoglevel
 // address: 0x27c1f0

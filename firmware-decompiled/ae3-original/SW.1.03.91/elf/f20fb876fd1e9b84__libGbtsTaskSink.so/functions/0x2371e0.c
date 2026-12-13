@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUuidExpand，不传入参数。
 // rea decompile_all
 // name: CsrBtUuidExpand
 // address: 0x2371e0

@@ -1,3 +1,4 @@
+// 功能：调用 decode_sprite_trajectory 并返回其结果。
 // rea decompile_all
 // name: decode_sprite_trajectory
 // address: 0x103080

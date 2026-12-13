@@ -1,3 +1,4 @@
+// 功能：FileUtil：清除 Directory。
 // rea decompile_all
 // name: mmi::utils::FileUtil::clearDirectory
 // address: 0x104a94

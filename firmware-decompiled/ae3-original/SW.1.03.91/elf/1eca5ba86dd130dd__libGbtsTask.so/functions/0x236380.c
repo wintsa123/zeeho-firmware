@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pthread_condattr_setclock。
 // rea decompile_all
 // name: <EXTERNAL>::pthread_condattr_setclock
 // address: 0x236380

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtMblkConsumeToMemory，不传入参数。
 // rea decompile_all
 // name: CsrBtMblkConsumeToMemory
 // address: 0x244610

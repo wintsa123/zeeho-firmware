@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlType::SingletonInstanceInfo::setScriptApi。
 // rea decompile_all
 // name: FUN_002dfef4
 // address: 0x2dfef4

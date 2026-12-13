@@ -1,3 +1,4 @@
+// 功能：调用空例程后将处理转交给 FUN_ffffff800813a9f8。
 // rea decompile_all
 // name: FUN_ffffff800813aea4
 // address: 0xffffff800813aea4

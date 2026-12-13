@@ -1,3 +1,4 @@
+// 功能：将调用转交给 visitNode。
 // rea decompile_all
 // name: QSGNodeUpdater::visitNode
 // address: 0x20d7c0

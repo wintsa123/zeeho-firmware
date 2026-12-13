@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：设置 OrganizationDomain。
 // rea decompile_all
 // name: QCoreApplication::setOrganizationDomain
 // address: 0x18b1e0

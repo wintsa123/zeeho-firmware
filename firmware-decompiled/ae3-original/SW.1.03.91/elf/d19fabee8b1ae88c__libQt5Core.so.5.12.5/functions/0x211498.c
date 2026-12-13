@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_inflateInit2_、memcpy 的调用。
 // rea decompile_all
 // name: FUN_00211498
 // address: 0x211498

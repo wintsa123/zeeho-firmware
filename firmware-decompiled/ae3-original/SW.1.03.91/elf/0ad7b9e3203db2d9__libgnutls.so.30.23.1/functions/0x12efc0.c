@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __gmpz_powm。
 // rea decompile_all
 // name: <EXTERNAL>::__gmpz_powm
 // address: 0x12efc0

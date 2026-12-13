@@ -1,3 +1,4 @@
+// 功能：QDataStream：读取 Bytes。
 // rea decompile_all
 // name: QDataStream::readBytes
 // address: 0x30e250

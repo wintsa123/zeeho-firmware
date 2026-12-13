@@ -1,3 +1,4 @@
+// 功能：读取 Ubootstartsector。
 // rea decompile_all
 // name: getUbootstartsector
 // address: 0x103598

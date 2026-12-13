@@ -1,3 +1,4 @@
+// 功能：QSGDefaultDistanceFieldGlyphCache：调整大小 Texture。
 // rea decompile_all
 // name: QSGDefaultDistanceFieldGlyphCache::resizeTexture
 // address: 0x205ce0

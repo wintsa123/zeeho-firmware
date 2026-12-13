@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get 的调用。
 // rea decompile_all
 // name: std::optional<mmi::wifi::P2pGoProfile>::operator*
 // address: 0x172db0

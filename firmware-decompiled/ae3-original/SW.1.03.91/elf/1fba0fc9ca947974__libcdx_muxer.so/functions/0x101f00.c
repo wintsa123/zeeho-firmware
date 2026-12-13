@@ -1,3 +1,4 @@
+// 功能：调用 Mp4WritePacket 并返回其结果。
 // rea decompile_all
 // name: Mp4WritePacket
 // address: 0x101f00

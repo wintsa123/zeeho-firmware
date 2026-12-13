@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isClosed。
 // rea decompile_all
 // name: QQuickPath::isClosed
 // address: 0x210080

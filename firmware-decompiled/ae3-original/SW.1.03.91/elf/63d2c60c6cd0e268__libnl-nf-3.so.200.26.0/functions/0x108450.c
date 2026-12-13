@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_cancel_down_bytes。
 // rea decompile_all
 // name: <EXTERNAL>::nl_cancel_down_bytes
 // address: 0x108450

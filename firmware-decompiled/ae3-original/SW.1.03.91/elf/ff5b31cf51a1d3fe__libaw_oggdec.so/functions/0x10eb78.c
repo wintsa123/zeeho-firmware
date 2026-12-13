@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioOGGpack_look、AudioOGGpack_adv 的调用。
 // rea decompile_all
 // name: AudioOGGaw_v_book_decodevv_add
 // address: 0x10eb78

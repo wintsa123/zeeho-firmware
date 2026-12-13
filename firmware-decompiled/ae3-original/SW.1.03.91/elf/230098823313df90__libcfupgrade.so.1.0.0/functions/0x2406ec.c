@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“check have new upgrade info: false”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::haveNewUpgradeInfo
 // address: 0x2406ec

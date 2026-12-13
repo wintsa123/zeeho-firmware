@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_source_buffer_create 的调用。
 // rea decompile_all
 // name: zip_source_buffer
 // address: 0x10bee8

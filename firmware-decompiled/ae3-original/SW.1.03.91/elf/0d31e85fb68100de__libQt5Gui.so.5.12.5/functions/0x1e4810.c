@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapPositionFromGlobal。
 // rea decompile_all
 // name: QHighDpiScaling::mapPositionFromGlobal
 // address: 0x1e4810

@@ -1,3 +1,4 @@
+// 功能：构造 TableEqua 对象。
 // rea decompile_all
 // name: mmi::audio::TableEqua::TableEqua
 // address: 0x14eb70

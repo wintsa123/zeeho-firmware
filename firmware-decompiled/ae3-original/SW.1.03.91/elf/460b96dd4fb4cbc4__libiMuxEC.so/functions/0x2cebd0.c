@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cms_set1_ias、cms_set1_keyid 的调用。
 // rea decompile_all
 // name: cms_set1_SignerIdentifier
 // address: 0x2cebd0

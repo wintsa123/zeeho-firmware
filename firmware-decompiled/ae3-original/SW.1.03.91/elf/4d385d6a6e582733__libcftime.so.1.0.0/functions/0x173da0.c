@@ -1,3 +1,4 @@
+// 功能：构造 mutex 对象。
 // rea decompile_all
 // name: std::mutex::mutex
 // address: 0x173da0

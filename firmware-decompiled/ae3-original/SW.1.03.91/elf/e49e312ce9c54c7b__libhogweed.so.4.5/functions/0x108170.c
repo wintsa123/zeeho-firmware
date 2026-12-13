@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_curve25519_eh_to_x，不传入参数。
 // rea decompile_all
 // name: _nettle_curve25519_eh_to_x
 // address: 0x108170

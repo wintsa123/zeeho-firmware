@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 BN_uadd。
 // rea decompile_all
 // name: FUN_001a57d8
 // address: 0x1a57d8

@@ -1,3 +1,4 @@
+// 功能：Message：查找 String。
 // rea decompile_all
 // name: mmi::utils::Message::findString
 // address: 0x13bb40

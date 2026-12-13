@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynstats_processCnf，不传入参数。
 // rea decompile_all
 // name: dynstats_processCnf
 // address: 0x1140c0

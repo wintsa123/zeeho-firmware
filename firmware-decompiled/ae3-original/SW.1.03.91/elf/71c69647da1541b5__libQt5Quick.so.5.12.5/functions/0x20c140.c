@@ -1,3 +1,4 @@
+// 功能：将调用转交给 searchEditChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::searchEditChanged
 // address: 0x20c140

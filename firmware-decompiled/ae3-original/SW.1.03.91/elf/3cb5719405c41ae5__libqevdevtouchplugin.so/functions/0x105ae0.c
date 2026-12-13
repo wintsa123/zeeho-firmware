@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDir::~QDir。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::~QDir
 // address: 0x105ae0

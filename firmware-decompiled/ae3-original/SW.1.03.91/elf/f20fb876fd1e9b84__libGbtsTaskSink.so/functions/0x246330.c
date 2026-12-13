@@ -1,3 +1,4 @@
+// 功能：设置 serial_port。
 // rea decompile_all
 // name: set_serial_port
 // address: 0x246330

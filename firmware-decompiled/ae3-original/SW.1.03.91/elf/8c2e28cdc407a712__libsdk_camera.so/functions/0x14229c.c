@@ -1,3 +1,4 @@
+// 功能：DoAutoFocusThread：停止 Thread。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::stopThread
 // address: 0x14229c

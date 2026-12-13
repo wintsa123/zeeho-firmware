@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mp4SetDeblkDramBuf。
 // rea decompile_all
 // name: Mp4SetDeblkDramBuf
 // address: 0x104af0

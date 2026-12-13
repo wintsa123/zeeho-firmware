@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_wNAF_mul，不传入参数。
 // rea decompile_all
 // name: ec_wNAF_mul
 // address: 0x193ea0

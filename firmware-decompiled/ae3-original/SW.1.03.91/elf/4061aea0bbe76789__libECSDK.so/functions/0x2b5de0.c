@@ -1,3 +1,4 @@
+// 功能：读取 used_memory。
 // rea decompile_all
 // name: get_used_memory
 // address: 0x2b5de0

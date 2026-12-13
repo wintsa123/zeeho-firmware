@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_js_zap_context 的调用。
 // rea decompile_all
 // name: kbase_jd_zap_context
 // address: 0x10a800

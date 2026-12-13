@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getaddrinfo 的调用。
 // rea decompile_all
 // name: pcap_nametoaddrinfo
 // address: 0x11a858

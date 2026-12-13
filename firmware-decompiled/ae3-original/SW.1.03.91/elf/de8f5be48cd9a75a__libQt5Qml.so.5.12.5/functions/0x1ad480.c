@@ -1,3 +1,4 @@
+// 功能：StringTableGenerator：注册 String。
 // rea decompile_all
 // name: QV4::Compiler::StringTableGenerator::registerString
 // address: 0x1ad480

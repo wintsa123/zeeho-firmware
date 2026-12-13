@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__distance<unsigned_int_const*>
 // address: 0x162110

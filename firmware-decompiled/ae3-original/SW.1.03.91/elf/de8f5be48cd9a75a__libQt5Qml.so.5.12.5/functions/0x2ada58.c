@@ -1,3 +1,4 @@
+// 功能：StringOrSymbol：创建 HashValue。
 // rea decompile_all
 // name: QV4::Heap::StringOrSymbol::createHashValue
 // address: 0x2ada58

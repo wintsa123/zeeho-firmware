@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_new_data_packet，不传入参数。
 // rea decompile_all
 // name: rfc_new_data_packet
 // address: 0x23c350

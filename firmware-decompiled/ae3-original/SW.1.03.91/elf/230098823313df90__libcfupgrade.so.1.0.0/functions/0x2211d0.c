@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCheckProgPrecondMsg。
 // rea decompile_all
 // name: UDSDevice::getCheckProgPrecondMsg
 // address: 0x2211d0

@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickItemView::metaObject
 // address: 0x34f1c8

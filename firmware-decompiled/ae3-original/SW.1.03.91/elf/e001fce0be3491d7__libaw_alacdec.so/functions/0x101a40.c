@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACSwap32NtoB，不传入参数。
 // rea decompile_all
 // name: AudioALACSwap32NtoB
 // address: 0x101a40

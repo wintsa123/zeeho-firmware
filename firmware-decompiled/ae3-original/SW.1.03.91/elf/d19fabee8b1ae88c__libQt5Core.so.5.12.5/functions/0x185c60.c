@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：写入 Characters。
 // rea decompile_all
 // name: QXmlStreamWriter::writeCharacters
 // address: 0x185c60

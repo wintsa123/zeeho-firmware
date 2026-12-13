@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 TimeFormat。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setTimeFormat
 // address: 0x19b644

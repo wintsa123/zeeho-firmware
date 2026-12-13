@@ -1,3 +1,4 @@
+// 功能：QHighDpiScaling：设置 GlobalFactor。
 // rea decompile_all
 // name: QHighDpiScaling::setGlobalFactor
 // address: 0x22e9f8

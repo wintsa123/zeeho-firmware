@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_error_set 的调用。
 // rea decompile_all
 // name: zip_file_add
 // address: 0x1080c4

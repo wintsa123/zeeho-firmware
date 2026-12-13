@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::setInt64。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::setInt64
 // address: 0x190350

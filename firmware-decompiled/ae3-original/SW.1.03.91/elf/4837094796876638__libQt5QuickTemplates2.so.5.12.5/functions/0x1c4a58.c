@@ -1,3 +1,4 @@
+// 功能：QQuickSlider：设置 Live。
 // rea decompile_all
 // name: QQuickSlider::setLive
 // address: 0x1c4a58

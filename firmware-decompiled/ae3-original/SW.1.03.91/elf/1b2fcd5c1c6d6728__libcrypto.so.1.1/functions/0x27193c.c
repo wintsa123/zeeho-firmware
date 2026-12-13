@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UI_new、UI_add_input_string 的调用。
 // rea decompile_all
 // name: UI_UTIL_read_pw
 // address: 0x27193c

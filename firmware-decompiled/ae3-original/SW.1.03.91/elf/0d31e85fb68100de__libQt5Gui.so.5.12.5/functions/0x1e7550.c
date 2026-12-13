@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumSize。
 // rea decompile_all
 // name: QWindow::maximumSize
 // address: 0x1e7550

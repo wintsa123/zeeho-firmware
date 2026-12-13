@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 10。
 // rea decompile_all
 // name: FUN_00499c70
 // address: 0x499c70

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseSelectionModeChanged，不传入参数。
 // rea decompile_all
 // name: QQuickTextEdit::mouseSelectionModeChanged
 // address: 0x212c90

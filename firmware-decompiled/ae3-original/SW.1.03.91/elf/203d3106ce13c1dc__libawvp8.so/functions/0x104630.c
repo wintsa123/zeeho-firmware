@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_vbv_update_read_pointer、SbmFlushStream 的调用。
 // rea decompile_all
 // name: vp8_parse_data_info
 // address: 0x104630

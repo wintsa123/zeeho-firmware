@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_new_null、sk_num 的调用。
 // rea decompile_all
 // name: SSL_dup_CA_list
 // address: 0x1f9150

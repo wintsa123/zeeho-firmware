@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 InputHandlers。
 // rea decompile_all
 // name: QEglFSIntegration::createInputHandlers
 // address: 0x126150

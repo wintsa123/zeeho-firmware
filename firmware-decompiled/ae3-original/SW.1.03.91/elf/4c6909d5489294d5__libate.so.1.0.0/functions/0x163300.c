@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::IRpcRequestHandler>::shared_ptr<mmi::ate::AteRpcRequestHandler,void>
 // address: 0x163300

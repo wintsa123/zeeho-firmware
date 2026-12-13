@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_event_length，不传入参数。
 // rea decompile_all
 // name: snd_seq_event_length
 // address: 0x136f40

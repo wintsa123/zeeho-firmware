@@ -1,3 +1,4 @@
+// 功能：读取 IndexFromShandle。
 // rea decompile_all
 // name: getIndexFromShandle
 // address: 0x2e3f54

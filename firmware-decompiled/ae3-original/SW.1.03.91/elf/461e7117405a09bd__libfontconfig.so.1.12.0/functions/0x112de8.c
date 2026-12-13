@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Sfnt_Table、FT_Select_Size 的调用。
 // rea decompile_all
 // name: FUN_00112de8
 // address: 0x112de8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 formatAt、QTextFormat::toCharFormat 的调用。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::anchorAt
 // address: 0x2b0cc0

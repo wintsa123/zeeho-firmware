@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sf_seek，不传入参数。
 // rea decompile_all
 // name: sf_seek
 // address: 0x104d50

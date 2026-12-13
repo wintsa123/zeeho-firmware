@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_noninc_forward_search，不传入参数。
 // rea decompile_all
 // name: rl_noninc_forward_search
 // address: 0x1155a0

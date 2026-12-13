@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cJSON_ParseWithOpts，不传入参数。
 // rea decompile_all
 // name: cJSON_ParseWithOpts
 // address: 0x23f3b0

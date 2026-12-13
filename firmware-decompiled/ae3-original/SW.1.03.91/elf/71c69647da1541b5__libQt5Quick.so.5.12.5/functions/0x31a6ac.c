@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(this + 8) + 0x158) 的值。
 // rea decompile_all
 // name: QQuickImageBase::status
 // address: 0x31a6ac

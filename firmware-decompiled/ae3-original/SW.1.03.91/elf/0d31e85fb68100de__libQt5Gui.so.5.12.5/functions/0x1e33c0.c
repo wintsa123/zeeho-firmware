@@ -1,3 +1,4 @@
+// 功能：将调用转交给 baseUrlChanged。
 // rea decompile_all
 // name: QTextDocument::baseUrlChanged
 // address: 0x1e33c0

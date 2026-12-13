@@ -1,3 +1,4 @@
+// 功能：保存 AudioGroupID。
 // rea decompile_all
 // name: saveAudioGroupID
 // address: 0x17b034

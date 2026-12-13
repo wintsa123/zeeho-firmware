@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __strtod_nan 的调用。
 // rea decompile_all
 // name: nan
 // address: 0x142958

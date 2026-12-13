@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_to_TS_TST_INFO、TS_TST_INFO_free 的调用。
 // rea decompile_all
 // name: TS_RESP_verify_token
 // address: 0x26f050

@@ -1,3 +1,4 @@
+// 功能：向标准输出写入格式化内容。
 // rea decompile_all
 // name: printf
 // address: 0x14bbb8

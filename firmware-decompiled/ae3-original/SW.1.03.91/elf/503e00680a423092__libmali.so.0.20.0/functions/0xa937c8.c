@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、std::__detail::_List_node_base::_M_hook 的调用。
 // rea decompile_all
 // name: FUN_00a937c8
 // address: 0xa937c8

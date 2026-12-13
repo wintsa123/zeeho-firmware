@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_get_prefixlen、rtnl_addr_set_prefixlen 的调用。
 // rea decompile_all
 // name: rtnl_addr_set_local
 // address: 0x11ecc0

@@ -1,3 +1,4 @@
+// 功能：CameraParameters：读取 Int。
 // rea decompile_all
 // name: android::CameraParameters::getInt
 // address: 0x1389a8

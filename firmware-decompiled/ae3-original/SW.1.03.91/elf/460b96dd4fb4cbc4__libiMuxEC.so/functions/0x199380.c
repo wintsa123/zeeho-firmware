@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseTimer。
 // rea decompile_all
 // name: tihmstar::releaseTimer
 // address: 0x199380

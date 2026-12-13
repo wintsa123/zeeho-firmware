@@ -1,3 +1,4 @@
+// 功能：UpgradeService：判断是否为 ModuleNeedUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::isModuleNeedUpgrade
 // address: 0x28fe60

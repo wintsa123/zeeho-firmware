@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_export2、gnutls_pubkey_init 的调用。
 // rea decompile_all
 // name: gnutls_pcert_import_x509
 // address: 0x166c68

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfg_disconnect。
 // rea decompile_all
 // name: <EXTERNAL>::hfg_disconnect
 // address: 0x11b6f0

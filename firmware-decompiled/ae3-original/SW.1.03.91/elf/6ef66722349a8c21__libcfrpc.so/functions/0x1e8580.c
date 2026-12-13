@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recreate。
 // rea decompile_all
 // name: asio::detail::eventfd_select_interrupter::recreate
 // address: 0x1e8580

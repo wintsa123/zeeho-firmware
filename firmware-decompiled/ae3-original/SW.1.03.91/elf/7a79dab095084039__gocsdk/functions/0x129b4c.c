@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gap_bond_req、CsrPmemFree 的调用。
 // rea decompile_all
 // name: delay_pair_handle
 // address: 0x129b4c

@@ -1,3 +1,4 @@
+// 功能：function：执行函数调用运算。
 // rea decompile_all
 // name: std::function<void(mmi::four_g::MaintainInfo_const&)>::operator()
 // address: 0x1b6f84

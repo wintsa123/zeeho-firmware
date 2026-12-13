@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alib_calloc、AudioOGGaw_v_window 的调用。
 // rea decompile_all
 // name: AudioOGGaw_v_synthesis_init
 // address: 0x1097f0

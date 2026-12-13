@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickCheckLabel::QQuickCheckLabel 的调用。
 // rea decompile_all
 // name: FUN_00114670
 // address: 0x114670

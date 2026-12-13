@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 shared_ptr、BaseService 的调用。
 // rea decompile_all
 // name: FUN_00417490
 // address: 0x417490

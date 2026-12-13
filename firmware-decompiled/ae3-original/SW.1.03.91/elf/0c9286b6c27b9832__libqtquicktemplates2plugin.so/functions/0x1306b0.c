@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::mouseDoubleClickEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::mouseDoubleClickEvent
 // address: 0x1306b0

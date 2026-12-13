@@ -1,3 +1,4 @@
+// 功能：QWindowSystemEventHandler：发送 Event。
 // rea decompile_all
 // name: QWindowSystemEventHandler::sendEvent
 // address: 0x1f64ac

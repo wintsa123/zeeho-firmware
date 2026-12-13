@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_pcm_poll_descriptors。
 // rea decompile_all
 // name: FUN_00157eb4
 // address: 0x157eb4

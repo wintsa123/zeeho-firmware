@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::system::SystemClientListener>::construct<mmi::system::SystemClientListener,mmi::system::SystemManager*>
 // address: 0x188ad0

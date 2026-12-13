@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_has_mouse。
 // rea decompile_all
 // name: has_mouse
 // address: 0x119f60

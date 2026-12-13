@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::upgrade::BleUpgrade,std::default_delete<mmi::upgrade::BleUpgrade>>::unique_ptr<std::default_delete<mmi::upgrade::BleUpgrade>,void>
 // address: 0x21bdc0

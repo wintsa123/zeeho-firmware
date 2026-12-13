@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tls12_check_peer_sigalg，不传入参数。
 // rea decompile_all
 // name: tls12_check_peer_sigalg
 // address: 0x1933d0

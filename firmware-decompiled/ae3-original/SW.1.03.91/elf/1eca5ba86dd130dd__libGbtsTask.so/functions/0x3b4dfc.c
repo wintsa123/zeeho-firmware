@@ -1,3 +1,4 @@
+// 功能：读取 UsedHsConnections。
 // rea decompile_all
 // name: getUsedHsConnections
 // address: 0x3b4dfc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_is_bridge，不传入参数。
 // rea decompile_all
 // name: rtnl_link_is_bridge
 // address: 0x11a860

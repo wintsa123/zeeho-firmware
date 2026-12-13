@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 MaximumLineCount。
 // rea decompile_all
 // name: QQuickText::setMaximumLineCount
 // address: 0x204200

@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：判断是否为 InputMethodComposing。
 // rea decompile_all
 // name: QQuickSpinBox::isInputMethodComposing
 // address: 0x1c5afc

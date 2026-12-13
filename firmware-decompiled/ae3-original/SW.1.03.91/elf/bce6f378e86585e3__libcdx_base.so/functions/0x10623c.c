@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strdup、calloc 的调用。
 // rea decompile_all
 // name: AwMessageQueueCreate__
 // address: 0x10623c

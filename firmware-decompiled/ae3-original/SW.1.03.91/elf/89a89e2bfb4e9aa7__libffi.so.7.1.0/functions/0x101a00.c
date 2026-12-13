@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ffi_java_raw_size，不传入参数。
 // rea decompile_all
 // name: ffi_java_raw_size
 // address: 0x101a00

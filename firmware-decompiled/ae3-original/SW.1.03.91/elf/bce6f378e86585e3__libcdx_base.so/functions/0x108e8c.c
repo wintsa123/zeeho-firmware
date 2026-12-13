@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxListDel、AwPfree 的调用。
 // rea decompile_all
 // name: __CdxMetaClear
 // address: 0x108e8c

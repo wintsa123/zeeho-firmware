@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：处理 ResetECConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::handleResetECConfig
 // address: 0x135d10

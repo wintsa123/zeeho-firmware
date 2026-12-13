@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::find、operator_new__ 的调用。
 // rea decompile_all
 // name: sdkCoreCommand
 // address: 0x2b9378

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTumbler 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickTumbler::countChanged
 // address: 0x1d79a0

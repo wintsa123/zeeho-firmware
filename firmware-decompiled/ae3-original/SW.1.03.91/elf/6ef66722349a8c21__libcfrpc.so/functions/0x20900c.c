@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 eventfd_select_interrupter::read_descriptor、epoll_ctl 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::interrupt
 // address: 0x20900c

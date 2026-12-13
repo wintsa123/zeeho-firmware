@@ -1,3 +1,4 @@
+// 功能：将调用转交给 regenerateGrid。
 // rea decompile_all
 // name: QGridLayoutEngine::regenerateGrid
 // address: 0x1ef5f0

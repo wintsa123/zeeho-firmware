@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::moneypunct<wchar_t,false>::thousands_sep
 // address: 0x2234d8

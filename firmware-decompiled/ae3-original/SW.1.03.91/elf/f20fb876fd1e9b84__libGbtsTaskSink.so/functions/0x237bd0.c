@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SendConfirmMessage，不传入参数。
 // rea decompile_all
 // name: SendConfirmMessage
 // address: 0x237bd0

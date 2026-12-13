@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、qt_QMetaEnum_debugOperator 的调用。
 // rea decompile_all
 // name: QQuickWindow::wheelEvent
 // address: 0x2cd3c0

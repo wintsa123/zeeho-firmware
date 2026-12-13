@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNS_SetupResourceRecord，不传入参数。
 // rea decompile_all
 // name: mDNS_SetupResourceRecord
 // address: 0x1eb0e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 top 的调用。
 // rea decompile_all
 // name: asio::detail::thread_context::top_of_thread_call_stack
 // address: 0x2053a0

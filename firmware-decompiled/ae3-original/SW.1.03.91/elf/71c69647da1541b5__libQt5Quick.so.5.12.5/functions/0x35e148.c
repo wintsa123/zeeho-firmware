@@ -1,3 +1,4 @@
+// 功能：调用 QQuickListView::currentSectionChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0035e148
 // address: 0x35e148

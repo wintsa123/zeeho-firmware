@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QDateTimeParser::~QDateTimeParser。
 // rea decompile_all
 // name: FUN_00228234
 // address: 0x228234

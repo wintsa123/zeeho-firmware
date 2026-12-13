@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmLeReceiverTestReq 消息。
 // rea decompile_all
 // name: CsrBtCmLeReceiverTestReqSer
 // address: 0x43cd74

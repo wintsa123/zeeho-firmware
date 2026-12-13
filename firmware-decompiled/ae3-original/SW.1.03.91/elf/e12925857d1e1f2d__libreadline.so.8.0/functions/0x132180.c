@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_delete、rl_possible_completions 的调用。
 // rea decompile_all
 // name: rl_delete_or_show_completions
 // address: 0x132180

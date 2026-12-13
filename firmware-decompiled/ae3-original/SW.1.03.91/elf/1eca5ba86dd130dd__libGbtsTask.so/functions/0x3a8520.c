@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: CsrBtAvrcpTgUtilMsgQueueRemoveCB
 // address: 0x3a8520

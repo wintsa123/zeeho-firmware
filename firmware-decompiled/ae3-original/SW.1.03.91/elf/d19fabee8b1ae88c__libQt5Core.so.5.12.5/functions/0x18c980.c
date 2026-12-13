@@ -1,3 +1,4 @@
+// 功能：QAbstractEventDispatcher：注册 Timer。
 // rea decompile_all
 // name: QAbstractEventDispatcher::registerTimer
 // address: 0x18c980

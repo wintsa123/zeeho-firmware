@@ -1,3 +1,4 @@
+// 功能：Singleton：创建 Instance。
 // rea decompile_all
 // name: CarbitECSDK::Singleton<CarbitECSDK::NetLinkManager>::createInstance
 // address: 0x2029e0

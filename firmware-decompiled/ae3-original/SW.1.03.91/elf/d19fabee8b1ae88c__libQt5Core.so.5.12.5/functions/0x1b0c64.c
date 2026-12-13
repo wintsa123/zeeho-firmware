@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b0b30。
 // rea decompile_all
 // name: QByteArray::toUpper_helper
 // address: 0x1b0c64

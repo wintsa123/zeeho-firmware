@@ -1,3 +1,4 @@
+// 功能：将调用转交给 permissions，不传入参数。
 // rea decompile_all
 // name: QFile::permissions
 // address: 0x1887a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcCharSetSubtract。
 // rea decompile_all
 // name: <EXTERNAL>::FcCharSetSubtract
 // address: 0x400fb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 show_panel，不传入参数。
 // rea decompile_all
 // name: top_panel
 // address: 0x101cb4

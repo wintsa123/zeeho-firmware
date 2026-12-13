@@ -1,3 +1,4 @@
+// 功能：QStandardItemModel：追加 Column。
 // rea decompile_all
 // name: QStandardItemModel::appendColumn
 // address: 0x3c36d4

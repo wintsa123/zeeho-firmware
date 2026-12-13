@@ -1,3 +1,4 @@
+// 功能：将调用转交给 progressMinimum。
 // rea decompile_all
 // name: QFutureInterfaceBase::progressMinimum
 // address: 0x18fa20

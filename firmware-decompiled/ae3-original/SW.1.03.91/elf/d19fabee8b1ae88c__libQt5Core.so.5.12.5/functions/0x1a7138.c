@@ -1,3 +1,4 @@
+// 功能：构造 QSemaphore 对象。
 // rea decompile_all
 // name: QSemaphore::QSemaphore
 // address: 0x1a7138

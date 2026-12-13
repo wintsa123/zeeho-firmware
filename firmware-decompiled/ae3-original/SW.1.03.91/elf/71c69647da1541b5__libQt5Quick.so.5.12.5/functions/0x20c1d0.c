@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::isTopLevel。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::isTopLevel
 // address: 0x20c1d0

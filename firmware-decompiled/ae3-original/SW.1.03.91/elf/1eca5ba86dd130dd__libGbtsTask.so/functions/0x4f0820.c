@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、crank_channel_fsm 的调用。
 // rea decompile_all
 // name: rfc_af_client_par_neg_cfm
 // address: 0x4f0820

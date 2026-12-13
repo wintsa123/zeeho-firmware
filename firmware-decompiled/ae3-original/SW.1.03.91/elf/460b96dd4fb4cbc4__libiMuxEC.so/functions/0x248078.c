@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_CTX_init、ERR_put_error 的调用。
 // rea decompile_all
 // name: PKCS5_PBE_keyivgen
 // address: 0x248078

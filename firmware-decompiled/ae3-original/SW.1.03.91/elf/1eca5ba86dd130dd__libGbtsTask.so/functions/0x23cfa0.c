@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmSdsUnRegisterCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmSdsUnRegisterCfmHandler
 // address: 0x23cfa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uartDeviceConfigure，不传入参数。
 // rea decompile_all
 // name: uartDeviceConfigure
 // address: 0x10db80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hash_table_destroy，不传入参数。
 // rea decompile_all
 // name: hash_table_destroy
 // address: 0x1925a0

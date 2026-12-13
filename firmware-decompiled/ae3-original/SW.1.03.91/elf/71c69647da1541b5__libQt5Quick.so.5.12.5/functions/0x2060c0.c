@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFontMetricsF::averageCharWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QFontMetricsF::averageCharWidth
 // address: 0x2060c0

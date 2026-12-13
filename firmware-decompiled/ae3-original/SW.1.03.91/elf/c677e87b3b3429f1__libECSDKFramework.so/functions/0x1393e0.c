@@ -1,3 +1,4 @@
+// 功能：AEvent：查找 Variant。
 // rea decompile_all
 // name: AEvent::findVariant
 // address: 0x1393e0

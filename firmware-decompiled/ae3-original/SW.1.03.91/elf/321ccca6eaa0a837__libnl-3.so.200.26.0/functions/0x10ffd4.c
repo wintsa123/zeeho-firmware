@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010fc6c。
 // rea decompile_all
 // name: nlmsg_alloc
 // address: 0x10ffd4

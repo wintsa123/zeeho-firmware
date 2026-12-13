@@ -1,3 +1,4 @@
+// 功能：list：清除内容。
 // rea decompile_all
 // name: std::__cxx11::list<mmi::utils::PendingData,std::allocator<mmi::utils::PendingData>>::clear
 // address: 0x212534

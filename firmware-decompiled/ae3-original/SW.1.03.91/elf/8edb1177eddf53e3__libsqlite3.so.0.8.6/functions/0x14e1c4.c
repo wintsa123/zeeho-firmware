@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_sql、sqlite3_mutex_enter 的调用。
 // rea decompile_all
 // name: sqlite3_expanded_sql
 // address: 0x14e1c4

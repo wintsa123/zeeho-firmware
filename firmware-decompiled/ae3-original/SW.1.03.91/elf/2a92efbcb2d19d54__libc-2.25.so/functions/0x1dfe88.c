@@ -1,3 +1,4 @@
+// 功能：调用 rexec_af 并返回其结果。
 // rea decompile_all
 // name: rexec
 // address: 0x1dfe88

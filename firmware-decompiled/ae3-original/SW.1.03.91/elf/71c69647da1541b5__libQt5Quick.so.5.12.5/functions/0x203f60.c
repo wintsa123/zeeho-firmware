@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pressDelay。
 // rea decompile_all
 // name: QQuickFlickable::pressDelay
 // address: 0x203f60

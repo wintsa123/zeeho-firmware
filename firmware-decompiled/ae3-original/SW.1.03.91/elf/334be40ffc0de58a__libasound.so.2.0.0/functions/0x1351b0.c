@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_format_silence_64，不传入参数。
 // rea decompile_all
 // name: snd_pcm_format_silence_64
 // address: 0x1351b0

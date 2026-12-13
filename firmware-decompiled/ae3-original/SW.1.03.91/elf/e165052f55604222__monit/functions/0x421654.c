@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_getspecific、pthread_setspecific 的调用。
 // rea decompile_all
 // name: State_save
 // address: 0x421654

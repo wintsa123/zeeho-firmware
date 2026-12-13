@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Message::what、mmi::utils::BaseService::postMsg 的调用。
 // rea decompile_all
 // name: FUN_00418924
 // address: 0x418924

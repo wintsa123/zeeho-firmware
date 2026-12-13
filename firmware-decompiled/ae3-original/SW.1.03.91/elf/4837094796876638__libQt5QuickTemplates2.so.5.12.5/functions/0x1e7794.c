@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTextArea::metaObject
 // address: 0x1e7794

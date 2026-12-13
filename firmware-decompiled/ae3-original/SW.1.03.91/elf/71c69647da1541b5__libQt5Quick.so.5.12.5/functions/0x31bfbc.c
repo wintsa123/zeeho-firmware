@@ -1,3 +1,4 @@
+// 功能：QQuickImagePrivate：设置 Pixmap。
 // rea decompile_all
 // name: QQuickImagePrivate::setPixmap
 // address: 0x31bfbc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 displayText，不传入参数。
 // rea decompile_all
 // name: QQuickSpinBox::displayText
 // address: 0x187470

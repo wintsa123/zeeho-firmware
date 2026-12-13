@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLFramebufferObjectFormat::setSamples。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLFramebufferObjectFormat::setSamples
 // address: 0x206110

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_print_val_mask。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_print_val_mask
 // address: 0x1009e0

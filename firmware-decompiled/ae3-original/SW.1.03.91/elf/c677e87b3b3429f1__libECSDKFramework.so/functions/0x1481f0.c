@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAppExited 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAppExited
 // address: 0x1481f0

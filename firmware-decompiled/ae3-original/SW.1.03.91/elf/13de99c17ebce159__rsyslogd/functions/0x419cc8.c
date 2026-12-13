@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getProgramName、MsgSetAPPNAME 的调用。
 // rea decompile_all
 // name: FUN_00419cc8
 // address: 0x419cc8

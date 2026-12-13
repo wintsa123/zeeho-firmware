@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查 pbVar8[1] 与掩码 3 按位与的结果是否为零。
 // rea decompile_all
 // name: FT_Outline_Decompose
 // address: 0x13f598

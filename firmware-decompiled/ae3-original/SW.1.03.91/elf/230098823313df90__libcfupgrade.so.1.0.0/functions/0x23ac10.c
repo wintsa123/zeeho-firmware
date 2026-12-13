@@ -1,3 +1,4 @@
+// 功能：UpgradeService：通知 ModuleIntoUpgradeByMcu。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::notifyModuleIntoUpgradeByMcu
 // address: 0x23ac10

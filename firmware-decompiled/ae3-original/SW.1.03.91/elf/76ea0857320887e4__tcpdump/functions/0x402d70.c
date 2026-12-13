@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pcap_free_datalinks。
 // rea decompile_all
 // name: <EXTERNAL>::pcap_free_datalinks
 // address: 0x402d70

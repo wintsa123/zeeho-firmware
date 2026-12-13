@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 builtin_usage、no_options 的调用。
 // rea decompile_all
 // name: strftime_builtin
 // address: 0x100bdc

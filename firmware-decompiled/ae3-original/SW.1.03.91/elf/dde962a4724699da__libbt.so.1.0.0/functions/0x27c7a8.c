@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::length、isxdigit 的调用。
 // rea decompile_all
 // name: mmi::bt::ClassicBtManagerClient::addressStringIsValid
 // address: 0x27c7a8

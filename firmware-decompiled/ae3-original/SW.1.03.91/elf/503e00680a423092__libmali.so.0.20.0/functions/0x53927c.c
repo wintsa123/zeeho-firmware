@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_mutex_lock、free 的调用。
 // rea decompile_all
 // name: FUN_0053927c
 // address: 0x53927c

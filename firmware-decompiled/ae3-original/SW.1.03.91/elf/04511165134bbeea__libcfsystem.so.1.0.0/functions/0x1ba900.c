@@ -1,3 +1,4 @@
+// 功能：system：读取 VcdmSoftwareVersion。
 // rea decompile_all
 // name: mmi::system::getVcdmSoftwareVersion
 // address: 0x1ba900

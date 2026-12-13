@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmMoveChannelInd 消息。
 // rea decompile_all
 // name: CsrBtCmMoveChannelIndSer
 // address: 0x44b55c

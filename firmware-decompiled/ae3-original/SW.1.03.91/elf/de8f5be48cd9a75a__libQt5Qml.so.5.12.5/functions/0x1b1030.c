@@ -1,3 +1,4 @@
+// 功能：将调用转交给 statementList。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::statementList
 // address: 0x1b1030

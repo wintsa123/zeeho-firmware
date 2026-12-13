@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00120bc7 的值。
 // rea decompile_all
 // name: png_get_header_ver
 // address: 0x1067dc

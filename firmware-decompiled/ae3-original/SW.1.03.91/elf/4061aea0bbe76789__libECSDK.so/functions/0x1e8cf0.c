@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FileErrorAddResult。
 // rea decompile_all
 // name: ECSDK_MARKUP::FilePos::FileErrorAddResult
 // address: 0x1e8cf0

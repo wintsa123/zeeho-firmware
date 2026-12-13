@@ -1,3 +1,4 @@
+// 功能：读取 local_ip。
 // rea decompile_all
 // name: get_local_ip
 // address: 0x29d448

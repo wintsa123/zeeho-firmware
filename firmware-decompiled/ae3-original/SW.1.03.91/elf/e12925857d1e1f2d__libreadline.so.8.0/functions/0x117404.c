@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfree，不传入参数。
 // rea decompile_all
 // name: _rl_keyseq_cxt_dispose
 // address: 0x117404

@@ -1,3 +1,4 @@
+// 功能：QQuickBasePositioner：设置 Add。
 // rea decompile_all
 // name: QQuickBasePositioner::setAdd
 // address: 0x37352c

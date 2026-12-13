@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _S_equals。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<cfcp_adv_channel_t,std::pair<cfcp_adv_channel_t_const,bool>,std::__detail::_Select1st,std::equal_to<cfcp_adv_channel_t>,unsigned_long,false>::_S_equals
 // address: 0x183f70

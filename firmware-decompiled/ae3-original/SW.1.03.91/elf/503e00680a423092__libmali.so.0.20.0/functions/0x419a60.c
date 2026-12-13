@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 (&DAT_01352360)[uVar9 * 6] 分派处理分支。
 // rea decompile_all
 // name: FUN_00419a60
 // address: 0x419a60

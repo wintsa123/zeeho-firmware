@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickMenu::popup。
 // rea decompile_all
 // name: FUN_001af0cc
 // address: 0x1af0cc

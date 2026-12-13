@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b1758。
 // rea decompile_all
 // name: gnutls_x509_crt_get_subject_alt_name2
 // address: 0x1b3574

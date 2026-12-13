@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hwd_screen1_deinit。
 // rea decompile_all
 // name: android::HwDisplay::hwd_screen1_deinit
 // address: 0x101b60

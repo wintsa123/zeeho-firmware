@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hashtable_count，不传入参数。
 // rea decompile_all
 // name: hashtable_count
 // address: 0x1154d0

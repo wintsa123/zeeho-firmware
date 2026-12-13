@@ -1,3 +1,4 @@
+// 功能：调用 fork 并返回其结果。
 // rea decompile_all
 // name: FUN_00472860
 // address: 0x472860

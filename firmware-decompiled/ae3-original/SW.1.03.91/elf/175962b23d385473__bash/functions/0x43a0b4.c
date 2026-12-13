@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sigemptyset、sigaddset 的调用。
 // rea decompile_all
 // name: restore_pipeline
 // address: 0x43a0b4

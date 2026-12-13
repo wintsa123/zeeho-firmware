@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 HAlign。
 // rea decompile_all
 // name: QQuickText::setHAlign
 // address: 0x2fa040

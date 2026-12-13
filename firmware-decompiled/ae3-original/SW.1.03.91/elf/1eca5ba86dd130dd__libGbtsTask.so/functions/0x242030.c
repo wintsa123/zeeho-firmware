@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBccmdGetBuildIdReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBccmdGetBuildIdReq_struct
 // address: 0x242030

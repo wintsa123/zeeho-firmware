@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、exit 的调用。
 // rea decompile_all
 // name: FUN_00457208
 // address: 0x457208

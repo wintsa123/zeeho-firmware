@@ -1,3 +1,4 @@
+// 功能：将调用转交给 releaseQueue。
 // rea decompile_all
 // name: CarbitECSDK::DataService::releaseQueue
 // address: 0x1ec6a0

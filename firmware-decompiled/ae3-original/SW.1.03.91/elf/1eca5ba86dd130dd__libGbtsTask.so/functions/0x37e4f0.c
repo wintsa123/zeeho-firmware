@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0037e2e8，不传入参数。
 // rea decompile_all
 // name: CsrBtObexTargetHeaderIndex
 // address: 0x37e4f0

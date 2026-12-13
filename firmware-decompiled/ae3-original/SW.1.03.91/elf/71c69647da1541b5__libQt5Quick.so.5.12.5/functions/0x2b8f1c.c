@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ContainmentMask。
 // rea decompile_all
 // name: QQuickItem::setContainmentMask
 // address: 0x2b8f1c

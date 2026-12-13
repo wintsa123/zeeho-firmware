@@ -1,3 +1,4 @@
+// 功能：LicenseManager：启动 LicenseCheck。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::startLicenseCheck
 // address: 0x1ee120

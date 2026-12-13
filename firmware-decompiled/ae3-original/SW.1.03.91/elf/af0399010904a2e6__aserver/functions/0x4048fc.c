@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read、snd_pcm_resume 的调用。
 // rea decompile_all
 // name: FUN_004048fc
 // address: 0x4048fc

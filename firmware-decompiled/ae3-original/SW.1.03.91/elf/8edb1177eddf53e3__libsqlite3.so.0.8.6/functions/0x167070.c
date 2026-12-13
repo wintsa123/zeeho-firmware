@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_reset、sqlite3_finalize 的调用。
 // rea decompile_all
 // name: FUN_00167070
 // address: 0x167070

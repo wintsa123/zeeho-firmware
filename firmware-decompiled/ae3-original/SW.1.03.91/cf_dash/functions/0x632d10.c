@@ -1,3 +1,4 @@
+// 功能：调用 SettingData::isAudioEffectEnabledChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00632d10
 // address: 0x632d10

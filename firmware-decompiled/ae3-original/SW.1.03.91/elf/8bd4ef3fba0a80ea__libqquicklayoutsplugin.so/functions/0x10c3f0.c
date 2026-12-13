@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGridLayoutItem::firstRow。
 // rea decompile_all
 // name: <EXTERNAL>::QGridLayoutItem::firstRow
 // address: 0x10c3f0

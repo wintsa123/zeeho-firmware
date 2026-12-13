@@ -1,3 +1,4 @@
+// 功能：将调用转交给 determineVencColorFormat。
 // rea decompile_all
 // name: determineVencColorFormat
 // address: 0x1029c0

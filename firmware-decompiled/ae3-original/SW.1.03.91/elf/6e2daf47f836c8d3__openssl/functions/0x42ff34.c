@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、OPENSSL_strlcpy 的调用。
 // rea decompile_all
 // name: FUN_0042ff34
 // address: 0x42ff34

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ossl_safe_getenv、BUF_strdup 的调用。
 // rea decompile_all
 // name: CONF_get1_default_config_file
 // address: 0x277208

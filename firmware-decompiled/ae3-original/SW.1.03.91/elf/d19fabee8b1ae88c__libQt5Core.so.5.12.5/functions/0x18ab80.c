@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Enumerator。
 // rea decompile_all
 // name: QMetaObjectBuilder::addEnumerator
 // address: 0x18ab80

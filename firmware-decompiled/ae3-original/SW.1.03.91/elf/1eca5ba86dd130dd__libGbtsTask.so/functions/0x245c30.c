@@ -1,3 +1,4 @@
+// 功能：处理 HfMic_Gain_Ind。
 // rea decompile_all
 // name: handleHfMic_Gain_Ind
 // address: 0x245c30

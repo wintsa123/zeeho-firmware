@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_CTX_set_default_verify_dir。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_CTX_set_default_verify_dir
 // address: 0x41b740

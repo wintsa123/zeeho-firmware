@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 genl_family_get_id。
 // rea decompile_all
 // name: <EXTERNAL>::genl_family_get_id
 // address: 0x105f00

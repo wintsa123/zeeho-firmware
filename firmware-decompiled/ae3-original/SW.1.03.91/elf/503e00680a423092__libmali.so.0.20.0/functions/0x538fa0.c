@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dlerror、dlsym 的调用。
 // rea decompile_all
 // name: osup_dlsym
 // address: 0x538fa0

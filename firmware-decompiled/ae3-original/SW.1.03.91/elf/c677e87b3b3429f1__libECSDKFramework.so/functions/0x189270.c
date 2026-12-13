@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
 // rea decompile_all
 // name: Json::Value::asDouble
 // address: 0x189270

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、strlen 的调用。
 // rea decompile_all
 // name: replace_history_entry
 // address: 0x102ee0

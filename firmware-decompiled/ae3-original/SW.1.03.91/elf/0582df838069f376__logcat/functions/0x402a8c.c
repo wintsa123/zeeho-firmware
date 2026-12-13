@@ -1,3 +1,4 @@
+// 功能：设置 LogFormat。
 // rea decompile_all
 // name: setLogFormat
 // address: 0x402a8c

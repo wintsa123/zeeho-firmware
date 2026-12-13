@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtChangePathCmdSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtChangePathCmdSend
 // address: 0x237c30

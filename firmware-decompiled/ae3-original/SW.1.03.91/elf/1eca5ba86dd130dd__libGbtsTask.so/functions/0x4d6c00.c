@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_acl_from_pairing 的调用。
 // rea decompile_all
 // name: sm_send_passkey_request
 // address: 0x4d6c00

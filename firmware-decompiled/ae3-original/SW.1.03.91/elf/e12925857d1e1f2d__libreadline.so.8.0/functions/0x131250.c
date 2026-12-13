@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_current_display_line、_rl_move_vert 的调用。
 // rea decompile_all
 // name: rl_refresh_line
 // address: 0x131250

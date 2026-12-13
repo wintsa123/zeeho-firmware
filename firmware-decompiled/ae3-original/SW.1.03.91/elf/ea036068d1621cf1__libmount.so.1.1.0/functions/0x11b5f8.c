@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strndup、__errno_location 的调用。
 // rea decompile_all
 // name: FUN_0011b5f8
 // address: 0x11b5f8

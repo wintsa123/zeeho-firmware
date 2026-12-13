@@ -1,3 +1,4 @@
+// 功能：将调用转交给 popExit。
 // rea decompile_all
 // name: QQuickStackView::popExit
 // address: 0x185950

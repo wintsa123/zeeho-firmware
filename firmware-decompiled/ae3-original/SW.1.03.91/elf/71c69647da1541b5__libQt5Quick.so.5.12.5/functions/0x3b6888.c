@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportStates：更新 StateBinding。
 // rea decompile_all
 // name: QQuickDesignerSupportStates::updateStateBinding
 // address: 0x3b6888

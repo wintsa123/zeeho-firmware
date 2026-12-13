@@ -1,3 +1,4 @@
+// 功能：NetLinkManager：移除 NetLinkPorts。
 // rea decompile_all
 // name: CarbitECSDK::NetLinkManager::removeNetLinkPorts
 // address: 0x259590

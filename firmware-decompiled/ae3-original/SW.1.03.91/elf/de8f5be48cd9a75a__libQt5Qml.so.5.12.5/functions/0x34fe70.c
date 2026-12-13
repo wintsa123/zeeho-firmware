@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、_q_itemsInserted 的调用。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_rowsInserted
 // address: 0x34fe70

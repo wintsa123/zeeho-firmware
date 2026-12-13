@@ -1,3 +1,4 @@
+// 功能：将调用转交给 performUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::performUpgrade
 // address: 0x223b30

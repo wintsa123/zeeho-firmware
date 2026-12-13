@@ -1,3 +1,4 @@
+// 功能：QObjectPrivate：删除 Children。
 // rea decompile_all
 // name: QObjectPrivate::deleteChildren
 // address: 0x189450

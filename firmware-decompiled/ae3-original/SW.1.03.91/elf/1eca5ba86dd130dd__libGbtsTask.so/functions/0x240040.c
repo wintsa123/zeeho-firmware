@@ -1,3 +1,4 @@
+// 功能：处理 HidhRegisterUserCfm。
 // rea decompile_all
 // name: handleHidhRegisterUserCfm
 // address: 0x240040

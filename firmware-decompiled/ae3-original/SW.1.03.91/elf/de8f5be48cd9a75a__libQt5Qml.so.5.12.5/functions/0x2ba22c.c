@@ -1,3 +1,4 @@
+// 功能：发出 QQmlOpenMetaObject 的 emitPropertyNotification 信号。
 // rea decompile_all
 // name: QQmlOpenMetaObject::emitPropertyNotification
 // address: 0x2ba22c

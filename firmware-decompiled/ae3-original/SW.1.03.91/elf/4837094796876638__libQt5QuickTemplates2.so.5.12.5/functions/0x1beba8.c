@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：判断是否为 Horizontal。
 // rea decompile_all
 // name: QQuickRangeSlider::isHorizontal
 // address: 0x1beba8

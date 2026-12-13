@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_mask_empty、mask_is_full 的调用。
 // rea decompile_all
 // name: snd_mask_print
 // address: 0x10a174

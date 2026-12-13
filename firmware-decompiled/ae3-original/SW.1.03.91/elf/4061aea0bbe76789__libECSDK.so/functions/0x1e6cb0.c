@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetRRDisplayString_rdb，不传入参数。
 // rea decompile_all
 // name: GetRRDisplayString_rdb
 // address: 0x1e6cb0

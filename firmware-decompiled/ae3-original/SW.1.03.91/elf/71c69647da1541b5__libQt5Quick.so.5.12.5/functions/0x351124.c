@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0035727c、FUN_0023a690。
 // rea decompile_all
 // name: QQuickItemView::displacedTransition
 // address: 0x351124

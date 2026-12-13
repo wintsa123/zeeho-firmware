@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lambda、_M_init_functor 的调用。
 // rea decompile_all
 // name: std::_Function_base::_Base_manager<mmi::ate::AteHandler::onMessageReceived(std::shared_ptr<mmi::utils::Message>)::{lambda(std::vector<unsigned_char,std::allocator<unsigned_char>>const&)#1}>::_M_init_functor
 // address: 0x16f630

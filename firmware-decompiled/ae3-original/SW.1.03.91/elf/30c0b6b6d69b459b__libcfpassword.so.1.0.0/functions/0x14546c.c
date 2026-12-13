@@ -1,3 +1,4 @@
+// 功能：PasswordManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::password::PasswordManagerService::onCPProperty
 // address: 0x14546c

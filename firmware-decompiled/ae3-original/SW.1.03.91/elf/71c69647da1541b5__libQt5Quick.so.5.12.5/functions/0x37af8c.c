@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShaderEffect 的 logChanged 信号。
 // rea decompile_all
 // name: QQuickShaderEffect::logChanged
 // address: 0x37af8c

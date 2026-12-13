@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 derwin。
 // rea decompile_all
 // name: <EXTERNAL>::derwin
 // address: 0x1035c0

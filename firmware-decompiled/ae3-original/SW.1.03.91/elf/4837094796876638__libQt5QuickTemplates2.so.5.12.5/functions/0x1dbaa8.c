@@ -1,3 +1,4 @@
+// 功能：发出 QQuickControl 的 topPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickControl::topPaddingChanged
 // address: 0x1dbaa8

@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：判断是否为 Valid。
 // rea decompile_all
 // name: QOpenGLWindow::isValid
 // address: 0x235348

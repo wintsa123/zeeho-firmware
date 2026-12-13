@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x70) >> 3 & 3 的值。
 // rea decompile_all
 // name: QSGTexture::horizontalWrapMode
 // address: 0x271088

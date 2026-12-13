@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtMapsSetOwnerStatusRes 消息。
 // rea decompile_all
 // name: CsrBtMapsSetOwnerStatusResDes
 // address: 0x49cef0

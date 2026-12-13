@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: X509_REQ_to_X509
 // address: 0x27791c

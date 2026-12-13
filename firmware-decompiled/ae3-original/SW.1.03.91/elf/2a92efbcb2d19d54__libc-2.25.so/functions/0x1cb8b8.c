@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __profile_frequency、qsort 的调用。
 // rea decompile_all
 // name: sprofil
 // address: 0x1cb8b8

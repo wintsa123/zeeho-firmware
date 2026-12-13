@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__to_xstring<std::__cxx11::string,char>
 // address: 0x277fec

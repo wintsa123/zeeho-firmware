@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_0047e990。
 // rea decompile_all
 // name: patch_set_check_value
 // address: 0x10e3dc

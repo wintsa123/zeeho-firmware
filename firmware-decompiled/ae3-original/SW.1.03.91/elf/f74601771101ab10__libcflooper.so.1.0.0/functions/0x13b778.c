@@ -1,3 +1,4 @@
+// 功能：Message：设置 Float。
 // rea decompile_all
 // name: mmi::utils::Message::setFloat
 // address: 0x13b778

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、ASN1_GENERALIZEDTIME_check 的调用。
 // rea decompile_all
 // name: OCSP_check_validity
 // address: 0x23745c

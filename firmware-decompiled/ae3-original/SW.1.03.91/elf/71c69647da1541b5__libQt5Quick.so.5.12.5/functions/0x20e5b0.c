@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runJobsAfterSwap。
 // rea decompile_all
 // name: QQuickWindow::runJobsAfterSwap
 // address: 0x20e5b0

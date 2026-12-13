@@ -1,3 +1,4 @@
+// 功能：发出 QWindow 的 opacityChanged 信号。
 // rea decompile_all
 // name: QWindow::opacityChanged
 // address: 0x20fbb0

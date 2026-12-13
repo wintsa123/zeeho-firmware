@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMutexDestroy，不传入参数。
 // rea decompile_all
 // name: CsrMutexDestroy
 // address: 0x2355a0

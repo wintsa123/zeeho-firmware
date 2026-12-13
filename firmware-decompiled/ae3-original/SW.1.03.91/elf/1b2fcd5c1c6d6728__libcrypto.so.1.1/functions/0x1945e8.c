@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x40 处的字段。
 // rea decompile_all
 // name: BIO_set_next
 // address: 0x1945e8

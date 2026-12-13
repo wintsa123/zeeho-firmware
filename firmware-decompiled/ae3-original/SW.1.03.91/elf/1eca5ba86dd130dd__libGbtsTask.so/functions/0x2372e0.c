@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciTransportCreate，不传入参数。
 // rea decompile_all
 // name: CsrHciTransportCreate
 // address: 0x2372e0

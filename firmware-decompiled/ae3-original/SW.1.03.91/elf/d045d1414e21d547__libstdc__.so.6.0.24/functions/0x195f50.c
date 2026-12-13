@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __subtf3。
 // rea decompile_all
 // name: <EXTERNAL>::__subtf3
 // address: 0x195f50

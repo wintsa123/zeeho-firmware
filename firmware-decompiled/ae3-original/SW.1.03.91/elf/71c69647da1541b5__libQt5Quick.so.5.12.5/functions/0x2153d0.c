@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentHeightChanged。
 // rea decompile_all
 // name: QQuickText::contentHeightChanged
 // address: 0x2153d0

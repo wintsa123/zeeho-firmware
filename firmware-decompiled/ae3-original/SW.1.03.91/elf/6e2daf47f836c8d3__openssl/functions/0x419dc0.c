@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_ADDR_rawport。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_ADDR_rawport
 // address: 0x419dc0

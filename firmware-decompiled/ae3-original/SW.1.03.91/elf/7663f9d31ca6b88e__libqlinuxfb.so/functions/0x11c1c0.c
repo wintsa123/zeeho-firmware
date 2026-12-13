@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 z_inflateValidate。
 // rea decompile_all
 // name: <EXTERNAL>::z_inflateValidate
 // address: 0x11c1c0

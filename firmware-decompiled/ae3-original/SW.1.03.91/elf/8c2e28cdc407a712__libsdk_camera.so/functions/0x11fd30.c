@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 android::CameraManager::stopPreview。
 // rea decompile_all
 // name: <EXTERNAL>::android::CameraManager::stopPreview
 // address: 0x11fd30

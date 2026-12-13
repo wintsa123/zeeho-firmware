@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QV4::ExecutionEngine::ExecutionEngine。
 // rea decompile_all
 // name: FUN_0022c27c
 // address: 0x22c27c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isValid。
 // rea decompile_all
 // name: QResource::isValid
 // address: 0x189830

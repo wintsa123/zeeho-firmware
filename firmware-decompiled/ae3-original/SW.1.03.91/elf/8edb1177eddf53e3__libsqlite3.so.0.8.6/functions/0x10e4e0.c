@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_result_error_toobig，不传入参数。
 // rea decompile_all
 // name: sqlite3_result_error_toobig
 // address: 0x10e4e0

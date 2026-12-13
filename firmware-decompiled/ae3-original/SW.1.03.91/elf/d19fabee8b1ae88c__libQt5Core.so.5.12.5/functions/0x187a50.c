@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromSignalImpl。
 // rea decompile_all
 // name: QMetaMethod::fromSignalImpl
 // address: 0x187a50

@@ -1,3 +1,4 @@
+// 功能：DataService：处理 Error 事件。
 // rea decompile_all
 // name: CarbitECSDK::DataService::onError
 // address: 0x209420

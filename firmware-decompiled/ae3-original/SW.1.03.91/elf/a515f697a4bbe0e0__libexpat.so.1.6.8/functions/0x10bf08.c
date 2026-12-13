@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_0012d2d0 的值。
 // rea decompile_all
 // name: XML_GetFeatureList
 // address: 0x10bf08

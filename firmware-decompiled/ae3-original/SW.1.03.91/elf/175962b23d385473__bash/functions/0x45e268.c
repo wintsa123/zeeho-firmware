@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 file_status 的调用。
 // rea decompile_all
 // name: executable_or_directory
 // address: 0x45e268

@@ -1,3 +1,4 @@
+// 功能：QSGNode：判断是否为 SubtreeBlocked。
 // rea decompile_all
 // name: QSGNode::isSubtreeBlocked
 // address: 0x25fae4

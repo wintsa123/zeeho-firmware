@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、avrcpInitInstanceData 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpAppInit
 // address: 0x2b15e4

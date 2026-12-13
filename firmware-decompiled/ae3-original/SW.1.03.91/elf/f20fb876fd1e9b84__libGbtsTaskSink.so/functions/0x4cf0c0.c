@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: LYM_ULP_Read_Local_Supported_Features
 // address: 0x4cf0c0

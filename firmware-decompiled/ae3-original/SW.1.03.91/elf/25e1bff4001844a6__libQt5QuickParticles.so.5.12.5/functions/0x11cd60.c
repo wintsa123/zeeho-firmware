@@ -1,3 +1,4 @@
+// 功能：QQuickParticleEmitter：启动 TimeChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::startTimeChanged
 // address: 0x11cd60

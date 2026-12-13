@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lseek 的调用。
 // rea decompile_all
 // name: CsrFileTell
 // address: 0x505c0c

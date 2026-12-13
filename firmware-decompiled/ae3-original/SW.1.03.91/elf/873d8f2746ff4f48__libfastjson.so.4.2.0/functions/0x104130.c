@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fjson_object_dump_buffered 的调用。
 // rea decompile_all
 // name: fjson_object_dump_ext
 // address: 0x104130

@@ -1,3 +1,4 @@
+// 功能：构造 ulp_read_advertising_channel_tx_power_req 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_ulp_read_advertising_channel_tx_power_req
 // address: 0x4f765c

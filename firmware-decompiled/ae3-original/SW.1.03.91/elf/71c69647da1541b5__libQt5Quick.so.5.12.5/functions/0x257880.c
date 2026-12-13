@@ -1,3 +1,4 @@
+// 功能：QQuickPathMove：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPathMove::metaObject
 // address: 0x257880

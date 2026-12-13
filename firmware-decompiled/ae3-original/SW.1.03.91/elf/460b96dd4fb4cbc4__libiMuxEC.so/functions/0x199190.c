@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_remove_thread_state。
 // rea decompile_all
 // name: ERR_remove_thread_state
 // address: 0x199190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hsvSaturation。
 // rea decompile_all
 // name: QColor::hsvSaturation
 // address: 0x1e13d0

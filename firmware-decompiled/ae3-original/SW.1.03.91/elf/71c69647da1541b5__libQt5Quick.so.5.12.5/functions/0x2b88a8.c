@@ -1,3 +1,4 @@
+// 功能：QQuickKeyNavigationAttached：设置 Right。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::setRight
 // address: 0x2b88a8

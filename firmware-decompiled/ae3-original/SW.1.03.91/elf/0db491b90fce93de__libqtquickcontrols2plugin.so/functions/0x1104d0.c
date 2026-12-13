@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTumblerView::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTumblerView::metaObject
 // address: 0x1104d0

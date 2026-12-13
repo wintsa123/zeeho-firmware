@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a2i_ASN1_INTEGER 的调用。
 // rea decompile_all
 // name: a2i_ASN1_ENUMERATED
 // address: 0x186ab4

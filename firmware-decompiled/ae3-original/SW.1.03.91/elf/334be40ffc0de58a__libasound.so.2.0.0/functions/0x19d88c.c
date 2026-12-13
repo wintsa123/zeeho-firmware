@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_type、snd_config_search 的调用。
 // rea decompile_all
 // name: FUN_0019d88c
 // address: 0x19d88c

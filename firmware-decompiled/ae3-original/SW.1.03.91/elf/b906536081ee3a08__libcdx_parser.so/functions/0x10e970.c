@@ -1,3 +1,4 @@
+// 功能：调用 AwParserRegister 并返回其结果。
 // rea decompile_all
 // name: AwParserRegister
 // address: 0x10e970

@@ -1,3 +1,4 @@
+// 功能：QOpenGLVersionProfile：检查是否具有 Profiles。
 // rea decompile_all
 // name: QOpenGLVersionProfile::hasProfiles
 // address: 0x2318d4

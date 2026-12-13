@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::capitalization。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::capitalization
 // address: 0x20f510

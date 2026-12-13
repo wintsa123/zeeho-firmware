@@ -1,3 +1,4 @@
+// 功能：调用 execve 并返回其结果。
 // rea decompile_all
 // name: execv
 // address: 0x19ddc8

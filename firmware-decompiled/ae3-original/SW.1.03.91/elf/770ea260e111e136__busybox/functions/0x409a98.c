@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 open64 的调用。
 // rea decompile_all
 // name: FUN_00409a98
 // address: 0x409a98

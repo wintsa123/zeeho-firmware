@@ -1,3 +1,4 @@
+// 功能：将调用转交给 glGenTextures。
 // rea decompile_all
 // name: QOpenGLFunctions::glGenTextures
 // address: 0x20c4e0

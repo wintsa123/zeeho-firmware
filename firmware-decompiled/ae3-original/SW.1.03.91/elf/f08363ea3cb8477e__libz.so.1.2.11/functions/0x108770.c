@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inflateReset 的调用。
 // rea decompile_all
 // name: inflateSync
 // address: 0x108770

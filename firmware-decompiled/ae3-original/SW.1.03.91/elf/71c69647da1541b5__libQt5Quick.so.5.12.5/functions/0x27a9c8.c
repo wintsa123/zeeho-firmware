@@ -1,3 +1,4 @@
+// 功能：QSGBasicInternalRectangleNode：设置 GradientVertical。
 // rea decompile_all
 // name: QSGBasicInternalRectangleNode::setGradientVertical
 // address: 0x27a9c8

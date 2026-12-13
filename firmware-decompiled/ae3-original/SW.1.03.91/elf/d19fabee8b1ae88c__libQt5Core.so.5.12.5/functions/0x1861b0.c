@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_int_sqrt。
 // rea decompile_all
 // name: qt_int_sqrt
 // address: 0x1861b0

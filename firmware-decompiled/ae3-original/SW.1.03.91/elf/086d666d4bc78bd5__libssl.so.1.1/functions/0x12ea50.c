@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 COMP_get_name 的调用。
 // rea decompile_all
 // name: SSL_COMP_get_name
 // address: 0x12ea50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0010f574。
 // rea decompile_all
 // name: blkid_probe_filter_types
 // address: 0x11efac

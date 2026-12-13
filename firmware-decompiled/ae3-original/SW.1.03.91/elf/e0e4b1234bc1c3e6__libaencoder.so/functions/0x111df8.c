@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x3620。
 // rea decompile_all
 // name: AudioAACENCGetSRIndex
 // address: 0x111df8

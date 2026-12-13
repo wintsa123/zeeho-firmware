@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newArrayIteratorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newArrayIteratorObject
 // address: 0x1b1d50

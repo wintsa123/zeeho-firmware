@@ -1,3 +1,4 @@
+// 功能：发出 BaseSettingsPage 的 carModelPngChanged 信号。
 // rea decompile_all
 // name: BaseSettingsPage::carModelPngChanged
 // address: 0x6cf538

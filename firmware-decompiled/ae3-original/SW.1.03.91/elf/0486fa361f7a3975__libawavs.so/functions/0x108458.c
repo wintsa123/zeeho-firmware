@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AvsRequestBitstreamData、AvsSearchStartcode 的调用。
 // rea decompile_all
 // name: AvsSwSearchStartcode
 // address: 0x108458

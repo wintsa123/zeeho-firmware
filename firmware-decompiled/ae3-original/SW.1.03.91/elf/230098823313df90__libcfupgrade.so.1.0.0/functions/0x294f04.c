@@ -1,3 +1,4 @@
+// 功能：IUpgradeComponent：读取 RetryCount。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::getRetryCount
 // address: 0x294f04

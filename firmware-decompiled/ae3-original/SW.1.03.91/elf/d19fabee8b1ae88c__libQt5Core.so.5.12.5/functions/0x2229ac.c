@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：读取 Digit。
 // rea decompile_all
 // name: QDateTimeParser::getDigit
 // address: 0x2229ac

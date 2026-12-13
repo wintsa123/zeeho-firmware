@@ -1,3 +1,4 @@
+// 功能：构造 NotificationRpcListenHandler 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationRpcListenHandler::NotificationRpcListenHandler
 // address: 0x1c6f8c

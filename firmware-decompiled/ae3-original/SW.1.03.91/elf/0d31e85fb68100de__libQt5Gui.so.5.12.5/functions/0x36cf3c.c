@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::miterLimit、join 的调用。
 // rea decompile_all
 // name: QTriangulatingStroker::process
 // address: 0x36cf3c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 set_menu_opts 的调用。
 // rea decompile_all
 // name: menu_opts_on
 // address: 0x1040f4

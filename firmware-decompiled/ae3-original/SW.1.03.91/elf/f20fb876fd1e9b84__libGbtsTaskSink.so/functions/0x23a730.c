@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_a2dp_player_stop，不传入参数。
 // rea decompile_all
 // name: gbts_a2dp_player_stop
 // address: 0x23a730

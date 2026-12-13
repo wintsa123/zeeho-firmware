@@ -1,3 +1,4 @@
+// 功能：将调用转交给 anchorRectangle。
 // rea decompile_all
 // name: QInputMethod::anchorRectangle
 // address: 0x1ec6c0

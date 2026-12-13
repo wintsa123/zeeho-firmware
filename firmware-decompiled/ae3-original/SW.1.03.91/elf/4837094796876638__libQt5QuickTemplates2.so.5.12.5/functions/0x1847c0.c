@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitIndicatorWidthChanged。
 // rea decompile_all
 // name: QQuickAbstractButton::implicitIndicatorWidthChanged
 // address: 0x1847c0

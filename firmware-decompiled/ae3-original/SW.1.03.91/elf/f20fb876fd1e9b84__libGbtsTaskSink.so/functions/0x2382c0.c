@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelAtResponseTimer，不传入参数。
 // rea decompile_all
 // name: cancelAtResponseTimer
 // address: 0x2382c0

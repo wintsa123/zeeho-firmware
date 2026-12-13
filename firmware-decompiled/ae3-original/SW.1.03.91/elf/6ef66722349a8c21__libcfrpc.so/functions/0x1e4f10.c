@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的共享指针。
 // rea decompile_all
 // name: std::make_shared<asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::io_context&>
 // address: 0x1e4f10

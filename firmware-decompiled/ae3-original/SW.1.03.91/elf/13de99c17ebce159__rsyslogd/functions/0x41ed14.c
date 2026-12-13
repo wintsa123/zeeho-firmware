@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 srUtilItoA、rsCStrAppendStr 的调用。
 // rea decompile_all
 // name: rsCStrAppendInt
 // address: 0x41ed14

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getenv 的调用。
 // rea decompile_all
 // name: qEnvironmentVariableIsSet
 // address: 0x19c7f8

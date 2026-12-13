@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iniparser_freedict 的调用。
 // rea decompile_all
 // name: IniParserDestory
 // address: 0x102c44

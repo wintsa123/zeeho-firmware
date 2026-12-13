@@ -1,3 +1,4 @@
+// 功能：直接返回常量 4。
 // rea decompile_all
 // name: std::codecvt<char32_t,char,__mbstate_t>::do_max_length
 // address: 0x1d0228

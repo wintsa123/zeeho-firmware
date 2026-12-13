@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_link_register_info。
 // rea decompile_all
 // name: _INIT_39
 // address: 0x11c3ac

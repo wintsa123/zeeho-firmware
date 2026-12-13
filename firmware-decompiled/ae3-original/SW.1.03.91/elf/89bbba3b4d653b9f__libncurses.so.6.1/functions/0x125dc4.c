@@ -1,3 +1,4 @@
+// 功能：返回全局数据 _DAT_0014b1c0。
 // rea decompile_all
 // name: _nc_get_source
 // address: 0x125dc4

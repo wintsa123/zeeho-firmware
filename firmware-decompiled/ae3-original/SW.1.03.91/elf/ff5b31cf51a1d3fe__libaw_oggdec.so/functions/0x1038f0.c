@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGpack_adv，不传入参数。
 // rea decompile_all
 // name: AudioOGGpack_adv
 // address: 0x1038f0

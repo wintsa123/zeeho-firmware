@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickAbstractButton::metaObject
 // address: 0x1d9c4c

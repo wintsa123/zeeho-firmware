@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_key_generate，不传入参数。
 // rea decompile_all
 // name: gnutls_key_generate
 // address: 0x130090

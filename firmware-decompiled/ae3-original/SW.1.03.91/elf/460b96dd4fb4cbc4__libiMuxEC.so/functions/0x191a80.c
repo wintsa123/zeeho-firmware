@@ -1,3 +1,4 @@
+// 功能：调用 d2i_DSA_SIG 并返回其结果。
 // rea decompile_all
 // name: d2i_DSA_SIG
 // address: 0x191a80

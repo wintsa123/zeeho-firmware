@@ -1,3 +1,4 @@
+// 功能：析构 netdb_category 对象。
 // rea decompile_all
 // name: asio::error::detail::netdb_category::~netdb_category
 // address: 0x1e5de0

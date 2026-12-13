@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_read 的调用。
 // rea decompile_all
 // name: ssl23_read_bytes
 // address: 0x216f98

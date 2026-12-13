@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>,std::allocator<mmi::utils::CFFuture<mmi::settings::DepartureShutdownSetting>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::settings::DepartureShutdownSetting>>&>
 // address: 0x195c50

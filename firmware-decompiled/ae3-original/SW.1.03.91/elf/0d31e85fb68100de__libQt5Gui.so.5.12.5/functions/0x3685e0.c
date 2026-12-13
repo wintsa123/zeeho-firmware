@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTransform::type。
 // rea decompile_all
 // name: FUN_003685e0
 // address: 0x3685e0

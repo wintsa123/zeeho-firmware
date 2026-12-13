@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryState，不传入参数。
 // rea decompile_all
 // name: QFutureInterfaceBase::queryState
 // address: 0x18c410

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SC_hor_filter。
 // rea decompile_all
 // name: SC_hor_filter
 // address: 0x11f050

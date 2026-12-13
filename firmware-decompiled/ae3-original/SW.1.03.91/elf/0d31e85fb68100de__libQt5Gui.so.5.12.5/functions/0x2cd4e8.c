@@ -1,3 +1,4 @@
+// 功能：QGlyphRun：设置 BoundingRect。
 // rea decompile_all
 // name: QGlyphRun::setBoundingRect
 // address: 0x2cd4e8

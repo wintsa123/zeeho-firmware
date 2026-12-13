@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x5d8 处的字段。
 // rea decompile_all
 // name: gnutls_transport_set_pull_function
 // address: 0x16bec0

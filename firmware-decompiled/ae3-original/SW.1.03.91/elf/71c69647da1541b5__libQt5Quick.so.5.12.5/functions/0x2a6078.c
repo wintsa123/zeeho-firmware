@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::mapFromScene 的调用。
 // rea decompile_all
 // name: QQuickEventPoint::localizePosition
 // address: 0x2a6078

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPhoneModel_abi_cxx11_。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPhoneModel[abi:cxx11]
 // address: 0x1e61d0

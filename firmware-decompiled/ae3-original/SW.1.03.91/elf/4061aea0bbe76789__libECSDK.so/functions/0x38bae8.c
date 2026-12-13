@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __cxx11::string::_M_replace、_M_sync 的调用。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::str
 // address: 0x38bae8

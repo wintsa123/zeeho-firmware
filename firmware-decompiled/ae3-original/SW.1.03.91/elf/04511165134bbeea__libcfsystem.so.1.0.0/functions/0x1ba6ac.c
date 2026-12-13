@@ -1,3 +1,4 @@
+// 功能：构造 ISystemConfig 对象。
 // rea decompile_all
 // name: mmi::system::ISystemConfig::ISystemConfig
 // address: 0x1ba6ac

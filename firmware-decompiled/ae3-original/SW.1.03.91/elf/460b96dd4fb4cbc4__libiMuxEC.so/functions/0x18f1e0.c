@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_setup_write_buffer，不传入参数。
 // rea decompile_all
 // name: ssl3_setup_write_buffer
 // address: 0x18f1e0

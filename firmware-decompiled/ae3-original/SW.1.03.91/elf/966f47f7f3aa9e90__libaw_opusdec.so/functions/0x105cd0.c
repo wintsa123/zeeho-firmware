@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_resampler_private_up2_HQ，不传入参数。
 // rea decompile_all
 // name: silk_resampler_private_up2_HQ
 // address: 0x105cd0

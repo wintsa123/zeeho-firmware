@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_hci_write_simple_pairing_debug_mode_cc，不传入参数。
 // rea decompile_all
 // name: dm_sm_hci_write_simple_pairing_debug_mode_cc
 // address: 0x23d7c0

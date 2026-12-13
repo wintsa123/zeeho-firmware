@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 internal_error、hash_flush 的调用。
 // rea decompile_all
 // name: pop_scope
 // address: 0x433fec

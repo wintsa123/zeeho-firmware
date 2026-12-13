@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 select 的调用。
 // rea decompile_all
 // name: asio::detail::null_event::do_wait_for_usec
 // address: 0x206c04

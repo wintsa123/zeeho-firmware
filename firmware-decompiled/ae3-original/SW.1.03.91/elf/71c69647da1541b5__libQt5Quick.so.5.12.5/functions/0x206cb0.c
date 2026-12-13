@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplicationPrivate::mouseEventSource。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplicationPrivate::mouseEventSource
 // address: 0x206cb0

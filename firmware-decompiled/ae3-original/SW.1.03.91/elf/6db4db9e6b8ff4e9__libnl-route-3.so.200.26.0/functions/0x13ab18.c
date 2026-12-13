@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_neigh_alloc、nlmsg_data 的调用。
 // rea decompile_all
 // name: rtnl_neigh_parse
 // address: 0x13ab18

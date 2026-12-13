@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<UpgradeFailedCode,std::pair<UpgradeFailedCode_const,std::__cxx11::string>,std::_Select1st<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<UpgradeFailedCode_const,std::__cxx11::string>const*>
 // address: 0x250690

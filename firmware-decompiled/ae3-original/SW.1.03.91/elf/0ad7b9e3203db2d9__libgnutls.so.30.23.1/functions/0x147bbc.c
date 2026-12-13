@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_priority_certificate_type_list2。
 // rea decompile_all
 // name: gnutls_priority_certificate_type_list
 // address: 0x147bbc

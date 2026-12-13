@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 subInitGetBits、subShowBits 的调用。
 // rea decompile_all
 // name: subDivxRunLengthDecode
 // address: 0x1075d4

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 8) & 0x3fffffff 的值。
 // rea decompile_all
 // name: QVariant::userType
 // address: 0x2f0b54

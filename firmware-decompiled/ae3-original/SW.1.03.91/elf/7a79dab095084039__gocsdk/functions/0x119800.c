@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 read_last_pair_addr。
 // rea decompile_all
 // name: <EXTERNAL>::read_last_pair_addr
 // address: 0x119800

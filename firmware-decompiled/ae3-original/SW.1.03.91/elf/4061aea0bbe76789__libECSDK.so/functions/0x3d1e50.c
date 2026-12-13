@@ -1,3 +1,4 @@
+// 功能：构造 __sso_string 对象。
 // rea decompile_all
 // name: std::__sso_string::__sso_string
 // address: 0x3d1e50

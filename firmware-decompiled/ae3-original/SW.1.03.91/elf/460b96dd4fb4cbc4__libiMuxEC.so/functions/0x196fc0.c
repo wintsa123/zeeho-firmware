@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ERR_print_errors。
 // rea decompile_all
 // name: ERR_print_errors
 // address: 0x196fc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_extension_supported，不传入参数。
 // rea decompile_all
 // name: SSL_extension_supported
 // address: 0x1909a0

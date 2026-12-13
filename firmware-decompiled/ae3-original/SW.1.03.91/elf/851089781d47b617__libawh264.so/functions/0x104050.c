@@ -1,3 +1,4 @@
+// 功能：调用 H264ProcessExtraData 并返回其结果。
 // rea decompile_all
 // name: H264ProcessExtraData
 // address: 0x104050

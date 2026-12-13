@@ -1,3 +1,4 @@
+// 功能：QQuickPath：检查是否具有 StartY。
 // rea decompile_all
 // name: QQuickPath::hasStartY
 // address: 0x258130

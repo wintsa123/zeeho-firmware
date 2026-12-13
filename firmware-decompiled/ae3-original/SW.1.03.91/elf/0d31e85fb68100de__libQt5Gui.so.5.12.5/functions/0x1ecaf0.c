@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_region_strictContains。
 // rea decompile_all
 // name: qt_region_strictContains
 // address: 0x1ecaf0

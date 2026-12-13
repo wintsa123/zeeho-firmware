@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>::~pair
 // address: 0x137d00

@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：初始化 UdpSender。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::initUdpSender
 // address: 0x12d77c

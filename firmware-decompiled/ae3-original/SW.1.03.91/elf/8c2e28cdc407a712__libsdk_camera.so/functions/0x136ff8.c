@@ -1,3 +1,4 @@
+// 功能：析构 BufferListManager 对象。
 // rea decompile_all
 // name: android::BufferListManager::~BufferListManager
 // address: 0x136ff8

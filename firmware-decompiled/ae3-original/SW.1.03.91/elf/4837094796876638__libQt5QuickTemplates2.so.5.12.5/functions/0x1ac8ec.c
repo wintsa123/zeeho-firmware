@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stopHoverTimer、currentSubMenu 的调用。
 // rea decompile_all
 // name: QQuickMenuPrivate::prepareExitTransition
 // address: 0x1ac8ec

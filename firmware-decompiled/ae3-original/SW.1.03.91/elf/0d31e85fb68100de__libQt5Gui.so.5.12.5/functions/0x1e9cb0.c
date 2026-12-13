@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clip，不传入参数。
 // rea decompile_all
 // name: QPathClipper::clip
 // address: 0x1e9cb0

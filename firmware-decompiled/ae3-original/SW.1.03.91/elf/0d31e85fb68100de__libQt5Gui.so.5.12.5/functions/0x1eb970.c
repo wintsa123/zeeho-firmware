@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transformed。
 // rea decompile_all
 // name: glyph_metrics_t::transformed
 // address: 0x1eb970

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_aes_256_wrap，不传入参数。
 // rea decompile_all
 // name: EVP_aes_256_wrap
 // address: 0x196010

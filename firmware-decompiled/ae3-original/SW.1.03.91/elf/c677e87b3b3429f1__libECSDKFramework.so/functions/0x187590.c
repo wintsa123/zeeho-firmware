@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_length_error、memmove 的调用。
 // rea decompile_all
 // name: std::deque<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_new_elements_at_back
 // address: 0x187590

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 flickingHorizontallyChanged、flickingVerticallyChanged 的调用。
 // rea decompile_all
 // name: QQuickFlickable::movementEnding
 // address: 0x326f1c

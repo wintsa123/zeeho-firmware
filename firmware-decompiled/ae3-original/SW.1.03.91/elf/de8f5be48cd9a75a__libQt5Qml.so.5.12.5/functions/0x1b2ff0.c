@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::free
 // address: 0x1b2ff0

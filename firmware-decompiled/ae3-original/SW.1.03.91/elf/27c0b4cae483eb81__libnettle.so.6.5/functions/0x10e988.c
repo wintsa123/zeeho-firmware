@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、nettle_memxor 的调用。
 // rea decompile_all
 // name: nettle_cbc_encrypt
 // address: 0x10e988

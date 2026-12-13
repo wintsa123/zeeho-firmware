@@ -1,3 +1,4 @@
+// 功能：刷新流缓冲区 并返回调用结果。
 // rea decompile_all
 // name: FUN_00420640
 // address: 0x420640

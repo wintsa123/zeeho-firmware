@@ -1,3 +1,4 @@
+// 功能：PowerObserver：处理 SystemPowerStatus 事件。
 // rea decompile_all
 // name: mmi::upgrade::PowerObserver::onSystemPowerStatus
 // address: 0x2d1ad4

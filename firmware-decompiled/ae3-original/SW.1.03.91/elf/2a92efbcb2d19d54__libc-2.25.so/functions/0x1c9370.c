@@ -1,3 +1,4 @@
+// 功能：调用 umount2 并返回其结果。
 // rea decompile_all
 // name: umount
 // address: 0x1c9370

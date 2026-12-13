@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmDataReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtSppConnectedStateSppDataReqHandler
 // address: 0x3c35b8

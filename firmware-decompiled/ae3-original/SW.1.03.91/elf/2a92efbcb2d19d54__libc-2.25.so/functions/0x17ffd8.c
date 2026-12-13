@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strerror_r、__assert_fail 的调用。
 // rea decompile_all
 // name: __xpg_strerror_r
 // address: 0x17ffd8

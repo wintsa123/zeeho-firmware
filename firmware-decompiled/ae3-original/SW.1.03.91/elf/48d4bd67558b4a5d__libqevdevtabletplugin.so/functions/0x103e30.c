@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QHashData::free_helper。
 // rea decompile_all
 // name: <EXTERNAL>::QHashData::free_helper
 // address: 0x103e30

@@ -1,3 +1,4 @@
+// 功能：调用 DSA_dup_DH 并返回其结果。
 // rea decompile_all
 // name: DSA_dup_DH
 // address: 0x1957c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 polishItems。
 // rea decompile_all
 // name: QQuickWindowPrivate::polishItems
 // address: 0x205070

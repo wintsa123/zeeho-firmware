@@ -1,3 +1,4 @@
+// 功能：OTAManager：打开 FtpDataConnection。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::openFtpDataConnection
 // address: 0x26b808

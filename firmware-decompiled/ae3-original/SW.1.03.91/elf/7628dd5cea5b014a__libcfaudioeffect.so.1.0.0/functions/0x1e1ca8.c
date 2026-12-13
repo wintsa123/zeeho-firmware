@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_v、_Select1st::operator 的调用。
 // rea decompile_all
 // name: std::__detail::_Equal_helper<mmi::audio::AudioEffectType,std::pair<mmi::audio::AudioEffectType_const,std::__cxx11::string>,std::__detail::_Select1st,std::equal_to<mmi::audio::AudioEffectType>,unsigned_long,false>::_S_equals
 // address: 0x1e1ca8

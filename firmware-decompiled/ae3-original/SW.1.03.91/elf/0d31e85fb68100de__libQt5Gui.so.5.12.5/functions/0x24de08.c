@@ -1,3 +1,4 @@
+// 功能：QPicture：绘制 Engine。
 // rea decompile_all
 // name: QPicture::paintEngine
 // address: 0x24de08

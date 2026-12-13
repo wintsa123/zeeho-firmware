@@ -1,3 +1,4 @@
+// 功能：QQuickNumberAnimation：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickNumberAnimation::metaObject
 // address: 0x2238d0

@@ -1,3 +1,4 @@
+// 功能：调用 xdr_string 并返回其结果。
 // rea decompile_all
 // name: xdr_peername
 // address: 0x1041a0

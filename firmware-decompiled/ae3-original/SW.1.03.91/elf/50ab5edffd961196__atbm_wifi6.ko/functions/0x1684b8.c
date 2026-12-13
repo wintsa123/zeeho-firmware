@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、full_name_hash 的调用。
 // rea decompile_all
 // name: atbm_internal_cmd_stainfo
 // address: 0x1684b8

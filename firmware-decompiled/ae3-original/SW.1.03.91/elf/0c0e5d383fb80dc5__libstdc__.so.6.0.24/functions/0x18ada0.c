@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_thread_id。
 // rea decompile_all
 // name: __gnu_cxx::__pool<true>::_M_get_thread_id
 // address: 0x18ada0

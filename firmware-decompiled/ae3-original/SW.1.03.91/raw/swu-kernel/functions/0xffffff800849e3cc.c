@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *piVar4 分派处理分支。
 // rea decompile_all
 // name: FUN_ffffff800849e3cc
 // address: 0xffffff800849e3cc

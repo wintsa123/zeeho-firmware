@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsdpoll_ptcpClassInit，不传入参数。
 // rea decompile_all
 // name: nsdpoll_ptcpClassInit
 // address: 0x1014b0

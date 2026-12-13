@@ -1,3 +1,4 @@
+// 功能：将调用转交给 plainText，不传入参数。
 // rea decompile_all
 // name: QTextDocumentPrivate::plainText
 // address: 0x1e6820

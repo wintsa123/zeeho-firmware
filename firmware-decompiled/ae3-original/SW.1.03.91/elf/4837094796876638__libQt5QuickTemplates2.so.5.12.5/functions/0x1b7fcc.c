@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001b7e18。
 // rea decompile_all
 // name: QQuickPopup::touchEvent
 // address: 0x1b7fcc

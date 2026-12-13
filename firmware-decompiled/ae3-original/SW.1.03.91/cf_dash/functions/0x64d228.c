@@ -1,3 +1,4 @@
+// 功能：调用 BackdDoorPage::pitchChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0064d228
 // address: 0x64d228

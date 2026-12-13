@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 SendCarStatus。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleSendCarStatus
 // address: 0x14d810

@@ -1,3 +1,4 @@
+// 功能：QTextEngine：添加 StrikeOut。
 // rea decompile_all
 // name: QTextEngine::addStrikeOut
 // address: 0x1e4060

@@ -1,3 +1,4 @@
+// 功能：QDrag：设置 HotSpot。
 // rea decompile_all
 // name: QDrag::setHotSpot
 // address: 0x22f358

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 where_history、history_set_pos 的调用。
 // rea decompile_all
 // name: history_search_pos
 // address: 0x1383c8

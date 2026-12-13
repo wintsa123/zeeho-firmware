@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 Int32。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setInt32
 // address: 0x11d98c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scr_restore_sp。
 // rea decompile_all
 // name: scr_restore
 // address: 0x11de5c

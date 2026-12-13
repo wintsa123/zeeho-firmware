@@ -1,3 +1,4 @@
+// 功能：CZString：执行赋值操作。
 // rea decompile_all
 // name: Json::Value::CZString::operator=
 // address: 0x1de508

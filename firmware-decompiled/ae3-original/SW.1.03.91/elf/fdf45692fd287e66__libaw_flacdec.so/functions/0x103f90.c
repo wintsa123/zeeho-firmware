@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_read_unary_unsigned，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_read_unary_unsigned
 // address: 0x103f90

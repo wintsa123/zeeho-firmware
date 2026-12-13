@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 VRTipsReceived 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onVRTipsReceived
 // address: 0x1448b8

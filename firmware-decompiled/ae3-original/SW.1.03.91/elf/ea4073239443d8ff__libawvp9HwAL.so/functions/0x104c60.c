@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_update_counts。
 // rea decompile_all
 // name: vp9_update_counts
 // address: 0x104c60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NetlinkEvent::getAction、NetlinkEvent::getSubsystem 的调用。
 // rea decompile_all
 // name: AutoMountCallback
 // address: 0x14ee00

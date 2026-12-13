@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0 < iVar1。
 // rea decompile_all
 // name: EVP_MD_CTX_ctrl
 // address: 0x217aa4

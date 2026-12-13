@@ -1,3 +1,4 @@
+// 功能：将调用转交给 context_ptr。
 // rea decompile_all
 // name: asio::io_context::basic_executor_type<std::allocator<void>,0ul>::query
 // address: 0x22a160

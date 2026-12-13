@@ -1,3 +1,4 @@
+// 功能：调用 QQuickTextField::topInsetChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d4f20
 // address: 0x1d4f20

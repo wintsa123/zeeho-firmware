@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 legal_number、strncmp 的调用。
 // rea decompile_all
 // name: decode_signal
 // address: 0x44be44

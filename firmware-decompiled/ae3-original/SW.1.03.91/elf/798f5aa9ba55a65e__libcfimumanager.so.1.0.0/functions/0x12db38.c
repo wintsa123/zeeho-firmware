@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：处理 RpcRequest 事件。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::onRpcRequest
 // address: 0x12db38

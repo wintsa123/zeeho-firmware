@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 test_unop、legal_number 的调用。
 // rea decompile_all
 // name: FUN_00450be4
 // address: 0x450be4

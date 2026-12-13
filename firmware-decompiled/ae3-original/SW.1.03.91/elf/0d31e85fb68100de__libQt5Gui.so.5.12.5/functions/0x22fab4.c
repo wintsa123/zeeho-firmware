@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 currentDrag、QDrag::defaultAction 的调用。
 // rea decompile_all
 // name: QPlatformDrag::defaultAction
 // address: 0x22fab4

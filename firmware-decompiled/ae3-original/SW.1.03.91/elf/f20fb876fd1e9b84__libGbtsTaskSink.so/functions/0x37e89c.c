@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ObexUtilPutRequestEx 的调用。
 // rea decompile_all
 // name: CsrBtMapcUpdateInboxReqHandler
 // address: 0x37e89c

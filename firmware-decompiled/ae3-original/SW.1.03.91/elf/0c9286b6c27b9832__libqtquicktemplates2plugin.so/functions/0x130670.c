@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRadioDelegate::QQuickRadioDelegate。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRadioDelegate::QQuickRadioDelegate
 // address: 0x130670

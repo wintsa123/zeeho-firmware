@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::createLine。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::createLine
 // address: 0x215570

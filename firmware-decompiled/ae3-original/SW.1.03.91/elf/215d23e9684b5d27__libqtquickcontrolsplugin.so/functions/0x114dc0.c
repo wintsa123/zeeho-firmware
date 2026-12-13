@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::realloc。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::realloc
 // address: 0x114dc0

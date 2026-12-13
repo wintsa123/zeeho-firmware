@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPen::setDashPattern。
 // rea decompile_all
 // name: <EXTERNAL>::QPen::setDashPattern
 // address: 0x213bb0

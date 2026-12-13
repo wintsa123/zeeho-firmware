@@ -1,3 +1,4 @@
+// 功能：析构 QSGClipNode 对象。
 // rea decompile_all
 // name: QSGClipNode::~QSGClipNode
 // address: 0x2603b8

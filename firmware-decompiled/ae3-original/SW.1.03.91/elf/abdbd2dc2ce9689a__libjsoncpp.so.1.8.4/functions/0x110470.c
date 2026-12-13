@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getLocationLineAndColumn_abi_cxx11_。
 // rea decompile_all
 // name: Json::OurReader::getLocationLineAndColumn[abi:cxx11]
 // address: 0x110470

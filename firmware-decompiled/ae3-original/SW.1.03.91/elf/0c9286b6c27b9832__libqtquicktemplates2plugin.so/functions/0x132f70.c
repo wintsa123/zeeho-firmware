@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickDial::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickDial::accessibleRole
 // address: 0x132f70

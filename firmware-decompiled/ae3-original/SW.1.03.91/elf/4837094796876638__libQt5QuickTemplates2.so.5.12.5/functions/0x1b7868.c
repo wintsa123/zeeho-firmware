@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 topPaddingChanged、leftPaddingChanged 的调用。
 // rea decompile_all
 // name: QQuickPopup::paddingChange
 // address: 0x1b7868

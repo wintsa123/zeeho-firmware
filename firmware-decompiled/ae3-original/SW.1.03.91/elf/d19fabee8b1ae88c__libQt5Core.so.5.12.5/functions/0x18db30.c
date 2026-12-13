@@ -1,3 +1,4 @@
+// 功能：QBitArray：清除 Bit。
 // rea decompile_all
 // name: QBitArray::clearBit
 // address: 0x18db30

@@ -1,3 +1,4 @@
+// 功能：调用 smartPictureThread 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::smartPictureThread
 // address: 0x11dd70

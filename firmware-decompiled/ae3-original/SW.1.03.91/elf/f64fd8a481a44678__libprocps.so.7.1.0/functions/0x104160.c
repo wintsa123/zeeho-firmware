@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sprint_uptime，不传入参数。
 // rea decompile_all
 // name: sprint_uptime
 // address: 0x104160

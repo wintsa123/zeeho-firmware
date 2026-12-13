@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 puVar6 != puVar1。
 // rea decompile_all
 // name: FUN_00d1e3c4
 // address: 0xd1e3c4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 Json::writeString[abi:cxx11]。
 // rea decompile_all
 // name: <EXTERNAL>::Json::writeString[abi:cxx11]
 // address: 0x2230d0

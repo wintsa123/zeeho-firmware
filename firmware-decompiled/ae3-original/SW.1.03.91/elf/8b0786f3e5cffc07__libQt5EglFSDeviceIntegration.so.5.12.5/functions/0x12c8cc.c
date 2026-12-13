@@ -1,3 +1,4 @@
+// 功能：直接返回常量 4。
 // rea decompile_all
 // name: QEglFSDeviceIntegration::surfaceType
 // address: 0x12c8cc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 decimal_point。
 // rea decompile_all
 // name: std::__cxx11::numpunct<wchar_t>::decimal_point
 // address: 0x1970f0

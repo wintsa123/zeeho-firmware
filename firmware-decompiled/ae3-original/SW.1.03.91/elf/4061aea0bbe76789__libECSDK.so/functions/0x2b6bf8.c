@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 U32LE_AT 的调用。
 // rea decompile_all
 // name: U64LE_AT
 // address: 0x2b6bf8

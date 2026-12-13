@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*param_1 + 5) & 1 的值。
 // rea decompile_all
 // name: ogg_page_continued
 // address: 0x101c6c

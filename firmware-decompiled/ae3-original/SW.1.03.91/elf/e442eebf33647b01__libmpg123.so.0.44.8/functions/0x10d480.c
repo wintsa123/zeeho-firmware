@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 DAT_0013690c 的操作。
 // rea decompile_all
 // name: mpg123_init
 // address: 0x10d480

@@ -1,3 +1,4 @@
+// 功能：QQuickComboBox：设置 当前索引。
 // rea decompile_all
 // name: QQuickComboBox::setCurrentIndex
 // address: 0x198f44

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime_r、sqlite3_result_error 的调用。
 // rea decompile_all
 // name: FUN_001380e4
 // address: 0x1380e4

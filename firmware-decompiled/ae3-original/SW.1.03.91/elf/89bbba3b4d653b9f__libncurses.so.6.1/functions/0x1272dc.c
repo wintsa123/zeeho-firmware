@@ -1,3 +1,4 @@
+// 功能：将调用转交给 has_il_sp。
 // rea decompile_all
 // name: has_il
 // address: 0x1272dc

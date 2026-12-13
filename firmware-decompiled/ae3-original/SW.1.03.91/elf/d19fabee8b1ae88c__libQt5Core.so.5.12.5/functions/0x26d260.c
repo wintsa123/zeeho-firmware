@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 Scheme。
 // rea decompile_all
 // name: QUrl::setScheme
 // address: 0x26d260

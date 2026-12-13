@@ -1,3 +1,4 @@
+// 功能：将调用转交给 frameChanged。
 // rea decompile_all
 // name: QMovie::frameChanged
 // address: 0x1e22b0

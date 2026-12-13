@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、memcmp 的调用。
 // rea decompile_all
 // name: FUN_00f70514
 // address: 0xf70514

@@ -1,3 +1,4 @@
+// 功能：QQuickTableView：设置 RowHeightProvider。
 // rea decompile_all
 // name: QQuickTableView::setRowHeightProvider
 // address: 0x20eef0

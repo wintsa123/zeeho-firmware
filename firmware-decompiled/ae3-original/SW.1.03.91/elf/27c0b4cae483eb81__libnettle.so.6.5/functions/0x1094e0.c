@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_poly1305_digest，不传入参数。
 // rea decompile_all
 // name: nettle_poly1305_digest
 // address: 0x1094e0

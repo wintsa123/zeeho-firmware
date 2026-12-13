@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、layout 的调用。
 // rea decompile_all
 // name: QQmlData::NotifyList::layout
 // address: 0x2bf5c8

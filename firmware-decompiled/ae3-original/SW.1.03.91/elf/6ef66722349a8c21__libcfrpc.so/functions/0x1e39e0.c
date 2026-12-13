@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::array<unsigned_char,4096ul>>::construct<std::array<unsigned_char,4096ul>>
 // address: 0x1e39e0

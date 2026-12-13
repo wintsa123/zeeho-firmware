@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x5c4 处的字段。
 // rea decompile_all
 // name: gnutls_certificate_server_set_request
 // address: 0x156b48

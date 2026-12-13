@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameContext：初始化 CarDesc。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameContext::initCarDesc
 // address: 0x136330

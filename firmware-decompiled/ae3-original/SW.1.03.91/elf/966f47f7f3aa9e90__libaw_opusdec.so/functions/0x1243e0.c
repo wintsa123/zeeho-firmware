@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: silk_insertion_sort_increasing_all_values_int16
 // address: 0x1243e0

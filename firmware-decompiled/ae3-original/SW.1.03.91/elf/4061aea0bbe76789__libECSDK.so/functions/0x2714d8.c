@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 MassStorageInterface。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isMassStorageInterface
 // address: 0x2714d8

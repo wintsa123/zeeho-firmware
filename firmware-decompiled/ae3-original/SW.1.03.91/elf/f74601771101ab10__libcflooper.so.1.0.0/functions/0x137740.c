@@ -1,3 +1,4 @@
+// 功能：LooperRoster：注销 StaleHandlers。
 // rea decompile_all
 // name: mmi::utils::LooperRoster::unregisterStaleHandlers
 // address: 0x137740

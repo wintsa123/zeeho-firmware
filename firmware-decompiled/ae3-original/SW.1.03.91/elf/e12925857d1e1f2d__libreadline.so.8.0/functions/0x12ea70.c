@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xmalloc、rl_insert_text 的调用。
 // rea decompile_all
 // name: _rl_insert_typein
 // address: 0x12ea70

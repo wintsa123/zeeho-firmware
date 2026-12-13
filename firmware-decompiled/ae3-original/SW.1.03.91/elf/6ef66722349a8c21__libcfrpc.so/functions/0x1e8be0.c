@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::AsioClientHandler>::shared_ptr<std::allocator<mmi::utils::AsioClientHandler>,std::shared_ptr<mmi::utils::AsioRpcClient>>
 // address: 0x1e8be0

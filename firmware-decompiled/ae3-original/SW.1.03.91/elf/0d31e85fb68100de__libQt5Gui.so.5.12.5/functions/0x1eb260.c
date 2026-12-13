@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mapBy。
 // rea decompile_all
 // name: QBezier::mapBy
 // address: 0x1eb260

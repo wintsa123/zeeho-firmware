@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxDeliverDestroy。
 // rea decompile_all
 // name: CdxDeliverDestroy
 // address: 0x1049a0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickOverlayAttached 的 pressed 信号。
 // rea decompile_all
 // name: QQuickOverlayAttached::pressed
 // address: 0x1dfed4

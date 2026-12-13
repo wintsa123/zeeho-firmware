@@ -1,3 +1,4 @@
+// 功能：调用 EvaluateStrhValid 并返回其结果。
 // rea decompile_all
 // name: EvaluateStrhValid
 // address: 0x10e4d0

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapePath 的 capStyleChanged 信号。
 // rea decompile_all
 // name: QQuickShapePath::capStyleChanged
 // address: 0x1127a0

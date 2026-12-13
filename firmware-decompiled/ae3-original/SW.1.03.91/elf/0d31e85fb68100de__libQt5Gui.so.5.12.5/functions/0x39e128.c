@@ -1,3 +1,4 @@
+// 功能：QOpenGLFramebufferObjectFormat：设置 TextureTarget。
 // rea decompile_all
 // name: QOpenGLFramebufferObjectFormat::setTextureTarget
 // address: 0x39e128

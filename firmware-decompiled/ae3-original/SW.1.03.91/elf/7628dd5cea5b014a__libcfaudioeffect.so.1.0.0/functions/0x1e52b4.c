@@ -1,3 +1,4 @@
+// 功能：AutoPlayStatus：重置 NextSt。
 // rea decompile_all
 // name: mmi::audio::AutoPlayStatus::resetNextSt
 // address: 0x1e52b4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QRawFont::glyphIndexesForChars
 // address: 0x2cc18c

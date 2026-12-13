@@ -1,3 +1,4 @@
+// 功能：将调用转交给 next。
 // rea decompile_all
 // name: QV4::ObjectIterator::next
 // address: 0x1aee20

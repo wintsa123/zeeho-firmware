@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isDisableAoaHID。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::isDisableAoaHID
 // address: 0x1e8ab0

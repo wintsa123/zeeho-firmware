@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::durationTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069a3ac
 // address: 0x69a3ac

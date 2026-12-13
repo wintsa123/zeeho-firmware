@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVulkanDeviceFunctions、QHashData::nextNode 的调用。
 // rea decompile_all
 // name: FUN_003ca5d4
 // address: 0x3ca5d4

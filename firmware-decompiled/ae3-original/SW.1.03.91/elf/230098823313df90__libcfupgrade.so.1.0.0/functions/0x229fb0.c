@@ -1,3 +1,4 @@
+// 功能：将调用转交给 to_char_type。
 // rea decompile_all
 // name: std::char_traits<char>::to_char_type
 // address: 0x229fb0

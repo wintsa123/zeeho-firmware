@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 reset 信号。
 // rea decompile_all
 // name: QQuickDialog::reset
 // address: 0x1dd268

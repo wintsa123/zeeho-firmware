@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 WorldTransform。
 // rea decompile_all
 // name: QPainter::setWorldTransform
 // address: 0x1ef510

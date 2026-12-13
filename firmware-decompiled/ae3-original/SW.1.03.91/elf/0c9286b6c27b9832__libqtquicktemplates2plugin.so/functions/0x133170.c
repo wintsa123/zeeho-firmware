@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::touchEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::touchEvent
 // address: 0x133170

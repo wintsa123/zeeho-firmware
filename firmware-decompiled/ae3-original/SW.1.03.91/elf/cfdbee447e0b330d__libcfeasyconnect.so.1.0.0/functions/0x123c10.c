@@ -1,3 +1,4 @@
+// 功能：EasyConnectManagerClient：注销 Observer。
 // rea decompile_all
 // name: mmi::easy::EasyConnectManagerClient::unregisterObserver
 // address: 0x123c10

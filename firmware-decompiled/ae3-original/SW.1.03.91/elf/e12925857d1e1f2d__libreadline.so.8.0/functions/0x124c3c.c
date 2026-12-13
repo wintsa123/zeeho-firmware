@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00122734。
 // rea decompile_all
 // name: rl_get_keymap_by_name
 // address: 0x124c3c

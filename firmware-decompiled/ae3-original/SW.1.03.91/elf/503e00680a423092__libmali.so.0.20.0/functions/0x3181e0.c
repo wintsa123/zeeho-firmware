@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 egl_color_buffer_get_fence、egl_color_buffer_set_fence 的调用。
 // rea decompile_all
 // name: FUN_003181e0
 // address: 0x3181e0

@@ -1,3 +1,4 @@
+// 功能：BtConnectData：处理 BluetoothConnected 事件。
 // rea decompile_all
 // name: BtConnectData::onBluetoothConnected
 // address: 0x60c300

@@ -1,3 +1,4 @@
+// 功能：wstring：返回只读尾后迭代器。
 // rea decompile_all
 // name: std::__cxx11::wstring::cend
 // address: 0x3cf110

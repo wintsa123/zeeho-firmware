@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattParamConnectionReq 消息。
 // rea decompile_all
 // name: CsrBtGattParamConnectionReqDes
 // address: 0x46b0d8

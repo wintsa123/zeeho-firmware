@@ -1,3 +1,4 @@
+// 功能：发出 StackController 的 signalLoadPoweOffPage 信号。
 // rea decompile_all
 // name: StackController::signalLoadPoweOffPage
 // address: 0x6bf098

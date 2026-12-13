@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 PageIcon。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryPageIcon
 // address: 0x1fb568

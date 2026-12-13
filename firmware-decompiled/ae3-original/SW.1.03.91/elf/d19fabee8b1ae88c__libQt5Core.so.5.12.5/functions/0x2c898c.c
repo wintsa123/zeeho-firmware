@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：判断是否为 TranslatorInstalled。
 // rea decompile_all
 // name: QCoreApplicationPrivate::isTranslatorInstalled
 // address: 0x2c898c

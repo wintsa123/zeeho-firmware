@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_mu_bdiv_qr_itch，不传入参数。
 // rea decompile_all
 // name: __gmpn_mu_bdiv_qr_itch
 // address: 0x10bbd0

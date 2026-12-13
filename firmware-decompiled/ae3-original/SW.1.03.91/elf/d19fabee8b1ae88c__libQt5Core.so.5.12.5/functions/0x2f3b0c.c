@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 clear、QMetaType::type 的调用。
 // rea decompile_all
 // name: QVariant::load
 // address: 0x2f3b0c

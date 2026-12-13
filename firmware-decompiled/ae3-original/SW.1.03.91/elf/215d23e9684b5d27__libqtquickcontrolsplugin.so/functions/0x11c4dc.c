@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QLocale、QArrayData::deallocate 的调用。
 // rea decompile_all
 // name: FUN_0011c4dc
 // address: 0x11c4dc

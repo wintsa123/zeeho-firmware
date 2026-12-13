@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blkid_probe_set_superblocks_flags，不传入参数。
 // rea decompile_all
 // name: blkid_probe_set_superblocks_flags
 // address: 0x109f70

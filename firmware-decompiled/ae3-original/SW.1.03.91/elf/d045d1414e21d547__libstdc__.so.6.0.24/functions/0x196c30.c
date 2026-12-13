@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_assign。
 // rea decompile_all
 // name: std::string::_M_assign
 // address: 0x196c30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::width、QQuickItemPrivate::setCulled 的调用。
 // rea decompile_all
 // name: FUN_0034c06c
 // address: 0x34c06c

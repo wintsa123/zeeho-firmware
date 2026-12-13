@@ -1,3 +1,4 @@
+// 功能：LicenseManager：处理 LicenseResult。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::handleLicenseResult
 // address: 0x1e9900

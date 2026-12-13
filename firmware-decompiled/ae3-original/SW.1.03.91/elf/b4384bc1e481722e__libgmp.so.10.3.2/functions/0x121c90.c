@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_invert_limb、SUB168 的调用。
 // rea decompile_all
 // name: __gmpn_divrem_1
 // address: 0x121c90

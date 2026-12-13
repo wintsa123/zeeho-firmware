@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FcFontRenderPrepare。
 // rea decompile_all
 // name: FUN_00117fdc
 // address: 0x117fdc

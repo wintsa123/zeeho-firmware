@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::rowsRemoved、rowsRemoved 的调用。
 // rea decompile_all
 // name: QAbstractItemModel::endRemoveRows
 // address: 0x29e584

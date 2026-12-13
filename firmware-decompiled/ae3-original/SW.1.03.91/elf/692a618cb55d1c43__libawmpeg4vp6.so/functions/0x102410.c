@@ -1,3 +1,4 @@
+// 功能：调用 vp6_ac_get_bit 并返回其结果。
 // rea decompile_all
 // name: vp6_ac_get_bit
 // address: 0x102410

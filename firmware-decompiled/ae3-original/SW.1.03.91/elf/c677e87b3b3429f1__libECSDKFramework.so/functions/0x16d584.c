@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、ECSDKFrameWork::ECSDKFrameworkImpl::stopMUService 的调用。
 // rea decompile_all
 // name: FUN_0016d584
 // address: 0x16d584

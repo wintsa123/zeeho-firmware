@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 - extraout_w18。
 // rea decompile_all
 // name: std::codecvt<char16_t,char,__mbstate_t>::do_length
 // address: 0x357280

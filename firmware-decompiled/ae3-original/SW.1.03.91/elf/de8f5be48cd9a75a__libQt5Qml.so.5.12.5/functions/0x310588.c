@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 Error。
 // rea decompile_all
 // name: QQmlFile::isError
 // address: 0x310588

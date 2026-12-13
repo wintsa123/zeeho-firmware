@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：设置 EasingCurve。
 // rea decompile_all
 // name: QVariantAnimation::setEasingCurve
 // address: 0x18f450

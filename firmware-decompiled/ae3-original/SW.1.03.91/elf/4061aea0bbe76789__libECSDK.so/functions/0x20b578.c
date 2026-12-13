@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CarRecordData。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCarRecordData
 // address: 0x20b578

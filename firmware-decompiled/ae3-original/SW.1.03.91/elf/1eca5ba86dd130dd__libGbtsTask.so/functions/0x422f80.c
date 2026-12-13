@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtAvrcpTgInformBatteryStatusInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgInformBatteryStatusIndDes
 // address: 0x422f80

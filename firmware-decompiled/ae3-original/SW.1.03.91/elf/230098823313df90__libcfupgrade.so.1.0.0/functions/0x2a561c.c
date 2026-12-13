@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<unsigned_char,std::allocator<unsigned_char>>::reserve
 // address: 0x2a561c

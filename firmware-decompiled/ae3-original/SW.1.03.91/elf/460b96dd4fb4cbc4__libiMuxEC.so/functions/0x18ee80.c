@@ -1,3 +1,4 @@
+// 功能：调用 UI_get_string_type 并返回其结果。
 // rea decompile_all
 // name: UI_get_string_type
 // address: 0x18ee80

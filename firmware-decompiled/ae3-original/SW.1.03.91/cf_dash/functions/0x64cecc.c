@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BackdDoorPage::imuCalibration 的调用。
 // rea decompile_all
 // name: FUN_0064cecc
 // address: 0x64cecc

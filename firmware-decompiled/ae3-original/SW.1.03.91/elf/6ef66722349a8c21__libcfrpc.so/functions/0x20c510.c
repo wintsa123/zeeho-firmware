@@ -1,3 +1,4 @@
+// 功能：构造 AsioClientHandler 对象。
 // rea decompile_all
 // name: mmi::utils::AsioClientHandler::AsioClientHandler
 // address: 0x20c510

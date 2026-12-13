@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classBegin。
 // rea decompile_all
 // name: QQmlDelegateModel::classBegin
 // address: 0x34c8ac

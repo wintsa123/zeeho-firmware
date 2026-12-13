@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mDNSPlatformLock、LogMsgWithLevel 的调用。
 // rea decompile_all
 // name: mDNS_Lock_
 // address: 0x28ecd0

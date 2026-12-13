@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectInterrupts。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectInterrupts
 // address: 0x169300

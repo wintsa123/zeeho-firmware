@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ocsp_status_request_get2。
 // rea decompile_all
 // name: gnutls_ocsp_status_request_get
 // address: 0x1746f4

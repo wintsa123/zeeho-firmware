@@ -1,3 +1,4 @@
+// 功能：QSGNodeUpdater：更新 States。
 // rea decompile_all
 // name: QSGNodeUpdater::updateStates
 // address: 0x261728

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linux_device_disconnected，不传入参数。
 // rea decompile_all
 // name: linux_device_disconnected
 // address: 0x104ae0

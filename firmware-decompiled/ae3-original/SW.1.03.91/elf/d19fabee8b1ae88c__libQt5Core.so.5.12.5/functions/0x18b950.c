@@ -1,3 +1,4 @@
+// 功能：将调用转交给 start，不传入参数。
 // rea decompile_all
 // name: QProcess::start
 // address: 0x18b950

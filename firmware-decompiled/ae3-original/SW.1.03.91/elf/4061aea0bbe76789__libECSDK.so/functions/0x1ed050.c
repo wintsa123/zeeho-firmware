@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_my_path。
 // rea decompile_all
 // name: get_my_path
 // address: 0x1ed050

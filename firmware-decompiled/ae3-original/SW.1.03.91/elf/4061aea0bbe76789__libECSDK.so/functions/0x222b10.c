@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 DlnaAction。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleDlnaAction
 // address: 0x222b10

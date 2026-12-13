@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xrealloc。
 // rea decompile_all
 // name: <EXTERNAL>::xrealloc
 // address: 0x100a80

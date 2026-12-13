@@ -1,3 +1,4 @@
+// 功能：QSortFilterProxyModel：设置 HeaderData。
 // rea decompile_all
 // name: QSortFilterProxyModel::setHeaderData
 // address: 0x2b6aa0

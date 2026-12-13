@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_conn_rm、att_attr_remove 的调用。
 // rea decompile_all
 // name: att_deinit
 // address: 0x4e7724

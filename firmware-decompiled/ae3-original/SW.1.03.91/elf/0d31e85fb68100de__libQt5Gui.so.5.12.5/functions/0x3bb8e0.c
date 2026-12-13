@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 MinificationFilter。
 // rea decompile_all
 // name: QOpenGLTexture::setMinificationFilter
 // address: 0x3bb8e0

@@ -1,3 +1,4 @@
+// 功能：QStyleHints：显示 IsFullScreen。
 // rea decompile_all
 // name: QStyleHints::showIsFullScreen
 // address: 0x1df380

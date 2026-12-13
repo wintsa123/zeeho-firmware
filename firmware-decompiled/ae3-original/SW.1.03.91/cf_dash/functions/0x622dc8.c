@@ -1,3 +1,4 @@
+// 功能：析构 MessageCenterData 对象。
 // rea decompile_all
 // name: MessageCenterData::~MessageCenterData
 // address: 0x622dc8

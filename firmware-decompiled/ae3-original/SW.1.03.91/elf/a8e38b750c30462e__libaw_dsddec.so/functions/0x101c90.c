@@ -1,3 +1,4 @@
+// 功能：初始化 halfrate。
 // rea decompile_all
 // name: init_halfrate
 // address: 0x101c90

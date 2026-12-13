@@ -1,3 +1,4 @@
+// 功能：将调用转交给 signal_number_to_name，不传入参数。
 // rea decompile_all
 // name: signal_number_to_name
 // address: 0x104490

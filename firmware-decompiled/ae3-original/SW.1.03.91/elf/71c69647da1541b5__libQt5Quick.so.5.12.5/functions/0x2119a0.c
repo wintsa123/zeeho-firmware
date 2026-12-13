@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isAtYEnd。
 // rea decompile_all
 // name: QQuickFlickable::isAtYEnd
 // address: 0x2119a0

@@ -1,3 +1,4 @@
+// 功能：map：清除内容。
 // rea decompile_all
 // name: std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::clear
 // address: 0x24ea34

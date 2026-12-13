@@ -1,3 +1,4 @@
+// 功能：构造 __shared_count 对象。
 // rea decompile_all
 // name: std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<mmi::utils::FutureHolder,std::allocator<mmi::utils::FutureHolder>>
 // address: 0x1087e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 center。
 // rea decompile_all
 // name: QConicalGradient::center
 // address: 0x1df7e0

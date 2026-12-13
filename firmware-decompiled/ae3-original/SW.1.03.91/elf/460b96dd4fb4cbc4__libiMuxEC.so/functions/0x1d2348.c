@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_array_get_size、plist_array_get_item 的调用。
 // rea decompile_all
 // name: FUN_001d2348
 // address: 0x1d2348

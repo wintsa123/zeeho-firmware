@@ -1,3 +1,4 @@
+// 功能：QQuickTransitionManager：设置 状态。
 // rea decompile_all
 // name: QQuickTransitionManager::setState
 // address: 0x233200

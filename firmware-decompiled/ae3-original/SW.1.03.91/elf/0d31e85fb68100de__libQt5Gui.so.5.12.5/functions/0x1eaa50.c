@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalized。
 // rea decompile_all
 // name: QQuaternion::normalized
 // address: 0x1eaa50

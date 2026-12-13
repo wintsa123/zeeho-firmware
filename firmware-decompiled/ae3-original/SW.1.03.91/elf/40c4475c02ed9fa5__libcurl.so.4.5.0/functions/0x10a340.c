@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_set_ex_data。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_set_ex_data
 // address: 0x10a340

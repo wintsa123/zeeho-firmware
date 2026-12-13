@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001f36c8、FUN_0038ec70。
 // rea decompile_all
 // name: QShaderNodesLoader::nodes
 // address: 0x391004

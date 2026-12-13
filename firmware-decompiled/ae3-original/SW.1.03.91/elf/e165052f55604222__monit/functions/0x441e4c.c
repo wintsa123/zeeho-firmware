@@ -1,3 +1,4 @@
+// 功能：调用 usleep 并返回其结果。
 // rea decompile_all
 // name: Time_usleep
 // address: 0x441e4c

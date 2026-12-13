@@ -1,3 +1,4 @@
+// 功能：QSGTextureProvider：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QSGTextureProvider::metaObject
 // address: 0x271ca0

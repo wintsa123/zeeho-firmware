@@ -1,3 +1,4 @@
+// 功能：ECLoop：停止 Loop。
 // rea decompile_all
 // name: CarbitECSDK::ECLoop::stopLoop
 // address: 0x1eb620

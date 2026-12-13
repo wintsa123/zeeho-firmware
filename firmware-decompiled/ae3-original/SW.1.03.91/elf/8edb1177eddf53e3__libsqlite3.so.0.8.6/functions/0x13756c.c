@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001374f8。
 // rea decompile_all
 // name: sqlite3_aggregate_context
 // address: 0x13756c

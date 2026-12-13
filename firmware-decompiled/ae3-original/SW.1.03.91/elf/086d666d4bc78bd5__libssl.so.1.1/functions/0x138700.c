@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_get_ex_data 并返回其结果。
 // rea decompile_all
 // name: SSL_SESSION_get_ex_data
 // address: 0x138700

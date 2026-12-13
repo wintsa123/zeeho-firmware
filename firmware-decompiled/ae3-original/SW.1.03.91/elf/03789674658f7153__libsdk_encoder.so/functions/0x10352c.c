@@ -1,3 +1,4 @@
+// 功能：AWVideoEncoderImpl：读取 InputBuf。
 // rea decompile_all
 // name: awvideoencoder::AWVideoEncoderImpl::readInputBuf
 // address: 0x10352c

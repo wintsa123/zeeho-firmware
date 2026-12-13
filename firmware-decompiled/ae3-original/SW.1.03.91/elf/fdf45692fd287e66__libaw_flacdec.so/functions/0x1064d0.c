@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined4 *)*param_1 分派处理分支。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_process_until_end_of_metadata
 // address: 0x1064d0

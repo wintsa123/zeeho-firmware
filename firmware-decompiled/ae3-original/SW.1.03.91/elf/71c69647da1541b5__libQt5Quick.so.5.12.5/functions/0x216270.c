@@ -1,3 +1,4 @@
+// 功能：将调用转交给 prevTabChildItem。
 // rea decompile_all
 // name: QQuickItemPrivate::prevTabChildItem
 // address: 0x216270

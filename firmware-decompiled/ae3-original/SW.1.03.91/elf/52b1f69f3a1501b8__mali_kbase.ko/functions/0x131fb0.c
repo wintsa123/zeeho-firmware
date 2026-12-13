@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dev_err 的调用。
 // rea decompile_all
 // name: kbase_reset_gpu
 // address: 0x131fb0

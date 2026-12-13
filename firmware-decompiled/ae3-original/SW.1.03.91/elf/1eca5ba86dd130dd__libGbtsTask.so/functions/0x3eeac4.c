@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 returnAclConnectionElement 的调用。
 // rea decompile_all
 // name: CsrBtCmDmStoreActualMode
 // address: 0x3eeac4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __iter_less_iter，不传入参数。
 // rea decompile_all
 // name: __gnu_cxx::__ops::__iter_less_iter
 // address: 0x161aa0

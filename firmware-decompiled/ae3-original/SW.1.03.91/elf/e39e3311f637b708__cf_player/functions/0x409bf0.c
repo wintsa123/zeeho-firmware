@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard 的调用。
 // rea decompile_all
 // name: FUN_00409bf0
 // address: 0x409bf0

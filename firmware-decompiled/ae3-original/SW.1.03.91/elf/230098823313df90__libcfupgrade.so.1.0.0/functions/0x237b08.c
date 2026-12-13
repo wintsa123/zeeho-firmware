@@ -1,3 +1,4 @@
+// 功能：UpgradeService：清除 UpgradeContext。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::clearUpgradeContext
 // address: 0x237b08

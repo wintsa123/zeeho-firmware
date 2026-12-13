@@ -1,3 +1,4 @@
+// 功能：QQuickAccessibleAttached：读取 OnlyChanged。
 // rea decompile_all
 // name: QQuickAccessibleAttached::readOnlyChanged
 // address: 0x207470

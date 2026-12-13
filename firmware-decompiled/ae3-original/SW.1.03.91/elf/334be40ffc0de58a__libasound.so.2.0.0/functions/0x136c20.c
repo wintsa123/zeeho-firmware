@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_poll_descriptors_count，不传入参数。
 // rea decompile_all
 // name: snd_ctl_poll_descriptors_count
 // address: 0x136c20

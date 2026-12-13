@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Get_CBox 的调用。
 // rea decompile_all
 // name: FUN_00124820
 // address: 0x124820

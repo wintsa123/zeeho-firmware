@@ -1,3 +1,4 @@
+// 功能：SocketClient：读取 Socket。
 // rea decompile_all
 // name: SocketClient::getSocket
 // address: 0x104b50

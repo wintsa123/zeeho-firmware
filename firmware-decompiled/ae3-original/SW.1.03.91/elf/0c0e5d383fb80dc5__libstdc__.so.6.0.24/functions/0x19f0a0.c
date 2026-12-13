@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wistream::putback、wios::clear 的调用。
 // rea decompile_all
 // name: std::operator>>
 // address: 0x19f0a0

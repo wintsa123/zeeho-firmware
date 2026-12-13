@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 Mp4GetMba。
 // rea decompile_all
 // name: <EXTERNAL>::Mp4GetMba
 // address: 0x1033d0

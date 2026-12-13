@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qEnvironmentVariable、QLocale::QLocale 的调用。
 // rea decompile_all
 // name: QSystemLocale::fallbackUiLocale
 // address: 0x20c2f8

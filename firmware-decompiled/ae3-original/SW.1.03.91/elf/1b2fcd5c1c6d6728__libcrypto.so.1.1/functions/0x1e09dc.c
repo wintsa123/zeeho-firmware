@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、EC_GROUP_get_asn1_flag 的调用。
 // rea decompile_all
 // name: ECPKParameters_print
 // address: 0x1e09dc

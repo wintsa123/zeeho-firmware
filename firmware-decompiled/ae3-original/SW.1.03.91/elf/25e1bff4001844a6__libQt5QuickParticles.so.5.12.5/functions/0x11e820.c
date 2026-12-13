@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickStochasticEngine::start。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickStochasticEngine::start
 // address: 0x11e820

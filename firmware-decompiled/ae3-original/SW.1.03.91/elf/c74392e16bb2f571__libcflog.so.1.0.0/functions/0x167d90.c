@@ -1,3 +1,4 @@
+// 功能：析构 FourGMonitor 对象。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::~FourGMonitor
 // address: 0x167d90

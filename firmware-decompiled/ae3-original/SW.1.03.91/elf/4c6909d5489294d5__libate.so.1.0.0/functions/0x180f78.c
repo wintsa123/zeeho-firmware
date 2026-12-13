@@ -1,3 +1,4 @@
+// 功能：AteRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::ate::AteRpcClientListener::onNotify
 // address: 0x180f78

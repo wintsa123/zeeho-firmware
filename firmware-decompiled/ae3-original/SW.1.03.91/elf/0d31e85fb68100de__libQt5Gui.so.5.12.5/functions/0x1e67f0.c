@@ -1,3 +1,4 @@
+// 功能：将调用转交给 undo。
 // rea decompile_all
 // name: QTextDocument::undo
 // address: 0x1e67f0

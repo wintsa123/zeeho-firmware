@@ -1,3 +1,4 @@
+// 功能：QQuickAttachedObject：设置 AttachedParent。
 // rea decompile_all
 // name: QQuickAttachedObject::setAttachedParent
 // address: 0x11a730

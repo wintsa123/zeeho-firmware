@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：发送 LastVehicleControllerFaultData。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::sendLastVehicleControllerFaultData
 // address: 0x1ae820

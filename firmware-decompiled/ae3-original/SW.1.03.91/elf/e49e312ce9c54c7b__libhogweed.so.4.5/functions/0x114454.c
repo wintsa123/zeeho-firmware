@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc_limbs 的调用。
 // rea decompile_all
 // name: nettle_ecc_point_init
 // address: 0x114454

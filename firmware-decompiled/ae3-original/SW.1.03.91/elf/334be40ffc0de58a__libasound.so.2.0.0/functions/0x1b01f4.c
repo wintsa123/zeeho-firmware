@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 tplg_elem_new_common。
 // rea decompile_all
 // name: FUN_001b01f4
 // address: 0x1b01f4

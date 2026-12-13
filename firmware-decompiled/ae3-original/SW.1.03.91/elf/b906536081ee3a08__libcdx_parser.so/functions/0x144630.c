@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 *param_1 < 7。
 // rea decompile_all
 // name: e843419@0018_0000011d_9188
 // address: 0x144630

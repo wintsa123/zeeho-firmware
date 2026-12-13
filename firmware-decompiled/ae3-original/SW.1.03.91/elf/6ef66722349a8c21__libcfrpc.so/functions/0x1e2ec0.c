@@ -1,3 +1,4 @@
+// 功能：析构 ptr 对象。
 // rea decompile_all
 // name: asio::detail::executor_op<asio::detail::executor_function_view,std::allocator<void>,asio::detail::scheduler_operation>::ptr::~ptr
 // address: 0x1e2ec0

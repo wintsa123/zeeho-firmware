@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blit，不传入参数。
 // rea decompile_all
 // name: QOpenGLTextureBlitter::blit
 // address: 0x1e3f50

@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：绘制 Ellipse。
 // rea decompile_all
 // name: QPaintEngineEx::drawEllipse
 // address: 0x1e44d0

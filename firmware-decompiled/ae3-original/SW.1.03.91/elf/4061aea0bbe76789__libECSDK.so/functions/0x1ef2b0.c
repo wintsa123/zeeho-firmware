@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_cache_locale。
 // rea decompile_all
 // name: std::wios::_M_cache_locale
 // address: 0x1ef2b0

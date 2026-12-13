@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSA_do_sign、i2d_DSA_SIG 的调用。
 // rea decompile_all
 // name: DSA_sign
 // address: 0x1ca2d8

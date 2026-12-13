@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：添加 ImageHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::addImageHook
 // address: 0x1ec450

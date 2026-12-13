@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilCliDisconnect。
 // rea decompile_all
 // name: CsrBtPacDisconnectReqHandler
 // address: 0x37581c

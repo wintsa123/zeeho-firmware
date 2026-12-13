@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 & 0xffffffff | (ulong)param_2 << 0x20 的值。
 // rea decompile_all
 // name: CsrBtCmReturnConnIdServerStruct
 // address: 0x40afc0

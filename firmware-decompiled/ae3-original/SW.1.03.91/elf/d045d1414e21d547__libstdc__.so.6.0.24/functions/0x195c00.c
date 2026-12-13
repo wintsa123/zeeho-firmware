@@ -1,3 +1,4 @@
+// 功能：将调用转交给 widen。
 // rea decompile_all
 // name: std::wios::widen
 // address: 0x195c00

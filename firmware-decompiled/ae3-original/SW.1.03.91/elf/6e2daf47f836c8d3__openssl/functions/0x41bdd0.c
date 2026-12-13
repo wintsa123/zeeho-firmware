@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ECDSA_sign。
 // rea decompile_all
 // name: <EXTERNAL>::ECDSA_sign
 // address: 0x41bdd0

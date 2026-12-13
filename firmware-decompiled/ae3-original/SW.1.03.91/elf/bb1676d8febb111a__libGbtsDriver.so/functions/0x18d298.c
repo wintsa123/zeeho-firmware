@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_004ae4f0。
 // rea decompile_all
 // name: CsrUartDrvClose
 // address: 0x18d298

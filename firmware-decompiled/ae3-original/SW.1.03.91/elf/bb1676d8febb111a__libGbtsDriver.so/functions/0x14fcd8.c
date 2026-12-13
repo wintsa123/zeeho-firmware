@@ -1,3 +1,4 @@
+// 功能：检查 logcal_database。
 // rea decompile_all
 // name: check_logcal_database
 // address: 0x14fcd8

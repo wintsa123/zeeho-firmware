@@ -1,3 +1,4 @@
+// 功能：析构 ConfigException 对象。
 // rea decompile_all
 // name: libconfig::ConfigException::~ConfigException
 // address: 0x108300

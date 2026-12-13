@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>>::allocator<std::__detail::_Hash_node<std::pair<unsigned_int_const,std::shared_ptr<mmi::utils::Message>>,false>>
 // address: 0x137760

@@ -1,3 +1,4 @@
+// 功能：SettingsManagerService：发送 NotificationData。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::sendNotificationData
 // address: 0x1911a0

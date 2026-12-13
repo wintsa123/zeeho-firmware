@@ -1,3 +1,4 @@
+// 功能：将调用转交给 push_back。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::push_back
 // address: 0x104d30

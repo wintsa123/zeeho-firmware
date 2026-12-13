@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cubicTo。
 // rea decompile_all
 // name: QTriangulatingStroker::cubicTo
 // address: 0x1e0f90

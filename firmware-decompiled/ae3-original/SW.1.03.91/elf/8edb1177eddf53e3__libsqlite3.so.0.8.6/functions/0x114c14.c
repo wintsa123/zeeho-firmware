@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_blob_open。
 // rea decompile_all
 // name: FUN_00114c14
 // address: 0x114c14

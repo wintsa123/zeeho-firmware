@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSpeechEngineType。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getSpeechEngineType
 // address: 0x1ee040

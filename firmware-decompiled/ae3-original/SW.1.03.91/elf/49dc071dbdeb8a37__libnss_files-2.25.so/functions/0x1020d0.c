@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fgetpos。
 // rea decompile_all
 // name: <EXTERNAL>::fgetpos
 // address: 0x1020d0

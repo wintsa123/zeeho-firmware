@@ -1,3 +1,4 @@
+// 功能：调用 QQuickAccessibleAttached::checkableChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00336648
 // address: 0x336648

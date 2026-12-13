@@ -1,3 +1,4 @@
+// 功能：调用 memset 按字节填充内存。
 // rea decompile_all
 // name: ieee80211_scan_radar_detected_put
 // address: 0x107900

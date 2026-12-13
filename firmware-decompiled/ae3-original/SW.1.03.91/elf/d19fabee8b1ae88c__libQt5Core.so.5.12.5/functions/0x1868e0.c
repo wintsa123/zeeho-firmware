@@ -1,3 +1,4 @@
+// 功能：将调用转交给 skipByReading。
 // rea decompile_all
 // name: QIODevicePrivate::skipByReading
 // address: 0x1868e0

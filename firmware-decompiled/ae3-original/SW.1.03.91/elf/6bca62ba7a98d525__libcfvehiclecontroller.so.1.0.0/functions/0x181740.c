@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 SideStandSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifySideStandSettingChanged
 // address: 0x181740

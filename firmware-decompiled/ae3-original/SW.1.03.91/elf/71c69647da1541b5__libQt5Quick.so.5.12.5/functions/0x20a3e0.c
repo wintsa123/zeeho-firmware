@@ -1,3 +1,4 @@
+// 功能：将调用转交给 alwaysRunToEnd。
 // rea decompile_all
 // name: QQuickAbstractAnimation::alwaysRunToEnd
 // address: 0x20a3e0

@@ -1,3 +1,4 @@
+// 功能：写入 reset_status。
 // rea decompile_all
 // name: write_reset_status
 // address: 0x254e60

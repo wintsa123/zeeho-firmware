@@ -1,3 +1,4 @@
+// 功能：将调用转交给 registrationMutex，不传入参数。
 // rea decompile_all
 // name: QV8Engine::registrationMutex
 // address: 0x1b43e0

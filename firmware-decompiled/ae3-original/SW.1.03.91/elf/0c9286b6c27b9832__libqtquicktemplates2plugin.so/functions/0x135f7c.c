@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickToolBar::QQuickToolBar 的调用。
 // rea decompile_all
 // name: FUN_00135f7c
 // address: 0x135f7c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
 // rea decompile_all
 // name: std::_Deque_base<Json::Reader::ErrorInfo,std::allocator<Json::Reader::ErrorInfo>>::_M_initialize_map
 // address: 0x1dcac8

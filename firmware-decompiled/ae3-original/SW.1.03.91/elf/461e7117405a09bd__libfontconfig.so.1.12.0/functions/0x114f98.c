@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcFreeTypeCharSet 的调用。
 // rea decompile_all
 // name: FcFreeTypeCharSetAndSpacing
 // address: 0x114f98

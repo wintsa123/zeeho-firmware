@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“start enableBt”。
 // rea decompile_all
 // name: FUN_005f92c8
 // address: 0x5f92c8

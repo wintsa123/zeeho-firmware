@@ -1,3 +1,4 @@
+// 功能：调用 RSA_public_decrypt 并返回其结果。
 // rea decompile_all
 // name: RSA_public_decrypt
 // address: 0x1984f0

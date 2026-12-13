@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sem_post、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_003051e0
 // address: 0x3051e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtSdSdpQueueHandler、CsrBtSdUtilDLAddFromAddrOnly 的调用。
 // rea decompile_all
 // name: CsrBtSdReadServicesReqInqSave
 // address: 0x3da5ec

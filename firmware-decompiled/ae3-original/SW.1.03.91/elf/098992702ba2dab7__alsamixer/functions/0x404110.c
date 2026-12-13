@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_mixer_elem_get_type。
 // rea decompile_all
 // name: <EXTERNAL>::snd_mixer_elem_get_type
 // address: 0x404110

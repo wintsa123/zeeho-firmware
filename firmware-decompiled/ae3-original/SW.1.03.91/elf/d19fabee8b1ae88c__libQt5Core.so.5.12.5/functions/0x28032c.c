@@ -1,3 +1,4 @@
+// 功能：QProcess：关闭 WriteChannel。
 // rea decompile_all
 // name: QProcess::closeWriteChannel
 // address: 0x28032c

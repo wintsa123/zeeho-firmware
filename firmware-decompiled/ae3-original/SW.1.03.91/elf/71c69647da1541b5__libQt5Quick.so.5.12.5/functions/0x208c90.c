@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 PressAndHoldInterval。
 // rea decompile_all
 // name: QQuickMouseArea::setPressAndHoldInterval
 // address: 0x208c90

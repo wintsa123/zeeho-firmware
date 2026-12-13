@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(byte *)(*(long *)(this + 8) + 0x78) >> 2 & 1 的值。
 // rea decompile_all
 // name: QQuickAbstractAnimation::alwaysRunToEnd
 // address: 0x22497c

@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间；调用 memcpy 复制指定字节数的内存。
 // rea decompile_all
 // name: FUN_0047f2bc
 // address: 0x47f2bc

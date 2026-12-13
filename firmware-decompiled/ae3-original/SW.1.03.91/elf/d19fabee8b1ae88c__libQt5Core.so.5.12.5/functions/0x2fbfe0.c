@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDeadlineTimer::QDeadlineTimer、QCoreApplication::processEvents 的调用。
 // rea decompile_all
 // name: QTest::qWait
 // address: 0x2fbfe0

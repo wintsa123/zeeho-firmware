@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hidd_data_send_nolock，不传入参数。
 // rea decompile_all
 // name: hidd_data_send_nolock
 // address: 0x245f80

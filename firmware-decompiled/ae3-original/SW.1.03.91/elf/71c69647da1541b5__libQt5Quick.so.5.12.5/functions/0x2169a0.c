@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 Baseline。
 // rea decompile_all
 // name: QQuickAnchors::resetBaseline
 // address: 0x2169a0

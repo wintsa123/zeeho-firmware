@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QRegExp::indexIn。
 // rea decompile_all
 // name: QString::indexOf
 // address: 0x1fa294

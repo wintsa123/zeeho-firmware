@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::setProperty。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::setProperty
 // address: 0x2168b0

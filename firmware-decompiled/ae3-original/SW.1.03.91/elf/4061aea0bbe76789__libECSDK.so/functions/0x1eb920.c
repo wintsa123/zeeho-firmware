@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stop。
 // rea decompile_all
 // name: CarbitECSDK::DataService::stop
 // address: 0x1eb920

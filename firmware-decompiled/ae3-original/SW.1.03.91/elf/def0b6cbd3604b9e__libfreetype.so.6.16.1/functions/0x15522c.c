@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00154454。
 // rea decompile_all
 // name: FTC_ImageCache_New
 // address: 0x15522c

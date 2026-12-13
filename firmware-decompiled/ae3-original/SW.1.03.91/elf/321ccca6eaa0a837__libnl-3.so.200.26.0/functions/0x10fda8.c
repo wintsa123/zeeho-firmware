@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_data 的调用。
 // rea decompile_all
 // name: nlmsg_attrdata
 // address: 0x10fda8

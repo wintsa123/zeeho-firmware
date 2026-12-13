@@ -1,3 +1,4 @@
+// 功能：析构 QIconEnginePlugin 对象。
 // rea decompile_all
 // name: QIconEnginePlugin::~QIconEnginePlugin
 // address: 0x1e1e00

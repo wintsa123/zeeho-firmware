@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_ALGOR_free、ASN1_OCTET_STRING_free 的调用。
 // rea decompile_all
 // name: X509_PKEY_free
 // address: 0x18cf00

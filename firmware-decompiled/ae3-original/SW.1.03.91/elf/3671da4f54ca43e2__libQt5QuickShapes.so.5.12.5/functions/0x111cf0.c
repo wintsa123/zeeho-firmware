@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickWindow::rendererInterface。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickWindow::rendererInterface
 // address: 0x111cf0

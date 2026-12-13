@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 WaterMarkDispMode。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setWaterMarkDispMode
 // address: 0x11fcb0

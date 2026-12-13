@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdxIoRL16 的调用。
 // rea decompile_all
 // name: CdxIoRL32
 // address: 0x1c9b4c

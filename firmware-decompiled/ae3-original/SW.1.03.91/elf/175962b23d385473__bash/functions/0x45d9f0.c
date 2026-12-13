@@ -1,3 +1,4 @@
+// 功能：设置 default_lang。
 // rea decompile_all
 // name: set_default_lang
 // address: 0x45d9f0

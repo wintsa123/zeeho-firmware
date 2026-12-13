@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmemcpy、wmemset 的调用。
 // rea decompile_all
 // name: std::__pad<wchar_t,std::char_traits<wchar_t>>::_S_pad
 // address: 0x1063948

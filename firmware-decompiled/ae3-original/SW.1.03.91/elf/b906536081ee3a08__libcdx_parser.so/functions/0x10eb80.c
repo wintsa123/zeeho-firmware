@@ -1,3 +1,4 @@
+// 功能：调用 DvdParseTitleInfo 并返回其结果。
 // rea decompile_all
 // name: DvdParseTitleInfo
 // address: 0x10eb80

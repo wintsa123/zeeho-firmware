@@ -1,3 +1,4 @@
+// 功能：析构 numpunct_byname 对象。
 // rea decompile_all
 // name: std::__cxx11::numpunct_byname<wchar_t>::~numpunct_byname
 // address: 0x3b1af8

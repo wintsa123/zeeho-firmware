@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_insert_text、xfree 的调用。
 // rea decompile_all
 // name: rl_do_undo
 // address: 0x12dd1c

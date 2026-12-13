@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrGeneralExceptionWithInfo 的调用。
 // rea decompile_all
 // name: FUN_003edec8
 // address: 0x3edec8

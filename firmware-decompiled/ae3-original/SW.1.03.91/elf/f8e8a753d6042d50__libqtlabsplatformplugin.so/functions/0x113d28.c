@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QObject::connectImpl 的调用。
 // rea decompile_all
 // name: FUN_00113d28
 // address: 0x113d28

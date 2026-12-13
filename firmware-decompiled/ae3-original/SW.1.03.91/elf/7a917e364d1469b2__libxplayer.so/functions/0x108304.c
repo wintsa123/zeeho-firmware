@@ -1,3 +1,4 @@
+// 功能：读取 ScaledownFlag。
 // rea decompile_all
 // name: getScaledownFlag
 // address: 0x108304

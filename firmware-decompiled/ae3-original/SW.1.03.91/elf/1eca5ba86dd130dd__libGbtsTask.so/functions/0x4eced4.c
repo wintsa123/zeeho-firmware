@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rfc_calc_crbit 的调用。
 // rea decompile_all
 // name: rfc_create_address_field
 // address: 0x4eced4

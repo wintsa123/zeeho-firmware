@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propertyNameListForWritableProperties。
 // rea decompile_all
 // name: QQuickDesignerSupportProperties::propertyNameListForWritableProperties
 // address: 0x2101f0

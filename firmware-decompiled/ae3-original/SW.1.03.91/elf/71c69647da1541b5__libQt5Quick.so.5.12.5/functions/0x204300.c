@@ -1,3 +1,4 @@
+// 功能：将调用转交给 afterSynchronizing。
 // rea decompile_all
 // name: QQuickWindow::afterSynchronizing
 // address: 0x204300

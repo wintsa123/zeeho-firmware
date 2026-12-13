@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeMemory。
 // rea decompile_all
 // name: QTextEngine::freeMemory
 // address: 0x1ecf50

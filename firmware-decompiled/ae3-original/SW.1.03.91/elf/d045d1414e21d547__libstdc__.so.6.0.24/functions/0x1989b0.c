@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_days_abbreviated。
 // rea decompile_all
 // name: std::__timepunct<char>::_M_days_abbreviated
 // address: 0x1989b0

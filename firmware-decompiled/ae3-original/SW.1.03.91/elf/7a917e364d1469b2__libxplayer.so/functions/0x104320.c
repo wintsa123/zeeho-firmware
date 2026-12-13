@@ -1,3 +1,4 @@
+// 功能：调用 StreamSetBufferingSettings 并返回其结果。
 // rea decompile_all
 // name: StreamSetBufferingSettings
 // address: 0x104320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_variable_bind、rl_bind_key_in_map 的调用。
 // rea decompile_all
 // name: posix_readline_initialize
 // address: 0x45a870

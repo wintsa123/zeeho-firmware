@@ -1,3 +1,4 @@
+// 功能：构造 IBtStatetObserver 对象。
 // rea decompile_all
 // name: mmi::bt::IBtStatetObserver::IBtStatetObserver
 // address: 0x160340

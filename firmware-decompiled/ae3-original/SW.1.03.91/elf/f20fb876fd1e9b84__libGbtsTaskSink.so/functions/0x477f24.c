@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemFree 释放内存。
 // rea decompile_all
 // name: DM_SYNC_RENEGOTIATE_REQ_TSerFree
 // address: 0x477f24

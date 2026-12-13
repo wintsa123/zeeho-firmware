@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_decode_pitch，不传入参数。
 // rea decompile_all
 // name: silk_decode_pitch
 // address: 0x1061b0

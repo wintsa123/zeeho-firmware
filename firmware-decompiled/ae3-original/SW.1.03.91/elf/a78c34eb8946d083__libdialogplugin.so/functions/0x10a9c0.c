@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setWidth
 // address: 0x10a9c0

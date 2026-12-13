@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0xf。
 // rea decompile_all
 // name: QCryptographicHash::hashLength
 // address: 0x1d3640

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickClippedText 对象。
 // rea decompile_all
 // name: QQuickClippedText::QQuickClippedText
 // address: 0x11b460

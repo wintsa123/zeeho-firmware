@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtk_get_patch_entry，不传入参数。
 // rea decompile_all
 // name: rtk_get_patch_entry
 // address: 0x10d6d0

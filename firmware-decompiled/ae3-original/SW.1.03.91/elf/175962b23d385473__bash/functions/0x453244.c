@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_shell_variable、find_variable_nameref_for_create 的调用。
 // rea decompile_all
 // name: bind_array_variable
 // address: 0x453244

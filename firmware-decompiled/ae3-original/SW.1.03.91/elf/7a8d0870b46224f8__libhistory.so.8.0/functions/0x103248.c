@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free_history_entry 的调用。
 // rea decompile_all
 // name: stifle_history
 // address: 0x103248

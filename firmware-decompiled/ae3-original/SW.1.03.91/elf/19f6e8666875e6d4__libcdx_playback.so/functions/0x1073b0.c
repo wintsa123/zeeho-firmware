@@ -1,3 +1,4 @@
+// 功能：调用 VideoDecCompSetDropDelayFrames 并返回其结果。
 // rea decompile_all
 // name: VideoDecCompSetDropDelayFrames
 // address: 0x1073b0

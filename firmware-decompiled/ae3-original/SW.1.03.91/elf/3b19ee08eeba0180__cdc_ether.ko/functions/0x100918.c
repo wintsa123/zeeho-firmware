@@ -1,3 +1,4 @@
+// 功能：将调用转交给 usb_deregister。
 // rea decompile_all
 // name: cleanup_module
 // address: 0x100918

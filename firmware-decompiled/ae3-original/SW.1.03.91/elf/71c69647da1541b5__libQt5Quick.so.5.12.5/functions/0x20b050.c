@@ -1,3 +1,4 @@
+// 功能：将调用转交给 centerIn。
 // rea decompile_all
 // name: QQuickAnchors::centerIn
 // address: 0x20b050

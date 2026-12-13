@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QDropEvent::~QDropEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QDropEvent::~QDropEvent
 // address: 0x210c90

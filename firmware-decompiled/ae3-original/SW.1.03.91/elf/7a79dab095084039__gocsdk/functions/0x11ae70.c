@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 set_watch_dog_enable。
 // rea decompile_all
 // name: <EXTERNAL>::set_watch_dog_enable
 // address: 0x11ae70

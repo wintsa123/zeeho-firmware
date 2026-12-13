@@ -1,3 +1,4 @@
+// 功能：QPixmap：执行赋值操作。
 // rea decompile_all
 // name: QPixmap::operator=
 // address: 0x25203c

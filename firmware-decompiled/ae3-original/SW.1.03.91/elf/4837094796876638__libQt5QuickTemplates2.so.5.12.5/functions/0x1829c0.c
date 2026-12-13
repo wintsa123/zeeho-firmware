@@ -1,3 +1,4 @@
+// 功能：将调用转交给 positionChanged。
 // rea decompile_all
 // name: QQuickDialogButtonBox::positionChanged
 // address: 0x1829c0

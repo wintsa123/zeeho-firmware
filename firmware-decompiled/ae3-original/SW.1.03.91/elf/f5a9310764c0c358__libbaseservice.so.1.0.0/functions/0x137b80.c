@@ -1,3 +1,4 @@
+// 功能：析构 BaseListener 对象。
 // rea decompile_all
 // name: mmi::utils::BaseListener::~BaseListener
 // address: 0x137b80

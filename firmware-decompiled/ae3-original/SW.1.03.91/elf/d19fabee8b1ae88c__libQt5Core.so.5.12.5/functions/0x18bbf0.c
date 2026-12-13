@@ -1,3 +1,4 @@
+// 功能：将调用转交给 direction。
 // rea decompile_all
 // name: QChar::direction
 // address: 0x18bbf0

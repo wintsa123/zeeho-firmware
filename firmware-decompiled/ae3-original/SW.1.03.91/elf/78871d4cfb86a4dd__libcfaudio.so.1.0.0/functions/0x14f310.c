@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCtrlVolume，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::getCtrlVolume
 // address: 0x14f310

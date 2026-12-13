@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 jrand48_r 的调用。
 // rea decompile_all
 // name: mrand48_r
 // address: 0x134c70

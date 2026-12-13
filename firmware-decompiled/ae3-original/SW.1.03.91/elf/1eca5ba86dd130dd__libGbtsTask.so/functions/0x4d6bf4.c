@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_abort。
 // rea decompile_all
 // name: sm_handle_passkey_neg_response
 // address: 0x4d6bf4

@@ -1,3 +1,4 @@
+// 功能：IRLoader：加载 Object。
 // rea decompile_all
 // name: QmlIR::IRLoader::loadObject
 // address: 0x1b6eb0

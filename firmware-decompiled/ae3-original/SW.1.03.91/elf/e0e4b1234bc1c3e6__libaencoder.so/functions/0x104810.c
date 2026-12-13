@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCGetSRIndex，不传入参数。
 // rea decompile_all
 // name: AudioAACENCGetSRIndex
 // address: 0x104810

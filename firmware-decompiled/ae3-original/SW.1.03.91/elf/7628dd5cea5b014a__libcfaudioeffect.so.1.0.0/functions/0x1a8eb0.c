@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mpg123_format。
 // rea decompile_all
 // name: <EXTERNAL>::mpg123_format
 // address: 0x1a8eb0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 preserveAspectRatioFit。
 // rea decompile_all
 // name: QQuickImageProviderOptions::preserveAspectRatioFit
 // address: 0x214550

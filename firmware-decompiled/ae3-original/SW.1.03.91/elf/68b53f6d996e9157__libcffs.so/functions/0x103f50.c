@@ -1,3 +1,4 @@
+// 功能：FileUtil：删除 Path。
 // rea decompile_all
 // name: mmi::utils::FileUtil::deletePath
 // address: 0x103f50

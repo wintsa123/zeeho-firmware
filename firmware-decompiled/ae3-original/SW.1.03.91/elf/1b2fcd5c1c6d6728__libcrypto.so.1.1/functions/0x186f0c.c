@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_id、EVP_PKEY_get0_DSA 的调用。
 // rea decompile_all
 // name: i2d_PublicKey
 // address: 0x186f0c

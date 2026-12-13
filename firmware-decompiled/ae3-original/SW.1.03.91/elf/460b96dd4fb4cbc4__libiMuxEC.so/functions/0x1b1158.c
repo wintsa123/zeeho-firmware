@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_is_binary、plist_from_xml 的调用。
 // rea decompile_all
 // name: plist_from_memory
 // address: 0x1b1158

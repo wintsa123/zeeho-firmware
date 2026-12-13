@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPaddedRectangle 对象。
 // rea decompile_all
 // name: QQuickPaddedRectangle::QQuickPaddedRectangle
 // address: 0x11e794

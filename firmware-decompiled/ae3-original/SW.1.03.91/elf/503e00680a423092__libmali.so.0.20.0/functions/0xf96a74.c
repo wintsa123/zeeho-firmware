@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *puVar4 分派处理分支。
 // rea decompile_all
 // name: FUN_00f96a74
 // address: 0xf96a74

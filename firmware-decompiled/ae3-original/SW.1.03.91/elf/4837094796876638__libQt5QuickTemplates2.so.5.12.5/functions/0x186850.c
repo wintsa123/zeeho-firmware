@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isNextItemChanged。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isNextItemChanged
 // address: 0x186850

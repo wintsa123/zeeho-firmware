@@ -1,3 +1,4 @@
+// 功能：启动 pipeline。
 // rea decompile_all
 // name: start_pipeline
 // address: 0x439ff4

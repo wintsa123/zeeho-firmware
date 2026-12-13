@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattDisconnectReq_struct、CsrBtGattNewReqHandler 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmCancelledQueued
 // address: 0x57cd00

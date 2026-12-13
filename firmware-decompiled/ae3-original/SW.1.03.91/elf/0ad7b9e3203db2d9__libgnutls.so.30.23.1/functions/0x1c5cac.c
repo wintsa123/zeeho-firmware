@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_hex_encode2 的调用。
 // rea decompile_all
 // name: FUN_001c5cac
 // address: 0x1c5cac

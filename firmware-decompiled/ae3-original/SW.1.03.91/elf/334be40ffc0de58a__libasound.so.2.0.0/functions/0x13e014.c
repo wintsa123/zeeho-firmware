@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_update_r 的调用。
 // rea decompile_all
 // name: snd_config_update_ref
 // address: 0x13e014

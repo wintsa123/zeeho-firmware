@@ -1,3 +1,4 @@
+// 功能：调用 MKVSetUserSubtitleStreamSel 并返回其结果。
 // rea decompile_all
 // name: MKVSetUserSubtitleStreamSel
 // address: 0x10e3d0

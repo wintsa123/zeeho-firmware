@@ -1,3 +1,4 @@
+// 功能：QQuickAccessibleAttached：设置 Ignored。
 // rea decompile_all
 // name: QQuickAccessibleAttached::setIgnored
 // address: 0x3365f0

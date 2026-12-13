@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 realloc、__errno_location 的调用。
 // rea decompile_all
 // name: es_extendBuf
 // address: 0x100e2c

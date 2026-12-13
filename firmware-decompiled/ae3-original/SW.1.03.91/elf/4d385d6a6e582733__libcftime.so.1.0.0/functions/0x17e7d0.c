@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<mmi::power::IPowerObserver*>
 // address: 0x17e7d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::reserve、_M_extract_float 的调用。
 // rea decompile_all
 // name: std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::do_get
 // address: 0x208618

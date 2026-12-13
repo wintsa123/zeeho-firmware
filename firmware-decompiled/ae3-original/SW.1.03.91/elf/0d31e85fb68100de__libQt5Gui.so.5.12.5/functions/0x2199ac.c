@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001fb070，不传入参数。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::rawScreenPositions
 // address: 0x2199ac

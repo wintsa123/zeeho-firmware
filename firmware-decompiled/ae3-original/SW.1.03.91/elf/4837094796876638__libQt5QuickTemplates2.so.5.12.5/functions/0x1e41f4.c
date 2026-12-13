@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSpinButton 的 indicatorChanged 信号。
 // rea decompile_all
 // name: QQuickSpinButton::indicatorChanged
 // address: 0x1e41f4

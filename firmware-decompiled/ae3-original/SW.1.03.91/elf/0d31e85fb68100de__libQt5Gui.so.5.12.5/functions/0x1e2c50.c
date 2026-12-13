@@ -1,3 +1,4 @@
+// 功能：QImageTextureGlyphCache：创建 TextureData。
 // rea decompile_all
 // name: QImageTextureGlyphCache::createTextureData
 // address: 0x1e2c50

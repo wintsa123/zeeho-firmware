@@ -1,3 +1,4 @@
+// 功能：将调用转交给 equal。
 // rea decompile_all
 // name: std::istreambuf_iterator<char,std::char_traits<char>>::equal
 // address: 0x167fc0

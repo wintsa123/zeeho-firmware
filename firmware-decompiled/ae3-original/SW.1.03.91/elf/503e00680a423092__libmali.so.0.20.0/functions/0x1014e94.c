@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memchr、memcpy 的调用。
 // rea decompile_all
 // name: FUN_01014e94
 // address: 0x1014e94

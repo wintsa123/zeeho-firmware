@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 1 写入 param_1 偏移 2 处的操作。
 // rea decompile_all
 // name: gnutls_x509_crt_set_issuer_dn_by_oid
 // address: 0x1b8020

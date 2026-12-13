@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_num 的调用。
 // rea decompile_all
 // name: PKCS12_create
 // address: 0x240c3c

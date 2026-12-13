@@ -1,3 +1,4 @@
+// 功能：构造 QRegExp 对象。
 // rea decompile_all
 // name: QRegExp::QRegExp
 // address: 0x18ed50

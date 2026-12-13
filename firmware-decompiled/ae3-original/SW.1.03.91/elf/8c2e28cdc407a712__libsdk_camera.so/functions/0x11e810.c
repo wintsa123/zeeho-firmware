@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getWaterMarkMultiple。
 // rea decompile_all
 // name: android::CallbackNotifier::getWaterMarkMultiple
 // address: 0x11e810

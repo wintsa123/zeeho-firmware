@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见打开文件流、从文件流读取数据的操作。
 // rea decompile_all
 // name: FUN_0032cd60
 // address: 0x32cd60

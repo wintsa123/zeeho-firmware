@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::epoll_reactor>>::_S_destroy<asio::execution_context::allocator<asio::detail::epoll_reactor>,asio::detail::epoll_reactor>
 // address: 0x2241fc

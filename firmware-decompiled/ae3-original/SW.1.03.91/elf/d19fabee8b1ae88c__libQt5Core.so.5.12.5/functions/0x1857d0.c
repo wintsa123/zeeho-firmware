@@ -1,3 +1,4 @@
+// 功能：将调用转交给 erase。
 // rea decompile_all
 // name: QListData::erase
 // address: 0x1857d0

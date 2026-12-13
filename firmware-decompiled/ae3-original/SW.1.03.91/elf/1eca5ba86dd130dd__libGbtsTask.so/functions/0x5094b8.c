@@ -1,3 +1,4 @@
+// 功能：调用 CsrPmemAlloc 分配内存。
 // rea decompile_all
 // name: CsrHciUnregisterVendorSpecificEventHandlerReq_struct
 // address: 0x5094b8

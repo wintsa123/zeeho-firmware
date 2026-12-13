@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mapToScene、mapFromScene 的调用。
 // rea decompile_all
 // name: QQuickItem::mapFromItem
 // address: 0x2b2a60

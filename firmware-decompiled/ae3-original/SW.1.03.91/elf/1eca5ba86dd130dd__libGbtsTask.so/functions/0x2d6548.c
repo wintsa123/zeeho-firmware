@@ -1,3 +1,4 @@
+// 功能：处理 AvDiscoverInd。
 // rea decompile_all
 // name: handleAvDiscoverInd
 // address: 0x2d6548

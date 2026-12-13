@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_004f36c0，不传入参数。
 // rea decompile_all
 // name: BKV_KeyExists
 // address: 0x4f3804

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_OCTET_STRING_free。
 // rea decompile_all
 // name: ASN1_OCTET_STRING_free
 // address: 0x18f410

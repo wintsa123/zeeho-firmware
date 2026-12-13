@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：处理 PowerInfoNotification。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::handlePowerInfoNotification
 // address: 0x19cae8

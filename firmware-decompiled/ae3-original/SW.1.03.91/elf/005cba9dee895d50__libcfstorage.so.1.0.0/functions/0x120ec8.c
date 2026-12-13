@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 long_long、_Save_errno::_Save_errno 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<long_long,long_long,char,int>
 // address: 0x120ec8

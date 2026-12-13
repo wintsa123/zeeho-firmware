@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::function<void(mmi::mmi_error_t)>>::max_size
 // address: 0x1b0734

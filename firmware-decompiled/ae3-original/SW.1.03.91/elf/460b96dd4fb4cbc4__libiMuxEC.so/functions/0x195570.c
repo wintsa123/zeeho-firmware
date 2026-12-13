@@ -1,3 +1,4 @@
+// 功能：将调用转交给 buffer_write_to_filename，不传入参数。
 // rea decompile_all
 // name: buffer_write_to_filename
 // address: 0x195570

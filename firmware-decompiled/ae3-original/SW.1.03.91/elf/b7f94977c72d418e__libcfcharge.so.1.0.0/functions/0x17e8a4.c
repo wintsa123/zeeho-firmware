@@ -1,3 +1,4 @@
+// 功能：ChargeRpcRequestHandler：处理 Request。
 // rea decompile_all
 // name: mmi::charge::ChargeRpcRequestHandler::handleRequest
 // address: 0x17e8a4

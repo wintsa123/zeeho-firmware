@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_QueueTerminate 并返回其结果。
 // rea decompile_all
 // name: OSAL_QueueTerminate
 // address: 0x11d700

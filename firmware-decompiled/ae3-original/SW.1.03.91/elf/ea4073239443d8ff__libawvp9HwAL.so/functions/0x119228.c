@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9DecodeBool128 的调用。
 // rea decompile_all
 // name: Vp9BoolStart
 // address: 0x119228

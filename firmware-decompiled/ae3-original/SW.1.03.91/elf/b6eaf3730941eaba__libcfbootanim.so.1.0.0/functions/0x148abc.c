@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: stbi_set_flip_vertically_on_load_thread
 // address: 0x148abc

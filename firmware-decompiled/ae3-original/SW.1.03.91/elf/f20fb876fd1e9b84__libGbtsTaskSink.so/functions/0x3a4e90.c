@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AvrcpImagingGetImagePropertiesIndSend、AvrcpImagingGetImagePropertiesCfmSend 的调用。
 // rea decompile_all
 // name: AvrcpImagingGetImagePropertiesResultHandler
 // address: 0x3a4e90

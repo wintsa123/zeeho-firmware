@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __uuid_generate_time。
 // rea decompile_all
 // name: FUN_001021f8
 // address: 0x1021f8

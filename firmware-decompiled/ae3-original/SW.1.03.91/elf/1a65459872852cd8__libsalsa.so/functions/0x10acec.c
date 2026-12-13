@@ -1,3 +1,4 @@
+// 功能：添加 elem_list。
 // rea decompile_all
 // name: add_elem_list
 // address: 0x10acec

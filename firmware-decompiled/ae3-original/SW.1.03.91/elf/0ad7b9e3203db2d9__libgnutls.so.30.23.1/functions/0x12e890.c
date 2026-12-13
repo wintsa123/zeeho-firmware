@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fmemopen。
 // rea decompile_all
 // name: <EXTERNAL>::fmemopen
 // address: 0x12e890

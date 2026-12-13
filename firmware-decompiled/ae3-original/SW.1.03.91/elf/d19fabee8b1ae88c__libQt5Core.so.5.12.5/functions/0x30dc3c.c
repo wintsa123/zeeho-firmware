@@ -1,3 +1,4 @@
+// 功能：QDataStream：设置 FloatingPointPrecision。
 // rea decompile_all
 // name: QDataStream::setFloatingPointPrecision
 // address: 0x30dc3c

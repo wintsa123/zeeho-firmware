@@ -1,3 +1,4 @@
+// 功能：QQmlAbstractBinding：移除 FromObject。
 // rea decompile_all
 // name: QQmlAbstractBinding::removeFromObject
 // address: 0x1b0c80

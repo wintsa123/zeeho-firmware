@@ -1,3 +1,4 @@
+// 功能：调用 size 并返回其结果。
 // rea decompile_all
 // name: android::SortedVector<android::key_value_pair_t<android::String8,_android::String8>_>::size
 // address: 0x11eb30

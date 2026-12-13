@@ -1,3 +1,4 @@
+// 功能：按字段序列化 RFC_DATAREAD_RSP_T 消息。
 // rea decompile_all
 // name: RFC_DATAREAD_RSP_TSer
 // address: 0x49f90c

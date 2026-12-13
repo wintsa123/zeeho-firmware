@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_type。
 // rea decompile_all
 // name: gnutls::credentials::get_type
 // address: 0x108d30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getName。
 // rea decompile_all
 // name: libconfig::Setting::getName
 // address: 0x108450

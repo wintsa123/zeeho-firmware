@@ -1,3 +1,4 @@
+// 功能：初始化 bash_input。
 // rea decompile_all
 // name: initialize_bash_input
 // address: 0x41e2ec

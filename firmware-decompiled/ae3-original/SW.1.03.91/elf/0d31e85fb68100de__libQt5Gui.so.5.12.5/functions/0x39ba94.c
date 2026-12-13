@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QOpenGLConfig::gpuFeatures。
 // rea decompile_all
 // name: FUN_0039ba94
 // address: 0x39ba94

@@ -1,3 +1,4 @@
+// 功能：QUrlQuery：设置 Query。
 // rea decompile_all
 // name: QUrlQuery::setQuery
 // address: 0x2742c0

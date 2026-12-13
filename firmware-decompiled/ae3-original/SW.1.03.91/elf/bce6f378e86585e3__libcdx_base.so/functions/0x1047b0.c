@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxStrTrim。
 // rea decompile_all
 // name: CdxStrTrim
 // address: 0x1047b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 translateTouchEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::translateTouchEvent
 // address: 0x2063d0

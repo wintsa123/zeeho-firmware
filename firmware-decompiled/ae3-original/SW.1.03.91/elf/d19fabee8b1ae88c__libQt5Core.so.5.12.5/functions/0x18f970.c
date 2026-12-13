@@ -1,3 +1,4 @@
+// 功能：QDateTime：设置 MSecsSinceEpoch。
 // rea decompile_all
 // name: QDateTime::setMSecsSinceEpoch
 // address: 0x18f970

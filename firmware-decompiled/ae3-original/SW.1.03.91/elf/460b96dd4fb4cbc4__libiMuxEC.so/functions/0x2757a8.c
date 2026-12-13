@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lh_doall_arg、lh_doall 的调用。
 // rea decompile_all
 // name: _CONF_free_data
 // address: 0x2757a8

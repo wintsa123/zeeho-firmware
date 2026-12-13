@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::string、std::string::_Rep::_M_destroy 的调用。
 // rea decompile_all
 // name: std::__facet_shims::__collate_transform<char>
 // address: 0x363f48

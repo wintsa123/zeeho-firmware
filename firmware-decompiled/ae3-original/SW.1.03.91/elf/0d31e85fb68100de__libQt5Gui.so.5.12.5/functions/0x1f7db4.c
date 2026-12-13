@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 ScreenOrientationChange。
 // rea decompile_all
 // name: QWindowSystemInterface::handleScreenOrientationChange
 // address: 0x1f7db4

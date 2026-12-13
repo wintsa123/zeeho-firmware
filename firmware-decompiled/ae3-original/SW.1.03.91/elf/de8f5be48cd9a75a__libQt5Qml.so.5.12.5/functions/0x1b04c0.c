@@ -1,3 +1,4 @@
+// 功能：将调用转交给 closestPauseAnimationTimeToFinish。
 // rea decompile_all
 // name: QQmlAnimationTimer::closestPauseAnimationTimeToFinish
 // address: 0x1b04c0

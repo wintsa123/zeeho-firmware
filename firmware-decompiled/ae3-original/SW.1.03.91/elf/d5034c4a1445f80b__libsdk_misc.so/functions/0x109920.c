@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incStrong。
 // rea decompile_all
 // name: android::RefBase::incStrong
 // address: 0x109920

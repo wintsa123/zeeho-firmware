@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)param_1 << 0x20 | 1 的值。
 // rea decompile_all
 // name: FUN_0044f5d8
 // address: 0x44f5d8

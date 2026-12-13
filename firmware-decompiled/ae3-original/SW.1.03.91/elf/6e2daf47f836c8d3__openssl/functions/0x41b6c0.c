@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ASN1_parse_dump。
 // rea decompile_all
 // name: <EXTERNAL>::ASN1_parse_dump
 // address: 0x41b6c0

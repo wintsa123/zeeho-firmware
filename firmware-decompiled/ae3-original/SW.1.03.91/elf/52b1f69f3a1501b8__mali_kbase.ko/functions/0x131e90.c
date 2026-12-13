@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、Hint_Prefetch 的调用。
 // rea decompile_all
 // name: kbase_prepare_to_reset_gpu_locked
 // address: 0x131e90

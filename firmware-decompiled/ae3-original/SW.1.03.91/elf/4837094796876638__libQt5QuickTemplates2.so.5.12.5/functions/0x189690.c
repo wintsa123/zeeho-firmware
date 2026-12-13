@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnchors::fill。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnchors::fill
 // address: 0x189690

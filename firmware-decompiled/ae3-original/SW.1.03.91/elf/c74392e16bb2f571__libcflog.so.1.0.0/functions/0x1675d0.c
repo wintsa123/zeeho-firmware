@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ios::_M_setstate。
 // rea decompile_all
 // name: <EXTERNAL>::std::ios::_M_setstate
 // address: 0x1675d0

@@ -1,3 +1,4 @@
+// 功能：调用 X509_NAME_hash_old 并返回其结果。
 // rea decompile_all
 // name: X509_issuer_name_hash_old
 // address: 0x25ccd8

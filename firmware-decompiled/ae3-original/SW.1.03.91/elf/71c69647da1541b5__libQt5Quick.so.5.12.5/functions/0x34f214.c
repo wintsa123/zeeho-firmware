@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::delegateChanged
 // address: 0x34f214

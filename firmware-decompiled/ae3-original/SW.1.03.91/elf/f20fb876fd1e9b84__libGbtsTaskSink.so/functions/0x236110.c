@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtFflush，不传入参数。
 // rea decompile_all
 // name: CsrBtFflush
 // address: 0x236110

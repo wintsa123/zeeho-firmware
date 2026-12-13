@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 strncpy。
 // rea decompile_all
 // name: <EXTERNAL>::strncpy
 // address: 0x103a70

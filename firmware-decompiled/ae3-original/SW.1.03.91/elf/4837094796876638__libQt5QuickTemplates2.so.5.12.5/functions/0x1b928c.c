@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::contentItem。
 // rea decompile_all
 // name: QQuickPopup::contentItem
 // address: 0x1b928c

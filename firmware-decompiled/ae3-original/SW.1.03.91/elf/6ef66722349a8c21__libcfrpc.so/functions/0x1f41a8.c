@@ -1,3 +1,4 @@
+// 功能：析构 posix_tss_ptr 对象。
 // rea decompile_all
 // name: asio::detail::posix_tss_ptr<asio::detail::call_stack<asio::detail::strand_service::strand_impl,unsigned_char>::context>::~posix_tss_ptr
 // address: 0x1f41a8

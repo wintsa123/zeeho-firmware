@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_future_error、std::__atomic_futex_unsigned_base::_M_futex_notify_all 的调用。
 // rea decompile_all
 // name: std::__future_base::_State_baseV2::_M_set_result
 // address: 0x283154

@@ -1,3 +1,4 @@
+// 功能：session：判断是否为 resumed。
 // rea decompile_all
 // name: gnutls::session::is_resumed
 // address: 0x10956c

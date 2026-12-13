@@ -1,3 +1,4 @@
+// 功能：将调用转交给 draggingChanged。
 // rea decompile_all
 // name: QQuickFlickable::draggingChanged
 // address: 0x20f090

@@ -1,3 +1,4 @@
+// 功能：QQuickGradientStop：更新 Gradient。
 // rea decompile_all
 // name: QQuickGradientStop::updateGradient
 // address: 0x2c1cc8

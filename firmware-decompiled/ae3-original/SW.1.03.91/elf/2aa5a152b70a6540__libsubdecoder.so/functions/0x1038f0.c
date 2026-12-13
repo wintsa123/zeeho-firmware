@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subAlignGetBits。
 // rea decompile_all
 // name: subAlignGetBits
 // address: 0x1038f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 throw_error。
 // rea decompile_all
 // name: asio::detail::throw_error
 // address: 0x1e5f30

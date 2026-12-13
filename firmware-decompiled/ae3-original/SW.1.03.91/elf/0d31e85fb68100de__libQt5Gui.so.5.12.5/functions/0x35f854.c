@@ -1,3 +1,4 @@
+// 功能：QRegion：判断是否为 Null。
 // rea decompile_all
 // name: QRegion::isNull
 // address: 0x35f854

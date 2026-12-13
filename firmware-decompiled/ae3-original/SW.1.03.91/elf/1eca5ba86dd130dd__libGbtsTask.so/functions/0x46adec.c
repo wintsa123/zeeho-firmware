@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattMtuChangedInd 消息。
 // rea decompile_all
 // name: CsrBtGattMtuChangedIndSer
 // address: 0x46adec

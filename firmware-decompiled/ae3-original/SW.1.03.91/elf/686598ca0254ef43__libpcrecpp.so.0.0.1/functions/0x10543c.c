@@ -1,3 +1,4 @@
+// 功能：Arg：解析 uint_cradix。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_uint_cradix
 // address: 0x10543c

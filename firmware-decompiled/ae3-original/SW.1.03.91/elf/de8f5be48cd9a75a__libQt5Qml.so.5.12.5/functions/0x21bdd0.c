@@ -1,3 +1,4 @@
+// 功能：构造 SparseArray 对象。
 // rea decompile_all
 // name: QV4::SparseArray::SparseArray
 // address: 0x21bdd0

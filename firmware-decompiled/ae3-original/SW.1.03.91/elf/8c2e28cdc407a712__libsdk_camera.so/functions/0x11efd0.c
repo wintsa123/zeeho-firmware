@@ -1,3 +1,4 @@
+// 功能：调用 add 并返回其结果。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::add
 // address: 0x11efd0

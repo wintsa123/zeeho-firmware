@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_ccm_update、nettle_ctr_crypt 的调用。
 // rea decompile_all
 // name: nettle_ccm_encrypt
 // address: 0x10f0d4

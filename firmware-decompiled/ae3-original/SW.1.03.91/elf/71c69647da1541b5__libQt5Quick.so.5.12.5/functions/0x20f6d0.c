@@ -1,3 +1,4 @@
+// 功能：将调用转交给 update。
 // rea decompile_all
 // name: QQuickTransform::update
 // address: 0x20f6d0

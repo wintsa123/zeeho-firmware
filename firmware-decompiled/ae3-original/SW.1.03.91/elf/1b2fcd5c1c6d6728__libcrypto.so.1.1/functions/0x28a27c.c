@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_ENUMERATED_get、i2s_ASN1_ENUMERATED 的调用。
 // rea decompile_all
 // name: i2s_ASN1_ENUMERATED_TABLE
 // address: 0x28a27c

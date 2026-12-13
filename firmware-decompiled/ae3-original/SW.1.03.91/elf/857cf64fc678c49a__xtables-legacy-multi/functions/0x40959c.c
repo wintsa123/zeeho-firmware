@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ip6tc_is_chain、xtables_find_target 的调用。
 // rea decompile_all
 // name: FUN_0040959c
 // address: 0x40959c

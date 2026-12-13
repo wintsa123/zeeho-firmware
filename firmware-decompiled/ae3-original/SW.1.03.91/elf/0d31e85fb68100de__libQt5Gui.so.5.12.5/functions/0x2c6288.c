@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextFormat::lengthVectorProperty、memmove 的调用。
 // rea decompile_all
 // name: QTextTable::insertColumns
 // address: 0x2c6288

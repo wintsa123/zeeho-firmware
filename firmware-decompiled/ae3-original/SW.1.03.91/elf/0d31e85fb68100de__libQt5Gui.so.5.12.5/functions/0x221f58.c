@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QColor::getHsv、QBrush::QBrush 的调用。
 // rea decompile_all
 // name: FUN_00221f58
 // address: 0x221f58

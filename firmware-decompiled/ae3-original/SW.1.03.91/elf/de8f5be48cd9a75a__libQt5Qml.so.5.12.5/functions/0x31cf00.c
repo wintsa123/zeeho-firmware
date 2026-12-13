@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setPropertyValue、QQmlPropertyPrivate::binding 的调用。
 // rea decompile_all
 // name: QQmlObjectCreator::setupBindings
 // address: 0x31cf00

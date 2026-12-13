@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CarbitECSDK::StatisticsManager::getInstance、CarbitECSDK::StatisticsManager::getInfo 的调用。
 // rea decompile_all
 // name: FUN_0031d014
 // address: 0x31d014

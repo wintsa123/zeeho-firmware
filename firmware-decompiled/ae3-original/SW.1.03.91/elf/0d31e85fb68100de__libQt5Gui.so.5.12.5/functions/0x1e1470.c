@@ -1,3 +1,4 @@
+// 功能：构造 QPainterPath 对象。
 // rea decompile_all
 // name: QPainterPath::QPainterPath
 // address: 0x1e1470

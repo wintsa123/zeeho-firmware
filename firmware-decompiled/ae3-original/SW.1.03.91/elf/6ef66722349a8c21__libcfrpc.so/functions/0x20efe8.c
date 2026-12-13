@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::object_pool<asio::detail::epoll_reactor::descriptor_state,asio::execution_context::allocator<void>>::alloc<bool,int>
 // address: 0x20efe8

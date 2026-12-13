@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isSingleton。
 // rea decompile_all
 // name: QV4::QQmlTypeWrapper::isSingleton
 // address: 0x1b4400

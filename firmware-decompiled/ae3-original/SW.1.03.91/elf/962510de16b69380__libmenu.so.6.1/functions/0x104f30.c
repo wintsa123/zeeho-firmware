@@ -1,3 +1,4 @@
+// 功能：设置 menu_win。
 // rea decompile_all
 // name: set_menu_win
 // address: 0x104f30

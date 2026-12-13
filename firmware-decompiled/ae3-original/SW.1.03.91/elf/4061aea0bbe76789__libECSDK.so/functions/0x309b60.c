@@ -1,3 +1,4 @@
+// 功能：AEvent：设置 Int64。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::setInt64
 // address: 0x309b60

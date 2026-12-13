@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertMultiAtEnd。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::Persistent::insertMultiAtEnd
 // address: 0x188fe0

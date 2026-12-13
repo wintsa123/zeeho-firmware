@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wgetnstr。
 // rea decompile_all
 // name: wgetstr
 // address: 0x117e90

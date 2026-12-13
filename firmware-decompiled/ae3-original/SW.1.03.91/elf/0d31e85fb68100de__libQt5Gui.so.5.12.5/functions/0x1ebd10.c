@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lineTo。
 // rea decompile_all
 // name: QPainterPath::lineTo
 // address: 0x1ebd10

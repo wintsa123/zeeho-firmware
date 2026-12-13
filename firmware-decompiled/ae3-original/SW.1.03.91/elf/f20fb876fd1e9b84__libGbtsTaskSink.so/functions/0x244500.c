@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_is_enable_sbc_thread，不传入参数。
 // rea decompile_all
 // name: ap_is_enable_sbc_thread
 // address: 0x244500

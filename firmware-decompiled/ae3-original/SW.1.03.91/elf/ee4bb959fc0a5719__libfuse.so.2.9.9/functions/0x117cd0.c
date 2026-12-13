@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_read_buf 的调用。
 // rea decompile_all
 // name: FUN_00117cd0
 // address: 0x117cd0

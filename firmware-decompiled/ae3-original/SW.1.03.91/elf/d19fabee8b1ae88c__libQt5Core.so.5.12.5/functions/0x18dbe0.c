@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canUninstallAnimationDriver。
 // rea decompile_all
 // name: QUnifiedTimer::canUninstallAnimationDriver
 // address: 0x18dbe0

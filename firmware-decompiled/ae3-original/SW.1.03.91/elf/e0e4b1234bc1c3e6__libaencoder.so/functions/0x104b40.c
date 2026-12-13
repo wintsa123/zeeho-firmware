@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAACENCspecFilter，不传入参数。
 // rea decompile_all
 // name: AudioAACENCspecFilter
 // address: 0x104b40

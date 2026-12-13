@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_2 - param_1 >> 3 的值。
 // rea decompile_all
 // name: std::__distance<unsigned_long_const*>
 // address: 0x1d9688

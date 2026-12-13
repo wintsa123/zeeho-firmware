@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBccmdGetChipVer，不传入参数。
 // rea decompile_all
 // name: CsrBccmdGetChipVer
 // address: 0x2410e0

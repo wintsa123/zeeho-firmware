@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::split。
 // rea decompile_all
 // name: <EXTERNAL>::QString::split
 // address: 0x1e19c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mpg123_info。
 // rea decompile_all
 // name: FUN_001057ac
 // address: 0x1057ac

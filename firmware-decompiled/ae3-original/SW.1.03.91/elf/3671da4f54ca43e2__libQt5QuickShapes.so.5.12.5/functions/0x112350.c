@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainterPath::contains。
 // rea decompile_all
 // name: <EXTERNAL>::QPainterPath::contains
 // address: 0x112350

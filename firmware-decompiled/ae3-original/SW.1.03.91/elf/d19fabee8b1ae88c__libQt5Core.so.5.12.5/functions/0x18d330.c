@@ -1,3 +1,4 @@
+// 功能：将调用转交给 restart。
 // rea decompile_all
 // name: QUnifiedTimer::restart
 // address: 0x18d330

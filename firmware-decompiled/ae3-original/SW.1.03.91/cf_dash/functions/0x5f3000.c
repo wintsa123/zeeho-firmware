@@ -1,3 +1,4 @@
+// 功能：析构 PageManager 对象。
 // rea decompile_all
 // name: PageManager::~PageManager
 // address: 0x5f3000

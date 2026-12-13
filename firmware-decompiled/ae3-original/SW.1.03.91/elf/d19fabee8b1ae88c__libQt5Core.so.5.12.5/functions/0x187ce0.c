@@ -1,3 +1,4 @@
+// 功能：将调用转交给 commitTransaction。
 // rea decompile_all
 // name: QIODevice::commitTransaction
 // address: 0x187ce0

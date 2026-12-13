@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::ifstream::ifstream。
 // rea decompile_all
 // name: <EXTERNAL>::std::ifstream::ifstream
 // address: 0x187fa0

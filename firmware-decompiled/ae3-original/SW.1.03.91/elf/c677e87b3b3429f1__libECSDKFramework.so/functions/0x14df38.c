@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 StopPhoneVR。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleStopPhoneVR
 // address: 0x14df38

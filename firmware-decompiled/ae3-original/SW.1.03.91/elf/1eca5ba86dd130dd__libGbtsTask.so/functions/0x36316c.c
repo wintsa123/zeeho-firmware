@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __kfifo_init、gettimeofday 的调用。
 // rea decompile_all
 // name: spp_out_fifo_cache_set
 // address: 0x36316c

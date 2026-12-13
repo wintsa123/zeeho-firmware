@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dsd_seek，不传入参数。
 // rea decompile_all
 // name: dsd_seek
 // address: 0x101b50

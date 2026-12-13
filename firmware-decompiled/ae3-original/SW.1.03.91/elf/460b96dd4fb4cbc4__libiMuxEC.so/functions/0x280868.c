@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SRP_Verify_B_mod_N，不传入参数。
 // rea decompile_all
 // name: SRP_Verify_A_mod_N
 // address: 0x280868

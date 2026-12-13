@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、cms_ias_cert_cmp 的调用。
 // rea decompile_all
 // name: CMS_RecipientInfo_kari_orig_id_cmp
 // address: 0x27f258

@@ -1,3 +1,4 @@
+// 功能：调用 EVP_camellia_256_cbc 并返回其结果。
 // rea decompile_all
 // name: EVP_camellia_256_cbc
 // address: 0x190110

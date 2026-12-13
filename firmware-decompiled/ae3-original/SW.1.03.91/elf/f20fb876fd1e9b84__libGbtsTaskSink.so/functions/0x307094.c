@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、gettimeofday 的调用。
 // rea decompile_all
 // name: handler_msbc_encoder
 // address: 0x307094

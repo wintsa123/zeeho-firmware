@@ -1,3 +1,4 @@
+// 功能：QWindow：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QWindow::metaObject
 // address: 0x20f858

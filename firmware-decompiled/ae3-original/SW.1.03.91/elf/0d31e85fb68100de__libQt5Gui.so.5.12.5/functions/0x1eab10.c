@@ -1,3 +1,4 @@
+// 功能：将调用转交给 orthonormalInverse，不传入参数。
 // rea decompile_all
 // name: QMatrix4x4::orthonormalInverse
 // address: 0x1eab10

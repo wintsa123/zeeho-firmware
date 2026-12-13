@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 LeastSignificantByteFirst。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setLeastSignificantByteFirst
 // address: 0x3bec1c

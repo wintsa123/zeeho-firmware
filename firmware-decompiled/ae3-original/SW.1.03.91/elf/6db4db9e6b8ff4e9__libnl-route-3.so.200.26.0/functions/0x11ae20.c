@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nl_addr_alloc_attr。
 // rea decompile_all
 // name: <EXTERNAL>::nl_addr_alloc_attr
 // address: 0x11ae20

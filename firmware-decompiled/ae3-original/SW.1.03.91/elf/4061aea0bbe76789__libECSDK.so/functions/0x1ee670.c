@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xsputn_2。
 // rea decompile_all
 // name: std::__basic_file<char>::xsputn_2
 // address: 0x1ee670

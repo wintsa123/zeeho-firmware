@@ -1,3 +1,4 @@
+// 功能：发出 QRegExpValidator 的 regExpChanged 信号。
 // rea decompile_all
 // name: QRegExpValidator::regExpChanged
 // address: 0x3d98d4

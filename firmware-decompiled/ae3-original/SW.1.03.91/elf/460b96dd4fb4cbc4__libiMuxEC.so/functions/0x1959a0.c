@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_parse_serverhello_renegotiate_ext，不传入参数。
 // rea decompile_all
 // name: ssl_parse_serverhello_renegotiate_ext
 // address: 0x1959a0

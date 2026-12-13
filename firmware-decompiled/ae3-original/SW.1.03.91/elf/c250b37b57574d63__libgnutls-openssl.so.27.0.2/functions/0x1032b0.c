@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_transport_get_ptr。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_transport_get_ptr
 // address: 0x1032b0

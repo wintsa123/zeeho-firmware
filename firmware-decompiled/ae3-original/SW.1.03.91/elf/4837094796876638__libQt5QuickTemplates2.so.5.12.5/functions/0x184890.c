@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoRepeatInterval。
 // rea decompile_all
 // name: QQuickAbstractButton::autoRepeatInterval
 // address: 0x184890

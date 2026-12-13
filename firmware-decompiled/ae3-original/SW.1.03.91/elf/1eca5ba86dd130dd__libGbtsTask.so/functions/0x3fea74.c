@@ -1,3 +1,4 @@
+// 功能：调用 CsrBtCmDmWriteLpSettingsReqMsgSend 发送请求消息。
 // rea decompile_all
 // name: CsrBtCmL2caFinalReleaseHandler
 // address: 0x3fea74

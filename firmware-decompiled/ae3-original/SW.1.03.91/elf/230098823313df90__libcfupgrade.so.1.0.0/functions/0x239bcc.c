@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_upgrade 日志“doRequestUpgradeInfo”。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::doRequestUpgradeInfo
 // address: 0x239bcc

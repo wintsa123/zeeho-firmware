@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Register_RW_APIs，不传入参数。
 // rea decompile_all
 // name: Register_RW_APIs
 // address: 0x1026b0

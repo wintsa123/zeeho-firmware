@@ -1,3 +1,4 @@
+// 功能：选取较大的值。
 // rea decompile_all
 // name: std::max<int>
 // address: 0x21bbd0

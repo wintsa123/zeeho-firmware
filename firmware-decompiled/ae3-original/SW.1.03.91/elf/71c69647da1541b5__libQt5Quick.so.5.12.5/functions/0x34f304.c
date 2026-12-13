@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItemView 的 headerChanged 信号。
 // rea decompile_all
 // name: QQuickItemView::headerChanged
 // address: 0x34f304

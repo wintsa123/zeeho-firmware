@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_clean_up_for_exit、rl_clear_pending_input 的调用。
 // rea decompile_all
 // name: rl_cleanup_after_signal
 // address: 0x12c13c

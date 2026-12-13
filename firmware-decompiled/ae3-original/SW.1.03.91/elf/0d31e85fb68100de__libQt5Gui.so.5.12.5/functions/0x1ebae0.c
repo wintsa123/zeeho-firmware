@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentsChanged。
 // rea decompile_all
 // name: QTextDocumentPrivate::contentsChanged
 // address: 0x1ebae0

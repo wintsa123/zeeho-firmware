@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: num_octets_for_struct
 // address: 0x4b31e0

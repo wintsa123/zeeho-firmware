@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_bitreader_is_consumed_byte_aligned，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_bitreader_is_consumed_byte_aligned
 // address: 0x1040e0

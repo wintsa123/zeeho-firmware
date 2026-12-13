@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_sort、OBJ_bsearch_ex_ 的调用。
 // rea decompile_all
 // name: sk_find
 // address: 0x23ceb0

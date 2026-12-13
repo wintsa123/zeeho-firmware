@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0。
 // rea decompile_all
 // name: pixman_edge_step
 // address: 0x142a74

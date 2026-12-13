@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::setHintingPreference。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::setHintingPreference
 // address: 0x210040

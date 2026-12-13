@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、HevcParseExtraDataDeleteEmulationCode 的调用。
 // rea decompile_all
 // name: probeH265RefPictureNumber
 // address: 0x11382c

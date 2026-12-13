@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 remove_history。
 // rea decompile_all
 // name: <EXTERNAL>::remove_history
 // address: 0x4184c0

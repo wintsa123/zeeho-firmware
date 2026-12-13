@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmStatusResetInd 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusResetIndSer
 // address: 0x52ebf0

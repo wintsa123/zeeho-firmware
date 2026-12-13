@@ -1,3 +1,4 @@
+// 功能：构造 QTextDocument 对象。
 // rea decompile_all
 // name: QTextDocument::QTextDocument
 // address: 0x2a19c0

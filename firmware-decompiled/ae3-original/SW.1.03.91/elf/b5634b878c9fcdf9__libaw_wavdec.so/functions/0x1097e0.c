@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioWAVskip_bits
 // address: 0x1097e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkEnumeratePhysicalDevices。
 // rea decompile_all
 // name: QVulkanFunctions::vkEnumeratePhysicalDevices
 // address: 0x1e6900

@@ -1,3 +1,4 @@
+// 功能：QQuickItemPrivate：设置 ImplicitAntialiasing。
 // rea decompile_all
 // name: QQuickItemPrivate::setImplicitAntialiasing
 // address: 0x2b19b0

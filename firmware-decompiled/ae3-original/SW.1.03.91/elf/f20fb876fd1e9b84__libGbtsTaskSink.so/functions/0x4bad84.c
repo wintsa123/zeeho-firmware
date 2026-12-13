@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1810 写入 DAT_007264b8 的操作。
 // rea decompile_all
 // name: sdc_fn_terminate_primative
 // address: 0x4bad84

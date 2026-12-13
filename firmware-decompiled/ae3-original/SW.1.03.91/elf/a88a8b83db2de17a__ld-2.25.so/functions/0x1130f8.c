@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 uVar6 - uVar7。
 // rea decompile_all
 // name: _dl_cache_libcmp
 // address: 0x1130f8

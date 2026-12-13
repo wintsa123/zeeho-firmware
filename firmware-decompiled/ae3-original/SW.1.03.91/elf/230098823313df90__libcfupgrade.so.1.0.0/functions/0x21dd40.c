@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::upgrade::TimeObserver,std::allocator<mmi::upgrade::TimeObserver>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::upgrade::TimeObserver>
 // address: 0x21dd40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 opus_packet_get_nb_frames、opus_packet_get_samples_per_frame 的调用。
 // rea decompile_all
 // name: opus_packet_get_nb_samples
 // address: 0x116b78

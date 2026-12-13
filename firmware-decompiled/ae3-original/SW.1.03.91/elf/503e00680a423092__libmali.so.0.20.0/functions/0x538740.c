@@ -1,3 +1,4 @@
+// 功能：将 0 写入 DAT_013dd350。
 // rea decompile_all
 // name: osup_thread_callback_unset
 // address: 0x538740

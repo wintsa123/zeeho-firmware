@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CdcMemGetPhysicAddress 的调用。
 // rea decompile_all
 // name: vp8_config_coeff_probs_decoding
 // address: 0x105358

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_aria_256_gcm。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_aria_256_gcm
 // address: 0x11cfb0

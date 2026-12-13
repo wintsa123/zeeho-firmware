@@ -1,3 +1,4 @@
+// 功能：CShareMem：销毁 Memory。
 // rea decompile_all
 // name: CShareMem::destroyMemory
 // address: 0x100c70

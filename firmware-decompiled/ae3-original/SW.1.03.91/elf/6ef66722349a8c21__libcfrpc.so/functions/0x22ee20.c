@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::posix_thread::func<asio::detail::scheduler::thread_function,std::allocator<void>>::destroy
 // address: 0x22ee20

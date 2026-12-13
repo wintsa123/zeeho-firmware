@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cancelTimer。
 // rea decompile_all
 // name: tihmstar::cancelTimer
 // address: 0x197530

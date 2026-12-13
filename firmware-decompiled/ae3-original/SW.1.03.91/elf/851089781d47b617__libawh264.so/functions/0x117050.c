@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 p_Var1 偏移 0x54 处的操作。
 // rea decompile_all
 // name: H264DecoderSetPerformCmd
 // address: 0x117050

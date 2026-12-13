@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickControlPrivate::handleRelease。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickControlPrivate::handleRelease
 // address: 0x10ca00

@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：重置 Cascade。
 // rea decompile_all
 // name: QQuickMenu::resetCascade
 // address: 0x1ac818

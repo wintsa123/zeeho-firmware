@@ -1,3 +1,4 @@
+// 功能：IUpgradeComponent：设置 RetryCount。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeComponent::setRetryCount
 // address: 0x294ee0

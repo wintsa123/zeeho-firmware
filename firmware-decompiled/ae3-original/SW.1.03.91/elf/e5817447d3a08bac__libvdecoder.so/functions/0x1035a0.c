@@ -1,3 +1,4 @@
+// 功能：调用 FbmValidPictureNum 并返回其结果。
 // rea decompile_all
 // name: FbmValidPictureNum
 // address: 0x1035a0

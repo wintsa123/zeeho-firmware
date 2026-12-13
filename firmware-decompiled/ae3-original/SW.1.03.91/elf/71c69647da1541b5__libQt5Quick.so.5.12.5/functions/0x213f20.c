@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasStartX。
 // rea decompile_all
 // name: QQuickPath::hasStartX
 // address: 0x213f20

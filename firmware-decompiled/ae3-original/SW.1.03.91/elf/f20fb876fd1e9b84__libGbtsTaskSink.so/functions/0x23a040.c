@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrMessageQueuePop，不传入参数。
 // rea decompile_all
 // name: CsrMessageQueuePop
 // address: 0x23a040

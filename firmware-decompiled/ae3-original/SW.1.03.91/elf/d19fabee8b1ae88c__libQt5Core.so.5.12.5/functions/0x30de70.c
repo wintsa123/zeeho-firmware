@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QIODevice::commitTransaction 的调用。
 // rea decompile_all
 // name: QDataStream::abortTransaction
 // address: 0x30de70

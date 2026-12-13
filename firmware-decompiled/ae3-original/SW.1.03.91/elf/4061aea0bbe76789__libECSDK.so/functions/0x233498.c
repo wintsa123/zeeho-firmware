@@ -1,3 +1,4 @@
+// 功能：PXCService：读取 SendBuf。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::getSendBuf
 // address: 0x233498

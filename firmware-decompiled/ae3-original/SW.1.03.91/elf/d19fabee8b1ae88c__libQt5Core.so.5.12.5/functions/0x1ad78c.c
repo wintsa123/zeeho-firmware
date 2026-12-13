@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 begin、end 的调用。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::hasNextResult
 // address: 0x1ad78c

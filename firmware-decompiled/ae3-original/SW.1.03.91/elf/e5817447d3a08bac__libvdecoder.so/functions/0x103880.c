@@ -1,3 +1,4 @@
+// 功能：调用 RotatePicture90Degree 并返回其结果。
 // rea decompile_all
 // name: RotatePicture90Degree
 // address: 0x103880

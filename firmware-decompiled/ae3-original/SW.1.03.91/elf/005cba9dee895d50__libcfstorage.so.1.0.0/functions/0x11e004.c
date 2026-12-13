@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 Bytes。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setBytes
 // address: 0x11e004

@@ -1,3 +1,4 @@
+// 功能：创建对象并返回管理该对象的独占指针。
 // rea decompile_all
 // name: std::make_unique<mmi::upgrade::ADDMUpgrade,mmi::upgrade::UpgradeService*,mmi::upgrade::ComponentInfo&>
 // address: 0x24e838

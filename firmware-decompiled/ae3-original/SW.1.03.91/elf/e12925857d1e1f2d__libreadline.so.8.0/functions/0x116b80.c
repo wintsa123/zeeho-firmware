@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_maybe_replace_line，不传入参数。
 // rea decompile_all
 // name: rl_maybe_replace_line
 // address: 0x116b80

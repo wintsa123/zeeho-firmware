@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QConicalGradient::QConicalGradient。
 // rea decompile_all
 // name: <EXTERNAL>::QConicalGradient::QConicalGradient
 // address: 0x111e40

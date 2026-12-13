@@ -1,3 +1,4 @@
+// 功能：调用 AUTHORITY_KEYID_new 并返回其结果。
 // rea decompile_all
 // name: AUTHORITY_KEYID_new
 // address: 0x1974e0

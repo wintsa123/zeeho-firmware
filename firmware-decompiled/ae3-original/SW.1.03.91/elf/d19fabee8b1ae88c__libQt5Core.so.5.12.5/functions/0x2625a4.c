@@ -1,3 +1,4 @@
+// 功能：QNonContiguousByteDevice：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QNonContiguousByteDevice::metaObject
 // address: 0x2625a4

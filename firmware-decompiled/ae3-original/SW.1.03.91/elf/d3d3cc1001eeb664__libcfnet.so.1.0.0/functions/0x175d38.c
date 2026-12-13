@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __shared_ptr、swap 的调用。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::ICFRpcClient,(__gnu_cxx::_Lock_policy)2>::reset
 // address: 0x175d38

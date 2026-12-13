@@ -1,3 +1,4 @@
+// 功能：QAbstractFileEngine：读取 Line。
 // rea decompile_all
 // name: QAbstractFileEngine::readLine
 // address: 0x24d944

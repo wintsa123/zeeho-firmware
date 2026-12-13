@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtLibGfiMediaAttributeGet，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtLibGfiMediaAttributeGet
 // address: 0x23ac10

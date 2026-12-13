@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：初始化 Locale。
 // rea decompile_all
 // name: QCoreApplicationPrivate::initLocale
 // address: 0x2c857c

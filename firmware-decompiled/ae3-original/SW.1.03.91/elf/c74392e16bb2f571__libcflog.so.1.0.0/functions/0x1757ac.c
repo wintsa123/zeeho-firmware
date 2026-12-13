@@ -1,3 +1,4 @@
+// 功能：调用 mmi::log::LogUpload::uploadPackage 并返回其结果。
 // rea decompile_all
 // name: FUN_001757ac
 // address: 0x1757ac

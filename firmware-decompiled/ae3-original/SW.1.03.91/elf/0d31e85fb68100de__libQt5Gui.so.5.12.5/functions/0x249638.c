@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 Compression。
 // rea decompile_all
 // name: QImageWriter::setCompression
 // address: 0x249638

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdkCoreStop，不传入参数。
 // rea decompile_all
 // name: sdkCoreStop
 // address: 0x1e9b30

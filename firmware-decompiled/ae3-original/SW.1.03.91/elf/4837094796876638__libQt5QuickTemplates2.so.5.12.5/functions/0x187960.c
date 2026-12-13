@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dark，不传入参数。
 // rea decompile_all
 // name: QQuickPalette::dark
 // address: 0x187960

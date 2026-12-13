@@ -1,3 +1,4 @@
+// 功能：直接返回常量 3。
 // rea decompile_all
 // name: QStandardItemModel::supportedDropActions
 // address: 0x3c0ac4

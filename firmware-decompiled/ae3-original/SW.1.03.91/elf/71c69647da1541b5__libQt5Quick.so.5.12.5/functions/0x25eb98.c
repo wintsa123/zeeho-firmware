@@ -1,3 +1,4 @@
+// 功能：Attribute：创建 WithAttributeType。
 // rea decompile_all
 // name: QSGGeometry::Attribute::createWithAttributeType
 // address: 0x25eb98

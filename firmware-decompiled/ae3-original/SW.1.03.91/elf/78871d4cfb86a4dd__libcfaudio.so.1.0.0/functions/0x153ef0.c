@@ -1,3 +1,4 @@
+// 功能：AudioManager：读取 音量。
 // rea decompile_all
 // name: mmi::audio::AudioManager::getVolume
 // address: 0x153ef0

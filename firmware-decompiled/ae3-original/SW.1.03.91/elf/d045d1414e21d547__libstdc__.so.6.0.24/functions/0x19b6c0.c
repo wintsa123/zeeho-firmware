@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sputn。
 // rea decompile_all
 // name: std::wstreambuf::sputn
 // address: 0x19b6c0

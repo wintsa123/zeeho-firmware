@@ -1,3 +1,4 @@
+// 功能：QQuickView：设置 Content。
 // rea decompile_all
 // name: QQuickView::setContent
 // address: 0x32ddac

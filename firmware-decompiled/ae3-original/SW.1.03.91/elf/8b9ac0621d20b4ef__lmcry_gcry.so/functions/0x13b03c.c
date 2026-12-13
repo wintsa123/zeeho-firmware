@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、llExecFunc 的调用。
 // rea decompile_all
 // name: rulesetOptimizeAll
 // address: 0x13b03c

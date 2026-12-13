@@ -1,3 +1,4 @@
+// 功能：调用 QSGGuiThreadShaderEffectManager::textureChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00276824
 // address: 0x276824

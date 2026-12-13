@@ -1,3 +1,4 @@
+// 功能：QTextCursor：删除 PreviousChar。
 // rea decompile_all
 // name: QTextCursor::deletePreviousChar
 // address: 0x2c19e4

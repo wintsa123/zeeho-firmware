@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_touch_sp。
 // rea decompile_all
 // name: slk_touch
 // address: 0x11fa38

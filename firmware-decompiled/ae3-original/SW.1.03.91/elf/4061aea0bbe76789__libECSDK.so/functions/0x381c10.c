@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::wstring::_Rep::_S_empty_rep
 // address: 0x381c10

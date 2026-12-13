@@ -1,3 +1,4 @@
+// 功能：QShaderGraphLoader：设置 Prototypes。
 // rea decompile_all
 // name: QShaderGraphLoader::setPrototypes
 // address: 0x38db48

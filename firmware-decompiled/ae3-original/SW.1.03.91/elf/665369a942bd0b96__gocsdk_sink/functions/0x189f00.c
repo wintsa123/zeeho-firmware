@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 print_hex、gettimeofday 的调用。
 // rea decompile_all
 // name: gn340_hci_vendor_event_callback
 // address: 0x189f00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_CTX_set_default_ctlog_list_file、SSL_CTX_set_ctlog_list_file 的调用。
 // rea decompile_all
 // name: FUN_00451b48
 // address: 0x451b48

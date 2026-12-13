@@ -1,3 +1,4 @@
+// 功能：QSGAbstractRenderer：设置 ClearMode。
 // rea decompile_all
 // name: QSGAbstractRenderer::setClearMode
 // address: 0x25e774

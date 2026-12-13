@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_005a0fd0 的值。
 // rea decompile_all
 // name: gbts_version
 // address: 0x25559c

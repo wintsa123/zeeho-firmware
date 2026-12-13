@@ -1,3 +1,4 @@
+// 功能：调用 sigaction 并返回其结果。
 // rea decompile_all
 // name: FUN_00409b3c
 // address: 0x409b3c

@@ -1,3 +1,4 @@
+// 功能：ECTimerManager：移除 AllTimer。
 // rea decompile_all
 // name: CarbitECSDK::ECTimerManager::removeAllTimer
 // address: 0x307310

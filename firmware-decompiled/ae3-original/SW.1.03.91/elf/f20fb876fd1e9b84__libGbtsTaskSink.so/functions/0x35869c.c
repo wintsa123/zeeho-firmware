@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrBtScAppDeinit
 // address: 0x35869c

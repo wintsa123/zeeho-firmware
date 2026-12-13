@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GearStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGearStatus
 // address: 0x1e50e0

@@ -1,3 +1,4 @@
+// 功能：构造 uniform_int_distribution 对象。
 // rea decompile_all
 // name: std::uniform_int_distribution<int>::uniform_int_distribution
 // address: 0x194750

@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickRectangle::qt_metacall
 // address: 0x2c3074

@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_0048aac8。
 // rea decompile_all
 // name: GetGnuTLSLoglevel
 // address: 0x410654

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_map_message_list_done，不传入参数。
 // rea decompile_all
 // name: ap_send_map_message_list_done
 // address: 0x23a6d0

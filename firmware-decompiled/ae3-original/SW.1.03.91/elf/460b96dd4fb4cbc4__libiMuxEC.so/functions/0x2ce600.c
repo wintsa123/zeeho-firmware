@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_init、EVP_CIPHER_CTX_set_flags 的调用。
 // rea decompile_all
 // name: FUN_002ce600
 // address: 0x2ce600

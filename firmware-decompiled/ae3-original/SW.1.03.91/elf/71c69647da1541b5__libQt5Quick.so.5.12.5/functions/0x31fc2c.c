@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGuiApplication::styleHints、QStyleHints::mousePressAndHoldInterval 的调用。
 // rea decompile_all
 // name: QQuickMouseArea::pressAndHoldInterval
 // address: 0x31fc2c

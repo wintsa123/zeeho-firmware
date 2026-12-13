@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_context_is_verbose，不传入参数。
 // rea decompile_all
 // name: mnt_context_is_verbose
 // address: 0x10ba60

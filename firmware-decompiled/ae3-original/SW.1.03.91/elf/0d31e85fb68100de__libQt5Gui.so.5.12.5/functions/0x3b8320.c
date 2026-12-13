@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)this + 0x48) 的值。
 // rea decompile_all
 // name: QOpenGLTexture::mipLevelRange
 // address: 0x3b8320

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022c6f0、FUN_001f31ac。
 // rea decompile_all
 // name: QCommandLineParser::positionalArguments
 // address: 0x22c738

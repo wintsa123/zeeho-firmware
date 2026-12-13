@@ -1,3 +1,4 @@
+// 功能：将调用转交给 allowMove，不传入参数。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::allowMove
 // address: 0x18b770

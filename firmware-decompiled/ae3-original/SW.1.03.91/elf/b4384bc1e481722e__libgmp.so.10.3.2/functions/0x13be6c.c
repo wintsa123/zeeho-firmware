@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_sbpi1_bdiv_q、__gmpn_dcpi1_bdiv_q 的调用。
 // rea decompile_all
 // name: __gmpn_binvert
 // address: 0x13be6c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPlatformDialogHelper::buttonRole、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_00110d0c
 // address: 0x110d0c

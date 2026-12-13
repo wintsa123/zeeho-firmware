@@ -1,3 +1,4 @@
+// 功能：析构 reactive_socket_accept_op_base 对象。
 // rea decompile_all
 // name: asio::detail::reactive_socket_accept_op_base<asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::local::stream_protocol>::~reactive_socket_accept_op_base
 // address: 0x1e1e10

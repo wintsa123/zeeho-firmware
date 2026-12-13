@@ -1,3 +1,4 @@
+// 功能：将调用转交给 productType。
 // rea decompile_all
 // name: QSysInfo::productType
 // address: 0x18b0d0

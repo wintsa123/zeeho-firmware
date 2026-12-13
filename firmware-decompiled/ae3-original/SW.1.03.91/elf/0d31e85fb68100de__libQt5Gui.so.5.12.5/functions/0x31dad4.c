@@ -1,3 +1,4 @@
+// 功能：QPagedPaintDevice：设置 PageSize。
 // rea decompile_all
 // name: QPagedPaintDevice::setPageSize
 // address: 0x31dad4

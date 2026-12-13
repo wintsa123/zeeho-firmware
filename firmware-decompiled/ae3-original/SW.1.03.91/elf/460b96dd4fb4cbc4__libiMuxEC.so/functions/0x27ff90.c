@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_ucmp、BN_num_bits 的调用。
 // rea decompile_all
 // name: SRP_Calc_u
 // address: 0x27ff90

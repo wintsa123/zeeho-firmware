@@ -1,3 +1,4 @@
+// 功能：将 &PTR___cxa_pure_virtual_0041c810 写入 *param_1。
 // rea decompile_all
 // name: FUN_004128b8
 // address: 0x4128b8

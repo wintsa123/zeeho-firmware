@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 msgctl。
 // rea decompile_all
 // name: <EXTERNAL>::msgctl
 // address: 0x4065b0

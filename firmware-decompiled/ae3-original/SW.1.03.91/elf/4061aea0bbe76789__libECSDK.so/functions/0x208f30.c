@@ -1,3 +1,4 @@
+// 功能：CtrlService：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::CtrlService::getName
 // address: 0x208f30

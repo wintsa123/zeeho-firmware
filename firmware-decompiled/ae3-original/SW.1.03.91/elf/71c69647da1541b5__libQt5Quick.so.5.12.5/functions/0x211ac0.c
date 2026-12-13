@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QInputControl::isCommonTextEditShortcut。
 // rea decompile_all
 // name: <EXTERNAL>::QInputControl::isCommonTextEditShortcut
 // address: 0x211ac0

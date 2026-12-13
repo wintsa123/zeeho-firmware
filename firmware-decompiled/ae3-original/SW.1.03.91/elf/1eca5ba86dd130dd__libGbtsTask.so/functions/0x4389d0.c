@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmL2caCancelConnectAcceptReq 消息。
 // rea decompile_all
 // name: CsrBtCmL2caCancelConnectAcceptReqDes
 // address: 0x4389d0

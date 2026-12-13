@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetServiceUuid32AndResult 的调用。
 // rea decompile_all
 // name: CsrBtHfgSdcResultHandler
 // address: 0x3c1294

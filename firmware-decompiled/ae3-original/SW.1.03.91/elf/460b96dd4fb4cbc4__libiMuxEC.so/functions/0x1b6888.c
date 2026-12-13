@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_device_record_path_abi_cxx11_、writePlistToFile 的调用。
 // rea decompile_all
 // name: sysconf_set_device_record
 // address: 0x1b6888

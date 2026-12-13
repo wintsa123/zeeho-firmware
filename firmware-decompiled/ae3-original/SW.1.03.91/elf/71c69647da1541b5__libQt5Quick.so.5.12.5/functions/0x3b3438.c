@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupport：判断是否为 ValidHeight。
 // rea decompile_all
 // name: QQuickDesignerSupport::isValidHeight
 // address: 0x3b3438

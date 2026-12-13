@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_ipaddr_to_numeric、putchar 的调用。
 // rea decompile_all
 // name: FUN_00101314
 // address: 0x101314

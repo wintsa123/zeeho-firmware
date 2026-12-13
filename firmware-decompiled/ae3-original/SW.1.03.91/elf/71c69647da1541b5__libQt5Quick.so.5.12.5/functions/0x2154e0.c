@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reversible。
 // rea decompile_all
 // name: QQuickTransition::reversible
 // address: 0x2154e0

@@ -1,3 +1,4 @@
+// 功能：构造 _Temporary_value 对象。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::_Temporary_value::_Temporary_value<short_const&>
 // address: 0x1b5510

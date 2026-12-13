@@ -1,3 +1,4 @@
+// 功能：初始化 thumb_wb_info。
 // rea decompile_all
 // name: init_thumb_wb_info
 // address: 0x1189a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 file。
 // rea decompile_all
 // name: std::__basic_file<char>::file
 // address: 0x1e43f0

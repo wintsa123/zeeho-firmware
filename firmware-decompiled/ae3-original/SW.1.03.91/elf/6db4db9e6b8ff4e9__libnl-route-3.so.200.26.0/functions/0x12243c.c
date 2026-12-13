@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001220dc。
 // rea decompile_all
 // name: rtnl_meta_value_alloc_var
 // address: 0x12243c

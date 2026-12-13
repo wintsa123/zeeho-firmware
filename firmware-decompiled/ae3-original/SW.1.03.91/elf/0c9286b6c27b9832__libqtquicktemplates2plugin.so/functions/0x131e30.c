@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSwipeView::itemMoved。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSwipeView::itemMoved
 // address: 0x131e30

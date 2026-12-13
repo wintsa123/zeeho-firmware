@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: mnl_nlmsg_batch_stop
 // address: 0x1025ac

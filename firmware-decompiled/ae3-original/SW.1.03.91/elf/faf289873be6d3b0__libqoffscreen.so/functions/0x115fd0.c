@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QListData::move。
 // rea decompile_all
 // name: <EXTERNAL>::QListData::move
 // address: 0x115fd0

@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：取得内部存储指针。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::boot_animation::BootAnimationLooperHandler,std::allocator<mmi::boot_animation::BootAnimationLooperHandler>,(__gnu_cxx::_Lock_policy)2>::_M_ptr
 // address: 0x16a6ac

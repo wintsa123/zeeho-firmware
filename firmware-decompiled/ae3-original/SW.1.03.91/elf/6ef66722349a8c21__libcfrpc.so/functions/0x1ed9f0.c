@@ -1,3 +1,4 @@
+// 功能：获取对象的实际地址。
 // rea decompile_all
 // name: std::addressof<std::allocator<void>>
 // address: 0x1ed9f0

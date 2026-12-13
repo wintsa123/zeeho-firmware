@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 8 处的函数指针转发调用。
 // rea decompile_all
 // name: FUN_ffffff8008446210
 // address: 0xffffff8008446210

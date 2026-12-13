@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transition。
 // rea decompile_all
 // name: QQuickSwipe::transition
 // address: 0x187a90

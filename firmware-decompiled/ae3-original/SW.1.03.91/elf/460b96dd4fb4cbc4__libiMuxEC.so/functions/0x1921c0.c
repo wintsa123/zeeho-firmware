@@ -1,3 +1,4 @@
+// 功能：调用 SHA256_Init 并返回其结果。
 // rea decompile_all
 // name: SHA256_Init
 // address: 0x1921c0

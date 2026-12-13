@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_buffer_grow 的调用。
 // rea decompile_all
 // name: FUN_00108ae4
 // address: 0x108ae4

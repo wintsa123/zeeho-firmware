@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlock_shared。
 // rea decompile_all
 // name: std::shared_mutex::unlock_shared
 // address: 0x143980

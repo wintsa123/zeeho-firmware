@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnimatedNode::currentTime。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnimatedNode::currentTime
 // address: 0x1103f0

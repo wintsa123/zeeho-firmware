@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItemPrivate::windowToGlobalTransform、mapToScene 的调用。
 // rea decompile_all
 // name: QQuickItem::mapToGlobal
 // address: 0x2b285c

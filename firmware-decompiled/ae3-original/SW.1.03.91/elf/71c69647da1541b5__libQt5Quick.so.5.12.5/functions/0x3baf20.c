@@ -1,3 +1,4 @@
+// 功能：QQuickPointerDevice：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickPointerDevice::metaObject
 // address: 0x3baf20

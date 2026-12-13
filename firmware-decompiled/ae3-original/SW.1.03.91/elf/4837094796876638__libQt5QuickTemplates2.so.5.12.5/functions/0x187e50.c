@@ -1,3 +1,4 @@
+// 功能：将调用转交给 removed。
 // rea decompile_all
 // name: QQuickStackViewAttached::removed
 // address: 0x187e50

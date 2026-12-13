@@ -1,3 +1,4 @@
+// 功能：初始化 traps。
 // rea decompile_all
 // name: initialize_traps
 // address: 0x44b7d8

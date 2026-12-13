@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::ios_base::_Words,8ul>
 // address: 0x1942d0

@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：重置 文本。
 // rea decompile_all
 // name: QQuickPalette::resetText
 // address: 0x181010

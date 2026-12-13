@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_UTIL_interpol，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_UTIL_interpol
 // address: 0x103630

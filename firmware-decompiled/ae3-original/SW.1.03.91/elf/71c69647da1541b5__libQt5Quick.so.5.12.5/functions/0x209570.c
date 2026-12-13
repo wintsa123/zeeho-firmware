@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObject::indexOfClassInfo。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObject::indexOfClassInfo
 // address: 0x209570

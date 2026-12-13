@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 BtnEvent。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendBtnEvent
 // address: 0x212878

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGNode::markDirty。
 // rea decompile_all
 // name: <EXTERNAL>::QSGNode::markDirty
 // address: 0x11d510

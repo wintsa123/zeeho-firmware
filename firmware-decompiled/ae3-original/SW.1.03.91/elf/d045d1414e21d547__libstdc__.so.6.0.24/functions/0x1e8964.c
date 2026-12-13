@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::capacity、std::string::max_size 的调用。
 // rea decompile_all
 // name: std::stringbuf::overflow
 // address: 0x1e8964

@@ -1,3 +1,4 @@
+// 功能：调用 empty 并返回其结果。
 // rea decompile_all
 // name: android::sysutils::List<SocketClient*>::empty
 // address: 0x104cf0

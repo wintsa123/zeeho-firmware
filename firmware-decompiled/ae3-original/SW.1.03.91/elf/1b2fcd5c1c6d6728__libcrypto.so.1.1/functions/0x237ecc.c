@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_puts、BIO_write 的调用。
 // rea decompile_all
 // name: OCSP_REQ_CTX_add1_header
 // address: 0x237ecc

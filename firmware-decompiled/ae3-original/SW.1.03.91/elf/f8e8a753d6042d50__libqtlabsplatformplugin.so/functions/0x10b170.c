@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStandardPaths::locate。
 // rea decompile_all
 // name: <EXTERNAL>::QStandardPaths::locate
 // address: 0x10b170

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenuBar 的 menusChanged 信号。
 // rea decompile_all
 // name: QQuickMenuBar::menusChanged
 // address: 0x1af668

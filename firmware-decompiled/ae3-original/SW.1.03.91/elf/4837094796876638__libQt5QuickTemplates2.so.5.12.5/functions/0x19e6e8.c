@@ -1,3 +1,4 @@
+// 功能：构造 QQuickControl 对象。
 // rea decompile_all
 // name: QQuickControl::QQuickControl
 // address: 0x19e6e8

@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：停止 Preview。
 // rea decompile_all
 // name: android::PreviewWindow::stopPreview
 // address: 0x11eed0

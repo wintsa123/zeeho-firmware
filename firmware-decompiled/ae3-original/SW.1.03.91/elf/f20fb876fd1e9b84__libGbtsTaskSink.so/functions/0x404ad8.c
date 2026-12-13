@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrZero 的调用。
 // rea decompile_all
 // name: CsrBtCmL2capAcceptFailClearing
 // address: 0x404ad8

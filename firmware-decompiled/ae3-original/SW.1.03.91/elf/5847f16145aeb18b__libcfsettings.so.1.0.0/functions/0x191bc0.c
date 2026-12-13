@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::utils::CFFuture<mmi::mmi_error_t>>>::construct<mmi::utils::CFFuture<mmi::mmi_error_t>,std::shared_ptr<mmi::utils::CFSharedState<mmi::mmi_error_t>>&>
 // address: 0x191bc0

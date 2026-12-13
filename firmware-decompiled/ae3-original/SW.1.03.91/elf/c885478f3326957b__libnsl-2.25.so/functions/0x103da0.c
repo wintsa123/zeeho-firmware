@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 get_myaddress。
 // rea decompile_all
 // name: <EXTERNAL>::get_myaddress
 // address: 0x103da0

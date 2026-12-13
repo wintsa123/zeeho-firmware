@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrPmemFree 的调用。
 // rea decompile_all
 // name: CsrAmSrcDeallocCfm
 // address: 0x511778

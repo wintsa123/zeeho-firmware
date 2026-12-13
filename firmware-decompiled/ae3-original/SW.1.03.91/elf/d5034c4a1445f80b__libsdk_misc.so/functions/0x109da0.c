@@ -1,3 +1,4 @@
+// 功能：将调用转交给 incWeak。
 // rea decompile_all
 // name: android::RefBase::weakref_type::incWeak
 // address: 0x109da0

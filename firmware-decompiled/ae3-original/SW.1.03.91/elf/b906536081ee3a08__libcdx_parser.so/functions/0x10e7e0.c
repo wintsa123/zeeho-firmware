@@ -1,3 +1,4 @@
+// 功能：调用 ParseSubPicInfo 并返回其结果。
 // rea decompile_all
 // name: ParseSubPicInfo
 // address: 0x10e7e0

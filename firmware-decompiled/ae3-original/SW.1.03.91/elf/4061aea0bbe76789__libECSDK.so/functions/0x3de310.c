@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: std::codecvt<wchar_t,char,__mbstate_t>::do_always_noconv
 // address: 0x3de310

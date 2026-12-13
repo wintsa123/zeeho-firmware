@@ -1,3 +1,4 @@
+// 功能：QRasterPaintEngine：绘制 TextItem。
 // rea decompile_all
 // name: QRasterPaintEngine::drawTextItem
 // address: 0x1eeb90

@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::utils::CFPromise<mmi::weather::LocationInfo>,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::utils::CFPromise<mmi::weather::LocationInfo>,mmi::utils::CFPromise<mmi::weather::LocationInfo>>
 // address: 0x1bbe60

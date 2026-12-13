@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00106400。
 // rea decompile_all
 // name: fjson_object_array_length
 // address: 0x1034e4

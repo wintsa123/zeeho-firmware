@@ -1,3 +1,4 @@
+// 功能：将调用转交给 do_sync_push。
 // rea decompile_all
 // name: do_sync_push
 // address: 0x1e7a90

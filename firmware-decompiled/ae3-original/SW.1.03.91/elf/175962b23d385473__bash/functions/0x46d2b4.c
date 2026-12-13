@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_variable_bind、with_input_from_stdin 的调用。
 // rea decompile_all
 // name: FUN_0046d2b4
 // address: 0x46d2b4

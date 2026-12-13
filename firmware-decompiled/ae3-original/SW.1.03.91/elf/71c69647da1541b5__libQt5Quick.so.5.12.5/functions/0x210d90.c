@@ -1,3 +1,4 @@
+// 功能：QQuickOpenGLShaderEffectCommon：更新 Window。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectCommon::updateWindow
 // address: 0x210d90

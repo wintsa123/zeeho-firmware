@@ -1,3 +1,4 @@
+// 功能：处理 OtaData 的 OnCheckingTimeout 槽调用。
 // rea decompile_all
 // name: OtaData::slotOnCheckingTimeout
 // address: 0x5bc410

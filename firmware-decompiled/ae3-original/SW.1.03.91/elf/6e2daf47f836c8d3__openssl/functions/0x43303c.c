@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_PKCS7_bio、PEM_read_bio_PKCS7 的调用。
 // rea decompile_all
 // name: FUN_0043303c
 // address: 0x43303c

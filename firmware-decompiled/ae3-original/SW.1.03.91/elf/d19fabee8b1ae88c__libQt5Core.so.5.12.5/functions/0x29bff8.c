@@ -1,3 +1,4 @@
+// 功能：构造 QAbstractItemModelPrivate 对象。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::QAbstractItemModelPrivate
 // address: 0x29bff8

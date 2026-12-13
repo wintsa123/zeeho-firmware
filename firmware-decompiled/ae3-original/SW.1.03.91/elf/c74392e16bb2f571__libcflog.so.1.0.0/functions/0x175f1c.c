@@ -1,3 +1,4 @@
+// 功能：LogUpload：清除 LogDirectory。
 // rea decompile_all
 // name: mmi::log::LogUpload::clearLogDirectory
 // address: 0x175f1c

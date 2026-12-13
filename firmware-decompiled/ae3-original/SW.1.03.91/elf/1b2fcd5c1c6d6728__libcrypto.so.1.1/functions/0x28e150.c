@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0028dae0、FUN_0028d218。
 // rea decompile_all
 // name: X509_check_ca
 // address: 0x28e150

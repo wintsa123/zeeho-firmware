@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::resetWidth。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::resetWidth
 // address: 0x187ad0

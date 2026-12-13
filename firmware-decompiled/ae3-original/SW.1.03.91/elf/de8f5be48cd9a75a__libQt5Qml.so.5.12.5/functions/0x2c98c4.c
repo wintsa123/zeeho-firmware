@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002c96e4。
 // rea decompile_all
 // name: QQmlExpression::evaluate
 // address: 0x2c98c4

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::vector<S19Segment,std::allocator<S19Segment>>>>::construct<std::vector<S19Segment,std::allocator<S19Segment>>,std::vector<S19Segment,std::allocator<S19Segment>>>
 // address: 0x2ca928

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 truename，不传入参数。
 // rea decompile_all
 // name: std::numpunct<char>::truename
 // address: 0x1966d0

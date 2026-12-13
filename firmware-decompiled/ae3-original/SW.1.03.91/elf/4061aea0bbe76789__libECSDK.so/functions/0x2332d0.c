@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recvCMD、ABuffer::resize 的调用。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::recvCMD
 // address: 0x2332d0

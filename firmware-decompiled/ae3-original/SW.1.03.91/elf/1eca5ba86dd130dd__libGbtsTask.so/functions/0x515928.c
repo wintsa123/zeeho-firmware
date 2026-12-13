@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBccmdGetChipVerCfm 消息。
 // rea decompile_all
 // name: CsrBccmdGetChipVerCfmSer
 // address: 0x515928

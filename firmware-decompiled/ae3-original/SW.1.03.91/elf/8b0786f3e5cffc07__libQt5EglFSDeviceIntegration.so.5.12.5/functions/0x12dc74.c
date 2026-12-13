@@ -1,3 +1,4 @@
+// 功能：QEglFSIntegration：创建 PlatformOffscreenSurface。
 // rea decompile_all
 // name: QEglFSIntegration::createPlatformOffscreenSurface
 // address: 0x12dc74

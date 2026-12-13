@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_gcm_update。
 // rea decompile_all
 // name: nettle_gcm_aes128_update
 // address: 0x11354c

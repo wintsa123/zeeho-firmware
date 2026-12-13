@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 HAlign。
 // rea decompile_all
 // name: QQuickTextInput::setHAlign
 // address: 0x206950

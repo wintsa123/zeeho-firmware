@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCheckDelegate 的 tristateChanged 信号。
 // rea decompile_all
 // name: QQuickCheckDelegate::tristateChanged
 // address: 0x196d04

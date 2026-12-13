@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264SwUpdateReadPtr。
 // rea decompile_all
 // name: H264SwUpdateReadPtr
 // address: 0x1041b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPdfEngine::drawRects。
 // rea decompile_all
 // name: FUN_003524f8
 // address: 0x3524f8

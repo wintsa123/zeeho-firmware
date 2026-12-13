@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 GetBitsNoAdvance、AdvanceBitstream 的调用。
 // rea decompile_all
 // name: FUN_00111254
 // address: 0x111254

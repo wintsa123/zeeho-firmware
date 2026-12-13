@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 asn1_der_coding。
 // rea decompile_all
 // name: <EXTERNAL>::asn1_der_coding
 // address: 0x131250

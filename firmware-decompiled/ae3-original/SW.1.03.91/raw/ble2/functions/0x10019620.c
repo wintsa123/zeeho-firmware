@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x600。
 // rea decompile_all
 // name: FUN_10019620
 // address: 0x10019620

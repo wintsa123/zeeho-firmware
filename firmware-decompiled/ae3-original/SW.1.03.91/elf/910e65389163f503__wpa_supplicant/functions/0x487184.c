@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1 的调用。
 // rea decompile_all
 // name: FUN_00487184
 // address: 0x487184

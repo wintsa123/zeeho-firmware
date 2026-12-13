@@ -1,3 +1,4 @@
+// 功能：filebuf：判断是否为 open。
 // rea decompile_all
 // name: std::filebuf::is_open
 // address: 0x20a3d4

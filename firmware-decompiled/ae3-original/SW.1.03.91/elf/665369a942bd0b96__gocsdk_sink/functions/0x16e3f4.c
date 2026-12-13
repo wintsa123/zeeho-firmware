@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、gettimeofday 的调用。
 // rea decompile_all
 // name: FUN_0016e3f4
 // address: 0x16e3f4

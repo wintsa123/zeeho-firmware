@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、__libc_alloca_cutoff 的调用。
 // rea decompile_all
 // name: iconv_open
 // address: 0x11fb48

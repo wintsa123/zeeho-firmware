@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColor::rgb。
 // rea decompile_all
 // name: <EXTERNAL>::QColor::rgb
 // address: 0x106730

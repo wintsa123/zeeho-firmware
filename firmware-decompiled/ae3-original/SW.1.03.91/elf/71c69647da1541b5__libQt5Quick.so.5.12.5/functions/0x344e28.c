@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindowAttached 的 activeChanged 信号。
 // rea decompile_all
 // name: QQuickWindowAttached::activeChanged
 // address: 0x344e28

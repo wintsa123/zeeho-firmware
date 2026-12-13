@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_DecryptUpdate、EVP_EncryptUpdate 的调用。
 // rea decompile_all
 // name: EVP_CipherUpdate
 // address: 0x241da8

@@ -1,3 +1,4 @@
+// 功能：析构 QWhatsThisClickedEvent 对象。
 // rea decompile_all
 // name: QWhatsThisClickedEvent::~QWhatsThisClickedEvent
 // address: 0x219ac0

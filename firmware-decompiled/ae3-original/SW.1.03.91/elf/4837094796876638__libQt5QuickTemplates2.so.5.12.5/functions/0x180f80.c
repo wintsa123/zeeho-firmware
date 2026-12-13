@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replaceExit。
 // rea decompile_all
 // name: QQuickStackView::replaceExit
 // address: 0x180f80

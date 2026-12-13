@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __libc_dlopen_mode、__libc_fatal 的调用。
 // rea decompile_all
 // name: entry
 // address: 0x101d60

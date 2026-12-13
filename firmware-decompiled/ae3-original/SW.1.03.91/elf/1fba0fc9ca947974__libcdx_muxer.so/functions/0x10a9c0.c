@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 minfGetVmhdTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: minfWriteVmhdTag
 // address: 0x10a9c0

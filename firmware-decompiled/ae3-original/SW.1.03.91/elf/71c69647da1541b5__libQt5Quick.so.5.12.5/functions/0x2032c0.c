@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAccessible::installFactory。
 // rea decompile_all
 // name: <EXTERNAL>::QAccessible::installFactory
 // address: 0x2032c0

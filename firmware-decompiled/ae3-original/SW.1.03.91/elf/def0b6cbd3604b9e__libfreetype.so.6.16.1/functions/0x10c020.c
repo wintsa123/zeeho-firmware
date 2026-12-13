@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 png_set_tRNS_to_alpha。
 // rea decompile_all
 // name: <EXTERNAL>::png_set_tRNS_to_alpha
 // address: 0x10c020

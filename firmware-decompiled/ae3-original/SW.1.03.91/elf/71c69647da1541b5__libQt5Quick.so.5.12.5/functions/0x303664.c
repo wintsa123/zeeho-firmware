@@ -1,3 +1,4 @@
+// 功能：构造 ExtraData 对象。
 // rea decompile_all
 // name: QQuickTextInputPrivate::ExtraData::ExtraData
 // address: 0x303664

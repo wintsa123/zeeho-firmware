@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、HW_WRITE_REG_BIT 的调用。
 // rea decompile_all
 // name: atbm_ETF_PHY_Stop_Rx
 // address: 0x16b2a8

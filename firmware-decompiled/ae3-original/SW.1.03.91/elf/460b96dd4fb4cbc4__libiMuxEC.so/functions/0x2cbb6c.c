@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BUF_strdup 的调用。
 // rea decompile_all
 // name: FUN_002cbb6c
 // address: 0x2cbb6c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfgFetchRemoteHfIndicator，不传入参数。
 // rea decompile_all
 // name: hfgFetchRemoteHfIndicator
 // address: 0x240080

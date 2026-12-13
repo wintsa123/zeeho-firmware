@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicData::durationTextChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0060f950
 // address: 0x60f950

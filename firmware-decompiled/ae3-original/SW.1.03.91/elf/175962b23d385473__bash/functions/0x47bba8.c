@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strvec_to_word_list 的调用。
 // rea decompile_all
 // name: strlist_to_word_list
 // address: 0x47bba8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、ABS 的调用。
 // rea decompile_all
 // name: Str_bytes2str
 // address: 0x446934

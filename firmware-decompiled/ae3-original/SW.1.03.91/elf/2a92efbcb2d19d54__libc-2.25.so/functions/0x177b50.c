@@ -1,3 +1,4 @@
+// 功能：拼接字符串。
 // rea decompile_all
 // name: strcat
 // address: 0x177b50

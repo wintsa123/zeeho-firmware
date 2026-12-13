@@ -1,3 +1,4 @@
+// 功能：QQmlInstantiator：判断是否为 Active。
 // rea decompile_all
 // name: QQmlInstantiator::isActive
 // address: 0x338e74

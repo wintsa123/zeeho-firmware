@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、sigemptyset 的调用。
 // rea decompile_all
 // name: snd_async_add_handler
 // address: 0x1412b4

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 vsscanf。
 // rea decompile_all
 // name: <EXTERNAL>::vsscanf
 // address: 0x112d00

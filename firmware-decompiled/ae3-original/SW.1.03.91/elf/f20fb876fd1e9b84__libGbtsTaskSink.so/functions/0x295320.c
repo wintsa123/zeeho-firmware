@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_0070eb18 的操作。
 // rea decompile_all
 // name: hid_handle_pos_ex
 // address: 0x295320

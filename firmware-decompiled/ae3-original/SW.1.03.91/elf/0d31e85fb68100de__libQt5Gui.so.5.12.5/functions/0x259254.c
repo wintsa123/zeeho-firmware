@@ -1,3 +1,4 @@
+// 功能：QIcon：检查是否具有 ThemeIcon。
 // rea decompile_all
 // name: QIcon::hasThemeIcon
 // address: 0x259254

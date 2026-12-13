@@ -1,3 +1,4 @@
+// 功能：异常终止进程。
 // rea decompile_all
 // name: abort
 // address: 0x132450

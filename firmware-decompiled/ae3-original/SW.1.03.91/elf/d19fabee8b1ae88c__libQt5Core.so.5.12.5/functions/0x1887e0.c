@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertResultItemIfValid。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::insertResultItemIfValid
 // address: 0x1887e0

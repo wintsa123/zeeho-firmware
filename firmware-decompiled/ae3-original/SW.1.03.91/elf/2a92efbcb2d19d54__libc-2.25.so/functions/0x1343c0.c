@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initstate_r、CallSupervisor 的调用。
 // rea decompile_all
 // name: initstate
 // address: 0x1343c0

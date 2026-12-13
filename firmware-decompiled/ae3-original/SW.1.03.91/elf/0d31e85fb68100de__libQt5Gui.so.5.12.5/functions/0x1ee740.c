@@ -1,3 +1,4 @@
+// 功能：将调用转交给 borderValue。
 // rea decompile_all
 // name: QCss::ValueExtractor::borderValue
 // address: 0x1ee740

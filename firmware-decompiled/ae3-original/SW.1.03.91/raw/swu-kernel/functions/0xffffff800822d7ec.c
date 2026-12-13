@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见使用内存屏障、发送本地事件的操作。
 // rea decompile_all
 // name: FUN_ffffff800822d7ec
 // address: 0xffffff800822d7ec

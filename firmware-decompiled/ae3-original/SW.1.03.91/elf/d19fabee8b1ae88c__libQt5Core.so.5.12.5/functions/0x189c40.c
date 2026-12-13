@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isTimeZoneIdAvailable。
 // rea decompile_all
 // name: QTimeZone::isTimeZoneIdAvailable
 // address: 0x189c40

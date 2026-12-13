@@ -1,3 +1,4 @@
+// 功能：wstring：调整元素数量。
 // rea decompile_all
 // name: std::wstring::resize
 // address: 0x1070434

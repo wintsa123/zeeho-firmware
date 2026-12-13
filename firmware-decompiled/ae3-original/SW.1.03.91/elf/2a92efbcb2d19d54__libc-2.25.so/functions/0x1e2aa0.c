@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 if_nameindex。
 // rea decompile_all
 // name: FUN_001e2aa0
 // address: 0x1e2aa0

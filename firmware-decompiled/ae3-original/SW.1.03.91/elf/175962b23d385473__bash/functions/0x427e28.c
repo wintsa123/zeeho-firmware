@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alloc_word_desc、xmalloc 的调用。
 // rea decompile_all
 // name: make_bare_word
 // address: 0x427e28

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getutent_r 的调用。
 // rea decompile_all
 // name: getutent
 // address: 0x1fc7e0

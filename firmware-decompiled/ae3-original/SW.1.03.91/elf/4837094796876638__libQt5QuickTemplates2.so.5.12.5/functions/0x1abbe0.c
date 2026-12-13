@@ -1,3 +1,4 @@
+// 功能：构造 QQuickMenuPrivate 对象。
 // rea decompile_all
 // name: QQuickMenuPrivate::QQuickMenuPrivate
 // address: 0x1abbe0

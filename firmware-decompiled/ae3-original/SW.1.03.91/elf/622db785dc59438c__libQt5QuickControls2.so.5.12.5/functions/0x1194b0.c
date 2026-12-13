@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageBase::sourceChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageBase::sourceChanged
 // address: 0x1194b0

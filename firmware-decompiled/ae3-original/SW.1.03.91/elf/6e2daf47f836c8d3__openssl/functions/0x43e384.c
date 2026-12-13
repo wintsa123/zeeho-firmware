@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_get_session、PEM_write_bio_SSL_SESSION 的调用。
 // rea decompile_all
 // name: FUN_0043e384
 // address: 0x43e384

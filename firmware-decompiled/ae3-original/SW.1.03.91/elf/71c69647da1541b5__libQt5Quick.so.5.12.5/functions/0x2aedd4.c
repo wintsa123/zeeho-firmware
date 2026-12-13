@@ -1,3 +1,4 @@
+// 功能：发出 QQuickItem 的 opacityChanged 信号。
 // rea decompile_all
 // name: QQuickItem::opacityChanged
 // address: 0x2aedd4

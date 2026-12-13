@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciWriteAfhChannelAssesModeCompleteHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciWriteAfhChannelAssesModeCompleteHandler
 // address: 0x2413a0

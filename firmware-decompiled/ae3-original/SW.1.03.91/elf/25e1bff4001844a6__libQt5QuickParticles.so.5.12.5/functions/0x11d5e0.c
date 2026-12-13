@@ -1,3 +1,4 @@
+// 功能：将调用转交给 kill。
 // rea decompile_all
 // name: QQuickParticleGroupData::kill
 // address: 0x11d5e0

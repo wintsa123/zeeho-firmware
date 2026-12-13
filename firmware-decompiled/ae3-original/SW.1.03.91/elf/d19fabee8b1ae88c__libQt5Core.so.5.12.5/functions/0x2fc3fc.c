@@ -1,3 +1,4 @@
+// 功能：QEventDispatcherUNIX：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QEventDispatcherUNIX::metaObject
 // address: 0x2fc3fc

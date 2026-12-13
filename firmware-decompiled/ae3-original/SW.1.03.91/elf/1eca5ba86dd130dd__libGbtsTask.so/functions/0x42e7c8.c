@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmSmUnregisterReq 消息。
 // rea decompile_all
 // name: CsrBtCmSmUnregisterReqDes
 // address: 0x42e7c8

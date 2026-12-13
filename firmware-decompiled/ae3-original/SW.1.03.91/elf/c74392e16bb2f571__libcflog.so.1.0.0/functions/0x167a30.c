@@ -1,3 +1,4 @@
+// 功能：将调用转交给 packageCMD。
 // rea decompile_all
 // name: mmi::log::LogUpload::packageCMD
 // address: 0x167a30

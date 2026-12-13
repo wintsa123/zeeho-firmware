@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(undefined1 *)(param_1 + (ulong)*pbVar7 + 0x88) 分派处理分支。
 // rea decompile_all
 // name: FUN_00110d60
 // address: 0x110d60

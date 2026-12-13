@@ -1,3 +1,4 @@
+// 功能：session：设置 max_size。
 // rea decompile_all
 // name: gnutls::session::set_max_size
 // address: 0x1099c0

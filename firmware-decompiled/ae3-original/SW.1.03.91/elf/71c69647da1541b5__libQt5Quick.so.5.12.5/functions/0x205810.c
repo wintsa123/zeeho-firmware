@@ -1,3 +1,4 @@
+// 功能：将调用转交给 horizontalVelocity。
 // rea decompile_all
 // name: QQuickFlickable::horizontalVelocity
 // address: 0x205810

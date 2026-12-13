@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BTMusicPage::setDuration 的调用。
 // rea decompile_all
 // name: FUN_0069b6e8
 // address: 0x69b6e8

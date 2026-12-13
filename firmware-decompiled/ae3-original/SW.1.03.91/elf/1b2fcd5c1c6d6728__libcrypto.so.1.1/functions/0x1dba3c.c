@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_copy、BN_is_zero 的调用。
 // rea decompile_all
 // name: EC_GROUP_get_order
 // address: 0x1dba3c

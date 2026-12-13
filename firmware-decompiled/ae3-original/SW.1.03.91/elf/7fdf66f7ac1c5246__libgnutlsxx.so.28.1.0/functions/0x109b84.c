@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_dh_get_prime_bits 的调用。
 // rea decompile_all
 // name: gnutls::session::get_dh_prime_bits
 // address: 0x109b84

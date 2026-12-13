@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 att_conn_find、CsrPmemFree 的调用。
 // rea decompile_all
 // name: FUN_004e8c88
 // address: 0x4e8c88

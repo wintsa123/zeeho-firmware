@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPreviousModuleUpgradeStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getPreviousModuleUpgradeStatus
 // address: 0x22ac00

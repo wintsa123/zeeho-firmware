@@ -1,3 +1,4 @@
+// 功能：将调用转交给 upChanged。
 // rea decompile_all
 // name: QQuickKeyNavigationAttached::upChanged
 // address: 0x2116c0

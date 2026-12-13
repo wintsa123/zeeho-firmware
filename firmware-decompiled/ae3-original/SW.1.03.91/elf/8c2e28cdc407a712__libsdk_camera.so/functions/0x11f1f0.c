@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_QueueCreate 并返回其结果。
 // rea decompile_all
 // name: OSAL_QueueCreate
 // address: 0x11f1f0

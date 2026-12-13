@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_EncodeInit。
 // rea decompile_all
 // name: EVP_EncodeInit
 // address: 0x197340

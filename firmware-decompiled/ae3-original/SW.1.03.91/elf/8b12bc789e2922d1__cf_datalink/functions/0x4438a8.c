@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::thread::hardware_concurrency、std::condition_variable::condition_variable 的调用。
 // rea decompile_all
 // name: FUN_004438a8
 // address: 0x4438a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_ref_add，不传入参数。
 // rea decompile_all
 // name: tplg_ref_add
 // address: 0x134030

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0031e6c0。
 // rea decompile_all
 // name: QPageLayout::marginsPoints
 // address: 0x31ebe8

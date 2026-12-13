@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::thread::hardware_concurrency。
 // rea decompile_all
 // name: <EXTERNAL>::std::thread::hardware_concurrency
 // address: 0x10dbd0

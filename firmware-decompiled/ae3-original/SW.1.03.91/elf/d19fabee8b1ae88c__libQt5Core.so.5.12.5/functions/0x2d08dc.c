@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：检查是否具有 NotifySignal。
 // rea decompile_all
 // name: QMetaProperty::hasNotifySignal
 // address: 0x2d08dc

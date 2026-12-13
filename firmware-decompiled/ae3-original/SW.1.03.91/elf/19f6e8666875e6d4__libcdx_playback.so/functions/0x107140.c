@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerRequestStream 并返回其结果。
 // rea decompile_all
 // name: StreamManagerRequestStream
 // address: 0x107140

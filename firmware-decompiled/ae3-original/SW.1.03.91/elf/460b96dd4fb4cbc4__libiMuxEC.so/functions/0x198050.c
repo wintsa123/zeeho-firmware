@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_remove 并返回其结果。
 // rea decompile_all
 // name: ENGINE_remove
 // address: 0x198050

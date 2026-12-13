@@ -1,3 +1,4 @@
+// 功能：将调用转交给 propagateComposedEvents。
 // rea decompile_all
 // name: QQuickMouseArea::propagateComposedEvents
 // address: 0x2134c0

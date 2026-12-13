@@ -1,3 +1,4 @@
+// 功能：发出 QTimeLine 的 frameChanged 信号。
 // rea decompile_all
 // name: QTimeLine::frameChanged
 // address: 0x2092ec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QChar::combiningClass。
 // rea decompile_all
 // name: <EXTERNAL>::QChar::combiningClass
 // address: 0x1e5f00

@@ -1,3 +1,4 @@
+// 功能：调用 MoovGetBe64 并返回其结果。
 // rea decompile_all
 // name: MoovGetBe64
 // address: 0x10ea60

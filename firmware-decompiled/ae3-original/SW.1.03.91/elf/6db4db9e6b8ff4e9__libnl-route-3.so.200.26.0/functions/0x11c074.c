@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __trans_list_clear。
 // rea decompile_all
 // name: _FINI_55
 // address: 0x11c074

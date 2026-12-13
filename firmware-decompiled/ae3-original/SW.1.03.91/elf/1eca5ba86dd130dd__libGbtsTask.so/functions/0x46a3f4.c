@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattSetEventMaskReq 消息。
 // rea decompile_all
 // name: CsrBtGattSetEventMaskReqSer
 // address: 0x46a3f4

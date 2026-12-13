@@ -1,3 +1,4 @@
+// 功能：调用 IonAllocOpen 并返回其结果。
 // rea decompile_all
 // name: IonAllocOpen
 // address: 0x1010d0

@@ -1,3 +1,4 @@
+// 功能：ThemeManager：重置 Wallpaper。
 // rea decompile_all
 // name: mmi::theme::ThemeManager::resetWallpaper
 // address: 0x150cbc

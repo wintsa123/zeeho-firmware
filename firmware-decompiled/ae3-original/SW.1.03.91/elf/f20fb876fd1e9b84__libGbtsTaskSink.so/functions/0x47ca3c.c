@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfgSelectedCodecInd 消息。
 // rea decompile_all
 // name: CsrBtHfgSelectedCodecIndSer
 // address: 0x47ca3c

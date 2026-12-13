@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 RequestPhoneNotification。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendRequestPhoneNotification
 // address: 0x21aba8

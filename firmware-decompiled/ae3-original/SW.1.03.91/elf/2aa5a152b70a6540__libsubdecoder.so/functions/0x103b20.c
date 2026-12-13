@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sub_post_ssa_ass_ctrl_inf。
 // rea decompile_all
 // name: sub_post_ssa_ass_ctrl_inf
 // address: 0x103b20

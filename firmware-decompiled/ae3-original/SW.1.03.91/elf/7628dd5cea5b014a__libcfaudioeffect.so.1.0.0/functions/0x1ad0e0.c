@@ -1,3 +1,4 @@
+// 功能：AudioEffectService：处理 EffectDownload。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::handleEffectDownload
 // address: 0x1ad0e0

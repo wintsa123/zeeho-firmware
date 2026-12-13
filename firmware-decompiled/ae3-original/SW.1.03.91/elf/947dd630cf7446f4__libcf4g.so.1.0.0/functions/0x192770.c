@@ -1,3 +1,4 @@
+// 功能：构造 weak_ptr 对象。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>>::weak_ptr<mmi::utils::CFSharedState<mmi::four_g::BasicSimDateInfo>,void>
 // address: 0x192770

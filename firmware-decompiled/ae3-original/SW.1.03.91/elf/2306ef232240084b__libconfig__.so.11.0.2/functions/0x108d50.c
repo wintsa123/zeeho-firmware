@@ -1,3 +1,4 @@
+// 功能：将调用转交给 libconfig_yypop_buffer_state，不传入参数。
 // rea decompile_all
 // name: libconfig_yypop_buffer_state
 // address: 0x108d50

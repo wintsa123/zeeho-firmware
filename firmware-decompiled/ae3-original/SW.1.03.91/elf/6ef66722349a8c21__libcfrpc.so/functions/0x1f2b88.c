@@ -1,3 +1,4 @@
+// 功能：获取互斥锁 并返回调用结果。
 // rea decompile_all
 // name: asio::detail::posix_mutex::lock
 // address: 0x1f2b88

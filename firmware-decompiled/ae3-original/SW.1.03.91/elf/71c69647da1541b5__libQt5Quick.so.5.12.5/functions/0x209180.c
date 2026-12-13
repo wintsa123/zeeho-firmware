@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resources，不传入参数。
 // rea decompile_all
 // name: QQuickItemPrivate::resources
 // address: 0x209180

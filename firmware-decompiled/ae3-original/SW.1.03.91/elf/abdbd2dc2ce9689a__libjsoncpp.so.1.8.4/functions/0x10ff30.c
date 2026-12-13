@@ -1,3 +1,4 @@
+// 功能：Value：复制 Payload。
 // rea decompile_all
 // name: Json::Value::copyPayload
 // address: 0x10ff30

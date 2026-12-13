@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_tl_event_atom_softstop_issue 的调用。
 // rea decompile_all
 // name: kbasep_job_slot_soft_or_hard_stop_do_action
 // address: 0x1319a8

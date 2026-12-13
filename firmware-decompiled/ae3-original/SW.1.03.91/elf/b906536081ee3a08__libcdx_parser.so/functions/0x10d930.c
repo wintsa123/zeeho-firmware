@@ -1,3 +1,4 @@
+// 功能：调用 MpgTimeMpeg1ReadPackSCR 并返回其结果。
 // rea decompile_all
 // name: MpgTimeMpeg1ReadPackSCR
 // address: 0x10d930

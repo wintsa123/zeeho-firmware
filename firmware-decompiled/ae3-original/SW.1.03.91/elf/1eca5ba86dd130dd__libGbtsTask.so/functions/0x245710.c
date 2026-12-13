@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2capDisconnectIndMsgSend，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2capDisconnectIndMsgSend
 // address: 0x245710

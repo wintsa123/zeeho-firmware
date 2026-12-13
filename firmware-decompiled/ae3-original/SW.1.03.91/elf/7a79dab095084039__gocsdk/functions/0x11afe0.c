@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 hfp_reject。
 // rea decompile_all
 // name: <EXTERNAL>::hfp_reject
 // address: 0x11afe0

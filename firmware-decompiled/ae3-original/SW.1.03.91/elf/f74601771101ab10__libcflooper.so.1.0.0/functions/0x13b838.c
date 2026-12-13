@@ -1,3 +1,4 @@
+// 功能：Message：设置 String。
 // rea decompile_all
 // name: mmi::utils::Message::setString
 // address: 0x13b838

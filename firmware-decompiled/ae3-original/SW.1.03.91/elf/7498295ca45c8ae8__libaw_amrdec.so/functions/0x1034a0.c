@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioAMRD_LPC_int_isp_find，不传入参数。
 // rea decompile_all
 // name: AudioAMRD_LPC_int_isp_find
 // address: 0x1034a0

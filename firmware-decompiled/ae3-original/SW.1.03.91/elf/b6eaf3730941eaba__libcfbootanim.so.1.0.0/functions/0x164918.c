@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _State_impl 的调用。
 // rea decompile_all
 // name: std::thread::_S_make_state<std::thread::_Invoker<std::tuple<void(mmi::boot_animation::BootAnimationService::*)(),mmi::boot_animation::BootAnimationService*>>>
 // address: 0x164918

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 lzo1_compress。
 // rea decompile_all
 // name: <EXTERNAL>::lzo1_compress
 // address: 0x402ac0

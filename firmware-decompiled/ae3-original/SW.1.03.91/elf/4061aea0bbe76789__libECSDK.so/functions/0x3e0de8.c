@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__copy_streambufs_eof<char,std::char_traits<char>>
 // address: 0x3e0de8

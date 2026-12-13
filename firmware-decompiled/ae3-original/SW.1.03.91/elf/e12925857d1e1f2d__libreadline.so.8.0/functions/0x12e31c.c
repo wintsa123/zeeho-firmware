@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_pop_executing_macro 的调用。
 // rea decompile_all
 // name: _rl_next_macro_key
 // address: 0x12e31c

@@ -1,3 +1,4 @@
+// 功能：QTextFrame：设置 LayoutData。
 // rea decompile_all
 // name: QTextFrame::setLayoutData
 // address: 0x29e598

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wclear。
 // rea decompile_all
 // name: clear
 // address: 0x116dac

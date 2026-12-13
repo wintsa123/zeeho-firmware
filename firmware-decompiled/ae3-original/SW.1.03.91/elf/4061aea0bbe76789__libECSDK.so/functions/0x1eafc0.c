@@ -1,3 +1,4 @@
+// 功能：将调用转交给 run_transport_disconnects。
 // rea decompile_all
 // name: run_transport_disconnects
 // address: 0x1eafc0

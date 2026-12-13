@@ -1,3 +1,4 @@
+// 功能：调用 sub_post_process 并返回其结果。
 // rea decompile_all
 // name: sub_post_process
 // address: 0x103980

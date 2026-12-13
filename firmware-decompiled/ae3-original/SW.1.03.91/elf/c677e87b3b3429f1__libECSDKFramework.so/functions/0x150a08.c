@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：禁用 DownloadPhoneAppHud。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::disableDownloadPhoneAppHud
 // address: 0x150a08

@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::audio::Mp3Player,std::allocator<mmi::audio::Mp3Player>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::audio::Mp3Player>
 // address: 0x1da3e4

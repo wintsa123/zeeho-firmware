@@ -1,3 +1,4 @@
+// 功能：将调用转交给 initial。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::initial
 // address: 0x107010

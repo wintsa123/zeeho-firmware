@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::isEnumType。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::isEnumType
 // address: 0x1b59b0

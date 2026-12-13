@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toObject 的调用。
 // rea decompile_all
 // name: FUN_002183c0
 // address: 0x2183c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_hub_to_struct_hub 的调用。
 // rea decompile_all
 // name: FUN_0011de30
 // address: 0x11de30

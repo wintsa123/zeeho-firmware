@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 MinimumPointSize。
 // rea decompile_all
 // name: QQuickText::setMinimumPointSize
 // address: 0x204ff0

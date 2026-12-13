@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_lock 的调用。
 // rea decompile_all
 // name: kbasep_find_enclosing_gpu_mapping_start_and_offset
 // address: 0x101f78

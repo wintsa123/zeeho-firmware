@@ -1,3 +1,4 @@
+// 功能：CpManager：通知 Properties。
 // rea decompile_all
 // name: mmi::cp::CpManager::notifyProperties
 // address: 0x1e12f0

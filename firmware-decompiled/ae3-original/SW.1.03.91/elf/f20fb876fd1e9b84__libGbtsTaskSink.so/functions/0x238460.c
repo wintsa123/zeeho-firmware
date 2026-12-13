@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_sco_audio_stop，不传入参数。
 // rea decompile_all
 // name: ap_sco_audio_stop
 // address: 0x238460

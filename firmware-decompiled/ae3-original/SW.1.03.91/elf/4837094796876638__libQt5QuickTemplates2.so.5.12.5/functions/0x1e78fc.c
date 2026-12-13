@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextArea 的 paletteChanged 信号。
 // rea decompile_all
 // name: QQuickTextArea::paletteChanged
 // address: 0x1e78fc

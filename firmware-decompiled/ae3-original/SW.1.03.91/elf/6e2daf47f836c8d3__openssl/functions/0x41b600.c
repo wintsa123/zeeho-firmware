@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SMIME_read_CMS。
 // rea decompile_all
 // name: <EXTERNAL>::SMIME_read_CMS
 // address: 0x41b600

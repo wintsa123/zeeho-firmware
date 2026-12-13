@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isendwin_sp。
 // rea decompile_all
 // name: isendwin
 // address: 0x119188

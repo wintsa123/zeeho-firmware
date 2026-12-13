@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019c0d8、FUN_002089c8。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::pbackfail
 // address: 0x208fc4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_lin2log，不传入参数。
 // rea decompile_all
 // name: silk_lin2log
 // address: 0x105f90

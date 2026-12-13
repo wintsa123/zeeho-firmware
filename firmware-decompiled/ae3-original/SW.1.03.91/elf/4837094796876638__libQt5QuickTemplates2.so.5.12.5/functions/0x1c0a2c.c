@@ -1,3 +1,4 @@
+// 功能：QQuickScrollBar：设置 MinimumSize。
 // rea decompile_all
 // name: QQuickScrollBar::setMinimumSize
 // address: 0x1c0a2c

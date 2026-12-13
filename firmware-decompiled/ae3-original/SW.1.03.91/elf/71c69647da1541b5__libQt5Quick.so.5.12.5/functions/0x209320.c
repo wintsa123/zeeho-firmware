@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 InputMask。
 // rea decompile_all
 // name: QQuickTextInput::setInputMask
 // address: 0x209320

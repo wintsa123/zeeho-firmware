@@ -1,3 +1,4 @@
+// 功能：调用 PasswordUnlockData::isErrorLockedChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00630a50
 // address: 0x630a50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_LPC_analysis_filter、LZCOUNT 的调用。
 // rea decompile_all
 // name: silk_NSQ
 // address: 0x11e910

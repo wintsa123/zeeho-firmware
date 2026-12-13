@@ -1,3 +1,4 @@
+// 功能：创建 local_service_socket。
 // rea decompile_all
 // name: create_local_service_socket
 // address: 0x2cda30

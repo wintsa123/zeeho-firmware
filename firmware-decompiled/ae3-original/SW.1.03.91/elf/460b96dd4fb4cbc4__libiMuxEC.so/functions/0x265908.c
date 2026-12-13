@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: X509_LOOKUP_hash_dir
 // address: 0x265908

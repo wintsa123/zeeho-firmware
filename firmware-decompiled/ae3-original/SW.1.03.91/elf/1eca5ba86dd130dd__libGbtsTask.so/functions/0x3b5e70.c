@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0xff 写入 param_1 偏移 1 处的操作。
 // rea decompile_all
 // name: CsrBtHfSetAddrInvalid
 // address: 0x3b5e70

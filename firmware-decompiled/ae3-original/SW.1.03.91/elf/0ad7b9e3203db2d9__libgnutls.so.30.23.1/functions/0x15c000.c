@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_privkey_init、_gnutls_log 的调用。
 // rea decompile_all
 // name: gnutls_privkey_import_gost_raw
 // address: 0x15c000

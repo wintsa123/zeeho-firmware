@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy_unpack128、sm_l2cap_datawrite_req 的调用。
 // rea decompile_all
 // name: sm_l2cap_pairing_rand
 // address: 0x4db428

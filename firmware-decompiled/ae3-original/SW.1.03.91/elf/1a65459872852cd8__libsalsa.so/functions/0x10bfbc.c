@@ -1,3 +1,4 @@
+// 功能：转换 from_user。
 // rea decompile_all
 // name: convert_from_user
 // address: 0x10bfbc

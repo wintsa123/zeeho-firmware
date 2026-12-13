@@ -1,3 +1,4 @@
+// 功能：构造 QQuickItemDelegate 对象。
 // rea decompile_all
 // name: QQuickItemDelegate::QQuickItemDelegate
 // address: 0x1aa344

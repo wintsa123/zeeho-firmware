@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 height、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QImage::pixelIndex
 // address: 0x236df4

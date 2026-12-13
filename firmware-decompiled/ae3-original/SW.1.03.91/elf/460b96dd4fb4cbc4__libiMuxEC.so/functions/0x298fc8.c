@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_mul_words、bn_mul_add_words 的调用。
 // rea decompile_all
 // name: bn_mul_low_normal
 // address: 0x298fc8

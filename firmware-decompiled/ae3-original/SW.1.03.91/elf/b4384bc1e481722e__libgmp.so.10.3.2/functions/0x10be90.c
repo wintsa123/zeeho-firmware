@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_matrix22_mul_strassen，不传入参数。
 // rea decompile_all
 // name: __gmpn_matrix22_mul_strassen
 // address: 0x10be90

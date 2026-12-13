@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_cipher_to_entry、_gnutls_mac_to_entry 的调用。
 // rea decompile_all
 // name: gnutls_est_record_overhead_size
 // address: 0x16af1c

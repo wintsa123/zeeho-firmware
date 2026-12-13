@@ -1,3 +1,4 @@
+// 功能：构造 HexDump 对象。
 // rea decompile_all
 // name: android::HexDump::HexDump
 // address: 0x111aa4

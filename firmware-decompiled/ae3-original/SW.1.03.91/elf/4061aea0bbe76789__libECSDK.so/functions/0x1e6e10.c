@@ -1,3 +1,4 @@
+// 功能：构造 sentry 对象。
 // rea decompile_all
 // name: std::wistream::sentry::sentry
 // address: 0x1e6e10

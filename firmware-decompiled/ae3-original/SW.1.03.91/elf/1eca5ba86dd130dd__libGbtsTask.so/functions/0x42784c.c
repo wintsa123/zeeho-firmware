@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvRegisterStreamHandleReq 消息。
 // rea decompile_all
 // name: CsrBtAvRegisterStreamHandleReqSer
 // address: 0x42784c

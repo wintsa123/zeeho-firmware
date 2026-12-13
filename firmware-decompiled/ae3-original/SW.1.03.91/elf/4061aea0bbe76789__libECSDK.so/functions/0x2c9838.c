@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fdevent_set。
 // rea decompile_all
 // name: fdevent_del
 // address: 0x2c9838

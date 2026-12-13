@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、builtin_strncpy 的调用。
 // rea decompile_all
 // name: FUN_001ca1c8
 // address: 0x1ca1c8

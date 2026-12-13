@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 named_function_string。
 // rea decompile_all
 // name: FUN_00429148
 // address: 0x429148

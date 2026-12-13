@@ -1,3 +1,4 @@
+// 功能：创建 AEvent。
 // rea decompile_all
 // name: createAEvent
 // address: 0x1e73e0

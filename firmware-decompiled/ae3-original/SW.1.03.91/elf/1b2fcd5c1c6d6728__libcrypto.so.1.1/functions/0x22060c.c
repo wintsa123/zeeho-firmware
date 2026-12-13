@@ -1,3 +1,4 @@
+// 功能：将一块 Base64 文本解码为字节数据。
 // rea decompile_all
 // name: EVP_DecodeBlock
 // address: 0x22060c

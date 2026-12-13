@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlPropertyPrivate::binding。
 // rea decompile_all
 // name: FUN_002cdcd8
 // address: 0x2cdcd8

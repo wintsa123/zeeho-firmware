@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_CRL_add1_ext_i2d。
 // rea decompile_all
 // name: <EXTERNAL>::X509_CRL_add1_ext_i2d
 // address: 0x41bb30

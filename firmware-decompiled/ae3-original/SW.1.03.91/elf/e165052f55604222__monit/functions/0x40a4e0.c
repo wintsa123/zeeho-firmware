@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 sysinfo。
 // rea decompile_all
 // name: <EXTERNAL>::sysinfo
 // address: 0x40a4e0

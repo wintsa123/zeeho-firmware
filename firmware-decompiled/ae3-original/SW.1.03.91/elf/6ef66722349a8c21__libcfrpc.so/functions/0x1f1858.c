@@ -1,3 +1,4 @@
+// 功能：utils：清除 StaledRpcClients。
 // rea decompile_all
 // name: mmi::utils::clearStaledRpcClients
 // address: 0x1f1858

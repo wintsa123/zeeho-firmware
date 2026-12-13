@@ -1,3 +1,4 @@
+// 功能：启动 MainQueue。
 // rea decompile_all
 // name: startMainQueue
 // address: 0x440028

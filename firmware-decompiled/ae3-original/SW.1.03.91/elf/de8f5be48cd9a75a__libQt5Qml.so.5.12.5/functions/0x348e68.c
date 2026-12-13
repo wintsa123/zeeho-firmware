@@ -1,3 +1,4 @@
+// 功能：发出 QQmlDelegateModelGroup 的 countChanged 信号。
 // rea decompile_all
 // name: QQmlDelegateModelGroup::countChanged
 // address: 0x348e68

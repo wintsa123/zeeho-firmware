@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCancelConnectReq 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCancelConnectReqSer
 // address: 0x420e80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1HwGetBits、Vc1DecPicLayerSetDimensionsInMB 的调用。
 // rea decompile_all
 // name: Vc1DecPicLayerReadPicture
 // address: 0x10777c

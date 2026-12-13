@@ -1,3 +1,4 @@
+// 功能：计算两个迭代器之间的距离。
 // rea decompile_all
 // name: std::distance<cfcp_adv_channel_t_const*>
 // address: 0x1d3200

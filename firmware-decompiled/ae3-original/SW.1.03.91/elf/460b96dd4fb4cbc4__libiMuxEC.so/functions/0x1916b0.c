@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pair_record_set_item_from_key_data，不传入参数。
 // rea decompile_all
 // name: pair_record_set_item_from_key_data
 // address: 0x1916b0

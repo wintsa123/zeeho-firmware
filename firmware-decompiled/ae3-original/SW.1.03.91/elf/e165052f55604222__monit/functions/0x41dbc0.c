@@ -1,3 +1,4 @@
+// 功能：创建 server_socket_tcp。
 // rea decompile_all
 // name: create_server_socket_tcp
 // address: 0x41dbc0

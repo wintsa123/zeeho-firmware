@@ -1,3 +1,4 @@
+// 功能：将网络名称映射为用户及组标识。
 // rea decompile_all
 // name: netname2user
 // address: 0x1f47e8

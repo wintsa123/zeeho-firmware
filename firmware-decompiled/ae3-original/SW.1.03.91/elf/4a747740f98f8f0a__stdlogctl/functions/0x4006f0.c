@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 stdlog_get_dflt_chanspec。
 // rea decompile_all
 // name: <EXTERNAL>::stdlog_get_dflt_chanspec
 // address: 0x4006f0

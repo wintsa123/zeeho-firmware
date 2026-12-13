@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_uncompress。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_uncompress
 // address: 0x41b920

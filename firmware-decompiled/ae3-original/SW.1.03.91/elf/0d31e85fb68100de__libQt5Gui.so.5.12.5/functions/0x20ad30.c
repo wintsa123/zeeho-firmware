@@ -1,3 +1,4 @@
+// 功能：调用 QWindow::widthChanged 处理状态变化。
 // rea decompile_all
 // name: QGuiApplicationPrivate::processGeometryChangeEvent
 // address: 0x20ad30

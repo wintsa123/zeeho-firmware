@@ -1,3 +1,4 @@
+// 功能：析构 ExecutionEngine 对象。
 // rea decompile_all
 // name: QV4::ExecutionEngine::~ExecutionEngine
 // address: 0x29c994

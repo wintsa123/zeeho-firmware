@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
 // rea decompile_all
 // name: gcry_sexp_find_token
 // address: 0x10c29c

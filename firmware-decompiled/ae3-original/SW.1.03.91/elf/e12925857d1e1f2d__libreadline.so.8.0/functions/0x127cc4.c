@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 DAT_00153550 的操作。
 // rea decompile_all
 // name: rl_on_new_line
 // address: 0x127cc4

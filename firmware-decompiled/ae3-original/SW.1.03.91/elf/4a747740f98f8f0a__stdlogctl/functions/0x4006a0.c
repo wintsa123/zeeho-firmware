@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 stdlog_version。
 // rea decompile_all
 // name: <EXTERNAL>::stdlog_version
 // address: 0x4006a0

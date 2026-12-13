@@ -1,3 +1,4 @@
+// 功能：发出 DialogReminder 的 signalShowInfoUpdated 信号。
 // rea decompile_all
 // name: DialogReminder::signalShowInfoUpdated
 // address: 0x6d30d8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>,std::allocator<mmi::utils::CFSharedState<mmi::wifi::P2pGoProfile>>,std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x1b129c

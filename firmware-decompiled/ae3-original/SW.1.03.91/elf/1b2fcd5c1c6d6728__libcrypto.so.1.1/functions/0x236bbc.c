@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、OPENSSL_sk_free 的调用。
 // rea decompile_all
 // name: OBJ_sigid_free
 // address: 0x236bbc

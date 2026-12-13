@@ -1,3 +1,4 @@
+// 功能：QString：设置 Num。
 // rea decompile_all
 // name: QString::setNum
 // address: 0x1fb058

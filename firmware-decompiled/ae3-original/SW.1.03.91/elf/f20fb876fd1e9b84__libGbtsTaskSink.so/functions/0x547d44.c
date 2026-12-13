@@ -1,3 +1,4 @@
+// 功能：判断是否为 use_app_adv。
 // rea decompile_all
 // name: is_use_app_adv
 // address: 0x547d44

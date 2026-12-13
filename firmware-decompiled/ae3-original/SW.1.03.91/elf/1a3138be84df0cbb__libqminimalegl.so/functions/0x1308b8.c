@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulDiv、FT_Outline_Transform 的调用。
 // rea decompile_all
 // name: FUN_001308b8
 // address: 0x1308b8

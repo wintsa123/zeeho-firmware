@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr2str、nl_dump_line 的调用。
 // rea decompile_all
 // name: FUN_0010746c
 // address: 0x10746c

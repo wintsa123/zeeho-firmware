@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborMap::toVariantHash。
 // rea decompile_all
 // name: FUN_002facb8
 // address: 0x2facb8

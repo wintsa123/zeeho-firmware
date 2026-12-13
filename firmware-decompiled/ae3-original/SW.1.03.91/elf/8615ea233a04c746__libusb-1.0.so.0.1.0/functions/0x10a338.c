@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00109fd0，不传入参数。
 // rea decompile_all
 // name: libusb_interrupt_transfer
 // address: 0x10a338

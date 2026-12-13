@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 CanTpMessage。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendCanTpMessage
 // address: 0x2c807c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cnfexprPrint、dbgprintf 的调用。
 // rea decompile_all
 // name: cnfexprPrint
 // address: 0x4567ec

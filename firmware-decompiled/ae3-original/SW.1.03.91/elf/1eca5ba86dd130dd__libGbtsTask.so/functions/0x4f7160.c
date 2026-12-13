@@ -1,3 +1,4 @@
+// 功能：构造 read_afh_channel_map 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_afh_channel_map
 // address: 0x4f7160

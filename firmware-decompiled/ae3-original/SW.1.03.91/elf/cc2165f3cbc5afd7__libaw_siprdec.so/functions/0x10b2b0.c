@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mult、shl 的调用。
 // rea decompile_all
 // name: harm_code
 // address: 0x10b2b0

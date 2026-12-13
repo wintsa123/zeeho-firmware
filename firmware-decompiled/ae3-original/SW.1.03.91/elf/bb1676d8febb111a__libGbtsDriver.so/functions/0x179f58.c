@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 Goc_MD5Update。
 // rea decompile_all
 // name: FUN_00179f58
 // address: 0x179f58

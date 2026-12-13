@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 wheelScrollLinesChanged 信号。
 // rea decompile_all
 // name: QStyleHints::wheelScrollLinesChanged
 // address: 0x3d5fec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTime::isValid。
 // rea decompile_all
 // name: <EXTERNAL>::QTime::isValid
 // address: 0x42fb30

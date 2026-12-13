@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：重置 SourceSize。
 // rea decompile_all
 // name: QQuickImageBase::resetSourceSize
 // address: 0x20ae40

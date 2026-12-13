@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 Flags。
 // rea decompile_all
 // name: QStandardItem::setFlags
 // address: 0x3c1138

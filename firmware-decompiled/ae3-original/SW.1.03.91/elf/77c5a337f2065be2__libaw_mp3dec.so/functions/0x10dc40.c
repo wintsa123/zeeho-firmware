@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_1 >> 0xd。
 // rea decompile_all
 // name: scale
 // address: 0x10dc40

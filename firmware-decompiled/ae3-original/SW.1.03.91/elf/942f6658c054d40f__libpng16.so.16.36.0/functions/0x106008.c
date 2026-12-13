@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x168。
 // rea decompile_all
 // name: png_info_init_3
 // address: 0x106008

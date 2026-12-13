@@ -1,3 +1,4 @@
+// 功能：ECSDKConfig：设置 CommonConfig。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfig::setCommonConfig
 // address: 0x1680c0

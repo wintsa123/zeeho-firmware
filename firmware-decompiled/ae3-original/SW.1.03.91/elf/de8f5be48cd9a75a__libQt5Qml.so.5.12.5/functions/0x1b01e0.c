@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aboutToQuit。
 // rea decompile_all
 // name: QQmlApplication::aboutToQuit
 // address: 0x1b01e0

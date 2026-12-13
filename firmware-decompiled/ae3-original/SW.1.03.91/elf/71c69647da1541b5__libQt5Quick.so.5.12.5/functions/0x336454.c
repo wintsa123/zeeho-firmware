@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 previousPageAction 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::previousPageAction
 // address: 0x336454

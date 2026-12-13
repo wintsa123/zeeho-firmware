@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborStreamWriter::startArray。
 // rea decompile_all
 // name: FUN_00306a94
 // address: 0x306a94

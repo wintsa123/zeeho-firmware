@@ -1,3 +1,4 @@
+// 功能：QDateTime：执行赋值操作。
 // rea decompile_all
 // name: QDateTime::operator=
 // address: 0x187da0

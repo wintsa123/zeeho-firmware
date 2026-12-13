@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check_len。
 // rea decompile_all
 // name: std::vector<QString,std::allocator<QString>>::_M_check_len
 // address: 0x1aed50

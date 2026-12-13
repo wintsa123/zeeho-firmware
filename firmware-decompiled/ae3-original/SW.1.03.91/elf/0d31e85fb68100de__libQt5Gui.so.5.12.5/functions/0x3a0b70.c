@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLBuffer 对象。
 // rea decompile_all
 // name: QOpenGLBuffer::~QOpenGLBuffer
 // address: 0x3a0b70

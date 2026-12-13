@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QAbstractAnimation::event。
 // rea decompile_all
 // name: QPauseAnimation::event
 // address: 0x19b978

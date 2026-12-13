@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strmDestruct，不传入参数。
 // rea decompile_all
 // name: strmDestruct
 // address: 0x115830

@@ -1,3 +1,4 @@
+// 功能：QQuickToolBar：按调用类型和索引分派 Qt 元对象请求。
 // rea decompile_all
 // name: QQuickToolBar::qt_metacall
 // address: 0x1e8e6c

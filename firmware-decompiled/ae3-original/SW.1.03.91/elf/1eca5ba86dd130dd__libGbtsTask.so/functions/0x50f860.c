@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBccmdWriteReqSend 的调用。
 // rea decompile_all
 // name: CsrAmIssueBccmdConfigStream
 // address: 0x50f860

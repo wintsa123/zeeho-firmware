@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __shared_mutex_pthread::unlock_shared。
 // rea decompile_all
 // name: std::shared_mutex::unlock_shared
 // address: 0x13846c

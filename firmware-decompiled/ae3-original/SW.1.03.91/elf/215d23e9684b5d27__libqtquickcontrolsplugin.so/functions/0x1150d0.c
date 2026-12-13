@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QItemSelection::QItemSelection。
 // rea decompile_all
 // name: <EXTERNAL>::QItemSelection::QItemSelection
 // address: 0x1150d0

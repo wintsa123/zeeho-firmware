@@ -1,3 +1,4 @@
+// 功能：将调用转交给 draggingVerticallyChanged。
 // rea decompile_all
 // name: QQuickFlickable::draggingVerticallyChanged
 // address: 0x20fe30

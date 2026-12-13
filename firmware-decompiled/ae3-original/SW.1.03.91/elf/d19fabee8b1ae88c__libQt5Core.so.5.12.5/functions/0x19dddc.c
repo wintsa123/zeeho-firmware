@@ -1,3 +1,4 @@
+// 功能：QLibraryInfo：构建 日期。
 // rea decompile_all
 // name: QLibraryInfo::buildDate
 // address: 0x19dddc

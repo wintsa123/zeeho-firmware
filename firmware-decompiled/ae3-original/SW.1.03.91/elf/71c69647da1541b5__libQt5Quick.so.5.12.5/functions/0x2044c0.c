@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QClipboard::mimeData。
 // rea decompile_all
 // name: <EXTERNAL>::QClipboard::mimeData
 // address: 0x2044c0

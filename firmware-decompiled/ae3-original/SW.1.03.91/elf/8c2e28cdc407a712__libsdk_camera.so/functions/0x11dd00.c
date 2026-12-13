@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 g2dScale。
 // rea decompile_all
 // name: <EXTERNAL>::g2dScale
 // address: 0x11dd00

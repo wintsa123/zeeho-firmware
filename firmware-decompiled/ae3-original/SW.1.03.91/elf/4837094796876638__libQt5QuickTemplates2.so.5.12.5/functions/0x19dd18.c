@@ -1,3 +1,4 @@
+// 功能：析构 QQuickControlPrivate 对象。
 // rea decompile_all
 // name: QQuickControlPrivate::~QQuickControlPrivate
 // address: 0x19dd18

@@ -1,3 +1,4 @@
+// 功能：Config：读取 String。
 // rea decompile_all
 // name: libconfig::Config::readString
 // address: 0x10d984

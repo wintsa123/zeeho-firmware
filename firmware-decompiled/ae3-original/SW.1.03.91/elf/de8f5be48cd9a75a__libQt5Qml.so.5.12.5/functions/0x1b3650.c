@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QEasingCurve::amplitude。
 // rea decompile_all
 // name: <EXTERNAL>::QEasingCurve::amplitude
 // address: 0x1b3650

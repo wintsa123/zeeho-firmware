@@ -1,3 +1,4 @@
+// 功能：调用 AwOmxVdecOutPortInit 并返回其结果。
 // rea decompile_all
 // name: AwOmxVdecOutPortInit
 // address: 0x102300

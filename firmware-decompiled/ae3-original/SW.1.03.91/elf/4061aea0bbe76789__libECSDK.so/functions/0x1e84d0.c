@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FindElem，不传入参数。
 // rea decompile_all
 // name: ECSDK_MARKUP::CMarkup::FindElem
 // address: 0x1e84d0

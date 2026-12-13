@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aw_list_new、CdxMovAtomInit 的调用。
 // rea decompile_all
 // name: CdxMovInit
 // address: 0x136248

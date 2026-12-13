@@ -1,3 +1,4 @@
+// 功能：调用 POLICY_CONSTRAINTS_new 并返回其结果。
 // rea decompile_all
 // name: POLICY_CONSTRAINTS_new
 // address: 0x197c40

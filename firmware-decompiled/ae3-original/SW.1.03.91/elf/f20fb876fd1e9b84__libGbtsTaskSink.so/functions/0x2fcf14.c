@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、gettimeofday 的调用。
 // rea decompile_all
 // name: CsrBtHfAppHandler
 // address: 0x2fcf14

@@ -1,3 +1,4 @@
+// 功能：停止 get_play_status。
 // rea decompile_all
 // name: stop_get_play_status
 // address: 0x2b15b0

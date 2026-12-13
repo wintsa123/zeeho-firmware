@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSprite 的 frameYChanged 信号。
 // rea decompile_all
 // name: QQuickSprite::frameYChanged
 // address: 0x389b3c

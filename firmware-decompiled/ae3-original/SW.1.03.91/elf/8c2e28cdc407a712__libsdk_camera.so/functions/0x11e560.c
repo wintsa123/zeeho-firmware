@@ -1,3 +1,4 @@
+// 功能：调用 supportColorEffectValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportColorEffectValue
 // address: 0x11e560

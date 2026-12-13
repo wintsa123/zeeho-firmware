@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：判断是否为 Renderable。
 // rea decompile_all
 // name: QQuickWindowPrivate::isRenderable
 // address: 0x2c48fc

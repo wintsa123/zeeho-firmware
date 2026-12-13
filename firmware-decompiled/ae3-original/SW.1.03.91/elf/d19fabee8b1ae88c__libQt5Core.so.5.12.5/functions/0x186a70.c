@@ -1,3 +1,4 @@
+// 功能：将调用转交给 valueToKey。
 // rea decompile_all
 // name: QMetaEnum::valueToKey
 // address: 0x186a70

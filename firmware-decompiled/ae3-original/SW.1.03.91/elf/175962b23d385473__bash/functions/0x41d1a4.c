@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close_buffered_fd 的调用。
 // rea decompile_all
 // name: unset_bash_input
 // address: 0x41d1a4

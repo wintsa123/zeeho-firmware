@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rehash。
 // rea decompile_all
 // name: QHashData::rehash
 // address: 0x189260

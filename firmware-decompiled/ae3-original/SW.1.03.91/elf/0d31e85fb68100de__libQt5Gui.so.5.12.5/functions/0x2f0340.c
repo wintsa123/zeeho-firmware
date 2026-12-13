@@ -1,3 +1,4 @@
+// 功能：QRadialGradient：设置 Center。
 // rea decompile_all
 // name: QRadialGradient::setCenter
 // address: 0x2f0340

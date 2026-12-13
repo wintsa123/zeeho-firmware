@@ -1,3 +1,4 @@
+// 功能：构造 QIconLoader 对象。
 // rea decompile_all
 // name: QIconLoader::QIconLoader
 // address: 0x1e20e0

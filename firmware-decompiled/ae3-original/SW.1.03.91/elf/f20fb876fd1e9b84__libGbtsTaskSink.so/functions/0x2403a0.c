@@ -1,3 +1,4 @@
+// 功能：处理 A2dpSetConfigurationInd。
 // rea decompile_all
 // name: handleA2dpSetConfigurationInd
 // address: 0x2403a0

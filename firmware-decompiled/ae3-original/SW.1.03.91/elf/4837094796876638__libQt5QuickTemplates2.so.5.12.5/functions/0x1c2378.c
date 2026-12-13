@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：判断是否为 Vertical。
 // rea decompile_all
 // name: QQuickScrollIndicator::isVertical
 // address: 0x1c2378

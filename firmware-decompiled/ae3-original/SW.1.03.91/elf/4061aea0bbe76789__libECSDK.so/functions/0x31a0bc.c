@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 signal、alarm 的调用。
 // rea decompile_all
 // name: FUN_0031a0bc
 // address: 0x31a0bc

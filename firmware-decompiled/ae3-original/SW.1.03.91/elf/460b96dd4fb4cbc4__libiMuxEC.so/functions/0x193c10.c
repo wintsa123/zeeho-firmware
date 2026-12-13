@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SXNET_free。
 // rea decompile_all
 // name: SXNET_free
 // address: 0x193c10

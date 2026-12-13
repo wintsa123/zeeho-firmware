@@ -1,3 +1,4 @@
+// 功能：QMetaProperty：判断是否为 Writable。
 // rea decompile_all
 // name: QMetaProperty::isWritable
 // address: 0x2d0ae4

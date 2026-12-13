@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 DAT_0024bf28 ^ ___pointer_chk_guard 处的函数指针间接调用。
 // rea decompile_all
 // name: pthread_cond_timedwait
 // address: 0x1d5658

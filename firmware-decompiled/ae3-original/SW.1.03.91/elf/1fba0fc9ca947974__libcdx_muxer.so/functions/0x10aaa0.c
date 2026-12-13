@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dinfGetDrefTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: dinfWriteDrefTag
 // address: 0x10aaa0

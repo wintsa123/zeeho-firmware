@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentData_append。
 // rea decompile_all
 // name: QQuickContainerPrivate::contentData_append
 // address: 0x182a70

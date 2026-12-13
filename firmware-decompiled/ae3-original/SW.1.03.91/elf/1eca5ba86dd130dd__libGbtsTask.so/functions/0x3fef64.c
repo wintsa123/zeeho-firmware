@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_003feb40。
 // rea decompile_all
 // name: CsrBtCmL2caDisconnectCfmHandler
 // address: 0x3fef64

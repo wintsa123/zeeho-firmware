@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::notification::NotificationPowerObserver,std::allocator<mmi::notification::NotificationPowerObserver>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::notification::NotificationPowerObserver>
 // address: 0x1cccf4

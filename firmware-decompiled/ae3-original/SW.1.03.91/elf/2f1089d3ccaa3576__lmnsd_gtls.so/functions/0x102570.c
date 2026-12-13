@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_global_set_log_level。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_global_set_log_level
 // address: 0x102570

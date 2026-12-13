@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Render_Glyph，不传入参数。
 // rea decompile_all
 // name: FT_Render_Glyph
 // address: 0x11cdf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、service_registry::service_registry 的调用。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::detail::service_registry,asio::execution_context::allocator<void>,asio::execution_context&>
 // address: 0x20db90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RotatMjpegByHardware 的调用。
 // rea decompile_all
 // name: RotatMjpegByHardware
 // address: 0x101250

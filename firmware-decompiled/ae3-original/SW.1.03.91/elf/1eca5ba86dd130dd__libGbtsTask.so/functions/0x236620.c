@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattUtilCreatePrimaryServiceWith16BitUuid，不传入参数。
 // rea decompile_all
 // name: CsrBtGattUtilCreatePrimaryServiceWith16BitUuid
 // address: 0x236620

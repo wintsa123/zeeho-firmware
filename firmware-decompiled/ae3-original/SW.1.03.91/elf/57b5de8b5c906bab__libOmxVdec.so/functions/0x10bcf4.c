@@ -1,3 +1,4 @@
+// 功能：读取 PortValidSize。
 // rea decompile_all
 // name: getPortValidSize
 // address: 0x10bcf4

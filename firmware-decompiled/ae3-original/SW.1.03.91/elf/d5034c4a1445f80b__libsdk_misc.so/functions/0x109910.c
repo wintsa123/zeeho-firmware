@@ -1,3 +1,4 @@
+// 功能：调用 editItemLocation 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::editItemLocation
 // address: 0x109910

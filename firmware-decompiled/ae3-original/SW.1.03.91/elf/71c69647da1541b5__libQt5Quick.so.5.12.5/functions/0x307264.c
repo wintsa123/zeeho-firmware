@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicTimer::start、QString::leftRef 的调用。
 // rea decompile_all
 // name: QQuickTextInputPrivate::internalInsert
 // address: 0x307264

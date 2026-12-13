@@ -1,3 +1,4 @@
+// 功能：将调用转交给 parentModelIndex，不传入参数。
 // rea decompile_all
 // name: QQmlDelegateModel::parentModelIndex
 // address: 0x1ae2b0

@@ -1,3 +1,4 @@
+// 功能：QQuickPen：判断是否为 Valid。
 // rea decompile_all
 // name: QQuickPen::isValid
 // address: 0x2c1a18

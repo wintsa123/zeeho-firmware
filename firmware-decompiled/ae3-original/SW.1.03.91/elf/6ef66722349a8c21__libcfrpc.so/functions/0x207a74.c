@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 *local_8 + 0x30 处的函数指针间接调用。
 // rea decompile_all
 // name: asio::detail::timer_queue_set::get_all_timers
 // address: 0x207a74

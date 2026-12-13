@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdio_unregister_bus、mmc_unregister_host_class 的调用。
 // rea decompile_all
 // name: cleanup_module
 // address: 0x1138d0

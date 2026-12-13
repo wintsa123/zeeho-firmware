@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfDisconnectCfm 消息。
 // rea decompile_all
 // name: CsrBtHfDisconnectCfmSer
 // address: 0x483484

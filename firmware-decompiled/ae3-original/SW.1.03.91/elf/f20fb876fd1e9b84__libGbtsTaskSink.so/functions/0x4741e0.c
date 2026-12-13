@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScAddRemoteOobDataReq 消息。
 // rea decompile_all
 // name: CsrBtScAddRemoteOobDataReqSer
 // address: 0x4741e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 destroy。
 // rea decompile_all
 // name: asio::execution_context::destroy
 // address: 0x1ec5b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasChildren。
 // rea decompile_all
 // name: QStandardItem::hasChildren
 // address: 0x1e7ae0

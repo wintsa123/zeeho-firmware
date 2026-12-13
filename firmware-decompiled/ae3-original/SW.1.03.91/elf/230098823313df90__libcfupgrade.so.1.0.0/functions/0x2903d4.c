@@ -1,3 +1,4 @@
+// 功能：UpgradeService：添加 DASHReason。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::addDASHReason
 // address: 0x2903d4

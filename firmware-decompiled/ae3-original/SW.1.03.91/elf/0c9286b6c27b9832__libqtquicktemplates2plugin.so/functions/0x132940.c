@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaletteProvider::cleanup。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaletteProvider::cleanup
 // address: 0x132940

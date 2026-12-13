@@ -1,3 +1,4 @@
+// 功能：QJSValue：判断是否为 Error。
 // rea decompile_all
 // name: QJSValue::isError
 // address: 0x213fa0

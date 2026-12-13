@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Sp_counted_ptr_inplace<mmi::charge::ChargeRpcClientListener,std::allocator<mmi::charge::ChargeRpcClientListener>,(__gnu_cxx::_Lock_policy)2>>::allocator<mmi::charge::ChargeRpcClientListener>
 // address: 0x168d20

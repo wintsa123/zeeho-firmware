@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpUtilFreeConfigReq、CsrBtAvrcpSdpGenerateServiceRecord 的调用。
 // rea decompile_all
 // name: CsrBtAvrcpSdpRegisterSR
 // address: 0x3977cc

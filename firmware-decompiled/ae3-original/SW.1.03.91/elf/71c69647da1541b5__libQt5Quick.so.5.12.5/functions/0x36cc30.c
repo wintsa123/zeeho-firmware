@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isComponentComplete、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: QQuickPathView::refill
 // address: 0x36cc30

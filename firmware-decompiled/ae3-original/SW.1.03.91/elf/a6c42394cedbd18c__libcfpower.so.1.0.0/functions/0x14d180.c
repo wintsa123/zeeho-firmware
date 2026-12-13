@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::utils::CFSharedState<mmi::power::vehicle_power_state_t>>::allocator
 // address: 0x14d180

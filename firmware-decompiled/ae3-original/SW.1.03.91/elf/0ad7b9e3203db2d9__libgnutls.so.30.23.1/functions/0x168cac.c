@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_log、asn1_create_element 的调用。
 // rea decompile_all
 // name: gnutls_pubkey_import
 // address: 0x168cac

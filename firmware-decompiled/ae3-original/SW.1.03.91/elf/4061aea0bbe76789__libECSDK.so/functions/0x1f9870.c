@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 InputSelection。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendInputSelection
 // address: 0x1f9870

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: __MmfParserPrefetch
 // address: 0x1c8c28

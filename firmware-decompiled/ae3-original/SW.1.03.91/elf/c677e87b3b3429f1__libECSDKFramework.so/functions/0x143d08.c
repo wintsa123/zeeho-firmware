@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 OTAUpdateCompleted 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onOTAUpdateCompleted
 // address: 0x143d08

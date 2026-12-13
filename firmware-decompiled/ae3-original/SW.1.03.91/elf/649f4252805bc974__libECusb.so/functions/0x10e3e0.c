@@ -1,3 +1,4 @@
+// 功能：将调用转交给 linux_netlink_hotplug_poll，不传入参数。
 // rea decompile_all
 // name: linux_netlink_hotplug_poll
 // address: 0x10e3e0

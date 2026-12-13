@@ -1,3 +1,4 @@
+// 功能：CpManagerService：发送 Heartbeat。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::sendHeartbeat
 // address: 0x1f2d6c

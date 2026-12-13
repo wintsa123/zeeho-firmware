@@ -1,3 +1,4 @@
+// 功能：将调用转交给 numLevels。
 // rea decompile_all
 // name: QTextureFileData::numLevels
 // address: 0x1e2d90

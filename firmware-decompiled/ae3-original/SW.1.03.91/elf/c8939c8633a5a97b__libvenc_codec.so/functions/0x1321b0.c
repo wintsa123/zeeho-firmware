@@ -1,3 +1,4 @@
+// 功能：调用 BitStreamReset 并返回其结果。
 // rea decompile_all
 // name: H264ResetBitStreamFrameVer2
 // address: 0x1321b0

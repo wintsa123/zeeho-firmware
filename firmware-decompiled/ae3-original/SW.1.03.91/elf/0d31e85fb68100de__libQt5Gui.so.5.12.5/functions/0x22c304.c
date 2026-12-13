@@ -1,3 +1,4 @@
+// 功能：QPlatformSystemTrayIcon：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QPlatformSystemTrayIcon::metaObject
 // address: 0x22c304

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 profile_ckfifo_len、memcpy 的调用。
 // rea decompile_all
 // name: hidd_fifo_input
 // address: 0x298d2c

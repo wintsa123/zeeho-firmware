@@ -1,3 +1,4 @@
+// 功能：构造 QFontEngineQPF2 对象。
 // rea decompile_all
 // name: QFontEngineQPF2::QFontEngineQPF2
 // address: 0x1ebb20

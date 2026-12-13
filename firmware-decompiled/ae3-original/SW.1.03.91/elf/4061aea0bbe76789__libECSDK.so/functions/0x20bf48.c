@@ -1,3 +1,4 @@
+// 功能：PXC：发送 AppVirtualMachine。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendAppVirtualMachine
 // address: 0x20bf48

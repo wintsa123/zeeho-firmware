@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrTimeGet，不传入参数。
 // rea decompile_all
 // name: CsrTimeGet
 // address: 0x23d9f0

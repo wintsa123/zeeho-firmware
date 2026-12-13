@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_get_float_precision。
 // rea decompile_all
 // name: libconfig::Config::getFloatPrecision
 // address: 0x10d854

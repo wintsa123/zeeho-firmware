@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
 // rea decompile_all
 // name: ancs_msg_combination
 // address: 0x555e48

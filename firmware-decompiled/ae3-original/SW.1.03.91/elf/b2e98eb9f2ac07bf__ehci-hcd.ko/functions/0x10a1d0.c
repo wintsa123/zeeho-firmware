@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: sunxi_usb_disable_ehci
 // address: 0x10a1d0

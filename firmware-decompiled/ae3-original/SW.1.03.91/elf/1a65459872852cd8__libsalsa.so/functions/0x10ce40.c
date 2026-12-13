@@ -1,3 +1,4 @@
+// 功能：更新 selem_sw_item。
 // rea decompile_all
 // name: update_selem_sw_item
 // address: 0x10ce40

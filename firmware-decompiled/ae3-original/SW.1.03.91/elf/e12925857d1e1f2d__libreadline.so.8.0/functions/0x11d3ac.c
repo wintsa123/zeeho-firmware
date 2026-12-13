@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_bind_key_in_map 的调用。
 // rea decompile_all
 // name: _rl_enable_paren_matching
 // address: 0x11d3ac

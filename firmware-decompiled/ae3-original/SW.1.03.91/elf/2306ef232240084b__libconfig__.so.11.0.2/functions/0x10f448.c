@@ -1,3 +1,4 @@
+// 功能：SettingConstIterator：执行递增操作。
 // rea decompile_all
 // name: libconfig::SettingConstIterator::operator++
 // address: 0x10f448

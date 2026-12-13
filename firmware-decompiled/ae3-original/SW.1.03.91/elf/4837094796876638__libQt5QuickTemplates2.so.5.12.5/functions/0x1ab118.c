@@ -1,3 +1,4 @@
+// 功能：QQuickLabel：设置 LeftInset。
 // rea decompile_all
 // name: QQuickLabel::setLeftInset
 // address: 0x1ab118

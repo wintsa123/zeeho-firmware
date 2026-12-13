@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 FuelInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleFuelInfo
 // address: 0x1b2028

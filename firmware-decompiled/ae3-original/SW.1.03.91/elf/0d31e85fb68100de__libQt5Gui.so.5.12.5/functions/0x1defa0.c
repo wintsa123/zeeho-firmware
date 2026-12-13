@@ -1,3 +1,4 @@
+// 功能：将调用转交给 shapeLine。
 // rea decompile_all
 // name: QTextEngine::shapeLine
 // address: 0x1defa0

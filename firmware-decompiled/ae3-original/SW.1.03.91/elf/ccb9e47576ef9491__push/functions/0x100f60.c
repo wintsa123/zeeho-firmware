@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 make_child。
 // rea decompile_all
 // name: <EXTERNAL>::make_child
 // address: 0x100f60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_attr_remove，不传入参数。
 // rea decompile_all
 // name: att_attr_remove
 // address: 0x2394a0

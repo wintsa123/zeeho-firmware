@@ -1,3 +1,4 @@
+// 功能：交换两个值。
 // rea decompile_all
 // name: std::swap<std::function<void(mmi::mmi_error_t)>*>
 // address: 0x248318

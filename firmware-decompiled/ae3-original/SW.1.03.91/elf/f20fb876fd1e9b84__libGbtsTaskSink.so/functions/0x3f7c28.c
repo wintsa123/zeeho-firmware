@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_sm_init_req_le_enc 的调用。
 // rea decompile_all
 // name: CsrBtCmSmSetSecModeReqHandler
 // address: 0x3f7c28

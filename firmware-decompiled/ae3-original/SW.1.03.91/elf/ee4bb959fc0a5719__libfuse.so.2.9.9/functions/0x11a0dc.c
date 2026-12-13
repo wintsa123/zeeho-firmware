@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_fs_mknod 的调用。
 // rea decompile_all
 // name: FUN_0011a0dc
 // address: 0x11a0dc

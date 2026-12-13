@@ -1,3 +1,4 @@
+// 功能：析构 perform_io_cleanup_on_block_exit 对象。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::perform_io_cleanup_on_block_exit::~perform_io_cleanup_on_block_exit
 // address: 0x1e8db0

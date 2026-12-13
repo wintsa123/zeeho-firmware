@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::audio::AudioManager>::shared_ptr<std::allocator<mmi::audio::AudioManager>>
 // address: 0x158708

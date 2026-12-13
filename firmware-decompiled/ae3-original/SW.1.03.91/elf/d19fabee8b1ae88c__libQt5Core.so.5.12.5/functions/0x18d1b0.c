@@ -1,3 +1,4 @@
+// 功能：将调用转交给 chop。
 // rea decompile_all
 // name: QByteArray::chop
 // address: 0x18d1b0

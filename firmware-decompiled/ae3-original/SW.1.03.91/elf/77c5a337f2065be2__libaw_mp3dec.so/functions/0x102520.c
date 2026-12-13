@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DecodeHuffman，不传入参数。
 // rea decompile_all
 // name: DecodeHuffman
 // address: 0x102520

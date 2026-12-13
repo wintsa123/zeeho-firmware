@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、_raw_spin_lock_irqsave 的调用。
 // rea decompile_all
 // name: atbm_bh_wake_unlock
 // address: 0x17cb40

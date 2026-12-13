@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_srp_server_get_username。
 // rea decompile_all
 // name: gnutls::server_session::get_srp_username
 // address: 0x10966c

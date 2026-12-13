@@ -1,3 +1,4 @@
+// 功能：QQuickItemView：初始化 Item。
 // rea decompile_all
 // name: QQuickItemView::initItem
 // address: 0x35117c

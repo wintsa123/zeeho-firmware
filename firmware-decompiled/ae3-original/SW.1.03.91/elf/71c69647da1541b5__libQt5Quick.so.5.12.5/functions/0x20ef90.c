@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：重置 LeftPadding。
 // rea decompile_all
 // name: QQuickTextEdit::resetLeftPadding
 // address: 0x20ef90

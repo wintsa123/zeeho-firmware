@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::pair<int_const,std::shared_ptr<void>>const&>
 // address: 0x167a10

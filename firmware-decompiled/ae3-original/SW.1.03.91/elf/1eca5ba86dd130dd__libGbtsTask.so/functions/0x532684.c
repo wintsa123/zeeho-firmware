@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、gettimeofday 的调用。
 // rea decompile_all
 // name: aosp_connect_socket
 // address: 0x532684

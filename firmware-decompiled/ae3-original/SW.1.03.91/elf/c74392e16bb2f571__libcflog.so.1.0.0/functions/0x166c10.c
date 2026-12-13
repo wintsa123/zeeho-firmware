@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::log::LogRpcClientListener>::shared_ptr<std::allocator<mmi::log::LogRpcClientListener>,mmi::log::LogManagerClient*>
 // address: 0x166c10

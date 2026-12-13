@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCoreApplicationPrivate::checkInstance、QEventLoop::QEventLoop 的调用。
 // rea decompile_all
 // name: QCoreApplication::exec
 // address: 0x2cc560

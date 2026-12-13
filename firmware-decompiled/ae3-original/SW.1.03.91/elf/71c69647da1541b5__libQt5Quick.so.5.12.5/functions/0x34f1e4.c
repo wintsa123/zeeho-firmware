@@ -1,3 +1,4 @@
+// 功能：QQuickItemViewAttached：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickItemViewAttached::metaObject
 // address: 0x34f1e4

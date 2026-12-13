@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00101c0c。
 // rea decompile_all
 // name: ffi_get_struct_offsets
 // address: 0x101e10

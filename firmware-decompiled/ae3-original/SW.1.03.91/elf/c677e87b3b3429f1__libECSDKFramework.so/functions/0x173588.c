@@ -1,3 +1,4 @@
+// 功能：析构 IECToolKitListener 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECToolKitListener::~IECToolKitListener
 // address: 0x173588

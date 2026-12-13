@@ -1,3 +1,4 @@
+// 功能：MmiStorage：设置 Int64。
 // rea decompile_all
 // name: mmi::utils::MmiStorage::setInt64
 // address: 0x11daf8

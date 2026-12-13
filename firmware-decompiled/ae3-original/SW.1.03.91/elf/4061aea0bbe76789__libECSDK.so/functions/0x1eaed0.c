@@ -1,3 +1,4 @@
+// 功能：更新 Version。
 // rea decompile_all
 // name: updateVersion
 // address: 0x1eaed0

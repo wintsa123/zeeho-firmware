@@ -1,3 +1,4 @@
+// 功能：处理 GapSspKeypressNotificationInd。
 // rea decompile_all
 // name: handleGapSspKeypressNotificationInd
 // address: 0x23cba0

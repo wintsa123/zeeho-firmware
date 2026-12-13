@@ -1,3 +1,4 @@
+// 功能：QIODevicePrivate：设置 WriteChannelCount。
 // rea decompile_all
 // name: QIODevicePrivate::setWriteChannelCount
 // address: 0x260450

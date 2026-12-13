@@ -1,3 +1,4 @@
+// 功能：QUrl：设置 UserName。
 // rea decompile_all
 // name: QUrl::setUserName
 // address: 0x26d4a4

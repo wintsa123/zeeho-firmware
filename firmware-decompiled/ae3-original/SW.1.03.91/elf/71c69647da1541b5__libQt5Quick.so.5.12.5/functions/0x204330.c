@@ -1,3 +1,4 @@
+// 功能：将调用转交给 changes，不传入参数。
 // rea decompile_all
 // name: QQuickState::changes
 // address: 0x204330

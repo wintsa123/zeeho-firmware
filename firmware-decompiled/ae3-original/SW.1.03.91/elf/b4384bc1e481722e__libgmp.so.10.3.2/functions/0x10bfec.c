@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0xffffffff。
 // rea decompile_all
 // name: __gmp_assert_header
 // address: 0x10bfec

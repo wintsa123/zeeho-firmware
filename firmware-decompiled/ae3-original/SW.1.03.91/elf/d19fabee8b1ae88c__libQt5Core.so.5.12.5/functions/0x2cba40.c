@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 testAttribute、QAbstractEventDispatcher::instance 的调用。
 // rea decompile_all
 // name: QCoreApplication::installNativeEventFilter
 // address: 0x2cba40

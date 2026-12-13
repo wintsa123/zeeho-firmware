@@ -1,3 +1,4 @@
+// 功能：将调用转交给 genlmsg_user_data，不传入参数。
 // rea decompile_all
 // name: genlmsg_attrdata
 // address: 0x10365c

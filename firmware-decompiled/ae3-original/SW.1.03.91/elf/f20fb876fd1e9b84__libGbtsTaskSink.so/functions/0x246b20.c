@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rmdir。
 // rea decompile_all
 // name: <EXTERNAL>::rmdir
 // address: 0x246b20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdk_log_tag_print、snd_pcm_close 的调用。
 // rea decompile_all
 // name: AudioCapThread::alsa_pcm_exit
 // address: 0x108fa8

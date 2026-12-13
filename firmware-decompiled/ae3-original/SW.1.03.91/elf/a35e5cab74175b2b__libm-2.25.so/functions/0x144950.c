@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、sincosf 的调用。
 // rea decompile_all
 // name: __j1f_finite
 // address: 0x144950

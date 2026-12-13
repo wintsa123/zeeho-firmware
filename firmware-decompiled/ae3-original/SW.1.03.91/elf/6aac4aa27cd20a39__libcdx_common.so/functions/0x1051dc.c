@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LoadPlugin 的调用。
 // rea decompile_all
 // name: e843419@0007_0000005f_ca4
 // address: 0x1051dc

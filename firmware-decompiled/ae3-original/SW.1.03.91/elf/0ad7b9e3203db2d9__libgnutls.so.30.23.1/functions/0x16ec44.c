@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0x768) >> 2 & 1 的值。
 // rea decompile_all
 // name: gnutls_certificate_client_get_request_status
 // address: 0x16ec44

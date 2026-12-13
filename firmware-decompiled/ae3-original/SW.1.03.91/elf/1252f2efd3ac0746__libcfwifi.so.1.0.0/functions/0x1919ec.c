@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get、__dynamic_cast 的调用。
 // rea decompile_all
 // name: std::dynamic_pointer_cast<mmi::wifi::ControlSocketWiFiHAL,mmi::wifi::WiFiHAL>
 // address: 0x1919ec

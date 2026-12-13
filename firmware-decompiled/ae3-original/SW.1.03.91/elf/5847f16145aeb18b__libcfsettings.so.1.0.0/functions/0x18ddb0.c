@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>
 // address: 0x18ddb0

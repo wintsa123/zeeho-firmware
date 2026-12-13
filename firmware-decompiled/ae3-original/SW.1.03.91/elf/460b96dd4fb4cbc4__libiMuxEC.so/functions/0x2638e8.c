@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_d2i_fp 并返回其结果。
 // rea decompile_all
 // name: d2i_EC_PUBKEY_fp
 // address: 0x2638e8

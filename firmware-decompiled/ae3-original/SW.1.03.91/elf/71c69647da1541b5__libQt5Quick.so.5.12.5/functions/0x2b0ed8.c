@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002be254。
 // rea decompile_all
 // name: QQuickItem::scale
 // address: 0x2b0ed8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wcschr 的调用。
 // rea decompile_all
 // name: wcspbrk
 // address: 0x1806c0

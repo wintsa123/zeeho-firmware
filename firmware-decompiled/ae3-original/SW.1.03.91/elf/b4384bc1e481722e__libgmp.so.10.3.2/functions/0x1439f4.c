@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gmpn_powlo。
 // rea decompile_all
 // name: FUN_001439f4
 // address: 0x1439f4

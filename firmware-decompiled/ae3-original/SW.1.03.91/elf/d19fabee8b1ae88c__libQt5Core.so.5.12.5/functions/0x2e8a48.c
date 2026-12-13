@@ -1,3 +1,4 @@
+// 功能：调用 QObject::objectNameChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_002e8a48
 // address: 0x2e8a48

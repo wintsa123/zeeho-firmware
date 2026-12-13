@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recoveryMuteStatus。
 // rea decompile_all
 // name: mmi::audio::AudioManagerService::recoveryMuteStatus
 // address: 0x152f20

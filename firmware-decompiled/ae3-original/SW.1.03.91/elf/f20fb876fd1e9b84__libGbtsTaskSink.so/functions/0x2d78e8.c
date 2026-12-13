@@ -1,3 +1,4 @@
+// 功能：处理 AvQosInd。
 // rea decompile_all
 // name: handleAvQosInd
 // address: 0x2d78e8

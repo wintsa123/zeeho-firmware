@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickToolTip::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickToolTip::accessibleRole
 // address: 0x1323e0

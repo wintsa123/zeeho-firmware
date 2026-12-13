@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 alarm、pcap_breakloop 的调用。
 // rea decompile_all
 // name: FUN_0040ef40
 // address: 0x40ef40

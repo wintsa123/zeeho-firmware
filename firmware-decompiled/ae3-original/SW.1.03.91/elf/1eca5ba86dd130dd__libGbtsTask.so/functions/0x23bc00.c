@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryAgEnabledHfInd，不传入参数。
 // rea decompile_all
 // name: queryAgEnabledHfInd
 // address: 0x23bc00

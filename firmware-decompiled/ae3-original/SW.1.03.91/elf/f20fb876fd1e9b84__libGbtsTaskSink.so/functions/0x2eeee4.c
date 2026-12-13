@@ -1,3 +1,4 @@
+// 功能：判断是否为 audio_video_support。
 // rea decompile_all
 // name: is_audio_video_support
 // address: 0x2eeee4

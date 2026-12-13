@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setRotation。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setRotation
 // address: 0x1889c0

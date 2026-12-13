@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine。
 // rea decompile_all
 // name: QQmlTypeLoader::engine
 // address: 0x1b1c70

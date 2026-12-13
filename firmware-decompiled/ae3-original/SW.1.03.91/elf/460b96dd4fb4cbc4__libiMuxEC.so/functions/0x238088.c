@@ -1,3 +1,4 @@
+// 功能：返回表达式 (long)param_1->callback 的值。
 // rea decompile_all
 // name: BIO_get_callback
 // address: 0x238088

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickShapeGradient 对象。
 // rea decompile_all
 // name: QQuickShapeGradient::QQuickShapeGradient
 // address: 0x110a50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 cJSON_GetObjectItem、gettimeofday 的调用。
 // rea decompile_all
 // name: default_setting_get_autoConnEnable
 // address: 0x5486bc

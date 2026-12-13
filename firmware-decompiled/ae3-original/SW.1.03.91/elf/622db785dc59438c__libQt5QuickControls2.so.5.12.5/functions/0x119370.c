@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathView::setDragMargin。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathView::setDragMargin
 // address: 0x119370

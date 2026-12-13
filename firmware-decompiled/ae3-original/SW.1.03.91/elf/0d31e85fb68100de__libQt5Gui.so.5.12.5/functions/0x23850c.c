@@ -1,3 +1,4 @@
+// 功能：QImage：判断是否为 Grayscale。
 // rea decompile_all
 // name: QImage::isGrayscale
 // address: 0x23850c

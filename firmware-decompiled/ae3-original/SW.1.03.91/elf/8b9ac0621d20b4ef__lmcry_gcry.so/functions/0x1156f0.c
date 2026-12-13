@@ -1,3 +1,4 @@
+// 功能：将调用转交给 actionCommitAllDirect，不传入参数。
 // rea decompile_all
 // name: actionCommitAllDirect
 // address: 0x1156f0

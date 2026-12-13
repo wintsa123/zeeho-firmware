@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isReadable。
 // rea decompile_all
 // name: QIODevice::isReadable
 // address: 0x1882b0

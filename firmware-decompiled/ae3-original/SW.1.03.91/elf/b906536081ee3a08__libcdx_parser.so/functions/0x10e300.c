@@ -1,3 +1,4 @@
+// 功能：调用 MpgTimeCheckPsPts 并返回其结果。
 // rea decompile_all
 // name: MpgTimeCheckPsPts
 // address: 0x10e300

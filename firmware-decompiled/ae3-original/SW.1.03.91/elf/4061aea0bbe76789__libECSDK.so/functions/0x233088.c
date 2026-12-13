@@ -1,3 +1,4 @@
+// 功能：PXCService：读取 名称。
 // rea decompile_all
 // name: CarbitECSDK::PXCService::getName
 // address: 0x233088

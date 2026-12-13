@@ -1,3 +1,4 @@
+// 功能：由两个实参构造 pair 对象。
 // rea decompile_all
 // name: std::make_pair<std::__detail::_Node_iterator<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>,false,false>,bool>
 // address: 0x1f0500

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 this 偏移 0x78 处的操作。
 // rea decompile_all
 // name: QQmlComponentPrivate::clear
 // address: 0x2cecf4

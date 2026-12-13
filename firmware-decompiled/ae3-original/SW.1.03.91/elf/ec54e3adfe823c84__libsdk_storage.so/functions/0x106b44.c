@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NetlinkHandler::stop、close 的调用。
 // rea decompile_all
 // name: NetlinkManager::stop
 // address: 0x106b44

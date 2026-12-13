@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __normal_iterator 的调用。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>*,std::vector<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>,std::allocator<std::function<void(mmi::four_g::BasicSimDateInfo_const&)>>>>::operator-
 // address: 0x1c0f14

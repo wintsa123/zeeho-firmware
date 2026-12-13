@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT、celt_pitch_xcorr_c 的调用。
 // rea decompile_all
 // name: _celt_autocorr
 // address: 0x10d240

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wmouse_trafo。
 // rea decompile_all
 // name: mouse_trafo
 // address: 0x1180f4

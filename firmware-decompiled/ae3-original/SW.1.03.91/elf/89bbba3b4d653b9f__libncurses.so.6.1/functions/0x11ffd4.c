@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ungetch_sp。
 // rea decompile_all
 // name: ungetch
 // address: 0x11ffd4

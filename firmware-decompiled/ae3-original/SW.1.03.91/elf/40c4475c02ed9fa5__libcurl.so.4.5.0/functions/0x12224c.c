@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001220ac。
 // rea decompile_all
 // name: curl_global_init_mem
 // address: 0x12224c

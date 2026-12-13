@@ -1,3 +1,4 @@
+// 功能：处理 ScPrim。
 // rea decompile_all
 // name: handleScPrim
 // address: 0x355e28

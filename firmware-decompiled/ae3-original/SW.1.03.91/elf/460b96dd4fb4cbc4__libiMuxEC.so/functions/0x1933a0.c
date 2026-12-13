@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_BIT_STRING_set_bit 并返回其结果。
 // rea decompile_all
 // name: ASN1_BIT_STRING_set_bit
 // address: 0x1933a0

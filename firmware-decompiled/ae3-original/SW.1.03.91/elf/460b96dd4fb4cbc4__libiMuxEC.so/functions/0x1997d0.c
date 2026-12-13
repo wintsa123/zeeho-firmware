@@ -1,3 +1,4 @@
+// 功能：将调用转交给 DH_get_2048_256，不传入参数。
 // rea decompile_all
 // name: DH_get_2048_256
 // address: 0x1997d0

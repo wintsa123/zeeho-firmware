@@ -1,3 +1,4 @@
+// 功能：Object：查找 Binding。
 // rea decompile_all
 // name: QmlIR::Object::findBinding
 // address: 0x1b5a60

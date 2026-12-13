@@ -1,3 +1,4 @@
+// 功能：QDir：判断是否为 Empty。
 // rea decompile_all
 // name: QDir::isEmpty
 // address: 0x25184c

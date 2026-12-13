@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTransitionManager::cancel。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTransitionManager::cancel
 // address: 0x18a4b0

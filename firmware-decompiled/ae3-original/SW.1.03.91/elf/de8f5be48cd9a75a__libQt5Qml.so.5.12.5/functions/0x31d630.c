@@ -1,3 +1,4 @@
+// 功能：QQmlObjectCreator：创建 Instance。
 // rea decompile_all
 // name: QQmlObjectCreator::createInstance
 // address: 0x31d630

@@ -1,3 +1,4 @@
+// 功能：读取 QTextInlineObject 的宽度。
 // rea decompile_all
 // name: QTextInlineObject::width
 // address: 0x292c7c

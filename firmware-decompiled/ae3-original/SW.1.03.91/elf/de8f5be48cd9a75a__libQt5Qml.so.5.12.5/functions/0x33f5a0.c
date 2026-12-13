@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlEngine 的调用。
 // rea decompile_all
 // name: QQmlListModel::engine
 // address: 0x33f5a0

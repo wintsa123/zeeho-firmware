@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canUndoChanged。
 // rea decompile_all
 // name: QQuickTextInput::canUndoChanged
 // address: 0x204f00

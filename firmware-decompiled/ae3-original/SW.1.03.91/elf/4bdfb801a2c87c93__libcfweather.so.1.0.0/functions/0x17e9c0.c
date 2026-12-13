@@ -1,3 +1,4 @@
+// 功能：构造 WeatherManagerRpcClientListener 对象。
 // rea decompile_all
 // name: mmi::weather::WeatherManagerRpcClientListener::WeatherManagerRpcClientListener
 // address: 0x17e9c0

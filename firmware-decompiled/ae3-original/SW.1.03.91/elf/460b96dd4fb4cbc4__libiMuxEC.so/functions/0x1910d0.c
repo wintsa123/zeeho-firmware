@@ -1,3 +1,4 @@
+// 功能：调用 DSA_sign 并返回其结果。
 // rea decompile_all
 // name: DSA_sign
 // address: 0x1910d0

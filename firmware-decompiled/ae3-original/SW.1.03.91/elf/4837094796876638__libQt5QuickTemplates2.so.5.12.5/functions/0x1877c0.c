@@ -1,3 +1,4 @@
+// 功能：QQuickDrawer：设置 DragMargin。
 // rea decompile_all
 // name: QQuickDrawer::setDragMargin
 // address: 0x1877c0

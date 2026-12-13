@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_prepare_clienthello_tlsext，不传入参数。
 // rea decompile_all
 // name: ssl_prepare_clienthello_tlsext
 // address: 0x18fa30

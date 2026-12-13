@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: snd_hctl_set_callback_private
 // address: 0x10b664

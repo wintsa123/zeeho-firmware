@@ -1,3 +1,4 @@
+// 功能：将调用转交给 completeChanged。
 // rea decompile_all
 // name: QQuickSwipe::completeChanged
 // address: 0x184da0

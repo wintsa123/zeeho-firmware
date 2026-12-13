@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)this 的值。
 // rea decompile_all
 // name: std::move_iterator<std::weak_ptr<mmi::time::ITimeObserver>*>::base
 // address: 0x174a64

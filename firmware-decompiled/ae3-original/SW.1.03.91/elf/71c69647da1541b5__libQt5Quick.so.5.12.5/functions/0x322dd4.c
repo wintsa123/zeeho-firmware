@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::isVisible、QTouchEvent::TouchPoint::state 的调用。
 // rea decompile_all
 // name: FUN_00322dd4
 // address: 0x322dd4

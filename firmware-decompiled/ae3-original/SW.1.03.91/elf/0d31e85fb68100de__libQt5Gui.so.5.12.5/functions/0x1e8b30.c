@@ -1,3 +1,4 @@
+// 功能：将调用转交给 yChanged。
 // rea decompile_all
 // name: QWindow::yChanged
 // address: 0x1e8b30

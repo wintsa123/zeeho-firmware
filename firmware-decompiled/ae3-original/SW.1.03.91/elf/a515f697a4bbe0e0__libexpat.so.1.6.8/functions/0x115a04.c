@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _INTERNAL_trim_to_complete_utf8_characters
 // address: 0x115a04

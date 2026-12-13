@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendUpdatedHfIndValue，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendUpdatedHfIndValue
 // address: 0x242890

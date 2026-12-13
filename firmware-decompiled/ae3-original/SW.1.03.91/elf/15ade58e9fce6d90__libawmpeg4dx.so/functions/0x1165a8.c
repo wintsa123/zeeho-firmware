@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_event_311_V1、get_event_311 的调用。
 // rea decompile_all
 // name: vld_dct_311
 // address: 0x1165a8

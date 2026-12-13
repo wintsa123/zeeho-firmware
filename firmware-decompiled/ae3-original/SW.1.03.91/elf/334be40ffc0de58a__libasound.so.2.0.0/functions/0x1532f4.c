@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_mixer_elem_get_private、snd_mixer_elem_get_type 的调用。
 // rea decompile_all
 // name: FUN_001532f4
 // address: 0x1532f4

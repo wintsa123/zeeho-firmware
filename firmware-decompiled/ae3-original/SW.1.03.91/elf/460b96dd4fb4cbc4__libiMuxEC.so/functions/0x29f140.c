@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_EC_PRIVATEKEY、ERR_put_error 的调用。
 // rea decompile_all
 // name: d2i_ECPrivateKey
 // address: 0x29f140

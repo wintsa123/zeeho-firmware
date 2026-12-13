@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _states、QQuickStateGroup::transitionsProperty 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::transitions
 // address: 0x2bcec8

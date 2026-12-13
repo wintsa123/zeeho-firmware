@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00203fa0、FUN_00202930。
 // rea decompile_all
 // name: scalbnl
 // address: 0x1307b8

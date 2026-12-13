@@ -1,3 +1,4 @@
+// 功能：QUnifiedTimer：更新 AnimationTimers。
 // rea decompile_all
 // name: QUnifiedTimer::updateAnimationTimers
 // address: 0x191e74

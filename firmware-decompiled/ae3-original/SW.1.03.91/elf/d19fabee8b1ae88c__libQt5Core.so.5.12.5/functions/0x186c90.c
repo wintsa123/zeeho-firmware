@@ -1,3 +1,4 @@
+// 功能：将调用转交给 model。
 // rea decompile_all
 // name: QPersistentModelIndex::model
 // address: 0x186c90

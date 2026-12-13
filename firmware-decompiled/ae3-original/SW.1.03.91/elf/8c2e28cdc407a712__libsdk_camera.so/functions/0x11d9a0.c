@@ -1,3 +1,4 @@
+// 功能：析构 DiProcess 对象。
 // rea decompile_all
 // name: DiProcess::~DiProcess
 // address: 0x11d9a0

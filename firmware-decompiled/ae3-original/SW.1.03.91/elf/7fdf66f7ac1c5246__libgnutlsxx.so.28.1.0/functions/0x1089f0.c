@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gnutls_certificate_set_verify_limits。
 // rea decompile_all
 // name: <EXTERNAL>::gnutls_certificate_set_verify_limits
 // address: 0x1089f0

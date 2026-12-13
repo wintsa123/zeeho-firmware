@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 initbits、showbits 的调用。
 // rea decompile_all
 // name: mov_getvolhdr
 // address: 0x137338

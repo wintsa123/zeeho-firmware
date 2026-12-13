@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_ble_connection_par_update_rsp、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrBtCmLeAcceptConnparamUpdateIndHandler
 // address: 0x40c734

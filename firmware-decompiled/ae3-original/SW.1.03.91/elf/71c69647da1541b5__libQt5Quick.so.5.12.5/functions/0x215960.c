@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlEngine::setObjectOwnership。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlEngine::setObjectOwnership
 // address: 0x215960

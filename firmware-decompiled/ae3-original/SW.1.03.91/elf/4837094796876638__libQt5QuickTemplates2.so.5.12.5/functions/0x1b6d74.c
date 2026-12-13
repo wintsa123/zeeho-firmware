@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControl::componentComplete、QQuickControlPrivate::updateImplicitContentSize 的调用。
 // rea decompile_all
 // name: QQuickPane::componentComplete
 // address: 0x1b6d74

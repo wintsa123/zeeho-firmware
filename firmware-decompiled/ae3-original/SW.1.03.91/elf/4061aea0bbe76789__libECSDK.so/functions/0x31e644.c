@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_replace_aux 的调用。
 // rea decompile_all
 // name: FUN_0031e644
 // address: 0x31e644

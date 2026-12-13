@@ -1,3 +1,4 @@
+// 功能：调用 wcscmp 并返回其结果。
 // rea decompile_all
 // name: QCollatorSortKey::compare
 // address: 0x217aac

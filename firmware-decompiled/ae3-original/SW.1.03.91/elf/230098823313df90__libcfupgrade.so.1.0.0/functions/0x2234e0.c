@@ -1,3 +1,4 @@
+// 功能：UpgradeExecutor：检查 OverallStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeExecutor::checkOverallStatus
 // address: 0x2234e0

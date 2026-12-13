@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hoverEnabledChanged。
 // rea decompile_all
 // name: QQuickTextField::hoverEnabledChanged
 // address: 0x184c80

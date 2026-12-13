@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010480c。
 // rea decompile_all
 // name: libusb_get_device_descriptor
 // address: 0x106cc8

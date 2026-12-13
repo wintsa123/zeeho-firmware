@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>,std::allocator<mmi::utils::CFFuture<mmi::four_g::MaintainInfo>>,std::shared_ptr<mmi::utils::CFSharedState<mmi::four_g::MaintainInfo>>&>
 // address: 0x18e510

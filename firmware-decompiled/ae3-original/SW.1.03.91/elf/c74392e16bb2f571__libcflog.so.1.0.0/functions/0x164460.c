@@ -1,3 +1,4 @@
+// 功能：构造 _Head_base 对象。
 // rea decompile_all
 // name: std::_Head_base<0ul,void(mmi::log::FourGMonitor::*)(),false>::_Head_base<void(mmi::log::FourGMonitor::*)()>
 // address: 0x164460

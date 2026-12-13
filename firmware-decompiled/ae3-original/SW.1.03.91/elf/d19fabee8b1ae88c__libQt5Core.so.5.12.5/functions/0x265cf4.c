@@ -1,3 +1,4 @@
+// 功能：QTemporaryFile：创建 NativeFile。
 // rea decompile_all
 // name: QTemporaryFile::createNativeFile
 // address: 0x265cf4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __gnu_cxx::__pool::_M_initialize。
 // rea decompile_all
 // name: FUN_0019d460
 // address: 0x19d460

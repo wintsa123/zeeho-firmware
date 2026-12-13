@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ECSDKInitialize。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::ECSDKInitialize
 // address: 0x136560

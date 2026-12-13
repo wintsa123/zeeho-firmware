@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：判断是否为 PixmapCached。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::isPixmapCached
 // address: 0x25754c

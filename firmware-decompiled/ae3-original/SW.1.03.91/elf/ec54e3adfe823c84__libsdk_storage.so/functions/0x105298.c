@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 recvmsg、bzero 的调用。
 // rea decompile_all
 // name: uevent_kernel_multicast_uid_recv
 // address: 0x105298

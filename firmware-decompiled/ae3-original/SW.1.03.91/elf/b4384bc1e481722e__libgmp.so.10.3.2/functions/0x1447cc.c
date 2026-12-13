@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 << 2 的值。
 // rea decompile_all
 // name: __gmpn_sec_invert_itch
 // address: 0x1447cc

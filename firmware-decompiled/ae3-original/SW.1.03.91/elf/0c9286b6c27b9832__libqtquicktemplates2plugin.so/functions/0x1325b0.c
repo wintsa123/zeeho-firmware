@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickGroupBox::defaultFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickGroupBox::defaultFont
 // address: 0x1325b0

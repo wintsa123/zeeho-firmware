@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<mmi::input::KeyCode,std::pair<mmi::input::KeyCode_const,unsigned_char>,std::_Select1st<std::pair<mmi::input::KeyCode_const,unsigned_char>>,std::less<mmi::input::KeyCode>,std::allocator<std::pair<mmi::input::KeyCode_const,unsigned_char>>>::_M_get_insert_unique_pos
 // address: 0x1745b4

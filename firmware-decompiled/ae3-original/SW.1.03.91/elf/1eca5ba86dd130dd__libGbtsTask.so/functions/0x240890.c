@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUuidCompare，不传入参数。
 // rea decompile_all
 // name: CsrBtUuidCompare
 // address: 0x240890

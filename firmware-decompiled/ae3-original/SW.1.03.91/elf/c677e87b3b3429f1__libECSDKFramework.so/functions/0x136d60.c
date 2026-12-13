@@ -1,3 +1,4 @@
+// 功能：析构 ECAudioDataArray 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDataArray::~ECAudioDataArray
 // address: 0x136d60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x400 写入 param_1 偏移 0x358 处的操作。
 // rea decompile_all
 // name: SSL_CTX_SRP_CTX_init
 // address: 0x157f24

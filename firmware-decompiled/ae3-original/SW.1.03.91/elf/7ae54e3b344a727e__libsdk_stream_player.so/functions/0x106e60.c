@@ -1,3 +1,4 @@
+// 功能：析构 _Deque_impl 对象。
 // rea decompile_all
 // name: std::_Deque_base<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_Deque_impl::~_Deque_impl
 // address: 0x106e60

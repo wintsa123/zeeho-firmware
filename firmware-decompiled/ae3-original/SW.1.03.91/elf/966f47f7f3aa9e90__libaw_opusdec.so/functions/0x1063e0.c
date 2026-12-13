@@ -1,3 +1,4 @@
+// 功能：将调用转交给 opus_multistream_decode_float，不传入参数。
 // rea decompile_all
 // name: opus_multistream_decode_float
 // address: 0x1063e0

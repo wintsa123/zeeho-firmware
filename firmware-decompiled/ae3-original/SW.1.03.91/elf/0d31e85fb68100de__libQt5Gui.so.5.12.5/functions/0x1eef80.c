@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 EnterEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleEnterEvent<QWindowSystemInterface::DefaultDelivery>
 // address: 0x1eef80

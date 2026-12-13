@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrFsalDirFindNextReq 消息。
 // rea decompile_all
 // name: CsrFsalDirFindNextReqSer
 // address: 0x51dbac

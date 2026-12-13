@@ -1,3 +1,4 @@
+// 功能：Object：读取 ValueOrSetter。
 // rea decompile_all
 // name: QV4::Object::getValueOrSetter
 // address: 0x237acc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 send。
 // rea decompile_all
 // name: socket_send
 // address: 0x1b49d8

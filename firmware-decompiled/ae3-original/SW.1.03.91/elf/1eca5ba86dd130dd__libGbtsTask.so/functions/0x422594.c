@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpCtGetAttributesInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpCtGetAttributesIndSer
 // address: 0x422594

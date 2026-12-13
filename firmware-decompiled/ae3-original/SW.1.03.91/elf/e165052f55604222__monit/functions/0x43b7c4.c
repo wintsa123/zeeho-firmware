@@ -1,3 +1,4 @@
+// 功能：检查 ldap3。
 // rea decompile_all
 // name: check_ldap3
 // address: 0x43b7c4

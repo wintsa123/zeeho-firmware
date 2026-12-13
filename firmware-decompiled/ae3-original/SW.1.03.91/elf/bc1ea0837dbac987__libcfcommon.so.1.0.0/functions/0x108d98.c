@@ -1,3 +1,4 @@
+// 功能：读取 MmiVersion。
 // rea decompile_all
 // name: getMmiVersion
 // address: 0x108d98

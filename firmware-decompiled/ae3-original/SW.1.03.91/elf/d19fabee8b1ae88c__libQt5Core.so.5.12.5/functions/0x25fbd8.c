@@ -1,3 +1,4 @@
+// 功能：QIODevice：判断是否为 TransactionStarted。
 // rea decompile_all
 // name: QIODevice::isTransactionStarted
 // address: 0x25fbd8

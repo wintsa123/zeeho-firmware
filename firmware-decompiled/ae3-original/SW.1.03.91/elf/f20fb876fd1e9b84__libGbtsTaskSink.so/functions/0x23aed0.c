@@ -1,3 +1,4 @@
+// 功能：处理 A2dpConnectCfm。
 // rea decompile_all
 // name: handleA2dpConnectCfm
 // address: 0x23aed0

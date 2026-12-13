@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setSize。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setSize
 // address: 0x118190

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 bn_sub_words 的调用。
 // rea decompile_all
 // name: bn_sub_part_words
 // address: 0x2977f8

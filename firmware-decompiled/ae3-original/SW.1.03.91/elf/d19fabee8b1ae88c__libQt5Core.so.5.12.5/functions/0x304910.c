@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: qt_cbor_tag_id
 // address: 0x304910

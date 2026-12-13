@@ -1,3 +1,4 @@
+// 功能：查找 function。
 // rea decompile_all
 // name: find_function
 // address: 0x431778

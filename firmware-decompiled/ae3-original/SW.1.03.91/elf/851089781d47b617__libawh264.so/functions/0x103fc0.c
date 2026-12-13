@@ -1,3 +1,4 @@
+// 功能：将调用转交给 H264DecoderSetIsAvcFlag。
 // rea decompile_all
 // name: H264DecoderSetIsAvcFlag
 // address: 0x103fc0

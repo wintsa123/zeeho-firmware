@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThread::isRunning、QThread::currentThread 的调用。
 // rea decompile_all
 // name: FUN_002a1e38
 // address: 0x2a1e38

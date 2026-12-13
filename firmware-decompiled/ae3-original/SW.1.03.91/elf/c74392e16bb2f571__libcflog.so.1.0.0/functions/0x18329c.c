@@ -1,3 +1,4 @@
+// 功能：StatCollector：写入 Header。
 // rea decompile_all
 // name: mmi::log::StatCollector::writeHeader
 // address: 0x18329c

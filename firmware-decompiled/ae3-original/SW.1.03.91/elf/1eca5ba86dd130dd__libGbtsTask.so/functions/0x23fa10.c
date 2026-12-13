@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScStopBondTimer，不传入参数。
 // rea decompile_all
 // name: CsrBtScStopBondTimer
 // address: 0x23fa10

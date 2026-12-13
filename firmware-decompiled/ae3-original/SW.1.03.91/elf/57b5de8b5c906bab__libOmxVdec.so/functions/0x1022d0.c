@@ -1,3 +1,4 @@
+// 功能：调用 OmxCreateThread 并返回其结果。
 // rea decompile_all
 // name: OmxCreateThread
 // address: 0x1022d0

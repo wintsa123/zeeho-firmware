@@ -1,3 +1,4 @@
+// 功能：将调用转交给 XmlUtf8Encode，不传入参数。
 // rea decompile_all
 // name: XmlUtf8Encode
 // address: 0x103bf0

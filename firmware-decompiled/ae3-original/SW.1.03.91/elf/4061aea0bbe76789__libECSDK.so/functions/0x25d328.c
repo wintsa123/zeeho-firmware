@@ -1,3 +1,4 @@
+// 功能：NetworkOTA：创建 OTAHeaders。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::createOTAHeaders
 // address: 0x25d328

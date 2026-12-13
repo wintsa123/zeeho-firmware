@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001bc05c
 // address: 0x1bc05c

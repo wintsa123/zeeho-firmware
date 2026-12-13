@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pushExitChanged。
 // rea decompile_all
 // name: QQuickStackView::pushExitChanged
 // address: 0x184840

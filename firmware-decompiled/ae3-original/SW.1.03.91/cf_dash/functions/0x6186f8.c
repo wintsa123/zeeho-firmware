@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BTMusicPage 日志“onConnectionStateChanged, CONNECTED”。
 // rea decompile_all
 // name: FUN_006186f8
 // address: 0x6186f8

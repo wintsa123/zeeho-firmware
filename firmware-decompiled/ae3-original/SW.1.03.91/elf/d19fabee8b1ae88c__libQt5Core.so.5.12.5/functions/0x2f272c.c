@@ -1,3 +1,4 @@
+// 功能：const_iterator：执行递减操作。
 // rea decompile_all
 // name: QAssociativeIterable::const_iterator::operator--
 // address: 0x2f272c

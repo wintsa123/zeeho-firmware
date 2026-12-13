@@ -1,3 +1,4 @@
+// 功能：析构 QVulkanFunctions 对象。
 // rea decompile_all
 // name: QVulkanFunctions::~QVulkanFunctions
 // address: 0x3cac90

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
 // rea decompile_all
 // name: QSGNodeDumper::visitNode
 // address: 0x2619c4

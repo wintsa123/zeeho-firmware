@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QThread::idealThreadCount。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::idealThreadCount
 // address: 0x110ff0

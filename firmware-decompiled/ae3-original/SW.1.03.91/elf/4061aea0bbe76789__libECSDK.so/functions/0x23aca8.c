@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneInfo。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneInfo
 // address: 0x23aca8

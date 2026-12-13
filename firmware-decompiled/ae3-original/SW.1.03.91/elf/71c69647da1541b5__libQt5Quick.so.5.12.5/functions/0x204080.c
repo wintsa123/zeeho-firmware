@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumFlickVelocityChanged。
 // rea decompile_all
 // name: QQuickFlickable::maximumFlickVelocityChanged
 // address: 0x204080

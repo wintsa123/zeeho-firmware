@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)((ulong)param_1 >> 0x20) & 0x80000000 的值。
 // rea decompile_all
 // name: FUN_00408fe0
 // address: 0x408fe0

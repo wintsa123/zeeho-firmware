@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _gnutls_record_overhead、__assert_fail 的调用。
 // rea decompile_all
 // name: gnutls_dtls_get_data_mtu
 // address: 0x16afe0

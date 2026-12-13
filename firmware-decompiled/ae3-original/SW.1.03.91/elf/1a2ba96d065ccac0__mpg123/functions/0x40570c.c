@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 out123_driver_info、mpg123_rates 的调用。
 // rea decompile_all
 // name: FUN_0040570c
 // address: 0x40570c

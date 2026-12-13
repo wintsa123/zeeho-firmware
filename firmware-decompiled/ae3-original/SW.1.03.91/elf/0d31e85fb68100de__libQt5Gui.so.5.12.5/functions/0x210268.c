@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Mask。
 // rea decompile_all
 // name: QWindow::setMask
 // address: 0x210268

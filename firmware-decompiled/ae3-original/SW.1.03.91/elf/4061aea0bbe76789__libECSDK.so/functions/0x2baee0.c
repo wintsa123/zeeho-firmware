@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、ancil_recv_fds_with_buffer 的调用。
 // rea decompile_all
 // name: ancil_recv_fds
 // address: 0x2baee0

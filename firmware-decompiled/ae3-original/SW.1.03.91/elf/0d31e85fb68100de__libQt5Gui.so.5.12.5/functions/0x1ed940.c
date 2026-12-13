@@ -1,3 +1,4 @@
+// 功能：QPalette：设置 Brush。
 // rea decompile_all
 // name: QPalette::setBrush
 // address: 0x1ed940

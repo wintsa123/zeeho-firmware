@@ -1,3 +1,4 @@
+// 功能：PreviewWindow：判断是否为 PreviewEnabled。
 // rea decompile_all
 // name: android::PreviewWindow::isPreviewEnabled
 // address: 0x133124

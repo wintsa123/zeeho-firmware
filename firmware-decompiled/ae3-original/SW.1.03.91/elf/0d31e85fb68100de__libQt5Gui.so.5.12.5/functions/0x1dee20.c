@@ -1,3 +1,4 @@
+// 功能：QTextEngine：添加 ItemDecoration。
 // rea decompile_all
 // name: QTextEngine::addItemDecoration
 // address: 0x1dee20

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(undefined8 **)(this + 0x10) 的值。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::blitProgram
 // address: 0x3a8f0c

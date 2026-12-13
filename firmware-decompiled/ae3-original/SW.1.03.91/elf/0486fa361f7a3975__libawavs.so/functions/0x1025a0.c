@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsCopySliceData。
 // rea decompile_all
 // name: AvsCopySliceData
 // address: 0x1025a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evalFunction。
 // rea decompile_all
 // name: QQmlJavaScriptExpression::evalFunction
 // address: 0x1b6750

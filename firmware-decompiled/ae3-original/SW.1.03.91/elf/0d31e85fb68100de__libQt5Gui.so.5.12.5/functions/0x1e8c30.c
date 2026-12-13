@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabFocusBehaviorChanged，不传入参数。
 // rea decompile_all
 // name: QStyleHints::tabFocusBehaviorChanged
 // address: 0x1e8c30

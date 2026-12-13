@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_BIT_STRING_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: v2i_ASN1_BIT_STRING
 // address: 0x2879bc

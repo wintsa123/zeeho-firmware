@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 matroska_parse_block_info、matroska_parse_cluster 的调用。
 // rea decompile_all
 // name: matroska_read_packet
 // address: 0x18bfec

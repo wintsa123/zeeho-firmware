@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_log、__errno_location 的调用。
 // rea decompile_all
 // name: libusb_get_next_timeout
 // address: 0x10b8d8

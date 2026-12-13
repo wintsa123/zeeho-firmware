@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncasecmp 的调用。
 // rea decompile_all
 // name: FUN_001012ac
 // address: 0x1012ac

@@ -1,3 +1,4 @@
+// 功能：PXC：发送 SwitchAppToMainPage。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendSwitchAppToMainPage
 // address: 0x20bf88

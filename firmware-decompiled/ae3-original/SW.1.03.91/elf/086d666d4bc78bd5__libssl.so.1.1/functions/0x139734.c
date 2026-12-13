@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)(param_1 + 600) != 0 的值。
 // rea decompile_all
 // name: SSL_SESSION_has_ticket
 // address: 0x139734

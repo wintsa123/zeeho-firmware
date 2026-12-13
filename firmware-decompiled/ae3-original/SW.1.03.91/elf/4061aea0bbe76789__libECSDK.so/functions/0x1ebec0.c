@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneFtpBandwidth。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneFtpBandwidth
 // address: 0x1ebec0

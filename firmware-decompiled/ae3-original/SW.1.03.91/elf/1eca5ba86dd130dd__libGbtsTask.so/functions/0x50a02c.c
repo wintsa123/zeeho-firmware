@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrHciSendUnregisterAclHandlerCfm、CsrHciUnregisterHandle 的调用。
 // rea decompile_all
 // name: CsrHciUnregisterAclHandlerReqHandler
 // address: 0x50a02c

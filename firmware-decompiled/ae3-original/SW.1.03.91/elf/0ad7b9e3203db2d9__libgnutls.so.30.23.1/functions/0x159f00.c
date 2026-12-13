@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x10 处的字段。
 // rea decompile_all
 // name: gnutls_anon_set_server_params_function
 // address: 0x159f00

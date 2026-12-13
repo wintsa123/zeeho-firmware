@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_UTCTIME_adj 并返回其结果。
 // rea decompile_all
 // name: ASN1_UTCTIME_set
 // address: 0x2b9e60

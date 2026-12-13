@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_PKEY_size、RSAPrivateKey_dup 的调用。
 // rea decompile_all
 // name: ssl3_ctx_ctrl
 // address: 0x20df10

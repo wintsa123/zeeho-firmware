@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCheckDelegate 的 nextCheckStateChanged 信号。
 // rea decompile_all
 // name: QQuickCheckDelegate::nextCheckStateChanged
 // address: 0x196d2c

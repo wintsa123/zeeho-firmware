@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rfc_channel_destroy，不传入参数。
 // rea decompile_all
 // name: rfc_channel_destroy
 // address: 0x23a8a0

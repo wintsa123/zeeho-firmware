@@ -1,3 +1,4 @@
+// 功能：初始化 vlc_sparse。
 // rea decompile_all
 // name: init_vlc_sparse
 // address: 0x1088ec

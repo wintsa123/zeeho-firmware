@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SMIME_write_PKCS7。
 // rea decompile_all
 // name: <EXTERNAL>::SMIME_write_PKCS7
 // address: 0x41a750

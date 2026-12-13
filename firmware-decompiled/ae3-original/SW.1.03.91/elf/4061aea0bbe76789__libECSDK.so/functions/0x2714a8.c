@@ -1,3 +1,4 @@
+// 功能：UsbManager：判断是否为 AdbInterface。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::isAdbInterface
 // address: 0x2714a8

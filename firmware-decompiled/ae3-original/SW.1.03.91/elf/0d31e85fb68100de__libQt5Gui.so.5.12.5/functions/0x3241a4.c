@@ -1,3 +1,4 @@
+// 功能：QPaintEngineEx：创建 状态。
 // rea decompile_all
 // name: QPaintEngineEx::createState
 // address: 0x3241a4

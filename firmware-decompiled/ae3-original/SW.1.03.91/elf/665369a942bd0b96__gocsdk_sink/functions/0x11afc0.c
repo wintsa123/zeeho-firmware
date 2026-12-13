@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_sc_get_local_oob_data。
 // rea decompile_all
 // name: <EXTERNAL>::gap_sc_get_local_oob_data
 // address: 0x11afc0

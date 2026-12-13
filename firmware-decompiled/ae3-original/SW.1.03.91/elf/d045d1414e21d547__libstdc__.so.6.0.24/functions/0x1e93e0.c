@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 streambuf::setp、streambuf::pbump 的调用。
 // rea decompile_all
 // name: std::stringbuf::_M_pbump
 // address: 0x1e93e0

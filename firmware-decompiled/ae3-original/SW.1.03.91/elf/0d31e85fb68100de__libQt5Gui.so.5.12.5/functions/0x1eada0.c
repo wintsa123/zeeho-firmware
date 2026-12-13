@@ -1,3 +1,4 @@
+// 功能：将调用转交给 grabWindow。
 // rea decompile_all
 // name: QScreen::grabWindow
 // address: 0x1eada0

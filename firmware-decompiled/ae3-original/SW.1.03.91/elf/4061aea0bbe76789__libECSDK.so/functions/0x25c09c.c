@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Json::Value::isString、Json::Value::asString_abi_cxx11_ 的调用。
 // rea decompile_all
 // name: FUN_0025c09c
 // address: 0x25c09c

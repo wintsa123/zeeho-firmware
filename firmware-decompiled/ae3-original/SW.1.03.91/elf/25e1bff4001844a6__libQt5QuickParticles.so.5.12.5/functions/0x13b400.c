@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0013f964、FUN_00129db4。
 // rea decompile_all
 // name: QQuickParticleDataHeap::clear
 // address: 0x13b400

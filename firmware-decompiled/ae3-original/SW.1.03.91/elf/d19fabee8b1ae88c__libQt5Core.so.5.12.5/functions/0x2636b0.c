@@ -1,3 +1,4 @@
+// 功能：QStorageInfo：判断是否为 Ready。
 // rea decompile_all
 // name: QStorageInfo::isReady
 // address: 0x2636b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyboardAutoRepeatRate，不传入参数。
 // rea decompile_all
 // name: QStyleHints::keyboardAutoRepeatRate
 // address: 0x1e2ce0

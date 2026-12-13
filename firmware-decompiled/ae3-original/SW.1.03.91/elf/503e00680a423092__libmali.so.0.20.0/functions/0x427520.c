@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_4 * local_2c。
 // rea decompile_all
 // name: FUN_00427520
 // address: 0x427520

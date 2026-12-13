@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sdp_uint16_w 的调用。
 // rea decompile_all
 // name: SDS_create_de_header
 // address: 0x4b98f0

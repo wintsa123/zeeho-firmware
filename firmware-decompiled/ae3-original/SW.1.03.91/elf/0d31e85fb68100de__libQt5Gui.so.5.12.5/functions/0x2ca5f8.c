@@ -1,3 +1,4 @@
+// 功能：QStaticText：设置 PerformanceHint。
 // rea decompile_all
 // name: QStaticText::setPerformanceHint
 // address: 0x2ca5f8

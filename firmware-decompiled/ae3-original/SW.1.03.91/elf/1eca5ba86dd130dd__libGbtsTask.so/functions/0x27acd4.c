@@ -1,3 +1,4 @@
+// 功能：处理 MapcNotificationRegistrationCfm。
 // rea decompile_all
 // name: handleMapcNotificationRegistrationCfm
 // address: 0x27acd4

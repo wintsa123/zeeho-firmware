@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fillRect。
 // rea decompile_all
 // name: QRasterPaintEngine::fillRect
 // address: 0x1e8ae0

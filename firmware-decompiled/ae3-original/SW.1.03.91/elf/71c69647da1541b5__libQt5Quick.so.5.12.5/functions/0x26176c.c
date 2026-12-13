@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QSGNodeUpdater::leaveTransformNode。
 // rea decompile_all
 // name: FUN_0026176c
 // address: 0x26176c

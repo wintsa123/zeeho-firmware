@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0030c750。
 // rea decompile_all
 // name: QCborValueRef::concreteType
 // address: 0x308af8

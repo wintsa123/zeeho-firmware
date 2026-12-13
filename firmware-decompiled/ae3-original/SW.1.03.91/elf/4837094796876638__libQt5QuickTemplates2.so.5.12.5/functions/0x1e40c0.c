@@ -1,3 +1,4 @@
+// 功能：QQuickSpinButton：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickSpinButton::metaObject
 // address: 0x1e40c0

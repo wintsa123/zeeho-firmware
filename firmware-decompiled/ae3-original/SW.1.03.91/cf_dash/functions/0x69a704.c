@@ -1,3 +1,4 @@
+// 功能：调用 BTMusicPage::artistChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0069a704
 // address: 0x69a704

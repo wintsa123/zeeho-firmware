@@ -1,3 +1,4 @@
+// 功能：将调用转交给 print_advparam，不传入参数。
 // rea decompile_all
 // name: print_advparam
 // address: 0x2410f0

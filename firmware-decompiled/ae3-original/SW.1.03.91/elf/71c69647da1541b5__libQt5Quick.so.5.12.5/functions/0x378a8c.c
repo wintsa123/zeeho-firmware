@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 SourceRect。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setSourceRect
 // address: 0x378a8c

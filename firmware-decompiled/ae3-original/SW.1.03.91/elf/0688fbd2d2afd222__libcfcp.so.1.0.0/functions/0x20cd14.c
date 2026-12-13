@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CpWaitItem 的调用。
 // rea decompile_all
 // name: std::_Destroy<mmi::cp::CpWaitItem>
 // address: 0x20cd14

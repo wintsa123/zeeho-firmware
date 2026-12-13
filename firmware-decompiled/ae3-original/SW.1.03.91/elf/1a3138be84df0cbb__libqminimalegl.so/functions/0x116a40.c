@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 eglGetProcAddress。
 // rea decompile_all
 // name: <EXTERNAL>::eglGetProcAddress
 // address: 0x116a40

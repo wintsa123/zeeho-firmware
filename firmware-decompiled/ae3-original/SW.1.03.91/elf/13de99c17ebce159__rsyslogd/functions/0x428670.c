@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_tryrdlock、hashtable_search 的调用。
 // rea decompile_all
 // name: dynstats_inc
 // address: 0x428670

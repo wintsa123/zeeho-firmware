@@ -1,3 +1,4 @@
+// 功能：析构 WiFiManagerService 对象。
 // rea decompile_all
 // name: mmi::wifi::WiFiManagerService::~WiFiManagerService
 // address: 0x18cf58

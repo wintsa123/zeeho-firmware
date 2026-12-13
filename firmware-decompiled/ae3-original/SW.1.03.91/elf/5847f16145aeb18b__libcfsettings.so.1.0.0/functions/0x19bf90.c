@@ -1,3 +1,4 @@
+// 功能：SettingsManagerClient：设置 DepartureShutdownSetting。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerClient::setDepartureShutdownSetting
 // address: 0x19bf90

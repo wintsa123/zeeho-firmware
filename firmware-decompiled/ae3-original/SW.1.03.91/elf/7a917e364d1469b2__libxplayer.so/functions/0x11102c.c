@@ -1,3 +1,4 @@
+// 功能：读取 SeekOffset。
 // rea decompile_all
 // name: getSeekOffset
 // address: 0x11102c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BaseSettingsPage 日志“adjustCurrentItemValue in”。
 // rea decompile_all
 // name: FUN_0068bcd0
 // address: 0x68bcd0

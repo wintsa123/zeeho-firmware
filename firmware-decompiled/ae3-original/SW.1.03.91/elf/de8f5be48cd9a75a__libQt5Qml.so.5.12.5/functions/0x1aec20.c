@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_layoutChanged，不传入参数。
 // rea decompile_all
 // name: QQmlDelegateModel::_q_layoutChanged
 // address: 0x1aec20

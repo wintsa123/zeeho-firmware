@@ -1,3 +1,4 @@
+// 功能：String8：设置 PathName。
 // rea decompile_all
 // name: android::String8::setPathName
 // address: 0x10a450

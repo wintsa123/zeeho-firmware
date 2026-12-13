@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：处理 RequestPhoneNotification。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::handleRequestPhoneNotification
 // address: 0x135ee0

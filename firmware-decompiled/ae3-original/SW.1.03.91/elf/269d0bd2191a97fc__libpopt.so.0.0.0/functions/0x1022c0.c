@@ -1,3 +1,4 @@
+// 功能：将调用转交给 poptDupArgv，不传入参数。
 // rea decompile_all
 // name: poptDupArgv
 // address: 0x1022c0

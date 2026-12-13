@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exception_message_abi_cxx11_，不传入参数。
 // rea decompile_all
 // name: nlohmann::detail::parser<nlohmann::basic_json<std::map,std::vector,std::__cxx11::string,bool,long,unsigned_long,double,std::allocator,nlohmann::adl_serializer>>::exception_message[abi:cxx11]
 // address: 0x18f610

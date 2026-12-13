@@ -1,3 +1,4 @@
+// 功能：调用 disableIRQinterrupts 关闭 IRQ 中断。
 // rea decompile_all
 // name: FUN_00020bf4
 // address: 0x20bf4

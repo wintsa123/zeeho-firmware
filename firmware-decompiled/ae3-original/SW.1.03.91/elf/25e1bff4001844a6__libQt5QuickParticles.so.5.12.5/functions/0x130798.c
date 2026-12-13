@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleAffector::activeGroup。
 // rea decompile_all
 // name: FUN_00130798
 // address: 0x130798

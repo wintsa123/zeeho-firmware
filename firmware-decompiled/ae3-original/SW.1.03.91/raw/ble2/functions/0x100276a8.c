@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SCARRY4、SBORROW4 的调用。
 // rea decompile_all
 // name: FUN_100276a8
 // address: 0x100276a8

@@ -1,3 +1,4 @@
+// 功能：向文件流写入数据（fwrite）。
 // rea decompile_all
 // name: FUN_002b5e18
 // address: 0x2b5e18

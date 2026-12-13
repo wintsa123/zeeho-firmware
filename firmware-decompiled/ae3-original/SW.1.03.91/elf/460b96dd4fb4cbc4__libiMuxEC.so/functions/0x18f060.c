@@ -1,3 +1,4 @@
+// 功能：将调用转交给 POLICY_CONSTRAINTS_free。
 // rea decompile_all
 // name: POLICY_CONSTRAINTS_free
 // address: 0x18f060

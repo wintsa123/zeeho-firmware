@@ -1,3 +1,4 @@
+// 功能：构造 QQuickOpenGLShaderEffectMaterial 对象。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectMaterial::QQuickOpenGLShaderEffectMaterial
 // address: 0x38321c

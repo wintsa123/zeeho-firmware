@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OmxVdecoderClose、doStateWaitforResources2Loaded 的调用。
 // rea decompile_all
 // name: doStateIdle2Loaded
 // address: 0x104ff4

@@ -1,3 +1,4 @@
+// 功能：构造 DoAutoFocusThread 对象。
 // rea decompile_all
 // name: android::CameraHardware::DoAutoFocusThread::DoAutoFocusThread
 // address: 0x11d660

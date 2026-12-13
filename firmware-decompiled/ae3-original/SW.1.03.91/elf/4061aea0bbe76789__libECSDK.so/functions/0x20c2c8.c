@@ -1,3 +1,4 @@
+// 功能：PXC：发送 Statistics。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendStatistics
 // address: 0x20c2c8

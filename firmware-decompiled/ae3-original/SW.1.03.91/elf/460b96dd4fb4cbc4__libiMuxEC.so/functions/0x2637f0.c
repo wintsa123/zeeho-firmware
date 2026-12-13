@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_i2d_bio 并返回其结果。
 // rea decompile_all
 // name: i2d_RSA_PUBKEY_bio
 // address: 0x2637f0

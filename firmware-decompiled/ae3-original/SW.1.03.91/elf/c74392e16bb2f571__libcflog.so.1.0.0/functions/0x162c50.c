@@ -1,3 +1,4 @@
+// 功能：unique_ptr：提供指针式成员访问。
 // rea decompile_all
 // name: std::unique_ptr<mmi::log::HttpClient,std::default_delete<mmi::log::HttpClient>>::operator->
 // address: 0x162c50

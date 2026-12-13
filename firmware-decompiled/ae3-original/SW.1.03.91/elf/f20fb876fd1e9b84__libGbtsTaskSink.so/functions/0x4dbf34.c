@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sm_key_request_rsp、sm_find_by_tbdaddr 的调用。
 // rea decompile_all
 // name: sm_handle_key_request_neg_rsp
 // address: 0x4dbf34

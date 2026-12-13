@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 avccGetSpsPpsSize 的调用。
 // rea decompile_all
 // name: videoGetAvccTagSize
 // address: 0x108fec

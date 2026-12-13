@@ -1,3 +1,4 @@
+// 功能：将调用转交给 blockCountChanged。
 // rea decompile_all
 // name: QTextDocument::blockCountChanged
 // address: 0x1e9040

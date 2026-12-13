@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newForInIteratorObject。
 // rea decompile_all
 // name: QV4::ExecutionEngine::newForInIteratorObject
 // address: 0x1b0f80

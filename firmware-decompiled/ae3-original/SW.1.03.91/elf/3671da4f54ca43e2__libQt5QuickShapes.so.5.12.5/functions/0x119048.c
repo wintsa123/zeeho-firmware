@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qtVectorPathForPath、QTransform::fromScale 的调用。
 // rea decompile_all
 // name: FUN_00119048
 // address: 0x119048

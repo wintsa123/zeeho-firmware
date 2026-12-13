@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hcicmd_array_serialise，不传入参数。
 // rea decompile_all
 // name: hcicmd_array_serialise
 // address: 0x244e00

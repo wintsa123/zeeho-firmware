@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0057f688。
 // rea decompile_all
 // name: CsrBtGattConnFsmPrivateCentralReq
 // address: 0x581920

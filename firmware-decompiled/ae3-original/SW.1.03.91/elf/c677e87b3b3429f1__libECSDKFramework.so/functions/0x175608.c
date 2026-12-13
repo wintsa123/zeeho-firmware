@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 SendBulkDataToPhone。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleSendBulkDataToPhone
 // address: 0x175608

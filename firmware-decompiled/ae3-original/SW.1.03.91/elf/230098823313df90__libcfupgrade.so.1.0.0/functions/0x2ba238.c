@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“Failed to notify module exit upgrade”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::signalMcuModuleUpgradeExited
 // address: 0x2ba238

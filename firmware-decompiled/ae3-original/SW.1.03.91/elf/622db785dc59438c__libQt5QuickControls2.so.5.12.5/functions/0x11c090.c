@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickImageBase::componentComplete、QQuickIconImagePrivate::updateIcon 的调用。
 // rea decompile_all
 // name: QQuickIconImage::componentComplete
 // address: 0x11c090

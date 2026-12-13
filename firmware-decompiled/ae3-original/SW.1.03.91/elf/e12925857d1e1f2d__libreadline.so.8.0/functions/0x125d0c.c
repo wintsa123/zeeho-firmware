@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_invoking_keyseqs_in_map。
 // rea decompile_all
 // name: rl_invoking_keyseqs
 // address: 0x125d0c

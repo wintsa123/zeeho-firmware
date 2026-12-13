@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xtables_strtoui、bsearch 的调用。
 // rea decompile_all
 // name: FUN_001079c4
 // address: 0x1079c4

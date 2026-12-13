@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2ComputePicPts。
 // rea decompile_all
 // name: Mpeg2ComputePicPts
 // address: 0x102a60

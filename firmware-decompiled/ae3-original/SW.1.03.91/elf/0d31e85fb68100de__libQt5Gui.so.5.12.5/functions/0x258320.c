@@ -1,3 +1,4 @@
+// 功能：QIcon：设置 FallbackSearchPaths。
 // rea decompile_all
 // name: QIcon::setFallbackSearchPaths
 // address: 0x258320

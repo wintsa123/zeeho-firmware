@@ -1,3 +1,4 @@
+// 功能：直接返回常量 false。
 // rea decompile_all
 // name: __gnu_cxx::__is_null_pointer<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // address: 0x1bde18

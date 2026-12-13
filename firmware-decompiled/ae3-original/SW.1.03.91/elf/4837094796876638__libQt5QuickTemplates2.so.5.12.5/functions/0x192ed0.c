@@ -1,3 +1,4 @@
+// 功能：析构 QQuickApplicationWindow 对象。
 // rea decompile_all
 // name: QQuickApplicationWindow::~QQuickApplicationWindow
 // address: 0x192ed0

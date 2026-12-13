@@ -1,3 +1,4 @@
+// 功能：获取互斥锁。
 // rea decompile_all
 // name: pthread_mutex_lock
 // address: 0x109558

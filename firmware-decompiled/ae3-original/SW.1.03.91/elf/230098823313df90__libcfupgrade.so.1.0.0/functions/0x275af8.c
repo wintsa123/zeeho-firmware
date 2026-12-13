@@ -1,3 +1,4 @@
+// 功能：UpgradeService：查询 UpgradeFirmsInfo。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::queryUpgradeFirmsInfo
 // address: 0x275af8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fputs、_exit 的调用。
 // rea decompile_all
 // name: look_up_our_self
 // address: 0x108484

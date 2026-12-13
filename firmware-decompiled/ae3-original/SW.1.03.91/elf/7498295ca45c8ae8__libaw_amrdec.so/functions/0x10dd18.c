@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioAMRD_LPC_isp_a_conversion 的调用。
 // rea decompile_all
 // name: AudioAMRD_LPC_int_isp_find
 // address: 0x10dd18

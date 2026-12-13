@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CdxBufferSetRange
 // address: 0x15b2d0

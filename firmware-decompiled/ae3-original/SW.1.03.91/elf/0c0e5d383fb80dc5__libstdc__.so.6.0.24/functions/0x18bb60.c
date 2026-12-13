@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Unwind_Resume。
 // rea decompile_all
 // name: <EXTERNAL>::_Unwind_Resume
 // address: 0x18bb60

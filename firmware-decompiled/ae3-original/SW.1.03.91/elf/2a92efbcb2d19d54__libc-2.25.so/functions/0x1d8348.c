@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __vswprintf_chk，不传入参数。
 // rea decompile_all
 // name: __swprintf_chk
 // address: 0x1d8348

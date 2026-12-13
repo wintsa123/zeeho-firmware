@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtBdAddrEqZero 的调用。
 // rea decompile_all
 // name: CsrBtCmReadLinkPolicyReqHandler
 // address: 0x3fdf8c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_num、ERR_put_error 的调用。
 // rea decompile_all
 // name: SSL_CTX_set_cipher_list
 // address: 0x132a8c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_THREAD_write_lock。
 // rea decompile_all
 // name: X509_STORE_lock
 // address: 0x276564

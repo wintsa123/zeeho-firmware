@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::log::LogService::LogService。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::log::LogService::LogService
 // address: 0x4040a0

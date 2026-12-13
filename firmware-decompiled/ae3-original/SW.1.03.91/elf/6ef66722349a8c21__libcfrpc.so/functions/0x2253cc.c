@@ -1,3 +1,4 @@
+// 功能：读取并返回 this 偏移 0x10 处的字段。
 // rea decompile_all
 // name: asio::detail::consuming_single_buffer<asio::const_buffer>::total_consumed
 // address: 0x2253cc

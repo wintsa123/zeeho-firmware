@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
 // rea decompile_all
 // name: FUN_001cf24c
 // address: 0x1cf24c

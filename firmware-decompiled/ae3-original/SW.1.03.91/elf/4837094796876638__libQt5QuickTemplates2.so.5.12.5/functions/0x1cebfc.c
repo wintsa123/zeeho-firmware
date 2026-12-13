@@ -1,3 +1,4 @@
+// 功能：QQuickSwipeViewAttached：判断是否为 PreviousItem。
 // rea decompile_all
 // name: QQuickSwipeViewAttached::isPreviousItem
 // address: 0x1cebfc

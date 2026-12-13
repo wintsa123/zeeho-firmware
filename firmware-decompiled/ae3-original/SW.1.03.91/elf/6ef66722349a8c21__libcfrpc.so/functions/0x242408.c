@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket_holder::get、resize 的调用。
 // rea decompile_all
 // name: asio::detail::reactive_socket_accept_op_base<asio::basic_socket<asio::local::stream_protocol,asio::any_io_executor>,asio::local::stream_protocol>::do_assign
 // address: 0x242408

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mergeCells。
 // rea decompile_all
 // name: QTextTable::mergeCells
 // address: 0x1e8300

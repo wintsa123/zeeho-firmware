@@ -1,3 +1,4 @@
+// 功能：析构 scheduler 对象。
 // rea decompile_all
 // name: asio::detail::scheduler::~scheduler
 // address: 0x209c90

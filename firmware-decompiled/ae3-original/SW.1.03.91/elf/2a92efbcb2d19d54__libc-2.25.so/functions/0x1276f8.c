@@ -1,3 +1,4 @@
+// 功能：返回全局数据 DAT_00248740。
 // rea decompile_all
 // name: __gconv_get_cache
 // address: 0x1276f8

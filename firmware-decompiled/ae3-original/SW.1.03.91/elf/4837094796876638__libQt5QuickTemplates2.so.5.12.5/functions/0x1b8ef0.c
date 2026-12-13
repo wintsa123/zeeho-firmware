@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::palette，不传入参数。
 // rea decompile_all
 // name: QQuickPopup::palette
 // address: 0x1b8ef0

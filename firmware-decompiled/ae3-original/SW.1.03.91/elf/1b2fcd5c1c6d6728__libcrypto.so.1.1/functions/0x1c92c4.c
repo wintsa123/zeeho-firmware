@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、DH_new 的调用。
 // rea decompile_all
 // name: DH_new_by_nid
 // address: 0x1c92c4

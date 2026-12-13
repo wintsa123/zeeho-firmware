@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toUpper_helper、QString::trimmed_helper 的调用。
 // rea decompile_all
 // name: FUN_005dc8b0
 // address: 0x5dc8b0

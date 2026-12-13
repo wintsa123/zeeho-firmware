@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SSL_CTX_SRP_CTX_init，不传入参数。
 // rea decompile_all
 // name: SSL_CTX_SRP_CTX_init
 // address: 0x199960

@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：保存 PictureThread。
 // rea decompile_all
 // name: android::CallbackNotifier::savePictureThread
 // address: 0x14ad5c

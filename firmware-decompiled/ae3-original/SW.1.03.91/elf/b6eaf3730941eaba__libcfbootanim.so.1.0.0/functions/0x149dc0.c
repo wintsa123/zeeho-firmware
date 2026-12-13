@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: stbi_hdr_to_ldr_gamma
 // address: 0x149dc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tabBarChanged。
 // rea decompile_all
 // name: QQuickTabBarAttached::tabBarChanged
 // address: 0x187be0

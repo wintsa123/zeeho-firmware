@@ -1,3 +1,4 @@
+// 功能：将调用转交给 verticalPaddingChanged。
 // rea decompile_all
 // name: QQuickControl::verticalPaddingChanged
 // address: 0x1868c0

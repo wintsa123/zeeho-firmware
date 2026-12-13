@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QGuiApplication::applicationDisplayName。
 // rea decompile_all
 // name: <EXTERNAL>::QGuiApplication::applicationDisplayName
 // address: 0x2126d0

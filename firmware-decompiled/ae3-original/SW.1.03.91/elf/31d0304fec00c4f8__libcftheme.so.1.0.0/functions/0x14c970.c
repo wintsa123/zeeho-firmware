@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_deleter。
 // rea decompile_all
 // name: std::unique_ptr<Json::StreamWriter,std::default_delete<Json::StreamWriter>>::get_deleter
 // address: 0x14c970

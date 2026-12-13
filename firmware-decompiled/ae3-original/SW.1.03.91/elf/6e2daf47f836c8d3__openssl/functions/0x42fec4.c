@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_type、OBJ_nid2sn 的调用。
 // rea decompile_all
 // name: FUN_0042fec4
 // address: 0x42fec4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pointerEventInstance、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverPressOrReleaseEvent
 // address: 0x2cc4d0

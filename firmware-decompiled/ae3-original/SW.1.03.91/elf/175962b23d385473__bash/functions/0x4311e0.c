@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable、clear_hostname_list 的调用。
 // rea decompile_all
 // name: sv_hostfile
 // address: 0x4311e0

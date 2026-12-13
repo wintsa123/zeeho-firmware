@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wmove。
 // rea decompile_all
 // name: move
 // address: 0x116f8c

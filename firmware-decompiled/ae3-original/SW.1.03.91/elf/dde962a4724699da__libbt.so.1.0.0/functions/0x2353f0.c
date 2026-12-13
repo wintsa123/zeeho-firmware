@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_is_engaged。
 // rea decompile_all
 // name: std::_Optional_base<std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::_M_is_engaged
 // address: 0x2353f0

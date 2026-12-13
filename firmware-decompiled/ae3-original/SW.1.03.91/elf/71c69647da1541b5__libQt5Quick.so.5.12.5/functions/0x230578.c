@@ -1,3 +1,4 @@
+// 功能：构造 QQuickStateOperation 对象。
 // rea decompile_all
 // name: QQuickStateOperation::QQuickStateOperation
 // address: 0x230578

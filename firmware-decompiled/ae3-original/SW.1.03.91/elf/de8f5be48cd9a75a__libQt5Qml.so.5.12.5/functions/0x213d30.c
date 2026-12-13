@@ -1,3 +1,4 @@
+// 功能：QJSValue：检查是否具有 OwnProperty。
 // rea decompile_all
 // name: QJSValue::hasOwnProperty
 // address: 0x213d30

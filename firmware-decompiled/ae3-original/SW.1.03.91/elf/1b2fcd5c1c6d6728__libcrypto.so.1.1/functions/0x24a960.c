@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、RAND_DRBG_generate 的调用。
 // rea decompile_all
 // name: FUN_0024a960
 // address: 0x24a960

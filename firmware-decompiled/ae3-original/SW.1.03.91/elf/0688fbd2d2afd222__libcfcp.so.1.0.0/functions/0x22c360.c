@@ -1,3 +1,4 @@
+// 功能：析构 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>::~CFFuture
 // address: 0x22c360

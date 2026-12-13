@@ -1,3 +1,4 @@
+// 功能：构造 P2CSocket 对象。
 // rea decompile_all
 // name: CarbitECSDK::P2CSocket::P2CSocket
 // address: 0x1ea440

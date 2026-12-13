@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 focusableChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::focusableChanged
 // address: 0x336124

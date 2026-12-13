@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::buddy。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::buddy
 // address: 0x1ad5a0

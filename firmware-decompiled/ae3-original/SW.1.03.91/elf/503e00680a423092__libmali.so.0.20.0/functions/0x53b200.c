@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 egl_create_pixmap_ID_mapping。
 // rea decompile_all
 // name: FUN_0053b200
 // address: 0x53b200

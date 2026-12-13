@@ -1,3 +1,4 @@
+// 功能：构造 ECPhoneInfo 对象。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::ECPhoneInfo::ECPhoneInfo
 // address: 0x23ac88

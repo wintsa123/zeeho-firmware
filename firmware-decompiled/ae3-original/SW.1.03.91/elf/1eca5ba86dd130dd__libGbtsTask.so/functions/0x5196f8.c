@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrDspmOperatorResetReqSizeof
 // address: 0x5196f8

@@ -1,3 +1,4 @@
+// 功能：调用 xdr_array 并返回其结果。
 // rea decompile_all
 // name: xdr_cback_data
 // address: 0x10b268

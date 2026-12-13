@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::updatePolish。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::updatePolish
 // address: 0x1318f0

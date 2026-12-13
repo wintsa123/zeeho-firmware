@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 gcry_get_config。
 // rea decompile_all
 // name: FUN_00114060
 // address: 0x114060

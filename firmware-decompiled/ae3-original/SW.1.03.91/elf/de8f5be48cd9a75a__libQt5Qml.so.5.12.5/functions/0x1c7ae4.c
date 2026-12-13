@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: QQmlJS::AST::Node::uiObjectMemberCast
 // address: 0x1c7ae4

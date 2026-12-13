@@ -1,3 +1,4 @@
+// 功能：调用 pthread_rwlock_wrlock 并返回其结果。
 // rea decompile_all
 // name: FUN_001e5c48
 // address: 0x1e5c48

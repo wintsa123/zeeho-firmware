@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 CloseEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleCloseEvent<QWindowSystemInterface::SynchronousDelivery>
 // address: 0x1e08b0

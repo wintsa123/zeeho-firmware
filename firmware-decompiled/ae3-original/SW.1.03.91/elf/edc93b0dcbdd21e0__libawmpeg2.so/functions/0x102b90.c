@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Mpeg2SetQuantMatrix。
 // rea decompile_all
 // name: Mpeg2SetQuantMatrix
 // address: 0x102b90

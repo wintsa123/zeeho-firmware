@@ -1,3 +1,4 @@
+// 功能：从参数相关的表达式中提取最低位。
 // rea decompile_all
 // name: FUN_ffffff80084018e8
 // address: 0xffffff80084018e8

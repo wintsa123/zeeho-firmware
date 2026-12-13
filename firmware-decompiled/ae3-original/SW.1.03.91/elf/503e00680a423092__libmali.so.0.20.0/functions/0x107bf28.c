@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __floatsitf、__extendsftf2 的调用。
 // rea decompile_all
 // name: std::__detail::_Prime_rehash_policy::_M_next_bkt
 // address: 0x107bf28

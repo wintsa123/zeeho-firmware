@@ -1,3 +1,4 @@
+// 功能：构造 QQuickCheckBox 对象。
 // rea decompile_all
 // name: QQuickCheckBox::QQuickCheckBox
 // address: 0x1964a8

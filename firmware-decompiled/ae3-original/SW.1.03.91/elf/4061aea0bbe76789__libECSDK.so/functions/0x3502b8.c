@@ -1,3 +1,4 @@
+// 功能：locale：比较两个值是否相等。
 // rea decompile_all
 // name: std::locale::operator==
 // address: 0x3502b8

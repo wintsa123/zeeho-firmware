@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAnchors 的 rightChanged 信号。
 // rea decompile_all
 // name: QQuickAnchors::rightChanged
 // address: 0x2ab538

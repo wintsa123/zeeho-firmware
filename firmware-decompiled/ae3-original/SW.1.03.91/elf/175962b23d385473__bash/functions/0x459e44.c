@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pre_process_line、strlen 的调用。
 // rea decompile_all
 // name: FUN_00459e44
 // address: 0x459e44

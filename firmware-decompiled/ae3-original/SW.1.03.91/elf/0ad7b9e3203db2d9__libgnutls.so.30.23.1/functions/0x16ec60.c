@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x3c 处的字段。
 // rea decompile_all
 // name: gnutls_certificate_set_verify_flags
 // address: 0x16ec60

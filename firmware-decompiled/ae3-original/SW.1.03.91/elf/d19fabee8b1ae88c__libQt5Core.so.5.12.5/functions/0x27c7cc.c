@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::dispose 的调用。
 // rea decompile_all
 // name: FUN_0027c7cc
 // address: 0x27c7cc

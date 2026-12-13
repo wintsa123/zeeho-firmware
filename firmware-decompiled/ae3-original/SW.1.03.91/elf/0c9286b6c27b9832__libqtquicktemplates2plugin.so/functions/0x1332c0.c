@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPopup::paddingChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPopup::paddingChange
 // address: 0x1332c0

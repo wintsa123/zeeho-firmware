@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Advances 的调用。
 // rea decompile_all
 // name: FT_Get_Advance
 // address: 0x126b6c

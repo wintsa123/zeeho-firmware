@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickOpenGLShaderEffectCommon::disconnectPropertySignals。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickOpenGLShaderEffectCommon::disconnectPropertySignals
 // address: 0x11cec0

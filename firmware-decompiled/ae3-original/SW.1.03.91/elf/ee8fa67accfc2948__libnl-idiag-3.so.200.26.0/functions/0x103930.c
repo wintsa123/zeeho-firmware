@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: idiagnl_meminfo_set_rmem
 // address: 0x103930

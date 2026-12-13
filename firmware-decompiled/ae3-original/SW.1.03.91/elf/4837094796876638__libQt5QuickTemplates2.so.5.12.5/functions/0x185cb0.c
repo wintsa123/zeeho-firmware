@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::setKeepMouseGrab。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::setKeepMouseGrab
 // address: 0x185cb0

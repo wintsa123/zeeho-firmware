@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x24 处的字段。
 // rea decompile_all
 // name: BIO_get_shutdown
 // address: 0x193dbc

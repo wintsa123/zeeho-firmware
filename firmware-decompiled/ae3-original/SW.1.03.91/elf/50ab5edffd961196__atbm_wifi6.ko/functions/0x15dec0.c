@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、del_timer_sync 的调用。
 // rea decompile_all
 // name: atbm_multicast_stop_work
 // address: 0x15dec0

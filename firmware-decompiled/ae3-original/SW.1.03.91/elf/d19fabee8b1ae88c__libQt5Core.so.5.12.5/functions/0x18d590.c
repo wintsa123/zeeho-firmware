@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStringList_contains，不传入参数。
 // rea decompile_all
 // name: QtPrivate::QStringList_contains
 // address: 0x18d590

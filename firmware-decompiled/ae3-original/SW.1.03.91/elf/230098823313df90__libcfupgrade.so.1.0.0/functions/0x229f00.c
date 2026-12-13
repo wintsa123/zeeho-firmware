@@ -1,3 +1,4 @@
+// 功能：析构 ICPPropertyListener 对象。
 // rea decompile_all
 // name: mmi::cp::ICPPropertyListener::~ICPPropertyListener
 // address: 0x229f00

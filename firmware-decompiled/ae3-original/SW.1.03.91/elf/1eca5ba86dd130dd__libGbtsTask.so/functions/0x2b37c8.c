@@ -1,3 +1,4 @@
+// 功能：判断是否为 avrcp_connected。
 // rea decompile_all
 // name: is_avrcp_connected
 // address: 0x2b37c8

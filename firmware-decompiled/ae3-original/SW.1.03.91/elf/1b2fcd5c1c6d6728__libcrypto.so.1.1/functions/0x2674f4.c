@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_sk_new_reserve。
 // rea decompile_all
 // name: OPENSSL_sk_new
 // address: 0x2674f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、config_write_not2file 的调用。
 // rea decompile_all
 // name: config_write_int_not2file
 // address: 0x257ab8

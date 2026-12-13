@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromContext。
 // rea decompile_all
 // name: QOpenGLConfig::Gpu::fromContext
 // address: 0x1e3e30

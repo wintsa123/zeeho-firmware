@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x40。
 // rea decompile_all
 // name: AudioAMRD_GAIN_pitch_sharpening
 // address: 0x10c6d0

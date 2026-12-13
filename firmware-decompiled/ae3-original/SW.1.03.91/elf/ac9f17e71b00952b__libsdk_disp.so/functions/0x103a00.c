@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 aut_hwd_layer_close 的调用。
 // rea decompile_all
 // name: android::HwDisplay::aut_hwd_layer_release
 // address: 0x103a00

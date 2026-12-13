@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x170) 的值。
 // rea decompile_all
 // name: QOpenGLWindow::shareContext
 // address: 0x2353a4

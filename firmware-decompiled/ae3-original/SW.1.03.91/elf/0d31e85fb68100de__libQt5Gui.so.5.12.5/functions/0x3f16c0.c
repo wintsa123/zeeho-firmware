@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 z_deflate 的调用。
 // rea decompile_all
 // name: FUN_003f16c0
 // address: 0x3f16c0

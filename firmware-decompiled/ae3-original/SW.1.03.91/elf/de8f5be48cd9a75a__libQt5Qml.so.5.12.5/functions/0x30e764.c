@@ -1,3 +1,4 @@
+// 功能：QQmlAbstractBinding：添加 ToObject。
 // rea decompile_all
 // name: QQmlAbstractBinding::addToObject
 // address: 0x30e764

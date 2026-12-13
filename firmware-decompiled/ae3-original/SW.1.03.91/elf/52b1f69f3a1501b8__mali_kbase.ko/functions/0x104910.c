@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_region_tracker_find_region_enclosing_address 的调用。
 // rea decompile_all
 // name: kbase_sticky_resource_release
 // address: 0x104910

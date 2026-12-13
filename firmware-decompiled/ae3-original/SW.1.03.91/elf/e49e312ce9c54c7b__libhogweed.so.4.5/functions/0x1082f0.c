@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_rsa_private_key_prepare，不传入参数。
 // rea decompile_all
 // name: nettle_rsa_private_key_prepare
 // address: 0x1082f0

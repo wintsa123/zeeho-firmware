@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00120c44，不传入参数。
 // rea decompile_all
 // name: FcConfigParseAndLoad
 // address: 0x122e24

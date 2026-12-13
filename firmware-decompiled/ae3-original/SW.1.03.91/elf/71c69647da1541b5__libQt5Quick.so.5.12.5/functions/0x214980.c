@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::transform。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::transform
 // address: 0x214980

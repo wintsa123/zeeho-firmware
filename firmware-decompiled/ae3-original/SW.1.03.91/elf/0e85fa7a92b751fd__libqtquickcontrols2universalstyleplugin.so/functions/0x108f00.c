@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTheme::setFont。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTheme::setFont
 // address: 0x108f00

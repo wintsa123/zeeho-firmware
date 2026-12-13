@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vp9TreeProbsFromDistribution。
 // rea decompile_all
 // name: Vp9TreeProbsFromDistribution
 // address: 0x104d80

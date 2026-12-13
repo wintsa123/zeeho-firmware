@@ -1,3 +1,4 @@
+// 功能：ios_base：交换内部状态。
 // rea decompile_all
 // name: std::ios_base::_M_swap
 // address: 0x1ba370

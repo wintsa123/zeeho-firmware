@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MD5_Init、MD5_Update 的调用。
 // rea decompile_all
 // name: DNSDigest_ConstructHMACKeyfromBase64
 // address: 0x294478

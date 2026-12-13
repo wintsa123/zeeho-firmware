@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vLogWarning、vLogError 的调用。
 // rea decompile_all
 // name: FUN_0041d70c
 // address: 0x41d70c

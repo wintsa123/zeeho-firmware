@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlScriptString::isEmpty、QQmlExpression::QQmlExpression 的调用。
 // rea decompile_all
 // name: FUN_00234a00
 // address: 0x234a00

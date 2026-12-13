@@ -1,3 +1,4 @@
+// 功能：StyledWriter：写入 CommentBeforeValue。
 // rea decompile_all
 // name: Json::StyledWriter::writeCommentBeforeValue
 // address: 0x2f99c0

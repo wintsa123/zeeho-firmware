@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::hasShrunk 的调用。
 // rea decompile_all
 // name: FUN_0026ccf4
 // address: 0x26ccf4

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QAbstractItemModel::submit
 // address: 0x2993bc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickItem::keyPressEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickItem::keyPressEvent
 // address: 0x1045c0

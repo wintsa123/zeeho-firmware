@@ -1,3 +1,4 @@
+// 功能：将调用转交给 released。
 // rea decompile_all
 // name: QQuickTextField::released
 // address: 0x1818e0

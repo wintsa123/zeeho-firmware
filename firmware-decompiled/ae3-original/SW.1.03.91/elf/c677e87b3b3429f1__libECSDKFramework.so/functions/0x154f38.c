@@ -1,3 +1,4 @@
+// 功能：析构 ECBadVarCast 对象。
 // rea decompile_all
 // name: ECBadVarCast::~ECBadVarCast
 // address: 0x154f38

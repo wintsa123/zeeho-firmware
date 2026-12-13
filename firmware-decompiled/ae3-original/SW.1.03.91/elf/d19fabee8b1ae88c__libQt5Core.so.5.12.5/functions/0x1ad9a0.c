@@ -1,3 +1,4 @@
+// 功能：ResultStoreBase：更新 InsertIndex。
 // rea decompile_all
 // name: QtPrivate::ResultStoreBase::updateInsertIndex
 // address: 0x1ad9a0

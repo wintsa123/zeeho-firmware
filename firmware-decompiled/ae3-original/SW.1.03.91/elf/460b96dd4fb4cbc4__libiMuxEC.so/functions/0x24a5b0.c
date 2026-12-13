@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 2 处的操作。
 // rea decompile_all
 // name: evp_pkey_set_cb_translate
 // address: 0x24a5b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 recv_packet，不传入参数。
 // rea decompile_all
 // name: recv_packet
 // address: 0x1ebe70

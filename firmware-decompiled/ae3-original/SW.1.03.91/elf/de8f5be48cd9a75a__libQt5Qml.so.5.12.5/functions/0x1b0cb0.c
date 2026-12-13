@@ -1,3 +1,4 @@
+// 功能：将调用转交给 metaObjectRevision。
 // rea decompile_all
 // name: QQmlType::metaObjectRevision
 // address: 0x1b0cb0

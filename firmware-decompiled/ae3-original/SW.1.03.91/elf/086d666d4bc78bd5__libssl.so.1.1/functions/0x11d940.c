@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ERR_add_error_data。
 // rea decompile_all
 // name: <EXTERNAL>::ERR_add_error_data
 // address: 0x11d940

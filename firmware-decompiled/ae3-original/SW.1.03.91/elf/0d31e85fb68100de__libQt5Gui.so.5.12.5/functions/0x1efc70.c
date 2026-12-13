@@ -1,3 +1,4 @@
+// 功能：将调用转交给 surfaceForWindow。
 // rea decompile_all
 // name: QVulkanInstance::surfaceForWindow
 // address: 0x1efc70

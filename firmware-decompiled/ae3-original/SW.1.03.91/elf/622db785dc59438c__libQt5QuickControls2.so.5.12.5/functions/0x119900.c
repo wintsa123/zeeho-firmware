@@ -1,3 +1,4 @@
+// 功能：QQuickIconImagePrivate：更新 FillMode。
 // rea decompile_all
 // name: QQuickIconImagePrivate::updateFillMode
 // address: 0x119900

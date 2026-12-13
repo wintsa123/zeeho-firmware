@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScSspCompareInd 消息。
 // rea decompile_all
 // name: CsrBtScSspCompareIndSer
 // address: 0x4a949c

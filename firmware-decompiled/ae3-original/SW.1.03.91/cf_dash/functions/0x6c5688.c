@@ -1,3 +1,4 @@
+// 功能：发出 SettingData 的 isMetricChanged 信号。
 // rea decompile_all
 // name: SettingData::isMetricChanged
 // address: 0x6c5688

@@ -1,3 +1,4 @@
+// 功能：调用 FbmRequestPicture 并返回其结果。
 // rea decompile_all
 // name: FbmRequestPicture
 // address: 0x1038d0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDirIterator::QDirIterator。
 // rea decompile_all
 // name: <EXTERNAL>::QDirIterator::QDirIterator
 // address: 0x42eb10

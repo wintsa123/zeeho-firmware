@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 timerfd_settime 的调用。
 // rea decompile_all
 // name: FUN_00107f9c
 // address: 0x107f9c

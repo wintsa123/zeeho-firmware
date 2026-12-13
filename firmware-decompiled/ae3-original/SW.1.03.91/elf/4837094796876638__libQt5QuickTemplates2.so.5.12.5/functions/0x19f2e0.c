@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a1790。
 // rea decompile_all
 // name: QQuickControl::verticalPadding
 // address: 0x19f2e0

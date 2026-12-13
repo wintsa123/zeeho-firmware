@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitWidth。
 // rea decompile_all
 // name: QQuickItem::implicitWidth
 // address: 0x209e90

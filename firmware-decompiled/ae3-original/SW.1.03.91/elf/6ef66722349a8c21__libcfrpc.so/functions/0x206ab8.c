@@ -1,3 +1,4 @@
+// 功能：返回表达式 this[0x3c] 的值。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_mutex::enabled
 // address: 0x206ab8

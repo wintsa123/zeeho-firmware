@@ -1,3 +1,4 @@
+// 功能：构造 QQuickParticleDataHeap 对象。
 // rea decompile_all
 // name: QQuickParticleDataHeap::QQuickParticleDataHeap
 // address: 0x13b450

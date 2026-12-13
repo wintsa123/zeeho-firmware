@@ -1,3 +1,4 @@
+// 功能：构造 QDragMoveEvent 对象。
 // rea decompile_all
 // name: QDragMoveEvent::QDragMoveEvent
 // address: 0x1eedb0

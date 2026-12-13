@@ -1,3 +1,4 @@
+// 功能：QQmlTypeLoader：判断是否为 TypeLoaded。
 // rea decompile_all
 // name: QQmlTypeLoader::isTypeLoaded
 // address: 0x2e5c88

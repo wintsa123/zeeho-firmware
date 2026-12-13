@@ -1,3 +1,4 @@
+// 功能：调用 strerror 并返回其结果。
 // rea decompile_all
 // name: pcap_strerror
 // address: 0x10efc4

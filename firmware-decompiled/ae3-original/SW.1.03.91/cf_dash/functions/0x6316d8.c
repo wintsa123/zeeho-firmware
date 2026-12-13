@@ -1,3 +1,4 @@
+// 功能：调用 PasswordUnlockData::passwordChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006316d8
 // address: 0x6316d8

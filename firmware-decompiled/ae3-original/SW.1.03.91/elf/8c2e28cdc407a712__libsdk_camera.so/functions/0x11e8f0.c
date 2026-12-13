@@ -1,3 +1,4 @@
+// 功能：RecordCamera：设置 时长。
 // rea decompile_all
 // name: RecordCamera::setDuration
 // address: 0x11e8f0

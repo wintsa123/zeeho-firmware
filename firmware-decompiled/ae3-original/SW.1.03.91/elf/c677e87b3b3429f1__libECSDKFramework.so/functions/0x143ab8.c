@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 OTAUpdateProgress 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onOTAUpdateProgress
 // address: 0x143ab8

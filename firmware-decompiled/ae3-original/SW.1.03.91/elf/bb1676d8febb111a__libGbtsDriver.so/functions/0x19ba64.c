@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、syscall 的调用。
 // rea decompile_all
 // name: bluez_open
 // address: 0x19ba64

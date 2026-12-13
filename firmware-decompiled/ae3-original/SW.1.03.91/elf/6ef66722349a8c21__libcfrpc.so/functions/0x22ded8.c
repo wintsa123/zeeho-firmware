@@ -1,3 +1,4 @@
+// 功能：析构 invalid_service_owner 对象。
 // rea decompile_all
 // name: asio::invalid_service_owner::~invalid_service_owner
 // address: 0x22ded8

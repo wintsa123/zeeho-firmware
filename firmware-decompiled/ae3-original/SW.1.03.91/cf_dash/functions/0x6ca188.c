@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 drivingRecordHornCaptureDataUpdated 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::drivingRecordHornCaptureDataUpdated
 // address: 0x6ca188

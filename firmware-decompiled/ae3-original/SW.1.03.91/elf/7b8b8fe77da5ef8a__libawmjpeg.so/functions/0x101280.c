@@ -1,3 +1,4 @@
+// 功能：调用 JpegGetSos 并返回其结果。
 // rea decompile_all
 // name: JpegGetSos
 // address: 0x101280

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 RAND_seed、ECDSA_do_sign_ex 的调用。
 // rea decompile_all
 // name: ECDSA_sign_ex
 // address: 0x233648

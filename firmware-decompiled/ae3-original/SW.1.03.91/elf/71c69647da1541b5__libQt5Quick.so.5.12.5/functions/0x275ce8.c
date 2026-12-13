@@ -1,3 +1,4 @@
+// 功能：QSGShaderSourceBuilder：移除 Version。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::removeVersion
 // address: 0x275ce8

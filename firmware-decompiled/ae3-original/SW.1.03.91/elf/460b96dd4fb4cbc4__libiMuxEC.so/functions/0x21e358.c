@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CRYPTO_get_locked_mem_functions
 // address: 0x21e358

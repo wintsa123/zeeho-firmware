@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: BIO_fd_non_fatal_error
 // address: 0x1976e4

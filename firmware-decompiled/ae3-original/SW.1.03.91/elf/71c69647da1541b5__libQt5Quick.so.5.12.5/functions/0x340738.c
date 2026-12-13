@@ -1,3 +1,4 @@
+// 功能：调用 QQuickWindowQmlImpl::visibleChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00340738
 // address: 0x340738

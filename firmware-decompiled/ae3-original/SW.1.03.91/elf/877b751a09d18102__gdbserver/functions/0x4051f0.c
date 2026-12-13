@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pwrite。
 // rea decompile_all
 // name: <EXTERNAL>::pwrite
 // address: 0x4051f0

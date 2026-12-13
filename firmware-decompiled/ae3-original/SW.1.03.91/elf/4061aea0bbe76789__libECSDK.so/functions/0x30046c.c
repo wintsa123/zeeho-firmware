@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_erase、_M_get_insert_unique_pos 的调用。
 // rea decompile_all
 // name: FUN_0030046c
 // address: 0x30046c

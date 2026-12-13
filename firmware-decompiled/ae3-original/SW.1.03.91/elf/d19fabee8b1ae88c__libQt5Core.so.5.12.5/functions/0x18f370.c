@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_error_string。
 // rea decompile_all
 // name: qt_error_string
 // address: 0x18f370

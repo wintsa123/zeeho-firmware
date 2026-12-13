@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveOTAResultFile。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::moveOTAResultFile
 // address: 0x1ea910

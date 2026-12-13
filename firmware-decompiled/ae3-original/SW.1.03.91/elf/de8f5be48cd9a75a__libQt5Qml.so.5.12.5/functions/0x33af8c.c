@@ -1,3 +1,4 @@
+// 功能：QQmlTableInstanceModel：判断是否为 DoneIncubating。
 // rea decompile_all
 // name: QQmlTableInstanceModel::isDoneIncubating
 // address: 0x33af8c

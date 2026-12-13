@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reverse_bytes，不传入参数。
 // rea decompile_all
 // name: reverse_bytes
 // address: 0x2364c0

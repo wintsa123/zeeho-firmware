@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_avail_update，不传入参数。
 // rea decompile_all
 // name: pcm_avail_update
 // address: 0x135da0

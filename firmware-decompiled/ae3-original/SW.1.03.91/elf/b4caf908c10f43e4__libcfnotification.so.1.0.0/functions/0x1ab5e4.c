@@ -1,3 +1,4 @@
+// 功能：调用 operator_new 分配对象存储空间。
 // rea decompile_all
 // name: std::_Construct<mmi::notification::NotificationInfo,mmi::notification::NotificationInfo_const&>
 // address: 0x1ab5e4

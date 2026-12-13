@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pbap_download_by_offset。
 // rea decompile_all
 // name: <EXTERNAL>::pbap_download_by_offset
 // address: 0x11a340

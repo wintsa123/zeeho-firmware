@@ -1,3 +1,4 @@
+// 功能：QOpenGLContext：设置 TextureFunctions。
 // rea decompile_all
 // name: QOpenGLContext::setTextureFunctions
 // address: 0x232154

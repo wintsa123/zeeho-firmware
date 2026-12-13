@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_get_cipher 的调用。
 // rea decompile_all
 // name: dtls1_get_cipher
 // address: 0x218ea0

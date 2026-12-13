@@ -1,3 +1,4 @@
+// 功能：Codegen：创建 UnitForLoading。
 // rea decompile_all
 // name: QV4::Compiler::Codegen::createUnitForLoading
 // address: 0x1b45b0

@@ -1,3 +1,4 @@
+// 功能：构造 ECAudioDelay 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDelay::ECAudioDelay
 // address: 0x136020

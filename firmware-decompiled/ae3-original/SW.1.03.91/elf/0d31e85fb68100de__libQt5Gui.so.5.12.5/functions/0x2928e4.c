@@ -1,3 +1,4 @@
+// 功能：QTextLayout：设置 位置。
 // rea decompile_all
 // name: QTextLayout::setPosition
 // address: 0x2928e4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Util_printService 的调用。
 // rea decompile_all
 // name: Util_printServiceList
 // address: 0x42629c

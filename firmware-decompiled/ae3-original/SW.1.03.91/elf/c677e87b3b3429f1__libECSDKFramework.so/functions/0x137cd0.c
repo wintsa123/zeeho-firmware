@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：处理 OpenFileTransport。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::handleOpenFileTransport
 // address: 0x137cd0

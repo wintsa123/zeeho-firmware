@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScAuthenticateCfm 消息。
 // rea decompile_all
 // name: CsrBtScAuthenticateCfmSer
 // address: 0x4ab98c

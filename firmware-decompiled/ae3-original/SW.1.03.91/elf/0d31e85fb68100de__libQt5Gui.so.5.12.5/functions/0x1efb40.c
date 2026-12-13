@@ -1,3 +1,4 @@
+// 功能：QTextInlineObject：设置 Ascent。
 // rea decompile_all
 // name: QTextInlineObject::setAscent
 // address: 0x1efb40

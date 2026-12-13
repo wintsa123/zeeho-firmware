@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::runtime_error::what。
 // rea decompile_all
 // name: nlohmann::detail::exception::what
 // address: 0x2e1358

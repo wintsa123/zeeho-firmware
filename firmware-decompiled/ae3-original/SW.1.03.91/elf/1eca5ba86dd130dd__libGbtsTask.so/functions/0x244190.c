@@ -1,3 +1,4 @@
+// 功能：读取 uint8。
 // rea decompile_all
 // name: read_uint8
 // address: 0x244190

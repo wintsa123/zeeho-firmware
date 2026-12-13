@@ -1,3 +1,4 @@
+// 功能：new_allocator：返回可容纳的最大元素数。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::max_size
 // address: 0x21a50c

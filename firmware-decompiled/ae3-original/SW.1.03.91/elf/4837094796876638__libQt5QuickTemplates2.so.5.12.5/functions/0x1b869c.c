@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Z。
 // rea decompile_all
 // name: QQuickPopup::setZ
 // address: 0x1b869c

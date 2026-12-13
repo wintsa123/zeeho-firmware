@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_add_dirent，不传入参数。
 // rea decompile_all
 // name: fuse_add_dirent
 // address: 0x107970

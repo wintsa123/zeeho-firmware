@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_quick_shortcut_context_matcher。
 // rea decompile_all
 // name: <EXTERNAL>::qt_quick_shortcut_context_matcher
 // address: 0x132100

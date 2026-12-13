@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 ECSDKFrameWork::IECSDKListener::~IECSDKListener。
 // rea decompile_all
 // name: <EXTERNAL>::ECSDKFrameWork::IECSDKListener::~IECSDKListener
 // address: 0x40cab0

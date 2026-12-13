@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sdp_uint16_r，不传入参数。
 // rea decompile_all
 // name: sdp_uint16_r
 // address: 0x245f70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::QVariant、QObject::setProperty 的调用。
 // rea decompile_all
 // name: QQmlTableInstanceModel::incubatorStatusChanged
 // address: 0x33b8bc

@@ -1,3 +1,4 @@
+// 功能：exception_ptr：交换对象内容。
 // rea decompile_all
 // name: std::__exception_ptr::exception_ptr::swap
 // address: 0x19abd0

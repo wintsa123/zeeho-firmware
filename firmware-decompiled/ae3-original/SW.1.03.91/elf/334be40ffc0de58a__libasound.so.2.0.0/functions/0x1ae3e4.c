@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_get_string、strlen 的调用。
 // rea decompile_all
 // name: FUN_001ae3e4
 // address: 0x1ae3e4

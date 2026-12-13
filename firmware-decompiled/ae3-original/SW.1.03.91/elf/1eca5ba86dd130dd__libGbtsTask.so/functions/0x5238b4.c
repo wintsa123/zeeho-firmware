@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrIpSocketRawBindCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketRawBindCfmDes
 // address: 0x5238b4

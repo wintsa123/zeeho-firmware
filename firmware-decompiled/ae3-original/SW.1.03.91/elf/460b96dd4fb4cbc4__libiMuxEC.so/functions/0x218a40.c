@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dtls1_set_message_header、dtls1_buffer_message 的调用。
 // rea decompile_all
 // name: FUN_00218a40
 // address: 0x218a40

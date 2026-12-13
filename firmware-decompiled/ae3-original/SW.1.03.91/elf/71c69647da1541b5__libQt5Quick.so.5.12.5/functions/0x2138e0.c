@@ -1,3 +1,4 @@
+// 功能：将调用转交给 separateSelection。
 // rea decompile_all
 // name: QQuickTextInputPrivate::separateSelection
 // address: 0x2138e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 target_type。
 // rea decompile_all
 // name: asio::execution::detail::any_executor_base::target_type
 // address: 0x1e1730

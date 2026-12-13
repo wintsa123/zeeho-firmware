@@ -1,3 +1,4 @@
+// 功能：初始化 process_info_sysdep。
 // rea decompile_all
 // name: init_process_info_sysdep
 // address: 0x438974

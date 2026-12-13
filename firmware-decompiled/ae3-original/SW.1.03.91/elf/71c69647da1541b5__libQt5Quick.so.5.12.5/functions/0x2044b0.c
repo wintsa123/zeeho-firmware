@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMoving。
 // rea decompile_all
 // name: QQuickFlickable::isMoving
 // address: 0x2044b0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inflateResetKeep 的调用。
 // rea decompile_all
 // name: inflateReset
 // address: 0x106f44

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rgba。
 // rea decompile_all
 // name: QColor::rgba
 // address: 0x1ee9d0

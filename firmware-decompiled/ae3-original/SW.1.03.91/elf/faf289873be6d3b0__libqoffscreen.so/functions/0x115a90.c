@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformBackingStore::composeAndFlush。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformBackingStore::composeAndFlush
 // address: 0x115a90

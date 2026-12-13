@@ -1,3 +1,4 @@
+// 功能：将调用转交给 endsWith，不传入参数。
 // rea decompile_all
 // name: QString::endsWith
 // address: 0x18a3a0

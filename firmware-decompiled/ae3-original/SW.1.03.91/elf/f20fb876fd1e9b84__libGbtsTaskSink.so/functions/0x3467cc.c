@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 pbapAppInstData + 0xc。
 // rea decompile_all
 // name: pbap_get_current_addr
 // address: 0x3467cc

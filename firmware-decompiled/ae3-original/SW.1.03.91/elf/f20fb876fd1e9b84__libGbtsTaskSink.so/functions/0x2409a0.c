@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpTgSetVolumeIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpTgSetVolumeIndSend
 // address: 0x2409a0

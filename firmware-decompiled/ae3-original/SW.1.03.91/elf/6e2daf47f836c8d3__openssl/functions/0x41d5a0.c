@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_STORE_CTX_init。
 // rea decompile_all
 // name: <EXTERNAL>::X509_STORE_CTX_init
 // address: 0x41d5a0

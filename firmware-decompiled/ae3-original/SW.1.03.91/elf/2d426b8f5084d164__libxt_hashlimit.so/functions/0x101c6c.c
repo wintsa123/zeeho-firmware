@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 60000 写入 pcVar8 偏移 0x28 处的操作。
 // rea decompile_all
 // name: FUN_00101c6c
 // address: 0x101c6c

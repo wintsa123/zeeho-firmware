@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioFLAC_stream_decoder_flush，不传入参数。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_flush
 // address: 0x103f60

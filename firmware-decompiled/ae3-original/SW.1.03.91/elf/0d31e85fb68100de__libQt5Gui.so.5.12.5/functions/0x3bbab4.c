@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 尺寸。
 // rea decompile_all
 // name: QOpenGLTexture::setSize
 // address: 0x3bbab4

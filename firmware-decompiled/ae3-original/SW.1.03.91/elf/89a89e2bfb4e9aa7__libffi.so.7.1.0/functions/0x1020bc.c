@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ffi_prep_closure_loc 的调用。
 // rea decompile_all
 // name: ffi_prep_raw_closure_loc
 // address: 0x1020bc

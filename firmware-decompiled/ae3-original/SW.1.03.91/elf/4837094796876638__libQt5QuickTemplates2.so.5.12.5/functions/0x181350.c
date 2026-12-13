@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAccessibleAttached::readOnlyChanged。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAccessibleAttached::readOnlyChanged
 // address: 0x181350

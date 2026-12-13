@@ -1,3 +1,4 @@
+// 功能：unordered_map：返回元素数量。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::OperateID,mmi::audio::AudioEffectConfig,std::hash<mmi::audio::OperateID>,std::equal_to<mmi::audio::OperateID>,std::allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>>::size
 // address: 0x1f05a0

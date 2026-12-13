@@ -1,3 +1,4 @@
+// 功能：将调用转交给 engine_table_unregister，不传入参数。
 // rea decompile_all
 // name: engine_table_unregister
 // address: 0x192ae0

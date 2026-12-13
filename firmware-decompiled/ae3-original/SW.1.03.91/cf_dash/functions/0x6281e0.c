@@ -1,3 +1,4 @@
+// 功能：调用 NotifyData::isNfcBlackChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006281e0
 // address: 0x6281e0

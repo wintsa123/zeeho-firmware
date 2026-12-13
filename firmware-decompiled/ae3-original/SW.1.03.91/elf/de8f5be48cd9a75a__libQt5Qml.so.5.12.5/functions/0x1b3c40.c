@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mark。
 // rea decompile_all
 // name: QV4::PersistentValueStorage::mark
 // address: 0x1b3c40

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLPaintDevice::setSize。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLPaintDevice::setSize
 // address: 0x2155d0

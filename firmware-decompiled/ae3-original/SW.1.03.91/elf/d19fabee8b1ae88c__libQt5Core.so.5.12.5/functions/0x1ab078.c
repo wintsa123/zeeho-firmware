@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryState。
 // rea decompile_all
 // name: QFutureInterfaceBase::isFinished
 // address: 0x1ab078

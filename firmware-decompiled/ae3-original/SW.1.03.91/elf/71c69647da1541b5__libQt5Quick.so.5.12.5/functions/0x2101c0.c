@@ -1,3 +1,4 @@
+// 功能：析构 QSGContext 对象。
 // rea decompile_all
 // name: QSGContext::~QSGContext
 // address: 0x2101c0

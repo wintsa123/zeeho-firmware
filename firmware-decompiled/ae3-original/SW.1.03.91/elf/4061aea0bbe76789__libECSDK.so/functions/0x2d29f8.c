@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usb_read、check_header 的调用。
 // rea decompile_all
 // name: FUN_002d29f8
 // address: 0x2d29f8

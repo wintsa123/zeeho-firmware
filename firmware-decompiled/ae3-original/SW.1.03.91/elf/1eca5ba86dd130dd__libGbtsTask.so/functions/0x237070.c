@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslSendCmSdcAttributeReq，不传入参数。
 // rea decompile_all
 // name: CsrBtBslSendCmSdcAttributeReq
 // address: 0x237070

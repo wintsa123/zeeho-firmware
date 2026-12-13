@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: Check_Parity_Pitch
 // address: 0x106fe8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QSGAbstractRenderer::deviceRect。
 // rea decompile_all
 // name: QSGMaterialShader::RenderState::deviceRect
 // address: 0x25f208

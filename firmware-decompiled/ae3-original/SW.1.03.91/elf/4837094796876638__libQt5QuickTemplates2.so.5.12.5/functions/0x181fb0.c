@@ -1,3 +1,4 @@
+// 功能：QQuickControl：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickControl::mouseReleaseEvent
 // address: 0x181fb0

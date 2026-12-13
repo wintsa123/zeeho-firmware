@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QCryptographicHash、addData 的调用。
 // rea decompile_all
 // name: QCryptographicHash::hash
 // address: 0x1d35d0

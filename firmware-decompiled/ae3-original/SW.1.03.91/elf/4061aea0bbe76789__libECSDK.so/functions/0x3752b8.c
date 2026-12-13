@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_extract_wday_or_month 的调用。
 // rea decompile_all
 // name: std::__cxx11::time_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>::do_get_monthname
 // address: 0x3752b8

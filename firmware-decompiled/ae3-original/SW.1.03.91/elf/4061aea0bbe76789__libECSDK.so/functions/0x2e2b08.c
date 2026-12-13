@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(param_1 + 0x184) == 1 的值。
 // rea decompile_all
 // name: usb_with_aoa
 // address: 0x2e2b08

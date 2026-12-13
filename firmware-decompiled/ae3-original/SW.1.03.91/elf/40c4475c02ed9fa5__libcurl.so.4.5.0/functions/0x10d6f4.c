@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 curl_formfree 的调用。
 // rea decompile_all
 // name: curl_formfree
 // address: 0x10d6f4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、regulator_disable 的调用。
 // rea decompile_all
 // name: sunxi_set_host_vbus
 // address: 0x100ac8

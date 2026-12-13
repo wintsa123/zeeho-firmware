@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_MONT_CTX_free、BN_clear_free 的调用。
 // rea decompile_all
 // name: FUN_001e1048
 // address: 0x1e1048

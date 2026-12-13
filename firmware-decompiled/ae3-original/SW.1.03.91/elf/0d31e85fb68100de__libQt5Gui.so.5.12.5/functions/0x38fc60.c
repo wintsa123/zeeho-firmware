@@ -1,3 +1,4 @@
+// 功能：QShaderNode：添加 Rule。
 // rea decompile_all
 // name: QShaderNode::addRule
 // address: 0x38fc60

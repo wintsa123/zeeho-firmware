@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reserve_map_at_back。
 // rea decompile_all
 // name: std::deque<awstreamplayer::AWStreamPlayerImpl::videoData_,std::allocator<awstreamplayer::AWStreamPlayerImpl::videoData_>>::_M_reserve_map_at_back
 // address: 0x107330

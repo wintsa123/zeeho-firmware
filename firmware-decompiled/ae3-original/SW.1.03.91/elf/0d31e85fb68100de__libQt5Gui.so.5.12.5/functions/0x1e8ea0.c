@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sizeValues。
 // rea decompile_all
 // name: QCss::ValueExtractor::sizeValues
 // address: 0x1e8ea0

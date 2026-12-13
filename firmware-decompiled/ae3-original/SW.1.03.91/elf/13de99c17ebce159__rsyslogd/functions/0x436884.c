@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getsockname、__errno_location 的调用。
 // rea decompile_all
 // name: sd_is_socket_unix
 // address: 0x436884

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_params_slave 的调用。
 // rea decompile_all
 // name: FUN_00184138
 // address: 0x184138

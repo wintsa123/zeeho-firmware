@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00364b50、FUN_00364d14。
 // rea decompile_all
 // name: QRegion::rects
 // address: 0x361cd0

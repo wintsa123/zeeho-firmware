@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_sexp_iterator_assoc、nettle_mpz_set_sexp 的调用。
 // rea decompile_all
 // name: nettle_rsa_keypair_from_sexp_alist
 // address: 0x10dd68

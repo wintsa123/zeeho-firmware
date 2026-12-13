@@ -1,3 +1,4 @@
+// 功能：OTAManager：创建 CheckUpdateRequest。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::createCheckUpdateRequest
 // address: 0x1ec970

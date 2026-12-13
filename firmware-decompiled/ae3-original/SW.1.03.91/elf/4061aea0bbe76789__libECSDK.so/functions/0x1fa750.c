@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：启用 DownloadPhoneAppAudio。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::enableDownloadPhoneAppAudio
 // address: 0x1fa750

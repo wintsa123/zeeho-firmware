@@ -1,3 +1,4 @@
+// 功能：QGuiApplicationPrivate：更新 FilteredScreenOrientation。
 // rea decompile_all
 // name: QGuiApplicationPrivate::updateFilteredScreenOrientation
 // address: 0x20cd30

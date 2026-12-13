@@ -1,3 +1,4 @@
+// 功能：析构 QQuickComboBox 对象。
 // rea decompile_all
 // name: QQuickComboBox::~QQuickComboBox
 // address: 0x186a70

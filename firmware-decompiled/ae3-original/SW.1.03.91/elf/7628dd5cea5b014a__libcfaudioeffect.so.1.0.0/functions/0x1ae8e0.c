@@ -1,3 +1,4 @@
+// 功能：调用 operator_cast_to_unsigned_int 并返回其结果。
 // rea decompile_all
 // name: std::__atomic_base::operator.cast.to.unsigned_int
 // address: 0x1ae8e0

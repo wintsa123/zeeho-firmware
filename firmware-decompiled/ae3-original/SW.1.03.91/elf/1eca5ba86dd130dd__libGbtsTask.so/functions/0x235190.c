@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfCancelAcceptOnConnectingChannel，不传入参数。
 // rea decompile_all
 // name: CsrBtHfCancelAcceptOnConnectingChannel
 // address: 0x235190

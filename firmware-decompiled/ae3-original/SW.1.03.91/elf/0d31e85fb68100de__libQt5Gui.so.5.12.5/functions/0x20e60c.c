@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::tabletDevicePoint。
 // rea decompile_all
 // name: FUN_0020e60c
 // address: 0x20e60c

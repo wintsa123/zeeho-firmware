@@ -1,3 +1,4 @@
+// 功能：将调用转交给 focusInEvent。
 // rea decompile_all
 // name: QQuickControl::focusInEvent
 // address: 0x1820a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::atomic<mmi::cp::CpMcuHandler::ReadState>::store
 // address: 0x22e070

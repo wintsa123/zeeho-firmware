@@ -1,3 +1,4 @@
+// 功能：QFutureInterfaceBase：设置 ExpectedResultCount。
 // rea decompile_all
 // name: QFutureInterfaceBase::setExpectedResultCount
 // address: 0x1ab2bc

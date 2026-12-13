@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getInstrumentUnit。
 // rea decompile_all
 // name: mmi::settings::SettingsManagerService::getInstrumentUnit
 // address: 0x1912d0

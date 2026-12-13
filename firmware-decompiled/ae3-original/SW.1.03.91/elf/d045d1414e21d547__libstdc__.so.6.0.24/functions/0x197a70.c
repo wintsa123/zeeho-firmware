@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __throw_ios_failure。
 // rea decompile_all
 // name: std::__throw_ios_failure
 // address: 0x197a70

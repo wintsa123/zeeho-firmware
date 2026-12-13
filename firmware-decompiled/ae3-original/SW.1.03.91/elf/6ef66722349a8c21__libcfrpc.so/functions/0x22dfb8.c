@@ -1,3 +1,4 @@
+// 功能：析构 multiple_exceptions 对象。
 // rea decompile_all
 // name: asio::multiple_exceptions::~multiple_exceptions
 // address: 0x22dfb8

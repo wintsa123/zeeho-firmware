@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(this + 0x38) & 3 的值。
 // rea decompile_all
 // name: QGradient::coordinateMode
 // address: 0x2f0090

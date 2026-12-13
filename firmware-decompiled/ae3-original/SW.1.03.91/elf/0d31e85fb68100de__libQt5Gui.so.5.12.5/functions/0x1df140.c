@@ -1,3 +1,4 @@
+// 功能：Parser：解析 HexColor。
 // rea decompile_all
 // name: QCss::Parser::parseHexColor
 // address: 0x1df140

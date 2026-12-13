@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::BaseService::start。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::BaseService::start
 // address: 0x195560

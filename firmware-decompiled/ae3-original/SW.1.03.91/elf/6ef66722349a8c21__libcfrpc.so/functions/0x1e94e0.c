@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::thread_info_base::deallocate<asio::detail::thread_info_base::executor_function_tag>
 // address: 0x1e94e0

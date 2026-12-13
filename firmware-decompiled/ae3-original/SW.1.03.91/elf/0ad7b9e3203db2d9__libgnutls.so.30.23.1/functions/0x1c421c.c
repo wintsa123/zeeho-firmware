@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_x509_aia_deinit
 // address: 0x1c421c

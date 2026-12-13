@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvrcpTgGetTotalNumberOfItemsInd 消息。
 // rea decompile_all
 // name: CsrBtAvrcpTgGetTotalNumberOfItemsIndSer
 // address: 0x426008

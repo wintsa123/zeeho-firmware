@@ -1,3 +1,4 @@
+// 功能：判断是否为 cp_uuid。
 // rea decompile_all
 // name: is_cp_uuid
 // address: 0x362c20

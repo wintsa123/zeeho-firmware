@@ -1,3 +1,4 @@
+// 功能：Value：判断是否为 Int。
 // rea decompile_all
 // name: Json::Value::isInt
 // address: 0x119888

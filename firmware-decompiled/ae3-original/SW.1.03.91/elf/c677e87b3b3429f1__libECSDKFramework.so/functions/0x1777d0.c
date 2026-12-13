@@ -1,3 +1,4 @@
+// 功能：ECSDKToolKitImpl：发送 PhoneControlCarResult。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKToolKitImpl::sendPhoneControlCarResult
 // address: 0x1777d0

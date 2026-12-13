@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtIpConverterInit，不传入参数。
 // rea decompile_all
 // name: CsrBtIpConverterInit
 // address: 0x23c1f0

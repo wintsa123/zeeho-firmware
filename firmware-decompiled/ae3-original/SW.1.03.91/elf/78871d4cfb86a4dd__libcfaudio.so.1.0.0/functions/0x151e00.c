@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::vector<cfcp_adv_channel_t,std::allocator<cfcp_adv_channel_t>>::_M_range_initialize<cfcp_adv_channel_t_const*>
 // address: 0x151e00

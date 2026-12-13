@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、gnutls_priority_set_direct 的调用。
 // rea decompile_all
 // name: SSL_connect
 // address: 0x10377c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_00236b88 的值。
 // rea decompile_all
 // name: std::locale::facet::_S_get_c_name
 // address: 0x1a24a8

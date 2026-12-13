@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mp4Getbits、Mp4Showbits 的调用。
 // rea decompile_all
 // name: Mp4H263GetMVdata
 // address: 0x113d90

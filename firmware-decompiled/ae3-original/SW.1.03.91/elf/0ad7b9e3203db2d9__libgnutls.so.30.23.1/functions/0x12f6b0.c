@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_cipher_add_auth，不传入参数。
 // rea decompile_all
 // name: gnutls_cipher_add_auth
 // address: 0x12f6b0

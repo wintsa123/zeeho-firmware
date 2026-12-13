@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FcObjectSetCreate、FcObjectSetAdd 的调用。
 // rea decompile_all
 // name: FcObjectSetVaBuild
 // address: 0x11758c

@@ -1,3 +1,4 @@
+// 功能：QPdfWriter：设置 Margins。
 // rea decompile_all
 // name: QPdfWriter::setMargins
 // address: 0x358598

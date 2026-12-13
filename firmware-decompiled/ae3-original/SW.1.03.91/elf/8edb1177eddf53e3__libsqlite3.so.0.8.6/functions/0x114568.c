@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_1 写入 DAT_001cb814 的操作。
 // rea decompile_all
 // name: sqlite3_enable_shared_cache
 // address: 0x114568

@@ -1,3 +1,4 @@
+// 功能：解引用 __normal_iterator 以访问所指对象。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<std::function<void(bool_const&)>*,std::vector<std::function<void(bool_const&)>,std::allocator<std::function<void(bool_const&)>>>>::operator*
 // address: 0x1b4250

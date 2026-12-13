@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unlocked，不传入参数。
 // rea decompile_all
 // name: QPlatformGraphicsBuffer::unlocked
 // address: 0x1e64a0

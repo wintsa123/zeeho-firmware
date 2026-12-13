@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::detail::conditionally_enabled_event::maybe_unlock_and_signal_one
 // address: 0x206d4c

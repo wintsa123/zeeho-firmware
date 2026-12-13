@@ -1,3 +1,4 @@
+// 功能：将调用转交给 languageToCode，不传入参数。
 // rea decompile_all
 // name: QLocalePrivate::languageToCode
 // address: 0x185ab0

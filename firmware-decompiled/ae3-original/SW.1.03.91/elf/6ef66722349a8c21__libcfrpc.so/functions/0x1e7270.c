@@ -1,3 +1,4 @@
+// 功能：析构 basic_stream_socket 对象。
 // rea decompile_all
 // name: asio::basic_stream_socket<asio::local::stream_protocol,asio::any_io_executor>::~basic_stream_socket
 // address: 0x1e7270

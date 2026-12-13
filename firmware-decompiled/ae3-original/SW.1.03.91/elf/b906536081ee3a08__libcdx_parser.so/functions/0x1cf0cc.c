@@ -1,3 +1,4 @@
+// 功能：销毁 PlsList。
 // rea decompile_all
 // name: destroyPlsList
 // address: 0x1cf0cc

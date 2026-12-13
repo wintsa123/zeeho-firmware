@@ -1,3 +1,4 @@
+// 功能：将调用转交给 installRV。
 // rea decompile_all
 // name: CarbitECSDK::RVMirror::installRV
 // address: 0x1e4bd0

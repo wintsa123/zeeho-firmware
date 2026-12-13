@@ -1,3 +1,4 @@
+// 功能：valarray：返回元素数量。
 // rea decompile_all
 // name: std::valarray<unsigned_long>::size
 // address: 0x1aa818

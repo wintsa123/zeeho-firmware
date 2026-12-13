@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：重置 InputMethod。
 // rea decompile_all
 // name: QQuickTextInputPrivate::resetInputMethod
 // address: 0x213b90

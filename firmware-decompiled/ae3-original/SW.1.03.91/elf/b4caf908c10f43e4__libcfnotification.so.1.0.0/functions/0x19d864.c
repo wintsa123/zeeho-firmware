@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lock_guard、shared_ptr 的调用。
 // rea decompile_all
 // name: mmi::utils::FutureHolder::cacheFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // address: 0x19d864

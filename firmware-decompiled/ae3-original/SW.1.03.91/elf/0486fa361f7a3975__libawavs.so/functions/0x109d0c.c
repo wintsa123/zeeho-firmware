@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FbmRequestBuffer、FbmReturnBuffer 的调用。
 // rea decompile_all
 // name: AvsGetEmptyFrameBuf
 // address: 0x109d0c

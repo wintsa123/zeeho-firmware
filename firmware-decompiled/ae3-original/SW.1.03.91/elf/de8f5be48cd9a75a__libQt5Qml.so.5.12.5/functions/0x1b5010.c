@@ -1,3 +1,4 @@
+// 功能：QAbstractAnimationJob：更新 状态。
 // rea decompile_all
 // name: QAbstractAnimationJob::updateState
 // address: 0x1b5010

@@ -1,3 +1,4 @@
+// 功能：CameraHardware：设置 AutoFocusRange。
 // rea decompile_all
 // name: android::CameraHardware::setAutoFocusRange
 // address: 0x11f990

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 post_immediate_completion。
 // rea decompile_all
 // name: asio::detail::scheduler::post_immediate_completion
 // address: 0x1ecb90

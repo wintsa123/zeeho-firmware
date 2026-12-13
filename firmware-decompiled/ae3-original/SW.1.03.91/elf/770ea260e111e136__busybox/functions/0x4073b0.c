@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 regerror。
 // rea decompile_all
 // name: <EXTERNAL>::regerror
 // address: 0x4073b0

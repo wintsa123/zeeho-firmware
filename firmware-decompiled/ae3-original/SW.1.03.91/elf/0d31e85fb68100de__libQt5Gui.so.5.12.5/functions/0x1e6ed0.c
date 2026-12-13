@@ -1,3 +1,4 @@
+// 功能：析构 QTextCursor 对象。
 // rea decompile_all
 // name: QTextCursor::~QTextCursor
 // address: 0x1e6ed0

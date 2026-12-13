@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sk_find、sk_value 的调用。
 // rea decompile_all
 // name: FUN_002c99fc
 // address: 0x2c99fc

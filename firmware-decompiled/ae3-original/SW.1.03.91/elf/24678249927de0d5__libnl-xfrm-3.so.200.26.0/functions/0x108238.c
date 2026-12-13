@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_cmp
 // address: 0x108238

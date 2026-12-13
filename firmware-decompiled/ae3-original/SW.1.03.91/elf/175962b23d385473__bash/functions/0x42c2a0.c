@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0042c20c。
 // rea decompile_all
 // name: coproc_flush
 // address: 0x42c2a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTheme::QQuickTheme。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTheme::QQuickTheme
 // address: 0x10fdc0

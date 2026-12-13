@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evp_pkey_set_cb_translate，不传入参数。
 // rea decompile_all
 // name: evp_pkey_set_cb_translate
 // address: 0x194800

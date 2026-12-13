@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vp8_vbv_update_read_pointer、vp8_request_frame_memory 的调用。
 // rea decompile_all
 // name: vp8_parse_keyFrame_info
 // address: 0x108f30

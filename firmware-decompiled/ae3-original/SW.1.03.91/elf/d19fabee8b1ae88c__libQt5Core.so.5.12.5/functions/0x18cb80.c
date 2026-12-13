@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：设置 类型。
 // rea decompile_all
 // name: QEasingCurve::setType
 // address: 0x18cb80

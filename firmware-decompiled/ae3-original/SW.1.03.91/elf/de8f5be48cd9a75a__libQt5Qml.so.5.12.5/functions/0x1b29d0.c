@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaType::constructExtended。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaType::constructExtended
 // address: 0x1b29d0

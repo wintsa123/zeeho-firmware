@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrUcs2ByteStrLen，不传入参数。
 // rea decompile_all
 // name: CsrUcs2ByteStrLen
 // address: 0x243540

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DC_CVAU、DataSynchronizationBarrier 的调用。
 // rea decompile_all
 // name: thunk_FUN_001056b0
 // address: 0x1056a8

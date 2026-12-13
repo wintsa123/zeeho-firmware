@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerController 日志“stop_boot_animation success”。
 // rea decompile_all
 // name: FUN_005f8fc0
 // address: 0x5f8fc0

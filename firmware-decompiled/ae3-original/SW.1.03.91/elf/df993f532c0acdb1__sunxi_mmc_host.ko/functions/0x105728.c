@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、device_remove_file 的调用。
 // rea decompile_all
 // name: mmc_remove_sys_fs
 // address: 0x105728

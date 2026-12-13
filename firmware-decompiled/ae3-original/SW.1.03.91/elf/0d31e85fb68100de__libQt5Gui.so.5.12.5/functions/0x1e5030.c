@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 Brush。
 // rea decompile_all
 // name: QPdfEngine::setBrush
 // address: 0x1e5030

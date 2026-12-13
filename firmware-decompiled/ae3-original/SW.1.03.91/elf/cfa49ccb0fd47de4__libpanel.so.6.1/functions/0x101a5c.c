@@ -1,3 +1,4 @@
+// 功能：显示 panel。
 // rea decompile_all
 // name: show_panel
 // address: 0x101a5c

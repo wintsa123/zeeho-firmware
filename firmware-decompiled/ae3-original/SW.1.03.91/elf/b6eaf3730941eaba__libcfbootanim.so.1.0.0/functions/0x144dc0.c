@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::boot_animation::BootAnimationPowerObserver,std::allocator<mmi::boot_animation::BootAnimationPowerObserver>,mmi::boot_animation::BootAnimationService*>
 // address: 0x144dc0

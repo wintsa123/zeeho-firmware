@@ -1,3 +1,4 @@
+// 功能：将调用转交给 transitionNextReposition，不传入参数。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::transitionNextReposition
 // address: 0x20f3c0

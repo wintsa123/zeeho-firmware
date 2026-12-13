@@ -1,3 +1,4 @@
+// 功能：发出 DebugMessageController 的 isOnlineChanged 信号。
 // rea decompile_all
 // name: DebugMessageController::isOnlineChanged
 // address: 0x6be910

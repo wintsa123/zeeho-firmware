@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010b840、FUN_0010be08。
 // rea decompile_all
 // name: AudioATRCff_put_no_rnd_qpel16_mc31_old_c
 // address: 0x1120e8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001c79c8。
 // rea decompile_all
 // name: QV4::MemoryManager::allocString
 // address: 0x1c69d8

@@ -1,3 +1,4 @@
+// 功能：QThreadPoolPrivate：启动 Thread。
 // rea decompile_all
 // name: QThreadPoolPrivate::startThread
 // address: 0x188170

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_des_ede3_wrap。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_des_ede3_wrap
 // address: 0x4198a0

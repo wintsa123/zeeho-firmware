@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getline。
 // rea decompile_all
 // name: std::wistream::getline
 // address: 0x199680

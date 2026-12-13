@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cleanupSceneGraph。
 // rea decompile_all
 // name: QQuickWindow::cleanupSceneGraph
 // address: 0x207a40

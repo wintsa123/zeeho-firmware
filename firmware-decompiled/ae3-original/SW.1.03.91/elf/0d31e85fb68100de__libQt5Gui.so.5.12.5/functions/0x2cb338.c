@@ -1,3 +1,4 @@
+// 功能：读取 QStaticText 的尺寸。
 // rea decompile_all
 // name: QStaticText::size
 // address: 0x2cb338

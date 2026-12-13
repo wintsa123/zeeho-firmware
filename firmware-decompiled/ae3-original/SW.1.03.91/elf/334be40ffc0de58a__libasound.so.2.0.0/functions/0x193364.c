@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_interval_refine、snd1_interval_list 的调用。
 // rea decompile_all
 // name: snd1_ext_parm_interval_refine
 // address: 0x193364

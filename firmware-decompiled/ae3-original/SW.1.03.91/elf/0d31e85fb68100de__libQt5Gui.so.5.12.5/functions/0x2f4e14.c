@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 hsvHueF 的调用。
 // rea decompile_all
 // name: QColor::hueF
 // address: 0x2f4e14

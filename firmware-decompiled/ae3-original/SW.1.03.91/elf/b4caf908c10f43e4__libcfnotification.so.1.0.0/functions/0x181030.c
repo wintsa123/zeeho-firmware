@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<mmi::notification::NotificationRpcRequestHandler2>::~allocator
 // address: 0x181030

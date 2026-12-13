@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __errno_location、copywin 的调用。
 // rea decompile_all
 // name: _nc_Refresh_Current_Field
 // address: 0x106f64

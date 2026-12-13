@@ -1,3 +1,4 @@
+// 功能：QQmlBoundSignal：设置 启用状态。
 // rea decompile_all
 // name: QQmlBoundSignal::setEnabled
 // address: 0x1b6590

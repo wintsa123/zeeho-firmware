@@ -1,3 +1,4 @@
+// 功能：将调用转交给 longname，不传入参数。
 // rea decompile_all
 // name: longname_sp
 // address: 0x127710

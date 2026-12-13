@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPressed。
 // rea decompile_all
 // name: QQuickDial::isPressed
 // address: 0x1860e0

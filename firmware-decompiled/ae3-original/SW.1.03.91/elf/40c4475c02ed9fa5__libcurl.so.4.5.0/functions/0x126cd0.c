@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[0x1b] != 0。
 // rea decompile_all
 // name: curl_multi_add_handle
 // address: 0x126cd0

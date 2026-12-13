@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 LightStatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendLightStatus
 // address: 0x210878

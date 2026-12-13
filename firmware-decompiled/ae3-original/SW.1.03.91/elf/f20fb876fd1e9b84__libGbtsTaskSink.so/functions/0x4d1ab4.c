@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_acl_is_connected
 // address: 0x4d1ab4

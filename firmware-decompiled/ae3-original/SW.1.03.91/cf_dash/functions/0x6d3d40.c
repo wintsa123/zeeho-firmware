@@ -1,3 +1,4 @@
+// 功能：发出 ConfirmDialogReminder 的 cancelConfirmDialogReminder 信号。
 // rea decompile_all
 // name: ConfirmDialogReminder::cancelConfirmDialogReminder
 // address: 0x6d3d40

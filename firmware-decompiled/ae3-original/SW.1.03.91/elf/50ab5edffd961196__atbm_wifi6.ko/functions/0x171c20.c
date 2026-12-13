@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、printk 的调用。
 // rea decompile_all
 // name: atbm_set_extern_pa_gpio
 // address: 0x171c20

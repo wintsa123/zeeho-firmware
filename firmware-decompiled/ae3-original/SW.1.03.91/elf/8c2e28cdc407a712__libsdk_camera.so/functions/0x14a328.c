@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：通知 PictureMsg。
 // rea decompile_all
 // name: android::CallbackNotifier::notifyPictureMsg
 // address: 0x14a328

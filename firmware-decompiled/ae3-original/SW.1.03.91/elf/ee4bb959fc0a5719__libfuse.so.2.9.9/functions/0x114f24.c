@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_reply_statfs 的调用。
 // rea decompile_all
 // name: fuse_reply_statfs
 // address: 0x114f24

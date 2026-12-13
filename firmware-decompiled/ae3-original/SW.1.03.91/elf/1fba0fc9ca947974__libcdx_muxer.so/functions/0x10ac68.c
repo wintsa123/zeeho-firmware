@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 minfGetStblTagSize、writeBe32Stream 的调用。
 // rea decompile_all
 // name: minfWriteStblTag
 // address: 0x10ac68

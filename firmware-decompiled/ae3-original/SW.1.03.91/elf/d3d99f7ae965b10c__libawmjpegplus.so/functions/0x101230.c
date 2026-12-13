@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MjpegSetSecDispParamsPlus。
 // rea decompile_all
 // name: MjpegSetSecDispParamsPlus
 // address: 0x101230

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getSystemSettings。
 // rea decompile_all
 // name: mmi::utils::getSystemSettings
 // address: 0x11b290

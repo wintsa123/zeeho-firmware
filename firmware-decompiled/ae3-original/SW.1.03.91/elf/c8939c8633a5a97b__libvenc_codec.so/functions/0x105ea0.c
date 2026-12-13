@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CheckRegValue_h264，不传入参数。
 // rea decompile_all
 // name: CheckRegValue_h264
 // address: 0x105ea0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wgetch。
 // rea decompile_all
 // name: getch
 // address: 0x116e58

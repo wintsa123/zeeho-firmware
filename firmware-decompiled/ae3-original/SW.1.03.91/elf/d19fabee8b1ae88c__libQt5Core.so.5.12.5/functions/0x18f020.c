@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activateSocketNotifiers。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::activateSocketNotifiers
 // address: 0x18f020

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: android::HexDump::bytesPerLine
 // address: 0x111c4c

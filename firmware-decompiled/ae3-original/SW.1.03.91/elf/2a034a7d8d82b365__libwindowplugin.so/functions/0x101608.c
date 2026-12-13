@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlExtensionPlugin::QQmlExtensionPlugin、QtSharedPointer::ExternalRefCountData::getAndRef 的调用。
 // rea decompile_all
 // name: qt_plugin_instance
 // address: 0x101608

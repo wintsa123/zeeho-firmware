@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformThemePlugin 对象。
 // rea decompile_all
 // name: QPlatformThemePlugin::~QPlatformThemePlugin
 // address: 0x1ee990

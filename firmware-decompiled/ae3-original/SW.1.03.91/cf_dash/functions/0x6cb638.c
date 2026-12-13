@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 yawChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::yawChanged
 // address: 0x6cb638

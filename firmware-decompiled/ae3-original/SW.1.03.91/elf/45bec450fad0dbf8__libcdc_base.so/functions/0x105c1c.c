@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iniparser_find_entry、strlen 的调用。
 // rea decompile_all
 // name: iniparser_getsecnkeys
 // address: 0x105c1c

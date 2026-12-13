@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qt_regexp_toCanonical。
 // rea decompile_all
 // name: <EXTERNAL>::qt_regexp_toCanonical
 // address: 0x1b04b0

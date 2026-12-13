@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 TouchDragThreshold。
 // rea decompile_all
 // name: QQuickRangeSlider::setTouchDragThreshold
 // address: 0x182510

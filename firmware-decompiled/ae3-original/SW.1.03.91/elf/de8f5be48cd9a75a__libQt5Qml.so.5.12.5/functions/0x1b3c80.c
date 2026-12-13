@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toPropertyKey。
 // rea decompile_all
 // name: QV4::Value::toPropertyKey
 // address: 0x1b3c80

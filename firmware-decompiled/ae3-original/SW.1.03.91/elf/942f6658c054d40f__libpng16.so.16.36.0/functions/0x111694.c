@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 png_set_rgb_to_gray_fixed 的调用。
 // rea decompile_all
 // name: png_set_rgb_to_gray
 // address: 0x111694

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrTimeGet、gettimeofday 的调用。
 // rea decompile_all
 // name: filtersTimerInterrupt
 // address: 0x2de61c

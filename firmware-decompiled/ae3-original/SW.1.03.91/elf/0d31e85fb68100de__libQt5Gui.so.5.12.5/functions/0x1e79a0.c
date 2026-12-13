@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vkGetDeviceQueue。
 // rea decompile_all
 // name: QVulkanDeviceFunctions::vkGetDeviceQueue
 // address: 0x1e79a0

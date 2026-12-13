@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getUiVersion。
 // rea decompile_all
 // name: mmi::system::getUiVersion
 // address: 0x1813a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wtpDestruct，不传入参数。
 // rea decompile_all
 // name: wtpDestruct
 // address: 0x115de0

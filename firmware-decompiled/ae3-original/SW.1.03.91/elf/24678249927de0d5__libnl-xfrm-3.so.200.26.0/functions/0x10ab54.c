@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见计算字符串长度、分配清零的内存的操作。
 // rea decompile_all
 // name: xfrmnl_sa_set_aead_params
 // address: 0x10ab54

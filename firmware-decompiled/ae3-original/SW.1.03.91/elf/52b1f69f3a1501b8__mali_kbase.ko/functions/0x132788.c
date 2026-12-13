@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_job_slot_hardstop 的调用。
 // rea decompile_all
 // name: kbase_backend_jm_kill_running_jobs_from_kctx
 // address: 0x132788

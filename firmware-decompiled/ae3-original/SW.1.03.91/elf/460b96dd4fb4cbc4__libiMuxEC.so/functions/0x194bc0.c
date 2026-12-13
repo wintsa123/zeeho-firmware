@@ -1,3 +1,4 @@
+// 功能：调用 BN_add_word 并返回其结果。
 // rea decompile_all
 // name: BN_add_word
 // address: 0x194bc0

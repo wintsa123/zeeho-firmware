@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_add_undo，不传入参数。
 // rea decompile_all
 // name: rl_add_undo
 // address: 0x115970

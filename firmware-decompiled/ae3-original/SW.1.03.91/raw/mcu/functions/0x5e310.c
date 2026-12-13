@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(DAT_0005e320 + 0x124) * 10 的值。
 // rea decompile_all
 // name: FUN_0005e310
 // address: 0x5e310

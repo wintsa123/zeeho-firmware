@@ -1,3 +1,4 @@
+// 功能：QQuickClippedText：设置 ClipY。
 // rea decompile_all
 // name: QQuickClippedText::setClipY
 // address: 0x11b588

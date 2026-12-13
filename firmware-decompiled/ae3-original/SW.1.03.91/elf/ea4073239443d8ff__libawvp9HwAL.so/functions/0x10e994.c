@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 segfeature_active、get_segdata 的调用。
 // rea decompile_all
 // name: Vp9LoopFilterFrameInit
 // address: 0x10e994

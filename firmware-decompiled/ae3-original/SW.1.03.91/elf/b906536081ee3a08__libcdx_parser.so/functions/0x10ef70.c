@@ -1,3 +1,4 @@
+// 功能：将调用转交给 aw_freep。
 // rea decompile_all
 // name: aw_freep
 // address: 0x10ef70

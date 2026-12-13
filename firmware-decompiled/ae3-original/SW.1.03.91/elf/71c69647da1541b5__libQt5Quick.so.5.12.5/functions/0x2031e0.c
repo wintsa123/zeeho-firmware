@@ -1,3 +1,4 @@
+// 功能：将调用转交给 canPasteChanged。
 // rea decompile_all
 // name: QQuickTextInput::canPasteChanged
 // address: 0x2031e0

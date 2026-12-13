@@ -1,3 +1,4 @@
+// 功能：发出 StateBarPage 的 signal4GIconChanged 信号。
 // rea decompile_all
 // name: StateBarPage::signal4GIconChanged
 // address: 0x6d25f0

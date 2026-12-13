@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 zip_register_progress_callback_with_state 的调用。
 // rea decompile_all
 // name: FUN_00402aec
 // address: 0x402aec

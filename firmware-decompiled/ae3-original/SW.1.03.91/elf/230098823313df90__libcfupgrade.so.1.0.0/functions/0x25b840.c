@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::upgrade::UpgradeFileInfo>>::destroy<mmi::upgrade::UpgradeFileInfo>
 // address: 0x25b840

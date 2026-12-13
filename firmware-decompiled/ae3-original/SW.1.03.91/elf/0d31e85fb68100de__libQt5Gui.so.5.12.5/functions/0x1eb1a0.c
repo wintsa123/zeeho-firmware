@@ -1,3 +1,4 @@
+// 功能：QDesktopServices：设置 UrlHandler。
 // rea decompile_all
 // name: QDesktopServices::setUrlHandler
 // address: 0x1eb1a0

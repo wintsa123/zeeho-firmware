@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::cast、QQuickTextInput::text 的调用。
 // rea decompile_all
 // name: FUN_0019926c
 // address: 0x19926c

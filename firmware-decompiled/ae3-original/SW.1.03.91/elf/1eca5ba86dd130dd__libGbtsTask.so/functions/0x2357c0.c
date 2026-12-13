@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caTimeoutIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caTimeoutIndHandler
 // address: 0x2357c0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: pthread_condattr_destroy
 // address: 0x10dc48

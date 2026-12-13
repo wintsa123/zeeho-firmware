@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CMS_verify。
 // rea decompile_all
 // name: <EXTERNAL>::CMS_verify
 // address: 0x41b370

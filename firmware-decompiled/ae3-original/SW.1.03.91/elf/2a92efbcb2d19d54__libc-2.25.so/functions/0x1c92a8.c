@@ -1,3 +1,4 @@
+// 功能：调用 epoll_pwait 并返回其结果。
 // rea decompile_all
 // name: epoll_wait
 // address: 0x1c92a8

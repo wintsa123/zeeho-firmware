@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPainterPath::elementCount、QPainterPath::fillRule 的调用。
 // rea decompile_all
 // name: FUN_0031ce7c
 // address: 0x31ce7c

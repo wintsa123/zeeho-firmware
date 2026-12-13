@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001bc250。
 // rea decompile_all
 // name: gnutls_x509_name_constraints_deinit
 // address: 0x1bc404

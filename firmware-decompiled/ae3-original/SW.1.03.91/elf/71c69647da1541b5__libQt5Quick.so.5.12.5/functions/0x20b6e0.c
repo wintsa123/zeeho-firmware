@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFocusEvent::QFocusEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QFocusEvent::QFocusEvent
 // address: 0x20b6e0

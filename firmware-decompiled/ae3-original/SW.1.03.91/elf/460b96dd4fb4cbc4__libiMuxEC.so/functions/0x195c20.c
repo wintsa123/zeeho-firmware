@@ -1,3 +1,4 @@
+// 功能：构造 imuxClientManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::imuxClientManager::imuxClientManager
 // address: 0x195c20

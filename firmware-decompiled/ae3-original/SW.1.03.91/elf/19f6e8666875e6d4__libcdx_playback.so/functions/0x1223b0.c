@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 VideoDecCompReturnPicture、LayerQueueBuffer 的调用。
 // rea decompile_all
 // name: returnOldPic
 // address: 0x1223b0

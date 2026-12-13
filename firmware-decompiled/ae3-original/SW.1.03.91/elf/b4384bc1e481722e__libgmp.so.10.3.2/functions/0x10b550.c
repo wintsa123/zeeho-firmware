@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __gmpn_get_str，不传入参数。
 // rea decompile_all
 // name: __gmpn_get_str
 // address: 0x10b550

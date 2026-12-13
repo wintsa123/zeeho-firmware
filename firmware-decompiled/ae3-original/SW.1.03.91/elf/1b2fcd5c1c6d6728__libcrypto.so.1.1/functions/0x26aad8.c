@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_free。
 // rea decompile_all
 // name: ESS_SIGNING_CERT_V2_free
 // address: 0x26aad8

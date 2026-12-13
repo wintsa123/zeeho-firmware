@@ -1,3 +1,4 @@
+// 功能：QDateTimeParser：查找 Month。
 // rea decompile_all
 // name: QDateTimeParser::findMonth
 // address: 0x18dbc0

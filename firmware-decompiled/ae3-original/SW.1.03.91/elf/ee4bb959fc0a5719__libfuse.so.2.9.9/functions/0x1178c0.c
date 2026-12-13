@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fuse_loop、fuse_loop_mt 的调用。
 // rea decompile_all
 // name: FUN_001178c0
 // address: 0x1178c0

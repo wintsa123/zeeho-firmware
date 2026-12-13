@@ -1,3 +1,4 @@
+// 功能：将调用转交给 play。
 // rea decompile_all
 // name: mmi::audio::AudioEffectManager::playAudioEffect
 // address: 0x1b80ec

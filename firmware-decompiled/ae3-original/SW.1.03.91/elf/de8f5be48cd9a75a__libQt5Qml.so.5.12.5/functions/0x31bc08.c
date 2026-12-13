@@ -1,3 +1,4 @@
+// 功能：QQmlObjectCreator：设置 PropertyBinding。
 // rea decompile_all
 // name: QQmlObjectCreator::setPropertyBinding
 // address: 0x31bc08

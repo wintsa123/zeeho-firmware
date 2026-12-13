@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGMaterialShader::compile。
 // rea decompile_all
 // name: <EXTERNAL>::QSGMaterialShader::compile
 // address: 0x11cee0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_00b9a414
 // address: 0xb9a414

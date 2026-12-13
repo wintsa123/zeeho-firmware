@@ -1,3 +1,4 @@
+// 功能：QQuickShapePath：重置 FillGradient。
 // rea decompile_all
 // name: QQuickShapePath::resetFillGradient
 // address: 0x110ce0

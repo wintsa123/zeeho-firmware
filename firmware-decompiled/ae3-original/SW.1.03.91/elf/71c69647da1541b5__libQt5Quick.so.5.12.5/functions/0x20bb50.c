@@ -1,3 +1,4 @@
+// 功能：QSGSimpleTextureNode：设置 Texture。
 // rea decompile_all
 // name: QSGSimpleTextureNode::setTexture
 // address: 0x20bb50

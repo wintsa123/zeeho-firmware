@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rebalance。
 // rea decompile_all
 // name: QMapDataBase::rebalance
 // address: 0x189300

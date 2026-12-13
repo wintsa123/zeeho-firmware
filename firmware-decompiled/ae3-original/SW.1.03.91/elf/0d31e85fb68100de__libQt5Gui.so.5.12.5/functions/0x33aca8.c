@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 文本。
 // rea decompile_all
 // name: QPainter::drawText
 // address: 0x33aca8

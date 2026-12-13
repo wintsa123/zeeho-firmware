@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_seq_client_info_event_filter_add，不传入参数。
 // rea decompile_all
 // name: snd_seq_client_info_event_filter_add
 // address: 0x134920

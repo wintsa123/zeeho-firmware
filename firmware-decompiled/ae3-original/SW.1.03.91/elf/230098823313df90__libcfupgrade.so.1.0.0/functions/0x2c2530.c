@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 DataBlock。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendDataBlock
 // address: 0x2c2530

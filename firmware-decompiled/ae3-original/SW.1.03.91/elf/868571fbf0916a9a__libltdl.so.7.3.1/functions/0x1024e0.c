@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lt_dlloader_find，不传入参数。
 // rea decompile_all
 // name: lt_dlloader_find
 // address: 0x1024e0

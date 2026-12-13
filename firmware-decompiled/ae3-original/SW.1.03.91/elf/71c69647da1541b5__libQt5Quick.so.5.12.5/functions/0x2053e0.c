@@ -1,3 +1,4 @@
+// 功能：QQuickCurve：根据类型名转换 Qt 对象指针。
 // rea decompile_all
 // name: QQuickCurve::qt_metacast
 // address: 0x2053e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Get_Postscript_Name、FT_Get_PS_Font_Info 的调用。
 // rea decompile_all
 // name: FUN_0011bfc0
 // address: 0x11bfc0

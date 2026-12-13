@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_stop_search。
 // rea decompile_all
 // name: <EXTERNAL>::gap_stop_search
 // address: 0x11b3d0

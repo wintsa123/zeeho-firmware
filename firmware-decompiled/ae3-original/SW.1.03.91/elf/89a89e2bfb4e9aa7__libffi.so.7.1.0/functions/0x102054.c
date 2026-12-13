@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ffi_raw_to_ptrarray、ffi_call 的调用。
 // rea decompile_all
 // name: ffi_raw_call
 // address: 0x102054

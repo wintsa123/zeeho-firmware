@@ -1,3 +1,4 @@
+// 功能：处理 PacDisconnectInd。
 // rea decompile_all
 // name: handlePacDisconnectInd
 // address: 0x345f14

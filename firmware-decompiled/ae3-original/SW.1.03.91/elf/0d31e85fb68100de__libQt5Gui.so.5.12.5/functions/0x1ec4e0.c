@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pen。
 // rea decompile_all
 // name: QPainter::pen
 // address: 0x1ec4e0

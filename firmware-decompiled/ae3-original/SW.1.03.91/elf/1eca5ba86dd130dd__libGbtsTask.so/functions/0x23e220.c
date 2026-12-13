@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmHciInquiryResultWithRssiHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmHciInquiryResultWithRssiHandler
 // address: 0x23e220

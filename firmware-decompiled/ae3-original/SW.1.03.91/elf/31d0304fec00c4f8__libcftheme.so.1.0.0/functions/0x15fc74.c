@@ -1,3 +1,4 @@
+// 功能：ThemeFileHandler：处理 数据 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeFileHandler::onData
 // address: 0x15fc74

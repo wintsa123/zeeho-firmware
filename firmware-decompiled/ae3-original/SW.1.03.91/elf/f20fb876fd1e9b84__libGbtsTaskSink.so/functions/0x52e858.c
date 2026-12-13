@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreDeactivateTransportCfm 消息。
 // rea decompile_all
 // name: CsrTmBluecoreDeactivateTransportCfmSer
 // address: 0x52e858

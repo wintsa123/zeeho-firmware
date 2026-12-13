@@ -1,3 +1,4 @@
+// 功能：AlsaVolumeController：设置 音量。
 // rea decompile_all
 // name: mmi::audio::AlsaVolumeController::setVolume
 // address: 0x150190

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 paletteChanged。
 // rea decompile_all
 // name: QQuickPopup::paletteChange
 // address: 0x1b783c

@@ -1,3 +1,4 @@
+// 功能：设置 InfoToDlctx。
 // rea decompile_all
 // name: setInfoToDlctx
 // address: 0x10de08

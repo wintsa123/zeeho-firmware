@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::format。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::format
 // address: 0x1162f0

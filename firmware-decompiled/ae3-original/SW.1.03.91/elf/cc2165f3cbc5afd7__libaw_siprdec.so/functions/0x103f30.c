@@ -1,3 +1,4 @@
+// 功能：将调用转交给 d_isf_ma，不传入参数。
 // rea decompile_all
 // name: d_isf_ma
 // address: 0x103f30

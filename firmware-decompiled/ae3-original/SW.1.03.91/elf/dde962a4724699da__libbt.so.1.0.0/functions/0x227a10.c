@@ -1,3 +1,4 @@
+// 功能：vector：交换对象内容。
 // rea decompile_all
 // name: std::vector<std::function<void(mmi::bt::MusicInfo_const&)>,std::allocator<std::function<void(mmi::bt::MusicInfo_const&)>>>::swap
 // address: 0x227a10

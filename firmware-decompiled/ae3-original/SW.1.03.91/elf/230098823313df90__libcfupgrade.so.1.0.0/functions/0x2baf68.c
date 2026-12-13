@@ -1,3 +1,4 @@
+// 功能：UDSDeviceUpgrade：发送 DataRequest。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::sendDataRequest
 // address: 0x2baf68

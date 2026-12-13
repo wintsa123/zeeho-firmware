@@ -1,3 +1,4 @@
+// 功能：析构 _Impl 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::log::LogManagerClient,std::allocator<mmi::log::LogManagerClient>,(__gnu_cxx::_Lock_policy)2>::_Impl::~_Impl
 // address: 0x161420

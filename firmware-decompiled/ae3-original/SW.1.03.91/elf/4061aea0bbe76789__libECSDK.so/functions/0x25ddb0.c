@@ -1,3 +1,4 @@
+// 功能：NetworkOTA：检查 Update。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::checkUpdate
 // address: 0x25ddb0

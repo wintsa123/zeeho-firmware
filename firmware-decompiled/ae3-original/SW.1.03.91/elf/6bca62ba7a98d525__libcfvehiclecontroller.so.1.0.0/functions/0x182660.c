@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TpSensorAlarmInvalid。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTpSensorAlarmInvalid
 // address: 0x182660

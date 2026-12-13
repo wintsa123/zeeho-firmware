@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_get_data、EVP_MD_CTX_md 的调用。
 // rea decompile_all
 // name: FUN_00215d7c
 // address: 0x215d7c

@@ -1,3 +1,4 @@
+// 功能：通过函数指针 *g_profile_func 转发调用。
 // rea decompile_all
 // name: driver_get_module
 // address: 0x16fb74

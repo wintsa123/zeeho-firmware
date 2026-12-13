@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00360540。
 // rea decompile_all
 // name: DSA_set_default_method
 // address: 0x2ad698

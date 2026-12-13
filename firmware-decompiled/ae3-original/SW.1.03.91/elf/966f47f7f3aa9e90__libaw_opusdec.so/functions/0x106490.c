@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_resampler_private_IIR_FIR，不传入参数。
 // rea decompile_all
 // name: silk_resampler_private_IIR_FIR
 // address: 0x106490

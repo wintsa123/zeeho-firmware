@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tigetflag_sp。
 // rea decompile_all
 // name: tigetflag
 // address: 0x1294d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filePath。
 // rea decompile_all
 // name: QDir::filePath
 // address: 0x18acc0

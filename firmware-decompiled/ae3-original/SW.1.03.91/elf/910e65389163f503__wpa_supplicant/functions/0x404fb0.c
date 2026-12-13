@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_set0_key。
 // rea decompile_all
 // name: <EXTERNAL>::DH_set0_key
 // address: 0x404fb0

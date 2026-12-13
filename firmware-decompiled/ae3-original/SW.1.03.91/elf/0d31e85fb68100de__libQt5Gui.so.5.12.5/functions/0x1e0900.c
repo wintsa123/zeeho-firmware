@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumHeightChanged。
 // rea decompile_all
 // name: QWindow::maximumHeightChanged
 // address: 0x1e0900

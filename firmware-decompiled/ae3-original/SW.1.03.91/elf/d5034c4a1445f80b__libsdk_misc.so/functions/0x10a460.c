@@ -1,3 +1,4 @@
+// 功能：调用 exitPending 并返回其结果。
 // rea decompile_all
 // name: android::Thread::exitPending
 // address: 0x10a460

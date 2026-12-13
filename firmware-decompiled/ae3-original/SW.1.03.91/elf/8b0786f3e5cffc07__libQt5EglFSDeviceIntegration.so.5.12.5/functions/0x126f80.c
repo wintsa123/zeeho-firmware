@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDir::homePath。
 // rea decompile_all
 // name: <EXTERNAL>::QDir::homePath
 // address: 0x126f80

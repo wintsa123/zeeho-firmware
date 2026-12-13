@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_interface_deinit、CsrBtHcishimInit 的调用。
 // rea decompile_all
 // name: dm_start
 // address: 0x4c68d0

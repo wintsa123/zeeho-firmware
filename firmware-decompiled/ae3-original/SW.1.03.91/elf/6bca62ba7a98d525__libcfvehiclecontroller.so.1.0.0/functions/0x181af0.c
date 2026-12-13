@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TpSensorInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTpSensorInfo
 // address: 0x181af0

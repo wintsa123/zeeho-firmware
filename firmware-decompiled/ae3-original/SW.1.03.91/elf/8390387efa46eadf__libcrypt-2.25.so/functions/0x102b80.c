@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __pthread_mutex_lock、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: FUN_00102b80
 // address: 0x102b80

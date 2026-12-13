@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pcm_hw_munmap_status、pcm_stop 的调用。
 // rea decompile_all
 // name: pcm_close
 // address: 0x404fa8

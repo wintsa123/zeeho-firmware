@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdGattGetNameStart，不传入参数。
 // rea decompile_all
 // name: CsrBtSdGattGetNameStart
 // address: 0x23bc30

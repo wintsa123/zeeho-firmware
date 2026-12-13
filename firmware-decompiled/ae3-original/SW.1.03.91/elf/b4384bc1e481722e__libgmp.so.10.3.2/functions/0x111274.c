@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00110f58，不传入参数。
 // rea decompile_all
 // name: __gmpz_addmul
 // address: 0x111274

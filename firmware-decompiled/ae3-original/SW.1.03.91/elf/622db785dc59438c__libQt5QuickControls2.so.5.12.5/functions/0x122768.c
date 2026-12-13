@@ -1,3 +1,4 @@
+// 功能：QQuickTumblerView：更新 View。
 // rea decompile_all
 // name: QQuickTumblerView::updateView
 // address: 0x122768

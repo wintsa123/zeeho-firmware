@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::append、QmlIR::JSCodeGen::generateJSCodeForFunctionsAndBindings 的调用。
 // rea decompile_all
 // name: FUN_00207fb8
 // address: 0x207fb8

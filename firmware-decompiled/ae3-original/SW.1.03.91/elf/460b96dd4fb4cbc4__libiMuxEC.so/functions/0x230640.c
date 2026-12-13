@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_EX_DATA_get_data 的调用。
 // rea decompile_all
 // name: ec_wNAF_have_precompute_mult
 // address: 0x230640

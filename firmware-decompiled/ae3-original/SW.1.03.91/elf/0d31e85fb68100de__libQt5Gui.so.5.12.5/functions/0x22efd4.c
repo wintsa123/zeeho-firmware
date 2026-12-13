@@ -1,3 +1,4 @@
+// 功能：析构 QDragManager 对象。
 // rea decompile_all
 // name: QDragManager::~QDragManager
 // address: 0x22efd4

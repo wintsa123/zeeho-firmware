@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本、复制字符串的操作。
 // rea decompile_all
 // name: FUN_00404fe4
 // address: 0x404fe4

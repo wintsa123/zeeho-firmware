@@ -1,3 +1,4 @@
+// 功能：检查 OutputFixelFormat。
 // rea decompile_all
 // name: checkOutputFixelFormat
 // address: 0x101d30

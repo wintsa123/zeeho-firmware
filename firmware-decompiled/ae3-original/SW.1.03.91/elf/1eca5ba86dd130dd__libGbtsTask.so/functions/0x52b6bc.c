@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrUtf8StringLengthInBytes、CsrPmemAlloc 的调用。
 // rea decompile_all
 // name: CsrUtf8StringConcatenateTexts
 // address: 0x52b6bc

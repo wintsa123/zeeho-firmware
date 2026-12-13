@@ -1,3 +1,4 @@
+// 功能：将调用转交给 take。
 // rea decompile_all
 // name: QQmlBoundSignalExpressionPointer::take
 // address: 0x1b19a0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_ONEREQ_new、OCSP_CERTID_free 的调用。
 // rea decompile_all
 // name: OCSP_request_add0_id
 // address: 0x236ecc

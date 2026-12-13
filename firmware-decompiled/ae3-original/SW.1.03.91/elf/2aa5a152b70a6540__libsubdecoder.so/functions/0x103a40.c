@@ -1,3 +1,4 @@
+// 功能：添加 newLine_tag。
 // rea decompile_all
 // name: add_newLine_tag
 // address: 0x103a40

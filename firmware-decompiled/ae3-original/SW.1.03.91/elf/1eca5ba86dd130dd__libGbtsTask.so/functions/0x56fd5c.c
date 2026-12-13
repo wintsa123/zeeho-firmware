@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrCmnListInit 的调用。
 // rea decompile_all
 // name: CsrBtGattAppInitDbPrimList
 // address: 0x56fd5c

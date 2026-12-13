@@ -1,3 +1,4 @@
+// 功能：读取 QFontMetricsF 的尺寸。
 // rea decompile_all
 // name: QFontMetricsF::size
 // address: 0x27da90

@@ -1,3 +1,4 @@
+// 功能：QQuickShapeRadialGradient：设置 FocalX。
 // rea decompile_all
 // name: QQuickShapeRadialGradient::setFocalX
 // address: 0x112120

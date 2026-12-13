@@ -1,3 +1,4 @@
+// 功能：ECHIDTransferLinux：读取 MaxPacketSize。
 // rea decompile_all
 // name: CarbitECSDK::ECHIDTransferLinux::getMaxPacketSize
 // address: 0x2bfc28

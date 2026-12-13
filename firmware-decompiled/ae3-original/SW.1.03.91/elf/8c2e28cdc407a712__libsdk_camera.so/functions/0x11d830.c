@@ -1,3 +1,4 @@
+// 功能：调用 supportPictureSizeValue 并返回其结果。
 // rea decompile_all
 // name: CCameraConfig::supportPictureSizeValue
 // address: 0x11d830

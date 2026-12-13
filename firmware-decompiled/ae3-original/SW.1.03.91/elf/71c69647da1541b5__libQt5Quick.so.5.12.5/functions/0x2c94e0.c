@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPointerHandler::parentItem、sendFilteredPointerEvent 的调用。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverToPassiveGrabbers
 // address: 0x2c94e0

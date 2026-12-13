@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lt__slist_sort 的调用。
 // rea decompile_all
 // name: lt__slist_sort
 // address: 0x1058b8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: LayerSetDisplayBufferCount
 // address: 0x1219fc

@@ -1,3 +1,4 @@
+// 功能：处理 AvSetConfigurationCfm。
 // rea decompile_all
 // name: handleAvSetConfigurationCfm
 // address: 0x244b20

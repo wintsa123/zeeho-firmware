@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINT_mul 并返回其结果。
 // rea decompile_all
 // name: EC_POINT_mul
 // address: 0x1979f0

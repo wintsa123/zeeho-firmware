@@ -1,3 +1,4 @@
+// 功能：将 dyn_create_function 写入 DAT_0035e8c0。
 // rea decompile_all
 // name: CRYPTO_set_dynlock_create_callback
 // address: 0x21d868

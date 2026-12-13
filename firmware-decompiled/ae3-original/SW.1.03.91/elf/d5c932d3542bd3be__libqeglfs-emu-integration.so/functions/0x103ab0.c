@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJsonArray::detach2。
 // rea decompile_all
 // name: <EXTERNAL>::QJsonArray::detach2
 // address: 0x103ab0

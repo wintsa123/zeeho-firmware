@@ -1,3 +1,4 @@
+// 功能：CallbackNotifier：设置 WaterMarkMultiple。
 // rea decompile_all
 // name: android::CallbackNotifier::setWaterMarkMultiple
 // address: 0x11d950

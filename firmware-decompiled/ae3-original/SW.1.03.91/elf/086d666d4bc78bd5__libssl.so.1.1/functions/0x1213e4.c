@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 DTLSv1_listen。
 // rea decompile_all
 // name: FUN_001213e4
 // address: 0x1213e4

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_RecipientInfo_kari_encrypt，不传入参数。
 // rea decompile_all
 // name: cms_RecipientInfo_kari_encrypt
 // address: 0x1972d0

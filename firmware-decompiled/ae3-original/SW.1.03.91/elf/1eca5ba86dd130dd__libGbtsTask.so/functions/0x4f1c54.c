@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_RegisterReq 的调用。
 // rea decompile_all
 // name: rfc_handle_init_req
 // address: 0x4f1c54

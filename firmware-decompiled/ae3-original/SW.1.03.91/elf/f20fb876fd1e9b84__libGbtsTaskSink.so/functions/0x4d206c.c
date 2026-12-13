@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、CsrMemDup 的调用。
 // rea decompile_all
 // name: dm_ble_set_connection_parameters_req
 // address: 0x4d206c

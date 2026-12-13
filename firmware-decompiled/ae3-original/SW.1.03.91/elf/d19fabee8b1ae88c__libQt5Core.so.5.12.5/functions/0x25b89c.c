@@ -1,3 +1,4 @@
+// 功能：QFileInfo：判断是否为 Readable。
 // rea decompile_all
 // name: QFileInfo::isReadable
 // address: 0x25b89c

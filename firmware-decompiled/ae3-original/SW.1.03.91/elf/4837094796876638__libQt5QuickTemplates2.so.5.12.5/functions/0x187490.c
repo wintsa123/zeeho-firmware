@@ -1,3 +1,4 @@
+// 功能：将调用转交给 implicitContentHeightChanged。
 // rea decompile_all
 // name: QQuickControl::implicitContentHeightChanged
 // address: 0x187490

@@ -1,3 +1,4 @@
+// 功能：返回表达式 ZEXT116(param_2) << 0x40 的值。
 // rea decompile_all
 // name: QAbstractFileEngine::mkdir
 // address: 0x24d8bc

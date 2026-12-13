@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractButton::nextCheckState。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractButton::nextCheckState
 // address: 0x1307f0

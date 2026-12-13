@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_EncryptInit_ex、EVP_CIPHER_CTX_block_size 的调用。
 // rea decompile_all
 // name: CMAC_Init
 // address: 0x2d09b0

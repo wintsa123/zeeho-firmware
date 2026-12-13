@@ -1,3 +1,4 @@
+// 功能：dvr_factory：启用 WaterMark。
 // rea decompile_all
 // name: dvr_factory::enableWaterMark
 // address: 0x14cddc

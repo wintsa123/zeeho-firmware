@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<std::weak_ptr<mmi::charge::IChargeObserver>>
 // address: 0x172378

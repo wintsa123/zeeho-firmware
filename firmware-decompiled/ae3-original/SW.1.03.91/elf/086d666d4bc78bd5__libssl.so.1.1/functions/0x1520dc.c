@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EVP_PKEY_CTX_new_id 的调用。
 // rea decompile_all
 // name: FUN_001520dc
 // address: 0x1520dc

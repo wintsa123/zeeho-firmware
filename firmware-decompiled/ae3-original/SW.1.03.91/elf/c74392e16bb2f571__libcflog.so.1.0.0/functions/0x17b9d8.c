@@ -1,3 +1,4 @@
+// 功能：解引用 unique_ptr 以访问所指对象。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>::operator*
 // address: 0x17b9d8

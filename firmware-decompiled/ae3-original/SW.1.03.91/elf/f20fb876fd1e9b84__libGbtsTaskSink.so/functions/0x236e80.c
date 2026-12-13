@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_apm_mic_out，不传入参数。
 // rea decompile_all
 // name: gbts_apm_mic_out
 // address: 0x236e80

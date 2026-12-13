@@ -1,3 +1,4 @@
+// 功能：调用 QSGRenderer::nodeChanged 处理状态变化。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeChanged
 // address: 0x26b0b4

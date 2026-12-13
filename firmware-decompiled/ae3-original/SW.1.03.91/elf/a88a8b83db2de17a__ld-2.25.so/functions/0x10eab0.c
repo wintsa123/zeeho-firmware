@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _dl_name_match_p、__assert_fail 的调用。
 // rea decompile_all
 // name: _dl_check_map_versions
 // address: 0x10eab0

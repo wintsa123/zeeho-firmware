@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pixman_transform_point_31_16 的调用。
 // rea decompile_all
 // name: pixman_transform_point
 // address: 0x13ac14

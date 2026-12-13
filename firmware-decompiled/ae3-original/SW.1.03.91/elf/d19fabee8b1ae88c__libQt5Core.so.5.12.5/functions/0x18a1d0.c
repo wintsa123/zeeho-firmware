@@ -1,3 +1,4 @@
+// 功能：QJsonDocument：设置 Object。
 // rea decompile_all
 // name: QJsonDocument::setObject
 // address: 0x18a1d0

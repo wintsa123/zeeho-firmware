@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioRenderCompGetAudioOutBalance 的调用。
 // rea decompile_all
 // name: PlayerGetAudioBalance
 // address: 0x11c8c0

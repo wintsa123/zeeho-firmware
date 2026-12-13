@@ -1,3 +1,4 @@
+// 功能：调用 BIO_read 并返回其结果。
 // rea decompile_all
 // name: BIO_read
 // address: 0x197ea0

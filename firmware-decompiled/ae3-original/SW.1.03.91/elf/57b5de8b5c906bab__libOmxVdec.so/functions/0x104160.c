@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getPortAllocSize、OmxVdecoderFreePortBuffer 的调用。
 // rea decompile_all
 // name: freeBuffersAllocBySelf
 // address: 0x104160

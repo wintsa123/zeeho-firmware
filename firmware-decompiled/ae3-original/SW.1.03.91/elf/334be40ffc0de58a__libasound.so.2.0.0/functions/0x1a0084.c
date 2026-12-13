@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、strncpy 的调用。
 // rea decompile_all
 // name: snd_seq_queue_info_set_name
 // address: 0x1a0084

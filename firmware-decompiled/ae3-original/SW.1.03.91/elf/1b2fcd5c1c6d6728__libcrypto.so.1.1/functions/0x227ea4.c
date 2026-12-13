@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: EVP_PKEY_meth_get_verify_recover
 // address: 0x227ea4

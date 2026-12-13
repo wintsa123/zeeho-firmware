@@ -1,3 +1,4 @@
+// 功能：发出 QQmlObjectModel 的 childrenChanged 信号。
 // rea decompile_all
 // name: QQmlObjectModel::childrenChanged
 // address: 0x33620c

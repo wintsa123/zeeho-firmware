@@ -1,3 +1,4 @@
+// 功能：QImageWriter：设置 SubType。
 // rea decompile_all
 // name: QImageWriter::setSubType
 // address: 0x249668

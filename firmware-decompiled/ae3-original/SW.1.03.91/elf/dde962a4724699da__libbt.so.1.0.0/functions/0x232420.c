@@ -1,3 +1,4 @@
+// 功能：将调用转交给 count。
 // rea decompile_all
 // name: std::chrono::duration<long,std::ratio<1l,1l>>::count
 // address: 0x232420

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpdateCoefProbs 的调用。
 // rea decompile_all
 // name: Vp9AdaptCoefProbs
 // address: 0x10c4b8

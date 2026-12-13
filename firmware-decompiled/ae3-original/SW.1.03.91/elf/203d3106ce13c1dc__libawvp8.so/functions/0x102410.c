@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_process_frame_info。
 // rea decompile_all
 // name: vp8_process_frame_info
 // address: 0x102410

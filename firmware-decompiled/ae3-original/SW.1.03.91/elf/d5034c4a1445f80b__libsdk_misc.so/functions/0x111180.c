@@ -1,3 +1,4 @@
+// 功能：String8：读取 BasePath。
 // rea decompile_all
 // name: android::String8::getBasePath
 // address: 0x111180

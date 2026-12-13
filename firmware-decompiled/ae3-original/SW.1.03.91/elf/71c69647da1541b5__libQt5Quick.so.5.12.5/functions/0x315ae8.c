@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickTextEditPrivate::handleFocusEvent、QQuickItem::focusInEvent 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::focusInEvent
 // address: 0x315ae8

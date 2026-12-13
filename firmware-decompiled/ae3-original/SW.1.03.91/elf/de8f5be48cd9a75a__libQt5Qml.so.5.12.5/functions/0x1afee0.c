@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_v4ResolvePendingBreakpointsHook，不传入参数。
 // rea decompile_all
 // name: qt_v4ResolvePendingBreakpointsHook
 // address: 0x1afee0

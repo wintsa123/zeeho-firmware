@@ -1,3 +1,4 @@
+// 功能：析构 ITimeManager 对象。
 // rea decompile_all
 // name: mmi::time::ITimeManager::~ITimeManager
 // address: 0x169278

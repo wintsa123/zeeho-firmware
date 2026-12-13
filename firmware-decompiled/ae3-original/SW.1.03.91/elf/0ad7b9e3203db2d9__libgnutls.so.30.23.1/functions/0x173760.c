@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_hmac_fast。
 // rea decompile_all
 // name: FUN_00173760
 // address: 0x173760

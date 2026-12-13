@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 assoc_to_assign 的调用。
 // rea decompile_all
 // name: print_assoc_assignment
 // address: 0x453908

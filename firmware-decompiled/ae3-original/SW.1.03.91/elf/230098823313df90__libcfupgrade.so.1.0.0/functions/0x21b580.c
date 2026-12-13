@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deserializeUpgradeDetailInfo。
 // rea decompile_all
 // name: mmi::upgrade::deserializeUpgradeDetailInfo
 // address: 0x21b580

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0x1010101 写入 this 偏移 0x10 处的操作。
 // rea decompile_all
 // name: QLoggingCategory::init
 // address: 0x27a30c

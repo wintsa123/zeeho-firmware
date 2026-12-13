@@ -1,3 +1,4 @@
+// 功能：将调用转交给 set。
 // rea decompile_all
 // name: QQmlListModel::set
 // address: 0x1b6dd0

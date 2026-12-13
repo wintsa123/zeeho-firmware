@@ -1,3 +1,4 @@
+// 功能：读取 NowUs。
 // rea decompile_all
 // name: getNowUs
 // address: 0x143308

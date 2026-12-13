@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_clear_message，不传入参数。
 // rea decompile_all
 // name: rl_clear_message
 // address: 0x1165e0

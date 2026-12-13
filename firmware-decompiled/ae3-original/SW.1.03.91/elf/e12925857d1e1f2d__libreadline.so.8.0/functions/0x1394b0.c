@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_put_indicator 的调用。
 // rea decompile_all
 // name: _rl_prep_non_filename_text
 // address: 0x1394b0

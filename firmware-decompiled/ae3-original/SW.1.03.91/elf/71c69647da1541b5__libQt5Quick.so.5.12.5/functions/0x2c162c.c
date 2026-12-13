@@ -1,3 +1,4 @@
+// 功能：QQuickGradient：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickGradient::metaObject
 // address: 0x2c162c

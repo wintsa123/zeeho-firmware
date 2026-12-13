@@ -1,3 +1,4 @@
+// 功能：构造 wstring 对象。
 // rea decompile_all
 // name: std::__cxx11::wstring::wstring<__gnu_cxx::__normal_iterator<wchar_t*,std::__cxx11::wstring>,void>
 // address: 0x258408

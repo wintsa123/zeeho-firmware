@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 FuelSatus。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendFuelSatus
 // address: 0x1e8fd0

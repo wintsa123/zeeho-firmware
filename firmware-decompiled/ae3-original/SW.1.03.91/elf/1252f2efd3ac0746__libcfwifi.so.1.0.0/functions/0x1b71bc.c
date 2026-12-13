@@ -1,3 +1,4 @@
+// 功能：ControlSocketWiFiHAL：启动 WPSProvision。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::startWPSProvision
 // address: 0x1b71bc

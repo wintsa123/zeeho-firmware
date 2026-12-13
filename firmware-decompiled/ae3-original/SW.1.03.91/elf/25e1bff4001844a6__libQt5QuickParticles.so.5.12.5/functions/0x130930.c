@@ -1,3 +1,4 @@
+// 功能：发出 QQuickParticleEmitter 的 enabledChanged 信号。
 // rea decompile_all
 // name: QQuickParticleEmitter::enabledChanged
 // address: 0x130930

@@ -1,3 +1,4 @@
+// 功能：发出 DebugMessageController 的 debugChanged 信号。
 // rea decompile_all
 // name: DebugMessageController::debugChanged
 // address: 0x6be8b0

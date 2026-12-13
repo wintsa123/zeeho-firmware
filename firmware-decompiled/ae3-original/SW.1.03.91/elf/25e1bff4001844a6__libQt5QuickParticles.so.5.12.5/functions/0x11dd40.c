@@ -1,3 +1,4 @@
+// 功能：QQuickParticleSystem：加载 Painter。
 // rea decompile_all
 // name: QQuickParticleSystem::loadPainter
 // address: 0x11dd40

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSppAppStartConnecting，不传入参数。
 // rea decompile_all
 // name: CsrBtSppAppStartConnecting
 // address: 0x23a180

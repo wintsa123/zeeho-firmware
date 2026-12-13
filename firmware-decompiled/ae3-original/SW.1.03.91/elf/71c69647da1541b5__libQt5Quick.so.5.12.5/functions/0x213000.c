@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supportsAtlasTextures。
 // rea decompile_all
 // name: QQuickShaderEffect::supportsAtlasTextures
 // address: 0x213000

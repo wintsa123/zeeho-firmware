@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_get_ciphers、ERR_put_error 的调用。
 // rea decompile_all
 // name: ENGINE_get_cipher
 // address: 0x2b5458

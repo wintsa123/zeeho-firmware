@@ -1,3 +1,4 @@
+// 功能：返回表达式 (EVP_MD *)&DAT_002efdf8 的值。
 // rea decompile_all
 // name: EVP_md_null
 // address: 0x222cd4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcGetMasInstanceInformationReq 消息。
 // rea decompile_all
 // name: CsrBtMapcGetMasInstanceInformationReqSer
 // address: 0x48ef74

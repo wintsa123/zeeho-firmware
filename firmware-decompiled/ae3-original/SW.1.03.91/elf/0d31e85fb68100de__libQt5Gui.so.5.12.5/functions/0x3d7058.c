@@ -1,3 +1,4 @@
+// 功能：发出 QPlatformFontDialogHelper 的 currentFontChanged 信号。
 // rea decompile_all
 // name: QPlatformFontDialogHelper::currentFontChanged
 // address: 0x3d7058

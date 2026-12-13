@@ -1,3 +1,4 @@
+// 功能：srp_client_credentials：设置 credentials。
 // rea decompile_all
 // name: gnutls::srp_client_credentials::set_credentials
 // address: 0x109e24

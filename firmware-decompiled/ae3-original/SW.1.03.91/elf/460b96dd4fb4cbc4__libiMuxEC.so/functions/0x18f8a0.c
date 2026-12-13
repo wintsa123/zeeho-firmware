@@ -1,3 +1,4 @@
+// 功能：将调用转交给 np_set_notify_callback，不传入参数。
 // rea decompile_all
 // name: np_set_notify_callback
 // address: 0x18f8a0

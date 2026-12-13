@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_disjunct。
 // rea decompile_all
 // name: std::string::_M_disjunct
 // address: 0x19aab0

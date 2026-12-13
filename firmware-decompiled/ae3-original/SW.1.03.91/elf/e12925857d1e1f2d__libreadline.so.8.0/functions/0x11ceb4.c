@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_add_funmap_entry 的调用。
 // rea decompile_all
 // name: rl_initialize_funmap
 // address: 0x11ceb4

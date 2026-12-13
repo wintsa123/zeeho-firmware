@@ -1,3 +1,4 @@
+// 功能：将调用转交给 defaultAttributes_Point2D，不传入参数。
 // rea decompile_all
 // name: QSGGeometry::defaultAttributes_Point2D
 // address: 0x20cfc0

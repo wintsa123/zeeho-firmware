@@ -1,3 +1,4 @@
+// 功能：调用 CONF_modules_load 并返回其结果。
 // rea decompile_all
 // name: CONF_modules_load
 // address: 0x192b10

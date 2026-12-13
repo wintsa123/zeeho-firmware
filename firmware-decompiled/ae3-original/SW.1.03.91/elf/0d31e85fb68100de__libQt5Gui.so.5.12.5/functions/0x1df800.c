@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getCmykF。
 // rea decompile_all
 // name: QColor::getCmykF
 // address: 0x1df800

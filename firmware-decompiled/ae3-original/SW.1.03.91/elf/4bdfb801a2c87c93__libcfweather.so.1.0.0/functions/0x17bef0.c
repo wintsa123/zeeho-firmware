@@ -1,3 +1,4 @@
+// 功能：将调用转交给 stoi。
 // rea decompile_all
 // name: std::__cxx11::stoi
 // address: 0x17bef0

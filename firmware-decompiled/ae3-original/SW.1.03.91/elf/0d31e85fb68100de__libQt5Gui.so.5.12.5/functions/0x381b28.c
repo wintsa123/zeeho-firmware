@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ensureEffectiveFirstAndLastRows 的调用。
 // rea decompile_all
 // name: QGridLayoutEngine::effectiveFirstRow
 // address: 0x381b28

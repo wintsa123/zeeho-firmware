@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBackingStore::resize。
 // rea decompile_all
 // name: <EXTERNAL>::QBackingStore::resize
 // address: 0x20f420

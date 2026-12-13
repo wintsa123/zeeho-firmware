@@ -1,3 +1,4 @@
+// 功能：调用 FramerateEstimaterCreate 并返回其结果。
 // rea decompile_all
 // name: FramerateEstimaterCreate
 // address: 0x107d60

@@ -1,3 +1,4 @@
+// 功能：QColor：设置 AlphaF。
 // rea decompile_all
 // name: QColor::setAlphaF
 // address: 0x1e04a0

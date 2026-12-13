@@ -1,3 +1,4 @@
+// 功能：构造 pair 对象。
 // rea decompile_all
 // name: std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>::pair<mmi::notification::NotificationID2,mmi::notification::NotificationInfoConfig,true>
 // address: 0x42de20

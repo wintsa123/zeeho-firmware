@@ -1,3 +1,4 @@
+// 功能：将调用转交给 charFormat，不传入参数。
 // rea decompile_all
 // name: QTextBlock::charFormat
 // address: 0x1ee4a0

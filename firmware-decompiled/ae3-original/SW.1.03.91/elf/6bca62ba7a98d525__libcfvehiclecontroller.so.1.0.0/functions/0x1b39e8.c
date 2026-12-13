@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 RemoteAntiTheftReminder。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleRemoteAntiTheftReminder
 // address: 0x1b39e8

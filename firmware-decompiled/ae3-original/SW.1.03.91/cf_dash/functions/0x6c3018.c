@@ -1,3 +1,4 @@
+// 功能：发出 MessageCenterData 的 indexChanged 信号。
 // rea decompile_all
 // name: MessageCenterData::indexChanged
 // address: 0x6c3018

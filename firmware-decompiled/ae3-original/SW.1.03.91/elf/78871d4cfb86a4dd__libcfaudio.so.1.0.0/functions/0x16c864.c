@@ -1,3 +1,4 @@
+// 功能：_Select1st：执行函数调用运算。
 // rea decompile_all
 // name: std::__detail::_Select1st::operator()
 // address: 0x16c864

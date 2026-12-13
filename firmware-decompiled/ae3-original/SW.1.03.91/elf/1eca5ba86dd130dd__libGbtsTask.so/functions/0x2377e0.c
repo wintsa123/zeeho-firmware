@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtSdCmSetEventFilterCodCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtSdCmSetEventFilterCodCfm
 // address: 0x2377e0

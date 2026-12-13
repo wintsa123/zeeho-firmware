@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::isDir 的调用。
 // rea decompile_all
 // name: FUN_00132aa4
 // address: 0x132aa4

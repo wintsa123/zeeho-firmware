@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00105e90，不传入参数。
 // rea decompile_all
 // name: asn1_decode_simple_ber
 // address: 0x1079b4

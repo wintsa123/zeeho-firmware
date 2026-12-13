@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mutex_trylock 的调用。
 // rea decompile_all
 // name: usb_lock_device_for_reset
 // address: 0x100958

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_vfs_register，不传入参数。
 // rea decompile_all
 // name: sqlite3_vfs_register
 // address: 0x10deb0

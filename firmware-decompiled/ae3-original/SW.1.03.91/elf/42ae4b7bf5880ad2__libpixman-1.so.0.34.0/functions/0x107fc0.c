@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_region_init_rects，不传入参数。
 // rea decompile_all
 // name: pixman_region_init_rects
 // address: 0x107fc0

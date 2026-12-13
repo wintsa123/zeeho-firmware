@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X9_62_PENTANOMIAL_new，不传入参数。
 // rea decompile_all
 // name: X9_62_PENTANOMIAL_new
 // address: 0x191c10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FbmDebugPrintStatus。
 // rea decompile_all
 // name: FbmDebugPrintStatus
 // address: 0x103570

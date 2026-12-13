@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtObexGetSrmpParameter，不传入参数。
 // rea decompile_all
 // name: CsrBtObexGetSrmpParameter
 // address: 0x23aa30

@@ -1,3 +1,4 @@
+// 功能：调用 OSAL_MutexCreate 并返回其结果。
 // rea decompile_all
 // name: OSAL_MutexCreate
 // address: 0x11e850

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qgetenv、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_00268afc
 // address: 0x268afc

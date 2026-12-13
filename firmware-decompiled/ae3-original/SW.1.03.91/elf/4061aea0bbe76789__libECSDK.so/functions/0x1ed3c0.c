@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 EncSecData。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setEncSecData
 // address: 0x1ed3c0

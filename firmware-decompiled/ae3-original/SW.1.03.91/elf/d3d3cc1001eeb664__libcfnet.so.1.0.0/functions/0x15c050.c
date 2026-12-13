@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::net::INetObserver>,std::weak_ptr<mmi::net::INetObserver>>
 // address: 0x15c050

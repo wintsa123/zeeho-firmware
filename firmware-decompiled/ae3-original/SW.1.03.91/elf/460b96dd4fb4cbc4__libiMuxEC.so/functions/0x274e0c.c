@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、NCONF_load_bio 的调用。
 // rea decompile_all
 // name: FUN_00274e0c
 // address: 0x274e0c

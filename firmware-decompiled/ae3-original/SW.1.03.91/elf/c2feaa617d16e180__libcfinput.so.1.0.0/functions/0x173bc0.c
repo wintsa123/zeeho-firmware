@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rb_tree_iterator 的调用。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<mmi::input::KeyCode_const,mmi::input::KeyState>>::_M_const_cast
 // address: 0x173bc0

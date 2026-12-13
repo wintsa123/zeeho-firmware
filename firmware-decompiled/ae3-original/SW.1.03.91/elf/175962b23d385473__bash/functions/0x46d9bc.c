@@ -1,3 +1,4 @@
+// 功能：初始化 shell_options。
 // rea decompile_all
 // name: initialize_shell_options
 // address: 0x46d9bc

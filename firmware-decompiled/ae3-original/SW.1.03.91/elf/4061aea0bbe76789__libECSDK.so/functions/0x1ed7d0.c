@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 CarBluetoothInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendCarBluetoothInfo
 // address: 0x1ed7d0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_ltime_cfg_get_hard_addexpires，不传入参数。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_get_hard_addexpires
 // address: 0x106dd0

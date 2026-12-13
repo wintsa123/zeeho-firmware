@@ -1,3 +1,4 @@
+// 功能：将调用转交给 switchToDefaultSession。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::switchToDefaultSession
 // address: 0x22a1f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 uVar3 & 7 分派处理分支。
 // rea decompile_all
 // name: bpf_validate
 // address: 0x11e014

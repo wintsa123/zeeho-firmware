@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QKeyEvent::modifiers、QQuickItem::event 的调用。
 // rea decompile_all
 // name: QQuickTextInput::event
 // address: 0x302a68

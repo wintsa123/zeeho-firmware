@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::ate::AteRpcClientListener>>::construct<mmi::ate::AteRpcClientListener,mmi::ate::AteManager*>
 // address: 0x18446c

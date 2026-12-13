@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childCount。
 // rea decompile_all
 // name: QSGNode::childCount
 // address: 0x20bfc0

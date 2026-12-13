@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putDeleteRRSetWithLimit，不传入参数。
 // rea decompile_all
 // name: putDeleteRRSetWithLimit
 // address: 0x1e6160

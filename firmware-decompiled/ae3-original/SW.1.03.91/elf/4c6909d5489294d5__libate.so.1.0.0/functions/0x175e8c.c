@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ptr 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<int_const,std::shared_ptr<void>>>::_M_valptr
 // address: 0x175e8c

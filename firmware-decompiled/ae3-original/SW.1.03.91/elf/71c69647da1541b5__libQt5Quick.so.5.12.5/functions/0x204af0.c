@@ -1,3 +1,4 @@
+// 功能：QQuickMouseArea：设置 HoverEnabled。
 // rea decompile_all
 // name: QQuickMouseArea::setHoverEnabled
 // address: 0x204af0

@@ -1,3 +1,4 @@
+// 功能：调用 CRYPTO_128_unwrap 并返回其结果。
 // rea decompile_all
 // name: AES_unwrap_key
 // address: 0x178804

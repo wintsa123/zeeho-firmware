@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QQmlProperty::QQmlProperty 的调用。
 // rea decompile_all
 // name: FUN_00229f18
 // address: 0x229f18

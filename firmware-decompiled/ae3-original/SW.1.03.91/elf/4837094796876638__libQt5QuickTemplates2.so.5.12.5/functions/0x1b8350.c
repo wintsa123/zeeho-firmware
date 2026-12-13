@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 可见性。
 // rea decompile_all
 // name: QQuickPopup::setVisible
 // address: 0x1b8350

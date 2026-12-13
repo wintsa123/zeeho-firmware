@@ -1,3 +1,4 @@
+// 功能：将调用转交给 children，不传入参数。
 // rea decompile_all
 // name: QResource::children
 // address: 0x18d440

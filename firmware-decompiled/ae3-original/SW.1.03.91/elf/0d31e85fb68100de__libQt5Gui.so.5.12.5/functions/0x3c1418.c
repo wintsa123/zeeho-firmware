@@ -1,3 +1,4 @@
+// 功能：QStandardItem：设置 DropEnabled。
 // rea decompile_all
 // name: QStandardItem::setDropEnabled
 // address: 0x3c1418

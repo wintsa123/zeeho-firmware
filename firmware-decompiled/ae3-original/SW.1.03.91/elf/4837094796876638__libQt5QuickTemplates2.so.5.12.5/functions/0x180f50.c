@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSGClipNode::setClipRect。
 // rea decompile_all
 // name: <EXTERNAL>::QSGClipNode::setClipRect
 // address: 0x180f50

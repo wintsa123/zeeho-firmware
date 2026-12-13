@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0022dcc0。
 // rea decompile_all
 // name: QInputDeviceManagerPrivate::deviceCount
 // address: 0x22da1c

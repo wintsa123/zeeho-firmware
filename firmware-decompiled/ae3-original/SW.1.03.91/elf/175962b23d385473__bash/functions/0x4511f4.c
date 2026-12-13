@@ -1,3 +1,4 @@
+// 功能：显示 shell_version。
 // rea decompile_all
 // name: show_shell_version
 // address: 0x4511f4

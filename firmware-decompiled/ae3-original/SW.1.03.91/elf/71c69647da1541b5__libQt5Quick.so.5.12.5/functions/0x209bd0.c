@@ -1,3 +1,4 @@
+// 功能：QQuickAnimatorProxyJob：设置 Window。
 // rea decompile_all
 // name: QQuickAnimatorProxyJob::setWindow
 // address: 0x209bd0

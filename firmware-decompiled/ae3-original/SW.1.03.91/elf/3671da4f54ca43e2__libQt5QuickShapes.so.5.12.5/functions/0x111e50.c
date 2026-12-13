@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLBuffer::allocate。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLBuffer::allocate
 // address: 0x111e50

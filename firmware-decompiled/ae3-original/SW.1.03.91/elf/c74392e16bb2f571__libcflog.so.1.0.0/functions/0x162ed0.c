@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectUptime。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectUptime
 // address: 0x162ed0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 indeterminateChanged。
 // rea decompile_all
 // name: QQuickProgressBar::indeterminateChanged
 // address: 0x1822d0

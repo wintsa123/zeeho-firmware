@@ -1,3 +1,4 @@
+// 功能：将调用转交给 strmMultiFileSeek，不传入参数。
 // rea decompile_all
 // name: strmMultiFileSeek
 // address: 0x115000

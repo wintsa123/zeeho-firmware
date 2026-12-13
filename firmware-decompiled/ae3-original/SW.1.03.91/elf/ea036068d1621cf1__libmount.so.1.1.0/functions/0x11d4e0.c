@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __assert_fail、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: mnt_parse_version_string
 // address: 0x11d4e0

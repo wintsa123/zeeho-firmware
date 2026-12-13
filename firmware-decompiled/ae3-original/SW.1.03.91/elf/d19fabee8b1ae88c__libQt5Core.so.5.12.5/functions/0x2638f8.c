@@ -1,3 +1,4 @@
+// 功能：构造 QStorageInfo 对象。
 // rea decompile_all
 // name: QStorageInfo::QStorageInfo
 // address: 0x2638f8

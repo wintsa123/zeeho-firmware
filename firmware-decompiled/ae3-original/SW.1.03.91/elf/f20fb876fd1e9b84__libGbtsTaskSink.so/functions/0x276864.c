@@ -1,3 +1,4 @@
+// 功能：处理 MapcConnectCfm。
 // rea decompile_all
 // name: handleMapcConnectCfm
 // address: 0x276864

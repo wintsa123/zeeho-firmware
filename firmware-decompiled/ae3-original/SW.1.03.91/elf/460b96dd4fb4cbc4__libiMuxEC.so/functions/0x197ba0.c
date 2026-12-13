@@ -1,3 +1,4 @@
+// 功能：调用 Camellia_set_key 并返回其结果。
 // rea decompile_all
 // name: Camellia_set_key
 // address: 0x197ba0

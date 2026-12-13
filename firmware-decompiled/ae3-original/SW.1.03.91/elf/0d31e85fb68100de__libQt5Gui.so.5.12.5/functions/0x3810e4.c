@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 firstRow、rowSpan 的调用。
 // rea decompile_all
 // name: QGridLayoutItem::lastRow
 // address: 0x3810e4

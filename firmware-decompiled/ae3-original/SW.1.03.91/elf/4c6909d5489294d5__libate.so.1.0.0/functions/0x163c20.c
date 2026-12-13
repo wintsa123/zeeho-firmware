@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::mmi_error_t>::get
 // address: 0x163c20

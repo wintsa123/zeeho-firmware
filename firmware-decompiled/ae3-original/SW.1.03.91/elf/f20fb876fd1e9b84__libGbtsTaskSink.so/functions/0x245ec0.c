@@ -1,3 +1,4 @@
+// 功能：将调用转交给 is_validate_number，不传入参数。
 // rea decompile_all
 // name: is_validate_number
 // address: 0x245ec0

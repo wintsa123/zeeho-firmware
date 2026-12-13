@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_ref_cache、mnt_unref_cache 的调用。
 // rea decompile_all
 // name: mnt_table_set_cache
 // address: 0x114098

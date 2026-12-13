@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00336fc0、FUN_003378d4。
 // rea decompile_all
 // name: QQmlObjectModel::release
 // address: 0x3367b0

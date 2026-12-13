@@ -1,3 +1,4 @@
+// 功能：vector：返回起始迭代器。
 // rea decompile_all
 // name: std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>::begin
 // address: 0x26c454

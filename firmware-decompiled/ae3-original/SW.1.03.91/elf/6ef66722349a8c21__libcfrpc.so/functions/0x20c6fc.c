@@ -1,3 +1,4 @@
+// 功能：构造 ICFRpcClient 对象。
 // rea decompile_all
 // name: mmi::utils::ICFRpcClient::ICFRpcClient
 // address: 0x20c6fc

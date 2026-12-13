@@ -1,3 +1,4 @@
+// 功能：ClassicBtPhoneManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::bt::ClassicBtPhoneManagerRpcClientListener::onNotify
 // address: 0x25a008

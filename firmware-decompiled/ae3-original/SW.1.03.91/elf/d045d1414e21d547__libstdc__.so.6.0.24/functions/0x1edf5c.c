@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::wstring::swap。
 // rea decompile_all
 // name: FUN_001edf5c
 // address: 0x1edf5c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00118810。
 // rea decompile_all
 // name: rl_vi_set_mark
 // address: 0x11bd8c

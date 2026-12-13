@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accepted。
 // rea decompile_all
 // name: QQuickDialog::accepted
 // address: 0x183200

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、get_rate_max_min 的调用。
 // rea decompile_all
 // name: down_sample_selection
 // address: 0x1439b8

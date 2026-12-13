@@ -1,3 +1,4 @@
+// 功能：QFile：设置 Permissions。
 // rea decompile_all
 // name: QFile::setPermissions
 // address: 0x259af4

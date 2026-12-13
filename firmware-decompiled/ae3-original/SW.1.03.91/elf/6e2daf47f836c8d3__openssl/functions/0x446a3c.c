@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_DigestVerify、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_00446a3c
 // address: 0x446a3c

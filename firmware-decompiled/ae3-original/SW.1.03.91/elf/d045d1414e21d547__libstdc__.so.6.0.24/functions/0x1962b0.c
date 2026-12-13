@@ -1,3 +1,4 @@
+// 功能：将调用转交给 syncputc。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<wchar_t,std::char_traits<wchar_t>>::syncputc
 // address: 0x1962b0

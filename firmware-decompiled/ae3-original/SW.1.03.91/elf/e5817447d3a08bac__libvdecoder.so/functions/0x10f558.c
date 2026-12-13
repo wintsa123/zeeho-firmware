@@ -1,3 +1,4 @@
+// 功能：保存 Picture。
 // rea decompile_all
 // name: savePicture
 // address: 0x10f558

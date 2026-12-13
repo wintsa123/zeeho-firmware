@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QListData::detach_grow、QTextCursor::QTextCursor 的调用。
 // rea decompile_all
 // name: FUN_002af128
 // address: 0x2af128

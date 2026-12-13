@@ -1,3 +1,4 @@
+// 功能：WifiManager：发送 PhoneRly。
 // rea decompile_all
 // name: CarbitECSDK::WifiManager::sendPhoneRly
 // address: 0x279988

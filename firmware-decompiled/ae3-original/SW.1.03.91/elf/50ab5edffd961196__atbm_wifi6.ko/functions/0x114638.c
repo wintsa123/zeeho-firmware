@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_special_filter_init 的调用。
 // rea decompile_all
 // name: FUN_00114638
 // address: 0x114638

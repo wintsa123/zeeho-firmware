@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFileName。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::getFileName
 // address: 0x1ec8c0

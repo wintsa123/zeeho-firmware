@@ -1,3 +1,4 @@
+// 功能：QQmlProperty：判断是否为 SignalProperty。
 // rea decompile_all
 // name: QQmlProperty::isSignalProperty
 // address: 0x2c9f54

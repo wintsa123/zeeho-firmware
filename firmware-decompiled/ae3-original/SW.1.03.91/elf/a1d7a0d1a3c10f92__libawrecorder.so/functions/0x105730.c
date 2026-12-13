@@ -1,3 +1,4 @@
+// 功能：设置 FrameRateControl。
 // rea decompile_all
 // name: setFrameRateControl
 // address: 0x105730

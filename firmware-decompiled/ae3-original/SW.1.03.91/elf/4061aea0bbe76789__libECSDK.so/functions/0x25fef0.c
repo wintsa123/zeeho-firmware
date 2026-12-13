@@ -1,3 +1,4 @@
+// 功能：OTAManager：判断是否为 OTAChecking。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::isOTAChecking
 // address: 0x25fef0

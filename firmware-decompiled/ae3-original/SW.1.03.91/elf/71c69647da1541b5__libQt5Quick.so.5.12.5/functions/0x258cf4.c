@@ -1,3 +1,4 @@
+// 功能：QQuickPathCubic：设置 Control2Y。
 // rea decompile_all
 // name: QQuickPathCubic::setControl2Y
 // address: 0x258cf4

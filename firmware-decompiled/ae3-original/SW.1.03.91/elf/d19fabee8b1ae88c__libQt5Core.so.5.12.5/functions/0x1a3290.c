@@ -1,3 +1,4 @@
+// 功能：构造 QRandomGenerator 对象。
 // rea decompile_all
 // name: QRandomGenerator::QRandomGenerator
 // address: 0x1a3290

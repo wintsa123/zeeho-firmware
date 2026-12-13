@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::_Rb_tree_node<mmi::input::KeyCode>>::~allocator
 // address: 0x16bce0

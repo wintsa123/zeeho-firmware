@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __calc。
 // rea decompile_all
 // name: std::__detail::_Mod<unsigned_long,312ul,1ul,0ul,true,true>::__calc
 // address: 0x165d40

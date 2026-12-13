@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、sh_stat 的调用。
 // rea decompile_all
 // name: sh_eaccess
 // address: 0x47a410

@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScSetIoCapabilityReq 消息。
 // rea decompile_all
 // name: CsrBtScSetIoCapabilityReqDes
 // address: 0x4aa79c

@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>>::destroy<std::weak_ptr<mmi::bt::IClassicBtMusicObserver>>
 // address: 0x223af0

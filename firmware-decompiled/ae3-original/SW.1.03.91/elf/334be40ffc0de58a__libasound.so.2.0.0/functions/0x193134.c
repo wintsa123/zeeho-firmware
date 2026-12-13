@@ -1,3 +1,4 @@
+// 功能：调用 free 释放堆内存。
 // rea decompile_all
 // name: snd1_ext_parm_set_minmax
 // address: 0x193134

@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 格式。
 // rea decompile_all
 // name: QImageReader::setFormat
 // address: 0x1df440

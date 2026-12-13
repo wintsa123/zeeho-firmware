@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGNode::markDirty、dirtyTexture 的调用。
 // rea decompile_all
 // name: QQuickOpenGLShaderEffectNode::markDirtyTexture
 // address: 0x38363c

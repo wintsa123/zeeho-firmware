@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_soft_heap_limit64 的调用。
 // rea decompile_all
 // name: sqlite3_soft_heap_limit
 // address: 0x1518d0

@@ -1,3 +1,4 @@
+// 功能：QQuickPalette：设置 Dark。
 // rea decompile_all
 // name: QQuickPalette::setDark
 // address: 0x183730

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2[7] == 2。
 // rea decompile_all
 // name: MDC2_Final
 // address: 0x22e754

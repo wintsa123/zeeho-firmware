@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cbreak_sp，不传入参数。
 // rea decompile_all
 // name: cbreak_sp
 // address: 0x1137a0

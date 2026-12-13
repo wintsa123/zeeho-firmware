@@ -1,3 +1,4 @@
+// 功能：构造 read_authenticated_payload_timeout 消息，在发送分支投递到调度队列。
 // rea decompile_all
 // name: dm_hci_read_authenticated_payload_timeout
 // address: 0x4fbfe0

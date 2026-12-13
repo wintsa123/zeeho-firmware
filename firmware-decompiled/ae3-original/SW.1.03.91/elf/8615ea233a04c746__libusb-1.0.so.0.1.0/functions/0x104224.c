@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0010ca70 并返回其结果。
 // rea decompile_all
 // name: libusb_dev_mem_free
 // address: 0x104224

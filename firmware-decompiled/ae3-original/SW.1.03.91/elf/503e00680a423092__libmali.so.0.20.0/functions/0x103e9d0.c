@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::codecvt<char,char,__mbstate_t>>
 // address: 0x103e9d0

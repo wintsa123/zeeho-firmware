@@ -1,3 +1,4 @@
+// 功能：_Vector_base：创建内部存储。
 // rea decompile_all
 // name: std::_Vector_base<mmi::bt::CallRecord,std::allocator<mmi::bt::CallRecord>>::_M_create_storage
 // address: 0x223620

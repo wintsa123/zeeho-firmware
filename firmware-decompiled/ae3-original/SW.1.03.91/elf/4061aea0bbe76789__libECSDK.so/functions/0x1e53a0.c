@@ -1,3 +1,4 @@
+// 功能：PXC：发送 CarTTS。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendCarTTS
 // address: 0x1e53a0

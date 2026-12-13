@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_6 == 0。
 // rea decompile_all
 // name: AudioAMRD_LPC_isf_2s5s_decode
 // address: 0x10da48

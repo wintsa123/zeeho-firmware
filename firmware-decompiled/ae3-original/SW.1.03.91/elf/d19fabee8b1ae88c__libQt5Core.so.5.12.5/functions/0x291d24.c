@@ -1,3 +1,4 @@
+// 功能：直接返回常量 1。
 // rea decompile_all
 // name: QFSFileEngine::caseSensitive
 // address: 0x291d24

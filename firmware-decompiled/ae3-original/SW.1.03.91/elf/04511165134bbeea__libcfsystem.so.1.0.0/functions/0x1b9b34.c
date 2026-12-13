@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 RegulatoryConfig。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getRegulatoryConfig
 // address: 0x1b9b34

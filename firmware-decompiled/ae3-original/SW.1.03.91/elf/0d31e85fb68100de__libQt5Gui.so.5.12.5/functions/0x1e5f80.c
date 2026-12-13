@@ -1,3 +1,4 @@
+// 功能：将调用转交给 logMessage。
 // rea decompile_all
 // name: QOpenGLDebugLogger::logMessage
 // address: 0x1e5f80

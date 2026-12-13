@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QV4::Runtime::method_getIterator 的调用。
 // rea decompile_all
 // name: FUN_00222a8c
 // address: 0x222a8c

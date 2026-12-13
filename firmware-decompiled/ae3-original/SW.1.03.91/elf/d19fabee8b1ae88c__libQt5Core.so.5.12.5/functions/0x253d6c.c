@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::fromLatin1_helper、cd 的调用。
 // rea decompile_all
 // name: QDir::cdUp
 // address: 0x253d6c

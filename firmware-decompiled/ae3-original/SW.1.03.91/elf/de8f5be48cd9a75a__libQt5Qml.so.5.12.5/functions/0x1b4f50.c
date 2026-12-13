@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::setFlags。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::setFlags
 // address: 0x1b4f50

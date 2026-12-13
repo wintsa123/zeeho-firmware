@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB81 的调用。
 // rea decompile_all
 // name: std::time_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>::put
 // address: 0x103c6a8

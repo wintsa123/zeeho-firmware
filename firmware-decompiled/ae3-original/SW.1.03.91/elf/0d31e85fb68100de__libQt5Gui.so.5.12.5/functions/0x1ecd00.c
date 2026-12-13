@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectFormatIndex。
 // rea decompile_all
 // name: QTextFormatCollection::objectFormatIndex
 // address: 0x1ecd00

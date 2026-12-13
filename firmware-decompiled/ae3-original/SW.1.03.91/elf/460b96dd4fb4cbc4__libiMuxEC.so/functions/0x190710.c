@@ -1,3 +1,4 @@
+// 功能：tihmstar：初始化 Timer。
 // rea decompile_all
 // name: tihmstar::initializeTimer
 // address: 0x190710

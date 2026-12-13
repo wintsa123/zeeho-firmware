@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_rsa_generate_keypair。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_rsa_generate_keypair
 // address: 0x130fd0

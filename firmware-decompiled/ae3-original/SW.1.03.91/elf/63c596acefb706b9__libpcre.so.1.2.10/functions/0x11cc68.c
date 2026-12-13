@@ -1,3 +1,4 @@
+// 功能：通过函数指针 pcre_free 转发调用。
 // rea decompile_all
 // name: pcre_free_substring_list
 // address: 0x11cc68

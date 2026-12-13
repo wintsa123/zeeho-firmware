@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 StreamOperators。
 // rea decompile_all
 // name: QMetaType::registerStreamOperators
 // address: 0x18deb0

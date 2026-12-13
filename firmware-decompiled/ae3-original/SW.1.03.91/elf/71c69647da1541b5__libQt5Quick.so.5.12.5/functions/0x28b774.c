@@ -1,3 +1,4 @@
+// 功能：QSGDefaultContext：创建 GlyphNode。
 // rea decompile_all
 // name: QSGDefaultContext::createGlyphNode
 // address: 0x28b774

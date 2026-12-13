@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::QByteArray、QFactoryLoader::keyMap 的调用。
 // rea decompile_all
 // name: FUN_00248b08
 // address: 0x248b08

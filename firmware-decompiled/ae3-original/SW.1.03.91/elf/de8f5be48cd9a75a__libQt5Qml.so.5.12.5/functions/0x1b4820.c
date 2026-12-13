@@ -1,3 +1,4 @@
+// 功能：Object：复制 ArrayData。
 // rea decompile_all
 // name: QV4::Object::copyArrayData
 // address: 0x1b4820

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickPath 对象。
 // rea decompile_all
 // name: QQuickPath::QQuickPath
 // address: 0x2580a8

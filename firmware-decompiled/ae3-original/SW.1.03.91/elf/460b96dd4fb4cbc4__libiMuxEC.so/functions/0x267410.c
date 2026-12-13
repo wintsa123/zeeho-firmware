@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_set_nconf、X509V3_EXT_CRL_add_nconf 的调用。
 // rea decompile_all
 // name: X509V3_EXT_CRL_add_conf
 // address: 0x267410

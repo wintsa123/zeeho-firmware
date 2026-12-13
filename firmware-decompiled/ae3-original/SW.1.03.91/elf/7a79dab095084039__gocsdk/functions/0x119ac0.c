@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 regsiter_pbap_download_cancel_callback。
 // rea decompile_all
 // name: <EXTERNAL>::regsiter_pbap_download_cancel_callback
 // address: 0x119ac0

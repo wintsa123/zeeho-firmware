@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrAbcspCrcInit、CsrAbcspCrcUpdate 的调用。
 // rea decompile_all
 // name: CsrAbcspCrcBlock
 // address: 0x1a5f04

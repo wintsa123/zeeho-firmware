@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 deflateEnd。
 // rea decompile_all
 // name: <EXTERNAL>::deflateEnd
 // address: 0x40ab20

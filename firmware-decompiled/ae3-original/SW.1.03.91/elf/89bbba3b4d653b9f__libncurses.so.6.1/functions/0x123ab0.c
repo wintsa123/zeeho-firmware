@@ -1,3 +1,4 @@
+// 功能：将调用转交给 doupdate_sp。
 // rea decompile_all
 // name: doupdate
 // address: 0x123ab0

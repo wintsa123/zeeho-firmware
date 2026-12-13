@@ -1,3 +1,4 @@
+// 功能：QCoreApplicationPrivate：创建 EventDispatcher。
 // rea decompile_all
 // name: QCoreApplicationPrivate::createEventDispatcher
 // address: 0x2c82a0

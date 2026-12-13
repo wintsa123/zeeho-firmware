@@ -1,3 +1,4 @@
+// 功能：写入 uints。
 // rea decompile_all
 // name: write_uints
 // address: 0x4f9c8c

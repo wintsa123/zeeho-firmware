@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fgets、strlen 的调用。
 // rea decompile_all
 // name: FUN_002391b8
 // address: 0x2391b8

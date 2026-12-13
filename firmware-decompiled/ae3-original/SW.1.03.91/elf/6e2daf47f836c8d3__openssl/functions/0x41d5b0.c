@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PEM_write_bio_PKCS7_stream。
 // rea decompile_all
 // name: <EXTERNAL>::PEM_write_bio_PKCS7_stream
 // address: 0x41d5b0

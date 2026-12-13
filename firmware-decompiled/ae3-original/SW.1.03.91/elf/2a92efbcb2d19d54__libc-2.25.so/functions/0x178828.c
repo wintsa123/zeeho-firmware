@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strnlen、memcpy 的调用。
 // rea decompile_all
 // name: strncpy
 // address: 0x178828

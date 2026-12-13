@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 indexOfKey、valueAt 的调用。
 // rea decompile_all
 // name: android::DefaultKeyedVector<android::String8,_android::String8>::valueFor
 // address: 0x139984

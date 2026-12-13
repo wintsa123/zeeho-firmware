@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_vmprintf、sqlite3_free 的调用。
 // rea decompile_all
 // name: FUN_004080ec
 // address: 0x4080ec

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGLayer::updateRequested、QSGLayer::scheduledUpdateCompleted 的调用。
 // rea decompile_all
 // name: FUN_0027678c
 // address: 0x27678c

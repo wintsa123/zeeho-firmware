@@ -1,3 +1,4 @@
+// 功能：析构 QQuickAnimationGroup 对象。
 // rea decompile_all
 // name: QQuickAnimationGroup::~QQuickAnimationGroup
 // address: 0x2278b4

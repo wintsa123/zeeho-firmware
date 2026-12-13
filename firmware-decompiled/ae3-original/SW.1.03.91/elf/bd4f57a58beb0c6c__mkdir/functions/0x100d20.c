@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xmalloc。
 // rea decompile_all
 // name: <EXTERNAL>::xmalloc
 // address: 0x100d20

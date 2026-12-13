@@ -1,3 +1,4 @@
+// 功能：QStyleHints：显示 ShortcutsInContextMenus。
 // rea decompile_all
 // name: QStyleHints::showShortcutsInContextMenus
 // address: 0x228c5c

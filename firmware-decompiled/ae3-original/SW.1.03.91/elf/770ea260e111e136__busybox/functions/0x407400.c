@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setpriority。
 // rea decompile_all
 // name: <EXTERNAL>::setpriority
 // address: 0x407400

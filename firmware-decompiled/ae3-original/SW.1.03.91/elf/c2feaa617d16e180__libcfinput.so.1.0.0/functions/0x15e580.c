@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<mmi::input::KeyCode_const,unsigned_char>>>>::deallocate
 // address: 0x15e580

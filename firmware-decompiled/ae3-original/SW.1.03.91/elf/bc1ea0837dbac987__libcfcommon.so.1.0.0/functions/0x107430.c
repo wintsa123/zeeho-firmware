@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 _Uaarch64_step。
 // rea decompile_all
 // name: <EXTERNAL>::_Uaarch64_step
 // address: 0x107430

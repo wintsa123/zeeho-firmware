@@ -1,3 +1,4 @@
+// 功能：vector：预留存储容量。
 // rea decompile_all
 // name: std::vector<int,std::allocator<int>>::reserve
 // address: 0x29aa0c

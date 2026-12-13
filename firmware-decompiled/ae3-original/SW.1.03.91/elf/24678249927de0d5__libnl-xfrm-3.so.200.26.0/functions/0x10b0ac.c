@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: xfrmnl_sa_get_tfcpad
 // address: 0x10b0ac

@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::wifi::WiFiManagerService>::shared_ptr<mmi::wifi::WiFiManagerService,void>
 // address: 0x1916e0

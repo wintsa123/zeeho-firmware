@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_set_to_infinity 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_oct2point
 // address: 0x2a6480

@@ -1,3 +1,4 @@
+// 功能：检查 nntp。
 // rea decompile_all
 // name: check_nntp
 // address: 0x43ccb8

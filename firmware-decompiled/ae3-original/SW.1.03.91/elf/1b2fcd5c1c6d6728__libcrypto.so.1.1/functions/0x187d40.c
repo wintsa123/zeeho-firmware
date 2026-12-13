@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_INTEGER_set、X509_ALGOR_set0 的调用。
 // rea decompile_all
 // name: PKCS8_pkey_set0
 // address: 0x187d40

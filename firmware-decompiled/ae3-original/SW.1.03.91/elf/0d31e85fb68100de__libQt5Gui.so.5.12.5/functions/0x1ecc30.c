@@ -1,3 +1,4 @@
+// 功能：将调用转交给 desktopFileName。
 // rea decompile_all
 // name: QGuiApplication::desktopFileName
 // address: 0x1ecc30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_os_mem_map_lock 的调用。
 // rea decompile_all
 // name: kbasep_find_enclosing_cpu_mapping_offset
 // address: 0x101f08

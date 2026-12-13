@@ -1,3 +1,4 @@
+// 功能：QQmlApplicationEnginePrivate：加载 Translations。
 // rea decompile_all
 // name: QQmlApplicationEnginePrivate::loadTranslations
 // address: 0x3142c4

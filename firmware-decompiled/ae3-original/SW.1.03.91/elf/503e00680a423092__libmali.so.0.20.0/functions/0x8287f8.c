@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::string::assign、LZCOUNT 的调用。
 // rea decompile_all
 // name: FUN_008287f8
 // address: 0x8287f8

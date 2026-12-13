@@ -1,3 +1,4 @@
+// 功能：构造 Response 对象。
 // rea decompile_all
 // name: mmi::log::HttpClient::Response::Response
 // address: 0x164710

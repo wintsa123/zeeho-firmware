@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_sha3_pad、_nettle_write_le64 的调用。
 // rea decompile_all
 // name: nettle_sha3_512_digest
 // address: 0x11d150

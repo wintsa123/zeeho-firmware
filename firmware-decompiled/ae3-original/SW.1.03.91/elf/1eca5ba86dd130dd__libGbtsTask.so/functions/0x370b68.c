@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCml2caDataReq_struct 的调用。
 // rea decompile_all
 // name: CsrBtHiddControlRespConnectedHandler
 // address: 0x370b68

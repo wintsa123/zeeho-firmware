@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfCallAnswerCfm 消息。
 // rea decompile_all
 // name: CsrBtHfCallAnswerCfmSer
 // address: 0x482af4

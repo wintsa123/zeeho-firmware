@@ -1,3 +1,4 @@
+// 功能：QOpenGLWindow：处理重绘事件。
 // rea decompile_all
 // name: QOpenGLWindow::paintEvent
 // address: 0x2353f8

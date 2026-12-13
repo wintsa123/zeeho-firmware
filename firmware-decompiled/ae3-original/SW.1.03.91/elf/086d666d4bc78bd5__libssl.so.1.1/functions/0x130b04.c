@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock 的调用。
 // rea decompile_all
 // name: SSL_set_generate_session_id
 // address: 0x130b04

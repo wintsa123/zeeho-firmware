@@ -1,3 +1,4 @@
+// 功能：upgrade：读取 String。
 // rea decompile_all
 // name: mmi::upgrade::readString
 // address: 0x22ffd0

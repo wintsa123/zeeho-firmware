@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::utils::Looper::removeMessages、function 的调用。
 // rea decompile_all
 // name: mmi::audio::AudioEffectService::cancelPlayByOperateId
 // address: 0x1c98ec

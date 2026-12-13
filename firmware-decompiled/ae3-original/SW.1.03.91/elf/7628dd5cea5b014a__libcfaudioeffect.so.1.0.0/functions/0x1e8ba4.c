@@ -1,3 +1,4 @@
+// 功能：按给定距离移动迭代器。
 // rea decompile_all
 // name: std::advance<short*,unsigned_long>
 // address: 0x1e8ba4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale、ios_base 的调用。
 // rea decompile_all
 // name: FUN_0021288c
 // address: 0x21288c

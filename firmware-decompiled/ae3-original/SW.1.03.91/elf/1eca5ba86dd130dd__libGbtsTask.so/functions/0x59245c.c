@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtGattParamConnectionReq_struct、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: FUN_0059245c
 // address: 0x59245c

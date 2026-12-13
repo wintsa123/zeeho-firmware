@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 qDecodeDataUrl。
 // rea decompile_all
 // name: <EXTERNAL>::qDecodeDataUrl
 // address: 0x1ec4d0

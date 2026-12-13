@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mirrorChanged。
 // rea decompile_all
 // name: QQuickImageBase::mirrorChanged
 // address: 0x20a740

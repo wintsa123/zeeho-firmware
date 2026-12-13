@@ -1,3 +1,4 @@
+// 功能：初始化 shell_builtins。
 // rea decompile_all
 // name: initialize_shell_builtins
 // address: 0x464b64

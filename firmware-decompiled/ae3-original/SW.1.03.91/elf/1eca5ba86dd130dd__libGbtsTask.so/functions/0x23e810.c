@@ -1,3 +1,4 @@
+// 功能：处理 AvReconfigureInd。
 // rea decompile_all
 // name: handleAvReconfigureInd
 // address: 0x23e810

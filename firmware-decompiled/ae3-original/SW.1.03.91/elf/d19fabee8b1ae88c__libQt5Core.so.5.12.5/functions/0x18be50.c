@@ -1,3 +1,4 @@
+// 功能：停止 Qt 定时器。
 // rea decompile_all
 // name: QTimer::stop
 // address: 0x18be50

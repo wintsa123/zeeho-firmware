@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::setApplicationIcon。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::setApplicationIcon
 // address: 0x117760

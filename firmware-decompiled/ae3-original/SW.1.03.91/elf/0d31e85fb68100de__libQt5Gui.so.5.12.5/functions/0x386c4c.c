@@ -1,3 +1,4 @@
+// 功能：构造 QShaderFormat 对象。
 // rea decompile_all
 // name: QShaderFormat::QShaderFormat
 // address: 0x386c4c

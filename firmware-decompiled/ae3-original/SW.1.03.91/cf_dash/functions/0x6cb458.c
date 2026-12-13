@@ -1,3 +1,4 @@
+// 功能：发出 BackdDoorPage 的 indexChanged 信号。
 // rea decompile_all
 // name: BackdDoorPage::indexChanged
 // address: 0x6cb458

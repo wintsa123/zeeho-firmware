@@ -1,3 +1,4 @@
+// 功能：PXC：发送 GpsSatelliteStatus。
 // rea decompile_all
 // name: CarbitECSDK::PXC::sendGpsSatelliteStatus
 // address: 0x20ba08

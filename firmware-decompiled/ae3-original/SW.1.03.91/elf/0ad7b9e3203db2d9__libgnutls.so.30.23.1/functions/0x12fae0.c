@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_name_constraints_get_permitted，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_name_constraints_get_permitted
 // address: 0x12fae0

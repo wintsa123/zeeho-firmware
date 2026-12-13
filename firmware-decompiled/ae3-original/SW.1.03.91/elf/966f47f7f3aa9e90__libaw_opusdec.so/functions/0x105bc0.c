@@ -1,3 +1,4 @@
+// 功能：将调用转交给 celt_lcg_rand，不传入参数。
 // rea decompile_all
 // name: celt_lcg_rand
 // address: 0x105bc0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextField::mouseMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextField::mouseMoveEvent
 // address: 0x133380

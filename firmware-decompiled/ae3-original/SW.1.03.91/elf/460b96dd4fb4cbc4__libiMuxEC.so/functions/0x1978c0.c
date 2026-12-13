@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SEED_set_key。
 // rea decompile_all
 // name: SEED_set_key
 // address: 0x1978c0

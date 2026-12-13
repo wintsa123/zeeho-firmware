@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_ecdsa_sign。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_ecdsa_sign
 // address: 0x12e800

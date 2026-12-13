@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrAbcspTxSlipMsgDelim，不传入参数。
 // rea decompile_all
 // name: CsrAbcspTxSlipMsgDelim
 // address: 0x10d5d0

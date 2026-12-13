@@ -1,3 +1,4 @@
+// 功能：原样返回传入的 param_1。
 // rea decompile_all
 // name: std::_Tuple_impl<0ul,std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>::_M_tail
 // address: 0x17d588

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QObject::childEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QObject::childEvent
 // address: 0x104d50

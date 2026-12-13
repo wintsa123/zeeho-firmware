@@ -1,3 +1,4 @@
+// 功能：读取 tty_state。
 // rea decompile_all
 // name: get_tty_state
 // address: 0x43a8c8

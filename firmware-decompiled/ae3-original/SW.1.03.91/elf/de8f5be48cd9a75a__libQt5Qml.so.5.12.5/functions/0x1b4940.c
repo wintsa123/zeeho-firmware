@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QUrl::setHost。
 // rea decompile_all
 // name: <EXTERNAL>::QUrl::setHost
 // address: 0x1b4940

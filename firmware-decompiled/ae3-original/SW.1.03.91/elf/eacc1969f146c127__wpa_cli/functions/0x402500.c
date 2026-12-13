@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_set_prompt。
 // rea decompile_all
 // name: <EXTERNAL>::rl_set_prompt
 // address: 0x402500

@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：设置 Mipmap。
 // rea decompile_all
 // name: QQuickShaderEffectSource::setMipmap
 // address: 0x2128a0

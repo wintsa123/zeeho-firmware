@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：设置 Hovered。
 // rea decompile_all
 // name: QQuickRangeSliderNode::setHovered
 // address: 0x1bdda8

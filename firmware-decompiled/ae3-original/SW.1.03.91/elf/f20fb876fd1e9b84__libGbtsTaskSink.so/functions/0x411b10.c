@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_ble_connection_par_update_rsp 的调用。
 // rea decompile_all
 // name: CsrBtCmLeAcceptConnparamUpdateResHandler
 // address: 0x411b10

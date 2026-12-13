@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGov_test_callbacks，不传入参数。
 // rea decompile_all
 // name: AudioOGGov_test_callbacks
 // address: 0x1036b0

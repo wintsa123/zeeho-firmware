@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 颜色。
 // rea decompile_all
 // name: QQuickText::setColor
 // address: 0x20c860

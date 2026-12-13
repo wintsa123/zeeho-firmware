@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<mmi::boot_animation::BootAnimationLooperHandler>>::destroy<mmi::boot_animation::BootAnimationLooperHandler>
 // address: 0x16c908

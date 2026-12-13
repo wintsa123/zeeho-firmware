@@ -1,3 +1,4 @@
+// 功能：ExternalRefCountData：检查 QObjectShared。
 // rea decompile_all
 // name: QtSharedPointer::ExternalRefCountData::checkQObjectShared
 // address: 0x1f70d4

@@ -1,3 +1,4 @@
+// 功能：析构 QEventDispatcherUNIXPrivate 对象。
 // rea decompile_all
 // name: QEventDispatcherUNIXPrivate::~QEventDispatcherUNIXPrivate
 // address: 0x18a430

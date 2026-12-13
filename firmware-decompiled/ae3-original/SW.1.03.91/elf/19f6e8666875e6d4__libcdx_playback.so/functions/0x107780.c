@@ -1,3 +1,4 @@
+// 功能：调用 BaseCompReset 并返回其结果。
 // rea decompile_all
 // name: BaseCompReset
 // address: 0x107780

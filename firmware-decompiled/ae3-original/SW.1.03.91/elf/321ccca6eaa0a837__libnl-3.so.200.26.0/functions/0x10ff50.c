@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nlmsg_valid_hdr、nlmsg_attrdata 的调用。
 // rea decompile_all
 // name: nlmsg_validate
 // address: 0x10ff50

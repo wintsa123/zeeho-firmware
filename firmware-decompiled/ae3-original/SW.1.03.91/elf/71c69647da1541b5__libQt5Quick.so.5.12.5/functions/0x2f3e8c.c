@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 Mipmap。
 // rea decompile_all
 // name: QQuickPaintedItem::setMipmap
 // address: 0x2f3e8c

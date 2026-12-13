@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: AudioCOOKrm_packet_get_asm_rule_number
 // address: 0x104690

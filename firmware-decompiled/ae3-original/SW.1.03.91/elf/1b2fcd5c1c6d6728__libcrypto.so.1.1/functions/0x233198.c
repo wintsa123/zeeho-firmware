@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CRYPTO_ocb128_setiv。
 // rea decompile_all
 // name: FUN_00233198
 // address: 0x233198

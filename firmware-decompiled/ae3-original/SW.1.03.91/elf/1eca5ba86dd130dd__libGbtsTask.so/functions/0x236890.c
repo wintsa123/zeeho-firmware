@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MCB_RegisterProtocol，不传入参数。
 // rea decompile_all
 // name: MCB_RegisterProtocol
 // address: 0x236890

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioOGGaw_v_staticbook_unpack，不传入参数。
 // rea decompile_all
 // name: AudioOGGaw_v_staticbook_unpack
 // address: 0x1036a0

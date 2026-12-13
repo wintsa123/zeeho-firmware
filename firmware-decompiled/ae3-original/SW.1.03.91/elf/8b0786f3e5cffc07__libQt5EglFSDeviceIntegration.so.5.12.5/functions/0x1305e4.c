@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QEglFSCursor::draw。
 // rea decompile_all
 // name: FUN_001305e4
 // address: 0x1305e4

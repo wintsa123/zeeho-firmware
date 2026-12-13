@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 do_scaler 的调用。
 // rea decompile_all
 // name: scaler
 // address: 0x121174

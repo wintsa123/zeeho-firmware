@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00198aac。
 // rea decompile_all
 // name: stbi_set_flip_vertically_on_load
 // address: 0x148a98

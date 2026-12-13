@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 HoverEnabled。
 // rea decompile_all
 // name: QQuickControlPrivate::updateHoverEnabled
 // address: 0x19feb0

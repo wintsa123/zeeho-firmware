@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_x509_spki_set_rsa_pss_params
 // address: 0x1c6670

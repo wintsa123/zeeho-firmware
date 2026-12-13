@@ -1,3 +1,4 @@
+// 功能：将调用转交给 entryForSize。
 // rea decompile_all
 // name: QIconLoaderEngine::entryForSize
 // address: 0x1ee680

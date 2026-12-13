@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManager：通知 Observers。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManager::notifyObservers<bool,mmi::vehicle_controller::IVehicleControllerObserver>
 // address: 0x19c2a0

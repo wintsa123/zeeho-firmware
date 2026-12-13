@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_draw_decoration_for_glyphs。
 // rea decompile_all
 // name: qt_draw_decoration_for_glyphs
 // address: 0x1ebf80

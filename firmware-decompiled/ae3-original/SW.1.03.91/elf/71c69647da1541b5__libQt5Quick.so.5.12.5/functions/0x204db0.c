@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageReader::autoTransform。
 // rea decompile_all
 // name: <EXTERNAL>::QImageReader::autoTransform
 // address: 0x204db0

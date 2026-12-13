@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 6 处的操作。
 // rea decompile_all
 // name: arienco_start_encoding
 // address: 0x13676c

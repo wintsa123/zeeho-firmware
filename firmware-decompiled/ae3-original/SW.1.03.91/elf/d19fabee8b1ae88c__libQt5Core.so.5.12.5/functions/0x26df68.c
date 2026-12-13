@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isValid、QUrl 的调用。
 // rea decompile_all
 // name: QUrl::adjusted
 // address: 0x26df68

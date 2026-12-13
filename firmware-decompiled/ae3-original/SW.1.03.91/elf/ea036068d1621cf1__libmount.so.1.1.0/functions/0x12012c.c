@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mnt_context_switch_target_ns、mnt_context_is_nocanonicalize 的调用。
 // rea decompile_all
 // name: FUN_0012012c
 // address: 0x12012c

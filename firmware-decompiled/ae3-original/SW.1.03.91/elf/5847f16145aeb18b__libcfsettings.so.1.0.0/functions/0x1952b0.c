@@ -1,3 +1,4 @@
+// 功能：析构 _Sp_ebo_helper 对象。
 // rea decompile_all
 // name: std::_Sp_ebo_helper<0,std::allocator<mmi::utils::CFFuture<mmi::settings::InstrumentUnitSetting>>,true>::~_Sp_ebo_helper
 // address: 0x1952b0

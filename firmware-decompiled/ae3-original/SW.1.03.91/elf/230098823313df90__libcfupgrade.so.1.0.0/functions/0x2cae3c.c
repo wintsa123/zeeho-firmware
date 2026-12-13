@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回元素数量。
 // rea decompile_all
 // name: std::initializer_list<unsigned_char>::size
 // address: 0x2cae3c

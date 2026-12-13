@@ -1,3 +1,4 @@
+// 功能：构造 UsbManager 对象。
 // rea decompile_all
 // name: CarbitECSDK::UsbManager::UsbManager
 // address: 0x1e6c90

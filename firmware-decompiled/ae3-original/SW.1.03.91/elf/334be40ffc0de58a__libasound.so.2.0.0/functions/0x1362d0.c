@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_mixer_class_set_private_free，不传入参数。
 // rea decompile_all
 // name: snd_mixer_class_set_private_free
 // address: 0x1362d0

@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 EnterLeaveEvent。
 // rea decompile_all
 // name: QWindowSystemInterface::handleEnterLeaveEvent
 // address: 0x1f76dc

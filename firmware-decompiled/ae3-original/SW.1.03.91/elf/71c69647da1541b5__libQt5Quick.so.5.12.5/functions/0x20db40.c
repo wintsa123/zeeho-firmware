@@ -1,3 +1,4 @@
+// 功能：将调用转交给 queryPointerEventInstance，不传入参数。
 // rea decompile_all
 // name: QQuickWindowPrivate::queryPointerEventInstance
 // address: 0x20db40

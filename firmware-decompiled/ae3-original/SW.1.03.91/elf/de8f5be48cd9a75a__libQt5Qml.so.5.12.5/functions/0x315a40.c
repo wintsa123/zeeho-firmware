@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)(*(long *)this + 0x20) + 0x58) 的值。
 // rea decompile_all
 // name: QV4::QQmlValueTypeWrapper::typeId
 // address: 0x315a40

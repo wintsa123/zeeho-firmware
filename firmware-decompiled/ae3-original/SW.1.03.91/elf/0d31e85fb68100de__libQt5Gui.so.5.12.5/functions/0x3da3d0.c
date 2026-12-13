@@ -1,3 +1,4 @@
+// 功能：QOpenGLEngineShaderManager：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QOpenGLEngineShaderManager::metaObject
 // address: 0x3da3d0

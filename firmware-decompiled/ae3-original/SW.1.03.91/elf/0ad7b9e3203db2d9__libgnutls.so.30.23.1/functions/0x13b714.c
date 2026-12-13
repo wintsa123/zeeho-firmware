@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_handshake_description_get_name、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_0013b714
 // address: 0x13b714

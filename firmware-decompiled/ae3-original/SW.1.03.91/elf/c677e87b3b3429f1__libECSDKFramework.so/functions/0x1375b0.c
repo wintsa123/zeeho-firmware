@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManagerImpl：处理 SendBtnEventChannel。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::handleSendBtnEventChannel
 // address: 0x1375b0

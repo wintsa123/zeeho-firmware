@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 extraout_x1 & 0xffffffff。
 // rea decompile_all
 // name: FUN_0067afdc
 // address: 0x67afdc

@@ -1,3 +1,4 @@
+// 功能：复制指定字节数的内存（memcpy）。
 // rea decompile_all
 // name: idiagnl_msg_get_tcpinfo
 // address: 0x104f14

@@ -1,3 +1,4 @@
+// 功能：处理 HfActivateCfm。
 // rea decompile_all
 // name: handleHfActivateCfm
 // address: 0x23cbf0

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetDrivingPatternSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetDrivingPatternSetting
 // address: 0x1fab50

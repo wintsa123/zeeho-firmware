@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BIO_clear_flags。
 // rea decompile_all
 // name: BIO_clear_flags
 // address: 0x191450

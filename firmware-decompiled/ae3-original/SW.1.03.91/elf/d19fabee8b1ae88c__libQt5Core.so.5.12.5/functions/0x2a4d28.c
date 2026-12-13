@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：判断是否为 Selected。
 // rea decompile_all
 // name: QItemSelectionModel::isSelected
 // address: 0x2a4d28

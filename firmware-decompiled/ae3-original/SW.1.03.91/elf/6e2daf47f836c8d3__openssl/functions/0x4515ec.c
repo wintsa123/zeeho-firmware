@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OCSP_parse_url、BIO_new_connect 的调用。
 // rea decompile_all
 // name: FUN_004515ec
 // address: 0x4515ec

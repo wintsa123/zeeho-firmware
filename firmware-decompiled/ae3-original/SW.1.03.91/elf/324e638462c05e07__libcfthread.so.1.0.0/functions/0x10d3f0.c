@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_deallocate_node。
 // rea decompile_all
 // name: std::_Deque_base<std::function<void()>,std::allocator<std::function<void()>>>::_M_deallocate_node
 // address: 0x10d3f0

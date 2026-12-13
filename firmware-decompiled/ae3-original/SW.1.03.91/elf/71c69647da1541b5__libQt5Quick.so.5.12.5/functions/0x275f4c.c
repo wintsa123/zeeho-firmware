@@ -1,3 +1,4 @@
+// 功能：QSGShaderSourceBuilder：添加 Definition。
 // rea decompile_all
 // name: QSGShaderSourceBuilder::addDefinition
 // address: 0x275f4c

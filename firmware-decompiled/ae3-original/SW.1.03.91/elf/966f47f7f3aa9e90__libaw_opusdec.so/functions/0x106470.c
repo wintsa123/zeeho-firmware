@@ -1,3 +1,4 @@
+// 功能：将调用转交给 silk_ana_filt_bank_1，不传入参数。
 // rea decompile_all
 // name: silk_ana_filt_bank_1
 // address: 0x106470

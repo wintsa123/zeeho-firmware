@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindowQmlImpl 的 screenChanged 信号。
 // rea decompile_all
 // name: QQuickWindowQmlImpl::screenChanged
 // address: 0x3401e0

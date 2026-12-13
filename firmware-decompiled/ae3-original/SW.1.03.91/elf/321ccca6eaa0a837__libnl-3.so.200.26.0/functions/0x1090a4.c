@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 inet_pton、sscanf 的调用。
 // rea decompile_all
 // name: nl_addr_valid
 // address: 0x1090a4

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickImagePrivate 对象。
 // rea decompile_all
 // name: QQuickImagePrivate::QQuickImagePrivate
 // address: 0x31be20

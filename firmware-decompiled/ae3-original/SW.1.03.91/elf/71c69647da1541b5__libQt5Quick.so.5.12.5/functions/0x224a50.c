@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isRunning、QAbstractAnimationJob::setCurrentTime 的调用。
 // rea decompile_all
 // name: QQuickAbstractAnimation::complete
 // address: 0x224a50

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 driver_CsrPmemFree，不传入参数。
 // rea decompile_all
 // name: FUN_0019f5b4
 // address: 0x19f5b4

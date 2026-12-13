@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 noforcesign。
 // rea decompile_all
 // name: <EXTERNAL>::noforcesign
 // address: 0x1e1f10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_qFindChildren_helper，不传入参数。
 // rea decompile_all
 // name: qt_qFindChildren_helper
 // address: 0x186520

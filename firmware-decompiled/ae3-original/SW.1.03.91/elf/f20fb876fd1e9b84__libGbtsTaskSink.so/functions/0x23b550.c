@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_a2dp_disconnected，不传入参数。
 // rea decompile_all
 // name: ap_send_a2dp_disconnected
 // address: 0x23b550

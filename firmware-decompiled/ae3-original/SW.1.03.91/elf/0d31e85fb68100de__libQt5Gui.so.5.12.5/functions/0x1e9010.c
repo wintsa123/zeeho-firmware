@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _q_updateFocusObject。
 // rea decompile_all
 // name: QGuiApplicationPrivate::_q_updateFocusObject
 // address: 0x1e9010

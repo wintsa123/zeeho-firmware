@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: rfc_af_local_disconnect_pending
 // address: 0x4f08e0

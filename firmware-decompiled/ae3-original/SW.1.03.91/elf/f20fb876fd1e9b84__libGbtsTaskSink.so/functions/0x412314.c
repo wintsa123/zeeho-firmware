@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_ulp_read_remote_used_features_req、CsrBtCmCallbackSendSimpleBlock 的调用。
 // rea decompile_all
 // name: CsrBtCmLeReadRemoteUsedFeaturesReqHandler
 // address: 0x412314

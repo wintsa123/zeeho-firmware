@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：发送 EraseRequest。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::sendEraseRequest
 // address: 0x2d412c

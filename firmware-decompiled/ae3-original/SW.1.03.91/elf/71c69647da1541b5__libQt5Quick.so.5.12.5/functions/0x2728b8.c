@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGGeometry::updateTexturedRectGeometry 的调用。
 // rea decompile_all
 // name: QSGImageNode::rebuildGeometry
 // address: 0x2728b8

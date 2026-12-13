@@ -1,3 +1,4 @@
+// 功能：QQuickPathView：设置 MaximumFlickVelocity。
 // rea decompile_all
 // name: QQuickPathView::setMaximumFlickVelocity
 // address: 0x2165a0

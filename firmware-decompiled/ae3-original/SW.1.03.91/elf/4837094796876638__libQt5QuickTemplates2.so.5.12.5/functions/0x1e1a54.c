@@ -1,3 +1,4 @@
+// 功能：发出 QQuickRangeSliderNode 的 hoveredChanged 信号。
 // rea decompile_all
 // name: QQuickRangeSliderNode::hoveredChanged
 // address: 0x1e1a54

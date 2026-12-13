@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 PhoneAudioSetVolume 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onPhoneAudioSetVolume
 // address: 0x13fd28

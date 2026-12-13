@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 node_detach、plist_get_data 的调用。
 // rea decompile_all
 // name: FUN_001b14d8
 // address: 0x1b14d8

@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(*(long *)this + 0x38) 的值。
 // rea decompile_all
 // name: QSurfaceFormat::swapInterval
 // address: 0x20478c

@@ -1,3 +1,4 @@
+// 功能：发出 VehichleData 的 assistModChanged 信号。
 // rea decompile_all
 // name: VehichleData::assistModChanged
 // address: 0x6c6058

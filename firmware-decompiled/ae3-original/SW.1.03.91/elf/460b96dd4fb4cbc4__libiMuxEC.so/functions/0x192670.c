@@ -1,3 +1,4 @@
+// 功能：调用 CMS_stream 并返回其结果。
 // rea decompile_all
 // name: CMS_stream
 // address: 0x192670

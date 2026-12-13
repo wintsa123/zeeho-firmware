@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrIpSocketUdpBindCfm 消息。
 // rea decompile_all
 // name: CsrIpSocketUdpBindCfmSer
 // address: 0x52a2d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: H264DecoderGetFbmNum
 // address: 0x116f1c

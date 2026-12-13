@@ -1,3 +1,4 @@
+// 功能：处理 SppConnectInd。
 // rea decompile_all
 // name: handleSppConnectInd
 // address: 0x365348

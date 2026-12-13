@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDial 的 wrapChanged 信号。
 // rea decompile_all
 // name: QQuickDial::wrapChanged
 // address: 0x1dcbfc

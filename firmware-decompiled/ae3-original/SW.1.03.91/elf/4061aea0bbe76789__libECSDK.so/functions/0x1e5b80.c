@@ -1,3 +1,4 @@
+// 功能：将调用转交给 outsig_deinit，不传入参数。
 // rea decompile_all
 // name: outsig_deinit
 // address: 0x1e5b80

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxSemUpUnique。
 // rea decompile_all
 // name: CdxSemUpUnique
 // address: 0x1020f0

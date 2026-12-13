@@ -1,3 +1,4 @@
+// 功能：将调用转交给 label。
 // rea decompile_all
 // name: QQuickGroupBox::label
 // address: 0x187750

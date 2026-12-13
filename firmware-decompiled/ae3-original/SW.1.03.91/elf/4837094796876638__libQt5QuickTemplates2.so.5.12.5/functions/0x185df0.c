@@ -1,3 +1,4 @@
+// 功能：将调用转交给 clipChanged。
 // rea decompile_all
 // name: QQuickPopup::clipChanged
 // address: 0x185df0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
 // rea decompile_all
 // name: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<int_const,std::shared_ptr<void>>,false>>>::_M_allocate_node<std::piecewise_construct_t_const&,std::tuple<int_const&>,std::tuple<>>
 // address: 0x1b00b8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 spp_get_connection_by_addr_ex。
 // rea decompile_all
 // name: <EXTERNAL>::spp_get_connection_by_addr_ex
 // address: 0x11b1e0

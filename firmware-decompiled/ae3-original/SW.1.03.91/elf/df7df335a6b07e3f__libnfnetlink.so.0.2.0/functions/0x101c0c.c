@@ -1,3 +1,4 @@
+// 功能：将 param_2 写入 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: nfnl_set_rcv_buffer_size
 // address: 0x101c0c

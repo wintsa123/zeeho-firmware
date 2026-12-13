@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 concrete、assign 的调用。
 // rea decompile_all
 // name: QCborValueRef::assign
 // address: 0x30aaa0

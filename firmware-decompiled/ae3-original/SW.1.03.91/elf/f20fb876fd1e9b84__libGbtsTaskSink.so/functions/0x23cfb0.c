@@ -1,3 +1,4 @@
+// 功能：将调用转交给 SIG_ConfigOptionsLength，不传入参数。
 // rea decompile_all
 // name: SIG_ConfigOptionsLength
 // address: 0x23cfb0

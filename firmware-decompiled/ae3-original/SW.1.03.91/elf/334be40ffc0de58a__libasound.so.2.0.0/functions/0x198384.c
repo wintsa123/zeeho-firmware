@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 200 处的字段。
 // rea decompile_all
 // name: snd_timer_ginfo_get_resolution_max
 // address: 0x198384

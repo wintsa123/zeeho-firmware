@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlType::create。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlType::create
 // address: 0x208de0

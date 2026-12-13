@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001046ac。
 // rea decompile_all
 // name: _gnutls_read_file
 // address: 0x104720

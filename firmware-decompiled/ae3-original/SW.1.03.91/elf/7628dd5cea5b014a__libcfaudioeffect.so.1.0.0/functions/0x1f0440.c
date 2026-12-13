@@ -1,3 +1,4 @@
+// 功能：析构 unordered_map 对象。
 // rea decompile_all
 // name: std::unordered_map<mmi::audio::OperateID,mmi::audio::AudioEffectConfig,std::hash<mmi::audio::OperateID>,std::equal_to<mmi::audio::OperateID>,std::allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>>::~unordered_map
 // address: 0x1f0440

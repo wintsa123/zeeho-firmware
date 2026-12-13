@@ -1,3 +1,4 @@
+// 功能：构造 QShortcutMap 对象。
 // rea decompile_all
 // name: QShortcutMap::QShortcutMap
 // address: 0x1e36c0

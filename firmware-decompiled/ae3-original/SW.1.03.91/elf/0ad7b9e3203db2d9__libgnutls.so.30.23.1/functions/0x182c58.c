@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_x509_crt_check_issuer 的调用。
 // rea decompile_all
 // name: FUN_00182c58
 // address: 0x182c58

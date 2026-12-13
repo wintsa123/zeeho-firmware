@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 PowerManager 日志“getSystemPowerStatus: success”。
 // rea decompile_all
 // name: FUN_00154954
 // address: 0x154954

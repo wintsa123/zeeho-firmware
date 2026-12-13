@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insert。
 // rea decompile_all
 // name: QV4::ArrayData::insert
 // address: 0x1af4a0

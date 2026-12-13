@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RectInRect。
 // rea decompile_all
 // name: CarbitECSDK::Util::RectInRect
 // address: 0x1e8b90

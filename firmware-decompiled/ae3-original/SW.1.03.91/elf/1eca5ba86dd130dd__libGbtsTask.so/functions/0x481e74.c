@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhSetProtocolReq 消息。
 // rea decompile_all
 // name: CsrBtHidhSetProtocolReqSer
 // address: 0x481e74

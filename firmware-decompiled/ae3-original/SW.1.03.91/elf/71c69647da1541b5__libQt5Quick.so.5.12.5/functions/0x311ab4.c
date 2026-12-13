@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQuickTextEdit::metaObject
 // address: 0x311ab4

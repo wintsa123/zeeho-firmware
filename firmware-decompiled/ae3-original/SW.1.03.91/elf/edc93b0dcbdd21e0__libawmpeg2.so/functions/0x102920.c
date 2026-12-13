@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2ProcessStartCode 并返回其结果。
 // rea decompile_all
 // name: Mpeg2ProcessStartCode
 // address: 0x102920

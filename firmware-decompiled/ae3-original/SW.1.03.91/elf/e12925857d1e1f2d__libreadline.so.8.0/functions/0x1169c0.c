@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unstifle_history，不传入参数。
 // rea decompile_all
 // name: unstifle_history
 // address: 0x1169c0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_session_reused。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_session_reused
 // address: 0x41a920

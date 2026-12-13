@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeAdded。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeAdded
 // address: 0x214040

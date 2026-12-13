@@ -1,3 +1,4 @@
+// 功能：将调用转交给 supports。
 // rea decompile_all
 // name: QShaderFormat::supports
 // address: 0x1e8c00

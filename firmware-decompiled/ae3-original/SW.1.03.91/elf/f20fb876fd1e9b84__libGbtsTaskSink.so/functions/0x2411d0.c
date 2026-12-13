@@ -1,3 +1,4 @@
+// 功能：将调用转交给 str_to_int，不传入参数。
 // rea decompile_all
 // name: str_to_int
 // address: 0x2411d0

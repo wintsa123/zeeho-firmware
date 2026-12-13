@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a1070。
 // rea decompile_all
 // name: __cxa_call_unexpected
 // address: 0x1a0c08

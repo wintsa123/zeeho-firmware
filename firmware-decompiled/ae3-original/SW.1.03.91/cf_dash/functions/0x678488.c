@@ -1,3 +1,4 @@
+// 功能：析构 QHash 对象。
 // rea decompile_all
 // name: QHash<QString,CustomKeyType>::~QHash
 // address: 0x678488

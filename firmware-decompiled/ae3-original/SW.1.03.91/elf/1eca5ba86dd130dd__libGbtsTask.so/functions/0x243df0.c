@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfSendHfDeactivateCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtHfSendHfDeactivateCfm
 // address: 0x243df0

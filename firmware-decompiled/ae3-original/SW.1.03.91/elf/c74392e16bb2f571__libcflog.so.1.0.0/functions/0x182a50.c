@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 localtime、strftime 的调用。
 // rea decompile_all
 // name: mmi::log::StatCollector::getTimestamp[abi:cxx11]
 // address: 0x182a50

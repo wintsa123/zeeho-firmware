@@ -1,3 +1,4 @@
+// 功能：调用 X509at_get0_data_by_OBJ 并返回其结果。
 // rea decompile_all
 // name: CMS_signed_get0_data_by_OBJ
 // address: 0x1b1bac

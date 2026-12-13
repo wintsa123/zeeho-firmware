@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toVariant、QVariant::cmp 的调用。
 // rea decompile_all
 // name: QV4::QQmlTypeWrapper::virtualIsEqualTo
 // address: 0x3191c4

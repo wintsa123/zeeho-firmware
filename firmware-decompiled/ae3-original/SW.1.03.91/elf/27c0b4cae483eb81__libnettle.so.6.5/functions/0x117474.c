@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_hmac_sha1_set_key、nettle_pbkdf2 的调用。
 // rea decompile_all
 // name: nettle_pbkdf2_hmac_sha1
 // address: 0x117474

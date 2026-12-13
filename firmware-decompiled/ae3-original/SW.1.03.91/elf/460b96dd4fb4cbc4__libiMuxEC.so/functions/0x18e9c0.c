@@ -1,3 +1,4 @@
+// 功能：调用 PKCS7_digest_from_attributes 并返回其结果。
 // rea decompile_all
 // name: PKCS7_digest_from_attributes
 // address: 0x18e9c0

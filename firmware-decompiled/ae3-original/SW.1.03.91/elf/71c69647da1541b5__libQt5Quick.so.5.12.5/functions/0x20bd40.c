@@ -1,3 +1,4 @@
+// 功能：将调用转交给 childrenRectChanged。
 // rea decompile_all
 // name: QQuickItem::childrenRectChanged
 // address: 0x20bd40

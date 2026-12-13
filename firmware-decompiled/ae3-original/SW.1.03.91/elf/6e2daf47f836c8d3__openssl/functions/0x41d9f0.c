@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_basic_verify。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_basic_verify
 // address: 0x41d9f0

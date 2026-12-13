@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_send_auto、nlmsg_free 的调用。
 // rea decompile_all
 // name: nl_send_sync
 // address: 0x112330

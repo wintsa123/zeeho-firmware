@@ -1,3 +1,4 @@
+// 功能：QQuickTextEdit：更新 WholeDocument。
 // rea decompile_all
 // name: QQuickTextEdit::updateWholeDocument
 // address: 0x2138c0

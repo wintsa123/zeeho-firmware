@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 iVar1 == 0。
 // rea decompile_all
 // name: FUN_00430c1c
 // address: 0x430c1c

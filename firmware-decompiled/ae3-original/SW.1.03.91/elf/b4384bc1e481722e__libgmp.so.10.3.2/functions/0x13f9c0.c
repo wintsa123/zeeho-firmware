@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpn_mu_div_qr_choose_in、__gmpn_copyi 的调用。
 // rea decompile_all
 // name: FUN_0013f9c0
 // address: 0x13f9c0

@@ -1,3 +1,4 @@
+// 功能：在源区间和目标区间之间复制或移动元素。
 // rea decompile_all
 // name: std::__copy_move<true,false,std::random_access_iterator_tag>::__copy_m<QPersistentModelIndex*,QPersistentModelIndex*>
 // address: 0x18ee80

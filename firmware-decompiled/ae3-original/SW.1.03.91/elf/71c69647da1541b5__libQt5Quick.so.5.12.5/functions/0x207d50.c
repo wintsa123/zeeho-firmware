@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cursorPosition。
 // rea decompile_all
 // name: QQuickTextInput::cursorPosition
 // address: 0x207d50

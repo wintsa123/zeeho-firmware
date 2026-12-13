@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 socket、ioctl 的调用。
 // rea decompile_all
 // name: FUN_0027e7e4
 // address: 0x27e7e4

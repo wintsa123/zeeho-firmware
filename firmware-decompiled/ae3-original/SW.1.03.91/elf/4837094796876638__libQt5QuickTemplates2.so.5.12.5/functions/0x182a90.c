@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSliderNode：处理 Changed。
 // rea decompile_all
 // name: QQuickRangeSliderNode::handleChanged
 // address: 0x182a90

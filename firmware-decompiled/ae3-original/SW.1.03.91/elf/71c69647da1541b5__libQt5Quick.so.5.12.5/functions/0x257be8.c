@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPathSvg 的 pathChanged 信号。
 // rea decompile_all
 // name: QQuickPathSvg::pathChanged
 // address: 0x257be8

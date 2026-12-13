@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_rsa_public_key_prepare、_gnutls_log 的调用。
 // rea decompile_all
 // name: FUN_001f47e8
 // address: 0x1f47e8

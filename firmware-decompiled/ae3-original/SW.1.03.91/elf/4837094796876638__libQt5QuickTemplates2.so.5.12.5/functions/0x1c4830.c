@@ -1,3 +1,4 @@
+// 功能：读取 QQuickSlider 的位置。
 // rea decompile_all
 // name: QQuickSlider::position
 // address: 0x1c4830

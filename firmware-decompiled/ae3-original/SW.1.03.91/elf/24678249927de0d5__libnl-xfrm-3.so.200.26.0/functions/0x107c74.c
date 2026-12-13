@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xfrmnl_ae_build_get_request、nl_send_auto 的调用。
 // rea decompile_all
 // name: xfrmnl_ae_get_kernel
 // address: 0x107c74

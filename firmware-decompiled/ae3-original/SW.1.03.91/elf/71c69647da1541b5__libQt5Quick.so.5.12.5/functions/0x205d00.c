@@ -1,3 +1,4 @@
+// 功能：QQuickFramebufferObject：设置 TextureFollowsItemSize。
 // rea decompile_all
 // name: QQuickFramebufferObject::setTextureFollowsItemSize
 // address: 0x205d00

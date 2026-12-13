@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_DivFix，不传入参数。
 // rea decompile_all
 // name: FT_DivFix
 // address: 0x116ed0

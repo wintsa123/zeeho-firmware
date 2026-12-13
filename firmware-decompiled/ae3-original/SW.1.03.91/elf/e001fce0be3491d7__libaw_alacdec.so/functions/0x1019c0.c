@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioALACunpc_block，不传入参数。
 // rea decompile_all
 // name: AudioALACunpc_block
 // address: 0x1019c0

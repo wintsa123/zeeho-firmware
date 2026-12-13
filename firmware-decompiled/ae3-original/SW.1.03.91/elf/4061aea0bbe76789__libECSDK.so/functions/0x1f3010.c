@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：打开 AppVirtualMachine。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::openAppVirtualMachine
 // address: 0x1f3010

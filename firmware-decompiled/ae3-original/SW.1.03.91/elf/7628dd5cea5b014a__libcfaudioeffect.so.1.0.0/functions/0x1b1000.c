@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seriousSetPowerStatus，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectRpcRequestHandler::seriousSetPowerStatus
 // address: 0x1b1000

@@ -1,3 +1,4 @@
+// 功能：构造 IAudioManager 对象。
 // rea decompile_all
 // name: mmi::audio::IAudioManager::IAudioManager
 // address: 0x1552a8

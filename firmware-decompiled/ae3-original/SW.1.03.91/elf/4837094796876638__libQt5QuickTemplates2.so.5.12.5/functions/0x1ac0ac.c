@@ -1,3 +1,4 @@
+// 功能：QQuickMenu：设置 标题。
 // rea decompile_all
 // name: QQuickMenu::setTitle
 // address: 0x1ac0ac

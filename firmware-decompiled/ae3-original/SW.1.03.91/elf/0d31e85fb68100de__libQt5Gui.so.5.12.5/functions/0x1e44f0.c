@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inputDirection。
 // rea decompile_all
 // name: QInputMethod::inputDirection
 // address: 0x1e44f0

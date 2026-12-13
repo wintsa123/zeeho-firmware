@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、device_unregister 的调用。
 // rea decompile_all
 // name: usb_remove_ep_devs
 // address: 0x116708

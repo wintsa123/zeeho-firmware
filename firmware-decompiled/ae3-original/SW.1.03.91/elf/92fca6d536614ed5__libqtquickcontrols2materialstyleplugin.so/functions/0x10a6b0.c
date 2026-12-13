@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::update 的调用。
 // rea decompile_all
 // name: FUN_0010a6b0
 // address: 0x10a6b0

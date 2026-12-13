@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、CdxBufferAppend 的调用。
 // rea decompile_all
 // name: StreamAppend
 // address: 0x15d78c

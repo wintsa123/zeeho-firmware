@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 length 的调用。
 // rea decompile_all
 // name: android::String8::size
 // address: 0x11144c

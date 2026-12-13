@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 IdentifierTable::asPropertyKeyImpl、ExecutionEngine::currentContext 的调用。
 // rea decompile_all
 // name: QV4::QQmlContextWrapper::resolveQmlContextPropertyLookupGetter
 // address: 0x241d70

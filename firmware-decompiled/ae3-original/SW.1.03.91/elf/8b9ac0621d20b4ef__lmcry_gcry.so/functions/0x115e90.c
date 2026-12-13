@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cflineParseTemplateName，不传入参数。
 // rea decompile_all
 // name: cflineParseTemplateName
 // address: 0x115e90

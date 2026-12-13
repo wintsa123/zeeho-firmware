@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xdr_opaque 的调用。
 // rea decompile_all
 // name: FUN_0010459c
 // address: 0x10459c

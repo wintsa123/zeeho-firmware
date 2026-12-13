@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFlicking。
 // rea decompile_all
 // name: QQuickFlickable::isFlicking
 // address: 0x205850

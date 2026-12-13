@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlFile::urlToLocalFileOrQrc、QListData::prepend 的调用。
 // rea decompile_all
 // name: FUN_0030319c
 // address: 0x30319c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 enqueueTask。
 // rea decompile_all
 // name: QThreadPoolPrivate::enqueueTask
 // address: 0x185fa0

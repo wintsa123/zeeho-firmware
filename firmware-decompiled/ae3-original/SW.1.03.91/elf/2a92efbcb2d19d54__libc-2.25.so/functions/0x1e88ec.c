@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、CallSupervisor 的调用。
 // rea decompile_all
 // name: FUN_001e88ec
 // address: 0x1e88ec

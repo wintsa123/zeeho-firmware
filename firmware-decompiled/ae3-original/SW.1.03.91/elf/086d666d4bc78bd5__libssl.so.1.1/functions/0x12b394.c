@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once 的调用。
 // rea decompile_all
 // name: SSL_get_ex_data_X509_STORE_CTX_idx
 // address: 0x12b394

@@ -1,3 +1,4 @@
+// 功能：调用 Tile_Mode_Decode 并返回其结果。
 // rea decompile_all
 // name: Tile_Mode_Decode
 // address: 0x101320

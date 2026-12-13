@@ -1,3 +1,4 @@
+// 功能：将调用转交给 normalizedPos。
 // rea decompile_all
 // name: QTouchEvent::TouchPoint::normalizedPos
 // address: 0x1e0d90

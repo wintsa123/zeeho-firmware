@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 setCurlTimeout 的调用。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::continueTimeout
 // address: 0x25c908

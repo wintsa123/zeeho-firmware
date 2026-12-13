@@ -1,3 +1,4 @@
+// 功能：Parser：解析 Combinator。
 // rea decompile_all
 // name: QCss::Parser::parseCombinator
 // address: 0x1dfba0

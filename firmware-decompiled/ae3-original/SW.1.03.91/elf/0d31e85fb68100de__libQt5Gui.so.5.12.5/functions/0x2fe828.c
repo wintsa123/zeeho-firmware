@@ -1,3 +1,4 @@
+// 功能：返回表达式 ((uint)param_1 & 1) << 1 | (uint)(param_1 >> 1) & 1 的值。
 // rea decompile_all
 // name: FUN_002fe828
 // address: 0x2fe828

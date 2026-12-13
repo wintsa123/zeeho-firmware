@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x24。
 // rea decompile_all
 // name: QUuid::fromString
 // address: 0x2c2798

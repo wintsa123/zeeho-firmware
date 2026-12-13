@@ -1,3 +1,4 @@
+// 功能：将调用转交给 slk_noutrefresh_sp。
 // rea decompile_all
 // name: slk_noutrefresh
 // address: 0x11f790

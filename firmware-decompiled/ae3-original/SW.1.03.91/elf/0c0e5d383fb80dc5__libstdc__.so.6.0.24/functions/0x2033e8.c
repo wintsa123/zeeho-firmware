@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::numpunct<char>>
 // address: 0x2033e8

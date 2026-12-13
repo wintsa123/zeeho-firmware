@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、scsi_report_device_reset 的调用。
 // rea decompile_all
 // name: usb_stor_report_device_reset
 // address: 0x100df0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: _nc_is_abs_path
 // address: 0x1249ac

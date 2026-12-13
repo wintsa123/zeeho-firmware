@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Mpeg2ParsePictureHeader、Mpeg2CheckVeIdle 的调用。
 // rea decompile_all
 // name: Mpeg2DecoderDecode
 // address: 0x103950

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_5 != 1。
 // rea decompile_all
 // name: QtPrivate::compareStrings
 // address: 0x1f9d0c

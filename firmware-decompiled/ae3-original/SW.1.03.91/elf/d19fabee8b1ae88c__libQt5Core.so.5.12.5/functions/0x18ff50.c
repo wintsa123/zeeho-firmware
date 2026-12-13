@@ -1,3 +1,4 @@
+// 功能：QMetaEnumBuilder：添加 Key。
 // rea decompile_all
 // name: QMetaEnumBuilder::addKey
 // address: 0x18ff50

@@ -1,3 +1,4 @@
+// 功能：调用 QQuickSprite::frameCountChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_0038cba4
 // address: 0x38cba4

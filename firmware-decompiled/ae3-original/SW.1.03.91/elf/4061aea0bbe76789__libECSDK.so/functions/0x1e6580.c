@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getPXCIp。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::getPXCIp
 // address: 0x1e6580

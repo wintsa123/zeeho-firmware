@@ -1,3 +1,4 @@
+// 功能：调用 probeStartCode 并返回其结果。
 // rea decompile_all
 // name: probeStartCode
 // address: 0x10dab0

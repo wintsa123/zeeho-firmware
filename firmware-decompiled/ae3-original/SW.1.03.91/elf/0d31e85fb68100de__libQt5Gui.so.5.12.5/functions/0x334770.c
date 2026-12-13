@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRasterPaintEngine::drawRects。
 // rea decompile_all
 // name: FUN_00334770
 // address: 0x334770

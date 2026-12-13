@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDateTime::QDateTime、QDateTime::toTimeSpec 的调用。
 // rea decompile_all
 // name: QFileInfo::fileTime
 // address: 0x25bf00

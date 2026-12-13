@@ -1,3 +1,4 @@
+// 功能：发出 QQuickFlickable 的 flickingChanged 信号。
 // rea decompile_all
 // name: QQuickFlickable::flickingChanged
 // address: 0x323878

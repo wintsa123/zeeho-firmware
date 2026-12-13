@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QByteArray::toULongLong、QString::toULongLong 的调用。
 // rea decompile_all
 // name: FUN_002eff7c
 // address: 0x2eff7c

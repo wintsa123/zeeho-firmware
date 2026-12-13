@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x28 处的字段。
 // rea decompile_all
 // name: xfrmnl_ltime_cfg_get_soft_addexpires
 // address: 0x108314

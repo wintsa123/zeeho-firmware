@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pubimbue。
 // rea decompile_all
 // name: std::wstreambuf::pubimbue
 // address: 0x19aa50

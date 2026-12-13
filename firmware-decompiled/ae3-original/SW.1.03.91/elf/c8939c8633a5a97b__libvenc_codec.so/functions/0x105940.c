@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arienco_reset_EC，不传入参数。
 // rea decompile_all
 // name: arienco_reset_EC
 // address: 0x105940

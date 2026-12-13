@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::keyReleaseEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::keyReleaseEvent
 // address: 0x12ffc0

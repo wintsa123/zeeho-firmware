@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 currentFilePath、QFileInfo::filePath 的调用。
 // rea decompile_all
 // name: QAbstractFileEngineIterator::currentFileInfo
 // address: 0x24ddf8

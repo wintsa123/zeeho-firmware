@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SSL_state、ERR_put_error 的调用。
 // rea decompile_all
 // name: dtls1_write_app_data_bytes
 // address: 0x21a620

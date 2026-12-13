@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：处理定时器事件。
 // rea decompile_all
 // name: QQuickAbstractButton::timerEvent
 // address: 0x18c728

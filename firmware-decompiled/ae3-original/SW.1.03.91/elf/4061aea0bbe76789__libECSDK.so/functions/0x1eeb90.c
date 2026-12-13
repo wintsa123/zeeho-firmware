@@ -1,3 +1,4 @@
+// 功能：ECCustomManager：停止 Work。
 // rea decompile_all
 // name: CarbitECSDK::ECCustomManager::stopWork
 // address: 0x1eeb90

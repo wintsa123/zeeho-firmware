@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AudioSIPRrm_stream_is_realevent_mimetype，不传入参数。
 // rea decompile_all
 // name: AudioSIPRrm_stream_is_realevent_mimetype
 // address: 0x104470

@@ -1,3 +1,4 @@
+// 功能：QQuickControlPrivate：更新 PaletteRecur。
 // rea decompile_all
 // name: QQuickControlPrivate::updatePaletteRecur
 // address: 0x1871b0

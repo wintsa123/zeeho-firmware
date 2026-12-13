@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_zalloc。
 // rea decompile_all
 // name: EVP_ENCODE_CTX_new
 // address: 0x220194

@@ -1,3 +1,4 @@
+// 功能：读取 builtin。
 // rea decompile_all
 // name: read_builtin
 // address: 0x46bd90

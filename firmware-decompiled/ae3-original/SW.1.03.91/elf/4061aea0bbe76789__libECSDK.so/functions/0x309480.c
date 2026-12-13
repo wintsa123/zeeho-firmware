@@ -1,3 +1,4 @@
+// 功能：AEvent：判断是否为 Sync。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::isSync
 // address: 0x309480

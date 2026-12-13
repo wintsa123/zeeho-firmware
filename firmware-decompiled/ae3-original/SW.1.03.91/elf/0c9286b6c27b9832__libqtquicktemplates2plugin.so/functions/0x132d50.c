@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPageIndicator::metaObject。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPageIndicator::metaObject
 // address: 0x132d50

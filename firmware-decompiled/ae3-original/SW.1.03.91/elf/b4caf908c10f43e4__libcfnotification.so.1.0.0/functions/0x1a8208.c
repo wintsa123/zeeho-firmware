@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 NotificationInfo 的调用。
 // rea decompile_all
 // name: std::_Destroy<mmi::notification::NotificationInfo>
 // address: 0x1a8208

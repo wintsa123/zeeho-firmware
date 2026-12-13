@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp8_configure_bitStream_register。
 // rea decompile_all
 // name: vp8_configure_bitStream_register
 // address: 0x1023f0

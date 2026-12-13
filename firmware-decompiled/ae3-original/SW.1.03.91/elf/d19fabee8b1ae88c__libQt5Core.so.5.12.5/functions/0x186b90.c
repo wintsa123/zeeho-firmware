@@ -1,3 +1,4 @@
+// 功能：触发 Qt 信号分发。
 // rea decompile_all
 // name: QMetaObject::activate
 // address: 0x186b90

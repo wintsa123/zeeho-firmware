@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickSpinBox::hoverMoveEvent。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickSpinBox::hoverMoveEvent
 // address: 0x1309d0

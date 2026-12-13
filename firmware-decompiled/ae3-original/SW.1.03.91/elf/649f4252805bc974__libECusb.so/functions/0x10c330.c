@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 usbi_log、usbi_handle_transfer_completion 的调用。
 // rea decompile_all
 // name: usbi_handle_disconnect
 // address: 0x10c330

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: matroska_ebmlnum_uint
 // address: 0x189938

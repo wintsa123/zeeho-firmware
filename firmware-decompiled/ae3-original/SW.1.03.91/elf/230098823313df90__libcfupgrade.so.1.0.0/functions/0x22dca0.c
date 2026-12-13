@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getStartTransDataMsg。
 // rea decompile_all
 // name: RS485Device::getStartTransDataMsg
 // address: 0x22dca0

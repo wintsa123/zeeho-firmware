@@ -1,3 +1,4 @@
+// 功能：尝试从弱引用取得共享所有权。
 // rea decompile_all
 // name: std::weak_ptr<std::__future_base::_State_baseV2>::lock
 // address: 0x1d8950

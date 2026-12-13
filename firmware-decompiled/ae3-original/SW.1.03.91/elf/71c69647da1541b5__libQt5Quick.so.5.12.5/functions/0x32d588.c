@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemGeometryChanged。
 // rea decompile_all
 // name: QQuickViewPrivate::itemGeometryChanged
 // address: 0x32d588

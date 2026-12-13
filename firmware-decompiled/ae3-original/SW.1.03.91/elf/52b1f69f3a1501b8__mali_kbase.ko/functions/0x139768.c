@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount 的调用。
 // rea decompile_all
 // name: kbase_pm_ca_get_instr_core_mask
 // address: 0x139768

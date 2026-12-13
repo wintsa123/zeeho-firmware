@@ -1,3 +1,4 @@
+// 功能：返回表达式 (param_2 - param_1 >> 4) * -0x3333333333333333 的值。
 // rea decompile_all
 // name: std::__distance<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>const*>
 // address: 0x1be4fc

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnchors::centerIn。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnchors::centerIn
 // address: 0x1889b0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSEngine::evaluate。
 // rea decompile_all
 // name: <EXTERNAL>::QJSEngine::evaluate
 // address: 0x184180

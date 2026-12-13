@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtFopen，不传入参数。
 // rea decompile_all
 // name: CsrBtFopen
 // address: 0x238f00

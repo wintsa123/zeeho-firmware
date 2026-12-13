@@ -1,3 +1,4 @@
+// 功能：访问元组或类似对象中的指定元素。
 // rea decompile_all
 // name: std::get<0ul,cfcp_adv_channel_t_const,bool>
 // address: 0x1894b0

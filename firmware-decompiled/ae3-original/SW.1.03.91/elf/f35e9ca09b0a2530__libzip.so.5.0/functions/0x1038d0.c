@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_open_from_source，不传入参数。
 // rea decompile_all
 // name: zip_open_from_source
 // address: 0x1038d0

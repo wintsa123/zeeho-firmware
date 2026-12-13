@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compare。
 // rea decompile_all
 // name: __gnu_cxx::char_traits<char>::compare
 // address: 0x1e7ea0

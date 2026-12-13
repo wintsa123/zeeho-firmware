@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 es_newStrFromNumber、fjson_object_get_string 的调用。
 // rea decompile_all
 // name: FUN_00450b80
 // address: 0x450b80

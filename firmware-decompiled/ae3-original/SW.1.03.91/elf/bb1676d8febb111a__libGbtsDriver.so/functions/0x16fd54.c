@@ -1,3 +1,4 @@
+// 功能：通过表中偏移 0x68 处的函数指针转发调用。
 // rea decompile_all
 // name: driver_CsrSchedStop
 // address: 0x16fd54

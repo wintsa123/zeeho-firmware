@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPainter::setFont。
 // rea decompile_all
 // name: <EXTERNAL>::QPainter::setFont
 // address: 0x20bfa0

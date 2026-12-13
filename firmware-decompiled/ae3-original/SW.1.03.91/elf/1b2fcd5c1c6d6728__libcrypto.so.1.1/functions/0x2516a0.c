@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new_reserve、BN_free 的调用。
 // rea decompile_all
 // name: RSA_set0_multi_prime_params
 // address: 0x2516a0

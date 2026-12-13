@@ -1,3 +1,4 @@
+// 功能：读取 QCborArray 的尺寸。
 // rea decompile_all
 // name: QCborArray::size
 // address: 0x3083f8

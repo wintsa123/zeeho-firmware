@@ -1,3 +1,4 @@
+// 功能：发出 QQuickAccessibleAttached 的 checkStateMixedChanged 信号。
 // rea decompile_all
 // name: QQuickAccessibleAttached::checkStateMixedChanged
 // address: 0x336274

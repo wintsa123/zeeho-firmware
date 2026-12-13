@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：查询 VRTips。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::queryVRTips
 // address: 0x1f6ea0

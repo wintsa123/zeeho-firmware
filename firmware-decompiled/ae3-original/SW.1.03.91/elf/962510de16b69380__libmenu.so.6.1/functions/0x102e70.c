@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_Calculate_Text_Width、set_menu_format 的调用。
 // rea decompile_all
 // name: _nc_Connect_Items
 // address: 0x102e70

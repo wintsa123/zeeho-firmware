@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAbstractAnimation::complete。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAbstractAnimation::complete
 // address: 0x1867f0

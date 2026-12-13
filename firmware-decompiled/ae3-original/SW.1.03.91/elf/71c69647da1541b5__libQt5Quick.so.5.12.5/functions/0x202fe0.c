@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vAlign。
 // rea decompile_all
 // name: QQuickText::vAlign
 // address: 0x202fe0

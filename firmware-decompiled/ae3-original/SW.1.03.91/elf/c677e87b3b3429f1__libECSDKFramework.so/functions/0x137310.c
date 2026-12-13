@@ -1,3 +1,4 @@
+// 功能：将调用转交给 waitDelayTime。
 // rea decompile_all
 // name: ECSDKFrameWork::ECAudioDelay::waitDelayTime
 // address: 0x137310

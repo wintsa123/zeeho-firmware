@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reject。
 // rea decompile_all
 // name: QPlatformDialogHelper::reject
 // address: 0x1e3710

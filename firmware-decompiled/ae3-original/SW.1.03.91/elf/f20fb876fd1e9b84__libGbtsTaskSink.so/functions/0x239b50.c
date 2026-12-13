@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmScDmIoCapabilityRequestNegRes，不传入参数。
 // rea decompile_all
 // name: CsrBtCmScDmIoCapabilityRequestNegRes
 // address: 0x239b50

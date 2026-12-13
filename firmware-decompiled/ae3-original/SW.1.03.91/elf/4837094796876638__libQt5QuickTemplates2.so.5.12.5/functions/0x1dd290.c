@@ -1,3 +1,4 @@
+// 功能：发出 QQuickDialog 的 helpRequested 信号。
 // rea decompile_all
 // name: QQuickDialog::helpRequested
 // address: 0x1dd290

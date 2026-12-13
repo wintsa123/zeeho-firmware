@@ -1,3 +1,4 @@
+// 功能：调用 GetTotalTimeFromEnd 并返回其结果。
 // rea decompile_all
 // name: GetTotalTimeFromEnd
 // address: 0x10da60

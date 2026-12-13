@@ -1,3 +1,4 @@
+// 功能：按字段序列化 L2CA_RAW_DATA_IND_T 消息。
 // rea decompile_all
 // name: L2CA_RAW_DATA_IND_TSer
 // address: 0x48d1d0

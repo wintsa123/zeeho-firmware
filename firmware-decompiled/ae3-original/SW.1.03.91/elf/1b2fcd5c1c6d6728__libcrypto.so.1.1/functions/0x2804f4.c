@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_PUBKEY、EVP_PKEY_get1_RSA 的调用。
 // rea decompile_all
 // name: d2i_RSA_PUBKEY
 // address: 0x2804f4

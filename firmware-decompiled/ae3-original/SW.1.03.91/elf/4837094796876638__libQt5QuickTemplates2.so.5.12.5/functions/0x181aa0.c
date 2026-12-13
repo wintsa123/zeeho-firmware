@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：设置 Exit。
 // rea decompile_all
 // name: QQuickPopup::setExit
 // address: 0x181aa0

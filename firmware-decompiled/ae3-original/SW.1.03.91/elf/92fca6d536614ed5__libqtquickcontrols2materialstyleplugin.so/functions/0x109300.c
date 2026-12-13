@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickAnimatedNode::setLoopCount。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickAnimatedNode::setLoopCount
 // address: 0x109300

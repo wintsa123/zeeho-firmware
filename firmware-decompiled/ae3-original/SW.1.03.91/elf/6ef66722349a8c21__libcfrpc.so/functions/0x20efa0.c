@@ -1,3 +1,4 @@
+// 功能：op_queue：判断是否为 enqueued。
 // rea decompile_all
 // name: asio::detail::op_queue<asio::detail::scheduler_operation>::is_enqueued
 // address: 0x20efa0

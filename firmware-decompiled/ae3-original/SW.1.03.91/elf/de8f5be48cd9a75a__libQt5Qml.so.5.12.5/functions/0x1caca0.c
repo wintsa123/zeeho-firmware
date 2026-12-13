@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QStringRef::toString、QListData::detach 的调用。
 // rea decompile_all
 // name: QQmlJS::AST::FormalParameterList::formals
 // address: 0x1caca0

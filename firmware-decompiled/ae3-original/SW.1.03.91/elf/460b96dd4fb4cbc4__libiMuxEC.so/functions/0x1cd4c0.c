@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real、plist_new_dict 的调用。
 // rea decompile_all
 // name: lockdownd_stop_session
 // address: 0x1cd4c0

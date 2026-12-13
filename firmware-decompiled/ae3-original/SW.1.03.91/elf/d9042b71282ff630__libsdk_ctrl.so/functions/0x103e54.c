@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 access、fopen 的调用。
 // rea decompile_all
 // name: ls_cp_file
 // address: 0x103e54

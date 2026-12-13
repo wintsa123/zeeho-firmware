@@ -1,3 +1,4 @@
+// 功能：__uniq_ptr_impl：取得内部存储指针。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::UDSDeviceCanUpgrade,std::default_delete<mmi::upgrade::UDSDeviceCanUpgrade>>::_M_ptr
 // address: 0x22f6d0

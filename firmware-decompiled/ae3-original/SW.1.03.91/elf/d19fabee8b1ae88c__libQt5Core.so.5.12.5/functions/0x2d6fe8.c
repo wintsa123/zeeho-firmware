@@ -1,3 +1,4 @@
+// 功能：QMetaType：注册 ComparatorFunction。
 // rea decompile_all
 // name: QMetaType::registerComparatorFunction
 // address: 0x2d6fe8

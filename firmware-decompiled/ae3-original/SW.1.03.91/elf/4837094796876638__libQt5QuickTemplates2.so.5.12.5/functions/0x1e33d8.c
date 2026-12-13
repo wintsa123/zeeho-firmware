@@ -1,3 +1,4 @@
+// 功能：发出 QQuickScrollIndicatorAttached 的 horizontalChanged 信号。
 // rea decompile_all
 // name: QQuickScrollIndicatorAttached::horizontalChanged
 // address: 0x1e33d8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::background。
 // rea decompile_all
 // name: QQuickPopup::background
 // address: 0x1b9274

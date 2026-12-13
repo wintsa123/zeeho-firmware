@@ -1,3 +1,4 @@
+// 功能：调用 ns_get16 并返回其结果。
 // rea decompile_all
 // name: FUN_00103984
 // address: 0x103984

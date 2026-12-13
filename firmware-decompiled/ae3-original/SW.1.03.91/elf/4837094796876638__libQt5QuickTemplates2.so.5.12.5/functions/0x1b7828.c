@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 paletteChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::paletteChanged
 // address: 0x1b7828

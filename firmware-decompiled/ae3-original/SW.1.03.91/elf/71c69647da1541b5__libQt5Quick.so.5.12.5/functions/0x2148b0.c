@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureChanged。
 // rea decompile_all
 // name: QSGGuiThreadShaderEffectManager::textureChanged
 // address: 0x2148b0

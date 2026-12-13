@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_value_get_boolean 的调用。
 // rea decompile_all
 // name: new_selem_sw_item
 // address: 0x10c45c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_probereq_get 的调用。
 // rea decompile_all
 // name: atbm_restart_join_bss
 // address: 0x159e90

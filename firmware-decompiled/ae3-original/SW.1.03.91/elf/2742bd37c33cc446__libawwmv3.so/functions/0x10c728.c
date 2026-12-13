@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1DecSequenceLayer 的调用。
 // rea decompile_all
 // name: vc1DEC_DecodeSequence
 // address: 0x10c728

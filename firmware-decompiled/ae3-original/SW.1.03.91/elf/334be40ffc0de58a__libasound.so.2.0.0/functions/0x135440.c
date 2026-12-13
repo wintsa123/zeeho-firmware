@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tplg_build_controls，不传入参数。
 // rea decompile_all
 // name: tplg_build_controls
 // address: 0x135440

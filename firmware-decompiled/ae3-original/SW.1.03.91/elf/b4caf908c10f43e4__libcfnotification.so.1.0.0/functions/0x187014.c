@@ -1,3 +1,4 @@
+// 功能：NotificationManager2：发送 NotificationInfo。
 // rea decompile_all
 // name: mmi::notification::NotificationManager2::sendNotificationInfo
 // address: 0x187014

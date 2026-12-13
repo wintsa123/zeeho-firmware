@@ -1,3 +1,4 @@
+// 功能：QQuickTextInputPrivate：发出 CursorPositionChanged。
 // rea decompile_all
 // name: QQuickTextInputPrivate::emitCursorPositionChanged
 // address: 0x2140a0

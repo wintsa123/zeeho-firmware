@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_elem_id_sizeof、snd_ctl_elem_info_sizeof 的调用。
 // rea decompile_all
 // name: FUN_00407fd0
 // address: 0x407fd0

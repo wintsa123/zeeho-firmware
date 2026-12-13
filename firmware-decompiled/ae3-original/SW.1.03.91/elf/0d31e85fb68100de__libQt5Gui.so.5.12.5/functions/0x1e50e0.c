@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasDynamicConstraint。
 // rea decompile_all
 // name: QGridLayoutEngine::hasDynamicConstraint
 // address: 0x1e50e0

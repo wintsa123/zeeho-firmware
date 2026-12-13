@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QMessageLogger::warning。
 // rea decompile_all
 // name: FUN_0019f368
 // address: 0x19f368

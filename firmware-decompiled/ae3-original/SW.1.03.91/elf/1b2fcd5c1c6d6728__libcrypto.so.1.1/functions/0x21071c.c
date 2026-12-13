@@ -1,3 +1,4 @@
+// 功能：调用 FUN_00210674 并返回其结果。
 // rea decompile_all
 // name: ENGINE_free
 // address: 0x21071c

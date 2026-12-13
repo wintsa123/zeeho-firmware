@@ -1,3 +1,4 @@
+// 功能：QQmlValueTypeProvider：创建 VariantFromString。
 // rea decompile_all
 // name: QQmlValueTypeProvider::createVariantFromString
 // address: 0x1b2ac0

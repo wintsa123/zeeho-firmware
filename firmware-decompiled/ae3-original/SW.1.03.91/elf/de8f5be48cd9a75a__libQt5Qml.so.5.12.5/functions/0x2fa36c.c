@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：更新 Recur。
 // rea decompile_all
 // name: QQmlPropertyCache::updateRecur
 // address: 0x2fa36c

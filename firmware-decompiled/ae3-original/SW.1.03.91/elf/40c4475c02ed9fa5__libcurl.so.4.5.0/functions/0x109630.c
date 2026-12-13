@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 i2d_X509_PUBKEY。
 // rea decompile_all
 // name: <EXTERNAL>::i2d_X509_PUBKEY
 // address: 0x109630

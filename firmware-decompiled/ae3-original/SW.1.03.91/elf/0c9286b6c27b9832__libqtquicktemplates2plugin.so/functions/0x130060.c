@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickMenuItem::defaultPalette。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickMenuItem::defaultPalette
 // address: 0x130060

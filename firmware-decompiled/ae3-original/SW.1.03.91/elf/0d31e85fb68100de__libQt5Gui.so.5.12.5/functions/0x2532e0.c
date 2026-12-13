@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPixmap::loadFromData。
 // rea decompile_all
 // name: FUN_002532e0
 // address: 0x2532e0

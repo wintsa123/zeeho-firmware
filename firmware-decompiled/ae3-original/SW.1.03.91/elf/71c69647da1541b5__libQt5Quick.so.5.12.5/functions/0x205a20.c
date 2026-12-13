@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qtTexCoordAttributeName，不传入参数。
 // rea decompile_all
 // name: qtTexCoordAttributeName
 // address: 0x205a20

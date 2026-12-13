@@ -1,3 +1,4 @@
+// 功能：调用 MyZeehoPage::cyclingEnergyIndexChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_006a4350
 // address: 0x6a4350

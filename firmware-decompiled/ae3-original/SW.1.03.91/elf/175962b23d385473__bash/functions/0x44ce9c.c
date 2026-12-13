@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined4 *)(pending_traps + (long)param_1 * 4) 的值。
 // rea decompile_all
 // name: signal_is_pending
 // address: 0x44ce9c

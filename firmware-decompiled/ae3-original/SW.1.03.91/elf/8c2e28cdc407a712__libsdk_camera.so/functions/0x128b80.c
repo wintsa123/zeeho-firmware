@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gettimeofday、usleep 的调用。
 // rea decompile_all
 // name: android::V4L2CameraDevice::waitFaceDectectTime
 // address: 0x128b80

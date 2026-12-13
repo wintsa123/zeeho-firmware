@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl3_finish_mac，不传入参数。
 // rea decompile_all
 // name: ssl3_finish_mac
 // address: 0x1963f0

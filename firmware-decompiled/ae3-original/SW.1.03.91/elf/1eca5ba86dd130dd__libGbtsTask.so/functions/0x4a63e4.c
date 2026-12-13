@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtScLeKeyDistributionReq 消息。
 // rea decompile_all
 // name: CsrBtScLeKeyDistributionReqDes
 // address: 0x4a63e4

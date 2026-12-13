@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QAbstractItemModel::endResetModel。
 // rea decompile_all
 // name: <EXTERNAL>::QAbstractItemModel::endResetModel
 // address: 0x115890

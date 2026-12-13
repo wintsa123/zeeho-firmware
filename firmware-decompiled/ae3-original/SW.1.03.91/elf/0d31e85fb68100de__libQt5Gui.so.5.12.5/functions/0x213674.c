@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Icon。
 // rea decompile_all
 // name: QWindow::setIcon
 // address: 0x213674

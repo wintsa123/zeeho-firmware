@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_PKCS82PKEY。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_PKCS82PKEY
 // address: 0x41bc50

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_get_local 的调用。
 // rea decompile_all
 // name: RAND_DRBG_get0_public
 // address: 0x24a100

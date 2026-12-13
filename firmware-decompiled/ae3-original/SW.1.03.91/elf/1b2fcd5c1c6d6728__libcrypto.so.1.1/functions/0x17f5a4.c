@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_new、ASN1_STRING_TABLE_get 的调用。
 // rea decompile_all
 // name: ASN1_STRING_TABLE_add
 // address: 0x17f5a4

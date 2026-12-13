@@ -1,3 +1,4 @@
+// 功能：QQuickVector3dAnimation：设置 From。
 // rea decompile_all
 // name: QQuickVector3dAnimation::setFrom
 // address: 0x225e44

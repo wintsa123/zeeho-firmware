@@ -1,3 +1,4 @@
+// 功能：将调用转交给 xfrmnl_sp_add_usertemplate，不传入参数。
 // rea decompile_all
 // name: xfrmnl_sp_add_usertemplate
 // address: 0x106a00

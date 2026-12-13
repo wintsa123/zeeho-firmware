@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtAvGetStreamChannelInfoReq 消息。
 // rea decompile_all
 // name: CsrBtAvGetStreamChannelInfoReqSer
 // address: 0x42ed10

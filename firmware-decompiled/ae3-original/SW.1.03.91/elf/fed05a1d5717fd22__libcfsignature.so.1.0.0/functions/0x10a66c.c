@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::ifstream::ifstream、MD5_Init 的调用。
 // rea decompile_all
 // name: mmi::utils::SignatureUtil::md5sum
 // address: 0x10a66c

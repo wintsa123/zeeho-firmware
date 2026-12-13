@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_get_active_config_descriptor、usbi_log 的调用。
 // rea decompile_all
 // name: libusb_get_max_iso_packet_size
 // address: 0x1058a8

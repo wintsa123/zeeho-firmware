@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextEngine::resetFontEngineCache、QTextDocument::firstBlock 的调用。
 // rea decompile_all
 // name: QQuickText::invalidateFontCaches
 // address: 0x2f6038

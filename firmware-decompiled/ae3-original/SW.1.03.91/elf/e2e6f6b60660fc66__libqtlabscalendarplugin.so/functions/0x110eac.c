@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickControlPrivate::handleRelease 的调用。
 // rea decompile_all
 // name: FUN_00110eac
 // address: 0x110eac

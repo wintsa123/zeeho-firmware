@@ -1,3 +1,4 @@
+// 功能：将调用转交给 lastError。
 // rea decompile_all
 // name: QCborStreamReader::lastError
 // address: 0x185a10

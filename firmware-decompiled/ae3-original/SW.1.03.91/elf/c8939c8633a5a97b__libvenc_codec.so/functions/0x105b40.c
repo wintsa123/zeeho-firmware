@@ -1,3 +1,4 @@
+// 功能：初始化 classify_engine。
 // rea decompile_all
 // name: init_classify_engine
 // address: 0x105b40

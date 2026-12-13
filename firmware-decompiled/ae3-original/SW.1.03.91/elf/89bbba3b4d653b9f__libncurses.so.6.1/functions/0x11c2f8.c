@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0011c244。
 // rea decompile_all
 // name: overlay
 // address: 0x11c2f8

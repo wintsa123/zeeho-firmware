@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_new 的调用。
 // rea decompile_all
 // name: EC_KEY_set_public_key_affine_coordinates
 // address: 0x1daee8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putCharHelper。
 // rea decompile_all
 // name: QIODevicePrivate::putCharHelper
 // address: 0x18e320

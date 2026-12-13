@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 freeMemory、resetFontEngineCache 的调用。
 // rea decompile_all
 // name: QTextEngine::invalidate
 // address: 0x28b72c

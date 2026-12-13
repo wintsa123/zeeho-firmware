@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QRawFont::boundingRect。
 // rea decompile_all
 // name: <EXTERNAL>::QRawFont::boundingRect
 // address: 0x213e30

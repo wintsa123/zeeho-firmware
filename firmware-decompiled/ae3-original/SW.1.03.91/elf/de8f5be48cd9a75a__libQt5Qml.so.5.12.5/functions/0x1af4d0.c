@@ -1,3 +1,4 @@
+// 功能：将调用转交给 global。
 // rea decompile_all
 // name: QV4::ExecutionEngine::global
 // address: 0x1af4d0

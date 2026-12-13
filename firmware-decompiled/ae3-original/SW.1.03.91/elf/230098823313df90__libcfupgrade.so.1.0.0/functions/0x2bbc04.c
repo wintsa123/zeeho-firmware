@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 UDSDeviceUpgrade 日志“verify program data”。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceUpgrade::verify
 // address: 0x2bbc04

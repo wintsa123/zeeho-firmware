@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002fc1c0。
 // rea decompile_all
 // name: QQuickText::maximumLineCount
 // address: 0x2f5d68

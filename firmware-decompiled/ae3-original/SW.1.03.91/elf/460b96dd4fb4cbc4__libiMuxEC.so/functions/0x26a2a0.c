@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 a2i_ipadd、ASN1_OCTET_STRING_new 的调用。
 // rea decompile_all
 // name: a2i_IPADDRESS
 // address: 0x26a2a0

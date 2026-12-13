@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BN_get_rfc3526_prime_8192。
 // rea decompile_all
 // name: <EXTERNAL>::BN_get_rfc3526_prime_8192
 // address: 0x11c810

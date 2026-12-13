@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerSeekTo 并返回其结果。
 // rea decompile_all
 // name: XPlayerSeekTo
 // address: 0x1045f0

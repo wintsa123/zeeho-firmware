@@ -1,3 +1,4 @@
+// 功能：HwDisplay：读取 DispFd。
 // rea decompile_all
 // name: android::HwDisplay::getDispFd
 // address: 0x1054d4

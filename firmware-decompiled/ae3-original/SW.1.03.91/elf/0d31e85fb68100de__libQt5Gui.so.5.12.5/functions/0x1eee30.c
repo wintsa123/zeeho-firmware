@@ -1,3 +1,4 @@
+// 功能：将调用转交给 offsetInLigature。
 // rea decompile_all
 // name: QTextEngine::offsetInLigature
 // address: 0x1eee30

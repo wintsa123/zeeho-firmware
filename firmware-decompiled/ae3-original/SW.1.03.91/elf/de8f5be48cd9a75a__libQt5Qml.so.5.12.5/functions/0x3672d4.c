@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 *(int *)(lVar9 + local_b0) 分派处理分支。
 // rea decompile_all
 // name: FUN_003672d4
 // address: 0x3672d4

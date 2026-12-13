@@ -1,3 +1,4 @@
+// 功能：转换 data_to_bmp。
 // rea decompile_all
 // name: convert_data_to_bmp
 // address: 0x103a90

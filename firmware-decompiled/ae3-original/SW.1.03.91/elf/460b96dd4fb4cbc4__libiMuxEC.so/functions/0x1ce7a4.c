@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lockdownd_get_value、plist_get_string_val 的调用。
 // rea decompile_all
 // name: FUN_001ce7a4
 // address: 0x1ce7a4

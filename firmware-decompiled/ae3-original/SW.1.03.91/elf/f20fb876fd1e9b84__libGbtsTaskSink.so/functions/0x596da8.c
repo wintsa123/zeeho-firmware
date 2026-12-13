@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrCmnListSearchOffsetUint8。
 // rea decompile_all
 // name: CsrBtHoghFindConnById
 // address: 0x596da8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CONF_modules_finish、CONF_modules_unload 的调用。
 // rea decompile_all
 // name: CONF_modules_free
 // address: 0x2771a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __libc_fork，不传入参数。
 // rea decompile_all
 // name: fork_alias
 // address: 0x110490

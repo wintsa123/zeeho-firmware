@@ -1,3 +1,4 @@
+// 功能：QItemSelectionModel：清除 Selection。
 // rea decompile_all
 // name: QItemSelectionModel::clearSelection
 // address: 0x18c7c0

@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0xfffffff6。
 // rea decompile_all
 // name: _UPT_get_dyn_info_list_addr
 // address: 0x101dc8

@@ -1,3 +1,4 @@
+// 功能：imuxClient：发送 result。
 // rea decompile_all
 // name: CarbitECSDK::imuxClient::send_result
 // address: 0x195fa0

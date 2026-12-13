@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 format、QOpenGLVersionProfile::QOpenGLVersionProfile 的调用。
 // rea decompile_all
 // name: QOpenGLContext::versionFunctions
 // address: 0x232c58

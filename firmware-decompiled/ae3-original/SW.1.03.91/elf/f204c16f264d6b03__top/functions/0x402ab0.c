@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 pselect。
 // rea decompile_all
 // name: <EXTERNAL>::pselect
 // address: 0x402ab0

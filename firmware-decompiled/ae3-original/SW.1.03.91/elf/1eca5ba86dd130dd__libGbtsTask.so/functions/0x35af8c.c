@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtSppAppInitInstanceData 的调用。
 // rea decompile_all
 // name: CsrBtSppAppInit
 // address: 0x35af8c

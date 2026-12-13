@@ -1,3 +1,4 @@
+// 功能：发送 dm_ble_update_connection_parameters_cfm。
 // rea decompile_all
 // name: send_dm_ble_update_connection_parameters_cfm
 // address: 0x4c70dc

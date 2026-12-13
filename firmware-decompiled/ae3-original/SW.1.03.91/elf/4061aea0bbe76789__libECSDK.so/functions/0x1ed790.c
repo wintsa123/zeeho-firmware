@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_get_ext_pos。
 // rea decompile_all
 // name: std::wfilebuf::_M_get_ext_pos
 // address: 0x1ed790

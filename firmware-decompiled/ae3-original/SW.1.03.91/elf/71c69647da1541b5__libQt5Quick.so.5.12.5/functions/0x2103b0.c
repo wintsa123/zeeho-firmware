@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deliverDragEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::deliverDragEvent
 // address: 0x2103b0

@@ -1,3 +1,4 @@
+// 功能：QMetaObjectBuilder：添加 Method。
 // rea decompile_all
 // name: QMetaObjectBuilder::addMethod
 // address: 0x186970

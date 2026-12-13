@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、memcmp 的调用。
 // rea decompile_all
 // name: FUN_0031cc64
 // address: 0x31cc64

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_expand_prompt 的调用。
 // rea decompile_all
 // name: _rl_reset_prompt
 // address: 0x127c98

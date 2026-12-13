@@ -1,3 +1,4 @@
+// 功能：发出 QQuickMenu 的 countChanged 信号。
 // rea decompile_all
 // name: QQuickMenu::countChanged
 // address: 0x1abb60

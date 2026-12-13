@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqrt 的调用。
 // rea decompile_all
 // name: H264ComputeMax_Min_Avr
 // address: 0x11e7e0

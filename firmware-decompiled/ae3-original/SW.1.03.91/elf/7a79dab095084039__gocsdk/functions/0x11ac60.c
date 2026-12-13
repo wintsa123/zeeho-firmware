@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 gap_get_local_name。
 // rea decompile_all
 // name: <EXTERNAL>::gap_get_local_name
 // address: 0x11ac60

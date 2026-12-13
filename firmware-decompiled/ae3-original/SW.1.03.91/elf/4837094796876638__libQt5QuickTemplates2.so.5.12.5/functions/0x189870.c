@@ -1,3 +1,4 @@
+// 功能：构造 QQuickIcon 对象。
 // rea decompile_all
 // name: QQuickIcon::QQuickIcon
 // address: 0x189870

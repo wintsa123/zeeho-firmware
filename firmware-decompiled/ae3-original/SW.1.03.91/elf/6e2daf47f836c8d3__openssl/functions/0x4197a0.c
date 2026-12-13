@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_REQ_set_msg_imprint。
 // rea decompile_all
 // name: <EXTERNAL>::TS_REQ_set_msg_imprint
 // address: 0x4197a0

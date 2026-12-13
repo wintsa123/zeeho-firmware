@@ -1,3 +1,4 @@
+// 功能：DeviceManager：读取 AndroidVersion。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::getAndroidVersion
 // address: 0x234098

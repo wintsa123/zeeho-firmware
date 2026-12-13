@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 ADDMUpgrade 日志“Failed to read expected number of bytes from file”。
 // rea decompile_all
 // name: mmi::upgrade::ADDMUpgrade::upload
 // address: 0x2a9c68

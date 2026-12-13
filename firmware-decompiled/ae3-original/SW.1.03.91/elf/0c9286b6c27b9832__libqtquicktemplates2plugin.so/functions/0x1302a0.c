@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickContainer::itemAdded。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickContainer::itemAdded
 // address: 0x1302a0

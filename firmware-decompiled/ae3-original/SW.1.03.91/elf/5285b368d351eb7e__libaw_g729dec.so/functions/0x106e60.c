@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioG729div_s、AudioG729L_mult 的调用。
 // rea decompile_all
 // name: Div_32
 // address: 0x106e60

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QColorDialogOptions::options，不传入参数。
 // rea decompile_all
 // name: FUN_00110f54
 // address: 0x110f54

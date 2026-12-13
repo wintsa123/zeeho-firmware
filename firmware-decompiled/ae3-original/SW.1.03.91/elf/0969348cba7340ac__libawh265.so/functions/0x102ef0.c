@@ -1,3 +1,4 @@
+// 功能：将调用转交给 HevcShowSliceRplInfoDebug。
 // rea decompile_all
 // name: HevcShowSliceRplInfoDebug
 // address: 0x102ef0

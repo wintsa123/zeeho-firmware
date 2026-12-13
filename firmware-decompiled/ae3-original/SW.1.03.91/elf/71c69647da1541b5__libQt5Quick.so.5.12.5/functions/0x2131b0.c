@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLShaderProgram::release。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLShaderProgram::release
 // address: 0x2131b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 load。
 // rea decompile_all
 // name: QShaderNodesLoader::load
 // address: 0x1e10a0

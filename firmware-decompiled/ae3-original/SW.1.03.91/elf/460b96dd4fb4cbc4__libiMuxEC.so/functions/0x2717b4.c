@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 POLICY_CONSTRAINTS_new、ERR_put_error 的调用。
 // rea decompile_all
 // name: FUN_002717b4
 // address: 0x2717b4

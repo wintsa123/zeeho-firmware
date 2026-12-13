@@ -1,3 +1,4 @@
+// 功能：将调用转交给 delwin，不传入参数。
 // rea decompile_all
 // name: delwin
 // address: 0x113660

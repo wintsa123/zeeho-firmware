@@ -1,3 +1,4 @@
+// 功能：读取 status_string。
 // rea decompile_all
 // name: get_status_string
 // address: 0x435560

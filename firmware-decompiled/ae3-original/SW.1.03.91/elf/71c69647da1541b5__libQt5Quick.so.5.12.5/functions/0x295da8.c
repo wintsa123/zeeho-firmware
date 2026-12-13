@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QSGSimpleRectNode::color，不传入参数。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::backgroundColor
 // address: 0x295da8

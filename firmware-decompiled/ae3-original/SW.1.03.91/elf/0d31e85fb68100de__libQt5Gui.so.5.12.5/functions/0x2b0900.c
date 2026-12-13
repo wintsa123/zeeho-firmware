@@ -1,3 +1,4 @@
+// 功能：发出 QAbstractTextDocumentLayout 的 pageCountChanged 信号。
 // rea decompile_all
 // name: QAbstractTextDocumentLayout::pageCountChanged
 // address: 0x2b0900

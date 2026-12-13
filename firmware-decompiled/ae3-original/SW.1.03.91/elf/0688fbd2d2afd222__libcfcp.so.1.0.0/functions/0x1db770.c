@@ -1,3 +1,4 @@
+// 功能：CpManager：处理 RpcServiceUpdate 事件。
 // rea decompile_all
 // name: mmi::cp::CpManager::onRpcServiceUpdate
 // address: 0x1db770

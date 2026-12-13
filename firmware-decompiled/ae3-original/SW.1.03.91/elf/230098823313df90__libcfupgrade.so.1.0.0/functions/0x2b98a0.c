@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<mmi::upgrade::UpgradeSubFileInfo>
 // address: 0x2b98a0

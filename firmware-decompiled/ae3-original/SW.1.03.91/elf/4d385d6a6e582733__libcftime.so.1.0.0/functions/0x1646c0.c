@@ -1,3 +1,4 @@
+// 功能：TimeManagerService：初始化 RpcService。
 // rea decompile_all
 // name: mmi::time::TimeManagerService::initRpcService
 // address: 0x1646c0

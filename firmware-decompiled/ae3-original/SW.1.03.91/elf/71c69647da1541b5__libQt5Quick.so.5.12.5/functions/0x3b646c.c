@@ -1,3 +1,4 @@
+// 功能：QQuickDesignerSupportPropertyChanges：移除 Property。
 // rea decompile_all
 // name: QQuickDesignerSupportPropertyChanges::removeProperty
 // address: 0x3b646c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stream_read_line、strlen 的调用。
 // rea decompile_all
 // name: sub_format_autodetect
 // address: 0x10bc34

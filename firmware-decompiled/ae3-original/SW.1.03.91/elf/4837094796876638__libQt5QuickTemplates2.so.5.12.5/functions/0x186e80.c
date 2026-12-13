@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlObjectModel::insert。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlObjectModel::insert
 // address: 0x186e80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQmlTypeLoader::doLoad<CachedLoader>
 // address: 0x1aedc0

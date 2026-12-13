@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 gnutls_transport_set_ptr2 的调用。
 // rea decompile_all
 // name: SSL_set_wfd
 // address: 0x1036ec

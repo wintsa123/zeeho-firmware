@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、popen 的调用。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::executeSystemCommand
 // address: 0x1b75ac

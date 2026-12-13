@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: alsa_lib_resampler_reset_mem
 // address: 0x102e28

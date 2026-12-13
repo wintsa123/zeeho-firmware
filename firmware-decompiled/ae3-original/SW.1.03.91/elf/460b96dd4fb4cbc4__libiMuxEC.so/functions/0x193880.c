@@ -1,3 +1,4 @@
+// 功能：调用 EC_POINTs_make_affine 并返回其结果。
 // rea decompile_all
 // name: EC_POINTs_make_affine
 // address: 0x193880

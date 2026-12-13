@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning、QDebug::putString 的调用。
 // rea decompile_all
 // name: QQmlPropertyMap::insert
 // address: 0x1be0e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::cp::ChannelReadHandler,std::allocator<mmi::cp::ChannelReadHandler>,mmi::cp::AbsCpChannelHandler*>
 // address: 0x1eb67c

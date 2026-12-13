@@ -1,3 +1,4 @@
+// 功能：调用 CMS_ContentInfo_new 并返回其结果。
 // rea decompile_all
 // name: CMS_ContentInfo_new
 // address: 0x197de0

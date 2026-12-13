@@ -1,3 +1,4 @@
+// 功能：构造 QQuickMenuSeparator 对象。
 // rea decompile_all
 // name: QQuickMenuSeparator::QQuickMenuSeparator
 // address: 0x1b1800

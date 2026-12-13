@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0025b7c0。
 // rea decompile_all
 // name: SHA256_Transform
 // address: 0x25d8d0

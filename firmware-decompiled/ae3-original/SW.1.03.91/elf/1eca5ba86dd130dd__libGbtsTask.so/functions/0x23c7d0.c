@@ -1,3 +1,4 @@
+// 功能：启动 tun。
 // rea decompile_all
 // name: start_tun
 // address: 0x23c7d0

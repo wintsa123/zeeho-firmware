@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__cxx11::string::_M_check。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::string::_M_check
 // address: 0x406130

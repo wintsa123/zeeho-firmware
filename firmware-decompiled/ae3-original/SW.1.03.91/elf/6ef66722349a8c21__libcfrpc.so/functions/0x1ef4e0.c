@@ -1,3 +1,4 @@
+// 功能：将调用转交给 data。
 // rea decompile_all
 // name: asio::mutable_buffer::data
 // address: 0x1ef4e0

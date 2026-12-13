@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __obstack_vprintf_chk，不传入参数。
 // rea decompile_all
 // name: FUN_001d95b4
 // address: 0x1d95b4

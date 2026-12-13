@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flags。
 // rea decompile_all
 // name: QMouseEvent::flags
 // address: 0x1e7c40

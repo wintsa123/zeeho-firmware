@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_initialize_numpunct。
 // rea decompile_all
 // name: std::__cxx11::numpunct<wchar_t>::_M_initialize_numpunct
 // address: 0x189030

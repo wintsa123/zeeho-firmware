@@ -1,3 +1,4 @@
+// 功能：发出 VehicleControllerSettingData 的 vhcAutoParkingChanged 信号。
 // rea decompile_all
 // name: VehicleControllerSettingData::vhcAutoParkingChanged
 // address: 0x6ca0b0

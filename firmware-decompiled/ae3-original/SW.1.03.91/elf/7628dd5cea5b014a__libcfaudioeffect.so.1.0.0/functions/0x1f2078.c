@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>>::construct<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>,std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>const&>
 // address: 0x1f2078

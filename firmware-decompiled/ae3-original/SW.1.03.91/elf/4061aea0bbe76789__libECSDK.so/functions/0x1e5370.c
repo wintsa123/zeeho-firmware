@@ -1,3 +1,4 @@
+// 功能：将调用转交给 GetServerForQuestion，不传入参数。
 // rea decompile_all
 // name: GetServerForQuestion
 // address: 0x1e5370

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ENGINE_set_default_ciphers、ENGINE_set_default_digests 的调用。
 // rea decompile_all
 // name: ENGINE_set_default
 // address: 0x210070

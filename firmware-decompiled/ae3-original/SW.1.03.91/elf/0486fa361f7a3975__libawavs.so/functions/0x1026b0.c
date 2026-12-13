@@ -1,3 +1,4 @@
+// 功能：调用 AvsParsePictureHeader 并返回其结果。
 // rea decompile_all
 // name: AvsParsePictureHeader
 // address: 0x1026b0

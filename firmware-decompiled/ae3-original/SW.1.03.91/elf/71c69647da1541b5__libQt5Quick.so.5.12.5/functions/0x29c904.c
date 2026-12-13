@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMatrix4x4::QMatrix4x4、QRegion::QRegion 的调用。
 // rea decompile_all
 // name: QSGSoftwareRenderableNode::renderNode
 // address: 0x29c904

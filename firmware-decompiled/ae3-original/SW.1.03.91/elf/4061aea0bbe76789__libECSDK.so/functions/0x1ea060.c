@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putZone，不传入参数。
 // rea decompile_all
 // name: putZone
 // address: 0x1ea060

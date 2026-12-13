@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_cleanup_local、CRYPTO_THREAD_lock_free 的调用。
 // rea decompile_all
 // name: FUN_002131cc
 // address: 0x2131cc

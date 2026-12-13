@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 avrcp_get_music_info。
 // rea decompile_all
 // name: <EXTERNAL>::avrcp_get_music_info
 // address: 0x11b660

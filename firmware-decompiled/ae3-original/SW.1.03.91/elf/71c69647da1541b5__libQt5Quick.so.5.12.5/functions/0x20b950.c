@@ -1,3 +1,4 @@
+// 功能：将调用转交给 runAndClearJobs。
 // rea decompile_all
 // name: QQuickWindowPrivate::runAndClearJobs
 // address: 0x20b950

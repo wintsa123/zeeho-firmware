@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0029ddf0、FUN_0029cf14。
 // rea decompile_all
 // name: QTextFormat::properties
 // address: 0x29bd0c

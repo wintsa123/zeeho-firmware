@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrHciSendUnregisterScoHandlerCfm，不传入参数。
 // rea decompile_all
 // name: CsrHciSendUnregisterScoHandlerCfm
 // address: 0x23c1c0

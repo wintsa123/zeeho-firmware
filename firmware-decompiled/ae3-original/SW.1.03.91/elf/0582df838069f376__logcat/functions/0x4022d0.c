@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
 // rea decompile_all
 // name: android::maybePrintStart
 // address: 0x4022d0

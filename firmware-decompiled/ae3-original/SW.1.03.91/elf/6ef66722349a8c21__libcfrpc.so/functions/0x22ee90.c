@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: asio::execution_context::allocator_impl<std::allocator<void>>::destroy
 // address: 0x22ee90

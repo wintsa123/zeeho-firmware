@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(long *)this + 0x58 的值。
 // rea decompile_all
 // name: QTextLayout::textOption
 // address: 0x292400

@@ -1,3 +1,4 @@
+// 功能：QQuickGenericShaderEffect：设置 Blending。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::setBlending
 // address: 0x37bae0

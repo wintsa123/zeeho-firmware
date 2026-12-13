@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FTC_CMapCache_Lookup。
 // rea decompile_all
 // name: FUN_00154774
 // address: 0x154774

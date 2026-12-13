@@ -1,3 +1,4 @@
+// 功能：将调用转交给 replaceEnter。
 // rea decompile_all
 // name: QQuickStackView::replaceEnter
 // address: 0x189ee0

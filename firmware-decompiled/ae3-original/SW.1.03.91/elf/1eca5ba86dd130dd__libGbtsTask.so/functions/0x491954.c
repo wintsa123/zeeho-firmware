@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapcSetOwnerStatusCfm 消息。
 // rea decompile_all
 // name: CsrBtMapcSetOwnerStatusCfmSer
 // address: 0x491954

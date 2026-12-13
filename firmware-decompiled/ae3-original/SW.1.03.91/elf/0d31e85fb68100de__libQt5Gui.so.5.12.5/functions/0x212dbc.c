@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 Parent。
 // rea decompile_all
 // name: QWindow::setParent
 // address: 0x212dbc

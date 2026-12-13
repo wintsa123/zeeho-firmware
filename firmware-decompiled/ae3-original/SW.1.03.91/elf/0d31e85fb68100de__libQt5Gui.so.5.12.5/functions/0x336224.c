@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 LayoutDirection。
 // rea decompile_all
 // name: QPainter::setLayoutDirection
 // address: 0x336224

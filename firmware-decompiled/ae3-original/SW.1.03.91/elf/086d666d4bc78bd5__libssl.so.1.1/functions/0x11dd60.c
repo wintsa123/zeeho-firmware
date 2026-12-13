@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_VERIFY_PARAM_set_trust。
 // rea decompile_all
 // name: <EXTERNAL>::X509_VERIFY_PARAM_set_trust
 // address: 0x11dd60

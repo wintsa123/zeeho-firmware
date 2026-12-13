@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：设置 RightInset。
 // rea decompile_all
 // name: QQuickTextArea::setRightInset
 // address: 0x1d30a8

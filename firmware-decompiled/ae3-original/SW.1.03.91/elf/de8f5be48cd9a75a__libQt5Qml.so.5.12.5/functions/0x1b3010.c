@@ -1,3 +1,4 @@
+// 功能：构造 ExecutionEngine 对象。
 // rea decompile_all
 // name: QV4::ExecutionEngine::ExecutionEngine
 // address: 0x1b3010

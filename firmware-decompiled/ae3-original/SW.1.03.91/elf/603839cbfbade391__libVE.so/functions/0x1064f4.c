@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 unLockReg04、enableDecoder 的调用。
 // rea decompile_all
 // name: e843419@0004_00000038_f58
 // address: 0x1064f4

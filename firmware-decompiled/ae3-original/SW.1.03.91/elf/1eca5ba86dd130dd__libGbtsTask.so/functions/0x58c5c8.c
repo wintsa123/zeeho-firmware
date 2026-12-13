@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CsrBtGattPrepareInstMultipleAttrHandles
 // address: 0x58c5c8

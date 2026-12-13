@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isFlag。
 // rea decompile_all
 // name: QMetaEnum::isFlag
 // address: 0x18a7d0

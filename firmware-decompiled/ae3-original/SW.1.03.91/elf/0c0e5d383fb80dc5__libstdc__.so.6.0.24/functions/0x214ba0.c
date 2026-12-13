@@ -1,3 +1,4 @@
+// 功能：构造 stringbuf 对象。
 // rea decompile_all
 // name: std::__cxx11::stringbuf::stringbuf
 // address: 0x214ba0

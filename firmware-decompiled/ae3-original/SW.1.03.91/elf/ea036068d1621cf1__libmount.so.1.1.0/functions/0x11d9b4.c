@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 4 处的字段。
 // rea decompile_all
 // name: mnt_context_is_restricted
 // address: 0x11d9b4

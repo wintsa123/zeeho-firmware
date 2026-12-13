@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QSettings::endGroup。
 // rea decompile_all
 // name: <EXTERNAL>::QSettings::endGroup
 // address: 0x118b70

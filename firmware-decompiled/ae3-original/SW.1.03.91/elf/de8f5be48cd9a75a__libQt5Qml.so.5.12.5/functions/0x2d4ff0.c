@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001b9930、FUN_00210114。
 // rea decompile_all
 // name: QQmlCustomParser::error
 // address: 0x2d4ff0

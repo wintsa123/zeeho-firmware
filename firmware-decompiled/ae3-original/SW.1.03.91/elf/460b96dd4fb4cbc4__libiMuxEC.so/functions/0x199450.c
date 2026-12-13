@@ -1,3 +1,4 @@
+// 功能：将调用转交给 RC4。
 // rea decompile_all
 // name: RC4
 // address: 0x199450

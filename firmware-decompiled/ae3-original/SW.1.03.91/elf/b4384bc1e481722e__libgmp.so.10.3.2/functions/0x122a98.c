@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB168、CARRY8 的调用。
 // rea decompile_all
 // name: __gmpn_mod_1_1p
 // address: 0x122a98

@@ -1,3 +1,4 @@
+// 功能：QTextDocumentPrivate：创建 Object。
 // rea decompile_all
 // name: QTextDocumentPrivate::createObject
 // address: 0x1e3420

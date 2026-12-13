@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、gettimeofday 的调用。
 // rea decompile_all
 // name: CsrBtRsccAppInit
 // address: 0x56950c

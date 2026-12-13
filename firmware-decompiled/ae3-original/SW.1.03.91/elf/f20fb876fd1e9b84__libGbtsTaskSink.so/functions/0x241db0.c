@@ -1,3 +1,4 @@
+// 功能：读取 device_info_by_addr。
 // rea decompile_all
 // name: read_device_info_by_addr
 // address: 0x241db0

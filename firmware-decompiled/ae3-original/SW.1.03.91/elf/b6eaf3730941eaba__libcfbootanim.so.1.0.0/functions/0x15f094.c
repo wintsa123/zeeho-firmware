@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _mmi_vlog。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::stop
 // address: 0x15f094

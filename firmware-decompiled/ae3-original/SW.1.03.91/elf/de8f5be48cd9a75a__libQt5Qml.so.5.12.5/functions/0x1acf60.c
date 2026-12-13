@@ -1,3 +1,4 @@
+// 功能：将调用转交给 evaluate。
 // rea decompile_all
 // name: QQmlBinding::evaluate
 // address: 0x1acf60

@@ -1,3 +1,4 @@
+// 功能：更新 pairlist_name_by_addr。
 // rea decompile_all
 // name: update_pairlist_name_by_addr
 // address: 0x23fc40

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QBackingStore::QBackingStore。
 // rea decompile_all
 // name: <EXTERNAL>::QBackingStore::QBackingStore
 // address: 0x2030f0

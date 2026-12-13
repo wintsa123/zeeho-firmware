@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 wmemcpy、_IO_wsetb 的调用。
 // rea decompile_all
 // name: FUN_001651a4
 // address: 0x1651a4

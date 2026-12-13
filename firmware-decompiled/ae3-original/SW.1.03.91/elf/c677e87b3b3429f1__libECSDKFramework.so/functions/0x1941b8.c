@@ -1,3 +1,4 @@
+// 功能：BuiltStyledStreamWriter：判断是否为 MultilineArray。
 // rea decompile_all
 // name: Json::BuiltStyledStreamWriter::isMultilineArray
 // address: 0x1941b8

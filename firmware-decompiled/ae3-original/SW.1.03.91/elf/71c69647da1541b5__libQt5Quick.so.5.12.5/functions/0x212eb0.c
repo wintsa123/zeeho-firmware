@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：重置 RightMargin。
 // rea decompile_all
 // name: QQuickAnchors::resetRightMargin
 // address: 0x212eb0

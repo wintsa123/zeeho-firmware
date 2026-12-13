@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、__errno_location 的调用。
 // rea decompile_all
 // name: ssl3_write_pending
 // address: 0x210d08

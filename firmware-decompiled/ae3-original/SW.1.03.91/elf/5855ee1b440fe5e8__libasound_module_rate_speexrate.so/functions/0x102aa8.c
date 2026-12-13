@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1[0xc] != 0。
 // rea decompile_all
 // name: alsa_lib_resampler_set_rate_frac
 // address: 0x102aa8

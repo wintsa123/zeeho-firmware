@@ -1,3 +1,4 @@
+// 功能：调用 socket_close 并返回其结果。
 // rea decompile_all
 // name: usbmuxd_disconnect
 // address: 0x1a9b48

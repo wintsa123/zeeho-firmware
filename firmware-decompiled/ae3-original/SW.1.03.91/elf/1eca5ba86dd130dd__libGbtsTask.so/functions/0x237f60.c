@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattDisConnect，不传入参数。
 // rea decompile_all
 // name: ancs_gattDisConnect
 // address: 0x237f60

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见从文件流读取数据的操作。
 // rea decompile_all
 // name: __gnu_cxx::stdio_sync_filebuf<char,std::char_traits<char>>::xsgetn
 // address: 0x3afac8

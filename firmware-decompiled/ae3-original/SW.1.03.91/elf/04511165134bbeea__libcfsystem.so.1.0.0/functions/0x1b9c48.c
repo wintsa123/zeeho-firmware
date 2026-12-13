@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 BrandInfo。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getBrandInfo
 // address: 0x1b9c48

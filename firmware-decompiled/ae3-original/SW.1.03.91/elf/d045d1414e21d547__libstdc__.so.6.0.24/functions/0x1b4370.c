@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 locale::locale、locale 的调用。
 // rea decompile_all
 // name: std::ios_base::_M_init
 // address: 0x1b4370

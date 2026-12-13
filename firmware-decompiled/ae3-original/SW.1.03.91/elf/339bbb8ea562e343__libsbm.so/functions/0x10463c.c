@@ -1,3 +1,4 @@
+// 功能：初始化 FramePicInfo。
 // rea decompile_all
 // name: initFramePicInfo
 // address: 0x10463c

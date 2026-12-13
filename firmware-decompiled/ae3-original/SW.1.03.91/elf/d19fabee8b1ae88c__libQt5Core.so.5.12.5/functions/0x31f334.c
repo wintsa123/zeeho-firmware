@@ -1,3 +1,4 @@
+// 功能：构造 QXmlStreamAttribute 对象。
 // rea decompile_all
 // name: QXmlStreamAttribute::QXmlStreamAttribute
 // address: 0x31f334

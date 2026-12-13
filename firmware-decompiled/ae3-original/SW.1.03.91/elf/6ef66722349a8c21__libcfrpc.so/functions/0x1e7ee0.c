@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_timeout。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::get_timeout
 // address: 0x1e7ee0

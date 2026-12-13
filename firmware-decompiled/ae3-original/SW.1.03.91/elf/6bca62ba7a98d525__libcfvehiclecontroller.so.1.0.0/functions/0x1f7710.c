@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetEtcsSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetEtcsSetting
 // address: 0x1f7710

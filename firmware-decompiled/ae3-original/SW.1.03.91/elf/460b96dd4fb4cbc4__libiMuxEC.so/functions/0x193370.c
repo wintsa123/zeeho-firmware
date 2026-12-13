@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CRYPTO_dbg_malloc。
 // rea decompile_all
 // name: CRYPTO_dbg_malloc
 // address: 0x193370

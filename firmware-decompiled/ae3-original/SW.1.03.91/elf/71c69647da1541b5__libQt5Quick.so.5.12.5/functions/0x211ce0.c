@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeWasRemoved。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::nodeWasRemoved
 // address: 0x211ce0

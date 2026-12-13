@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::documentLayout 的调用。
 // rea decompile_all
 // name: QQuickTextEdit::positionAt
 // address: 0x312b30

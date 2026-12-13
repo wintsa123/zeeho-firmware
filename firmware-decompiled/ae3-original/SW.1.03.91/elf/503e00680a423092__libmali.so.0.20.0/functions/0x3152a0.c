@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 close、DataMemoryBarrier 的调用。
 // rea decompile_all
 // name: eglWaitSyncKHR
 // address: 0x3152a0

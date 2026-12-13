@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509_REQ_add1_attr_by_txt。
 // rea decompile_all
 // name: <EXTERNAL>::X509_REQ_add1_attr_by_txt
 // address: 0x41c600

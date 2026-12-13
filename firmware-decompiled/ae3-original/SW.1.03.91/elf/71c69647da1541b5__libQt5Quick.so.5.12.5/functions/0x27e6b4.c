@@ -1,3 +1,4 @@
+// 功能：QSGBasicGlyphNode：设置 Glyphs。
 // rea decompile_all
 // name: QSGBasicGlyphNode::setGlyphs
 // address: 0x27e6b4

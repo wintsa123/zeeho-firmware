@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::four_g::FourGHandler>::destroy<mmi::four_g::FourGHandler>
 // address: 0x1c7c60

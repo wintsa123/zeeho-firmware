@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sourceItem。
 // rea decompile_all
 // name: QQuickShaderEffectSource::sourceItem
 // address: 0x20c180

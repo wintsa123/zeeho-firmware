@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nettle_camellia_crypt，不传入参数。
 // rea decompile_all
 // name: _nettle_camellia_crypt
 // address: 0x108c40

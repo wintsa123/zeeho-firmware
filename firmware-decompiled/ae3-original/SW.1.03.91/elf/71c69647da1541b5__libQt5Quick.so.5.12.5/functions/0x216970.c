@@ -1,3 +1,4 @@
+// 功能：QQuickAnchors：设置 Left。
 // rea decompile_all
 // name: QQuickAnchors::setLeft
 // address: 0x216970

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wrapChanged。
 // rea decompile_all
 // name: QQuickSpinBox::wrapChanged
 // address: 0x186d40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rtnl_route_get_nnexthops、rtnl_route_nexthop_n 的调用。
 // rea decompile_all
 // name: FUN_00145054
 // address: 0x145054

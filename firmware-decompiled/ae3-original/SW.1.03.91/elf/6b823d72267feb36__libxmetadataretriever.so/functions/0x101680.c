@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdxParserCreate。
 // rea decompile_all
 // name: <EXTERNAL>::CdxParserCreate
 // address: 0x101680

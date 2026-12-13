@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFileSelectorPrivate::platformSelectors。
 // rea decompile_all
 // name: <EXTERNAL>::QFileSelectorPrivate::platformSelectors
 // address: 0x117d80

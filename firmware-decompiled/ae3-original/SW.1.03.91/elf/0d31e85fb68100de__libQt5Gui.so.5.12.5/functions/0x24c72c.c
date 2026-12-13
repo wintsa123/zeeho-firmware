@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QRasterPaintEngine::fillPolygon。
 // rea decompile_all
 // name: FUN_0024c72c
 // address: 0x24c72c

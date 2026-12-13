@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_gmtime_adj、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0017f770
 // address: 0x17f770

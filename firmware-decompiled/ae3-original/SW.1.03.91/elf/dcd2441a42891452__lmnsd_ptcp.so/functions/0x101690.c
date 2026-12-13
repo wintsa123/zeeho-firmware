@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nsd_ptcpClassInit，不传入参数。
 // rea decompile_all
 // name: nsd_ptcpClassInit
 // address: 0x101690

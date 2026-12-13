@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 del_panel。
 // rea decompile_all
 // name: <EXTERNAL>::del_panel
 // address: 0x403dc0

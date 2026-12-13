@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: mmi::audio::Mp3Player::testAlsaRate
 // address: 0x1e2e58

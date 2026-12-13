@@ -1,3 +1,4 @@
+// 功能：QQmlEngine：清除 ComponentCache。
 // rea decompile_all
 // name: QQmlEngine::clearComponentCache
 // address: 0x2bf2e8

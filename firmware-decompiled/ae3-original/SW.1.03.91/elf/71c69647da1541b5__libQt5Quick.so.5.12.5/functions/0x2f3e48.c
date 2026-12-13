@@ -1,3 +1,4 @@
+// 功能：QQuickPaintedItem：设置 Antialiasing。
 // rea decompile_all
 // name: QQuickPaintedItem::setAntialiasing
 // address: 0x2f3e48

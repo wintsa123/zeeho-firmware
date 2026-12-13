@@ -1,3 +1,4 @@
+// 功能：CallBackEventManager：处理 OpenTransport。
 // rea decompile_all
 // name: ECSDKFrameWork::CallBackEventManager::handleOpenTransport
 // address: 0x15a188

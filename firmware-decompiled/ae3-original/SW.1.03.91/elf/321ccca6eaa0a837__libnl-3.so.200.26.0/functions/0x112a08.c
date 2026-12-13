@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(uint *)(param_1 + 0x2c) & 1 的值。
 // rea decompile_all
 // name: nl_object_is_marked
 // address: 0x112a08

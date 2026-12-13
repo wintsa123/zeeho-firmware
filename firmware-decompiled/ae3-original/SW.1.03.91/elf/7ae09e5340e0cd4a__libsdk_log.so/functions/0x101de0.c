@@ -1,3 +1,4 @@
+// 功能：调用 android_lookupEventTag 并返回其结果。
 // rea decompile_all
 // name: android_lookupEventTag
 // address: 0x101de0

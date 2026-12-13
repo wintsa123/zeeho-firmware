@@ -1,3 +1,4 @@
+// 功能：调用 CdxHttpGetField 并返回其结果。
 // rea decompile_all
 // name: CdxHttpGetField
 // address: 0x103b90

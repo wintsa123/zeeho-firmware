@@ -8,7 +8,8 @@
   },
   "analysis_tools": {
     "REA": "7.0.0",
-    "Ghidra": "12.2"
+    "Ghidra": "12.2",
+    "angr": "9.2.213"
   },
   "coverage": {
     "elf_targets": 594,
@@ -16,10 +17,14 @@
     "extracted_text_source_files": 512,
     "function_states": {
       "external": 43682,
-      "failed": 6,
-      "written": 527805
+      "failed": 0,
+      "written": 527811
     },
-    "pseudocode_files_verified_by_sha256": 527805
+    "pseudocode_files_verified_by_sha256": 527811,
+    "function_comments_zh_cn": {
+      "total": 527811,
+      "unconfirmed": 264891
+    }
   },
   "targets": [
     {
@@ -1843,24 +1848,9 @@
       "analysis_profile_digest": "caa89b5095c205194de5a1691fd86ba385adba15467077299dfb881811095503",
       "function_counts": {
         "external": 2,
-        "failed": 3,
-        "written": 2939
+        "written": 2942
       },
-      "status": "partial",
-      "failed_functions": [
-        {
-          "address": "0x1448f8",
-          "name": "vfprintf"
-        },
-        {
-          "address": "0x14e140",
-          "name": "vfwprintf"
-        },
-        {
-          "address": "0x19d3f8",
-          "name": "times"
-        }
-      ]
+      "status": "complete"
     },
     {
       "kind": "elf",
@@ -3340,16 +3330,9 @@
       "analysis_profile_digest": "90f6b4c83e329b943c8c44a6fed56d639bb668968b5c2f62690f3d34c43b4abd",
       "function_counts": {
         "external": 82,
-        "failed": 1,
-        "written": 3990
+        "written": 3991
       },
-      "status": "partial",
-      "failed_functions": [
-        {
-          "address": "0x178964",
-          "name": "mmi::time::TimeManagerService::queryTimeFromCP"
-        }
-      ]
+      "status": "complete"
     },
     {
       "kind": "elf",
@@ -5135,16 +5118,9 @@
       "journal_file": "elf/77cda93ece6ccb0f__busybox/decompile-journal.jsonl",
       "analysis_profile_digest": "39aa473d6d517a75c4be01c8ce7dbe94941645c66ecbd69e600bca7a3666f2da",
       "function_counts": {
-        "failed": 1,
-        "written": 2200
+        "written": 2201
       },
-      "status": "partial",
-      "failed_functions": [
-        {
-          "address": "0x4451c0",
-          "name": "FUN_004451c0"
-        }
-      ]
+      "status": "complete"
     },
     {
       "kind": "elf",
@@ -10138,16 +10114,9 @@
       "analysis_profile_digest": "70ffb908d2099dfa51506931cac738b3ddcbdee94cdc06b96161508377c7b6e7",
       "function_counts": {
         "external": 48,
-        "failed": 1,
-        "written": 467
+        "written": 468
       },
-      "status": "partial",
-      "failed_functions": [
-        {
-          "address": "0x109af4",
-          "name": "FUN_00109af4"
-        }
-      ]
+      "status": "complete"
     },
     {
       "kind": "elf",
@@ -14527,44 +14496,7 @@
       "sha256": "92b1baeaf12c3a30e485c079ce95ad3cd1cb191a10feb07d1b59fdb6b2f3df20"
     }
   ],
-  "unresolved_functions": [
-    {
-      "target": "libc-2.25.so",
-      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
-      "address": "0x1448f8",
-      "name": "vfprintf"
-    },
-    {
-      "target": "libc-2.25.so",
-      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
-      "address": "0x14e140",
-      "name": "vfwprintf"
-    },
-    {
-      "target": "libc-2.25.so",
-      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
-      "address": "0x19d3f8",
-      "name": "times"
-    },
-    {
-      "target": "libcftime.so.1.0.0",
-      "target_sha256": "4d385d6a6e582733c66360fb58afa9143846a36c9b0b60a4aa06f2aebe16388f",
-      "address": "0x178964",
-      "name": "mmi::time::TimeManagerService::queryTimeFromCP"
-    },
-    {
-      "target": "busybox",
-      "target_sha256": "77cda93ece6ccb0f46cbadcaabf347a382f301b8436ff17ba4bbc49d82348f45",
-      "address": "0x4451c0",
-      "name": "FUN_004451c0"
-    },
-    {
-      "target": "libmpg123.so.0.44.8",
-      "target_sha256": "e442eebf33647b01be673dd4bee54983a643dbd1b64f86650054ce5e0ba8e3ad",
-      "address": "0x109af4",
-      "name": "FUN_00109af4"
-    }
-  ],
+  "unresolved_functions": [],
   "unprocessed_package_members": [
     {
       "name": "firmware.bin",
@@ -14579,21 +14511,77 @@
   "metadata_storage": [
     {
       "path": "raw/swu-kernel/decompile-index.json.gz",
-      "compressed_size_bytes": 2903599,
-      "compressed_sha256": "055712ca9a2ca71796bc4d8bfd1bd3230eff23da1c90cab79ee45c77db5a7039",
-      "uncompressed_sha256": "02c9f8937033856e342fdb9b669e53270b164d8b0357bb6e2b5eb28dc28e709a"
+      "compressed_size_bytes": 2903380,
+      "compressed_sha256": "bcb7a0e0036c06310d718ba239926cd36664a5f5893d529ccad03131005c46a3",
+      "uncompressed_sha256": "8eeda0d236a3d872d1f1714c608794108b4187736c7886c15a88f772a51a429c"
     },
     {
       "path": "raw/swu-kernel/decompile-journal.jsonl.gz",
-      "compressed_size_bytes": 2789100,
-      "compressed_sha256": "8f2f4c89d03e344d58472bb66d181b6a16008dc4e070443c5971f8b28dcc0305",
-      "uncompressed_sha256": "4a6e1262b80f7eb6eb980b1be16e2d12251851936df78186b50b18163f120a1e"
+      "compressed_size_bytes": 2789127,
+      "compressed_sha256": "3471c11e120869fb01ba3dbf5a9c623fb335d701895ff4bbb79e5827a4801359",
+      "uncompressed_sha256": "be8057062c812e1a9138cd5f44d0c669c7c9bab85af4c0e83ee37b9a5b1c9051"
     }
   ],
   "limitations": [
     "Ghidra pseudocode is a reconstruction, not original C/C++ source and is not guaranteed to compile.",
     "Ghidra exports only its discovered functions; stripped labels and provider limitations may hide code or truncate control flow.",
-    "Six functions remain without pseudocode after retrying failed functions with a 1024 MiB decompiler payload allowance.",
+    "Six prior failures were recovered with per-function settings or angr. Original REA body ranges are inventory records, not proof of complete control flow. See recovered_functions and the original diagnostics in the journals.",
     "firmware.bin remains an opaque package member and is not included in the decompiled function totals."
+  ],
+  "recovered_functions": [
+    {
+      "target": "libc-2.25.so",
+      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
+      "address": "0x1448f8",
+      "name": "vfprintf",
+      "provider": "Ghidra 12.2",
+      "options": "localrecovery=off",
+      "limitations": "Local variable recovery disabled. Some format dispatch tables remain unresolved and indirect branches appear as calls."
+    },
+    {
+      "target": "libc-2.25.so",
+      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
+      "address": "0x14e140",
+      "name": "vfwprintf",
+      "provider": "Ghidra 12.2",
+      "options": "localrecovery=off",
+      "limitations": "Local variable recovery disabled. Some format dispatch tables remain unresolved and indirect branches appear as calls."
+    },
+    {
+      "target": "libc-2.25.so",
+      "target_sha256": "2a92efbcb2d19d54c9274000aead45b17fe03096b76be09450c7f3f412d245c1",
+      "address": "0x19d3f8",
+      "name": "times",
+      "provider": "angr 9.2.213",
+      "options": "base_addr=0x100000, auto_load_libs=False, CFGFast(normalize=True)",
+      "limitations": "AArch64 condition-code helpers are not simplified. The system call is represented as a kernel function."
+    },
+    {
+      "target": "libcftime.so.1.0.0",
+      "target_sha256": "4d385d6a6e582733c66360fb58afa9143846a36c9b0b60a4aa06f2aebe16388f",
+      "address": "0x178964",
+      "name": "mmi::time::TimeManagerService::queryTimeFromCP",
+      "provider": "Ghidra 12.2",
+      "options": "typerecovery=off",
+      "limitations": "Stack references and inferred types are approximate; exception paths may be incomplete."
+    },
+    {
+      "target": "busybox",
+      "target_sha256": "77cda93ece6ccb0f46cbadcaabf347a382f301b8436ff17ba4bbc49d82348f45",
+      "address": "0x4451c0",
+      "name": "FUN_004451c0",
+      "provider": "angr 9.2.213",
+      "options": "base_addr=0x400000, auto_load_libs=False, CFGFast(normalize=True)",
+      "limitations": "angr calls this function sub_4451c0. AArch64 condition-code helpers are not simplified."
+    },
+    {
+      "target": "libmpg123.so.0.44.8",
+      "target_sha256": "e442eebf33647b01be673dd4bee54983a643dbd1b64f86650054ce5e0ba8e3ad",
+      "address": "0x109af4",
+      "name": "FUN_00109af4",
+      "provider": "Ghidra 12.2",
+      "options": "maxJumpTableEntries=1, maxBadData=128, maxInstructions=500000",
+      "limitations": "Indirect tail branch at 0x109b94 is represented as an indirect call; its targets are not enumerated."
+    }
   ]
 }

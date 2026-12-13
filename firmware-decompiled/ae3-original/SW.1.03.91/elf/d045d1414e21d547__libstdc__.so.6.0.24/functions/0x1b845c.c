@@ -1,3 +1,4 @@
+// 功能：将调用转交给 std::locale::_Impl::_M_install_facet。
 // rea decompile_all
 // name: FUN_001b845c
 // address: 0x1b845c

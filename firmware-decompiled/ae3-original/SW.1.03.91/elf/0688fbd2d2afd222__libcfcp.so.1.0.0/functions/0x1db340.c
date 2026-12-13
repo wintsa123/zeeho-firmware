@@ -1,3 +1,4 @@
+// 功能：尝试从弱引用取得共享所有权。
 // rea decompile_all
 // name: std::weak_ptr<mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::lock
 // address: 0x1db340

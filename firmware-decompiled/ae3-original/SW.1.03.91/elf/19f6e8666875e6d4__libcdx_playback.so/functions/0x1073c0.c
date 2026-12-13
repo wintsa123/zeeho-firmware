@@ -1,3 +1,4 @@
+// 功能：调用 VideoRenderSetPlayRate 并返回其结果。
 // rea decompile_all
 // name: VideoRenderSetPlayRate
 // address: 0x1073c0

@@ -1,3 +1,4 @@
+// 功能：Singleton：创建 Instance。
 // rea decompile_all
 // name: CarbitECSDK::Singleton<CarbitECSDK::ECSDKImp>::createInstance
 // address: 0x1f2a28

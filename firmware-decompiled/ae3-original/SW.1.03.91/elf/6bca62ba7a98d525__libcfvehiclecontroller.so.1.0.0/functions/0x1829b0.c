@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 SetGapSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleSetGapSetting
 // address: 0x1829b0

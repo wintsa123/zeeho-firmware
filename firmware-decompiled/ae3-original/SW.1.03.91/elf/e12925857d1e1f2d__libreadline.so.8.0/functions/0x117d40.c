@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_dispatch_subseq、__ctype_b_loc 的调用。
 // rea decompile_all
 // name: FUN_00117d40
 // address: 0x117d40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 tbdaddr_is_static、dm_sm_update_keys 的调用。
 // rea decompile_all
 // name: dm_sm_ulp_update_pairing_info
 // address: 0x4c8c80

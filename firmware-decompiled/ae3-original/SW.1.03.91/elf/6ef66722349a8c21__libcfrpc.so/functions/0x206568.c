@@ -1,3 +1,4 @@
+// 功能：析构 cancellation_handler_base 对象。
 // rea decompile_all
 // name: asio::detail::cancellation_handler_base::~cancellation_handler_base
 // address: 0x206568

@@ -1,3 +1,4 @@
+// 功能：析构 AutAudioEnc 对象。
 // rea decompile_all
 // name: AutAudioEnc::~AutAudioEnc
 // address: 0x102a68

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_weak_release 的调用。
 // rea decompile_all
 // name: std::vector<std::weak_ptr<mmi::vehicle_controller::IVehicleControllerSettingsObserver>,std::allocator<std::weak_ptr<mmi::vehicle_controller::IVehicleControllerSettingsObserver>>>::_M_erase
 // address: 0x1d48f0

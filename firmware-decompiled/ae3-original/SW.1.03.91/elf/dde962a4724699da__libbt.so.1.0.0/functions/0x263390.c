@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::bt::ClassicBtPhoneManagerRpcClientListener,std::allocator<mmi::bt::ClassicBtPhoneManagerRpcClientListener>,mmi::bt::ClassicBtPhoneManagerClient*>
 // address: 0x263390

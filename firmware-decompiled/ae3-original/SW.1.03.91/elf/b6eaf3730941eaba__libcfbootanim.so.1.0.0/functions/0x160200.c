@@ -1,3 +1,4 @@
+// 功能：BootAnimationService：启动 Play。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationService::startPlay
 // address: 0x160200

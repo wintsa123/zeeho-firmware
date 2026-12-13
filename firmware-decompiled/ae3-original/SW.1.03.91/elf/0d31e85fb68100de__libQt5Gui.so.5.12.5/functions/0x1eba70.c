@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QVersionNumber::fromString。
 // rea decompile_all
 // name: <EXTERNAL>::QVersionNumber::fromString
 // address: 0x1eba70

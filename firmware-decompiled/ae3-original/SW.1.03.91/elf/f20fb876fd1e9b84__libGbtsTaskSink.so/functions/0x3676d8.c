@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0036741c。
 // rea decompile_all
 // name: spp_fifo_init
 // address: 0x3676d8

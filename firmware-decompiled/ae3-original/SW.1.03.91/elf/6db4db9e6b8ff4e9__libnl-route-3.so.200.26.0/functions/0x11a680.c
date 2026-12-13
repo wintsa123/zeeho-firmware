@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_act_put_all，不传入参数。
 // rea decompile_all
 // name: rtnl_act_put_all
 // address: 0x11a680

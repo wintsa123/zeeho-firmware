@@ -1,3 +1,4 @@
+// 功能：处理 MapcGetConversationListingInd。
 // rea decompile_all
 // name: handleMapcGetConversationListingInd
 // address: 0x278c2c

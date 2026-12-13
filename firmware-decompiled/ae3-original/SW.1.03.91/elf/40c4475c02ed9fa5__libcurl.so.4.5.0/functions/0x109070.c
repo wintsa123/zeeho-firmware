@@ -1,3 +1,4 @@
+// 功能：将调用转交给 curl_strequal，不传入参数。
 // rea decompile_all
 // name: curl_strequal
 // address: 0x109070

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 del。
 // rea decompile_all
 // name: QQuickTextInputPrivate::del
 // address: 0x209a00

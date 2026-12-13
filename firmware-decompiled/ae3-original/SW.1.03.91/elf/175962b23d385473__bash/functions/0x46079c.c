@@ -1,3 +1,4 @@
+// 功能：初始化 itemlist。
 // rea decompile_all
 // name: initialize_itemlist
 // address: 0x46079c

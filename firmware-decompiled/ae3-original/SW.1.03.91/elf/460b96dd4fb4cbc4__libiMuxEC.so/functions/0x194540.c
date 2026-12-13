@@ -1,3 +1,4 @@
+// 功能：调用 ENGINE_finish 并返回其结果。
 // rea decompile_all
 // name: ENGINE_finish
 // address: 0x194540

@@ -1,3 +1,4 @@
+// 功能：QQuickTextArea：处理定时器事件。
 // rea decompile_all
 // name: QQuickTextArea::timerEvent
 // address: 0x1d2da8

@@ -1,3 +1,4 @@
+// 功能：JSUnitGenerator：注册 SetterLookup。
 // rea decompile_all
 // name: QV4::Compiler::JSUnitGenerator::registerSetterLookup
 // address: 0x1d8f70

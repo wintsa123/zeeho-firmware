@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lzo_ptr_linear 的调用。
 // rea decompile_all
 // name: __lzo_align_gap
 // address: 0x116e58

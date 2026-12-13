@@ -1,3 +1,4 @@
+// 功能：调用 FUN_0010c768 并返回其结果。
 // rea decompile_all
 // name: FUN_00106a50
 // address: 0x106a50

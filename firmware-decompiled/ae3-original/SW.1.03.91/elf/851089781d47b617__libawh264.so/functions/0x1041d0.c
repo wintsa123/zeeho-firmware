@@ -1,3 +1,4 @@
+// 功能：调用 H264ReorderInterviewPic 并返回其结果。
 // rea decompile_all
 // name: H264ReorderInterviewPic
 // address: 0x1041d0

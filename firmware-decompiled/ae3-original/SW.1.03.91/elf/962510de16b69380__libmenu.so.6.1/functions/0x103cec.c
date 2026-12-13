@@ -1,3 +1,4 @@
+// 功能：设置 item_value。
 // rea decompile_all
 // name: set_item_value
 // address: 0x103cec

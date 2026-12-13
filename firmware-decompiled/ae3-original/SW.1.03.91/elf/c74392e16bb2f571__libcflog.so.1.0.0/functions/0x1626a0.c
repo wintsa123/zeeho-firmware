@@ -1,3 +1,4 @@
+// 功能：StatCollector：读取 File。
 // rea decompile_all
 // name: mmi::log::StatCollector::readFile
 // address: 0x1626a0

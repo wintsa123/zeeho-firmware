@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 BtManagerService 日志“btManagerService::enableBt”。
 // rea decompile_all
 // name: FUN_004306b8
 // address: 0x4306b8

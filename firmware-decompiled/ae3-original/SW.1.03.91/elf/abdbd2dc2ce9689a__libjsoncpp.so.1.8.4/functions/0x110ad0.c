@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::__cxx11::string::append。
 // rea decompile_all
 // name: <EXTERNAL>::std::__cxx11::string::append
 // address: 0x110ad0

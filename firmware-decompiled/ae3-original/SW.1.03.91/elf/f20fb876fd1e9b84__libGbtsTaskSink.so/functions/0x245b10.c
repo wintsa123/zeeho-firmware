@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_hci_read_encryption_key_size，不传入参数。
 // rea decompile_all
 // name: dm_hci_read_encryption_key_size
 // address: 0x245b10

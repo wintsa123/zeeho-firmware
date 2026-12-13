@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 new_form。
 // rea decompile_all
 // name: <EXTERNAL>::new_form
 // address: 0x404220

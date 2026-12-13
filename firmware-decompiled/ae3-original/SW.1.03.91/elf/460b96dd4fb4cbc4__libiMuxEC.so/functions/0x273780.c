@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_dup、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: policy_data_new
 // address: 0x273780

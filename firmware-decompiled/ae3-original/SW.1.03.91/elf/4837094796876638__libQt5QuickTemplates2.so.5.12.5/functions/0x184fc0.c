@@ -1,3 +1,4 @@
+// 功能：将调用转交给 topInsetChanged。
 // rea decompile_all
 // name: QQuickPopup::topInsetChanged
 // address: 0x184fc0

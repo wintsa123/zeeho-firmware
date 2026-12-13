@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextLine::layout_helper。
 // rea decompile_all
 // name: FUN_0029812c
 // address: 0x29812c

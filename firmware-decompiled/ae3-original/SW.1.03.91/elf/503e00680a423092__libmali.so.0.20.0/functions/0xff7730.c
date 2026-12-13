@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __lxstat、std::generic_category 的调用。
 // rea decompile_all
 // name: FUN_00ff7730
 // address: 0xff7730

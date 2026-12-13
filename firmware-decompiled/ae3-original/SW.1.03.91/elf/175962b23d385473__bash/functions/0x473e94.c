@@ -1,3 +1,4 @@
+// 功能：重置 internal_getopt。
 // rea decompile_all
 // name: reset_internal_getopt
 // address: 0x473e94

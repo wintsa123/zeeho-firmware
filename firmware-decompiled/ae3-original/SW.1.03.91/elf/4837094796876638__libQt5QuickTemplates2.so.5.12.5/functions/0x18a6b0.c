@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isPressed。
 // rea decompile_all
 // name: QQuickRangeSliderNode::isPressed
 // address: 0x18a6b0

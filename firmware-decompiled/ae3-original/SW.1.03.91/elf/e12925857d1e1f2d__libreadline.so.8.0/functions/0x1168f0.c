@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tilde_expand，不传入参数。
 // rea decompile_all
 // name: tilde_expand
 // address: 0x1168f0

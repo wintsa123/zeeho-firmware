@@ -1,3 +1,4 @@
+// 功能：调用 v4l2ReqBufs 并返回其结果。
 // rea decompile_all
 // name: android::V4L2CameraDevice::v4l2ReqBufs
 // address: 0x11d8a0

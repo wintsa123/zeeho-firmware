@@ -1,3 +1,4 @@
+// 功能：返回表达式 -(param_1 & 1) ^ param_1 >> 1 的值。
 // rea decompile_all
 // name: FUN_10024c8a
 // address: 0x10024c8a

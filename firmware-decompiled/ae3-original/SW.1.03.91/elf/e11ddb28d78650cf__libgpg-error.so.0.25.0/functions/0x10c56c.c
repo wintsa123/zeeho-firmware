@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 3。
 // rea decompile_all
 // name: _gpgrt_set_std_fd
 // address: 0x10c56c

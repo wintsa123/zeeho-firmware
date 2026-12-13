@@ -1,3 +1,4 @@
+// 功能：调用 X509_CRL_add0_revoked 并返回其结果。
 // rea decompile_all
 // name: X509_CRL_add0_revoked
 // address: 0x1964e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: MD5_Init
 // address: 0x22d6ec

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcm_params_get_min，不传入参数。
 // rea decompile_all
 // name: pcm_params_get_min
 // address: 0x134da0

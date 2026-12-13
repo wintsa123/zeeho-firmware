@@ -1,3 +1,4 @@
+// 功能：将调用转交给 playInLooper，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioEffectHandler::playInLooper
 // address: 0x1af520

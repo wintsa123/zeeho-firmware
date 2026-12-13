@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getProperty。
 // rea decompile_all
 // name: QV4::ExecutionContext::getProperty
 // address: 0x1b67a0

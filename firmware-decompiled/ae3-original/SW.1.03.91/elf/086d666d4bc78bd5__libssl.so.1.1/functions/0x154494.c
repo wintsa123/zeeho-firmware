@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 lVar1 != 0。
 // rea decompile_all
 // name: SSL_get_signature_type_nid
 // address: 0x154494

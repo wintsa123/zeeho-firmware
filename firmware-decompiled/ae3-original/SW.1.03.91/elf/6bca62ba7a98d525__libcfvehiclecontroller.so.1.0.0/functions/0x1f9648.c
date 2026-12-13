@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetAbsSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetAbsSetting
 // address: 0x1f9648

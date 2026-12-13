@@ -1,3 +1,4 @@
+// 功能：Object：追加 Enum。
 // rea decompile_all
 // name: QmlIR::Object::appendEnum
 // address: 0x1affa0

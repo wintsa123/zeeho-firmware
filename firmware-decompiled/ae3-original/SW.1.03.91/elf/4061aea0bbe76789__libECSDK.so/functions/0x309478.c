@@ -1,3 +1,4 @@
+// 功能：AEvent：读取 ListenerParam。
 // rea decompile_all
 // name: CarbitECSDK::AEvent::getListenerParam
 // address: 0x309478

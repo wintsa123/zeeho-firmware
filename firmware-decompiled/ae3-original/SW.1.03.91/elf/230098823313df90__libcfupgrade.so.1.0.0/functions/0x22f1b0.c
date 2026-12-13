@@ -1,3 +1,4 @@
+// 功能：析构 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<std::__future_base::_Result<void>,std::__future_base::_Result_base::_Deleter>::~unique_ptr
 // address: 0x22f1b0

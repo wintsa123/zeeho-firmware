@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见释放内存的操作。
 // rea decompile_all
 // name: ATT_ACCESS_RSP_TSerFree
 // address: 0x413e3c

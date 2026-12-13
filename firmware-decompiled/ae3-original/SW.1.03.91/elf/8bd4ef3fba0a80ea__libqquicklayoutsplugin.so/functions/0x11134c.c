@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QGridLayoutEngine::invalidate、QQuickItem::implicitWidth 的调用。
 // rea decompile_all
 // name: FUN_0011134c
 // address: 0x11134c

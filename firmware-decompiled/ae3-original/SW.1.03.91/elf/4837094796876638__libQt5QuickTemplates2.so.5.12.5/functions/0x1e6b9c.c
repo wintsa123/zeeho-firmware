@@ -1,3 +1,4 @@
+// 功能：发出 QQuickSwitch 的 positionChanged 信号。
 // rea decompile_all
 // name: QQuickSwitch::positionChanged
 // address: 0x1e6b9c

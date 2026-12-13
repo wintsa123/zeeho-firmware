@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _nc_Internal_Validation，不传入参数。
 // rea decompile_all
 // name: _nc_Internal_Validation
 // address: 0x1034d0

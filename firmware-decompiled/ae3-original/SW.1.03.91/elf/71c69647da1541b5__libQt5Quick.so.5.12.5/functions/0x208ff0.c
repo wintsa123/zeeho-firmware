@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QString::append。
 // rea decompile_all
 // name: <EXTERNAL>::QString::append
 // address: 0x208ff0

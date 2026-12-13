@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_months。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_months
 // address: 0x1e51b0

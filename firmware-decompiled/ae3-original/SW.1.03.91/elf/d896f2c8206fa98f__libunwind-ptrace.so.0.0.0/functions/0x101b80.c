@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 munmap、_Uaarch64_get_elf_image 的调用。
 // rea decompile_all
 // name: FUN_00101b80
 // address: 0x101b80

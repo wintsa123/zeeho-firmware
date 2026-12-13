@@ -1,3 +1,4 @@
+// 功能：读取 nprocs。
 // rea decompile_all
 // name: get_nprocs
 // address: 0x1c8838

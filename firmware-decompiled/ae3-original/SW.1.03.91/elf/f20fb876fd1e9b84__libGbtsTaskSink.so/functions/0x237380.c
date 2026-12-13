@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_encode，不传入参数。
 // rea decompile_all
 // name: sbc_encode
 // address: 0x237380

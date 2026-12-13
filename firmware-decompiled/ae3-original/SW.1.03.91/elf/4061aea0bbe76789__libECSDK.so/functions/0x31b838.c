@@ -1,3 +1,4 @@
+// 功能：SockUtil：设置 RecvBuf。
 // rea decompile_all
 // name: CarbitECSDK::SockUtil::setRecvBuf
 // address: 0x31b838

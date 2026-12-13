@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0。
 // rea decompile_all
 // name: __gnu_cxx::__stoa<unsigned_long,unsigned_long,char,int>(unsigned_long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_long*,int)::_Range_chk::_S_chk(unsigned_long,std::integral_constant<bool,false>)
 // address: 0x12e7ec

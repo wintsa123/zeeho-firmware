@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocument::pageSize、QPainter::renderHints 的调用。
 // rea decompile_all
 // name: FUN_002b21cc
 // address: 0x2b21cc

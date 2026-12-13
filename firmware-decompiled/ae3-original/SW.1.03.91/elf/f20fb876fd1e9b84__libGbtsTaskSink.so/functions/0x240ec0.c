@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmSyncConnectRfcCfmHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmSyncConnectRfcCfmHandler
 // address: 0x240ec0

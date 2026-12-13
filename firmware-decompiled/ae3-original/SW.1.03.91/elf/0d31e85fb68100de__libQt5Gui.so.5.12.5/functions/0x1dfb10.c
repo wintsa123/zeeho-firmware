@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 PageSize。
 // rea decompile_all
 // name: QPageLayout::setPageSize
 // address: 0x1dfb10

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 tgetflag_sp，不传入参数。
 // rea decompile_all
 // name: tgetflag_sp
 // address: 0x1135f0

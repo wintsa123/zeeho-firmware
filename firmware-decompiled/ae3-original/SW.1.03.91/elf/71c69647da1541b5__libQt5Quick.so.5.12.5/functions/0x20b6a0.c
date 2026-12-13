@@ -1,3 +1,4 @@
+// 功能：QQuickImageBase：设置 Cache。
 // rea decompile_all
 // name: QQuickImageBase::setCache
 // address: 0x20b6a0

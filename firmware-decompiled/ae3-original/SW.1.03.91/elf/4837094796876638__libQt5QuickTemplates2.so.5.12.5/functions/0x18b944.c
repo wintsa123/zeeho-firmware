@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButton：设置 文本。
 // rea decompile_all
 // name: QQuickAbstractButton::setText
 // address: 0x18b944

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 feedBitstream，不传入参数。
 // rea decompile_all
 // name: feedBitstream
 // address: 0x102dc0

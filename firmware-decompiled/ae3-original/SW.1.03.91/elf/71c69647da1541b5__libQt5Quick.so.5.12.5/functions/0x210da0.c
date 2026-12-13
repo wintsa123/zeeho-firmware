@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QOpenGLVertexArrayObject::isCreated。
 // rea decompile_all
 // name: <EXTERNAL>::QOpenGLVertexArrayObject::isCreated
 // address: 0x210da0

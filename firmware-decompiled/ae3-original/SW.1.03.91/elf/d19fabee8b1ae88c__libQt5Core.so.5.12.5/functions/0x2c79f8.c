@@ -1,3 +1,4 @@
+// 功能：QEventLoop：判断是否为 Running。
 // rea decompile_all
 // name: QEventLoop::isRunning
 // address: 0x2c79f8

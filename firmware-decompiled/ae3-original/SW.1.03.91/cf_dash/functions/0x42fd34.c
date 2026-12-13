@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 DashboardMain 日志“MMI dashboard started...”。
 // rea decompile_all
 // name: FUN_0042fd34
 // address: 0x42fd34

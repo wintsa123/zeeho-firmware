@@ -1,3 +1,4 @@
+// 功能：QTextDocument：判断是否为 Modified。
 // rea decompile_all
 // name: QTextDocument::isModified
 // address: 0x2a2a30

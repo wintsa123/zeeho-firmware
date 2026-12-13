@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、sk_pop_free 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1_host
 // address: 0x265d10

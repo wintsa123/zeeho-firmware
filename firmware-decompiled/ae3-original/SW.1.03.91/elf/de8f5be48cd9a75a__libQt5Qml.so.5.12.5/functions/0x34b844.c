@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_0034b620。
 // rea decompile_all
 // name: QQmlDelegateModel::stringValue
 // address: 0x34b844

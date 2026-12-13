@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPopup::leftMarginChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001b897c
 // address: 0x1b897c

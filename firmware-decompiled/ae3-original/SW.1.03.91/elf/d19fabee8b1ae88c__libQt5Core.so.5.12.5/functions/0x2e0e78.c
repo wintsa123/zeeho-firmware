@@ -1,3 +1,4 @@
+// 功能：QMimeData：设置 Html。
 // rea decompile_all
 // name: QMimeData::setHtml
 // address: 0x2e0e78

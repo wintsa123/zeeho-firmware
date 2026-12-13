@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 std::istream::read。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::read
 // address: 0x1b16b0

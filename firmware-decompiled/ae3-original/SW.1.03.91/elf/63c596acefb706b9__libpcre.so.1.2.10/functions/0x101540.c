@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pcre_get_stringnumber，不传入参数。
 // rea decompile_all
 // name: pcre_get_stringnumber
 // address: 0x101540

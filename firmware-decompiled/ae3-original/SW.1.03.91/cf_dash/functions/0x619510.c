@@ -1,3 +1,4 @@
+// 功能：BtPhoneData：启动 CallTimer。
 // rea decompile_all
 // name: BtPhoneData::startCallTimer
 // address: 0x619510

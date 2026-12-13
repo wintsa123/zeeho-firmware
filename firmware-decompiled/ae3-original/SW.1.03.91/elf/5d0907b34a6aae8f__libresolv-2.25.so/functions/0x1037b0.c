@@ -1,3 +1,4 @@
+// 功能：调用 ns_name_compress 并返回其结果。
 // rea decompile_all
 // name: __dn_comp
 // address: 0x1037b0

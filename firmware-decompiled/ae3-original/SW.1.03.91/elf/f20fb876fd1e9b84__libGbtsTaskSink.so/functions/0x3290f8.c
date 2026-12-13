@@ -1,3 +1,4 @@
+// 功能：读取 ActiveConnection。
 // rea decompile_all
 // name: getActiveConnection
 // address: 0x3290f8

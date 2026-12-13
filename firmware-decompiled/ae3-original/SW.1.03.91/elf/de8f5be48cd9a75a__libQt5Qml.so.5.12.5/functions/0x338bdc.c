@@ -1,3 +1,4 @@
+// 功能：发出 QQmlInstantiator 的 countChanged 信号。
 // rea decompile_all
 // name: QQmlInstantiator::countChanged
 // address: 0x338bdc

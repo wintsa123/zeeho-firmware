@@ -1,3 +1,4 @@
+// 功能：将调用转交给 asByteArray，不传入参数。
 // rea decompile_all
 // name: QV4::ArrayBuffer::asByteArray
 // address: 0x1acd80

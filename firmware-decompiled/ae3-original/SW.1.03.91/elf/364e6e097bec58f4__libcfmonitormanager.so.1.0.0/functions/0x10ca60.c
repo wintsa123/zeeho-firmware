@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_mutate。
 // rea decompile_all
 // name: std::__cxx11::string::_M_mutate
 // address: 0x10ca60

@@ -1,3 +1,4 @@
+// 功能：调用 Mpeg2SetPictureInfo 并返回其结果。
 // rea decompile_all
 // name: Mpeg2SetPictureInfo
 // address: 0x102a10

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::useHoverEffects。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::useHoverEffects
 // address: 0x184ba0

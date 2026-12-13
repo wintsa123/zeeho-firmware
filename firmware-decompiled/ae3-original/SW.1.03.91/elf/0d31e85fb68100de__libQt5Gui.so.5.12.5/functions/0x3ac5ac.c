@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QRegion::isEmpty、QPaintEngine::paintDevice 的调用。
 // rea decompile_all
 // name: FUN_003ac5ac
 // address: 0x3ac5ac

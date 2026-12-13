@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x3c 处的字段。
 // rea decompile_all
 // name: nfnl_queue_msg_get_hwproto
 // address: 0x10d840

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Exception_throw、Dir_cwd 的调用。
 // rea decompile_all
 // name: Process_getDir
 // address: 0x442150

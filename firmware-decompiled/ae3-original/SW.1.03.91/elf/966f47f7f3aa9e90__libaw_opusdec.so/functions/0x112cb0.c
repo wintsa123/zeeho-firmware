@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ec_enc_bits 的调用。
 // rea decompile_all
 // name: quant_energy_finalise
 // address: 0x112cb0

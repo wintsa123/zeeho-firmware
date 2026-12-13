@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPersistentModelIndex::QPersistentModelIndex、QPersistentModelIndex 的调用。
 // rea decompile_all
 // name: FUN_0012939c
 // address: 0x12939c

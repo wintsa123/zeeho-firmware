@@ -1,3 +1,4 @@
+// 功能：UpgradeService：设置 UpgradeStartFinish。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::setUpgradeStartFinish
 // address: 0x239528

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reportError。
 // rea decompile_all
 // name: QQmlDirParser::reportError
 // address: 0x1b6140

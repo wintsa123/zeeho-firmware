@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sqlite3_stricmp 的调用。
 // rea decompile_all
 // name: FUN_00115888
 // address: 0x115888

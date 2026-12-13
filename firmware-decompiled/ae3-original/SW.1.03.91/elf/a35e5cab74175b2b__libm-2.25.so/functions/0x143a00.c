@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ABS、__issignalingf 的调用。
 // rea decompile_all
 // name: __hypotf_finite
 // address: 0x143a00

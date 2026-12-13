@@ -1,3 +1,4 @@
+// 功能：释放堆内存（free）。
 // rea decompile_all
 // name: list_iterator_destroy
 // address: 0x2b4f48

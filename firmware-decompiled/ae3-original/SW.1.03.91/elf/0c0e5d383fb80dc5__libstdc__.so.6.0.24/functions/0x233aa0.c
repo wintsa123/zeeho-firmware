@@ -1,3 +1,4 @@
+// 功能：wstring：查找 last_not_of。
 // rea decompile_all
 // name: std::__cxx11::wstring::find_last_not_of
 // address: 0x233aa0

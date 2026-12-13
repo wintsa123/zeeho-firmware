@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getaddrinfo、freeaddrinfo 的调用。
 // rea decompile_all
 // name: ruserok_af
 // address: 0x1df7d8

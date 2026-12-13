@@ -1,3 +1,4 @@
+// 功能：设置 UrlToDlctx。
 // rea decompile_all
 // name: setUrlToDlctx
 // address: 0x10dcc4

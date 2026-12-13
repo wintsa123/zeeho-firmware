@@ -1,3 +1,4 @@
+// 功能：anon_server_credentials：设置 params_function。
 // rea decompile_all
 // name: gnutls::anon_server_credentials::set_params_function
 // address: 0x109700

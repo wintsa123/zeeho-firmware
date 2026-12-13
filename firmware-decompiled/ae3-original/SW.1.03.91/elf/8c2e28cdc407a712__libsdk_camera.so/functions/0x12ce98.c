@@ -1,3 +1,4 @@
+// 功能：V4L2CameraDevice：设置 AnalogInputColor。
 // rea decompile_all
 // name: android::V4L2CameraDevice::setAnalogInputColor
 // address: 0x12ce98

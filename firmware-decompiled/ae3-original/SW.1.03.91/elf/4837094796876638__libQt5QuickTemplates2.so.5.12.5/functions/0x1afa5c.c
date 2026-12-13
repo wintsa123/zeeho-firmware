@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickMenuBar::menuAt。
 // rea decompile_all
 // name: QQuickMenuBarPrivate::menus_at
 // address: 0x1afa5c

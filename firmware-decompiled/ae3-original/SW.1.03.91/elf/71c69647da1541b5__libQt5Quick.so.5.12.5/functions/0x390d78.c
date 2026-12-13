@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QtQml::qmlWarning、QV4::Heap::String::simplifyString 的调用。
 // rea decompile_all
 // name: FUN_00390d78
 // address: 0x390d78

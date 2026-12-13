@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 readVarProperty 的调用。
 // rea decompile_all
 // name: QQmlVMEMetaObject::vmeProperty
 // address: 0x2bc620

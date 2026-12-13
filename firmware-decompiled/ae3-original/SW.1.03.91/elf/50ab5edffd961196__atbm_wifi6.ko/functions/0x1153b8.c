@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、mod_timer 的调用。
 // rea decompile_all
 // name: ieee80211_medium_traffic_start
 // address: 0x1153b8

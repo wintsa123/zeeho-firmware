@@ -1,3 +1,4 @@
+// 功能：构造 QQmlPlatform 对象。
 // rea decompile_all
 // name: QQmlPlatform::QQmlPlatform
 // address: 0x1af780

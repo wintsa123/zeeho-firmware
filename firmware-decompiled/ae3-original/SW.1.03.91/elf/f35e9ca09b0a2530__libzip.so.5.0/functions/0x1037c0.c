@@ -1,3 +1,4 @@
+// 功能：将调用转交给 zip_register_progress_callback_with_state，不传入参数。
 // rea decompile_all
 // name: zip_register_progress_callback_with_state
 // address: 0x1037c0

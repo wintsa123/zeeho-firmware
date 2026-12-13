@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CMAC_CTX_cleanup。
 // rea decompile_all
 // name: CMAC_CTX_cleanup
 // address: 0x18fc30

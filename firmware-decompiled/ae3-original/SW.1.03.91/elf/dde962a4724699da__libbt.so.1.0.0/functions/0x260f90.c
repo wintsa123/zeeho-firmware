@@ -1,3 +1,4 @@
+// 功能：构造 IClassicBtPhoneManager 对象。
 // rea decompile_all
 // name: mmi::bt::IClassicBtPhoneManager::IClassicBtPhoneManager
 // address: 0x260f90

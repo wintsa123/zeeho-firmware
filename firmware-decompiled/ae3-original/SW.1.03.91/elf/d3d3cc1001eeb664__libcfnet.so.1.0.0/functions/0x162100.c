@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::pair<int_const,std::shared_ptr<void>>>::~allocator
 // address: 0x162100

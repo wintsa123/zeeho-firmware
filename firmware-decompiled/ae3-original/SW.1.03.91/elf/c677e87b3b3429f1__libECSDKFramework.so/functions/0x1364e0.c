@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getKeyValue。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKConfigPrivate::getKeyValue
 // address: 0x1364e0

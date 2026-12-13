@@ -1,3 +1,4 @@
+// 功能：调用 lh_num_items 并返回其结果。
 // rea decompile_all
 // name: lh_num_items
 // address: 0x198c80

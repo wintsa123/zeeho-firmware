@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQmlDirParser::QQmlDirParser。
 // rea decompile_all
 // name: <EXTERNAL>::QQmlDirParser::QQmlDirParser
 // address: 0x110110

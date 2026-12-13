@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_des_check_parity、nettle_des_set_key 的调用。
 // rea decompile_all
 // name: nettle_openssl_des_key_sched
 // address: 0x1125e0

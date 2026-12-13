@@ -1,3 +1,4 @@
+// 功能：读取 QImageReader 的尺寸。
 // rea decompile_all
 // name: QImageReader::size
 // address: 0x246954

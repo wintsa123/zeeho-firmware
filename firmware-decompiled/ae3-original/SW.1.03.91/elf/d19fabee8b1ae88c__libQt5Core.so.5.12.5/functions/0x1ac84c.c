@@ -1,3 +1,4 @@
+// 功能：QFutureWatcherBase：设置 Paused。
 // rea decompile_all
 // name: QFutureWatcherBase::setPaused
 // address: 0x1ac84c

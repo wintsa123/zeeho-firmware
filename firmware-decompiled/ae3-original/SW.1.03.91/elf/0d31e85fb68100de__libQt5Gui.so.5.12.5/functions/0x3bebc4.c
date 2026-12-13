@@ -1,3 +1,4 @@
+// 功能：QOpenGLPixelTransferOptions：设置 ImageHeight。
 // rea decompile_all
 // name: QOpenGLPixelTransferOptions::setImageHeight
 // address: 0x3bebc4

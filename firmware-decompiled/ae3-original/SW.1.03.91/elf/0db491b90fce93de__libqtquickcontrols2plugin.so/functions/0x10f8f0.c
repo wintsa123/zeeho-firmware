@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaddedRectangle::qt_metacall。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaddedRectangle::qt_metacall
 // address: 0x10f8f0

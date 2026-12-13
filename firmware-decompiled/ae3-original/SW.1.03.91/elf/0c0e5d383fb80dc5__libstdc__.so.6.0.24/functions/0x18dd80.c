@@ -1,3 +1,4 @@
+// 功能：析构 _Async_state_common 对象。
 // rea decompile_all
 // name: std::__future_base::_Async_state_common::~_Async_state_common
 // address: 0x18dd80

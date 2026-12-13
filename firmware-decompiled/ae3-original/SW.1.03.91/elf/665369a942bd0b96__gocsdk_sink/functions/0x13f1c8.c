@@ -1,3 +1,4 @@
+// 功能：发送 ancs_connected。
 // rea decompile_all
 // name: send_ancs_connected
 // address: 0x13f1c8

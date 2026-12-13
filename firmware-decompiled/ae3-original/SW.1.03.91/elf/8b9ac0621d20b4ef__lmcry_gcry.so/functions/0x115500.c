@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rsCStrConstructFromCStr，不传入参数。
 // rea decompile_all
 // name: rsCStrConstructFromCStr
 // address: 0x115500

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaProperty::hasNotifySignal。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaProperty::hasNotifySignal
 // address: 0x1acdc0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 resampling_factor，不传入参数。
 // rea decompile_all
 // name: resampling_factor
 // address: 0x105c70

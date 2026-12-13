@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QIODevice::read、QRegExp::indexIn 的调用。
 // rea decompile_all
 // name: QPictureIO::pictureFormat
 // address: 0x24dae0

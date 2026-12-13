@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：重置 LeftPadding。
 // rea decompile_all
 // name: QQuickTextInput::resetLeftPadding
 // address: 0x20e170

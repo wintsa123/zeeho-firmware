@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getAudioPiecePathEx，不传入参数。
 // rea decompile_all
 // name: mmi::audio::AudioPieceManager::getAudioPiecePathEx
 // address: 0x1ace30

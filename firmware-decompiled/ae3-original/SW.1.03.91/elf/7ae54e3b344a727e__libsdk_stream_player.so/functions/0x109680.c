@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 g2dInit、g2dScale 的调用。
 // rea decompile_all
 // name: awstreamplayer::AWStreamPlayerImpl::g2dProcees
 // address: 0x109680

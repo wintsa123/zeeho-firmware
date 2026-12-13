@@ -1,3 +1,4 @@
+// 功能：调用 AudioRenderCompStop 并返回其结果。
 // rea decompile_all
 // name: AudioRenderCompStop
 // address: 0x107640

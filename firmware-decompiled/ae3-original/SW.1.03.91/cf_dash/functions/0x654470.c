@@ -1,3 +1,4 @@
+// 功能：BtConnectPage：处理 DialogConfirmed 事件。
 // rea decompile_all
 // name: BtConnectPage::onDialogConfirmed
 // address: 0x654470

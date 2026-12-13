@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 TpSensorAlarmV。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleTpSensorAlarmV
 // address: 0x1af688

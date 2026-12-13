@@ -1,3 +1,4 @@
+// 功能：FileUtil：创建 DirPath。
 // rea decompile_all
 // name: mmi::utils::FileUtil::createDirPath
 // address: 0x104548

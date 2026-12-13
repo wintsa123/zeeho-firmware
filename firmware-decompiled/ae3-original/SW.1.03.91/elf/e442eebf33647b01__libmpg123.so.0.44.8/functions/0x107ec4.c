@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mpg123_volume 的调用。
 // rea decompile_all
 // name: mpg123_volume_change
 // address: 0x107ec4

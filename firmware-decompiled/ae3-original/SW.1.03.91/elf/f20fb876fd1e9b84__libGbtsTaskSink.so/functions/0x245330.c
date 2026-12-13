@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hfg_disconnect，不传入参数。
 // rea decompile_all
 // name: hfg_disconnect
 // address: 0x245330

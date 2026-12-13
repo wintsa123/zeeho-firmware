@@ -1,3 +1,4 @@
+// 功能：析构 QQuickWindowPrivate 对象。
 // rea decompile_all
 // name: QQuickWindowPrivate::~QQuickWindowPrivate
 // address: 0x214740

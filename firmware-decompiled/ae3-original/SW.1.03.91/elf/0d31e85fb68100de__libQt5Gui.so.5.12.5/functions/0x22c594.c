@@ -1,3 +1,4 @@
+// 功能：QPlatformSessionManager：判断是否为 Phase2。
 // rea decompile_all
 // name: QPlatformSessionManager::isPhase2
 // address: 0x22c594

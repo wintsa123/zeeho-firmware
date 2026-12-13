@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGNodeVisitorEx::visitChildren 的调用。
 // rea decompile_all
 // name: FUN_0027cf00
 // address: 0x27cf00

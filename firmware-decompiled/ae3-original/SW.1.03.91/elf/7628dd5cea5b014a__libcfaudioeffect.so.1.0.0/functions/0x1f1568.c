@@ -1,3 +1,4 @@
+// 功能：计算两个迭代器之间的距离。
 // rea decompile_all
 // name: std::distance<std::pair<mmi::audio::OperateID_const,mmi::audio::AudioEffectConfig>const*>
 // address: 0x1f1568

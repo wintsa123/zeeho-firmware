@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strmConstruct、strdup 的调用。
 // rea decompile_all
 // name: FUN_00132a50
 // address: 0x132a50

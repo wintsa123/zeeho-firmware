@@ -1,3 +1,4 @@
+// 功能：构造 tuple 对象。
 // rea decompile_all
 // name: std::tuple<std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>::tuple<std::__future_base::_Result_base*&,std::__future_base::_Result_base::_Deleter,true>
 // address: 0x286274

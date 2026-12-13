@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QColorDialogOptions::create。
 // rea decompile_all
 // name: <EXTERNAL>::QColorDialogOptions::create
 // address: 0x10b640

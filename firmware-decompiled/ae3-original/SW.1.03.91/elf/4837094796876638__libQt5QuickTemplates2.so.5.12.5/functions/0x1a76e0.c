@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_V2::__rotate<QQuickAbstractButton**>
 // address: 0x1a76e0

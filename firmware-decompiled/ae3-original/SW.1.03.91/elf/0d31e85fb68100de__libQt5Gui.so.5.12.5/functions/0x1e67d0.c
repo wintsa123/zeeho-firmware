@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutDirection，不传入参数。
 // rea decompile_all
 // name: QGuiApplication::layoutDirection
 // address: 0x1e67d0

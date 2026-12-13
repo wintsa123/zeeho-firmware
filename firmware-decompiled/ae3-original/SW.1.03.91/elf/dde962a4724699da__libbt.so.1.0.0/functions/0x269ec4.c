@@ -1,3 +1,4 @@
+// 功能：allocator_traits：释放已分配的存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(mmi::bt::CallState_const&)>>>::deallocate
 // address: 0x269ec4

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
 // rea decompile_all
 // name: CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2
 // address: 0x405e14

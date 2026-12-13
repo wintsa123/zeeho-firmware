@@ -1,3 +1,4 @@
+// 功能：将调用转交给 LogUploadByUser，不传入参数。
 // rea decompile_all
 // name: mmi::log::LogService::LogUploadByUser
 // address: 0x1676e0

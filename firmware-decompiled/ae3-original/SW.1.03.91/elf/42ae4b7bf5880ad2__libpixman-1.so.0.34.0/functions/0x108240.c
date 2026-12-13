@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_image_get_data，不传入参数。
 // rea decompile_all
 // name: pixman_image_get_data
 // address: 0x108240

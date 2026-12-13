@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickImageProvider::requestTexture。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickImageProvider::requestTexture
 // address: 0x1149a0

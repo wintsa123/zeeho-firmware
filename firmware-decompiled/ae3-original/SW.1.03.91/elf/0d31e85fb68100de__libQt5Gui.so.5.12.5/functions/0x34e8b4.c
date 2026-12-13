@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：绘制 Points。
 // rea decompile_all
 // name: QPdfEngine::drawPoints
 // address: 0x34e8b4

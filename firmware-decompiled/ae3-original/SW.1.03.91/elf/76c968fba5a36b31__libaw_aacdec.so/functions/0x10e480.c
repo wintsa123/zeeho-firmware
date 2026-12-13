@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Ratio_PowInv 的调用。
 // rea decompile_all
 // name: Calc_FreqTables
 // address: 0x10e480

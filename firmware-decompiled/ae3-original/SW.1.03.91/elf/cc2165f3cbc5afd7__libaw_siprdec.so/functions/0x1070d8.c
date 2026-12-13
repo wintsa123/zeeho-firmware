@@ -1,3 +1,4 @@
+// 功能：初始化 decoder_5k。
 // rea decompile_all
 // name: init_decoder_5k
 // address: 0x1070d8

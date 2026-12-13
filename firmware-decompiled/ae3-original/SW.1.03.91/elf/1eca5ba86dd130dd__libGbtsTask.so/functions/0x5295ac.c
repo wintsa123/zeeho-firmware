@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmReplayRegisterReq 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmReplayRegisterReqSer
 // address: 0x5295ac

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_free、sk_pop_free 的调用。
 // rea decompile_all
 // name: X509_TRUST_cleanup
 // address: 0x2647f8

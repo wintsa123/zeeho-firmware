@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_printf、d2i_ECPrivateKey_bio 的调用。
 // rea decompile_all
 // name: FUN_00428e08
 // address: 0x428e08

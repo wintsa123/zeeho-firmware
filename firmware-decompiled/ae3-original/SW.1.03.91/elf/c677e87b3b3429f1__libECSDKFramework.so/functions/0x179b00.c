@@ -1,3 +1,4 @@
+// 功能：ECSDKTouchKeyManagerImpl：设置 TouchOffset。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKTouchKeyManagerImpl::setTouchOffset
 // address: 0x179b00

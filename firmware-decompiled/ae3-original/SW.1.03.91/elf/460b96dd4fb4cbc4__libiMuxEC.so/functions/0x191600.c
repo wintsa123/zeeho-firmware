@@ -1,3 +1,4 @@
+// 功能：调用 ERR_get_state 并返回其结果。
 // rea decompile_all
 // name: ERR_get_state
 // address: 0x191600

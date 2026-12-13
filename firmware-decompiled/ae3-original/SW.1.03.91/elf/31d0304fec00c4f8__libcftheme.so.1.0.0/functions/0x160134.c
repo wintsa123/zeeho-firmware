@@ -1,3 +1,4 @@
+// 功能：ThemeFileHandler：处理 File 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeFileHandler::onFile
 // address: 0x160134

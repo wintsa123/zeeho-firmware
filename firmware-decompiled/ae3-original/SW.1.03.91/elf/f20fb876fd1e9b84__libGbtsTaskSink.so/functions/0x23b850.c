@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_unlock_acl_delayed_disconnect，不传入参数。
 // rea decompile_all
 // name: sm_unlock_acl_delayed_disconnect
 // address: 0x23b850

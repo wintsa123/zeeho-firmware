@@ -1,3 +1,4 @@
+// 功能：调用 QQuickProgressBar::fromChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001e1434
 // address: 0x1e1434

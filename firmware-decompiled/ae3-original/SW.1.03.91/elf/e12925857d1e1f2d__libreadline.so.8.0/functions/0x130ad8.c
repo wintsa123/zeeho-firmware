@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rl_forward_word、__ctype_get_mb_cur_max 的调用。
 // rea decompile_all
 // name: rl_backward_word
 // address: 0x130ad8

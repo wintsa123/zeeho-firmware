@@ -1,3 +1,4 @@
+// 功能：将 0xffffffffffffffff 写入 *param_1。
 // rea decompile_all
 // name: snd_pcm_access_mask_any
 // address: 0x15be94

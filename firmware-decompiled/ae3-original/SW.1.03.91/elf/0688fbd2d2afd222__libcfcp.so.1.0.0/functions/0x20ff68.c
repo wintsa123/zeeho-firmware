@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<cfcp_adv_channel_t*>,cfcp_adv_channel_t*>
 // address: 0x20ff68

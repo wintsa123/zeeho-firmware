@@ -1,3 +1,4 @@
+// 功能：返回表达式 (ulong)(long)*(short *)(param_1 + 2) >> 0x1f & 1 的值。
 // rea decompile_all
 // name: nla_is_nested
 // address: 0x10aa1c

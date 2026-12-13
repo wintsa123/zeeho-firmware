@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_get_issuer_name、X509_NAME_cmp 的调用。
 // rea decompile_all
 // name: cms_ias_cert_cmp
 // address: 0x2ce3b0

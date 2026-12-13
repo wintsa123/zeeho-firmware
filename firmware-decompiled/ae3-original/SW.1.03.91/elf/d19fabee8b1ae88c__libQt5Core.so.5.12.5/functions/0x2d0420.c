@@ -1,3 +1,4 @@
+// 功能：构造 QMetaProperty 对象。
 // rea decompile_all
 // name: QMetaProperty::QMetaProperty
 // address: 0x2d0420

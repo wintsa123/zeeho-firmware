@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vwscanw，不传入参数。
 // rea decompile_all
 // name: vwscanw
 // address: 0x112d80

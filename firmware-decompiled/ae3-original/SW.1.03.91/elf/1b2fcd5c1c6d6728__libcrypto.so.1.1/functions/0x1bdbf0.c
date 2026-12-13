@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 d2i_ASN1_OCTET_STRING、o2i_SCT_LIST 的调用。
 // rea decompile_all
 // name: d2i_SCT_LIST
 // address: 0x1bdbf0

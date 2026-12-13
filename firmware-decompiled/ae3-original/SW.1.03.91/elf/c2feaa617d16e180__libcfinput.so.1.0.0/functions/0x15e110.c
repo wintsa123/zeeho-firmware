@@ -1,3 +1,4 @@
+// 功能：构造 unique_ptr 对象。
 // rea decompile_all
 // name: std::unique_ptr<mmi::input::InputRpcRequestHandler,std::default_delete<mmi::input::InputRpcRequestHandler>>::unique_ptr<std::default_delete<mmi::input::InputRpcRequestHandler>,void>
 // address: 0x15e110

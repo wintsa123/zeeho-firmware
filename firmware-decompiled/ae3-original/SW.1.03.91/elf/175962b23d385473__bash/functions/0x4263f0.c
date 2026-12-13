@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 restore_token_state、restore_pipestatus_array 的调用。
 // rea decompile_all
 // name: restore_parser_state
 // address: 0x4263f0

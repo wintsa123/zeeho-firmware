@@ -1,3 +1,4 @@
+// 功能：VehicleInfoManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManagerService::onCPProperty
 // address: 0x1111e0

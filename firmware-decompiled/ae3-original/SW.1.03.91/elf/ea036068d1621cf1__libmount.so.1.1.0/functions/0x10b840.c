@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mnt_split_optstr，不传入参数。
 // rea decompile_all
 // name: mnt_split_optstr
 // address: 0x10b840

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QImageReader::error。
 // rea decompile_all
 // name: QMovie::lastError
 // address: 0x2615cc

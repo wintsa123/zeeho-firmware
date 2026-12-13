@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc、__gmpz_sizeinbase 的调用。
 // rea decompile_all
 // name: nettle_pss_verify_mgf1
 // address: 0x10b0a4

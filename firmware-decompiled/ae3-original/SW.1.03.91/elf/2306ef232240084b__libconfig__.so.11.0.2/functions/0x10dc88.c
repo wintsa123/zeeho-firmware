@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SettingNotFoundException::SettingNotFoundException、wrapSetting 的调用。
 // rea decompile_all
 // name: libconfig::Setting::getParent
 // address: 0x10dc88

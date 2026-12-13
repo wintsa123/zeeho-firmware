@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::pointSize。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::pointSize
 // address: 0x20f1c0

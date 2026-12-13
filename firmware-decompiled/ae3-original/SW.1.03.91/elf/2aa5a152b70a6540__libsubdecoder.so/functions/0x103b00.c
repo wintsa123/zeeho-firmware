@@ -1,3 +1,4 @@
+// 功能：读取 Next16Bits。
 // rea decompile_all
 // name: getNext16Bits
 // address: 0x103b00

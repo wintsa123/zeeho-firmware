@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 LabelContainsSuffix、RemoveLabelSuffix 的调用。
 // rea decompile_all
 // name: IncrementLabelSuffix
 // address: 0x28c6f8

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextLayout::lineAt。
 // rea decompile_all
 // name: <EXTERNAL>::QTextLayout::lineAt
 // address: 0x213f80

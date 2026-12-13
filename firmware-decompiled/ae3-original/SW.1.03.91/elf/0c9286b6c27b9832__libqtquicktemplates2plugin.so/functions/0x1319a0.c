@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickScrollView::contentItemChange。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickScrollView::contentItemChange
 // address: 0x1319a0

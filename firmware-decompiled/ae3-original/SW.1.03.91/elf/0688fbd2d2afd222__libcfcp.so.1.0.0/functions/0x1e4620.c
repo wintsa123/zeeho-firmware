@@ -1,3 +1,4 @@
+// 功能：构造 _Bind 对象。
 // rea decompile_all
 // name: std::_Bind<void(mmi::cp::AbsCpChannelHandler::*(mmi::cp::AbsCpChannelHandler*,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>))(unsigned_int,std::shared_ptr<std::vector<unsigned_char,std::allocator<unsigned_char>>>,cfcp_adv_channel_t)>::_Bind
 // address: 0x1e4620

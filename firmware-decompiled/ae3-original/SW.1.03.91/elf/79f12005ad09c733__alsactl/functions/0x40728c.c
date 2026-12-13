@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_config_imake_integer64、snd_config_add 的调用。
 // rea decompile_all
 // name: FUN_0040728c
 // address: 0x40728c

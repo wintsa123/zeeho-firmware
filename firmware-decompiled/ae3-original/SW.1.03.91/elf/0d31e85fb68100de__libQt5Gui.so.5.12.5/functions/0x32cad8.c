@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTransform::type、QTransform::mapRect 的调用。
 // rea decompile_all
 // name: QRasterPaintEngine::clip
 // address: 0x32cad8

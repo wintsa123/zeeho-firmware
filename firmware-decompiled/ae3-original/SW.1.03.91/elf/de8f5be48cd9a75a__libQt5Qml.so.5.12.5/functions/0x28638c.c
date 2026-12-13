@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::ExecutionEngine::throwTypeError、QListData::remove 的调用。
 // rea decompile_all
 // name: FUN_0028638c
 // address: 0x28638c

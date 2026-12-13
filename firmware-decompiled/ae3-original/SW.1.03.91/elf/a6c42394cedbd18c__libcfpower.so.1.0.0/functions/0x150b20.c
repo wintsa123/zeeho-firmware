@@ -1,3 +1,4 @@
+// 功能：析构 CFFuture 对象。
 // rea decompile_all
 // name: mmi::utils::CFFuture<mmi::power::vehicle_power_state_t>::~CFFuture
 // address: 0x150b20

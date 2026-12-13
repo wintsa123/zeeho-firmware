@@ -1,3 +1,4 @@
+// 功能：构造 TimeObserver 对象。
 // rea decompile_all
 // name: mmi::upgrade::TimeObserver::TimeObserver
 // address: 0x2d1b90

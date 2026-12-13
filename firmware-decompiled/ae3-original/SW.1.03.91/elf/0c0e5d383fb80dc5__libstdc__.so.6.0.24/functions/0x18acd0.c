@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ignore。
 // rea decompile_all
 // name: std::istream::ignore
 // address: 0x18acd0

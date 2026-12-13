@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iacPartFree、CsrPmemFree 的调用。
 // rea decompile_all
 // name: DM_HCI_WRITE_CURRENT_IAC_LAP_REQ_TSerFree
 // address: 0x476de0

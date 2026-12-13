@@ -1,3 +1,4 @@
+// 功能：BTMusicPage：设置 CoverColor。
 // rea decompile_all
 // name: BTMusicPage::setCoverColor
 // address: 0x69a2f0

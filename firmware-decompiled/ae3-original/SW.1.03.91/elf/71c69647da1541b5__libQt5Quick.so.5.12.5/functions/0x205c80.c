@@ -1,3 +1,4 @@
+// 功能：析构 RenderState 对象。
 // rea decompile_all
 // name: QSGRenderNode::RenderState::~RenderState
 // address: 0x205c80

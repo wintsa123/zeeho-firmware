@@ -1,3 +1,4 @@
+// 功能：调用 BN_sub_word 并返回其结果。
 // rea decompile_all
 // name: BN_sub_word
 // address: 0x191070

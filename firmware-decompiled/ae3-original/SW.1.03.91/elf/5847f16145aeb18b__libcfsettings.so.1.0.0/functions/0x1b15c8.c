@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::CFFuture<unsigned_int>>::shared_ptr<std::allocator<mmi::utils::CFFuture<unsigned_int>>,std::shared_ptr<mmi::utils::CFSharedState<unsigned_int>>&>
 // address: 0x1b15c8

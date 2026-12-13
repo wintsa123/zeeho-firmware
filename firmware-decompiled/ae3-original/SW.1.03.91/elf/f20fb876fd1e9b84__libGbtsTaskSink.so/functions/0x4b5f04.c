@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSppServiceNameInd 消息。
 // rea decompile_all
 // name: CsrBtSppServiceNameIndSer
 // address: 0x4b5f04

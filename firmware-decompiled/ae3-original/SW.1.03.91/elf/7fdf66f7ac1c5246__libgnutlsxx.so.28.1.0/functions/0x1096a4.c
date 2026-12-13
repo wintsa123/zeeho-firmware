@@ -1,3 +1,4 @@
+// 功能：session：设置 transport_vec_push_function。
 // rea decompile_all
 // name: gnutls::session::set_transport_vec_push_function
 // address: 0x1096a4

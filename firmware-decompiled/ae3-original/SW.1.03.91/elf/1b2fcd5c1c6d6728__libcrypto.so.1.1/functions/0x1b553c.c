@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ASN1_item_new、X509_get_issuer_name 的调用。
 // rea decompile_all
 // name: FUN_001b553c
 // address: 0x1b553c

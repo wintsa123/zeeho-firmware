@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Util_getAction、LogError 的调用。
 // rea decompile_all
 // name: control_service_string
 // address: 0x417d14

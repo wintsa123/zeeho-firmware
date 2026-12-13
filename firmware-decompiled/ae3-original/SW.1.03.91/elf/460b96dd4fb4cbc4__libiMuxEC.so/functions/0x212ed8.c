@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_write_bytes、ssl3_finish_mac 的调用。
 // rea decompile_all
 // name: ssl3_do_write
 // address: 0x212ed8

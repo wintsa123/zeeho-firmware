@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 WeatherResult。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleWeatherResult
 // address: 0x1eb260

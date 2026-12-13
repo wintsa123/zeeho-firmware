@@ -1,3 +1,4 @@
+// 功能：QQuickAbstractButtonPrivate：更新 EffectiveIcon。
 // rea decompile_all
 // name: QQuickAbstractButtonPrivate::updateEffectiveIcon
 // address: 0x186030

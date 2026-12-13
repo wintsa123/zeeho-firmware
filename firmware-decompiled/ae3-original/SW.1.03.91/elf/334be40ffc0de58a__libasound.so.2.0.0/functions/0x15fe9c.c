@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_sw_params_get_silence_size 的调用。
 // rea decompile_all
 // name: __old_snd_pcm_sw_params_get_silence_size
 // address: 0x15fe9c

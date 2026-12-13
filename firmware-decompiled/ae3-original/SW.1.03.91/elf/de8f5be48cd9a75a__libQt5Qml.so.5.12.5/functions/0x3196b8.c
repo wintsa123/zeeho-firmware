@@ -1,3 +1,4 @@
+// 功能：QQmlFileSelector：设置 ExtraSelectors。
 // rea decompile_all
 // name: QQmlFileSelector::setExtraSelectors
 // address: 0x3196b8

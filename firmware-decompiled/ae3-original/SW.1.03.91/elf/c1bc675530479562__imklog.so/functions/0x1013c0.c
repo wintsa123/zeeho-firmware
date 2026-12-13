@@ -1,3 +1,4 @@
+// 功能：将调用转交给 klogWillRunPrePrivDrop，不传入参数。
 // rea decompile_all
 // name: klogWillRunPrePrivDrop
 // address: 0x1013c0

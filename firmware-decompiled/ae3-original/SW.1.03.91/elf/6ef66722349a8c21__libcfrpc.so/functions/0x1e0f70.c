@@ -1,3 +1,4 @@
+// 功能：将调用转交给 non_blocking_send1。
 // rea decompile_all
 // name: asio::detail::socket_ops::non_blocking_send1
 // address: 0x1e0f70

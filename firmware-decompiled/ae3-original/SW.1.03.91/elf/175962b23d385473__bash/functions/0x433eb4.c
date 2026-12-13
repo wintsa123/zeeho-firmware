@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 new_var_context 的调用。
 // rea decompile_all
 // name: push_var_context
 // address: 0x433eb4

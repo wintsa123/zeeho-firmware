@@ -1,3 +1,4 @@
+// 功能：ECSDKFrameworkImpl：初始化 Airplay。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKFrameworkImpl::initializeAirplay
 // address: 0x136030

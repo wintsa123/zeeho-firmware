@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_nid2obj、ASN1_OCTET_STRING_new 的调用。
 // rea decompile_all
 // name: PKCS7_set_type
 // address: 0x2457ec

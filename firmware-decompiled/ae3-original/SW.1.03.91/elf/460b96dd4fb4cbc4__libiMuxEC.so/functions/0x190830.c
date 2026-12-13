@@ -1,3 +1,4 @@
+// 功能：将调用转交给 cms_get0_enveloped，不传入参数。
 // rea decompile_all
 // name: cms_get0_enveloped
 // address: 0x190830

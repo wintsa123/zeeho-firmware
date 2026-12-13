@@ -1,3 +1,4 @@
+// 功能：vector：获取底层数据的指针。
 // rea decompile_all
 // name: std::vector<short,std::allocator<short>>::data
 // address: 0x1b4c00

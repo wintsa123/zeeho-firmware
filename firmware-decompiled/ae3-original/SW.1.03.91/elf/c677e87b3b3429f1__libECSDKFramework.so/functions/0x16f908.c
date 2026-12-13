@@ -1,3 +1,4 @@
+// 功能：析构 IECVideoPlayer 对象。
 // rea decompile_all
 // name: ECSDKFrameWork::IECVideoPlayer::~IECVideoPlayer
 // address: 0x16f908

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBuffer::buffer、QByteArray::isNull 的调用。
 // rea decompile_all
 // name: QPicture::isNull
 // address: 0x24ced8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QTouchEvent::TouchPoint::~TouchPoint。
 // rea decompile_all
 // name: <EXTERNAL>::QTouchEvent::TouchPoint::~TouchPoint
 // address: 0x114a90

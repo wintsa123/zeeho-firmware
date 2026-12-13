@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 OCSP_crl_reason_str。
 // rea decompile_all
 // name: <EXTERNAL>::OCSP_crl_reason_str
 // address: 0x41c260

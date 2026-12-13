@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isScoped。
 // rea decompile_all
 // name: QMetaEnum::isScoped
 // address: 0x18fa00

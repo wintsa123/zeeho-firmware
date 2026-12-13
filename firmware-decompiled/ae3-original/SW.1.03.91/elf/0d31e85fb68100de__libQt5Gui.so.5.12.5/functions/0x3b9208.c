@@ -1,3 +1,4 @@
+// 功能：QOpenGLTexture：设置 DepthStencilMode。
 // rea decompile_all
 // name: QOpenGLTexture::setDepthStencilMode
 // address: 0x3b9208

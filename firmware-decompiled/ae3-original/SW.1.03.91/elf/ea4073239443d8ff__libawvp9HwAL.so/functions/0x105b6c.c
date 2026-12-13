@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vp9RequestBitstreamData、memcpy 的调用。
 // rea decompile_all
 // name: Vp9HwDecoderDecode
 // address: 0x105b6c

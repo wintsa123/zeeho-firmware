@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 String8::string 的调用。
 // rea decompile_all
 // name: android::operator<<
 // address: 0x110d00

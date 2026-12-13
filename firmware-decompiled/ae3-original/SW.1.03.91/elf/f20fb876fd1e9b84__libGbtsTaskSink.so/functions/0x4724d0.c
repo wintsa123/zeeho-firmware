@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattBredrConnectCfm 消息。
 // rea decompile_all
 // name: CsrBtGattBredrConnectCfmSer
 // address: 0x4724d0

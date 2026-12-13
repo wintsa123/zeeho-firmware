@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::construct<mmi::utils::CFFuture<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::shared_ptr<mmi::utils::CFSharedState<std::vector<unsigned_char,std::allocator<unsigned_char>>>>&>
 // address: 0x1d7bc0

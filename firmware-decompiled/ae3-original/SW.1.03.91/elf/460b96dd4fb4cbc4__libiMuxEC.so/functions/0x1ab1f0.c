@@ -1,3 +1,4 @@
+// 功能：查询 ForwardList。
 // rea decompile_all
 // name: queryForwardList
 // address: 0x1ab1f0

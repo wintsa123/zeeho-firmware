@@ -1,3 +1,4 @@
+// 功能：将调用转交给 titleChanged。
 // rea decompile_all
 // name: QQuickDialog::titleChanged
 // address: 0x183500

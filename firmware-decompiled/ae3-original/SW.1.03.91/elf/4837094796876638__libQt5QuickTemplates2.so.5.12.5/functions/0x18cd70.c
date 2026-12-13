@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickAbstractButton::action。
 // rea decompile_all
 // name: FUN_0018cd70
 // address: 0x18cd70

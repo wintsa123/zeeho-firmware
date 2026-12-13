@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __hypotf_finite、ABS 的调用。
 // rea decompile_all
 // name: cabsf
 // address: 0x14b0d0

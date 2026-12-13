@@ -1,3 +1,4 @@
+// 功能：读取 QQuickTheme 的字体。
 // rea decompile_all
 // name: QQuickTheme::font
 // address: 0x1d62f4

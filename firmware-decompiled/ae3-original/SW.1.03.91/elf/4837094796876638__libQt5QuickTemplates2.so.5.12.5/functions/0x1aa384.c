@@ -1,3 +1,4 @@
+// 功能：QQuickItemDelegate：判断是否为 Highlighted。
 // rea decompile_all
 // name: QQuickItemDelegate::isHighlighted
 // address: 0x1aa384

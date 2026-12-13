@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toLower。
 // rea decompile_all
 // name: QChar::toLower
 // address: 0x18c8c0

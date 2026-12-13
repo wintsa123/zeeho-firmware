@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::debug、QObject::killTimer 的调用。
 // rea decompile_all
 // name: FUN_00290028
 // address: 0x290028

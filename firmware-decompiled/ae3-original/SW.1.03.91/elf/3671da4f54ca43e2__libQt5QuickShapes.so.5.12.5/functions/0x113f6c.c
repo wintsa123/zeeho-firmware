@@ -1,3 +1,4 @@
+// 功能：调用 QQuickShapeConicalGradient::centerYChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00113f6c
 // address: 0x113f6c

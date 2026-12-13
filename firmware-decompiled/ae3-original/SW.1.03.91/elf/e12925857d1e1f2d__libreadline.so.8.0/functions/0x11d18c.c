@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_insert_char、fileno 的调用。
 // rea decompile_all
 // name: rl_insert_close
 // address: 0x11d18c

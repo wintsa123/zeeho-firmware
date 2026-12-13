@@ -1,3 +1,4 @@
+// 功能：读取 QQuickToolBar 的位置。
 // rea decompile_all
 // name: QQuickToolBar::position
 // address: 0x1d6824

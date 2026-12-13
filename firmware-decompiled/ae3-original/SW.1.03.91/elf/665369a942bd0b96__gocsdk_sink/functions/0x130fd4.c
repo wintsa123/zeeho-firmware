@@ -1,3 +1,4 @@
+// 功能：发送 supper_callback。
 // rea decompile_all
 // name: send_supper_callback
 // address: 0x130fd4

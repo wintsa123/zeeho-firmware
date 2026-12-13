@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 harfbuzzFace、qHBLoadFace 的调用。
 // rea decompile_all
 // name: QFontEngine::harfbuzzFont
 // address: 0x274628

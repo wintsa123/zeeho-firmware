@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<asio::execution_context::allocator<asio::detail::reactive_socket_service<asio::local::stream_protocol>>>::allocate
 // address: 0x2263fc

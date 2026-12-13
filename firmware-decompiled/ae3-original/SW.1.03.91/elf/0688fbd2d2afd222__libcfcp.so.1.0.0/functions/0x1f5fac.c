@@ -1,3 +1,4 @@
+// 功能：CpManagerService：通知 ClientChannelStatus。
 // rea decompile_all
 // name: mmi::cp::CpManagerService::notifyClientChannelStatus
 // address: 0x1f5fac

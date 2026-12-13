@@ -1,3 +1,4 @@
+// 功能：调用 mq_timedsend 并返回其结果。
 // rea decompile_all
 // name: mq_send
 // address: 0x1044f8

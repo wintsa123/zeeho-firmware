@@ -1,3 +1,4 @@
+// 功能：检查 clamav。
 // rea decompile_all
 // name: check_clamav
 // address: 0x439ce4

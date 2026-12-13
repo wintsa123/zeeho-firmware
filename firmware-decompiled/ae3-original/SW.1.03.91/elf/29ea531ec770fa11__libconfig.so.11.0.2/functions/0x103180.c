@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanctx_take_string，不传入参数。
 // rea decompile_all
 // name: scanctx_take_string
 // address: 0x103180

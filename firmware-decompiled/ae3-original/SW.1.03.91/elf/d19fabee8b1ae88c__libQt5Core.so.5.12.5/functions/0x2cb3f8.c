@@ -1,3 +1,4 @@
+// 功能：QCoreApplication：添加 LibraryPath。
 // rea decompile_all
 // name: QCoreApplication::addLibraryPath
 // address: 0x2cb3f8

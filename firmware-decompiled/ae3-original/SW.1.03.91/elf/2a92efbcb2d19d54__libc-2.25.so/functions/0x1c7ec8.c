@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vwarnx、exit 的调用。
 // rea decompile_all
 // name: verrx
 // address: 0x1c7ec8

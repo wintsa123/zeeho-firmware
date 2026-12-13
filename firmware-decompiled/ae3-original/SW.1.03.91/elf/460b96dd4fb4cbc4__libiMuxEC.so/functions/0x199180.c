@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_point_get_affine_coordinates，不传入参数。
 // rea decompile_all
 // name: ec_point_get_affine_coordinates
 // address: 0x199180

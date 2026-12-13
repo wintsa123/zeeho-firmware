@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QDistanceField::QDistanceField。
 // rea decompile_all
 // name: <EXTERNAL>::QDistanceField::QDistanceField
 // address: 0x203090

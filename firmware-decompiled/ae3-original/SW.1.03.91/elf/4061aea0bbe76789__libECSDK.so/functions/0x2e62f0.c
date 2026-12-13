@@ -1,3 +1,4 @@
+// 功能：析构 AoaSwitchParams 对象。
 // rea decompile_all
 // name: AoaSwitchParams::~AoaSwitchParams
 // address: 0x2e62f0

@@ -1,3 +1,4 @@
+// 功能：client_session：读取 request_status。
 // rea decompile_all
 // name: gnutls::client_session::get_request_status
 // address: 0x109acc

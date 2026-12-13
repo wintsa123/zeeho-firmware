@@ -1,3 +1,4 @@
+// 功能：将调用转交给 messageLogged。
 // rea decompile_all
 // name: QOpenGLDebugLogger::messageLogged
 // address: 0x1ebbf0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nettle_yarrow256_needed_sources，不传入参数。
 // rea decompile_all
 // name: nettle_yarrow256_needed_sources
 // address: 0x108c20

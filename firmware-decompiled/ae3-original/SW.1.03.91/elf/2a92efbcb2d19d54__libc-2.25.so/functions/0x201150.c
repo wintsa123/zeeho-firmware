@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __nss_next2。
 // rea decompile_all
 // name: __nss_next
 // address: 0x201150

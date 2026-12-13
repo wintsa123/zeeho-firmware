@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 Smooth。
 // rea decompile_all
 // name: QQuickItem::setSmooth
 // address: 0x20fe40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickPropertyAnimation::setDuration 的调用。
 // rea decompile_all
 // name: FUN_0022ee80
 // address: 0x22ee80

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__miter_base<std::function<void()>**>
 // address: 0x10d8d0

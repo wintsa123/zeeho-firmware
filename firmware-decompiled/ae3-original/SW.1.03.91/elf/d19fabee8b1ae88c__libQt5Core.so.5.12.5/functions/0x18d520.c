@@ -1,3 +1,4 @@
+// 功能：将调用转交给 filterRole。
 // rea decompile_all
 // name: QSortFilterProxyModel::filterRole
 // address: 0x18d520

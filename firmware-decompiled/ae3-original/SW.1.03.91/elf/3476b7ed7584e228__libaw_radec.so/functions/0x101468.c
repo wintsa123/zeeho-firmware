@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioRAfree_144、AudioRAfree_288 的调用。
 // rea decompile_all
 // name: RaDecExit
 // address: 0x101468

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__invoke_impl<void,std::function<void()>>
 // address: 0x160a70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、tbdaddr_eq_bd_addr 的调用。
 // rea decompile_all
 // name: CsrBtScHasOobDataFor
 // address: 0x3cf578

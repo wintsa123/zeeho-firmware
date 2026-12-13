@@ -1,3 +1,4 @@
+// 功能：将调用转交给 intrinsicSize。
 // rea decompile_all
 // name: QTextImageHandler::intrinsicSize
 // address: 0x2c41fc

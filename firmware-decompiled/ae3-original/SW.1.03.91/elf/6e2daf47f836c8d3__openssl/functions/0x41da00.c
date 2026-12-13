@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_SAFEBAG_get0_attrs。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_SAFEBAG_get0_attrs
 // address: 0x41da00

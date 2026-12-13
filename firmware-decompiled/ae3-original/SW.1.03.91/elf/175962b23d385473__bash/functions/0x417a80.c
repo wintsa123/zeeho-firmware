@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 rl_generic_bind。
 // rea decompile_all
 // name: <EXTERNAL>::rl_generic_bind
 // address: 0x417a80

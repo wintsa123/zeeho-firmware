@@ -1,3 +1,4 @@
+// 功能：将调用转交给 restore_weight，不传入参数。
 // rea decompile_all
 // name: restore_weight
 // address: 0x101690

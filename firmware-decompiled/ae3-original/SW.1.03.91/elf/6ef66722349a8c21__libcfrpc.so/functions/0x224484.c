@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 allocate、reactive_socket_service 的调用。
 // rea decompile_all
 // name: asio::detail::allocate_object<asio::detail::reactive_socket_service<asio::local::stream_protocol>,asio::execution_context::allocator<void>,asio::io_context&>
 // address: 0x224484

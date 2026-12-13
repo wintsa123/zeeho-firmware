@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__uninitialized_copy<false>::__uninit_copy<mmi::notification::NotificationInfo_const*,mmi::notification::NotificationInfo*>
 // address: 0x1a8b78

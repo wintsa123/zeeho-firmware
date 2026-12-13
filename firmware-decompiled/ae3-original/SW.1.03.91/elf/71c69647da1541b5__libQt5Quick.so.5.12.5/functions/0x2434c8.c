@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qAddPostRoutine、qAddPreRoutine 的调用。
 // rea decompile_all
 // name: FUN_002434c8
 // address: 0x2434c8

@@ -1,3 +1,4 @@
+// 功能：QQuickPopup：重置 BottomPadding。
 // rea decompile_all
 // name: QQuickPopup::resetBottomPadding
 // address: 0x1b8e50

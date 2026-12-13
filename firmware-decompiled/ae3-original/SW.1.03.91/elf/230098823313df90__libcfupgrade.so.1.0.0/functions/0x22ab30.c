@@ -1,3 +1,4 @@
+// 功能：构造 IUpgradeManager 对象。
 // rea decompile_all
 // name: mmi::upgrade::IUpgradeManager::IUpgradeManager
 // address: 0x22ab30

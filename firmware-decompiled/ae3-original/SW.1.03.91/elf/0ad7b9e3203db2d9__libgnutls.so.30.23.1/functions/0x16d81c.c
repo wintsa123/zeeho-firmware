@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: gnutls_tpm_key_list_deinit
 // address: 0x16d81c

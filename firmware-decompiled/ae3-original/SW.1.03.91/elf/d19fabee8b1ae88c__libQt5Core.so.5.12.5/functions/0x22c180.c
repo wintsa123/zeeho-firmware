@@ -1,3 +1,4 @@
+// 功能：QCommandLineOption：设置 Flags。
 // rea decompile_all
 // name: QCommandLineOption::setFlags
 // address: 0x22c180

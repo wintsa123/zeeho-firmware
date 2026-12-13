@@ -1,3 +1,4 @@
+// 功能：调用 CMS_add0_cert 并返回其结果。
 // rea decompile_all
 // name: CMS_add0_cert
 // address: 0x191200

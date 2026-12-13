@@ -1,3 +1,4 @@
+// 功能：析构 list 对象。
 // rea decompile_all
 // name: std::__cxx11::list<forward_context*,std::allocator<forward_context*>>::~list
 // address: 0x1abe78

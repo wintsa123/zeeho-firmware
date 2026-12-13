@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vp9_tx_counts_to_branch_counts_32x32。
 // rea decompile_all
 // name: vp9_tx_counts_to_branch_counts_32x32
 // address: 0x105150

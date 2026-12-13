@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vld_dct_311 的调用。
 // rea decompile_all
 // name: Mp4VldIntraDct10Lum
 // address: 0x116bd4

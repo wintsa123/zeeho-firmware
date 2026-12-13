@@ -1,3 +1,4 @@
+// 功能：QSGAbstractSoftwareRenderer：追加 RenderableNode。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::appendRenderableNode
 // address: 0x2032d0

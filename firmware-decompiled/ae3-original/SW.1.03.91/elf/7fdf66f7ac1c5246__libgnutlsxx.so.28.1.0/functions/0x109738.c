@@ -1,3 +1,4 @@
+// 功能：certificate_credentials：设置 retrieve_function。
 // rea decompile_all
 // name: gnutls::certificate_credentials::set_retrieve_function
 // address: 0x109738

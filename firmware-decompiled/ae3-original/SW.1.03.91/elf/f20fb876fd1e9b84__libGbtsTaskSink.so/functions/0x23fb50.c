@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtBslSendBslStatusInd，不传入参数。
 // rea decompile_all
 // name: CsrBtBslSendBslStatusInd
 // address: 0x23fb50

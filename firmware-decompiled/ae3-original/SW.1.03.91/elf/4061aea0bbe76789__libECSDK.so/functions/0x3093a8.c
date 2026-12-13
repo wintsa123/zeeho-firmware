@@ -1,3 +1,4 @@
+// 功能：构造 ABuffer 对象。
 // rea decompile_all
 // name: CarbitECSDK::ABuffer::ABuffer
 // address: 0x3093a8

@@ -1,3 +1,4 @@
+// 功能：QFont：设置 PixelSize。
 // rea decompile_all
 // name: QFont::setPixelSize
 // address: 0x26d30c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__norm::_List_node_base::transfer
 // address: 0x19d7c4

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtSdSearchConfigReq 消息。
 // rea decompile_all
 // name: CsrBtSdSearchConfigReqSer
 // address: 0x4b12d4

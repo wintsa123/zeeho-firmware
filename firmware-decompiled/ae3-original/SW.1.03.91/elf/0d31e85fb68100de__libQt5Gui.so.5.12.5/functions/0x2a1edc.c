@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002a8ab0。
 // rea decompile_all
 // name: QTextDocument::characterCount
 // address: 0x2a1edc

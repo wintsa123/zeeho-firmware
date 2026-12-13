@@ -1,3 +1,4 @@
+// 功能：ECSDKAPPManagerImpl：发送 InputSelection。
 // rea decompile_all
 // name: ECSDKFrameWork::ECSDKAPPManagerImpl::sendInputSelection
 // address: 0x152278

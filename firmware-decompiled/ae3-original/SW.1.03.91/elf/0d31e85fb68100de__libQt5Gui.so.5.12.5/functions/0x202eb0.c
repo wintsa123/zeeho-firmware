@@ -1,3 +1,4 @@
+// 功能：QPlatformWindow：检查是否具有 PendingUpdateRequest。
 // rea decompile_all
 // name: QPlatformWindow::hasPendingUpdateRequest
 // address: 0x202eb0

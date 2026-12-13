@@ -1,3 +1,4 @@
+// 功能：调用 DemuxCompStop 并返回其结果。
 // rea decompile_all
 // name: DemuxCompStop
 // address: 0x104570

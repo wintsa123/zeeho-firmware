@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 == 0。
 // rea decompile_all
 // name: CsrTlsSessionCreateCfmSizeof
 // address: 0x528cd8

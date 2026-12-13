@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 RedBufferSize。
 // rea decompile_all
 // name: QSurfaceFormat::setRedBufferSize
 // address: 0x204bec

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QImageIOHandler::setDevice。
 // rea decompile_all
 // name: <EXTERNAL>::QImageIOHandler::setDevice
 // address: 0x102b20

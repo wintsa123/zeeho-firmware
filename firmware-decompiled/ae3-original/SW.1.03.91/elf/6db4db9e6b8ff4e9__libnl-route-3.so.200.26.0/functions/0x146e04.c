@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x4c 处的字段。
 // rea decompile_all
 // name: rtnl_rule_get_mask
 // address: 0x146e04

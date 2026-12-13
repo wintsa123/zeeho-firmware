@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genl_ctrl_alloc_cache、nl_cache_free 的调用。
 // rea decompile_all
 // name: genl_mngt_resolve
 // address: 0x103ce8

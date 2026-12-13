@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: pixman_glyph_cache_freeze
 // address: 0x137a48

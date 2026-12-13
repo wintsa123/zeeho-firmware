@@ -1,3 +1,4 @@
+// 功能：将调用转交给 unmute。
 // rea decompile_all
 // name: mmi::audio::SimpleMixer::unmute
 // address: 0x1b1a70

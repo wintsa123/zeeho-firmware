@@ -1,3 +1,4 @@
+// 功能：QPlatformIntegration：创建 PlatformOpenGLContext。
 // rea decompile_all
 // name: QPlatformIntegration::createPlatformOpenGLContext
 // address: 0x1fe804

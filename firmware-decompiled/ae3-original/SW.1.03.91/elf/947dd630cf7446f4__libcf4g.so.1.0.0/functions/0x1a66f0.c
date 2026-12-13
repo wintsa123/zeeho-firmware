@@ -1,3 +1,4 @@
+// 功能：allocator_traits：分配元素存储空间。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::function<void(mmi::mmi_error_t)>>>::allocate
 // address: 0x1a66f0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 init_dec_swt、init_decoder_5k 的调用。
 // rea decompile_all
 // name: hxSiproAdaptInit
 // address: 0x1067e0

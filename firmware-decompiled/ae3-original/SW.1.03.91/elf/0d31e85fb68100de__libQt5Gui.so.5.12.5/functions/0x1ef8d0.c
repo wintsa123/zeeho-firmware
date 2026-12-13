@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutDirection。
 // rea decompile_all
 // name: QPainter::layoutDirection
 // address: 0x1ef8d0

@@ -1,3 +1,4 @@
+// 功能：FourGMonitor：判断是否为 Running。
 // rea decompile_all
 // name: mmi::log::FourGMonitor::isRunning
 // address: 0x1886b8

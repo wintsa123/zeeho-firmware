@@ -1,3 +1,4 @@
+// 功能：功能未能确认；根据 iVar6 * 3 + iVar7 分派处理分支。
 // rea decompile_all
 // name: FUN_001a75e0
 // address: 0x1a75e0

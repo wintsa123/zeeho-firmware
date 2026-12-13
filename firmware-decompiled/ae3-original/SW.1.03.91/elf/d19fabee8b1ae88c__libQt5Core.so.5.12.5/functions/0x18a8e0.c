@@ -1,3 +1,4 @@
+// 功能：将调用转交给 classInfoCount。
 // rea decompile_all
 // name: QMetaObject::classInfoCount
 // address: 0x18a8e0

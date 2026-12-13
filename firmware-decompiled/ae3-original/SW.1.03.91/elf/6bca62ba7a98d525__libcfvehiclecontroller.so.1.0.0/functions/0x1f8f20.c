@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 EtcsSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyEtcsSettingChanged
 // address: 0x1f8f20

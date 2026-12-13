@@ -1,3 +1,4 @@
+// 功能：QSGGeometry：设置 IndexDataPattern。
 // rea decompile_all
 // name: QSGGeometry::setIndexDataPattern
 // address: 0x25ee58

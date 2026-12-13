@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MpgTimeMpeg1ReadPackSCR 的调用。
 // rea decompile_all
 // name: MpgReadProcessNonISO11172
 // address: 0x1ac5fc

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper_inplace 的调用。
 // rea decompile_all
 // name: QUrl::toAce
 // address: 0x26c028

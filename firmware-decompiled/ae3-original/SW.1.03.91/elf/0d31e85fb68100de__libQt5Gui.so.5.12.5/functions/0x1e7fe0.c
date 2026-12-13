@@ -1,3 +1,4 @@
+// 功能：析构 QAccessibleTextSelectionEvent 对象。
 // rea decompile_all
 // name: QAccessibleTextSelectionEvent::~QAccessibleTextSelectionEvent
 // address: 0x1e7fe0

@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 VehicleInfo。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getVehicleInfo
 // address: 0x1b9bc0

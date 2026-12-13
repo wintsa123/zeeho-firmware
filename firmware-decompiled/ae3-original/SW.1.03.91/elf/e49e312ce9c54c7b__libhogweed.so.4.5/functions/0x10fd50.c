@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nettle_mpz_set_str_256_s、__gmpz_sizeinbase 的调用。
 // rea decompile_all
 // name: nettle_asn1_der_get_bignum
 // address: 0x10fd50

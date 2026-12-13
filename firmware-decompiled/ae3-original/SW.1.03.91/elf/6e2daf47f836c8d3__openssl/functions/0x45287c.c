@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strcmp、BIO_printf 的调用。
 // rea decompile_all
 // name: FUN_0045287c
 // address: 0x45287c

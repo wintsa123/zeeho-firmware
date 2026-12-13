@@ -1,3 +1,4 @@
+// 功能：QPdfEngine：设置 OutputFilename。
 // rea decompile_all
 // name: QPdfEngine::setOutputFilename
 // address: 0x34f048

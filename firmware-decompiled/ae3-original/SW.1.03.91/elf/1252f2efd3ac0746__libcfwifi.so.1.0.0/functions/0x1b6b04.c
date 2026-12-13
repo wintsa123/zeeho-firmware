@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 stopEventListener、disconnectSocket 的调用。
 // rea decompile_all
 // name: mmi::wifi::ControlSocketWiFiHAL::killWpaSupplicant
 // address: 0x1b6b04

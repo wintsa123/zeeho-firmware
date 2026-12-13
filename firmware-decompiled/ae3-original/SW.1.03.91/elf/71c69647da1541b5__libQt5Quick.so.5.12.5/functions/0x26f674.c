@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QSGAreaAllocator::deserialize
 // address: 0x26f674

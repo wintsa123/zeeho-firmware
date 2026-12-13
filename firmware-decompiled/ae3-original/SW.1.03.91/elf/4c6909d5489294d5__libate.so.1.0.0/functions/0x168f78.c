@@ -1,3 +1,4 @@
+// 功能：AteManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::ate::AteManagerService::onCPProperty
 // address: 0x168f78

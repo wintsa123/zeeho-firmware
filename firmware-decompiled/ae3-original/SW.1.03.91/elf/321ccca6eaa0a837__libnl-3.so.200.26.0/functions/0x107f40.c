@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_addr2str，不传入参数。
 // rea decompile_all
 // name: nl_addr2str
 // address: 0x107f40

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__throw_system_error、get_my_path 的调用。
 // rea decompile_all
 // name: InitFilterList
 // address: 0x2d3e90

@@ -1,3 +1,4 @@
+// 功能：ExceptionStore：检查是否具有 Thrown。
 // rea decompile_all
 // name: QtPrivate::ExceptionStore::hasThrown
 // address: 0x1aa68c

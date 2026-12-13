@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0xffffffffffffffff。
 // rea decompile_all
 // name: std::string::rfind
 // address: 0x10719dc

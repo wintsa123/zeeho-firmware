@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_ocsp_resp_import2，不传入参数。
 // rea decompile_all
 // name: gnutls_ocsp_resp_import2
 // address: 0x130f30

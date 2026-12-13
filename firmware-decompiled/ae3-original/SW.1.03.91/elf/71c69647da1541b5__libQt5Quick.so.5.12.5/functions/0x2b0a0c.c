@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickStateGroup::state 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::state
 // address: 0x2b0a0c

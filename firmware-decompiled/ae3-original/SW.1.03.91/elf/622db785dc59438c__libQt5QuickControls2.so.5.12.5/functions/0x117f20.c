@@ -1,3 +1,4 @@
+// 功能：QQuickColorImage：重置 颜色。
 // rea decompile_all
 // name: QQuickColorImage::resetColor
 // address: 0x117f20

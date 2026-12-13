@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_check。
 // rea decompile_all
 // name: std::wstring::_M_check
 // address: 0x199a50

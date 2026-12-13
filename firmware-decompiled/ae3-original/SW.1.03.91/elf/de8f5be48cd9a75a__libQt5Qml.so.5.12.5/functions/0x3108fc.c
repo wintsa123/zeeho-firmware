@@ -1,3 +1,4 @@
+// 功能：QQmlFile：判断是否为 LocalFile。
 // rea decompile_all
 // name: QQmlFile::isLocalFile
 // address: 0x3108fc

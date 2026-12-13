@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtHfgMainSaveMessage、CsrBtHfgFindLinkIndexAvailable 的调用。
 // rea decompile_all
 // name: CsrBtHfgMainActiveHfgServiceConnectReqHandler
 // address: 0x3bda44

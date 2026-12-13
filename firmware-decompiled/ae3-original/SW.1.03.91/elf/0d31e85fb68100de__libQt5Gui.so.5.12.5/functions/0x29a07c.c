@@ -1,3 +1,4 @@
+// 功能：析构 QTextFormat 对象。
 // rea decompile_all
 // name: QTextFormat::~QTextFormat
 // address: 0x29a07c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 string::string 的调用。
 // rea decompile_all
 // name: std::numpunct<char>::grouping
 // address: 0x103b6d4

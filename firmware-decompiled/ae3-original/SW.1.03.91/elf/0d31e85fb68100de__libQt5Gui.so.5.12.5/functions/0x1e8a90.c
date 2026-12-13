@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hasProfiles。
 // rea decompile_all
 // name: QOpenGLVersionProfile::hasProfiles
 // address: 0x1e8a90

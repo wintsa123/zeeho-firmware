@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：设置 状态。
 // rea decompile_all
 // name: QBlitterPaintEngine::setState
 // address: 0x327a1c

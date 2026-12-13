@@ -1,3 +1,4 @@
+// 功能：QSGDefaultLayer：设置 格式。
 // rea decompile_all
 // name: QSGDefaultLayer::setFormat
 // address: 0x28dc50

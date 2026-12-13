@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHfCommonAtCmdPrimReqHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtHfCommonAtCmdPrimReqHandler
 // address: 0x237de0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mouseXChanged。
 // rea decompile_all
 // name: QQuickMouseArea::mouseXChanged
 // address: 0x2047e0

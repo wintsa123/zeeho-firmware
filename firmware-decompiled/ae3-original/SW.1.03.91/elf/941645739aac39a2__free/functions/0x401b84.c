@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snprintf、SBORROW4 的调用。
 // rea decompile_all
 // name: FUN_00401b84
 // address: 0x401b84

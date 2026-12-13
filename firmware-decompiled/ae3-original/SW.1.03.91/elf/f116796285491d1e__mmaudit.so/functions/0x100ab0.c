@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fjson_object_object_add。
 // rea decompile_all
 // name: <EXTERNAL>::fjson_object_object_add
 // address: 0x100ab0

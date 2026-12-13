@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 param_1 + param_2。
 // rea decompile_all
 // name: std::__fill_n_a<unsigned_long,unsigned_char>
 // address: 0x4173f0

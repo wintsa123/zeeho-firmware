@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 property_list_service_client_free、lockdownd_stop_session 的调用。
 // rea decompile_all
 // name: lockdownd_client_free
 // address: 0x1cd688

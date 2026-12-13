@@ -1,3 +1,4 @@
+// 功能：调用 SSL_get_verify_callback 并返回其结果。
 // rea decompile_all
 // name: SSL_get_verify_callback
 // address: 0x18e950

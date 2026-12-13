@@ -1,3 +1,4 @@
+// 功能：析构 function 对象。
 // rea decompile_all
 // name: std::function<void(mmi::bt::PlaybackState_const&)>::~function
 // address: 0x24defc

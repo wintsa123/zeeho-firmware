@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nfnlmsg_family，不传入参数。
 // rea decompile_all
 // name: nfnlmsg_family
 // address: 0x108b70

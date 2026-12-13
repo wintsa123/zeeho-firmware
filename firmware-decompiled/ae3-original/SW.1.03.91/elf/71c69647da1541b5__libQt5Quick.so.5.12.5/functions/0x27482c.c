@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QSGTexture::QSGTexture 的调用。
 // rea decompile_all
 // name: FUN_0027482c
 // address: 0x27482c

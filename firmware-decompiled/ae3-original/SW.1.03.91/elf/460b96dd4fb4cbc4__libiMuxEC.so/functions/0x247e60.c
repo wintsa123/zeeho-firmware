@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OBJ_obj2nid、EVP_PBE_find 的调用。
 // rea decompile_all
 // name: EVP_PBE_CipherInit
 // address: 0x247e60

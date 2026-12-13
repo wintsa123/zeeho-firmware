@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 sqlite3_create_function16。
 // rea decompile_all
 // name: FUN_00139858
 // address: 0x139858

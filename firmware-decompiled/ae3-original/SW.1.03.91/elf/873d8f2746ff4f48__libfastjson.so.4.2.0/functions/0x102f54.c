@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0010251c。
 // rea decompile_all
 // name: fjson_object_new_int
 // address: 0x102f54

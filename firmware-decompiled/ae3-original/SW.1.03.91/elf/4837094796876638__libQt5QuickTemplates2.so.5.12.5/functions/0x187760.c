@@ -1,3 +1,4 @@
+// 功能：构造 QQuickAbstractButton 对象。
 // rea decompile_all
 // name: QQuickAbstractButton::QQuickAbstractButton
 // address: 0x187760

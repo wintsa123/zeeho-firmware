@@ -1,3 +1,4 @@
+// 功能：调用 FillJpegHuffmanTablePlus 并返回其结果。
 // rea decompile_all
 // name: FillJpegHuffmanTablePlus
 // address: 0x1012c0

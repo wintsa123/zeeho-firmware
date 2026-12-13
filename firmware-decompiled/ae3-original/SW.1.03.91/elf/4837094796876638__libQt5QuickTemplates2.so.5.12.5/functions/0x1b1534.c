@@ -1,3 +1,4 @@
+// 功能：QQuickMenuItem：设置 Arrow。
 // rea decompile_all
 // name: QQuickMenuItem::setArrow
 // address: 0x1b1534

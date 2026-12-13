@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 TS_REQ_set_cert_req。
 // rea decompile_all
 // name: <EXTERNAL>::TS_REQ_set_cert_req
 // address: 0x41e4f0

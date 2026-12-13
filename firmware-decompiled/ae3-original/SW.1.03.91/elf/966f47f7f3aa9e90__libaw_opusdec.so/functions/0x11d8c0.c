@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 silk_NLSF_unpack、silk_NLSF_VQ_weights_laroia 的调用。
 // rea decompile_all
 // name: silk_NLSF_decode
 // address: 0x11d8c0

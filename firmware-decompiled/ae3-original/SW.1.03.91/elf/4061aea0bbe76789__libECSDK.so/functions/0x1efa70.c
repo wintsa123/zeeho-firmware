@@ -1,3 +1,4 @@
+// 功能：将调用转交给 putRData，不传入参数。
 // rea decompile_all
 // name: putRData
 // address: 0x1efa70

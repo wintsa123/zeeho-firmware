@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPage 的 implicitFooterHeightChanged 信号。
 // rea decompile_all
 // name: QQuickPage::implicitFooterHeightChanged
 // address: 0x1e0688

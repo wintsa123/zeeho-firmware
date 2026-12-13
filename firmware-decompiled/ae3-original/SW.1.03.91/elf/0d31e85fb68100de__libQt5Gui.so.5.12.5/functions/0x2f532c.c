@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 toHsl、hslSaturation 的调用。
 // rea decompile_all
 // name: QColor::hslSaturation
 // address: 0x2f532c

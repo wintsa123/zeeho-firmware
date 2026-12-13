@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::rightPadding。
 // rea decompile_all
 // name: QQuickPopup::rightPadding
 // address: 0x1b8e14

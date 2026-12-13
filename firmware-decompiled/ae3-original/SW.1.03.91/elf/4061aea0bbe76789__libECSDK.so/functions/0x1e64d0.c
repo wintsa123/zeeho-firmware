@@ -1,3 +1,4 @@
+// 功能：将调用转交给 launch_server。
 // rea decompile_all
 // name: launch_server
 // address: 0x1e64d0

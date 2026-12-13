@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtCmMoveChannelRes 消息。
 // rea decompile_all
 // name: CsrBtCmMoveChannelResDes
 // address: 0x42e494

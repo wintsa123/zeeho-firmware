@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 LightPhoneScreen。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendLightPhoneScreen
 // address: 0x1ef940

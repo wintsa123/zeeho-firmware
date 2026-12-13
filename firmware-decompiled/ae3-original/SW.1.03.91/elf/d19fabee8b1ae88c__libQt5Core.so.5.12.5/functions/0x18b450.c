@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compareStrings，不传入参数。
 // rea decompile_all
 // name: QtPrivate::compareStrings
 // address: 0x18b450

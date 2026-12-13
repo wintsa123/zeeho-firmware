@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformIntegration::queryKeyboardModifiers。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformIntegration::queryKeyboardModifiers
 // address: 0x1171c0

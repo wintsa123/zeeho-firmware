@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QJSValue::call。
 // rea decompile_all
 // name: <EXTERNAL>::QJSValue::call
 // address: 0x2082b0

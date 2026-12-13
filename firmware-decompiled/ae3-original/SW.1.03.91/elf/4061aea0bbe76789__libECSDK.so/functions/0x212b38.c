@@ -1,3 +1,4 @@
+// 功能：C2PService：发送 SwitchFront。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::sendSwitchFront
 // address: 0x212b38

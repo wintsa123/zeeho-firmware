@@ -1,3 +1,4 @@
+// 功能：功能未能确认；通过 lVar2 + 0x68 处的函数指针间接调用。
 // rea decompile_all
 // name: filtersQosUpdate
 // address: 0x2e4864

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_free_config_descriptor。
 // rea decompile_all
 // name: FUN_001062ec
 // address: 0x1062ec

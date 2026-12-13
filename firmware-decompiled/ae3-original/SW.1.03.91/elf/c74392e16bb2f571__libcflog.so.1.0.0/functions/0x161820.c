@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __lg。
 // rea decompile_all
 // name: std::__lg
 // address: 0x161820

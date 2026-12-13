@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_CRL_get_ext_by_NID、X509_CRL_get_ext 的调用。
 // rea decompile_all
 // name: FUN_0027955c
 // address: 0x27955c

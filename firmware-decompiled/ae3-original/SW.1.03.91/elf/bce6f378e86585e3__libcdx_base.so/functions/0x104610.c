@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CdxStrTrimTail。
 // rea decompile_all
 // name: CdxStrTrimTail
 // address: 0x104610

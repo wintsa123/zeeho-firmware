@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmL2caConftabInit，不传入参数。
 // rea decompile_all
 // name: CsrBtCmL2caConftabInit
 // address: 0x243ab0

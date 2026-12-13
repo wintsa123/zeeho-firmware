@@ -1,3 +1,4 @@
+// 功能：ThemeManagerService：解析 ThemeJson。
 // rea decompile_all
 // name: mmi::theme::ThemeManagerService::parseThemeJson
 // address: 0x14a460

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dm_sm_hci_pin_code_request，不传入参数。
 // rea decompile_all
 // name: dm_sm_hci_pin_code_request
 // address: 0x23b1b0

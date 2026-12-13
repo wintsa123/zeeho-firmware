@@ -1,3 +1,4 @@
+// 功能：std：检查是否具有 facet。
 // rea decompile_all
 // name: std::has_facet<std::money_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>>
 // address: 0x2035e8

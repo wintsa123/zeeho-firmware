@@ -1,3 +1,4 @@
+// 功能：UDSDeviceCanUpgrade：发送 SingleFrameAndWait。
 // rea decompile_all
 // name: mmi::upgrade::UDSDeviceCanUpgrade::sendSingleFrameAndWait
 // address: 0x22f3e0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QCborValue::fromCbor。
 // rea decompile_all
 // name: FUN_0030d50c
 // address: 0x30d50c

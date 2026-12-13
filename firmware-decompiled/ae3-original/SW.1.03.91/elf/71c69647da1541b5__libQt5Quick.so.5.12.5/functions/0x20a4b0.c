@@ -1,3 +1,4 @@
+// 功能：将调用转交给 moveTo。
 // rea decompile_all
 // name: QQuickBasePositioner::PositionedItem::moveTo
 // address: 0x20a4b0

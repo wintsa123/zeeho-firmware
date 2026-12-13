@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 FilePath。
 // rea decompile_all
 // name: QWindow::setFilePath
 // address: 0x21009c

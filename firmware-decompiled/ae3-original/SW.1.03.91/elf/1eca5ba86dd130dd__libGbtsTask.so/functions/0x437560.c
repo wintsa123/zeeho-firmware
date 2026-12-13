@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtCmWriteScanEnableCfm 消息。
 // rea decompile_all
 // name: CsrBtCmWriteScanEnableCfmSer
 // address: 0x437560

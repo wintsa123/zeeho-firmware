@@ -1,3 +1,4 @@
+// 功能：SystemManager：通知 SystemAddmInfo。
 // rea decompile_all
 // name: mmi::system::SystemManager::notifySystemAddmInfo
 // address: 0x18b7e8

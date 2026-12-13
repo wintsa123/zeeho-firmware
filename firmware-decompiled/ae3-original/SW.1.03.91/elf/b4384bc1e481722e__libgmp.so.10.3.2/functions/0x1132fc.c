@@ -1,3 +1,4 @@
+// 功能：通过函数指针 __gmp_free_func 转发调用。
 // rea decompile_all
 // name: __gmpz_clear
 // address: 0x1132fc

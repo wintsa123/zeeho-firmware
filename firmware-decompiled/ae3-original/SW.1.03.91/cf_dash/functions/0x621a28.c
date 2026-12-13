@@ -1,3 +1,4 @@
+// 功能：调用 ChargeData::chargeElectricValidChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00621a28
 // address: 0x621a28

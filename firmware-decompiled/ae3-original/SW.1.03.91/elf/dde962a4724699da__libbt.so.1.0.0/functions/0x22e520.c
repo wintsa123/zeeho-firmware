@@ -1,3 +1,4 @@
+// 功能：__shared_ptr_access：提供指针式成员访问。
 // rea decompile_all
 // name: std::__shared_ptr_access<mmi::utils::CFPromise<std::vector<mmi::bt::BluetoothDevice,std::allocator<mmi::bt::BluetoothDevice>>>,(__gnu_cxx::_Lock_policy)2,false,false>::operator->
 // address: 0x22e520

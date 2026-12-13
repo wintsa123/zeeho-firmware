@@ -1,3 +1,4 @@
+// 功能：将调用转交给 bn_mod_sub_fixed_top，不传入参数。
 // rea decompile_all
 // name: bn_mod_sub_fixed_top
 // address: 0x190e70

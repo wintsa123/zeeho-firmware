@@ -1,3 +1,4 @@
+// 功能：InputManagerClient：注册 LongToClickEvent。
 // rea decompile_all
 // name: mmi::input::InputManagerClient::registerLongToClickEvent
 // address: 0x16831c

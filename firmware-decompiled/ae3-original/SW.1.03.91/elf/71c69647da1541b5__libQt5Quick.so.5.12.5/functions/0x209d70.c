@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isMoving。
 // rea decompile_all
 // name: QQuickPathView::isMoving
 // address: 0x209d70

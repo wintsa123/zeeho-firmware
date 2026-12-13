@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 free_descriptor_state 的调用。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::cleanup_descriptor_data
 // address: 0x208d30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ping，不传入参数。
 // rea decompile_all
 // name: ping
 // address: 0x1e8e20

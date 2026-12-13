@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __uuid_generate_random，不传入参数。
 // rea decompile_all
 // name: __uuid_generate_random
 // address: 0x1015a0

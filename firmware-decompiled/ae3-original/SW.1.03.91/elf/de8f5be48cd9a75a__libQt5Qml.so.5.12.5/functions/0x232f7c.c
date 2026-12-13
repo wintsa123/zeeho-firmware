@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Value::toString、QString::left 的调用。
 // rea decompile_all
 // name: FUN_00232f7c
 // address: 0x232f7c

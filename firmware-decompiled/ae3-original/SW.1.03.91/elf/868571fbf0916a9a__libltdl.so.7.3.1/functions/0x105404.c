@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: lt_dlcaller_get_data
 // address: 0x105404

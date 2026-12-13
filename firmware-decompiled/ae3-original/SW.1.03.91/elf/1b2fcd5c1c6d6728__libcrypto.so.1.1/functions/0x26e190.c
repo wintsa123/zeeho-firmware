@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_INTEGER_set。
 // rea decompile_all
 // name: TS_STATUS_INFO_set_status
 // address: 0x26e190

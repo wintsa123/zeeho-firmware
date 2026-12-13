@@ -1,3 +1,4 @@
+// 功能：发出 QQuickCheckBox 的 tristateChanged 信号。
 // rea decompile_all
 // name: QQuickCheckBox::tristateChanged
 // address: 0x196444

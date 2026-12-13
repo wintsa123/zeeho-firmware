@@ -1,3 +1,4 @@
+// 功能：将调用转交给 autoTransformChanged。
 // rea decompile_all
 // name: QQuickImage::autoTransformChanged
 // address: 0x205b50

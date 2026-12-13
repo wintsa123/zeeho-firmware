@@ -1,3 +1,4 @@
+// 功能：QQuickWindow：创建 TextureFromImage。
 // rea decompile_all
 // name: QQuickWindow::createTextureFromImage
 // address: 0x2c4fc8

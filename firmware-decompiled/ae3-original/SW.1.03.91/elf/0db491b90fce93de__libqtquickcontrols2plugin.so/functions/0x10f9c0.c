@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPaintedItem::releaseResources。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPaintedItem::releaseResources
 // address: 0x10f9c0

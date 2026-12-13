@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accepted。
 // rea decompile_all
 // name: QQuickComboBox::accepted
 // address: 0x184e20

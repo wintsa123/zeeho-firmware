@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 poptStrerror。
 // rea decompile_all
 // name: <EXTERNAL>::poptStrerror
 // address: 0x4025f0

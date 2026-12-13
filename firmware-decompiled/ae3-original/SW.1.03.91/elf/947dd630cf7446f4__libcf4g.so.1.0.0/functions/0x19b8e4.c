@@ -1,3 +1,4 @@
+// 功能：FourGManagerRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGManagerRpcClientListener::onNotify
 // address: 0x19b8e4

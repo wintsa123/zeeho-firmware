@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、usb_set_usb2_hardware_lpm 的调用。
 // rea decompile_all
 // name: FUN_00103e70
 // address: 0x103e70

@@ -1,3 +1,4 @@
+// 功能：判断是否为 CharValidTag。
 // rea decompile_all
 // name: isCharValidTag
 // address: 0x102274

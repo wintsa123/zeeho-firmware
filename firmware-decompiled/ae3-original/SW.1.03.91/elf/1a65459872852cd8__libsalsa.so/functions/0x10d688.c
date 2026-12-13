@@ -1,3 +1,4 @@
+// 功能：更新 switch。
 // rea decompile_all
 // name: update_switch
 // address: 0x10d688

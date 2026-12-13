@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_check_length、size 的调用。
 // rea decompile_all
 // name: std::__cxx11::wstring::_M_replace
 // address: 0x256a68

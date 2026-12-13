@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getpeername。
 // rea decompile_all
 // name: <EXTERNAL>::getpeername
 // address: 0x409740

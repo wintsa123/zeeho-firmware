@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQuickItem::hoverLeaveEvent、setHovered 的调用。
 // rea decompile_all
 // name: QQuickMouseArea::hoverEnterEvent
 // address: 0x3209f0

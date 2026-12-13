@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemAlloc、ap_is_ssp_enable 的调用。
 // rea decompile_all
 // name: CsrBtScInit
 // address: 0x3cdd18

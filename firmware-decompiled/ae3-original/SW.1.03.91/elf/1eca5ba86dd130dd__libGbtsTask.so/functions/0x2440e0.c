@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_get_default_local_name，不传入参数。
 // rea decompile_all
 // name: ap_get_default_local_name
 // address: 0x2440e0

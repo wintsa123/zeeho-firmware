@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sbc_queue_init，不传入参数。
 // rea decompile_all
 // name: sbc_queue_init
 // address: 0x2466a0

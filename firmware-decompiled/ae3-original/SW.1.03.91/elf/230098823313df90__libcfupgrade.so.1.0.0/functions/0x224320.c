@@ -1,3 +1,4 @@
+// 功能：_Deque_iterator：执行递减操作。
 // rea decompile_all
 // name: std::_Deque_iterator<mmi::upgrade::DownloadProgressAggregator::Sample,mmi::upgrade::DownloadProgressAggregator::Sample_const&,mmi::upgrade::DownloadProgressAggregator::Sample_const*>::operator--
 // address: 0x224320

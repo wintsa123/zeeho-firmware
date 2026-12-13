@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sqlite3_vsnprintf，不传入参数。
 // rea decompile_all
 // name: sqlite3_snprintf
 // address: 0x13d77c

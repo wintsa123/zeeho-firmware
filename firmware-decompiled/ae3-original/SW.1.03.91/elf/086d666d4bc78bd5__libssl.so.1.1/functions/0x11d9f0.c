@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SCT_LIST_validate。
 // rea decompile_all
 // name: <EXTERNAL>::SCT_LIST_validate
 // address: 0x11d9f0

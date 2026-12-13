@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 div 的调用。
 // rea decompile_all
 // name: FUN_006f1a50
 // address: 0x6f1a50

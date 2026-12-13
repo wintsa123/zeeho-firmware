@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQuickParticleAffector::isColliding。
 // rea decompile_all
 // name: FUN_0012efa4
 // address: 0x12efa4

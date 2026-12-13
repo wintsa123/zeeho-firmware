@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 fgets。
 // rea decompile_all
 // name: <EXTERNAL>::fgets
 // address: 0x10d8e0

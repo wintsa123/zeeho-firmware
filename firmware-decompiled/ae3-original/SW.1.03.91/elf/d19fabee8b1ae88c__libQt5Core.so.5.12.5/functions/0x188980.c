@@ -1,3 +1,4 @@
+// 功能：将调用转交给 qt_cbor_tag_id，不传入参数。
 // rea decompile_all
 // name: qt_cbor_tag_id
 // address: 0x188980

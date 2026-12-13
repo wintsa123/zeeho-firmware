@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scopedFocusItem。
 // rea decompile_all
 // name: QQuickItem::scopedFocusItem
 // address: 0x20dd50

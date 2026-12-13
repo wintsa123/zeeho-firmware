@@ -1,3 +1,4 @@
+// 功能：析构 QAbstractTableModel 对象。
 // rea decompile_all
 // name: QAbstractTableModel::~QAbstractTableModel
 // address: 0x29ac2c

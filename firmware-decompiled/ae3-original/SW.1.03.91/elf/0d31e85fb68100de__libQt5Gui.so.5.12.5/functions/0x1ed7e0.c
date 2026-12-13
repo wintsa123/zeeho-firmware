@@ -1,3 +1,4 @@
+// 功能：QImagePixmapCleanupHooks：添加 PlatformPixmapDestructionHook。
 // rea decompile_all
 // name: QImagePixmapCleanupHooks::addPlatformPixmapDestructionHook
 // address: 0x1ed7e0

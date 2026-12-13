@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextCursor::QTextCursor、QTextCursor 的调用。
 // rea decompile_all
 // name: QSyntaxHighlighter::rehighlight
 // address: 0x2c983c

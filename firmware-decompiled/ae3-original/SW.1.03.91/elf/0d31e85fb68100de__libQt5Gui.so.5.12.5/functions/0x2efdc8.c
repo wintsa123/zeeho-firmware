@@ -1,3 +1,4 @@
+// 功能：读取 QBlittable 的尺寸。
 // rea decompile_all
 // name: QBlittable::size
 // address: 0x2efdc8

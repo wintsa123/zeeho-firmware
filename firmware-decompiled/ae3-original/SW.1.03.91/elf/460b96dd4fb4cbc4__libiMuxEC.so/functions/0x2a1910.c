@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BN_CTX_new、EC_GROUP_have_precompute_mult 的调用。
 // rea decompile_all
 // name: ec_GF2m_simple_mul
 // address: 0x2a1910

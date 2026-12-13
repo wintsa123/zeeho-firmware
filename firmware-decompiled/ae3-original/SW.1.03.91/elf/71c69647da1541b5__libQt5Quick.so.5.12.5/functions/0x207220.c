@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flushFrameSynchronousEvents。
 // rea decompile_all
 // name: QQuickWindowPrivate::flushFrameSynchronousEvents
 // address: 0x207220

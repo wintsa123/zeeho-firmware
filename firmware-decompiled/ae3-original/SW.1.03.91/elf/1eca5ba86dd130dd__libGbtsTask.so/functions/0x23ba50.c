@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ap_send_map_new_inbox_message，不传入参数。
 // rea decompile_all
 // name: ap_send_map_new_inbox_message
 // address: 0x23ba50

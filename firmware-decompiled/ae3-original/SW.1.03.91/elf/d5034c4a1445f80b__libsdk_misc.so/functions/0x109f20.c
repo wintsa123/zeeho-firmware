@@ -1,3 +1,4 @@
+// 功能：调用 arrayImpl 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::arrayImpl
 // address: 0x109f20

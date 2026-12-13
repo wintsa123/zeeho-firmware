@@ -1,3 +1,4 @@
+// 功能：将调用转交给 loadavg，不传入参数。
 // rea decompile_all
 // name: loadavg
 // address: 0x1041d0

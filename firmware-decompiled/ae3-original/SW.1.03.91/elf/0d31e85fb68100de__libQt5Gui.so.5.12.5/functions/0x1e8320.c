@@ -1,3 +1,4 @@
+// 功能：QPainterPathStroker：设置 CapStyle。
 // rea decompile_all
 // name: QPainterPathStroker::setCapStyle
 // address: 0x1e8320

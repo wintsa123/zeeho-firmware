@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nodeOpacityUpdated。
 // rea decompile_all
 // name: QSGAbstractSoftwareRenderer::nodeOpacityUpdated
 // address: 0x20beb0

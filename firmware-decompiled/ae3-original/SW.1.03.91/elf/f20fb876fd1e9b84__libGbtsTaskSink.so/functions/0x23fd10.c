@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getIndexFromAvrcpConnId，不传入参数。
 // rea decompile_all
 // name: getIndexFromAvrcpConnId
 // address: 0x23fd10

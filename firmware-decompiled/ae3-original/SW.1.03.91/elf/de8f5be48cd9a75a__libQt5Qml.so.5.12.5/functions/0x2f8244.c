@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMetaObject::methodOffset、QMetaObject::propertyOffset 的调用。
 // rea decompile_all
 // name: QQmlMetaObject::resolveGadgetMethodOrPropertyIndex
 // address: 0x2f8244

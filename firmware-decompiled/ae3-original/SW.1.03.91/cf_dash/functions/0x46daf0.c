@@ -1,3 +1,4 @@
+// 功能：初始化红黄告警图标等字符串资源并登记退出清理函数。
 // rea decompile_all
 // name: _INIT_27
 // address: 0x46daf0

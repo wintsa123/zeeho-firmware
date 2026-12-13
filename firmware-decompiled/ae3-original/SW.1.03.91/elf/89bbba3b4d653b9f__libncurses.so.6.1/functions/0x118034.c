@@ -1,3 +1,4 @@
+// 功能：判断是否为 nodelay。
 // rea decompile_all
 // name: is_nodelay
 // address: 0x118034

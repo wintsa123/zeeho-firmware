@@ -1,3 +1,4 @@
+// 功能：将调用转交给 flm_flag_advanced_ref，不传入参数。
 // rea decompile_all
 // name: flm_flag_advanced_ref
 // address: 0x105f70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 iconv_close 的调用。
 // rea decompile_all
 // name: u32reset
 // address: 0x47e54c

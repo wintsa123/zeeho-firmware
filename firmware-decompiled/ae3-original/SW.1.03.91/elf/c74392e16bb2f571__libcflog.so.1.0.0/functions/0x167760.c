@@ -1,3 +1,4 @@
+// 功能：将调用转交给 collectProcVmstat。
 // rea decompile_all
 // name: mmi::log::StatCollector::collectProcVmstat
 // address: 0x167760

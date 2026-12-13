@@ -1,3 +1,4 @@
+// 功能：处理 ForceStop 事件。
 // rea decompile_all
 // name: onForceStop
 // address: 0x122080

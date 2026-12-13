@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 Modal。
 // rea decompile_all
 // name: QWindow::isModal
 // address: 0x20fe90

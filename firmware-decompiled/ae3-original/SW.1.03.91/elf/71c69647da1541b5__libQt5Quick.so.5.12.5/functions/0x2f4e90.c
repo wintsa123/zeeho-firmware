@@ -1,3 +1,4 @@
+// 功能：发出 QQuickText 的 renderTypeChanged 信号。
 // rea decompile_all
 // name: QQuickText::renderTypeChanged
 // address: 0x2f4e90

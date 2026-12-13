@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rendererChanged。
 // rea decompile_all
 // name: QQuickShape::rendererChanged
 // address: 0x111270

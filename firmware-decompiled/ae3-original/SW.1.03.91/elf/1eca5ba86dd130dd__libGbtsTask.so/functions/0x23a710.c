@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmDmBondingCfm，不传入参数。
 // rea decompile_all
 // name: CsrBtCmDmBondingCfm
 // address: 0x23a710

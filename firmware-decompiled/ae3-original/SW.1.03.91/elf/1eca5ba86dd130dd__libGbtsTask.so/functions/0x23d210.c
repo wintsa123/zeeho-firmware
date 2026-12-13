@@ -1,3 +1,4 @@
+// 功能：处理 hci_cs_fail。
 // rea decompile_all
 // name: handle_hci_cs_fail
 // address: 0x23d210

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QDragLeaveEvent::QDragLeaveEvent、QDragLeaveEvent 的调用。
 // rea decompile_all
 // name: FUN_0033971c
 // address: 0x33971c

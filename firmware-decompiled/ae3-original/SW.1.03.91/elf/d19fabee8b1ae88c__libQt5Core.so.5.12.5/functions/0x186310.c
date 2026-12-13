@@ -1,3 +1,4 @@
+// 功能：将调用转交给 freeData。
 // rea decompile_all
 // name: QMapDataBase::freeData
 // address: 0x186310

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 particleSizeChanged。
 // rea decompile_all
 // name: QQuickParticleEmitter::particleSizeChanged
 // address: 0x11dd30

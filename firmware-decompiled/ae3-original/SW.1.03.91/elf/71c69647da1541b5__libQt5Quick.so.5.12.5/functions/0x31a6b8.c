@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: QQuickImageBase::progress
 // address: 0x31a6b8

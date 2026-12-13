@@ -1,3 +1,4 @@
+// 功能：构造 thread 对象。
 // rea decompile_all
 // name: std::thread::thread<std::function<void()>>
 // address: 0x18c750

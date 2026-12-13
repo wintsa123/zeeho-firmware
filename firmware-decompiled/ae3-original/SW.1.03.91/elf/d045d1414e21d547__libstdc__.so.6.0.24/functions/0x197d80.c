@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_set_leaked。
 // rea decompile_all
 // name: std::string::_Rep::_M_set_leaked
 // address: 0x197d80

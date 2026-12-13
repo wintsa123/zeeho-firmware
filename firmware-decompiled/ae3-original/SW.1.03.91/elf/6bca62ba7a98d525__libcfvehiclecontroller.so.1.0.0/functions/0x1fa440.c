@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetSuspensionSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetSuspensionSetting
 // address: 0x1fa440

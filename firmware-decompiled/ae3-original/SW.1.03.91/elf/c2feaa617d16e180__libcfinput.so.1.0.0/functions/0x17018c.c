@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::input::InputRpcClientListener>::shared_ptr<std::allocator<mmi::input::InputRpcClientListener>,mmi::input::InputManagerClient*>
 // address: 0x17018c

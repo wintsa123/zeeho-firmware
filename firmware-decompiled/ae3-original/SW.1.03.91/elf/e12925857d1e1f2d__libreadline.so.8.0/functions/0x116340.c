@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_modifying，不传入参数。
 // rea decompile_all
 // name: rl_modifying
 // address: 0x116340

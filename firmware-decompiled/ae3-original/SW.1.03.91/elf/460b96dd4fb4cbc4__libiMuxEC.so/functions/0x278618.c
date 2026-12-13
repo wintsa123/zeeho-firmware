@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PKCS7_RECIP_INFO_new、PKCS7_RECIP_INFO_set 的调用。
 // rea decompile_all
 // name: PKCS7_add_recipient
 // address: 0x278618

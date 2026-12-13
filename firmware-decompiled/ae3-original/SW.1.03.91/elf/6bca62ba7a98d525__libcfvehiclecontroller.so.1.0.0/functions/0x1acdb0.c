@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 ChargeSta。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleChargeSta
 // address: 0x1acdb0

@@ -1,3 +1,4 @@
+// 功能：发出 QGuiApplication 的 lastWindowClosed 信号。
 // rea decompile_all
 // name: QGuiApplication::lastWindowClosed
 // address: 0x205530

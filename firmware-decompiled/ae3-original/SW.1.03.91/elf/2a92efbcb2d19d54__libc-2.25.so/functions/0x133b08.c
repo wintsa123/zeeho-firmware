@@ -1,3 +1,4 @@
+// 功能：处理 exit 事件。
 // rea decompile_all
 // name: on_exit
 // address: 0x133b08

@@ -1,3 +1,4 @@
+// 功能：UpgradeUtils：检查 Space。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeUtils::checkSpace
 // address: 0x231940

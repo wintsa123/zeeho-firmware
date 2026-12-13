@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_Outline_Done_Internal 的调用。
 // rea decompile_all
 // name: FT_Outline_New_Internal
 // address: 0x1283f4

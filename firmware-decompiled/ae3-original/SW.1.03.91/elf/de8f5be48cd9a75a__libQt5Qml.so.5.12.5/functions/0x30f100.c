@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQmlValueTypeProvider::QQmlValueTypeProvider 的调用。
 // rea decompile_all
 // name: FUN_0030f100
 // address: 0x30f100

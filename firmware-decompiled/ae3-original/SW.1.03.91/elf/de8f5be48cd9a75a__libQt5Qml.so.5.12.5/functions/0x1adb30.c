@@ -1,3 +1,4 @@
+// 功能：QQmlPropertyCache：追加 Property。
 // rea decompile_all
 // name: QQmlPropertyCache::appendProperty
 // address: 0x1adb30

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 method。
 // rea decompile_all
 // name: QMetaObject::method
 // address: 0x18afa0

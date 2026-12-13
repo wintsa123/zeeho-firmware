@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、ERR_put_error 的调用。
 // rea decompile_all
 // name: BIO_get_new_index
 // address: 0x1948b0

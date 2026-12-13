@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 libusb_submit_transfer。
 // rea decompile_all
 // name: <EXTERNAL>::libusb_submit_transfer
 // address: 0x1e8d60

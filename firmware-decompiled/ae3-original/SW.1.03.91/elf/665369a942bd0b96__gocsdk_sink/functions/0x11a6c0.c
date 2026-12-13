@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 write_dualcall。
 // rea decompile_all
 // name: <EXTERNAL>::write_dualcall
 // address: 0x11a6c0

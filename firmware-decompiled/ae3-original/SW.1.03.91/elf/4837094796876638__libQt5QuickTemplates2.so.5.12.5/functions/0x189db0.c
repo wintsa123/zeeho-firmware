@@ -1,3 +1,4 @@
+// 功能：将调用转交给 placeholderTextColorChanged。
 // rea decompile_all
 // name: QQuickTextArea::placeholderTextColorChanged
 // address: 0x189db0

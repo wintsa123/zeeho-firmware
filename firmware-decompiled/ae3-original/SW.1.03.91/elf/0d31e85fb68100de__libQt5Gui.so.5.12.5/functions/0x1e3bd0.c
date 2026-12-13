@@ -1,3 +1,4 @@
+// 功能：将调用转交给 computeBoundingRect。
 // rea decompile_all
 // name: QPainterPath::computeBoundingRect
 // address: 0x1e3bd0

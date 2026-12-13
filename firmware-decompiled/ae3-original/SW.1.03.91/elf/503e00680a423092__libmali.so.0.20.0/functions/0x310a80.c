@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: eglp_check_attribute_present
 // address: 0x310a80

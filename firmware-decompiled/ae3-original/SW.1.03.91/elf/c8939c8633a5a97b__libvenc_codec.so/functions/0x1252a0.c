@@ -1,3 +1,4 @@
+// 功能：初始化 mv_state。
 // rea decompile_all
 // name: init_mv_state
 // address: 0x1252a0

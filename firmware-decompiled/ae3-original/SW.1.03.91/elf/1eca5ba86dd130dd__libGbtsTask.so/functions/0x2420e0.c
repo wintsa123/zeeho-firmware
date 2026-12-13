@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtCmLeReportIndHandler，不传入参数。
 // rea decompile_all
 // name: CsrBtCmLeReportIndHandler
 // address: 0x2420e0

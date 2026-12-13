@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kmalloc_order_trace 的调用。
 // rea decompile_all
 // name: kbase_device_alloc
 // address: 0x100068

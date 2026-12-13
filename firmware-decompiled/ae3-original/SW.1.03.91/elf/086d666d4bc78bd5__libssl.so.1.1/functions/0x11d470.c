@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 conf_ssl_get。
 // rea decompile_all
 // name: <EXTERNAL>::conf_ssl_get
 // address: 0x11d470

@@ -1,3 +1,4 @@
+// 功能：发出 QQuickImageBase 的 statusChanged 信号。
 // rea decompile_all
 // name: QQuickImageBase::statusChanged
 // address: 0x31a23c

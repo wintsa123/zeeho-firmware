@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_hdrlen 的调用。
 // rea decompile_all
 // name: ieee80211_crypto_tkip_decrypt
 // address: 0x13ff00

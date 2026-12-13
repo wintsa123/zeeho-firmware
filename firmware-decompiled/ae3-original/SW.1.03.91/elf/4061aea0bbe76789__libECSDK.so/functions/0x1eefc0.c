@@ -1,3 +1,4 @@
+// 功能：将调用转交给 mDNSPlatformMemFree。
 // rea decompile_all
 // name: mDNSPlatformMemFree
 // address: 0x1eefc0

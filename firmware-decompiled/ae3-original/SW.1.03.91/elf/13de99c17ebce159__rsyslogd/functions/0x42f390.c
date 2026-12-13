@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_setcancelstate、dbgoprint 的调用。
 // rea decompile_all
 // name: FUN_0042f390
 // address: 0x42f390

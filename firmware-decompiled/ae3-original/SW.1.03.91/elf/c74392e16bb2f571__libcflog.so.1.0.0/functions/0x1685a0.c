@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadPackage。
 // rea decompile_all
 // name: mmi::log::LogUpload::uploadPackage
 // address: 0x1685a0

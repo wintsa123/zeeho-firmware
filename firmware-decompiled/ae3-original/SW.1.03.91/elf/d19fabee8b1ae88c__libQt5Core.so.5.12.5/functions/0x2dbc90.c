@@ -1,3 +1,4 @@
+// 功能：析构 QMetaObjectBuilder 对象。
 // rea decompile_all
 // name: QMetaObjectBuilder::~QMetaObjectBuilder
 // address: 0x2dbc90

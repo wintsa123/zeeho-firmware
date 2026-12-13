@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qAddPostRoutine、QListData::append 的调用。
 // rea decompile_all
 // name: FUN_00229700
 // address: 0x229700

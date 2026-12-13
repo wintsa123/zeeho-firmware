@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fsm_16bit_run、CsrGeneralWarningWithInfo 的调用。
 // rea decompile_all
 // name: SDS_Datawrite_Confirm
 // address: 0x4b7a30

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 registerBaseTypes、registerQtQuick2Types 的调用。
 // rea decompile_all
 // name: QQmlEnginePrivate::defineQtQuick2Module
 // address: 0x2c1054

@@ -1,3 +1,4 @@
+// 功能：initializer_list：返回元素数量。
 // rea decompile_all
 // name: std::initializer_list<std::pair<mmi::notification::NotificationID2_const,mmi::notification::NotificationInfoConfig>>::size
 // address: 0x1b8378

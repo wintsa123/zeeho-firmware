@@ -1,3 +1,4 @@
+// 功能：调用 QQuickItemPrivate::implicitWidthChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_001d3e04
 // address: 0x1d3e04

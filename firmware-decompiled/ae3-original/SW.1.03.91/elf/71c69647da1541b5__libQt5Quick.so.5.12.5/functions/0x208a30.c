@@ -1,3 +1,4 @@
+// 功能：QQuickGradient：设置 Orientation。
 // rea decompile_all
 // name: QQuickGradient::setOrientation
 // address: 0x208a30

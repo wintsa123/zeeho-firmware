@@ -1,3 +1,4 @@
+// 功能：将调用转交给 exeCommand。
 // rea decompile_all
 // name: CarbitECSDK::DeviceManager::exeCommand
 // address: 0x1e7d60

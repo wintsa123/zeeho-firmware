@@ -1,3 +1,4 @@
+// 功能：调用 editArrayImpl 并返回其结果。
 // rea decompile_all
 // name: android::VectorImpl::editArrayImpl
 // address: 0x109b10

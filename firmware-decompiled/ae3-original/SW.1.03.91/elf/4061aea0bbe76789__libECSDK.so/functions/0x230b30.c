@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ecLog、std::condition_variable::notify_all 的调用。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::stop
 // address: 0x230b30

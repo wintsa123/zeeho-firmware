@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 X509V3_EXT_print。
 // rea decompile_all
 // name: <EXTERNAL>::X509V3_EXT_print
 // address: 0x1093b0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_valptr。
 // rea decompile_all
 // name: std::_List_node<unsigned_long>::_M_valptr
 // address: 0x1392a0

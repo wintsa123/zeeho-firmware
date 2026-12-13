@@ -1,3 +1,4 @@
+// 功能：调用 BUF_strdup 并返回其结果。
 // rea decompile_all
 // name: BUF_strdup
 // address: 0x193e10

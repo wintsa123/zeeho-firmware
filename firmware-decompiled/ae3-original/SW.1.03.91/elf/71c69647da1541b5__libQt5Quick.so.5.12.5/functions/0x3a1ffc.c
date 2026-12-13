@@ -1,3 +1,4 @@
+// 功能：QTransform：判断是否为 Invertible。
 // rea decompile_all
 // name: QTransform::isInvertible
 // address: 0x3a1ffc

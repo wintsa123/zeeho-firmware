@@ -1,3 +1,4 @@
+// 功能：处理 SetEos。
 // rea decompile_all
 // name: handleSetEos
 // address: 0x10d3ac

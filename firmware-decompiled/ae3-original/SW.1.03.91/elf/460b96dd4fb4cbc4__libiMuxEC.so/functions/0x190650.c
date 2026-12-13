@@ -1,3 +1,4 @@
+// 功能：将调用转交给 BIO_hex_string，不传入参数。
 // rea decompile_all
 // name: BIO_hex_string
 // address: 0x190650

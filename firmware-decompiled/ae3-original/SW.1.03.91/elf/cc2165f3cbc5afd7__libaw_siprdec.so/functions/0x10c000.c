@@ -1,3 +1,4 @@
+// 功能：查找 F。
 // rea decompile_all
 // name: find_F
 // address: 0x10c000

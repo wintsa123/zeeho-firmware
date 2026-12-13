@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type。
 // rea decompile_all
 // name: nl_str2nlfamily
 // address: 0x11523c

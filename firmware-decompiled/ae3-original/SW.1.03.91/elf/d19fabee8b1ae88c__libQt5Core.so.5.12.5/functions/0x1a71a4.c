@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001a728c。
 // rea decompile_all
 // name: QSemaphore::tryAcquire
 // address: 0x1a71a4

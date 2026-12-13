@@ -1,3 +1,4 @@
+// 功能：QQuickContainer：设置 ContentHeight。
 // rea decompile_all
 // name: QQuickContainer::setContentHeight
 // address: 0x182960

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 getservbyport。
 // rea decompile_all
 // name: <EXTERNAL>::getservbyport
 // address: 0x100ce0

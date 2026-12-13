@@ -1,3 +1,4 @@
+// 功能：处理 Reset。
 // rea decompile_all
 // name: handleReset
 // address: 0x1153c8

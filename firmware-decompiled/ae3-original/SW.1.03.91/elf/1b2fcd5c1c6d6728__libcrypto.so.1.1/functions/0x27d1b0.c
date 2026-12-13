@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_inherit 的调用。
 // rea decompile_all
 // name: X509_VERIFY_PARAM_set1
 // address: 0x27d1b0

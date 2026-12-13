@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 goc_queue_init、gettimeofday 的调用。
 // rea decompile_all
 // name: pbapQuenenDownStart
 // address: 0x34bae0

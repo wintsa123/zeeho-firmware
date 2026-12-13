@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BUF_strlcat、strlen 的调用。
 // rea decompile_all
 // name: PEM_dek_info
 // address: 0x259400

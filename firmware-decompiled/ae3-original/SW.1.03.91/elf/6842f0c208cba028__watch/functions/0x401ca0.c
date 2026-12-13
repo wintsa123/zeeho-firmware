@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 setlocale。
 // rea decompile_all
 // name: <EXTERNAL>::setlocale
 // address: 0x401ca0

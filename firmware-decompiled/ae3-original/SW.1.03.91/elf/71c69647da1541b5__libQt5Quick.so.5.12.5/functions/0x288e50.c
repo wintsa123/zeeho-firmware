@@ -1,3 +1,4 @@
+// 功能：QSGDefaultInternalImageNode：设置 MaterialTexture。
 // rea decompile_all
 // name: QSGDefaultInternalImageNode::setMaterialTexture
 // address: 0x288e50

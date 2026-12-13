@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 VCManager 日志“getAccDisplayInfo response”。
 // rea decompile_all
 // name: FUN_001a0ae0
 // address: 0x1a0ae0

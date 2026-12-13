@@ -1,3 +1,4 @@
+// 功能：QQuickSpinBox：设置 Validator。
 // rea decompile_all
 // name: QQuickSpinBox::setValidator
 // address: 0x181960

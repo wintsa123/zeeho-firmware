@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__timepunct<wchar_t>::_M_date_formats
 // address: 0x105f5d4

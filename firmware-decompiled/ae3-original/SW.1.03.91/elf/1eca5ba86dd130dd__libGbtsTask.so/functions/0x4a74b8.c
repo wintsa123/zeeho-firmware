@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScDebugModeCfm 消息。
 // rea decompile_all
 // name: CsrBtScDebugModeCfmSer
 // address: 0x4a74b8

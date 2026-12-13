@@ -1,3 +1,4 @@
+// 功能：返回表达式 1 << ((ulong)(byte)this[3] & 0x1f) 的值。
 // rea decompile_all
 // name: QLayoutPolicy::controlType
 // address: 0x386aa4

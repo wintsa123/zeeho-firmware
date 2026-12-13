@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _Rb_tree_decrement 的调用。
 // rea decompile_all
 // name: std::_Rb_tree<void_const*,void_const*,std::_Identity<void_const*>,std::less<void_const*>,std::allocator<void_const*>>::_M_get_insert_unique_pos
 // address: 0x714640

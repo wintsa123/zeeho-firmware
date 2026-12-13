@@ -1,3 +1,4 @@
+// 功能：UpgradeService：处理 RequestStartUpgrade。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::handleRequestStartUpgrade
 // address: 0x23a18c

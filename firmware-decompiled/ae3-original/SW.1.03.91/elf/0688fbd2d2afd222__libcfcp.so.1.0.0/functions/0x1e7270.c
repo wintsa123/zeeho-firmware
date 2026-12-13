@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_tail。
 // rea decompile_all
 // name: std::_Tuple_impl<1ul,std::_Placeholder<1>,std::_Placeholder<2>,std::_Placeholder<3>>::_M_tail
 // address: 0x1e7270

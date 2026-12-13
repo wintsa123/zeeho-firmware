@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 overwriteModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::overwriteModeChanged
 // address: 0x302658

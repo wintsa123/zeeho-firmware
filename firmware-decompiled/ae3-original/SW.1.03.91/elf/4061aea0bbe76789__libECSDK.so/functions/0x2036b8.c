@@ -1,3 +1,4 @@
+// 功能：Mirror：发送 TouchEvent。
 // rea decompile_all
 // name: CarbitECSDK::Mirror::sendTouchEvent
 // address: 0x2036b8

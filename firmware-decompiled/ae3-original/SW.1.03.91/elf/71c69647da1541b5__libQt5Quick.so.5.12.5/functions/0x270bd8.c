@@ -1,3 +1,4 @@
+// 功能：QSGSimpleTextureNode：设置 OwnsTexture。
 // rea decompile_all
 // name: QSGSimpleTextureNode::setOwnsTexture
 // address: 0x270bd8

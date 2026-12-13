@@ -1,3 +1,4 @@
+// 功能：QTime：判断是否为 Valid。
 // rea decompile_all
 // name: QTime::isValid
 // address: 0x1d45dc

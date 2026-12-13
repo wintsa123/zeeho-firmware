@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 RFC_DATAWRITE_REQ_T 消息。
 // rea decompile_all
 // name: RFC_DATAWRITE_REQ_TDes
 // address: 0x4a7938

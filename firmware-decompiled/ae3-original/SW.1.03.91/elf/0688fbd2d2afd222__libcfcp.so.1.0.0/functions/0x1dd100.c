@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_deleter 对象。
 // rea decompile_all
 // name: std::_Sp_counted_deleter<mmi::cp::CpRpcRequestHandler*,std::default_delete<mmi::cp::CpRpcRequestHandler>,std::allocator<void>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_deleter
 // address: 0x1dd100

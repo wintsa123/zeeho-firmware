@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 pthread_rwlock_rdlock、strcmp 的调用。
 // rea decompile_all
 // name: dynstats_findBucket
 // address: 0x130ae4

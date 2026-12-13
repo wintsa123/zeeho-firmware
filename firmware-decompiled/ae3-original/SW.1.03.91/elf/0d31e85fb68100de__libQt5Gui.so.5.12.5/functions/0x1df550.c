@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextCodec::toUnicode。
 // rea decompile_all
 // name: <EXTERNAL>::QTextCodec::toUnicode
 // address: 0x1df550

@@ -1,3 +1,4 @@
+// 功能：Arg：解析 ushort。
 // rea decompile_all
 // name: pcrecpp::Arg::parse_ushort
 // address: 0x1053e4

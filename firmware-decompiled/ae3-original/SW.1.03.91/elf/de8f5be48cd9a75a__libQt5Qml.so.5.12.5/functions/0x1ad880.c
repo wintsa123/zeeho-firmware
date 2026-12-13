@@ -1,3 +1,4 @@
+// 功能：将调用转交给 objectCreated。
 // rea decompile_all
 // name: QQmlApplicationEngine::objectCreated
 // address: 0x1ad880

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 hAlign。
 // rea decompile_all
 // name: QQuickText::hAlign
 // address: 0x20c490

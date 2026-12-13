@@ -1,3 +1,4 @@
+// 功能：将调用转交给 wheelEnabledChanged。
 // rea decompile_all
 // name: QQuickControl::wheelEnabledChanged
 // address: 0x18a1b0

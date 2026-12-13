@@ -1,3 +1,4 @@
+// 功能：ECCallback：处理 ECQueryWallPaperInfo 事件。
 // rea decompile_all
 // name: ECSDKFrameWork::ECCallback::onECQueryWallPaperInfo
 // address: 0x141710

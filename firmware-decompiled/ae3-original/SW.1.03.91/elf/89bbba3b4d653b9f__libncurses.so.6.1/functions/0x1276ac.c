@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keyname_sp。
 // rea decompile_all
 // name: keyname
 // address: 0x1276ac

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextDocument::lastBlock。
 // rea decompile_all
 // name: <EXTERNAL>::QTextDocument::lastBlock
 // address: 0x2124d0

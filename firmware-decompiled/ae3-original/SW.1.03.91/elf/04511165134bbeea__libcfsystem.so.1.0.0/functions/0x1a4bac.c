@@ -1,3 +1,4 @@
+// 功能：构造 CFTaskRunner 对象。
 // rea decompile_all
 // name: mmi::utils::CFTaskRunner::CFTaskRunner
 // address: 0x1a4bac

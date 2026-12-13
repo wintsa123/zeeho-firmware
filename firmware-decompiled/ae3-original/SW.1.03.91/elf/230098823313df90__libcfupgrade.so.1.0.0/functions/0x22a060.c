@@ -1,3 +1,4 @@
+// 功能：构造 __uniq_ptr_impl 对象。
 // rea decompile_all
 // name: std::__uniq_ptr_impl<mmi::upgrade::IUpgradeComponent,std::default_delete<mmi::upgrade::IUpgradeComponent>>::__uniq_ptr_impl<std::default_delete<mmi::upgrade::RS485DeviceUpgrade>>
 // address: 0x22a060

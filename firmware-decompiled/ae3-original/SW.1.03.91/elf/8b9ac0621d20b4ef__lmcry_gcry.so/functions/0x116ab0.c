@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 rsgcryExit 的调用。
 // rea decompile_all
 // name: lmcry_gcryClassExit
 // address: 0x116ab0

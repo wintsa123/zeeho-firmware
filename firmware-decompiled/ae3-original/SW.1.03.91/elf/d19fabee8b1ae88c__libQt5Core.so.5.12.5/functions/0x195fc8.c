@@ -1,3 +1,4 @@
+// 功能：QVariantAnimation：注册 Interpolator。
 // rea decompile_all
 // name: QVariantAnimation::registerInterpolator
 // address: 0x195fc8

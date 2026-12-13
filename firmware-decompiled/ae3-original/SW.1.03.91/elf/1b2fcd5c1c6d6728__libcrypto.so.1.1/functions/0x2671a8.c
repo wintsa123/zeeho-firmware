@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OPENSSL_sk_insert。
 // rea decompile_all
 // name: OPENSSL_sk_unshift
 // address: 0x2671a8

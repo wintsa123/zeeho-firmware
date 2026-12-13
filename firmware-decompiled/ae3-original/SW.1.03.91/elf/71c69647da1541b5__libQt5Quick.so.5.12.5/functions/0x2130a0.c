@@ -1,3 +1,4 @@
+// 功能：QQuickRotationAnimation：设置 To。
 // rea decompile_all
 // name: QQuickRotationAnimation::setTo
 // address: 0x2130a0

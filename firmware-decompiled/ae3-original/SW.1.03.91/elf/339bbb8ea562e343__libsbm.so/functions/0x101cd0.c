@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 CdcMessageQueueGetCount。
 // rea decompile_all
 // name: <EXTERNAL>::CdcMessageQueueGetCount
 // address: 0x101cd0

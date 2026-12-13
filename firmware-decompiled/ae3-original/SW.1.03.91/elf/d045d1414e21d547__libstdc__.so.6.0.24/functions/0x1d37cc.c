@@ -1,3 +1,4 @@
+// 功能：构造 invalid_argument 对象。
 // rea decompile_all
 // name: std::invalid_argument::invalid_argument
 // address: 0x1d37cc

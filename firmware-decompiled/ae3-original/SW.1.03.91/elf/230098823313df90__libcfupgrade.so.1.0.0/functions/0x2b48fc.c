@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::multimap<int,mmi::upgrade::PackageFileInfo,std::less<int>,std::allocator<std::pair<int_const,mmi::upgrade::PackageFileInfo>>>::emplace<int&,mmi::upgrade::PackageFileInfo&>
 // address: 0x2b48fc

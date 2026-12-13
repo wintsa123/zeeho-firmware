@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_002f9240。
 // rea decompile_all
 // name: Json::valueToString[abi:cxx11]
 // address: 0x2f9680

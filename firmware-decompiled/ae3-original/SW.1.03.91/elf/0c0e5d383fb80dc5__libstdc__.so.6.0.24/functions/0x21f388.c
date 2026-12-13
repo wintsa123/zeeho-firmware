@@ -1,3 +1,4 @@
+// 功能：直接返回，伪代码中未见其他操作。
 // rea decompile_all
 // name: std::__cxx11::string::_M_get_allocator
 // address: 0x21f388

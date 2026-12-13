@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
 // rea decompile_all
 // name: FUN_006bcb68
 // address: 0x6bcb68

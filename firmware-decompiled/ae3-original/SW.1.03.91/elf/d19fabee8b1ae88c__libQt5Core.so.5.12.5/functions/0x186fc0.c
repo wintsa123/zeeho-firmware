@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applicationVersion。
 // rea decompile_all
 // name: QCoreApplication::applicationVersion
 // address: 0x186fc0

@@ -1,3 +1,4 @@
+// 功能：CpMcuHandler：判断是否为 DeviceOpened。
 // rea decompile_all
 // name: mmi::cp::CpMcuHandler::isDeviceOpened
 // address: 0x22cfbc

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 指向的值。
 // rea decompile_all
 // name: EVP_ENCODE_CTX_num
 // address: 0x2201d4

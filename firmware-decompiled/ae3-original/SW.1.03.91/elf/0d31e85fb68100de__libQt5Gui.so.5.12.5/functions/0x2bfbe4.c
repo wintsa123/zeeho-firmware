@@ -1,3 +1,4 @@
+// 功能：QTextCursor：设置 CharFormat。
 // rea decompile_all
 // name: QTextCursor::setCharFormat
 // address: 0x2bfbe4

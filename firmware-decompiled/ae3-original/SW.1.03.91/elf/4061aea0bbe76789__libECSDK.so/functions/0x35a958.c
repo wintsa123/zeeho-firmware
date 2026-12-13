@@ -1,3 +1,4 @@
+// 功能：构造 wfilebuf 对象。
 // rea decompile_all
 // name: std::wfilebuf::wfilebuf
 // address: 0x35a958

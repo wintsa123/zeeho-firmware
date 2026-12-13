@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QJsonObject::detach2、QJsonObject::size 的调用。
 // rea decompile_all
 // name: FUN_00314ee8
 // address: 0x314ee8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 accessibilityActiveChanged。
 // rea decompile_all
 // name: QQuickControl::accessibilityActiveChanged
 // address: 0x187250

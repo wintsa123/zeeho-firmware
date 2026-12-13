@@ -1,3 +1,4 @@
+// 功能：将调用转交给 printFilter。
 // rea decompile_all
 // name: mmi::cp::AbsCpChannelHandler::printFilter
 // address: 0x1e1f40

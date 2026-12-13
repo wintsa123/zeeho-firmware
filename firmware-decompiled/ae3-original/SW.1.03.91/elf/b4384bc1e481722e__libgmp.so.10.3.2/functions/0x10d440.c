@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpf_set_str 的调用。
 // rea decompile_all
 // name: __gmpf_init_set_str
 // address: 0x10d440

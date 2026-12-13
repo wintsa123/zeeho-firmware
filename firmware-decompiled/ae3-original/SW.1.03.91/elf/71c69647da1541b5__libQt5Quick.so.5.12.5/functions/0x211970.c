@@ -1,3 +1,4 @@
+// 功能：将调用转交给 modelChanged。
 // rea decompile_all
 // name: QQuickPathView::modelChanged
 // address: 0x211970

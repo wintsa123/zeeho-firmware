@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dim。
 // rea decompile_all
 // name: QQuickPopup::dim
 // address: 0x181720

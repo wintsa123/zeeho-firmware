@@ -1,3 +1,4 @@
+// 功能：调用 Flac_GetInfo_GetBsInByte 并返回其结果。
 // rea decompile_all
 // name: Flac_GetInfo_GetBsInByte
 // address: 0x10e920

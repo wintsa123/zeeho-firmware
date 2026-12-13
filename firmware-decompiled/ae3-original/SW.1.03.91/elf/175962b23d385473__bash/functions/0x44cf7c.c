@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xrealloc 的调用。
 // rea decompile_all
 // name: FUN_0044cf7c
 // address: 0x44cf7c

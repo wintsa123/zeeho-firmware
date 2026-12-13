@@ -1,3 +1,4 @@
+// 功能：调用 warnCapThread 并返回其结果。
 // rea decompile_all
 // name: WarnHandle::warnCapThread
 // address: 0x1041f0

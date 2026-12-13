@@ -1,3 +1,4 @@
+// 功能：析构 vector 对象。
 // rea decompile_all
 // name: std::vector<std::shared_ptr<CarbitECSDK::imuxClient>,std::allocator<std::shared_ptr<CarbitECSDK::imuxClient>>>::~vector
 // address: 0x193ee0

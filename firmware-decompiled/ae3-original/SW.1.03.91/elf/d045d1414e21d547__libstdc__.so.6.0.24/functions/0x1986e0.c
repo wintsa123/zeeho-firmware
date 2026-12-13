@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_group_float。
 // rea decompile_all
 // name: std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>::_M_group_float
 // address: 0x1986e0

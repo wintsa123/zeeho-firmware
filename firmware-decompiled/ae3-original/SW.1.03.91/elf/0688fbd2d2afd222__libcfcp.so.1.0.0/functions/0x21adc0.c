@@ -1,3 +1,4 @@
+// 功能：析构 set 对象。
 // rea decompile_all
 // name: std::set<std::shared_ptr<mmi::cp::ICPPropertyListener>,std::less<std::shared_ptr<mmi::cp::ICPPropertyListener>>,std::allocator<std::shared_ptr<mmi::cp::ICPPropertyListener>>>::~set
 // address: 0x21adc0

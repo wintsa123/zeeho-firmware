@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QFontMetricsF::width。
 // rea decompile_all
 // name: FUN_0025523c
 // address: 0x25523c

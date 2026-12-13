@@ -1,3 +1,4 @@
+// 功能：调用 puts 并返回其结果。
 // rea decompile_all
 // name: FUN_00101630
 // address: 0x101630

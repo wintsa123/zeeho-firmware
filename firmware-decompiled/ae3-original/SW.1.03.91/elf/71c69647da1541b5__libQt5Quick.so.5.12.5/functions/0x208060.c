@@ -1,3 +1,4 @@
+// 功能：将调用转交给 compressTouchEvent。
 // rea decompile_all
 // name: QQuickWindowPrivate::compressTouchEvent
 // address: 0x208060

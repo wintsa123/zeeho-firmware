@@ -1,3 +1,4 @@
+// 功能：构造 QQuickItemPrivate 对象。
 // rea decompile_all
 // name: QQuickItemPrivate::QQuickItemPrivate
 // address: 0x2b06a0

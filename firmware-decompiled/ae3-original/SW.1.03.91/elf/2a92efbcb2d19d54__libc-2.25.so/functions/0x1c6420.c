@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本、移动可重叠的内存区间的操作。
 // rea decompile_all
 // name: qfcvt_r
 // address: 0x1c6420

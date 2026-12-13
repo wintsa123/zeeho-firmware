@@ -1,3 +1,4 @@
+// 功能：SIFDevice：读取 NrcDescription。
 // rea decompile_all
 // name: SIFDevice::getNrcDescription
 // address: 0x2d80f0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 v4Value。
 // rea decompile_all
 // name: QQuickParticleData::v4Value
 // address: 0x11d970

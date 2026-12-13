@@ -1,3 +1,4 @@
+// 功能：发出 QQuickWindow 的 frameSwapped 信号。
 // rea decompile_all
 // name: QQuickWindow::frameSwapped
 // address: 0x2c3814

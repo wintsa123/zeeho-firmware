@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__kbase_tlstream_aux_protected_leave_start 的调用。
 // rea decompile_all
 // name: __kbase_tlstream_tl_del_atom
 // address: 0x128da8

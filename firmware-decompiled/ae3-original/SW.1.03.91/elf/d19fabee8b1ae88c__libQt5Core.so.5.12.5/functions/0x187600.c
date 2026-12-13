@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QStringList_removeDuplicates。
 // rea decompile_all
 // name: QtPrivate::QStringList_removeDuplicates
 // address: 0x187600

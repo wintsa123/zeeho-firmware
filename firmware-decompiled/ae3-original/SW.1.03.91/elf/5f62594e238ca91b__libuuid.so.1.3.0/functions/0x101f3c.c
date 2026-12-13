@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 time、__uuid_generate_time 的调用。
 // rea decompile_all
 // name: uuid_generate_time
 // address: 0x101f3c

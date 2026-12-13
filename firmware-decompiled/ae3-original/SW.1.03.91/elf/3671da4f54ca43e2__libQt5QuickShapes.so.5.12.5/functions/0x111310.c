@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickPathAngleArc::centerY。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickPathAngleArc::centerY
 // address: 0x111310

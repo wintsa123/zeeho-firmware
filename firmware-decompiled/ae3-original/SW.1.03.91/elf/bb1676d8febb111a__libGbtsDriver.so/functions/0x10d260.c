@@ -1,3 +1,4 @@
+// 功能：将调用转交给 config_init_key，不传入参数。
 // rea decompile_all
 // name: config_init_key
 // address: 0x10d260

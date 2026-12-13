@@ -1,3 +1,4 @@
+// 功能：将调用转交给 vpx_tree_merge_probs。
 // rea decompile_all
 // name: vpx_tree_merge_probs
 // address: 0x104df0

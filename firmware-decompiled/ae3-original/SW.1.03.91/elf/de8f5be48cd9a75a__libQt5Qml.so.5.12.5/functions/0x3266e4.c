@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::number、QString::QString 的调用。
 // rea decompile_all
 // name: QV8Engine::consoleCountHelper
 // address: 0x3266e4

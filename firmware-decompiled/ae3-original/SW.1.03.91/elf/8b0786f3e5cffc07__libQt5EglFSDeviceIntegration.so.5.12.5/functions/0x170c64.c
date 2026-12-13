@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 TT_RunIns。
 // rea decompile_all
 // name: FUN_00170c64
 // address: 0x170c64

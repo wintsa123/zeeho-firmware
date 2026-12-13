@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toChar。
 // rea decompile_all
 // name: QVariant::toChar
 // address: 0x189000

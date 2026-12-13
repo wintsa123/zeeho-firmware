@@ -1,3 +1,4 @@
+// 功能：QWindow：设置 MaximumWidth。
 // rea decompile_all
 // name: QWindow::setMaximumWidth
 // address: 0x21071c

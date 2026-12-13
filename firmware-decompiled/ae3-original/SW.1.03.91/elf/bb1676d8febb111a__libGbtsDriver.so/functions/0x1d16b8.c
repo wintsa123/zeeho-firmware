@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001d1190、FUN_001d073c。
 // rea decompile_all
 // name: CsrH4MsgPump
 // address: 0x1d16b8

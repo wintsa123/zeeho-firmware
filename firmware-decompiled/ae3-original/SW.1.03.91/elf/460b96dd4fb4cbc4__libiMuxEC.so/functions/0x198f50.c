@@ -1,3 +1,4 @@
+// 功能：将调用转交给 X509V3_set_ctx。
 // rea decompile_all
 // name: X509V3_set_ctx
 // address: 0x198f50

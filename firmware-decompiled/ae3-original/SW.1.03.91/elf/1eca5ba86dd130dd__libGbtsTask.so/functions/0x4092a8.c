@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPmemFree、sdc_close_search_req 的调用。
 // rea decompile_all
 // name: CsrBtCmSdcServiceAttributeCfmHandler
 // address: 0x4092a8

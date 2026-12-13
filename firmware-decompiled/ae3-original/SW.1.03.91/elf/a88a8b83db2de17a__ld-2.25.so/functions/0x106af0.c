@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 is_trusted_path_normalize、is_dst 的调用。
 // rea decompile_all
 // name: _dl_dst_substitute
 // address: 0x106af0

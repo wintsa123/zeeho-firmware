@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_sha1、PKCS12_setup_mac 的调用。
 // rea decompile_all
 // name: PKCS12_set_mac
 // address: 0x242344

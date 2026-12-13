@@ -1,3 +1,4 @@
+// 功能：调用 CdxSockIsBlocking 并返回其结果。
 // rea decompile_all
 // name: CdxSockIsBlocking
 // address: 0x104a60

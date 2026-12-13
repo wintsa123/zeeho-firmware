@@ -1,3 +1,4 @@
+// 功能：将调用转交给 nl_connect，不传入参数。
 // rea decompile_all
 // name: nl_connect
 // address: 0x107cb0

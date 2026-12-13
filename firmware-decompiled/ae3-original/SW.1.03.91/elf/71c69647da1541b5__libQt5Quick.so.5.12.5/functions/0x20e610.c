@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scrollLeftAction。
 // rea decompile_all
 // name: QQuickAccessibleAttached::scrollLeftAction
 // address: 0x20e610

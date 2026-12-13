@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：检查是否具有 Family。
 // rea decompile_all
 // name: QFontDatabase::hasFamily
 // address: 0x281a90

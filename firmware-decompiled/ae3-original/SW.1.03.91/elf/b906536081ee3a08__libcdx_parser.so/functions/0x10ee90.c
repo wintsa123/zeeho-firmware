@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FindSequenceHeader。
 // rea decompile_all
 // name: FindSequenceHeader
 // address: 0x10ee90

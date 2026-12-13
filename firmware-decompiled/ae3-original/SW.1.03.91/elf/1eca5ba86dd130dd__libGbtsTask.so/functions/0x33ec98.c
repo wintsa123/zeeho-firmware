@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtPacFreeUpstreamMessageContents 的调用。
 // rea decompile_all
 // name: CsrBtPacAppDeinit
 // address: 0x33ec98

@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtGattReadByUuidReq 消息。
 // rea decompile_all
 // name: CsrBtGattReadByUuidReqSer
 // address: 0x46775c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 COMP_CTX_get_method 的调用。
 // rea decompile_all
 // name: SSL_get_current_compression
 // address: 0x133a68

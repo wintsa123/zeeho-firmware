@@ -1,3 +1,4 @@
+// 功能：将调用转交给 scanLine。
 // rea decompile_all
 // name: QImage::scanLine
 // address: 0x1e47a0

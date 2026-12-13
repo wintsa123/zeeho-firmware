@@ -1,3 +1,4 @@
+// 功能：调用 AsfReadHeader 并返回其结果。
 // rea decompile_all
 // name: AsfReadHeader
 // address: 0x10dac0

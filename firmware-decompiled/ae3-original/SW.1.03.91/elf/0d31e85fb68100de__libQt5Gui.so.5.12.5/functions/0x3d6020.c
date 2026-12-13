@@ -1,3 +1,4 @@
+// 功能：发出 QStyleHints 的 mouseQuickSelectionThresholdChanged 信号。
 // rea decompile_all
 // name: QStyleHints::mouseQuickSelectionThresholdChanged
 // address: 0x3d6020

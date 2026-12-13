@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001c1ebc。
 // rea decompile_all
 // name: QQuickScrollIndicator::visualPosition
 // address: 0x1c243c

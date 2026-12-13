@@ -1,3 +1,4 @@
+// 功能：返回表达式 param_1 + -0x28 的值。
 // rea decompile_all
 // name: snd_config_iterator_entry
 // address: 0x13a2c8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00106b88。
 // rea decompile_all
 // name: zip_error_get
 // address: 0x106c64

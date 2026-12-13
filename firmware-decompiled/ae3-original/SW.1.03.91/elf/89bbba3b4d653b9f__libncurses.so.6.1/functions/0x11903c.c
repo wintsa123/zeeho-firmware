@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nc_screen_of、_nc_insert_ch 的调用。
 // rea decompile_all
 // name: winsnstr
 // address: 0x11903c

@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 RightPadding。
 // rea decompile_all
 // name: QQuickTextInput::setRightPadding
 // address: 0x204480

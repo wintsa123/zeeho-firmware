@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtAvrcpTgRegisterNotificationPasRspSend、CsrBtAvrcpTgRegisterNotificationRspSend 的调用。
 // rea decompile_all
 // name: FUN_003ada98
 // address: 0x3ada98

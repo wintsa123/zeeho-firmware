@@ -1,3 +1,4 @@
+// 功能：将调用转交给 postAffect。
 // rea decompile_all
 // name: QQuickParticleAffector::postAffect
 // address: 0x11e180

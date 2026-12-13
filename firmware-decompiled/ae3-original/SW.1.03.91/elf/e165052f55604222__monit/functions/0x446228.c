@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、Mem_alloc 的调用。
 // rea decompile_all
 // name: Str_dup
 // address: 0x446228

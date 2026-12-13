@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
 // rea decompile_all
 // name: CT_POLICY_EVAL_CTX_new
 // address: 0x1bdcf0

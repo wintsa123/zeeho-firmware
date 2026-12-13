@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getFuturePtr，不传入参数。
 // rea decompile_all
 // name: mmi::utils::CFPromise<mmi::wifi::WiFiMode>::getFuturePtr
 // address: 0x1859a0

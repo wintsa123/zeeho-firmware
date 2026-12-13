@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::__detail::_Hash_node<std::pair<cfcp_adv_channel_t_const,bool>,false>>::~allocator
 // address: 0x1fa350

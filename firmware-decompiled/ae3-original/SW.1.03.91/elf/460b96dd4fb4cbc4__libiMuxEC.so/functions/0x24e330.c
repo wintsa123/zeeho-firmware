@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sk_free。
 // rea decompile_all
 // name: sk_free
 // address: 0x24e330

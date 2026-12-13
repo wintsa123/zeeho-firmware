@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemize。
 // rea decompile_all
 // name: QTextEngine::itemize
 // address: 0x1e85b0

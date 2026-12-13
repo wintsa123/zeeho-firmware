@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、ieee80211_send_probe_req 的调用。
 // rea decompile_all
 // name: ieee80211_send_special_probe_req
 // address: 0x125088

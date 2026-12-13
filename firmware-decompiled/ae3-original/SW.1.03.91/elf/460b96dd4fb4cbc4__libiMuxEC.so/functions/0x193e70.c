@@ -1,3 +1,4 @@
+// 功能：调用 ASN1_UTF8STRING_new 并返回其结果。
 // rea decompile_all
 // name: ASN1_UTF8STRING_new
 // address: 0x193e70

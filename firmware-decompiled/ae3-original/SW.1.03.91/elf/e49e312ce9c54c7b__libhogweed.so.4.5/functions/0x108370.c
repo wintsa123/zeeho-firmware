@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_md5_digest。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_md5_digest
 // address: 0x108370

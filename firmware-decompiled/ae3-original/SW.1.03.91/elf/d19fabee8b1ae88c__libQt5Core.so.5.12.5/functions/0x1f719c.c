@@ -1,3 +1,4 @@
+// 功能：ExternalRefCountData：读取 AndRef。
 // rea decompile_all
 // name: QtSharedPointer::ExternalRefCountData::getAndRef
 // address: 0x1f719c

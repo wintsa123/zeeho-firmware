@@ -1,3 +1,4 @@
+// 功能：调用 X509v3_get_ext 并返回其结果。
 // rea decompile_all
 // name: OCSP_REQUEST_get_ext
 // address: 0x237750

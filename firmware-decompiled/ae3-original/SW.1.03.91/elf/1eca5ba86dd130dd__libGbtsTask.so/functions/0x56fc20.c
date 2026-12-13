@@ -1,3 +1,4 @@
+// 功能：返回表达式 *param_2 == *(short *)(param_1 + 0x24) 的值。
 // rea decompile_all
 // name: CsrBtGattAppTestValueHandle
 // address: 0x56fc20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、fgets 的调用。
 // rea decompile_all
 // name: FUN_0027d9bc
 // address: 0x27d9bc

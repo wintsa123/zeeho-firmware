@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 *)(*(long *)(this + 0x10) + 0x49) 的值。
 // rea decompile_all
 // name: std::numpunct<char>::do_thousands_sep
 // address: 0x2237a4

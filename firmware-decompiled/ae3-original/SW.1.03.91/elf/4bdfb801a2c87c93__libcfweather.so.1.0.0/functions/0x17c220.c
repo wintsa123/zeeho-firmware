@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mmi::utils::MmiStorage::setDouble。
 // rea decompile_all
 // name: <EXTERNAL>::mmi::utils::MmiStorage::setDouble
 // address: 0x17c220

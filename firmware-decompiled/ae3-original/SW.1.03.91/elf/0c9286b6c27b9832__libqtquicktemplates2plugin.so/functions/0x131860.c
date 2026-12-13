@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTabBar::qt_metacast。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTabBar::qt_metacast
 // address: 0x131860

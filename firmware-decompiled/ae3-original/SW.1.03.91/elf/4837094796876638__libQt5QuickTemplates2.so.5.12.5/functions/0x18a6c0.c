@@ -1,3 +1,4 @@
+// 功能：将调用转交给 inheritFont。
 // rea decompile_all
 // name: QQuickControlPrivate::inheritFont
 // address: 0x18a6c0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 QThread::~QThread。
 // rea decompile_all
 // name: <EXTERNAL>::QThread::~QThread
 // address: 0x42f010

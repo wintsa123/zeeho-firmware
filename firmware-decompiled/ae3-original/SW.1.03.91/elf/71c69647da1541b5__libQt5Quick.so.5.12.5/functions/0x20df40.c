@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QWindow::setTransientParent。
 // rea decompile_all
 // name: <EXTERNAL>::QWindow::setTransientParent
 // address: 0x20df40

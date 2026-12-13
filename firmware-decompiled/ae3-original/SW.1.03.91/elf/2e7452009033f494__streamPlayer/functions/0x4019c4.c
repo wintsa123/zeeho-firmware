@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 fopen、awstreamplayer::AWStreamPlayer::create 的调用。
 // rea decompile_all
 // name: h264Test
 // address: 0x4019c4

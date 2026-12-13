@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QMutex::lock、QThread::currentThread 的调用。
 // rea decompile_all
 // name: QThreadStorageData::finish
 // address: 0x1a97b4

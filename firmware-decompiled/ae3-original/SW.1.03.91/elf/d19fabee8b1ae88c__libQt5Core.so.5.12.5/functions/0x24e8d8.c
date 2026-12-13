@@ -1,3 +1,4 @@
+// 功能：QBuffer：读取 数据。
 // rea decompile_all
 // name: QBuffer::readData
 // address: 0x24e8d8

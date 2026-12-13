@@ -1,3 +1,4 @@
+// 功能：构造 string 对象。
 // rea decompile_all
 // name: std::string::string<char_const*>
 // address: 0x1d5e08

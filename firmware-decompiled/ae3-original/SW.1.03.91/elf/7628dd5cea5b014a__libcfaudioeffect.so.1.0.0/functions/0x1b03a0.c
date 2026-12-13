@@ -1,3 +1,4 @@
+// 功能：将调用转交给 reflect32。
 // rea decompile_all
 // name: CRC32::reflect32
 // address: 0x1b03a0

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 snd_lib_error_set_handler。
 // rea decompile_all
 // name: <EXTERNAL>::snd_lib_error_set_handler
 // address: 0x101150

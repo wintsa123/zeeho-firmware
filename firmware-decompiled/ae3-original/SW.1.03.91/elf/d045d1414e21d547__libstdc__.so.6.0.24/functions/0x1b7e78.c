@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::locale::_Impl::_M_install_facet 的调用。
 // rea decompile_all
 // name: FUN_001b7e78
 // address: 0x1b7e78

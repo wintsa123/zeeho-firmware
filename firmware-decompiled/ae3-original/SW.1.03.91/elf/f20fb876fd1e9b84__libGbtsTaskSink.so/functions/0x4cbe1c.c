@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrPanic、CsrSchedMessagePut 的调用。
 // rea decompile_all
 // name: DM_SendMessage
 // address: 0x4cbe1c

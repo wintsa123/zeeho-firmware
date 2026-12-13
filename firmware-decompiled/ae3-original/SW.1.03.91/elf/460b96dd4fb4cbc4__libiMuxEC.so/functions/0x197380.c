@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ssl_get_server_send_pkey，不传入参数。
 // rea decompile_all
 // name: ssl_get_server_send_pkey
 // address: 0x197380

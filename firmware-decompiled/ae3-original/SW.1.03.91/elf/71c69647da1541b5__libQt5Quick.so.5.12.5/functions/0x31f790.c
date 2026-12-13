@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(int *)(*(long *)(this + 8) + 0x144) != 0 的值。
 // rea decompile_all
 // name: QQuickMouseArea::pressed
 // address: 0x31f790

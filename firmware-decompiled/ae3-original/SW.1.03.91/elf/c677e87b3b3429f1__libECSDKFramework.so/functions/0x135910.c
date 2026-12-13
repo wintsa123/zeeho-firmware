@@ -1,3 +1,4 @@
+// 功能：构造 ECMutex 对象。
 // rea decompile_all
 // name: ECMutex::ECMutex
 // address: 0x135910

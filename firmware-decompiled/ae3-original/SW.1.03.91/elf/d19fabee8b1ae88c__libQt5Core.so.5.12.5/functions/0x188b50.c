@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sibling。
 // rea decompile_all
 // name: QPersistentModelIndex::sibling
 // address: 0x188b50

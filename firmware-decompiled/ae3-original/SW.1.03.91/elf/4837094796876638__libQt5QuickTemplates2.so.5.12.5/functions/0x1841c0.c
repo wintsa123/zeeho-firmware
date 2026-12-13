@@ -1,3 +1,4 @@
+// 功能：将调用转交给 title。
 // rea decompile_all
 // name: QQuickDialog::title
 // address: 0x1841c0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtScIgnorePendingMessages，不传入参数。
 // rea decompile_all
 // name: CsrBtScIgnorePendingMessages
 // address: 0x244820

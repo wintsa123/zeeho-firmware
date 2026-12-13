@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_dump_details，不传入参数。
 // rea decompile_all
 // name: rtnl_tc_dump_details
 // address: 0x11a5d0

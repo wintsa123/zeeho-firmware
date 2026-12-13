@@ -1,3 +1,4 @@
+// 功能：将调用转交给 whenCollidingWithChanged。
 // rea decompile_all
 // name: QQuickParticleAffector::whenCollidingWithChanged
 // address: 0x11e220

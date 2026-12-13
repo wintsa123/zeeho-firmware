@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrDirGetCurrentWorkingDir、CsrUtf8StrNCpyZero 的调用。
 // rea decompile_all
 // name: CsrBtGetCwd
 // address: 0x34f51c

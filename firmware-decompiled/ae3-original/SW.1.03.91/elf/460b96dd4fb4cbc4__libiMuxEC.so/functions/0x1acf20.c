@@ -1,3 +1,4 @@
+// 功能：返回表达式 ZEXT116(param_2) << 0x40 的值。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::have_usb_device
 // address: 0x1acf20

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QPen::setJoinStyle、QPen::setMiterLimit 的调用。
 // rea decompile_all
 // name: FUN_00118abc
 // address: 0x118abc

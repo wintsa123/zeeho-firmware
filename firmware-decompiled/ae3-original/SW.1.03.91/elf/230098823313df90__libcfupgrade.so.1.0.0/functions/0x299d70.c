@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 UpgradeStatus、_UpgradeStatus_mmi__upgrade__IUpgradeComponent_________ 的调用。
 // rea decompile_all
 // name: (mmi::upgrade::IUpgradeComponent::**std::uninitialized_copy<std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>(std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,std::move_iterator<UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()>,UpgradeStatus(mmi::upgrade::IUpgradeComponent::**)()))
 // address: 0x299d70

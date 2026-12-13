@@ -1,3 +1,4 @@
+// 功能：LicenseManager：停止 PXCCheck。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::stopPXCCheck
 // address: 0x1eee10

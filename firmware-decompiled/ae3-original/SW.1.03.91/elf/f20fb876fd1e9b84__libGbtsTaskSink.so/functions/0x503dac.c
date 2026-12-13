@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtUtilBllGetEntryPtrFromIndexEx 的调用。
 // rea decompile_all
 // name: CsrBtUtilSdrInsertLocalServerChannel
 // address: 0x503dac

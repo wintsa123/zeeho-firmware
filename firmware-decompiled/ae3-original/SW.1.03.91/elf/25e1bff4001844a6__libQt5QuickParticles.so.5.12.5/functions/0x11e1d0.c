@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickOpenGLShaderEffectCommon::sourceDestroyed。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickOpenGLShaderEffectCommon::sourceDestroyed
 // address: 0x11e1d0

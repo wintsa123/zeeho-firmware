@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QV4::Object::virtualDeleteProperty 的调用。
 // rea decompile_all
 // name: FUN_0027eb6c
 // address: 0x27eb6c

@@ -1,3 +1,4 @@
+// 功能：读取 autoconnect。
 // rea decompile_all
 // name: read_autoconnect
 // address: 0x250500

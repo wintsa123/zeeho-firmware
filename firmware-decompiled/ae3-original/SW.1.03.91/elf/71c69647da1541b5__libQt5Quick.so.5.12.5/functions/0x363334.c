@@ -1,3 +1,4 @@
+// 功能：构造 QQuickTableView 对象。
 // rea decompile_all
 // name: QQuickTableView::QQuickTableView
 // address: 0x363334

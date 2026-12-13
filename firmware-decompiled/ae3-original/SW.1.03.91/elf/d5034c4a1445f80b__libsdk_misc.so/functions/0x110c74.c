@@ -1,3 +1,4 @@
+// 功能：String8：读取 Utf32At。
 // rea decompile_all
 // name: android::String8::getUtf32At
 // address: 0x110c74

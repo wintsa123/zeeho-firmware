@@ -1,3 +1,4 @@
+// 功能：构造 _Tuple_impl 对象。
 // rea decompile_all
 // name: std::_Tuple_impl<2ul,std::__cxx11::string>::_Tuple_impl<std::__cxx11::string>
 // address: 0x128e50

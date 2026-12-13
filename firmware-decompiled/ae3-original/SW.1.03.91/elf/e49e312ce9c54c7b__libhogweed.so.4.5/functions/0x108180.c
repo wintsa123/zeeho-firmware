@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 nettle_buffer_space。
 // rea decompile_all
 // name: <EXTERNAL>::nettle_buffer_space
 // address: 0x108180

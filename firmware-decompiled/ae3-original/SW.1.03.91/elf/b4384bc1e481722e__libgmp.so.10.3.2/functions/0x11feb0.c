@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gmpz_out_str、__gmpz_cmp_ui 的调用。
 // rea decompile_all
 // name: __gmpq_out_str
 // address: 0x11feb0

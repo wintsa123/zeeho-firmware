@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finishNewDatum。
 // rea decompile_all
 // name: QQuickParticleSystem::finishNewDatum
 // address: 0x11cca0

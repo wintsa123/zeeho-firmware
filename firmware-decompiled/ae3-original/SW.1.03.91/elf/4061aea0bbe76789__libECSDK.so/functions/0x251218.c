@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 base64Decode、decryptData 的调用。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::decryptBase64String
 // address: 0x251218

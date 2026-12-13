@@ -1,3 +1,4 @@
+// 功能：QQuickWindowPrivate：检查 IfDoubleTapped。
 // rea decompile_all
 // name: QQuickWindowPrivate::checkIfDoubleTapped
 // address: 0x205cb0

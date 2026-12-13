@@ -1,3 +1,4 @@
+// 功能：AEvent：读取 EventType。
 // rea decompile_all
 // name: AEvent::getEventType
 // address: 0x138680

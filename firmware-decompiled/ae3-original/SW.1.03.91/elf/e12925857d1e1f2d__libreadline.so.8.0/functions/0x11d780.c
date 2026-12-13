@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _rl_replace_text、_rl_fix_point 的调用。
 // rea decompile_all
 // name: FUN_0011d780
 // address: 0x11d780

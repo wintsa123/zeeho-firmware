@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 ContentWidth。
 // rea decompile_all
 // name: QQuickFlickable::setContentWidth
 // address: 0x203ba0

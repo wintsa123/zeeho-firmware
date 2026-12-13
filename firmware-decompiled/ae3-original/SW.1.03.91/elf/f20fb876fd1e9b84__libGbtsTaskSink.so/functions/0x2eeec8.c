@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: a2dp_register_remote_sink_read_data_callback
 // address: 0x2eeec8

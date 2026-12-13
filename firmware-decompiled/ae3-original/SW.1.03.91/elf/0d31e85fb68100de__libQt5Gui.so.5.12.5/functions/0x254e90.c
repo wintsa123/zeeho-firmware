@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QPixmapCache::setCacheLimit。
 // rea decompile_all
 // name: FUN_00254e90
 // address: 0x254e90

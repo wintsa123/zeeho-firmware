@@ -1,3 +1,4 @@
+// 功能：读取 exitstat。
 // rea decompile_all
 // name: get_exitstat
 // address: 0x464250

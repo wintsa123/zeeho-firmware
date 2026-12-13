@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_002be038 的值。
 // rea decompile_all
 // name: std::system_category
 // address: 0x19dfe0

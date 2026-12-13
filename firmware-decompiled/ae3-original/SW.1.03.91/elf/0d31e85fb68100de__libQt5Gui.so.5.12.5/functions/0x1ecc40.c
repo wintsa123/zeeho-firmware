@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLPaintDevice 对象。
 // rea decompile_all
 // name: QOpenGLPaintDevice::QOpenGLPaintDevice
 // address: 0x1ecc40

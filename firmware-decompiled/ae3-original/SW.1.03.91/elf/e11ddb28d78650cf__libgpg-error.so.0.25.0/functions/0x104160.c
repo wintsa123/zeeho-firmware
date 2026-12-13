@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gpg_err_code_to_errno，不传入参数。
 // rea decompile_all
 // name: gpg_err_code_to_errno
 // address: 0x104160

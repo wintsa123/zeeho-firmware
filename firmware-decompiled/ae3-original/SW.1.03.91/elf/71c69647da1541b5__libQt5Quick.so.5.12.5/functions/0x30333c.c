@@ -1,3 +1,4 @@
+// 功能：QQuickTextInput：设置 OverwriteMode。
 // rea decompile_all
 // name: QQuickTextInput::setOverwriteMode
 // address: 0x30333c

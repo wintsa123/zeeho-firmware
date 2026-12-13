@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 QTAvailable。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setQTAvailable
 // address: 0x1e8f00

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ap_get_bt_conf_path、fopen 的调用。
 // rea decompile_all
 // name: config_init
 // address: 0x256908

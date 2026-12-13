@@ -1,3 +1,4 @@
+// 功能：LogUpload：读取 Instance。
 // rea decompile_all
 // name: mmi::log::LogUpload::getInstance
 // address: 0x16d974

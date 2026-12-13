@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtCmLeUnlockSmQueueReq_struct、CsrBtCmPutMessageDownstream 的调用。
 // rea decompile_all
 // name: CsrBtGattConnFsmBredrCancelled
 // address: 0x582588

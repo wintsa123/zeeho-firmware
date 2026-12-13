@@ -1,3 +1,4 @@
+// 功能：QQuickButton：判断是否为 Flat。
 // rea decompile_all
 // name: QQuickButton::isFlat
 // address: 0x194c80

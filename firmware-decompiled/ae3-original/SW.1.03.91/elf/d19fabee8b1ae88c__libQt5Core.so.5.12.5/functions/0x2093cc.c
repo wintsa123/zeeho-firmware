@@ -1,3 +1,4 @@
+// 功能：QTimeLine：设置 Direction。
 // rea decompile_all
 // name: QTimeLine::setDirection
 // address: 0x2093cc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 free_stream。
 // rea decompile_all
 // name: free_stream
 // address: 0x103af0

@@ -1,3 +1,4 @@
+// 功能：QPainter：设置 ClipPath。
 // rea decompile_all
 // name: QPainter::setClipPath
 // address: 0x339b4c

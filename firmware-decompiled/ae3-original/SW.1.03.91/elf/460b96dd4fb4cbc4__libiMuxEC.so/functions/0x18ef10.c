@@ -1,3 +1,4 @@
+// 功能：将调用转交给 OBJ_cleanup，不传入参数。
 // rea decompile_all
 // name: OBJ_cleanup
 // address: 0x18ef10

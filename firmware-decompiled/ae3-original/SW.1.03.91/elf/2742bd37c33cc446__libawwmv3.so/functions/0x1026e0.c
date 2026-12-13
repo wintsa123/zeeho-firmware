@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Vc1DecPicLayerGetQuantizer。
 // rea decompile_all
 // name: Vc1DecPicLayerGetQuantizer
 // address: 0x1026e0

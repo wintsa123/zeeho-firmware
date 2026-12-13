@@ -1,3 +1,4 @@
+// 功能：发出 QQuickStochasticEngine 的 globalGoalChanged 信号。
 // rea decompile_all
 // name: QQuickStochasticEngine::globalGoalChanged
 // address: 0x385400

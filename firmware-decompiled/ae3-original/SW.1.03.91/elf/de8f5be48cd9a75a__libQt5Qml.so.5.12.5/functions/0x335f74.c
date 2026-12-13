@@ -1,3 +1,4 @@
+// 功能：QQmlObjectModel：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QQmlObjectModel::metaObject
 // address: 0x335f74

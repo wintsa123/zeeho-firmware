@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EVP_MD_meth_new、EVP_MD_meth_set_result_size 的调用。
 // rea decompile_all
 // name: FUN_00211220
 // address: 0x211220

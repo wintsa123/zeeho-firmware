@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isCDATA。
 // rea decompile_all
 // name: QXmlStreamReader::isCDATA
 // address: 0x189690

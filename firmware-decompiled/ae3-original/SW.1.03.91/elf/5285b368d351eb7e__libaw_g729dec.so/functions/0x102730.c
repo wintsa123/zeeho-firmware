@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Pow2，不传入参数。
 // rea decompile_all
 // name: Pow2
 // address: 0x102730

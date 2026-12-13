@@ -1,3 +1,4 @@
+// 功能：_Vector_base：取得元素分配器。
 // rea decompile_all
 // name: std::_Vector_base<mmi::cp::CpWaitItem,std::allocator<mmi::cp::CpWaitItem>>::_M_get_Tp_allocator
 // address: 0x20d0a0

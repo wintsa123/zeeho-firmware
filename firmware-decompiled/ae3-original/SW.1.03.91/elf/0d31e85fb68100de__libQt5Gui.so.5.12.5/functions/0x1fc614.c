@@ -1,3 +1,4 @@
+// 功能：QWindowSystemInterface：处理 WindowActivated。
 // rea decompile_all
 // name: QWindowSystemInterface::handleWindowActivated<QWindowSystemInterface::DefaultDelivery>
 // address: 0x1fc614

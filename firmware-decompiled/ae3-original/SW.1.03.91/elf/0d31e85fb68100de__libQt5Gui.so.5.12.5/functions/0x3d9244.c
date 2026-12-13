@@ -1,3 +1,4 @@
+// 功能：QTextImageHandler：返回 Qt 元对象信息。
 // rea decompile_all
 // name: QTextImageHandler::metaObject
 // address: 0x3d9244

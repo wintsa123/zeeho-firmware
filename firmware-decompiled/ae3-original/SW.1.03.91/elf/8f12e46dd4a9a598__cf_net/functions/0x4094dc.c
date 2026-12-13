@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 mmi_net 日志“netManager service started.”。
 // rea decompile_all
 // name: FUN_004094dc
 // address: 0x4094dc

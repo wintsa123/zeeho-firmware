@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])(*(long *)this + 0x28) 的值。
 // rea decompile_all
 // name: QImageReader::clipRect
 // address: 0x245368

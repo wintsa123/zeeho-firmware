@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、kbase_ipa_sum_all_shader_cores 的调用。
 // rea decompile_all
 // name: FUN_0012db18
 // address: 0x12db18

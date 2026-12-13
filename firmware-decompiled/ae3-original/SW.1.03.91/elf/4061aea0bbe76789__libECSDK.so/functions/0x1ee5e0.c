@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadOTAupdateReport。
 // rea decompile_all
 // name: CarbitECSDK::NetworkOTA::uploadOTAupdateReport
 // address: 0x1ee5e0

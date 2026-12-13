@@ -1,3 +1,4 @@
+// 功能：Config：设置 FloatPrecision。
 // rea decompile_all
 // name: libconfig::Config::setFloatPrecision
 // address: 0x10d84c

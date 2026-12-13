@@ -1,3 +1,4 @@
+// 功能：SystemManagerService：通知 ChannelStatusUpdate。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::notifyChannelStatusUpdate
 // address: 0x1817b0

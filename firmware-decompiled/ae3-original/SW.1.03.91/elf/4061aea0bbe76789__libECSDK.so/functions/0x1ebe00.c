@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _M_reallocate_map。
 // rea decompile_all
 // name: std::deque<CarbitECSDK::ABuffer*,std::allocator<CarbitECSDK::ABuffer*>>::_M_reallocate_map
 // address: 0x1ebe00

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ordinaryToPrimitive。
 // rea decompile_all
 // name: QV4::RuntimeHelpers::ordinaryToPrimitive
 // address: 0x1ae810

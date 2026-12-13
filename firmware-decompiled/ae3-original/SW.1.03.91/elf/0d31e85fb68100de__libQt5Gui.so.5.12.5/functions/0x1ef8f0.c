@@ -1,3 +1,4 @@
+// 功能：将调用转交给 end。
 // rea decompile_all
 // name: QPainter::end
 // address: 0x1ef8f0

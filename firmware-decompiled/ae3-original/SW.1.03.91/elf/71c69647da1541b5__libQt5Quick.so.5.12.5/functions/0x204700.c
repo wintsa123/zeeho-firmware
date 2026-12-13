@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextEngine::resetFontEngineCache。
 // rea decompile_all
 // name: <EXTERNAL>::QTextEngine::resetFontEngineCache
 // address: 0x204700

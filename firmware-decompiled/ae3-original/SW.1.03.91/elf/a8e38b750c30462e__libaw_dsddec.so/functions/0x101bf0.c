@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gcd，不传入参数。
 // rea decompile_all
 // name: gcd
 // address: 0x101bf0

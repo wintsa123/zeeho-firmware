@@ -1,3 +1,4 @@
+// 功能：构造 QPainterState 对象。
 // rea decompile_all
 // name: QPainterState::QPainterState
 // address: 0x1e60d0

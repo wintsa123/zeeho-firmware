@@ -1,3 +1,4 @@
+// 功能：处理 A2dpStatusInd。
 // rea decompile_all
 // name: handleA2dpStatusInd
 // address: 0x2eff3c

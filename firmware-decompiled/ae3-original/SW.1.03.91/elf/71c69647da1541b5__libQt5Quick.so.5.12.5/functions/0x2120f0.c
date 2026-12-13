@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：设置 SynchronousDrag。
 // rea decompile_all
 // name: QQuickFlickable::setSynchronousDrag
 // address: 0x2120f0

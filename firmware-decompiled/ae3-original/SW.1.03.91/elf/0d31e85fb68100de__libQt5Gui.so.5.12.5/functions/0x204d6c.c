@@ -1,3 +1,4 @@
+// 功能：QSurfaceFormat：设置 MajorVersion。
 // rea decompile_all
 // name: QSurfaceFormat::setMajorVersion
 // address: 0x204d6c

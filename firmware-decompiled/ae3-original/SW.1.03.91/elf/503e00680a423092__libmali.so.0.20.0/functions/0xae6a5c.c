@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 std::__detail::_List_node_base::swap 的调用。
 // rea decompile_all
 // name: FUN_00ae6a5c
 // address: 0xae6a5c

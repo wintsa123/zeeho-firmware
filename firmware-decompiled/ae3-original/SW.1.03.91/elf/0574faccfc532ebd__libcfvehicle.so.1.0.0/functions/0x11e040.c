@@ -1,3 +1,4 @@
+// 功能：析构 VehicleInfoManager 对象。
 // rea decompile_all
 // name: mmi::vehicle::VehicleInfoManager::~VehicleInfoManager
 // address: 0x11e040

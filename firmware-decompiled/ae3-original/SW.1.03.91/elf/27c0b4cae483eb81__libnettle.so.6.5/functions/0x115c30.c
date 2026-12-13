@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_write_le32、nettle_md4_init 的调用。
 // rea decompile_all
 // name: nettle_md4_digest
 // address: 0x115c30

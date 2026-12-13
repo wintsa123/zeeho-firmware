@@ -1,3 +1,4 @@
+// 功能：QQuickItem：设置 ImplicitWidth。
 // rea decompile_all
 // name: QQuickItem::setImplicitWidth
 // address: 0x20e7c0

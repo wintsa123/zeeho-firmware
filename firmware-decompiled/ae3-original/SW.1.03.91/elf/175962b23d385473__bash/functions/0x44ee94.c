@@ -1,3 +1,4 @@
+// 功能：设置 signal_handler。
 // rea decompile_all
 // name: set_signal_handler
 // address: 0x44ee94

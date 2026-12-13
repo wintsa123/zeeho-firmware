@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ecQueue_create_limited。
 // rea decompile_all
 // name: ecQueue_create
 // address: 0x2b6058

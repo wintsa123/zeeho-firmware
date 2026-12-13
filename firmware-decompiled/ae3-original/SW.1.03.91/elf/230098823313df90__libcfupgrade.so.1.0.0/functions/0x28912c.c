@@ -1,3 +1,4 @@
+// 功能：new_allocator：在指定位置构造对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::__future_base::_State_baseV2>::construct<std::__future_base::_State_baseV2>
 // address: 0x28912c

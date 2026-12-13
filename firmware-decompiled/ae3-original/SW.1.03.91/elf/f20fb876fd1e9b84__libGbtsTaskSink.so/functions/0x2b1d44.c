@@ -1,3 +1,4 @@
+// 功能：启动 ConnectingAvrcp。
 // rea decompile_all
 // name: startConnectingAvrcp
 // address: 0x2b1d44

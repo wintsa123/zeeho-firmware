@@ -1,3 +1,4 @@
+// 功能：QPageLayout：设置 Margins。
 // rea decompile_all
 // name: QPageLayout::setMargins
 // address: 0x1eac20

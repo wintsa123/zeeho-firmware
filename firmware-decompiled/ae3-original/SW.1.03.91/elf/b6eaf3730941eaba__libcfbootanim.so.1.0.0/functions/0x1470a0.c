@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::boot_animation::BootAnimationRpcRequestHandler,std::allocator<mmi::boot_animation::BootAnimationRpcRequestHandler>,mmi::boot_animation::BootAnimationService*>
 // address: 0x1470a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00428e44。
 // rea decompile_all
 // name: print_case_command_head
 // address: 0x42a1d8

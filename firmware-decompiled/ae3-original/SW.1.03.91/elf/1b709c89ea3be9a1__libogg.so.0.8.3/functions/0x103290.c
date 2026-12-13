@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 oggpackB_write 的调用。
 // rea decompile_all
 // name: oggpackB_writealign
 // address: 0x103290

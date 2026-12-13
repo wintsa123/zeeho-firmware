@@ -1,3 +1,4 @@
+// 功能：allocator_traits：在指定位置构造对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::weak_ptr<mmi::notification::INotificationListener2>>>::construct<std::weak_ptr<mmi::notification::INotificationListener2>,std::weak_ptr<mmi::notification::INotificationListener2>>
 // address: 0x1a33f4

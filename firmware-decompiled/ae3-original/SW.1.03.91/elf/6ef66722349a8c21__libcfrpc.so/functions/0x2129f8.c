@@ -1,3 +1,4 @@
+// 功能：构造 allocator 对象。
 // rea decompile_all
 // name: std::allocator<asio::execution_context::allocator_impl<std::allocator<void>>>::allocator<void>
 // address: 0x2129f8

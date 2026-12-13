@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 OtaData 日志“switchUpgradeFailedPage”。
 // rea decompile_all
 // name: FUN_005bb870
 // address: 0x5bb870

@@ -1,3 +1,4 @@
+// 功能：构造 NetworkLicense 对象。
 // rea decompile_all
 // name: CarbitECSDK::NetworkLicense::NetworkLicense
 // address: 0x1eed30

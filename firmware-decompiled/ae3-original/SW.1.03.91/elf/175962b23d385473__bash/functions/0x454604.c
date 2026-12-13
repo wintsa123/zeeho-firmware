@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00454374。
 // rea decompile_all
 // name: array_value
 // address: 0x454604

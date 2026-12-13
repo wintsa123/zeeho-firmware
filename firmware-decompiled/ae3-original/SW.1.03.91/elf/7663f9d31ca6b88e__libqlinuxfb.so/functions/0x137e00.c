@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见查找子串的操作。
 // rea decompile_all
 // name: FUN_00137e00
 // address: 0x137e00

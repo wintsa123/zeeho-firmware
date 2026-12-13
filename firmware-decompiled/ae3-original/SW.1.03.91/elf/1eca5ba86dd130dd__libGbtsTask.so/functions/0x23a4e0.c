@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ancs_gattAppClearHandles，不传入参数。
 // rea decompile_all
 // name: ancs_gattAppClearHandles
 // address: 0x23a4e0

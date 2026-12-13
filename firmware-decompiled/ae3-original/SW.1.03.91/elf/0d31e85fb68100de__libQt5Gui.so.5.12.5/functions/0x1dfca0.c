@@ -1,3 +1,4 @@
+// 功能：将调用转交给 maximumTouchPoints。
 // rea decompile_all
 // name: QTouchDevice::maximumTouchPoints
 // address: 0x1dfca0

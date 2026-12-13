@@ -1,3 +1,4 @@
+// 功能：VehicleControllerManagerService：处理 SpeedInfo。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerManagerService::handleSpeedInfo
 // address: 0x1b4a68

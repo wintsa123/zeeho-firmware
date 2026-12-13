@@ -1,3 +1,4 @@
+// 功能：调用 StreamManagerAddStream 并返回其结果。
 // rea decompile_all
 // name: StreamManagerAddStream
 // address: 0x1078c0

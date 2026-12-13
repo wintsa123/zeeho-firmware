@@ -1,3 +1,4 @@
+// 功能：将调用转交给 keys。
 // rea decompile_all
 // name: QPlatformIntegrationFactory::keys
 // address: 0x1e57d0

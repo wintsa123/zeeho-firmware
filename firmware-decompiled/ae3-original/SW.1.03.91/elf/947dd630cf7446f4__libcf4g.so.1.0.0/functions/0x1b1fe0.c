@@ -1,3 +1,4 @@
+// 功能：FourGHandler：处理 MessageReceived 事件。
 // rea decompile_all
 // name: mmi::four_g::FourGHandler::onMessageReceived
 // address: 0x1b1fe0

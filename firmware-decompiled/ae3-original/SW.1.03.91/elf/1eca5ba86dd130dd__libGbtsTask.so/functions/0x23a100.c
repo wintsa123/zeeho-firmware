@@ -1,3 +1,4 @@
+// 功能：处理 AvSecurityControlCfm。
 // rea decompile_all
 // name: handleAvSecurityControlCfm
 // address: 0x23a100

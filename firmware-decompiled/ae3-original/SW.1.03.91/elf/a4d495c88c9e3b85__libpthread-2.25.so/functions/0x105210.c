@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 __call_tls_dtors。
 // rea decompile_all
 // name: <EXTERNAL>::__call_tls_dtors
 // address: 0x105210

@@ -1,3 +1,4 @@
+// 功能：构造 _Sp_counted_ptr_inplace 对象。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::utils::CFSharedState<std::__cxx11::string>,std::allocator<mmi::utils::CFSharedState<std::__cxx11::string>>,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr_inplace<std::shared_ptr<mmi::utils::CFTaskRunner>&>
 // address: 0x294f30

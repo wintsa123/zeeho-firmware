@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: ConvertUTF8PstringToRFC1034HostLabel
 // address: 0x28bb38

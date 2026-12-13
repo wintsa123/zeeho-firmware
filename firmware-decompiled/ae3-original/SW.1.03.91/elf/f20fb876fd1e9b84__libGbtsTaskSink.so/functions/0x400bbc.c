@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 CsrBtCmL2caConftabFlushTo。
 // rea decompile_all
 // name: FUN_00400bbc
 // address: 0x400bbc

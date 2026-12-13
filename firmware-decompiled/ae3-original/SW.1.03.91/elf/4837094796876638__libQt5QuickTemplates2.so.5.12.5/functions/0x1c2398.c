@@ -1,3 +1,4 @@
+// 功能：QQuickScrollIndicator：设置 MinimumSize。
 // rea decompile_all
 // name: QQuickScrollIndicator::setMinimumSize
 // address: 0x1c2398

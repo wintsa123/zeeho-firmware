@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 L2CA_DataWriteReqEx 的调用。
 // rea decompile_all
 // name: sds_fn_datawrite_cfm
 // address: 0x4b7fa8

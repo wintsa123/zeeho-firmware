@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_ctl_hw_open、sprintf 的调用。
 // rea decompile_all
 // name: snd_rawmidi_hw_open
 // address: 0x19a578

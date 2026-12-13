@@ -1,3 +1,4 @@
+// 功能：将调用转交给 insertOrRemoveRows，不传入参数。
 // rea decompile_all
 // name: QGridLayoutItem::insertOrRemoveRows
 // address: 0x1eecf0

@@ -1,3 +1,4 @@
+// 功能：调用 RAND_set_rand_method 并返回其结果。
 // rea decompile_all
 // name: RAND_set_rand_method
 // address: 0x18e990

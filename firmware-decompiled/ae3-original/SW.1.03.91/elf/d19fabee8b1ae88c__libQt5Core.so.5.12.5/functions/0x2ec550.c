@@ -1,3 +1,4 @@
+// 功能：QSocketNotifier：判断是否为 启用状态。
 // rea decompile_all
 // name: QSocketNotifier::isEnabled
 // address: 0x2ec550

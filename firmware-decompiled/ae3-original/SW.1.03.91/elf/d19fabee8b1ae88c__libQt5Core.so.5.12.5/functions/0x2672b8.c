@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QString::toLatin1_helper、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: FUN_002672b8
 // address: 0x2672b8

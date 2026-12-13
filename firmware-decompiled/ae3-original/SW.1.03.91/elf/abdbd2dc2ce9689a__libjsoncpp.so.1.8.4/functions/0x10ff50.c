@@ -1,3 +1,4 @@
+// 功能：析构 pair 对象。
 // rea decompile_all
 // name: std::pair<Json::Value::CZString_const,Json::Value>::~pair
 // address: 0x10ff50

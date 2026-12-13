@@ -1,3 +1,4 @@
+// 功能：将调用转交给 MP3FFEndCheck，不传入参数。
 // rea decompile_all
 // name: MP3FFEndCheck
 // address: 0x1025e0

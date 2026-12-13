@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 procps_linux_version。
 // rea decompile_all
 // name: <EXTERNAL>::procps_linux_version
 // address: 0x402320

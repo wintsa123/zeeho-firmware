@@ -1,3 +1,4 @@
+// 功能：QQuickStochasticEngine：更新 Sprites。
 // rea decompile_all
 // name: QQuickStochasticEngine::updateSprites
 // address: 0x386ee0

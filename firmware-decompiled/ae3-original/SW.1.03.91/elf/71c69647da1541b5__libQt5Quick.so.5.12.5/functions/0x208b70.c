@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QStyleHints::passwordMaskDelay。
 // rea decompile_all
 // name: <EXTERNAL>::QStyleHints::passwordMaskDelay
 // address: 0x208b70

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlBinding::update。
 // rea decompile_all
 // name: FUN_00313294
 // address: 0x313294

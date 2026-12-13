@@ -1,3 +1,4 @@
+// 功能：将调用转交给 windowPropertyChanged。
 // rea decompile_all
 // name: QPlatformNativeInterface::windowPropertyChanged
 // address: 0x1e6090

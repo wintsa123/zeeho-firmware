@@ -1,3 +1,4 @@
+// 功能：析构 QOpenGLCustomShaderStage 对象。
 // rea decompile_all
 // name: QOpenGLCustomShaderStage::~QOpenGLCustomShaderStage
 // address: 0x3b171c

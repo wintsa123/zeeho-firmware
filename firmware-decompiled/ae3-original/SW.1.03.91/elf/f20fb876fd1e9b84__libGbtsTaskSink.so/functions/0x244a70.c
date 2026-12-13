@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvAppSuspendReq_struct，不传入参数。
 // rea decompile_all
 // name: CsrBtAvAppSuspendReq_struct
 // address: 0x244a70

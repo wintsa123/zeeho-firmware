@@ -1,3 +1,4 @@
+// 功能：发出 Ate 的 isAteChanged 信号。
 // rea decompile_all
 // name: Ate::isAteChanged
 // address: 0x6b8cf0

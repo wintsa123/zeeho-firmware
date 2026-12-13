@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::_Construct<std::weak_ptr<mmi::imu::IIMUObserver>,std::weak_ptr<mmi::imu::IIMUObserver>>
 // address: 0x129a50

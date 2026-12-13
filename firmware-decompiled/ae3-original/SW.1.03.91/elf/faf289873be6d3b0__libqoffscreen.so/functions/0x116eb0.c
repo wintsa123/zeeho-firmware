@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QPlatformWindow::propagateSizeHints。
 // rea decompile_all
 // name: <EXTERNAL>::QPlatformWindow::propagateSizeHints
 // address: 0x116eb0

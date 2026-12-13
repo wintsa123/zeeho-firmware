@@ -1,3 +1,4 @@
+// 功能：析构 HwDisplay 对象。
 // rea decompile_all
 // name: android::HwDisplay::~HwDisplay
 // address: 0x102dec

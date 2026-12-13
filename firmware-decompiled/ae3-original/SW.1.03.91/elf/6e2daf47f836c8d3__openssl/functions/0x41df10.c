@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SSL_waiting_for_async。
 // rea decompile_all
 // name: <EXTERNAL>::SSL_waiting_for_async
 // address: 0x41df10

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 FT_MulFix、FT_Outline_EmboldenXY 的调用。
 // rea decompile_all
 // name: FT_GlyphSlot_Embolden
 // address: 0x12a988

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 PKCS12_mac_present。
 // rea decompile_all
 // name: <EXTERNAL>::PKCS12_mac_present
 // address: 0x419e70

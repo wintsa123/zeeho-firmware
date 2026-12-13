@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 0x18) + 0x210) 的值。
 // rea decompile_all
 // name: QRasterPaintEngine::rasterBuffer
 // address: 0x32a518

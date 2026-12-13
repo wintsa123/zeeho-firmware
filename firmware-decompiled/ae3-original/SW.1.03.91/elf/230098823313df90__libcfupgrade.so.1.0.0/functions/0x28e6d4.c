@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 HaveUpgradeMsg。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getHaveUpgradeMsg
 // address: 0x28e6d4

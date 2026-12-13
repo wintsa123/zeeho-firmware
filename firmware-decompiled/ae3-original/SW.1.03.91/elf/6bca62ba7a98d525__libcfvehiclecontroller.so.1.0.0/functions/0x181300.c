@@ -1,3 +1,4 @@
+// 功能：析构 HeartService 对象。
 // rea decompile_all
 // name: HeartService::~HeartService
 // address: 0x181300

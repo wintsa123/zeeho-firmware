@@ -1,3 +1,4 @@
+// 功能：将调用转交给 render。
 // rea decompile_all
 // name: QQuickItemGrabResult::render
 // address: 0x2124b0

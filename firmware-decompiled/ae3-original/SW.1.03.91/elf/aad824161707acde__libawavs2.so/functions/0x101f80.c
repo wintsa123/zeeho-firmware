@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Avs2ResetMvBuf。
 // rea decompile_all
 // name: Avs2ResetMvBuf
 // address: 0x101f80

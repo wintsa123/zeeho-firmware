@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 getc_unlocked 的调用。
 // rea decompile_all
 // name: FUN_00423318
 // address: 0x423318

@@ -1,3 +1,4 @@
+// 功能：构造 QQuickScrollBar 对象。
 // rea decompile_all
 // name: QQuickScrollBar::QQuickScrollBar
 // address: 0x1c02a4

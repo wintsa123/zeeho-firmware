@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ASN1_item_d2i。
 // rea decompile_all
 // name: d2i_ADMISSION_SYNTAX
 // address: 0x284e08

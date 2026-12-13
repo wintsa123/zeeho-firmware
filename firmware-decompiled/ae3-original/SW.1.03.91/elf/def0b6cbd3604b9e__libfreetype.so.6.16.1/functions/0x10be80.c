@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FT_Set_Pixel_Sizes，不传入参数。
 // rea decompile_all
 // name: FT_Set_Pixel_Sizes
 // address: 0x10be80

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QTextFrame::lastPosition。
 // rea decompile_all
 // name: <EXTERNAL>::QTextFrame::lastPosition
 // address: 0x20a440

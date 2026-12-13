@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 count 的调用。
 // rea decompile_all
 // name: std::chrono::__duration_cast_impl<std::chrono::duration<long,std::ratio<1l,1l>>,std::ratio<1l,1000000000l>,long,true,false>::__cast<long,std::ratio<1l,1000000000l>>
 // address: 0x1635f4

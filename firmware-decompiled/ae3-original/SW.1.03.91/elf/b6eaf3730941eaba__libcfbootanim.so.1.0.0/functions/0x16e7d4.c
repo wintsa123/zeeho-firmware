@@ -1,3 +1,4 @@
+// 功能：构造 shared_ptr 对象。
 // rea decompile_all
 // name: std::shared_ptr<mmi::utils::ICFRpcClientListener>::shared_ptr<mmi::boot_animation::BootAnimationManagerRpcClientListener,void>
 // address: 0x16e7d4

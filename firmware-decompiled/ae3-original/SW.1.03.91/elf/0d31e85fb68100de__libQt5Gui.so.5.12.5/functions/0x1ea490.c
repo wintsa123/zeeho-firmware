@@ -1,3 +1,4 @@
+// 功能：QFontDatabase：移除 AllApplicationFonts。
 // rea decompile_all
 // name: QFontDatabase::removeAllApplicationFonts
 // address: 0x1ea490

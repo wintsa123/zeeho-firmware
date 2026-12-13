@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00313860。
 // rea decompile_all
 // name: eglCreatePbufferSurface
 // address: 0x311c00

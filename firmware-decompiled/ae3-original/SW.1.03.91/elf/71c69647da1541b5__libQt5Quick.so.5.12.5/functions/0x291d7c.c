@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QThread::currentThread、QMessageLogger::debug 的调用。
 // rea decompile_all
 // name: FUN_00291d7c
 // address: 0x291d7c

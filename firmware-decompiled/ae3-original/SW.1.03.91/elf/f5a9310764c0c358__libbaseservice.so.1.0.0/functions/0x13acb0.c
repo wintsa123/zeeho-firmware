@@ -1,3 +1,4 @@
+// 功能：析构 allocator 对象。
 // rea decompile_all
 // name: std::allocator<std::vector<unsigned_int,std::allocator<unsigned_int>>>::~allocator
 // address: 0x13acb0

@@ -1,3 +1,4 @@
+// 功能：QQuickRectangle：重置 Gradient。
 // rea decompile_all
 // name: QQuickRectangle::resetGradient
 // address: 0x205f40

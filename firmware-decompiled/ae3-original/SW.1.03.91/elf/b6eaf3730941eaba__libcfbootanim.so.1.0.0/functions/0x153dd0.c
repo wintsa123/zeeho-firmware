@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00153a3c。
 // rea decompile_all
 // name: stbi_zlib_decode_noheader_buffer
 // address: 0x153dd0

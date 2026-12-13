@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_1 < 0x7ffffff0。
 // rea decompile_all
 // name: AudioWAVaw_malloc
 // address: 0x1091a0

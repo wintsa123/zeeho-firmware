@@ -1,3 +1,4 @@
+// 功能：ThemeRpcClientListener：处理 Notify 事件。
 // rea decompile_all
 // name: mmi::theme::ThemeRpcClientListener::onNotify
 // address: 0x151910

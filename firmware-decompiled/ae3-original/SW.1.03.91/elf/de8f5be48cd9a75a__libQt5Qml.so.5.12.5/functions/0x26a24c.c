@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 MemoryManager::allocData、IdentifierTable::asPropertyKeyImpl 的调用。
 // rea decompile_all
 // name: QV4::Heap::Module::init
 // address: 0x26a24c

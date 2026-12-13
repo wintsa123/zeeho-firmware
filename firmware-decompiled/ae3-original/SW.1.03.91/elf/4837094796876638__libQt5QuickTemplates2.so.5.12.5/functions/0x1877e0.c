@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFocusEvent::reason。
 // rea decompile_all
 // name: <EXTERNAL>::QFocusEvent::reason
 // address: 0x1877e0

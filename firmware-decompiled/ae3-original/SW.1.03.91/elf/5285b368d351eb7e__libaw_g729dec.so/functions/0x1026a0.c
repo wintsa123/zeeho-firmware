@@ -1,3 +1,4 @@
+// 功能：将调用转交给 Dot_Product，不传入参数。
 // rea decompile_all
 // name: Dot_Product
 // address: 0x1026a0

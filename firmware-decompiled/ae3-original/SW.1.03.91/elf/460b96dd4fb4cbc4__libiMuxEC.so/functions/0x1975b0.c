@@ -1,3 +1,4 @@
+// 功能：调用 BIO_next 并返回其结果。
 // rea decompile_all
 // name: BIO_next
 // address: 0x1975b0

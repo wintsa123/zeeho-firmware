@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sungetc。
 // rea decompile_all
 // name: std::wstreambuf::sungetc
 // address: 0x198860

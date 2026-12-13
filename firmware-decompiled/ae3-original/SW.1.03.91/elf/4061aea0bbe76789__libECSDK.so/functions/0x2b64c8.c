@@ -1,3 +1,4 @@
+// 功能：启动 Timer。
 // rea decompile_all
 // name: startTimer
 // address: 0x2b64c8

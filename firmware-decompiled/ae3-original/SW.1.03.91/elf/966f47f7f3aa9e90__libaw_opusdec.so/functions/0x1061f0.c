@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ec_dec_bits，不传入参数。
 // rea decompile_all
 // name: ec_dec_bits
 // address: 0x1061f0

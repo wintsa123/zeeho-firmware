@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_handle_value_cfm，不传入参数。
 // rea decompile_all
 // name: att_handle_value_cfm
 // address: 0x236610

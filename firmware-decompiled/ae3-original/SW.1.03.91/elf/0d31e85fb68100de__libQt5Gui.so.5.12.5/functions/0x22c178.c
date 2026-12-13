@@ -1,3 +1,4 @@
+// 功能：QPlatformServices：打开 Url。
 // rea decompile_all
 // name: QPlatformServices::openUrl
 // address: 0x22c178

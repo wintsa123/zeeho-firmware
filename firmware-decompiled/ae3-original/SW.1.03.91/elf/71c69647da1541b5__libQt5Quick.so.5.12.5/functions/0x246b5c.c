@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、QString::resize 的调用。
 // rea decompile_all
 // name: FUN_00246b5c
 // address: 0x246b5c

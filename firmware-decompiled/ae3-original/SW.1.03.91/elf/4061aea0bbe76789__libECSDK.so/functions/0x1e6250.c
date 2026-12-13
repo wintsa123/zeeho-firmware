@@ -1,3 +1,4 @@
+// 功能：将调用转交给 adb_commandline。
 // rea decompile_all
 // name: adb_commandline
 // address: 0x1e6250

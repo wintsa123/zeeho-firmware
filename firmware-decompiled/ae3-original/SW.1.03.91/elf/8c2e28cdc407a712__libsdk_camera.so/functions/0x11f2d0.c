@@ -1,3 +1,4 @@
+// 功能：调用 size 并返回其结果。
 // rea decompile_all
 // name: android::KeyedVector<android::String8,_android::String8>::size
 // address: 0x11f2d0

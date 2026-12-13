@@ -1,3 +1,4 @@
+// 功能：QQuickShaderEffectSource：更新 PaintNode。
 // rea decompile_all
 // name: QQuickShaderEffectSource::updatePaintNode
 // address: 0x379438

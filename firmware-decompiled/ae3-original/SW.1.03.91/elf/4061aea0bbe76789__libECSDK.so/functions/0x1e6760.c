@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8size，不传入参数。
 // rea decompile_all
 // name: utf8size
 // address: 0x1e6760

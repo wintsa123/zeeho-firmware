@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ioctl、calloc 的调用。
 // rea decompile_all
 // name: mixer_ctl_get_elem_info
 // address: 0x401fcc

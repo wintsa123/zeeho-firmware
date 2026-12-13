@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 log、QString::toLocal8Bit_helper 的调用。
 // rea decompile_all
 // name: QQuickGenericShaderEffect::shaderCodePrepared
 // address: 0x37cf70

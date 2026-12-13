@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strncmp、qsort 的调用。
 // rea decompile_all
 // name: FUN_0012c17c
 // address: 0x12c17c

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaObjectBuilder::QMetaObjectBuilder。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaObjectBuilder::QMetaObjectBuilder
 // address: 0x1b2430

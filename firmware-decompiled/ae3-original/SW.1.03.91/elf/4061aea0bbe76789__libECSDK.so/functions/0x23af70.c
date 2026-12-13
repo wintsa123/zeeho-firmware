@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 LightningBindApp。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setLightningBindApp
 // address: 0x23af70

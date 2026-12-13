@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dbgprintf、startMainQueue 的调用。
 // rea decompile_all
 // name: FUN_00431da8
 // address: 0x431da8

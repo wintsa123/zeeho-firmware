@@ -1,3 +1,4 @@
+// 功能：读取 prog_memory。
 // rea decompile_all
 // name: get_prog_memory
 // address: 0x2b5e68

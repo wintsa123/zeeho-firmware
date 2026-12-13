@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 strlen、_nc_safe_strcat 的调用。
 // rea decompile_all
 // name: FUN_0011a084
 // address: 0x11a084

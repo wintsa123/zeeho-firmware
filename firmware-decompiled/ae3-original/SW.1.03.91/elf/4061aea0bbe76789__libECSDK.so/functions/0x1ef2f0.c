@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 OsVersion。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setOsVersion
 // address: 0x1ef2f0

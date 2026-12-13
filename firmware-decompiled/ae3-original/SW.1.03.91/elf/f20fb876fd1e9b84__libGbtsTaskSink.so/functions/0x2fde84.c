@@ -1,3 +1,4 @@
+// 功能：读取 HfHsString。
 // rea decompile_all
 // name: getHfHsString
 // address: 0x2fde84

@@ -1,3 +1,4 @@
+// 功能：DataLinkManager：发送 数据。
 // rea decompile_all
 // name: mmi::datalink::DataLinkManager::sendData
 // address: 0x10b218

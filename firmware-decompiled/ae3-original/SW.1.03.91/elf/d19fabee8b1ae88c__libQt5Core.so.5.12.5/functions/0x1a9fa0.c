@@ -1,3 +1,4 @@
+// 功能：析构 QWaitCondition 对象。
 // rea decompile_all
 // name: QWaitCondition::~QWaitCondition
 // address: 0x1a9fa0

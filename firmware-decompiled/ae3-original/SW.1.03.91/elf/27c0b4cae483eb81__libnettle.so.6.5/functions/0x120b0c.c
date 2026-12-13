@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_00120a8c。
 // rea decompile_all
 // name: _nettle_umac_poly64
 // address: 0x120b0c

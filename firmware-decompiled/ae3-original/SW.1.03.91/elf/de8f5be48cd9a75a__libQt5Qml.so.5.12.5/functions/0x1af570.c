@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaPropertyBuilder::setConstant。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaPropertyBuilder::setConstant
 // address: 0x1af570

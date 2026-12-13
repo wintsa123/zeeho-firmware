@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_input_stdio_open，不传入参数。
 // rea decompile_all
 // name: snd_input_stdio_open
 // address: 0x1351a0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 invalidateAndRecycleBatch。
 // rea decompile_all
 // name: QSGBatchRenderer::Renderer::invalidateAndRecycleBatch
 // address: 0x2032a0

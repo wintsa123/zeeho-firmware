@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd_pcm_rewindable 的调用。
 // rea decompile_all
 // name: FUN_00177f28
 // address: 0x177f28

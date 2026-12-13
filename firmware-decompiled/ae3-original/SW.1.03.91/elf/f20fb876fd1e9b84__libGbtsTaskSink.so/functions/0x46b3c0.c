@@ -1,3 +1,4 @@
+// 功能：从输入缓冲区逐字段反序列化 CsrBtGattServiceChangedInd 消息。
 // rea decompile_all
 // name: CsrBtGattServiceChangedIndDes
 // address: 0x46b3c0

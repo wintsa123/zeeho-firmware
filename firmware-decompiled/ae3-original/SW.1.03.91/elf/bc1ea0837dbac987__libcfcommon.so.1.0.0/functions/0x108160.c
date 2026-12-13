@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 mmi::mmi_strerror。
 // rea decompile_all
 // name: FUN_00108160
 // address: 0x108160

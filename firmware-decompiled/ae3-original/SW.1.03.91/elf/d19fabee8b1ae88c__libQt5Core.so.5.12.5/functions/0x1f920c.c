@@ -1,3 +1,4 @@
+// 功能：QChar：判断是否为 Punct。
 // rea decompile_all
 // name: QChar::isPunct
 // address: 0x1f920c

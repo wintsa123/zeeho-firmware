@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 == 0。
 // rea decompile_all
 // name: dm_sm_remote_ssp_controller_support
 // address: 0x4d4000

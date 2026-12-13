@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHidhGetIdleReq 消息。
 // rea decompile_all
 // name: CsrBtHidhGetIdleReqSer
 // address: 0x48634c

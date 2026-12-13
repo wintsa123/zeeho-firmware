@@ -1,3 +1,4 @@
+// 功能：UpgradeService：读取 PreviousModuleUpgradeStatus。
 // rea decompile_all
 // name: mmi::upgrade::UpgradeService::getPreviousModuleUpgradeStatus
 // address: 0x23db50

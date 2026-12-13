@@ -1,3 +1,4 @@
+// 功能：QTextBlock：设置 LineCount。
 // rea decompile_all
 // name: QTextBlock::setLineCount
 // address: 0x29eadc

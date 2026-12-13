@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _snd_mask_empty、mask_is_single 的调用。
 // rea decompile_all
 // name: snd_mask_refine_first
 // address: 0x107a44

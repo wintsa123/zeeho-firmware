@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_free_digest_list、CRYPTO_malloc 的调用。
 // rea decompile_all
 // name: ssl3_digest_cached_records
 // address: 0x20fb88

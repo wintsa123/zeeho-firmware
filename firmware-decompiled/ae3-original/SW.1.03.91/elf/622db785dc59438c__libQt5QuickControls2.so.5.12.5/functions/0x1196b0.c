@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QFont::setStyleHint。
 // rea decompile_all
 // name: <EXTERNAL>::QFont::setStyleHint
 // address: 0x1196b0

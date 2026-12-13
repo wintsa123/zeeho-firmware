@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_001a57d8、FUN_001a5950。
 // rea decompile_all
 // name: BN_GF2m_add
 // address: 0x1a2ae0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 snd_mixer_detach。
 // rea decompile_all
 // name: FUN_0014de1c
 // address: 0x14de1c

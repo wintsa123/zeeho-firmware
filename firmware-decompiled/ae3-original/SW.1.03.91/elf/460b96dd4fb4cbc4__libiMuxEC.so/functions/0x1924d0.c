@@ -1,3 +1,4 @@
+// 功能：调用 DSA_get_default_method 并返回其结果。
 // rea decompile_all
 // name: DSA_get_default_method
 // address: 0x1924d0

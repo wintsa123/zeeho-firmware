@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 TalkieStatus。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleTalkieStatus
 // address: 0x1edeb0

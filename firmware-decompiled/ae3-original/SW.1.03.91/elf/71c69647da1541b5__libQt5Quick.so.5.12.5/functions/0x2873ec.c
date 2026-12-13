@@ -1,3 +1,4 @@
+// 功能：返回表达式 &DAT_004508ba 的值。
 // rea decompile_all
 // name: QSGDistanceFieldShiftedStyleTextMaterial::type
 // address: 0x2873ec

@@ -1,3 +1,4 @@
+// 功能：析构 QSequentialAnimationGroupJob 对象。
 // rea decompile_all
 // name: QSequentialAnimationGroupJob::~QSequentialAnimationGroupJob
 // address: 0x330f74

@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 MsgSetTAG。
 // rea decompile_all
 // name: <EXTERNAL>::MsgSetTAG
 // address: 0x100a00

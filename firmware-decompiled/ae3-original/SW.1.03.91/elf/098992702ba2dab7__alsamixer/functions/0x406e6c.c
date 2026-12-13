@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mvwprintw、snd_mixer_selem_get_capture_switch 的调用。
 // rea decompile_all
 // name: FUN_00406e6c
 // address: 0x406e6c

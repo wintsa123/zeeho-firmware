@@ -1,3 +1,4 @@
+// 功能：将调用转交给 processCommandLineArguments。
 // rea decompile_all
 // name: QCoreApplicationPrivate::processCommandLineArguments
 // address: 0x187e60

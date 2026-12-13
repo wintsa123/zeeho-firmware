@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 read_uint16、att_find_by_type_value_cfm 的调用。
 // rea decompile_all
 // name: att_handle_find_by_type_value_rsp
 // address: 0x4ec734

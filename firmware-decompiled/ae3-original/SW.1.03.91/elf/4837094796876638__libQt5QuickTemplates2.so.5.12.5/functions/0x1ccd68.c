@@ -1,3 +1,4 @@
+// 功能：构造 QQuickSwipeDelegate 对象。
 // rea decompile_all
 // name: QQuickSwipeDelegate::QQuickSwipeDelegate
 // address: 0x1ccd68

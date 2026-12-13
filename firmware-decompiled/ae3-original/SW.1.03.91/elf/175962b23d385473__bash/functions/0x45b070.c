@@ -1,3 +1,4 @@
+// 功能：设置 directory_hook。
 // rea decompile_all
 // name: set_directory_hook
 // address: 0x45b070

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 lineCount 的调用。
 // rea decompile_all
 // name: QTextLayout::lineAt
 // address: 0x29284c

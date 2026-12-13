@@ -1,3 +1,4 @@
+// 功能：SIFDeviceUpgrade：读取 BatteryCode。
 // rea decompile_all
 // name: mmi::upgrade::SIFDeviceUpgrade::readBatteryCode
 // address: 0x227b40

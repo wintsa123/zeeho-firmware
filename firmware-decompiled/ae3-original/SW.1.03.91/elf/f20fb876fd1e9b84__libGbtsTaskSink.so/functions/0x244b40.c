@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CID_Destroy，不传入参数。
 // rea decompile_all
 // name: CID_Destroy
 // address: 0x244b40

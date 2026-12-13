@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtMapsAddNotiCfm 消息。
 // rea decompile_all
 // name: CsrBtMapsAddNotiCfmSer
 // address: 0x49efc4

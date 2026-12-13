@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fuse_session_exited，不传入参数。
 // rea decompile_all
 // name: fuse_session_exited
 // address: 0x107b90

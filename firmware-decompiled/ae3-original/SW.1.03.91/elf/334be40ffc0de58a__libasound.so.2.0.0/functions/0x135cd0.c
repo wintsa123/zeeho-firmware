@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_pcm_mmap_readi，不传入参数。
 // rea decompile_all
 // name: snd_pcm_mmap_readi
 // address: 0x135cd0

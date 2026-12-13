@@ -1,3 +1,4 @@
+// 功能：QBlitterPaintEngine：绘制 TextItem。
 // rea decompile_all
 // name: QBlitterPaintEngine::drawTextItem
 // address: 0x3285f0

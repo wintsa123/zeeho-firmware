@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addtohistory、gettimeofday 的调用。
 // rea decompile_all
 // name: plc_rx
 // address: 0x321990

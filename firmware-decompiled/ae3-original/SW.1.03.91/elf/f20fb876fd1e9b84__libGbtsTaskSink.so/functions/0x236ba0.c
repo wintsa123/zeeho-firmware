@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpSdpSearchCancel，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpSdpSearchCancel
 // address: 0x236ba0

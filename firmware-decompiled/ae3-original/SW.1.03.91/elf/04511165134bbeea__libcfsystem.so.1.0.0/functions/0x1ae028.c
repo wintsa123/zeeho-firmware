@@ -1,3 +1,4 @@
+// 功能：SystemCPListener：处理 PropertyUpdate 事件。
 // rea decompile_all
 // name: mmi::system::SystemCPListener::onPropertyUpdate
 // address: 0x1ae028

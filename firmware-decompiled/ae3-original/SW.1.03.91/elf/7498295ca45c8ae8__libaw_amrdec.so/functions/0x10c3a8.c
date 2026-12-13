@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioAMRD_GAIN_lag_concealment_init
 // address: 0x10c3a8

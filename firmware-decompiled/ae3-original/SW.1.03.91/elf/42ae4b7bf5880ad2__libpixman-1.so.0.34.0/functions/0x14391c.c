@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 pixman_rasterize_edges。
 // rea decompile_all
 // name: FUN_0014391c
 // address: 0x14391c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 decomposition 的调用。
 // rea decompile_all
 // name: QChar::decomposition
 // address: 0x1fc8c0

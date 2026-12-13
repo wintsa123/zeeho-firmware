@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_reserve_map_at_back、_M_allocate_node 的调用。
 // rea decompile_all
 // name: std::deque<std::function<void()>,std::allocator<std::function<void()>>>::_M_push_back_aux<std::function<void()>>
 // address: 0x1100e4

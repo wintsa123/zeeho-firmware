@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickTextInputPrivate::setImplicitResizeEnabled。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickTextInputPrivate::setImplicitResizeEnabled
 // address: 0x1884c0

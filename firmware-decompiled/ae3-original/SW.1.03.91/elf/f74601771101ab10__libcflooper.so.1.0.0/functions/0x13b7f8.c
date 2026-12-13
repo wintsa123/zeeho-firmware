@@ -1,3 +1,4 @@
+// 功能：Message：设置 Pointer。
 // rea decompile_all
 // name: mmi::utils::Message::setPointer
 // address: 0x13b7f8

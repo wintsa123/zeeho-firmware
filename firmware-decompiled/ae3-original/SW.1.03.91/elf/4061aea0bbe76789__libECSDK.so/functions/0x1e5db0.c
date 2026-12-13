@@ -1,3 +1,4 @@
+// 功能：将调用转交给 utf8lwrcodepoint，不传入参数。
 // rea decompile_all
 // name: utf8lwrcodepoint
 // address: 0x1e5db0

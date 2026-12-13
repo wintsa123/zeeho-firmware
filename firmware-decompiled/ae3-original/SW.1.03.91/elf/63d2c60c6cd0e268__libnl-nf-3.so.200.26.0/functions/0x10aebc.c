@@ -1,3 +1,4 @@
+// 功能：返回表达式 (uint)*(undefined8 *)(param_1 + 0x30) >> 0x1a & 1 的值。
 // rea decompile_all
 // name: nfnl_ct_test_timestamp
 // address: 0x10aebc

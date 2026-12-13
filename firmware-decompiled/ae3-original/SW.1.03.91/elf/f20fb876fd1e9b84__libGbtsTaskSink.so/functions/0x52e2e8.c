@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrTmBluecoreCmStatusPanicArgsInd 消息。
 // rea decompile_all
 // name: CsrTmBluecoreCmStatusPanicArgsIndSer
 // address: 0x52e2e8

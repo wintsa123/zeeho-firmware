@@ -1,3 +1,4 @@
+// 功能：将调用转交给 layoutDirection。
 // rea decompile_all
 // name: QQuickItemView::layoutDirection
 // address: 0x215ce0

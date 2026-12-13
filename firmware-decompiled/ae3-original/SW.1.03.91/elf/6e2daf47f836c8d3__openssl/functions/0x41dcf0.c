@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SHA1。
 // rea decompile_all
 // name: <EXTERNAL>::SHA1
 // address: 0x41dcf0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 memcpy、_snd_pcm_hw_params_internal 的调用。
 // rea decompile_all
 // name: FUN_0019572c
 // address: 0x19572c

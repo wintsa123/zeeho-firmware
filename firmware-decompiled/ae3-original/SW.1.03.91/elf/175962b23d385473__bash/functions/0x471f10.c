@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 printf_builtin。
 // rea decompile_all
 // name: FUN_00471f10
 // address: 0x471f10

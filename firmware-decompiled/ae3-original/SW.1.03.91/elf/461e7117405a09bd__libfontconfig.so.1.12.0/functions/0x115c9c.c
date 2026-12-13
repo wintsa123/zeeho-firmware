@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 FcLangSetAdd。
 // rea decompile_all
 // name: FUN_00115c9c
 // address: 0x115c9c

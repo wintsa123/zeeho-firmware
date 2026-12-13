@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：取得内部存储指针。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>,std::allocator<std::vector<mmi::notification::NotificationInfo,std::allocator<mmi::notification::NotificationInfo>>>,(__gnu_cxx::_Lock_policy)2>::_M_ptr
 // address: 0x1cd950

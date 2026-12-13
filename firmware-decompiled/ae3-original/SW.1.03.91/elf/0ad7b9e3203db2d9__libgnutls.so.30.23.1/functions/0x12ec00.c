@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _rsa_generate_fips186_4_keypair，不传入参数。
 // rea decompile_all
 // name: _rsa_generate_fips186_4_keypair
 // address: 0x12ec00

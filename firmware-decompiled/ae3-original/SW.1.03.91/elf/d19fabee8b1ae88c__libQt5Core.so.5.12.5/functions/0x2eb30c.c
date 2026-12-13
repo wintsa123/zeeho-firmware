@@ -1,3 +1,4 @@
+// 功能：QSignalMapper：设置 Mapping。
 // rea decompile_all
 // name: QSignalMapper::setMapping
 // address: 0x2eb30c

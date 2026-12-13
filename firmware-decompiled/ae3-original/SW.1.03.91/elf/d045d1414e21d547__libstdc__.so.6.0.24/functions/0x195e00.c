@@ -1,3 +1,4 @@
+// 功能：stringbuf：执行赋值操作。
 // rea decompile_all
 // name: std::stringbuf::operator=
 // address: 0x195e00

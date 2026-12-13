@@ -1,3 +1,4 @@
+// 功能：构造 QOpenGLMultiGroupSharedResource 对象。
 // rea decompile_all
 // name: QOpenGLMultiGroupSharedResource::QOpenGLMultiGroupSharedResource
 // address: 0x1ee750

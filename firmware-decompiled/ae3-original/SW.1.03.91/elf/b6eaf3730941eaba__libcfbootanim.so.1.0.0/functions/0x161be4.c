@@ -1,3 +1,4 @@
+// 功能：BootAnimationPowerObserver：处理 VehiclePowerStatus 事件。
 // rea decompile_all
 // name: mmi::boot_animation::BootAnimationPowerObserver::onVehiclePowerStatus
 // address: 0x161be4

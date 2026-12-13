@@ -1,3 +1,4 @@
+// 功能：将调用转交给 att_connect_ind，不传入参数。
 // rea decompile_all
 // name: att_connect_ind
 // address: 0x23e850

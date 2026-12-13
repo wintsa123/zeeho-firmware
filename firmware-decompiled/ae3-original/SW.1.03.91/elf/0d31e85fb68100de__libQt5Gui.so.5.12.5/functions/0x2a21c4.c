@@ -1,3 +1,4 @@
+// 功能：QTextDocument：创建 Object。
 // rea decompile_all
 // name: QTextDocument::createObject
 // address: 0x2a21c4

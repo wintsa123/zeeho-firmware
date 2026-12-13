@@ -1,3 +1,4 @@
+// 功能：QMetaType：检查是否具有 RegisteredDebugStreamOperator。
 // rea decompile_all
 // name: QMetaType::hasRegisteredDebugStreamOperator
 // address: 0x2d70a8

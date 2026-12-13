@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__shared_ptr<mmi::easy::EasyConnectManagerClient,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<mmi::easy::EasyConnectManagerClient,mmi::easy::EasyConnectManagerClient>
 // address: 0x120790

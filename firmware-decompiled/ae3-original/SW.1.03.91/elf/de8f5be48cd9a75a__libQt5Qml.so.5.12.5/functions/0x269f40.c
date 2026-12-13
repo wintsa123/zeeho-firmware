@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 resolveExport、Object::virtualHasProperty 的调用。
 // rea decompile_all
 // name: QV4::Module::virtualHasProperty
 // address: 0x269f40

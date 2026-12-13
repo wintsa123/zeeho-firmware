@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x38 处的字段。
 // rea decompile_all
 // name: EVP_CIPHER_meth_get_set_asn1_params
 // address: 0x217348

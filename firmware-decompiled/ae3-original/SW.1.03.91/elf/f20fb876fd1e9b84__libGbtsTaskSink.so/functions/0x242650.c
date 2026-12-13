@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gbts_ring_stop，不传入参数。
 // rea decompile_all
 // name: gbts_ring_stop
 // address: 0x242650

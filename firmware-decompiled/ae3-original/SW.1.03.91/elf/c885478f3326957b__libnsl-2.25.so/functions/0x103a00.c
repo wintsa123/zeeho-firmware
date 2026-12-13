@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xdr_enum。
 // rea decompile_all
 // name: <EXTERNAL>::xdr_enum
 // address: 0x103a00

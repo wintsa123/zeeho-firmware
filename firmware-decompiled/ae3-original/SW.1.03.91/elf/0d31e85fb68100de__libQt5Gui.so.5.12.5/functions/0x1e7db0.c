@@ -1,3 +1,4 @@
+// 功能：将调用转交给 newPage。
 // rea decompile_all
 // name: QPdfEnginePrivate::newPage
 // address: 0x1e7db0

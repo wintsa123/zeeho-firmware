@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrGetThreadIndex、CsrPanic 的调用。
 // rea decompile_all
 // name: CsrSchedTimerCancel
 // address: 0x5134a8

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 textureId。
 // rea decompile_all
 // name: QPlatformTextureList::textureId
 // address: 0x1e76f0

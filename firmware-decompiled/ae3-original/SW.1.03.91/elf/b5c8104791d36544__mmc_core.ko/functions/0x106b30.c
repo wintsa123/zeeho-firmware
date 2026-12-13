@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__class_register 的调用。
 // rea decompile_all
 // name: mmc_register_host_class
 // address: 0x106b30

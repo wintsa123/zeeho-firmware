@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 EC_POINT_set_to_infinity、EC_GROUP_get_degree 的调用。
 // rea decompile_all
 // name: FUN_001d53bc
 // address: 0x1d53bc

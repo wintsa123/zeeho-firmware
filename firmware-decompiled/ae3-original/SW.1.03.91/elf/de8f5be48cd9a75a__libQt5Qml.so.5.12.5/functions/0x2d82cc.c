@@ -1,3 +1,4 @@
+// 功能：SingletonInstanceInfo：设置 QObjectApi。
 // rea decompile_all
 // name: QQmlType::SingletonInstanceInfo::setQObjectApi
 // address: 0x2d82cc

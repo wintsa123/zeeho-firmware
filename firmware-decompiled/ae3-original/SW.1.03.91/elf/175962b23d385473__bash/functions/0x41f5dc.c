@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、decode_prompt_string 的调用。
 // rea decompile_all
 // name: FUN_0041f5dc
 // address: 0x41f5dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sync_quit。
 // rea decompile_all
 // name: sync_quit
 // address: 0x1e4c60

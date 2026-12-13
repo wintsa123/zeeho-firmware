@@ -1,3 +1,4 @@
+// 功能：QQuickScaleAnimator：创建 Job。
 // rea decompile_all
 // name: QQuickScaleAnimator::createJob
 // address: 0x24f984

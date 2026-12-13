@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: CRYPTO_THREADID_set_pointer
 // address: 0x21d8f0

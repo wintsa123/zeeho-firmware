@@ -1,3 +1,4 @@
+// 功能：将调用转交给 uploadNetLinkServiceInfo。
 // rea decompile_all
 // name: CarbitECSDK::C2PService::uploadNetLinkServiceInfo
 // address: 0x1e5170

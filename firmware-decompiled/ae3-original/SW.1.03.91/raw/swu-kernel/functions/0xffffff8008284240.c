@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见触发软件断点、检测 64 位加法进位的操作。
 // rea decompile_all
 // name: FUN_ffffff8008284240
 // address: 0xffffff8008284240

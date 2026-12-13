@@ -1,3 +1,4 @@
+// 功能：构造 _Rb_tree_const_iterator 对象。
 // rea decompile_all
 // name: std::_Rb_tree_const_iterator<std::pair<mmi::input::KeyCode_const,unsigned_int>>::_Rb_tree_const_iterator
 // address: 0x16ea70

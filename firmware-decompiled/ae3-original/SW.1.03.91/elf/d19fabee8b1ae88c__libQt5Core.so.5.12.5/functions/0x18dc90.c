@@ -1,3 +1,4 @@
+// 功能：将调用转交给 _readByteArray_helper，不传入参数。
 // rea decompile_all
 // name: QCborStreamReader::_readByteArray_helper
 // address: 0x18dc90

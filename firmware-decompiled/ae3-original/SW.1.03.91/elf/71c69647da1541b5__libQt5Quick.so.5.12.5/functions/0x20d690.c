@@ -1,3 +1,4 @@
+// 功能：QQuickBehavior：设置 Animation。
 // rea decompile_all
 // name: QQuickBehavior::setAnimation
 // address: 0x20d690

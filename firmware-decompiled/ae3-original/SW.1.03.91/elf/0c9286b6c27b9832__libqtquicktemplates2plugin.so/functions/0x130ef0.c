@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickRangeSlider::accessibleRole。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickRangeSlider::accessibleRole
 // address: 0x130ef0

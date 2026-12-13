@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error、_Unwind_Resume 的调用。
 // rea decompile_all
 // name: __cxa_allocate_exception
 // address: 0x1030810

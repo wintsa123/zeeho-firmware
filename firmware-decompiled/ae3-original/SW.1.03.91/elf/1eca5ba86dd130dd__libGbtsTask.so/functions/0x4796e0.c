@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtHfSetExtendedAgErrorResultCodeReq 消息。
 // rea decompile_all
 // name: CsrBtHfSetExtendedAgErrorResultCodeReqSer
 // address: 0x4796e0

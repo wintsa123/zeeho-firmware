@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 DH_security_bits。
 // rea decompile_all
 // name: <EXTERNAL>::DH_security_bits
 // address: 0x11de60

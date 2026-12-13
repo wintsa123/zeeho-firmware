@@ -1,3 +1,4 @@
+// 功能：调用 QQuickPropertyAnimation::durationChanged 处理状态变化。
 // rea decompile_all
 // name: FUN_00227008
 // address: 0x227008

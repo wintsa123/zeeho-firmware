@@ -1,3 +1,4 @@
+// 功能：QQuickControl：重置 HoverEnabled。
 // rea decompile_all
 // name: QQuickControl::resetHoverEnabled
 // address: 0x19ff58

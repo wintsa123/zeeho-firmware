@@ -1,3 +1,4 @@
+// 功能：QQmlGuiProvider：打开 UrlExternally。
 // rea decompile_all
 // name: QQmlGuiProvider::openUrlExternally
 // address: 0x30ef44

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 activeFocusOnPressChanged。
 // rea decompile_all
 // name: QQuickTextInput::activeFocusOnPressChanged
 // address: 0x205530

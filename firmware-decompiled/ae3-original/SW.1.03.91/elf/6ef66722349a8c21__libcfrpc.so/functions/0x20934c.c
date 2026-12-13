@@ -1,3 +1,4 @@
+// 功能：epoll_reactor：读取 timeout。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::get_timeout
 // address: 0x20934c

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 BIO_ctrl、BIO_write 的调用。
 // rea decompile_all
 // name: OCSP_REQ_CTX_nbio
 // address: 0x27c438

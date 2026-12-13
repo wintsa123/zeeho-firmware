@@ -1,3 +1,4 @@
+// 功能：析构 QFont 对象。
 // rea decompile_all
 // name: QFont::~QFont
 // address: 0x26ca20

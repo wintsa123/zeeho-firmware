@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ObexUtilGetRequestEx 的调用。
 // rea decompile_all
 // name: CsrBtOpcGetHeaderReqHandler
 // address: 0x380404

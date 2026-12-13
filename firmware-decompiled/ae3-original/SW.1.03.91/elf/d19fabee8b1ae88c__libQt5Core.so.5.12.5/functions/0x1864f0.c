@@ -1,3 +1,4 @@
+// 功能：将调用转交给 readyReadStandardError，不传入参数。
 // rea decompile_all
 // name: QProcess::readyReadStandardError
 // address: 0x1864f0

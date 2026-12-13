@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、dma_pool_alloc 的调用。
 // rea decompile_all
 // name: FUN_00105cd0
 // address: 0x105cd0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: aw_mad_bit_nextbyte
 // address: 0x103228

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: gnutls_transport_get_ptr2
 // address: 0x1326a4

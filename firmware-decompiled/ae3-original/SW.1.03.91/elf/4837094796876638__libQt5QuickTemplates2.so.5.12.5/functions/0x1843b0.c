@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QQuickFlickable::contentY。
 // rea decompile_all
 // name: <EXTERNAL>::QQuickFlickable::contentY
 // address: 0x1843b0

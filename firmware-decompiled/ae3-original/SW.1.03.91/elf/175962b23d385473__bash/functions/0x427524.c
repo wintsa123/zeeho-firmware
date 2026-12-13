@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 get_string_value、strlen 的调用。
 // rea decompile_all
 // name: polite_directory_format
 // address: 0x427524

@@ -1,3 +1,4 @@
+// 功能：析构 QPlatformIntegrationPlugin 对象。
 // rea decompile_all
 // name: QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin
 // address: 0x2007e4

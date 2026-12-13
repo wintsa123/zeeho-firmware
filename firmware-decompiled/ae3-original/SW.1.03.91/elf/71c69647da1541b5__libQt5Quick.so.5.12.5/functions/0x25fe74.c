@@ -1,3 +1,4 @@
+// 功能：QSGGeometryNode：设置 RenderOrder。
 // rea decompile_all
 // name: QSGGeometryNode::setRenderOrder
 // address: 0x25fe74

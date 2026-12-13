@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_001ab888。
 // rea decompile_all
 // name: QQuickLabel::leftInset
 // address: 0x1aaf5c

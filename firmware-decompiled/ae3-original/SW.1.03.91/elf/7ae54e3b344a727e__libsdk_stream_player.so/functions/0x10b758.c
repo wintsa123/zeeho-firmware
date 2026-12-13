@@ -1,3 +1,4 @@
+// 功能：按模板参数保留实参的值类别并转发。
 // rea decompile_all
 // name: std::forward<awstreamplayer::AWStreamPlayerImpl::videoData_const&>
 // address: 0x10b758

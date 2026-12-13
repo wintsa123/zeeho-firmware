@@ -1,3 +1,4 @@
+// 功能：直接返回常量 0x7e0。
 // rea decompile_all
 // name: XmlSizeOfUnknownEncoding
 // address: 0x115d5c

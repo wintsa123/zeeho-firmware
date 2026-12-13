@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 libusb_control_transfer、calloc 的调用。
 // rea decompile_all
 // name: libusb_get_bos_descriptor
 // address: 0x107260

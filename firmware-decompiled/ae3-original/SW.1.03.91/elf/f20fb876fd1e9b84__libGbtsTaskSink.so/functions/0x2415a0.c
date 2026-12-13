@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtUtilBllSetDataPointerEx，不传入参数。
 // rea decompile_all
 // name: CsrBtUtilBllSetDataPointerEx
 // address: 0x2415a0

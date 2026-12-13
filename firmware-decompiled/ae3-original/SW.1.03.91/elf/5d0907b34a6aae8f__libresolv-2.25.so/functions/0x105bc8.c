@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __res_maybe_init、__res_nquerydomain 的调用。
 // rea decompile_all
 // name: __res_querydomain
 // address: 0x105bc8

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant、QObject::thread 的调用。
 // rea decompile_all
 // name: FUN_00214d48
 // address: 0x214d48

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 right。
 // rea decompile_all
 // name: QQuickItemPrivate::right
 // address: 0x211770

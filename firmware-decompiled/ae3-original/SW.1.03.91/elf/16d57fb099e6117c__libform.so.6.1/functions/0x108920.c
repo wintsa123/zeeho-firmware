@@ -1,3 +1,4 @@
+// 功能：设置 field_init。
 // rea decompile_all
 // name: set_field_init
 // address: 0x108920

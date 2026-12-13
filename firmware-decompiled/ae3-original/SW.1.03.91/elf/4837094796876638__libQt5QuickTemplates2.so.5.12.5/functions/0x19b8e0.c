@@ -1,3 +1,4 @@
+// 功能：发出 QQuickContainer 的 contentHeightChanged 信号。
 // rea decompile_all
 // name: QQuickContainer::contentHeightChanged
 // address: 0x19b8e0

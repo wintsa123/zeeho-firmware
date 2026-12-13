@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：判断是否为 Flicking。
 // rea decompile_all
 // name: QQuickFlickable::isFlicking
 // address: 0x325be8

@@ -1,3 +1,4 @@
+// 功能：对负数写入 10 字节变长编码，非负数交给 FUN_01000b54 编码。
 // rea decompile_all
 // name: FUN_01000c0c
 // address: 0x1000c0c

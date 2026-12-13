@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 AudioSIPRrm_stream_is_realaudio_mimetype 的调用。
 // rea decompile_all
 // name: AudioSIPRrm_stream_is_realaudio
 // address: 0x105080

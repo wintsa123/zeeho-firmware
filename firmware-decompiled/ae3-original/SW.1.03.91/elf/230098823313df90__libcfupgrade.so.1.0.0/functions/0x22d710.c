@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::allocate_shared<mmi::upgrade::VehicleControllerObserver,std::allocator<mmi::upgrade::VehicleControllerObserver>,mmi::upgrade::UpgradeService*>
 // address: 0x22d710

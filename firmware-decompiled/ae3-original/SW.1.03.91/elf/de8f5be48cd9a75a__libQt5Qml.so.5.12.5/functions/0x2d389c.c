@@ -1,3 +1,4 @@
+// 功能：QQmlContextData：初始化 FromTypeCompilationUnit。
 // rea decompile_all
 // name: QQmlContextData::initFromTypeCompilationUnit
 // address: 0x2d389c

@@ -1,3 +1,4 @@
+// 功能：返回表达式 **(short **)(param_1 + 0x18) == 0x136 的值。
 // rea decompile_all
 // name: FUN_006cc498
 // address: 0x6cc498

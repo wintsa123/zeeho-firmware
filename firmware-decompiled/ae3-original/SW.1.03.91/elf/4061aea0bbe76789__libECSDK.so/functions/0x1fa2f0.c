@@ -1,3 +1,4 @@
+// 功能：ECSDKImp：发送 PhoneControlCarResult。
 // rea decompile_all
 // name: CarbitECSDK::ECSDKImp::sendPhoneControlCarResult
 // address: 0x1fa2f0

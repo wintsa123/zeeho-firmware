@@ -1,3 +1,4 @@
+// 功能：按字段序列化 CsrBtScPasskeyRes 消息。
 // rea decompile_all
 // name: CsrBtScPasskeyResSer
 // address: 0x4a8f08

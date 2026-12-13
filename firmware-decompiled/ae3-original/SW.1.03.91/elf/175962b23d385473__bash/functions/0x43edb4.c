@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 xparse_dolparen 的调用。
 // rea decompile_all
 // name: extract_process_subst
 // address: 0x43edb4

@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0x1b0 处的字段。
 // rea decompile_all
 // name: SSL_CTX_get0_ctlog_store
 // address: 0x135ba0

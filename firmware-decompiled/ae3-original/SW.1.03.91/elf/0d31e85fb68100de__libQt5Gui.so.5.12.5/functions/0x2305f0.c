@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QBasicDrag::cancel 的调用。
 // rea decompile_all
 // name: QSimpleDrag::cancel
 // address: 0x2305f0

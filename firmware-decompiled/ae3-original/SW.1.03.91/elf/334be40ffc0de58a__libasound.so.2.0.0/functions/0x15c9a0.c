@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 snd1_pcm_hw_param_get 的调用。
 // rea decompile_all
 // name: snd_pcm_hw_params_get_period_size
 // address: 0x15c9a0

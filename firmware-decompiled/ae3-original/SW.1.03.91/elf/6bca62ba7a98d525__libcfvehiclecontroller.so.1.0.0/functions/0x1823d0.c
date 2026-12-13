@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：通知 MtcSettingChanged。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::notifyMtcSettingChanged
 // address: 0x1823d0

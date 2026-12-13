@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: AudioFLAC_stream_decoder_set_md5_checking
 // address: 0x106180

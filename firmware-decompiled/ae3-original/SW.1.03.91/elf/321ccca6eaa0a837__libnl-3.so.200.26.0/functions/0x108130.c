@@ -1,3 +1,4 @@
+// 功能：将调用转交给 __str2type，不传入参数。
 // rea decompile_all
 // name: __str2type
 // address: 0x108130

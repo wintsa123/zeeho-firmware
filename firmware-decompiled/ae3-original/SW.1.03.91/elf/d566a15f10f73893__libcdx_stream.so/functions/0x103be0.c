@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 SDSRequest。
 // rea decompile_all
 // name: <EXTERNAL>::SDSRequest
 // address: 0x103be0

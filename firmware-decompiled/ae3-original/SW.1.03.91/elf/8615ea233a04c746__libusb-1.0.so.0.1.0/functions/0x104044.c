@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 libusb_get_max_packet_size。
 // rea decompile_all
 // name: FUN_00104044
 // address: 0x104044

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 fromPercentEncoding。
 // rea decompile_all
 // name: QByteArray::fromPercentEncoding
 // address: 0x188af0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 subMenu。
 // rea decompile_all
 // name: QQuickMenuItem::subMenu
 // address: 0x186430

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rl_insert_text，不传入参数。
 // rea decompile_all
 // name: rl_insert_text
 // address: 0x115420

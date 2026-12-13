@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 mktemp。
 // rea decompile_all
 // name: <EXTERNAL>::mktemp
 // address: 0x406450

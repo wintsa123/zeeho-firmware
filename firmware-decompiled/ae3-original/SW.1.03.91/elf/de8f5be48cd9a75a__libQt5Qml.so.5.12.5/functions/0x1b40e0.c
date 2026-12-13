@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 QMetaMethod::fromSignalImpl。
 // rea decompile_all
 // name: <EXTERNAL>::QMetaMethod::fromSignalImpl
 // address: 0x1b40e0

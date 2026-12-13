@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CRYPTO_malloc、EVP_CIPHER_CTX_init 的调用。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_new
 // address: 0x241770

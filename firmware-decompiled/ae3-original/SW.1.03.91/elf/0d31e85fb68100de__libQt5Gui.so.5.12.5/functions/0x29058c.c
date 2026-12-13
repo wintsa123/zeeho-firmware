@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QTextEngine::positionInLigature。
 // rea decompile_all
 // name: FUN_0029058c
 // address: 0x29058c

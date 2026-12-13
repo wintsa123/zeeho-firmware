@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 sub_internal_check_valid_buf、IdxsubReadData 的调用。
 // rea decompile_all
 // name: SubIdxsubDecode
 // address: 0x1130f0

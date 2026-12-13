@@ -1,3 +1,4 @@
+// 功能：将调用转交给 AvsSbmUpdateReadPointer。
 // rea decompile_all
 // name: AvsSbmUpdateReadPointer
 // address: 0x1025d0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: std::__make_move_if_noexcept_iterator<std::weak_ptr<mmi::ate::IScreenColorObserver>,std::move_iterator<std::weak_ptr<mmi::ate::IScreenColorObserver>*>>
 // address: 0x163c60

@@ -1,3 +1,4 @@
+// 功能：QtPrivate：转换 ToUtf8。
 // rea decompile_all
 // name: QtPrivate::convertToUtf8
 // address: 0x1fa948

@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 QuerySoundEffectsInfo。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleQuerySoundEffectsInfo
 // address: 0x21ffc8

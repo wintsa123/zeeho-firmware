@@ -1,3 +1,4 @@
+// 功能：发出 QQuickShapeConicalGradient 的 angleChanged 信号。
 // rea decompile_all
 // name: QQuickShapeConicalGradient::angleChanged
 // address: 0x112700

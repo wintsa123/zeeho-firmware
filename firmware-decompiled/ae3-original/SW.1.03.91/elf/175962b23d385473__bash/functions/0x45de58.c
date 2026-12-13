@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 file_status、strlen 的调用。
 // rea decompile_all
 // name: FUN_0045de58
 // address: 0x45de58

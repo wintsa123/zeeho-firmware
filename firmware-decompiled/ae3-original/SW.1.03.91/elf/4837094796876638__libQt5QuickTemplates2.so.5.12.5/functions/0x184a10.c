@@ -1,3 +1,4 @@
+// 功能：将调用转交给 applied。
 // rea decompile_all
 // name: QQuickDialogButtonBox::applied
 // address: 0x184a10

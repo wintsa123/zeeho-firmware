@@ -1,3 +1,4 @@
+// 功能：Muxer：发送 deviceList。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::send_deviceList
 // address: 0x1ae848

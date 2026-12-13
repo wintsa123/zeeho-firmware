@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl3_digest_cached_records、EVP_MD_CTX_md 的调用。
 // rea decompile_all
 // name: ssl3_cert_verify_mac
 // address: 0x210050

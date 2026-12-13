@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、__ieee80211_connection_loss 的调用。
 // rea decompile_all
 // name: ieee80211_beacon_connection_loss_work
 // address: 0x10cd58

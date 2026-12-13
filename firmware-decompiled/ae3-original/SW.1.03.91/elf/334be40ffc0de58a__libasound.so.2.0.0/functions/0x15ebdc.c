@@ -1,3 +1,4 @@
+// 功能：读取并返回 param_1 偏移 0xa0 处的字段。
 // rea decompile_all
 // name: _snd_pcm_boundary
 // address: 0x15ebdc

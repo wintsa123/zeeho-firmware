@@ -1,3 +1,4 @@
+// 功能：调用 strlen 计算字符串长度。
 // rea decompile_all
 // name: gnutls_x509_crt_set_crl_dist_points
 // address: 0x1b9a1c

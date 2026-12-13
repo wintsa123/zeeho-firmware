@@ -1,3 +1,4 @@
+// 功能：QEasingCurve：添加 TCBSegment。
 // rea decompile_all
 // name: QEasingCurve::addTCBSegment
 // address: 0x1db988

@@ -1,3 +1,4 @@
+// 功能：QQuickFlickable：处理鼠标释放事件。
 // rea decompile_all
 // name: QQuickFlickable::mouseReleaseEvent
 // address: 0x328d8c

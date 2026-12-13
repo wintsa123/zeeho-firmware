@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 mmi::upgrade::PackageFileInfo::PackageFileInfo、PackageFileInfo 的调用。
 // rea decompile_all
 // name: FUN_00243088
 // address: 0x243088

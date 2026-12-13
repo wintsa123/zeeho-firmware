@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 EVP_CIPHER_do_all_sorted。
 // rea decompile_all
 // name: <EXTERNAL>::EVP_CIPHER_do_all_sorted
 // address: 0x41e800

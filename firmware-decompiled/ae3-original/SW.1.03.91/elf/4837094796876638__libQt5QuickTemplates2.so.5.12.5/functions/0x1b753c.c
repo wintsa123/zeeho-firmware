@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPopup 的 rightPaddingChanged 信号。
 // rea decompile_all
 // name: QQuickPopup::rightPaddingChanged
 // address: 0x1b753c

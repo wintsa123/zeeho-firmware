@@ -1,3 +1,4 @@
+// 功能：QWindow：判断是否为 Exposed。
 // rea decompile_all
 // name: QWindow::isExposed
 // address: 0x2103a8

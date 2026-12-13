@@ -1,3 +1,4 @@
+// 功能：功能未能确认；函数体调用了 FUN_0019e4e8、FUN_0019e6f8。
 // rea decompile_all
 // name: std::__atomic0::atomic_flag::test_and_set
 // address: 0x19e4f4

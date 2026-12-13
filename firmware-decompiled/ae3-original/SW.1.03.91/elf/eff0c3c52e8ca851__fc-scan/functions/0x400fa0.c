@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 FcDirScan。
 // rea decompile_all
 // name: <EXTERNAL>::FcDirScan
 // address: 0x400fa0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 FUN_00477ef4。
 // rea decompile_all
 // name: ps_getpid
 // address: 0x478200

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 deferData。
 // rea decompile_all
 // name: QQmlData::deferData
 // address: 0x1b5a80

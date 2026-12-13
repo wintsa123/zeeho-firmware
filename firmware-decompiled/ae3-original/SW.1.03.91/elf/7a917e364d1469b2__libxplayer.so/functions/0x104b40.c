@@ -1,3 +1,4 @@
+// 功能：调用 XPlayerPause 并返回其结果。
 // rea decompile_all
 // name: XPlayerPause
 // address: 0x104b40

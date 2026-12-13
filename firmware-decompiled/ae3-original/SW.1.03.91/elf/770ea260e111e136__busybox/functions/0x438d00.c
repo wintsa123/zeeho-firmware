@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 atoi、write 的调用。
 // rea decompile_all
 // name: FUN_00438d00
 // address: 0x438d00

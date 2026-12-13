@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SMIME_read_ASN1 的调用。
 // rea decompile_all
 // name: SMIME_read_PKCS7
 // address: 0x246450

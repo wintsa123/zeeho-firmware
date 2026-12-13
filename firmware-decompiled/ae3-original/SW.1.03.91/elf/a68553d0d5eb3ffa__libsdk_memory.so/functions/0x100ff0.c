@@ -1,3 +1,4 @@
+// 功能：调用 IonAllocClose 并返回其结果。
 // rea decompile_all
 // name: IonAllocClose
 // address: 0x100ff0

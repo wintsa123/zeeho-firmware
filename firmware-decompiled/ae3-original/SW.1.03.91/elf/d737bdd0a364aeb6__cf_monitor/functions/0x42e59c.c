@@ -1,3 +1,4 @@
+// 功能：new_allocator：销毁指定对象。
 // rea decompile_all
 // name: __gnu_cxx::new_allocator<std::pair<int_const,std::shared_ptr<void>>>::destroy<std::pair<int_const,std::shared_ptr<void>>>
 // address: 0x42e59c

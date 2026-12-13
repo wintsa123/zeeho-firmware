@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 FastFBOResizing。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setFastFBOResizing
 // address: 0x28c954

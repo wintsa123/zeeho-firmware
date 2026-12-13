@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QVariant::toLongLong、QVariant::toReal 的调用。
 // rea decompile_all
 // name: QAbstractItemModelPrivate::variantLessThan
 // address: 0x29a994

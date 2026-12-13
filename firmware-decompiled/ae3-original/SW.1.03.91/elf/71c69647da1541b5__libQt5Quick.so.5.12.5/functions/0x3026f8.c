@@ -1,3 +1,4 @@
+// 功能：发出 QQuickTextInput 的 echoModeChanged 信号。
 // rea decompile_all
 // name: QQuickTextInput::echoModeChanged
 // address: 0x3026f8

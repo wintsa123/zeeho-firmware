@@ -1,3 +1,4 @@
+// 功能：QSGDefaultPainterNode：设置 LinearFiltering。
 // rea decompile_all
 // name: QSGDefaultPainterNode::setLinearFiltering
 // address: 0x28c1b0

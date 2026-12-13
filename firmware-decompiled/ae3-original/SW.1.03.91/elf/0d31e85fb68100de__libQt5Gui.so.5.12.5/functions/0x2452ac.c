@@ -1,3 +1,4 @@
+// 功能：QImageReader：设置 AutoDetectImageFormat。
 // rea decompile_all
 // name: QImageReader::setAutoDetectImageFormat
 // address: 0x2452ac

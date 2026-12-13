@@ -1,3 +1,4 @@
+// 功能：QPageLayout：判断是否为 EquivalentTo。
 // rea decompile_all
 // name: QPageLayout::isEquivalentTo
 // address: 0x31eb34

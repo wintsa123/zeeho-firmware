@@ -1,3 +1,4 @@
+// 功能：impl：执行函数调用运算。
 // rea decompile_all
 // name: asio_prefer_fn::impl::operator()
 // address: 0x22b918

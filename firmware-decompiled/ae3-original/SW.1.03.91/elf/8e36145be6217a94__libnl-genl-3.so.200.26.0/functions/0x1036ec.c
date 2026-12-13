@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 genlmsg_valid_hdr、nlmsg_data 的调用。
 // rea decompile_all
 // name: genlmsg_parse
 // address: 0x1036ec

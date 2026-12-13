@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EC_ParseIDR。
 // rea decompile_all
 // name: CarbitECSDK::EC_ParseIDR
 // address: 0x1eb9e0

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtHidhFreeDownstreamMessageContents，不传入参数。
 // rea decompile_all
 // name: CsrBtHidhFreeDownstreamMessageContents
 // address: 0x242560

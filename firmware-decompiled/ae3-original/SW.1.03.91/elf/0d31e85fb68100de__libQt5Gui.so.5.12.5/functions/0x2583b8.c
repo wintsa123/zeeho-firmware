@@ -1,3 +1,4 @@
+// 功能：QIcon：判断是否为 Mask。
 // rea decompile_all
 // name: QIcon::isMask
 // address: 0x2583b8

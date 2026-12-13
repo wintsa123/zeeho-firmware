@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 debug_info_real、idevice_connection_send 的调用。
 // rea decompile_all
 // name: service_send
 // address: 0x1d09b8

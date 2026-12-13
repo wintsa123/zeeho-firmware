@@ -1,3 +1,4 @@
+// 功能：ECContext：设置 PhoneAppVersionCode。
 // rea decompile_all
 // name: CarbitECSDK::ECContext::setPhoneAppVersionCode
 // address: 0x1ecdf0

@@ -1,3 +1,4 @@
+// 功能：CShareMem：创建 Memory。
 // rea decompile_all
 // name: CShareMem::createMemory
 // address: 0x100ea0

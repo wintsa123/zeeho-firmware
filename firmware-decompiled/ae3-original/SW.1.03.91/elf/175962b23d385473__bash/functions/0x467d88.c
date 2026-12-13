@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 maybe_execute_file 的调用。
 // rea decompile_all
 // name: bash_logout
 // address: 0x467d88

@@ -1,3 +1,4 @@
+// 功能：构造 SystemManagerService 对象。
 // rea decompile_all
 // name: mmi::system::SystemManagerService::SystemManagerService
 // address: 0x1a60dc

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 pixman_format_supported_source，不传入参数。
 // rea decompile_all
 // name: pixman_format_supported_source
 // address: 0x1081b0

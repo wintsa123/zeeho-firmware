@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 BIO_socket。
 // rea decompile_all
 // name: <EXTERNAL>::BIO_socket
 // address: 0x41b4c0

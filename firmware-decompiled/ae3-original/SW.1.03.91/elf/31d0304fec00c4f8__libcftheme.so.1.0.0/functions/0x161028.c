@@ -1,3 +1,4 @@
+// 功能：构造 map 对象。
 // rea decompile_all
 // name: std::map<UpgradeFailedCode,std::__cxx11::string,std::less<UpgradeFailedCode>,std::allocator<std::pair<UpgradeFailedCode_const,std::__cxx11::string>>>::map
 // address: 0x161028

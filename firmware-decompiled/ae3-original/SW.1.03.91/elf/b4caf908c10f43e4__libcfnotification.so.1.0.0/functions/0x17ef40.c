@@ -1,3 +1,4 @@
+// 功能：构造 NotificationRpcRequestHandler2 对象。
 // rea decompile_all
 // name: mmi::notification::NotificationRpcRequestHandler2::NotificationRpcRequestHandler2
 // address: 0x17ef40

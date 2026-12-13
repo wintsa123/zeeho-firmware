@@ -1,3 +1,4 @@
+// 功能：LicenseManager：读取 SuccessCode。
 // rea decompile_all
 // name: CarbitECSDK::LicenseManager::getSuccessCode
 // address: 0x250eb8

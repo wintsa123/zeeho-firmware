@@ -1,3 +1,4 @@
+// 功能：初始化 platform_vld。
 // rea decompile_all
 // name: init_platform_vld
 // address: 0x1034a0

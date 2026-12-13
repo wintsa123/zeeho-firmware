@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 nl_addr_put、nl_addr_get 的调用。
 // rea decompile_all
 // name: rtnl_route_set_pref_src
 // address: 0x144d48

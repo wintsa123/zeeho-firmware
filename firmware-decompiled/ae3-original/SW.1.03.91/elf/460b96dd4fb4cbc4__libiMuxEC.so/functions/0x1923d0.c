@@ -1,3 +1,4 @@
+// 功能：调用 PKCS12_SAFEBAG_new 并返回其结果。
 // rea decompile_all
 // name: PKCS12_SAFEBAG_new
 // address: 0x1923d0

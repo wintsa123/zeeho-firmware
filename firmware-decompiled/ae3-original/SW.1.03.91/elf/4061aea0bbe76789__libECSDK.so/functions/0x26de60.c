@@ -1,3 +1,4 @@
+// 功能：析构 OTAFile 对象。
 // rea decompile_all
 // name: CarbitECSDK::OTAManager::OTAFile::~OTAFile
 // address: 0x26de60

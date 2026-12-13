@@ -1,3 +1,4 @@
+// 功能：QJsonArray：判断是否为 Empty。
 // rea decompile_all
 // name: QJsonArray::isEmpty
 // address: 0x315280

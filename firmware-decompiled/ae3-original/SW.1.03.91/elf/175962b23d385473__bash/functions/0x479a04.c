@@ -1,3 +1,4 @@
+// 功能：调用 setvbuf 并返回其结果。
 // rea decompile_all
 // name: sh_setlinebuf
 // address: 0x479a04

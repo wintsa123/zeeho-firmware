@@ -1,3 +1,4 @@
+// 功能：将调用转交给 getRawMsgAfterPRI，不传入参数。
 // rea decompile_all
 // name: getRawMsgAfterPRI
 // address: 0x114a30

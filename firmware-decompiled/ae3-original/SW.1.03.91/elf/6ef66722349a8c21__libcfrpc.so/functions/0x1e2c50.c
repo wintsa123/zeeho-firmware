@@ -1,3 +1,4 @@
+// 功能：构造 prefer_only_property 对象。
 // rea decompile_all
 // name: asio::execution::detail::prefer_only_property<asio::execution::detail::relationship::fork_t<0>,void>::prefer_only_property
 // address: 0x1e2c50

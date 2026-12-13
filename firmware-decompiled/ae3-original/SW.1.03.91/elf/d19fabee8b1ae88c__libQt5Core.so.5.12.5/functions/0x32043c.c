@@ -1,3 +1,4 @@
+// 功能：QXmlStreamWriter：设置 AutoFormattingIndent。
 // rea decompile_all
 // name: QXmlStreamWriter::setAutoFormattingIndent
 // address: 0x32043c

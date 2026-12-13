@@ -1,3 +1,4 @@
+// 功能：调用 strcpy 复制字符串。
 // rea decompile_all
 // name: FUN_0010d6f4
 // address: 0x10d6f4

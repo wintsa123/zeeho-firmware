@@ -1,3 +1,4 @@
+// 功能：功能未能确认；检查条件 param_2 < 0x22。
 // rea decompile_all
 // name: _Uaarch64_get_save_loc
 // address: 0x103bbc

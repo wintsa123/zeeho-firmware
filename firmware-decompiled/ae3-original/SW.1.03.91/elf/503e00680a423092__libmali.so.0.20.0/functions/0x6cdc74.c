@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: switchD_006cdc60::caseD_5
 // address: 0x6cdc74

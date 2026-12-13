@@ -1,3 +1,4 @@
+// 功能：将调用转交给 toPolygon。
 // rea decompile_all
 // name: QBezier::toPolygon
 // address: 0x1e8e10

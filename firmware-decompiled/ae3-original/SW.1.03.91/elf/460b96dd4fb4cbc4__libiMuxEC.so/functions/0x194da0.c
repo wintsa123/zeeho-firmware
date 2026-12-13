@@ -1,3 +1,4 @@
+// 功能：调用 EVP_CIPHER_CTX_test_flags 并返回其结果。
 // rea decompile_all
 // name: EVP_CIPHER_CTX_test_flags
 // address: 0x194da0

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 SUB41、memcpy 的调用。
 // rea decompile_all
 // name: FUN_0032c128
 // address: 0x32c128

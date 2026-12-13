@@ -1,3 +1,4 @@
+// 功能：LogUpload：判断是否为 MessagesFileOverSize。
 // rea decompile_all
 // name: mmi::log::LogUpload::isMessagesFileOverSize
 // address: 0x175e34

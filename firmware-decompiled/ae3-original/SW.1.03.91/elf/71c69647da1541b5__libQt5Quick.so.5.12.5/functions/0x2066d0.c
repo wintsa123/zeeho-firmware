@@ -1,3 +1,4 @@
+// 功能：QQuickText：设置 ElideMode。
 // rea decompile_all
 // name: QQuickText::setElideMode
 // address: 0x2066d0

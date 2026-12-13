@@ -1,3 +1,4 @@
+// 功能：发出 QQuickPageIndicator 的 delegateChanged 信号。
 // rea decompile_all
 // name: QQuickPageIndicator::delegateChanged
 // address: 0x1e0ad4

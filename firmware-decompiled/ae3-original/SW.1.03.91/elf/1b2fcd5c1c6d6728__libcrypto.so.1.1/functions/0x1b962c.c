@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 DSO_load、DSO_bind_func 的调用。
 // rea decompile_all
 // name: COMP_zlib
 // address: 0x1b962c

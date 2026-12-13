@@ -1,3 +1,4 @@
+// 功能：将调用转交给 QQuickControl::topInset。
 // rea decompile_all
 // name: QQuickPopup::topInset
 // address: 0x1b9bd8

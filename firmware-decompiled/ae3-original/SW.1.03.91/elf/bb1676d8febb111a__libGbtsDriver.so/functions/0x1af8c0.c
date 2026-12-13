@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 0 < iVar2。
 // rea decompile_all
 // name: CsrAbcspTxSlipMsgDelim
 // address: 0x1af8c0

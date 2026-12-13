@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dlclose。
 // rea decompile_all
 // name: osup_dlclose
 // address: 0x538fe0

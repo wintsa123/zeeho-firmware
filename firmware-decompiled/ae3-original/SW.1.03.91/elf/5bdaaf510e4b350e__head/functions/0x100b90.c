@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 make_bare_word。
 // rea decompile_all
 // name: <EXTERNAL>::make_bare_word
 // address: 0x100b90

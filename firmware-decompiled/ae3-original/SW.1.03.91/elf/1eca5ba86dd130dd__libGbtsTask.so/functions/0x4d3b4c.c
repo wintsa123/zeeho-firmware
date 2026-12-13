@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: dm_sm_service_db_init
 // address: 0x4d3b4c

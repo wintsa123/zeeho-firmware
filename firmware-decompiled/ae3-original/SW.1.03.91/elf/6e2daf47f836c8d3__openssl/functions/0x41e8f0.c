@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 ERR_print_errors。
 // rea decompile_all
 // name: <EXTERNAL>::ERR_print_errors
 // address: 0x41e8f0

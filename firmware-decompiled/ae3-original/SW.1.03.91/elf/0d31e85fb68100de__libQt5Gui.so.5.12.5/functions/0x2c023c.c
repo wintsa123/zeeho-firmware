@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QTextDocumentFragment::isEmpty、QTextCursorPrivate::remove 的调用。
 // rea decompile_all
 // name: QTextCursor::insertFragment
 // address: 0x2c023c

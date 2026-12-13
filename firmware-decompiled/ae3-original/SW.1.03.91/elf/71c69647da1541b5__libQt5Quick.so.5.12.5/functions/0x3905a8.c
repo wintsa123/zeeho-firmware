@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 PersistentValue、QMapDataBase::freeNodeAndRebalance 的调用。
 // rea decompile_all
 // name: FUN_003905a8
 // address: 0x3905a8

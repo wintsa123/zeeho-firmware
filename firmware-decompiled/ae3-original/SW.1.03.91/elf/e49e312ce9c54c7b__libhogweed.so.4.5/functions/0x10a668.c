@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _nettle_gmp_alloc、nettle_mpz_get_str_256 的调用。
 // rea decompile_all
 // name: nettle_pkcs1_decrypt
 // address: 0x10a668

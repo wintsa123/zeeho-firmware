@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Go2Idle 的调用。
 // rea decompile_all
 // name: CsrBtBslSdsRegisterStateCmBnepCancelConnectAcceptCfmHandler
 // address: 0x40d90c

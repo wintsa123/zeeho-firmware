@@ -1,3 +1,4 @@
+// 功能：构造 any_io_executor 对象。
 // rea decompile_all
 // name: asio::any_io_executor::any_io_executor<asio::io_context::basic_executor_type<std::allocator<void>,0ul>>
 // address: 0x21b31c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 arraySet。
 // rea decompile_all
 // name: QV4::Object::arraySet
 // address: 0x1b6690

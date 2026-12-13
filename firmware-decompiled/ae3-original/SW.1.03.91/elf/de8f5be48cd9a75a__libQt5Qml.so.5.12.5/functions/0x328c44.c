@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QQml_colorProvider、QV4::ExecutionEngine::fromVariant 的调用。
 // rea decompile_all
 // name: FUN_00328c44
 // address: 0x328c44

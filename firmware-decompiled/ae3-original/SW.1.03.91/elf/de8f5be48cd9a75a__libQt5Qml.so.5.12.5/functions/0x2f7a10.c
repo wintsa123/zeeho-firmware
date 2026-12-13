@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QQmlPropertyCache::appendProperty。
 // rea decompile_all
 // name: FUN_002f7a10
 // address: 0x2f7a10

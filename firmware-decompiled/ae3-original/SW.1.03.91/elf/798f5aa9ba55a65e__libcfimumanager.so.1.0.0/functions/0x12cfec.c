@@ -1,3 +1,4 @@
+// 功能：IMUManagerService：处理 CPProperty 事件。
 // rea decompile_all
 // name: mmi::imu::IMUManagerService::onCPProperty
 // address: 0x12cfec

@@ -1,3 +1,4 @@
+// 功能：VehicleControllerSettingManagerService：处理 GetDownhillAssistSetting。
 // rea decompile_all
 // name: mmi::vehicle_controller::VehicleControllerSettingManagerService::handleGetDownhillAssistSetting
 // address: 0x1f6a18

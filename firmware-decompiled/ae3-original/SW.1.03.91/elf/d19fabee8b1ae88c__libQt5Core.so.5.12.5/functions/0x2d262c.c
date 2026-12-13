@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 isWritable、QVariant::QVariant 的调用。
 // rea decompile_all
 // name: QMetaProperty::write
 // address: 0x2d262c

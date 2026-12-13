@@ -1,3 +1,4 @@
+// 功能：QPainter：绘制 RoundedRect。
 // rea decompile_all
 // name: QPainter::drawRoundedRect
 // address: 0x1dfdb0

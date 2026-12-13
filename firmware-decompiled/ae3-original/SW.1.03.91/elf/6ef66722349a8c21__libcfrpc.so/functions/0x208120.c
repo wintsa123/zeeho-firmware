@@ -1,3 +1,4 @@
+// 功能：epoll_reactor：通知 fork。
 // rea decompile_all
 // name: asio::detail::epoll_reactor::notify_fork
 // address: 0x208120

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 dm_hci_read_tx_power_level 的调用。
 // rea decompile_all
 // name: CsrBtCmReadTxPowerLevelReqHandler
 // address: 0x3f76d4

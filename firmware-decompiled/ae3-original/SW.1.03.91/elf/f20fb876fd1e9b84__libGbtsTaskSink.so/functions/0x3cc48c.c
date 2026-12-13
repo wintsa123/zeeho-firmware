@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CsrBtScStopBondTimer、CsrBtCmScDmPinRequestNegRes 的调用。
 // rea decompile_all
 // name: CsrBtScPasskeyResLocalActiveBondingS
 // address: 0x3cc48c

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 rtnl_tc_set_handle。
 // rea decompile_all
 // name: rtnl_u32_set_handle
 // address: 0x123540

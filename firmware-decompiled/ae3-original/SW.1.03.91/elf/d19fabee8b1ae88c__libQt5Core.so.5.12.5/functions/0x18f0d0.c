@@ -1,3 +1,4 @@
+// 功能：将调用转交给 timeout，不传入参数。
 // rea decompile_all
 // name: QTimer::timeout
 // address: 0x18f0d0

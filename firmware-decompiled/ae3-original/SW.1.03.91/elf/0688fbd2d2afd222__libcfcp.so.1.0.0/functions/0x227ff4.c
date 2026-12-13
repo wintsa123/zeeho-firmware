@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _M_ptr 的调用。
 // rea decompile_all
 // name: std::__detail::_Hash_node_value_base<std::pair<unsigned_int_const,std::vector<std::weak_ptr<mmi::cp::ICPPropertyListener>,std::allocator<std::weak_ptr<mmi::cp::ICPPropertyListener>>>>>::_M_valptr
 // address: 0x227ff4

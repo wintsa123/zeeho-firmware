@@ -1,3 +1,4 @@
+// 功能：查找 shell_variable。
 // rea decompile_all
 // name: find_shell_variable
 // address: 0x431050

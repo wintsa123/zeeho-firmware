@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_NAME_cmp、ASN1_TYPE_cmp 的调用。
 // rea decompile_all
 // name: GENERAL_NAME_cmp
 // address: 0x26b6a0

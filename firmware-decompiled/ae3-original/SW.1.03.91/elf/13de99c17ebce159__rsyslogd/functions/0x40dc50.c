@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 malloc_trim。
 // rea decompile_all
 // name: <EXTERNAL>::malloc_trim
 // address: 0x40dc50

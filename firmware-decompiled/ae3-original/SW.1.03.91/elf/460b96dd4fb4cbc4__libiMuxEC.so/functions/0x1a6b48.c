@@ -1,3 +1,4 @@
+// 功能：析构 imuxUsbDevice 对象。
 // rea decompile_all
 // name: CarbitECSDK::imuxUsbDevice::~imuxUsbDevice
 // address: 0x1a6b48

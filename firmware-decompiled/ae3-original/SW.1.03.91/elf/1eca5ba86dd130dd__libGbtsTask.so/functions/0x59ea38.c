@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 calc_sbc_frame_len 的调用。
 // rea decompile_all
 // name: CsrSbcConfig
 // address: 0x59ea38

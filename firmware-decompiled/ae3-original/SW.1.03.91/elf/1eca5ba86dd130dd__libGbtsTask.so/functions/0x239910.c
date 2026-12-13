@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtGattConnFsmConnectFail，不传入参数。
 // rea decompile_all
 // name: CsrBtGattConnFsmConnectFail
 // address: 0x239910

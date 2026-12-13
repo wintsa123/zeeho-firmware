@@ -1,3 +1,4 @@
+// 功能：将调用转交给 contentsScale。
 // rea decompile_all
 // name: QQuickPaintedItem::contentsScale
 // address: 0x206ca0

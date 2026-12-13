@@ -1,3 +1,4 @@
+// 功能：将调用转交给 isUser。
 // rea decompile_all
 // name: QMetaProperty::isUser
 // address: 0x189850

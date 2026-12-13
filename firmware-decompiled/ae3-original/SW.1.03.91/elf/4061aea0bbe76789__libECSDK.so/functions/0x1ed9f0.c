@@ -1,3 +1,4 @@
+// 功能：P2CService：处理 AppHorizontalUnsupport。
 // rea decompile_all
 // name: CarbitECSDK::P2CService::handleAppHorizontalUnsupport
 // address: 0x1ed9f0

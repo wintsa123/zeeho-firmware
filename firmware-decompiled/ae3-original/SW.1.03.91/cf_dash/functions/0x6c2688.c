@@ -1,3 +1,4 @@
+// 功能：发出 ChargeData 的 singleCarInputThring 信号。
 // rea decompile_all
 // name: ChargeData::singleCarInputThring
 // address: 0x6c2688

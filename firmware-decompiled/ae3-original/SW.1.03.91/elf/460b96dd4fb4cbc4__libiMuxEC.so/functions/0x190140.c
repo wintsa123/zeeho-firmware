@@ -1,3 +1,4 @@
+// 功能：调用 X509_set_notAfter 并返回其结果。
 // rea decompile_all
 // name: X509_set_notAfter
 // address: 0x190140

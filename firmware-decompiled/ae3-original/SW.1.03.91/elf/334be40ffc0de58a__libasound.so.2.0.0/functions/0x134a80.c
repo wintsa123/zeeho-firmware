@@ -1,3 +1,4 @@
+// 功能：将调用转交给 snd_ctl_elem_info_is_inactive，不传入参数。
 // rea decompile_all
 // name: snd_ctl_elem_info_is_inactive
 // address: 0x134a80

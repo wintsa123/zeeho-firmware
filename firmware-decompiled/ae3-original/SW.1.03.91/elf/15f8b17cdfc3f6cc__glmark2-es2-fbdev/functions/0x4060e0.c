@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 glAttachShader。
 // rea decompile_all
 // name: <EXTERNAL>::glAttachShader
 // address: 0x4060e0

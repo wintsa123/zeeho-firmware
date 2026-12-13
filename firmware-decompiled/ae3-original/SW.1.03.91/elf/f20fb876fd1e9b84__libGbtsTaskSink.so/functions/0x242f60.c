@@ -1,3 +1,4 @@
+// 功能：将调用转交给 ObexUtilUpdateAppHeader，不传入参数。
 // rea decompile_all
 // name: ObexUtilUpdateAppHeader
 // address: 0x242f60

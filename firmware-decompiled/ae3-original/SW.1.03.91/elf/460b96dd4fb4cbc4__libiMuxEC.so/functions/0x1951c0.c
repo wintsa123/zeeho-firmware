@@ -1,3 +1,4 @@
+// 功能：将调用转交给 EVP_MD_CTX_destroy。
 // rea decompile_all
 // name: EVP_MD_CTX_destroy
 // address: 0x1951c0

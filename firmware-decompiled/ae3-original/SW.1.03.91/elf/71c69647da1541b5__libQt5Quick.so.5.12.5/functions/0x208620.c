@@ -1,3 +1,4 @@
+// 功能：将调用转交给 draggingHorizontallyChanged。
 // rea decompile_all
 // name: QQuickFlickable::draggingHorizontallyChanged
 // address: 0x208620

@@ -1,3 +1,4 @@
+// 功能：Muxer：通知 device_remove。
 // rea decompile_all
 // name: CarbitECSDK::Muxer::notify_device_remove
 // address: 0x196150

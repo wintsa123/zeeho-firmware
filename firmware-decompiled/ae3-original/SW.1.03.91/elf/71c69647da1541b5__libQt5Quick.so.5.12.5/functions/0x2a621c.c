@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined8 *)(*(long *)(this + 8) + 0x10) 的值。
 // rea decompile_all
 // name: QQuickEventPoint::pointerEvent
 // address: 0x2a621c

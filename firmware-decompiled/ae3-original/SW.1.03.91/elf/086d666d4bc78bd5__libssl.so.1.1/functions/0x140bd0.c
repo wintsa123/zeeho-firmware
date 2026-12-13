@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、d2i_X509_EXTENSIONS 的调用。
 // rea decompile_all
 // name: FUN_00140bd0
 // address: 0x140bd0

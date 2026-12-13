@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 VideoStreamFrameNum。
 // rea decompile_all
 // name: <EXTERNAL>::VideoStreamFrameNum
 // address: 0x102130

@@ -1,3 +1,4 @@
+// 功能：QQuickRangeSlider：设置 Orientation。
 // rea decompile_all
 // name: QQuickRangeSlider::setOrientation
 // address: 0x1bea90

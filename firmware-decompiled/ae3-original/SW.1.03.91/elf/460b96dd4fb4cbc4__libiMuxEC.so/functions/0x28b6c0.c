@@ -1,3 +1,4 @@
+// 功能：功能未能确认。
 // rea decompile_all
 // name: idea_set_encrypt_key
 // address: 0x28b6c0

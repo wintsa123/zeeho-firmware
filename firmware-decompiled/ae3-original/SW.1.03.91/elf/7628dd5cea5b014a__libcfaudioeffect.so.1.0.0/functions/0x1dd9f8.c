@@ -1,3 +1,4 @@
+// 功能：_Sp_counted_ptr_inplace：查询对象的删除器。
 // rea decompile_all
 // name: std::_Sp_counted_ptr_inplace<mmi::audio::AudioEffectRpcRequestHandler,std::allocator<mmi::audio::AudioEffectRpcRequestHandler>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
 // address: 0x1dd9f8

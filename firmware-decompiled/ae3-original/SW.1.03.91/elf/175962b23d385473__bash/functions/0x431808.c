@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 find_variable、get_variable_value 的调用。
 // rea decompile_all
 // name: get_string_value
 // address: 0x431808

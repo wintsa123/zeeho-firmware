@@ -1,3 +1,4 @@
+// 功能：将调用转交给 sm_send_passkey_indication，不传入参数。
 // rea decompile_all
 // name: sm_send_passkey_indication
 // address: 0x243d70

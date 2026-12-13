@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 QStandardItemModel::itemData。
 // rea decompile_all
 // name: FUN_003c4888
 // address: 0x3c4888

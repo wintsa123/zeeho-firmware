@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dynstats_initCnf，不传入参数。
 // rea decompile_all
 // name: dynstats_initCnf
 // address: 0x115b60

@@ -1,3 +1,4 @@
+// 功能：QQuickTextEditPrivate：判断是否为 LinkHoveredConnected。
 // rea decompile_all
 // name: QQuickTextEditPrivate::isLinkHoveredConnected
 // address: 0x313e58

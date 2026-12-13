@@ -1,3 +1,4 @@
+// 功能：功能未能确认；记录 RS485DeviceUpgrade 日志“Initializing rs485 upgrade...”。
 // rea decompile_all
 // name: mmi::upgrade::RS485DeviceUpgrade::initialize
 // address: 0x29e4d4

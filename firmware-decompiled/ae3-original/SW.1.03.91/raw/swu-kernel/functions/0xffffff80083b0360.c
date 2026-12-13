@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见将 0 写入 ppppppplVar12 偏移 0x11 处的操作。
 // rea decompile_all
 // name: FUN_ffffff80083b0360
 // address: 0xffffff80083b0360

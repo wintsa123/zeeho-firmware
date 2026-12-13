@@ -1,3 +1,4 @@
+// 功能：将调用转交给 gnutls_x509_trust_list_verify_crt2，不传入参数。
 // rea decompile_all
 // name: gnutls_x509_trust_list_verify_crt
 // address: 0x1bf258

@@ -1,3 +1,4 @@
+// 功能：将调用转交给 from。
 // rea decompile_all
 // name: QQuickProgressBar::from
 // address: 0x188170

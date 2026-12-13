@@ -1,3 +1,4 @@
+// 功能：将 param_1 写入 DAT_00118128。
 // rea decompile_all
 // name: fjson_global_do_case_sensitive_comparison
 // address: 0x102a64

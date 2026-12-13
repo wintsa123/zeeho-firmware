@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ssl_cert_add0_chain_cert、CRYPTO_add_lock 的调用。
 // rea decompile_all
 // name: ssl_cert_add1_chain_cert
 // address: 0x1f8be8

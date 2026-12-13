@@ -1,3 +1,4 @@
+// 功能：QPlatformFileDialogHelper：设置 Options。
 // rea decompile_all
 // name: QPlatformFileDialogHelper::setOptions
 // address: 0x22a4b4

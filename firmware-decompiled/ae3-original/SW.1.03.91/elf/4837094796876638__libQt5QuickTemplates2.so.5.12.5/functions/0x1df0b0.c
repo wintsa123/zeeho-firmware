@@ -1,3 +1,4 @@
+// 功能：发出 QQuickLabel 的 paletteChanged 信号。
 // rea decompile_all
 // name: QQuickLabel::paletteChanged
 // address: 0x1df0b0

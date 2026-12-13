@@ -1,3 +1,4 @@
+// 功能：析构 _Vector_impl 对象。
 // rea decompile_all
 // name: std::_Vector_base<std::function<void(mmi::power::vehicle_power_state_t_const&)>,std::allocator<std::function<void(mmi::power::vehicle_power_state_t_const&)>>>::_Vector_impl::~_Vector_impl
 // address: 0x14f8e0

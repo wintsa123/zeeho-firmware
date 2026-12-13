@@ -1,3 +1,4 @@
+// 功能：返回表达式 *(undefined1 (*) [16])this 的值。
 // rea decompile_all
 // name: QShaderNode::uuid
 // address: 0x38f124

@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 CID_FsmRun 的调用。
 // rea decompile_all
 // name: CID_ConnectRsp
 // address: 0x4df80c

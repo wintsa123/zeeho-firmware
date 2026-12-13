@@ -1,3 +1,4 @@
+// 功能：将调用转发给外部函数 xtables_parse_interface。
 // rea decompile_all
 // name: <EXTERNAL>::xtables_parse_interface
 // address: 0x402f60

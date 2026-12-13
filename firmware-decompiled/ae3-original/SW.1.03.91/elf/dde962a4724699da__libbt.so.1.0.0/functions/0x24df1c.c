@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 function 的调用。
 // rea decompile_all
 // name: std::_Destroy<std::function<void(mmi::bt::PlaybackState_const&)>>
 // address: 0x24df1c

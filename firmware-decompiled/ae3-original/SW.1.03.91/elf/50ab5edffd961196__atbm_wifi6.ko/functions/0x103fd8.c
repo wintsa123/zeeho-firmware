@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 _mcount、sta_info_get_bss 的调用。
 // rea decompile_all
 // name: ieee80211_find_sta
 // address: 0x103fd8

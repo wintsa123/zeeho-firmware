@@ -1,3 +1,4 @@
+// 功能：调用 ProbeVideoSpecificData 并返回其结果。
 // rea decompile_all
 // name: ProbeVideoSpecificData
 // address: 0x10e9d0

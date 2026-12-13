@@ -1,3 +1,4 @@
+// 功能：析构 work_cleanup 对象。
 // rea decompile_all
 // name: asio::detail::scheduler::work_cleanup::~work_cleanup
 // address: 0x2098a0

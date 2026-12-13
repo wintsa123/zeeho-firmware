@@ -1,3 +1,4 @@
+// 功能：将调用转交给 finish。
 // rea decompile_all
 // name: QThreadStorageData::finish
 // address: 0x18f5e0

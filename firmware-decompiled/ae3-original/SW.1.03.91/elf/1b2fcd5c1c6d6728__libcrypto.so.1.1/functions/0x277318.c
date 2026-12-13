@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 X509_VERIFY_PARAM_set_depth 的调用。
 // rea decompile_all
 // name: X509_STORE_set_depth
 // address: 0x277318

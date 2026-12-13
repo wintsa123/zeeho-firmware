@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 __kfifo_out_peek 的调用。
 // rea decompile_all
 // name: __kfifo_out
 // address: 0x508f14

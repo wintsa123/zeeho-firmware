@@ -1,3 +1,4 @@
+// 功能：将调用转交给 CsrBtAvrcpCtNotiIndSend，不传入参数。
 // rea decompile_all
 // name: CsrBtAvrcpCtNotiIndSend
 // address: 0x246150

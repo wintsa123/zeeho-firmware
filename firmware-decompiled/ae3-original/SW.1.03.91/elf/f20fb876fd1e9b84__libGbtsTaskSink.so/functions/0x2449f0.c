@@ -1,3 +1,4 @@
+// 功能：将调用转交给 get_remote_device_cod_fromfile，不传入参数。
 // rea decompile_all
 // name: get_remote_device_cod_fromfile
 // address: 0x2449f0

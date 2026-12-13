@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 Vc1FlushPictures、Vc1DecSetSbmBuffer 的调用。
 // rea decompile_all
 // name: Vc1DecoderReset
 // address: 0x1033d8

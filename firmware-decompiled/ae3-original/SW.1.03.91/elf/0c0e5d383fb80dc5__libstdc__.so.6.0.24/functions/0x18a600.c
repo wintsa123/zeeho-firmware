@@ -1,3 +1,4 @@
+// 功能：将调用转交给 seekoff，不传入参数。
 // rea decompile_all
 // name: std::__basic_file<char>::seekoff
 // address: 0x18a600

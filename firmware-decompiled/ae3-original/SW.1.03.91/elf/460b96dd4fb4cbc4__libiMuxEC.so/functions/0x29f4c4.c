@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 ERR_put_error、EC_PRIVATEKEY_new 的调用。
 // rea decompile_all
 // name: FUN_0029f4c4
 // address: 0x29f4c4

@@ -1,3 +1,4 @@
+// 功能：调用 __android_log_write 并返回其结果。
 // rea decompile_all
 // name: __android_log_write
 // address: 0x101cf0

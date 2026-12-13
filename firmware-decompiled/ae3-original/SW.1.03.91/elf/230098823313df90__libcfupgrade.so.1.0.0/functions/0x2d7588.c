@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 vector、push_back 的调用。
 // rea decompile_all
 // name: SIFDevice::getBootJumpRequestMsg
 // address: 0x2d7588

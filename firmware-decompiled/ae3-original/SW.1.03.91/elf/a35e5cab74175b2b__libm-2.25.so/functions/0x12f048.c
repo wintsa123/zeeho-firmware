@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见调用方 __j1_finite。
 // rea decompile_all
 // name: FUN_0012f048
 // address: 0x12f048

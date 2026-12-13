@@ -1,3 +1,4 @@
+// 功能：功能未能确认；本地入口关联外部符号 std::istream::_M_extract。
 // rea decompile_all
 // name: <EXTERNAL>::std::istream::_M_extract<double>
 // address: 0x1363f0

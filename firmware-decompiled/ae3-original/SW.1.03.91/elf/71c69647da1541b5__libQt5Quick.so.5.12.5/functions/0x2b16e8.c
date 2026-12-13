@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 addToDirtyList、QQuickWindowPrivate::dirtyItem 的调用。
 // rea decompile_all
 // name: QQuickItemPrivate::dirty
 // address: 0x2b16e8

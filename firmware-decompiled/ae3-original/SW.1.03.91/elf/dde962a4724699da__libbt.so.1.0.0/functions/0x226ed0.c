@@ -1,3 +1,4 @@
+// 功能：__normal_iterator：执行递增操作。
 // rea decompile_all
 // name: __gnu_cxx::__normal_iterator<mmi::bt::Contact_const*,std::vector<mmi::bt::Contact,std::allocator<mmi::bt::Contact>>>::operator++
 // address: 0x226ed0

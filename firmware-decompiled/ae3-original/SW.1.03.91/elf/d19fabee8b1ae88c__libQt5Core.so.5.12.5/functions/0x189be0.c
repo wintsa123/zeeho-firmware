@@ -1,3 +1,4 @@
+// 功能：QMetaMethodBuilder：设置 Access。
 // rea decompile_all
 // name: QMetaMethodBuilder::setAccess
 // address: 0x189be0

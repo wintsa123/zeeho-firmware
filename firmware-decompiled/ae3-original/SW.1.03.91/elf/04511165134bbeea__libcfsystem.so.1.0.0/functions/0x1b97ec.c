@@ -1,3 +1,4 @@
+// 功能：SystemConfig：读取 VehiclePower。
 // rea decompile_all
 // name: mmi::system::SystemConfig::getVehiclePower
 // address: 0x1b97ec

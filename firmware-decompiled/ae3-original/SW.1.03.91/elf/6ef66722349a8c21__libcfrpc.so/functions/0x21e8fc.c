@@ -1,3 +1,4 @@
+// 功能：allocator_traits：销毁指定对象。
 // rea decompile_all
 // name: std::allocator_traits<std::allocator<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>>>::destroy<std::pair<unsigned_int_const,mmi::utils::AsioWaitData>>
 // address: 0x21e8fc

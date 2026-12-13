@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见返回表达式 local_c + 1。
 // rea decompile_all
 // name: FUN_10022e28
 // address: 0x10022e28

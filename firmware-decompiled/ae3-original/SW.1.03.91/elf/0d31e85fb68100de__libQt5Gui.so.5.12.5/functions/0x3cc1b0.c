@@ -1,3 +1,4 @@
+// 功能：功能未能确认；可见对 QWindow::vulkanInstance、QMessageLogger::warning 的调用。
 // rea decompile_all
 // name: QVulkanWindow::availablePhysicalDevices
 // address: 0x3cc1b0

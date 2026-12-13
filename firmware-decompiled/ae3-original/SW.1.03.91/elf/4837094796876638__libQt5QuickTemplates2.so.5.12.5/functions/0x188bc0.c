@@ -1,3 +1,4 @@
+// 功能：将调用转交给 itemChange，不传入参数。
 // rea decompile_all
 // name: QQuickControl::itemChange
 // address: 0x188bc0

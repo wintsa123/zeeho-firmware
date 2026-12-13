@@ -1,3 +1,4 @@
+// 功能：将调用转交给 dashOffset。
 // rea decompile_all
 // name: QQuickShapePath::dashOffset
 // address: 0x112230
